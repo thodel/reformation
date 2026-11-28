@@ -8,7 +8,7 @@
       411
     ]
   },
-  "alignment_score": 0.1625,
+  "alignment_score": 0.1708,
   "coarse": {
     "paragraphs": {
       "a": 2,
@@ -27,19 +27,19 @@
     "matched": 4,
     "only_a": 4,
     "only_b": 5,
-    "similarity": 0.4096,
+    "similarity": 0.4199,
     "pairs": [
       {
         "op": "only_b",
         "a": null,
-        "b": "u\nDoen wog vwen antzu rden zulisthinen\nwir sund noch von uͤch warten / soͤlliche / bewaͤrung/ pfavrervon Saen /",
+        "b": "u\nDoen wog vwen antzu rden zulisthinen\nwir sund noch von uͤch warten / soͤlliche / bewaͤrung/ Pfarrer von S.",
         "similarity": 0.0
       },
       {
         "op": "match",
         "a": "Schlußred\nPfarrer von Sant gallen. Vnd die antwurt/Sy ſůchind die eer Gottes/vnd\nden natůrlichen verſtand/iſt vnſer antwurt.",
-        "b": "Iff die anntwurt sy suchind die eer gitt\nvnnd den naurlichen verstand Ist vnnser\nantwurt / Das kein besserer verstand fambract\nwerden mag /",
-        "similarity": 0.4286
+        "b": "gallen\nIff die anntwurt sy suchind die eer gitt\nvnnd den naurlichen verstand Ist vnnser\nantwurt / Das kein besserer verstand fambract\nwerden mag /",
+        "similarity": 0.4651
       },
       {
         "op": "match",
@@ -48,21 +48,21 @@
         "similarity": 0.4286
       },
       {
-        "op": "match",
-        "a": "Die oberſt eer Got=\ntes iſt/ſo er ſich lut ſines worts/vns mitteylt: vnd iſt im\nnit (vnſers verſtands) vnerlich/ſo ſin lyb im brot geno\nmen/vnd ſin blůt im wyn getruncken/ſo er doch ſine ge=\nbott vns tåglich vß gůtigkeit übertretten laſſet.",
-        "b": "vnd kemner\nbedutlicher en gedenken Die aberst eer rd niendert\ngotes ist / so er sich lut sines worts / vns nit\ntheilt /",
-        "similarity": 0.3284
-      },
-      {
         "op": "only_b",
         "a": null,
-        "b": "vnnd ist Im nit vnsers verstande)\nvnerlich / so sin lyb Im orat / genomen vnnd\nv er doch\nsin glut Im win getruͤncken /",
+        "b": "vnd kemner\nbedutlicher en gedenken Die aberst eer rd niendert\ngotes ist / so er sich lut sines worts / vns nit\ntheilt /",
         "similarity": 0.0
       },
       {
+        "op": "match",
+        "a": "Die oberſt eer Got=\ntes iſt/ſo er ſich lut ſines worts/vns mitteylt: vnd iſt im\nnit (vnſers verſtands) vnerlich/ſo ſin lyb im brot geno\nmen/vnd ſin blůt im wyn getruncken/ſo er doch ſine ge=\nbott vns tåglich vß gůtigkeit übertretten laſſet.",
+        "b": "vnnd ist Im nit vnsers verstande)\nvnerlich / so sin lyb Im orat / genomen vnnd\nsin glut Im win getruͤncken /",
+        "similarity": 0.3333
+      },
+      {
         "op": "only_b",
         "a": null,
-        "b": "sine gepot / vns taͤglich v nd inngkeit uͤbertieten\nlasset / von der art zereden hatt min her docben\nnochmalls /",
+        "b": "v er doch\nsine gepot / vns taͤglich v nd inngkeit uͤbertieten\nlasset / von der art zereden hatt min her docben\nnochmalls /",
         "similarity": 0.0
       },
       {
@@ -104,13 +104,13 @@
       {
         "op": "only_b",
         "a": null,
-        "b": "In den geschihen\nder xijͦ am ij cap: ouch Die thub Maten\nam in Cap: vom Secher sigt niemend roan\n2\nanr",
+        "b": "In den geschihen\nder xijͦ am ij cap: ouch Die thub Maten\nam in Cap: vom Secher sigt niemend roan",
         "similarity": 0.0
       }
     ]
   },
   "fine": {
-    "similarity": 0.3648,
+    "similarity": 0.3824,
     "words": {
       "a": 263,
       "b": 192
@@ -118,18 +118,28 @@
     "segments": [
       {
         "op": "replace",
-        "a": "Schlußred Pfarrer",
-        "b": "u Doen wog vwen antzu rden zulisthinen wir sund noch"
+        "a": "Schlußred",
+        "b": "u Doen wog vwen antzu rden zulisthinen wir sund noch von u ch warten so lliche bewa rung"
       },
       {
         "op": "equal",
-        "a": "von",
-        "b": "von"
+        "a": "Pfarrer von",
+        "b": "Pfarrer von"
       },
       {
         "op": "replace",
-        "a": "Sant gallen Vnd",
-        "b": "u ch warten so lliche bewa rung pfavrervon Saen Iff"
+        "a": "Sant",
+        "b": "S"
+      },
+      {
+        "op": "equal",
+        "a": "gallen",
+        "b": "gallen"
+      },
+      {
+        "op": "replace",
+        "a": "Vnd",
+        "b": "Iff"
       },
       {
         "op": "equal",
@@ -268,23 +278,33 @@
       },
       {
         "op": "replace",
-        "a": "brot geno men vnd ſin blůt im wyn getruncken ſo",
-        "b": "orat genomen vnnd v"
+        "a": "brot geno men vnd",
+        "b": "orat genomen vnnd"
       },
       {
         "op": "equal",
-        "a": "er doch",
-        "b": "er doch"
+        "a": "ſin",
+        "b": "sin"
       },
       {
-        "op": "insert",
-        "a": "",
-        "b": "sin glut Im win getru ncken"
+        "op": "replace",
+        "a": "blůt",
+        "b": "glut"
       },
       {
         "op": "equal",
-        "a": "ſine",
-        "b": "sine"
+        "a": "im",
+        "b": "Im"
+      },
+      {
+        "op": "replace",
+        "a": "wyn getruncken ſo",
+        "b": "win getru ncken v"
+      },
+      {
+        "op": "equal",
+        "a": "er doch ſine",
+        "b": "er doch sine"
       },
       {
         "op": "replace",
@@ -489,10 +509,10 @@
       {
         "op": "replace",
         "a": "den worten des Nacht mals annemend vrſacher vns die hålle vnd klåre der worten vnd einmůtigkeit der beſchrybung Pauli vnd der Euangeliſten Das aber min herr Doctor wil das der lyb vnd das blůt Chriſti genoſſen werde durch den glouben bekennend wir einmůtigklich das allenieſſung vnd ſo wir vſſerlicher wyß thůnd ſleyſchlich gar vnutz bar ſo ſolichs nit im geyſt vnnd glouben beſchicht Seß Hh",
-        "b": "Cap vom Secher sigt niemend roan 2 anr"
+        "b": "Cap vom Secher sigt niemend roan"
       }
     ],
-    "ops": 38,
+    "ops": 40,
     "truncated": false
   }
 }

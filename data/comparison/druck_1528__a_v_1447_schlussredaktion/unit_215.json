@@ -98,13 +98,13 @@
       {
         "op": "only_b",
         "a": null,
-        "b": "wirt / nun mitbruͦder hie verantwurten so\nDer sprach basß berichten / Vndreas allchamer\nvon Nurrenberg\nAs wirt vnns vbillich zuͦ trochen von\nminem her Doctor Erolampadis wir ziechen\nDe wort pauly j ͦ Epist zun Chorn am ech\nnit formkluhan wie sy lutend Sag ich\nb w hl ee en den\neinigen spruch so wer er doch gewallig gnig\nzuͦbewaren die vscheillunng des lybr vnnd\nblu rist nn abnd m an gran",
+        "b": "wirt / nun mitbruͦder hie verantwurten so\nDer sprach basß berichten / Andreas Allchamer\nvon Nürrenberg\nAs wirt vnns vbillich zuͦ trochen von\nminem her Doctor Erolampadis wir ziechen\nDe wort pauly j ͦ Epist zun Chorn am ech\nnit formkluhan wie sy lutend Sag ich\nb w hl ee en den\neinigen spruch so wer er doch gewallig gnig\nzuͦbewaren die vscheillunng des lybr vnnd\nblu rist nn abnd m an gran",
         "similarity": 0.0
       }
     ]
   },
   "fine": {
-    "similarity": 0.3636,
+    "similarity": 0.3684,
     "words": {
       "a": 259,
       "b": 159
@@ -352,8 +352,18 @@
       },
       {
         "op": "replace",
-        "a": "ſpraach bas berichter Andreas Althamer",
-        "b": "sprach basß berichten Vndreas allchamer"
+        "a": "ſpraach bas berichter",
+        "b": "sprach basß berichten"
+      },
+      {
+        "op": "equal",
+        "a": "Andreas",
+        "b": "Andreas"
+      },
+      {
+        "op": "replace",
+        "a": "Althamer",
+        "b": "Allchamer"
       },
       {
         "op": "equal",
@@ -363,7 +373,7 @@
       {
         "op": "replace",
         "a": "Nürenberg S",
-        "b": "Nurrenberg As"
+        "b": "Nürrenberg As"
       },
       {
         "op": "equal",
@@ -456,7 +466,7 @@
         "b": "b w hl ee en den einigen spruch so wer er doch gewallig gnig zu bewaren die vscheillunng des lybr vnnd blu rist nn abnd m an gran"
       }
     ],
-    "ops": 35,
+    "ops": 36,
     "truncated": false
   }
 }

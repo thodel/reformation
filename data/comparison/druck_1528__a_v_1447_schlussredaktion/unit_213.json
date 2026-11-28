@@ -24,10 +24,10 @@
   },
   "sentences": {
     "units": 16,
-    "matched": 7,
-    "only_a": 7,
+    "matched": 6,
+    "only_a": 8,
     "only_b": 2,
-    "similarity": 0.3928,
+    "similarity": 0.3755,
     "pairs": [
       {
         "op": "only_a",
@@ -50,20 +50,20 @@
       {
         "op": "only_b",
         "a": null,
-        "b": "w\nsinsed\nWraten\nbertn\nen e\nEgefe\nCri\n1\n31\nDie vierd schlußred\nwrbrechen vnd woit Im gaich so nat sin /",
+        "b": "Die vierd schlußred\nwrbrechen vnd woit Im gaich so nat sin / sin vs // legung hie bezebringen wie vorhin vnd wirt hie von\nvns aber /",
         "similarity": 0.0
       },
       {
         "op": "match",
         "a": "wie vor\nhin/ vñ wirt hie von vns aber eins artlicher geredt/ wie\nes gepůrt vonn Sacramenten zereden/ das wir vß den\nnachkomenden worten/",
-        "b": "sin vs // legung hie bezebringen wie vorhin vnd wirt hie von\nvns aber / eins artlicher geredt wie es gepurt von\nJaramemen zereden /",
-        "similarity": 0.5652
+        "b": "eins artlicher geredt wie es gepurt von\nJaramemen zereden / Des wir vsß den nach // komenden worten / ouch woll versten mogen so da\nvolgt Denn wir vill sind ein brot vnd ein leb //",
+        "similarity": 0.3571
       },
       {
-        "op": "match",
+        "op": "only_a",
         "a": "ouch wol verston moͤgen/ soda\nvolgt. Deñ wir vil sind ein brot vnd ein lyb diewyl wir\nall eins brots teylhafftig sind.",
-        "b": "Des wir vsß den nach // komenden worten / ouch woll versten mogen so da\nvolgt Denn wir vill sind ein brot vnd ein leb //",
-        "similarity": 0.3478
+        "b": null,
+        "similarity": 0.0
       },
       {
         "op": "match",
@@ -80,8 +80,8 @@
       {
         "op": "match",
         "a": "nit dadurch das wir\nglouben/ das vnder de brot waͤsentlich sye der Lyb Chri\nsti oder lyplich/ zc. Das aber herr Benedict wyter infürt\nden spruch Johannis am xx.",
-        "b": "mi dadinch\nDas wir glouben / Das vnder dem brot wesenlich fis\nDas aber\nDer lyb Christi oder lyblich /n\nger varedan ugter zuͦf n Den serich Johani\nam gercagt dis der her hatt angellesen vnnd ge //",
-        "similarity": 0.3284
+        "b": "mi dadinch\nDas wir glouben / Das vnder dem brot wesenlich fis\nDer lyb Christi oder lyblich /n Das aber\nger varedan ugter zuͦf n Den serich Johani\nam gercagt dis der her hatt angellesen vnnd ge //",
+        "similarity": 0.3881
       },
       {
         "op": "match",
@@ -128,17 +128,12 @@
     ]
   },
   "fine": {
-    "similarity": 0.3796,
+    "similarity": 0.3936,
     "words": {
       "a": 319,
-      "b": 250
+      "b": 240
     },
     "segments": [
-      {
-        "op": "insert",
-        "a": "",
-        "b": "w sinsed Wraten bertn en e Egefe Cri 1 31"
-      },
       {
         "op": "equal",
         "a": "Die",
@@ -377,7 +372,7 @@
       {
         "op": "replace",
         "a": "wa sentlich sye",
-        "b": "wesenlich fis Das aber"
+        "b": "wesenlich fis"
       },
       {
         "op": "equal",
@@ -396,8 +391,18 @@
       },
       {
         "op": "replace",
-        "a": "lyplich zc Das aber herr Benedict wyter infürt",
-        "b": "lyblich n ger varedan ugter zu f n"
+        "a": "lyplich zc",
+        "b": "lyblich n"
+      },
+      {
+        "op": "equal",
+        "a": "Das aber",
+        "b": "Das aber"
+      },
+      {
+        "op": "replace",
+        "a": "herr Benedict wyter infürt",
+        "b": "ger varedan ugter zu f n"
       },
       {
         "op": "equal",

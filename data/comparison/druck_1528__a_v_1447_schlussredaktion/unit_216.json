@@ -23,11 +23,11 @@
     "similarity": 0.0
   },
   "sentences": {
-    "units": 12,
-    "matched": 6,
-    "only_a": 4,
-    "only_b": 2,
-    "similarity": 0.4133,
+    "units": 13,
+    "matched": 5,
+    "only_a": 5,
+    "only_b": 3,
+    "similarity": 0.4355,
     "pairs": [
       {
         "op": "only_a",
@@ -36,16 +36,10 @@
         "similarity": 0.0
       },
       {
-        "op": "only_b",
-        "a": null,
-        "b": "Bandcer noch eugnen / Die kein tropue vmn In\ngebrucht werd / frag ich Ine ob seterorbe ouch\nein fogus sig\nVsarrer von Dantgal\nIff die frag Dacler Eelampadn was ichJen //",
-        "similarity": 0.0
-      },
-      {
-        "op": "match",
+        "op": "only_a",
         "a": "lut vnſer voranzeygter erklärung: ſölichs aber\nvns den lyb vnd das blůt Chriſti nit nemen (lut der con\ncluſion) lyblich vnd wäſenlich/",
-        "b": "mall minse verstands sturlyaoazen nit abzeschlafen\nlutt vnnser voranzeipter erklerimns / soͤllichs aber\nvns den lyb vnnd das bluͦt Christi nit neͤmen\nEit der comlustn) liblich vnnd westulich\nsollen /",
-        "similarity": 0.3019
+        "b": null,
+        "similarity": 0.0
       },
       {
         "op": "only_a",
@@ -56,7 +50,19 @@
       {
         "op": "only_b",
         "a": null,
-        "b": "Erolameadiuns\nAllß erfidt sich nin Das herzemedicht Jet\nverzatzet vnnd zuͦlasst hie ein lio pn zesin In\ndenen worten /",
+        "b": "Bandcer noch eugnen / Die kein tropue vmn In\ngebrucht werd / frag ich Ine ob seterorbe ouch\nein fogus sig\nPfarrer von Santgal:",
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "Iff die frag Dacler Eelampadn was ichJen // mall minse verstands sturlyaoazen nit abzeschlafen\nlutt vnnser voranzeipter erklerimns / soͤllichs aber\nvns den lyb vnnd das bluͦt Christi nit neͤmen\nEit der comlustn) liblich vnnd westulich\nsollen /",
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "Oecolampadius\nAllß erfidt sich nin Das herzemedicht Jet\nverzatzet vnnd zuͦlasst hie ein lio pn zesin In\ndenen worten /",
         "similarity": 0.0
       },
       {
@@ -74,7 +80,7 @@
       {
         "op": "match",
         "a": "oder in dem brot/ der lyb\nſye/ mit glychförmiger red oder geſchrifft. pfarrer von Sant Gallen: DAruff antwurt ich wie vormals/",
-        "b": "oder In dem Crot\nDer lyb sie / mit glichfoͤrunger reden / oder schruft\npfarrer von satith¬\nDaruff antwurt ich bie vorule /",
+        "b": "oder In dem Crot\nDer lyb sie / mit glichfoͤrunger reden / oder schruft\npfarrer von santg: Daruff antwurt ich bie vorule /",
         "similarity": 0.5714
       },
       {
@@ -104,7 +110,7 @@
     ]
   },
   "fine": {
-    "similarity": 0.372,
+    "similarity": 0.3768,
     "words": {
       "a": 222,
       "b": 192
@@ -122,18 +128,18 @@
       },
       {
         "op": "replace",
-        "a": "vierdt pfarrer",
-        "b": "kein tropue vmn In gebrucht werd frag ich Ine ob seterorbe ouch ein fogus sig Vsarrer"
+        "a": "vierdt",
+        "b": "kein tropue vmn In gebrucht werd frag ich Ine ob seterorbe ouch ein fogus sig"
       },
       {
         "op": "equal",
-        "a": "von",
-        "b": "von"
+        "a": "pfarrer von",
+        "b": "Pfarrer von"
       },
       {
         "op": "replace",
         "a": "Sant Gallen Vff",
-        "b": "Dantgal Iff"
+        "b": "Santgal Iff"
       },
       {
         "op": "equal",
@@ -203,7 +209,7 @@
       {
         "op": "replace",
         "a": "Ecolampadius ALſo erfindt",
-        "b": "Erolameadiuns Allß erfidt"
+        "b": "Oecolampadius Allß erfidt"
       },
       {
         "op": "equal",
@@ -393,7 +399,7 @@
       {
         "op": "replace",
         "a": "Sant Gallen",
-        "b": "satith"
+        "b": "santg"
       },
       {
         "op": "equal",

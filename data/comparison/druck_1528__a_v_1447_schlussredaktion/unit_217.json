@@ -8,7 +8,7 @@
       416
     ]
   },
-  "alignment_score": 0.146,
+  "alignment_score": 0.1593,
   "coarse": {
     "paragraphs": {
       "a": 3,
@@ -23,23 +23,35 @@
     "similarity": 0.0
   },
   "sentences": {
-    "units": 16,
-    "matched": 3,
-    "only_a": 7,
-    "only_b": 6,
-    "similarity": 0.4984,
+    "units": 13,
+    "matched": 6,
+    "only_a": 4,
+    "only_b": 3,
+    "similarity": 0.4446,
     "pairs": [
       {
-        "op": "only_a",
-        "a": "**Schlußred.**\nNachtmal anzenemen / als daruon geredt / vnd geschri=\nben / laß ich keines wägs nach / biß zů witerm bericht. **Ecolampadius.**\nS ist kein sophisteri gnauw vnd flißlich vff die\nwort mercken.",
-        "b": null,
+        "op": "only_b",
+        "a": null,
+        "b": "Die vierd schlußred\nzu einen gsinden versind / derseligen / Damit man\nnitt vff Sophisten artt Inn worten kempffe / soͤliche\nwortt des nachtmalls mitt dem paulo /",
         "similarity": 0.0
       },
       {
-        "op": "only_a",
-        "a": "Es wär aber ein sophistery wo\nman eim andre wort / für andre dar schübt / oder\nouch ein andern verstand vß den gschrifften /",
-        "b": null,
+        "op": "only_b",
+        "a": null,
+        "b": "erklaͤrent / des frogi halb // Aber das da ist wie gester\nangelegenn / solle der vsligend kicpuir sin / die wortt // figurlich Im nachtumall anzenemen /",
         "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "**Schlußred.**\nNachtmal anzenemen / als daruon geredt / vnd geschri=\nben / laß ich keines wägs nach / biß zů witerm bericht. **Ecolampadius.**\nS ist kein sophisteri gnauw vnd flißlich vff die\nwort mercken.",
+        "b": "ls daruon\ngeredt vnnd geschribenn / lasß ich keines wegs nach / bisß zuͦ wyterm bericht / Oecolampadius\nSo ist kein seplies gnam und gflslng vff die\nAortt meriben /",
+        "similarity": 0.4286
+      },
+      {
+        "op": "match",
+        "a": "Es wär aber ein sophistery wo\nman eim andre wort / für andre dar schübt / oder\nouch ein andern verstand vß den gschrifften /",
+        "b": "Es wer aber ein sophister wo man\neimanndre ovortt fie anndre Darschubt / oder ouch\nein anndern / verstand / vsß den schrifften vmbewerlich\nwolan die wortt von hern /",
+        "similarity": 0.4167
       },
       {
         "op": "only_a",
@@ -50,31 +62,7 @@
       {
         "op": "only_b",
         "a": null,
-        "b": "e\nsd\ntiree\ndiete\nvn\nsug\nda\nDace\nhrsn\nDie kerd\n134\nsschlußied\nzu einen gsinden versind / derseligen / Damit man\nnitt vff Sophisten artt Inn worten kempffe /",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "soͤliche\nwortt des nachtmalls mitt dem paulo / erklaͤrent / des frogi halb // Aber das da ist wie gester\nangelegenn /",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "solle der vsligend kicpuir sin / die wortt // figurlich Im nachtumall anzenemen / ls daruon\ngeredt vnnd geschribenn / lasß ich keines wegs nach /",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "bisß zuͦ wyterm bericht / colamzadus\nvnd\neist kein seplies gnam u gflslng vff die\nAortt meriben / Es wer aber ein sophister wo man\neimanndre ovortt fie anndre Darschubt /",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "oder ouch\nein anndern / verstand / vsß den schrifften vmbewerlich\nwolan die wortt von hern / Benedicht anzogenn // Arurs gelgristi hrlben net zn snen Dae wr vader\ndem beot soͤllen ein gemeͤinsame Christi verstan /",
+        "b": "Benedicht anzogenn // Arurs gelgristi hrlben net zn snen Dae wr vader\ndem beot soͤllen ein gemeͤinsame Christi verstan /",
         "similarity": 0.0
       },
       {
@@ -84,22 +72,16 @@
         "similarity": 0.439
       },
       {
-        "op": "only_a",
+        "op": "match",
         "a": "das wir die / Christe\nsind / vnder dem sacramentlichē brot nit vergrissen sind. **pfarrer von Sant Gallen.**\nVff fürtrag Doctors Ecolampadij /",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "am / das wir die Christen sid vnnder dem sara // mentlich brott nitt pergriffen sind / fe onnhal¬\nIff fuͤrtrig / Doctors Eolamadi /",
-        "similarity": 0.0
+        "b": "am / das wir die Christen sid vnnder dem sara // mentlich brott nitt pergriffen sind / pfarrer von Santgall: Iff fuͤrtrig /",
+        "similarity": 0.35
       },
       {
         "op": "match",
         "a": "beger ich\nkeine wort für die ander / darzů schůbē / oder ein\nandern verstand / on gschrifft fürbringen / dann\nso ich hab die wort des Nachtmals erkläret /",
-        "b": "beger Ich\nein wort hee du annder Datzuͦstuben oder ein\nandern verstand an gschrifft fuͤrbringen / Dann\nso ich hab die wort des nachtmalls /",
-        "similarity": 0.6
+        "b": "Doctors Eolamadi / beger Ich\nein wort hee du annder Datzuͦstuben oder ein\nandern verstand an gschrifft fuͤrbringen / Dann\nso ich hab die wort des nachtmalls /",
+        "similarity": 0.5769
       },
       {
         "op": "match",
@@ -128,16 +110,26 @@
     ]
   },
   "fine": {
-    "similarity": 0.2743,
+    "similarity": 0.3054,
     "words": {
       "a": 250,
-      "b": 224
+      "b": 215
     },
     "segments": [
       {
+        "op": "insert",
+        "a": "",
+        "b": "Die vierd"
+      },
+      {
+        "op": "equal",
+        "a": "Schlußred",
+        "b": "schlußred"
+      },
+      {
         "op": "replace",
-        "a": "Schlußred Nachtmal",
-        "b": "e sd tiree diete vn sug da Dace hrsn Die kerd 134 sschlußied zu einen gsinden versind derseligen Damit man nitt vff Sophisten artt Inn worten kempffe so liche wortt des nachtmalls mitt dem paulo erkla rent des frogi halb Aber das da ist wie gester angelegenn solle der vsligend kicpuir sin die wortt figurlich Im nachtumall"
+        "a": "Nachtmal",
+        "b": "zu einen gsinden versind derseligen Damit man nitt vff Sophisten artt Inn worten kempffe so liche wortt des nachtmalls mitt dem paulo erkla rent des frogi halb Aber das da ist wie gester angelegenn solle der vsligend kicpuir sin die wortt figurlich Im nachtumall"
       },
       {
         "op": "equal",
@@ -196,18 +188,28 @@
       },
       {
         "op": "replace",
-        "a": "Ecolampadius S ist",
-        "b": "colamzadus vnd eist"
+        "a": "Ecolampadius S",
+        "b": "Oecolampadius So"
       },
       {
         "op": "equal",
-        "a": "kein",
-        "b": "kein"
+        "a": "ist kein",
+        "b": "ist kein"
       },
       {
         "op": "replace",
-        "a": "sophisteri gnauw vnd flißlich",
-        "b": "seplies gnam u gflslng"
+        "a": "sophisteri gnauw",
+        "b": "seplies gnam"
+      },
+      {
+        "op": "equal",
+        "a": "vnd",
+        "b": "und"
+      },
+      {
+        "op": "replace",
+        "a": "flißlich",
+        "b": "gflslng"
       },
       {
         "op": "equal",
@@ -346,18 +348,28 @@
       },
       {
         "op": "replace",
-        "a": "Christe",
-        "b": "Christen sid vnnder dem sara mentlich brott nitt pergriffen"
+        "a": "Christe sind vnder",
+        "b": "Christen sid vnnder"
       },
       {
         "op": "equal",
-        "a": "sind",
-        "b": "sind"
+        "a": "dem",
+        "b": "dem"
       },
       {
         "op": "replace",
-        "a": "vnder dem sacramentlichē brot nit vergrissen sind pfarrer von Sant Gallen Vff fürtrag",
-        "b": "fe onnhal Iff fu rtrig"
+        "a": "sacramentlichē brot nit vergrissen",
+        "b": "sara mentlich brott nitt pergriffen"
+      },
+      {
+        "op": "equal",
+        "a": "sind pfarrer von",
+        "b": "sind pfarrer von"
+      },
+      {
+        "op": "replace",
+        "a": "Sant Gallen Vff fürtrag",
+        "b": "Santgall Iff fu rtrig"
       },
       {
         "op": "equal",
@@ -480,7 +492,7 @@
         "b": "nochimall"
       }
     ],
-    "ops": 35,
+    "ops": 38,
     "truncated": false
   }
 }
