@@ -1,33 +1,33 @@
 # Seite 280
 
 Husßen
-min blut deß nüwen testament/ weisen herren
-für wol schryben, wie zuͦ schryben an land
-dargelichen, zuͦ stymett den erlich paulus
-1 cor 11, das der her Jesu in der
-nott, als er ward von an schaff der garten
-das brot genommen und danckgefangen gebrochen
-und gsage . Wännd vorwessend das ist
-lieb, welicher für üch gegeben, von
-gott und in minen gedächtnus dargelichen
-ouch der kaltz, was den er gott zuͦ ratten
-gessen, bätt er gsagt, das ist der kilch.
-des nüw ersamen, in meinem glic, doch
-Sonst ir tuͦn, so offnend tuend
-trincken an minen gedechtnusß
-welichem d gefärg gesträfft, wir vermeinend, das
-den lieb und des blettern worden.
+min blut deß nüwen testament/ welches
+für vil vergroßen wirt zuͦ vergibung der sünd
+dargelichen/ zuͦstimett den heilig paulus
+1. cor 11. das der her Jesu in der
+nacht alß er ward verraten habe der gestalt
+des brot genommen/ vnd danck gesagt gebrochen
+vnd gsagt nämend vnd essend das ist
+min lib/ welicher für vͧch gegeben wirt
+das tund in miner gedächtnuß/ dergelichen
+ouch der kelch/ nach den er hatt zuͦ nacht
+gessen hatt er gsagt/ das ist der kelch
+des nüw testament, in meinem blut/ das
+Sold ir tuͦn/ so oftmals ir werdend
+trincken in miner gedechtnuß/ vß
+welichem ingefürtt geschriften wir vermeinend/
+der lib und das blut christi werdend in
 dem brot der dancksagung empfangen
-lexlich und wasserleichen empfangen.
-es hat min lieber bruͦder, Dietrich Haiden
-und gewern zuͦ der wirtz, doch min
-appittel, das sy im dienend, deß bim ich
-mit gar abred. Welte gott, das
-Si von mencklichem wol verstanden, wie
-ungezwiffelt, si waidend, land zuͦ einan
-ummeig, über iryal. Aber der phrasing
-deß sacramentlicher brot, ruten, er selbs
-ouch mitt, so an aber min kumpt, uff
-der 7. samstag diß herrn nachtals
-damitt wer dehein gschickter und vryster
-lieber, doch gepfachen, eß mag, das er zum yetz
+liplich und wäsentlichen empfangen.
+Es hat min lieber bruͦder/ sich wieder
+umb gewert zuͦ den worten johannis am v
+capittel/ das si im dienend/ deß bim ich
+im nitt gar abred/ Welte gott das
+Si von mencklichem wol verstanden worden
+ongezwifflret/ si würdend dienen zuͦ hinnä
+mung vieler irsal. Aber die verheisung
+deß sacramentlichen brot/ findtt er an selbigem
+ort nitt/ so er aber nun kompt/ vff
+die insatzung deß herrn nachtmals
+damitt wir dester gschickter vnd vester
+licher sich so versich ich mich zum ersten

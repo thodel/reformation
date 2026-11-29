@@ -1,34 +1,34 @@
 # Seite 282
 
-herrn
-Sontag
-Uff davor er unß herr doctorus von
-der vorn , Matth . vnd Pauli ) begann er
-Sölichs im 6. tag
-werden , deß grists und gemüts bin ich ouch wol
-vor angerzoügt, das aber min her doctor
-kum ander straffe über dorff der, won er uss
-Nattals fribungen, derselbige zuͦ vertrinck,
-freüwen mich nitt wenig, das er sich
-anlassen , zu den erklärung desz worten sacramentum
-ist menschlichen den pfarr .
-das wir kein gott noch herren word das nach als
-für ein Sacrament bewesen söllend ( wie si es huly )
-bewisen söllend, söliches ist euch uch ouch und fry je
-manet, alß eum lepantorum equum. Desßgenn
-abet mal vnd dergliben̄ , uff die zufûren geb
-vom touff hatt der selbig lüt der pohren
-gottes, sin usstricklich inseyung bewerbenn,
-das nachmal des herrn mitt hätten scharchen
-ußgetruckten worten, wiewol ich mich umb das
-worn sacrament nitt anbassen wird, ver¬
-möcht im wol dargegen, waisser, das
-wo unserem einß gehelmmeuß, etc. des wort
-Satanen. Welichs do ist Christus böß?
-min herren doctor villichttlich, dasß
-wesze den underscheid der sacramenten
-im nüwen und alda erspanent, welicarus
-in auch bestamens , siguren und bedür-
-insam, erhaber im nüwer. So vil und
-mögen und eptissin, liegt under schiedend, gracht
-werd₎ söllend, uff den gnaͤg.
+pfarrer vo
+Santg
+Vff antwurt mins herr doctorus vber
+die wort Matthei vnd Pauli/ begert er
+Sölichs im 6. capitel anzeigt recht verstanden
+werden/ deß geists und gemüts bin ich ouch wie
+vor angezeigt, das aber min her doctor
+kein ander schrifft vͧber dieß die wort des
+Nachtmals fübringt, derselbige zuͦ vertrunck
+en/ freüwtt mich nitt wenig das er sich
+inlass/ zu der erklärung desz wort sacramentum
+ist mencklichen der schrifft geübt offenbar
+das wir kein gott/ das des herren wort des nachtmals
+für ein Sacrament bewesen söllend (wie si es halten)
+benamsen söllend, söliches ist ouch vns fry zuͦ
+namsen alß eintestament christi/ Desß hern
+abebdmal/ vnd derglichenn, vff die infürung
+vom touff hatt der selbig lutt der verheisung
+gottes/ sin vßtrucklich insatzung/ herwiderumb
+das nachmal des herrn/ mitt hällen starchen
+vßgetruckten worten/ wiewol ich mich umb das
+wortt sacrament nitt inlassen wird/ ver
+möcht im wol dargegen/ werffer das
+wort misterium oder gehelmnuß/ des wort
+Sacramentum/ Weliches do ist Christus colosensern
+min herren doctor vilfaltiglich baß
+weißt/ den underscheid der sacramenten
+im nüwen und alten terstanent/ weliches
+im alten testament/ figuren und bedüeut
+nuß, jetz aber im nüwen/ Souil vnd
+moises vnd christus lsich underschiedend, gebracht
+werden söllend/ vff den intrag

@@ -1,33 +1,33 @@
 # Seite 281
 
-das Erbrt bruͦder wurd mitt prieren
-her Augustin, etc. Soranen deß 20. und 21.
-Jehan Christo, so wirt nu nutz und guͦt
-Wer da erkennen, wil der inhalt dest
-wort, doch ich daruß hat, wie sich
-gelt bietet zuͦhalten, wo da sacrament stet
-do wend vast ain gemein tagel sind
-vom sacrament sacramentlich zuͦ reden. Also
-das si eideren sacramenten 2 ding begriffen
-werden, ettwas das do bedürtt und ettwas
-doch do bedürtt wirt, alsß im den touff
-bedürn umb das wasser , die gad daß
-belegen geist und den Wiengebung disz haben
-vor be akā sarnūi , das ettlich sonderliche
-hochs gethainniß und treffeliche
-vns fürgehept worden mitt verssecken
-zeichen , hiemitt wir , von den usserlichen
-dungen hoch vffgfüren worden zu därr .
-kannt ist der verborgnen beymlieben kan , wo
-man für acht wirt nämen, des an der
-Saranen, do wirt es sich nit schloßlich
-uß dem hiegenen, wan des man nun
-uschlagen , das brot ist wesenlich dar des
-lieb herren und so wer der ander kranzgrem
-alsß lica und paulum haber gegen dem mathe
-und moco. So werden wir uss dem kleren
-sprüchenn, der spruch, so da Ottwag dinkler
-und mögen bösz ankomen , ✳ so wil ich
-annhören von minem bruder uff
-werden, was man er also vst lassen, wölle und
-so an wirt antwurt
+das min lieber bruͦder werd nitt verneinen
+die ingesezt sin sacramentn deß libs und blut
+Jesu Christi, so wirt nu nutz und guͦt sin
+Wer da erkennen wil den inhalt diser
+wort/ das er sich der maße halt/ wie sich
+gebürt zuͦhalten/ wo da sacrament sind
+do werden wir ein gemeine regel finden
+vonne sacrament sacramentlich zuͦ reden/ Also
+das bi iedem sacramenten ij ding begriffen
+werden/ ettwas das do bedütett/ vnd ettwas
+das do bedütett wirt/ alß im den touff
+bedütet vns das wasser , die gnad deß
+heilgen geist vnd die Wiedergebärung disz haben
+wir bei allen sacramenten das ettlich sonderliche
+hoche geheimniß und treffliche ler
+vns fürgehept werden/ mitt vsserlichen
+zeichen damitt wir/ von den vsserlichen
+dingen hoch vffgfürtt werden in dieser
+erkanntnuß der verborgnen heimlichen ler/ wo
+man nuͦn acht wirt nämen, der art der
+Sacrament so wirt es sich nit schließen hie
+vnß dem fürgenommnen worten das man muß
+ußlegen das brot ist wesenlich der lib
+lib christi vnd so wir die ander evangelisten
+alß lucam und paulum heben gegen die matheo
+und marco. So werden wir uss den klaren
+sprüchenn, die sprüch, so ettwas dunkler
+sind mögen basz erkennen/ so wil ich
+hören von mine bruͦder vff
+welichen wortten er also vast haften wölle vnd im
+danach witer antwurten
