@@ -3,22 +3,42 @@
     <Metadata>
         <Creator>agentic_historian ruemlang</Creator>
         <Created>2026-10-16T10:52:53Z</Created>
-        <LastChange>2026-10-19T12:43:35.209+02:00</LastChange>
+        <LastChange>2026-11-30T12:08:44.073+01:00</LastChange>
         <Comments>{"arbiter": "gpt-oss-120b", "geometry_from": "A", "models": {"A": "qwen3vl-medieval-german-v3", "B": "trocr-kurrent-xvi-xvii", "C": "qwen3.5-4b-german-kurrent-xvi-xix-page-v1"}, "models_present": ["A", "B", "C"], "pipeline": "agentic_historian ruemlang", "print_passage_score": 0.603, "summary": {"llm": 41}}</Comments>
     </Metadata>
     <Page imageFilename="Get" imageWidth="2479" imageHeight="3508">
-        <TextRegion id="r_1" custom="readingOrder {index:0;}">
-            <Coords points="173,100 2067,100 2067,3139 173,3139"/>
-            <TextLine id="r_1_tl_1" custom="readingOrder {index:0;} atr {basis:llm-mixed;conf:0.75;}">
-                <Coords points="179,106 1949,106 1949,257 179,257"/>
-                <Baseline points="180,202 413,188 867,188 1433,215 1949,226"/>
+        <TextRegion id="r" custom="readingOrder {index:0;}">
+            <Coords points="112,119 379,119 379,364 112,364"/>
+            <TextLine id="l_1" custom="readingOrder {index:0;}">
+                <Coords points="421,257 179,257 179,106 421,106"/>
+                <Baseline points="180,202 413,188 421,188"/>
+                <TextEquiv>
+                    <Unicode>Buchstab</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="l_3" custom="readingOrder {index:1;}">
+                <Coords points="383,352 234,352 234,204 383,204"/>
+                <Baseline points="236,265 383,264"/>
+                <TextEquiv>
+                    <Unicode></Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextEquiv>
+                <Unicode></Unicode>
+            </TextEquiv>
+        </TextRegion>
+        <TextRegion id="r_1" custom="readingOrder {index:1;}">
+            <Coords points="398,97 2067,100 2067,3139 381,3136"/>
+            <TextLine id="l" custom="readingOrder {index:0;} atr {basis:llm-mixed;conf:0.75;}">
+                <Coords points="421,106 1949,106 1949,257 421,257"/>
+                <Baseline points="421,188 867,188 1433,215 1949,226"/>
                 <TextEquiv>
                     <Unicode>zuͦ erklärung diſers textes ist zuͦ mercken</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_2" custom="readingOrder {index:1;} atr {basis:llm-A;conf:0.80;}">
-                <Coords points="234,204 1924,204 1924,352 234,352"/>
-                <Baseline points="236,265 819,263 1224,288 1458,292 1593,308 1924,314"/>
+            <TextLine id="l_2" custom="readingOrder {index:1;} atr {basis:llm-A;conf:0.80;}">
+                <Coords points="383,204 1924,204 1924,352 383,352"/>
+                <Baseline points="383,264 819,263 1224,288 1458,292 1593,308 1924,314"/>
                 <TextEquiv>
                     <Unicode>das Paulus in der gantzen gantzen apostel, der</Unicode>
                 </TextEquiv>

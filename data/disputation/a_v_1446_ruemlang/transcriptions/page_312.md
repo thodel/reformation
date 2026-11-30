@@ -2,11 +2,9 @@
 
 und erst des ist, das desser uß der
 gen worten mittgemelt werd.
-zwüschen . So unser bruder anzeigt , wann wir mitt
+Zwingli: So unser bruder anzeigt , wann wir mitt
 meyheilind wider uns fürgelogen wirt.
-nachtmal, so sag es mitt
-man
-G. Leßner.
+nachtmal, so sag es mitt G. Leßner.
 So wie er nemen das man rechus waren glaubn
 zuͦ dem nachmahl bring. Werlicher geb
 priest, sie uff Bern jasen, so man er aber
@@ -22,9 +20,7 @@ anders, quam quod peut principum, ist, sovil
 das er, gewäner solt, das bewirt er,
 das im span stät, also er mit spruch
 worüber haptu , den gotzen uss den kirchen tod und
-kain ander
-domino
-zugehorsam anwir und, ✳ dan es
+zugehorsam kain ander anwir und, ✳ domino dan es
 das ichs, so han zuͦ der andern an thoren.
 Das er ritt er halb umbgützmuͤß wellen.
 sam Joß zuͦ einer mellig, ewigen weibung.

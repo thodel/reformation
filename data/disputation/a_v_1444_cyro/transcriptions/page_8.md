@@ -5,21 +5,21 @@ hinuff
 vor den
 nechsten
 herrn Iesn christi, das man bisher die mess
-genempt hatt 14 Es bittet unns ouch der
-Herlig paulus das wir mit zenkisch sonnder
-volkomen, vnns stins, vnuerley meinung spend
-unnd das ein secklicher der gab oder kunst
+genempt hatt $1 Es bitet unns ouch der
+Heilig paulus das wir nit zenkisch sonnder
+volkomen, eins stins, einerley meynung syend
+unnd das ein jecklicher der gab oder kunst
 so im gott verlichen hatt, mit stolltz vnnd vff
-geblasen (guia scientia inflat) Jemands verachte
-sunder in christenlicher lieben (gne sola verdificat)
+geblasen (quia scientia inflat) jemands verachte
+sunder in christenlicher lieby (que sola edificat)
 einer des andern burdi trage, einer dem andern
-diene, Es trostett vnns ouch vnnser lieber her
-Iesus christus in dem do er spricht mach 7.
-do er ß bittend so werdend ir empfachen
-süchend so werdend ir finden, klopfend an
-so wirt vth uffthan, des Ermanen Ich
+diene, es trostett vnns ouch vnnser lieber her
+Iesus christus in dem do er spricht math. 7.
+do steht bittend so werdend ir empfachen
+suͤchend so werdend ir finden, klopfend an
+so wirt vch uffthan, des Ermanen Ich
 Vth all vßerwellten gotz hannd das ir
-v were hertzen vor gott wellend demutigen
-vnnd mitt mir bekennn, isprechende
-Ich armer sundiger mensch etc. protivatter
-vnser ane maria etc. Amen dixi,
+vͤwere hertzen vor gott wellend demutigen
+vnnd mitt mir bekennnen, isprechende
+ich armer sundiger mensch etc. vatter
+vnser ave maria etc. Amen dixi,

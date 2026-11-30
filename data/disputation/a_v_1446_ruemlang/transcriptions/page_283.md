@@ -1,32 +1,32 @@
 # Seite 283
 
-huß
-Der ort der sacramenten söllt nitt geschlossen
-Worten, das der lieb Christi in worten deß
-nachtmals, verässer werde, dann gliebiger
-spiller, wie sich herr doctor Andres
-uff Lüam, glicher maß gründen, wiewuns
-uff der hällen spruch und besichtigung
-zuͦvatt und Marti, welicher allen
-unglichen pstand, mitt ir oberherren thuͦn,
-herren starck gnuͦg.
-Es nienher mich frömbd, wannen
-Bern pfaren, ein abschnecher treit von den
-Wörlis sacrament, deß sybzechen pfarnd
-diser maria, die ett aber wer
-gebrauchend vns der mitt ungern dann
-wir mitt wollend sin , da do begärend
-die sacram̄en zuͦ waren , aber wolten
-vast gern , das man dan naturlieben
-gottlechen, verstand im 7. jar bruch. Hiebie liebiger und
-geworffen, darabben mitt die manen deß
-coperem Christi, etc. Och deß herrn nochmals
-Dann si uns ouch diser herren zuͦ offen bantzen
-sölicher nachricht und nämlich so lucas
-Item kirch wüßen , das multus Testament haben
-wir ein Gwältige anzeignocht das sölches
-tranck, an gedenck ziechen sig, deß castaveri
-Christi, wiewol es das nüw testament gnaden
-wern, dann uff den eptisel zuͦ der Eber
-und usß dem poplern Hieronimae 31. februarii
-das , das Testamentum und die bümmeiß
+hußen
+Der ort der sacramenten söllen nitt geschloßen
+werden, das der lieb Christi in worten deß
+nachtmals/ verfasset werde, dann glicher
+gestalt/ wie sich min herr doctor/ inlaßen
+vff Lucam/ glicher maß gründen wir vns
+uff die hällen sprüch vnd beschribung
+Matthei vnd Marci weliche allen
+vnglichen verstand, mitt ir chlarheit abzu
+leinenen starck gnuͦg/
+Es nimpt mich frömbd, warumb min
+herr pfarer/ ein abschüchen treit von dem
+wörtli sacrament/ das da so zu clarem verstand
+diser materien dienett/ aber wir
+gebrauchend vns der nitt ungern dann
+wir mitt wellend sin/ die do begärend
+die sacram̄en zuͦ waren/ aber welten
+vast gern/ das man den naturlichen
+göttlichen verstand in irem bruch hielte liebiger und
+verwerffen, daneben nit die nemen deß
+testament Christi/ Oder deß herrn nachtmal
+Dann si vns ouch dienet zuͦ offenbarung
+sölicher warheit/ und nämlich so lucas
+den kelch nempt/ das nüw Testament haben
+wir ein Gwältige anzeigung das sölches
+tranck/ ein gedenck zeichen sig, deß testaments
+Christi/ wiewol es das nüw testament gnempt
+wirt, dann vsß der epistel zuͦ der Ebre
+er vsß dem propheten Hieremias 31. finden wir
+das/ das Testament  und die büntniß

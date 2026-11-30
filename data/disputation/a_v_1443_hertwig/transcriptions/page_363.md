@@ -1,29 +1,29 @@
 # Seite 363
 
-dessnus
-hero/
-niineh
-kiansclete/
-nitt an / Sunders bewilch denen / So geubt
-Cregscher Sprach
-aber vn der andern euch gerrdt
-wad von den flosch und blitt
-Cristi / wöllichs Ich dan wäst lich
-beken under der gestalt wöngn
-brotts / nach lett dosh eots
-vorgnt deuh warda
-gezogn voneeister uͤlrichen
-der vorgnd Syrf / das fleistt
-n anit
+$ Lasß mich
+uff ihrer/
+nimieh
+scansßlatio/
+nitt an / Sunders bewilch denen / So geuͤbt
+sin in griechischer  Sprach / und
+aber vnder andern auch geredt
+ward von dem fleisch und blutt
+Cristi / wöllichs Ich dan wäsenlich
+bekenne under der gestalt wyns und
+brotts / nach lutt des textes
+vorgendt $ M Ulrich war dann
+gezogen von Meister uͤlrichen
+der vorgend Span / das fleisch
+ist doch  nütz
 M. Ůlrich Zwingli /
-lasß min / Cuten / uff alle Brehi
+lasß min / Auͦtem / uff alle griechi //
 schen Eyemplaria / Johannis
 Pfarrer von Sant Gallen
 Gott verlych vns abermalen
-Bekandtunss der warheyt aine /
-Alls fürgesragen word Ist / für //
-dalichin io eien gesin venstad
-Ettlich spuich un klärSgen usß
-den appittel Johannis / unn //
-ers venstan des / dienend zuͦ der
-worctn der irsatzug des nachtmals
+Bekandtunsß der warheyt amen.
+Alls fürgetragen worden ist  / für //
+dlich zuͦ einem gesunden verstand
+Ettlich spruͤch und erklärungen  usß
+dem 6 ten  Cappittel Johannis / unn //
+ers verstandes / dienend zuͦ den
+worten der insatzug des nachtmals

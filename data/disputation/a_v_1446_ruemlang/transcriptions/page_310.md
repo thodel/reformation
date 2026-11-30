@@ -1,5 +1,6 @@
 # Seite 310
 
+Zwingli
 vorgestechen, das aber erhallt, strafft
 In welchem uns bevolhen werde, und
 von uns gegeben, das du des lehen wissendich
@@ -15,8 +16,7 @@ glauben asse müsenden sey s. so hoff ich
 Wer siend der redt, entlich, da wer mitt dem
 glouben, man üch von gottes beschweren werd,
 gann wir disen worten nitt gloubend.
-dritter
-und griff, jetzund der ortt herrn̄ gstrifft an die
+und griff, jetzund der dritte ortt herrn̄ gstrifft an die
 und beschütz, und 2 ist angezaigt, der
 herberg gröst sage, nitt der fürnn zum gen
 gewest, sonder in den fürnem jungen oder
@@ -28,7 +28,6 @@ diesbar ding inschlechend, darnach, so
 stat daselbs nieman. Der fürwer zügnen
 sind der gelligen geist, od. verlieren sein, man
 ann Basel nochts nämen. Die von
-das ist
-der järigkherren. Vnder
+das ist der järigkherren. Vnder
 dem brot ist nun lib.
-zusammen
+Pfarrer

@@ -1,12 +1,12 @@
 # Seite 367
 
-allso
+£ allso
 vast
-wille
-d eler sndmogen bas erkenner
-So wil/ ich e h voren lebr
-ver hönn uff wöͤlchen vortten Silgefite
-vd in darnach, wytter Artwuͤrtd
+$ woͤlle
+dunkler  sind mogen bas erkennen
+So wil/ ich nun  voren hoͤren von minen bruͤderen
+ver hören  uff woͤlchen wortten er  £  hafften $
+vnd im darnach wytter Antwuͤrtten
 Pfarrer von Sant Gallen
 Uff antwurt mindhenmn Docters
 uber die wort Matthrn / vnnd

@@ -1,5 +1,6 @@
 # Seite 306
 
+Buchstab
 zuͦ erklärung diſers textes ist zuͦ mercken
 das Paulus in der gantzen gantzen apostel, der
 dortiger uß allen ursachen, wissentlich, degen in

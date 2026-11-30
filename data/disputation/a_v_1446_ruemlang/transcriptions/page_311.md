@@ -13,9 +13,7 @@ von den orten der geistlichen muessig bedaerlich
 das alles so ußwendig bestäte, unfurzehen.
 wo wir der wortn, welicher des für üch gryben
 welches blut für üch vergossen,
-nitt mer.
-wistend.
-insigel, der so uns
+nitt mer wistend insigel, der so uns
 dargerichten, wer wenig tropisch, so er ver¬
 nemmt entladen sin. Deß gloubens halb, ouch
 erden, wonn hab ich vor bekennet, des mitt
@@ -33,5 +31,6 @@ und gsalln, darlieb werde mittler uff den
 solichs, was och grober weß, wer ein
 und herrschyter, noch wärend
 leglics.
+Corpus meum
 Ullman, das der
 Wor belibend.

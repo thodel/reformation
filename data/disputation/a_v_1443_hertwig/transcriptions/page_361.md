@@ -10,7 +10,7 @@ Pauli am ersten / Cho // vj zeigen
 genuͦgsam  an die vergangenen geschicht
 nun ist das  kuͤnfftig / das ge //
 gewuͤrttig und das vergangen / wie Har/
-nach wyter anzoͤigt  wuͤrdt / einand
+nach wyter anzoͤigt  wuͤrdt / einand //
 deren glychfoͤrmig / darüber es son //
 derer glosß nit mer bedarff / das
 aber min herr doctor Spricht /

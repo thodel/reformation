@@ -30,5 +30,5 @@ weißt/ den underscheid der sacramenten
 im nüwen und alten terstanent/ weliches
 im alten testament/ figuren und bedüeut
 nuß, jetz aber im nüwen/ Souil vnd
-moises vnd christus lsich underschiedend, gebracht
+moises vnd christus sich underschiedend, gebracht
 werden söllend/ vff den intrag
