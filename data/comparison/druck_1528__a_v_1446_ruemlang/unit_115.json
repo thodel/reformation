@@ -104,13 +104,13 @@
       {
         "op": "only_b",
         "a": null,
-        "b": "Souil vnd\nmoises vnd christus lsich underschiedend, gebracht\nwerden söllend/ vff den intrag",
+        "b": "Souil vnd\nmoises vnd christus sich underschiedend, gebracht\nwerden söllend/ vff den intrag",
         "similarity": 0.0
       }
     ]
   },
   "fine": {
-    "similarity": 0.4902,
+    "similarity": 0.4946,
     "words": {
       "a": 257,
       "b": 204
@@ -598,8 +598,18 @@
       },
       {
         "op": "replace",
-        "a": "Chri stus sich vnderscheyde geacht",
-        "b": "moises vnd christus lsich underschiedend gebracht"
+        "a": "Chri stus",
+        "b": "moises vnd christus"
+      },
+      {
+        "op": "equal",
+        "a": "sich",
+        "b": "sich"
+      },
+      {
+        "op": "replace",
+        "a": "vnderscheyde geacht",
+        "b": "underschiedend gebracht"
       },
       {
         "op": "equal",
@@ -622,7 +632,7 @@
         "b": "intrag"
       }
     ],
-    "ops": 51,
+    "ops": 52,
     "truncated": false
   }
 }

@@ -2,340 +2,214 @@
   "unit": 110,
   "pages": {
     "druck_1528": [
-      247
+      245
     ],
     "a_v_1443_hertwig": [
-      367
+      364
     ]
   },
-  "alignment_score": 0.1088,
+  "alignment_score": 0.2034,
   "coarse": {
     "paragraphs": {
-      "a": 4,
+      "a": 1,
       "b": 1
     },
     "counts": {
       "equal": 0,
-      "replace": 4,
+      "replace": 1,
       "delete": 0,
       "insert": 0
     },
     "similarity": 0.0
   },
   "sentences": {
-    "units": 14,
+    "units": 13,
     "matched": 4,
-    "only_a": 7,
-    "only_b": 3,
-    "similarity": 0.4628,
+    "only_a": 4,
+    "only_b": 5,
+    "similarity": 0.3519,
     "pairs": [
       {
+        "op": "match",
+        "a": "Schlußred. zuͤ den worten der jnſatzung des Nachtmals des Herrn\nwie jn den Acten verfaſſet: ſo nun diſe ſchlußred myner\nherrn vñ brüder d predicantē/jn ordnung die vierde ver\nfacht/den Lyb vnd das blüt Chriſti/nit wäſenlich vnd\nlyplich jn dem Brot der danckſagung möge empfangen\nwerden.",
+        "b": "des Herrn  wie In den actis verfasset / so nun die Schlusßred miner Herrn und\nbruͤder  der predicanten  in ordnung die\ngefert/",
+        "similarity": 0.3662
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "vierte verfacht den lyb dr und vier\nDas bluͤtt  Cristi nitt waͤsentlich und lyblich\nIn dem brott der dancksaguͦng /",
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "Dargegen ich wie vormals ſöllichs mit Bibliſch\ner geſchrifft/Beyder Teſtament wol bibracht möge wer=\nden/vermein: vñ ſöllichs erſtlich zů einer bewärüg/nim\nich für mich die wort Matthei am xxvj.",
+        "b": "mogen\nerpfangen werden / dargen Ich wie vor // mals sollchs nit Byblischer Schrifft\nbeyder Testamenten / wol bybracht moge\nwerden  / vermein /vnd solchs erstlich\nzuͦ einer bewaͤrung /",
+        "similarity": 0.3448
+      },
+      {
         "op": "only_a",
-        "a": "**Schlußred.**\n\nDie sprüch so da etwas dũckler sind/ mögen baß erken\nnen. So wil ich nun hören von mine brüder/",
+        "a": "Capitel alſo\nlutent: Alls ſy habend dz Abendmal genomen/ſament=\nlich/hatt Jeſus genomen das Brot/vnnd gebenedyet/ ouch brochen vnd geben ſinen jüngern vnd geſagt:",
         "b": null,
         "similarity": 0.0
       },
       {
         "op": "only_a",
-        "a": "vff welche\nworten/ er also vast hafften wöll/ vñ im darnach wyter\nantwurten. **Pfarrer von sant Gallen.**\n\nVff antwurt mins herrn Doctors über die wort\nWarthei vñ Pauli /",
+        "a": "Ne=\nmend vnd eſſend/das iſt min Lyb. der glichen ouch den\nKelch genomen/vnnd danck geſagt/vnnd jnen geben\nſprechende:",
         "b": null,
         "similarity": 0.0
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "allso\nvast\nwille\nd eler sndmogen bas erkenner\nSo wil/ ich e h voren lebr\nver hönn uff wöͤlchen vortten Silgefite\nvd in darnach, wytter Artwuͤrtd\nPfarrer von Sant Gallen\nUff antwurt mindhenmn Docters\nuber die wort Matthrn /",
-        "similarity": 0.0
-      },
-      {
-        "op": "match",
-        "a": "begert er sollichs im vj. ca\npitel anzeigt/ recht verstanden werde: des geists\nvñ gmüts bin ich ouch wie vor angezeygt ist/",
-        "b": "vnnd\nPauli / bogert er / Sollichs Im strn\nCappittelanzoͤigt / recht verstanden werden / des geists vnnd gemuͤtts / bin ich ouch /",
-        "similarity": 0.4762
-      },
-      {
-        "op": "match",
-        "a": "Das aber\nmin herr Doctor keyn ander geschrifft über die wort des\nNachtmals fürbringt/ die selbige zů verdũcke/ freüwt\nmich nit wenig.",
-        "b": "wie vor angezigt / das abermin\nerr doctor / kein anndere Schrifft\nuber die wort des nachtmals\nlebringt / dieselbigen zuͦverduͤnkeln\nfröwt mich nitt wenig /",
-        "similarity": 0.4255
-      },
-      {
-        "op": "match",
-        "a": "dz er sich in laßt zů derklārüg des worts\nSacramentum/ ist mengklichem der geschrifft geübt offenbar/ das wir kein bott /",
-        "b": "das er sich in // lasst / zu der erklaͤrung des wortts\narrametn / Ist maͤncklichen der\nSchrifft geubt offenbar / das wir dehein\nbott /",
-        "similarity": 0.5581
-      },
-      {
-        "op": "match",
-        "a": "das des herren wort des Nachtmals\nfür ein Sacrament (wie sy es halten) benamsen söllen/ söllichs ist vnns ouch fry zů namsen /",
-        "b": "das des /cherrn wort des nachtmalt\nim ei Sarrament zenaͤr /wie si es\nHaltten / bewannsen soͤllen / sollichs Ich\nt auch unns fry /",
-        "similarity": 0.3913
-      },
-      {
-        "op": "only_a",
-        "a": "als ein Testament\nChristi/ des herrn Abendmal/ vñ der glichen. Vff die in=\nfürung vom touff / hatt der selbig/ lut vñ verheissung\ngottes/",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_a",
-        "a": "sin vßtrucklich insazüg. Herwiderum dz nacht\nmal des herrn/ mitt hållen/ starcken/ vßgetruckten wor\nten/ wie wol ich mich vmb das wort Sacrament nit in=\nlassen wird:",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_a",
-        "a": "vermöcht jm woldargegen werffenn / das\nwort geheimnus/ oder das wort Misterium/ das wort Sa=\ncramentũ/ welches da ist Christus/ zun Colossensern am\nersten Capi.",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_a",
-        "a": "min herr Doctor vilfaltigklich baß weyßt\nden vnderscheyd der Sacramenten im nüwen vñ alten\nTestament: welches im alten Testamēt/ figuren vñ be=\ndeütnus/",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_a",
-        "a": "yetz aber im nüwen so vil Moyses vñ Chri=\nstus/ sich vnderscheyde/ geacht werden solle. Vff den un=\ntrag der alten Sacramentē söllen nit geschlossen werde",
-        "b": null,
+        "b": "nim Ich fuͤr\nmich die wort Matthe am 26 ten / allso\nbittend / alls si haben / das Abentmahl\ngenomen / sametlich /",
         "similarity": 0.0
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "zuͦnamsen / alls\nein Restament Cristi / des Herer\nAbentmal / unnd derglyche / uff\ndie Ifurug vomthouff / hatt der/ elbig l̈tt der verhelssig gottes /",
+        "b": "hatt Jesuͦs ge /// nommen das brott vnd gebenediet und\ngebrochen vnd geben sinen Juͤngern\nunnd gesagt Naͤmend  und essend\ndas ist min lyb /",
         "similarity": 0.0
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "sin ustrucklich ihatzig / helwider\nub das nacht mal des Hertrrn",
+        "b": "derlychen auͦch\nden kelch genommen / dank gesagt\nInn geben Spraͤchend / trinkend\nall daruß / das ist mein  bluͦtt /",
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "Trincken all daruß/dz iſt min blüt des nü=\nwen Teſtaments/welches für vil vergoſſen wirt/zů ver\nzichug der ſünd.",
+        "b": "des\nnuͤwen Testaments  wellichs fuͤr\nvil vergossen wirdt / zuͤ verzuͤchung\nder suͤnd / derglychen zuͦstimmet der\nheilig Paulus /in der /",
+        "similarity": 0.3556
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "j ten zu den Corin // thern / am vj ten  das der Herr Jesus\nin der nacht / alls er ward verraten\nhabe der gestallt das brot genommen /",
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "Der glichen zůſtimet der heylig Pau=\nlus jn der erſten Epiſt. zum Corinthern am xj. cap. Das\nder Herr Jeſus jn der nacht alls er ward verratten/ha\nbe der geſtalt das brot genomen/vnd danck geſagt/ge=\nbrochen vnd geſagt/Nemend vñ eſſend/das iſt min Lyb\nwelcher für üch geben wirt/das thuͤnd jn miner gedecht=\nnus.",
+        "b": "und danck gesagt / gebrochen / vnd ge // sagt nämend vnd essen / das ist min\nlyb / welcher fuͤr uch geben wirdt / das\nthund in miner gedaͤchtnuss  / darglychen",
+        "similarity": 0.3409
+      },
+      {
+        "op": "only_a",
+        "a": "Der gliche ouch den Kelch/nach dem er hat zenacht\ngeſſen/hat er geſagt. Das iſt der Kelch/das nüw Teſta=\nment jn minem blüt/das ſöllend jr thuͤn/ſo offtmals jr\nwerdent trincken/jn miner gedechtnus.",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_a",
+        "a": "Vß welchen jnge\nfürten gſchrifften/wir vermeinen der lyb vnd das blüt\nChriſti/werde jn dem brot der danckſagung lyplich vñ\nwäſenlich empfangen. ff iij",
+        "b": null,
         "similarity": 0.0
       }
     ]
   },
   "fine": {
-    "similarity": 0.3262,
+    "similarity": 0.4115,
     "words": {
-      "a": 257,
-      "b": 166
+      "a": 272,
+      "b": 214
     },
     "segments": [
       {
-        "op": "replace",
-        "a": "Schlußred Die sprüch so da etwas dũckler sind mögen baß erken nen",
-        "b": "allso vast wille d eler sndmogen bas erkenner"
+        "op": "delete",
+        "a": "Schlußred zu den worten der jnſatzung des Nachtmals",
+        "b": ""
       },
       {
         "op": "equal",
-        "a": "So wil ich",
-        "b": "So wil ich"
+        "a": "des Herrn wie jn den",
+        "b": "des Herrn wie In den"
       },
       {
         "op": "replace",
-        "a": "nun hören von mine brüder",
-        "b": "e h voren lebr ver ho nn"
+        "a": "Acten",
+        "b": "actis"
       },
       {
         "op": "equal",
-        "a": "vff",
-        "b": "uff"
+        "a": "verfaſſet ſo nun",
+        "b": "verfasset so nun"
       },
       {
         "op": "replace",
-        "a": "welche worten er also vast hafften wöll vñ im",
-        "b": "wo lchen vortten Silgefite vd in"
+        "a": "diſe ſchlußred myner",
+        "b": "die Schlusßred miner"
       },
       {
         "op": "equal",
-        "a": "darnach",
-        "b": "darnach"
+        "a": "herrn vñ",
+        "b": "Herrn und"
       },
       {
         "op": "replace",
-        "a": "wyter antwurten",
-        "b": "wytter Artwu rtd"
+        "a": "brüder d predicante",
+        "b": "bru der der predicanten"
       },
       {
         "op": "equal",
-        "a": "Pfarrer von sant Gallen",
-        "b": "Pfarrer von Sant Gallen"
+        "a": "jn ordnung die",
+        "b": "in ordnung die"
       },
       {
         "op": "replace",
-        "a": "Vff",
-        "b": "Uff"
+        "a": "vierde ver facht",
+        "b": "gefert vierte verfacht"
       },
       {
         "op": "equal",
-        "a": "antwurt",
-        "b": "antwurt"
+        "a": "den Lyb",
+        "b": "den lyb"
       },
       {
-        "op": "replace",
-        "a": "mins herrn Doctors",
-        "b": "mindhenmn Docters"
-      },
-      {
-        "op": "equal",
-        "a": "über die wort",
-        "b": "uber die wort"
-      },
-      {
-        "op": "replace",
-        "a": "Warthei vñ",
-        "b": "Matthrn vnnd"
+        "op": "insert",
+        "a": "",
+        "b": "dr"
       },
       {
         "op": "equal",
-        "a": "Pauli",
-        "b": "Pauli"
+        "a": "vnd",
+        "b": "und"
       },
       {
-        "op": "replace",
-        "a": "begert",
-        "b": "bogert"
-      },
-      {
-        "op": "equal",
-        "a": "er sollichs im",
-        "b": "er Sollichs Im"
-      },
-      {
-        "op": "replace",
-        "a": "vj ca pitel anzeigt",
-        "b": "strn Cappittelanzo igt"
+        "op": "insert",
+        "a": "",
+        "b": "vier"
       },
       {
         "op": "equal",
-        "a": "recht verstanden",
-        "b": "recht verstanden"
+        "a": "das",
+        "b": "Das"
       },
       {
         "op": "replace",
-        "a": "werde",
-        "b": "werden"
+        "a": "blüt Chriſti nit wäſenlich",
+        "b": "blu tt Cristi nitt wa sentlich"
       },
       {
         "op": "equal",
-        "a": "des geists",
-        "b": "des geists"
+        "a": "vnd",
+        "b": "und"
       },
       {
         "op": "replace",
-        "a": "vñ gmüts",
-        "b": "vnnd gemu tts"
+        "a": "lyplich",
+        "b": "lyblich"
       },
       {
         "op": "equal",
-        "a": "bin ich ouch wie vor",
-        "b": "bin ich ouch wie vor"
+        "a": "jn dem",
+        "b": "In dem"
       },
       {
         "op": "replace",
-        "a": "angezeygt ist",
-        "b": "angezigt"
-      },
-      {
-        "op": "equal",
-        "a": "Das",
-        "b": "das"
-      },
-      {
-        "op": "replace",
-        "a": "aber min herr",
-        "b": "abermin err"
-      },
-      {
-        "op": "equal",
-        "a": "Doctor",
-        "b": "doctor"
-      },
-      {
-        "op": "replace",
-        "a": "keyn ander geschrifft",
-        "b": "kein anndere Schrifft"
-      },
-      {
-        "op": "equal",
-        "a": "über die wort des Nachtmals",
-        "b": "uber die wort des nachtmals"
-      },
-      {
-        "op": "replace",
-        "a": "fürbringt die selbige",
-        "b": "lebringt dieselbigen"
-      },
-      {
-        "op": "equal",
-        "a": "zů",
-        "b": "zu"
-      },
-      {
-        "op": "replace",
-        "a": "verdũcke freüwt",
-        "b": "verdu nkeln fro wt"
-      },
-      {
-        "op": "equal",
-        "a": "mich",
-        "b": "mich"
-      },
-      {
-        "op": "replace",
-        "a": "nit",
-        "b": "nitt"
-      },
-      {
-        "op": "equal",
-        "a": "wenig",
-        "b": "wenig"
-      },
-      {
-        "op": "replace",
-        "a": "dz",
-        "b": "das"
-      },
-      {
-        "op": "equal",
-        "a": "er sich in",
-        "b": "er sich in"
-      },
-      {
-        "op": "replace",
-        "a": "laßt",
-        "b": "lasst"
-      },
-      {
-        "op": "equal",
-        "a": "zů",
-        "b": "zu"
-      },
-      {
-        "op": "replace",
-        "a": "derklārüg",
-        "b": "der erkla rung"
-      },
-      {
-        "op": "equal",
-        "a": "des",
-        "b": "des"
-      },
-      {
-        "op": "replace",
-        "a": "worts Sacramentum",
-        "b": "wortts arrametn"
-      },
-      {
-        "op": "equal",
-        "a": "ist",
-        "b": "Ist"
-      },
-      {
-        "op": "replace",
-        "a": "mengklichem",
-        "b": "ma ncklichen"
+        "a": "Brot",
+        "b": "brott"
       },
       {
         "op": "equal",
@@ -344,151 +218,401 @@
       },
       {
         "op": "replace",
-        "a": "geschrifft",
-        "b": "Schrifft"
+        "a": "danckſagung möge empfangen",
+        "b": "dancksagu ng mogen erpfangen"
       },
       {
         "op": "equal",
-        "a": "geübt offenbar das wir",
-        "b": "geubt offenbar das wir"
+        "a": "werden",
+        "b": "werden"
       },
       {
         "op": "replace",
-        "a": "kein",
-        "b": "dehein"
+        "a": "Dargegen",
+        "b": "dargen"
       },
       {
         "op": "equal",
-        "a": "bott das des",
-        "b": "bott das des"
+        "a": "ich wie",
+        "b": "Ich wie"
       },
       {
         "op": "replace",
-        "a": "herren",
-        "b": "cherrn"
+        "a": "vormals ſöllichs mit Bibliſch er geſchrifft",
+        "b": "vor mals sollchs nit Byblischer Schrifft"
       },
       {
         "op": "equal",
-        "a": "wort des",
-        "b": "wort des"
+        "a": "Beyder",
+        "b": "beyder"
       },
       {
         "op": "replace",
-        "a": "Nachtmals für ein Sacrament",
-        "b": "nachtmalt im ei Sarrament zena r"
+        "a": "Teſtament",
+        "b": "Testamenten"
       },
       {
         "op": "equal",
-        "a": "wie",
-        "b": "wie"
+        "a": "wol",
+        "b": "wol"
       },
       {
         "op": "replace",
-        "a": "sy",
-        "b": "si"
+        "a": "bibracht",
+        "b": "bybracht"
       },
       {
         "op": "equal",
-        "a": "es",
-        "b": "es"
+        "a": "möge",
+        "b": "moge"
       },
       {
         "op": "replace",
-        "a": "halten benamsen söllen",
-        "b": "Haltten bewannsen so llen"
+        "a": "wer den",
+        "b": "werden"
       },
       {
         "op": "equal",
-        "a": "söllichs",
-        "b": "sollichs"
+        "a": "vermein vñ",
+        "b": "vermein vnd"
       },
       {
         "op": "replace",
-        "a": "ist",
-        "b": "Ich t auch"
+        "a": "ſöllichs",
+        "b": "solchs"
       },
       {
         "op": "equal",
-        "a": "vnns",
-        "b": "unns"
-      },
-      {
-        "op": "delete",
-        "a": "ouch",
-        "b": ""
-      },
-      {
-        "op": "equal",
-        "a": "fry zů namsen",
-        "b": "fry zu namsen"
+        "a": "erſtlich zů einer",
+        "b": "erstlich zu einer"
       },
       {
         "op": "replace",
-        "a": "als",
+        "a": "bewärüg",
+        "b": "bewa rung"
+      },
+      {
+        "op": "equal",
+        "a": "nim ich",
+        "b": "nim Ich"
+      },
+      {
+        "op": "replace",
+        "a": "für",
+        "b": "fu r"
+      },
+      {
+        "op": "equal",
+        "a": "mich die wort",
+        "b": "mich die wort"
+      },
+      {
+        "op": "replace",
+        "a": "Matthei",
+        "b": "Matthe"
+      },
+      {
+        "op": "equal",
+        "a": "am",
+        "b": "am"
+      },
+      {
+        "op": "replace",
+        "a": "xxvj Capitel alſo lutent",
+        "b": "26 ten allso bittend"
+      },
+      {
+        "op": "equal",
+        "a": "Alls",
         "b": "alls"
       },
       {
-        "op": "equal",
-        "a": "ein",
-        "b": "ein"
-      },
-      {
         "op": "replace",
-        "a": "Testament Christi",
-        "b": "Restament Cristi"
+        "a": "ſy habend dz Abendmal",
+        "b": "si haben das Abentmahl"
       },
       {
         "op": "equal",
-        "a": "des",
-        "b": "des"
+        "a": "genomen",
+        "b": "genomen"
       },
       {
         "op": "replace",
-        "a": "herrn Abendmal vñ der glichen Vff",
-        "b": "Herer Abentmal unnd derglyche uff"
+        "a": "ſament lich",
+        "b": "sametlich"
       },
       {
         "op": "equal",
-        "a": "die",
-        "b": "die"
+        "a": "hatt",
+        "b": "hatt"
       },
       {
         "op": "replace",
-        "a": "in fürung vom touff",
-        "b": "Ifurug vomthouff"
+        "a": "Jeſus genomen",
+        "b": "Jesu s ge nommen"
       },
       {
         "op": "equal",
-        "a": "hatt der",
-        "b": "hatt der"
+        "a": "das",
+        "b": "das"
       },
       {
         "op": "replace",
-        "a": "selbig lut vñ verheissung",
-        "b": "elbig l tt der verhelssig"
+        "a": "Brot vnnd gebenedyet ouch brochen",
+        "b": "brott vnd gebenediet und gebrochen"
       },
       {
         "op": "equal",
-        "a": "gottes sin",
-        "b": "gottes sin"
+        "a": "vnd geben ſinen",
+        "b": "vnd geben sinen"
       },
       {
         "op": "replace",
-        "a": "vßtrucklich insazüg Herwiderum dz",
-        "b": "ustrucklich ihatzig helwider ub das"
+        "a": "jüngern vnd",
+        "b": "Ju ngern unnd"
       },
       {
         "op": "equal",
-        "a": "nacht mal des",
-        "b": "nacht mal des"
+        "a": "geſagt",
+        "b": "gesagt"
       },
       {
         "op": "replace",
-        "a": "herrn mitt hållen starcken vßgetruckten wor ten wie wol ich mich vmb das wort Sacrament nit in lassen wird vermöcht jm woldargegen werffenn das wort geheimnus oder das wort Misterium das wort Sa cramentũ welches da ist Christus zun Colossensern am ersten Capi min herr Doctor vilfaltigklich baß weyßt den vnderscheyd der Sacramenten im nüwen vñ alten Testament welches im alten Testamēt figuren vñ be deütnus yetz aber im nüwen so vil Moyses vñ Chri stus sich vnderscheyde geacht werden solle Vff den un trag der alten Sacramentē söllen nit geschlossen werde",
-        "b": "Hertrrn"
+        "a": "Ne",
+        "b": "Na"
+      },
+      {
+        "op": "equal",
+        "a": "mend vnd eſſend das iſt min Lyb",
+        "b": "mend und essend das ist min lyb"
+      },
+      {
+        "op": "replace",
+        "a": "der glichen ouch",
+        "b": "derlychen au ch"
+      },
+      {
+        "op": "equal",
+        "a": "den Kelch",
+        "b": "den kelch"
+      },
+      {
+        "op": "replace",
+        "a": "genomen vnnd danck",
+        "b": "genommen dank"
+      },
+      {
+        "op": "equal",
+        "a": "geſagt",
+        "b": "gesagt"
+      },
+      {
+        "op": "replace",
+        "a": "vnnd jnen",
+        "b": "Inn"
+      },
+      {
+        "op": "equal",
+        "a": "geben",
+        "b": "geben"
+      },
+      {
+        "op": "replace",
+        "a": "ſprechende Trincken",
+        "b": "Spra chend trinkend"
+      },
+      {
+        "op": "equal",
+        "a": "all daruß",
+        "b": "all daruß"
+      },
+      {
+        "op": "replace",
+        "a": "dz",
+        "b": "das"
+      },
+      {
+        "op": "equal",
+        "a": "iſt",
+        "b": "ist"
+      },
+      {
+        "op": "replace",
+        "a": "min blüt",
+        "b": "mein blu tt"
+      },
+      {
+        "op": "equal",
+        "a": "des nü wen Teſtaments",
+        "b": "des nu wen Testaments"
+      },
+      {
+        "op": "replace",
+        "a": "welches für",
+        "b": "wellichs fu r"
+      },
+      {
+        "op": "equal",
+        "a": "vil vergoſſen",
+        "b": "vil vergossen"
+      },
+      {
+        "op": "replace",
+        "a": "wirt",
+        "b": "wirdt"
+      },
+      {
+        "op": "equal",
+        "a": "zů",
+        "b": "zu"
+      },
+      {
+        "op": "replace",
+        "a": "ver zichug",
+        "b": "verzu chung"
+      },
+      {
+        "op": "equal",
+        "a": "der",
+        "b": "der"
+      },
+      {
+        "op": "replace",
+        "a": "ſünd",
+        "b": "su nd derglychen zu stimmet"
+      },
+      {
+        "op": "equal",
+        "a": "Der",
+        "b": "der"
+      },
+      {
+        "op": "replace",
+        "a": "glichen zůſtimet der heylig Pau lus",
+        "b": "heilig Paulus"
+      },
+      {
+        "op": "equal",
+        "a": "jn der",
+        "b": "in der"
+      },
+      {
+        "op": "replace",
+        "a": "erſten Epiſt zum Corinthern",
+        "b": "j ten zu den Corin thern"
+      },
+      {
+        "op": "equal",
+        "a": "am",
+        "b": "am"
+      },
+      {
+        "op": "replace",
+        "a": "xj cap",
+        "b": "vj ten"
+      },
+      {
+        "op": "equal",
+        "a": "Das der Herr Jeſus jn der nacht alls er ward",
+        "b": "das der Herr Jesus in der nacht alls er ward"
+      },
+      {
+        "op": "replace",
+        "a": "verratten ha be",
+        "b": "verraten habe"
+      },
+      {
+        "op": "equal",
+        "a": "der",
+        "b": "der"
+      },
+      {
+        "op": "replace",
+        "a": "geſtalt",
+        "b": "gestallt"
+      },
+      {
+        "op": "equal",
+        "a": "das brot",
+        "b": "das brot"
+      },
+      {
+        "op": "replace",
+        "a": "genomen",
+        "b": "genommen"
+      },
+      {
+        "op": "equal",
+        "a": "vnd danck geſagt",
+        "b": "und danck gesagt"
+      },
+      {
+        "op": "insert",
+        "a": "",
+        "b": "gebrochen vnd"
+      },
+      {
+        "op": "equal",
+        "a": "ge",
+        "b": "ge"
+      },
+      {
+        "op": "replace",
+        "a": "brochen",
+        "b": "sagt na mend"
+      },
+      {
+        "op": "equal",
+        "a": "vnd",
+        "b": "vnd"
+      },
+      {
+        "op": "replace",
+        "a": "geſagt Nemend vñ eſſend",
+        "b": "essen"
+      },
+      {
+        "op": "equal",
+        "a": "das iſt min Lyb welcher",
+        "b": "das ist min lyb welcher"
+      },
+      {
+        "op": "replace",
+        "a": "für",
+        "b": "fu r"
+      },
+      {
+        "op": "equal",
+        "a": "üch geben",
+        "b": "uch geben"
+      },
+      {
+        "op": "replace",
+        "a": "wirt",
+        "b": "wirdt"
+      },
+      {
+        "op": "equal",
+        "a": "das",
+        "b": "das"
+      },
+      {
+        "op": "replace",
+        "a": "thu nd",
+        "b": "thund"
+      },
+      {
+        "op": "equal",
+        "a": "jn miner",
+        "b": "in miner"
+      },
+      {
+        "op": "replace",
+        "a": "gedecht nus Der gliche ouch den Kelch nach dem er hat zenacht geſſen hat er geſagt Das iſt der Kelch das nüw Teſta ment jn minem blüt das ſöllend jr thu n ſo offtmals jr werdent trincken jn miner gedechtnus Vß welchen jnge fürten gſchrifften wir vermeinen der lyb vnd das blüt Chriſti werde jn dem brot der danckſagung lyplich vñ wäſenlich empfangen ff iij",
+        "b": "geda chtnuss darglychen"
       }
     ],
-    "ops": 37,
+    "ops": 50,
     "truncated": false
   }
 }
