@@ -1,32 +1,31 @@
 # Seite 337
 
-1
-Die dattt Schlushedd
-uit, dermaͤstin bet auch der herr gethen, Die zuͤdenr
-fragten naͤch wercten,/ von denen wolt Er Di zum
-glauben zuͤchen, vnd namupt naͤch Jr Jrd, dn glouchen
-Ein werck goͤttes, das Jst / Ein wercli das by gott
-gelten wurde,/ Als hcber Eggrsigt , Er Erigen
-nich morchen damitt Jr gott geuillen, glaubtn
-Ir an mich, dis war ein richt goͤttlich werck / ind
-wurden minem himesschen vatter gevallen, Das
-andersalles, Jst Jn der erklaͤrnug hern Gierchtol
-den uͤberfluͤssig erluͤtret
-Erhrnes buchstis,/
-si brnigen mm zi ziͦten glisen iin vllnnme sceh
-Aals oich gostiru Juͦ der andern lu stnd / s Ich
-hwei fuͤrt, dry Ctruch, tez in dise Schluͤssred aubh
-dienand, zu dn Cheligeru am Ich ist gaͤlen ziu //
-tind, Prima Petri ame ij ͦ Christur hat fuͤr
-vns gelatten, Primma Johanus ij ͦ welcher
-Spricht, das Eer Jn Christo llibe der Sol wid Chri
-stus gewandlit het, ouch wandlen, Durch so//
-lich Schriften ouch gmuͤgsim offinbar, dis der lls
-eing glub, nitt zuhsan zuder gill gaͤlikeit Jst
-Vndtrmit mi vff desiflan dey Dpruch, grstirn
-Iugefurt, das Christug liden oge zu perstan, von
-dem liden dag vns gott guschicft, vnd nitt gells
-erwefhen, dich ane Schrift, Sag hieby, das an
-Christun goubin tu in g d sisen
-nwen Bestamont grschriben Stat, zu volbrinhen/
-vnd anzimaͤmen, Als Christus spricht Jchatr
+Die dritt Schlussred /
+nant / Dermassen hat ouch der herr gethan / Die Juden
+fragten nach wercken / von denen wolt Er Si zum
+glouben zuͤchen / vnd naͤmpt nach Ir red / den glouben /
+Ein werck gottes / das Ist / Ein werck / das by gott
+gelten wurde / Als hette Er gesagt / Ir fragen
+nach wercken / damitt Ir gott geuallen / gloubten
+Ir an mich / das waͤr ein recht goͤttlich werck / vnd
+wurden minem himelschen vatter geuallen / Das
+ander alles / Ist In der erklaͤrung hern Berchtol:
+den / vberfluͤssig erluͤtret /
+Johannes buͤchstab /
+Si bringen mir zuͦ zitten glosen / ane volkomne schrift
+Als ouch gestern In der andern Schlussred / So Ich
+herin fuͦrt / dry Spruͤch / Jetz In dise Schlussred ouch
+dienend / zuͦ den Philippern am . j . vch Ist gaͤben zuͦ:
+thůnd / Prima Petri am . ij . Christus hat fuͤr
+vns gelitten / Prima Johannis . ij ͦ . welcher
+Spricht / das Er In Christo blibe / der Sol wie Chri:
+stus gewandlet hat / ouch wandlen / Durch so:
+liche Schrifften / ouch gnuͦgsam offenbar / das der bloss
+einig gloub / nitt gnuͦgsam zuͦ der sel saͤlikeit Ist /
+Antwurt mir vff dieselben dry Spruͤch / gestern
+Ingefuͤrt / das Christus liden sye zuͦ verstan / von
+dem liden das vns gott zuͦschickt / vnd nitt selbs
+erwellen / doch ane Schrifft / Sag hieby / das an
+Christum glouben / In Jm halt / Alles das / So Jm
+nuͤwen Testament geschriben Stat / zuͦ volbringen /
+vnd anzuͦnaͤmen / Als Christus spricht Johan:

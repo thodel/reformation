@@ -1,38 +1,37 @@
 # Seite 267
 
-ẅllichen wortten der Propher
-anzbigt, er uffsaͤchen zuͦffsen uff
-den ger
-ob/ gottes wie dar
-gester nach den laͤnge / daruo
-volls
-geredt Jst wordn wie
-ersselb
-grist gottes,/ by den gespons vn
-gemaichell Jesu Cristi ist / v/
-belibt / a so min Satz
-nd eroilgen In der Kriste
-lichenkilchen gebrucht / vnangesach
-id / vnd glert , nit undmlich
-dann alls wir habn
-s der/
+woͤllicher wortten der Prophet
+anzoͤigt / ein vffsaͤchen zuͦhaben vff
+den geist
+/ gottes wie dan
+gester nach der laͤnge / daruon
+woͤllicher
+geredt Jst worden /
+erselb
+geist gottes / by der gespons vnnd
+gemachel Jesu Cristi Jst / vnnd
+belibt / Vnnd so nun Satzung
+vnnd ordnungen Jn der kristen /
+lichen kilchen gebrucht / vnd angesaͤchen
+sind / vnd gelert / nit vnzimlich
+sin dann alls wir haben
+Jn der
 2
-n
-ippistellvrn 2ͦ
-Cappittell du
-mother de
-er sptricht allso / ha Eupfilch dise
-ding / de Crrstglouligen möngschen
-ullche werdn sin geschickt, die an //
-dien zuͦleren / oder bevelchen / das si
-aber haben ein bevelch / Probier Ich
-das durch die geschicht / der zwölff
-botten / an ep tin / haben uch / ein
-uffsaͤchen v de ganrtzen Herd /
-in wollicher uch der Ceilig gaist
-gesatzt hatt Bischoff oder Hirtten /
-huregieren die kilich gottes woͤlcho
-er / uberkonen hatt / mitt sinem bluͤtt
-In woͤlchen klarlich anzoͤigt wuͤrdt / das
-zirogieren / der kilchen e
-Mamne Bazer /
+en
+Eppistell am 2
+Cappittell zuͦ Thimotheo da
+er spricht allso / Empfilch dise
+ding / den Cristgloͤubigen moͤngschen
+woͤliche werden sin geschickt / die an /
+dren zuͦleren / oder beuelchen / das si
+aber haben ein beuelch / probier Jch
+das durch die geschicht / der zwoͤlff
+botten / am xx ten / haben vch / ein
+vffsaͤchen vnd der gantzen Herd /
+Jn woͤllicher vch der Heillig geist
+gesatzt hatt / Bischoff oder Hirtten /
+zuͦregieren die kilchen gottes / woͤliche
+er / vberkomen hatt / mitt sinem bluͦtt
+Jn woͤlchem klarlich anzoͤigt wuͤrdt / das
+zuͦregieren / der kilchen
+Martinus Butzer /

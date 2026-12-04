@@ -1,55 +1,34 @@
 # Seite 694
 
-D
-als
-f
-se
-u
-8
-6
-trit
-att
-gde
-Mte
-es
-A s
-sb
-6
-li
-6
-nitt
-do
-3
-bucht allso / war hatt uch ziouͤgen
-dem halgugeist zuliegeni / Am
-woͤlche wortt wir vorstand / das
-i und des betrugs wille gaͤch getodt
-io /wd vnb dhlis gelibds willen /
-denach So reinteyt haltte aller
-ugab gettes ist / dann die niemand
-Hatt dan wolche es gett gibt / do
-Ist reinkeyt loͤb / glych alls do
-einer / uff eins andrn Sekell zert/
-esßhalb sollich gelubd der reimkeyt mer
-vernasserhe/t weder ein gett
-dienst gewaͤsen ist / woll eu Hie die
-ruͤwigen heiligen Jumkfrowschaff /
-nuͤtztt er tzgenhaben / Aber Paulus
-licht / den sich aber / Jemand / nitt
-rein haltten mag / So vererliche er sich
-tnn es Ist bessser / vereelichet
-vorder gebrönt werden / diss st ein
-gemein ut loub aller dere die sich
-glych Eweinikeyt vnderstand haben
-und aber darby ungemaͤsse brenst
-eipfinden / für wolliche komliche de //
-err geluͤbd vernag /
-Hatt niemand geredt / das ein Eu //
-hoff musß ein wyb habe / Soverr
-Aber derdkischoff nitt reinklich
-lebt / So sol er ein wyl haden oer
-nitt ein bischoff sin / das die altti
-von zuchttigs lebbs wecen erwollt
-wuͤnd die wyber haͤtten / tas
-sen wir
-das Alttar genig beloben / Soverr
+spricht allso / Waͤr hatt vch zwoͤngn
+dem heilgngeist zuͦliegenn / An
+woͤlche wortten wir verstand / das
+si vmb des betrugs willn gaͤch getoͤdt
+sind / vnd nit dcheis geluͤbds willen /
+Demnach So reinikeyt halttn allein
+Eingab gottes Ist / dan die niemand
+hatt / dan woͤlchn es gott gibt / So
+Ist reinikeyt loͤbn / glych alls do
+einer / vff eins andrn Sekell zert /
+Deßhalb sollich geluͤbd der reinikeyt mer
+ein vermaͤssenheyt weder ein gottz /
+dienst gewaͤsen Ist / wellen hie die
+ruͤwign heilign Junckfrowschafft
+nuͤtzit entzogen haben / Aber Paulus
+spricht / Wen sich aber / Jemanß / nitt
+rein haltten mag / So vereeliche er sich /
+dan es Ist besser / vereelichet sin /
+weder gebroͤnt werdn / diß Ist ein
+gemein erloub aller deren / die sich
+glych Reinikeyt vnderstandn haben /
+vnd aber darby vngemaͤsse brunst
+enpfinden / für woͤlliche keinliche de /
+hein geluͤbd vermag / Zum 2
+hatt niemand geredt / das ein Bi /
+schoff muͤß ein wyb habn / Soverr
+aber der Bischoff nitt reinklich
+lebt / So sol er ein wyb haben oder
+nitt ein bischoff sin / das die altten
+von zuͤchttigs lebns wegn erwellt
+wuͤrdn / die wyber haͤtten / lassen wir
+das alttar genuͦg beliben / Soverr

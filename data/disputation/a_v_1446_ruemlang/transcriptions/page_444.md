@@ -1,45 +1,35 @@
 # Seite 444
 
-Manbeger, da wz die amman, hochgeborn, ehrnveste herren
-ewer und diser mayer antreffends, die messz, ob si
-ein opfer, sag och nitt. Niewo (um teil gnugsam darum)
-disputiert wäre , so begegnet mir ein sprechpauli in
-minem beduncken dienst uff desz marian.
-verricht, dz zug paulus steter, vō Hereros, 5. kan
-S.
-Ein decklicher bistoff och hocher priester vß
-menschen uffgenommen , wie den wanßhuss
-sich gott fürgesetzt, darumb, das er offner gaden und
-opfer für die stund weliche gschrifft , ouch durch
-urkouffende histori, deß alß testament, angezeigt, wie
-man tag nünner 16. dat, also daran, was man
-zwüschen den lëbendigen und den rodt₎ und hatt
-gebott₎.
-und die plag hatt ufgehoͤrt ) , in welchem
-beid histori, Pauli und nünner, wol beder
-han und bewerren, das der messz ain opfer syg.
-Bullinger, Paulus, etc. Neberram an fürsich ubel. Datum
-gelertung deß alten testamenten gegen den priesternn
-S.
-namlich vor der priester daselbs
-Leßamen̄ opfern bald und opfer für den stund
-also hatt sich der on ermbelich priester sig, als er
-S.
-für unser sind ußgeffern und mit dem
-offner verkündt und v. gott, von aller gedehett
-und diß inß ich mir uff den letst selbs
-Wäbergen. Dis antwürer hab ich verstanden, wer herr Bernold
-Spricht das der text gezogen word uff binnen da
-herren und sind aber der wort Pauli zum Tobler
-lang nach Christi gesprochen, wan im menschlicher
-gsetzt, hatt Paulus egenen nie angesechen vor sinn tod.
-S.
-1592 .
-Soll
-.
-latus
-de
-16.
-Da
-d .
-auff
+Mamberger In Noe Dni Amen / Hochgelerten fuͤrsichtigen herren
+diewil vnd dise materi antreffende die Messz ob si
+ein opfer sig oder nitt / wiewol zum teil gnuͦgsam dauon
+disputiert waͤre / So begegnet mir ein spruch pauli Jn
+minem beduncken dienend vff dise materien /
+welichen spruch paulus schribt Ad Hebreos .5. lut
+also /
+Ein ietklicher bischoff oder hocher priester vssz
+den menschen vffgenomen / wirt den menschen
+gegen gott fuͤrgesetzt / darumb / das er opfere gaben vnd
+opfer fuͤr die suͤnd weliche gschrifft / ouch durch
+vorlouffende Histori dessz alten testaments angezeigt wirt
+Namlich Numeri .16. / stat also Aaron was stan
+zwuͤschett den lebendigen vnd den todten vnd hatt
+gebetten /
+vnd die plag hatt vffgehoͤrt / Jn welichem
+beid Historien Pauli vnd Numeri wol beduͤtten
+han vnd beweren / das die Messz ein opfer sig
+Berchtoldus Paulus zuͦn Hebreern am fuͤnfften verglicht das
+priestertuͦm dessz alten testaments gegen dem priestertuͦm
+Christi Jesu
+Namlich wie der priester dessz alten
+testaments opferten gaben vnd opfer fuͤr die suͤnd
+Also hatt Christus Jesus der obrist priester sich selber
+fuͤr
+vnser suͤnd vffgeopfert vnd mitt dem einigen
+opfer volendet in ewigkeit / alle gheilligetten
+vnd dissz zuͤch ich mich vff den text selbs
+Māberger Dise antwurt hab ich vstanden wie herr Bertold
+spricht das der text gezogen werd vff Christum den
+herren / vnd sind aber die wort pauli zuͦn Heb: 5.
+lang nach Christo gesprochen / wann im menschlichen
+gsicht / hatt paulus Christum nie angesechen vor sim tod /

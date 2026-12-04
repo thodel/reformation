@@ -1,45 +1,43 @@
 # Seite 203
 
-Zurich.
-Pfarrer.
-von der sprache geben, wie er ir selb
-gebuͤgen. Ich rat, ist vorgn überflüssig.
-ding an Ul. Zwingli und Lutz
-zeigt, derglichen ouch von den ordnungen
-den rechttigung gmeind, ouch dem rechten
-Das doch wertz heiser, attorn 20. Dero beschopf
-eß allß refinen ich mich uff die acta.
-nach dem Gisler.
-und in witer nitt angespist. Datum
-vertragen. Spitt er also und uß Appellaten
-Ich uß gott und etc. Wohr, mir glad.
+Buczerus /
+Pfarrer
+von der usser orden geben wie er jm selb
+gezuͤget uß der geschrifft ist vorhin uͤberfluͤssig
+gnůg von Vl: Zwingli vnd mir
+anzeigtt / Derglichen ouch von den ordnungen
+der rechtgloͤubigen gemeind / ouch dem regieren
+Das doch weiden heisse Actorum : 20 . Dero bischoff
+vff alleß referier ich mich vff die acta . /
+nach dem bůchstabn /
+vnd im witer nitt angehenckt Actorum . xx jn dem
 der
-do mechtig ist zu rebuwen und zu geben , die
-nothafft und der gehalten, uß werchem
-König vogtt, der klostert zuͦ Bern,
-in allen sinen usswegen, früntlich gmacht
-weren gott summa, spons und grachel, da
-Christi eis eren.
-Gryneus. Schreiber mich uff die Acta und
-das ich
-augspurger spruch, als
-Pfarr und lege
-Iſt mir wolgeachtet und
-das zuͦ dem milten laster, ob das der
-Satzhusen den kilchen̄ nitt ussz dem griste , gesin ſind
-damitt wol ich beschließ vom küry und bitt
-wah, mir herr der predernn von Gsper
-de lange ayg, eum exemplum von den
-fornachtt und uffers waien, also ob
-man ir hette, miner zuo schriben, magend
-und ich uffenn, so das ich darumb in, das ich
-Manu propriae
-heudt dato 1627 den 8. octobris
-verlangen .
-Suter gros vnd einen
-und verlassen, das sy sich ein junckher
-und ubelhaft
-fry von der pürn und wz der pürn, etc.
-böchſt * * und 8 gulden .
-Zwinglius.
-S.
+ich uͤch gott vnd dem wortt siner gnaden der ‖ xxxij capitel Sprichtt er also vnd ietz befilch
+der
+do mechtig ist zuͦ erbuwen vnd zuͦ geben die
+erbschafft / vnder allen geheilgetten / vß welichen
+worten klerlich volgett das botschafft zuͦ thuͦn
+in allen sinen vß erwelen / klaͤrlich gmerckt
+wirt on suͤnd / spott vnd mackel die
+christenlich kilch
+Buczerus .
+Ich referier mich vff die acta vnd ob /
+angeczogen spruͤch bliben . /
+Pfarrer von Appenzell
+Jst mir wolgemeintt vnd
+gib das zuͦ dem milten leser / ob doch die
+Satzungen der kilchen / nitt vss dem geist / gsin siend
+Damitt wil ich beschliessen von kuͤrtzy vnd bitt
+euch min hern den predicantten von Costentz
+der lange anzogen ein exempel von vnser
+frowen / der Junckfrow Marien / Alß ob
+man jr hette jre er geschmelert / mag er
+wol joch offnen So sag ich darzuͦ /
+Maria die muͦter gotz ‖ achtt
+das ich / ‖ rein vnd kuͤsch
+soͤlchs nitt also /
+gredt / ‖ Das si sig ein Junck
+vnd veriechen /
+frow vor der purtt / vnd nach der purtt .
+kuͤsch in vnd nach der purtt . /
+Zwinglius . /

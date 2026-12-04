@@ -1,32 +1,32 @@
 # Seite 401
 
-Dienolget, wie wider den fünfften
-artickel und schlößend gehandlett ist.
-Bachytt, die fünfften schloßred und laß dann der
-Schlußred
-Conradus von Rotenacher predicant zu Ulm, fromen christlichen
-lieben herren und brüder, ich bin nit der weidiger her.
-das ich die schloßraden wederschicken, welle sonder folc ergeben.
-für christenlich und inn gotteschafft, so wol gegründet,
-das weder Tůffel noch menschen etwas darwider vermögend, darzu
-hab ich die selbige einer christlichen gemeind zu Ulm
-geprediget und in sonderheit die vierte Schlußred innehalt
-vom Nachtmal des Herren gelert, nämlich das der leb und
-des bluͦt Christi sin blet und win nitt wesenlich empfangen
-werde, uff sölich min leer hat mich. A. Hans Eck zu
-Ingolstat, der wirt beruͤmbt, aller den tag, das
-ewangelium thü, mölich verkhünden, uff schmächlichen
-annastett, unnd ein lasterbüchli wider mich in trinkhosen
-ussgan. Darumb er mich diser herhalb ein geystlicher und
-Kaiser stelt, ja er überschütt mich vor aller welt, mitt
-sovil mentschafftiger schmachworten, das ich acht, sin
-schriben, hette uff zwistbottli mögen begriffen werden,
-wo in der letsten wort harussen gelassen hette,
-haben ich im zuͦgeschriben, inn uff des höchst und dy
-christenlicher pflichten erwider hab, das er sich hieher
-verfüge, so welle ich inn minen herren rechnung unnd
-antwurt geben, auch der hoffnung gewesen er würde
-erschinen, so doch der brey sicher und gemain ist und
-kein biderman anderst sagen kan, dann das der
-disputation (laut üwer g herrn von Bern usschriben)
-gantz unparthisch ghalten were. Aber mer ist sin
+Hieuolgett wie wider den fuͤnfften
+artickel vnd Schlußred gehandlett Ist /
+Bewertt die fuͤnfft Schlußred vnd laß damitt die
+Schlußred /
+Cunradus som von Rotenacker predicant Zuͦ Vlm / fromen Christenlichen
+lieben herren vnd bruͤder Ich bin nitt der meinung hie /
+das Ich die schlußreden widerfechten welle / Sonder halt ich sij
+fuͤr Christenlich vnd in gottes gschrifft so wol gegruͤndett /
+das weder tuͤfel noch mentschen ettwas darwider vermoͤgend / darzuͦ
+hab ich die selbigen einer Christenlichen gemeind zuͦ Vlm /
+geprediett vnd Insunderheit wie die Vierd schlußred Innhaltet
+vom Nachtmal deß herren gelert / Namlich das der lib vnd
+das bluͦt Chri im brot vnd win / nitt wesenlich empfangen
+werde Vff soͤlich min ler hatt mich D Hans Eck zuͦ
+Ingolstat / der wit beruͤmbt fijnd aller dero die das
+ewangelium Chri truͤlich ver kuͤnden / vff schmaͤchlichest
+antastett vnnd ein lasterbuͤchli wider mich in truck lasen
+vßgan / darinne er mich diser ler halb / ein gotslesterer vnd
+ketzer schilt / Ja er vberschuͤtt mich vor aller weltt / mitt
+souil nidig hafftiger schmach worten / das ich achten sin
+schriben / hette vff zwei blettli moͤgen begriffen werden
+wo er die letster wort harussen gelassen hette / deß /
+halben ich Jm Zuͦgeschriben / jnn vff das hoͤchst vnd bij
+Christenlichen pflichten eruordert hab / das er sich hiehar /
+verfuͤge / so welle ich Jm miner ler rechnung vnnd
+antwurtt geben / bin ouch der hoffnung gewesen er wuͤrde
+erschinen so doch der blatz sicher vnd gemein ist vnd
+kein biderman anderst sagen kan / dann das die
+Disputation ( lut miner g herren von Bern vßschriben )
+gantz vnparthijsch gehalten wirt / Aber mir ist sin

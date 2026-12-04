@@ -1,41 +1,37 @@
 # Seite 625
 
-ub, sölle sin / alls einrichtter schytt in
-achen des glourens,/ vnnd dero lücher dcheur
-mlie bieher werd geluse / darn
-algeschla das si eintweder gutt E empell eder eich
-ernanung haben / Aber doch ntt
-sollichs ansaͤchens sind /
-Pe nan
-vom geben hode wil / dar
-usß soͤlchen Auchern kIschafft aͤnen
-sull / die naͤmpt man
-apha
-vnd Aponeypha unnd dard hatt
-sich der Schulmeister mit zuͦbeblagen
-Duchstas
-iwyl wir Cristen siid / Sallin
-r uns desß behelffen / So die Cri//
-talich kilch bruͤcht vnd so win vo
-derselbign wurdh traͤtten wuͤsßten
-weir nitt wöllich Euangelia / wir
-soͤltren haltten /
-so doch erfuunch windt
-das wol ihen Haben
-eschuiben, ud
+ab / soͤlle sin / alls ein richtter schytt jn
+sachen des gloubens / vnnd dero buͤcher dcheins /
+Andre buͤcher werd gelaͤsen / darumb
+abgeschla ‖ gen / ‖ das si eintweder guͦtt Exempell oder ouch
+ermanung haben / Aber doch nitt
+soͤllichs ansaͤchens sind / Wann man
+vom glouben handlen wil / das
+vsß soͤlchen Buͤchern kuntschafft naͤmen
+soͤll / die naͤmpt man
+Apocripha / vnnd darumb hatt
+sich der Schuͦlmeister nuͤt zuͦbeklagen /
+Buͦchstab
+Diewyl wir Cristen sind / Soͤllend
+wir vns desß behelffen / So die Cri/
+stenlich kilch brucht / vnnd so wir von
+derselbigen wurd traͤtten / wuͤsßten
+wir nitt woͤllich Euangelia / wir
+soͤltten haltten /
+So doch erfunden wirdt
+das wol zehen haben
+geschriben / vnd
 die
-agelia
+Euangelia
 so da sagen
-das Appealipsis nitt seye Joha
-os
-Faglsten, die sagen auch / das
-sie Eppistell / z den Hebreem,/ nitt
-Pauli sye usß wöͤllicher Jppistell
-hser gege parthy / nach r ein verstand
-Allen grne hatt / wid er die mas
-nitt ein opfer sye
-wingli
-das
-wurdt
-Ine
-gen
+das Appocalipsis nitt sye Johannis
+des
+Euangelisten / die sagen ouch / das
+die Eppistell / zuͦ den Hebreern / nitt
+Pauli sye vsß woͤllicher Eppistell
+vnser gegenparthy / nach jrem verstand
+Allen grund hatt / wider die maͤsß das
+si nitt ein opfer sye
+Zwingli
+/ wurdt
+jne

@@ -1,33 +1,33 @@
 # Seite 527
 
-Davon ward die alii evangelica
-darzuͦ geordert, damit aid diser ererstelt
-wurdind, die wir thun, so er spricht
-Matthe h. also sol lüten zuvor liecht von
-denen mentschen, das sy ouchend übergegen
-ehgaumer Conrad
-werck etc. volgt hernach der ein dagelet
-und das lüt, der wern groszgachter.
-dem rüst der fenlin, so in legis wer im
-den dingen, als erfunden die velmeren
-dam fleißen , das ganz der grips geringt sind
-zu leben , was geschriben par eelasiaße 12
-Dietz jungend und der wol sind schid.
-darumb was not, das des so ein gänlicher
-versorij ward tag dißer vor der pfingkirchen
-etiam inquam, literam ersteygen, das aber zugfùrt.
-das er verboten sey, desß
-einsels ler gib ist zuͦ, nach der weß, wie
-et Zirenden, Marcianni und Tatiana, gerna
-aber beschehen .
-hand, so melliger
-wie vorgemerckt, wann es für min
-nitt klagkt, das mir die
-verbotten sey gsin. Ich het si aber mer selbs
-die gleypt mögen pläten.
-Heinrich und
-Zaphira verschlagen ist.
-kain gleipt bruch gewesen. Sonder man
-Eistverig, der do si Gott ...
-sich spricht, was nitt der acker in dinem
-gewalt und so dan inn verkoufft hast.
+Danon wurden die alt betagtesten
+darzuͦ geordnet / damit an disers lüt erfuͤlt
+wurdind / die wort Christi do er spricht
+Matthei 5. Also sol luͤtten uͤwer liecht vor
+denen mentschen das sy sechend uͤwere guͦten
+mer /
+werck etc volgt hernach wer nun uffloͤst
+vnd das lert / der wirt grosß geachtet In
+dem rich der himlen / Nun lyt wit Inn
+den dingen / Als erfunden die vil mer nach
+dem fleisch / dan nach dem geist gericht sind
+zuͦ leben / wie geschriben stat Eclesiastes 12
+Die Iugend vnd der wollust sind schnoͤd /
+darumb was not / das da so ein suͤmlicher
+ufsatzt ward bischof so da geschickt
+sy nach Irem leben erzeigen / Das aber Inzfuͤrt
+ist das Ee verbieten syg deß
+thuͤfels ler gib ich zuͦ nach der wyß wie
+da Irrend Marciani vnd Tatiani gethan
+aber beschechen /
+hand / So lyt nitt zuͦ vns hie nitt
+wie vorgemeldet / wann ich fuͤr min
+person nitt klagt han / Das mir die Ee
+verbotten syg gsin Ich het si aber mir selbs
+durch gluͤpt moͤgen verbieten /
+Anania vnd
+Saphira verschlahen Ist
+kein gluͤpt bruch gewesen / sonder ein
+glichsnerige da do si gott gestrafft hatt Dan
+Petrus spricht was nitt / der acker In dinem
+gwalt vnd so du Inn verkoufft hast /

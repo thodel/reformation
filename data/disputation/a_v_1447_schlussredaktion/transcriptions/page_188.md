@@ -1,30 +1,30 @@
 # Seite 188
 
-35
-De eist Schrsen
-Da klaͤrlich anzongt wirt allen christ gloubigen
-moͤnscen / wern De regieen solle / die kilchen /
-gote / Er har nit gesag Dis Jelicher abemn
-sobe retueren / nach sinem gealen vnd das
-u lo dendauen so
-Durcn vnser guͤdig herren von derm baden
-partzyen geben istt sich ouch soͤllichs Darnach
-end e so zu der
-sich nit dienen zuͦ vnderlassen /
-Berchtoldus
-vs den geiln / sol mansctrifftaich ven /
-stan ein bevelch / vnnd machet nit mer
-ein houpt Dan die dienstbarkeit des
+73
+Die erst Schlußred
+Da klaͤrlich anzoͤugt wirtt allen christgloubigen
+moͤnschen / wer da regieren soͤlle / die kilchen /
+gottes / Er hatt nit gesagt / das Jetlicher allein
+soͤlle regieren / nach sinem gefallen / vnd das
+kurtz vnnd damit ich lut dem beuelch so
+durch vnser gnaͤdig herren / von Bernn beiden
+parthyen geben ist / sich ouch soͤllichs darnach
+soͤllen wuͤssen / wyttschweiffend reden / so zuͦ der
+sach nit dienen zuͦ vnderlassen /
+Berchtoldus /
+Von dem gewaltt / soll man schrifftlich ver //
+stan ein beuelch / vnnd machet nit mer
+ein houpt dan die dienstbarkeit des
 worts / Die schrifft / so der pfarrer Inzogenn
-hatt / vsß der geshichten Derzwoͤlffpotenn /
-am xx ͦ cap: wie der heillig gest / hab bischoff
-gesetzt / zuͦ regieren / die gemeind gotes / Soll
-er eigenlich verstun / was die schrifft ein Bi ///
-schoff nempt / Dann das woͤrtly eigent //
-lich heist / ein wechter / der den schaͤfflm vor //
-stand / vnnd sy regier allß ein hirtt / vnnd nit all //
-ein halscher sonnder wie der hirt den schaͤfflin
-Allso hatt Christus ver //
-vorgat / sy zuͦ weiden
-ordnet Aostlll Euangelisten / propheten / hirtenn
-vnd lerer zuͦ erbiuwuns des lybe Christ Inn
+hatt / vsß der geschichten der zwoͤlffpotenn /
+am xx cap: wie der heillig geist / hab bischoff
+gesetzt / zuͦ regieren / die gemeind gottes / Soll
+er eigentlich verstan / was die schrifft ein Bi //
+schoff nempt / dann das woͤrtly eigent //
+lich heißt / ein wechter / der den schaͤfflin vor //
+stand / vnnd sy regier allß ein hirtt / vnnd nit allß
+ein herscher sonnder wie der hirt den schaͤfflin
+Allßo hatt Christus ver //
+vorgat / sy zuͦ weiden /
+ordnet Apostell Euangelisten / propheten / hirtenn
+vnd lerer / zuͦ erbuwung des lybs Christi / Inn /

@@ -1,3 +1,27 @@
 # Seite 55
 
-
+Dr vff buchtoly alls hernach volgt
+frumm christen vff gester ist der handel
+so wyt bracht das / der buchtrager probie
+ren sollt alles so xps befolchen hatt
+petro In zuͦ eim houpt gemachte / hatt vn
+ser bruͦder bucer anzeigt / das pet. paul.
+vnnd all apostell allein diener / nitt houpt
+nitt herren vnnd hatt das bewaͤrt j. Cor 4.
+Allso soll vnns der mensch achte alls
+diener gottes vnnd vßteiller der geheim
+niß / Jtem j Cor. 3 wer ist paulus wer
+ist apollo dann diener gottes durch die Jr
+gloubt hend / allso der pflantzet ist nuͤt
+der beguͤst ist nuͤt / aber gott gipt das dyhen
+das macht alles petrum nitt zuͦ eim houpt
+wie petr. selbs spricht j pet. 5. weidend die
+herd xpi die vnnder vch ist vnnd ver
+saͤhent sy nitt genoͤttigett sunders selbs willig
+nitt vß schntlicher gewins such sunder vß
+geneigten gemuͤt nitt alls die herschend vber
+das volck gottes / sunder werdend vorbild
+der herd
+hie saͤhend Jr frummen christen das dienst
+vnnd ampt der apostlen sy nitt houpter noch
+herren mag machen sunder diener / dann

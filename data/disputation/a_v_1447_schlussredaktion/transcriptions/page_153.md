@@ -1,28 +1,28 @@
 # Seite 153
 
-olgmochen wat / Die alben haen bert
-haben vom fryen willen / vnd andern sinden
-mer schwrar Jrchumb In gschrifften verfohen
-Darumb verwuͤrrfft sy aber niemads reh
-stings
-Diewal Io erdtlich ngnugse
-octi de ger gos zeichen Es ist ris li
-herglichleid / Das sich Jemads von vib
-trenet / spcten / vnd porthyen machet / in
-lieben brider / Heister uͤlrich zwigli vnd
-Ecolampedins / Habend frilich nil kein
-gedanchet / der sich noch Inen genemen
+sälig machen will Die allten helgen lerer
+haben vom fryen willen vnd andern stuken
+mer schwär Jrthumb In gschrifften verfochten
+Darumb verwürfft sy aber niemands recht/
+sinnigs/
+Diewyl Jr endtlich meynung ge/
+wäsen die eer gots zesuͦchen/ Es ist vns ouch
+hertzlich leid Das sich Jemands von vns
+trennet/ secten/ vnd parthyen machet/ Min
+lieben bruͤder/ Meyster uͦlrich zwingli vnd
+Ecolampadius/ habend frilich nie keim
+gedancket/ der sich nach Jnen genennet
 hat/
-Das ist ouch kindtlich vem liter
-Darumb de widergart soͤlliche namen
-erdenket / Etolampadisch / grenglisch vnnd
-Der glichen /
+Das ist ouch kundtlich vom luter
+Darumb die widerpart soͤlliche namen
+erdencket/ Ecolampadisch/ zwinglisch vnnd
+der glichen/
 wir wysend vff den
-eingen Christun vnrd ssechent lieben fromen
-Christen / Diewyl man vns achten sol /
-Dennach so wir leren / vnd nit dem //
-nach Das dorecht vnd boͤselit mis //
-hardben / Das vnd gar vigitlich be //
-schicht so moͤn vnd zuͦnͤssen var nagen
-Rlten vnd seten/ vor predigent der
-Man soͤlle nur an einen got glauben /
+einigen Christum vnnd sechent lieben fromen
+Christen/ Diewyl man vns achten soll/
+demnach so wir leren/ vnd nit dem/
+nach das dorecht vnd boͤse lüt mis/
+handlen/ Das vnns gar vngütlich be/
+schicht so man vns zuͦmisset wir machind
+Rotten vnd secten/ wir predigent doch
+Man soͤlle nur an einen got glouben/

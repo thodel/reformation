@@ -1,51 +1,50 @@
 # Seite 72
 
-Sprich
-Ich mn
+\ Sprich
+Jch nuͦn
 darzuͦ
 Statt
 dabo
-menr
-do
-gewallhabe
-3
-Cristus Matthei auh vor
-Petro geben hab, Er hatt Im si ver //
-Heissen vnnd Johannis am xeten /
+non
+do /
+gewallthaber
+Cristus Matthei am xvjo /
+Petro geben hab / ‖ Er hatt Jm si ver/
+heissen / vnnd Johannis am xxten /
 allen Jungern geleistett / So er spricht /
-wenn ir verzuthn e darmm wurde nitt
-ein houpt sin / zubinden unnd zulosen
-Sunder sovil houpter alls Cristus
-bevolchen hatt Johanis am xet
+wem Jr verzuͤchen etc Darum wurde / nitt
+ein houpt sin / zuͦbinden vnnd zuͦloͤsen
+Sunder sovil hoͤupter alls Cristus
+bevolchen hatt Johanis am xxten
 zuͦ
-binden unnd zulosen, darzu so bedöͤfft
-es der antwurt gar nutt dan der
-korrer selbs ein guͦtte lüttrung
-het
-geben, das
-Petro bevolche
-Cristich
-hatt, die Schlussell, der wort
-Inn
-gottes, vnnd gesatzt zu einem firvau
-es gottliche
-verkunden des
-worttes getles
-von Heren/
-Das lassen wir Jm geben zuͦ /
-Dan, mit dem wort gottes /
-werden die gloubigen versichert
-das inen gott die Suͤnd verigen
-hatt durch
-Cristum, Darum
-Ist gott der allein der die Sund
-verucht die Appostell verkunden
-de
-die verzuchung der Sümd unnd ver
-der Suno / alls diener
-Halttung daen dhein
-darum die sundrer gewallt der
-tthaltung Cristi Hibanlen /
-ust
-Ist, hie ürr"nott, / anndre schrifft /
-zubringen /
+binden vnnd zuͦloͤsen / Darzuͦ so bedoͤrfft
+es der antwurt gar nitt / Dan der
+pfarrer selbs ein guͦtte luͤttrung
+hett
+geben / ‖ Das
+Petro bevolchen
+Cristus ‖ gewallt
+hatt / die Schlussell / ‖ der wort
+Jnn /
+gottes / vnnd ‖ gesatzt zuͦ einem Fuͤrnemen
+‖ sins goͤttlichen ‖
+verkuͤnden des ‖
+worttes gottes /
+‖ von hertzen ‖
+Das lassen wir Jm gern zuͦ /
+Dan mitt dem wort gottes /
+werden die gloͤubigen versichert
+Das Jnen gott die Suͤnd verzigen
+hatt / durch
+Cristum / Darum
+Jst gott der allein der die Sund
+verzicht / die Appostell verkuͤnden
+die
+die verzuͤchung der Suͤnd vnnd ver
+der Suͤnd / alls diener /
+halttung ‖ darumb dhein ‖
+Darum ‖ hie ‖ sundrer gewallt der
+Statthalttung Cristi hie bevolchen /
+Jst /
+Jst / hie ‖ vnn ‖ nott / anndre schrifft /
+zuͦbringen /

@@ -1,59 +1,37 @@
 # Seite 712
 
-ueben frommen Cristen / Ee haben vnnser gne //
-dig Herrn von Bernn / einen Ersamen ratt
-bn Costantz / schrifftlich angelaͤngott / vnnd
-gebetten / ettwarn usß Jren Predicanten / allsoͤr
-uff diss ir loblich cristanlich disputaton / So
-dan diet/ in ubung / vnnd lynach zu glabten
-lichem end si gott hab lobs gelouffen st /
-uverordnen Wollichs nineheren von Co //
-stantz Inen zu fritlichem wolgevallen
-erh
-gethan / unnd allso/ ein erliche ratsbottschaff
-unnd mich nitt derselbigen Harzekommen
-Abgeverttigett haben /titt deheinem sundren
-bevelch / vtztt wider Jemand hie zuͦhandlen /
-Dan allein / wo ddoctor Johenn egk Sodan
-von M vlrichen zweiglin / vnnd Con //
-radtem Som / preditanten zu ulmn / minenlie //
-ben bruͤdern / der Georg nuwdorffer , Predi//
-gerordens zuͦ Rottwyl / der durch mine
-gnaͤdigen h errn von Bern / sich harzuͦ //
-puͤge einstlich / vnd tingenlich gevordreft/
-Ist kommen wäre Ich willens gewaͤsen /
-rbeyder schmachschrifften / darhun sizum/
-teyl mine herrn vou kostentz / zumtegt
-ouch min person suͤnderlich / mitt fraͤffell
-unnd der unwarheyt / angetaͤstet haben /
-muntlich vnnd uff das all er kurist abzuͦ
-leinen / die sunst warlich nitt wart sund /
-as si schrifftlich verantwürtet / unnd mine
-Her
-ufenitt schriben / vnnd mige
-Herren oder Ich mitt schriben / vnnd ander
-mitt leisen / desßhalb beiuͤgt werden /
-Muttdesterweinger / wo ouch sinnst Jemand/
-unnd insun derheyt ettwas von kostent/
-hie zuͦgegen wäre / der da vermenndte //
-1
-g
-s
-I
-D
-B
-Ie/
-8 ni//
-3
-en
-lchr
-n Serr
-feil
-Het
-hl
-sid
-ttis
-fede
-beber
-gott
-Lihe Ehyt
+Lieben frommen Cristen / Es haben vnnser gnaͤ /
+dig Herren von Bern / einen Ersamen ratt
+zuͦ Costantz / schrifftlich angelangott / vnnd
+gebetten / ettwarn vsß Jren predicanten / allhaͤr
+vff diss Jr loblich cristanlich disputation / So
+dan Jetz Jn vͤbung / vnnd bynach zuͦ gluck /
+lichem end / ( gott hab lob ) gelouffen Jst /
+zuͦuerordnen / Woͤllichs mine Herren von Co /
+stantz Jnen zuͦ fruͤntlichem wolgeuallen
+ersame
+gethan / vnnd allso / ein erliche ratsbottschafft
+vnnd mich mitt derselbigen / Harzekommen
+abgeuerttigett haben / Mitt deheinem sundren
+beuelch / vtzit wider Jemand hie zuͦhandlen /
+Dan allein / wo doctor Johann egk / So dan
+von M uͦlrichen Zwinglin / vnnd Con /
+radten Som / predicanten zuͦ Vlm / minen lie /
+ben bruͤdern / oder Georg nuwdorffer / predi /
+ger ordens zuͦ Rottwyl / der durch mine
+gnaͤdigen Herren von Bern / sich harzuͦ /
+fuͤge ernstlich / vnd tugenlich geuordrett
+Jst kommen / Waͤre Jch willens gewaͤsen /
+Jr beyder schmachschrifften / darJnn si zum
+teyl mine Herren von kostentz / zum teyl
+ouch min person sunderlich / mitt fraͤffell
+vnnd der vnwarheyt / angetastet haben /
+muntlich vnnd vff das aller kurtzist abzuͦ /
+leinen / die sunst warlich nitt waͤrt sind /
+das si schrifftlich verantwuͤrtet / vnnd mine
+Herren oder Jch mitt schriben / vnnd mine
+Herren oder Jch mitt schriben / vnnd ander
+mitt laͤsen / desßhalb bemuͤgt werden /
+Nuͤttdesterweniger / wo ouch sunst Jemand /
+vnnd Jnsunderheyt ettwas von kostentz
+hie zuͦgegen waͤre / der da vermeindte /

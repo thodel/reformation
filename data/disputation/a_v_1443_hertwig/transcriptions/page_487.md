@@ -1,37 +1,36 @@
 # Seite 487
 
-agt / das wir sin tod ueck digen
-his das er Eo e /und hatt doch
-glych wel gewuͤsßt wiew allen /
-Pchalbe sin kan / uch wie er
-nachtal / gegewurttug ge /
-hapt wurdt aber Jn brtzem
-hatt die sach den versta /
-durch den Eell / verstin wir
-das geistlich herlich wäͤsten
-der gottheyt / Alls so wirbatze
-wsu vatter dimell / autt
-das die sicht baren He elgett
-den Herrn / begrissen mchen /
-So denn mr die Schrifft
-uis frhalltet / das viser herr
-han Heell gefore sye/ ver /
-tan wir / das er dermötstheyt
-Nach von us ge oensye / n
-die unsichtban Herlikeey gette
-ders er belibn wurdt zur
-gerechtn des vattrs / das ist
-hochsten gewallt bi
-gall
-letste gericht / dda wirdt ereist
-lyblich wid erkone/ usß dei
-ils Ichnn offsbar, So
-die aedd gottes allso
-Halttt das Cristus Jesus äch
-irer uffatt / nitt solle liblich
-by urs sin / das er noch vil weier
-ag lyblich Imbrott gessen wel //
-d die zyt das er lyblich bi
-uns sye / ud venvsghardlit
-werde / erdre Jst largest usß / durch
-i geist und kafft / us selig
+sagt / das wir sin tod verkuͤndigen
+bisß das er kome / vnd hatt doch
+glych wol gewuͤsßt wie er allen /
+thalben sin kan / Ouch wie er
+Im nachtmal / gegenwuͤrttig ge /
+hapt wuͤrdt / Aber In kurtzem
+So hatt die sach den verstand /
+Durch den Himell / verstan wir
+das geistlich herlich waͤsen
+der gottheyt / Alls so wir baͤtten
+vnser vatter Im Himell / nitt
+das die sichtbaren Himel / gott
+den Herren / begriffen moͤgen /
+So denn nu die Gschrifft
+vnns fuͤrhalltet / das vnser herr
+gen Himell gefaren sye / ver /
+stan wir / das er der moͤnscheyt
+nach von vns genomen sye / In
+die vnsichtbare herlikeyt gottes
+In dero er beliben wuͤrdt zuͦr
+gerechten des vatters / das Ist
+Im hoͤchsten gewallt bisß zuͦm
+letsten gericht / Da wuͤrdt er erst
+lyblich wider komen / vsß dem
+schlusß Ist nun offenbar / So
+sich die ordnung gottes allso
+halltet das Cristus Jesus nach
+siner vffart / nitt solle lyblich
+by vns sin / das er noch vil weniger
+mag lyblich Im brott gessen wer /
+den / die zytt das er lyblich by
+vns sye / vnd von vns gehandlet
+werde / die Ist langest vsß / Durch
+sin geist vnd krafft / vns selig

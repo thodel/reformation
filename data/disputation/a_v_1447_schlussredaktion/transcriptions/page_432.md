@@ -1,42 +1,30 @@
 # Seite 432
 
-v
-ial
-De
-elin
-Dac
-ergt
-ch
-vistn
 Die vierd schlußred
-bo och
-wel nit das ir gemeiner siend der tuffell,/ Das
+180 200
+will nit das ir gemeiner siend der tuͤffell / Das
 ist das Ir nit gemeinschafft haben In der
-Das es nit heißt
-abgoͤthei Ist aber klar
-een der e vnnd sat de n srd
-volget wyter Ir mogend nit truncken den kelch
-Des hern / vnnd den kelch des thuͤffells wie
-numn an Dem ort der kelch / der thuffell nit
-bedutet / Das Inn dem kelch oder tranck / die
+abgoͤthery Ist aber klar das es nit heyßt
+vsßtheillen die thuͤffell vnnd stat da / κοινωνους vnnd
+volget wyter Ir mogend nit trincken den kelch
+des hern / vnnd den kelch des thuͤffells wie
+nun an dem ort der kelch / der thuͤffell nit
+beduͤtet / das Inn dem kelch oder tranck die
 thuͤffell wesenlich siend / allso ist es ouch mitt
-Dem kelch des hern / Dater darumb nitt
-wesenlich vnd lyblich Das blut Christi Inhellt /
+dem kelch des hern / das er darumb nitt
+wesenlich vnd lyblich das bluͦt Christi Inhellt /
 vnd aber eins sagt er Ir mogent nit gemein
-haben / an dem Cisch des hern vnd an dem
-hisch der thuffelen / Dar sicht man vsß den
-worten / Das die nit ein theill eben habenn
-genomen von den thuͤfflen / aber Das sy
-ein gemein schafft haben gehapt / Inn dem
-Dienst der abgoͤern das ist der thuffen/ allso //
-ouch wir Christenn / So von des hern thist ///
-gespistt werden / bezugen vns die waren dieier
-Christi sin / dervns verthin drch sich selbs
-gespiser a vnnd l fn Die
-Das wort arer hie nit vsscheillung hist
-t
-vnd Dises ortt pauli / visern widersechern gettit
-vnd benent d nundt zistat vnd / okweret/ gom
-2
+haben / an dem Tisch des hern vnd an dem
+thisch der thuͤffelen / da sicht man vsß den
+worten / das die nit ein theill eben habenn
+genomen von den thuͤfflen / aber das sy
+ein gemeinschafft haben gehapt / Inn dem
+dienst der abgoͤtern das ist der thuͤfflen / allso
+ouch wir Christenn / So von des hern thisch
+gespist werden / bezuͤgen vns die waren diener
+Christi sin / der vns vorhin durch sich selbs
+gespist hatt / vnnd allso ist offenbarlich das
+das wort / κοινωνία hie nit vsßtheillung heißt
+vnd dises ortt pauli / vnsern widersechern gantz
+vnd gantz nuͤdt zuͦ stat vnd forderett /
 Allthamer
-2

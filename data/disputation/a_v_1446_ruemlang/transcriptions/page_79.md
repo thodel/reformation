@@ -1,42 +1,40 @@
 # Seite 79
 
-verschriben .
-20.
-F
-domini pastori.
-er will der pittner und underwysen
-vil tag an gnaden, so vil. Desgriest
-und wisen burgermaister und raut der statt
-für euch todlen, das er sich cum epistolis
-kiby und gme concilio wol lasten, wohin
-Pronuncial. Mag 7. 8. 9. der jaren schluß und halb, die da
-alle gnad und guͦter stetten die ferg. Erst recht
-das die selb tag die und fromm vetter
-auchstatt machen wir veranntlich und aber
-verstand, der da durgewer fürgnomen,
-derselbig ist zwischen und von Wernhafftig
-danne ich denen zur lutung oder schlüßind
-Die zwo schlüß und dargegen sey, wel. Uß
+Prouincial/
+20
+dmn pastoris
+er will sich piten vnd vnderwissen
+vil tag an gnad / sovil deszglichen
+er siue vrbuͤtig / mit worten /
+fuͤr vch todten das er sich an disputation
+biblij vnd gmen concilio wil lasen / wyse
+Prouincial/ vf dz erst der ersten schlusred halb / die da
+alle gnad vnd guͤte vss der heilg cristnlichen kilchn
+das die selb ouch lüt vnd from vetter
+ouch statt vch nitt vnwissentlichen / vnd aber /
+verstand der da durch di herren fuͤrgnomen /
+derselbig ist zwiuelig vnd vn warhafftig
+danne ich denen zuͦ lutung diser schlusred
+dise zwo schlusred dargegen setz wil vss
 das
-Diethelm
-erlich der erst. Die hertzlybister
-bitt , die dann er geist zu geben
-und Spont ewenklicher erhaben und regern
-wir , alß sie die stimm desz fomeh nitt
-thôrr also ist ir und sie spone und gehet
-christo frowen, welicher ir sinn nitt gern
-Die ander hernach si dann von dem
-zuͦm aller sachen.
-getrüwen lieben nachbaren.
-lehen ein kyt und keyser abnemmen
-und bi irer gelauf, so vil und gmainlich
-ist der wagner. Der gotzse gwalt in
-sachen des gloubers zu handlen finden
-und und diewil oder bedienigen schlußend
-sölichs vernommen und allein des einigen
-von gottes in handlen. Haben richten
-wollen sÿn, so wil ich das kurtzlichen
-werden solich schlüss und zuͦ besitig der
-miner pylo dann. So dick und
-S.
-vil und sind zwey und zuwachs
+nemlich die erst Die heilig cristn
+kilch kilch / die durch den geist Irs gmahels
+vnd Spons ewenklichen erhalten vnd regiert
+wirt / also si die stim desz froͤmden nitt
+hoͤrt also ist Ir radt Irem Spons vnd gmachel
+Christo froͤmbd / woͤlicher Ir stim nitt hoͤrt /
+Die Ander harwider Si dann von Anm
+al samen /
+Cristen lichen herdt salb von den Cristn
+lichen ein bit vnd keyser abstuͤndin
+vnd bis her die concil vnd gmeinsame
+ist der warheit / der hoͤchst gwalt In
+sachen desz gloubens zuͦ handlen fundn
+wirt Vnd diewil aber bed ietzgemelt schlusred
+soͤlichs verneinen vnd allein das einig
+wort gottes In handlen gloubens richter
+woͤllen sin / So wil ich das kuͤrtzlichen
+wider soͤlich schlusred zuͦ beuestung der
+minen Ietzo darthun So dick vnd
+vnd in sime
+vil Irrung vnd zwiuelhafft

@@ -1,43 +1,40 @@
 # Seite 121
 
-lloe
-aber nitt / Ob einer sin n̈chsts
-beleidiget oder erzuent / Ob geli
-veder,
-wol derselb / Inn / oder einen
-miitt iIn verhören wöler da
-darnn ein gemem Canelen //
+verstand suͤll werd So Jst von ‖ von noͤten /
+aber nitt / Ob einer sin naͤchsten
+beleidigott oder erzuͤrnt / Ob gelich
+andern
+wol derselb / Jnn / oder einen
+nitt Jm verhoͤren woͤlti / das
+darumb ein gemein Concilium
 ver
-mwott vnnd gehaltten werd
-darnn in Kleinen händlen den
-gloͤuletmitt häfftig beruͤrend oder
-sunst / deheiner audern kilchen
-Ist man wytter nöttig / Aber Jn
-hochen stucken des gloubens / vn
-uns sich halsstarckig zertrenulett
-Cistanliche einikeyt zweyen / vnnd dehein
-einige kilche Hoͤren wöͤllen / ist
-von nöten / der gemernl zistaͤliche külcher
-in sollichen händlen / unnd scher
-rei louffen tuhandelen / damitt nitt
-die einikeyt der Castanlie
-kilchen ir
-vil Serten / unn in vil rotten zerteilt
-unnd zertrent werde / Alls wir Je
-yder vorfand sä/
-sarthin Butther
-Es Hatt
-sni witlenbergsch
-kilchen beredt / Er habe den recht //
-ten waren glouͤben vunnd verstand
-der Schrifftte /
-sime aheonger
-li
-P
-gugn
-Es hatt
-Eft tesßnck ab
+sammott vnnd gehaltten werd
+dann Jn kleinen haͤndlen den
+glouben nitt haͤfftig beruͤrend oder
+sunst / deheiner anndren kilchen
+Jst man wytter noͤttig / Aber Jn
+hochen stucken des gloubens / vnnd
+wo sich halsstarckig zertrennus wider
+Cristanliche einikeyt zweyen / vnnd dehein
+einige kilchen hoͤren woͤllen / Jst
+von noͤten / der gemeinen Cristaͤlichen kilchen
+Jn sollichen haͤndlen / vnnd schwaͤ
+ren loͤuffen zuhandlen / damitt nitt
+die einikeyt der Cristanlichen
+kilchen Jn
+vil Secten / vnnd Jn vil rotten zerteilt
+vnnd zertrent werden / Alls wir Jetz
+leyder vorhand saͤchen /
+Marthin Luͤtther
+So hatt Je
+Dni wittembergisch
+kilchen beredt / Er habe den recht
+ten waren glouben / vnnd verstand
+der Schriffte /
+sine anhaͤnger Jm Tütschen land
+So hatt
+Jm sollich statt / vnnd glouben geben
+anhengig kirchen /
 dergelichen alle
-ste eill
-el
-Meister Rach zirus
+solchs /
+Meister Vlrich Zwingli

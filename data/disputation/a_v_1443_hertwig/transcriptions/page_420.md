@@ -1,44 +1,29 @@
 # Seite 420
 
-i1
-ar
-oich
-ar
-if
-elt
-er
-So
-end
-igh
-es
-g
-ch
-rin Herr doror Jrhatt gepiert biy
-Dsem / Sacantlich brott wi eis naͤpt
-us der wolthat Cristi erhndreisellen
-verstan Ich aller Crist globig
-nitt allenn by disen biett / nach siner
-dasuͤg zehuindsir,
-ders oiunder /
-laͤssenlich wier wir taͤglich unnd en un
-denlaissanlich der wolhatt Cristi ge//
-nissen / dan by ddeller essrng / gott eil
-danbe gesagt werden / vddalle dinl
-iderEregettes / baschechen Chorutthion
-hoder rik sollen ir
-aalles zu der Er gottes zhi Oih
-Clossessenserm
-In ale ursornwotten vnd werkrn
-gott dirk gestigt werdl sich von
-den ren sichtbarlich vnnd eopfenklich en
-Wöllen wir verzuͤchen / eisß u
-witter eiklaͤrug /
-Ir
-wingli
-amitt wir kürt / ab derS
+min Herr doctor J hatt / ynfůrt by
+disem Sacramentlichen brott (wie ers nempt)
+uns der wolthat Cristi erindrensoͤllen
+verstan Jch allen Cristgloͤubigen
+nitt allein by disem brott / nach siner
+naͤmuͤg zethuͦnd sin / Sonders on under
+laͤssenlich / wie wir taͤglich unnd on un
+derlaͤssenlich der wolthatt Cristi ge
+niessen / dann by aller niessung / gott sol
+danck gesagt werden / vnd alle ding
+zuͦ der Ere gottes . beschechen i Chorinthiorum
+10 / Ir essend oder trinckend / sollend Jr
+alles zuͦ der Er gottes thuͦn Oůch
+zuͦ den Collossenseren 3°
+In allen vnseren wortten vnd wercken
+gott danck gesagt werden sol / von
+dem realen / sichtbarlich vnnd enpfintlich
+woͤllen wir verziechen / biss vff sin
+witter erklaͤrung /
+Zwingli
+Damitt wir kuͤrtz ab der
 Sach
-öchten köre wil ich usß
-auͦlo und ds ells wertleiCristi
-unsars hilands / von der figur
-anzoͤig / und von der Eie
-eder v̈tzbackeyt des flischs Criser
+moͤchten komen wil Ich vss
+paůlo vnd vs selbs wortten Cristi
+vnssers heilands / von der figur
+anzoͤigen / vnd von der edlen ding
+oder nutzbarkeyt des fleischs Cristi

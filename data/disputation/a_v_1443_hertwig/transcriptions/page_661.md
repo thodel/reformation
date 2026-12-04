@@ -1,33 +1,33 @@
 # Seite 661
 
-In dn gliesollst ouch ein arne witttrow komen/
-hatt Jn gelegt nwer orttlin /
-das hatt / hass gevaͤllen / dan
-ro / die vberflissikeyt inge legt
-logt habe, das Ich soͤll probiere/
-das ein frig fur sye / hoth Ich gethan
-abe / has aber n dehein
-heittre schrifft gehört / das sollichs
-nitt sye / vnd sön lichs wytler zuͦt
-bestaͤtten / unnn Ich für mich die
-vort Cristi Natthri
-der Herr Spricht , vertrag
-dich aitt sinen uend balld / die
-wiel du roch uff de waͤg bist //
+Jn dn geltstock Jst ouch ein arme wittfrow komen /
+hatt Jn gelegt zwey oͤrtlin /
+Das hatt baß geuallen / dan
+dero / die vberfluͤssikeyt Jngelegt
+habe / Das Jch soͤll probiern
+das ein faͤgfur sye / hoff Jch gethan
+habe / hab aber noch dehein
+heittre gschrifft gehoͤrt / das soͤllichs
+nitt sye / vnd soͤllichs wytter zuͦ
+bestaͤtten / Nimm Jch fuͤr mich die
+wort Cristi Matthei 5
+So der Herr Spricht / vertrag
+dich mitt dinem vyend balld / die
+wyl du noch vff dem waͤg bist /
 Damitt dich nitt din widersaͤcher
-geb / dem zichtter , urd der rychtter
-iwe dienem / vnnd reye dich in
-der kaͤrker / furwar Pag ich dir /
-das du aittt wurdest haruß gan //
-So lang biss zu du bezarest den
-mindtsten gnadranten / durch disen
-kaͤ̈rker , muus hie verstan/ verden /
-mibtle
-Ein miltte uffenthalttg zwuͤstsen
-oll / vnd Hell / das Ist das
-Faͤgfür, da so er nitt hanuss wurdt
-gn / bisßer bezalt hatt / So wurdt
-er darnach haruß gar / So er be//
+geb / dem richtter / vnd der rychtter
+sinen dienern / vnnd lege dich Jn
+den kaͤrker / Fuͤrwar sag Jch dir /
+das du nitt wurdest haruß gan /
+So lang biß du bezalest den
+mindtsten quadranten / Durch disen
+kaͤrker muͦß hie verstanden werden /
+mittle
+Ein vffenthalttung zwuͤschen
+Himell / vnd hell / das Jst das
+faͤgfuͤr / dan so er nitt haruß wurdt
+gan / biß er bezalt hatt / So wurdt
+er darnach haruß gan / So er be/
 zallt hatt
-urchtolldus /
-got
+Berchtolldus /
+gott

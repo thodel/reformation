@@ -1,27 +1,27 @@
 # Seite 646
 
-24
-Die vj . Schlushred,
-Johannas buchstab¬
-Er haben noch nitt bewaͤlt, das Si nitt fur vns eit
-Dten mogen,
-Brrchtoldus hiller,
-1 Jst anzigt gnugsim, dnnhiben ai aingen
-mittler, Seuna ad Rhzuino isͦ pruna Jrhannug i:
-vnd dae e diemli e den aulin listench¬
-on, vnd dir geffung, vnd aber die vferwelten heili¬
-n dimvn s. it die i nitt oetten,
-Johannus eicestb,
-Dun Jngefuten dcrich wuͤrdin vie hachals me
-orhalten, das wir laͤbendigen nitt moͤchten bitten,
-als die todten, Das aber di hailigen bitten, Ha //
-ben wir kuͤndtschaft,/ Damelis iii So also Statt//
-Nun war der waͤchter vnd der heilig, Jst algesti¬
-gen von himel / Dolgot Schier daruf harach, Eo
-Ist gesaezt oder gestelt, In das vrteil der waͤchteen,
-vnd die Jed der heiligen, vnd das bitt, Hie Jst hrit¬
-ter anzeigt, das die heiligen Jm himmel bettenn,
-Crrchteldint hebir //
-ff die eist vilget nitt, Ei dalcgen kitten nitt
-fin vns, oder Christur Ist ein oinger mittler¬
-dermml ollen wir nitt fur ein andern littenn¬
+274
+Die .vj. Schluszred /
+Johannes buͦchstab /
+Jr haben noch nitt bewaͤrt / das Si nitt fuͤr vns bit
+ten moͤgen /
+Berchtoldus haller /
+Es Jst anzeigt gnuͦgsam / das wir haben ein einigen
+mittler / Prima ad Thimo .ij°. prima Johannis .ij°.
+vnd das baͤtt / diewil es sol vss dem glouben beschaͤh
+en / vnd der hoffnung / vnd aber die vserwelten heili
+gen daruͤber sind / So volget / das Si nitt baͤtten /
+Johannes buͦchstab /
+Vwer Jngefuͤrten Spruͤch / wuͤrden vns glich als wol
+erhalten / das wir laͤbendigen nitt moͤchten bitten /
+als die todten / Das aber die heiligen bitten / ha
+ben wir kundtschafft / Danielis .iiij°. So also Stat /
+Nim war der waͤchter / vnd der heilig / Jst abgesti
+gen von himel / Volget Schier daruf harnach / Es
+Jst gesagt oder gestelt / Jn das vrteil der waͤchtern /
+vnd die Red der heiligen / vnd das bitt / Hie Jst heit
+ter anzeigt / das die heiligen Jm himel baͤttenn /
+Berchtoldus haller /
+Vff das erst volget nitt / Die Saͤligen bitten nitt
+fuͤr vns / oder Christus Jst ein einiger mittler /
+darumb soͤllen wir nitt fuͤr ein andren bittenn /

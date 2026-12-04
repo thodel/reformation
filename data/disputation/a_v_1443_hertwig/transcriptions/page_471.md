@@ -1,40 +1,38 @@
 # Seite 471
 
-lange erklaͤreng / So Meister
-Ilrich hatt in gefürt, uber vriser
-Irgefirte Spruch / wie vor anzoigt
-ussen wir den verstand / Ciett siner
-wortte den laͤsech erkenen / uff das
-in Jeder sins Ss gewis
-3
-ad
-So / 14 das er aber vermeindt
-aulih an es brott / dar
-so sye es brott nitt wytters / ist ge/
-wusß das ein bruch der Schrif
-Ddas me mals ei din de naien
-behalt / larus es genaacht wurdt, alls
-er mört sch / wurdt gehrissen ertrich
-diewyl er usß ertrich gestalttet ist /
-zaresis 2
-Ouch dir Schrag
-Moysi / hatt behaltin den namen den
-zutter / So der aept allso spricht
-Die Autt aronis / hatt verschluͤckt
-die Nudten der zoubrer / darn die
-narnsuͤng / durch Mestein uͤlrichen
-Igefürt s nitt sin das probiert /
-Herglychn ouch wir hab / Ichere //
-11
-Wir wollen Ilasse / das
-holtz in si brott e / dardurch das
-wortt brott / lyb unrstanh würdet /
-c8haͤtte wol darfur / waͤre es / ain
-distuertt der i verstand Paili
-Allso wie ers nisit brott / hatte er
-ouch meldrg getten das wortts
-Woyns / von der zeichigefirt /
-Lassen wur alls Argumcta rationis /
-n horen / unn lase 8 daren
-erkenen /
-wingle
+Die lange erklaͤrung / So Meister
+vlrich hatt In gefuͤrt / vber vnser
+Ingefuͤrte Spruch / wie vor anzoͤigt
+Lassen wir den verstand / Lutt siner
+wortten / den laͤseren erkenen / vff das
+ein Jeder sins Sins gewuͤsß sye ad
+Ro / 14 Das er aber vermeindt
+Paulus nenne es brott / darumb
+so sye es brott / vnd nitt wytters Ist ge/
+wuͤsß das ein bruch der Schrifft Ist /
+das me mals ein ding den namen
+behalt / darus es gemacht wurdt / alls
+der moͤntsch / wurdt geheissen ertrich
+diewyl er vsß ertrich gestalttet Ist /
+Genesis 2 /
+Ouch der Schlang
+Moysi / hatt behaltten den namen der
+ruͦtten / So der Text allso spricht
+Die Ruͦtt aronis / hatt verschluͤckt
+die Ruͦtten der zoubrer / darumb die
+namsuͤng / durch Meistern vlrichen
+Ingefuͤrt / In nitt In das probiert /
+Derglychen ouch wir haben / Jhere /
+mie 11 /
+Wir wollen Inlassen / das
+holtz In sin brott etc / dardurch das
+wortt brott / lyb verstanden wuͤrdet /
+Ich haͤtte wol darfuͤr / waͤre es / an
+disem ortt der verstand Pauli
+allso wie ers nempt brott / haͤtte er
+ouch meldung gethan des wortts
+wyns / Von den zeichen Ingefuͤrt /
+Lassen wir alls Argumenta rationis /
+den hoͤrern / vnd laͤseren darumb
+erkennen /
+Zwingli
