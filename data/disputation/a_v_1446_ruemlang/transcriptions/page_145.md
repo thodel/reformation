@@ -1,34 +1,34 @@
 # Seite 145
 
-Dem wer so imm langer gewond und besitzung
-gelopt hand bedunckt mich, wo sin mag
-der her, 1. pont. 7. das ich ouch recht in grob und
-hoffnung und glouben, so ich darumb
-anordert, bin und wol das tuͦn früntlich
-und gütlich, mir und anderen zu witter
-underwesung, alß der ledig pauly spise, ad
-Salate sancte. Ir sind einander underwysen in der
-geist, ✳ der guͦtt kier. ✳ ich bitte aber üch alle
-mine herr und frommen christen, wie ich es
-ysamlett sind drey gry wellen. Was meinung
-dann ieder ſagt , nüt an mich ſeyn raſob ich
-ettwas wurde reden, das glich nitt jetlichem nach
-sinen glouben gefiel, dem ich gestert, nit
-und beydig her offschlich von got und dem frommen
-tagenß, das ich mitt wäser und willen ach
-mit lib und fronenheit , mit welchen
-beger furzuͦnämen, werd den rechten warren
-Christi leigen glouben, weder der raten pfarnd
-uß erlegen, geynen und es mit dem
-beagette da ihm vor sich sowol ich es
-jetz widerruͤffer han. Witer, priester, ergang
-das ouch dispietren wellen, den
-genommen, cheliger Christoberger, glouben, etc., cathar,
-ewachen. Ich wil ouch für niemans stost
-der her mit selbs. Es hatt sich
-begaben in ettlichen antwurt vor die dispu
-tuen hand von dem spruch, Matth. 16. Do
-wie
-Thurn zuͦsene gesprochen hatt,
-Der schlüssel, was die bünst uß
-erst gegen
+Dan wir so inn langer gwerd vnd bsitzung
+gelept hand bedunckt mich not sin Nach
+der ler / 1 petri . 3 . das ich ouch rechnug geb vmb
+min hoffnug vnd glouben / so ich darumb /
+eruordert bin vnd wil das thuͦn fruͤntlich
+vnd guͤtlich / mir vnd andren zuͦ witerer
+vnderwisung / alß der selig paulus spricht ad
+Galat: 6. Ir soͤnd einandren vnderwisen jn dem
+geist / der guͤttikeit / Jch bitte aber uͤch alle
+mine herren vnd fromen christen / wie jr hie
+versamlett sind / das jr nit wellen / was meinung
+dann ieder syg / vnmuͦt an mich sezenn / ob ich
+ettwas wurde reden / das glich nitt ietlichem nach
+sinem glouben gefiel / dan ich protestier ietz
+vnd bezuͤg hye offenlich vor gott vnd allen fromen
+christen / das ich mitt wuͤssen vnd willen ach
+mitt lieb vnd fraͤuenheit / nuͤt wider uͤch
+beger fuͤrzuͦnaͤmen / wider den rechten waren
+christenlichen glouben / wider den rechten verstand
+crist seligen gschrifften / vnd ob mir das
+begegnete da gott vor syg / sowil ich es
+ietz widerruͤfft han / Witer protestier ich ouch
+das vs minem disputiern wellen / dem
+gmeinen christenlichen glouben kein nachteil /
+erwachsen / Jch wil ouch fuͤr nieman dispu
+tieren . dan fuͤr mich selbs / Es hatt sich
+begaͤben jn ettlichen antwurten vor / die dispu /
+tiert hand von dem spruch Matth: 16. do
+wir
+Christus zuͦ petro gsprochen hatt / Jch gib
+dir die schluͤssel was du binst vff
+crist seligen

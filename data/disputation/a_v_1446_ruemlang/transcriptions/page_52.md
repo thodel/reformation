@@ -1,28 +1,26 @@
 # Seite 52
 
-daru
-gerat
 51
-hatt, Sprach er, wie mich der läbendig vatter
-uszgesennt hatt Also send ich ich, Marcus erclärt Es
-Also, gand ussz in Alle webt, und prediend das
-Evangelin) prediend das Evangelium allen creaturen,
-Lucas, es muß gepredigett werden in sinem nammen, die
-buß und vergebung der sünd, vnd das Ist das
-Evangelium, weliches Marcus also dartut wer
-gloubt und toufft wirt der wirt selig, wor
-mitt gloubt der wirt verdampt, als unvers dem
-umbstenden, dess handels, den die evangelisten
-schribend, ist offenbar, das die schlussel vesz richts
-der himmlen, sind die predig deß Evangelij
-die sund ufflösenn, und vertzichen, ist verkaufft
-den glaubigen, das man ir sund verzigen sind,
-durch Chrin), binden und vorbehalten die Smid
-Ist verkhunden dem unglenbiger das im sine fund
-unverzigen und vorbehalten sind, darumb hie, lit es
-bichtvatter das ir bewarend, durch ander schrifften
-das Thrus nitt ein einigs hapt sig, dann ob
-schon Ir tusend Spruch, in fürend von dem lerer
-Ampt oder dienstbarkeit des wort werdend ir doch
-nitt probieren, das Petrus och iemant anderst, Emmhopt,
-sig, also sind all zugefürt Spruch verantwurtet,
+hatt / Sprach er / wie mich der laͤbendig vatter
+vßgesennt hatt Also send ich vͤch / Marcus erclaͤrt Es
+Also / gand vß jn Alle welt / vnd prediend das
+Euangelium / prediend das Euangelium allen creaturen /
+Lucas / es muͦß gepredigett werden jn sinem nammen / die
+buͦß vnd vergebung der suͤnd / vnd das jst das
+Euangelium / weliches Marcus also dartuͦt / wer
+gloubt vnd toufft wirt / der wirt selig / wer
+nitt gloubt der wirt verdampt / Alß vnd vß den
+vmbstenden / deß handels / den die Euangelisten
+schribend / ist offenbar / das die schluͤssel deß richs
+der himmlen / sind die predig / deß Euangelij /
+Die suͤnd vffloͤsenn / vnd vertzichen / jst verkunden
+den gloͤubigen / das jnen jr suͤnd verzigen sind /
+durch Chrum / binden vnd vorbehalten die Suͤnd /
+jst verkhuͤnden dem vngloͤubigen das jm sine suͤnd
+vnuerzigen vnd vorbehalten sind / darumb hie / lit es
+bichtuatter das jr bewaͤrend / durch ander gschrifften
+das Chrus nitt ein einigs hopt sig / dann ob
+schon jr tusend Spruͤch / jnfuͤrend von dem lerer
+Ampt oder dienstbarkeit deß wortz werdend jr doch
+nitt probieren / das petrus oder jemant anderst / Ein hopt /
+sig / Also sind All zuͦgefuͤrt Spruͤch verantwurtet / ./

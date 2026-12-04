@@ -1,57 +1,51 @@
 # Seite 416
 
+mitt
+Aber es ist gnuͦg gsehen das Christus mitt sin selbs
+uffopfferen erfuͤlt hatt das Melchisedech
+mitt vsserem opffer beduͤtet hat Des onthalt
+proverbiorum 9 angezogt dient hie gar nitt /
+Sonder ist mer fuͤr vns vnd verlasend vns
+damit vff den Text /
+soͤll
 mit
-Aber es ist gnug gesagt, das Christus mitt sin selbs
-uffrappier erstellt hatt, das Melchisedech
-mitt usseren opfer bedüdert, so bey onthalb
-prochribet 9 august 9 ) dʼein zed gar nitt ,
-Sonder ist lieber für uns und verstand uns
-dann uff den Tropst.
-S.
-1
-soll.
-tu
-haben .
-habe .
-und
-Steinden
-hen .
-…
-1728 .
-und
-ich
-kirchen
-liben
-17.
-genommen .
-bei
-105
-1
-Es ist verwendig, daß ein ander opper
-mitt morgesturb und Christi wort antret.
-dann der tod Christi und sittmal das
-dasselbige an der gschufft nitt horfürbringen
-mögend, so blibend wir, wie vorfals, anreit, ist
-und bemelfenden den gschrifft₎ oder voraren
-und ein redlichen, castvogt, bster
-Zwingli. Das es vor sig, das wer ein ander opper
-im schra wider sinen tod anzaigt und redend
-sy und fürderend, wardi, das die darumb geschrifft
-bungennd.
-G. Wener. Datum ests notwendig, das Melchior Lutet
-dem tod etzwa nit yeglichs mag werd und
-Hittental, obgenant, ist ain priestor, mag der wolg
-volgsaget, und es nit mag sin, der rot
-so bittend wir min herrn der Wäber antzigen
-das sis nammend uss der gschrifft, was offenlich
-maltstag uffgepfer haben, ✳ das eine klich sol
-veran. Das aber
-Zwingli, es ist gíg anzaigt, das die verdingen, das den
-September , nitt usserlichn̄ ein alle maß muß im
-nuwen ussgericht werden, och aber es wendend
-nitt umb ir, das ist antwurffig und boden
-dat
-muessen, sonder die von Albr von Weringen
-S.
-S.
-sal
+ilen
+da
+schriben
+en
+gschrif
+vns
+nt
+sichs
+ist
+ist
+gnommen
+aber /
+Huter Es ist nottwendig das ein ander opffer
+mitt Melchisedech / vnd Christi worten anzougt /
+dann der tod Christi / vnd Sittmal das si
+dasselbig mit der gschrifft nitt herfuͤrbringen
+moͤgend / So blibend wir wie vormals anzoͤgt ist
+vnd beuelchends den gschrifften der voraͤltren /
+vnd einer christlichen Concilischischen leser
+Zwingli Das es war sig das wir ein ander opffer
+im Christo / weder sinen tod anzougind / das redend
+si / vnd eruorderend wir si das si darumb gschrifft
+bringend /
+H. Huter Darumb ists nottwendig das Melchisedech mitt
+dem tod Christi nit verglicht mag werden / vnd
+Sittemal Christus ist ein priester nach der ordnung
+Melchisedech / vnd es nit mag sin der tod /
+So bittend wir mine herren der widerpartig
+das sis nammend vss der gschrifft was opffer
+Melchisedech / vffgeopffert habe / das ewigklich sol
+wären
+Zwingli Es ist gnuͦg anzougt / das die vorbildungen dess alten
+Testaments / nitt vsserlichen in alle mass muͤssen
+nuͤwen vssgetruckt werden / ouch aber es wendet
+nitt vmb si / das ist entworffen vnd beduͤtt
+von
+muͤsse sonder die von albo werinen
+von
+es
+habt

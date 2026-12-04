@@ -1,32 +1,32 @@
 # Seite 545
 
-Depor sien / Cariftie ist In Daranen / vderde/
-gestalt wins vnd brotts //
-dls wir vngegeweffellt
-glouben / sin fleisch vnnd blutzesin / Sonder gat vsl
-Die lesten zyt In welcher der her sy warnett /
-Eswerden schware / kumernuß vnd trubsel vffersten
-Die woch nie siend gsin / von anfang derweld wie
-Dan der text vor vnd nach klarlich anzeigt / das
-Diser Spruch nit verstanden soll werden / geredtt
-von ossem Sacrament lybs vnd blucs Christi //
-zwingli
-lles dis hie anzegen Ist guigsom vorhein
-verantwurt gar wenng vßgenomen / As er
-erstlich spricht wie ich dargeben hab / man sole
-is verenn bedet t als nd
-Ist wirt genomen / fuͤr bedutet / zenchnet / oder wirt
-gebrucht zuͦ Ingedechnns/ Es nuͦs ouch hieruml
-nit an allen orten / ist / fuͤrbedutett / genomen werden
-sonder da vns die gschrifft vnd anliche des glon
-bens darzu Jwingt das die Apesel vnd Eange //
-listen nenen bedintet / geschriben / haben ist kein/
-winder / wir gaben vsß der art Io sprach gnuͦs //
-sam anzeigt / Das sy In soͤlcher reden / Ist / furbe //
-dutet bruchen
-deshalb der kalchen dhein
-Jrtumb / Darußt entstan / mag / Das er Inzogen wder
-Den spruch / das fleisch ist dhein muitz Ist erkloͤrt
-Das er Inzogen das
-vnnd verantwurt
-freisch vnnd das bluͦt / habind dir nit geoffenbare //
+So wir sagen / Christus ist Im Sacrament vnder der
+gestalt wins vnd brotts /
+Als wir vngezwyffellt
+glouben / sin fleisch vnnd bluͦt zesin / Sonder gat vff
+die lesten zyt / In welicher der her sy warnett /
+Es werden schwaͤre / kuͤmernuß vnd truͤbsal vfferstan
+Die noch nie siend gsin / von anfang der weld / wie
+dan der text vor vnd nach klaͤrlich anzeigt / das
+diser spruch nit verstanden soll werden / geredtt
+von vnsem Sacrament lybs vnd bluͦts Christi /
+Zwingli /
+Alles das hie anzogen Ist / gnuͦgsam vor hin
+verantwurt gar wenig vßgenomen / Als er
+erstlich spricht wie ich dargeben hab / man soͤlle
+ist / verkeren In beduͤtet / ist nit also geredt Sonders
+ist / wirt genomen / fuͤr beduͤtet / zeichnet / oder wirt
+gebrucht zuͦ Ingedechtnuß . Es muͦß ouch harumb
+nit an allen orten / ist / fuͤr beduͤtett / genomen werden /
+sonnder da vns die gschrifft vnd aͤnliche des glou/
+bens / darzuͦ zwingt das die Apostel vnd Euange//
+listen nienen beduͤtet / geschriben / haben / ist kein
+wunder / wir haben vß der art Ir sprach gnuͦg//
+sam anzeigt / das sy In soͤlcher reden / Ist / fuͤr be//
+duͤtet bruchen /
+Deßhalb der kilchen dhein
+Jrtumb daruß entstan / mag / Das er Inzogen wider
+den spruch / das fleisch ist dhein nutz . Ist erklaͤrt
+Das er Inzogen das /
+vnnd verantwurt .
+fleisch vnnd das bluͦt / habind es dir nit geoffenbaret /

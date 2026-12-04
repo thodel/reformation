@@ -1,53 +1,46 @@
 # Seite 540
 
-36
-ref
-P/
-6
-nitt
+539
+wir nitt
 wider
-uns/
-6
-+
-E
-n usgeng die Person zuͦ leschriben / alls
-Genesis / 11 / ligenlich erfinad würdt / das
-derrach , Eo aoigt wit Er hab
-nitzt uffgeopfrrt / dan wyn vnd brott/
-ned wils allso / wöllen si verst / vor
-den wyn / und brott / das er hie Abian
-n gebracht hatt / So sagen wir / das eis
-das nitt uffgeopfett hab / und ist min
-Petitio prueipg / das si ouch ritt uffgeopfert
-oner si aber erstan woll enn
-von alle adre opffer nalt weo wöl/
-nitt heya So si beware / das Er s zu olla andren
-us erott
-hras sicht
-zytte / dem cobriseh gott / nitt hab uff//
-inlit
-geopserw wn / uund pbrett / / de Nagioge
-rtt bewaͤren / sffer habe wyn v
-aber nitt brott / uffgeopfent oder nit, dan alls
-so selos bikern / So hatt Melchiserech
-sich selbs die in todt uffgerpfurt , vd
-Ast aber er bedtter
-risei daniss
-vollgt / das wie Melchisecloch / uffge //
-apfert hatt / das sye was es wölle /
-das er dznit bebttett hatt / das
-epfer da Cristus sich selbs usgevpfatt
-hatt Melihiserech ist nitten figur
-wiser pfaffe
-ders riehichen Cristi/
-esshalb die fogur atzi bewaͤrt
-s
-opsern vnnd
-latet die Schlussred / das die maͤss nitt
-en opher sye s da haben Si doch das/
-itt
-roch nencie Jn dchtine beschuuss nigen
-Iafuren,
-gidius
-as Meister ülrich / gesprochen Hatt /
-das wortli / Eunn / stand nitt in Bruͤschen
+vns/
+Ein vszug die Person zuͦbeschriben / alls
+Genesis / 14 / eigenlich erfunden wuͤrdt / Das
+demnach / anzeigt wuͤrdt Er hab
+nuͤtzt vffgeopffert / dan wyn vnd brott/
+Red wirs allso / woͤllen sis verstan / von
+dem wyn / vnd brott / das er hie Abra,
+hen gebracht hatt / So sagen wir / das er
+das nitt vffgeopfert hab / vnd Jst nuͤn
+Petitio principij / Das si vns nitt vffgeopfert
+sind / Womit si aber verstan woͤllen
+von allen andren opffer malen / was woͤl/
+/ nitt wy- ‖ So si bewaͤren / Das Er zuͦ allen andren
+vnd brott
+das ficht ‖ nitt
+zytten / dem obristen gott / nitt hab vff/
+tiuam
+geopffert wyn / vnnd brott / / die Nega moͤgen
+Si nitt bewaͤren / Eer habe wyn vnd
+brott / vffgeopfert oder nitt / Dan alls
+si selbs bekennen / So hatt Melchisedech
+sich selbs nit Jm todt vffgeopffert / vnd
+Jst aber ein beduͤter
+Cristi / Daruß
+vollgt / Das wie Melchisedech / vffge/
+opffert hatt / Das sye was es woͤlle /
+Das er domit beduͤttet hatt / das
+opffer da Cristus sich selbs vffgeopfert
+hatt / Melchisedech Jst nitt ein figur
+vnser pfaffen /
+Sonder ein figur Cristi
+Deßhalb die figur nuͤtzt bewaͤrt /
+Das vnser pfaffen / vtzit vffopffern / vnnd
+lutet die Schlußred ‖ zuͦd / Das die maͤß nitt
+ein opfer sye / da haben Si doch das /
+nitt
+noch nie Jn deheinen beschluß mogen
+Jnfuͤren /
+Egidius
+Das Meister vlrich / gesprochen hatt /
+das wortli / Enim / stand nitt Jm krieschen

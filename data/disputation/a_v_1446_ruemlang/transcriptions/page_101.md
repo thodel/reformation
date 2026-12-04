@@ -1,51 +1,46 @@
 # Seite 101
 
-Ar fun willerauffen und derg
-ine
-bih solye
-2odo
-Dwenigeschge
-degglich w sich mane de
-we dastreil hale ei klaide e
-all
-der halb undtswied nieman naeil
-und stad sug  swerlig zitz
-need im trefflich sück unsers
-unbrflecknn glebes ud eis det
-Gros shaden und das höttst uffsat ze
-s
-B das
-alle prilia beishär,wider sichhalbs.
-gech und widesandr gehandlett
-i In So ex Josto wil zun stipt
-gbe bes, abred en vd E 5 wags
-aa
-22
-erstonser wirg onh
-darsin wol ist wor dos
-malstan
-ande pungby be langn woat eig
-par, zut kettwa eu dorikind hinwoig
-sa das drs ander gesachen und gatehar
-dass si onh zutz fug und rohe habe
-der es i gesat d gbber mitt
-berure, ander zin und ander
-einhe schaffen der mtsher andtre resse
-er order uff d drtte punckn
-hutt
-hen d firgewale
-Da hottt
-hatt wir das sölicher text mattiio
-gstand sol weren von einer ertlich
-aig kürtz und hriste lisser gaunde
-und hatt das uf brt besan
-tun d
-uns dorgu
-und saggn derthe ni esach
-dassi von kar
-der eith
-psen
-off werdn d die Her
-den seieE er diez uitt hort s
-eum auen och zwan Zudn vd soa
-n
+Ber fur [...] widertoͤuffer vnd der ge/
+lich selyen ane ein vnd gme
+odo
+zwenigeschge
+unglich sich aen den mer
+von dastheil habe ein kleide ort
+alle
+der halb vndscheid nieman nateil
+vnd schad sin mag / Sunderlich Ditz
+vnsers In treffelich stuck vnsers
+vnbefleckten globens / vnd es ist der
+grost schaden vnd das hoͤchst vffsatz zeben
+erst uff vns ein / Bringet har das
+alle Concilia bißhar / wider sich selbs
+gsetzt vnd widereinander gehandlett
+han In So er Jetzto wil zun stucken
+globens / abred sin vnd kein weg
+lasse er vns ouch da er vor
+darbi ist wol ist wor Das ein
+malschatz
+anden punckten belangn vor [...] eich
+gsaeit / zitz vnd ettwa ein Concilium hinweg
+thuͦn das durch ander gsetzen vnd gethon hatt
+das si ouch guͦtz fuͦg vnd recht haben /
+Das es nit gsetzet den glouben mitt
+beruͤre / Indere zit vnd ander
+sitten schaffen der menschen andere rechte
+en vndern / vff Den dritten punckten ‖ nach ‖ dem
+hutte
+heren D fuͤrgeworfen
+Da [...]
+hatt wie das soͤlicher text Matti 18
+vstanden sol werden von einer ieclich
+einigen kirtzen vnd christenlischen gmeind
+vnd hatt das vß / kirtzen besam
+lung
+vns darzu
+vnd sagen darzuo ein [...] vnd euch
+des / si von kein
+der kirtzen
+gstan
+gstraft werden den die heren
+Inn seien / So er ditz nit hoͤrt So
+nimm einen oder zwen zuͦ dir vnd so er

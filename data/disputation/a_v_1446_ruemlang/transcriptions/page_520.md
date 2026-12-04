@@ -1,64 +1,39 @@
 # Seite 520
 
-Zuͦschrib.
-den
-vorgält, es redt er bluͦß, dann der
-usseren gsacht secken, zumpter eam monstum. Der
-den
-innereydt, daß heyers und gloubens mag der
-nec
-niesch nitt, das der leiddeg meisth gesechen
-ver gschrägend, in einer tody belangen, wie wol
-dann
-das hett Pauwurn bedörfft. Die sechbarn
-burg, ut omnia paulo tot tonis, sed ut
-der bittniss , die von Mattßh bey garten
-sind, so wolt die hellmesser, die um der hand
-jorsus gewesen sinnd .
-Ich weisz sonders visz der gschrifft mitt weiter
-darzu handen, wann aber das si anfencklich
-stud uffgericht worden zu underweſtig der vngestlich
-wist so der gschrifft mit diser kommen denselben
-wem der bider ✳ fùr die buͤchen anzeigt, ✳ derwehr
-au eben vilgemacht, und man si sust niemer
-wesso zebruchen. Dann also für frister Johan
-und man dermaßern ein abenthalb undervogt, das man
-wol weisst , das man die bittet nitt anbetten
-noch mit gottlichen er sol haben so wider für
-negatō
-zwey jahen. Rät ich, wir wäg eigeruß, zebruch
-laßt, zebleiben hiemit, wol doch erschreckel.
-besslossen hat het.
-wir wüssend wol, das der weidtstand, der der
-beller störung bald misend uffhören, gantz man
-S.
-S.
-gern wort rath sol ✳ von der holder Hanns Si¬
-funch kommen , sind und man wisse das
-nitt zu verend sind noch man si wol bhalten Ergenig
-Zuͦvermeh, erkennt wir, eüwer und deß wahren
-schlecht zuͦtreben, kloster, dann der gott, der alle
-9. weiße sind vnd si bescheidt hatt wol gewißen
-der
-den
-Eglich
-ihn
-des
-januarii ,
-altere
-sint
-1796 .
-kirchen
-erben .
-ist
-auch
-einzug .
-negotia
-1547.
-hand
-von
-nach
-28 .
-aus
-25 fl .
-allen lehr
+Buͦchstab /
+vorgaͤlt / es redt er bkuͤm / dann der
+vsseren gsalt sechen / zuͦm exem Monstrum / den
+die Jnnerliche deß hertzes vnd gloubens mag der
+nitt
+mensch / dz die liplich mensch gesechen
+mit gschweigend jn einer todt bildtnuß / wie wol
+darumb
+das hett pamwein bedoͤrffen / Die sichtbarn
+ouch in oculo paulo tot formis / sind nit
+die biltnuß / die von mentsch hand garten
+sind sonder die biltnuß die von der hand
+gots garten sind /
+Jch weiß sonders vß der gschrifft nitt witer
+darzuͦ zreden wann allein das si anfencklich
+sind vffgericht worden zuͦ vnderwisung der vngschickten
+menschen so die gschrifft nitt lesen koͤnnen Denselbigen
+werd die bilder / fuͤr die buͤcher anzeiget Diewil jr
+nun aber vil gemacht / vnd man si sust niemer
+zuͦ weisse zebruchen / Dann also fuͤr buͤcher zehan
+vnd man dermassen ein allenthalb vnderwiß das man
+wol waisse / das man die bilder nitt anbette
+noch mit goͤttlicher er sol haben sonder fuͤr
+zeychen
+zeychen zehan / Rät ich von wegen ergernuß zuͦvermiden
+si lasse zebliben hiemit wil doch disen artickel
+beschlossen hab han /
+wir wuͤssend wol das der widerspend die die
+bilder stuͤrmen bald muͤssend vffhoͤren / so man nu
+Z
+vß
+gottes wort recht sol lern die bilder darumb si
+Jnn bruch komen sind vnd man waisse das si
+nitt zuͦ vereren siend moͤg man si wol bhalten Ergernuß
+zuͦvermiden / bekennend wir ainer vnd ouch men-
+schliche guͦtduncken / Dann der gott der alle
+ding weiß vnd si beschriben d hatt wol gwuͤst

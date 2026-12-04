@@ -1,30 +1,30 @@
 # Seite 187
 
-Iet Ducen nanen ster Jesi phrist Amenn //
-Alls dan her Berchtold / predicant miner lerin
-von Bern / von des Banns wegen / ein lange //
-vmbschaeiffende red brucht / Inn wellicher /
-langer red / Er doch bebent / hatt / ein Ban zuͦsin /
-ste ein pfarter / oder ei pfarr / wvellichs ich
-gerun von Im verstanden hab / Dann der
-Banm ist ein vsshlussing der christenlichen
-gemeind welcher nit geschechen mag / on gearte //
-So er dam anzucht etlich mißbruch / so ge //
-halten / sien worden / nit dem Bann / oder nit /
-der kilchen / nisßbeuch zebersprechen / bin ich
-er lich Christenlich stren
+Jn Dinem namen her Jesu Christ Amenn /
+Alls dan her Berchtold / predicant miner Heren
+von Bernn / von des Banns wegen / ein lange /
+vmbschweiffende red brucht / Jnn wellicher /
+langer red / Er doch bekent / hatt / ein Ban zuͦsin /
+Ess sye ein pfarrer / oder ein pfarr / wellichs ich
+gernn von Jm verstanden hab / Dann der
+Bann ist ein vssschliessing / der christenlichenn
+gemeind wellche nit geschechen mag / on gewalt /
+So er dann anzuͤcht ettlich missbruͤch / so ge//
+hallten / syen worden / mit dem Bann / oder nitt /
+der kilchen / missbruͤch zeversprechen / bin ich
+Er wellich / Christenlich straff /
 nit hie
-ngen / einem Christenlichen Rhegunent geeben
-Los ich vnnd dasselb sy zuͦ laben / bezuͤgt vns
-Das ann die heillie gschrifft / actorn gxͦcho
-wellche allso luren / Hannd uͤch achi vnd der
-gantzen herd / Das ist der Christenlichen ver //
-famlug n welicher uͤch Der heilig peset/
-hof zu rnren die kilchem
-gas welche er hatt uͤberkomen / mit sinen /
-Rhoenarden i Es hen ouch pmlue g ac
-zun Echestin am iin cap Ds Cchristieho
-gesett etllich zwoͤlff potten / ettlich prophten
-eclich enangelisten / ettlich hirten / vnnd ouch leitn/
-e go Diensts vnnd
-des lybs Christi ( Inn welchen worten
+ungen / einem Christenlichen Rhegiment gezemen
+Lob ich vnnd dasselb sy zuͦloben bezuͤgt vns
+das ann die heillig gschrifft / actorum xx° cap:
+wellche allso lutt / Hannd uͤch acht / vnd der
+gantzen herd / Das ist der Christenlichen ver
+samlung / Jnn wellcher uͤch der heillig geist
+hatt gesetzt Byschoff / zuͦ regieren die kilchenn
+gots / wellche er hatt uͤber komen / mit sinem
+Rhosennfarben bluͦt / Es hatt ouch paulus gseit
+zuͦn Ephesien / am iiij cap: Das Christus hab
+gesetzt ettlich zwoͤlff potten / ettlich propheten /
+ettlich euangelisten / ettlich hirten / vnnd ouch lerer
+zuͦ erbuwung des / goͤttlichen diensts vnnd
+des lybs Christi etc Jnn wellchen worten /

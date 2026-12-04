@@ -1,45 +1,40 @@
 # Seite 42
 
-das
-ist
-lib
-u
 41
-und weß ein sant peters und aller
-6
-Ihro stbrief um ein uff erlichter dienst durch
-pomē geept wirt so ist wz mitt bewert
-das da schrifft nachzureden panis oder
-einiger anderer apostel gottes mich ein hopen
-de kirchen gange worden und sölte den
-bishermatter der sprechen pauli 🜁 4 dn. exsy
-Cor-Vorantwurger, do Paulus von
-und aus geliehen schreiben man soll Si halten
-fir diemer thuß und schaffner das ist
-predier der gehemmissen gottes württ
-das heiliger Evangelien, darvon pat es wy
-das er geschlossen kungen, was er gna das es
-zum jen. Hapt mager mög, gebürs ipz Ihr
-der geistlichen herr, er kan si enden, das
-si krefftig sind, sant Paulus Pernisler
-bungen mit Ihns Churösli da, schienen kan
+vnnd diewyl nun sant peters vnnd aller
+Apostlen ampt ein vßerlicher dienst durch
+petrū genēpt wirt / so ist noch nitt bewert
+das der geschrifft nach zuͦ reden petrus oder
+einiger anderer apostel gottes moͤge ein houpt
+der kirchen genempt werden vnnd soͤlte der
+bichtuatter den spruch pauli am 4 an die ersten
+zuͦ Cor: verantwurten / do paulus von Jm
+vnnd sines glichen schribt man soll si halten
+fuͤr diener Chrū vnnd schaffner das ist
+predier der geheymnissen gottes namlich
+deß heiligen Euangeliū / darzuͦ stat es noch
+das er geschloßen kuͤnde / was er thuͤ das es
+Jm zuͦm houpt machen moͤg / Christus ist allein
+ein geistlicher herr / er kan si endern / das
+si krefftig sind / Sant paulus petrus vnd
+kuͤnden nitt thuns Chrō glich da / schrien kan
 also
-die herren, andere, da er und geben, ihro die er
-und s: buden, in erkenn gebunden die mitt glaubt
-Dann das sie Sie und kinder Grafen die die werck abrah, und
-rcꝰ
-darumb so ein orden er gestrichen das kann von Ime
-Ist ein höpt mögen genept werden)
-Bichtiger, Herr Marti Butter, Langn nicht
-bewären, das da nam eins hopt, sam
-Z
-petern und sine machkommen mög geben
-werden, sein zu dem Spruch in ersten kurz: cap. 15.
-den ich ha beym gehörten von dem kunigsaue
-und zu der selbigen de jo verstoß, so sein er
-in alle gschifft, das sone der königdt
-Bemhapt ein gdtlich zu hab, zu gehöre und mög zu geleit
-werden wen sant peter och einem oden abt
-sind nachkommen erzellt allen die ursache
-seiner usserlichen reignung und für gewachs alß
-war die Weltlitz gwalt der auch von gewisen
+die herzen / andern da er wol gethon / straffen die er
+solt Sin binden / Jm erben Jsrahel gebunden die nitt glouben
+Dann das sind sind kinder Abrahe die die werck abrah: thund
+nit
+darumb so erwiderē wir die geschrifften das petrus von Jme
+Jst ein houpt moͤge genēpt werden /
+Bichtiger / Herr Marti Butzer / langet mich an
+bewaͤren / das der nam eins houpts / Sant
+zuͦ
+petern vnnd sinen nachkomen moͤg geben
+werden / dann zuͦ dem spruch Jm ersten kung: cap. 15.
+den Jch hab lasen ynfuͤren von dem kuͤnig saul
+vnnd Jn dem selbigen / den zuͦ verston / so seit er
+Jn allen gschrifften / das saul der kuͤnig der
+Dem houpt eynen gwalt zehaben zuͦ gehoͤren vnnd moͤg zuͦ geleit
+werden wie sant petern och einem oder allen
+sinen nachkomen erzellt allein die vrsach
+sinen vsserlichen rignung vnd fuͤr gewalts alß
+war der weltlich gwalt der ouch von gott ist

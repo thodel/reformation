@@ -1,35 +1,33 @@
 # Seite 693
 
-21
-1
-Dr oij Schlusßred¬
-bwetem herzen, In Jasten, Iu meinen, In truren, vs
-dem vilgot clar, das In dor peutenz etwas trafflicho
-muß ein, vnd go wir her nitt zmigsam Jereiniget
-worden, anuͦss es doͤrt sin, Dann als wir haben, an
-derjͦ Johannig am v . welicher weist sinen bruͤder
-Zunden, ein gund nitt zuͦm tod, der be gar, vndas wirdt
-En gaͤben werden das liben, Es Jst ein sünd zum tod,
-fur die Ich Sprich nitt, das man baͤtten goͤlle, hie hobt
-man, das Sot Eohans, fur ein zuͦbetten, vnd nitt fur
-dr ande en, Das gischicet nit fur de labend / gen dum
-den e dir nrsth lien Se mon nigt an imn rargmflan /
-darumb Ist goredt von den tidten, dannfuͤr dir In der
-till, bal nienand ertten / volgot das man fuͤr der
-ein fifur ae kitten/ Nie wie dann das eii anzaigen
-hbrn Mochei ͦ welcher / vdd reden ein mat
-dnd t mcst
-weder In diser welt, noch In der zukunftigen, So min
-destott lutet / dis ein vuͤnd ender Jukumnftigen wilt,
-net nachglassin worde, Jit Eo ei Clae magung
-Ds diht Jnvnstan ssti dis Jnder kunfti gen wailt /
-das ist nich disem laken , ouch dir eund naͤchgelisten
-wardent Nun mag Es In der gtell nitt sun, Emn
-uml darff as sin mit, So mußes sein mittel sii
-wie die fegfue nannen, dunm zwog vetzrchen wer¬
-den hes gemrelt, Boulch vnd vndarwirff mich ge //
-menuer christlichen Eilchen / wo icg gritt hatte, Do
-ster michouch her niomand nin verhant haben,
-Dann Ich mch orkum ains llanren vreftands, In go //
-lichen grosten haͤndlen, antraͤftend vnsern oungen
-gloubenn,
+Die .vij. Schlusßred /
+uͤwerem hertzen / Jn fasten / Jn weinen / Jn truren / vß
+dem volget clar / das Jn der penitentz etwas strafflichs
+muͦß sin / Vnd so wir hie nitt gnuͦgsam gereiniget
+werden / muͦß es doͤrt sin / Dann als wir haben / an
+der .j. Johannis am .v. welicher weist sinen bruͦder
+Suͤnden / ein suͤnd nitt zuͦm tod / der begaͤr / vnd es wirdt
+Jm gaͤben werden das laͤben / Es Jst ein suͤnd zuͦm tod /
+fuͤr die Jch Sprich nitt / das man baͤtten soͤlle / hie hoͤrt
+man / das Sant Johans / fuͤr ein zuͦbitten / vnd nitt fuͤr
+die andren / Das geschicht nitt fuͤr die laͤbendigen / dann
+die wil der mentsch laͤbt / Sol man nitt an Jm verzwiflen /
+darumb Jst geredt von den todten / dann fuͤr die Jn der
+Hell / sol niemand bitten / volget / das man fuͤr die
+Jm faͤgfuͤr sol bitten / wie wir dann des ein anzoͤigen
+haben / Mathei .xijͦ. welicher wuͤrd reden ein wort
+wider den heiligen geist / wirdt Jm nitt nachgelaßen /
+weder Jn diser welt / noch Jn der zuͦkuͤnfftigen / So nun
+der text lutet / das ein Suͤnd Jn der zuͦkuͤnfftigen welt /
+nitt nachgelassen werde / git Es ein clare anzoͤigung /
+das daby zuͦverstan Jst / das Jn der kuͤnfftigen welt /
+das Jst nach disem laͤben / ouch die suͤnd nachgelassen
+werdent / Nun mag Es Jn der Hell nitt sin / Jm
+himel darff es sin nuͤt / So muͦß es Jm mittel sin /
+wir das faͤgfuͤr naͤnnen / dann zwoͤy verziethen wer:
+den hie gemelt / Beuilch vnd vnderwirff mich ge:
+meiner christlichen kilchen / wo Jch geirt haͤtte / Pro:
+testier mich ouch / hie niemand wllen verhoͤnt haben /
+Dann Jch mich erkenn eins kleinen verstands / Jn so:
+lichen grossen haͤndlen / antraͤffend vnsern einigen
+gloubenn /

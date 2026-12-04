@@ -1,44 +1,36 @@
 # Seite 522
 
-erwidig, deß aber, ob des holtz och sein zuͦvergriffen
-mögen, och etwarum die dardurch bedit werden,
-appiter und trucles, vylso sol man keinem
-dann es wen abgettrage. Es hett ouch kum
-Christi. Also ich hoff, der biller nit also
-gehept etc. Dem spruch lüt u gseit.
-söllend flissig fuͦten üwerer selben dyn fast ir nitt
-gesetzt, ettliche gleytusß in dem tag anweltiger
-der herrn nitt uß gericht hett in dieb etc. Melchior
-d.
-und der her etc. Da Carlus zuͦ Mercknöß des gott
-nitt gerett hatt von der yeger thur alsz
-jetz habind dann allem von sinen goschen, der da
-mitt abzevilch ist, und so do er gschroͤch statt ir
-hand kein glitzer sz gesorgen , was doch das in den
-und ouch darumb den kloster gewesen, gab
-von sinen gotshait.
-Wer wol dise er usß haben, nitt bibligen.
-gschrifft garbacht. Deshalb si weder angezeittent
-tag antwurt solt werd₎ ✳ lassend was das be¬
-der anwürt, beides, wie er thainer rat
-von Zürich bischoff zuͦ Costanz in den
-maren, 1000 hatt. Das ort dient 4
-dient uns dann gott wil also reden. Ir haben
-minem kum beladnusß, wie geslagen. Darumb
-soͤllend ir mich ouch für potten, vil
-wegen sol man einige warer zuͦ verachen
-verbiden. Hic valete locus abitiorum. Datum 60.
-man dem nitt geheßel, der allem gott und
-zuverren ist vil wer, der sol oder solle, der
-nitt zuͦweren, gott, es sol ouch hie
-gewüsset sin, das wir erst beiderhabend uffgeritten
-nach, wir die für Gott und helffer haben
-und ihre
-in
-und
-daß
-der
-rechen
-S.
-habe
-wienacht
+eroͤrtern wil / oder ob dz holtz vnd stein zeuereren sy
+moͤgen / oder etwarumb die dardurch beduͤt werden / Als
+Juppiter vnd Hercules / Also sol man keine eren
+dann es wer abgoͤtterij / Es hett ouch kein
+christen / Also ich hoff die bilder nie also
+gehept etc / Den spruch lut vnd geschriben / Deu . 4 .
+Jr soͤllend flissig huͤten uͤwere selen Dijen sahen ir nitt
+gesechen ettliche glichnuss Jn dem tag an welichen
+der herr mitt uͤch gerett hett jn Horeb vsz mitte
+des
+des fuͤr etc / Da clarlich zuͦ mercken ist das gott
+nitt gerett hatt von der figur Christi Alsz wir
+ietz habend dann allein von siner gottheit / die da
+nitt abzebilden ist / vnd so do er gesprochen hatt Jr
+hand kein glichnuss gesehen / was doch das fuͤr
+vnnd war ouch der rouch das wulklin zewissen gab
+von siner gottheit /
+Zwingli ‖ Wiewol dise Jnred vsserthalb nitt biblischer
+gschrifft harbracht / Deszhalb si nach angezeigter
+form verantwurt solt werden / lassend wirs doch bi
+der antwurt bliben / Wie h . kramer Ratt
+von Zuͤrich bischoffs von Costantz Jn der
+maten geben hatt / Das ort Deut : 4
+Dient vns / dann gott wil also reden / Jr habend
+miner kein bildnuss nie gesechen / Darumb
+soͤllend jr mich ouch nitt verstellen / vil
+weniger sol man einige creatur zuͦ vererenn
+verbilden / Hic valet locus a maiori / Dann so
+man den nitt verstellen sol / der allein gott vnd
+zeuereren ist vil weniger sol man verstellen die
+nitt zeuereren sind alsz gott / Es sol ouch hie
+gewuͤsst sin / das wir erst bilder habend vffgerichtt
+nach / das wir die fuͤr goͤtt vnnd helffer habend vff
+geworffen

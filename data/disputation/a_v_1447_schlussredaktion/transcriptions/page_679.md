@@ -1,31 +1,30 @@
 # Seite 679
 
-una
-Dir ij Sllussnd,
-I anndar zloib Patri, In dam gngsin wie, das 8
-furz Jefum Christum zloubt, das Er der Sun gab
-wire apurden all suͤnder ealig, die geliche ouch
-glouben / Das das llut Cristi / alles abrrasche, das
-wir an der lechnung hinder haben, Jst mitt daheiner
-Schrift lewaͤrt, Dann Caulus Spricht ad Jomanos
-ij Das gott finem Jeden werde gaben, naͤch sinen
-wercken,/ Die wort des Procheten Sanids vnd ouch
-theremie, die vil Se mitt iffenbarer Schrift nitt mn¬
-decfachten werden, wird Ich Si nich ninem fuͤnze ¬
-ben, lissen brstan,
-rister derich zwingli
-re dir glub eff kisun Christum, alli guͤnder
-heil miche , wir oucgder gloub otri Jst die wott
-ze e n lche en ch vitrt dar
-hit uunge ben, Eo ist alir gnug gsigt, wedier
-gondegen Dundir eren vnd nnr de vnglub genn
-Dunden eim d hleubigen mat Schan end Schiant
-en/ Abrd att vngezwiflotet hoffnnig zuͦ gott, Die
-vngloͤubegen, aue Scham vnd wel Aber mitt ver¬/
-znflung en gett, De lit Cristi ciniget vus vm
-allir sund, Spricht fchannas , captr Dott
-wirdt ouch einem Jeden nich gsinen werckein gaͤben,/
-Wer naͤch dem Si cchm glauben oder vnglouben beschaͤch
-mn bind vnd widt gett grn rigir geb lelonom, dar ¬
-um gmig gesigt est vnd eiaͤren dist det aber¬
-dehein faͤgfur,
+Die vj. Schlußred /
+Wann der gloub Petri / Jn dem gnuͦgsam was / das Er
+fuͤr Jesum Christum gloubt / das Er der Sun gots
+waͤre / wuͤrden all suͤnder saͤlig / die soͤlichs ouch
+glouben / Das das bluͦt Christi / alles abwaͤsche / das
+wir an der Raͤchnung hinder haben / Jst mitt deheiner
+Schrift bewaͤrt / Dann Paulus Spricht ad Romanos
+.ij. Das gott Einem Jeden werde gaͤben / nach sinen
+wercken / Die wort des Propheten Dauids vnd ouch
+Jheremie / die wil Si mitt offenbarer Schrift / nitt wi
+derfochten werden / wird Jch Si nach minem fuͤrgaͤ
+ben / lassen bestan /
+Meister Vlrich zwingli /
+as der gloub vff Jesum Christum / alle suͤnder
+heil mache / wie ouch der gloub Petri / Jst das wort
+gots / Johannis .vj. Welicher Jn mich vertruwt / der
+hat ewigs laͤben / Es Jst aber gnuͦg gesagt / wie die
+gloͤubigen Suͤnder syen / vnd wie die vngloͤubigenn
+Suͤnder syen / Die gloͤubigen mitt Scham vnd Schmertz
+en / Aber mitt vngezwifloter hoffnung zuͦ gott / Die
+vngloͤubigen / ane Scham vnd wee / Aber mitt ver
+zwifflung an gott / Das bluͦt Christi reiniget vns von
+aller suͤnd / Spricht Johannes .j. capite j. Gott
+wirdt ouch einem Jeden / nach sinen wercken gaͤben /
+Aber nach dem Si / Jm glouben oder vnglouben beschaͤch
+en Sind / vnd wirdt gott sin eigne gab belonen / dar
+uon gnuͦg gesagt Jst / vnd bewaͤren dise ort aber /
+dehein faͤgfuͤr /

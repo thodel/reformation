@@ -1,38 +1,38 @@
 # Seite 503
 
 besechen
-wellt wer da lesegh wel den selven dauß
+wellte wir da lesegh wie den selen daruß
 So
-zwelffen sijn
-Das die ricten usß irem guot, mer tuͤnd dann
-Buo Istab
-dir armen, und der term sin willen darzu gitt
+zehelffen sig
+Das die richen vß jrem guͦt / mer tuͤnd dann
+Buͦchstab
+die armen / vnd der arm sin willen darzuͦ gitt
 ers
-So er sein litts vermitt, welte er sondern auch zu
-daß wer ein bespel mögend nämenn usß dem tage
-deo marc: 12. Do Christus sagz die richa die vel
-legts in den geltstock, ist ouch ein armen
+so er soͤm lichs vermoͤcht / wellte er soͤmlichs ouch tuͦn
+des wir ein bispil moͤgend naͤmen vß dem Euan
+lio marci: 12. Do Christus sach die richen die vil
+legten in den geltstock / ist ouch ein armen
 komen
-Wittfrow dir hatt ungelegt ij ordi, dasselbige
-hatt gott basz gevallen, den dero, die uss. Yber¬
-fluͤßikit ingelegt hatten, das ich soͤll probieren
-das ein fogfür sie hoff ich gern han, hab
-aber nach kein beitare gstruff ghorn, das
-Sömlichs nitt sie, und somligs weter febr.
-päten nim ich fuer
-eg die wort Christi matt 3.
-So der herr Spricht vernag, ditt mitt dinen viernd
-bald, diewil du noch uff dem weg biß, damitt
-dich nitt du widersecher geb der richter und der
-richter sinem dienern und lege dichm den
-kercher, für war sag ich der, das du nitt
-Wirdest heruͦß gan So lang biß du betzalest, den
-minaßen quadranten, durch desen kerger muß
-her ppanden werden, ein mittle uffenthaltug
-zwüschet himel vnd hell, das ist das Jegst
-Dan so er mitt heriß wir gan, biß er
-bey alt hatt, so wirt er darnach ußher gan so er
-beijalt hatt
-Das kann tagfür moge sin ist mitt klarer gstüfft
-Bertoldus.
-in erlütung der schuͦß vnd guͦgsam darvon, vnd
+wittfrow / die hatt jngeleyt ij oͤrtli / dasselbig
+hatt gott baß gfallen / den dero / die vß vber
+fluͤssikeit jngeleyt hatten / das jch soͤll probieren
+das ein fegfuͤr sie / will jch gern tuͦn / hab
+aber noch kein heitere gschrifft ghoͤrtt / das
+soͤmlichs nitt sie / vnd soͤmlichs witer zebes
+taͤtten nim jch fuͤr
+mich die wort Christi matt: 5.
+So der herr spricht vertrag dich mitt dim viend
+bald / diewil du noch vff dem weg bist / damitt
+dich nitt din widersecher geb dem richter vnd der
+richter sinem diener / vnd lege dich jn den
+kercher / fuͤr war sag jch dir / das du nitt
+wirdest heruß gan so lang biß du betzalest / den
+minsten quadranten / durch disen kercher muͦß
+hie verstanden werden / ein mittle vffenthaltung
+zwuͤschen himel vnd hell / das jst das fegfuͤr
+Dan so er nitt heruß wirt gan / biß er
+betzalt hatt / so wirt er darnach vßher gan so er
+betzalt hatt /
+Das kein fegfuͤr moͤge sin / jst mitt klarer gschrifft
+Bertoldus /
+jn erluͤtrung der schluͦß red gnuͦgsam dargetan / vnd

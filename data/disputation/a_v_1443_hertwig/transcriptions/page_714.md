@@ -1,51 +1,31 @@
 # Seite 714
 
-6
-sta
-6
-Di
-geitt
-ellih P
-ste
-ache
-e
-lich
-rist
-ach
-mai
-sg
-ts
-glch
-sib
-Itz
-Peys
-ntdsi
-I
-Anbichens Blaer / Predicant zuͦ Cestantz
-hatt Ingtlegt / alls harnach
-wollgett /
-er zechend unnd Letst Artickell /
-Ermnisens kelb /
-iewyl ei offer licher huͤrer / nach der Schristt
-In wareinbern / So volgott das un kuscheyt
-und huͤry / der ergeruunsschalb / deheinem
-stand schaͤdlicher / dan priesterlichem / Eodi
-am 20 du sollt nitt unkuͤnsch sin/
-Chutt Paulis nit sinem geist / Sampt
-den corinthern / den unkuͤnschen / In van
-ad Corithios zio / und spricht wyt //
-ter / weur ja ad lorinthios st / wussed ir
-itt / das vwer lyb sind / glider Cristi/
-chnun / nimm die glider Cristi / mach si
-glider der huͦren 1i
-das sye verr, wussen
-Ir nitt / das de do anhangt der hueren / wurdt
-ein lyb mitt iJro / wie geschliben statt / Es werd
-sin / 2 /sin einen flersch / flüchend die unkunschert /
-Diewylnun iJm allte estamet / der fleischli/
-priesterschafft verbett ist / aeitei
-kein huͤren zuͦ der er zenaͤmen / Sunder ein fuck /
-frowen / wir sil weniger mag alitte werdn /
-das im nuͤwen testemelt / das geistlich priesterthuͤm/
-Huͦry /1 darum mit so widerstrabt / unn serm
-cristenlichen glouͤben / Alls huͦrg der pfaffen /
+713
+Ambrosius Blarer / predicant Zuͦ Costantz
+hatt Jnnglegt / Alls harnach
+vollgott /
+Der Zechend / vnnd Letst Artickell /
+Franciscus kolb /
+Diewyl ein offenlicher huͦrer / nach der Gschrifft
+Jn warren ban / So volgott das vnkuscheyt /
+vnd huͦry / der Ergernußhalb / deheinem
+stand schaͤdlicher / dan priesterlichem / Exodi
+am 20 Du sollt nitt vnkuͤnsch sin /
+Thuͦtt paulus mit sinem geist / Sampt
+den corinthern / den vnkuͤnschen / Jn Ban /
+j ad Corinthios 5to / Vnd spricht wyt /
+ter / ja ad Corinthios 6to / wuͤssend Jr
+nitt / das vwer lyb sind / glider Cristi /
+Soll Jch nun / neͤm die glider Cristi / mach si
+glider der huͦren / ?
+Das sye verr / wuͤssen
+Jr nitt / das der do anhangt / der huͦren / wurdt
+ein lyb mitt Jro / wie geschriben statt / Es werd
+sin / 2 / Jn einem fleisch / fluͤchend die vnkuͤnscheit /
+Diewyl nun Jm allten testamet / der fleischli /
+chen priesterschafft verbotten Jst / Leuitici 21 /
+kein huͦren Zuͦ der ee Zenaͤmen / Sunder ein Junk /
+frowen / wie fil weniger mag erlitten werden /
+das Jm nuͤwen testament / das geistlich priesterthuͦm /
+huͦrye / ? darum nit so widerstrabt / vnnserm
+cristenlichen glouben / Alls huͦry der pfaffen /

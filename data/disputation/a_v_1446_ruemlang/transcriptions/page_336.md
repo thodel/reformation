@@ -1,48 +1,35 @@
 # Seite 336
 
-Der gantze krieg und sölichs, da dann mind bekanten.
-und miltend 26 vil keist wellen, damit.
-uff dise antwurt gegen wir also
-wiss, niemand wechte wässen, ob er oder die gnädigen
-thu muß e , oder mitt , dann wir einlubrigen , nitt
-mögend wüßen, ob der, der söltte vom eptisch worten
-geben von Christen uff Christum Jesus, das och nitt.
-Dem ich wil min lieben gnedigen her also fragen,
-Johann reben unger, wesslatten glouben u. f. d. liebendigen
-zu gottes ehren. Amen.
-pfarrer. Ja, ob gott wil, da.
-S.
-Zwingli.
-H. pia.
-Lütrand, uns gan, söllich och ein lant tag
-und sage, mir zuͦ den selben glouben, im bit es jetz
-Respire , diß ist ein wort zū und ist dabei
-verheissen, was der apostel und prediger, die und
-ander minder troͤst.
-werdind , so hatt er
-nur der glouben und des usser wort bi einanderen
-vollstrecke mir , das das usser von beissenden
-pracht, so ich nu doch nitt zuͦ verluchtig red und
-nit zehelfen, er werde ich deß nitt underpogt.
-Dann er wol wüssen mag, ob er mit
-vestern, wann ouch deßm glouben also nutz unnd
-den 8. tag gott gralle sölichs jemant
-so hoff ich es lig deren̄ so kleine pfanden
-An den puerck, des die ussredtweren
-nützit prachind, fiend hapt mich so glich
-den gloub des heren, und hat gemitt ir gruͤben
-das wort burger mitt im ergoß
-dienen und verheissen.
-.
-sacra
-im
-die
-des
-schn .
-sehen .
-der
-und
-der
-und
-und
-von
+Der gantzen kilchen vnd soͤlichs da den mind bekant /
+vnd achte es ab nit kriegs wertt sin. /
+Zwinglj vff dise antwurtt sagen wir also das solicher
+wiß / nieman moͤchte wuͤssen ob er den lichten
+schoen saͤche oder nitt / Dann wir aͤnliubigen / nitt
+moͤgend wuͤssen / ob der / der soͤlche vom gantzen hertzen
+gloubt von herzen / vff Christum Jesum sez oder nitt /
+Darum ich wil min lieben christen hrn also fragen
+habind ir ein vngezwiffloten glouben vff den lebendigen
+suͦn gottes Christum Jesum /
+Pfarrer . Ja ob gott wil Ja .
+Zwingli .
+N. 9aia. /
+fuͤrend vns ein blinden oder ein lamen her
+vnd sage mir zuͦ den selben blinden / im bi es ietz
+Respice / diß ist ein wortt chri vnd ist dabi
+verheisen / was die Appostel vnd prediger / die vnd
+andere wunder zeichen thuͦn
+werdind / So hatt er
+nu / den glouben vnd das vsser wort bi einanderen
+vollstrecke mir / das das vsser wort bschech nach
+verheissen So ich nu doch nitt zuͦ versuͤchig red vnd
+nitt zwifel er werde sich deß nitt vnderston /
+Dann er wol wuͤssen mag das er mitt dem
+vssern wort ouch disem glouben also nuͤtz vermag
+es sig den / das gott geuͤlle soͤlichs ze wuͤrcken
+So hoff ich es sig vnserthalb kein span me
+da disen punckten / das die vsseren wortt
+nuͤtzit wurckind / sige ouch darinn nitt so glich
+der gloub da sig / vnd habe damitt gnugsam
+fur das wort bracht nitt in der krafft
+wuͤrcke vnd verheisen /
+Pfarrer /

@@ -1,37 +1,36 @@
 # Seite 461
 
-Am 2. jar haben gstriben 1. jar 2. So jemman
-sündiget so haben wir ein fürspres vor
-gott den vatter Jesu Christum, so nun die
-lieb herren, ir handel sind, geben. Gruͤssen
-und des hopt über für uns bitt, wais
-Wolß dem sich sins gleder im nitt glegen.
-Jönnig maister, im gott, das er aberspößn
-das buͦch apocalypsis, die nitt ein biblosch
-buch vermeinen, wir nenn dem closter
-wo die Biblischen bücher getrückt werden in der
-Christetlicher Kirch, so ist allweg damit
-den kug buͦg gepreipys. Der
-heilig kundgriest syn. Doch hatt dasselbig
-geschrieben.
-sine selb gester volget nitt, etc. Es ist
-mittler fürbitter, eich feyster
-über 20000, so sind ouch die leuten mittler
-fürbrieren und fürstender , da wie allein der
-der gottis sun ist, den rad für uns erbetten.
-hatt, also mag ouch derselb allen unsern mittler
-sin. So der seligen begott nach der natur und
-weser, nitt gott sind, so habennd si den rad
-für uns nitt erbetten, so sy uns giong nitt
-Sertum
-unsern witer, witer von mittler reden
-Da er spricht, wodab sölt si von mett geig
-so ring sin, antwurter, darumb das oneger
-S.
-und das umb gott möcht
-gott, ist und si
-einem wort vnd verboten , etwan so nüemlich
-mittler, vergriffst und leder.
-den herren
-domino per
-Zwingli.
+Dan wir hand gschriben . 1 Jois 2 . So ieman
+sündiget so haben wir ein fürsprech vor
+gott dem vatter Jesum Christum So nun die
+lieben helgen In himel sind vnd Jren hopten
+vnd das hopt Jhesus für vnß bitt warumb
+wolten dann sich sine glider Jm nitt glich/
+foͤrmig machen Jm bett Das er aber spricht/
+das buͦch Apocalipsis sie nitt ein biblisch
+buͦch vermeinen wir nein Dann allenthalb
+wo die Biblischen buͤcher getruckt werden/ Jn der
+Christenlichen kirchen so ist allweg da mitt
+vergriffen das selbig buͦch Apocalipsis Dan der
+heilig Euangelist Sant Joes hatt dasselbig be/
+schriben /
+Vff sine schlussreden volget nitt Christus ist
+vnser mittler fuͤrbitter / ouch fürstender
+1 Jois . 2 . so sind ouch die seligen mittler
+fuͤrbitter vnd fuͤrstender / dan wie allein der
+der gottes sun ist den tod für vnß erlitten
+hatt / also mag ouch derselb allein vnser mittler
+sin / So die seligen bi gott nach der natur vnd
+wesen nitt gott sind so habennd si den tod
+für vnß nitt erlitten so sind si ouch nitt
+seelig machen
+vnsere mittler / wie wir von mittler reden /
+Da er spricht warumb soͤlten si Jm nitt glich/
+foͤrmig sin / Antwurt Darumb das er warer
+nitt
+vnd darumb gott mitt
+gott ist vnd si
+sinem wort vns verheissen hatt das Jch in einem
+mittler verheissen vnd leere das selb
+Domino prouinciali /
+Zwingli /

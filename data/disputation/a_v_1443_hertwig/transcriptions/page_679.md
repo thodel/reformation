@@ -1,29 +1,29 @@
 # Seite 679
 
-Crhteliche lib vordrott / Sorer das wir
-nitt in unglaube falle / vd Ist dar
-dmn , nitt wider die Epepell durch
-en Schil meister an gerogen /
-Büchstab /
-sie hoffnung von de Paulis hie
-sagt / ist denen / So Jm fugfür sind
-init algeschla gben
-tHerr
-Derchtolden gefuͤrtte red / gar nitt
-wider nich / dan wir hotg ha //
-ben / dasn wir si fürsi bitten Si
-sgen der usterwöltten /
-erthtollbus
-Ist genuͤgten erklärt Jm anfug
-Schlusßre das wolcherglolibt
-Cristum Josum werde nitt Einen
-n das gericht/ Sader von tod / en
-leben hodah trrgn Johannis
-By den llaren wortte Panli lassen
-War os beliben /
-Hüchstab
-Wie ch das vormals verantwurt
-das / dirwe belib ich ud resie nich
-an bewilch pis es der Shrifft /
-urchtordus
-Breferieren wir vns / ad Asta /
+Cristenliche lieb vordrett / Sunder das wir
+nitt jn vnglouben fallen / vnd Jst dar
+vmb / nitt wider die Epistell durch
+den Schuͦlmeister an gezogen /
+Buͦchstab /
+Die hoffnung / von dero Paulus hie
+sagt / Jst denen / So Jm faͤgfuͤr sind
+nit abgeschlagen / vnd
+Jst Herr
+Berchtolden gefuͤrtte red / gar nitt
+wider mich / dan wir hoffnung ha /
+ben / wann wir si fuͤrsi bitten / Si
+sigen der vßerwoͤltten /
+Berchtolldus
+Es Jst genuͤgsam erklaͤrtt Jm anfang
+diser Schlußred das woͤlcher gloubt
+Jn Cristum Jesum / werde nitt komen
+Jn das gericht / Sunder vom tod / jn
+leben hindurch tringen Johannis 5 Cap
+Bij den klaren wortten Pauli lassen
+wir es bliben /
+Buͦchstab
+Wie Jch es vormals verantwurt
+hab / darbij blib Jch / vnd referier mich
+beuilch mi es der gschrifft / ‖ ad Acta /
+Berchtoldus
+Deß referieren wir vns / ad Acta /

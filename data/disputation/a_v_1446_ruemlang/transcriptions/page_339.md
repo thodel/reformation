@@ -1,35 +1,31 @@
 # Seite 339
 
-Zurich.
-Ich trag, der schon deß evangelii und des
-Schwider
-ouch sag.
-ouch ouch in der pfant wortheissen
-hie vonn, so er spricht in die massen,
-moßen .
-wie ich das nun usßsprich.
-Das wen sy ein leutth deß gmeind
-zweiglei. Deß pfruͦnden mögend si sich nitt anrämen,
-Pomer.
-etc .
-das Hans Uli K. ussricht vom
-kürffe den deßß jennen, brachte hab, da
-en andist geiger etc. (gar petz
-sy taette, ✳ herr, so du michs heist, ✳ so
-Wilichs nun , wo ist aber hie das usser
-wir sydeshalb (die wolt das ist min lehen)
-durch den und andere grund, noch nit
-bewarn sind, das si gnögend dem leetman
-ihn im das brot bringen, und behüs
-mich das uff ein verliesen christen leyen.
-verstanden .
-Derglichen so wer geret und geantwurt
-von kappen deß wirt gon, wirt, ob gott wil,
-die hörend kirtz und eheſtelliben laſen .
-wol erkennen.
-pfarr. Eßon grad syg witer mitt uns sovil und
-uls von verglichung ussz dem alten testamen
-zuͦ den worten deß nationals von dem des
-Christi und seiner gegenwircket geüschett
-hatt, ist der gschrifft bevolhen, uff sölichs
-wellend wir anzeigen, die wort des Kelchs
+Zwinglij/
+Jch trag die ghor deß Euangelij vnd thuͦn
+ouch daß
+wie herr pfarrer wortheischn
+bie worm So er spricht jn die nasen
+wil ich das netz vßspreitn /
+pfarer/ ‖ Das wort ist ein liecht deß herren
+Zwingli/ Deß pfrers moͤgend si sich nitt annaͤmen/
+das Jhesus mit eim vßerlichn wort die
+vische in netz jnen bracht hab/ Da
+sy nitz anderst zůgethn etc (Sant petr
+spricht / herr So du michs heist / so
+wil ichs thuͦn / wo ist aber hie / das vßer
+wort / deßhalb (die wort das ist min lichnm)
+durch den / vnd andere gründ / noch nitz
+bewert sind / das si gmuͤgind dn lichna
+Chri jn das brot bringen / vnd bezüg
+mich das / vff ein iecklichn christenn laͤsers
+verstand/
+pfarer // ‖ Derglichn So wir geredt vnd geantwurt
+von krafft deß wort gots wirt ob gott wil
+die hoͤrend kilch vnd Christenlichn laͤser
+wol erkennen . /
+pfarer / Gotz gnad syg witer mitt vns Souil vnd
+vns von verglichung vß dem altn testamen
+zů den wortn deß nachtmals von dem lib
+Chri vnd siner gegenwirtikeit geursachet
+hatt / ist der gschrifft beuolhen / Vff soͤlichs
+wellend wir anzeigen / die wort deß kelchs

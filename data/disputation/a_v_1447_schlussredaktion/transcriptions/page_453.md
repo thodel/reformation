@@ -1,36 +1,37 @@
 # Seite 453
 
-Enit soͤlche
-Ding Beduget
+nit soͤlche
+ding bedutet
 haben
-wil ng vsß prich vnnd densels eerten / Ebad
-vnnsers heiyle land
+wil ich vsß pauls vnnd deufels worten / Christi
+lands /
+vnnsers heyll:
 von der figur anzeigen vnd
-von der erindrung / oder nitzlarkent / Des fleist
-Christi liblichen zeessen / vnd der figur oder be //
-Das paulus schrigt
-Dut nus halb / anzeig ich an
-zun hebrtern am x cap Das gsatz het den
-schaten gehept der kutifftigen guͦtern vnnd nt
-ein eingentliche bildnus / Der dingen In den/
-worten pauli / vormercken wir das die ducg
-Die Im sallten ghestoment / beduet haben / alß sy
-gewesen sind Dann sy sind i schaten gewasten
-Deß halb was dort lyblich gewaͤsen / ist. Auuß
-hie geistlich sin / so Doch Christus das liechet /
-Das laͤben vnnd die warheit ist / Das ni das
+von der erindrung / oder nutzbarkeit / des fleischs
+Christi liblichen zeessen / vnd der figur oder be/
+Das paulus schript
+dutnus halb / zeig ich an
+zun hebreern am x cap: Das gsatz hat den
+schaten gehept der kuͤnfftigen guͤteren vnnd nit
+ein eingentliche bildnus / der dingen In den /
+worten pauli / vermercken wir das die ding
+die Im allten thestament / bedutet haben / alß sy
+gewaͤsen sind / dann sy sind ein schatten gewaͤsen
+deß halb was dort lyblich gewaͤsen / ist Muͦß
+hie geistlich sin so doch Christus das liecht
+das laͤben vnnd die warheit ist Das nu das
 lamb getoͤd vnnd lyblich geessen ist zeigt vns
-an Das der her Cchristus Jestus getad / von vns gest
-lichen / geassen muͦß werden / Das ist vff in ver/
-trimet / dan so ver demlyelichen miste lyblichen
-geantwurt werden wurden gar vill vigesckhugter/
-diungen ponnssen / nachgelassen werden / In Christi
-Ber
-Jesu danon hye niit zuͦ sagen ist /
-worten Christ hall / zeig ich erstlich an wie er
+an das der her Christus Jesus getoͤd / von vns geist/
+lichen / geessen muͦß werden / das ist vff In ver/
+truwet / dan so ver dem lyblichen muͤste lyblichen/
+geantwurt werden / wurden gar vill vngeschickter/
+dingen muͤssen / nachgelassen werden / In Christo
+Der
+Jesu dauon hie nitt zuͦ sagen ist /
+worten Christi halb / zeig ich erstlich an / wie er
 Ich bin das brot
-seitt Johannis / am vj ͦcap:
-Des lebens welcher zuͦ mir kompt Den wirtt /
-mememe hingern / Hir ist pffenbar das
-Christus / durch das wortt zuͦ mir komen ver //
-statt In mich vertruen vnnd glouben / vsst den
+seitt Johannis / am vj cap:
+des lebens welcher zuͦ mir kompt den wirtt /
+niemerme hungern / hie ist offenbar das
+Christus / durch das wortt zuͦ mir komen ver/
+statt In mich vertruwen vnnd glouben / vss dem

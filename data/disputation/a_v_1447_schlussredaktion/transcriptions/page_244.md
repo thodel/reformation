@@ -1,31 +1,28 @@
 # Seite 244
 
-ri
-1
-6
-die erst schlis red
-aider banpt der klcgen gebed vnnd woelben / dach
-geschen sin / allß de so die eer gettes anch
-suchent / Hab ich hieruber / nit dem senger
-zuͦ schnach sonders der warheit zuͦ guͦt Das
-vrtheil der christen angerifft /
+Die erst schlußred 97
+ander houpt der kilchen gebend vnnd wellen doch
+gesehen sin / allß die so die eer gottes ouch
+suͦchent / Hab ich hieruͤber / nit dem senger
+zuͦ schmach sonders der warheit zuͦ guͦt das
+vrtheil der christen angeruͤfft /
 Senger
-Der spruͤczen hale von nir anzigen usß der gschist 2
-der oberkeit hall hat her Peratord mit be
-antwurt / sy dienen albein vc die weltag ober //
-men ich nein dmn paulus zun hebls /
-am lesten cap: gar hener von / den fuͤrgesezten
-redt / Die Das wort gotes verkunden / ouch den
-spruͤch In den geshichten der xi / b: xx cap:
-urch mich anzogen / Harumb lasß ich mich
-vff den christenlichen laͤser//
+Der spruͤchen halb von mir anzogen vsß der gschrifft
+der oberkeit halb hat her Berchtold mir ge//
+antwurt Sy dienen allein vff die weltlich ober//
+keit / mein ich nein dan paulus zun hebre/
+am lesten cap: gar heiter von den fuͤrgesetzten
+redt die das wort gottes verkuͤnden / ouch den
+spruch In den geschichten der xij b: xx cap:
+durch mich anzogen / Harumb lasß ich mich
+vff den christenlichen laͤser /
 Berchtoldus
-Alle Ingefuͤrte gschrifft / Sagen nun von dinem
-Der gemeind gotes wie vsß vill schrifften / min offt
-bewaͤret / wie dan ouch Bischoff Das ist wechter
-sind die / die kilch mit dem wort gats regieren
+Alle Ingefuͤrte gschrifft / Sagen nun von dienern
+der gemeind gottes wie vsß vill schrifften / nun offt
+bewaͤret / wie dan ouch Bischoff das ist wechter
+sind die die kilch mit dem wort gottes regieren
 soͤllen / das ist weiden / dan in der geschichten der
-vij ͦ: xx cap: stat / batrizie :
+xij b: xx cap: stat / . ποιμαινειν.
 Dorumb
-poer nit Christis / wiet ein Bistatft genant
-vnnd ouch der kiochen diener / Dorunb mager
+volget nit / Christus / wirt ein Bischoff genant
+vnnd ouch der kilchen diener / Dorumb mogent

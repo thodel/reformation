@@ -1,63 +1,43 @@
 # Seite 88
 
-vermannet
-mich etc. Desß, quod Erasmus
-Viff – pittag , so von hütt herumb begangen .
-der
-Ist
-primo cclis. das er also
-wegen
-sper den
-wol, das der grüssleg maisten alle dingen zuͦ
-urteilen hett, und sich hausß beschlossen, das er
-ouch hab sinerter der gstrefft, ist min herr
-mir begeggett mitt anstöner. Das sölicher
-er also zuͦ gesen sey, das weder gruntlich
-werden, das mög urteilen der gislich meystrin
-schrifft aber söll mit graet versigen. Si
-von dem gaist getriben, darumb mogen ir nüt
-urteilt, aber muß bedunckend, so hall si oder
-widerparthig — notwendig₎ nachselbſen , das drey
-der christen die streffe tag etc. Sil, gmepter
-werden, da je die schrifft
-strafft, verwegen der uns anzeyngen, den der
-so entstolten kilch ist worden, alls hellig und vatterlich
-geist gottes, das ir sunder es ist erkomen.
-den gericht der gstreiffen ... und ob sie von geist hattens
-gschehen sy worden, weliches die wärgichtig,
-allen , nitt abschlagen er auch , den heiligen
-so liese .
-Christelichen kirch, so si doch man selbs zuͦglaet
-und fürgnomen haben, dann si es ettlicher buͤcher
-der heligen gstifften hoch botten, eur und brister
-S.
-Ich der, der da gantz voll seind, deß grossen
-und deße auteins alsz die epistal zu
-den tröwen des kriegs zuͦ etc. Und
-anders gstifft, es siglet in
-herr von
-den kirch also Galig macht ist worden
-kleren und vortilen, als die epistolen sarn
-das buch, das buͦch und hern kegen, offend
-vnd dergliger ander , wann solte
-datt mitt fogg.
-und tag haben die gantz
-genend hellig uhr, keren und geist
-der stifft zuͦ Vitiellen, und an sye
-und fruntlichen heren,
-worden
-lib
-das
-für
-darum
-Praes.
-des
-in
-alles
-kirchen
-stücken
-Von
-das
-von
-genaturen
-S.
+Amman
+Prouincial ‖ nach dem gester [...] zuͦ Vesper Zyt
+vff min pitrag so ich huͤtt deßhalb erlanget
+ij primo Corint. / Das
+lexte
+wort sprichtt danne
+wol das der geistlich mentsch alle ding zuͦ
+vrteilen hatt / vnnd hab haruß bschlossen hab Das er
+ouch hab zuͦurteilen die gschrifft / Ist min herr D
+mir begegnett mitt antwurtt / Das soͤlicher
+text also zuͦverstan sige / Das waser ghandlet sol
+werden / das moͤge vrteilen der geistlich mentsch /
+gschrifft aber soͤlle nitt geurteilt werden dann Si
+sige von dem geist getriben darumb moͤge er Si nitt
+vrteilen / Aber mich bedunckend / so hatt die der
+widerparthy mir nottwendig nachgelassen / Das duch
+den geistlichen die gschrifft moͤg vnd soͤl geurtteilet
+werden / Da ie die gschrifft vrteilen heisset nitt die
+gschrifft verwerffen die vnß anzoͤigen durch die
+christenlichen kilchen ist worden als heilig vnd vom
+geist gottes dahar kommen Sunder es ist erkennen
+den geist der gschrifft vnnd ob Si vom geist gottes
+gschriben sig worden / Weliches die widerparthy mit
+allem nitt abschlahen kan noch mag / der heiligen
+soͤlichs
+Christenlichen kilchen / so Si doch inen selbs zuͦglassen
+vnnd fuͤrgnomen haben / dann Si ie ettliche buͤcher
+der heilgen gschrifft hoch loben eren vnd brisen
+alß die / die da voll sind deß geistes
+vnd vast gantz aplice alß die Epistel zuͦ
+den Roͤmeren das s Ewangeli Johis etc. / vnnd
+ander gschrifften vs glicherwyß in her von
+der kilchen alß heilig anzoͤigt ist worden ver/
+kleinen vnd verurteilen / alß die epistel sant
+Jacobs / das buͦch der heimlichen offenbarung
+vnd derglichen ander // Warumb solte
+dann nitt fuͦg
+vnd macht haben die gantz
+gmeind heilig Chri: kilch den geist
+der gschrifft zuͦ vrteilen / vnnd anzoͤigen
+wa har Si gschriben sige worden /

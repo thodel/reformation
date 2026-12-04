@@ -1,35 +1,33 @@
 # Seite 284
 
-s
-Aieen
-Dir ander Schlusßeed
-11
-Johannes buchstab¬
-ie zwen Drtickel / vemein Ich nitt, Er hat mie
-aber Noch nitt amzeͤigt vo Se vns gebotten zuglouben/
-witter, So die heillig christenlich kilch. Isssheilit¬
-vnd das hoch wirdig Satrament des Eibs vnd lluts chri
-st, das opfer der maͤsß, Das gelatt fur todt vnnd
-Ebendig vir durch gmuͤgsam kuͤndtschaft Eewisen,
-o funfzichenlhndert taren gewart bat, vnd
-das cilte vnrecht sin, wurde volen, das Jcz die hallig
-christenlich kilch, wider den angezoigten puncten vnd
-Artickel des gloubens, itt hellig waͤre gesin, Dann
-als Cristue spricht Jchannus viij. Die luge
-vnd Jrchumben, dind von dem tufel, der da fst lu¬
-genhafftig vnd vtterdesilben, Aber die warheitt
-Ist von Christo, Johannug am xiii,. Dos da Ist der
-wag, die warheit, vnd das laben / Snd das her Mar,¬
-te buczer, hat gesprochen, vnd amogen die wort Cri//
-sti cch wied by vch baiben, biß zu End der wilt, Ist
-für mich, In welicher warheit wir bisthar gelabt
-kind, So Er ouch in einem andren ert geredt bet//
-Ich wird uͤch Schiten den geist der warheit, der wirt
-uͤch leren alle warheit, Johanus xvi° So min chri /
-stue/ Sin volch, des brechts Siner goͤttlichen warheit/
-bischar boroult hatte, vnd So ein lange zitt, vnder
-ein geschier gestilt, das doch wider sin wort waͤrr,
-wucr am viij wunde vilgen, das Er bischar, nitt
-ein getruͤwer hirt / an Sinen Schaffen wier gesin,
-So Er Spricht Eohannis m x. Ich bin ein zuter
-hiet, Ein guͦtor hairt patzt sii Sil fur Sine Schaft i/
+Die ander Schlußred
+115
+Johannes buͦchstab/
+Die zwen Artickel / vernein Jch nitt / Er hat mir
+aber noch nitt anzoͤigt / wo Si vns gebotten zuͦglouben/
+witter / So die heillig christenlich kilch / Jst heillig/
+vnd das hochwirdig Sacrament des libs vnd bluͦts chri
+sti / das opfer der maͤß / Das gebaͤtt fuͤr todt vnnd
+laͤbendig / wie durch gnuͦgsam kuͤndtschafft bewisen/
+ob fuͤnfzaͤchenthalbhundert Jaren gewaͤrt hat / vnd
+das soͤlte vnrecht sin / wurde volgen / das Jetz die heillig
+christenlich kilch / wider den angezoͤigten puncten vnd
+Artickel des gloubens / nitt heillig waͤre gesin / Dann
+als Christus spricht Johannis viij / Die luge
+vnd Jrthumben / Sind von dem tuͤfel / der da Jst lu
+genhafftig / vnd ein vatter derselben / Aber die warheitt
+Jst von Christo / Johannis am xiiij / Der da Jst der
+waͤg / die warheit / vnd das laͤben / Vnd das / her Mar
+ti buͦtzer / hat gesprochen / vnd anzogen die wort Chri
+sti / Jch wird by vͤch bliben / biß zuͦ End der waͤlt / Jst
+fuͤr mich / Jn welicher warheit wir bißhar gelaͤbt
+hand / So Er ouch an einem andren ort geredt hat/
+Jch wird vͤch Schicken den geist der warheit / der wirt
+vͤch leren alle warheit / Johannis xvj / So nun chri
+stus / Sin volck / des liechts Siner goͤttlichen warheit/
+bißhar beroubt haͤtte / vnd So ein lange zitt / vnder
+ein geschier gestelt / das doch wider sin wort waͤre /
+Luce am viij / wuͤrde volgen / das Er bißhar / nitt
+ein getruͤwer hirt / an Sinen Schaffen waͤre gesin/
+So Er Spricht Johannis am x / Jch bin ein guͦter
+hirt / Ein guͦter hirt / setzt sin Sel fuͤr Sine Schaff ec /

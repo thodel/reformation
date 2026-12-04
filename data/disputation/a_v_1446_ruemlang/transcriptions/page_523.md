@@ -1,27 +1,25 @@
 # Seite 523
 
-wysen und wir so vil gnaigt habend.
-Dem clonhappel klosti hatt man erst gmachet,
-do man erasmum (do uff 2 hatt ufgoricht) deger
-der vertrag
-desz innen ers hinnäme, wöllend
-also bringg sin sölichen gschwörffen, die mitt uß
-den sträffer bestaͤtzend.
-Kleiner von
-in darvor spruch über¬
-und underwerff ✳ mit mitt gmeiner christeleit
-sein gluchen
-kilchen , wo ich gerirt hat , hiemit verwisen glaßen und
-folgen.
-Würgli, wer sich gernne chesleist, kly undt
-.
-log
-S.
-wisse, du underwiff, so ich gottes wort,
-zuͦ den pfarrern von Appenzell. Der
-biller stürme an gottes wort, so folgt, daß
-nit
-sicȳ den pfarer von Oppryell i mitt den
-klicher underwerff der sig gottes wort halte.
-Pfarrer, och biß es belib, wa er kum, dargan.
-Alls nüw wickel.
+wysen das wir bild geert habend /
+Den Conhappel blasi hatt man erst gmachet
+do man Erasmum (daruͤff er hatt vffgeruͤfft) dahen
+den vertrag
+daß Jnnen ers hinnaͤme wollend
+also bruͤgig sin soͤlicher geschwuͤrmen die nitt vß
+der gschrifft bestatend /
+Pfarrer von App
+Jch min gethane spruͤch belyben
+vnd vnderwuͤrff / mich mitt gmeiner Christelich
+mich
+kilchen wo Jch gerrirt hett Jch wißen zlaßen vnd
+volgen
+Zwingli / wer sich gmeiner Christlich / kilchen vnder
+Silogismus /
+wuͤrfft der vnderwuͤrfft sich gottes wort /
+So nun der pfarrer von Appenzell die
+bilder schirmt one gottes wort / So volgt das
+nitt
+sich der pfarrer von appenzell / den
+kilchen vnderwerffe die sich gottes wort hallte /
+Pfarrer Jch laß es beliben wie wir komend darzůn
+DEr nůnd Artickel /

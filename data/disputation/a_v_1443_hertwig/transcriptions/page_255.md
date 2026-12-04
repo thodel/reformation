@@ -1,45 +1,42 @@
 # Seite 255
 
-t eben sollichs bedacht / das das volk hesemenkaen
-rechtglou//
-sennd des glouͤbens der appostell /
-ampt den gittlochen gede
-das wortt erhr drott wurde
-st aber ne gerwuͤsstn / das solch
-ro fuur bir nitt ewrr
-hebett / das daei orstiert
-bidn solt / gehatte werg
-8
-Dn aber drenugen arewurt
-t vor eunch anzergt, was
-dor ott wandug fluisst
-dengbitt gottes / lieb
-gett von gantzem heatzen vnn
-nrch
+eben sollichs bedacht / das das volck zesamen kaͤme
+rechtglou
+vnnd des glouͤbens der appostell /
+sampt den zittlichen gaben
+das wortt verkhuͤndett wurde
+Ist aber nie gemaͤssen / das solch
+fyren fuͤr ein nottwaͤndig
+gebott / das die conscientz
+binden solt / gehalten werde
+Zuo aber wyther antwurt
+Ist vor ouͤch anzoͤigt / was
+da nottwaͤndig fluͤsst
+vsß dem gebott gottes / lieb
+gott von gantzem hertzen vnnd
+din naͤchsten alls dich
 selbs /
-chrifft alls
-It,
-dlls dae
-wasffh
-uss der
-lwa drg be//
-Ihbsse windt, Patren desseh / Igwt
-tsin
-den vatter den ge lor ei / dar
-nin odam vatte gly
-in derglych as erken
-mn wir /
-n gottlich Schrifft
-geg u dt / die
-Baͤbtlis fkilch
-ber / hat vns uffgelyachen /
-das nitt allein usß dem
-ortt gottes i der Schrifft
-er pfaßt nitt flüsst / Suder
-urdt offrebar, den /
-elon widrig erfud
-ich
-lieister /
-ly den
+Schrifft
+Jtem
+alls
+was sich
+vsß der
+nottwaͤndig be
+schliessen wirt / Pater da / das / Ingenitu
+sin
+den vatter vngebornen / den
+Sun dem vatter glych /
+vnnd derglychen das erken
+nen wir / In goͤttlicher Schrifft
+gegruͤndt / die
+Baͤbstlich kilch
+aber / hat vns vffgebrochen /
+das nitt allein vsß dem
+wortt gottes Jn der Schrifft
+verfasßt nitt fluͤsst / Sunder
+Es wuͤrdt offenbar / dem
+selben widrig erfunden /
+Schuͦlmeister /
+by den
 bigen /
 gesetzt

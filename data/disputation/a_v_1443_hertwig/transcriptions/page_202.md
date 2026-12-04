@@ -1,38 +1,35 @@
 # Seite 202
 
-anch
-nlus wytter Prinor Chorinthitn
-ka irͦ / in der kilchen sind guͦberationes /
-vo nun regierngenr sind / miess
-da"
-sine
-wüt
-regieden und der geregiert
-den Hebeern /i letsten Sprucht
-der Heilig Paulus / Sund Ingedenck /
-uwer fürgessitztn / So ir achtee / das
-und ires lebes / vollget auch erem glou //
-bemach / Sin d gchorsen uwenn Pie /
-laten und flygesattn / vnd sind Jnen
-underwürffls da si wachen für
-ech / vnnd unssen gott rehndng fün
-rch geben /
-at
-Da/
-t
-sechtoldns,
-n demn/ das Ueiste Nuetane
-nzucht / vom inlyben, gesicht man
+ouch
+Paulus wytter Prima Chorinthio
+am 12ͦ / Jn der kilchen sind gubernationes /
+Wo nun regierungen sind / muͤssen
+da
+sin
+wuͤrt / Jtem
+regierer vnd der geregiert
+Zuͦ den Hebreern / am letsten Spricht
+der Heilig Paulus / Sind Jngedenck /
+uͤwer fuͤrgesetzten / So Jr achten / das
+end Jres lebens / vollget nach Jrem glou /
+ben nach / Sind gehorsam uͤwern Pre /
+laten vnnd fuͤrgesetzten / vnnd sind Jnen
+vnnderwuͤrfflich / dan si wachen fuͤr
+uͤch / vnnd muͤssen gott rechnung fuͤr
+uͤch geben /
+Berchtoldus /
+An dem / das Meister Niclaus
+anzuͤcht / vom Jnlyben / gesicht man
 offentlich / das er bekent / das Cristus
-as einig houpt / leben vnnd kiaifft
-st / vnd wil doch nitt verhaͤche
-as Cistus, vnser houpt / le be
-und kraͤfft sye / Sunders irämpt
-das ein Julybunng / So doch drfel
-opostell / alls iedt, Cristus
-st unns ingelybet /
-ders wil
-mer / wir sind Cristo ingelybet /
-n andern / der Spruch usß den
-hesiern a vten / hatt er Jm sells
-uffgelosst / nitt nach ollgeh watten
+das einig houpt / leben / vnd krafft
+Jst / vnnd wil doch nitt veriaͤchen /
+das Cristus / vnnser houpt / leben
+vnnd krafft sye / Sunders naͤmpt
+das ein Jnlybunng / So doch dhkein
+appostell / allso redt / Cristus
+Jst vnns Jngelybet /
+Sunders vil
+mer / wir sind Cristo Jngelybet /
+Zum andern / den Spruch vsß den
+Ephesiern am 4ten / hatt er Jm selbs
+uffgeloͤsßt mitt nachuollgenden wortten

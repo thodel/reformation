@@ -2,46 +2,42 @@
 
 hennd
 geben
-das
-die hystng
-Berchtolduns
-Heister Niclans fürt harin
-das Petro die Schlissell / si delich
-veheissen syen
-allein verhruͤssen vnd geben / So hatt
-er widder die claͤrt wertt
-die wart sid so lar Matther
-An xe j / das die verheissung duselbe
-anzoigt , Aberihohannis an
-Ss ten
-geweist / vnn diewol dre
-leistg allen gebe Ist / so streckt
-apch billich/
-loch /
-ouch uff si aoll /
-verstat ei / Sin derli
-Cristi Johanis Am ppsten
-5
-die vechrussr
-demnach So Jch
-glyche red usß der Schrifft hab anzoͤgt /
-da der her wenugen vorheisst und
-aber vilen leistet / nosß darenn nitt
-n aller Schufft allso sin / Sn ders
-hab allenr ei gl
-geben / anach vurtwuct d er / Sehriffte/
-und hatte sii wol witt be de
-unn die gagnn wowtigensid wortt
-für sich selbs / heytter / vnnd clar ge
-mͤgg
-Perchtcho
-eister / Niclans
-b
-Cristus If
-anzoigt
-d
-Prn
-h red dairwidder
-utt , das Cristus alle zwolff
-botte / der gewallt der Schlissel
-geben habe/ Matther / an dein
+das Jst /
+die leystng
+Berchtoldus
+Meister Niclaus fuͤrt harJn
+das Petro die Schluͤssell / sunderlich
+verheissen syen
+allein verheissen vnnd geben / So hatt
+er widder Jn die clare wortt
+die wort sind so clar Matthei
+am xvj / das die verheissung daselbs
+Jst anzoͤigt / aber Johannis am
+xx ten
+geleist / vnd diewyl die
+leistng allen gebe Jst / So streckt
+ouch billich
+sich /
+ouch vff si all /
+verstat er / Sunderlich
+Cristi Johanis am xx sten / dan
+die verheissng
+Demnach So Jch Jm /
+ein glyche red vsß der Schrifft hab anzoͤigt /
+da der her wenigen verheißt vnnd
+aber vilen leistet / muͦß darvm nitt
+Jn aller Schrifft allso sin / Sunders /
+Jch hab allein ein glychniß
+geben / nach art vnnd d er Schrifft /
+vnnd haͤtte sin wol nitt bedoͤrfft /
+dan die gagenwuͤrtigen sind ‖ wortt
+fuͤr sich selbs / heytter / vnnd clar ge
+nuͦg /
+Berchtho
+Meister Niclaus
+Cristus Jst d emach es Jm
+anzeigt
+Jch red darwidder
+nitt / das Cristus allen zwolff
+botten / den gewallt der Schlusslen
+geben habe / Matthei / am xviij

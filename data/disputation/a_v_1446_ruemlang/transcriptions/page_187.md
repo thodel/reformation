@@ -1,10 +1,9 @@
 # Seite 187
 
-bitten üch all christenlichen bruͦder, das disen artickel
-understand ze widerfahren , das sich ein jetlicher zusuem gegen
-erkhunde ✳ ob er sich der luterem wargenn zuͦ erfahren unnd
-und derselbigen im christenlicher liebi zu berichten geneigen
-damitt das niemant sine gütter gruͤsamlichen unverdienend
-geblichen stund, valle und die bekanten wargent, wederfroben
-da uns all gott verhüte.
-S.
+bitten uͤch all Christenlichen bruͤder wer disen Artickel
+vnderstand zewiderfechten / das sich ein ietlicher In sinem herzen
+erkhuͦnde / ob er sich der luteren warheitt zuͦ erfaren vnnd
+vnd derselbigen In Christenlicher liebi zuͦ berichten geneigt sye
+damitt das niemant Inn soͤliche grusamliche vnver/
+gebliche suͤnd valle vnd die bekanten warheitt widerstrebe /
+da vns all gott verhuͤte

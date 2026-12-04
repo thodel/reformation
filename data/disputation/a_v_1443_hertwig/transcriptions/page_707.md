@@ -1,37 +1,37 @@
 # Seite 707
 
-gelubd eder verheissungen / die wir ussathalb denh
-dan die geluͤbd von dene Salode redt/
-das usß dem Psarme hachn würdt
-dorechtter / gezohen hatt by den abtte / uff Jrer ley
-geluͤlden gedienett /By uns aber / do wir
-dehein ander geluͤbd hab / woeder den
-einngen glouben / dan wie fry sind / wie/
-gehörtt Ist / So vermanott uns der Prophett
-nuͤtzt anders / werer / Sien wir warlich
-Cristen Im glouben / So sollen wir
-auch Cristenlich leben / dann ouch / auch unn //
-er herr Crists Jesus / vnns nuͤtzit
-nders zuͦmuͤttet So er spricht Jofrns st
-wie nich nin vatter gesadt hatt /
-Ichach de wille des vattas
-leb / allso euch woͤlchernich Isset
-das ist uff nuch vertrawt / Sol ouch
-nir nachleben, das geluͤbd Pauli / stryttet
-nitt wider uns / dann Pau lis / hatt und
-der schwachen wille / sich gelychnett / ein ge //
-luͤbd oder wallfart Sehabe gan Jeru /
-alem / dawitt die schwachen nitt so ein sy
-gross abschuche ab inn haͤtten / alls
-Acturnm z1 ͦ ge eygentlich gemerckt /
-den Spruch 1 d imoteum Stͦ / verlaͤssen
-wr ouch dem urteil der verstabigen gleuͦlige /
-uchstab
+geluͤbd oder verheyssungen / die wir vsserthalb dem h
+dan die geluͤbd von dene Salomo redt /
+das vß dem Psalme herfuͤr wuͤrdt
+dorechtter / gezogen hatt by den altten / vff Irer ley
+geluͤbden gedienett / By vns aber / do wir
+dehein ander geluͤbd haben / weder den
+einigen glouben / dan wir fry sind / wie
+gehoͤrtt Ist / So vermanott vns der Prophett
+nuͤtzt anders / weder / Sien wir warlich
+Cristen Im glouben / So soͤllen wir
+ouch Cristenlich leben / dan ouch / ouch vnn/
+ser herr Cristus Jesus / vnns nuͤtzit
+anders zuͦmuͦttet So er spricht Johanis 6
+Wie mich min vatter gesaͤndt hatt /
+vnd Ich nach dem willen des vatters
+leb / Allso ouch woͤlcher mich Isset
+das Ist vff mich vertruͤwt / Sol ouch
+mir nachleben / das geluͤbd Pauli / stryttet
+nitt wider vns / dan Paulus / hatt vmb
+der schwachen willen / sich gelychnett / ein ge/
+luͤbd oder wallfart zehaben gan Jeru/
+salem / darmitt die schwachen nitt so ein so
+gross abschuͤchen ab Im haͤtten / alls
+Actuum 21 / eygentlich gemerckt /
+den Spruch 1 ad Thimoteum 5to / verlassen
+wir ouch dem vrteil der verstaͤndigen gloͤuͤbigen /
+Buͦchstab
 sglouben
 gethan
 haͤnd /
-as wir noch vnder dem altte gesat
-datwin
-sye / Sag Ich nitt wollgt / nitt / das
-wir dehen gelibde thuͤn sölle oder mogen
-od deselben nitt haltee / wandies2 /Sprich
+Das wir noch vnder dem altten gesatzt
+darvon
+syen / Sag Ich nitt / vollgt nitt / das
+wir dehein geluͤbde thuͦn soͤllen oder moͤgen
+vnd dieselben nitt haltten / wan die / 2 / Spruͤch

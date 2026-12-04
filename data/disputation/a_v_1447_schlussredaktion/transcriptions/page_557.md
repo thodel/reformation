@@ -1,32 +1,33 @@
 # Seite 557
 
-hel
-Darmb wir hiehar gesendt sind Der her von
+heill
+Darumb wir hiehar gesendt sind Der herr ver/
 liche gnad / sin heillig / ewig / vnd vnwidersprechenlich
-wort / vnnser einig vnd trost trinlich vnd Dapffan
-zuͦ verkunden / vff das der namen goiles gebrisstn
-werde / von Jetz vnd In ewigkeit amen /
-Win l
-on Der tramsoostatwbatt alist verwandeng de
-brotts In den lichnam Christi ist gnuͦgsam anzeigt /
-Das die nelend gaios wore nit beston ma / Christi
-hott Abrehans geschleches an sich gevomen / vnnd
-nitt das geschlecht / des brots / Das wort / Johanns
-am vj ͦ cai
+wort / vnnser einig vnd trost / truwlich vnd dapffar
+zuͦ verkunden / vff das der namen gottes gebrisßen
+werde / von Jetz vnd In ewigkeit . Amen /
+Zwingli
+Von Der transsubstantiation Das ist verwandlung des
+brotts In den lichnam Christi / ist gnuͦgsam anzoͤigt /
+Das die nebend gottes wort nit bestan mag / Christus
+hatt Abrahams geschlechts an sich genomen vnnd
+nitt das geschlecht des brots / Das wort / Johannis
+am vj ca:
 Das brott das ich uͤch geben wirt
+etc
 Ist ouch gnuͦgsam gehandellt / wie Da vor an //
-zegt ist.
-Buͤchstab /
-Der trone silstnkucei / Dencid vns wo zuͦ
+zoͤigt ist . etc
+Buͦchstab :
+Der transsubstantiation halb dienend vns woll zuͦ
 Das
-zogrins Die wort / Johanns vi ͦ/
-erot / das ich uͤch geben virt Ist miin fltisch
-wan nach zinem verstand / so moͤcht das nach
-vßlcgung der lucerischen artt / bisß har gedisen //
+zuͤgnus Die wort / Johannis vj ͦ/
+brott / das ich uͤch geben wirt Ist min fleisch etc
+wan nach minem verstand / so moͤcht das nach
+vßlegung der lutrischen artt / bisß har gedispu //
 tiert nitt zuͦ dienen / Derglichen die wortt des
-nachtmall / So man diesebigen an alle glosß soll
-hallten / wirtt das brott nit ne / sonder die ge //
-stallt / gesichen
-wincly
-Das ortt Johanis an vs en Is Dalem
-gung erklaͤrt / Das Christus / die wortt d
+nachtmalls / So man dieselbigen an alle glosß soll
+hallten / wirtt das brott nit me / sonder die ge //
+stallt / gesechen etc . /
+Zwinglj
+Das ortt Johannis am vj cap: . Ist Davornn /
+gnuͦg erklaͤrt Das Christus Die wortt da

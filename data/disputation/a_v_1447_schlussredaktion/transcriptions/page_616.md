@@ -1,30 +1,30 @@
 # Seite 616
 
-28
-Die funftr Schlistnd/
-Christus het bafczit / Diewil auun dis Ceremomen
-vsserthalb dem nort gottes vnser / Constionen ge¬
-fangen vnd gebunden hand,/ So sillen nir vns bil/
-lichen dersellen entschlichen, dann wir nitt mr
-gfungen snnd vnder de Eegtischen hoch das
-Jrsigas agdalena hett Jren glauben bizuget nitt
-dem worch der liebe, gegen Christo Jesu, Das ol
-lon wir thiin, gegen vuserm naͤchsten, Iuder uͤbri
-gon Jd , bestaͤti get der Schulmeistir vnser Schlust
-red
-tohanse buchstab /
-nn snd eand tnechitt / mlt grrufergen
-sin in verandtwuͤrten, Jnder Schluͦssred von dem
-frigfur, da man ouch von don Ceramenen wirdt
-hadlen / Witter vff min fuͤrgrnomen mai //
-mung, die es on nnist ernch oy die birt der dumk
-sagung anzuͤbetten / wuistich nitt das da bret an¬
-hebetot Soͤlle werden, Aber die So vnder der ge//
-stolt die grats Est wilchs dehein Schrift vnbutet,
-von massg igen vndir kden gistilten die
-Datramente Sag Ich mit, dann was die gemrein
-Chustech Riech anpt wil Ich ouch halt
-Worchtoldus haller
-Stat geschrilin/ Du cilt gat dir hitan aueet
-ten, vnd fin allein dienen, diewil min mitt
-dchiiner Schrift, vnder dier vnrde Schluißred,
+261
+Die fuͤnffte Schlussred /
+Christus hat befrÿet / Diewil nun dise Ceremonien /
+vsserthalb dem wort gottes / vnser Constientzen ge:
+fangen vnd gebunden hand / So soͤllen wir vns bil:
+lichen derselben entschlahen / dann wir nitt mer
+gefangen sind / vnder dem Egiptischen Joch des
+gesatzes / Magdalena hat Jren glouben bezuͤget mitt
+dem werck der liebe / gegen Christo Jesu / Das soͤl:
+len wir thuͦn / gegen vnserm naͤchsten / Jn der vͤbri:
+gen Red / bestaͤtiget der Schuͦlmeister vnser Schluss:
+red /
+Johannes buͦchstab /
+Ewer Red jetzmal Jngefuͤrt / wirdt gnuͦgsamlicher
+sin zuͦ verandtwurten / Jn der Schlussred von dem
+faͤgfuͤr / da man ouch von den Ceremonien wirdt
+handlen / Witter vff min fuͤrgenomen mei:
+nung / das es ein missbruch sÿe / das brot der danck:
+sagung anzuͦbaͤtten / weiss Jch nitt / das das brot / an:
+gebaͤttet soͤlle werden / Aber das / So vnder der ge:
+stalt des brots Jst / wellichs dehein geschrifft verbuͤtet /
+von niessung waͤgen / vnder beiden gestalten des
+Sacraments / Sag Jch nuͤt / dann was die gemein
+Christlich kilch annimpt / wil Jch ouch haltenn /
+Berchtoldus haller /
+So Stat geschriben / Du solt gott din herren anbaͤt :
+ten / vnd Jm allein dienen / diewil nun mitt
+deheiner geschrifft / wider die vierde Schlussred /

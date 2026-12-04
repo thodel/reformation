@@ -1,42 +1,37 @@
 # Seite 474
 
-pudico spem, 1 Cor. 6. Wüßend ir nit
-das, wie der Engel urteilen wurdend, hand imm
-Der engel sänliser gvater , wie ich nachand
-gwalt der so über si urteilen werden.
-buß. Der spruch angesechen
-ussen haben züche sitz nitt .
-darinn des den engel zegeben werd.
-Aber vil und des der engel, einem och ettwas
-verkündt und so kreffigklich widermaiß und lan
-was der menssz handt gott so hat gott dawil
-er von dem engel bewegt worden ist und also :
-erlang die barntschützcker gottes. Der erst
-also, darus so der vyt der spruch gar nitt.
-dann witer ouch hinab, vilgt, das gott den
-neisß wol, abslos und bemelt der Engel, das
-besser im paterium in omnibus erit. Mit sinem dienst und stat
-änglyung werde , darin das sezt hab gseinen im pf ich sind gnädig
-Uli, verletzt, so ist der studer gehept, doch
-Das der spruch gab nach einer liegē
-bstands wol ich derglichen einander hausfüren
-Gros, 1. jar also gschriben, das der engel son
-anfocht und spiessen, hör der scharen, wie
-lang erbánest die ditz mitt , über denijalem
-und der stett huͦwa. Weid, weliche die ersuͦmen
-biss und das ist ian das zo jar und der
-gen antwürtet oder engel, der in mir redt,
-guͦte und trostliche worten. Her hand wir aber
-koufsch, das die Engel mögend, für uns
-S.
-Diser spruch Bahrer ist von
-Schuleristen, ouch mitt pfauch, es sampt
-mitt dan das den engel gebeten , hab
+So paulus spricht . 1 Cor. 6. Wuͤssend ir nit
+das wir die engel vrteilen werdend / hand nun
+die engel soͤmlichen gwalt / wie vil merhand
+gwalt die so vber si vrteilen werden /
+butzer / Der spruch angesohen
+vsß Iob / zuͤcht sich nitt
+dahin das dem engel zuͦgeben werd / ettliche fuͤrbitt .
+Aber vil me das der engel einem och ettwas
+verkuͤndt / vnd so krefftigklich vnderwist vnd lert
+das der mentsch suͦcht gott vnd gottes bitt diewil
+er von dem engel bewegt worden ist vnd also
+erlangt die barmhertzikeit gottes / Der text stadt
+also / darus so der vtz der spruch gar nitt /
+dann witer ouch hinach volgt das gott den
+mentschen wil erloͤsen vnd benempt den engel / dz
+er In erloͤst mit sinem dienst / vnd stat
+als wir Im psalmen ‖ dabi / dan ich hab gfunnen / Im dz ich Im gnaͤdig
+ouch gelysen werden . ‖ wir gottes / ‖ si . Endlich so ist der suͤnder erhoͤrt . doch
+das der spruch Iob noch in sinem liechten
+bstande wil ich derglichen ein andren harinfuͤren
+Zach. 1. stat also gschriben / das der engel sy
+anfocht / vnd sprechen / herr der scharen / wie
+lang erbarmest du dich / nitt / vber Ierusalem
+vnd die stett Iuda / wider weliche du erzürnt
+bist / vnd das ist ietz das 70. Iar vnd der
+herr antwuͤrtet dem engel / der In mir redt
+guͦte vnd trostliche wort / hie hand wir aber
+kuntschafft das die engel moͤgend / fuͤr vns
+bitten /
+Diser spruch Zacharie / ist von
+Schuͦlmeistern ouch nitt pfauch / es stat
+nitt da das der engel gebetten / hab
 So stat
-habe
-et
-im
-1549.
-2
-vist
-Girchſtab
+butzer /
+Buͦchstab

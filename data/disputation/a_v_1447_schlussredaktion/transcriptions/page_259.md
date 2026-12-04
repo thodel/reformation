@@ -1,30 +1,30 @@
 # Seite 259
 
-wingl
-Nan waset welaß den wert Cerid
-der vatter ist / min groͤserer / oder groͤsser
-weder / ich //
-woll wie gott ein hen
-Christi ist
-Dan orie der vater ein ne/
-Christi allein des / moͤnscheit Christi hell
+Zwingli
+Man weist wol vß dem wort Christi
+der vatter ist / min groͤsserer / oder groͤsser
+weder / ich /
+woll wie gott ein houpt
+Christi ist.
+Dan wie der vater ein merer
+Christi allein der / moͤnscheit Christi halb
 genempt wirtt /
 Allso wirt er
-ouch allein / der moͤnscheit hal / sin houpt g//
-nempt / Sist wilt hrr maubere / prot
-latem orwune al gna apul thebleges / Das
-aber hiehar nit dienet / Darzuͦ dyenent
-Die wortt / Die ich zum ersten zum tbi//
-matheo / j ͦ Epist: vj ͦ cap: erst hab anzogen /
-Das Christis allein / der heillig allein der
-gewillie oder fuͤrst ( fuͤr wellches wihiy //
-Das woͤrtt houpt bruͤchen / genemgt wirtt
-Datie
-Nin ali dus inderlichet gen Sodens
-much Ich heig verstanden vß Jezgenweren
-Meister vlrichs zwuglis / Das die furste /
-werden gehallen / fuie heupter vnnd dand
-abgestanden
+ouch allein der moͤnscheit halb sin houpt ge
+nempt / Nisi velis hic inducere / priori
+tatem Originis de qua apud theologos Das
+aber hiehar nit dienet Darzuͦ dyenent
+die wortt die ich zum ersten zum thi/
+motheo / j ͣ Epist: vj cap: erst hab anzogen /
+das Christus allein der saͤllig allein der
+gewalltig oder fuͤrst ( fuͤr wellches wir hie /
+das wortt houpt bruchen / genempt wirtt /
+Daniel
+Nun alle ding vnderwegen glan So dunkt
+mich Ich heig verstanden vß Jezgen worten
+Meyster vlrichs Zwinglis / das die fuͤrsten /
+werden gehallten fuͤr hoͤupter vnnd damit
+abgestanden.
 Gilg
-Der Joch erer pfatren
-zuͦ Rapfferßwyl /
+Her Murer pfarrer
+zuͦ Rapfferßwyl

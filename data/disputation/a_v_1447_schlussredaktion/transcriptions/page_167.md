@@ -1,27 +1,27 @@
 # Seite 167
 
-den gluben belange / Cl sie die sach / mit
+den glouben belange / So sye die sach / nit
 durch ein jede gemeind / sonder ein gemein
-concilut vßzerichten / Damit nit dise kilch
-eine meynung anneme vnd die anndr
-vnd werde also zuͦgerichte
-Das widerspill /
-Zertrennung / vnnd spaltung / wie er des exemn
-Pels wyß / Die kilch ze wyttenberg / vnnd Imrich
-so des sacraments halben / mißhaͤlig sind ange //
-zogen / Hieruff ist nun antwurt / am ersten
-Das sine Inred an schrifft ist / vnnd des //
-halb Dsßorts nit zeverantwurten / Der
-text Ist klar / Das er redt / von der gemeind
-Wellcher der suͤndig bruͦder moͤge / von eim
-jeden angegeben werden / So will der pre //
-minciall selber vnder Dem namen / Suͤnd / den
-orts ouch ketzery vnnd valsche leer verstanden
-haben / Daruß dan volgent / das er sollch
-ze vrtheillen / ouch einem Jeden Christen / mußs
-zuͦgeben / Dan nach dem gepot Christ
-so soll ein jeder sin suͤndigen bruͦder straffen /
-das kan er / nun nit vogbittich thun / Er hat
-Inn dan vor recht vnd billich allß ein siͤnder
-vnd Irrigen geurtheillet / zum annderen / ds
-wyll sin moͤnschliche Ined / by den en/
+concilin vßzerichten / damit nit dise kilch
+eine meynung anneme vnd die anndre
+vnd werde also zuͦgericht
+das widerspill /
+zertrennung / vnnd spaltung / wie er des exem/
+pels wyß / die kilch ze wyttenberg / vnnd zuͤrich
+so des sacraments halben / mißhaͤlig sind ange//
+zogen / Hieruff ist min antwurt / am ersten
+das sine Inred an gschrifft ist / vnnd des //
+halb diß orts nit zeverantwurten / Der
+text Ist klar / das er redt / von der gemeind
+wellcher der suͤndig bruͦder moͤge / von eim
+jeden angegeben werden / So will der pro//
+uinciall selber vnder dem namen / suͤnd / dises
+orts / ouch ketzery vnnd valsche leer verstanden
+haben / daruß dan volget / das er soͤllchs
+zevrtheillen / ouch einem Jeden Christen / muͦß
+zuͦgeben / Dan nach dem gepot Christi
+so soll ein jeder sin suͤndigen bruͦder straffenn /
+das kan er / nun nit billich thuͦn / Er hab
+Inn dan vor recht vnd billich allß ein suͤnder
+vnd Irrigen gevrtheillet / zum anndren / die//
+wyll sin moͤnschliche Inred / by den ein/

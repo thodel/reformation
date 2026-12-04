@@ -1,25 +1,24 @@
 # Seite 25
 
-(1)
-Hierumb gepunt uns allen ein uffsächen zehaber
-das wir seye in der kilchen so von Gott erwelt
-und am schlecht uff die vermischen
-und im schlecht uff die verzinschte kilcher wie
-wir durch alle Propheten und geschrifft finden, das
-die stat Gottes Scheinsalen ein höllige statt
-genompt würd, von wegen der Inwenen, und
-widemb geistlich ein Sedema ver Egiptus, die
-sind nu nit abtrümig gewasen von Hernsalen
-der Höliger statt getter, die sich nü haben begaben
-In dir abgeitenien oder ungerechtigken beflegt,
-also auch nu sollen nit gezelt werden als ab¬
-trünng von Cristenlicher gemeinde, Die da
-In dem Globen in Christum sich beflissen, zu
-verharren, und umb unserm willen ein lieb
-tragen gegen mencklichen, unmüglich Ist es
-das solliche mi in Cristenlich er gewid burger
-sind, den übenden nem Ich aber hie
-ein erkärnis aller sunderlicher Stäcken in der
-geschafft, Seden das verrüwen in Gott
-Christen Scheßner sie gesanten, durch welchen
-gleiben man bereits ist das weit gotts zehöre
+Hierumb gepuͤrt vns allen ein vffsaͤchen zehaben
+das wir syen Jn der kilchen so von Gott erwelt
+vnd nit schlecht vff die vermischte
+vnd nit schlecht vff die vermischte kilchen wie
+wir durch alle propheten vnd geschrifft finden / das
+die stat Gottes Jherusalem ein heillige statt
+genempt wuͤrd / von waͤgen der Jnwonern vnd
+widerumb geistlich ein Sodoma vnd Egiptus / Die
+sind nu nit abtruͤnnig gewaͤsen von Jherusalem
+der heilligen statt gottes / die sich nit hand begaͤben
+Jn die abgoͤtterÿen oder mit vngerechtigkeit beflegt /
+also ouch nu soͤllen nit gezelt werden als ab
+truͤnnig von Cristenlicher gemeinde / Die da
+Jn dem Glouben Jn Christum sich beflyssen / zuͦ
+verharren / vnd vmb Cristus willen ein lieb
+tragen gegen mencklichem . vnmuͤglich Jst es
+das soͤlliche nit Jn Cristenlicher gmeind burger
+syen / Den Glouben nem Jch aber hie .
+nit erkantnis aller sunderlichen stuͤcken Jn der
+geschrifft Sunder das vertruwen Jn Gott
+vnd Christum Jhesum sin gesanten / durch welchen
+glouben man bereit Jst / das wort gotts zehoͤren

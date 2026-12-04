@@ -1,40 +1,40 @@
 # Seite 137
 
-In niemand anzuche / das er utzet ungeschicke//
-igehandlott, aber uff den / ersten artickell
-Frifftlich
-habe er / uff ein vergriffe gethan / begert
-zuͦ besserer luttruͤn des Artickella / unnd
-begert / sollichs zuerlasen / daffelb Jn inn
-bewilligett / uͦ dispputieren , Acht er
-venierurg nitt genuͤg /amn / dan es
-vmb den gelouben / nitt ein kleinfuͤg dine
-sye / wo es aber den presidenten genaͤllig
-wölle er / die Schroffte verlaͤsen lassen
-und die predicanten anvordren zuerklaͤ //
-ruͤng des Artickells /
-Nach ubes, ist Herr Erant dargestanden/
-feinpater hatt gebetten, nitt ein gelaͤchtter daruss zema //
+Jm niemand anzuͤche / Das er vtzit vngeschickts
+gehandlott / Aber vff den ersten Artickell /
+Schrifftlich /
+habe er / vff ein vergriffe gethan / begert
+zuͦ besserer luttrung des Artickells / vnnd
+Jnn
+begert / sollichs zuerlaͤsen / Dasselb Jm
+bewilligett / zuͦ disputieren / Acht er sy
+vermerung nitt genuͦgsam / Dan es
+vmb den gelouben / nitt ein kleinfuͤg ding
+sye / wo es aber den presidenten geuaͤllig
+woͤlle er / die Schrifftte verlaͤsen lassen /
+vnnd die predicanten anuordren zuͦerklaͤ /
+rung des Artickells /
+Nach Jmes / Jst Herr Frantz dargestanden /
++ ein pater hatt gebetten / nitt ein gelaͤchtter daruss zema /
 noster
-gebettet/ chenn / diewyl es / unnser Seel antrifft / s
-In drIasell dennach Ist der Bichtnaͤtter 8 dargestanden
-Brder
-Alehid
-gea
-hatt sin antwürtt, Schrifftlich gostellt
-sd begrifft
-mines bedinchtns vier artickell /
-wtickelt /
-Die heilig gemein Cristanlich kilch / dero
-einig houpt / Cristus ist / die Ist geboren uss
-den wort gottes / In dem si belibt / vnnd
-Hort deheins frömden stin /
-Cise Schlusspred begrifft vier Artickell /
-der erst ist /
-Cristus / Ist der heilige gema //
-nen kilchen / einigs houpt / ien diser ab //
-tikell verstanden wurdt von dem indren
-In fluss/ der gnaͤden / vnnd dess gnadrychen
-lebens / So bedarff er / dcheines difpntierens /
-wenn glych / wie das houͤpt Influsst / In
-gantzen zyb / das leben / vnnd die bewaͤgens
+gebettet / chen / Diewyl es / vnnser Seel antrifft / +
+Jn der Jnssel Demnach Jst der Bichtuatter § dargestanden
+Bruͦder
+Alexius
+grad /
+hatt sin antwuͤrtt / Schrifftlich gestellt
+ise Schlussred begrifft vier Artickell /
+mines bedunckens vier artickell /
+Die heilig gemein Cristanlich kilch / Dero
+einig houpt / Cristus Jst / die Jst geboren vss
+dem wort gottes / Jn dem si belibt / vnnd
+hoͤrt deheins froͤmden stim /
+Dise Schlussred begrifft vier Artickell /
+Der erst Jst /
+Cristus / Jst der heiligen gemei /
+nen kilchen / einigs houpt / Wen diser ar /
+tikell verstanden wurdt / von dem jndren
+Jnfluss / der gnaden / vnnd dess gnadrychen
+lebens / So bedarff er / deheines disputierens /
+wen glych / wie das houpt Jnfluͤsst Jn
+gantzen lyb / Das leben / vnnd die bewaͤgnuss

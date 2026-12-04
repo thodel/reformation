@@ -1,31 +1,31 @@
 # Seite 481
 
-pfarrer von Sane hadten /
-ff de allem aib o mn her Dottor vermein
-Die wornt des keochte / nit allso zuberstan sin / wer
-ich gernn demitegklich / ouch keins von Im frabt
-zuͦ entscheidung / De der her gesiget hat/ trunhes
-all daruß / sprechend das ist min blul / was der
-her sinen zuͤngern dargereithett / hab / oder was sy
-truncken habenn / Darac wyte/
-Erolampadins
-st uͤch lieb das ir uͤch wellend verzuchen / der
-Iugezognen figuren / so will ich uͤch von stund an
-vff uͤwer frag antwurten / wo Das nitt wellennd
-wir Das vordrig abrichten /
-Vfaprer vis
-Die ich anntwurt minentichen den vn /
-wegen der Ingezognen Sigur Ich hab diesebigen
-In drarla / gelen vnnd so ica recht Inzidene //
-ern Destenseninen Daerun ner rrdn aden/
-zeerholen / In wyter einscheidung vnnd begeren wyter
-allß vor anntwuͤrt Die figuͤr aber lasßich In /
-iner wurde stan
-Prolam padvn /
-Is frigt her Benedicht / was / Der her den Jungen
-gereicht hab / gib ich Im antwurt / den belch oder
-den win / Aber nitt schlechtlich sonder das
-er sin liden / Iue Damit bevelch / vnnd so zuͦ einer
+Pfarrer von Sant gallen/
+Vff die ablenung so min her doctor vermeint/
+die wortt des kelchs / nit allso zuͦverstan sin / wolt
+ich gernn demuͤtegklich / ouch eins von Im fragen /
+zuͦ entscheidung da der her gesaget hatt / trinckent
+all daruß sprechend das ist min bluͦtt was der
+her sinen Juͤngern dargereichett hab / oder was sy
+truncken habenn / darnach wyter /
+Ecolampadius
+Ist uͤch lieb das Ir uͤch wellennd verzychen / der
+Ingezognen figuren / so will ich uͤch von stund an
+vff uͤwer frag antwurten / wo das nitt wellennd
+wir das vordrig abrichten /
+Pfarrer v. s. g.
+Gib ich anntwurtt minem lieben her doctor von /
+wegenn der Ingezognen figur . Ich hab dieselbigen
+In die acta / geben / vnnd so ich recht Ingedenk /
+bin / dieselben / erklaͤrett / darumb nitt nodt werde /
+zeerholen / In wyter entscheidung / vnnd begeren wyter
+allß vor anntwurtt Die figur aber lasß ich In/
+siner wuͤrde stan
+Ecolampadius
+Es fragt her Benedicht was / der her den Juͤngern
+gereicht hab / gib ich Im antwurtt den kelch oder
+den win Aber nitt schlechtlich sonder das
+er sin liden / Ine damit bevelch / vnnd sy zuͦ einer
 dancksagung Infuͤre /
-Pfarrer v. sg
-Da vnnger fed unes cain Kadi vfeten arden
+Pfarrer v. s. g.
+Das vnnser gsunndtheit am kruͤtz versichert worden
