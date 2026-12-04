@@ -1,13 +1,33 @@
 {
  "witness": "a_v_1443_hertwig",
  "base": "druck_1528",
- "method": "build_print_anchors.py: Alignment + Thesen-Landmarken + Terminalanker, linear interpoliert über beschriebene Seiten",
- "anchors_kept": 174,
- "anchors_dropped": 0,
- "dropped": [],
+ "method": "build_print_anchors.py: Alignment + Thesen-Landmarken + Handangaben + Terminalanker, linear interpoliert über beschriebene Seiten",
+ "anchors_kept": 177,
+ "anchors_dropped": 3,
+ "dropped": [
+  {
+   "ms": 327,
+   "druck": 220,
+   "quelle": "hand",
+   "landmarke": "4. Schlussrede"
+  },
+  {
+   "ms": 336,
+   "druck": 226,
+   "quelle": "hand",
+   "landmarke": "Sitzung 1528-01-15 vormittag"
+  },
+  {
+   "ms": 524,
+   "druck": 355,
+   "quelle": "hand",
+   "landmarke": "5. Schlussrede"
+  }
+ ],
  "by_source": {
-  "interpolation": 547,
+  "interpolation": 544,
   "alignment": 171,
+  "hand": 3,
   "landmark": 2,
   "terminal": 1
  },
@@ -2210,8 +2230,8 @@
   },
   {
    "page": 373,
-   "druck_von": 249,
-   "druck_bis": 253,
+   "druck_von": 248,
+   "druck_bis": 252,
    "quelle": "interpolation"
   },
   {
@@ -2228,8 +2248,8 @@
   },
   {
    "page": 376,
-   "druck_von": 251,
-   "druck_bis": 255,
+   "druck_von": 250,
+   "druck_bis": 254,
    "quelle": "interpolation"
   },
   {
@@ -2240,15 +2260,16 @@
   },
   {
    "page": 378,
-   "druck_von": 252,
-   "druck_bis": 256,
+   "druck_von": 251,
+   "druck_bis": 255,
    "quelle": "interpolation"
   },
   {
    "page": 379,
-   "druck_von": 252,
-   "druck_bis": 256,
-   "quelle": "interpolation"
+   "druck_von": 254,
+   "druck_bis": 254,
+   "quelle": "hand",
+   "landmarke": "Sitzung 1528-01-16 vormittag"
   },
   {
    "page": 380,
@@ -2426,14 +2447,14 @@
   },
   {
    "page": 409,
-   "druck_von": 273,
-   "druck_bis": 279,
+   "druck_von": 274,
+   "druck_bis": 278,
    "quelle": "interpolation"
   },
   {
    "page": 410,
-   "druck_von": 274,
-   "druck_bis": 280,
+   "druck_von": 275,
+   "druck_bis": 279,
    "quelle": "interpolation"
   },
   {
@@ -2462,9 +2483,10 @@
   },
   {
    "page": 415,
-   "druck_von": 278,
-   "druck_bis": 282,
-   "quelle": "interpolation"
+   "druck_von": 280,
+   "druck_bis": 280,
+   "quelle": "hand",
+   "landmarke": "Sitzung 1528-01-17 vormittag"
   },
   {
    "page": 416,
@@ -2696,9 +2718,10 @@
   },
   {
    "page": 454,
-   "druck_von": 305,
-   "druck_bis": 309,
-   "quelle": "interpolation"
+   "druck_von": 307,
+   "druck_bis": 307,
+   "quelle": "hand",
+   "landmarke": "Sitzung 1528-01-18 vormittag"
   },
   {
    "page": 455,

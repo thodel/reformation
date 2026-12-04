@@ -1,13 +1,21 @@
 {
  "witness": "a_v_1447_schlussredaktion",
  "base": "druck_1528",
- "method": "build_print_anchors.py: Alignment + Thesen-Landmarken + Terminalanker, linear interpoliert über beschriebene Seiten",
- "anchors_kept": 348,
- "anchors_dropped": 0,
- "dropped": [],
+ "method": "build_print_anchors.py: Alignment + Thesen-Landmarken + Handangaben + Terminalanker, linear interpoliert über beschriebene Seiten",
+ "anchors_kept": 349,
+ "anchors_dropped": 1,
+ "dropped": [
+  {
+   "ms": 566,
+   "druck": 355,
+   "quelle": "hand",
+   "landmarke": "5. Schlussrede"
+  }
+ ],
  "by_source": {
-  "interpolation": 324,
+  "interpolation": 323,
   "alignment": 347,
+  "hand": 1,
   "terminal": 1
  },
  "pages": [
@@ -1915,9 +1923,10 @@
   },
   {
    "page": 354,
-   "druck_von": 219,
-   "druck_bis": 223,
-   "quelle": "interpolation"
+   "druck_von": 220,
+   "druck_bis": 220,
+   "quelle": "hand",
+   "landmarke": "4. Schlussrede"
   },
   {
    "page": 355,
