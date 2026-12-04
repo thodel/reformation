@@ -969,6 +969,9 @@
     .conc-item:hover { background: rgba(26,58,107,0.12); }
     .conc-item.partial { border-style: dashed; color: #8a5a00;
       border-color: rgba(138,90,0,0.4); background: rgba(138,90,0,0.06); }
+    .ub-hand { font-size: 0.82rem; margin: 0.2rem 0 0.5rem; display: flex; flex-wrap: wrap; gap: 0.3rem; align-items: center; }
+    .ub-hand-label { color: var(--ink-soft); margin-right: 0.2rem; }
+    .conc-item.unchecked { border-style: dashed; }
     .conc-item.missing { border-style: dotted; color: #999; background: transparent;
       text-decoration: line-through; }
     .vg-seg-bar { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center;
@@ -3097,6 +3100,7 @@ function lesehilfeAnchorLabel(quelle) {
   return {
     alignment: "über den Textvergleich verankert",
     landmark: "über eine Struktur-Landmarke verankert",
+    hand: "über eine Handangabe der Sichtung verankert",
     interpolation: "zwischen Ankern interpoliert",
     terminal: "vom Buchende her geschätzt",
   }[quelle] || quelle;
@@ -4746,6 +4750,11 @@ const SEGMENT_TABLE = "data/segments/druck_1528_segments.tsv";
 const DAYS_TABLE = "data/segments/druck_1528_days.tsv";
 const TOC_VARIANT = "druck-1528";
 let uebersichtRows = null;
+// Hand-collected starts of the Schlussreden and sessions per manuscript (the
+// Beobachtungen document), checked against the transcriptions where there is
+// one. Optional: without the file the overview stays as it was.
+const MANUAL_ANCHORS = "data/segments/manual_anchors.tsv";
+let uebersichtAnchors = [];
 let uebersichtDays = null;
 let uebersichtMode = "thesis";
 
@@ -4772,6 +4781,12 @@ async function initUebersicht() {
   } catch (e) {
     host.innerHTML = '<p class="vg-warn">Das Inhaltsverzeichnis konnte nicht geladen werden.</p>';
     return;
+  }
+  try {
+    const resp = await fetch(MANUAL_ANCHORS);
+    if (resp.ok) uebersichtAnchors = parseTsv(await resp.text());
+  } catch (e) {
+    uebersichtAnchors = [];
   }
   try {
     const resp = await fetch(DAYS_TABLE);
@@ -4837,6 +4852,28 @@ function markerLink(row) {
      onclick="event.preventDefault(); openTocSegment(${page});">S.&nbsp;${page}</a>`;
 }
 
+const HAND_PART = {beginn: "Beginn", vormittag: "vormittags", nachmittag: "nachmittags",
+  abschluss: "Abschluss", beleg: "Beleg", kolumnentitel: "Kolumnentitel", unsicher: "unsicher"};
+
+function handAnchorChip(a) {
+  const key = a.witness;
+  const name = escapeHtml(shortWitness(key));
+  const checked = /^Text:|Segmenttabelle/.test(a.pruefung || "");
+  const cls = "conc-item" + (checked ? "" : " unchecked");
+  const part = HAND_PART[a.teil] || a.teil || "";
+  const title = [a.beleg, a.pruefung, a.quelle].filter(Boolean).join(" · ");
+  const label = `${witnessSigil(key)}${name} S.&nbsp;${escapeHtml(a.page)}${part && a.teil !== "beginn" ? ` <small>${escapeHtml(part)}</small>` : ""}`;
+  const variantId = VARIANT_BY_KEY[key];
+  if (!variantId) return `<span class="${cls}" title="${escapeHtml(title)}">${label}</span>`;
+  const prefix = groupOfVariant(variantId) === "print" ? "drucke" : "disputation";
+  return `<a class="${cls}" href="#/${prefix}/${escapeHtml(variantId)}/${escapeHtml(a.page)}" title="${escapeHtml(title)}">${label}</a>`;
+}
+
+function handAnchorLine(label, anchors) {
+  if (!anchors.length) return "";
+  return `<div class="ub-hand"><span class="ub-hand-label">${label}:</span>${anchors.map(handAnchorChip).join("")}</div>`;
+}
+
 function renderUebersicht() {
   const host = document.getElementById("ub-body");
   if (!host || !uebersichtRows) return;
@@ -4891,6 +4928,8 @@ function renderUebersicht() {
       <summary>${label}
         <span class="ub-group-meta">${group.rows.length} Abschnitt${group.rows.length === 1 ? "" : "e"} · S.&nbsp;${escapeHtml(first)}–${escapeHtml(last)}</span>
       </summary>
+      ${group.key ? handAnchorLine("In den Handschriften (Handangaben)",
+          uebersichtAnchors.filter((a) => a.art === "these" && a.these === String(group.key))) : ""}
       <div class="ub-group-body">${group.rows.map(uebersichtItem).join("")}</div>
     </details>`;
   }).join("");
@@ -4925,6 +4964,8 @@ function renderUebersichtByDay(rows, query) {
         <span class="ub-group-meta">${hits.length} Abschnitt${hits.length === 1 ? "" : "e"} · S.&nbsp;${first}–${last}</span>
       </summary>
       <div class="ub-day-quote">«${escapeHtml(day.printed)}» (${markerLink(day)})${day.note ? ` – ${escapeHtml(day.note)}` : ""}</div>
+      ${handAnchorLine("Sitzungsbeginn in den Handschriften (Handangaben)",
+          uebersichtAnchors.filter((a) => a.art === "sitzung" && a.datum === day.date))}
       <div class="ub-group-body">${hits.map((r) => uebersichtItem(r, first, last)).join("")}</div>
     </details>`;
   }

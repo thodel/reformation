@@ -1,10 +1,41 @@
 {
  "witness": "a_v_1446_ruemlang",
  "base": "druck_1528",
- "method": "build_print_anchors.py: Alignment + Thesen-Landmarken + Terminalanker, linear interpoliert über beschriebene Seiten",
+ "method": "build_print_anchors.py: Alignment + Thesen-Landmarken + Handangaben + Terminalanker, linear interpoliert über beschriebene Seiten",
  "anchors_kept": 192,
- "anchors_dropped": 0,
- "dropped": [],
+ "anchors_dropped": 5,
+ "dropped": [
+  {
+   "ms": 12,
+   "druck": 20,
+   "quelle": "hand",
+   "landmarke": "1. Schlussrede"
+  },
+  {
+   "ms": 248,
+   "druck": 220,
+   "quelle": "hand",
+   "landmarke": "4. Schlussrede"
+  },
+  {
+   "ms": 255,
+   "druck": 226,
+   "quelle": "hand",
+   "landmarke": "Sitzung 1528-01-15 vormittag"
+  },
+  {
+   "ms": 291,
+   "druck": 254,
+   "quelle": "hand",
+   "landmarke": "Sitzung 1528-01-16 vormittag"
+  },
+  {
+   "ms": 403,
+   "druck": 355,
+   "quelle": "hand",
+   "landmarke": "5. Schlussrede"
+  }
+ ],
  "by_source": {
   "interpolation": 355,
   "alignment": 191,
