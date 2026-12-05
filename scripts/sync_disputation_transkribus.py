@@ -16,7 +16,7 @@ import sys
 import xml.etree.ElementTree as ET
 from dataclasses import dataclass
 from pathlib import Path
-from typing import Any
+from typing import Any, Callable
 
 try:
     import requests
@@ -93,6 +93,14 @@ def parse_args() -> argparse.Namespace:
         "--allow-content-loss",
         action="store_true",
         help="Permit a refreshed transcript to replace existing text with empty text (default: keep the old text and warn)",
+    )
+    parser.add_argument(
+        "--release-corrections",
+        action="store_true",
+        help=(
+            "Let Transkribus replace pages corrected on tei even before the correction is "
+            "back in Transkribus (default: keep them; see #101)"
+        ),
     )
     parser.add_argument(
         "--max-page-loss",
@@ -418,6 +426,45 @@ def transcript_changed(recorded: Any, fingerprint: dict[str, Any], pagexml_targe
     return recorded.get("ts_id") != fingerprint.get("ts_id")
 
 
+CORRECTION_PREFIX = "korrektur:"
+
+
+def is_tei_correction(recorded: Any) -> bool:
+    """A page whose text came from the correction page on tei (import_corrections.py)."""
+    return isinstance(recorded, dict) and str(recorded.get("source") or "").startswith(CORRECTION_PREFIX)
+
+
+def _texts(pagexml_text: str) -> list[str]:
+    return [line["text"] for line in parse_pagexml(pagexml_text)[2] if line.get("text")]
+
+
+def correction_decision(
+    recorded: dict[str, Any],
+    fingerprint: dict[str, Any],
+    local_xml: str,
+    fetch_remote: Callable[[], str],
+) -> tuple[str, str, str | None]:
+    """Whether Transkribus may replace a page that was corrected on tei (#101).
+
+    The correction was made on the transcript ``recorded["ts_id"]``, and
+    Transkribus does not have it until agentic_historian posts it back. So:
+
+    * Transkribus still serves that transcript → **keep** the correction;
+    * it serves another one with the same text → the correction came back
+      (or someone typed the same) → **accept** it, which ends the protection;
+    * another one with different text → someone changed the page in
+      Transkribus meanwhile → **keep**, and report the conflict for a person.
+
+    Returns (``"keep"`` or ``"accept"``, reason, the remote PAGE XML if fetched).
+    """
+    if recorded.get("ts_id") is not None and recorded.get("ts_id") == fingerprint.get("ts_id"):
+        return "keep", "not yet back in Transkribus", None
+    remote = fetch_remote()
+    if _texts(remote) == _texts(local_xml):
+        return "accept", "back in Transkribus", remote
+    return "keep", "CONFLICT: Transkribus has a newer, different version", remote
+
+
 def transcription_body(markdown: str) -> str:
     """Strip the '# Seite N' heading so we can compare actual transcribed text."""
     lines = markdown.splitlines()
@@ -479,6 +526,7 @@ def sync_variant(
     refresh: bool = False,
     allow_content_loss: bool = False,
     max_page_loss: float = 0.05,
+    release_corrections: bool = False,
 ) -> dict[str, int]:
     variant_dir = output_root / VARIANT_DIR_MAP[variant.variant_id]
     images_dir = variant_dir / "images"
@@ -515,7 +563,7 @@ def sync_variant(
     state = load_sync_state(variant_dir)
     recorded_pages: dict[str, Any] = state.get("pages", {})
     new_state_pages: dict[str, Any] = {}
-    stats = {"fetched": 0, "unchanged": 0, "skipped": 0, "protected": 0}
+    stats = {"fetched": 0, "unchanged": 0, "skipped": 0, "protected": 0, "corrections_kept": 0}
 
     viewer_pages: list[dict[str, Any]] = []
 
@@ -550,14 +598,30 @@ def sync_variant(
                 or (refresh and transcript_changed(recorded, fingerprint, pagexml_target))
             )
 
-            if needs_fetch:
-                pagexml_response = get_with_auth(session, auth, pagexml_url, timeout=60)
-                write_text(pagexml_target, pagexml_response.text)
-                stats["fetched"] += 1
-            else:
-                stats["unchanged"] += 1
+            decision = None
+            if needs_fetch and is_tei_correction(recorded) and pagexml_target.exists() \
+                    and not release_corrections:
+                decision, reason, remote = correction_decision(
+                    recorded, fingerprint, pagexml_target.read_text(encoding="utf-8"),
+                    lambda: get_with_auth(session, auth, pagexml_url, timeout=60).text)
+                tag = "[WARN]" if reason.startswith("CONFLICT") else "[INFO]"
+                print(f"{tag} {variant.variant_id} page {page_nr}: corrected on tei "
+                      f"({recorded.get('source')}), {reason}")
 
-            new_state_pages[str(page_nr)] = fingerprint
+            if decision == "keep":
+                new_state_pages[str(page_nr)] = recorded
+                stats["corrections_kept"] += 1
+            else:
+                if decision == "accept":
+                    write_text(pagexml_target, remote)
+                    stats["fetched"] += 1
+                elif needs_fetch:
+                    pagexml_response = get_with_auth(session, auth, pagexml_url, timeout=60)
+                    write_text(pagexml_target, pagexml_response.text)
+                    stats["fetched"] += 1
+                else:
+                    stats["unchanged"] += 1
+                new_state_pages[str(page_nr)] = fingerprint
 
         pagexml_text = pagexml_target.read_text(encoding="utf-8")
 
@@ -681,7 +745,7 @@ def main() -> int:
     if args.refresh:
         print("[INFO] Refresh mode: pages whose Transkribus transcript changed will be re-downloaded.")
 
-    totals = {"fetched": 0, "unchanged": 0, "skipped": 0, "protected": 0}
+    totals = {"fetched": 0, "unchanged": 0, "skipped": 0, "protected": 0, "corrections_kept": 0}
     for variant in variants:
         print(
             f"[INFO] Sync {variant.variant_id}: collection={variant.collection_id}, document={variant.document_id}"
@@ -696,17 +760,20 @@ def main() -> int:
             refresh=args.refresh,
             allow_content_loss=args.allow_content_loss,
             max_page_loss=args.max_page_loss,
+            release_corrections=args.release_corrections,
         )
         print(
             f"[INFO]   {variant.variant_id}: {stats['fetched']} updated, {stats['unchanged']} unchanged, "
-            f"{stats['protected']} protected, {stats['skipped']} skipped"
+            f"{stats['protected']} protected, {stats['skipped']} skipped, "
+            f"{stats['corrections_kept']} corrected on tei kept"
         )
         for key in totals:
             totals[key] += stats[key]
 
     print(
         f"[INFO] Disputation sync completed: {totals['fetched']} pages updated, "
-        f"{totals['unchanged']} unchanged, {totals['protected']} protected, {totals['skipped']} skipped"
+        f"{totals['unchanged']} unchanged, {totals['protected']} protected, {totals['skipped']} skipped, "
+        f"{totals['corrections_kept']} corrected on tei kept"
     )
     return 0
 
