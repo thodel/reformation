@@ -1,7 +1,8 @@
 # Seite 1
 
-tehurdte Sope
-3 bauton ob Sorus
-Saadarnig ood an vns horn
-he ppinhid
-ctsdin doeeoloson aotl adorrod
+Kanton Bern
+Canton de Bern
+Staatsarchiv des Kantons Bern
+A V 1447
+Unnütze Papiere (UP), Band 76 Akten der Berner Disputation, 1528
+https://www.query.sta.be.ch/detail.aspx?ID=237705
