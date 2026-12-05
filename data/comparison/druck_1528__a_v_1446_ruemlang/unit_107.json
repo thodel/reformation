@@ -2,21 +2,21 @@
   "unit": 107,
   "pages": {
     "druck_1528": [
-      239
+      230
     ],
     "a_v_1446_ruemlang": [
-      273
+      260
     ]
   },
-  "alignment_score": 0.2323,
+  "alignment_score": 0.2085,
   "coarse": {
     "paragraphs": {
-      "a": 2,
+      "a": 1,
       "b": 1
     },
     "counts": {
       "equal": 0,
-      "replace": 2,
+      "replace": 1,
       "delete": 0,
       "insert": 0
     },
@@ -24,104 +24,94 @@
   },
   "sentences": {
     "units": 10,
-    "matched": 3,
-    "only_a": 0,
-    "only_b": 7,
-    "similarity": 0.4034,
+    "matched": 6,
+    "only_a": 3,
+    "only_b": 1,
+    "similarity": 0.4545,
     "pairs": [
       {
         "op": "match",
-        "a": "Schlußred. CXII\n\nmentlich Brot/vnd das an den oꝛten/da ſy das Nacht=\nmal beſchryben: dann diß nützit anders iſt/weder bewä\nren/ein yedes durch ſich ſelbs (idem per ſeipſum probare) Vnſer\nſpan iſt/ob die woꝛt/Das iſt min lychnam/müſſend wä=\nſenlich vnnd ſubſtantzlich verſtanden werden.",
-        "b": "da si das nachtmal beschriben dann diß\nnützit anders ist , weder bewären ein ieders\ndurch sich selbs/ vnser span ist, ob die\nwort/",
-        "similarity": 0.4167
+        "a": "Die vierdt\nſtaand/das die Juden ein ſchüchen hand gehept ab dem/ das ſy ſoltend vff jnn vertruwen/ſo ſy allein ſin menſch=\nheyt harfür züchend:",
+        "b": "und sprachend ist nicht das Jesus, der sun\njosephs, deß vater und muͦter wir erkennend/ In welchem worten wir verstand, das die juden\nein schnüchen hand gehept ab dem, das\nsollend vff in vertrüwen, so si allein\nsin menschheit herfür züchend.",
+        "similarity": 0.4118
       },
       {
         "op": "match",
-        "a": "Vnnd ſo\nvnſer widerparth by den ſelbe woꝛtē (als ich wol denck)\nnit beſtaan mag/ſo ſüchet ſy ein woꝛt der verheyſſung/",
-        "b": "das ist min lichnam/ müsend\nwesenlich vnd substanzlich verstanden werden\nvnd so unser widerpart,/bi den sälben worte\n(als ich wol denck) nitt bestan mag so\nsuchet si/",
-        "similarity": 0.4
+        "a": "dann man ſicht daran/das ſy jnn\nnit erkannten ein Gott ſin. Vff welchem volget/das\nouch die Juden verſtanden habend/das/weder wir/das\nChriſtus mit dem wort/Brot/hat wellen glouben oder\nvertruwenn/meinen.",
+        "b": "Dann\nman sicht daran/ Das si inn nitt erkantten\nein gott sin, vß welichem volget das ouch\ndie juden verstanden haben/",
+        "similarity": 0.4912
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "daß weder wir das\nChristus mitt den worten brot. Hatt wellen\nglouben oder vertruwen meinen, und darum\nsprachend si alsß hernach volget.",
+        "similarity": 0.0
       },
       {
         "op": "match",
-        "a": "da aber kein verheyſſung iſt/des Sacraments/von dem\nder ſpan iſt. Vnnd ſo ſy das ſelb oꝛt bewären ſöllend/ein\nverheyſſung ſin/ſo wellend ſy es bewären mit den woꝛ=\ntenn/denen ſy diſe zehil",
-        "b": "ein wort der verheißung do aber\nkein verheissung ist/ deß sacraments davon der\nspan ist/ und so si dasselb einz bewären\nsöllend ein verheisung sin/",
-        "similarity": 0.3934
+        "a": "Vnnd darumb ſprachend ſy/als\nhernach volget: Wie redt dann der/das er vom him=\nmel herab komen ſye: Antwurt jnen Jeſus/vnd ſprach\nzů jnen:",
+        "b": "Wie rett dann\nder/ das er von himel herab kommen sie/ antwurt inen jesus/ vnd sprach zuͦ inen/ zangend nitt mitteinandern , aß mag\nnieman zuͦ mir komen.",
+        "similarity": 0.4528
       },
       {
-        "op": "only_b",
-        "a": null,
-        "b": "so wollend es\nbewären mitt den worten/ Denen si dise\nzuͦ hilff genommen hatt/ und ist glych ein\nred/ als so man sprechen/",
+        "op": "match",
+        "a": "Zanckend nit mit einanderen/Es mag niemād\nzů mir kommen/es hab jnn dann der Vatter/der mich\ngeſendt hat/zogen/Jn welchen worten wir aber merckēd\ndas Chriſtus mit dem wort der Spyß oder Brots/al=\nlein das vertruwē verſtat/So er hie des worts/Brot/",
+        "b": "So hab in\ndann der vatter, der mich gesendet hatt, zogen\nin welchen worten wir aber merkend, das\nchristus, mitt dem wort der spiys oder brot, allein\ndas privilegon verstan, so er hie daß wort/",
+        "similarity": 0.4878
+      },
+      {
+        "op": "match",
+        "a": "gar nüt gedenckt/vnnd gedenckt aber des vertruwens\nvff ſich/in einer erlüterden red: dann zů jm kommen/iſt\nnüzit anders/weder vff jnn hingelaſſen ſin vnd vertru\nwen/als aber gemerckt wirt das/in nachgendem ſinem\nwort/da er ſpricht:",
+        "b": "den\ngot mitt gedenckt und gedenke aber den\nverrtruͦwen vff sich/ in einer erlüternden red/ dann zuͦ im kommen, ist nützid anders weder\nvff in hingelaßen sin/",
+        "similarity": 0.4638
+      },
+      {
+        "op": "match",
+        "a": "Vnnd ich wil jnn bym läben behal=\nten (den der zů jm kommen ſye) zur leſten zyt. Es ſtadt\ngeſchriben (ſpricht er) in den Prophetenn:",
+        "b": "vnd vertruwen/ alß\naber gemerkt wirt/ in nachgendem sinem\nwort da er spricht, vnd ich wil in\nbim läben behalten (den der zuͦ im kommen\nsige, zur letzten zit, es stat\ngeschriben in den propheten/ si werden",
+        "similarity": 0.4194
+      },
+      {
+        "op": "only_a",
+        "a": "Sy werdend\nall von Gott gelert ſin/Ein yeder nů der es vom vatter\ngehört vnd gelernet hat/der kom zů mir/das iſt ein ye=\nder/dem mich der vatter zuerſton hat geben/der ver=\ntruwt vff mich.",
+        "b": null,
         "similarity": 0.0
       },
       {
-        "op": "only_b",
-        "a": null,
-        "b": "warum lütet man\nvnd man antwurt, des man zuͦ predigt gang,\nvnd so man spricht/ warum gat man zuͦ\npredigt/",
+        "op": "only_a",
+        "a": "Nit ſpricht er/das den vatter yemands\ngeſehen habe/vßgenomen den/der von Gott iſt/der hat\nden vatter geſehen.",
+        "b": null,
         "similarity": 0.0
       },
       {
-        "op": "only_b",
-        "a": null,
-        "b": "spricht man widerumb das man gelütet\nhat/ vnd hebt man der frag wiederum\nan vnd spricht warumb hatt und gelütert.",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "so volgt imerdar die vordrig antwort vnd\nnimpt kein end/ also ouch hie/ so man\nvon den worten Christi wegen im nachtmal\ngerett/",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "harin zücht wort der verheisung\nSo zücht man wort herin/ die man\ndannethin bestäten wil mitt denen darumb\nder span ist/",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "demnach so hatt unser lieber\nbruͦder vff hüt also gerett/ das das\nwar brot, das vom himel herab kommen\ndas sie das/",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "das läben der welt gebe\ndas söliche wort sampt andern/ christentlich\nund recht vßgelegt siend/ so doch wir",
+        "op": "only_a",
+        "a": "Das nun mencklich mercken mög/ das der vordrig verſtand der worten Chriſti/eelich ſye/ ſo erlernen wir das/an den nachkomenden hällen wortē\nſin/da er ſpricht: Warlich/warlich ſag ich üch/welicher\nin mich",
+        "b": null,
         "similarity": 0.0
       }
     ]
   },
   "fine": {
-    "similarity": 0.3021,
+    "similarity": 0.4497,
     "words": {
-      "a": 107,
-      "b": 224
+      "a": 295,
+      "b": 212
     },
     "segments": [
       {
         "op": "replace",
-        "a": "Schlußred CXII mentlich Brot vnd",
-        "b": "da si"
+        "a": "Die vierdt ſtaand",
+        "b": "und sprachend ist nicht das Jesus der sun josephs deß vater und mu ter wir erkennend In welchem worten wir verstand"
       },
       {
         "op": "equal",
-        "a": "das",
-        "b": "das"
+        "a": "das die",
+        "b": "das die"
       },
       {
         "op": "replace",
-        "a": "an den oꝛten da ſy das Nacht mal beſchryben",
-        "b": "nachtmal beschriben"
-      },
-      {
-        "op": "equal",
-        "a": "dann diß nützit anders iſt weder",
-        "b": "dann diß nützit anders ist weder"
-      },
-      {
-        "op": "replace",
-        "a": "bewä ren",
-        "b": "bewären"
+        "a": "Juden",
+        "b": "juden"
       },
       {
         "op": "equal",
@@ -130,83 +120,33 @@
       },
       {
         "op": "replace",
-        "a": "yedes",
-        "b": "ieders"
+        "a": "ſchüchen",
+        "b": "schnüchen"
       },
       {
         "op": "equal",
-        "a": "durch ſich ſelbs",
-        "b": "durch sich selbs"
+        "a": "hand gehept ab dem das",
+        "b": "hand gehept ab dem das"
       },
       {
         "op": "replace",
-        "a": "idem per ſeipſum probare Vnſer",
-        "b": "vnser"
+        "a": "ſy ſoltend",
+        "b": "sollend"
       },
       {
         "op": "equal",
-        "a": "ſpan iſt ob die",
-        "b": "span ist ob die"
+        "a": "vff",
+        "b": "vff"
       },
       {
         "op": "replace",
-        "a": "woꝛt",
-        "b": "wort"
+        "a": "jnn",
+        "b": "in"
       },
       {
         "op": "equal",
-        "a": "Das iſt min",
-        "b": "das ist min"
-      },
-      {
-        "op": "replace",
-        "a": "lychnam müſſend wä ſenlich vnnd ſubſtantzlich",
-        "b": "lichnam müsend wesenlich vnd substanzlich"
-      },
-      {
-        "op": "equal",
-        "a": "verſtanden werden",
-        "b": "verstanden werden"
-      },
-      {
-        "op": "replace",
-        "a": "Vnnd",
-        "b": "vnd"
-      },
-      {
-        "op": "equal",
-        "a": "ſo vnſer",
-        "b": "so unser"
-      },
-      {
-        "op": "replace",
-        "a": "widerparth by",
-        "b": "widerpart bi"
-      },
-      {
-        "op": "equal",
-        "a": "den",
-        "b": "den"
-      },
-      {
-        "op": "replace",
-        "a": "ſelbe woꝛtē",
-        "b": "sälben worte"
-      },
-      {
-        "op": "equal",
-        "a": "als ich wol denck",
-        "b": "als ich wol denck"
-      },
-      {
-        "op": "replace",
-        "a": "nit beſtaan",
-        "b": "nitt bestan"
-      },
-      {
-        "op": "equal",
-        "a": "mag ſo ſüchet",
-        "b": "mag so suchet"
+        "a": "vertruwen ſo",
+        "b": "vertrüwen so"
       },
       {
         "op": "replace",
@@ -215,98 +155,238 @@
       },
       {
         "op": "equal",
-        "a": "ein",
-        "b": "ein"
+        "a": "allein ſin",
+        "b": "allein sin"
       },
       {
         "op": "replace",
-        "a": "woꝛt",
-        "b": "wort"
+        "a": "menſch heyt harfür",
+        "b": "menschheit herfür"
       },
       {
         "op": "equal",
-        "a": "der",
-        "b": "der"
+        "a": "züchend dann man ſicht daran das",
+        "b": "züchend Dann man sicht daran Das"
       },
       {
         "op": "replace",
-        "a": "verheyſſung da",
-        "b": "verheißung do"
+        "a": "ſy",
+        "b": "si"
       },
       {
         "op": "equal",
-        "a": "aber kein",
-        "b": "aber kein"
+        "a": "jnn",
+        "b": "inn"
       },
       {
         "op": "replace",
-        "a": "verheyſſung",
-        "b": "verheissung"
+        "a": "nit erkannten",
+        "b": "nitt erkantten"
       },
       {
         "op": "equal",
-        "a": "iſt",
-        "b": "ist"
+        "a": "ein Gott ſin",
+        "b": "ein gott sin"
       },
       {
         "op": "replace",
-        "a": "des",
-        "b": "deß"
+        "a": "Vff welchem",
+        "b": "vß welichem"
       },
       {
         "op": "equal",
-        "a": "Sacraments",
-        "b": "sacraments"
+        "a": "volget das ouch die",
+        "b": "volget das ouch die"
       },
       {
         "op": "replace",
-        "a": "von dem",
-        "b": "davon"
+        "a": "Juden",
+        "b": "juden"
       },
       {
         "op": "equal",
-        "a": "der ſpan iſt",
-        "b": "der span ist"
+        "a": "verſtanden",
+        "b": "verstanden"
       },
       {
         "op": "replace",
-        "a": "Vnnd",
-        "b": "und"
+        "a": "habend das",
+        "b": "haben daß"
       },
       {
         "op": "equal",
-        "a": "ſo",
-        "b": "so"
+        "a": "weder wir das Chriſtus",
+        "b": "weder wir das Christus"
       },
       {
         "op": "replace",
-        "a": "ſy das ſelb oꝛt",
-        "b": "si dasselb einz"
+        "a": "mit dem wort",
+        "b": "mitt den worten"
       },
       {
         "op": "equal",
-        "a": "bewären ſöllend ein",
-        "b": "bewären söllend ein"
+        "a": "Brot",
+        "b": "brot"
       },
       {
         "op": "replace",
-        "a": "verheyſſung",
-        "b": "verheisung"
+        "a": "hat",
+        "b": "Hatt"
       },
       {
         "op": "equal",
-        "a": "ſin ſo",
-        "b": "sin so"
+        "a": "wellen glouben oder",
+        "b": "wellen glouben oder"
       },
       {
         "op": "replace",
-        "a": "wellend ſy",
-        "b": "wollend"
+        "a": "vertruwenn",
+        "b": "vertruwen"
       },
       {
         "op": "equal",
-        "a": "es bewären",
-        "b": "es bewären"
+        "a": "meinen",
+        "b": "meinen"
+      },
+      {
+        "op": "replace",
+        "a": "Vnnd darumb",
+        "b": "und darum"
+      },
+      {
+        "op": "equal",
+        "a": "ſprachend",
+        "b": "sprachend"
+      },
+      {
+        "op": "replace",
+        "a": "ſy als",
+        "b": "si alsß"
+      },
+      {
+        "op": "equal",
+        "a": "hernach volget Wie",
+        "b": "hernach volget Wie"
+      },
+      {
+        "op": "replace",
+        "a": "redt",
+        "b": "rett"
+      },
+      {
+        "op": "equal",
+        "a": "dann der das er",
+        "b": "dann der das er"
+      },
+      {
+        "op": "replace",
+        "a": "vom him mel",
+        "b": "von himel"
+      },
+      {
+        "op": "equal",
+        "a": "herab",
+        "b": "herab"
+      },
+      {
+        "op": "replace",
+        "a": "komen ſye",
+        "b": "kommen sie"
+      },
+      {
+        "op": "equal",
+        "a": "Antwurt jnen",
+        "b": "antwurt inen"
+      },
+      {
+        "op": "replace",
+        "a": "Jeſus",
+        "b": "jesus"
+      },
+      {
+        "op": "equal",
+        "a": "vnd ſprach zů jnen",
+        "b": "vnd sprach zu inen"
+      },
+      {
+        "op": "replace",
+        "a": "Zanckend nit mit einanderen Es",
+        "b": "zangend nitt mitteinandern aß"
+      },
+      {
+        "op": "equal",
+        "a": "mag",
+        "b": "mag"
+      },
+      {
+        "op": "replace",
+        "a": "niemād",
+        "b": "nieman"
+      },
+      {
+        "op": "equal",
+        "a": "zů mir",
+        "b": "zu mir"
+      },
+      {
+        "op": "replace",
+        "a": "kommen es",
+        "b": "komen So"
+      },
+      {
+        "op": "equal",
+        "a": "hab",
+        "b": "hab"
+      },
+      {
+        "op": "replace",
+        "a": "jnn",
+        "b": "in"
+      },
+      {
+        "op": "equal",
+        "a": "dann der",
+        "b": "dann der"
+      },
+      {
+        "op": "replace",
+        "a": "Vatter",
+        "b": "vatter"
+      },
+      {
+        "op": "equal",
+        "a": "der mich",
+        "b": "der mich"
+      },
+      {
+        "op": "replace",
+        "a": "geſendt hat",
+        "b": "gesendet hatt"
+      },
+      {
+        "op": "equal",
+        "a": "zogen",
+        "b": "zogen"
+      },
+      {
+        "op": "replace",
+        "a": "Jn",
+        "b": "in"
+      },
+      {
+        "op": "equal",
+        "a": "welchen worten wir aber",
+        "b": "welchen worten wir aber"
+      },
+      {
+        "op": "replace",
+        "a": "merckēd",
+        "b": "merkend"
+      },
+      {
+        "op": "equal",
+        "a": "das Chriſtus",
+        "b": "das christus"
       },
       {
         "op": "replace",
@@ -315,36 +395,206 @@
       },
       {
         "op": "equal",
-        "a": "den",
-        "b": "den"
+        "a": "dem wort der",
+        "b": "dem wort der"
       },
       {
         "op": "replace",
-        "a": "woꝛ tenn",
-        "b": "worten"
+        "a": "Spyß",
+        "b": "spiys"
       },
       {
         "op": "equal",
-        "a": "denen",
-        "b": "Denen"
+        "a": "oder",
+        "b": "oder"
       },
       {
         "op": "replace",
-        "a": "ſy",
-        "b": "si"
+        "a": "Brots al lein",
+        "b": "brot allein"
       },
       {
         "op": "equal",
-        "a": "diſe",
-        "b": "dise"
+        "a": "das",
+        "b": "das"
       },
       {
         "op": "replace",
-        "a": "zehil",
-        "b": "zu hilff genommen hatt und ist glych ein red als so man sprechen warum lütet man vnd man antwurt des man zu predigt gang vnd so man spricht warum gat man zu predigt spricht man widerumb das man gelütet hat vnd hebt man der frag wiederum an vnd spricht warumb hatt und gelütert so volgt imerdar die vordrig antwort vnd nimpt kein end also ouch hie so man von den worten Christi wegen im nachtmal gerett harin zücht wort der verheisung So zücht man wort herin die man dannethin bestäten wil mitt denen darumb der span ist demnach so hatt unser lieber bru der vff hüt also gerett das das war brot das vom himel herab kommen das sie das das läben der welt gebe das söliche wort sampt andern christentlich und recht vßgelegt siend so doch wir"
+        "a": "vertruwē verſtat",
+        "b": "privilegon verstan"
+      },
+      {
+        "op": "equal",
+        "a": "So er hie",
+        "b": "so er hie"
+      },
+      {
+        "op": "replace",
+        "a": "des worts Brot gar nüt",
+        "b": "daß wort den got mitt"
+      },
+      {
+        "op": "equal",
+        "a": "gedenckt",
+        "b": "gedenckt"
+      },
+      {
+        "op": "replace",
+        "a": "vnnd gedenckt",
+        "b": "und gedenke"
+      },
+      {
+        "op": "equal",
+        "a": "aber",
+        "b": "aber"
+      },
+      {
+        "op": "replace",
+        "a": "des vertruwens",
+        "b": "den verrtru wen"
+      },
+      {
+        "op": "equal",
+        "a": "vff ſich in einer",
+        "b": "vff sich in einer"
+      },
+      {
+        "op": "replace",
+        "a": "erlüterden",
+        "b": "erlüternden"
+      },
+      {
+        "op": "equal",
+        "a": "red dann zů jm kommen iſt",
+        "b": "red dann zu im kommen ist"
+      },
+      {
+        "op": "replace",
+        "a": "nüzit",
+        "b": "nützid"
+      },
+      {
+        "op": "equal",
+        "a": "anders weder vff",
+        "b": "anders weder vff"
+      },
+      {
+        "op": "replace",
+        "a": "jnn hingelaſſen",
+        "b": "in hingelaßen"
+      },
+      {
+        "op": "equal",
+        "a": "ſin vnd",
+        "b": "sin vnd"
+      },
+      {
+        "op": "replace",
+        "a": "vertru wen als",
+        "b": "vertruwen alß"
+      },
+      {
+        "op": "equal",
+        "a": "aber",
+        "b": "aber"
+      },
+      {
+        "op": "replace",
+        "a": "gemerckt",
+        "b": "gemerkt"
+      },
+      {
+        "op": "equal",
+        "a": "wirt",
+        "b": "wirt"
+      },
+      {
+        "op": "delete",
+        "a": "das",
+        "b": ""
+      },
+      {
+        "op": "equal",
+        "a": "in nachgendem ſinem wort da er ſpricht",
+        "b": "in nachgendem sinem wort da er spricht"
+      },
+      {
+        "op": "replace",
+        "a": "Vnnd",
+        "b": "vnd"
+      },
+      {
+        "op": "equal",
+        "a": "ich wil",
+        "b": "ich wil"
+      },
+      {
+        "op": "replace",
+        "a": "jnn bym",
+        "b": "in bim"
+      },
+      {
+        "op": "equal",
+        "a": "läben",
+        "b": "läben"
+      },
+      {
+        "op": "replace",
+        "a": "behal ten",
+        "b": "behalten"
+      },
+      {
+        "op": "equal",
+        "a": "den der zů jm kommen",
+        "b": "den der zu im kommen"
+      },
+      {
+        "op": "replace",
+        "a": "ſye",
+        "b": "sige"
+      },
+      {
+        "op": "equal",
+        "a": "zur",
+        "b": "zur"
+      },
+      {
+        "op": "replace",
+        "a": "leſten zyt",
+        "b": "letzten zit"
+      },
+      {
+        "op": "equal",
+        "a": "Es",
+        "b": "es"
+      },
+      {
+        "op": "replace",
+        "a": "ſtadt",
+        "b": "stat"
+      },
+      {
+        "op": "equal",
+        "a": "geſchriben",
+        "b": "geschriben"
+      },
+      {
+        "op": "delete",
+        "a": "ſpricht er",
+        "b": ""
+      },
+      {
+        "op": "equal",
+        "a": "in den",
+        "b": "in den"
+      },
+      {
+        "op": "replace",
+        "a": "Prophetenn Sy werdend all von Gott gelert ſin Ein yeder nů der es vom vatter gehört vnd gelernet hat der kom zů mir das iſt ein ye der dem mich der vatter zuerſton hat geben der ver truwt vff mich Nit ſpricht er das den vatter yemands geſehen habe vßgenomen den der von Gott iſt der hat den vatter geſehen Das nun mencklich mercken mög das der vordrig verſtand der worten Chriſti eelich ſye ſo erlernen wir das an den nachkomenden hällen wortē ſin da er ſpricht Warlich warlich ſag ich üch welicher in mich",
+        "b": "propheten si werden"
       }
     ],
-    "ops": 25,
+    "ops": 50,
     "truncated": false
   }
 }

@@ -2,282 +2,366 @@
   "unit": 78,
   "pages": {
     "druck_1528": [
-      206
+      197
     ],
     "a_v_1443_hertwig": [
-      308
+      298
     ]
   },
-  "alignment_score": 0.1271,
+  "alignment_score": 0.1042,
   "coarse": {
     "paragraphs": {
-      "a": 7,
+      "a": 2,
       "b": 1
     },
     "counts": {
       "equal": 0,
-      "replace": 7,
+      "replace": 2,
       "delete": 0,
       "insert": 0
     },
     "similarity": 0.0
   },
   "sentences": {
-    "units": 11,
-    "matched": 0,
-    "only_a": 5,
-    "only_b": 6,
-    "similarity": 0.0,
+    "units": 20,
+    "matched": 4,
+    "only_a": 9,
+    "only_b": 7,
+    "similarity": 0.4184,
     "pairs": [
       {
         "op": "only_a",
-        "a": "Die dritte\nMartinus Bucerus\n\nHieuor am\npꝛ.vii.94.blat. Vff die erst / ist die antwurt geben in der erklaͤr=\nung herrn Berchtolden/die ander bringt dz nit/",
+        "a": "**Schlußred.**\n\nlicher / ouch die verſtand gubernierer ſchuldig ſȳn zůhoͤ=\nren / ſo doch geſchriben ſtat zun Hebreern am. xiij. Sůnd\ngehorſam üweren fürgeſetzten /",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "13\ninstag vor Auchen / vor Imbes\nBychtvatter, Er Alepuins / „ Amenf\nIn dem namen Fesuͤ / Ersamen / Cewuͤrdig\nwysen / vnn ir all versamot fromen\ncristen /",
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "estern hatt Ich fürgehaleten / ttlich\nsrug / zubewaren / das die Cristen moͤntschen / sthuͤlldig waͤlen / zuhoren die gebott der heiligen\ngemeinen Cristanlichen kelchen /",
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "naͤmlich line\nim p / der uch hoͤrtt der hortt mic\nward mir verantwürtt / mitt einer Iuhiochenden\nred /",
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "Alls waͤre das / allein den predigern gesagt\nCiesellig usßlegung / nam ich nitt an / wen mich\nbeduckt / soͤlle nan die prediger hören /",
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "so solbe\nman nach alls billich / vnnd billicher ouch die\nvorstancdn guͦbermerer schulbig sin zuͦhoren / so doch geschriben statt /",
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "zc. Zum andren / ward\nmir antwurt geben / vff den ſpruch Matthei am xxiij. Vff dem ſtůl Moyſi / zc. Das daſſelbig ſolt verſtanden\nwerden /",
+        "b": "Artien an 2o / d hebros, ir Sind gehorsam uwern\nFurgesatzten ei / zum anndern / ward mir\nantwurt geben uff den Spruch der geschauben\nstatt Matther /22\nff dem Stul Noyse\nsas dassellig solt verstand werden /",
+        "similarity": 0.4211
+      },
+      {
+        "op": "match",
+        "a": "vonn der beſchwårnus des alten geſatzes / meyn\nich / er ſolle ouch billich verſtanden werden / von dem das\nvß der geſchrifft des alten oder nüwen Teſtaments ge=\nnomen iſt /",
+        "b": "von der\nhodiiss / des altten gesatzes / mein Ich / Er sölle uheschar\nouch billich verstand werden / von dem / das ussßß\nder schrifft, des altten oder nuwen Lestaments\ngenomen ist /",
+        "similarity": 0.5614
+      },
+      {
+        "op": "only_a",
+        "a": "ob es ſchon allein ein ſinn hat / vnd nüt die glich\nen wort / ſo doch der Herr das geſagt hatt zů ſynen jůn=\ngern /",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "Ob es schon / albein ein Sin\nhatt / vnndd\nhatt\nder Herr / Sagt / zu sinen fuͤngern / Si Soͤltten ge\nes haltten vnnd thuͤn , Ward mir ouch gemacht /",
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "ſy ſölten es halten vnnd thůn / ward mir ouch ge=\nmacht ein Silogiſmus / wie das ein yegklicher / der da wi\nder den ſpruch Pauli zů Thimo.",
+        "b": "Ein Sillogisius / wie das ein Jettlicher / der\nda wider den Spruch Pauli / od er hie\nmithen Ito / verbuͤtte / Spysen /",
+        "similarity": 0.3913
+      },
+      {
+        "op": "match",
+        "a": "am iiij. verbutte ſpyſen\ndie gott zů nieſſen erſchaffen hatt / vnd Eelich zůwerden\nder ſelbig hette die leer der tüffle /",
+        "b": "die gott zuͦ\nniessen Perschaffen hatt / vnnd erlich zuͦwepen / desellig hatte die ler der tufell 1 zel den,\nselben /",
+        "similarity": 0.3
+      },
+      {
+        "op": "only_a",
+        "a": "zc. Vff den ſelben ant=\nwurten ich alſo / zů erklårung des / ſo geſtern geredt iſt\nworden / wann man ſpricht ein yetlicher der daſſelb ver=\nbüt /",
         "b": null,
         "similarity": 0.0
       },
       {
         "op": "only_a",
-        "a": "das Thabita jr vfferweckung verdienet habe. Bůchstab +\n\nVerklaͤrung vnd beståtung miner vor angezo=\ngnen gschrifften / sag ich / das darby geschriben\nstat /",
+        "a": "hatt die leer der tüfflen / das gib ich zů in rechtem\nverſtand / welchs dann in der meynung ſind jrrung in zů=\nfüren /",
         "b": null,
         "similarity": 0.0
       },
       {
         "op": "only_a",
-        "a": "das sy wåre vol gůter wercken / vnd almů\nsen geben / als sy thet / volget schier hernach am v. Capi. Das der Engel zů Cornelio hab gesprochen /",
+        "a": "als dan̄ ſant Paulus das anzeygt / von den Kåtz=\neryen / die ſych in künfftiger zyt erhebē wurdē / als da wa\nren die Manichei /",
         "b": null,
         "similarity": 0.0
       },
       {
         "op": "only_a",
-        "a": "din gebått\nvnd allmůsen sind vffgestigen in die gedechtnus / für das\nangesicht gottes / der glichen wirt ouch funden by dem så\nligen man Thobia /",
+        "a": "die da die ſpyſen verbotten / meynten\nes wåre ein teyl gottes etwan darín / vnd der glichen / wie\nman daruon lißt /",
         "b": null,
         "similarity": 0.0
       },
       {
         "op": "only_a",
-        "a": "so er spricht / mitt dem almůsen vnd\nglouben werden abgereiniget die sůnd. Martinus Butzer. Der Thabita halber / ist 8 reyt klar / da laß ichs\nbliben",
+        "a": "zc. Welcher ein ſolichs leert / leert nit\nrecht / witer / wan̄ man ſpricht üwer Kilch / dardurch an=\nzeygend die Chriſtenlich gemeind /",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_a",
+        "a": "ſampt jren vorſten=\nderen / die nun ſo lang har / für die Chriſtlichen Kilchen\ngehalten iſt / ſo iſt es nit war (ob gott wil) wann die ſelbig\nChriſtlich Kilch /",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_a",
+        "a": "ob ſy ſchon vff ettlich tag oder zyt die\nBůßvertigkeyt oder hochzytlicher fåſt / ſolich ſpyß ver=\nbüt / geſchicht ouch das in eyner götlichen meinung / die\nO iij",
         "b": null,
         "similarity": 0.0
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "n\nse\nafund / aalls Cüstus spricht Matther / an S\nen\nder da thutt den willen\nmins himalsch vattes der wirdt J\ngan In das ych den Himmellu /",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "sti ann\nsn\nhatt habite\nunn den guͤtten wercken wöllen / die\ngetheen ha\ngehat / verdient von Santto Petro\nharnchertzeklich von dem tod erguflott\nwerd\nBazer\nIff die erst/",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "Jst die antwürt geben\nder erklaͤsn\nHerrn Berchtollden\ndie annder bringett das nitt / das alza // lita ir ufferweckung verlienett habe /",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "Büchstab\nuerclaͤrung unnd bestaͤttung miner voran / gezognen\nSchriff\nhenn Sag Ich das\ndarby geschriben statt / das si waͤre\nunnd allmuuͦsen\nvoll guͦtter werchhier\ngeben si vollgt /",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "harnach amn xx\nappittell /das der eugell zu Cyr-\nnolib hab gesprochen, di gebett und\nAllmuͤsen sind uffgestig in die ge ///",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "dachtnuss fur das an geicht otts\nderglich wurdt ouch fuͤnde by dem\nstligen man Phbia / so er spricht / alls si\nthatte",
+        "b": "dag\n3\nallso / Suerclaͤrung desß So\ngesterdn geredt / hst wardn\n3\nwolllcher\nI wenn man spricht / ein jettlicher\nsantwurten",
         "similarity": 0.0
       }
     ]
   },
   "fine": {
-    "similarity": 0.2908,
+    "similarity": 0.24,
     "words": {
-      "a": 126,
-      "b": 156
+      "a": 309,
+      "b": 266
     },
     "segments": [
       {
-        "op": "insert",
-        "a": "",
-        "b": "n se afund aalls Cu stus spricht Matther an S en der da thutt den willen mins himalsch vattes der wirdt J gan In das ych den Himmellu sti ann sn hatt habite unn den gu tten wercken wo llen"
+        "op": "replace",
+        "a": "Schlußred licher",
+        "b": "13 instag vor Auchen vor Imbes Bychtvatter Er Alepuins Amenf In dem namen Fesu Ersamen Cewu rdig wysen vnn ir all versamot fromen cristen estern hatt Ich fu rgehaleten ttlich srug zubewaren das die Cristen mo ntschen sthu lldig wa len zuhoren die gebott der heiligen gemeinen Cristanlichen kelchen na mlich line im p der uch ho rtt der hortt mic ward mir verantwu rtt mitt einer Iuhiochenden red Alls wa re das allein den predigern gesagt Ciesellig usßlegung nam ich nitt an wen mich beduckt so lle nan die prediger ho ren so solbe man nach alls billich vnnd billicher"
       },
       {
         "op": "equal",
-        "a": "Die",
-        "b": "die"
+        "a": "ouch die",
+        "b": "ouch die"
       },
       {
         "op": "replace",
-        "a": "dritte Martinus Bucerus Hieuor am pꝛ vii 94 blat Vff",
-        "b": "getheen ha gehat verdient von Santto Petro harnchertzeklich von dem tod erguflott werd Bazer Iff"
+        "a": "verſtand gubernierer ſchuldig ſy n zůho ren",
+        "b": "vorstancdn gu bermerer schulbig sin zu horen"
       },
       {
         "op": "equal",
-        "a": "die erst",
-        "b": "die erst"
+        "a": "ſo doch geſchriben",
+        "b": "so doch geschriben"
       },
       {
         "op": "replace",
-        "a": "ist",
-        "b": "Jst"
+        "a": "ſtat zun Hebreern am xiij Sůnd",
+        "b": "statt Artien an 2o d hebros ir Sind"
       },
       {
         "op": "equal",
-        "a": "die",
-        "b": "die"
+        "a": "gehorſam",
+        "b": "gehorsam"
       },
       {
         "op": "replace",
-        "a": "antwurt",
-        "b": "antwu rt"
+        "a": "üweren fürgeſetzten zc",
+        "b": "uwern Furgesatzten ei"
       },
       {
         "op": "equal",
-        "a": "geben",
-        "b": "geben"
-      },
-      {
-        "op": "delete",
-        "a": "in",
-        "b": ""
-      },
-      {
-        "op": "equal",
-        "a": "der erkla",
-        "b": "der erkla"
+        "a": "Zum",
+        "b": "zum"
       },
       {
         "op": "replace",
-        "a": "r ung",
-        "b": "sn"
+        "a": "andren",
+        "b": "anndern"
       },
       {
         "op": "equal",
-        "a": "herrn",
-        "b": "Herrn"
+        "a": "ward mir antwurt geben vff den ſpruch",
+        "b": "ward mir antwurt geben uff den Spruch"
       },
       {
         "op": "replace",
-        "a": "Berchtolden",
-        "b": "Berchtollden"
+        "a": "Matthei am xxiij Vff",
+        "b": "der geschauben statt Matther 22 ff"
       },
       {
         "op": "equal",
-        "a": "die",
-        "b": "die"
+        "a": "dem ſtůl",
+        "b": "dem Stul"
       },
       {
         "op": "replace",
-        "a": "ander bringt dz nit",
-        "b": "annder bringett"
+        "a": "Moyſi zc Das daſſelbig",
+        "b": "Noyse sas dassellig"
       },
       {
         "op": "equal",
-        "a": "das",
-        "b": "das"
+        "a": "ſolt",
+        "b": "solt"
       },
       {
         "op": "replace",
-        "a": "Thabita",
-        "b": "nitt das alza lita"
+        "a": "verſtanden",
+        "b": "verstand"
       },
       {
         "op": "equal",
-        "a": "jr vfferweckung",
-        "b": "ir ufferweckung"
+        "a": "werden",
+        "b": "werden"
       },
       {
         "op": "replace",
-        "a": "verdienet",
-        "b": "verlienett"
+        "a": "vonn",
+        "b": "von"
       },
       {
         "op": "equal",
-        "a": "habe",
-        "b": "habe"
+        "a": "der",
+        "b": "der"
       },
       {
         "op": "replace",
-        "a": "Bůchstab Verkla",
-        "b": "Bu chstab uercla"
+        "a": "beſchwårnus",
+        "b": "hodiiss"
       },
       {
         "op": "equal",
-        "a": "rung",
-        "b": "rung"
+        "a": "des",
+        "b": "des"
       },
       {
         "op": "replace",
-        "a": "vnd beståtung",
-        "b": "unnd besta ttung"
+        "a": "alten",
+        "b": "altten"
       },
       {
         "op": "equal",
-        "a": "miner",
-        "b": "miner"
+        "a": "geſatzes",
+        "b": "gesatzes"
       },
       {
         "op": "replace",
-        "a": "vor angezo gnen gschrifften",
-        "b": "voran gezognen Schriff henn"
+        "a": "meyn",
+        "b": "mein"
       },
       {
         "op": "equal",
-        "a": "sag ich das darby geschriben",
-        "b": "Sag Ich das darby geschriben"
+        "a": "ich er",
+        "b": "Ich Er"
       },
       {
         "op": "replace",
-        "a": "stat",
-        "b": "statt"
+        "a": "ſolle",
+        "b": "so lle uheschar"
       },
       {
         "op": "equal",
-        "a": "das",
-        "b": "das"
+        "a": "ouch billich",
+        "b": "ouch billich"
       },
       {
         "op": "replace",
-        "a": "sy wåre vol gůter wercken vnd almů",
-        "b": "si wa re unnd allmuu"
+        "a": "verſtanden",
+        "b": "verstand"
       },
       {
         "op": "equal",
-        "a": "sen",
-        "b": "sen"
-      },
-      {
-        "op": "insert",
-        "a": "",
-        "b": "voll gu tter werchhier"
-      },
-      {
-        "op": "equal",
-        "a": "geben",
-        "b": "geben"
+        "a": "werden von dem das",
+        "b": "werden von dem das"
       },
       {
         "op": "replace",
-        "a": "als sy thet volget schier hernach am v Capi",
-        "b": "si vollgt harnach amn xx appittell"
+        "a": "vß",
+        "b": "ussßß"
       },
       {
         "op": "equal",
-        "a": "Das der",
-        "b": "das der"
+        "a": "der",
+        "b": "der"
       },
       {
         "op": "replace",
-        "a": "Engel",
-        "b": "eugell"
+        "a": "geſchrifft",
+        "b": "schrifft"
+      },
+      {
+        "op": "equal",
+        "a": "des",
+        "b": "des"
+      },
+      {
+        "op": "replace",
+        "a": "alten",
+        "b": "altten"
+      },
+      {
+        "op": "equal",
+        "a": "oder nüwen",
+        "b": "oder nuwen"
+      },
+      {
+        "op": "replace",
+        "a": "Teſtaments ge nomen",
+        "b": "Lestaments genomen"
+      },
+      {
+        "op": "equal",
+        "a": "iſt ob es ſchon",
+        "b": "ist Ob es schon"
+      },
+      {
+        "op": "replace",
+        "a": "allein",
+        "b": "albein"
+      },
+      {
+        "op": "equal",
+        "a": "ein",
+        "b": "ein"
+      },
+      {
+        "op": "replace",
+        "a": "ſinn hat vnd nüt die glich en wort ſo doch",
+        "b": "Sin hatt vnndd hatt"
+      },
+      {
+        "op": "equal",
+        "a": "der Herr",
+        "b": "der Herr"
+      },
+      {
+        "op": "replace",
+        "a": "das geſagt hatt",
+        "b": "Sagt"
       },
       {
         "op": "equal",
@@ -286,101 +370,151 @@
       },
       {
         "op": "replace",
-        "a": "Cornelio",
-        "b": "Cyr nolib"
+        "a": "ſynen jůn gern ſy ſölten",
+        "b": "sinen fu ngern Si So ltten ge"
       },
       {
         "op": "equal",
-        "a": "hab gesprochen",
-        "b": "hab gesprochen"
+        "a": "es",
+        "b": "es"
       },
       {
         "op": "replace",
-        "a": "din gebått",
-        "b": "di gebett"
+        "a": "halten",
+        "b": "haltten"
       },
       {
         "op": "equal",
-        "a": "vnd",
-        "b": "und"
+        "a": "vnnd",
+        "b": "vnnd"
       },
       {
         "op": "replace",
-        "a": "allmůsen",
-        "b": "Allmu sen"
+        "a": "thůn",
+        "b": "thu n"
       },
       {
         "op": "equal",
-        "a": "sind",
-        "b": "sind"
+        "a": "ward mir ouch",
+        "b": "Ward mir ouch"
       },
       {
         "op": "replace",
-        "a": "vffgestigen",
-        "b": "uffgestig"
+        "a": "ge macht",
+        "b": "gemacht"
       },
       {
         "op": "equal",
-        "a": "in die",
-        "b": "in die"
+        "a": "ein",
+        "b": "Ein"
       },
       {
         "op": "replace",
-        "a": "gedechtnus",
-        "b": "ge dachtnuss"
+        "a": "Silogiſmus",
+        "b": "Sillogisius"
       },
       {
         "op": "equal",
-        "a": "für das",
-        "b": "fur das"
+        "a": "wie das ein",
+        "b": "wie das ein"
       },
       {
         "op": "replace",
-        "a": "angesicht gottes der glichen wirt",
-        "b": "an geicht otts derglich wurdt"
+        "a": "yegklicher",
+        "b": "Jettlicher"
       },
       {
         "op": "equal",
-        "a": "ouch",
-        "b": "ouch"
+        "a": "der da",
+        "b": "der da"
       },
       {
         "op": "replace",
-        "a": "funden",
-        "b": "fu nde"
+        "a": "wi der",
+        "b": "wider"
       },
       {
         "op": "equal",
-        "a": "by dem",
-        "b": "by dem"
+        "a": "den ſpruch Pauli",
+        "b": "den Spruch Pauli"
       },
       {
         "op": "replace",
-        "a": "så ligen",
-        "b": "stligen"
+        "a": "zů Thimo am iiij verbutte",
+        "b": "od er hie mithen Ito verbu tte"
       },
       {
         "op": "equal",
-        "a": "man",
-        "b": "man"
+        "a": "ſpyſen die gott zů nieſſen",
+        "b": "Spysen die gott zu niessen"
       },
       {
         "op": "replace",
-        "a": "Thobia",
-        "b": "Phbia"
+        "a": "erſchaffen",
+        "b": "Perschaffen"
       },
       {
         "op": "equal",
-        "a": "so er spricht",
-        "b": "so er spricht"
+        "a": "hatt",
+        "b": "hatt"
       },
       {
         "op": "replace",
-        "a": "mitt dem almůsen vnd glouben werden abgereiniget die sůnd Martinus Butzer Der Thabita halber ist 8 reyt klar da laß ichs bliben",
-        "b": "alls si thatte"
+        "a": "vnd Eelich zůwerden",
+        "b": "vnnd erlich zu wepen desellig hatte die ler"
+      },
+      {
+        "op": "equal",
+        "a": "der",
+        "b": "der"
+      },
+      {
+        "op": "replace",
+        "a": "ſelbig hette die leer der tüffle zc Vff",
+        "b": "tufell 1 zel"
+      },
+      {
+        "op": "equal",
+        "a": "den ſelben",
+        "b": "den selben"
+      },
+      {
+        "op": "replace",
+        "a": "ant wurten ich alſo zů erklårung des",
+        "b": "dag 3 allso Suercla rung desß"
+      },
+      {
+        "op": "equal",
+        "a": "ſo",
+        "b": "So"
+      },
+      {
+        "op": "replace",
+        "a": "geſtern",
+        "b": "gesterdn"
+      },
+      {
+        "op": "equal",
+        "a": "geredt",
+        "b": "geredt"
+      },
+      {
+        "op": "replace",
+        "a": "iſt worden wann",
+        "b": "hst wardn 3 wolllcher I wenn"
+      },
+      {
+        "op": "equal",
+        "a": "man ſpricht ein",
+        "b": "man spricht ein"
+      },
+      {
+        "op": "replace",
+        "a": "yetlicher der daſſelb ver büt hatt die leer der tüfflen das gib ich zů in rechtem verſtand welchs dann in der meynung ſind jrrung in zů füren als dan ſant Paulus das anzeygt von den Kåtz eryen die ſych in künfftiger zyt erhebē wurdē als da wa ren die Manichei die da die ſpyſen verbotten meynten es wåre ein teyl gottes etwan darín vnd der glichen wie man daruon lißt zc Welcher ein ſolichs leert leert nit recht witer wan man ſpricht üwer Kilch dardurch an zeygend die Chriſtenlich gemeind ſampt jren vorſten deren die nun ſo lang har für die Chriſtlichen Kilchen gehalten iſt ſo iſt es nit war ob gott wil wann die ſelbig Chriſtlich Kilch ob ſy ſchon vff ettlich tag oder zyt die Bůßvertigkeyt oder hochzytlicher fåſt ſolich ſpyß ver büt geſchicht ouch das in eyner götlichen meinung die O iij",
+        "b": "jettlicher santwurten"
       }
     ],
-    "ops": 28,
+    "ops": 36,
     "truncated": false
   }
 }

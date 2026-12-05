@@ -2,21 +2,21 @@
   "unit": 114,
   "pages": {
     "druck_1528": [
-      256
+      240
     ],
     "a_v_1443_hertwig": [
-      382
+      356
     ]
   },
-  "alignment_score": 0.1011,
+  "alignment_score": 0.192,
   "coarse": {
     "paragraphs": {
-      "a": 1,
+      "a": 2,
       "b": 1
     },
     "counts": {
       "equal": 0,
-      "replace": 1,
+      "replace": 2,
       "delete": 0,
       "insert": 0
     },
@@ -24,348 +24,158 @@
   },
   "sentences": {
     "units": 14,
-    "matched": 9,
+    "matched": 7,
     "only_a": 5,
-    "only_b": 0,
-    "similarity": 0.3931,
+    "only_b": 2,
+    "similarity": 0.453,
     "pairs": [
       {
+        "op": "only_b",
+        "a": null,
+        "b": "Das brott verstanden  haben Cristum Jesum\nim geist und glouͦben genossen / wir\nhaben ouch alles cappitell / mitt aller\nbesundren stucken anzeigt /",
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "dahar dienend / das dise wortt / nuͤtzit verheissen von\nlyblichen oder Sacarmentlichen essen / sunder / verheissen unns / den tod\nCristi / die sicherheyt unnsers lebens /",
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "Die vierde\nſunder verheyſſend vns den tod Chriſti/ die ſicherheit vn\nſers laͤbens/ Vn ſolt vnſer lieber bruͤder die ſelben gruͤnd\nvnſer bewaͤrnuß vmkeren mit grund der gſchrifft/",
+        "b": "und solt unser lieber Bruͦder die / selben gruͤnd / unser bewaͤrnuusß umb // keren / mit gruͤnd der schrifft /",
+        "similarity": 0.5
+      },
+      {
+        "op": "match",
+        "a": "vor=\nuß an dem oꝛt/ Daß ouch der offen buͦchſtab (Vnd dz brot\naber das ich uͤch geben wird) vnns dienet:",
+        "b": "voruͦss an\ndem ortt / dann auch der offen Buͦch// stab / unn das brot  ( aber das ich\nuch geben wirdt ) /",
+        "similarity": 0.4545
+      },
+      {
+        "op": "match",
+        "a": "dann ein yeder\nmerckt an den beiden woͤrtlin/ Vnd/ vn Aber/ das es ein\nvßlegende red iſt/ vnd nit ein verheyſſende/",
+        "b": "vns dienet / das\nein Jeder merkt / an den beydn\nwoͤrtlin / vnd / und aber / das es\nein usslegende red ist /",
+        "similarity": 0.5238
+      },
+      {
+        "op": "match",
+        "a": "deß lyblichen\neſſens. Wil aber vnſer lieber bruͤder diß woꝛt blyben laſ=\nſen/ das es nit ein verheyſſend woꝛt ſye des lyblichenn eſ=\nſens/",
+        "b": "und nit ein ver / heissnde / des lyblichen essens / Wil aber\nunser liber bruͦder / diss wort\nbliben lassen / das es nitt ein ver\nheissend wortt sye /",
+        "similarity": 0.4314
+      },
+      {
+        "op": "match",
+        "a": "werdend wir wol zuͤ friden ſin: wo das nit/ wirt es\njm nit nachgelaſſen/ das er reden welle /es ſye des lyplichẽ\neſſens ein verheiſſends oꝛt/",
+        "b": "des lyblichen Essens\nWerden wir wohl zuͦfriden sein / wo das nitt / wirdt es ihm\nnitt nachgelassen das er reden\nwelle /",
+        "similarity": 0.4681
+      },
+      {
+        "op": "match",
+        "a": "vnd aber das mit gſchrifft nit\nbewaͤre. Fuͤr den andren punckten/ das ſich Johannes\ngefliſſen hab zeerſetzen/ das ander Euangeliſten vßgelaſ\nſen habind/",
+        "b": "Es sye des lyblichen essens\nein verheissend  ort / und das aber\nmitt schrifft nit bewaͤre / fuͤr\nden 2 ten puncten /",
+        "similarity": 0.3404
+      },
+      {
+        "op": "match",
+        "a": "ſagend wir daß das ſelb in vil treſſenlichenn\nſtuckenn beſchehen ſye. So aber Johannes hie von dem\nſacramentlichen eſſen/ nuͤtzit handlet/",
+        "b": "das sich Jo// hannes geflissen hab zeersetzen / das andre Euanglisten / usglas // sen haben / Sagen wir das desselb\nin vil traͤfflichen stuͤcken beschehen\nsye/ So aber Johannes hie / von dem",
+        "similarity": 0.4528
+      },
+      {
         "op": "only_a",
-        "a": "Die vierde\n(also hat ers gethürscht) da bringt er vns die wort Pau\nli anders herfür/dan sy im text stand.",
+        "a": "wie wir daß grunt\nlichen vffz dem text harfuͤr bracht habend/ ſo bedarff es\nkeiner red/ das man hie ſage/",
         "b": null,
         "similarity": 0.0
       },
       {
         "op": "only_a",
-        "a": "Inhalt des texts\nist sollicher. Das brot das wir brechen/ ist das nit die ge\nmeinschafft des Lybs Christi: da stat nit vßteylung/",
+        "a": "Johanes hab deſſelben hie\nerklaͤrung than. Dañ Johanes an dem oꝛt/ die predig\nJeſu Chriſti vnſers behalters/ Beſchrybt/ die das Euan\ngelium iſt/",
         "b": null,
         "similarity": 0.0
       },
       {
         "op": "only_a",
-        "a": "es\nstat ouch nit da In dem Brot das wir brechen: vñ wirt\nim glich so not sin/ sin vßlegung hie byzebringe/",
+        "a": "vñ beſchrybt nit das ſacrament der danckſa=\ngung Chriſti/ wie gnuͦgſam gehoͤrt iſt. Pfarrer von ſant Gallen. Amit vnd alle lengrung vermitten/",
         "b": null,
         "similarity": 0.0
       },
       {
         "op": "only_a",
-        "a": "wie vor\nhin/ vñ wirt hie von vns aber eins artlicher geredt/ wie\nes gepůrt vonn Sacramenten zereden/ das wir vß den\nnachkomenden worten/",
+        "a": "der byſpil\nhalb/ durch min herr vnd Bruͤder yngefuͤrt/ von\ndem luͤten vnnd zuͤ der predig gan/",
         "b": null,
         "similarity": 0.0
       },
       {
         "op": "only_a",
-        "a": "ouch wol verston moͤgen/ soda\nvolgt. Deñ wir vil sind ein brot vnd ein lyb diewyl wir\nall eins brots teylhafftig sind.",
+        "a": "mit ſampt\nanderer erzelung/ laß ich in ſiner wirde blyben. Das ſo\nich jm huͤtt zuͤ beſtaͤtigung ſiner erklaͤruͤg geredt/ iſt haͤll\nver",
         "b": null,
         "similarity": 0.0
-      },
-      {
-        "op": "match",
-        "a": "Jtem wir loͤugnen nit in\nkeynen waͤg/ das wir essend den Lyb Christi/ vnd trinck\nend sin blůt/",
-        "b": "In dehemen swag das wiressen / den lyb Crisi\nund efn / sin blitt aber das thurs\nwir geistlich / durh den glouben /",
-        "similarity": 0.3
-      },
-      {
-        "op": "match",
-        "a": "aber das thůnd wir geyßlich durch den glou\nben/ so wir glouben/ das wir durch das lyde Christi gott\ndem himelsche vatter versünt sind:",
-        "b": "So wir\nglouͦben / das wir durch das wii lydr\nristi gott dem\nvefuͤnt sye nitt dadurch / das wire glouben /",
-        "similarity": 0.4
-      },
-      {
-        "op": "match",
-        "a": "nit dadurch das wir\nglouben/ das vnder de brot waͤsentlich sye der Lyb Chri\nsti oder lyplich/ zc. Das aber herr Benedict wyter infürt\nden spruch Johannis am xx.",
-        "b": "das\nvnder dem brett, waͤ̈sseluch oderlyb // lich sye / der lyb Cristi / das\nHir Beredict wytter Infiert / den\nrch Johannsa rot /",
-        "similarity": 0.3137
-      },
-      {
-        "op": "match",
-        "a": "cap. Das der herr hat an=\ngeblasen vnd gesprochen zů jnen. Nemend hin den heyli\ngen geyst/ gstanden wir aber eins nitt/",
-        "b": "Das der\nHerr / hatt angeblastin unnd gesprochn\nzn Ine / nänen hi den heil\ngeist / gestanden wir aber eis nitt /",
-        "similarity": 0.3333
-      },
-      {
-        "op": "match",
-        "a": "das der vsserlich\nathem Christi sye der massen angeblassen den Apostlen\ndas der athem sye waͤsenlich der heylig geyst.",
-        "b": "das\nder usserlich athen Cristi / sye der-\nmasse angeblasen din dippostilln/ das der Athein sye s waͤstrlich der\nilig geist /",
-        "similarity": 0.4878
-      },
-      {
-        "op": "match",
-        "a": "So hatt es\nouch nit die meynung/ das in dem athem waͤsenlich vnnd\nlyblich zůgefürt werd/ der heylig geyst den Apostlen/",
-        "b": "So hatt es ouc nitt die mei / nug / das in dem athein / wäsenlich und\nlyblich zugefurt werd / der heilig\ngust den Appostelln /",
-        "similarity": 0.6222
-      },
-      {
-        "op": "match",
-        "a": "dañ\nso der geyst gottes an allen orten ist/ so darff sollicher hey\nliger geyst keyns infürens. Es hatt aber der herr Chri\nstus mit dem vsserlichen zeichen zeuerstan geben/",
-        "b": "unn so der\ngeist gottes aller eiteist / So be // darff sollcher heiligeeist, deheir\nzufurens / Es hatt aberder Herr\nCristi / mit dem ussenlichen zobn\nzuversten geben /",
-        "similarity": 0.4
-      },
-      {
-        "op": "match",
-        "a": "wie er\njnen vß siner goͤtlichen krafft den geyst geb in jre hertzē\nHierum die glychnus diene üch in dhein waͤg/",
-        "b": "wie er inen, usß siner\ngottlichen kafft der geist gebe/ in Jee\nthertznn / Hienn die glychnusß / dienen\nuͤch ir deheinen waͤg /",
-        "similarity": 0.3478
-      },
-      {
-        "op": "match",
-        "a": "üwer eart\nzů reden/ zůbeschirmen/ wir sind noch von üch warren/ soͤlliche schwrnuß. Pfarrer",
-        "b": "uwere art zuͤreden\nzuͦbeschirmen Wir sind das noch von\nuͤch wartten / sollche bewaͤrmiss / Pfaner von Sant Gallen",
-        "similarity": 0.3333
       }
     ]
   },
   "fine": {
-    "similarity": 0.3268,
+    "similarity": 0.3896,
     "words": {
-      "a": 319,
-      "b": 195
+      "a": 292,
+      "b": 206
     },
     "segments": [
       {
         "op": "replace",
-        "a": "Die vierde also hat ers gethürscht da bringt er vns die wort Pau li anders herfür dan sy im text stand Inhalt des texts ist sollicher",
-        "b": "In dehemen swag"
+        "a": "Die vierde",
+        "b": "Das brott verstanden haben Cristum Jesum im geist und glou ben genossen wir haben ouch alles cappitell mitt aller besundren stucken anzeigt dahar dienend das dise wortt nu tzit verheissen von lyblichen oder Sacarmentlichen essen"
       },
       {
         "op": "equal",
-        "a": "Das",
-        "b": "das"
+        "a": "ſunder",
+        "b": "sunder"
       },
       {
         "op": "replace",
-        "a": "brot das wir brechen ist das nit die ge meinschafft des Lybs Christi da stat nit vßteylung es stat ouch nit da In dem Brot das wir brechen vn wirt im glich so not sin sin vßlegung hie byzebringe wie vor hin vn wirt hie von vns aber eins artlicher geredt wie es gepůrt vonn Sacramenten zereden das wir vß den nachkomenden worten ouch wol verston mo gen soda volgt Den wir vil sind ein brot vnd ein lyb diewyl wir all eins brots teylhafftig sind Jtem wir lo ugnen nit in keynen wa g das wir essend",
-        "b": "wiressen"
+        "a": "verheyſſend vns",
+        "b": "verheissen unns"
       },
       {
         "op": "equal",
-        "a": "den Lyb",
-        "b": "den lyb"
+        "a": "den tod",
+        "b": "den tod"
       },
       {
         "op": "replace",
-        "a": "Christi",
-        "b": "Crisi"
-      },
-      {
-        "op": "equal",
-        "a": "vnd",
-        "b": "und"
-      },
-      {
-        "op": "replace",
-        "a": "trinck end",
-        "b": "efn"
-      },
-      {
-        "op": "equal",
-        "a": "sin",
-        "b": "sin"
-      },
-      {
-        "op": "replace",
-        "a": "blůt",
-        "b": "blitt"
-      },
-      {
-        "op": "equal",
-        "a": "aber das",
-        "b": "aber das"
-      },
-      {
-        "op": "replace",
-        "a": "thůnd",
-        "b": "thurs"
-      },
-      {
-        "op": "equal",
-        "a": "wir",
-        "b": "wir"
-      },
-      {
-        "op": "replace",
-        "a": "geyßlich durch",
-        "b": "geistlich durh"
-      },
-      {
-        "op": "equal",
-        "a": "den",
-        "b": "den"
-      },
-      {
-        "op": "insert",
-        "a": "",
-        "b": "glouben So wir"
-      },
-      {
-        "op": "equal",
-        "a": "glou ben",
-        "b": "glou ben"
-      },
-      {
-        "op": "delete",
-        "a": "so wir glouben",
-        "b": ""
-      },
-      {
-        "op": "equal",
-        "a": "das wir durch das",
-        "b": "das wir durch das"
-      },
-      {
-        "op": "replace",
-        "a": "lyde Christi",
-        "b": "wii lydr risti"
-      },
-      {
-        "op": "equal",
-        "a": "gott dem",
-        "b": "gott dem"
-      },
-      {
-        "op": "replace",
-        "a": "himelsche vatter versünt sind nit",
-        "b": "vefu nt sye nitt"
-      },
-      {
-        "op": "equal",
-        "a": "dadurch das",
-        "b": "dadurch das"
-      },
-      {
-        "op": "replace",
-        "a": "wir",
-        "b": "wire"
-      },
-      {
-        "op": "equal",
-        "a": "glouben das vnder",
-        "b": "glouben das vnder"
-      },
-      {
-        "op": "replace",
-        "a": "de brot",
-        "b": "dem brett"
-      },
-      {
-        "op": "equal",
-        "a": "wa",
-        "b": "wa"
-      },
-      {
-        "op": "replace",
-        "a": "sentlich",
-        "b": "sseluch oderlyb lich"
-      },
-      {
-        "op": "equal",
-        "a": "sye der Lyb",
-        "b": "sye der lyb"
-      },
-      {
-        "op": "replace",
-        "a": "Chri sti oder lyplich zc",
+        "a": "Chriſti",
         "b": "Cristi"
       },
       {
         "op": "equal",
-        "a": "Das",
-        "b": "das"
+        "a": "die",
+        "b": "die"
       },
       {
         "op": "replace",
-        "a": "aber herr Benedict wyter infürt",
-        "b": "Hir Beredict wytter Infiert"
+        "a": "ſicherheit vn ſers la bens Vn",
+        "b": "sicherheyt unnsers lebens und"
       },
       {
         "op": "equal",
-        "a": "den",
-        "b": "den"
+        "a": "ſolt vnſer lieber bru der die ſelben gru nd vnſer bewa",
+        "b": "solt unser lieber Bru der die selben gru nd unser bewa"
       },
       {
         "op": "replace",
-        "a": "spruch Johannis am xx cap",
-        "b": "rch Johannsa rot"
+        "a": "rnuß vmkeren",
+        "b": "rnuusß umb keren"
       },
       {
         "op": "equal",
-        "a": "Das der herr",
-        "b": "Das der Herr"
+        "a": "mit",
+        "b": "mit"
       },
       {
         "op": "replace",
-        "a": "hat an geblasen vnd gesprochen zů jnen Nemend hin",
-        "b": "hatt angeblastin unnd gesprochn zn Ine na nen hi"
-      },
-      {
-        "op": "equal",
-        "a": "den",
-        "b": "den"
-      },
-      {
-        "op": "replace",
-        "a": "heyli gen geyst gstanden",
-        "b": "heil geist gestanden"
-      },
-      {
-        "op": "equal",
-        "a": "wir aber",
-        "b": "wir aber"
-      },
-      {
-        "op": "replace",
-        "a": "eins",
-        "b": "eis"
-      },
-      {
-        "op": "equal",
-        "a": "nitt das der vsserlich",
-        "b": "nitt das der usserlich"
-      },
-      {
-        "op": "replace",
-        "a": "athem Christi",
-        "b": "athen Cristi"
-      },
-      {
-        "op": "equal",
-        "a": "sye der",
-        "b": "sye der"
-      },
-      {
-        "op": "replace",
-        "a": "massen angeblassen den Apostlen",
-        "b": "masse angeblasen din dippostilln"
-      },
-      {
-        "op": "equal",
-        "a": "das der",
-        "b": "das der"
-      },
-      {
-        "op": "replace",
-        "a": "athem",
-        "b": "Athein"
-      },
-      {
-        "op": "equal",
-        "a": "sye",
-        "b": "sye"
-      },
-      {
-        "op": "insert",
-        "a": "",
-        "b": "s"
-      },
-      {
-        "op": "equal",
-        "a": "wa",
-        "b": "wa"
-      },
-      {
-        "op": "replace",
-        "a": "senlich",
-        "b": "strlich"
+        "a": "grund",
+        "b": "gru nd"
       },
       {
         "op": "equal",
@@ -374,203 +184,223 @@
       },
       {
         "op": "replace",
-        "a": "heylig geyst",
-        "b": "ilig geist"
+        "a": "gſchrifft vor uß",
+        "b": "schrifft voru ss"
       },
       {
         "op": "equal",
-        "a": "So hatt es",
-        "b": "So hatt es"
+        "a": "an dem",
+        "b": "an dem"
       },
       {
         "op": "replace",
-        "a": "ouch nit",
-        "b": "ouc nitt"
+        "a": "oꝛt Daß ouch",
+        "b": "ortt dann auch"
       },
       {
         "op": "equal",
-        "a": "die",
-        "b": "die"
+        "a": "der offen bu",
+        "b": "der offen Bu"
       },
       {
         "op": "replace",
-        "a": "meynung",
-        "b": "mei nug"
+        "a": "chſtab Vnd dz",
+        "b": "ch stab unn das"
       },
       {
         "op": "equal",
-        "a": "das in dem",
-        "b": "das in dem"
+        "a": "brot aber das ich",
+        "b": "brot aber das ich"
       },
       {
         "op": "replace",
-        "a": "athem",
-        "b": "athein"
+        "a": "u ch",
+        "b": "uch"
       },
       {
         "op": "equal",
-        "a": "wa senlich",
-        "b": "wa senlich"
+        "a": "geben",
+        "b": "geben"
       },
       {
         "op": "replace",
-        "a": "vnnd",
+        "a": "wird vnns",
+        "b": "wirdt vns"
+      },
+      {
+        "op": "equal",
+        "a": "dienet",
+        "b": "dienet"
+      },
+      {
+        "op": "replace",
+        "a": "dann",
+        "b": "das"
+      },
+      {
+        "op": "equal",
+        "a": "ein",
+        "b": "ein"
+      },
+      {
+        "op": "replace",
+        "a": "yeder merckt",
+        "b": "Jeder merkt"
+      },
+      {
+        "op": "equal",
+        "a": "an den",
+        "b": "an den"
+      },
+      {
+        "op": "replace",
+        "a": "beiden",
+        "b": "beydn"
+      },
+      {
+        "op": "equal",
+        "a": "wo rtlin",
+        "b": "wo rtlin"
+      },
+      {
+        "op": "replace",
+        "a": "Vnd vn",
+        "b": "vnd und"
+      },
+      {
+        "op": "equal",
+        "a": "Aber das es ein",
+        "b": "aber das es ein"
+      },
+      {
+        "op": "replace",
+        "a": "vßlegende",
+        "b": "usslegende"
+      },
+      {
+        "op": "equal",
+        "a": "red iſt vnd nit ein",
+        "b": "red ist und nit ein"
+      },
+      {
+        "op": "replace",
+        "a": "verheyſſende deß",
+        "b": "ver heissnde des"
+      },
+      {
+        "op": "equal",
+        "a": "lyblichen eſſens Wil aber vnſer",
+        "b": "lyblichen essens Wil aber unser"
+      },
+      {
+        "op": "replace",
+        "a": "lieber",
+        "b": "liber"
+      },
+      {
+        "op": "equal",
+        "a": "bru der",
+        "b": "bru der"
+      },
+      {
+        "op": "replace",
+        "a": "diß woꝛt blyben laſ ſen",
+        "b": "diss wort bliben lassen"
+      },
+      {
+        "op": "equal",
+        "a": "das es",
+        "b": "das es"
+      },
+      {
+        "op": "replace",
+        "a": "nit",
+        "b": "nitt"
+      },
+      {
+        "op": "equal",
+        "a": "ein",
+        "b": "ein"
+      },
+      {
+        "op": "replace",
+        "a": "verheyſſend woꝛt",
+        "b": "ver heissend wortt"
+      },
+      {
+        "op": "equal",
+        "a": "ſye des",
+        "b": "sye des"
+      },
+      {
+        "op": "replace",
+        "a": "lyblichenn eſ ſens werdend",
+        "b": "lyblichen Essens Werden"
+      },
+      {
+        "op": "equal",
+        "a": "wir",
+        "b": "wir"
+      },
+      {
+        "op": "replace",
+        "a": "wol",
+        "b": "wohl"
+      },
+      {
+        "op": "equal",
+        "a": "zu friden",
+        "b": "zu friden"
+      },
+      {
+        "op": "replace",
+        "a": "ſin",
+        "b": "sein"
+      },
+      {
+        "op": "equal",
+        "a": "wo das",
+        "b": "wo das"
+      },
+      {
+        "op": "replace",
+        "a": "nit wirt",
+        "b": "nitt wirdt"
+      },
+      {
+        "op": "equal",
+        "a": "es",
+        "b": "es"
+      },
+      {
+        "op": "replace",
+        "a": "jm nit",
+        "b": "ihm nitt"
+      },
+      {
+        "op": "equal",
+        "a": "nachgelaſſen das er reden welle es ſye des",
+        "b": "nachgelassen das er reden welle Es sye des"
+      },
+      {
+        "op": "replace",
+        "a": "lyplichẽ",
+        "b": "lyblichen"
+      },
+      {
+        "op": "equal",
+        "a": "eſſens ein",
+        "b": "essens ein"
+      },
+      {
+        "op": "replace",
+        "a": "verheiſſends oꝛt",
+        "b": "verheissend ort"
+      },
+      {
+        "op": "equal",
+        "a": "vnd",
         "b": "und"
-      },
-      {
-        "op": "equal",
-        "a": "lyblich zůgefürt werd der",
-        "b": "lyblich zugefurt werd der"
-      },
-      {
-        "op": "replace",
-        "a": "heylig geyst",
-        "b": "heilig gust"
-      },
-      {
-        "op": "equal",
-        "a": "den",
-        "b": "den"
-      },
-      {
-        "op": "replace",
-        "a": "Apostlen dan",
-        "b": "Appostelln unn"
-      },
-      {
-        "op": "equal",
-        "a": "so der",
-        "b": "so der"
-      },
-      {
-        "op": "replace",
-        "a": "geyst",
-        "b": "geist"
-      },
-      {
-        "op": "equal",
-        "a": "gottes",
-        "b": "gottes"
-      },
-      {
-        "op": "replace",
-        "a": "an allen orten ist",
-        "b": "aller eiteist"
-      },
-      {
-        "op": "equal",
-        "a": "so",
-        "b": "So"
-      },
-      {
-        "op": "insert",
-        "a": "",
-        "b": "be"
-      },
-      {
-        "op": "equal",
-        "a": "darff",
-        "b": "darff"
-      },
-      {
-        "op": "replace",
-        "a": "sollicher hey liger geyst keyns infürens",
-        "b": "sollcher heiligeeist deheir zufurens"
-      },
-      {
-        "op": "equal",
-        "a": "Es hatt",
-        "b": "Es hatt"
-      },
-      {
-        "op": "replace",
-        "a": "aber der",
-        "b": "aberder"
-      },
-      {
-        "op": "equal",
-        "a": "herr",
-        "b": "Herr"
-      },
-      {
-        "op": "replace",
-        "a": "Chri stus",
-        "b": "Cristi"
-      },
-      {
-        "op": "equal",
-        "a": "mit dem",
-        "b": "mit dem"
-      },
-      {
-        "op": "replace",
-        "a": "vsserlichen zeichen zeuerstan",
-        "b": "ussenlichen zobn zuversten"
-      },
-      {
-        "op": "equal",
-        "a": "geben wie er jnen",
-        "b": "geben wie er inen"
-      },
-      {
-        "op": "replace",
-        "a": "vß",
-        "b": "usß"
-      },
-      {
-        "op": "equal",
-        "a": "siner",
-        "b": "siner"
-      },
-      {
-        "op": "replace",
-        "a": "go tlichen krafft den geyst geb",
-        "b": "gottlichen kafft der geist gebe"
-      },
-      {
-        "op": "equal",
-        "a": "in",
-        "b": "in"
-      },
-      {
-        "op": "replace",
-        "a": "jre hertzē Hierum",
-        "b": "Jee thertznn Hienn"
-      },
-      {
-        "op": "equal",
-        "a": "die",
-        "b": "die"
-      },
-      {
-        "op": "replace",
-        "a": "glychnus diene üch in dhein",
-        "b": "glychnusß dienen u ch ir deheinen"
-      },
-      {
-        "op": "equal",
-        "a": "wa g",
-        "b": "wa g"
-      },
-      {
-        "op": "replace",
-        "a": "üwer eart",
-        "b": "uwere art"
-      },
-      {
-        "op": "equal",
-        "a": "zů reden",
-        "b": "zu reden"
-      },
-      {
-        "op": "replace",
-        "a": "zůbeschirmen",
-        "b": "zu beschirmen"
-      },
-      {
-        "op": "equal",
-        "a": "wir sind",
-        "b": "Wir sind"
       },
       {
         "op": "insert",
@@ -579,16 +409,96 @@
       },
       {
         "op": "equal",
-        "a": "noch von",
-        "b": "noch von"
+        "a": "aber",
+        "b": "aber"
       },
       {
         "op": "replace",
-        "a": "üch warren so lliche schwrnuß Pfarrer",
-        "b": "u ch wartten sollche bewa rmiss Pfaner von Sant Gallen"
+        "a": "das mit gſchrifft",
+        "b": "mitt schrifft"
+      },
+      {
+        "op": "equal",
+        "a": "nit bewa re Fu r den",
+        "b": "nit bewa re fu r den"
+      },
+      {
+        "op": "replace",
+        "a": "andren punckten",
+        "b": "2 ten puncten"
+      },
+      {
+        "op": "equal",
+        "a": "das ſich",
+        "b": "das sich"
+      },
+      {
+        "op": "replace",
+        "a": "Johannes",
+        "b": "Jo hannes"
+      },
+      {
+        "op": "equal",
+        "a": "gefliſſen hab zeerſetzen das",
+        "b": "geflissen hab zeersetzen das"
+      },
+      {
+        "op": "replace",
+        "a": "ander Euangeliſten vßgelaſ",
+        "b": "andre Euanglisten usglas"
+      },
+      {
+        "op": "equal",
+        "a": "ſen",
+        "b": "sen"
+      },
+      {
+        "op": "replace",
+        "a": "habind ſagend",
+        "b": "haben Sagen"
+      },
+      {
+        "op": "equal",
+        "a": "wir",
+        "b": "wir"
+      },
+      {
+        "op": "delete",
+        "a": "daß",
+        "b": ""
+      },
+      {
+        "op": "equal",
+        "a": "das",
+        "b": "das"
+      },
+      {
+        "op": "replace",
+        "a": "ſelb",
+        "b": "desselb"
+      },
+      {
+        "op": "equal",
+        "a": "in vil",
+        "b": "in vil"
+      },
+      {
+        "op": "replace",
+        "a": "treſſenlichenn ſtuckenn",
+        "b": "tra fflichen stu cken"
+      },
+      {
+        "op": "equal",
+        "a": "beſchehen ſye So aber Johannes hie von dem",
+        "b": "beschehen sye So aber Johannes hie von dem"
+      },
+      {
+        "op": "delete",
+        "a": "ſacramentlichen eſſen nu tzit handlet wie wir daß grunt lichen vffz dem text harfu r bracht habend ſo bedarff es keiner red das man hie ſage Johanes hab deſſelben hie erkla rung than Dan Johanes an dem oꝛt die predig Jeſu Chriſti vnſers behalters Beſchrybt die das Euan gelium iſt vn beſchrybt nit das ſacrament der danckſa gung Chriſti wie gnu gſam geho rt iſt Pfarrer von ſant Gallen Amit vnd alle lengrung vermitten der byſpil halb durch min herr vnd Bru der yngefu rt von dem lu ten vnnd zu der predig gan mit ſampt anderer erzelung laß ich in ſiner wirde blyben Das ſo ich jm hu tt zu beſta tigung ſiner erkla ru g geredt iſt ha ll ver",
+        "b": ""
       }
     ],
-    "ops": 47,
+    "ops": 38,
     "truncated": false
   }
 }

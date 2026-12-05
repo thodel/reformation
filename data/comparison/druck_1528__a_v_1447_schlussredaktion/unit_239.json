@@ -2,13 +2,13 @@
   "unit": 239,
   "pages": {
     "druck_1528": [
-      284
+      279
     ],
     "a_v_1447_schlussredaktion": [
-      453
+      443
     ]
   },
-  "alignment_score": 0.2038,
+  "alignment_score": 0.1574,
   "coarse": {
     "paragraphs": {
       "a": 2,
@@ -23,429 +23,97 @@
     "similarity": 0.0
   },
   "sentences": {
-    "units": 14,
-    "matched": 4,
-    "only_a": 7,
-    "only_b": 3,
-    "similarity": 0.3894,
+    "units": 12,
+    "matched": 5,
+    "only_a": 3,
+    "only_b": 4,
+    "similarity": 0.3742,
     "pairs": [
       {
         "op": "only_a",
-        "a": "Die vierdt\nZwingli. DAmit wir kurtz ab der sach moͤchten kommen/ wil ich vß Paulo vñd denselbs worten Chriſti\nvnſers heylands/von der figur anzeigen/",
+        "a": "Schlußred+ CXXXII\nPaulus spricht: Darumb sind wir ein brot/das wir eins\nbrots teylhafftig sind/oder von einem brot essend.ꝛc.",
         "b": null,
         "similarity": 0.0
       },
       {
         "op": "only_a",
-        "a": "vñd\nvon der erinneru͂g oder nutzbarkeit des fleiſchs\nChriſti lyblichẽ ze eſſen/ Ser figur oder beduͤtnuß halb/ zeig ich an/das Paulus ſchrybt zun Hebreern am x.",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_a",
-        "a": "ca. Das gſatz hat den ſchatten gehept der kuͤnfftigen guͤte=\nren/ vñd nit ein eygentliche bildnuß der dingen.",
+        "a": "Zwingli\nAls vnser lieber brůder zwey brot hie anzeygt/ ist doch gnůg erfochten/das es nun eins ist: das\nan dem ersten ort/da er spricht:",
         "b": null,
         "similarity": 0.0
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "Enit soͤlche\nDing Beduget\nhaben\nwil ng vsß prich vnnd densels eerten / Ebad\nvnnsers heiyle land\nvon der figur anzeigen vnd\nvon der erindrung /",
+        "b": "dem\nDan andbisen / art da ersfruist / Das er\nDas wie brechen / sio die gud Des lichnend meign\nhristi / zeigt vnns gnug an durch de\nVnsachlihen rede /",
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "Das brot/das\nwir brechend/sye die gmeind des lychnams Christi/zeigt\nvns gnůg an durch die vrsachlichen red/die von stund=\nan hernach volget/das er võ dem brot redt/Das wir bre\nchend.",
+        "b": "die von stind an / herunh\nvolget / Das eir von dem Brot redt die\nwir brechen / Das er aber vannechen spristen\nDas wir /",
+        "similarity": 0.386
+      },
+      {
+        "op": "match",
+        "a": "Das er aber dannethin spricht: Das wir/so das\nselbig brot/miteinander brechend/syen die gemeynd des\nlychnams Christi. Das ist ein liebliche der Tropen.",
+        "b": "so dasselbig brot / mit einanderi breten\nsind die gemaind Des lichnams Christi das\nist ein lyebliche der tropen / Das er dar //",
+        "similarity": 0.4348
+      },
+      {
+        "op": "match",
+        "a": "Das\ner darnach spricht: Ein brot vnd ein lychnam/sind wir\ndie menge. In den wortten erkennen ich wol/das er die\nKilchen das Brot nempt/Er spilt aber daruff/das sy\ndeß vsseren Sacramentlichen brot halb/das die Kilch\nmiteinandern teylt/ein brot vnd ein lychnam sye.",
+        "b": "nach spricht ein brat vnnd ein lichnam / wir die menge / In den wert\nsind\nerkennen ich woll das er die kilchen /",
+        "similarity": 0.4058
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "das\nErot dempt er seilt aber deruff das\ne f saranachen l die\nDie kilch mit emnandern thellt / ein brott\nSo er von stuͤnden\nvnnd ein lichnam sye //",
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "So er\nvon stundan spricht/vnd vrsach gibt/Warumb er ouch\ndie Kilch Ein brot vñ Ein lychnã genempt habe:",
+        "b": "an spricht vnnd vrsach geptt warumb\nah dr kiechen ein rot vnd ein lich\nnam genempt heige / Dann wir all mit //",
+        "similarity": 0.3415
+      },
+      {
+        "op": "match",
+        "a": "dañ\nwir all miteinander teylhafftig sind võ einem brot. Hie\nist aber ein ander Prosapodosis, dz ist ein vrsach in dem wört\nly/da er spricht/Dann/welches ein vrsach gibt/warum\ners genempt habe/Ein brot vñ Einen lychnam:",
+        "b": "einandern theillhafft sind von einen brat / hi/ aber ein ande n sagoa Das isten\nErsach Inn dem worth / Da er sprichtt\ndan welches ein vrsach gipt/",
+        "similarity": 0.303
+      },
+      {
+        "op": "only_a",
+        "a": "yedoch\nso wirt hie des lychnãs Christi nit lyblich gedacht. Aber\ndes wirdt gedacht in einer sum̃/das wir die menge/das\nist die Christenlich gemeynd/ein gemeind des lychnams\nvnnd Blůts Christi sygend/ein Brot vnnd ein lychnam\nsygend.",
+        "b": null,
         "similarity": 0.0
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "oder nitzlarkent / Des fleist\nChristi liblichen zeessen / vnd der figur oder be // Das paulus schrigt\nDut nus halb / anzeig ich an\nzun hebrtern am x cap Das gsatz het den\nschaten gehept der kutifftigen guͦtern vnnd nt\nein eingentliche bildnus /",
-        "similarity": 0.0
-      },
-      {
-        "op": "match",
-        "a": "In den\nworten Pauli/vermercken wir/das die ding/die im al=\nten Teſtament beduͤtet haben/ nitt ſoͤlche ding beduͤtet\nhaben/als ſy gewaͤſen ſind:",
-        "b": "Der dingen In den/ worten pauli / vormercken wir das die ducg\nDie Im sallten ghestoment / beduet haben / alß sy\ngewesen sind Dann sy sind i schaten gewasten\nDeß halb was dort lyblich gewaͤsen /",
-        "similarity": 0.4127
-      },
-      {
-        "op": "match",
-        "a": "dann ſy ſind im ſchatten ge=\nwaͤſen. Deßhalb was doͤrt lyblich gewaͤſen iſt/muß hie\ngeiſtlich ſin/ſo doch Chriſtus das liecht/das laͤben vñd\ndie warheyt iſt.",
-        "b": "ist. Auuß\nhie geistlich sin / so Doch Christus das liechet / Das laͤben vnnd die warheit ist / Das ni das\nlamb getoͤd vnnd lyblich geessen ist zeigt vns\nan Das der her Cchristus Jestus getad /",
-        "similarity": 0.3824
-      },
-      {
-        "op": "only_a",
-        "a": "Das nun das lamb getoͤdt/ vñd lyblich\ngeeſſen iſt/ zeygt vns an/das der Herr Chriſtus Jeſus\ngetoͤdt/von vns geyſtlichen geeſſen muͤß werde/das yß\nvff jnn vertruwt:",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_a",
-        "a": "dañ ſo verr dem lyblich en muͤſte lyb=\nlichen geantwurt werde/ wurden gar vil vngeſchickter\ndingen muͤſſen nachgelaſſen werden/in Chriſto Jeſu/da\nuon hie nit zeſagen iſt.",
-        "b": null,
+        "b": "warumb\neiß genampt habl / ein brott vnnd einen lichnn\ndachs w h des lichnns Chus\nnit leblich gedacht / Aber der wrt\ngedacht In einer Sum /",
         "similarity": 0.0
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "von vns gest\nlichen / geassen muͦß werden / Das ist vff in ver/ trimet / dan so ver demlyelichen miste lyblichen\ngeantwurt werden wurden gar vill vigesckhugter/",
-        "similarity": 0.0
-      },
-      {
-        "op": "match",
-        "a": "Ser woꝛtẽ Chriſti halb/ zeyg ich\nerſtlich an/wie er ſeyt Johannis am vj. cap. Ich bin das\nbrot des laͤbens:",
-        "b": "diungen ponnssen / nachgelassen werden / In Christi\nBer\nJesu danon hye niit zuͦ sagen ist / worten Christ hall / zeig ich erstlich an wie er\nIch bin das brot\nseitt Johannis /",
-        "similarity": 0.3922
-      },
-      {
-        "op": "match",
-        "a": "welcher zuͤ mir kumpt/den wirt nimer=\nmer hungeren. Hie iſt offenbar/das Chriſtus durch dz\nwort/ Zuͤ mir kommen/verſtadt/",
-        "b": "am vj ͦcap: Des lebens welcher zuͦ mir kompt Den wirtt / mememe hingern / Hir ist pffenbar das\nChristus / durch das wortt zuͦ mir komen ver // statt In mich vertruen vnnd glouben / vsst den",
-        "similarity": 0.3704
-      },
-      {
-        "op": "only_a",
-        "a": "in mich vertruwenn\nvñ gloubẽ: vß dem das von ſtundan harnach volgt/ſo\ner ſpricht: Welcher in mich vertruwt/den wirt nimer=\nmer duͤrſte/iſt hie κοινώτιο, i.",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_a",
-        "a": "Comixtio, In den wortẽ vmer\nckẽ wir/dz alle die zuͤ Chriſto Jeſu komen/dz iſt in jn ver\ntruwẽ(als die wort ſelbs offenlich luted) keine hu͂ger me\nhabẽ/noch durſt/nach and troſtſuͤge oð ſpyſuͤge: deßhalb",
-        "b": null,
+        "b": "Das wir die mengt\nDas i e erns e gen en gamn",
         "similarity": 0.0
       }
     ]
   },
   "fine": {
-    "similarity": 0.4104,
+    "similarity": 0.4061,
     "words": {
-      "a": 312,
-      "b": 224
+      "a": 255,
+      "b": 203
     },
     "segments": [
       {
         "op": "replace",
-        "a": "Die vierdt Zwingli DAmit wir kurtz ab der sach mo chten kommen",
-        "b": "Enit so lche Ding Beduget haben"
-      },
-      {
-        "op": "equal",
-        "a": "wil",
-        "b": "wil"
-      },
-      {
-        "op": "replace",
-        "a": "ich vß Paulo vñd denselbs worten Chriſti vnſers heylands",
-        "b": "ng vsß prich vnnd densels eerten Ebad vnnsers heiyle land"
-      },
-      {
-        "op": "equal",
-        "a": "von der figur anzeigen vñd von der",
-        "b": "von der figur anzeigen vnd von der"
-      },
-      {
-        "op": "replace",
-        "a": "erinneru g",
-        "b": "erindrung"
-      },
-      {
-        "op": "equal",
-        "a": "oder",
-        "b": "oder"
-      },
-      {
-        "op": "replace",
-        "a": "nutzbarkeit",
-        "b": "nitzlarkent"
-      },
-      {
-        "op": "equal",
-        "a": "des",
-        "b": "Des"
-      },
-      {
-        "op": "replace",
-        "a": "fleiſchs",
-        "b": "fleist"
-      },
-      {
-        "op": "equal",
-        "a": "Chriſti",
-        "b": "Christi"
-      },
-      {
-        "op": "replace",
-        "a": "lybliche ze eſſen Ser",
-        "b": "liblichen zeessen vnd der"
-      },
-      {
-        "op": "equal",
-        "a": "figur oder",
-        "b": "figur oder"
-      },
-      {
-        "op": "replace",
-        "a": "bedu tnuß",
-        "b": "be Das paulus schrigt Dut nus"
-      },
-      {
-        "op": "equal",
-        "a": "halb",
-        "b": "halb"
-      },
-      {
-        "op": "replace",
-        "a": "zeig",
-        "b": "anzeig"
-      },
-      {
-        "op": "equal",
-        "a": "ich an",
-        "b": "ich an"
-      },
-      {
-        "op": "delete",
-        "a": "das Paulus ſchrybt",
-        "b": ""
-      },
-      {
-        "op": "equal",
-        "a": "zun",
-        "b": "zun"
-      },
-      {
-        "op": "replace",
-        "a": "Hebreern",
-        "b": "hebrtern"
-      },
-      {
-        "op": "equal",
-        "a": "am x",
-        "b": "am x"
-      },
-      {
-        "op": "replace",
-        "a": "ca",
-        "b": "cap"
-      },
-      {
-        "op": "equal",
-        "a": "Das gſatz",
-        "b": "Das gsatz"
-      },
-      {
-        "op": "replace",
-        "a": "hat",
-        "b": "het"
-      },
-      {
-        "op": "equal",
-        "a": "den",
-        "b": "den"
-      },
-      {
-        "op": "replace",
-        "a": "ſchatten",
-        "b": "schaten"
-      },
-      {
-        "op": "equal",
-        "a": "gehept der",
-        "b": "gehept der"
-      },
-      {
-        "op": "replace",
-        "a": "ku nfftigen",
-        "b": "kutifftigen"
-      },
-      {
-        "op": "equal",
-        "a": "gu",
-        "b": "gu"
-      },
-      {
-        "op": "replace",
-        "a": "te ren vñd nit",
-        "b": "tern vnnd nt"
-      },
-      {
-        "op": "equal",
-        "a": "ein",
-        "b": "ein"
-      },
-      {
-        "op": "replace",
-        "a": "eygentliche bildnuß",
-        "b": "eingentliche bildnus"
-      },
-      {
-        "op": "equal",
-        "a": "der dingen In den worten Pauli",
-        "b": "Der dingen In den worten pauli"
-      },
-      {
-        "op": "replace",
-        "a": "vermercken",
-        "b": "vormercken"
-      },
-      {
-        "op": "equal",
-        "a": "wir das die",
-        "b": "wir das die"
-      },
-      {
-        "op": "replace",
-        "a": "ding",
-        "b": "ducg"
-      },
-      {
-        "op": "equal",
-        "a": "die im",
-        "b": "Die Im"
-      },
-      {
-        "op": "replace",
-        "a": "al ten Teſtament bedu tet",
-        "b": "sallten ghestoment beduet"
-      },
-      {
-        "op": "equal",
-        "a": "haben",
-        "b": "haben"
-      },
-      {
-        "op": "replace",
-        "a": "nitt ſo lche ding bedu tet haben als",
-        "b": "alß"
-      },
-      {
-        "op": "equal",
-        "a": "ſy",
-        "b": "sy"
-      },
-      {
-        "op": "replace",
-        "a": "gewa ſen",
-        "b": "gewesen"
-      },
-      {
-        "op": "equal",
-        "a": "ſind dann ſy ſind",
-        "b": "sind Dann sy sind"
-      },
-      {
-        "op": "replace",
-        "a": "im ſchatten ge wa ſen Deßhalb",
-        "b": "i schaten gewasten Deß halb"
-      },
-      {
-        "op": "equal",
-        "a": "was",
-        "b": "was"
-      },
-      {
-        "op": "replace",
-        "a": "do rt",
-        "b": "dort"
-      },
-      {
-        "op": "equal",
-        "a": "lyblich gewa ſen iſt",
-        "b": "lyblich gewa sen ist"
-      },
-      {
-        "op": "replace",
-        "a": "muß",
-        "b": "Auuß"
-      },
-      {
-        "op": "equal",
-        "a": "hie geiſtlich ſin ſo doch Chriſtus das",
-        "b": "hie geistlich sin so Doch Christus das"
-      },
-      {
-        "op": "replace",
-        "a": "liecht",
-        "b": "liechet"
-      },
-      {
-        "op": "equal",
-        "a": "das la ben",
-        "b": "Das la ben"
-      },
-      {
-        "op": "replace",
-        "a": "vñd",
-        "b": "vnnd"
-      },
-      {
-        "op": "equal",
-        "a": "die",
-        "b": "die"
-      },
-      {
-        "op": "replace",
-        "a": "warheyt",
-        "b": "warheit"
-      },
-      {
-        "op": "equal",
-        "a": "iſt Das",
-        "b": "ist Das"
-      },
-      {
-        "op": "replace",
-        "a": "nun",
-        "b": "ni"
-      },
-      {
-        "op": "equal",
-        "a": "das lamb geto",
-        "b": "das lamb geto"
-      },
-      {
-        "op": "replace",
-        "a": "dt vñd",
-        "b": "d vnnd"
-      },
-      {
-        "op": "equal",
-        "a": "lyblich geeſſen iſt",
-        "b": "lyblich geessen ist"
-      },
-      {
-        "op": "replace",
-        "a": "zeygt",
-        "b": "zeigt"
-      },
-      {
-        "op": "equal",
-        "a": "vns an das der",
-        "b": "vns an Das der"
-      },
-      {
-        "op": "replace",
-        "a": "Herr Chriſtus Jeſus geto dt",
-        "b": "her Cchristus Jestus getad"
-      },
-      {
-        "op": "equal",
-        "a": "von vns",
-        "b": "von vns"
-      },
-      {
-        "op": "replace",
-        "a": "geyſtlichen geeſſen",
-        "b": "gest lichen geassen"
-      },
-      {
-        "op": "equal",
-        "a": "mu ß",
-        "b": "mu ß"
-      },
-      {
-        "op": "replace",
-        "a": "werde",
-        "b": "werden"
+        "a": "Schlußred CXXXII Paulus spricht Darumb sind wir ein brot",
+        "b": "dem Dan andbisen art da ersfruist"
       },
       {
         "op": "equal",
@@ -454,98 +122,28 @@
       },
       {
         "op": "replace",
-        "a": "yß",
-        "b": "ist"
+        "a": "wir eins brots teylhafftig sind oder von einem brot essend ꝛc Zwingli Als vnser lieber brůder zwey brot hie anzeygt ist doch gnůg erfochten",
+        "b": "er"
       },
       {
         "op": "equal",
-        "a": "vff",
-        "b": "vff"
+        "a": "das",
+        "b": "Das"
       },
       {
         "op": "replace",
-        "a": "jnn vertruwt",
-        "b": "in ver trimet"
+        "a": "es nun eins ist das an dem ersten ort da er spricht Das brot das wir brechend sye",
+        "b": "wie brechen sio"
       },
       {
         "op": "equal",
-        "a": "dan ſo",
-        "b": "dan so"
+        "a": "die",
+        "b": "die"
       },
       {
         "op": "replace",
-        "a": "verr dem lyblich en mu ſte lyb lichen",
-        "b": "ver demlyelichen miste lyblichen"
-      },
-      {
-        "op": "equal",
-        "a": "geantwurt",
-        "b": "geantwurt"
-      },
-      {
-        "op": "replace",
-        "a": "werde",
-        "b": "werden"
-      },
-      {
-        "op": "equal",
-        "a": "wurden gar",
-        "b": "wurden gar"
-      },
-      {
-        "op": "replace",
-        "a": "vil vngeſchickter dingen mu ſſen",
-        "b": "vill vigesckhugter diungen ponnssen"
-      },
-      {
-        "op": "equal",
-        "a": "nachgelaſſen werden in",
-        "b": "nachgelassen werden In"
-      },
-      {
-        "op": "replace",
-        "a": "Chriſto",
-        "b": "Christi Ber"
-      },
-      {
-        "op": "equal",
-        "a": "Jeſu",
-        "b": "Jesu"
-      },
-      {
-        "op": "replace",
-        "a": "da uon hie nit zeſagen",
-        "b": "danon hye niit zu sagen"
-      },
-      {
-        "op": "equal",
-        "a": "iſt",
-        "b": "ist"
-      },
-      {
-        "op": "replace",
-        "a": "Ser woꝛte Chriſti halb zeyg",
-        "b": "worten Christ hall zeig"
-      },
-      {
-        "op": "equal",
-        "a": "ich erſtlich an wie er",
-        "b": "ich erstlich an wie er"
-      },
-      {
-        "op": "replace",
-        "a": "ſeyt",
-        "b": "Ich bin das brot seitt"
-      },
-      {
-        "op": "equal",
-        "a": "Johannis am vj cap",
-        "b": "Johannis am vj cap"
-      },
-      {
-        "op": "delete",
-        "a": "Ich bin das brot",
-        "b": ""
+        "a": "gmeind",
+        "b": "gud"
       },
       {
         "op": "equal",
@@ -554,81 +152,451 @@
       },
       {
         "op": "replace",
-        "a": "la bens",
-        "b": "lebens"
+        "a": "lychnams Christi",
+        "b": "lichnend meign hristi"
       },
       {
         "op": "equal",
-        "a": "welcher zu mir",
-        "b": "welcher zu mir"
+        "a": "zeigt",
+        "b": "zeigt"
       },
       {
         "op": "replace",
-        "a": "kumpt",
-        "b": "kompt"
+        "a": "vns",
+        "b": "vnns"
       },
       {
         "op": "equal",
-        "a": "den",
-        "b": "Den"
+        "a": "gnůg an durch",
+        "b": "gnug an durch"
       },
       {
         "op": "replace",
-        "a": "wirt nimer mer hungeren Hie",
-        "b": "wirtt mememe hingern Hir"
+        "a": "die vrsachlichen red",
+        "b": "de Vnsachlihen rede"
       },
       {
         "op": "equal",
-        "a": "iſt",
-        "b": "ist"
+        "a": "die von",
+        "b": "die von"
       },
       {
         "op": "replace",
-        "a": "offenbar",
-        "b": "pffenbar"
+        "a": "stund",
+        "b": "stind"
       },
       {
         "op": "equal",
-        "a": "das Chriſtus durch",
-        "b": "das Christus durch"
+        "a": "an",
+        "b": "an"
       },
       {
         "op": "replace",
-        "a": "dz wort",
-        "b": "das wortt"
+        "a": "hernach",
+        "b": "herunh"
       },
       {
         "op": "equal",
-        "a": "Zu mir",
-        "b": "zu mir"
+        "a": "volget das",
+        "b": "volget Das"
       },
       {
         "op": "replace",
-        "a": "kommen verſtadt",
-        "b": "komen ver statt"
+        "a": "er",
+        "b": "eir"
       },
       {
         "op": "equal",
-        "a": "in mich",
-        "b": "In mich"
+        "a": "võ dem brot redt",
+        "b": "von dem Brot redt"
       },
       {
         "op": "replace",
-        "a": "vertruwenn vñ gloube vß dem das von ſtundan harnach volgt ſo er ſpricht Welcher in mich vertruwt",
-        "b": "vertruen vnnd glouben vsst"
+        "a": "Das",
+        "b": "die"
       },
       {
         "op": "equal",
-        "a": "den",
-        "b": "den"
+        "a": "wir",
+        "b": "wir"
       },
       {
-        "op": "delete",
-        "a": "wirt nimer mer du rſte iſt hie κοινω τιο i Comixtio In den worte vmer cke wir dz alle die zu Chriſto Jeſu komen dz iſt in jn ver truwe als die wort ſelbs offenlich luted keine hu ger me habe noch durſt nach and troſtſu ge oð ſpyſu ge deßhalb",
-        "b": ""
+        "op": "replace",
+        "a": "bre chend",
+        "b": "brechen"
+      },
+      {
+        "op": "equal",
+        "a": "Das er aber",
+        "b": "Das er aber"
+      },
+      {
+        "op": "replace",
+        "a": "dannethin spricht",
+        "b": "vannechen spristen"
+      },
+      {
+        "op": "equal",
+        "a": "Das wir so",
+        "b": "Das wir so"
+      },
+      {
+        "op": "replace",
+        "a": "das selbig",
+        "b": "dasselbig"
+      },
+      {
+        "op": "equal",
+        "a": "brot",
+        "b": "brot"
+      },
+      {
+        "op": "replace",
+        "a": "miteinander brechend syen",
+        "b": "mit einanderi breten sind"
+      },
+      {
+        "op": "equal",
+        "a": "die",
+        "b": "die"
+      },
+      {
+        "op": "replace",
+        "a": "gemeynd",
+        "b": "gemaind"
+      },
+      {
+        "op": "equal",
+        "a": "des",
+        "b": "Des"
+      },
+      {
+        "op": "replace",
+        "a": "lychnams",
+        "b": "lichnams"
+      },
+      {
+        "op": "equal",
+        "a": "Christi Das ist ein",
+        "b": "Christi das ist ein"
+      },
+      {
+        "op": "replace",
+        "a": "liebliche",
+        "b": "lyebliche"
+      },
+      {
+        "op": "equal",
+        "a": "der Tropen Das er",
+        "b": "der tropen Das er"
+      },
+      {
+        "op": "replace",
+        "a": "darnach",
+        "b": "dar nach"
+      },
+      {
+        "op": "equal",
+        "a": "spricht Ein",
+        "b": "spricht ein"
+      },
+      {
+        "op": "replace",
+        "a": "brot vnd",
+        "b": "brat vnnd"
+      },
+      {
+        "op": "equal",
+        "a": "ein",
+        "b": "ein"
+      },
+      {
+        "op": "replace",
+        "a": "lychnam sind",
+        "b": "lichnam"
+      },
+      {
+        "op": "equal",
+        "a": "wir die menge In den",
+        "b": "wir die menge In den"
+      },
+      {
+        "op": "replace",
+        "a": "wortten",
+        "b": "wert sind"
+      },
+      {
+        "op": "equal",
+        "a": "erkennen ich",
+        "b": "erkennen ich"
+      },
+      {
+        "op": "replace",
+        "a": "wol",
+        "b": "woll"
+      },
+      {
+        "op": "equal",
+        "a": "das er die Kilchen das",
+        "b": "das er die kilchen das"
+      },
+      {
+        "op": "replace",
+        "a": "Brot nempt",
+        "b": "Erot dempt"
+      },
+      {
+        "op": "equal",
+        "a": "Er",
+        "b": "er"
+      },
+      {
+        "op": "replace",
+        "a": "spilt",
+        "b": "seilt"
+      },
+      {
+        "op": "equal",
+        "a": "aber",
+        "b": "aber"
+      },
+      {
+        "op": "replace",
+        "a": "daruff",
+        "b": "deruff"
+      },
+      {
+        "op": "equal",
+        "a": "das",
+        "b": "das"
+      },
+      {
+        "op": "replace",
+        "a": "sy deß vsseren Sacramentlichen brot halb das",
+        "b": "e f saranachen l die"
+      },
+      {
+        "op": "equal",
+        "a": "die Kilch",
+        "b": "Die kilch"
+      },
+      {
+        "op": "replace",
+        "a": "miteinandern teylt",
+        "b": "mit emnandern thellt"
+      },
+      {
+        "op": "equal",
+        "a": "ein",
+        "b": "ein"
+      },
+      {
+        "op": "replace",
+        "a": "brot vnd ein lychnam sye",
+        "b": "brott"
+      },
+      {
+        "op": "equal",
+        "a": "So er von",
+        "b": "So er von"
+      },
+      {
+        "op": "replace",
+        "a": "stundan",
+        "b": "stu nden vnnd ein lichnam sye an"
+      },
+      {
+        "op": "equal",
+        "a": "spricht",
+        "b": "spricht"
+      },
+      {
+        "op": "replace",
+        "a": "vnd",
+        "b": "vnnd"
+      },
+      {
+        "op": "equal",
+        "a": "vrsach",
+        "b": "vrsach"
+      },
+      {
+        "op": "replace",
+        "a": "gibt",
+        "b": "geptt"
+      },
+      {
+        "op": "equal",
+        "a": "Warumb",
+        "b": "warumb"
+      },
+      {
+        "op": "replace",
+        "a": "er ouch die Kilch",
+        "b": "ah dr kiechen"
+      },
+      {
+        "op": "equal",
+        "a": "Ein",
+        "b": "ein"
+      },
+      {
+        "op": "replace",
+        "a": "brot",
+        "b": "rot"
+      },
+      {
+        "op": "equal",
+        "a": "vñ Ein",
+        "b": "vnd ein"
+      },
+      {
+        "op": "replace",
+        "a": "lychnã",
+        "b": "lich nam"
+      },
+      {
+        "op": "equal",
+        "a": "genempt",
+        "b": "genempt"
+      },
+      {
+        "op": "replace",
+        "a": "habe",
+        "b": "heige"
+      },
+      {
+        "op": "equal",
+        "a": "dañ wir all",
+        "b": "Dann wir all"
+      },
+      {
+        "op": "replace",
+        "a": "miteinander teylhafftig",
+        "b": "mit einandern theillhafft"
+      },
+      {
+        "op": "equal",
+        "a": "sind võ",
+        "b": "sind von"
+      },
+      {
+        "op": "replace",
+        "a": "einem brot Hie ist",
+        "b": "einen brat hi"
+      },
+      {
+        "op": "equal",
+        "a": "aber ein",
+        "b": "aber ein"
+      },
+      {
+        "op": "replace",
+        "a": "ander Prosapodosis dz ist ein vrsach in",
+        "b": "ande n sagoa Das isten Ersach Inn"
+      },
+      {
+        "op": "equal",
+        "a": "dem",
+        "b": "dem"
+      },
+      {
+        "op": "replace",
+        "a": "wört ly",
+        "b": "worth"
+      },
+      {
+        "op": "equal",
+        "a": "da er",
+        "b": "Da er"
+      },
+      {
+        "op": "replace",
+        "a": "spricht Dann",
+        "b": "sprichtt dan"
+      },
+      {
+        "op": "equal",
+        "a": "welches ein vrsach",
+        "b": "welches ein vrsach"
+      },
+      {
+        "op": "replace",
+        "a": "gibt warum ers genempt habe",
+        "b": "gipt warumb eiß genampt habl"
+      },
+      {
+        "op": "equal",
+        "a": "Ein",
+        "b": "ein"
+      },
+      {
+        "op": "replace",
+        "a": "brot vñ",
+        "b": "brott vnnd"
+      },
+      {
+        "op": "equal",
+        "a": "Einen",
+        "b": "einen"
+      },
+      {
+        "op": "replace",
+        "a": "lychnam yedoch so wirt hie",
+        "b": "lichnn dachs w h"
+      },
+      {
+        "op": "equal",
+        "a": "des",
+        "b": "des"
+      },
+      {
+        "op": "replace",
+        "a": "lychnãs Christi",
+        "b": "lichnns Chus"
+      },
+      {
+        "op": "equal",
+        "a": "nit",
+        "b": "nit"
+      },
+      {
+        "op": "replace",
+        "a": "lyblich",
+        "b": "leblich"
+      },
+      {
+        "op": "equal",
+        "a": "gedacht Aber",
+        "b": "gedacht Aber"
+      },
+      {
+        "op": "replace",
+        "a": "des wirdt",
+        "b": "der wrt"
+      },
+      {
+        "op": "equal",
+        "a": "gedacht in einer sum das wir die",
+        "b": "gedacht In einer Sum Das wir die"
+      },
+      {
+        "op": "replace",
+        "a": "menge",
+        "b": "mengt"
+      },
+      {
+        "op": "equal",
+        "a": "das",
+        "b": "Das"
+      },
+      {
+        "op": "replace",
+        "a": "ist die Christenlich gemeynd ein gemeind des lychnams vnnd Blůts Christi sygend ein Brot vnnd ein lychnam sygend",
+        "b": "i e erns e gen en gamn"
       }
     ],
-    "ops": 51,
+    "ops": 49,
     "truncated": false
   }
 }

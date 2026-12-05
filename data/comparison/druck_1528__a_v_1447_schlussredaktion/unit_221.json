@@ -2,21 +2,21 @@
   "unit": 221,
   "pages": {
     "druck_1528": [
-      265
+      261
     ],
     "a_v_1447_schlussredaktion": [
-      420
+      416
     ]
   },
-  "alignment_score": 0.1286,
+  "alignment_score": 0.1562,
   "coarse": {
     "paragraphs": {
-      "a": 6,
+      "a": 3,
       "b": 1
     },
     "counts": {
       "equal": 0,
-      "replace": 6,
+      "replace": 3,
       "delete": 0,
       "insert": 0
     },
@@ -24,102 +24,102 @@
   },
   "sentences": {
     "units": 13,
-    "matched": 3,
+    "matched": 6,
     "only_a": 4,
-    "only_b": 6,
-    "similarity": 0.4669,
+    "only_b": 3,
+    "similarity": 0.4446,
     "pairs": [
       {
+        "op": "only_b",
+        "a": null,
+        "b": "Die vierd schlußred\nzu einen gsinden versind / derseligen / Damit man\nnitt vff Sophisten artt Inn worten kempffe / soͤliche\nwortt des nachtmalls mitt dem paulo /",
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "erklaͤrent / des frogi halb // Aber das da ist wie gester\nangelegenn / solle der vsligend kicpuir sin / die wortt // figurlich Im nachtumall anzenemen /",
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "**Schlußred.**\nNachtmal anzenemen / als daruon geredt / vnd geschri=\nben / laß ich keines wägs nach / biß zů witerm bericht. **Ecolampadius.**\nS ist kein sophisteri gnauw vnd flißlich vff die\nwort mercken.",
+        "b": "ls daruon\ngeredt vnnd geschribenn / lasß ich keines wegs nach / bisß zuͦ wyterm bericht / Oecolampadius\nSo ist kein seplies gnam und gflslng vff die\nAortt meriben /",
+        "similarity": 0.4286
+      },
+      {
+        "op": "match",
+        "a": "Es wär aber ein sophistery wo\nman eim andre wort / für andre dar schübt / oder\nouch ein andern verstand vß den gschrifften /",
+        "b": "Es wer aber ein sophister wo man\neimanndre ovortt fie anndre Darschubt / oder ouch\nein anndern / verstand / vsß den schrifften vmbewerlich\nwolan die wortt von hern /",
+        "similarity": 0.4167
+      },
+      {
         "op": "only_a",
-        "a": "**Schlußred.+ CXXV**\n\nouch die Apoſtel. Vom ſpruch Johan. am vv. cap. Wil\nich damit in glycher wirde/ zů den worteñ des nachtmals\ndes Herren/diſere wort nit glych machen/ſonder damit\nden verſtand der worten/des Nachtmals/deſterbaß in\nglychnuß vergriffenlich machen vnd erFlåren/vnd da=\nmit die wort Johannis nitt glyches wåſens/nåbend diß\nwort des Nachtmals/ynſezenn/wellen wir alſo/das in\nden worten/Nemend/vnd eſſend/das iſt min lyb/Vnd\ntrincked all daruß/dz iſt min blůt/werde vns mitteylt.",
+        "a": "vnbewer=\nlich. Wolan die wort von herrn Benedict anzogen (wie\nobgesagt ist) halten nit in jnen / das wir vnder dem brot\nsöllen ein gemeynsame Christi verston.",
         "b": null,
         "similarity": 0.0
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "or\nterd\ngef\nabend\nwed\nwtr\nit der\nMan\ne\nang\nnetzes\nwrrm\n31\n7\nDie viend schlußred\n126\nCag Der atan ist der hells geist /",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "Daruns\nouch die ortt niat glich sind / vnd wirt sing wagn\nDaruß nit mogen / erzwingen/ Pfarrer von sang: Ich antwurt Bul Cchrisis Cet iermals die\ngoͤttlichen geistlichen ding mit vsserlichem anzaiget\nAlos do er hatt das euangelunn /",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "lur siner goͤttlicher\nverheissung erofffnet / Ist Sshistus ein nitell\nsins goͤttlichen vatters / darzuͦ gewesen / derglichonn\nouch die Apostell vom spruch Johannis am bxxp\nwillsich damit In glicher wurde /",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "zuͦ den worten / des nachenmales des hern / Disere woert nit glich\nnagensanden en ut den Rnign dn aroren da\nnchal Dester bass Iu glichnus griffenlichmachen\nvnnd erklaͤren /",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "vnd dimit die wort Johannus nit\ngliches wesens / nebend / die wort des nachtmals\nInseczen / werlen wir allso / Das In den /",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "rarten nenend vnd essend / das ist nmn eyo vid\ntrinkend all daruß das ist min bluͦt werde vns\nmittheillt\nwingli\no Dnnser brader orkent /",
+        "b": "Benedicht anzogenn // Arurs gelgristi hrlben net zn snen Dae wr vader\ndem beot soͤllen ein gemeͤinsame Christi verstan /",
         "similarity": 0.0
       },
       {
         "op": "match",
-        "a": "**Zwingli.+**\n\nA vnſer brůder bekennt/das die wort Joannis\nam vv. cap. Jeſus hat ſy anſuchet.zc. nit glych\nſin denen worten/Das iſt min lychnam:",
-        "b": "Das die wort Jehennie\nam xxcap: Jesus hatt sy ankuchet /etc nit glich / denen worten / Das ist min lichnam vnd will :",
-        "similarity": 0.5106
+        "a": "Es stat hie das\nwörtly Jst / vñ stat nit vnder dem brot Jst. Es ist ouch\neinem yeden verstentlich gnůgsam /",
+        "b": "Es\nstet hie dae woͤrtly ist / vnnd stett nit vnder dem\nBrott ist Es ist ouch eurgeden verstentlich gnuͦb //",
+        "similarity": 0.439
       },
       {
         "op": "match",
-        "a": "vñ wil\naber damit bewårt haben/das die wort ſöllen verſtandẽ\nwerden/Vnder dem Brot iſt min lychnam/ſo wurde jm\nbas dienen/daß das waſſer in die krůg geſaſſet iſt/vnd Ioan.",
-        "b": "aber Damit bewert haben / Das die wort soͤllen ver // standen werden / vnder dem brot ist nimn lichnam/ so wurde Im basß dienen /",
-        "similarity": 0.5
+        "a": "das wir die / Christe\nsind / vnder dem sacramentlichē brot nit vergrissen sind. **pfarrer von Sant Gallen.**\nVff fürtrag Doctors Ecolampadij /",
+        "b": "am / das wir die Christen sid vnnder dem sara // mentlich brott nitt pergriffen sind / pfarrer von Santgall: Iff fuͤrtrig /",
+        "similarity": 0.35
       },
       {
         "op": "match",
-        "a": "am anderẽ\nzů wyn gemacht/weder diß ort. Wellen hieby von dem Capitel. anblaaſen vñ geyſt Chriſtinit beſonder red halten:",
-        "b": "Das das wosser Inn die\nkrug gefasset ist vnd zuͦ win gemacht weder dis\nwellen hieby von dem anblasen / vnd\nort /",
-        "similarity": 0.3902
+        "a": "beger ich\nkeine wort für die ander / darzů schůbē / oder ein\nandern verstand / on gschrifft fürbringen / dann\nso ich hab die wort des Nachtmals erkläret /",
+        "b": "Doctors Eolamadi / beger Ich\nein wort hee du annder Datzuͦstuben oder ein\nandern verstand an gschrifft fuͤrbringen / Dann\nso ich hab die wort des nachtmalls /",
+        "similarity": 0.5769
+      },
+      {
+        "op": "match",
+        "a": "mit dem spruch pauli in der ersten Epist. zun Chorin. am x. cap. Kan es nit vngschrifftlich sin. Derglichen sy=\nnes sinns bewärung oder vßlegung von jm nochmal nit\nbeschehen.",
+        "b": "erklaͤret / mit dem spruch pauli In / Eyr zun Chorm / xcap: kan es nit vnschrifftlich sin / Dergoichen sinel\nsuͤnns bewaͤrung oder vstlegung von Im nochimall",
+        "similarity": 0.4561
       },
       {
         "op": "only_a",
-        "a": "dañ\nes nit zů der ſach diener. **Pfarrer von Sant Gallen.+**\n\nV hůtt vergangen vilfaltigen fürtrågen/mi\nner lieben herrn vnd mitbrůdern/beſelchen wir\nſölichs alles den Actis.",
+        "a": "Dan die wort / Das ist min lyb / den lyb Chri=\nsti mit tragen / vnd wellend vns hie mit in keynen wort\nkampff gebē /",
         "b": null,
         "similarity": 0.0
       },
       {
         "op": "only_a",
-        "a": "Iſt hieruff vnſer begå=\nren nit zedisputierẽ/ob das Brot/oder im Brot/oð der=\nglychen zanckredẽ(wie die vernunfft ſölchs harfür brin=\ngen möcht) der lyb Chriſti ſye.",
+        "a": "als etwan von den schülerern vil gezanck=\net ist: allein das der sinn der worten belib / dann es ye bes\nwärt sölt werdē (Das ist min lyb) so vil sölle gelten /",
         "b": null,
         "similarity": 0.0
       },
       {
         "op": "only_a",
-        "a": "Allein wellẽ wir/vns wer\nde der lyb Chriſti (lut der worten/Nemend vnd eſſend/ das iſt min lyb) mitgeteylt. Hieruff erwarten wir (lut\nJi",
+        "a": "als\nDas bedüt min lyb / od: Das ist mins lybs zeychen. Vff\ndz die gewüßne / bim wort gottes / wol versichert werde. Hh iij",
         "b": null,
         "similarity": 0.0
       }
     ]
   },
   "fine": {
-    "similarity": 0.2977,
+    "similarity": 0.3054,
     "words": {
-      "a": 245,
-      "b": 232
+      "a": 250,
+      "b": 215
     },
     "segments": [
       {
         "op": "insert",
         "a": "",
-        "b": "or terd gef abend wed wtr it der Man e ang netzes wrrm 31 7 Die viend"
+        "b": "Die vierd"
       },
       {
         "op": "equal",
@@ -128,318 +128,48 @@
       },
       {
         "op": "replace",
-        "a": "CXXV",
-        "b": "126 Cag Der atan ist der hells geist Daruns"
+        "a": "Nachtmal",
+        "b": "zu einen gsinden versind derseligen Damit man nitt vff Sophisten artt Inn worten kempffe so liche wortt des nachtmalls mitt dem paulo erkla rent des frogi halb Aber das da ist wie gester angelegenn solle der vsligend kicpuir sin die wortt figurlich Im nachtumall"
       },
       {
         "op": "equal",
-        "a": "ouch die",
-        "b": "ouch die"
+        "a": "anzenemen",
+        "b": "anzenemen"
       },
       {
         "op": "replace",
-        "a": "Apoſtel Vom",
-        "b": "ortt niat glich sind vnd wirt sing wagn Daruß nit mogen erzwingen Pfarrer von sang Ich antwurt Bul Cchrisis Cet iermals die go ttlichen geistlichen ding mit vsserlichem anzaiget Alos do er hatt das euangelunn lur siner go ttlicher verheissung erofffnet Ist Sshistus ein nitell sins go ttlichen vatters darzu gewesen derglichonn ouch die Apostell vom"
+        "a": "als",
+        "b": "ls"
       },
       {
         "op": "equal",
-        "a": "ſpruch",
-        "b": "spruch"
+        "a": "daruon geredt",
+        "b": "daruon geredt"
       },
       {
         "op": "replace",
-        "a": "Johan",
-        "b": "Johannis"
+        "a": "vnd geschri ben laß",
+        "b": "vnnd geschribenn lasß"
       },
       {
         "op": "equal",
-        "a": "am",
-        "b": "am"
+        "a": "ich keines",
+        "b": "ich keines"
       },
       {
         "op": "replace",
-        "a": "vv cap Wil ich",
-        "b": "bxxp willsich"
+        "a": "wägs",
+        "b": "wegs"
       },
       {
         "op": "equal",
-        "a": "damit in",
-        "b": "damit In"
+        "a": "nach",
+        "b": "nach"
       },
       {
         "op": "replace",
-        "a": "glycher wirde",
-        "b": "glicher wurde"
-      },
-      {
-        "op": "equal",
-        "a": "zů den",
-        "b": "zu den"
-      },
-      {
-        "op": "delete",
-        "a": "worteñ des nachtmals des Herren diſere wort nit glych machen ſonder damit den verſtand der",
-        "b": ""
-      },
-      {
-        "op": "equal",
-        "a": "worten des",
-        "b": "worten des"
-      },
-      {
-        "op": "replace",
-        "a": "Nachtmals deſterbaß in glychnuß vergriffenlich machen",
-        "b": "nachenmales des hern Disere woert nit glich nagensanden en ut den Rnign dn aroren da nchal Dester bass Iu glichnus griffenlichmachen vnnd erkla ren"
-      },
-      {
-        "op": "equal",
-        "a": "vnd",
-        "b": "vnd"
-      },
-      {
-        "op": "replace",
-        "a": "erFlåren vnd da mit",
-        "b": "dimit"
-      },
-      {
-        "op": "equal",
-        "a": "die wort",
-        "b": "die wort"
-      },
-      {
-        "op": "replace",
-        "a": "Johannis nitt glyches wåſens nåbend diß",
-        "b": "Johannus nit gliches wesens nebend die"
-      },
-      {
-        "op": "equal",
-        "a": "wort des Nachtmals",
-        "b": "wort des nachtmals"
-      },
-      {
-        "op": "replace",
-        "a": "ynſezenn wellen",
-        "b": "Inseczen werlen"
-      },
-      {
-        "op": "equal",
-        "a": "wir",
-        "b": "wir"
-      },
-      {
-        "op": "replace",
-        "a": "alſo",
-        "b": "allso"
-      },
-      {
-        "op": "equal",
-        "a": "das in den",
-        "b": "Das In den"
-      },
-      {
-        "op": "replace",
-        "a": "worten Nemend",
-        "b": "rarten nenend"
-      },
-      {
-        "op": "equal",
-        "a": "vnd eſſend das iſt",
-        "b": "vnd essend das ist"
-      },
-      {
-        "op": "replace",
-        "a": "min lyb Vnd trincked",
-        "b": "nmn eyo vid trinkend"
-      },
-      {
-        "op": "equal",
-        "a": "all daruß",
-        "b": "all daruß"
-      },
-      {
-        "op": "replace",
-        "a": "dz",
-        "b": "das"
-      },
-      {
-        "op": "equal",
-        "a": "iſt min",
-        "b": "ist min"
-      },
-      {
-        "op": "replace",
-        "a": "blůt",
-        "b": "blu t"
-      },
-      {
-        "op": "equal",
-        "a": "werde vns",
-        "b": "werde vns"
-      },
-      {
-        "op": "replace",
-        "a": "mitteylt Zwingli A vnſer brůder bekennt",
-        "b": "mittheillt wingli o Dnnser brader orkent"
-      },
-      {
-        "op": "equal",
-        "a": "das die wort",
-        "b": "Das die wort"
-      },
-      {
-        "op": "replace",
-        "a": "Joannis",
-        "b": "Jehennie"
-      },
-      {
-        "op": "equal",
-        "a": "am",
-        "b": "am"
-      },
-      {
-        "op": "replace",
-        "a": "vv cap",
-        "b": "xxcap"
-      },
-      {
-        "op": "equal",
-        "a": "Jeſus",
-        "b": "Jesus"
-      },
-      {
-        "op": "replace",
-        "a": "hat",
-        "b": "hatt"
-      },
-      {
-        "op": "equal",
-        "a": "ſy",
-        "b": "sy"
-      },
-      {
-        "op": "replace",
-        "a": "anſuchet zc",
-        "b": "ankuchet etc"
-      },
-      {
-        "op": "equal",
-        "a": "nit",
-        "b": "nit"
-      },
-      {
-        "op": "replace",
-        "a": "glych ſin",
-        "b": "glich"
-      },
-      {
-        "op": "equal",
-        "a": "denen worten Das iſt min",
-        "b": "denen worten Das ist min"
-      },
-      {
-        "op": "replace",
-        "a": "lychnam",
-        "b": "lichnam"
-      },
-      {
-        "op": "equal",
-        "a": "vñ",
-        "b": "vnd"
-      },
-      {
-        "op": "replace",
-        "a": "wil",
-        "b": "will"
-      },
-      {
-        "op": "equal",
-        "a": "aber damit",
-        "b": "aber Damit"
-      },
-      {
-        "op": "replace",
-        "a": "bewårt",
-        "b": "bewert"
-      },
-      {
-        "op": "equal",
-        "a": "haben das die wort",
-        "b": "haben Das die wort"
-      },
-      {
-        "op": "replace",
-        "a": "ſöllen verſtandẽ",
-        "b": "so llen ver standen"
-      },
-      {
-        "op": "equal",
-        "a": "werden",
-        "b": "werden"
-      },
-      {
-        "op": "replace",
-        "a": "Vnder",
-        "b": "vnder"
-      },
-      {
-        "op": "equal",
-        "a": "dem Brot iſt",
-        "b": "dem brot ist"
-      },
-      {
-        "op": "replace",
-        "a": "min lychnam",
-        "b": "nimn lichnam"
-      },
-      {
-        "op": "equal",
-        "a": "ſo wurde jm",
-        "b": "so wurde Im"
-      },
-      {
-        "op": "replace",
-        "a": "bas",
-        "b": "basß"
-      },
-      {
-        "op": "equal",
-        "a": "dienen",
-        "b": "dienen"
-      },
-      {
-        "op": "delete",
-        "a": "daß",
-        "b": ""
-      },
-      {
-        "op": "equal",
-        "a": "das",
-        "b": "Das"
-      },
-      {
-        "op": "replace",
-        "a": "waſſer in",
-        "b": "das wosser Inn"
-      },
-      {
-        "op": "equal",
-        "a": "die krůg",
-        "b": "die krug"
-      },
-      {
-        "op": "replace",
-        "a": "geſaſſet",
-        "b": "gefasset"
-      },
-      {
-        "op": "equal",
-        "a": "iſt vnd",
-        "b": "ist vnd"
-      },
-      {
-        "op": "delete",
-        "a": "Ioan am anderẽ",
-        "b": ""
+        "a": "biß",
+        "b": "bisß"
       },
       {
         "op": "equal",
@@ -448,41 +178,321 @@
       },
       {
         "op": "replace",
-        "a": "wyn",
-        "b": "win"
+        "a": "witerm",
+        "b": "wyterm"
       },
       {
         "op": "equal",
-        "a": "gemacht weder",
-        "b": "gemacht weder"
+        "a": "bericht",
+        "b": "bericht"
       },
       {
         "op": "replace",
-        "a": "diß ort",
-        "b": "dis"
+        "a": "Ecolampadius S",
+        "b": "Oecolampadius So"
       },
       {
         "op": "equal",
-        "a": "Wellen hieby von dem",
-        "b": "wellen hieby von dem"
+        "a": "ist kein",
+        "b": "ist kein"
       },
       {
         "op": "replace",
-        "a": "Capitel anblaaſen",
-        "b": "anblasen"
+        "a": "sophisteri gnauw",
+        "b": "seplies gnam"
       },
       {
         "op": "equal",
-        "a": "vñ",
-        "b": "vnd"
+        "a": "vnd",
+        "b": "und"
       },
       {
         "op": "replace",
-        "a": "geyſt Chriſtinit beſonder red halten dañ es nit zů der ſach diener Pfarrer von Sant Gallen V hůtt vergangen vilfaltigen fürtrågen mi ner lieben herrn vnd mitbrůdern beſelchen wir ſölichs alles den Actis Iſt hieruff vnſer begå ren nit zedisputierẽ ob das Brot oder im Brot oð der glychen zanckredẽ wie die vernunfft ſölchs harfür brin gen möcht der lyb Chriſti ſye Allein wellẽ wir vns wer de der lyb Chriſti lut der worten Nemend vnd eſſend das iſt min lyb mitgeteylt Hieruff erwarten wir lut Ji",
-        "b": "ort"
+        "a": "flißlich",
+        "b": "gflslng"
+      },
+      {
+        "op": "equal",
+        "a": "vff die",
+        "b": "vff die"
+      },
+      {
+        "op": "replace",
+        "a": "wort mercken",
+        "b": "Aortt meriben"
+      },
+      {
+        "op": "equal",
+        "a": "Es",
+        "b": "Es"
+      },
+      {
+        "op": "replace",
+        "a": "wär",
+        "b": "wer"
+      },
+      {
+        "op": "equal",
+        "a": "aber ein",
+        "b": "aber ein"
+      },
+      {
+        "op": "replace",
+        "a": "sophistery",
+        "b": "sophister"
+      },
+      {
+        "op": "equal",
+        "a": "wo man",
+        "b": "wo man"
+      },
+      {
+        "op": "replace",
+        "a": "eim andre wort für andre dar schübt",
+        "b": "eimanndre ovortt fie anndre Darschubt"
+      },
+      {
+        "op": "equal",
+        "a": "oder ouch ein",
+        "b": "oder ouch ein"
+      },
+      {
+        "op": "replace",
+        "a": "andern",
+        "b": "anndern"
+      },
+      {
+        "op": "equal",
+        "a": "verstand",
+        "b": "verstand"
+      },
+      {
+        "op": "replace",
+        "a": "vß",
+        "b": "vsß"
+      },
+      {
+        "op": "equal",
+        "a": "den",
+        "b": "den"
+      },
+      {
+        "op": "replace",
+        "a": "gschrifften vnbewer lich",
+        "b": "schrifften vmbewerlich"
+      },
+      {
+        "op": "equal",
+        "a": "Wolan die",
+        "b": "wolan die"
+      },
+      {
+        "op": "replace",
+        "a": "wort",
+        "b": "wortt"
+      },
+      {
+        "op": "equal",
+        "a": "von",
+        "b": "von"
+      },
+      {
+        "op": "replace",
+        "a": "herrn Benedict anzogen wie obgesagt",
+        "b": "hern Benedicht anzogenn Arurs gelgristi hrlben net zn snen Dae wr vader dem beot so llen ein geme insame Christi verstan Es stet hie dae wo rtly"
+      },
+      {
+        "op": "equal",
+        "a": "ist",
+        "b": "ist"
+      },
+      {
+        "op": "replace",
+        "a": "halten nit in jnen das wir vnder dem brot söllen ein gemeynsame Christi verston Es stat hie das wörtly Jst vñ stat",
+        "b": "vnnd stett"
+      },
+      {
+        "op": "equal",
+        "a": "nit vnder dem",
+        "b": "nit vnder dem"
+      },
+      {
+        "op": "replace",
+        "a": "brot Jst",
+        "b": "Brott ist"
+      },
+      {
+        "op": "equal",
+        "a": "Es ist ouch",
+        "b": "Es ist ouch"
+      },
+      {
+        "op": "replace",
+        "a": "einem yeden",
+        "b": "eurgeden"
+      },
+      {
+        "op": "equal",
+        "a": "verstentlich",
+        "b": "verstentlich"
+      },
+      {
+        "op": "replace",
+        "a": "gnůgsam",
+        "b": "gnu b am"
+      },
+      {
+        "op": "equal",
+        "a": "das wir die",
+        "b": "das wir die"
+      },
+      {
+        "op": "replace",
+        "a": "Christe sind vnder",
+        "b": "Christen sid vnnder"
+      },
+      {
+        "op": "equal",
+        "a": "dem",
+        "b": "dem"
+      },
+      {
+        "op": "replace",
+        "a": "sacramentlichē brot nit vergrissen",
+        "b": "sara mentlich brott nitt pergriffen"
+      },
+      {
+        "op": "equal",
+        "a": "sind pfarrer von",
+        "b": "sind pfarrer von"
+      },
+      {
+        "op": "replace",
+        "a": "Sant Gallen Vff fürtrag",
+        "b": "Santgall Iff fu rtrig"
+      },
+      {
+        "op": "equal",
+        "a": "Doctors",
+        "b": "Doctors"
+      },
+      {
+        "op": "replace",
+        "a": "Ecolampadij",
+        "b": "Eolamadi"
+      },
+      {
+        "op": "equal",
+        "a": "beger ich",
+        "b": "beger Ich"
+      },
+      {
+        "op": "replace",
+        "a": "keine",
+        "b": "ein"
+      },
+      {
+        "op": "equal",
+        "a": "wort",
+        "b": "wort"
+      },
+      {
+        "op": "replace",
+        "a": "für die ander darzů schůbē",
+        "b": "hee du annder Datzu stuben"
+      },
+      {
+        "op": "equal",
+        "a": "oder ein andern verstand",
+        "b": "oder ein andern verstand"
+      },
+      {
+        "op": "replace",
+        "a": "on",
+        "b": "an"
+      },
+      {
+        "op": "equal",
+        "a": "gschrifft",
+        "b": "gschrifft"
+      },
+      {
+        "op": "replace",
+        "a": "fürbringen",
+        "b": "fu rbringen"
+      },
+      {
+        "op": "equal",
+        "a": "dann so ich hab die wort des",
+        "b": "Dann so ich hab die wort des"
+      },
+      {
+        "op": "replace",
+        "a": "Nachtmals erkläret",
+        "b": "nachtmalls erkla ret"
+      },
+      {
+        "op": "equal",
+        "a": "mit dem spruch pauli in",
+        "b": "mit dem spruch pauli In"
+      },
+      {
+        "op": "replace",
+        "a": "der ersten Epist",
+        "b": "Eyr"
+      },
+      {
+        "op": "equal",
+        "a": "zun",
+        "b": "zun"
+      },
+      {
+        "op": "replace",
+        "a": "Chorin am x cap",
+        "b": "Chorm xcap"
+      },
+      {
+        "op": "equal",
+        "a": "Kan es nit",
+        "b": "kan es nit"
+      },
+      {
+        "op": "replace",
+        "a": "vngschrifftlich",
+        "b": "vnschrifftlich"
+      },
+      {
+        "op": "equal",
+        "a": "sin",
+        "b": "sin"
+      },
+      {
+        "op": "replace",
+        "a": "Derglichen sy nes sinns bewärung",
+        "b": "Dergoichen sinel su nns bewa rung"
+      },
+      {
+        "op": "equal",
+        "a": "oder",
+        "b": "oder"
+      },
+      {
+        "op": "replace",
+        "a": "vßlegung",
+        "b": "vstlegung"
+      },
+      {
+        "op": "equal",
+        "a": "von jm",
+        "b": "von Im"
+      },
+      {
+        "op": "replace",
+        "a": "nochmal nit beschehen Dan die wort Das ist min lyb den lyb Chri sti mit tragen vnd wellend vns hie mit in keynen wort kampff gebē als etwan von den schülerern vil gezanck et ist allein das der sinn der worten belib dann es ye bes wärt sölt werdē Das ist min lyb so vil sölle gelten als Das bedüt min lyb od Das ist mins lybs zeychen Vff dz die gewüßne bim wort gottes wol versichert werde Hh iij",
+        "b": "nochimall"
       }
     ],
-    "ops": 37,
+    "ops": 38,
     "truncated": false
   }
 }

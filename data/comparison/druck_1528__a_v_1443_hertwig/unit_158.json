@@ -2,372 +2,134 @@
   "unit": 158,
   "pages": {
     "druck_1528": [
-      456
+      404
     ],
     "a_v_1443_hertwig": [
-      675
+      596
     ]
   },
-  "alignment_score": 0.1179,
+  "alignment_score": 0.187,
   "coarse": {
     "paragraphs": {
-      "a": 1,
+      "a": 4,
       "b": 1
     },
     "counts": {
       "equal": 0,
-      "replace": 1,
+      "replace": 4,
       "delete": 0,
       "insert": 0
     },
     "similarity": 0.0
   },
   "sentences": {
-    "units": 16,
-    "matched": 1,
-    "only_a": 7,
-    "only_b": 8,
-    "similarity": 0.4615,
+    "units": 13,
+    "matched": 4,
+    "only_a": 4,
+    "only_b": 5,
+    "similarity": 0.4079,
     "pairs": [
       {
         "op": "only_a",
-        "a": "Die ſibend\nhen/die ſeelen darmit vß de͂ fägbür zůerlöſen/wie aber\nvon vnſern todten dienſten fürgeben wirt/ſonder ſy ſind\nerlich Beſtattet/damit jren nachkommen/in deſter ſtäter\ngedechtnis wåre/die verheyſſung den våtern beſchehen/",
+        "a": "Die ſechſzte\ndarzuͦ. Das letſt Mandat miner gnedigen herrn/das\ndann Chriſtenlich vnd Goͤttlich iſt/ halt ſollichs nit inn\ndarumb ich jm des nit beſtendig bin.",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_a",
+        "a": "Allein das ſol man\npredigen/was mit Goͤttlicher warhafftiger vnd Bibli=\nſcher gſchrifft fuͤrbracht mag werde/ daruß bewiſe er ſin\npredige/waͤr ouch das buͦch Machabeorum/joch Bibli=\nſche gſchrifft.",
         "b": null,
         "similarity": 0.0
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "Alles das der Srlmerster actiunr\nkruͤngt / bewaͤrt dehein haͤgfuͤr / das\nlestäͤtten / udd lag\nSo er usß dem\naltten /",
+        "b": "remomen / Sprich Ich nein darzu / das / letst man dat / nuner gnaͤdigen heirn / das dan Cristenlich ud gottlich Jst / hallt sollichs nitt inn /",
         "similarity": 0.0
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "estent harfür brugt\nst nitt beschoth die Selen darnct\ndem faͤgfr zuͦerlosen / Wie aber\nwon unin todten die sn /",
+        "b": "darmn Ich im\ndess nitt gestaͤndig bin / All ein das soll\nman predigen / vas mitt gottlicher\nwachafftige / unn Byblische Schrifft\nfurbracht mag werd /",
         "similarity": 0.0
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "fürgeben\nwurdt / Snn der Si sind erlich bostattott / Danit iren nachkommen in dester\nsaͤdter gedachtusß waͤre / die verhensseg\nden vatten baschechen /",
+        "b": "darus bewyse er\nsi pr\ntych\nDar euch das büch Macha // beorum / biblische Schrifft , wil doch\nder Idas nitt aiders /",
         "similarity": 0.0
       },
       {
         "op": "match",
-        "a": "vnd ſind vil mer beſchehen/vmb der låbendigen willen/ dann vmb der todten willen/Onſer todten dienſt/aber\nſind nüt anders/dann beſchwården der armen/vn züg=\nnis eins vngloubens.",
-        "b": "vnnd sind vol\nmer beschechn umb de laͤbendigen\nwilten / dann umb der todten willen / uunser todten dienst aber / Sind nitt ann //",
-        "similarity": 0.4615
+        "a": "Wil doch der Judas nit anders/dañ das\nman ſoͤlle ruͤffen zuͦ Gott der im himel wone. Als ouch d\nProphet Dauid thuͤt/im hundert vnd xxiij.",
+        "b": "da das man / solle ruͤffen zuͦ gott / der Jm Himell\nvons / +\nUhitt\nAlls ouch der praphet dans\n22 sabnet /",
+        "similarity": 0.32
+      },
+      {
+        "op": "match",
+        "a": "Pſalmen/ da er ſpricht. Zuͦ dir herr heb ich mine ougen vff/der du\nwoneſt in den himlen/ Ouch vnns Chriſtus lert baͤtten.",
+        "b": "da er spricht\nzu dir herr hab ich mine ougen uff\nder du wonest i de himmelln / duch\nbetteh\nAs Cristas lert /",
+        "similarity": 0.6087
+      },
+      {
+        "op": "match",
+        "a": "Math.am vj. Vatter vnnſer/der du biſt in himlen. So\nnun er ſins teyls beuolhen hatt den geleerten ſyner geſel=\nſchafft/",
+        "b": "Matthei /8\natter unser der du bist Ius hemelln / o min er / Sins teyls bevolchen hatt den\ngelerttn siner gesellschafft,/",
+        "similarity": 0.381
+      },
+      {
+        "op": "match",
+        "a": "mag ich vnd wil das ouch wol thuͤn/minen Chri\nſtenlichen bruͤdern vñ herrn hie. Herr Johannes Lottſtetter\nZe ich mich begeben hab/wil ichs ouch laſſen bli=\nben/dañ ich mich ſin nit verſehen hab/mitt jm\nzuͦ diſputieren/noch vil minder mit den hochge=\nlerten da zuͦgegen/ſonders allweg minen glouben offnen\nlich zuͦ veriehen/vff vnderwyſung beſſers.",
+        "b": "nag ich\nvn wil das ouch wol thuͤn / minen\nCristarlichen bi den, un herrn hie\nHer Johaus Lortsttter\nDe Ich nich begeben hab /",
+        "similarity": 0.3218
       },
       {
         "op": "only_a",
-        "a": "Wir ſchlahen aber hiemit nitt ab/ das man einen yeden Chriſtenlichen menſchen/Chriſten\nlich vnd zimlich/ane allen bracht/begrabe/Das er von\nden Apoſtlen harfür bringt/ſy haben kein Jarzyt began\ngen/darum das ſy in der ganzen welt/harum zogen ſyen\ndas Euangelium zů predigen:",
+        "a": "Johannes Waͤchter\nMine gnedigen herren/haben mich darzuͦ eruordert\niſt es uͤch nitt zuͦ wuͤſſen gethon/das wuͤſſen myne\nherrn wol.",
         "b": null,
         "similarity": 0.0
       },
       {
         "op": "only_a",
-        "a": "ſagen wir darzů/wo eyn\nfågfür wåre/vnd den ſeelen möchte von vns daruß ge\nholffen werden/ane zwyfel die Apoſtel hetten es geleert\nvnd geprediget/ob ſy ſchon es ſelbs nit hetten haltẽ mö=\ngen.",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_a",
-        "a": "Das widerſpil erfindt ſich by dem heyligen Paulo. j. Theſſalo nice͂ſes iiij. Ich wil üch nit verhalten lieben\nbrüder/von denen die da ſchlaaffen/vff das jr nit trurig\nſyen/wie die andern/ſo dhein hoffnung haben/dan ſo wir\nglouben/das Jeſus geſtorben vñ vfferſtande͂ iſt/ſo wirt\ngott ouch die da entſchlaaffen ſind/durch Jeſum/mit jm\nfüren.",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_a",
-        "a": "Hie redt Paulus eygentlich von den abgeſtorbnẽ\nvnd verbütet/wir ſöllen nit ſorgfeltig für ſy ſin/als die\ndie dhein hoffnung hetten des künfftigen låbens:",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_a",
-        "a": "wåre\nnun ein fågbür/ſo hette vnns Paulus vngezwiflet ge=\nleert/für die todten truren vnd ſorgfeltig ſin/er hat ſich\naber benügt/das er Chriſtum den Crützgeten er kandt/",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_a",
-        "a": "Es zwingen ouch die Exempel der gſchrifft nit/wo nitt\nvorgånde geſatzt vnd leeren ſind/darumb werden die ſi=\nben tag/vnd die driſſig tag/durch den ſchülmeyſter an=\nzogen",
+        "a": "Gila Durer\nJe gnad vnſers Herren Jeſu Chriſti/ſye mitt\nvns allen/Amē. Siewil ein gantze Chriſtenliche\ngemeynd/ye vnd ye gehalten hatt/das fuͤrbitt\nder",
         "b": null,
         "similarity": 0.0
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "das de beschwarn der armen vnnd\nzuͦguss eins ungloubens / Sir schlach\naberhis nitt nitt ab / das man ji eine\nhech Cristenlichen notschen /",
+        "b": "wil\nIchs ouch lassen beliben / dan Ichmich\nin nit versaͤchen hab / mitt im zuͦdispu // tieren noch vil, mittder hochgelirtt ii/",
         "similarity": 0.0
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "kristemlich\nend zalich / ane aller bracht be // grabe / das er von den Appostelln\nhefür bringt / Si haben deheen tarzytt\nbegangen /",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "darum das Si In der gatz\nwwellt hanem zogen sye / das Eiagiden\nzupredigen / Sagrn wir darzuͦ / wo / inhrigfür waͤre /",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "vnd den sele moͤchtte\nvon uns dar geholffen werd / due\nzwyfell die Appostell haͤtten eo ge // lert ud gepredigett /",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "Eo si schon es selbs\nutt hälle haltu nogen / das wider/ pil erfindt sich aber /by dem Heiligen/ Paulo 1 ad Chesselonesisf /Ich wil\nich nitt verhaltten Liebe bruͤden von\ndene die da schlaffe / uff das ir nitt",
+        "b": "zugegn ders allwaͤg / mine glouͤben\nocfenlich zuͤvehachtn uff undewysg\nbisses / nir\ngd\ngest",
         "similarity": 0.0
       }
     ]
   },
   "fine": {
-    "similarity": 0.2812,
+    "similarity": 0.3514,
     "words": {
-      "a": 295,
-      "b": 217
+      "a": 252,
+      "b": 192
     },
     "segments": [
       {
-        "op": "insert",
-        "a": "",
-        "b": "Alles das der Srlmerster actiunr kru ngt bewa rt dehein ha gfu r das lesta tten udd lag So er usß dem altten estent harfu r brugt st nitt beschoth"
+        "op": "replace",
+        "a": "Die ſechſzte",
+        "b": "remomen Sprich Ich nein"
       },
       {
         "op": "equal",
-        "a": "Die",
-        "b": "die"
+        "a": "darzu Das letſt",
+        "b": "darzu das letst"
       },
       {
         "op": "replace",
-        "a": "ſibend hen die ſeelen darmit vß de fägbür zůerlöſen",
-        "b": "Selen darnct dem fa gfr zu erlosen"
-      },
-      {
-        "op": "equal",
-        "a": "wie aber",
-        "b": "Wie aber"
-      },
-      {
-        "op": "replace",
-        "a": "von vnſern",
-        "b": "won unin"
-      },
-      {
-        "op": "equal",
-        "a": "todten",
-        "b": "todten"
-      },
-      {
-        "op": "replace",
-        "a": "dienſten fürgeben wirt ſonder ſy",
-        "b": "die sn fu rgeben wurdt Snn der Si"
-      },
-      {
-        "op": "equal",
-        "a": "ſind erlich",
-        "b": "sind erlich"
-      },
-      {
-        "op": "replace",
-        "a": "Beſtattet damit",
-        "b": "bostattott Danit"
-      },
-      {
-        "op": "equal",
-        "a": "jren nachkommen in deſter",
-        "b": "iren nachkommen in dester"
-      },
-      {
-        "op": "replace",
-        "a": "ſtäter gedechtnis wåre",
-        "b": "sa dter gedachtusß wa re"
-      },
-      {
-        "op": "equal",
-        "a": "die",
-        "b": "die"
-      },
-      {
-        "op": "replace",
-        "a": "verheyſſung",
-        "b": "verhensseg"
-      },
-      {
-        "op": "equal",
-        "a": "den",
-        "b": "den"
-      },
-      {
-        "op": "replace",
-        "a": "våtern beſchehen vnd",
-        "b": "vatten baschechen vnnd"
-      },
-      {
-        "op": "equal",
-        "a": "ſind",
-        "b": "sind"
-      },
-      {
-        "op": "replace",
-        "a": "vil",
-        "b": "vol"
-      },
-      {
-        "op": "equal",
-        "a": "mer",
-        "b": "mer"
-      },
-      {
-        "op": "replace",
-        "a": "beſchehen",
-        "b": "beschechn"
-      },
-      {
-        "op": "equal",
-        "a": "vmb",
-        "b": "umb"
-      },
-      {
-        "op": "replace",
-        "a": "der låbendigen willen",
-        "b": "de la bendigen wilten"
-      },
-      {
-        "op": "equal",
-        "a": "dann vmb der todten willen",
-        "b": "dann umb der todten willen"
-      },
-      {
-        "op": "replace",
-        "a": "Onſer",
-        "b": "uunser"
-      },
-      {
-        "op": "equal",
-        "a": "todten dienſt aber ſind",
-        "b": "todten dienst aber Sind"
-      },
-      {
-        "op": "replace",
-        "a": "nüt anders dann beſchwården",
-        "b": "nitt ann das de beschwarn"
-      },
-      {
-        "op": "equal",
-        "a": "der armen",
-        "b": "der armen"
-      },
-      {
-        "op": "replace",
-        "a": "vn züg nis",
-        "b": "vnnd zu guss"
-      },
-      {
-        "op": "equal",
-        "a": "eins vngloubens",
-        "b": "eins ungloubens"
-      },
-      {
-        "op": "replace",
-        "a": "Wir ſchlahen aber hiemit",
-        "b": "Sir schlach aberhis nitt"
-      },
-      {
-        "op": "equal",
-        "a": "nitt ab das man",
-        "b": "nitt ab das man"
-      },
-      {
-        "op": "replace",
-        "a": "einen yeden Chriſtenlichen menſchen Chriſten lich vnd zimlich",
-        "b": "ji eine hech Cristenlichen notschen kristemlich end zalich"
-      },
-      {
-        "op": "equal",
-        "a": "ane",
-        "b": "ane"
-      },
-      {
-        "op": "replace",
-        "a": "allen",
-        "b": "aller"
-      },
-      {
-        "op": "equal",
-        "a": "bracht",
-        "b": "bracht"
-      },
-      {
-        "op": "replace",
-        "a": "begrabe",
-        "b": "be grabe"
-      },
-      {
-        "op": "equal",
-        "a": "Das er von den",
-        "b": "das er von den"
-      },
-      {
-        "op": "replace",
-        "a": "Apoſtlen harfür",
-        "b": "Appostelln hefu r"
-      },
-      {
-        "op": "equal",
-        "a": "bringt",
-        "b": "bringt"
-      },
-      {
-        "op": "replace",
-        "a": "ſy",
-        "b": "Si"
-      },
-      {
-        "op": "equal",
-        "a": "haben",
-        "b": "haben"
-      },
-      {
-        "op": "replace",
-        "a": "kein Jarzyt began gen",
-        "b": "deheen tarzytt begangen"
-      },
-      {
-        "op": "equal",
-        "a": "darum das",
-        "b": "darum das"
-      },
-      {
-        "op": "replace",
-        "a": "ſy",
-        "b": "Si"
-      },
-      {
-        "op": "equal",
-        "a": "in der",
-        "b": "In der"
-      },
-      {
-        "op": "replace",
-        "a": "ganzen welt harum",
-        "b": "gatz wwellt hanem"
-      },
-      {
-        "op": "equal",
-        "a": "zogen",
-        "b": "zogen"
-      },
-      {
-        "op": "replace",
-        "a": "ſyen",
-        "b": "sye"
+        "a": "Mandat miner gnedigen herrn",
+        "b": "man dat nuner gna digen heirn"
       },
       {
         "op": "equal",
@@ -376,151 +138,311 @@
       },
       {
         "op": "replace",
-        "a": "Euangelium zů predigen ſagen",
-        "b": "Eiagiden zupredigen Sagrn"
+        "a": "dann Chriſtenlich vnd Go ttlich iſt halt",
+        "b": "dan Cristenlich ud gottlich Jst hallt"
       },
       {
         "op": "equal",
-        "a": "wir darzů wo",
-        "b": "wir darzu wo"
+        "a": "ſollichs",
+        "b": "sollichs"
       },
       {
         "op": "replace",
-        "a": "eyn fågfür wåre",
-        "b": "inhrigfu r wa re"
+        "a": "nit",
+        "b": "nitt"
       },
       {
         "op": "equal",
-        "a": "vnd den",
-        "b": "vnd den"
+        "a": "inn",
+        "b": "inn"
       },
       {
         "op": "replace",
-        "a": "ſeelen möchte",
-        "b": "sele mo chtte"
+        "a": "darumb",
+        "b": "darmn"
       },
       {
         "op": "equal",
-        "a": "von vns",
-        "b": "von uns"
+        "a": "ich jm",
+        "b": "Ich im"
       },
       {
         "op": "replace",
-        "a": "daruß",
-        "b": "dar geholffen werd due zwyfell die Appostell ha tten eo"
+        "a": "des nit beſtendig",
+        "b": "dess nitt gesta ndig"
       },
       {
         "op": "equal",
-        "a": "ge",
-        "b": "ge"
+        "a": "bin",
+        "b": "bin"
       },
       {
         "op": "replace",
-        "a": "holffen werden ane zwyfel die Apoſtel hetten es geleert vnd geprediget ob ſy",
-        "b": "lert ud gepredigett Eo si"
+        "a": "Allein",
+        "b": "All ein"
       },
       {
         "op": "equal",
-        "a": "ſchon es ſelbs",
-        "b": "schon es selbs"
-      },
-      {
-        "op": "replace",
-        "a": "nit hetten haltẽ mö gen",
-        "b": "utt ha lle haltu nogen"
-      },
-      {
-        "op": "equal",
-        "a": "Das",
+        "a": "das",
         "b": "das"
       },
       {
         "op": "replace",
-        "a": "widerſpil",
-        "b": "wider pil"
+        "a": "ſol",
+        "b": "soll"
       },
       {
         "op": "equal",
-        "a": "erfindt ſich",
-        "b": "erfindt sich"
-      },
-      {
-        "op": "insert",
-        "a": "",
-        "b": "aber"
-      },
-      {
-        "op": "equal",
-        "a": "by dem",
-        "b": "by dem"
+        "a": "man predigen",
+        "b": "man predigen"
       },
       {
         "op": "replace",
-        "a": "heyligen",
-        "b": "Heiligen"
+        "a": "was mit Go ttlicher warhafftiger vnd Bibli ſcher gſchrifft fu rbracht",
+        "b": "vas mitt gottlicher wachafftige unn Byblische Schrifft furbracht"
       },
       {
         "op": "equal",
-        "a": "Paulo",
-        "b": "Paulo"
+        "a": "mag",
+        "b": "mag"
       },
       {
         "op": "replace",
-        "a": "j Theſſalo nice ſes iiij",
-        "b": "1 ad Chesselonesisf"
+        "a": "werde daruß bewiſe",
+        "b": "werd darus bewyse"
       },
       {
         "op": "equal",
-        "a": "Ich wil",
-        "b": "Ich wil"
+        "a": "er",
+        "b": "er"
       },
       {
         "op": "replace",
-        "a": "üch nit verhalten lieben brüder",
-        "b": "ich nitt verhaltten Liebe bru den"
+        "a": "ſin predige wa r ouch",
+        "b": "si pr tych Dar euch"
       },
       {
         "op": "equal",
-        "a": "von",
-        "b": "von"
+        "a": "das bu ch",
+        "b": "das bu ch"
       },
       {
         "op": "replace",
-        "a": "denen",
-        "b": "dene"
+        "a": "Machabeorum joch Bibli ſche gſchrifft",
+        "b": "Macha beorum biblische Schrifft"
       },
       {
         "op": "equal",
-        "a": "die da",
-        "b": "die da"
+        "a": "Wil doch der",
+        "b": "wil doch der"
       },
       {
         "op": "replace",
-        "a": "ſchlaaffen",
-        "b": "schlaffe"
+        "a": "Judas nit anders dan",
+        "b": "Idas nitt aiders da"
       },
       {
         "op": "equal",
-        "a": "vff das jr",
-        "b": "uff das ir"
+        "a": "das man",
+        "b": "das man"
       },
       {
-        "op": "delete",
-        "a": "nit trurig ſyen wie die andern ſo dhein hoffnung haben dan ſo wir glouben das Jeſus geſtorben vñ vfferſtande iſt ſo wirt gott ouch die da entſchlaaffen ſind durch Jeſum mit jm füren Hie redt Paulus eygentlich von den abgeſtorbnẽ vnd verbütet wir ſöllen nit ſorgfeltig für ſy ſin als die die dhein hoffnung hetten des künfftigen låbens wåre nun ein fågbür ſo hette vnns Paulus vngezwiflet ge leert für die todten truren vnd ſorgfeltig ſin er hat ſich aber benügt das er Chriſtum den Crützgeten er kandt Es zwingen ouch die Exempel der gſchrifft nit wo",
-        "b": ""
+        "op": "replace",
+        "a": "ſo lle",
+        "b": "solle"
       },
       {
         "op": "equal",
-        "a": "nitt",
-        "b": "nitt"
+        "a": "ru ffen zu Gott der",
+        "b": "ru ffen zu gott der"
       },
       {
-        "op": "delete",
-        "a": "vorgånde geſatzt vnd leeren ſind darumb werden die ſi ben tag vnd die driſſig tag durch den ſchülmeyſter an zogen",
-        "b": ""
+        "op": "replace",
+        "a": "im himel wone Als",
+        "b": "Jm Himell vons Uhitt Alls"
+      },
+      {
+        "op": "equal",
+        "a": "ouch",
+        "b": "ouch"
+      },
+      {
+        "op": "replace",
+        "a": "d Prophet Dauid thu t im hundert vnd xxiij Pſalmen",
+        "b": "der praphet dans 22 sabnet"
+      },
+      {
+        "op": "equal",
+        "a": "da er ſpricht Zu dir herr",
+        "b": "da er spricht zu dir herr"
+      },
+      {
+        "op": "replace",
+        "a": "heb",
+        "b": "hab"
+      },
+      {
+        "op": "equal",
+        "a": "ich mine ougen vff der du woneſt",
+        "b": "ich mine ougen uff der du wonest"
+      },
+      {
+        "op": "replace",
+        "a": "in den himlen Ouch vnns Chriſtus",
+        "b": "i de himmelln duch betteh As Cristas"
+      },
+      {
+        "op": "equal",
+        "a": "lert",
+        "b": "lert"
+      },
+      {
+        "op": "replace",
+        "a": "ba tten Math am vj Vatter vnnſer",
+        "b": "Matthei 8 atter unser"
+      },
+      {
+        "op": "equal",
+        "a": "der du biſt",
+        "b": "der du bist"
+      },
+      {
+        "op": "replace",
+        "a": "in himlen So nun",
+        "b": "Ius hemelln o min"
+      },
+      {
+        "op": "equal",
+        "a": "er ſins teyls",
+        "b": "er Sins teyls"
+      },
+      {
+        "op": "replace",
+        "a": "beuolhen",
+        "b": "bevolchen"
+      },
+      {
+        "op": "equal",
+        "a": "hatt den",
+        "b": "hatt den"
+      },
+      {
+        "op": "replace",
+        "a": "geleerten ſyner geſel ſchafft mag",
+        "b": "gelerttn siner gesellschafft nag"
+      },
+      {
+        "op": "equal",
+        "a": "ich",
+        "b": "ich"
+      },
+      {
+        "op": "replace",
+        "a": "vnd",
+        "b": "vn"
+      },
+      {
+        "op": "equal",
+        "a": "wil das ouch wol thu n minen",
+        "b": "wil das ouch wol thu n minen"
+      },
+      {
+        "op": "replace",
+        "a": "Chri ſtenlichen bru dern",
+        "b": "Cristarlichen bi den"
+      },
+      {
+        "op": "equal",
+        "a": "vn herrn hie",
+        "b": "un herrn hie"
+      },
+      {
+        "op": "replace",
+        "a": "Herr Johannes Lottſtetter Ze",
+        "b": "Her Johaus Lortsttter De"
+      },
+      {
+        "op": "equal",
+        "a": "ich",
+        "b": "Ich"
+      },
+      {
+        "op": "replace",
+        "a": "mich",
+        "b": "nich"
+      },
+      {
+        "op": "equal",
+        "a": "begeben hab wil ichs ouch laſſen",
+        "b": "begeben hab wil Ichs ouch lassen"
+      },
+      {
+        "op": "replace",
+        "a": "bli ben",
+        "b": "beliben"
+      },
+      {
+        "op": "equal",
+        "a": "dan",
+        "b": "dan"
+      },
+      {
+        "op": "replace",
+        "a": "ich mich ſin",
+        "b": "Ichmich in"
+      },
+      {
+        "op": "equal",
+        "a": "nit",
+        "b": "nit"
+      },
+      {
+        "op": "replace",
+        "a": "verſehen",
+        "b": "versa chen"
+      },
+      {
+        "op": "equal",
+        "a": "hab mitt jm zu",
+        "b": "hab mitt im zu"
+      },
+      {
+        "op": "replace",
+        "a": "diſputieren",
+        "b": "dispu tieren"
+      },
+      {
+        "op": "equal",
+        "a": "noch vil",
+        "b": "noch vil"
+      },
+      {
+        "op": "replace",
+        "a": "minder mit den hochge lerten da",
+        "b": "mittder hochgelirtt ii zugegn ders allwa g mine glou ben ocfenlich"
+      },
+      {
+        "op": "equal",
+        "a": "zu",
+        "b": "zu"
+      },
+      {
+        "op": "replace",
+        "a": "gegen ſonders allweg minen glouben offnen lich zu veriehen",
+        "b": "vehachtn"
+      },
+      {
+        "op": "equal",
+        "a": "vff",
+        "b": "uff"
+      },
+      {
+        "op": "replace",
+        "a": "vnderwyſung beſſers Johannes Wa chter Mine gnedigen herren haben mich darzu eruordert iſt es u ch nitt zu wu ſſen gethon das wu ſſen myne herrn wol Gila Durer Je gnad vnſers Herren Jeſu Chriſti ſye mitt vns allen Ame Siewil ein gantze Chriſtenliche gemeynd ye vnd ye gehalten hatt das fu rbitt der",
+        "b": "undewysg bisses nir gd gest"
       }
     ],
-    "ops": 39,
+    "ops": 33,
     "truncated": false
   }
 }

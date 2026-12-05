@@ -2,577 +2,202 @@
   "unit": 255,
   "pages": {
     "druck_1528": [
-      300
+      296
     ],
     "a_v_1447_schlussredaktion": [
-      478
+      469
     ]
   },
-  "alignment_score": 0.1545,
+  "alignment_score": 0.1808,
   "coarse": {
     "paragraphs": {
-      "a": 1,
+      "a": 5,
       "b": 1
     },
     "counts": {
       "equal": 0,
-      "replace": 1,
+      "replace": 5,
       "delete": 0,
       "insert": 0
     },
     "similarity": 0.0
   },
   "sentences": {
-    "units": 16,
+    "units": 11,
     "matched": 4,
-    "only_a": 9,
+    "only_a": 4,
     "only_b": 3,
-    "similarity": 0.4056,
+    "similarity": 0.4176,
     "pairs": [
       {
         "op": "only_a",
-        "a": "Die vierdt\nBringen / Vnnd bezuͤg mich vff eins yetliches Chris\nſten laͤſers verſtand. Pfarrer von ſant Gallen. [D]Erglichen /",
+        "a": "**Die vierdt**\nred nit grund hat/da sy spreche/Das vsser wort bringt\nmit jm/das es luter vnd verheysst.",
         "b": null,
         "similarity": 0.0
       },
       {
         "op": "only_a",
-        "a": "ſo wir geredt vnd geantwurt von\nkrafft des worts Gottes / wirt (ob gott wil) die\nhoͤzend kilch / vnnd Chriſtlich laͤſer wol erken=\nnen.",
+        "a": "**Pfarrer von Sant gallen.**\nVynzug vnd verantwurtzūg vnser mitbrüder/ ist mencklichem wissend/das (ob Gott wil) wir\nChristi sind/vnd sin zesin begårend/vñ darumb\nvon sinem wort reden.",
         "b": null,
         "similarity": 0.0
       },
       {
+        "op": "match",
+        "a": "Wåren wir Heydē oder vnglöu\nbig/so redten wir von Machameto oder Joue. Dan ich\ndie bekenn Christen sin/die da mit dem hertzen glouben\nzů der gerechtigkeyt/vnd solichs mit dem mund beken=\nnend zc.",
+        "b": "Dor heden de vigleilg / raden late vnn ssen\nmeto Oder Jove\nDan ich die lieem\nChristen sin / Die da wit mit demn herten genen\nzuͦ der gerechtigkeint /",
+        "similarity": 0.381
+      },
+      {
         "op": "only_a",
-        "a": "Gotts gnad ſye witter mitt vnns / Amen. So vil\nvnnd vnns vonn verglichung / vß dem Alten Teſta=\nment zuͤ den wortenndes Nachtmals vonn dem Lyb\nChriſti vnnd ſyner gegenwuͤrtigkeyt geurſachet hatt/",
+        "a": "Vnd beuelchens von kürtze wegen den Actis. **Zwingli.**\nVff dise antwurt sagend wir also/Das sollicher\nwyß/nieman möcht wüssen ob er den lychtnūg\nChristi niesse oder nit:",
         "b": null,
         "similarity": 0.0
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "Die vierd schlugred\n119\norig vnd vns von ver gai huch vsß dem lben\nthestament zuͦ den worten / des nachtmalls\nvon dem lyb Christi vnd siner gegen wuͤrtigkeit\ngeursachet /",
+        "b": "vnnd sollichs mitt dem und\nbebennend / vnnd bevelchens von kurtze wegenden\nactig\nwingli\nDisantairt sagen wr alls / die\nsoͤllicher wyß niemand moͤchte wuͤssen ob er\nDen lichnam Christu /",
         "similarity": 0.0
       },
       {
         "op": "match",
-        "a": "iſt der geſchrifft beuolhen. Vff ſoͤlliches wellen wir an=\nzeygen / die wort des Kelchs alſo lutend. Vnnd er hatt\ngenommen den Kelch /",
-        "b": "hatt / Ist der gschrifft bevolchen // vffsollches wellen wir anzeigen Die wortt des\nvnnd er hatt ge // kelchs Also lutend / nomen den kelch hatt danck gefagt vnnd In /",
-        "similarity": 0.44
+        "a": "dann wir einfaltigen nit\nmågend wüssen/ob der/der soliche wort spricht/waaren\nglouben vom hertzen vff Christum hab oder nit:",
+        "b": "messe oder nitt / Dam\nwir einfalligen / niit mogen wuͤssen / ob der der\nwaren glouben vonchegen\nsolliche wortt spricht / vff Christum hab /",
+        "similarity": 0.3721
+      },
+      {
+        "op": "match",
+        "a": "dan ich\nwil min lieben brüder also fragen: Hast du rechten/vn=\ngezwyffelten glouben vff den låbendigen Sūn Gottes/ Christum Jesum?",
+        "b": "oder nitt / Dann ich will\nnun lieben bruͤder allso fragen hast du rechten\nvngeswyffellten glauben / vff den debendigen Su\ngottes /",
+        "similarity": 0.4286
+      },
+      {
+        "op": "match",
+        "a": "**Pfarrer von Sant gallen.**\nOb Gott wil ja. **Zwingli**\nFürend vns ein blinden oder ein lamen har/vnd\nsage mir/zů dem selben blinden:",
+        "b": "Christum Jesum\npfarrer vndig¬\no gott willte\ngli\nnrennd vns ein blinden oder ein Cnngn\nvnnd sage mir zuͦ denselben blinden /",
+        "similarity": 0.4889
       },
       {
         "op": "only_a",
-        "a": "hatt danck geſagt vnnd jn jnen\ngeben / ſprechende: Trinckend daruon all / das iſt myn\nbluͤt des nuͤwen Teſtaments /",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_a",
-        "a": "welches fuͤr vil vergoſſen\nwirt / zuͤ verzyhung der ſuͤnd. In welcheͤ worten wir glou\nben das mitt vßteylt ſin /",
+        "a": "Nun Respice, era\nsich. Diß ist ein wort Christi/vnd ist darby ver\nheyssen",
         "b": null,
         "similarity": 0.0
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "Iren gegeben / syrochide trickend Daruon all\nDas ist min hlu des nuwen thestaments / weelches fur vill vergossen wirtt zuͦ verzuchuug\nder sind In welchen worten /",
-        "similarity": 0.0
-      },
-      {
-        "op": "match",
-        "a": "ſo die wort anzygen: vnd das\nwaͤſenlich ſin / wie es der herr geheiſſen hatt. Dann wie\ndas bluͤt Chriſti vßgegoſſen worden iſt /",
-        "b": "wr glouben das\nnit vsgecheilt sin / so die wort anzeigen / vid\nDas wesenlich sin wi es Der her geheisstn\nhatt\nDan wie das brub Christi vsßol //",
-        "similarity": 0.44
-      },
-      {
-        "op": "only_a",
-        "a": "zuͤ verzichung\nder ſuͤnd / vnd geheyſſen worden / das ſo ſy truncken ha=\nben / dz bluͤt des nuͤwẽ Teſtaments:",
-        "b": null,
+        "b": "nun\nr s D ist ein rere Christ\npnnd ist Daren verheissten Das Die Mriste\nvnnd prediger / die / vnnd andre wunderzeschein /",
         "similarity": 0.0
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "gosten worden / ist / zu verhichung der sound / vnd\nuͦheissen wonden / Das xo sy truͤcken / haben / das klut des miren thestamemts glicher g//",
-        "similarity": 0.0
-      },
-      {
-        "op": "match",
-        "a": "glicher geſtalt (Moy=\nſen vnnd Chriſtum zeuerglichen / haben wir Exodiam\nxxiiij. Cap. Da hat er genomen das buͤch des punds /",
-        "b": "stollt woysen vnnd Christum zeveglichen / haben\nwir elo: am xxiiij cap: Da hatt er geno // men / Das buch des punds vnnd hus gelisten\nzuͦ haͤrend dem volih die Da haben gesaget /",
-        "similarity": 0.4151
-      },
-      {
-        "op": "only_a",
-        "a": "vñ\nhatts gelaͤſen / zuͤhoͤren dẽ volck die da haben geſagt. Alle\ndie ding ſo der herr hatt geredt /",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "match",
-        "a": "wellen wir thuͤn / vñ wer\nden gehorſam: alſo hatt er genomen das bluͤt vnd vßge=\nſprengt in das volck vnnd geſagt.",
-        "b": "Alle die ding so der her hatt geret weren\nwir thun / vnnd werdenn gehorson / allso\nhatt er geromen / Das bluͦt vnnd vß gespreigt / Inn das volck vnnd gesigt / Das ist Das",
-        "similarity": 0.3273
-      },
-      {
-        "op": "only_a",
-        "a": "Das iſt das bluͤt des\npunds / welchen Gott mitt uͤch troffen hat / uͤber alle diſe\nwort. Vß welchem allem /",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_a",
-        "a": "damit vnd aber die figur dem\nglich ſye / ſo es beduͤtet hatt / wie da waͤſenlich bluͤt ge=\nweſen",
-        "b": null,
+        "b": "thuͦn werdent / So hatt er nun den glauben vnnd\nDas vsser wortt by einandern / volstrecki / mur /",
         "similarity": 0.0
       }
     ]
   },
   "fine": {
-    "similarity": 0.3666,
+    "similarity": 0.3173,
     "words": {
-      "a": 295,
-      "b": 196
+      "a": 193,
+      "b": 160
     },
     "segments": [
       {
+        "op": "replace",
+        "a": "Die vierdt red nit grund hat da sy spreche Das vsser wort bringt mit jm das es luter vnd verheysst Pfarrer von Sant gallen Vynzug vnd verantwurtzūg vnser mitbrüder ist mencklichem wissend das ob Gott wil wir Christi sind vnd sin zesin begårend vñ darumb von sinem wort reden Wåren wir Heydē oder vnglöu big so redten wir von Machameto",
+        "b": "Dor heden de vigleilg raden late vnn ssen meto"
+      },
+      {
         "op": "equal",
-        "a": "Die",
-        "b": "Die"
+        "a": "oder Joue Dan ich die",
+        "b": "Oder Jove Dan ich die"
       },
       {
         "op": "replace",
-        "a": "vierdt Bringen Vnnd bezu g mich vff eins yetliches Chris ſten la ſers verſtand Pfarrer",
-        "b": "vierd schlugred 119 orig vnd vns"
+        "a": "bekenn",
+        "b": "lieem"
       },
       {
         "op": "equal",
-        "a": "von",
-        "b": "von"
-      },
-      {
-        "op": "replace",
-        "a": "ſant Gallen D Erglichen ſo wir geredt vnd geantwurt von krafft des worts Gottes wirt ob gott wil die ho zend kilch vnnd Chriſtlich la ſer wol erken nen Gotts gnad ſye witter mitt vnns Amen So vil vnnd vnns vonn verglichung vß",
-        "b": "ver gai huch vsß"
-      },
-      {
-        "op": "equal",
-        "a": "dem",
-        "b": "dem"
-      },
-      {
-        "op": "replace",
-        "a": "Alten Teſta ment",
-        "b": "lben thestament"
-      },
-      {
-        "op": "equal",
-        "a": "zu den",
-        "b": "zu den"
-      },
-      {
-        "op": "replace",
-        "a": "wortenndes Nachtmals vonn",
-        "b": "worten des nachtmalls von"
-      },
-      {
-        "op": "equal",
-        "a": "dem Lyb Chriſti",
-        "b": "dem lyb Christi"
-      },
-      {
-        "op": "replace",
-        "a": "vnnd ſyner gegenwu rtigkeyt",
-        "b": "vnd siner gegen wu rtigkeit"
-      },
-      {
-        "op": "equal",
-        "a": "geurſachet hatt iſt der",
-        "b": "geursachet hatt Ist der"
-      },
-      {
-        "op": "replace",
-        "a": "geſchrifft beuolhen Vff ſo lliches",
-        "b": "gschrifft bevolchen vffsollches"
-      },
-      {
-        "op": "equal",
-        "a": "wellen wir",
-        "b": "wellen wir"
-      },
-      {
-        "op": "replace",
-        "a": "an zeygen",
-        "b": "anzeigen"
-      },
-      {
-        "op": "equal",
-        "a": "die",
-        "b": "Die"
-      },
-      {
-        "op": "replace",
-        "a": "wort",
-        "b": "wortt"
-      },
-      {
-        "op": "equal",
-        "a": "des",
-        "b": "des"
+        "a": "Christen sin die da",
+        "b": "Christen sin Die da"
       },
       {
         "op": "insert",
         "a": "",
-        "b": "vnnd er hatt ge"
+        "b": "wit"
       },
       {
         "op": "equal",
-        "a": "Kelchs alſo lutend",
-        "b": "kelchs Also lutend"
+        "a": "mit",
+        "b": "mit"
       },
       {
         "op": "replace",
-        "a": "Vnnd er hatt genommen",
-        "b": "nomen"
+        "a": "dem hertzen glouben",
+        "b": "demn herten genen"
       },
       {
         "op": "equal",
-        "a": "den Kelch hatt danck",
-        "b": "den kelch hatt danck"
+        "a": "zů der",
+        "b": "zu der"
       },
       {
         "op": "replace",
-        "a": "geſagt",
-        "b": "gefagt"
-      },
-      {
-        "op": "equal",
-        "a": "vnnd jn",
-        "b": "vnnd In"
-      },
-      {
-        "op": "replace",
-        "a": "jnen geben ſprechende Trinckend",
-        "b": "Iren gegeben syrochide trickend"
-      },
-      {
-        "op": "equal",
-        "a": "daruon all das iſt",
-        "b": "Daruon all Das ist"
-      },
-      {
-        "op": "replace",
-        "a": "myn blu t",
-        "b": "min hlu"
-      },
-      {
-        "op": "equal",
-        "a": "des",
-        "b": "des"
-      },
-      {
-        "op": "replace",
-        "a": "nu wen Teſtaments welches fu r vil",
-        "b": "nuwen thestaments weelches fur vill"
-      },
-      {
-        "op": "equal",
-        "a": "vergoſſen",
-        "b": "vergossen"
-      },
-      {
-        "op": "replace",
-        "a": "wirt",
-        "b": "wirtt"
-      },
-      {
-        "op": "equal",
-        "a": "zu",
-        "b": "zu"
-      },
-      {
-        "op": "replace",
-        "a": "verzyhung",
-        "b": "verzuchuug"
-      },
-      {
-        "op": "equal",
-        "a": "der",
-        "b": "der"
-      },
-      {
-        "op": "replace",
-        "a": "ſu nd",
-        "b": "sind"
-      },
-      {
-        "op": "equal",
-        "a": "In",
-        "b": "In"
-      },
-      {
-        "op": "replace",
-        "a": "welche",
-        "b": "welchen"
-      },
-      {
-        "op": "equal",
-        "a": "worten",
-        "b": "worten"
-      },
-      {
-        "op": "replace",
-        "a": "wir glou ben",
-        "b": "wr glouben"
-      },
-      {
-        "op": "equal",
-        "a": "das",
-        "b": "das"
-      },
-      {
-        "op": "replace",
-        "a": "mitt vßteylt",
-        "b": "nit vsgecheilt"
-      },
-      {
-        "op": "equal",
-        "a": "ſin ſo die wort",
-        "b": "sin so die wort"
-      },
-      {
-        "op": "replace",
-        "a": "anzygen vnd",
-        "b": "anzeigen vid"
-      },
-      {
-        "op": "equal",
-        "a": "das",
-        "b": "Das"
-      },
-      {
-        "op": "replace",
-        "a": "wa ſenlich",
-        "b": "wesenlich"
-      },
-      {
-        "op": "equal",
-        "a": "ſin",
-        "b": "sin"
-      },
-      {
-        "op": "replace",
-        "a": "wie",
-        "b": "wi"
-      },
-      {
-        "op": "equal",
-        "a": "es der",
-        "b": "es Der"
-      },
-      {
-        "op": "replace",
-        "a": "herr geheiſſen",
-        "b": "her geheisstn"
-      },
-      {
-        "op": "equal",
-        "a": "hatt",
-        "b": "hatt"
-      },
-      {
-        "op": "replace",
-        "a": "Dann",
-        "b": "Dan"
-      },
-      {
-        "op": "equal",
-        "a": "wie das",
-        "b": "wie das"
-      },
-      {
-        "op": "replace",
-        "a": "blu t",
-        "b": "brub"
-      },
-      {
-        "op": "equal",
-        "a": "Chriſti",
-        "b": "Christi"
-      },
-      {
-        "op": "replace",
-        "a": "vßgegoſſen",
-        "b": "vsßol gosten"
-      },
-      {
-        "op": "equal",
-        "a": "worden iſt zu",
-        "b": "worden ist zu"
-      },
-      {
-        "op": "replace",
-        "a": "verzichung",
-        "b": "verhichung"
-      },
-      {
-        "op": "equal",
-        "a": "der",
-        "b": "der"
-      },
-      {
-        "op": "replace",
-        "a": "ſu nd",
-        "b": "sound"
+        "a": "gerechtigkeyt",
+        "b": "gerechtigkeint vnnd sollichs mitt dem"
       },
       {
         "op": "equal",
         "a": "vnd",
-        "b": "vnd"
+        "b": "und"
       },
       {
         "op": "replace",
-        "a": "geheyſſen worden",
-        "b": "u heissen wonden"
+        "a": "solichs mit dem mund beken nend zc Vnd",
+        "b": "bebennend vnnd"
       },
       {
         "op": "equal",
-        "a": "das",
-        "b": "Das"
+        "a": "beuelchens von kürtze",
+        "b": "bevelchens von kurtze"
       },
       {
         "op": "replace",
-        "a": "ſo",
-        "b": "xo"
+        "a": "wegen den Actis Zwingli Vff dise antwurt sagend wir also Das sollicher",
+        "b": "wegenden actig wingli Disantairt sagen wr alls die so llicher"
       },
       {
         "op": "equal",
-        "a": "ſy",
-        "b": "sy"
+        "a": "wyß",
+        "b": "wyß"
       },
       {
         "op": "replace",
-        "a": "truncken ha ben dz blu t",
-        "b": "tru cken haben das klut"
+        "a": "nieman möcht wüssen",
+        "b": "niemand mo chte wu ssen"
       },
       {
         "op": "equal",
-        "a": "des",
-        "b": "des"
+        "a": "ob er den",
+        "b": "ob er Den"
       },
       {
         "op": "replace",
-        "a": "nu we Teſtaments",
-        "b": "miren thestamemts"
+        "a": "lychtnūg Christi niesse",
+        "b": "lichnam Christu messe"
       },
       {
         "op": "equal",
-        "a": "glicher",
-        "b": "glicher"
+        "a": "oder",
+        "b": "oder"
       },
       {
         "op": "replace",
-        "a": "geſtalt Moy ſen",
-        "b": "g stollt woysen"
-      },
-      {
-        "op": "equal",
-        "a": "vnnd Chriſtum",
-        "b": "vnnd Christum"
-      },
-      {
-        "op": "replace",
-        "a": "zeuerglichen",
-        "b": "zeveglichen"
-      },
-      {
-        "op": "equal",
-        "a": "haben wir",
-        "b": "haben wir"
-      },
-      {
-        "op": "replace",
-        "a": "Exodiam",
-        "b": "elo am"
-      },
-      {
-        "op": "equal",
-        "a": "xxiiij Cap Da",
-        "b": "xxiiij cap Da"
-      },
-      {
-        "op": "replace",
-        "a": "hat",
-        "b": "hatt"
-      },
-      {
-        "op": "equal",
-        "a": "er",
-        "b": "er"
-      },
-      {
-        "op": "replace",
-        "a": "genomen",
-        "b": "geno men"
-      },
-      {
-        "op": "equal",
-        "a": "das",
-        "b": "Das"
-      },
-      {
-        "op": "replace",
-        "a": "bu ch",
-        "b": "buch"
-      },
-      {
-        "op": "equal",
-        "a": "des punds",
-        "b": "des punds"
-      },
-      {
-        "op": "replace",
-        "a": "vn hatts gela ſen",
-        "b": "vnnd hus gelisten"
-      },
-      {
-        "op": "equal",
-        "a": "zu",
-        "b": "zu"
-      },
-      {
-        "op": "replace",
-        "a": "ho ren de volck",
-        "b": "ha rend dem volih"
-      },
-      {
-        "op": "equal",
-        "a": "die da haben",
-        "b": "die Da haben"
-      },
-      {
-        "op": "replace",
-        "a": "geſagt",
-        "b": "gesaget"
-      },
-      {
-        "op": "equal",
-        "a": "Alle die ding ſo der",
-        "b": "Alle die ding so der"
-      },
-      {
-        "op": "replace",
-        "a": "herr",
-        "b": "her"
-      },
-      {
-        "op": "equal",
-        "a": "hatt",
-        "b": "hatt"
-      },
-      {
-        "op": "replace",
-        "a": "geredt wellen",
-        "b": "geret weren"
+        "a": "nit dann",
+        "b": "nitt Dam"
       },
       {
         "op": "equal",
@@ -581,51 +206,151 @@
       },
       {
         "op": "replace",
-        "a": "thu n vn wer den gehorſam alſo",
-        "b": "thun vnnd werdenn gehorson allso"
+        "a": "einfaltigen nit mågend wüssen",
+        "b": "einfalligen niit mogen wu ssen"
       },
       {
         "op": "equal",
-        "a": "hatt er",
-        "b": "hatt er"
+        "a": "ob der der",
+        "b": "ob der der"
       },
       {
         "op": "replace",
-        "a": "genomen",
-        "b": "geromen"
+        "a": "soliche wort",
+        "b": "waren glouben vonchegen solliche wortt"
       },
       {
         "op": "equal",
-        "a": "das blu t",
-        "b": "Das blu t"
-      },
-      {
-        "op": "replace",
-        "a": "vnd vßge ſprengt in",
-        "b": "vnnd vß gespreigt Inn"
-      },
-      {
-        "op": "equal",
-        "a": "das volck vnnd",
-        "b": "das volck vnnd"
-      },
-      {
-        "op": "replace",
-        "a": "geſagt",
-        "b": "gesigt"
-      },
-      {
-        "op": "equal",
-        "a": "Das iſt das",
-        "b": "Das ist Das"
+        "a": "spricht",
+        "b": "spricht"
       },
       {
         "op": "delete",
-        "a": "blu t des punds welchen Gott mitt u ch troffen hat u ber alle diſe wort Vß welchem allem damit vnd aber die figur dem glich ſye ſo es bedu tet hatt wie da wa ſenlich blu t ge weſen",
+        "a": "waaren glouben vom hertzen",
         "b": ""
+      },
+      {
+        "op": "equal",
+        "a": "vff Christum hab oder",
+        "b": "vff Christum hab oder"
+      },
+      {
+        "op": "replace",
+        "a": "nit dan",
+        "b": "nitt Dann"
+      },
+      {
+        "op": "equal",
+        "a": "ich",
+        "b": "ich"
+      },
+      {
+        "op": "replace",
+        "a": "wil min",
+        "b": "will nun"
+      },
+      {
+        "op": "equal",
+        "a": "lieben",
+        "b": "lieben"
+      },
+      {
+        "op": "replace",
+        "a": "brüder also",
+        "b": "bru der allso"
+      },
+      {
+        "op": "equal",
+        "a": "fragen Hast du rechten",
+        "b": "fragen hast du rechten"
+      },
+      {
+        "op": "replace",
+        "a": "vn gezwyffelten glouben",
+        "b": "vngeswyffellten glauben"
+      },
+      {
+        "op": "equal",
+        "a": "vff den",
+        "b": "vff den"
+      },
+      {
+        "op": "replace",
+        "a": "låbendigen Sūn",
+        "b": "debendigen Su"
+      },
+      {
+        "op": "equal",
+        "a": "Gottes Christum Jesum Pfarrer",
+        "b": "gottes Christum Jesum pfarrer"
+      },
+      {
+        "op": "replace",
+        "a": "von Sant gallen Ob",
+        "b": "vndig o"
+      },
+      {
+        "op": "equal",
+        "a": "Gott",
+        "b": "gott"
+      },
+      {
+        "op": "replace",
+        "a": "wil ja Zwingli Fürend",
+        "b": "willte gli nrennd"
+      },
+      {
+        "op": "equal",
+        "a": "vns ein blinden oder ein",
+        "b": "vns ein blinden oder ein"
+      },
+      {
+        "op": "replace",
+        "a": "lamen har vnd",
+        "b": "Cnngn vnnd"
+      },
+      {
+        "op": "equal",
+        "a": "sage mir zů",
+        "b": "sage mir zu"
+      },
+      {
+        "op": "replace",
+        "a": "dem selben",
+        "b": "denselben"
+      },
+      {
+        "op": "equal",
+        "a": "blinden Nun",
+        "b": "blinden nun"
+      },
+      {
+        "op": "replace",
+        "a": "Respice era sich Diß",
+        "b": "r s D"
+      },
+      {
+        "op": "equal",
+        "a": "ist ein",
+        "b": "ist ein"
+      },
+      {
+        "op": "replace",
+        "a": "wort Christi vnd",
+        "b": "rere Christ pnnd"
+      },
+      {
+        "op": "equal",
+        "a": "ist",
+        "b": "ist"
+      },
+      {
+        "op": "replace",
+        "a": "darby ver heyssen",
+        "b": "Daren verheissten Das Die Mriste vnnd prediger die vnnd andre wunderzeschein thu n werdent So hatt er nun den glauben vnnd Das vsser wortt by einandern volstrecki mur"
       }
     ],
-    "ops": 49,
+    "ops": 25,
     "truncated": false
   }
 }
