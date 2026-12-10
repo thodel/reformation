@@ -8,7 +8,7 @@
       428
     ]
   },
-  "alignment_score": 0.1687,
+  "alignment_score": 0.177,
   "coarse": {
     "paragraphs": {
       "a": 3,
@@ -38,13 +38,13 @@
       {
         "op": "only_b",
         "a": null,
-        "b": "Die Ged schlisend\n5eob\nDaewird aer Dienen / vie nitr Den scbnigen\nDann den cbristen / ierumb an disem ort\nzuͦm Chorinchern /",
+        "b": "Die vierd schlußred\nDaewird aer Dienen / vie nitr Den scbnigen\nDann den cbristen / ierumb an disem ort\nzuͦm Chorinchern /",
         "similarity": 0.0
       },
       {
         "op": "match",
         "a": "dann den Christen. Hierumb an\ndisem ort zun Corinthiern / am x. cap. So haben wir ein\ngemeinschafft vnd ein gesellschafft /",
-        "b": "am x cap: So haben wir ein\nIlin\ngemeinschafft vnnd gselschofft vnd sind huch vser\nein gsellschafft Inn vnserm houpt /",
+        "b": "am x cap: So haben wir ein\ngemeinschafft vnnd ein gselschofft vnd sind huch vser\nein gsellschafft Inn vnserm houpt /",
         "similarity": 0.5
       },
       {
@@ -128,16 +128,16 @@
       {
         "op": "only_b",
         "a": null,
-        "b": "So palns spricht Die gnad vnsts\nhern Jesu Christ vnd lieby gots vnd gemein // shafft des heilligen geists / sig nit uͤch allen\nste ouch Das woͤrtey kannn vnd wirer\n2",
+        "b": "So palns spricht Die gnad vnsts\nhern Jesu Christ vnd lieby gots vnd gemein // shafft des heilligen geists / sig nit uͤch allen\nste ouch Das woͤrtey kannn vnd wirer",
         "similarity": 0.0
       }
     ]
   },
   "fine": {
-    "similarity": 0.3621,
+    "similarity": 0.368,
     "words": {
       "a": 257,
-      "b": 207
+      "b": 205
     },
     "segments": [
       {
@@ -148,7 +148,7 @@
       {
         "op": "replace",
         "a": "vierdt lydens also ouch des trosts So wåren wir ouch vßteys ler der lyden vnd anfechtungen Das wurd aber",
-        "b": "Ged schlisend 5eob Daewird aer"
+        "b": "vierd schlußred Daewird aer"
       },
       {
         "op": "equal",
@@ -192,23 +192,23 @@
       },
       {
         "op": "equal",
-        "a": "am x cap So haben wir ein",
-        "b": "am x cap So haben wir ein"
-      },
-      {
-        "op": "insert",
-        "a": "",
-        "b": "Ilin"
-      },
-      {
-        "op": "equal",
-        "a": "gemeinschafft",
-        "b": "gemeinschafft"
+        "a": "am x cap So haben wir ein gemeinschafft",
+        "b": "am x cap So haben wir ein gemeinschafft"
       },
       {
         "op": "replace",
-        "a": "vnd ein gesellschafft",
-        "b": "vnnd gselschofft"
+        "a": "vnd",
+        "b": "vnnd"
+      },
+      {
+        "op": "equal",
+        "a": "ein",
+        "b": "ein"
+      },
+      {
+        "op": "replace",
+        "a": "gesellschafft",
+        "b": "gselschofft"
       },
       {
         "op": "equal",
@@ -578,7 +578,7 @@
       {
         "op": "replace",
         "a": "wörtly κοινωνία vnnd wirt genommen für die vßteylung des Heiligen geysts Wie ers ouch zun Ga lathern am vj capitel brucht derhalben es ouch hie in der j Ep zun Corinth v cap also genomen wirt Soñ was gemeinsame hat der Kelch mit dem blůt Christi Wir",
-        "b": "wo rtey kannn vnd wirer 2"
+        "b": "wo rtey kannn vnd wirer"
       }
     ],
     "ops": 44,

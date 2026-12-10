@@ -8,7 +8,7 @@
       433
     ]
   },
-  "alignment_score": 0.1667,
+  "alignment_score": 0.1726,
   "coarse": {
     "paragraphs": {
       "a": 7,
@@ -23,11 +23,11 @@
     "similarity": 0.0
   },
   "sentences": {
-    "units": 8,
+    "units": 9,
     "matched": 3,
     "only_a": 3,
-    "only_b": 2,
-    "similarity": 0.411,
+    "only_b": 3,
+    "similarity": 0.4911,
     "pairs": [
       {
         "op": "only_a",
@@ -38,7 +38,7 @@
       {
         "op": "only_b",
         "a": null,
-        "b": "5\n1\nIcs pderwdist mie vnd sine vslceng de\nChrisenlichen leser\nZomgli\nAAllß miner herren Mand at luͤtet das ni\nmands die warhet soll lassen vnderligen /",
+        "b": "Ics pderwdist mie vnd sine vslceng de\nChrisenlichen leser\nZwingli\nAAllß miner herren Mand at luͤtet das ni\nmands die warhet soll lassen vnderligen /",
         "similarity": 0.0
       },
       {
@@ -60,16 +60,22 @@
         "similarity": 0.0
       },
       {
+        "op": "only_b",
+        "a": null,
+        "b": "In der geschuchten der ap: am\npr cap: tut vermeinen wie / Ir sinrgaorgen\newert bualen den wil ichowter zuͦ aren\nfuͤrtrab r\nPfarrer von Santg.",
+        "similarity": 0.0
+      },
+      {
         "op": "match",
         "a": "hab\nich hüt mermals geantwurt / vnd ist darumb in\ndie fäder verfasset/darby laß ichs beliben. Den\nspruch vonn dem glouben des fröuwlins.",
-        "b": "In der geschuchten der ap: am\npr cap: tut vermeinen wie / Ir sinrgaorgen\newert bualen den wil ichowter zuͦ aren\nen\nfuͤrtrab r\nNfarrer von Santet\nUff den firtrag nins lichen hern beides\nhab ich hut mermals gemutwurt vnnd ist\nDarumb In die fader verfasset Darby\nlass ichs beliben /",
-        "similarity": 0.3562
+        "b": "Uff den firtrag nins lichen hern beides\nhab ich hut mermals gemutwurt vnnd ist\nDarumb In die fader verfasset Darby\nlass ichs beliben /",
+        "similarity": 0.5652
       },
       {
         "op": "match",
         "a": "Luce am viij. Cap. verston ich ein ergebung vnsers hertzens mit hertzlichem vertruwen in Christum/vß aller siner worten. **Meister Vlrich Zwingli.+**\n\nSo veerer das vertruwen aller worten Christi\nalso verstat.",
-        "b": "Den spruch von dem\nglouben des fremolins / Luce viij cap: Derstan ich ein ergebung vnsers hertzens nit\nherzlichem vertruen / In Christum vnnd\nalltr siner warten / wingli\nSo verr er Das vertauben aler wwren",
-        "similarity": 0.4062
+        "b": "Den spruch von dem\nglouben des fremolins / Luce viij cap: Derstan ich ein ergebung vnsers hertzens nit\nherzlichem vertruen / In Christum vnnd\nalltr siner warten / Zwingli\nSo verr er Das vertauben aler wwren",
+        "similarity": 0.4375
       },
       {
         "op": "only_a",
@@ -80,16 +86,16 @@
     ]
   },
   "fine": {
-    "similarity": 0.3568,
+    "similarity": 0.3706,
     "words": {
       "a": 213,
-      "b": 157
+      "b": 154
     },
     "segments": [
       {
         "op": "insert",
         "a": "",
-        "b": "5 1 Ics pderwdist mie vnd sine vslceng de Chrisenlichen leser Zomgli AAllß miner herren Mand at lu tet das ni mands"
+        "b": "Ics pderwdist mie vnd sine vslceng de Chrisenlichen leser Zwingli AAllß miner herren Mand at lu tet das ni mands"
       },
       {
         "op": "equal",
@@ -238,18 +244,18 @@
       },
       {
         "op": "replace",
-        "a": "jrem fürtrag reden Pfarrer",
-        "b": "aren en fu rtrab r Nfarrer"
+        "a": "jrem fürtrag reden",
+        "b": "aren fu rtrab r"
       },
       {
         "op": "equal",
-        "a": "von",
-        "b": "von"
+        "a": "Pfarrer von",
+        "b": "Pfarrer von"
       },
       {
         "op": "replace",
         "a": "sant Gallen Vff",
-        "b": "Santet Uff"
+        "b": "Santg Uff"
       },
       {
         "op": "equal",
@@ -348,13 +354,13 @@
       },
       {
         "op": "replace",
-        "a": "worten Meister Vlrich Zwingli",
-        "b": "warten wingli"
+        "a": "worten Meister Vlrich",
+        "b": "warten"
       },
       {
         "op": "equal",
-        "a": "So",
-        "b": "So"
+        "a": "Zwingli So",
+        "b": "Zwingli So"
       },
       {
         "op": "replace",

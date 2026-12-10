@@ -8,7 +8,7 @@
       418
     ]
   },
-  "alignment_score": 0.1615,
+  "alignment_score": 0.1625,
   "coarse": {
     "paragraphs": {
       "a": 9,
@@ -27,7 +27,7 @@
     "matched": 3,
     "only_a": 4,
     "only_b": 6,
-    "similarity": 0.3705,
+    "similarity": 0.3782,
     "pairs": [
       {
         "op": "only_a",
@@ -56,8 +56,8 @@
       {
         "op": "match",
         "a": "damit vnd aller zanck ab=\ngeleynet / über die wort des Nachtmals. Das\niſt min lyb / hab ich hüt gnůgſamlich gantwurt\ndarumb ich mich vff die Acta verlaſſen /",
-        "b": "wore\nid\nDie vnrd schluistred\n276\nist nin lyeb / hab ich hut gnuͦgsamlich geantwiͤrtt\nDarumb ich nch vff die acta verlassen\nwas der verstand der worten /",
-        "similarity": 0.4
+        "b": "Die vierd schlußred\nist nin lyeb / hab ich hut gnuͦgsamlich geantwiͤrtt\nDarumb ich nch vff die acta verlassen\nwas der verstand der worten /",
+        "similarity": 0.4231
       },
       {
         "op": "match",
@@ -74,13 +74,13 @@
       {
         "op": "only_b",
         "a": null,
-        "b": "wugl\nson vnserm verstand / halen wir offfgnulg verheisen/ welbends ouch b got will) leisten die sachist\naber noch nit va/",
+        "b": "Zwingli\nson vnserm verstand / halen wir offfgnulg verheisen/ welbends ouch b got will) leisten die sachist\naber noch nit va/",
         "similarity": 0.0
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "sonden an den end / Das s\nIr siner oren / bewaͤrind / Dann das ortt\npaubi In, Exi zum Chorint / am Eropi trugt mi\nn nue n\noder gemeinffur durch vsscheilen chuͤßchie /",
+        "b": "sonden an den end / Das s\nIr siner oren / bewaͤrind / Dann das ortt\npaubi In, Exi zum Chorint / am Eropi trugt mi\nDas es ein serechdoche sein, ob man glich gemeinl\noder gemeinffur durch vsscheilen chuͤßchie /",
         "similarity": 0.0
       },
       {
@@ -98,29 +98,24 @@
       {
         "op": "only_b",
         "a": null,
-        "b": "das wurde vßsgetheillt vnd mag deß // holb der sum vnder dem brot / hie nit erzwum\ngen werden / vnd darumb so suchent ander schriff\nPfarrer von santh\nDie vilmalb angezigen /",
+        "b": "das wurde vßsgetheillt vnd mag deß // holb der sum vnder dem brot / hie nit erzwum\ngen werden / vnd darumb so suchent ander schriff\nPfarrer von santg:",
         "similarity": 0.0
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "vnd verant wunrt belyb\nich by dem spruch pauli vnnd will mich In /",
+        "b": "Die vilmalb angezigen / vnd verant wunrt belyb\nich by dem spruch pauli vnnd will mich In /",
         "similarity": 0.0
       }
     ]
   },
   "fine": {
-    "similarity": 0.1966,
+    "similarity": 0.2,
     "words": {
       "a": 182,
-      "b": 225
+      "b": 228
     },
     "segments": [
-      {
-        "op": "insert",
-        "a": "",
-        "b": "wore id"
-      },
       {
         "op": "equal",
         "a": "Die",
@@ -129,7 +124,7 @@
       {
         "op": "replace",
         "a": "vierde Ecolampadius Vnſer vßlegung welle wir darnach gnůgſamlich bybringenn herr Benedict zeyg in diřen ange zognen worten Pauli ſin synecdoche an das ſind w ir vonjm erwarten Pfarrer von ſant Gallen Vff die frag ich zeyge ein synecdoche an verlaß ich mich gang vñ gar vff die fürgebrachten erklär ung vnd mine verſtend wil ich vß dem Paulo erklärt habenn ſyner vßlegung aber halb můſſen wir nochmalß erwarten Ecolampadius ES ſolt das das dunckel durch ein klärers gelert werden das beſchicht hie nit vnd wir erwarten wie er doch das vß den worten pauli erklären wöll Pfarrer von ſant Gallen DAruff ich antwurt damit vnd aller zanck ab geleynet über die wort des Nachtmals Das",
-        "b": "vnrd schluistred 276"
+        "b": "vierd schlußred"
       },
       {
         "op": "equal",
@@ -228,28 +223,18 @@
       },
       {
         "op": "replace",
-        "a": "blůt",
-        "b": "blu t nnt allso so llen ver inden veden wi sy klan vnd stan lutend wugl son vnserm verstand halen wir offfgnulg verheisen welbends ouch b got will leisten die sachist aber noch"
+        "a": "blůt nit alſo ſöllen verſtanden werden wie",
+        "b": "blu t nnt allso so llen ver inden veden wi"
       },
       {
         "op": "equal",
-        "a": "nit",
-        "b": "nit"
+        "a": "ſy",
+        "b": "sy"
       },
       {
         "op": "replace",
-        "a": "alſo ſöllen verſtanden",
-        "b": "va sonden an den end Das s Ir siner oren bewa rind Dann das ortt paubi In Exi zum Chorint am Eropi trugt mi n nue n oder gemeinffur durch vsscheilen chu ßchie noch volgt es nit das es mu ß ein senerhaortta sin Dan Wen das brot glich westnlich vnnd substachzlich Der lichnam Christi wir wie die Ba psischingnns gallt so wer doch aber der lichnam Chrigi vßgethailt vnnd wer Dorumb kein sinerh aoeger Dan a ben das brot das ouch der lichnam Chrs Christi wer das wurde vßsgetheillt vnd mag deß holb der sum vnder dem brot hie nit erzwum gen"
-      },
-      {
-        "op": "equal",
-        "a": "werden",
-        "b": "werden"
-      },
-      {
-        "op": "delete",
-        "a": "wie ſy klar",
-        "b": ""
+        "a": "klar",
+        "b": "klan"
       },
       {
         "op": "equal",
@@ -258,11 +243,21 @@
       },
       {
         "op": "replace",
-        "a": "ſtarck lutend Zwingli",
-        "b": "darumb so suchent ander schriff Pfarrer von santh Die vilmalb angezigen vnd verant wunrt belyb ich by dem spruch pauli vnnd will mich In"
+        "a": "ſtarck",
+        "b": "stan"
+      },
+      {
+        "op": "equal",
+        "a": "lutend Zwingli",
+        "b": "lutend Zwingli"
+      },
+      {
+        "op": "insert",
+        "a": "",
+        "b": "son vnserm verstand halen wir offfgnulg verheisen welbends ouch b got will leisten die sachist aber noch nit va sonden an den end Das s Ir siner oren bewa rind Dann das ortt paubi In Exi zum Chorint am Eropi trugt mi Das es ein serechdoche sein ob man glich gemeinl oder gemeinffur durch vsscheilen chu ßchie noch volgt es nit das es mu ß ein senerhaortta sin Dan Wen das brot glich westnlich vnnd substachzlich Der lichnam Christi wir wie die Ba psischingnns gallt so wer doch aber der lichnam Chrigi vßgethailt vnnd wer Dorumb kein sinerh aoeger Dan a ben das brot das ouch der lichnam Chrs Christi wer das wurde vßsgetheillt vnd mag deß holb der sum vnder dem brot hie nit erzwum gen werden vnd darumb so suchent ander schriff Pfarrer von santg Die vilmalb angezigen vnd verant wunrt belyb ich by dem spruch pauli vnnd will mich In"
       }
     ],
-    "ops": 15,
+    "ops": 14,
     "truncated": false
   }
 }

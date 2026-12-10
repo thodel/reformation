@@ -8,7 +8,7 @@
       437
     ]
   },
-  "alignment_score": 0.1411,
+  "alignment_score": 0.1573,
   "coarse": {
     "paragraphs": {
       "a": 4,
@@ -27,7 +27,7 @@
     "matched": 4,
     "only_a": 7,
     "only_b": 2,
-    "similarity": 0.3999,
+    "similarity": 0.4052,
     "pairs": [
       {
         "op": "match",
@@ -44,7 +44,7 @@
       {
         "op": "only_b",
         "a": null,
-        "b": "mit getheilt werde // Ewingli\novunser brider anteiygt , wemn arto it\nmer gloubid / weder vns fuͤrgeleit wiet / In\nnachtmmll / so sig es nit guug lassen wir mas//",
+        "b": "mit getheilt werde // Zwingli\novunser brider anteiygt , wemn arto it\nmer gloubid / weder vns fuͤrgeleit wiet / In\nnachtmmll / so sig es nit guug lassen wir mas//",
         "similarity": 0.0
       },
       {
@@ -54,21 +54,21 @@
         "similarity": 0.4348
       },
       {
-        "op": "match",
-        "a": "vff Christum\nJesum/ So ver er aber mit der duncklé red verston wel\nte/ man müsse ouch glouben/das das fleysch vnnd blůt\nChristi wäsenlich da wåre/oder wäsenlich/lyblich geessen\nwurd/liessends wir nit nach/dann es wurd vns mit der\nverborgné red ein oug versleybt/",
-        "b": "vff Christum Jesim\nSo verr er aber mit der Duncklen red ver/ tan wellte / man misse ouch glouben / Das das\nfleisch vnnd bluͦt Christi weserlich da were /",
-        "similarity": 0.4267
-      },
-      {
         "op": "only_b",
         "a": null,
-        "b": "oder\nwesenlich / lyblich geessen wurd / liessends wi/ Dann es wurd vns niet\nnit nach\nDer verborgnen red ein oug verkleipt /",
+        "b": "vff Christum Jesim\nSo verr er aber mit der Duncklen red ver/ tan wellte / man misse ouch glouben / Das das\nfleisch vnnd bluͦt Christi weserlich da were /",
         "similarity": 0.0
       },
       {
         "op": "match",
+        "a": "vff Christum\nJesum/ So ver er aber mit der duncklé red verston wel\nte/ man müsse ouch glouben/das das fleysch vnnd blůt\nChristi wäsenlich da wåre/oder wäsenlich/lyblich geessen\nwurd/liessends wir nit nach/dann es wurd vns mit der\nverborgné red ein oug versleybt/",
+        "b": "oder\nwesenlich / lyblich geessen wurd / liessends wi/ nit nach Dann es wurd vns niet\nDer verborgnen red ein oug verkleipt /",
+        "similarity": 0.4478
+      },
+      {
+        "op": "match",
         "a": "Sz er aber sollichs ze\nbewåren/für vnd für harin zücht die wort/Das ist myn\nlichnam. von denen aber der span ist/",
-        "b": "das\neraber sͤllichs / bewaͤren / fur vnnd fyͤr hartin/ zucht Die wort Das ist min lichnam // So thuͦt er\nvon denen aber der spin ist\nnuͤtzit adens grern geos gelt gneigmnen",
+        "b": "das\neraber sͤllichs / bewaͤren / fur vnnd fyͤr hartin/ zucht Die wort Das ist min lichnam // von denen aber der spin ist So thuͦt er\nnuͤtzit adens grern geos gelt gneigmnen",
         "similarity": 0.4138
       },
       {
@@ -110,7 +110,7 @@
     ]
   },
   "fine": {
-    "similarity": 0.3217,
+    "similarity": 0.3435,
     "words": {
       "a": 276,
       "b": 184
@@ -203,13 +203,13 @@
       },
       {
         "op": "equal",
-        "a": "werde",
-        "b": "werde"
+        "a": "werde Zwingli",
+        "b": "werde Zwingli"
       },
       {
         "op": "replace",
-        "a": "Zwingli DVnser brüder anzeygt Wen wir nit",
-        "b": "Ewingli ovunser brider anteiygt wemn arto it"
+        "a": "DVnser brüder anzeygt Wen wir nit",
+        "b": "ovunser brider anteiygt wemn arto it"
       },
       {
         "op": "equal",
@@ -418,18 +418,18 @@
       },
       {
         "op": "replace",
-        "a": "wir nit nach",
+        "a": "wir",
         "b": "wi"
       },
       {
         "op": "equal",
-        "a": "dann es wurd vns",
-        "b": "Dann es wurd vns"
+        "a": "nit nach dann es wurd vns",
+        "b": "nit nach Dann es wurd vns"
       },
       {
         "op": "replace",
         "a": "mit",
-        "b": "niet nit nach"
+        "b": "niet"
       },
       {
         "op": "equal",
@@ -473,18 +473,8 @@
       },
       {
         "op": "equal",
-        "a": "lichnam",
-        "b": "lichnam"
-      },
-      {
-        "op": "insert",
-        "a": "",
-        "b": "So thu t er"
-      },
-      {
-        "op": "equal",
-        "a": "von denen aber der",
-        "b": "von denen aber der"
+        "a": "lichnam von denen aber der",
+        "b": "lichnam von denen aber der"
       },
       {
         "op": "replace",
@@ -493,12 +483,22 @@
       },
       {
         "op": "equal",
-        "a": "ist",
-        "b": "ist"
+        "a": "ist so",
+        "b": "ist So"
       },
       {
         "op": "replace",
-        "a": "so thůt er nüt an ders quam quod petit principium Ist so vil das er bewåren sollt das bewårt er mitt dem Das im span stat Alls do eyner spricht warumb hastu den götzen vß der Kilchen thon vnd er gåb kein andern antwurt denn darumb das ichs thon han Zů dem andern ort Actorum am ij Capitel Das er redt er habs vmb glichnus willen harin zogen zů einer inleytung benügen wir vnns Wir eruorderten aber dozemall nit inleytungen sonder hålle wort der ge schrifft daruß wir erlårnen möchtend das die wort sol tend verstanden werden In dem brot ist min lichnam Das übrig von der hand im hendschüch laß ich stan ye doch so habe sy sich yetztzů begebe erstlichen Das dz brot nit wäsenlich lyblich sy der lychnam Christi Semnach K ij",
+        "a": "thůt",
+        "b": "thu t"
+      },
+      {
+        "op": "equal",
+        "a": "er",
+        "b": "er"
+      },
+      {
+        "op": "replace",
+        "a": "nüt an ders quam quod petit principium Ist so vil das er bewåren sollt das bewårt er mitt dem Das im span stat Alls do eyner spricht warumb hastu den götzen vß der Kilchen thon vnd er gåb kein andern antwurt denn darumb das ichs thon han Zů dem andern ort Actorum am ij Capitel Das er redt er habs vmb glichnus willen harin zogen zů einer inleytung benügen wir vnns Wir eruorderten aber dozemall nit inleytungen sonder hålle wort der ge schrifft daruß wir erlårnen möchtend das die wort sol tend verstanden werden In dem brot ist min lichnam Das übrig von der hand im hendschüch laß ich stan ye doch so habe sy sich yetztzů begebe erstlichen Das dz brot nit wäsenlich lyblich sy der lychnam Christi Semnach K ij",
         "b": "nu tzit adens grern geos gelt gneigmnen"
       }
     ],

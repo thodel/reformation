@@ -2,21 +2,21 @@
   "unit": 190,
   "pages": {
     "druck_1528": [
-      478
+      476
     ],
     "a_v_1443_hertwig": [
-      707
+      705
     ]
   },
-  "alignment_score": 0.2193,
+  "alignment_score": 0.135,
   "coarse": {
     "paragraphs": {
-      "a": 1,
+      "a": 3,
       "b": 1
     },
     "counts": {
       "equal": 0,
-      "replace": 1,
+      "replace": 3,
       "delete": 0,
       "insert": 0
     },
@@ -24,367 +24,427 @@
   },
   "sentences": {
     "units": 18,
-    "matched": 5,
-    "only_a": 8,
-    "only_b": 5,
-    "similarity": 0.3829,
+    "matched": 2,
+    "only_a": 9,
+    "only_b": 7,
+    "similarity": 0.3739,
     "pairs": [
       {
         "op": "only_a",
-        "a": "Die nůndte\nley gelůbden gedienet/ By vns aber ſo wir dhein ander ge\nlůbd hand/ weder den eynigen glouben/ dañ wir fry ſind/",
+        "a": "Die nůndte\neinicherley gelůbden ſolle anmůte / Darum̃ ſo dienet diß\nort nit die menſchlichen gelůbd zů bewåre. Vonderhand\nam pflug /",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_a",
+        "a": "Luce. ix. redt Chriſtus von denen / die dz E=\nuangelium predigend / dz die fůrfaren / nit hinderſich ſe=\nchen ſollen: vnd redt nit von den gelůbdten /",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_a",
+        "a": "die von den\nmenſche erdacht ſind: dañ in den ſelben fůrfaren / iſt hin=\nderſich gan. Vff den xxv. tag Jenners\nBůchſtab.",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "Vff die geſtrigen red / Weiſter Vlrichen / antwurt\nich kurtzlich alſo: Min meinung iſt nit / dz Pau=\nlus hie rede von den Prieſteren des alten Teſta=\nments.",
+        "b": "ff die gestrigen red Merster vͤlrich/ Antwürt Ich Ertzlich allso / Min meing\nIst nitt / dar Poulis hie rede /",
+        "similarity": 0.3478
+      },
+      {
+        "op": "only_a",
+        "a": "Wyter / das die gelůbden des alten Teſtaments\nglych wie die opffer / abgangen ſyen / geſtand ich nit: dañ\ndas die opffer des gſatzes abgangen ſyen /",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_a",
+        "a": "wirt bezůgt in\ndem ylviij. Pſalmen. Aber ntendert ſtadt / das alle ge=\nlůbden hinweg geno̅men ſyen / Es ſtadt aber gſchriben /",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_a",
+        "a": "Eccleſiaſtes. v. So du Gott etwas haſt verlobt / ſolt du\ndas nit verhinderen zů leiſten / dañ Gott mißfalt ein vn\ntriiwe vnd toråchtige verheiſſung.",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_a",
+        "a": "Deßglyche Pſalmo. xlix. Leyſt dem höchſte din gelůbd. Vnd Pſalm. lxxv. Geloben vnd leyſtend dem Herren üwerem Gott. Wy\nter /",
         "b": null,
         "similarity": 0.0
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "geluͤbd oder verheyssungen / die wir vsserthalb dem h\ndan die geluͤbd von dene Salomo redt / das vß dem Psalme herfuͤr wuͤrdt\ndorechtter /",
+        "b": "von den pre/ tein des altin Restarns / ulyttr, das\ndie gelibden dor abtnn hestemets / glych\nwi die opfer ab gagen syen /",
         "similarity": 0.0
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "gezogen hatt by den altten / vff Irer ley\ngeluͤbden gedienett / By vns aber / do wir\ndehein ander geluͤbd haben /",
+        "b": "hestand ich\nnitt / wan das die opfer des gesatz es ab // gangen syen,/ werdt bezuͤgt / in denss salnug\nIg Aber niendent statt /",
         "similarity": 0.0
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "weder den\neinigen glouben / dan wir fry sind / wie\ngehoͤrtt Ist / So vermanott vns der Prophett\nnuͤtzt anders /",
+        "b": "das alle gelibden\nhinwaͤg gerdmen syen / Es stat aberge // sthriben , Ealesiastes\no du gott ettwas\nhast verlobt / Solt dn das nitt verhindre\nzuleysten, wann gott muͤsshalt /",
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "Ein un // truͤwe / und dorechttige verheissun / desst/ gelichen psalnmo Ig / weist der hoch\nse din geluͤbd / uns Psalmo /",
         "similarity": 0.0
       },
       {
         "op": "match",
-        "a": "wie gehört iſt. So vermanet vns der Prophet nůt an=\nders/ weder ſyen wir warlich Christen im glouben/ ſo ſöl\nlen wir ouch Christenlich läben/",
-        "b": "weder / Sien wir warlich\nCristen Im glouben / So soͤllen wir\nouch Cristenlich leben / dan ouch / ouch vnn/ ser herr Cristus Jesus /",
-        "similarity": 0.3404
-      },
-      {
-        "op": "match",
-        "a": "dann ouch/ vnſer herr Je\nſus Christus/ vns nůt anders zůmůtet/ ſo er ſpricht Jo=\nhannis vj. Wie mich min vatter geſent hat/",
-        "b": "vnns nuͤtzit\nanders zuͦmuͦttet So er spricht Johanis 6\nWie mich min vatter gesaͤndt hatt / vnd Ich nach dem willen des vatters\nleb /",
-        "similarity": 0.32
-      },
-      {
-        "op": "match",
-        "a": "vñ ich nach\ndem willē des vatters läb/ alſo ouch. Welcher mich iſſet\ndas iſt / vff mich vertruwt/ ſol ouch mir nach läbē.",
-        "b": "Allso ouch woͤlcher mich Isset\ndas Ist vff mich vertruͤwt / Sol ouch\nmir nachleben / das geluͤbd Pauli /",
-        "similarity": 0.4651
-      },
-      {
-        "op": "match",
-        "a": "Das\ngelůbd Pauli/ ſtritter nit wider vns/ dañ Paulus hatt\nvm der ſchwachen willen/ ſich gelichnet/ ein gelůbd oder\nwallfart zůhabē gen Hieruſalē/",
-        "b": "stryttet\nnitt wider vns / dan Paulus / hatt vmb\nder schwachen willen / sich gelychnett / ein ge/ luͤbd oder wallfart zehaben gan Jeru/",
-        "similarity": 0.4889
-      },
-      {
-        "op": "match",
-        "a": "damit die ſchwachē/ nit\nein groß abſchůchen ab jm hetten/ als Acto. vvj. eygent=\nlich gemerckt wirt. Den ſpruch. j.",
-        "b": "salem / darmitt die schwachen nitt so ein so\ngross abschuͤchen ab Im haͤtten / alls\nActuum 21 / eygentlich gemerckt /",
-        "similarity": 0.3
+        "a": "das wir Chriſten in der gnad / kein gelůbd mer / ſollet\nnoch mögen thůn / dañ die gelůbd des gloubens / vernein\nich:",
+        "b": "30\nHelobe und leiste dem hern uwerm\ngott / wytter / das wir Crists In der gnad\nkein gelubd mer soͤllen /",
+        "similarity": 0.4
       },
       {
         "op": "only_a",
-        "a": "Timoth. v. Verlaſſen\nmir ouch/ dem vrteyl der verſtändigen glöubigen. Bůchstab. [D]As wir noch vnder dem altem geſatz ſyē/",
+        "a": "dañ S. Paulus / der ouch den gloube / ja ein volkom̃\nnen gehapt hat / hat ſin houpt in Cenchreis beſchore / dañ\ner hatt ein gelůbd gehabt /",
         "b": null,
         "similarity": 0.0
       },
       {
         "op": "only_a",
-        "a": "ſag ich\nnit/ volgt darum nit/ dz wir dhein gelůbde tůn\nſöllen oder mögen/ vñ die ſelben nit halten/ wan\ndie zwen ſprůch des prophetē Dauids/",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_a",
-        "a": "an angezeygtē\norten/ ouch vff vns dienen/ des wir kundtſchafft habē vß\ndem prophetē Eſaia am xix. ſo er alſo ſpricht.",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_a",
-        "a": "Der herr\nwirdt erkent vß Egypten/ vnd die Egypter werden jn\nerkennē/ in dißem tag werdē jn Eeren in geyſtlichē opfern\nvnd in gaben/",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_a",
-        "a": "werden dem herrrn gelůbde verloben/ vñ\ndie ſelbigen leyſten/ zc. Das diſe Prophety diene vff vn=\nſern herrn Jeſum Christum.",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_a",
-        "a": "Haben wir kundtſchafft\nOſee am xj/ vnnd Matth. am ij. ſo geſchriben ſtat. Vß\nEgypten hab ich berůfft minen ſun.",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_a",
-        "a": "Witer dz wir dem\nnächſten ſchuldig ſyen gelůbde zehalten/ wirdt volgendz\nwir",
+        "a": "ſagt der Text / Actoru͂. xviij. Iſt anes zwiffel nit wider Gott geſin / den ſpruch j. Timo=\nthei v. laß ich by minem fůrgeben bliben. Zwingly",
         "b": null,
         "similarity": 0.0
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "den Spruch 1 ad Thimoteum 5to / verlassen\nwir ouch dem vrteil der verstaͤndigen gloͤuͤbigen / Buͦchstab\nsglouben\ngethan\nhaͤnd /",
+        "b": "nochmogen khim / dan die geluͤbd des gloibens vermein Ich\ndan Saitus Palis der ouch den\nglouben / Ja ein volkomme gehapt hatt //",
         "similarity": 0.0
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "Das wir noch vnder dem altten gesatzt\ndarvon\nsyen / Sag Ich nitt / vollgt nitt / das\nwir dehein geluͤbde thuͦn soͤllen oder moͤgen\nvnd dieselben nitt haltten / wan die / 2 / Spruͤch",
+        "b": "hatt sin houpt in Cenchreis beschoren/ Wann er hatt ein geluͤld gehapt / Sagt der\n5\negt / Art onn h Is ane zweyfell\nnitt wider gott gesin /",
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "den Spruch 1anhi / mother Stollasß Ich by minen fürgeben\nbeliben / Seaol Jetzal / wugli",
         "similarity": 0.0
       }
     ]
   },
   "fine": {
-    "similarity": 0.345,
+    "similarity": 0.3318,
     "words": {
-      "a": 280,
-      "b": 236
+      "a": 251,
+      "b": 195
     },
     "segments": [
       {
-        "op": "insert",
-        "a": "",
-        "b": "gelu bd oder verheyssungen"
+        "op": "replace",
+        "a": "Die nůndte einicherley gelůbden ſolle anmůte Darum ſo dienet diß ort nit die menſchlichen gelůbd zů bewåre Vonderhand am pflug Luce ix redt Chriſtus von denen die dz E uangelium predigend dz die fůrfaren nit hinderſich ſe chen ſollen vnd redt nit von den gelůbdten die von den menſche erdacht ſind dan in den ſelben fůrfaren iſt hin derſich gan Vff den xxv tag Jenners Bůchſtab Vff",
+        "b": "ff"
       },
       {
         "op": "equal",
-        "a": "Die",
+        "a": "die geſtrigen red",
+        "b": "die gestrigen red"
+      },
+      {
+        "op": "replace",
+        "a": "Weiſter Vlrichen antwurt",
+        "b": "Merster v lrich Antwu rt"
+      },
+      {
+        "op": "equal",
+        "a": "ich",
+        "b": "Ich"
+      },
+      {
+        "op": "replace",
+        "a": "kurtzlich alſo",
+        "b": "Ertzlich allso"
+      },
+      {
+        "op": "equal",
+        "a": "Min",
+        "b": "Min"
+      },
+      {
+        "op": "replace",
+        "a": "meinung",
+        "b": "meing"
+      },
+      {
+        "op": "equal",
+        "a": "iſt",
+        "b": "Ist"
+      },
+      {
+        "op": "replace",
+        "a": "nit dz Pau lus",
+        "b": "nitt dar Poulis"
+      },
+      {
+        "op": "equal",
+        "a": "hie rede von den",
+        "b": "hie rede von den"
+      },
+      {
+        "op": "replace",
+        "a": "Prieſteren",
+        "b": "pre tein"
+      },
+      {
+        "op": "equal",
+        "a": "des",
+        "b": "des"
+      },
+      {
+        "op": "replace",
+        "a": "alten Teſta ments Wyter",
+        "b": "altin Restarns ulyttr"
+      },
+      {
+        "op": "equal",
+        "a": "das die",
+        "b": "das die"
+      },
+      {
+        "op": "replace",
+        "a": "gelůbden des alten Teſtaments",
+        "b": "gelibden dor abtnn hestemets"
+      },
+      {
+        "op": "equal",
+        "a": "glych",
+        "b": "glych"
+      },
+      {
+        "op": "replace",
+        "a": "wie",
+        "b": "wi"
+      },
+      {
+        "op": "equal",
+        "a": "die",
         "b": "die"
       },
       {
         "op": "replace",
-        "a": "nůndte",
-        "b": "wir vsserthalb dem h dan die gelu bd von dene Salomo redt das vß dem Psalme herfu r wu rdt dorechtter gezogen hatt by den altten vff Irer"
+        "a": "opffer abgangen",
+        "b": "opfer ab gagen"
       },
       {
         "op": "equal",
-        "a": "ley",
-        "b": "ley"
-      },
-      {
-        "op": "replace",
-        "a": "gelůbden gedienet",
-        "b": "gelu bden gedienett"
-      },
-      {
-        "op": "equal",
-        "a": "By vns aber",
-        "b": "By vns aber"
-      },
-      {
-        "op": "replace",
-        "a": "ſo",
-        "b": "do"
-      },
-      {
-        "op": "equal",
-        "a": "wir",
-        "b": "wir"
-      },
-      {
-        "op": "replace",
-        "a": "dhein",
-        "b": "dehein"
-      },
-      {
-        "op": "equal",
-        "a": "ander",
-        "b": "ander"
-      },
-      {
-        "op": "replace",
-        "a": "ge lůbd hand",
-        "b": "gelu bd haben"
-      },
-      {
-        "op": "equal",
-        "a": "weder den",
-        "b": "weder den"
-      },
-      {
-        "op": "replace",
-        "a": "eynigen",
-        "b": "einigen"
-      },
-      {
-        "op": "equal",
-        "a": "glouben",
-        "b": "glouben"
-      },
-      {
-        "op": "replace",
-        "a": "dañ",
-        "b": "dan"
-      },
-      {
-        "op": "equal",
-        "a": "wir fry ſind wie",
-        "b": "wir fry sind wie"
-      },
-      {
-        "op": "replace",
-        "a": "gehört",
-        "b": "geho rtt"
-      },
-      {
-        "op": "equal",
-        "a": "iſt So",
-        "b": "Ist So"
-      },
-      {
-        "op": "replace",
-        "a": "vermanet",
-        "b": "vermanott"
-      },
-      {
-        "op": "equal",
-        "a": "vns der",
-        "b": "vns der"
-      },
-      {
-        "op": "replace",
-        "a": "Prophet nůt an ders",
-        "b": "Prophett nu tzt anders"
-      },
-      {
-        "op": "equal",
-        "a": "weder",
-        "b": "weder"
-      },
-      {
-        "op": "replace",
         "a": "ſyen",
-        "b": "Sien"
-      },
-      {
-        "op": "equal",
-        "a": "wir warlich",
-        "b": "wir warlich"
+        "b": "syen"
       },
       {
         "op": "replace",
-        "a": "Christen",
-        "b": "Cristen"
+        "a": "geſtand",
+        "b": "hestand"
       },
       {
         "op": "equal",
-        "a": "im glouben ſo",
-        "b": "Im glouben So"
+        "a": "ich",
+        "b": "ich"
       },
       {
         "op": "replace",
-        "a": "ſöl len",
-        "b": "so llen"
+        "a": "nit dan",
+        "b": "nitt wan"
       },
       {
         "op": "equal",
-        "a": "wir ouch",
-        "b": "wir ouch"
+        "a": "das die",
+        "b": "das die"
       },
       {
         "op": "replace",
-        "a": "Christenlich läben dann",
-        "b": "Cristenlich leben dan"
+        "a": "opffer",
+        "b": "opfer"
       },
       {
         "op": "equal",
-        "a": "ouch",
-        "b": "ouch"
+        "a": "des",
+        "b": "des"
       },
       {
         "op": "replace",
-        "a": "vnſer",
-        "b": "ouch vnn ser"
+        "a": "gſatzes abgangen",
+        "b": "gesatz es ab gangen"
       },
       {
         "op": "equal",
-        "a": "herr",
-        "b": "herr"
+        "a": "ſyen",
+        "b": "syen"
       },
       {
         "op": "replace",
-        "a": "Je ſus Christus vns nůt",
-        "b": "Cristus Jesus vnns nu tzit"
+        "a": "wirt bezůgt",
+        "b": "werdt bezu gt"
       },
       {
         "op": "equal",
-        "a": "anders",
-        "b": "anders"
+        "a": "in",
+        "b": "in"
       },
       {
         "op": "replace",
-        "a": "zůmůtet",
-        "b": "zu mu ttet"
+        "a": "dem ylviij Pſalmen",
+        "b": "denss salnug Ig"
       },
       {
         "op": "equal",
-        "a": "ſo er ſpricht",
-        "b": "So er spricht"
+        "a": "Aber",
+        "b": "Aber"
       },
       {
         "op": "replace",
-        "a": "Jo hannis vj",
-        "b": "Johanis 6"
+        "a": "ntendert ſtadt",
+        "b": "niendent statt"
       },
       {
         "op": "equal",
-        "a": "Wie mich min vatter",
-        "b": "Wie mich min vatter"
+        "a": "das alle",
+        "b": "das alle"
       },
       {
         "op": "replace",
-        "a": "geſent hat",
-        "b": "gesa ndt hatt"
+        "a": "ge lůbden hinweg geno men",
+        "b": "gelibden hinwa g gerdmen"
       },
       {
         "op": "equal",
-        "a": "vñ ich nach dem willē des vatters",
-        "b": "vnd Ich nach dem willen des vatters"
+        "a": "ſyen Es",
+        "b": "syen Es"
       },
       {
         "op": "replace",
-        "a": "läb alſo",
-        "b": "leb Allso"
+        "a": "ſtadt aber gſchriben Eccleſiaſtes v So",
+        "b": "stat aberge sthriben Ealesiastes o"
       },
       {
         "op": "equal",
-        "a": "ouch",
-        "b": "ouch"
+        "a": "du Gott",
+        "b": "du gott"
       },
       {
         "op": "replace",
-        "a": "Welcher",
-        "b": "wo lcher"
+        "a": "etwas",
+        "b": "ettwas"
       },
       {
         "op": "equal",
-        "a": "mich iſſet das iſt vff mich",
-        "b": "mich Isset das Ist vff mich"
+        "a": "haſt verlobt ſolt",
+        "b": "hast verlobt Solt"
       },
       {
         "op": "replace",
-        "a": "vertruwt",
-        "b": "vertru wt"
+        "a": "du",
+        "b": "dn"
       },
       {
         "op": "equal",
-        "a": "ſol ouch mir",
-        "b": "Sol ouch mir"
-      },
-      {
-        "op": "replace",
-        "a": "nach läbē",
-        "b": "nachleben"
-      },
-      {
-        "op": "equal",
-        "a": "Das",
+        "a": "das",
         "b": "das"
+      },
+      {
+        "op": "replace",
+        "a": "nit verhinderen zů leiſten dan",
+        "b": "nitt verhindre zuleysten wann"
+      },
+      {
+        "op": "equal",
+        "a": "Gott",
+        "b": "gott"
+      },
+      {
+        "op": "replace",
+        "a": "mißfalt",
+        "b": "mu sshalt"
+      },
+      {
+        "op": "equal",
+        "a": "ein vn",
+        "b": "Ein un"
+      },
+      {
+        "op": "replace",
+        "a": "triiwe",
+        "b": "tru we"
+      },
+      {
+        "op": "equal",
+        "a": "vnd",
+        "b": "und"
+      },
+      {
+        "op": "replace",
+        "a": "toråchtige verheiſſung Deßglyche",
+        "b": "dorechttige verheissun desst gelichen psalnmo Ig weist der hoch se din gelu bd uns"
+      },
+      {
+        "op": "equal",
+        "a": "Pſalmo",
+        "b": "Psalmo"
+      },
+      {
+        "op": "replace",
+        "a": "xlix Leyſt",
+        "b": "30 Helobe und leiste"
+      },
+      {
+        "op": "equal",
+        "a": "dem",
+        "b": "dem"
+      },
+      {
+        "op": "replace",
+        "a": "höchſte din gelůbd Vnd Pſalm lxxv Geloben vnd leyſtend dem Herren üwerem",
+        "b": "hern uwerm"
+      },
+      {
+        "op": "equal",
+        "a": "Gott",
+        "b": "gott"
+      },
+      {
+        "op": "replace",
+        "a": "Wy ter",
+        "b": "wytter"
+      },
+      {
+        "op": "equal",
+        "a": "das wir",
+        "b": "das wir"
+      },
+      {
+        "op": "replace",
+        "a": "Chriſten",
+        "b": "Crists"
+      },
+      {
+        "op": "equal",
+        "a": "in der gnad kein gelůbd mer",
+        "b": "In der gnad kein gelubd mer"
+      },
+      {
+        "op": "replace",
+        "a": "ſollet noch mögen thůn",
+        "b": "so llen nochmogen khim"
+      },
+      {
+        "op": "equal",
+        "a": "dan die",
+        "b": "dan die"
       },
       {
         "op": "replace",
@@ -393,43 +453,33 @@
       },
       {
         "op": "equal",
-        "a": "Pauli",
-        "b": "Pauli"
+        "a": "des",
+        "b": "des"
       },
       {
         "op": "replace",
-        "a": "ſtritter nit",
-        "b": "stryttet nitt"
+        "a": "gloubens vernein",
+        "b": "gloibens vermein"
       },
       {
         "op": "equal",
-        "a": "wider vns",
-        "b": "wider vns"
+        "a": "ich dan",
+        "b": "Ich dan"
       },
       {
         "op": "replace",
-        "a": "dañ",
-        "b": "dan"
+        "a": "S Paulus",
+        "b": "Saitus Palis"
       },
       {
         "op": "equal",
-        "a": "Paulus hatt",
-        "b": "Paulus hatt"
+        "a": "der ouch den",
+        "b": "der ouch den"
       },
       {
         "op": "replace",
-        "a": "vm",
-        "b": "vmb"
-      },
-      {
-        "op": "equal",
-        "a": "der ſchwachen willen ſich",
-        "b": "der schwachen willen sich"
-      },
-      {
-        "op": "replace",
-        "a": "gelichnet",
-        "b": "gelychnett"
+        "a": "gloube ja",
+        "b": "glouben Ja"
       },
       {
         "op": "equal",
@@ -438,151 +488,71 @@
       },
       {
         "op": "replace",
-        "a": "gelůbd",
-        "b": "ge lu bd"
+        "a": "volkom nen",
+        "b": "volkomme"
       },
       {
         "op": "equal",
-        "a": "oder wallfart",
-        "b": "oder wallfart"
+        "a": "gehapt",
+        "b": "gehapt"
       },
       {
         "op": "replace",
-        "a": "zůhabē gen Hieruſalē damit",
-        "b": "zehaben gan Jeru salem darmitt"
+        "a": "hat hat",
+        "b": "hatt hatt"
       },
       {
         "op": "equal",
-        "a": "die ſchwachē",
-        "b": "die schwachen"
+        "a": "ſin houpt in Cenchreis",
+        "b": "sin houpt in Cenchreis"
       },
       {
         "op": "replace",
-        "a": "nit",
-        "b": "nitt so"
+        "a": "beſchore dan",
+        "b": "beschoren Wann"
       },
       {
         "op": "equal",
-        "a": "ein",
-        "b": "ein"
+        "a": "er hatt ein",
+        "b": "er hatt ein"
       },
       {
         "op": "replace",
-        "a": "groß abſchůchen",
-        "b": "so gross abschu chen"
+        "a": "gelůbd gehabt",
+        "b": "gelu ld gehapt"
       },
       {
         "op": "equal",
-        "a": "ab jm",
-        "b": "ab Im"
+        "a": "ſagt der",
+        "b": "Sagt der"
       },
       {
         "op": "replace",
-        "a": "hetten als Acto vvj eygent lich",
-        "b": "ha tten alls Actuum 21 eygentlich"
+        "a": "Text Actoru xviij Iſt anes zwiffel nit",
+        "b": "5 egt Art onn h Is ane zweyfell nitt"
       },
       {
         "op": "equal",
-        "a": "gemerckt",
-        "b": "gemerckt"
-      },
-      {
-        "op": "delete",
-        "a": "wirt",
-        "b": ""
-      },
-      {
-        "op": "equal",
-        "a": "Den ſpruch",
-        "b": "den Spruch"
+        "a": "wider Gott geſin den ſpruch",
+        "b": "wider gott gesin den Spruch"
       },
       {
         "op": "replace",
-        "a": "j Timoth v Verlaſſen mir",
-        "b": "1 ad Thimoteum 5to verlassen wir"
+        "a": "j Timo thei v laß",
+        "b": "1anhi mother Stollasß"
       },
       {
         "op": "equal",
-        "a": "ouch dem",
-        "b": "ouch dem"
+        "a": "ich by",
+        "b": "Ich by"
       },
       {
         "op": "replace",
-        "a": "vrteyl",
-        "b": "vrteil"
-      },
-      {
-        "op": "equal",
-        "a": "der",
-        "b": "der"
-      },
-      {
-        "op": "replace",
-        "a": "verſtändigen glöubigen Bůchstab D As",
-        "b": "versta ndigen glo u bigen Bu chstab sglouben gethan ha nd Das"
-      },
-      {
-        "op": "equal",
-        "a": "wir noch vnder dem",
-        "b": "wir noch vnder dem"
-      },
-      {
-        "op": "replace",
-        "a": "altem geſatz",
-        "b": "altten gesatzt darvon"
-      },
-      {
-        "op": "equal",
-        "a": "ſyē ſag ich",
-        "b": "syen Sag Ich"
-      },
-      {
-        "op": "replace",
-        "a": "nit volgt darum nit dz",
-        "b": "nitt vollgt nitt das"
-      },
-      {
-        "op": "equal",
-        "a": "wir",
-        "b": "wir"
-      },
-      {
-        "op": "replace",
-        "a": "dhein gelůbde tůn ſöllen",
-        "b": "dehein gelu bde thu n so llen"
-      },
-      {
-        "op": "equal",
-        "a": "oder",
-        "b": "oder"
-      },
-      {
-        "op": "replace",
-        "a": "mögen",
-        "b": "mo gen"
-      },
-      {
-        "op": "equal",
-        "a": "vñ",
-        "b": "vnd"
-      },
-      {
-        "op": "replace",
-        "a": "die ſelben nit halten",
-        "b": "dieselben nitt haltten"
-      },
-      {
-        "op": "equal",
-        "a": "wan die",
-        "b": "wan die"
-      },
-      {
-        "op": "replace",
-        "a": "zwen ſprůch des prophetē Dauids an angezeygtē orten ouch vff vns dienen des wir kundtſchafft habē vß dem prophetē Eſaia am xix ſo er alſo ſpricht Der herr wirdt erkent vß Egypten vnd die Egypter werden jn erkennē in dißem tag werdē jn Eeren in geyſtlichē opfern vnd in gaben werden dem herrrn gelůbde verloben vñ die ſelbigen leyſten zc Das diſe Prophety diene vff vn ſern herrn Jeſum Christum Haben wir kundtſchafft Oſee am xj vnnd Matth am ij ſo geſchriben ſtat Vß Egypten hab ich berůfft minen ſun Witer dz wir dem nächſten ſchuldig ſyen gelůbde zehalten wirdt volgendz wir",
-        "b": "2 Spru ch"
+        "a": "minem fůrgeben bliben Zwingly",
+        "b": "minen fu rgeben beliben Seaol Jetzal wugli"
       }
     ],
-    "ops": 44,
+    "ops": 41,
     "truncated": false
   }
 }

@@ -8,7 +8,7 @@
       418
     ]
   },
-  "alignment_score": 0.1741,
+  "alignment_score": 0.18,
   "coarse": {
     "paragraphs": {
       "a": 2,
@@ -27,12 +27,12 @@
     "matched": 4,
     "only_a": 5,
     "only_b": 5,
-    "similarity": 0.3623,
+    "similarity": 0.3548,
     "pairs": [
       {
         "op": "only_b",
         "a": null,
-        "b": "wore\nid\nDie vnrd schluistred\n276\nist nin lyeb / hab ich hut gnuͦgsamlich geantwiͤrtt\nDarumb ich nch vff die acta verlassen\nwas der verstand der worten /",
+        "b": "Die vierd schlußred\nist nin lyeb / hab ich hut gnuͦgsamlich geantwiͤrtt\nDarumb ich nch vff die acta verlassen\nwas der verstand der worten /",
         "similarity": 0.0
       },
       {
@@ -50,14 +50,14 @@
       {
         "op": "match",
         "a": "**Schlußred.**\n**Zwingy**\nAn vnſerm verſtand / haben wir offt gnůg ver-\nheyſſen / wellends ouch (ob gott will) leyſten. Die\nſach iſt aber noch nit da /",
-        "b": "wugl\nson vnserm verstand / halen wir offfgnulg verheisen/ welbends ouch b got will) leisten die sachist\naber noch nit va/",
+        "b": "Zwingli\nson vnserm verstand / halen wir offfgnulg verheisen/ welbends ouch b got will) leisten die sachist\naber noch nit va/",
         "similarity": 0.4091
       },
       {
         "op": "match",
         "a": "ſonder an dem end / das\nſy jr Synecdochen bewärend / dañ das ort Pauli in der erſten\nEpiſt. zum Corinth. am x.",
-        "b": "sonden an den end / Das s\nIr siner oren / bewaͤrind / Dann das ortt\npaubi In, Exi zum Chorint / am Eropi trugt mi\nn nue n\noder gemeinffur durch vsscheilen chuͤßchie /",
-        "similarity": 0.3396
+        "b": "sonden an den end / Das s\nIr siner oren / bewaͤrind / Dann das ortt\npaubi In, Exi zum Chorint / am Eropi trugt mi\nDas es ein serechdoche sein, ob man glich gemeinl\noder gemeinffur durch vsscheilen chuͤßchie /",
+        "similarity": 0.3051
       },
       {
         "op": "only_a",
@@ -92,14 +92,14 @@
       {
         "op": "match",
         "a": "hie\nnit erzwungen werden / vnnd darumb ſo ſůchent ander\ngeſchrifft. **Pfarrer von ſanct Gallen.**\nIe vil mal angezogen / vnd verantwort /",
-        "b": "das wurde vßsgetheillt vnd mag deß // holb der sum vnder dem brot / hie nit erzwum\ngen werden / vnd darumb so suchent ander schriff\nPfarrer von santh\nDie vilmalb angezigen /",
-        "similarity": 0.3673
+        "b": "das wurde vßsgetheillt vnd mag deß // holb der sum vnder dem brot / hie nit erzwum\ngen werden / vnd darumb so suchent ander schriff\nPfarrer von santg:",
+        "similarity": 0.3913
       },
       {
         "op": "match",
         "a": "belyb\nich by dem ſpruch Pauli / vñ wil mich in keynen\nanderen wort kampff geben / alleyn das der lyb\nvnd das blůt Chriſti vns (lut ſiner worten) wärde vß-\ngeteylt in dem Nachtmal des herrn.",
-        "b": "vnd verant wunrt belyb\nich by dem spruch pauli vnnd will mich In /",
-        "similarity": 0.3333
+        "b": "Die vilmalb angezigen / vnd verant wunrt belyb\nich by dem spruch pauli vnnd will mich In /",
+        "similarity": 0.3137
       },
       {
         "op": "only_a",
@@ -116,16 +116,26 @@
     ]
   },
   "fine": {
-    "similarity": 0.3156,
+    "similarity": 0.3444,
     "words": {
       "a": 225,
-      "b": 225
+      "b": 228
     },
     "segments": [
       {
+        "op": "insert",
+        "a": "",
+        "b": "Die vierd"
+      },
+      {
+        "op": "equal",
+        "a": "Schlußred",
+        "b": "schlußred"
+      },
+      {
         "op": "replace",
-        "a": "Schlußred Zwingy An",
-        "b": "wore id Die vnrd schluistred 276 ist nin lyeb hab ich hut gnu gsamlich geantwi rtt Darumb ich nch vff die acta verlassen was der verstand der worten sin so lle Es ware ein verlengerliche widera ffrung heger allso von nm nem hern Doctor zu fur drung der sach wyter gschrifft Worume die wort Das ist min leb vnnd Das ist min blu t nnt allso so llen ver inden veden wi sy klan vnd stan lutend wugl son"
+        "a": "Zwingy An",
+        "b": "ist nin lyeb hab ich hut gnu gsamlich geantwi rtt Darumb ich nch vff die acta verlassen was der verstand der worten sin so lle Es ware ein verlengerliche widera ffrung heger allso von nm nem hern Doctor zu fur drung der sach wyter gschrifft Worume die wort Das ist min leb vnnd Das ist min blu t nnt allso so llen ver inden veden wi sy klan vnd stan lutend Zwingli son"
       },
       {
         "op": "equal",
@@ -254,8 +264,38 @@
       },
       {
         "op": "replace",
-        "a": "x Cap Tringt nit das es můß ein Synecdoche ſin ob man glich gemeind",
-        "b": "Eropi trugt mi n nue n"
+        "a": "x Cap Tringt nit",
+        "b": "Eropi trugt mi"
+      },
+      {
+        "op": "equal",
+        "a": "das es",
+        "b": "Das es"
+      },
+      {
+        "op": "delete",
+        "a": "můß",
+        "b": ""
+      },
+      {
+        "op": "equal",
+        "a": "ein",
+        "b": "ein"
+      },
+      {
+        "op": "replace",
+        "a": "Synecdoche ſin",
+        "b": "serechdoche sein"
+      },
+      {
+        "op": "equal",
+        "a": "ob man glich",
+        "b": "ob man glich"
+      },
+      {
+        "op": "replace",
+        "a": "gemeind",
+        "b": "gemeinl"
       },
       {
         "op": "equal",
@@ -465,7 +505,7 @@
       {
         "op": "replace",
         "a": "ſanct Gallen Ie vil mal angezogen",
-        "b": "santh Die vilmalb angezigen"
+        "b": "santg Die vilmalb angezigen"
       },
       {
         "op": "equal",
@@ -498,7 +538,7 @@
         "b": ""
       }
     ],
-    "ops": 38,
+    "ops": 42,
     "truncated": false
   }
 }

@@ -8,7 +8,7 @@
       367
     ]
   },
-  "alignment_score": 0.1297,
+  "alignment_score": 0.1891,
   "coarse": {
     "paragraphs": {
       "a": 4,
@@ -27,7 +27,7 @@
     "matched": 5,
     "only_a": 6,
     "only_b": 2,
-    "similarity": 0.4449,
+    "similarity": 0.4455,
     "pairs": [
       {
         "op": "only_a",
@@ -38,32 +38,32 @@
       {
         "op": "match",
         "a": "vff welche\nworten/ er also vast hafften wöll/ vñ im darnach wyter\nantwurten. **Pfarrer von sant Gallen.**\n\nVff antwurt mins herrn Doctors über die wort\nWarthei vñ Pauli /",
-        "b": "£ allso\nvast\n$ woͤlle\ndunkler  sind mogen bas erkennen\nSo wil/ ich nun  voren hoͤren von minen bruͤderen\nver hören  uff woͤlchen wortten er  £  hafften $\nvnd im darnach wytter Antwuͤrtten\nPfarrer von Sant Gallen\nUff antwurt mindhenmn Docters\nuber die wort Matthrn /",
-        "similarity": 0.3733
+        "b": "£ allso\nvast\n$ woͤlle\ndunkler  sind mogen bas erkennen\nSo wil/ ich nun  voren hoͤren von minen bruͤderen\nver hören  uff woͤlchen wortten er  £  hafften $\nvnd im darnach wytter Antwuͤrtten\nPfarrer von Sant Gallen\nUff antwurt miner Herren Doctores\nuber die wort Matthhei /",
+        "similarity": 0.3684
       },
       {
         "op": "match",
         "a": "begert er sollichs im vj. ca\npitel anzeigt/ recht verstanden werde: des geists\nvñ gmüts bin ich ouch wie vor angezeygt ist/",
-        "b": "vnnd\nPauli / bogert er / Sollichs Im strn\nCappittelanzoͤigt / recht verstanden werden / des geists vnnd gemuͤtts / bin ich ouch /",
-        "similarity": 0.4762
+        "b": "vnnd\nPauli / begert er / Sollichs Im 6 ten\nCappittel anzoͤigt / recht verstanden werden / des geists vnnd gemuͤtts / bin ich ouch /",
+        "similarity": 0.5
       },
       {
         "op": "match",
         "a": "Das aber\nmin herr Doctor keyn ander geschrifft über die wort des\nNachtmals fürbringt/ die selbige zů verdũcke/ freüwt\nmich nit wenig.",
-        "b": "wie vor angezigt / das abermin\nerr doctor / kein anndere Schrifft\nuber die wort des nachtmals\nlebringt / dieselbigen zuͦverduͤnkeln\nfröwt mich nitt wenig /",
-        "similarity": 0.4255
+        "b": "wie vor angezeigt / das aber min\nherr doctor / kein anndere Schrifft\nuber die wort des nachtmals\nfuͤrbringt / dieselbigen zuͦverduͤnkeln\nfröwt mich nitt wenig /",
+        "similarity": 0.5306
       },
       {
         "op": "match",
         "a": "dz er sich in laßt zů derklārüg des worts\nSacramentum/ ist mengklichem der geschrifft geübt offenbar/ das wir kein bott /",
-        "b": "das er sich in // lasst / zu der erklaͤrung des wortts\narrametn / Ist maͤncklichen der\nSchrifft geubt offenbar / das wir dehein\nbott /",
-        "similarity": 0.5581
+        "b": "das er sich in // lasst / zuͦ der erklaͤrung des wortts\nSacramenten / Ist maͤniklichen der\nSchrifft geuͤbt offenbar /",
+        "similarity": 0.4
       },
       {
         "op": "match",
         "a": "das des herren wort des Nachtmals\nfür ein Sacrament (wie sy es halten) benamsen söllen/ söllichs ist vnns ouch fry zů namsen /",
-        "b": "das des /cherrn wort des nachtmalt\nim ei Sarrament zenaͤr /wie si es\nHaltten / bewannsen soͤllen / sollichs Ich\nt auch unns fry /",
-        "similarity": 0.3913
+        "b": "das wir dehein\nbott / das des /herrn wort des nachtmahls\nfuͤr ein Sacrament zenaͤnnen ( wie si es\nhalten /",
+        "similarity": 0.4286
       },
       {
         "op": "only_a",
@@ -98,22 +98,22 @@
       {
         "op": "only_b",
         "a": null,
-        "b": "zuͦnamsen / alls\nein Restament Cristi / des Herer\nAbentmal / unnd derglyche / uff\ndie Ifurug vomthouff / hatt der/ elbig l̈tt der verhelssig gottes /",
+        "b": ") benamsen soͤllen / sollichs Ich\nist auch unns fry / zuͦnamsen / alls\nein Testament Cristi / des Herren\nAbentmal / unnd derglychen /",
         "similarity": 0.0
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "sin ustrucklich ihatzig / helwider\nub das nacht mal des Hertrrn",
+        "b": "uff\ndie Infuͤruͤng vom thouͦff / hatt der/ selbig luͤtt der verheissung gottes / sin ustruͤcklich insatzung / herwider // umb das nachtmal des Herrn",
         "similarity": 0.0
       }
     ]
   },
   "fine": {
-    "similarity": 0.359,
+    "similarity": 0.4,
     "words": {
       "a": 257,
-      "b": 172
+      "b": 183
     },
     "segments": [
       {
@@ -209,7 +209,7 @@
       {
         "op": "replace",
         "a": "mins herrn Doctors",
-        "b": "mindhenmn Docters"
+        "b": "miner Herren Doctores"
       },
       {
         "op": "equal",
@@ -219,27 +219,17 @@
       {
         "op": "replace",
         "a": "Warthei vñ",
-        "b": "Matthrn vnnd"
+        "b": "Matthhei vnnd"
       },
       {
         "op": "equal",
-        "a": "Pauli",
-        "b": "Pauli"
-      },
-      {
-        "op": "replace",
-        "a": "begert",
-        "b": "bogert"
-      },
-      {
-        "op": "equal",
-        "a": "er sollichs im",
-        "b": "er Sollichs Im"
+        "a": "Pauli begert er sollichs im",
+        "b": "Pauli begert er Sollichs Im"
       },
       {
         "op": "replace",
         "a": "vj ca pitel anzeigt",
-        "b": "strn Cappittelanzo igt"
+        "b": "6 ten Cappittel anzo igt"
       },
       {
         "op": "equal",
@@ -269,22 +259,12 @@
       {
         "op": "replace",
         "a": "angezeygt ist",
-        "b": "angezigt"
+        "b": "angezeigt"
       },
       {
         "op": "equal",
-        "a": "Das",
-        "b": "das"
-      },
-      {
-        "op": "replace",
-        "a": "aber min herr",
-        "b": "abermin err"
-      },
-      {
-        "op": "equal",
-        "a": "Doctor",
-        "b": "doctor"
+        "a": "Das aber min herr Doctor",
+        "b": "das aber min herr doctor"
       },
       {
         "op": "replace",
@@ -299,7 +279,7 @@
       {
         "op": "replace",
         "a": "fürbringt die selbige",
-        "b": "lebringt dieselbigen"
+        "b": "fu rbringt dieselbigen"
       },
       {
         "op": "equal",
@@ -359,7 +339,7 @@
       {
         "op": "replace",
         "a": "worts Sacramentum",
-        "b": "wortts arrametn"
+        "b": "wortts Sacramenten"
       },
       {
         "op": "equal",
@@ -369,7 +349,7 @@
       {
         "op": "replace",
         "a": "mengklichem",
-        "b": "ma ncklichen"
+        "b": "ma niklichen"
       },
       {
         "op": "equal",
@@ -378,13 +358,13 @@
       },
       {
         "op": "replace",
-        "a": "geschrifft",
-        "b": "Schrifft"
+        "a": "geschrifft geübt",
+        "b": "Schrifft geu bt"
       },
       {
         "op": "equal",
-        "a": "geübt offenbar das wir",
-        "b": "geubt offenbar das wir"
+        "a": "offenbar das wir",
+        "b": "offenbar das wir"
       },
       {
         "op": "replace",
@@ -399,7 +379,7 @@
       {
         "op": "replace",
         "a": "herren",
-        "b": "cherrn"
+        "b": "herrn"
       },
       {
         "op": "equal",
@@ -408,8 +388,18 @@
       },
       {
         "op": "replace",
-        "a": "Nachtmals für ein Sacrament",
-        "b": "nachtmalt im ei Sarrament zena r"
+        "a": "Nachtmals für",
+        "b": "nachtmahls fu r"
+      },
+      {
+        "op": "equal",
+        "a": "ein Sacrament",
+        "b": "ein Sacrament"
+      },
+      {
+        "op": "insert",
+        "a": "",
+        "b": "zena nnen"
       },
       {
         "op": "equal",
@@ -423,13 +413,13 @@
       },
       {
         "op": "equal",
-        "a": "es",
-        "b": "es"
+        "a": "es halten benamsen",
+        "b": "es halten benamsen"
       },
       {
         "op": "replace",
-        "a": "halten benamsen söllen",
-        "b": "Haltten bewannsen so llen"
+        "a": "söllen",
+        "b": "so llen"
       },
       {
         "op": "equal",
@@ -437,9 +427,19 @@
         "b": "sollichs"
       },
       {
-        "op": "replace",
+        "op": "insert",
+        "a": "",
+        "b": "Ich"
+      },
+      {
+        "op": "equal",
         "a": "ist",
-        "b": "Ich t auch"
+        "b": "ist"
+      },
+      {
+        "op": "insert",
+        "a": "",
+        "b": "auch"
       },
       {
         "op": "equal",
@@ -463,13 +463,13 @@
       },
       {
         "op": "equal",
-        "a": "ein",
-        "b": "ein"
+        "a": "ein Testament",
+        "b": "ein Testament"
       },
       {
         "op": "replace",
-        "a": "Testament Christi",
-        "b": "Restament Cristi"
+        "a": "Christi",
+        "b": "Cristi"
       },
       {
         "op": "equal",
@@ -479,7 +479,7 @@
       {
         "op": "replace",
         "a": "herrn Abendmal vñ der glichen Vff",
-        "b": "Herer Abentmal unnd derglyche uff"
+        "b": "Herren Abentmal unnd derglychen uff"
       },
       {
         "op": "equal",
@@ -488,41 +488,51 @@
       },
       {
         "op": "replace",
-        "a": "in fürung vom touff",
-        "b": "Ifurug vomthouff"
+        "a": "in fürung",
+        "b": "Infu ru ng"
       },
       {
         "op": "equal",
-        "a": "hatt der",
-        "b": "hatt der"
+        "a": "vom",
+        "b": "vom"
       },
       {
         "op": "replace",
-        "a": "selbig lut vñ verheissung",
-        "b": "elbig l tt der verhelssig"
+        "a": "touff",
+        "b": "thou ff"
       },
       {
         "op": "equal",
-        "a": "gottes sin",
-        "b": "gottes sin"
+        "a": "hatt der selbig",
+        "b": "hatt der selbig"
       },
       {
         "op": "replace",
-        "a": "vßtrucklich insazüg Herwiderum dz",
-        "b": "ustrucklich ihatzig helwider ub das"
+        "a": "lut vñ",
+        "b": "lu tt der"
       },
       {
         "op": "equal",
-        "a": "nacht mal des",
-        "b": "nacht mal des"
+        "a": "verheissung gottes sin",
+        "b": "verheissung gottes sin"
       },
       {
         "op": "replace",
-        "a": "herrn mitt hållen starcken vßgetruckten wor ten wie wol ich mich vmb das wort Sacrament nit in lassen wird vermöcht jm woldargegen werffenn das wort geheimnus oder das wort Misterium das wort Sa cramentũ welches da ist Christus zun Colossensern am ersten Capi min herr Doctor vilfaltigklich baß weyßt den vnderscheyd der Sacramenten im nüwen vñ alten Testament welches im alten Testamēt figuren vñ be deütnus yetz aber im nüwen so vil Moyses vñ Chri stus sich vnderscheyde geacht werden solle Vff den un trag der alten Sacramentē söllen nit geschlossen werde",
-        "b": "Hertrrn"
+        "a": "vßtrucklich insazüg Herwiderum dz nacht mal",
+        "b": "ustru cklich insatzung herwider umb das nachtmal"
+      },
+      {
+        "op": "equal",
+        "a": "des herrn",
+        "b": "des Herrn"
+      },
+      {
+        "op": "delete",
+        "a": "mitt hållen starcken vßgetruckten wor ten wie wol ich mich vmb das wort Sacrament nit in lassen wird vermöcht jm woldargegen werffenn das wort geheimnus oder das wort Misterium das wort Sa cramentũ welches da ist Christus zun Colossensern am ersten Capi min herr Doctor vilfaltigklich baß weyßt den vnderscheyd der Sacramenten im nüwen vñ alten Testament welches im alten Testamēt figuren vñ be deütnus yetz aber im nüwen so vil Moyses vñ Chri stus sich vnderscheyde geacht werden solle Vff den un trag der alten Sacramentē söllen nit geschlossen werde",
+        "b": ""
       }
     ],
-    "ops": 41,
+    "ops": 42,
     "truncated": false
   }
 }

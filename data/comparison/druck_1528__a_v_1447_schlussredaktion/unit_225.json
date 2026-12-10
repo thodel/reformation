@@ -8,7 +8,7 @@
       420
     ]
   },
-  "alignment_score": 0.1286,
+  "alignment_score": 0.1292,
   "coarse": {
     "paragraphs": {
       "a": 6,
@@ -27,7 +27,7 @@
     "matched": 3,
     "only_a": 4,
     "only_b": 6,
-    "similarity": 0.4669,
+    "similarity": 0.4832,
     "pairs": [
       {
         "op": "only_a",
@@ -38,13 +38,13 @@
       {
         "op": "only_b",
         "a": null,
-        "b": "or\nterd\ngef\nabend\nwed\nwtr\nit der\nMan\ne\nang\nnetzes\nwrrm\n31\n7\nDie viend schlußred\n126\nCag Der atan ist der hells geist /",
+        "b": "Die vierd schlußred\nCag Der atan ist der hells geist / Daruns\nouch die ortt niat glich sind / vnd wirt sing wagn\nDaruß nit mogen /",
         "similarity": 0.0
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "Daruns\nouch die ortt niat glich sind / vnd wirt sing wagn\nDaruß nit mogen / erzwingen/ Pfarrer von sang: Ich antwurt Bul Cchrisis Cet iermals die\ngoͤttlichen geistlichen ding mit vsserlichem anzaiget\nAlos do er hatt das euangelunn /",
+        "b": "erzwingen/ Pfarrer von sang: Ich antwurt Bul Cchrisis Cet iermals die\ngoͤttlichen geistlichen ding mit vsserlichem anzaiget\nAlos do er hatt das euangelunn /",
         "similarity": 0.0
       },
       {
@@ -68,7 +68,7 @@
       {
         "op": "only_b",
         "a": null,
-        "b": "rarten nenend vnd essend / das ist nmn eyo vid\ntrinkend all daruß das ist min bluͦt werde vns\nmittheillt\nwingli\no Dnnser brader orkent /",
+        "b": "rarten nenend vnd essend / das ist nmn eyo vid\ntrinkend all daruß das ist min bluͦt werde vns\nmittheillt\nZwingli\no Dnnser brader orkent /",
         "similarity": 0.0
       },
       {
@@ -86,8 +86,8 @@
       {
         "op": "match",
         "a": "am anderẽ\nzů wyn gemacht/weder diß ort. Wellen hieby von dem Capitel. anblaaſen vñ geyſt Chriſtinit beſonder red halten:",
-        "b": "Das das wosser Inn die\nkrug gefasset ist vnd zuͦ win gemacht weder dis\nwellen hieby von dem anblasen / vnd\nort /",
-        "similarity": 0.3902
+        "b": "Das das wosser Inn die\nkrug gefasset ist vnd zuͦ win gemacht weder dis\nort / wellen hieby von dem anblasen / vnd",
+        "similarity": 0.439
       },
       {
         "op": "only_a",
@@ -110,16 +110,16 @@
     ]
   },
   "fine": {
-    "similarity": 0.2977,
+    "similarity": 0.3167,
     "words": {
       "a": 245,
-      "b": 232
+      "b": 216
     },
     "segments": [
       {
         "op": "insert",
         "a": "",
-        "b": "or terd gef abend wed wtr it der Man e ang netzes wrrm 31 7 Die viend"
+        "b": "Die vierd"
       },
       {
         "op": "equal",
@@ -129,7 +129,7 @@
       {
         "op": "replace",
         "a": "CXXV",
-        "b": "126 Cag Der atan ist der hells geist Daruns"
+        "b": "Cag Der atan ist der hells geist Daruns"
       },
       {
         "op": "equal",
@@ -278,8 +278,18 @@
       },
       {
         "op": "replace",
-        "a": "mitteylt Zwingli A vnſer brůder bekennt",
-        "b": "mittheillt wingli o Dnnser brader orkent"
+        "a": "mitteylt",
+        "b": "mittheillt"
+      },
+      {
+        "op": "equal",
+        "a": "Zwingli",
+        "b": "Zwingli"
+      },
+      {
+        "op": "replace",
+        "a": "A vnſer brůder bekennt",
+        "b": "o Dnnser brader orkent"
       },
       {
         "op": "equal",
@@ -458,13 +468,13 @@
       },
       {
         "op": "replace",
-        "a": "diß ort",
+        "a": "diß",
         "b": "dis"
       },
       {
         "op": "equal",
-        "a": "Wellen hieby von dem",
-        "b": "wellen hieby von dem"
+        "a": "ort Wellen hieby von dem",
+        "b": "ort wellen hieby von dem"
       },
       {
         "op": "replace",
@@ -477,12 +487,12 @@
         "b": "vnd"
       },
       {
-        "op": "replace",
+        "op": "delete",
         "a": "geyſt Chriſtinit beſonder red halten dañ es nit zů der ſach diener Pfarrer von Sant Gallen V hůtt vergangen vilfaltigen fürtrågen mi ner lieben herrn vnd mitbrůdern beſelchen wir ſölichs alles den Actis Iſt hieruff vnſer begå ren nit zedisputierẽ ob das Brot oder im Brot oð der glychen zanckredẽ wie die vernunfft ſölchs harfür brin gen möcht der lyb Chriſti ſye Allein wellẽ wir vns wer de der lyb Chriſti lut der worten Nemend vnd eſſend das iſt min lyb mitgeteylt Hieruff erwarten wir lut Ji",
-        "b": "ort"
+        "b": ""
       }
     ],
-    "ops": 37,
+    "ops": 38,
     "truncated": false
   }
 }

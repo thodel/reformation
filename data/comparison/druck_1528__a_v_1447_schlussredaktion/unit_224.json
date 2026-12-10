@@ -8,7 +8,7 @@
       419
     ]
   },
-  "alignment_score": 0.2234,
+  "alignment_score": 0.2193,
   "coarse": {
     "paragraphs": {
       "a": 1,
@@ -23,11 +23,11 @@
     "similarity": 0.0
   },
   "sentences": {
-    "units": 14,
+    "units": 15,
     "matched": 3,
     "only_a": 6,
-    "only_b": 5,
-    "similarity": 0.4492,
+    "only_b": 6,
+    "similarity": 0.4129,
     "pairs": [
       {
         "op": "only_a",
@@ -44,32 +44,38 @@
       {
         "op": "only_b",
         "a": null,
-        "b": "2\nzwingli\nit den worten st Inme der / Ir sinerdarrnd\nnit bewaͤrz des verlasß na mch auch vff / acta vnnd haben vns ein Eeun fungeben /",
+        "b": "Zwingli\nit den worten st Inme der / Ir sinerdarrnd\nnit bewaͤrz des verlasß na mch auch vff / acta vnnd haben vns ein Eeun fungeben /",
         "similarity": 0.0
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "den\nse mutt gschrifft nit mogen ergallten / syern Ifter\nBent dan ander\nPfarrer vons\nIch lasß belibenn wie vormals / geantwuͤrt\nvnnd erwart wyter geschrifft\nEcolampadins\nJetzunt kum ich vffl eitli spruch vorhen dir\nhern Benedicht /",
+        "b": "den\nso nit otangrifts nid, moegen allen by sein\nBent dan ander\nPfarrer von S. g. Ich lasß belibenn wie vormals /",
         "similarity": 0.0
       },
       {
         "op": "match",
         "a": "vozhin durch\nherrn Benedict ingefürt / die ouch nitt dienlich\nſind / vnd zum erſten den ſpruch Johannis am\nxx. Cap. Den er vermeint ouch etwas gewaltiger zůſin/",
-        "b": "ingefuͤrt / die ouch nit diemlch\nsind vnnd zum ersten den spruch Johanns am\nixx cap: den er vermeint ouch ertwas gewrol //",
-        "similarity": 0.5417
+        "b": "geantwuͤrt\nvnnd erwart wyter geschrifft\nEcolampadins\nJetzunt kum ich vffl eitli spruch vorhen dir\nhern Benedicht / ingefuͤrt / die ouch nit diemlch\nsind vnnd zum ersten den spruch Johanns am\nixx cap:",
+        "similarity": 0.3051
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "den er vermeint ouch ertwas gewrol // tier zuͦstn / Da sast dor Joxt E hatt Jnn se/ geblasen vnd gesprochen zuͦ Inen /",
+        "similarity": 0.0
       },
       {
         "op": "match",
         "a": "da ſagt der text. Er hatt in ſy geblaſen vnd geſprochen\nzů jnen. Nemend/den heylig̃ geyſt/aber der glichen wirt\nnit geredt in den worten des Herrn Nachtmals /",
-        "b": "tier zuͦstn / Da sast dor Joxt E hatt Jnn se/ geblasen vnd gesprochen zuͦ Inen / nemend den // heillgen geist aper der glichen wirt nit ge //",
-        "similarity": 0.4727
+        "b": "nemend den // heillgen geist aper der glichen wirt nit ge // redt In / den worten / des hern nachtmals Dae\nsteit / er haͤt genomen /",
+        "similarity": 0.4231
       },
       {
         "op": "match",
         "a": "da es\nſtatt. Er hatt genommen das Brot / vnd ſtat nit er hat\ngenommen ſin Lyb / das ſich gebürt zeſetzen gegen dem\ndas da ſtat.",
-        "b": "redt In / den worten / des hern nachtmals Dae\nsteit / er haͤt genomen / Das brot vnd stet nit\ner har genomen sin lyb /",
-        "similarity": 0.3333
+        "b": "Das brot vnd stet nit\ner har genomen sin lyb / Das sich gebuͤrt zesttza/ gegen dem / das dastett sois am xxcax:",
+        "similarity": 0.5106
       },
       {
         "op": "only_a",
@@ -104,7 +110,7 @@
       {
         "op": "only_b",
         "a": null,
-        "b": "Das sich gebuͤrt zesttza/ gegen dem / das dastett sois am xxcax: Erhat\nInsy geblasen vnd aber eins so Sais ai xxͦ caisten\nnemend hin den heillgen geist, So stet In den/",
+        "b": "Erhat\nInsy geblasen vnd aber eins so Sais ai xxͦ caisten\nnemend hin den heillgen geist, So stet In den/",
         "similarity": 0.0
       },
       {
@@ -116,10 +122,10 @@
     ]
   },
   "fine": {
-    "similarity": 0.357,
+    "similarity": 0.3607,
     "words": {
       "a": 222,
-      "b": 215
+      "b": 216
     },
     "segments": [
       {
@@ -135,17 +141,17 @@
       {
         "op": "replace",
         "a": "vierde",
-        "b": "dia lyb vnd das bru tt Christi vns Clutsinerowartn werde vßgecheilt In dem nachtmal des zein 2 zwingli it den worten st Inme der Ir sinerdarrnd nit bewa rz des verlasß na mch auch vff acta vnnd haben vns ein Eeun fungeben den se mutt gschrifft nit mogen ergallten syern Ifter Bent dan ander"
+        "b": "dia lyb vnd das bru tt Christi vns Clutsinerowartn werde vßgecheilt In dem nachtmal des zein Zwingli it den worten st Inme der Ir sinerdarrnd nit bewa rz des verlasß na mch auch vff acta vnnd haben vns ein Eeun fungeben den so nit otangrifts nid moegen allen by sein Bent dan ander"
       },
       {
         "op": "equal",
-        "a": "Pfarrer",
-        "b": "Pfarrer"
+        "a": "Pfarrer von",
+        "b": "Pfarrer von"
       },
       {
         "op": "replace",
-        "a": "von Sant gallen",
-        "b": "vons"
+        "a": "Sant gallen",
+        "b": "S g"
       },
       {
         "op": "equal",

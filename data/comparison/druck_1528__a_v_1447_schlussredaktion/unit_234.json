@@ -8,7 +8,7 @@
       436
     ]
   },
-  "alignment_score": 0.1508,
+  "alignment_score": 0.1514,
   "coarse": {
     "paragraphs": {
       "a": 3,
@@ -50,7 +50,7 @@
       {
         "op": "only_b",
         "a": null,
-        "b": "id\neder\nwin\nva\ndens\nien\nwl\nDie vierd schlußred\n18 2o\n# Di ablnug de arigen Dcgigi gle n\nspruͤchen vnnd Jetziger erfler ung Des gliubens\nbringe ich dhein gschrifft die da wyfe zuͦ\nglochen /",
+        "b": "Die vierd schlußred\n# Di ablnug de arigen Dcgigi gle n\nspruͤchen vnnd Jetziger erfler ung Des gliubens\nbringe ich dhein gschrifft die da wyfe zuͦ\nglochen /",
         "similarity": 0.0
       },
       {
@@ -116,17 +116,12 @@
     ]
   },
   "fine": {
-    "similarity": 0.3292,
+    "similarity": 0.3354,
     "words": {
       "a": 275,
-      "b": 211
+      "b": 202
     },
     "segments": [
-      {
-        "op": "insert",
-        "a": "",
-        "b": "id eder win va dens ien wl"
-      },
       {
         "op": "equal",
         "a": "Die",
@@ -135,7 +130,7 @@
       {
         "op": "replace",
         "a": "vierdt schliessend Darnach stat da selbs nienē die fúrínē zung en sind ō heilig geyst ab welcher form man Byspel mo cht nemen die wort Christi Das ist min Lyb zeuerglo ssie ren Under dem brot ist min lyb Pfarrer von sant Gallen J die ableynung der húrigen ingezognen sprúch en vnd yetziger erklárung",
-        "b": "vierd schlußred 18 2o Di ablnug de arigen Dcgigi gle n spru chen vnnd Jetziger erfler ung"
+        "b": "vierd schlußred Di ablnug de arigen Dcgigi gle n spru chen vnnd Jetziger erfler ung"
       },
       {
         "op": "equal",
@@ -528,7 +523,7 @@
         "b": ""
       }
     ],
-    "ops": 41,
+    "ops": 40,
     "truncated": false
   }
 }

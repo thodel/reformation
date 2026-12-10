@@ -8,7 +8,7 @@
       429
     ]
   },
-  "alignment_score": 0.124,
+  "alignment_score": 0.1279,
   "coarse": {
     "paragraphs": {
       "a": 2,
@@ -56,7 +56,7 @@
       {
         "op": "match",
         "a": "vonn dem geystlichen lyb/ welches ist die ge=\nmein Gottes. Paulus spricht aber nit/ wir syen das brot\ndas brochen wirt/",
-        "b": "da\nrumng das wir von eim brott vnnd koneum\nkelch theihaffig sind / nmpt nichts Jeinth\nwir oekennen denselben\nverstand / fer zwverfanden weden von Dem geistlicten\nlyb welches ist die gemein gores Pamlis\nspricht aber nicht wir siend das brott das\nbrochen wirt /",
+        "b": "da\nrumng das wir von eim brott vnnd koneum\nkelch theihaffig sind / nmpt nichts Jeinth\nverstand / wir oekennen denselben\nfer zwverfanden weden von Dem geistlicten\nlyb welches ist die gemein gores Pamlis\nspricht aber nicht wir siend das brott das\nbrochen wirt /",
         "similarity": 0.381
       },
       {
@@ -104,13 +104,13 @@
       {
         "op": "only_b",
         "a": null,
-        "b": "muͦß werden / Eclampadund\nCunser amraun an hcit nndt ab/ brochten / Diewyl wir klarlich dargechan\nhaben / Das hie ein gemeinschafft verstanden / werden soll / vnnd will es noch klarlicher",
+        "b": "muͦß werden / Oecolampadius\nCunser amraun an hcit nndt ab/ brochten / Diewyl wir klarlich dargechan\nhaben / Das hie ein gemeinschafft verstanden / werden soll / vnnd will es noch klarlicher",
         "similarity": 0.0
       }
     ]
   },
   "fine": {
-    "similarity": 0.2723,
+    "similarity": 0.2902,
     "words": {
       "a": 267,
       "b": 181
@@ -218,18 +218,48 @@
       },
       {
         "op": "replace",
-        "a": "brot vnd",
-        "b": "brott vnnd koneum kelch theihaffig sind nmpt nichts Jeinth wir oekennen denselben verstand fer zwverfanden weden"
+        "a": "brot vnd von eim",
+        "b": "brott vnnd koneum"
       },
       {
         "op": "equal",
-        "a": "von",
-        "b": "von"
+        "a": "Kelch",
+        "b": "kelch"
       },
       {
-        "op": "delete",
-        "a": "eim Kelch teylhafftig sind nimpt nichts yenem verstand Wir bekennen den selbe text zeuerstan den werden vonn",
-        "b": ""
+        "op": "replace",
+        "a": "teylhafftig",
+        "b": "theihaffig"
+      },
+      {
+        "op": "equal",
+        "a": "sind",
+        "b": "sind"
+      },
+      {
+        "op": "replace",
+        "a": "nimpt",
+        "b": "nmpt"
+      },
+      {
+        "op": "equal",
+        "a": "nichts",
+        "b": "nichts"
+      },
+      {
+        "op": "replace",
+        "a": "yenem",
+        "b": "Jeinth"
+      },
+      {
+        "op": "equal",
+        "a": "verstand Wir",
+        "b": "verstand wir"
+      },
+      {
+        "op": "replace",
+        "a": "bekennen den selbe text zeuerstan den werden vonn",
+        "b": "oekennen denselben fer zwverfanden weden von"
       },
       {
         "op": "equal",
@@ -349,7 +379,7 @@
       {
         "op": "replace",
         "a": "Ecolampadius V nser antwurt hat Althamer nüt abrocheñ die wyl",
-        "b": "Eclampadund Cunser amraun an hcit nndt ab brochten Diewyl"
+        "b": "Oecolampadius Cunser amraun an hcit nndt ab brochten Diewyl"
       },
       {
         "op": "equal",
@@ -402,7 +432,7 @@
         "b": "klarlicher"
       }
     ],
-    "ops": 29,
+    "ops": 32,
     "truncated": false
   }
 }

@@ -8,7 +8,7 @@
       332
     ]
   },
-  "alignment_score": 0.1814,
+  "alignment_score": 0.1903,
   "coarse": {
     "paragraphs": {
       "a": 2,
@@ -23,11 +23,11 @@
     "similarity": 0.0
   },
   "sentences": {
-    "units": 16,
-    "matched": 5,
-    "only_a": 7,
-    "only_b": 4,
-    "similarity": 0.4859,
+    "units": 15,
+    "matched": 6,
+    "only_a": 6,
+    "only_b": 3,
+    "similarity": 0.4665,
     "pairs": [
       {
         "op": "only_a",
@@ -68,8 +68,8 @@
       {
         "op": "match",
         "a": "Johannis am ſechßten ca=\npitel / treyt ſinen eygentlichen verſtand vff dem rucken / Namlich / das er vns hie mit dem wort /",
-        "b": "Johannis 6 ͦ / tragt sinen\neigenlichen venstand uff dem ruͤgken\nalich das er vns \"hie\" mitt ds dem Wort\nBrott unnd mit dem  wort \"min\" fleisch /",
-        "similarity": 0.4783
+        "b": "Johannis 6 ͦ / tragt sinen\neigenlichen verstand uff dem ruͤgken\nnamlich das er vns \"hie\" mitt ds dem Wort\nBrott unnd mit dem  wort \"min\" fleisch /",
+        "similarity": 0.5652
       },
       {
         "op": "match",
@@ -84,22 +84,16 @@
         "similarity": 0.619
       },
       {
-        "op": "only_a",
+        "op": "match",
         "a": "Das vermerckt man / ſo er ſpricht / Welches fleyſch ich\ngeben wird vmb das låben der welt: ſin fleyſch in tod ge=\nben /",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "wollichs\nFleisch Ich geben werd / unb dar\nleben der wellt / sin fleisch Jn tod\ngeben hatt / die wellt laͤbndig\ngemacht /",
-        "similarity": 0.0
+        "b": "wollichs\nFleisch Ich geben werd / umb das\nleben der wellt / sin fleisch Jn tod\ngeben hatt / die wellt laͤbendig\ngemacht /",
+        "similarity": 0.3256
       },
       {
         "op": "match",
         "a": "hat die welt låbendig gemacht: lyblichenn geeſſen / hat Gott nienen geredt / das es låbendig macht. Deß andren puncten halb / erkenné wir /",
-        "b": "lyblich geessen hatt gott nienen// dert geredt / das und \"es\" labendig\nmachet  Des anderen puͤnktun halb\nerkennen wir das got hallt das er\nverheissen hatt /",
-        "similarity": 0.383
+        "b": "lyblich geessen hatt gott nienen// dert geredt / das und \"es\" lebendig\nmachet  Des anderen puͤnktun halb\nerkennen wir das got hallt das er\nverheissen hatt /",
+        "similarity": 0.3404
       },
       {
         "op": "only_a",
@@ -128,7 +122,7 @@
     ]
   },
   "fine": {
-    "similarity": 0.3582,
+    "similarity": 0.371,
     "words": {
       "a": 251,
       "b": 218
@@ -216,23 +210,23 @@
       },
       {
         "op": "replace",
-        "a": "eygentlichen verſtand",
-        "b": "eigenlichen venstand"
+        "a": "eygentlichen",
+        "b": "eigenlichen"
       },
       {
         "op": "equal",
-        "a": "vff dem",
-        "b": "uff dem"
+        "a": "verſtand vff dem",
+        "b": "verstand uff dem"
       },
       {
         "op": "replace",
-        "a": "rucken Namlich",
-        "b": "ru gken alich"
+        "a": "rucken",
+        "b": "ru gken"
       },
       {
         "op": "equal",
-        "a": "das er vns hie",
-        "b": "das er vns hie"
+        "a": "Namlich das er vns hie",
+        "b": "namlich das er vns hie"
       },
       {
         "op": "replace",
@@ -346,8 +340,18 @@
       },
       {
         "op": "replace",
-        "a": "wird vmb das låben",
-        "b": "werd unb dar leben"
+        "a": "wird",
+        "b": "werd"
+      },
+      {
+        "op": "equal",
+        "a": "vmb das",
+        "b": "umb das"
+      },
+      {
+        "op": "replace",
+        "a": "låben",
+        "b": "leben"
       },
       {
         "op": "equal",
@@ -387,7 +391,7 @@
       {
         "op": "replace",
         "a": "welt låbendig",
-        "b": "wellt la bndig"
+        "b": "wellt la bendig"
       },
       {
         "op": "equal",
@@ -431,13 +435,13 @@
       },
       {
         "op": "equal",
-        "a": "es låbendig",
-        "b": "es labendig"
+        "a": "es",
+        "b": "es"
       },
       {
         "op": "replace",
-        "a": "macht Deß andren puncten",
-        "b": "machet Des anderen pu nktun"
+        "a": "låbendig macht Deß andren puncten",
+        "b": "lebendig machet Des anderen pu nktun"
       },
       {
         "op": "equal",
@@ -480,7 +484,7 @@
         "b": "fleisch sines Suns veheissen hab lyblich zu essen geben das mag mitt Schrifft nitt bybracht werden desß halb diss argument uffho rt wir Erkennen in ouch allma chttig sin darus volgt aber nitt ott ver mag das darum Ist es ouch dann er mo chtte die Steinne zu Helias und predigend Johannsen bekeren Si sind aber darum niit die pridigenden Helias vnd Iohanes dar zu so thu tt"
       }
     ],
-    "ops": 35,
+    "ops": 36,
     "truncated": false
   }
 }
