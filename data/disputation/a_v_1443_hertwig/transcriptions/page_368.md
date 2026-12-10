@@ -1,29 +1,29 @@
 # Seite 368
 
-mitt Haͤllen stackenusgetrckeenworter /
-Wiewol Ich nich / unnn das wort sSana //
-nent / nit lasse würd / vermöcht
-n wol dargegen / werffrn / das wort
-Misteri oder geheimmisß / das wortt/ Sanamentin
-Goͤlchs do Jst Cristus zu den
-Colossen / een an Min herr dorter
-vilfalterklich bas weisst / den underschend/
-der Saczamentnn / Im nuͤwen , unnd alten
-Cestament , woͤlchs in altten TBesta
-ment figuren unnd beduͤttmissen /
-Iet, aber im miwen / Soul sich Mopses
-und Cristus fich unndensheiden gracht
-werd soͤllen / Uff den Intrag der art
-der Sacramenb soͤlle nit geschlossen
-werd / das dder lyb Cristi worztn
-des Nachtmales verfasset werde / denn
-glychergestallt, wie sich minHerr dater /
-nlasst uff ancam / glycher mass / gen //
-den wir vnns / uff die haͤllen Spruch /
-und beschribnug Matthei / vnnd
-Marii , wolcher/ allen unglychen
-verstand / nit ir klarheyt abzuͤlei e
-tarck genͤg /
+mitt Haͤllen starcken usgetruckten wortten /
+Wiewol Ich mich / umb das wort Sacra //
+ment / nit inlassen wuͤrd / vermoͤcht
+ihm wol dargegen / werffen / das wort
+Misterium oder geheimmisß / das wortt/ Sanamentu
+woͤllches  do Jst Cristus zuͦ den
+Colossen / sagt am j ten Min herr doctor
+vilfaltenklich bas weisst / den underscheid/
+der Sacramenten / Im nuͤwen , unnd alten
+Testament , woͤlchs in altten Testa //
+ment figuren unnd beduͤttnissen /
+Ietz / aber im nuͤwen / Soviel sich Moyses
+und Cristus sich unnderscheiden geacht
+werden soͤllen / Uff den Intrag der art
+der Sacramenten soͤlle nit geschlossen
+werden / das der lyb Cristi  / in wortten
+des Nachtmals verfasset werde / denn
+glychergestallt, wie sich min Herr vater /
+inlasst uff Luͤcam  / glycher mass / gruͤn//
+den wir vnns / uff die haͤllen Spruͤch /
+und beschreibung Matthei / vnnd
+Marci , welcher/ allen unglychen
+verstand / mit ir klarheyt abzuͤleinen
+starck genuͦg /
 Doctor Oecolampadius
-s nuimpt nich frömgd / Haru min
-Herr pfarrer din abschichen
+Es nimmpt mich frömd / warum min
+Herr pfarrer ein abschuͤchen

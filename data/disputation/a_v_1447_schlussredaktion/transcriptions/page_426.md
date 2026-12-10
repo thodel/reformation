@@ -1,18 +1,14 @@
 # Seite 426
 
-12
-die vid schlisend
-14
+die vierd schlußred
 Nandich Ind veffaiden aung weden / Das wi/
 Dvff vnnser vernuͤmfft buwten / vnnd spizfindigkent /
 ens fhyssen der Jnred zalben vß dem ( cap zund herni/
-In der Epistel:
-Das wir gesprochen / hannd / es
+In der Epistel: Das wir gesprochen / hannd / es
 sil verchischt wrrden / gemeinsame / oder gemeinsteifft
 traugt vnnser bruͦder allchamier daruff / es soll ein
 vsheillung verstanden werden / wil sich bcherlffen /
-min werden
-des gritischen woͤrtlj kamann I
+des gritischen woͤrtlj kamann I min werden
 wir vns ouch lassen vff all verstendigen der sprachen /
 Das wie es Inn latin / vnnd gricischen stett / vff Im
 toag ein gemeinschafft / vnnd gestoschafft vnnd nitt /

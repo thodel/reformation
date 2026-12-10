@@ -1,6 +1,6 @@
 # Seite 283
 
-hußen
+heußgen
 Der ort der sacramenten söllen nitt geschloßen
 werden, das der lieb Christi in worten deß
 nachtmals/ verfasset werde, dann glicher

@@ -2,11 +2,10 @@
 
 beist Christe nit besonder id aabtn / Dangen
 zuͦ der sach dien //
-pfarret von Saneg/
+pfarrer von Santg.
 Iff hutt vetgangen viefalligen fuͤrtregen / miit
 Poicben heu vnd uuchridtrus wuhechon da sonn
-Ist hierust vnser begern / nit zedi //
-denaclis
+denaclis Ist hierust vnser begern / nit zedi //
 soutern ab das brot / oder Im bot oͤder dergenten
 damb reden wie die vernmfft soͤlichs hartr
 bringen moͤcht der les Christi sie / Alein /
@@ -21,12 +20,11 @@ von der gepuͤrt vnnd empfengkinus Chrisi/
 wie er vem heilligen geist empfangen Im
 lyb der Jungfrou laril wie er geporun
 vngeoffneten schlossen / vnd wie ein danter
-Da ple snss
-ein Jungfromw sig //
+ein Jungfromw sig // Da ple snss
 seitz sindigkeit veruntten / beliben sind wir vffd
 f gerngnen spru noha i ndeie barh
 Dan die ein valligen wort einvaligklic zebersen
-Colamadins
+Oecolampadius
 Die bestalierd ifte durch nngen denfzeid
 fuͤr sich selbs erwas erlutert worden / Das mag man
 woll nfeen vend is nit wie vilicht vsß hen

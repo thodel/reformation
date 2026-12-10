@@ -4,7 +4,7 @@ Suͤnders die grosßen ungeschikten misßebruch / So In
 die Cristenlich gemeind gewachssen sind / wi //
 der den rechtten waren verstand / des gottlichen
 wortts / vnns zwingend / unnd tringend / dise Schlusß /
-red allso zuͤbekennen / wie siden luttet / Naͤm //
+red allso zuͤbekennen / wie si den luttet / Naͤm //
 lich das der lyb / vnnd das bluͤtt Cristi / waͤsen //
 lich / vnnd lyblich / In dem brott der dancksa//
 gung enpfangen werde / mag mitt Byblischer
@@ -12,7 +12,7 @@ Schrifft nitt bybracht werden / das bewyß Ich
 mitt luttrer schrifft / furnaͤmlich Johannis
 6teͦ / das fleisch Ist gar nit nuͤtz / verstand
 geessen / desßhalb Cristus je nitt hatt"ge"wol//
-len / wie dan wir / bisßchaͤr gemeinklich
+len / wie dan wir / bisßhaͤr gemeinklich
 verstanden / das wir In disem Sacrament  fleisch
 unnd bluͤtt / waͤsenlich niessen / wytter in
 voran gezaͤigtem Cappittell / Johanis 6 ͦ /

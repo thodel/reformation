@@ -1,31 +1,31 @@
 # Seite 287
 
-Wer Paulus des brüder, von S. Anglieten
-der touff genommen werden sol zum epthischen
-den 3. martii 3. begären von minem
-doctor zuͦ christendlichen underricht, mit
-was man der sträffer dest vom. Das ist
-um̄ leg, ✳ das ist min bluͦt, ✳ soͤllend si
-glaubens wort, in der ver¬
-gleichung aber meite und bahr, ist
-gewüß, das wir yetzmal lieben und
-warhait haben und gnad. Item 1. von der
-cavionemque ei autem omnes bestiabimus,
-gegen den tauff, dess ich mich mit dem selben
-begend, ich schrifft darumb, das mich zuͦ
-söllichen zuͦ unser uff Cerimonische
-verstögtz. Diewil der trap, deß
-Nostros so soll da stät. Den worten
-dobst, mi lieber (obrist) und bluͦt.
-Das es nitt also sy, so es der gerett
-tag (den dergwalt und warheit gots
-ist, begärt uß andermägung zuͦ peracta
-uff den zitag von dem bännli verstanden
-wie derſselbig iſt waſe rlich , Exo 12 .
-und leiplich gewesen worden, glicher gstalt
-söllend wir ouch, das laus Christum, so un
-Samackler ist 1. jar, 1. ouch den 1. wysemberg
-und leplich muͦst das egenannten
-des hies, das von dem lanndtman zuͦ vermagenden
-Kasten glichneſig ſie zuͦ beschliß
-mich welle mich, so Maister Lieder, fridlich
+Wie Paulus des brucht römer 6 deglichen
+der touff genommen werden sol/ zum epheses 5
+der petri 3. galati 3. begäre von minem
+doctor zuͦ christendlichen underrichtung mitt
+was worten der schrift dise wort/ Das ist
+min lib/ das ist min bluͦt/ soͤllend fi
+gurlich genommen werden/ in der ver
+glichungung aber mose vnd christus ist
+gewüß das wir yetzmal liecht vnd
+warheit haben vnd gnad/ Johannes 1. von den
+ceremonien gegen einander als beschnidung
+gegen den tauff/ laß ich mich nit in allein
+begäre ich schrifft darumb das mich zuͦ
+söllichen zuͦ verstanr vff Cerimonische
+art versichere/ Diewil der text/ deß
+Nachtmals/ so häll da stat/ Der worte
+das ist min lib/ das ist min bluͦt/
+Das es nitt also sie, so es der gerett
+hat/ der der gwalt und warheit gottes
+ist, begären ich vnderrichtung zuͦ empfangen
+vff den intrag von dem lämmli/ verstand
+ich/ wie dasselbig ist wesenlich/ Exodi 12.
+und liplich geossen worden/ glicher gstalt
+söllend wir ouch/ das lamb Christi/ so un
+bemacklet ist 1. petri 1. ouch johannisn 1. wesentlich
+und liplich niesen vff das christus
+jesus/ das war lam dem voruergangnen
+schatten glichmesigig sie/ zuͦ beschluß
+ich welle mich bi Maister ieber finden

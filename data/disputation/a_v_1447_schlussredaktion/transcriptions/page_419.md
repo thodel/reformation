@@ -3,14 +3,13 @@
 beien andemn wot kuff geen / allen / die dia
 lyb vnd das bruͦtt Christi vns Clutsinerowartn /
 werde vßgecheilt In dem nachtmal des zein //
-2
-zwingli
+Zwingli
 it den worten st Inme der / Ir sinerdarrnd
 nit bewaͤrz des verlasß na mch auch vff /
 acta vnnd haben vns ein Eeun fungeben / den
-se mutt gschrifft nit mogen ergallten / syern Ifter
+so nit otangrifts nid, moegen allen by sein
 Bent dan ander
-Pfarrer vons
+Pfarrer von S. g.
 Ich lasß belibenn wie vormals / geantwuͤrt
 vnnd erwart wyter geschrifft
 Ecolampadins

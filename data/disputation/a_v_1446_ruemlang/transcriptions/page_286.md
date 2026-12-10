@@ -1,33 +1,33 @@
 # Seite 286
 
-aber, wie es ouch der Paulus nempt sol,
-es heissen comminio, das ist gemeinßhaffte
-Wir, ob ouch attiner, der altz gebrüder, habend
-aber es der woy, wie es geheissen ward
-Wil ich mich im kum, wort stet gebenn.
-allen uff das, der wort den pfarnd und
-senn, alsß si lutend mitt brüegend, dann
-wol erkent ich, eyn herr doctor und aller
-sul glich verständig , ire sacramentum ort
-wellen unsern welichen obersten ersaen
-Mervol an sturn ußgangnen büchern, so er
-dien, gott gelösen hab Das schaber und
-her doctor, pleyßt uff, die wort lüt, er
-Do den kilch, eum nüw testament
-gewaͤsert wirt, sagte der evangelist nitt
-Es ir ein gedanck ziechen deß Tapanen
-sonder beissers das Testament in blut
-verstan ich, werschen sich nitt gern.
-wunschafft gar wol, das ein wachse
-und marck gigaue erklaͤge, dero
-sagend, das es nun bluͦt. Witer
-in im, lumm herr doctor, das
-Testamen in verzichung der ſünch
-allen den oder und sterben, ohren, pfechern,
+aber/ wie es ouch der Paulus nempt sol
+es heissen communio, das ist gemeinschafft
+Wie es ouch ettwa die alten geheissen habend
+aber es den worten wie es geheisen ward
+Wil ich mich in kein wort strit geben
+aber vff das/ die wort den verstand vnd
+sin, alsß si lutend mitt bringend/ dann
+wol erkent ich/ min herr doctor und aller
+sin glichverständig/ die sacramentum nit
+wellen zuͦ nneren/ weliche oberste er/ vnd vererung ich
+Mermal in sinen vßgangnen büchern, so er
+inen gibt geläsen hab/ Das sich aber min
+her doctor, verlaßt vff die wort luce er
+Do der kelch/ ein nüw testament
+genamset wirt/ sagt der evangelist nitt
+Es sie ein gedenck zeichen deß Tapament
+sonder heissst es das Testament in blut
+verstan ich, welcher sich nitt gern in
+wortmämpf geben will, hab bimn mattheo
+und marcco gnugsame erklaͤgung die do
+sagen/ das es min bluͦt. Witers
+fürt es min herr doctor/ das
+Testament in verzüchung der sünden sie
+allein tod oder und sterben christi versichert
 wirt im niemann darwider , dann so
-man die wort eigentlich besicchen littend
-sy, das ist min blut, weliches pfeffenn
-wir in wertze vergung, der sind 2
-wellichen worten, das wonn ist, das
-wesen anzeigen , vff das inqunem̄
-von dem rauͦff ist mercklichem verstandig.
+man die wort eigentlich besicht lutend
+si/ das ist min bluͦt, weliches vergossen
+wirt zuͦ vergebung, der sünd. in
+welichen worten/ das wort ist/ das
+wesen anzeigt/ vff das argument
+von dem touͦff ist mercklichem verstandig.

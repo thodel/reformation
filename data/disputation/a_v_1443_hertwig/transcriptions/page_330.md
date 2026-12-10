@@ -7,8 +7,8 @@ ser / vnnd gesegne unns / zuͤnd ouͦch an In unns
 sin goͤtlech Lecht / uff das wir erkennen sinen
 waͤg / Amen /  So nun die vierd Schlusß //
 red luͤttett / das der lyb vnnd das blutt
-Cristi / waͤsenlich vnnd lyblich n dem brott
-der dancksageng enpfangen werden / moͤ //
+Cristi / waͤsenlich vnnd lyblich in dem brott
+der dancksageng empfangen werden / moͤ //
 ge mitt Byblscher Schrifft nitt bybracht
 werden  / dargegen nun / Ich vnnd mine
 mitthafften / sollichs der schrifft nit ent //
@@ -21,7 +21,7 @@ vatter zuͤgnuͤsß geben hatt Matthei
 am vvij ͦ / das ist min gliebter
 Sun / in dem Ich mir hab wolgefallen
 den hoͤrer/  alls er hatt woͤllen uffhe//
-ben das allt aestament vnnd an //
+ben das allt Testament vnnd an //
 heben ein neues / hatt er ußgeschickt sine
 Apostell zuͦpredigen / die ding so si ge//
 hoͤrt haben und gsaͤchen / in der j ͦ
@@ -30,6 +30,6 @@ ge anzuͤnemen / dan so Crißtus hatt
 verordnett / dan niemand anderst /
 den vatter erkendt / dan der Sun / vnnd
 wem ers hatt vnnd eroffnett / hatts
-ouch niemand vroffnett / dan sinen
+ouch niemand eroffnett / dan sinen
 apposteli / die er hatt ußgesandt / zuͦ
 predigen das er inen durch den geist

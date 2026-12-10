@@ -11,7 +11,7 @@ Naͤmlich , allmaͤchttikeyt / vnnd war //
 heyt / den die wort des Hern war//
 heyt sind / Johanis am 12 ͦ / Diewyl
 dann es unns verheissen hatt/ damit
-und gschrifft / die anndre schrifft erklaͤre /
+und gschrifft / die annder schrifft erklaͤre /
 So hatt er gesagt / das brot das Ich uch
 werd geben Jst min fleisch / wollichs
 ich gebe wird / fur das leben der wellt //

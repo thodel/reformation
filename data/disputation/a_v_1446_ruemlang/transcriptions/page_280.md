@@ -1,6 +1,6 @@
 # Seite 280
 
-Husßen
+Heußgen
 min blut deß nüwen testament/ welches
 für vil vergroßen wirt zuͦ vergibung der sünd
 dargelichen/ zuͦstimett den heilig paulus

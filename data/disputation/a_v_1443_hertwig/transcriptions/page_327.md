@@ -26,9 +26,9 @@ iennt he got / lob / vinder Juenigteyt / Ainen /
 Der vierd Artickell //
 oder Schlusßred/
 Franziskus kolb / hatt gebehten / ab der
-Schliusßred / Namlich der vierden
+Schlussred / Namlich der vierden
 sich nitt zuͦ ergeren /
-lieben gottsfrund / Ich bitten uch ernstlich unb
+lieben gottsfrund / Ich bitten uch ernstlich umb
 gottswillen / das ir uͤch / ab nachgender schlusß /
 red / nitt woͤllen ergern / oder ein schuͤchen en /
 pfachen oder unns darfur achtten / das wir ein

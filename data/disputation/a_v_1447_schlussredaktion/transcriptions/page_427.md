@@ -12,8 +12,7 @@ verkunder sind / Allso wirt auch der nam korn
 an vll orten bruͤcht / In der / Epo : Josanns am
 lap: Da der nam zun pierden mall stat /
 1 welches ort krefftig dient zuͦ bestongung
-Das aber
-vnnser vß legung
+Das aber vnnser vß legung
 fud gewendt die In der ij eist zuͦ Pherinthen
 an viij vnd zum Rhoͤmeen an xvcap: Das ist
 ein gemeinschafft der ding die wir vssze //

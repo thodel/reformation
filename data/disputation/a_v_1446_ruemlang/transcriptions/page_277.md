@@ -1,6 +1,6 @@
 # Seite 277
 
-Huszin
+Heußgen
 Jeber schuͦlmeister, bi den worten johannis von
 dem brot/ das uns das leben geben bringe
 vnd ir gantz nützet/ wider das so hütt

@@ -1,6 +1,6 @@
 # Seite 278
 
-Huszhin/
+Heußgen/
 Pfarrer von
 appenzell
 spruch uß inen hsrin gefürt, als aber herr

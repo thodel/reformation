@@ -1,21 +1,6 @@
 # Seite 420
 
-or
-terd
-gef
-abend
-wed
-wtr
-it der
-Man
-e
-ang
-netzes
-wrrm
-31
-7
-Die viend schlußred
-126
+Die vierd schlußred
 Cag Der atan ist der hells geist / Daruns
 ouch die ortt niat glich sind / vnd wirt sing wagn
 Daruß nit mogen / erzwingen/
@@ -36,7 +21,7 @@ Inseczen / werlen wir allso / Das In den /
 rarten nenend vnd essend / das ist nmn eyo vid
 trinkend all daruß das ist min bluͦt werde vns
 mittheillt
-wingli
+Zwingli
 o Dnnser brader orkent / Das die wort Jehennie
 am xxcap: Jesus hatt sy ankuchet /etc nit glich /
 denen worten / Das ist min lichnam vnd will :
@@ -44,5 +29,4 @@ aber Damit bewert haben / Das die wort soͤllen ver //
 standen werden / vnder dem brot ist nimn lichnam/
 so wurde Im basß dienen / Das das wosser Inn die
 krug gefasset ist vnd zuͦ win gemacht weder dis
-wellen hieby von dem anblasen / vnd
-ort /
+ort / wellen hieby von dem anblasen / vnd

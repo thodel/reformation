@@ -1,35 +1,35 @@
 # Seite 369
 
-tragt von dem wörtli dacament
-das da zu larem verstand / diser
-naterien dienett / Aber wir gebruchen
-uins ders nitt ungten / dan wir
-mitt wöllen sinr / die da begerten / die
-Saerament zumere / Aber woltten
-fast geern / das nan den natirliche
-gottliche verstand Jn Irem bruch
-Behiebte vnd verwärshen darneken
-nitt die namen des stanet Czisti
-oder des Hern nrichtmals da
-uns ouch dine / zu offenbaru
-lcher warheyt / v nanlich
-so anas / den kelch nämpt
-das niw estament / haben wip
-bein gewalttige moͤigng / das sol/
-ches tranck / ein gedenlreichen sye /
-des Cestaments Ceͤsti / wiewol
-es das niw lasta ett geart
-wrdt dan uss dor Epistellzu
-den hebreern / vnn aich v
-de Propherheremi/ 3ͦ t snden
-wir / das das Ceste Ce/ vnd
-die peudtuss / s In verzychn
-der S Jst aber sollchs
-elestament / oder euch ttnuss
-aller Jn dentod vnd steaben vn/
-res henrn jesu Cristi / versicherh
-vversiglet word / wie dar
-ouch die hertn der glubigen
-gallso allein vollkomcklich ver /
-chrett werden / darby ouch konnen
-wir nitt venmein / das die Sa //
+tragt von dem woͤrtli sacrament
+das da "so"zu klarem verstand / diser
+materien dienett / Aber wir gebruchen
+uns ders nitt ungern / dan wir
+nitt woͤllen sin / die da begeren / die
+Sacrament zuͦ meren / Aber woltten
+fast gern / das nan den natuͤrlichen
+goͤttlichen verstand Jn Irem bruch
+Behielte vnd verwärffen darneben
+nitt die namen des Testaments Cristi
+oder des Herrn nachtmals dann
+si uns ouch dinet / zuͦ offenbarung
+welcher  warheyt / und namlich
+so Lucas / den kelch naͤmpt
+das nuͤw testament / haben wir
+eine gewalttige anzoͤigung / das sol/
+ches tranck / ein gedenkzeichen  sye /
+des Testaments Cristi / wiewol
+es das nuͤw Testment genannt
+wirdt von uss der Epistell zuͦ
+den hebreern / vnd ouch usß
+dem Propheten Jheremi am/ 31 ͦ ten finden
+wir / das / das Testament  vnd
+das puͤndnusß / s  statt fuͤr verzychung
+der suͤnden und ist aber sollchs
+Testament / oder ouch puͤnttnusß
+allein  Jn den tod vnd sterben vns/
+seres herrn jesu Cristi / versichert
+und versiglet worden / wie das
+ouch die hertzen der glauͤbigen
+gallso allein allso vollkomenklich ver /
+sichert  werden / darby ouch koͤnnen
+wir nitt verneinen / das die Sa //

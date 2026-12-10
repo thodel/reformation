@@ -1,37 +1,37 @@
 # Seite 370
 
-crament in nuwen gesatst / mr
-nittouch beduͤtt und figuren syen / wir
-muͤssen je sacn / das der ouff
-dr da Ist ene Sanamet iin muan
-gisatzt, Ein ffigin Jst / der wderberng
-das wuntschen usß dem grist wrdt
-arurch unser Herr Jesus / nitt ver //
-lougnt / alls wäre er noch nitt
-bolen / wie die altten, Ei ufft
-sachr gehapt / uff den zicknfftigen
-ristin allso sagenwir damll
-by unsenn Sareaigeten / das Cristus
-chon konen sye / Es hatt en an
-dren underscheid die figur mitt
-risto / straps verglych , der
-mtt de / erenwien des altten gep/
-ssatzes / mitt den Ceremomen vnd
-aramerten / des nuͤrden gesatzes
-Alls da Ist der touff , udes
-Herrn nachtnal / wo man Mott
-u Cristo verglycht / da Js
-dr figur so wytt von dem
-o da beduttet wudt / alls wytt
-der Schatt un das lechtt / onan
-Aber E dawemony gegen den man
-er dren lgalt hatt da fundt nn gah
-nch glych beduttrng / gs hatt die
-besch den bedittett / Eud
-ierliche beschrdug in dengeist
-wmanosz / So beduͤtott
-unnt der usserlich touff / dentouff
-alls di
-st beschuy
+crament in nuͤwen gesatzt /
+nitt ouͦch beduͤtten und figuren syen / wir
+muͤssen je sagen / das der touff
+der da Ist ein  Sacrament  im nuͤwen
+gsatzt / Ein figur Jst / der widergebaͤrung
+das menschten  usß dem geist wirdt
+dadurch unser Herr Jesus / nitt ver //
+louͦgnet / alls waͤre er noch nitt
+kommen  / wie die altten / Ein uff //
+saͤchen gehapt / "hand" uff den zuͦkunfftigen
+Cristen allso sagen wir dank
+by unsenn Sacramenten  / das Cristus
+schon kommen  sye / Es hatt ein ande //
+ren underscheid die figur mitt
+Cristo / gestraws "zu" verglychen / oder
+mtt de  die / ceremonien des altten ge //
+satzes / $ mitt den Ceremonien vnd
+sacramenten / des nuͤwen gesatzes
+Alls da Ist der touff / und des
+Herren nachtmal / wo man Moyses
+zuͦ Cristo verglycht / da Jst
+die figuͤr so wytt von dem
+so da beduͤttet wuͤrdt / alls wytt
+der Schatt und das liechtt / wo man
+Aber Ein  ceremony  gegen den an //
+dern  hatt da findt man gar
+nach glych beduͤttung / es hatt die
+beschnydung ihnen beduͤttett / Ein
+innerliche beschnydung in dem geist
+und Roͤmern 2 ͦ / So beduͤtett
+unns der usserlich touff / den touff
+$ alls di
+ist beschni //
 dung oster /
-lam
+lamm
