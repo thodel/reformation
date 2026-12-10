@@ -5,8 +5,8 @@ Der erst spruch / das brott das Ich uch geben
 wird / Ist min fleisch / woͤllichs Ich
 umb das leben der wellt "hin" geben
 wird / Johannis 6 ͦ / tragt sinen
-eigenlichen venstand uff dem ruͤgken
-alich das er vns "hie" mitt ds dem Wort
+eigenlichen verstand uff dem ruͤgken
+namlich das er vns "hie" mitt ds dem Wort
 Brott unnd mit dem  wort "min" fleisch /
 nit zu verstan  gibt / das er uns
 sin fleisch im Brott  lyblich wolle
@@ -15,11 +15,11 @@ das durch das brott / den trost / vnd
 sicherheyt / die uns gott in im gibt /
 versichert werden mitt sinem tod / das
 vermerckt man So er spricht / wollichs
-Fleisch Ich geben werd / unb dar
+Fleisch Ich geben werd / umb das
 leben der wellt / sin fleisch Jn tod
-geben hatt / die wellt laͤbndig
+geben hatt / die wellt laͤbendig
 gemacht / lyblich geessen hatt gott nienen//
-dert geredt / das und "es" labendig
+dert geredt / das und "es" lebendig
 machet  Des anderen puͤnktun halb
 erkennen wir das got hallt das er
 verheissen hatt / das er aber uns

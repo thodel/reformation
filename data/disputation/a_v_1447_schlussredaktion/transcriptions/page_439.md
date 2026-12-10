@@ -9,7 +9,7 @@ klaͤrt vnnd ist fur das erst / Das fuͤrnemen /
 pauly / Die so In den goͤtzen diensten mitt //
 assen oder gellen wolren / das ist / Das sy mit
 den goͤtzen dienti / Die die opffer irer gocher
-mitt einanderu ouch assen / hatt werlen / von der
+mitt einanderu auch ouch assen / hatt werlen / von der
 gemein / Das ist kiechen gsellschafft vnnd
 verembarung ziechen / vff soͤllicht Irrige nieenns
 Da die furwitziden maien sy moͤchtechan
@@ -18,8 +18,7 @@ gaͤcge opfer esen Inempt paulis du gentid
 Eer sich vnnd spricg vimn er allso fercn ws
 kan einer ein glid sin / an zaotyen wderwerigen
 gemenden / Ist einer ein gld Christi vnnd
-siner kilchen
-wie ban er ein glid/
+siner kilchen wie ban er ein glid/
 Der Klchen des thuffels sin / Das ist mun du
 sanna/ vff die voegeid nun die wortt
 Darumb (spricht paulus) Ir mine ge//

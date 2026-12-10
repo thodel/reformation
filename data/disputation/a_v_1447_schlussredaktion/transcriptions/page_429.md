@@ -13,8 +13,7 @@ Von beider vßthellung der nachnegend teler
 Den wir vill sind ein brot vnnd ein lob / da
 rumng das wir von eim brott vnnd koneum
 kelch theihaffig sind / nmpt nichts Jeinth
-wir oekennen denselben
-verstand /
+verstand / wir oekennen denselben
 fer zwverfanden weden von Dem geistlicten
 lyb welches ist die gemein gores Pamlis
 spricht aber nicht wir siend das brott das
@@ -23,7 +22,7 @@ brech vnnd esß die kilch sich selbs / Daruob
 Der erst Spruch vom lyb Christ vßgetheillt
 Im brott der annder von geistlichen verstndt /
 muͦß werden /
-Eclampadund
+Oecolampadius
 Cunser amraun an hcit nndt ab/
 brochten / Diewyl wir klarlich dargechan
 haben / Das hie ein gemeinschafft verstanden /

@@ -4,12 +4,12 @@ Pfarrer von Sant Gallen
 Hern
 weogelertt Gott erbarme sich unn //
 ser / vnnd gesegne unns / zuͤnd ouͦch an In unns
-sin goͤtlech Lecht / uff das wir erkennen sinen
+sin goͤtlech Licht / uff das wir erkennen sinen
 waͤg / Amen /  So nun die vierd Schlusß //
 red luͤttett / das der lyb vnnd das blutt
 Cristi / waͤsenlich vnnd lyblich in dem brott
 der dancksageng empfangen werden / moͤ //
-ge mitt Byblscher Schrifft nitt bybracht
+ge mitt Byblischer Schrifft nitt bybracht
 werden  / dargegen nun / Ich vnnd mine
 mitthafften / sollichs der schrifft nit ent //
 gegen / Sunders mit gesundem verstand der
@@ -31,5 +31,5 @@ verordnett / dan niemand anderst /
 den vatter erkendt / dan der Sun / vnnd
 wem ers hatt vnnd eroffnett / hatts
 ouch niemand eroffnett / dan sinen
-apposteli / die er hatt ußgesandt / zuͦ
+appostel / die er hatt ußgesandt / zuͦ
 predigen das er inen durch den geist

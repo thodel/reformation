@@ -1,6 +1,6 @@
 # Seite 435
 
-wingli
+Zwingli
 demab vnser briden Deen hab wert dar
 fir brugt Das vns wyse zuͦ glimben das
 Cleisch vnd blut Christi lblich Im sacram
@@ -19,8 +19,7 @@ oder mitt den fuͤrmen zungen / welcher red
 much der ein theil Inn den fuͤrmen zuͦgen
 hut ye beschwert hatt / Dan soͤlche red saͤsoen
 velglicht sam wir den geist gotes In sichber/
-Ding Jnschliessend /
-Darnach so
+Ding Jnschliessend / Darnach so
 statt Dasells nienen / Die fuͤrinen zuͤngen /
 ind der heillig geist / ab welcher form mon
 ein bispelb moͤcht nemen / Die wort Christ

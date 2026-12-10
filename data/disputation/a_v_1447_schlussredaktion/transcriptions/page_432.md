@@ -1,7 +1,6 @@
 # Seite 432
 
 Die vierd schlußred
-180 200
 will nit das ir gemeiner siend der tuͤffell / Das
 ist das Ir nit gemeinschafft haben In der
 abgoͤthery Ist aber klar das es nit heyßt

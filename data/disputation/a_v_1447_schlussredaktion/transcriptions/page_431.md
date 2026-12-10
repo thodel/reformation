@@ -1,7 +1,6 @@
 # Seite 431
 
-mas
-al vnsnd wis du sepumn biduten is der
+al vnsnd wis du sepumn biduten is mit der
 keach der beirdiung den wir lereden eing//
 monschafft des bruts Christ Das ist erbidert
 das wir gememnlich durch des blut Christ erlos
@@ -15,19 +14,16 @@ vill sind ein brot einleb / Ist ze geruss das
 wir nit wesenlich das saramen tli brat sin
 o sind wid ouch it vnder oder nit dem
 Erytt Aber darumb sind wir geistlichs
-Das wir all theilhafftig sy
-brot
+brot Das wir all theilhafftig sy
 vnnd gemeinscgiff en von den gemelsten
 brot vnd werden ouch bye geacht fur ein bro/
 Diewyl wir theilhoffcg sind eins sotramen
 lichen brots / vnd kumpt hernach wyter ein
-Sechend den
-Exempell spricht allso /
+Exempell spricht allso / Sechend den
 tragel noͤch Den flrisch / Ist es nitt /
 die so essend Das vpsfer sud gememeni
 allchars is ist s haben all gemeinschaff /
 einem allthar / by dem sy gott pitten vnng
 thee er eiandern den alltar
 rumd dan aber eins Daf stat das woͤrth
-vnnd horn vgen wyer Js
-Rorcai
+Rorcai vnnd horn vgen wyer Js

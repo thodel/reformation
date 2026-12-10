@@ -1,12 +1,10 @@
 # Seite 428
 
-Die Ged schlisend
-5eob
+Die vierd schlußred
 Daewird aer Dienen / vie nitr Den scbnigen
 Dann den cbristen / ierumb an disem ort
 zuͦm Chorinchern / am x cap: So haben wir ein
-Ilin
-gemeinschafft vnnd gselschofft vnd sind huch vser
+gemeinschafft vnnd ein gselschofft vnd sind huch vser
 ein gsellschafft Inn vnserm houpt / Christo / will
 Darneben / vn abgeschlagen haben / Das die dener
 der kilchen gemeinlch mit eirandern / oder In //
@@ -30,4 +28,3 @@ oder lesten/ So palns spricht Die gnad vnsts
 hern Jesu Christ vnd lieby gots vnd gemein //
 shafft des heilligen geists / sig nit uͤch allen
 ste ouch Das woͤrtey kannn vnd wirer
-2

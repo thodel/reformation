@@ -1,10 +1,8 @@
 # Seite 433
 
-5
-1
 Ics pderwdist mie vnd sine vslceng de
 Chrisenlichen leser
-Zomgli
+Zwingli
 AAllß miner herren Mand at luͤtet das ni
 mands die warhet soll lassen vnderligen / wlln
 ich vsß krafft derselben punckten guch zuͦ der
@@ -16,9 +14,8 @@ sendung des heilligen geists Da furin zuigen
 gewesen sind / In der geschuchten der ap: am
 pr cap: tut vermeinen wie / Ir sinrgaorgen
 ewert bualen den wil ichowter zuͦ aren
-en
 fuͤrtrab r
-Nfarrer von Santet
+Pfarrer von Santg.
 Uff den firtrag nins lichen hern beides
 hab ich hut mermals gemutwurt vnnd ist
 Darumb In die fader verfasset Darby
@@ -27,5 +24,5 @@ glouben des fremolins / Luce viij cap:
 Derstan ich ein ergebung vnsers hertzens nit
 herzlichem vertruen / In Christum vnnd
 alltr siner warten /
-wingli
+Zwingli
 So verr er Das vertauben aler wwren

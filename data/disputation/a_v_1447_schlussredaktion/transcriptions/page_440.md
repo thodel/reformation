@@ -1,20 +1,15 @@
 # Seite 440
 
-vig
-retn
 kes blaits
-4
 Brur ciataen
-dige kierd schlußred
-rat da
+die vierd schlußred
 genend Cerist : he sal koipn Das ist gi //
 me Cn wthiste weden / vnnd
 nit Comani latio vsscheilluts die bewaͤrnch
 mit dem artigell Des gluiles / sonkotum
 Cosnumonei / Das ist gemeind der hellgen /
 Sa wirt kannns den latinen den grieifften
-Aber dis wirt hernach noͤch klaͤrer
-Pontroete
+Pontroete Aber dis wirt hernach noͤch klaͤrer
 Es volgt wyter Inn worten / Das brat das
 vir orechn It Dar un Die gemend
 des lichnaie Chst Hie sechen lur de/
@@ -33,4 +28,4 @@ bluͦts Christ genempt hat vnnd spricht
 allso Dan ein brot (hi hand wr di
 wortl dannd en offen zeichten Das erer //
 den wi vesich die Chisen
-de
+die gemeind des lybs und bluts christi

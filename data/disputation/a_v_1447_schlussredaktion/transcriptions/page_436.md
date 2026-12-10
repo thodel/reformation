@@ -1,14 +1,6 @@
 # Seite 436
 
-id
-eder
-win
-va
-dens
-ien
-wl
 Die vierd schlußred
-18 2o
 # Di ablnug de arigen Dcgigi gle n
 spruͤchen vnnd Jetziger erfler ung Des gliubens
 bringe ich dhein gschrifft die da wyfe zuͦ

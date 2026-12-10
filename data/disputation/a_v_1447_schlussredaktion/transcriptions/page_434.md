@@ -1,13 +1,6 @@
 # Seite 434
 
-v
-Des
-sebe
-gei
-Denus
-2
 die vierd schlußred
-1o cc
 Christ llso versta/ Das alle wett
 Christ Jesu von den gloͤubigen war sin / gloubt
 werden / nach warem verstand / der vsß sinen
