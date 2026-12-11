@@ -2,8 +2,7 @@
 
 worden, der offnen sunder, welche pgliept worden
 dem Surtag och den perhafften tag, dann wo
-Oster
-erlach ir liplich usser Hanns Asper.
+erlach ir liplich oder usser Hanns Asper.
 ungeheſſletem brot, also wil er das wir
 unserm glouben in Christum. Söllend gefallschaft
 han mitt dem der ein vngeheſſlet brot sind
@@ -23,13 +22,11 @@ Johans von S. Gallen, uff Antonen Dorotheum,
 allen intrag mitt ercklänung der
 danckagung, so bi der natmaldes herren
 brucht soll werden, wiss ich nitt wol zuͦ weder
-allein des beger ich.
-uffgegang unsern
+allein des beger ich uffgegang unsern
 glouben, biß mitt straffen erkern, ze worten
 des gloubens die essen, so nun (alsß ers nempt)
 Das sacramentlich brot , vns desselben und
 Joh. Christi eintwegen. Wiewil ir sölt uns
 erinnern das wësen ſelbenn damitt und alle
-screven.
-leben dester uff einen lecher, sinen und
+leben screven dester uff einen lecher, sinen und
 erblin, dann der alten wend es wisse

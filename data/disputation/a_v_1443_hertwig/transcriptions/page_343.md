@@ -1,7 +1,7 @@
 # Seite 343
 
 erlernen wir das an den nachkommenden
-Haͤllen wortten, sin Cristi / warlich
+Haͤllen wortten / sin Cristi / warlich
 warlich / sag Ich uͤch / welcher uff mich
 vertruwt / der hatt ewigs leben / Hie
 sicht ein jeder / das Cristus die
@@ -13,19 +13,19 @@ einem usseren / oder Sacrametlichen
 brott / dan dasselb / Ist nit ein brott
 des lebens / vunnd damitt er / komlich
 entloͤse / den gegenwuͤrff / den si im
-gethanhatten / des brottshalb / das
+gethan hatten / des brotts halb / das
 Inen in der wuͤste geben was / So erklaͤrt
 er sich noch offenbarlicher / vnnd spricht /
-Es ist war vwer vaͤtter / haben
+Es ist von vweren vaͤttern / haben
 das Manna$oder Himmelbrott / in der wuͤste geessen
 si sind aber gestorben / diss ist ein
 brott das vom Himmell kommen ist /
 das welcher von dem esse / nim //
 mer stirbt /  Hie erfindt sich offentlich
-das Cristus sich selbs allein/ desß /
+das Cristus sich selbs allein / desß /
 halb / ein brott oder spyß genampt hatt /
 das er die einig narung vertroͤstung
-und sicherhyyt der Sel Ist / dan
+und sicherheyt der Sel Ist / dan
 das brott des Sacraments essen / das
 behaltt nitt ewiglich  bim leben
 Ich bin das brott des lebens das

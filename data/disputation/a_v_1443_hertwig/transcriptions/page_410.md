@@ -1,28 +1,24 @@
 # Seite 410
 
-1
+verdütscht
+werden
 das ist nur die Suvra
-des Juͤfells ein/1
-uff das vollür
+des Juͤfells ein/1 uff das vollür
 de wortt / darrn Sgricht PaulusJr
 mingliebten fliechn vonn dem hoͤtzen
-die rst /
-verstachen
-wil mitt vch ren allsde
-Senaͤssen ir das
+die rst / wil mitt vch ren allsde
+verstachen Senaͤssen ir das
 nitt uch red / das tramk der dack-
 agng / daritt wir dancksagen / Jst
 das litt die gemeind des bluͤts Cri //
 sti / ie sol kanonia / das ist ge//
-werduitstt nein / Comnunio / vn nitt lolu//
-werden / nicatio gemoin, vndnt usßtrilnng /
+nein / Comnunio / vn nitt lolu//
+nicatio gemoin, vndnt usßtrilnng /
 diss bewaͤr ich / nitt dem Artickell des
 gloubens / Samtorun nnnumonem /
 das ist gemeind der hailigen / da wuͤrdt
-latien /den
-Domumo / don Griegsch / kaeno-/
-mia
-siro Aber disß wuͤrdt Hee/
+Domumo / don latien /den Griegsch / kaeno-/
+mia siro Aber disß wuͤrdt Hee/
 nach noch klaͤrer / Es vollgt wytter
 n wertten / das brett dis wir
 braͤcn Jstars at di gomeind

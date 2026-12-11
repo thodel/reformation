@@ -31,7 +31,7 @@ geben wird / ist min fleisch / vnnd
 harnach / das ander / So er verheisst
 fur uns gegeben werdin / verfacht den
 trost / So er sin leben fuͤr vnns / durch
-de tod/ geben wird / Alls die schrifft
+de tod / geben wird / Alls die schrifft
 rychlich bezuͤgett / zu den Roͤmern am
 5 ten zu de Chorinthern
 am 15 ͦ/ dann er je usß dem brott

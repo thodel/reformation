@@ -1,9 +1,8 @@
 # Seite 411
 
-kienonia
+Koinonia
 Cristi gee hatt / vnd sßricht
-allso daen ein Burptt /
-Ha //
+allso daen ein Burptt / Ha //
 bem wir disß woͤrtli den eineffen
 zeichen das er erzellen wil ursach
 warumer die Cristen / die ge //
@@ -12,12 +11,9 @@ Cristi guont hatt / a spricht
 er / Ein brett / vnn ein aychnan
 snd wir die maige / Merck
 han hie Eistlich das er mie die
-eaks/
-maͤnge / joidupt die er vor / hatt
-die i
-eid gonampt / unde
-das
-richt / die ganaenge Sye
+maͤnge / joidupt die er vor / maks hatt
+die i eid gonampt / unde
+richt / das die ganaenge Sye
 ein brot vnein lych dan / nitt das
 eren aychna Cristi gessen
 haben / s der wir harnf

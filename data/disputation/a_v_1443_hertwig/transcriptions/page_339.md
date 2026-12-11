@@ -10,17 +10,17 @@ das / das er sich selbs / das laͤbendig brot
 genannpt habe
 en ego doso
 pfarrer von Sant Gallen
-Es wil min mun Herr Meister Ulrich /
+Es wil min Herr Meister Ulrich /
 das dise wortt / das brott tc/ soͤllen ver //
-standen werden / lütt der vorganden wortten
-Ich bin das läͤbendig brott / daruff
+standen werden / luͤtt der vorganden wortten
+Ich bin das laͤbendig brott / daruff
 aber min verstand ist / das an diesem
 ort / mit dem wort brott / verheissen
 sye wellches er /  darnach in dem nachtmal /
 ustruͤcktlich / vollfuͤrt / vnd ingesetzt
-habe / Wellichs erkllaͤren / der missgloub
+habe / Wellichs erklaͤren / der missgloub
 er zanckenden Juden  / alls si sagten /
-wie mag diser sind fleysch vns geben
+wie mag diser sin fleysch vns geben
 zeͤessen / hatt es der Herr / selbs
 erklaͤrt mit ernstlich wortten sagende //
 warlich warlich sag Ich uͤch / Es sye

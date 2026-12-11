@@ -5,21 +5,21 @@ im geist und glouͦben genossen / wir
 haben ouch alles cappitell / mitt aller
 besundren stucken anzeigt / dahar dienend /
 das dise wortt / nuͤtzit verheissen von
-lyblichen oder Sacarmentlichen essen /
+lyblichen oder Sacramentlichen essen /
 sunder / verheissen unns / den tod
 Cristi / die sicherheyt unnsers lebens /
 und solt unser lieber Bruͦder die /
 selben gruͤnd / unser bewaͤrnuusß umb //
 keren / mit gruͤnd der schrifft / voruͦss an
 dem ortt / dann auch der offen Buͦch//
-stab / unn das brot  ( aber das ich
+stab / unnd das brot  ( aber das ich
 uch geben wirdt ) / vns dienet / das
 ein Jeder merkt / an den beydn
 woͤrtlin / vnd / und aber / das es
 ein usslegende red ist / und nit ein ver /
 heissnde / des lyblichen essens / Wil aber
 unser liber bruͦder / diss wort
-bliben lassen / das es nitt ein ver
+bliben lassen / das es nitt ein ver //
 heissend wortt sye / des lyblichen Essens
 Werden wir wohl zuͦfriden sein /
 wo das nitt / wirdt es ihm

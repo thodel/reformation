@@ -4,7 +4,7 @@ Mittwoch vor Imbiss
 Parrer von Santt Gallen
 Min Herr unnd mitbruͤder Meister Ulrich
 nach naͤchtigem fürtrag / wil in die all //
-maͤchttikeyt nit geredt haben, dann gott
+maͤchttikeyt nit geredt haben / dann gott
 gewuͤsß nitt alles das thutt So er
 vermag / warumb aber sin wort luttet
 und was es verfacht  vollsereckt er / alls $

@@ -18,19 +18,19 @@ vermerckt man So er spricht / wollichs
 Fleisch Ich geben werd / umb das
 leben der wellt / sin fleisch Jn tod
 geben hatt / die wellt laͤbendig
-gemacht / lyblich geessen hatt gott nienen//
-dert geredt / das und "es" lebendig
-machet  Des anderen puͤnktun halb
+gemacht / lyblich geessen hatt gott nien//
+dert geredt / das und so wie  "es" lebendig
+machet  / Des anderen puͤnkten halb
 erkennen wir das got hallt das er
 verheissen hatt / das er aber uns
 das fleisch sines Suns veheissen
 hab lyblich zuͦ essen geben / das mag
-mitt Schrifft nitt bybracht werden / desß
+mitt Schrifft nitt bybracht werden / desß //
 halb diss argument uffhört / wir
 Erkennen in ouch allmaͤchttig sin /
-darus volgt aber nitt /ott ver-
+darus volgt aber nitt / Gott ver /
 mag das / darum  Ist "es ouch" dann
 er möchtte die Steinne  zuͧ Helias
 und predigend Johannsen  bekeren / Si
-sind aber darum niit die pridigenden
+sind aber darum niit die predigenden
 Helias vnd / Iohanes / dar zuͦ / so thuͧtt

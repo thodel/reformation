@@ -11,16 +11,14 @@ dwol erklälrt hatt / ddaitt
 Aber uns er widersachn ve
 gemeiner kiͤlchn dest hal er
 genig boscheche wil h drselben alls
-anch Hiullei /nitt das vorge //
-ha Clotte S
-dor alls bars
+anch Hiullei /nitt das alls vorge //
+ha Clotte S dor alls bars
 erklärtte u Jst pr das
 das furann Pauli die sy
 nden ütz Prust mitt /
 massen odar geselln ware, das
-das Si Cutt den Betten
+Ist das Si Cutt den Betten
 Gienerch dis dir epfer
-2
 ot nitt einon deren assen
 auch assen, hatt woͤllen von der
 gowei tt / das ist kelche / gesell /

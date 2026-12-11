@@ -3,10 +3,10 @@
 $der verr //
 richtung
 wellcher nun min fleisch isst / und min bluͦtt
-trinkt / der blybt in mir / vnd Ich In Iim/
+trinkt / der blybt in mir / vnd Ich In Im/
 Hie saͤchen wir eygentlich / das er durch
 sin fleisch essen nutzit annderes zuͦverstan
-gibt, weder uff in vertruwt sin / vnd
+gibt / weder uff in vertruwt sin / vnd
 versicherett / der aber den tod in fleisch /
 für uns gelitten hatt / Es macht auch
 nuͤtzit uns in gott sin / vn got in
@@ -17,7 +17,7 @@ liebe / fur den volkommen  stand vnd
 verrichttug des moͤntschlichen Gemuͤtts
 In gott/ Wöllcher nun in der liebe
 belibt / der belibt Jn got / und Gott
-belibt in ihm //Hie saͤhend wir
+belibt in ihm / Hie saͤhend wir
 das die gantze sum $ des
 montschlichen gemuͤtts gegen gott / nutzit
 anders Jst / weder ein vereinigung
@@ -27,7 +27,7 @@ zu gott haben / unnd denn so blibenn
 wir in gott  und gott in uns /
 So volget auch wytter glych
 wie mich mein lebendiger  vat gesandt
-hatt allso auch  selber  leb ich 898
+hatt allso auch  selber  leb auch ich
 von des  vatters willen / Hier ist
 wissenbar  / das Christus sinen
 lychnam  selbs nitt geessen hatt /

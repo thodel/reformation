@@ -2,12 +2,12 @@
 
 gott wider sin eygen wortt nitt /
 Es wirdt ouch  wider sin eygen wort
-thun in / nit für ein macht / geacht benamphset / Sun //
+thun in / nit für ein macht / geacht benampset / Sun //
 ders fur einn onmacht / darby ouch
 wir ver mercken "sollen / das" wie wir gott die
 Allmaͤchtigkeit und warheyt zugeben
 das er ouͦch by der warheyt belibt /
-de da darwidder st / das Hie
+die da darwidder ist / das Hie
 fleisch / unnd bluͤtt gegessen werd /
 Pfarrer von Sant
 Gallen/
@@ -24,7 +24,7 @@ ort / fuͤr glouͤben soltte verstanden werrden /
 wurde gar ein vnvollkomener verstand
 fuͤrtragen/ der Spruͤch / der da
 werdt essen von disem brott /
-mag allda / Essimn fuͤr glouͦben
+mag allda / Essen fuͤr glouͦben
 nit verstanden werden / das aber / da
 die verheissung / uff die Insatzung
 des nachtmals Cristi / nitt begriffen

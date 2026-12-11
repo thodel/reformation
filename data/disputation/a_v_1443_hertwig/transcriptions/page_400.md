@@ -1,6 +1,5 @@
 # Seite 400
 
-h
 verklaͤlnng disersrepts Ist zuͤmeriken / das
 Pauͤlus in der gantzen Eppistill / die Co //
 rinther / uss vilen vrssachen zweyspaͤlttig / be //
@@ -36,18 +35,3 @@ geacht fun ein brott / diewyl wir teylhafft sind /
 Eins Sarramentlichen broͤtts / vnd kompt Hamach
 wytter ein Epempell spricht allso / Saͤchen den
 Iserahel / nach dem Eleisch / ist es nitt das die so essen
-uth
-8
-ses
-ad
-3
-6
-se
-1
-olt
-eig
-ti
-vech
-3
-ae
-bet

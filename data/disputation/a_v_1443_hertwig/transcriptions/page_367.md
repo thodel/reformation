@@ -4,7 +4,7 @@
 vast
 $ woͤlle
 dunkler  sind mogen bas erkennen
-So wil/ ich nun  voren hoͤren von minen bruͤderen
+So wil/ ich nun  voren hoͤren von minen bruͤder
 ver hören  uff woͤlchen wortten er  £  hafften $
 vnd im darnach wytter Antwuͤrtten
 Pfarrer von Sant Gallen

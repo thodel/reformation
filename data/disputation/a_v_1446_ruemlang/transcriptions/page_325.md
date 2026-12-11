@@ -17,7 +17,6 @@ sölte in costeilig deß leigens thon, nitt
 vorosgen sin, was trost, hertzen wirdenn.
 getrauwenletß brot, geben wir die antwurt.
 das si der principium peunt, das ist das
-S.
 aber, das wir inen nitt apprass
 hab wird , mit erbenn , obgedult .
 schrifft, lit enbrieten rehten wirtenden
@@ -30,6 +29,4 @@ unschreiben einigen herren so offenlich Wëhrten
 aber nütz diser. Der sag, ver also
 das wir wyr gottes haben. Das uns
 besindarum test verborum, gratia geworden,
-an Eberli.
-est.
-und geandret
+an Eberli est und geandret

@@ -15,10 +15,10 @@ dem brott essen wirdt / der wirdt ewen //
 cklich leben das nun hie / verstanden
 werde / was Cristus mitt dem wortt
 brott / gewoͤllt habe /So erklaͤrt er sich selbs /
-mittt den nachgenden wortten / "kai o artos di
+mitt den nachgenden wortten / "kai o artos di
 ou ego  doso doso"   ("und das Brot  das ich geben werde") unnd das
 brott aber / das ich uͤch geben werden
-in wellchen woͤrtlinen / man häll
+in wellchen woͤrtlinen / man haͤll
 vermerckt / das er per Epiphanorum /
 das ist ein widerholen / hatt woll darzuͧ
 verstan geben / was er meinen welle mitt dem

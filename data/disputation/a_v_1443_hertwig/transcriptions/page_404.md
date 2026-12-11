@@ -12,20 +12,17 @@ unns heissen der ammitten
 das wir glonben sollen odermuissen
 das hie syen flaisch un blott
 lyblich vnd wäselich geessen werd
-Ufurer,
-ff wordeng , erste slrichs / laiss
+Pf Forrer
+Uff wordeng , erste slrichs / laiss
 snach / das alle voette / gotte /
 ggelobt werd solle vnd das mitt
 ichtter uszng und verglichn
-der Schrifft
-San moͤuugs wert
+der Schrifft San moͤuugs wert
 der Schiifft der nasß aüthet
-Eimn
-enso es aitt, an dren wortt
+enso es aitt, Eimn an dren wortt
 vitt erklart winde / g ermitt
-en ungeschykben sd
+en ungeschykben sd dar
 Aber ich sülle Schrifft b
-dar
 volch uns bewlichn werde
 undvon vns gloübt / das der li
 risti waͤse lich elybli
@@ -33,6 +30,4 @@ gesse werde / unsollichs geloubt
 Etg Ich dehnadye/ dan die vit
 malt angezognen / Ehatt das
 brott in die haid genomnen ei
-zwingli
-r
-tt
+Zwingli

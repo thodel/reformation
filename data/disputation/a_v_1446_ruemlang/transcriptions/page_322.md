@@ -5,10 +5,8 @@ Deßhalb , was dönnlich gewißen ist
 muͤß lieber gspiech, so dost Christus das
 erst, das aber vil die warheit ist, das nun doch
 land, geredt und deplach gelesen ist.
-10
 an, das der herr Eggen iets treier von uns
 griß gegen Wolden das, ist uch
-muss.
 wenn dann sovort oder leplicher muͤßt
 vilich ganen und wurdend gar vil
 ungeſchickten dieben , müſe waszgelasſen worden
@@ -19,13 +17,10 @@ liebenn. Verlieber, zuͦ mir komen und wenn
 nimmer mor hingey, heripott bar das
 reben, durch das wir zuͦ mir kommen, uffart
 in mög vertrüwen und glouben, usß demm
-Heinrich
 von sunden, nachvolgt so er syezt, welicher
 ministros, domino vero ministro
-ist bis
-der usß Lontzbach, 1. comum exto. Pars tot tropis in
+der usß ist bis Lontzbach, 1. comum exto. Pars tot tropis in
 dem worten vermerket wir , das alle die
-S.
 Christi komend, das eß in
 vermeld, alsz der wort selbs ayn weg
 lütennd kumme hinyn, ir lieber, vogt,

@@ -1,12 +1,12 @@
 # Seite 335
 
 $ darzwuͤ//
-schenstande
+schen stande
 Diser Spruch / Johannis am 6ten das
 brott /tc. sol deheinswaͤgs geteilt
 werden / Es hatt ouch den Pfarrer
 In sinem teylen der wortten / disß
-wortly weͤlches usgelassen / das doch
+wortlin weͤlches usgelassen / das doch
 den gantzen verstand bringt / die
 wort lutten allso / das brott
 das ich uch gebenn wird ist min
@@ -16,8 +16,8 @@ wellt / Hie sicht man das in
 dem 2 ten puncten eben von dem
 Fleisch geredt wirdt / von dem  Ouch In
 dem ersten / geredt / wlldt / ist /So nun
-dertueld nachgender punct  / ouch von dem
-pfarrer ge erkendt wirdt /das er
+dertueld nachgende punct  / ouch von dem
+pfarrer ge erkendt wirdt / das er
 lutte  / vont dem fleisch Cristi
 in den "tod" / hingeben/ und
 disß woͤrtlin / woͤlches fleisch / $

@@ -1,6 +1,5 @@
 # Seite 401
 
-„
 das opffer / Sind gemanerdes alttars / das Ist dile
 ben all gemeinschafft an eine alttar / bydem siget
 bitlen / undteilen nitt vnder ein andren / den al//

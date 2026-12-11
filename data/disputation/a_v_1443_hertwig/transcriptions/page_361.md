@@ -22,7 +22,7 @@ gangenen tagen hatt / harin gefuͦrt
 Eusebium  / unnd Auguͦstinum / dar/
 by lasß Ichs bliben uber das Johannis 6 te
 Doctor Oecolampadius
-E hatt der Schulmeister  vnnder
+Es hatt der Schulmeister  vnnder
 anderem meldung gethan Ettli //
 cher faltschen glosßen durch vns
 gelhe geschehen sind wirr wartten / wie

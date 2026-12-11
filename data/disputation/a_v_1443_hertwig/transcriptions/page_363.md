@@ -17,7 +17,7 @@ der vorgend Span / das fleisch
 ist doch  nütz
 M. Ůlrich Zwingli /
 lasß min / Auͦtem / uff alle griechi //
-schen Eyemplaria / Johannis
+schen Exemplaria / Johannis
 Pfarrer von Sant Gallen
 Gott verlych vns abermalen
 Bekandtunsß der warheyt amen.

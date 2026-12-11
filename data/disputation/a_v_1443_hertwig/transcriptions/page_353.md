@@ -10,7 +10,7 @@ wortten verheissett von dem essen
 für vertruwen In sich tc /
 Nach Jmbis/
 Pfarrer von Sant Gallen
-Frommen Cristen, damitt unnd alle
+Frommen Cristen / damitt unnd alle
 wyttschweiffig red / vermitten
 werde vnnd so allein in den Handell
 dienend Harfur brach / bin Ich ervor//

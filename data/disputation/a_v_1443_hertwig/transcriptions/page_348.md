@@ -28,5 +28,5 @@ puren moͦntschen / darum sie ihn
 auch Josephs sun nampten / das
 aber auch das gantze Capittell
 hinus wo da stat essen Soͤlle glouben
-und vertuwen in Cristum verstanden
+und vertruwen in Cristum verstanden
 werde / bevilch Ich abermal der geschrifft /

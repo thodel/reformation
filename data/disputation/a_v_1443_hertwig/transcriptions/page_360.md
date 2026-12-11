@@ -7,7 +7,7 @@ Doctor Oecolampadius
 Lieber Schulmeister bey den worten Jo //
 hannis von dem brott / das unns das
 laͤben gibt bringet ir gantz nichts / wi //
-der das so hitt / so gewaͤltticklich / usß
+der das so huͤtt / so gewaͤltticklich / usß
 den wortten Johannis azeigt  Jst /
 Man hatt nitt geredt darvon /  wie
 mannigfaltigklich der name des brotts

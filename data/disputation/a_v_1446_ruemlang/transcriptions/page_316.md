@@ -1,7 +1,9 @@
 # Seite 316
 
-Wthammen Paulus in disen angezogen sprechen
+Wthammen
 sach inschreibung
+Zwingli
+Paulus in disen angezogen sprechen
 (der 10. tag von Zewerlen brot von einem
 gastlicher brot, des seist der christendiech vertruwend, etc.
 Item von Lebenden, vom erbuwen, der do
@@ -19,7 +21,7 @@ mey Christi muͦsen, wer gantz sprechen
 Dann es widem brot, das wir ein
 den verhafftig sind, och von eim brot
 essend.
-Zwinglii. Das vˀher Leder bruͦder Jacoben von Hervogt
+Das vˀher Leder bruͦder Jacoben von Hervogt
 ist vorguͦg, erforben, das es nu meister, dann
 an dem pusß ort, da er spiesz das brot, das
 wir bryß, sie der gmeinden letznad thon.
@@ -31,10 +33,5 @@ wol, aber beguͤrd seien, die grund deß
 legung ist, das eß erleplichte, uff der
 nemen, das er genant spruchen, und eren
 vnd am Lichtmanschuld wir die Menge , in
-den worten erkennen
-das bitt, etc.
-um
-wol, das er die Kilchen
-er spilt, aber daruff
-sal
-G .
+den worten erkennen wol, das er die Kilchen
+das bitt, etc. er spilt, aber daruff

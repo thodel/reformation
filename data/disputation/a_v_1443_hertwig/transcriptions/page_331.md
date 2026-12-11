@@ -20,13 +20,13 @@ dem nachtmal / Namlich so er Hatt /
 das brott genomen Jn die haͤnd / hatt
 dank gesagt / ouͤch brochen / vnnd das geben
 sinen Juͤngern / darby gesagt / Naͤm //
-men vnnd essen / das ist min lyb /
+mend vnnd essend / das ist min lyb /
 derglychen genommen den kelch / danck
 gesagt/ vnnd inen geben / sagende /
 Trincken all daruß / das ist min
 bluͦtt / des nuwen Testaments / wellichs
 fuͤr vil / vergossen wuͤrdt zuͦverzuͤchung
-der suͤnd / Nuͤn hallt Jnn / vnnser
+der suͤnd / Nuͤn hallt Jnn / vnnßser
 glouͤb / ungezwyfflet / So min Cristus
 bevolchen hatt / sollichs gethon worden /
 In sins gedaͤchtnuͤsß / Nun ist gewuͤss /

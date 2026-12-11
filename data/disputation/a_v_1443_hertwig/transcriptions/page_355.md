@@ -10,7 +10,7 @@ ist / und so si dasselb ort bewaͤren
 soͤllen ein verheissung sin / So wellen
 si das bewaren mitt den wortten/
 denen si dis zuͦ hilff genommen
-hatten / und ist glych ei red / Alls so
+hatten / und ist glych ein red / Alls so
 man spricht warum luͤttet man
 und man antwurtet / daher  das
 man zuͤ predig gang/ unnd so
@@ -19,10 +19,10 @@ predigt / darum das man geluͤttet
 hatt / und hebt man die frag wi /
 $ warumb hatt man geluͤttet / So vollgt
 immer dar die vordrig antwurtt /
-un nimpt dhein end / Allso
+und nimpt dhein end / Allso
 auch hie t So man von den wortten
 Cristi wegen Im nachtmal geredet
-Haryn zuͤcht / wortt der verheissung
+Harin zuͤcht / wortt der verheissung
 so zucht man wortt Haryn die
 man dannathin bestaͤtten wil / mitt
 denen darumb der Span ist /
@@ -32,6 +32,6 @@ brott das vom Himmel harab kommen
 das sye / das das leben der wellt
 gebe / das sollche wort Sampt
 andere Christenlich und   vnd recht rerh
-ußgelegt syen /so doch wir dasßelbs
+ußgelegt syen / so doch wir dasßelbs
 $derumb an
 unnd spricht

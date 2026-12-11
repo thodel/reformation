@@ -22,7 +22,7 @@ beschechen Jst in dem nachtmal /
 Diewyl nun dise wort Johannis
 Am 6 ten und die wort dis
 nachtmals / sich So vast einandern
-verglychen bedoͤrffen wir gestrav
+verglychen bedoͤrffen wir strach
 deheiner gloss nach inhalt  des
 mandats dann das lutter
 gottes wortt / So wir aber ein

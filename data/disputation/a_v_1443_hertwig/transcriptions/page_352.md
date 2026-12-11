@@ -23,7 +23,7 @@ das die wortt / und das brott aber
 das ich geben wird tc / unns nitt ein
 lyblich brott / oder ein lyblichs fleisch
 Cristi zuͦessen veheisse / So wirdt
-für vnnd fuͤr anders  Harihn ge //
+fuͤr vnnd fuͤr anders  Harin ge //
 zogen Wellichs doch alles zu siner
 Zytt uff Bann komen wirdt / vnd
 verman ich ietz kuͤrtzlich / das er

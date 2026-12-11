@@ -1,7 +1,7 @@
 # Seite 350
 
 Ihn der Herr / hoch lobte und ihn selig
-hiesß / do Cristus aber melldett / von sinem
+hiesß / do Cristus aber meldett / von sinem
 kunfftigen lyden / das er wuͤrde / fur unns
 erstatten / den Herrn abwysen wolt /
 Hiess er ihn ein Sathan / usß wellcher

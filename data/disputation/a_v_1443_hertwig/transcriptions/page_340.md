@@ -6,12 +6,12 @@ ein Spyß / vnn min bluͦtt ist warlich
 ein tranck / und wie min herr meindt /
 dise Pericopa / dye allein ein usßlegung
 was Cristus verstande / vermein Ich die nach/
-folgenden wort / geben dem Cristalich
-laͤser und zuͧhoͤrer / genugsam zuͦversten /
+folgenden wort / geben dem Cristlich
+laͤser und zuͧhoͤrer / genugsam zuͦverstan /
 Dan Je das wortt dabo / begriffe die
 verheissung das ist das ich geben wird /
 Meister Ulrich Zwingli /
-das nin lieber / Bruͤder meindt/
+das min lieber / Bruͤder meindt/
 Es sye hie / das fleisch im brott zu //
 essen / im nachtmal / verheissen / vnnd
 erklaͤrts / mitt den wortten /$ oder Murren der Juden /
@@ -19,7 +19,7 @@ Dienet unns mer / we der  siner meynuͧng /
 Dann vor denselben wortten / da die
 Iuden murretten  / hatt Cristus sich
 mit vil wortten dargeben / das er
-das laͤben dig brott waͤre / das vom
+das laͤbendig brott waͤre / das vom
 himmell  harab komen waͤre / woͤllchs
 vil / ein ander brott waͤre / weder
 das / das Moyses geben haͤtte /

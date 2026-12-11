@@ -1,10 +1,10 @@
 # Seite 349
 
-Aber betraͤffond das ander murrren
-da er von essen bines ly fleyschs melldett /
+Aber betraͤffend das ander murrren
+da er von essen sines ly fleyschs melldett /
 ist offenlich / das die Juden vermeindt ha//
 benn / si sollen inn essen / uff die groben
-wyß / alls so einer / Sunst flrisch essen
+wyß / alls so einer / Sunst fleisch essen
 wuͤrde / haben daby vermeindt / sr
 lybt So sin fleisch werde geessen /( die
 wyl unnd er inen das heil / vnnd
@@ -21,7 +21,7 @@ das war brott / das vom Himmel
 Herab gestigen unnd gibt leben der
 welt / das solche wort mitsamt
 anderen nachvolgenden/ christenlich durch
-ihn usßgelegt / alls dan er ouch an///
+ihn usßgelegt / alls dan er ouch an //
 zuͤcht de Spruch / der da gloubt in
 mich habe ewigs leben / kan Ich
 dheinenwaͤgs  verneinen / doch In solchen

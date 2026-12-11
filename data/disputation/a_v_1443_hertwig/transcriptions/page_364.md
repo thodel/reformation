@@ -6,10 +6,10 @@ bruͤder  der predicanten  in ordnung die
 gefert/ vierte verfacht den lyb dr und vier
 Das bluͤtt  Cristi nitt waͤsentlich und lyblich
 In dem brott der dancksaguͦng / mogen
-erpfangen werden / dargen Ich wie vor //
-mals sollchs nit Byblischer Schrifft
+empfangen werden / dargegen Ich wie vor //
+mals sollchs mit Byblischer Schrifft
 beyder Testamenten /  wol bybracht moge
-werden  / vermein /vnd solchs erstlich
+werden  / vermein / vnd solchs erstlich
 zuͦ einer bewaͤrung / nim Ich fuͤr
 mich die wort Matthe am 26 ten / allso
 bittend / alls si haben / das Abentmahl
@@ -17,7 +17,7 @@ genomen / sametlich / hatt Jesuͦs ge ///
 nommen das brott vnd gebenediet und
 gebrochen vnd geben sinen Juͤngern
 unnd gesagt Naͤmend  und essend
-das ist min lyb / derlychen auͦch
+das ist min lyb / derglychen auͦch
 den kelch genommen / dank gesagt
 Inn geben Spraͤchend / trinkend
 all daruß / das ist mein  bluͦtt / des

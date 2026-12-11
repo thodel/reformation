@@ -10,7 +10,7 @@ da werden wir eine gemeine regell finden
 von Sacramenten / sacramentlich zuͦreden /
 Allso das by Jedem Sacrament zwey
 ding begriffen werden / Etwas das
-bedutet / vn ettwas das da
+bedutet / vnd ettwas das da
 bedüttet wuͤrdt / Alls in dem
 touff beduͤt uns das wasser die
 gnaͤd des heilig geistes / vnd der wi //

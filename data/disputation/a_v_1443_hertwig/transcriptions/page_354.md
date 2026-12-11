@@ -24,7 +24,7 @@ wortten
 M. H  Z
 unsers bruͤders antwuͤrt / befröm /
 dett uns / was er mitt den 3
-evan
+evan //
 gelisten bewaͤren wil / das an disem
 ort verheissen werde / das Sacrament //
 lich brott / vnd das an den orten

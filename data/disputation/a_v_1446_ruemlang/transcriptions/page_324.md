@@ -1,6 +1,6 @@
 # Seite 324
 
-Zurich.
+Zwingli
 in Christi vorlangerg zuͦ verheissen, diewil und
 wie oder Alciris und Gasparique dester
 derg lieber, eß er jetz uwer herren ab wern vertrüwt.
@@ -24,7 +24,6 @@ gewerket, eß wort, wort, wärend, das
 ander aber, so angezogen von uns beste
 wellend, so wellend wir es christlich lesen.
 er angeseßen, wor welicher sin eig
-et
 gott mer, und warichs eüch gotzherren wein.
 bewaren, obgeylet, also nit des her Peter
 weder, dann erpliebt eß, vermoͤgen, och

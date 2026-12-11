@@ -5,8 +5,7 @@ paulus spricht / die gnad unsers
 Cristi / vnnd liebe gottes
 un gemeischafft des heilgen gests
 ye mitt uͤch allen / statt ouch das wörtl
-Eerig
-han wurdt ustgenomen
+Eerig han wurdt ustgenomen
 fur die ustiln des heilgn geists
 wie ers auch zn HBalacherg ekien
 brucht / derhalben, Es ouch hie / / ͦ ad
@@ -32,4 +31,4 @@ daween der erst Spruch / voi lyb
 Cristi usßgcteilt Jn brett / der ann //
 der vorgeistlichen verstanhni
 werden /
-colampadins
+Oecolampadius

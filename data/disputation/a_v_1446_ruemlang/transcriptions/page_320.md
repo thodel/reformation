@@ -1,11 +1,12 @@
 # Seite 320
 
+Buchstab
 Habend zuͤ obtm pfrucht den verheißung , welicher
 uns mitt wesen und der werch sinē metzgericht
 und wie des bedürfen wirt, ze ermitteln sin
 Figur , also ouch dar lib Christum ( durch das sambt
 samb präfigiert und anzügt.
-Huschun. Das glouben, sag, geistlich esse. Da günstamerlich
+Das glouben, sag, geistlich esse. Da günstamerlich
 bewirn werd, unß doch on capittel, das hierin
 ein unrot mer bewonung in yor für, das aber
 herr Benedict Sprichts .. Diewol das sacramentionen
@@ -17,7 +18,6 @@ erinnert worden , so erfinden sich , das usserliche
 gangen, 20 an erinnung dienend, niessend nitt
 den seinen begrifft worden, alß durch des gheirs
 gesteckt, so nun aber der erb egen̄ hatt uns
-S.
 mitt mor sichtbarer gruͤsz gehept worden und sol
 nach fur und unfrichtbarlich, da sin und un
 empfurdig, so wär aber dermaß

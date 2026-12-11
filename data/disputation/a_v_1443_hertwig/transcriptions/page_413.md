@@ -10,7 +10,8 @@ tamerts Cristi nuͤssett / wie Pauͤlis
 pricht / darm sin d wir en bzott
 as wir eics brotts teyfhafftig sind /
 oder von einen brett esse
-wingli
+Zwingli
+mittemandr
 Das unser lieber / Bruͦder / zwy
 brott Hie anzoͤigt / Jst vor genuͦg
 erfochtten / das es nin eins Ist / dan
@@ -22,7 +23,7 @@ ursachlichn rend / die von st /
 en harnach volgt / das Er
 vo demn brett redt das wirbtaͤ //
 en das er abr dalah
-mittemandr gpeicht das wir / dasselb Reot
+gpeicht das wir / dasselb Reot
 Graͤchen Syen die gelnein des
 lybs Cristi uan ist ein
 liebliche der wopen das

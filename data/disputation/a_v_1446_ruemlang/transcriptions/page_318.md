@@ -1,9 +1,8 @@
 # Seite 318
 
-Petter von St. Gallen, nach dessen unsers Anfangs, ...
-12.
-Zuschen.
+Buchstab
 weliches
+Pfarrer von St. Gallen, nach dessen unsers Anfangs, ...
 mich schloßend, das uns lieber vetter, desz nachtvolen
 Demütiglich, auch wo er ... und haben geschrieben,
 was er den ers thon sye, wortendel und erperg
@@ -30,7 +29,6 @@ fürgen alsz verliche waren aber uff der spruch
 1. cor. h. und uß d. Ered. 12 capittel gebrug
 sylich antwürren, das deß nützit lantvatter
 es nitt duren, upp das garnördich brot.
-erlittet
 Paulus hat das Volk wollen unterweisen
 und der glouben, allweg Christi, des wir oder
 hab, etc. Cuius fier vobis greffert, inest sol

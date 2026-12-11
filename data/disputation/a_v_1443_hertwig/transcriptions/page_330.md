@@ -1,8 +1,8 @@
 # Seite 330
 
 Pfarrer von Sant Gallen
-Hern
-weogelertt Gott erbarme sich unn //
+Erwürdig min herren durch hoch
+und wohlhlgelehrte  Gott erbarme sich unn //
 ser / vnnd gesegne unns / zuͤnd ouͦch an In unns
 sin goͤtlech Licht / uff das wir erkennen sinen
 waͤg / Amen /  So nun die vierd Schlusß //
@@ -13,7 +13,7 @@ ge mitt Byblischer Schrifft nitt bybracht
 werden  / dargegen nun / Ich vnnd mine
 mitthafften / sollichs der schrifft nit ent //
 gegen / Sunders mit gesundem verstand der
-gschrifft wol moge bybracht werden / de //
+gschrifft wol moge bybracht werden / di //
 wyl / vnnd unser heiland Cristus / die
 ding so er uff dem ertrich / hatt gelert
 unnd gethan / welchem der Himmelisch
