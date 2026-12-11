@@ -8,7 +8,7 @@
       332
     ]
   },
-  "alignment_score": 0.1903,
+  "alignment_score": 0.1858,
   "coarse": {
     "paragraphs": {
       "a": 2,
@@ -23,11 +23,11 @@
     "similarity": 0.0
   },
   "sentences": {
-    "units": 15,
-    "matched": 6,
-    "only_a": 6,
-    "only_b": 3,
-    "similarity": 0.4665,
+    "units": 16,
+    "matched": 5,
+    "only_a": 7,
+    "only_b": 4,
+    "similarity": 0.4918,
     "pairs": [
       {
         "op": "only_a",
@@ -90,15 +90,21 @@
         "similarity": 0.3256
       },
       {
-        "op": "match",
+        "op": "only_a",
         "a": "hat die welt låbendig gemacht: lyblichenn geeſſen / hat Gott nienen geredt / das es låbendig macht. Deß andren puncten halb / erkenné wir /",
-        "b": "lyblich geessen hatt gott nienen// dert geredt / das und \"es\" lebendig\nmachet  Des anderen puͤnktun halb\nerkennen wir das got hallt das er\nverheissen hatt /",
-        "similarity": 0.3404
+        "b": null,
+        "similarity": 0.0
       },
       {
         "op": "only_a",
         "a": "dz Gott halt / das er verheyſſen hatt / Das er aber vns das fleyſch ſins",
         "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "lyblich geessen hatt gott nien// dert geredt / das und so wie  \"es\" lebendig\nmachet  / Des anderen puͤnkten halb\nerkennen wir das got hallt das er\nverheissen hatt /",
         "similarity": 0.0
       },
       {
@@ -110,22 +116,22 @@
       {
         "op": "only_b",
         "a": null,
-        "b": "desß\nhalb diss argument uffhört / wir\nErkennen in ouch allmaͤchttig sin / darus volgt aber nitt /ott ver-\nmag das /",
+        "b": "desß // halb diss argument uffhört / wir\nErkennen in ouch allmaͤchttig sin / darus volgt aber nitt / Gott ver / mag das /",
         "similarity": 0.0
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "darum  Ist \"es ouch\" dann\ner möchtte die Steinne  zuͧ Helias\nund predigend Johannsen  bekeren / Si\nsind aber darum niit die pridigenden\nHelias vnd / Iohanes / dar zuͦ / so thuͧtt",
+        "b": "darum  Ist \"es ouch\" dann\ner möchtte die Steinne  zuͧ Helias\nund predigend Johannsen  bekeren / Si\nsind aber darum niit die predigenden\nHelias vnd / Iohanes / dar zuͦ / so thuͧtt",
         "similarity": 0.0
       }
     ]
   },
   "fine": {
-    "similarity": 0.371,
+    "similarity": 0.3652,
     "words": {
       "a": 251,
-      "b": 218
+      "b": 220
     },
     "segments": [
       {
@@ -415,13 +421,13 @@
       },
       {
         "op": "equal",
-        "a": "Gott nienen",
-        "b": "gott nienen"
+        "a": "Gott",
+        "b": "gott"
       },
       {
-        "op": "insert",
-        "a": "",
-        "b": "dert"
+        "op": "replace",
+        "a": "nienen",
+        "b": "nien dert"
       },
       {
         "op": "equal",
@@ -431,7 +437,7 @@
       {
         "op": "insert",
         "a": "",
-        "b": "und"
+        "b": "und so wie"
       },
       {
         "op": "equal",
@@ -441,7 +447,7 @@
       {
         "op": "replace",
         "a": "låbendig macht Deß andren puncten",
-        "b": "lebendig machet Des anderen pu nktun"
+        "b": "lebendig machet Des anderen pu nkten"
       },
       {
         "op": "equal",
@@ -481,7 +487,7 @@
       {
         "op": "replace",
         "a": "fleyſch ſins",
-        "b": "fleisch sines Suns veheissen hab lyblich zu essen geben das mag mitt Schrifft nitt bybracht werden desß halb diss argument uffho rt wir Erkennen in ouch allma chttig sin darus volgt aber nitt ott ver mag das darum Ist es ouch dann er mo chtte die Steinne zu Helias und predigend Johannsen bekeren Si sind aber darum niit die pridigenden Helias vnd Iohanes dar zu so thu tt"
+        "b": "fleisch sines Suns veheissen hab lyblich zu essen geben das mag mitt Schrifft nitt bybracht werden desß halb diss argument uffho rt wir Erkennen in ouch allma chttig sin darus volgt aber nitt Gott ver mag das darum Ist es ouch dann er mo chtte die Steinne zu Helias und predigend Johannsen bekeren Si sind aber darum niit die predigenden Helias vnd Iohanes dar zu so thu tt"
       }
     ],
     "ops": 36,

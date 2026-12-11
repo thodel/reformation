@@ -24,10 +24,10 @@
   },
   "sentences": {
     "units": 16,
-    "matched": 2,
-    "only_a": 10,
+    "matched": 0,
+    "only_a": 12,
     "only_b": 4,
-    "similarity": 0.3856,
+    "similarity": 0.0,
     "pairs": [
       {
         "op": "only_a",
@@ -54,34 +54,16 @@
         "similarity": 0.0
       },
       {
-        "op": "only_b",
-        "a": null,
-        "b": "unter andern ist gestern und auch gerett worden\nwie das die äußerliche wort, tragend mit\nnitt aber\nEs so sey bedürend, das gebürt ich\nouch zu verantwerten, und sag also vil dargegen\nMit sol ich an dir, und die natur\nder, wan wir die sun von gott gebn, sorg.",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "bann der usserletten worten, also dann denmena. Ist nitt myn verliwter, dem zu berichten. die innerlichen wort, so vorhin\narmer diß neysther sind, und wo der ußricht\nworten man zu geben wollen , den filicos\nbegriffs und argument, so mag er gantz\nworden für ein jobrigen , tum was ihn\nvermittelt.",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "Zoborg audat, dum Christi praevent\nmit kraft der worten zerichten, das\ndoch die wort an im selbst nicht vermögen\nso sagt der weise mann\nderen\nZimbi, do ist\nweise , Ecclesiastes plurimo , sind allenvögel .",
-        "similarity": 0.0
-      },
-      {
-        "op": "match",
+        "op": "only_a",
         "a": "in der bild=\nnus/ als er gegen Gott erſchaffen iſt/ vaſt verduncklet\nvnd verfinſtert. Alſo das er den rechtē leer meyſter Chri\nſtum langſam hört/",
-        "b": "Es ist die menschliche Natur der ersten Geburt\nhalben in der bildnus, als er gegen Gott\nerschaffen ist, vast verdunkelt und verfinstert.",
-        "similarity": 0.4681
+        "b": null,
+        "similarity": 0.0
       },
       {
-        "op": "match",
+        "op": "only_a",
         "a": "vnnd den glaſt Göttlicher warheit\nnit bald annimpt: durch bewegnus vnnd hindernus des\nfleyſchs/ ſind dem thorechten menſchen ettlich hilff gege=\nben worden:",
-        "b": "impairere, adeo deger etiam remoriscere\nkommen, langsam hört, und den Glast Gott\nWahrheit, nicht bald angetan: durch bewegnis und hindernus des\nfleisch sind dem törichn menschen ,\netlichen brieff gegeben worden, nemlich die\nußerlichen von der glich welicher der manschen\nIst in der kirchen .",
-        "similarity": 0.303
+        "b": null,
+        "similarity": 0.0
       },
       {
         "op": "only_a",
@@ -122,16 +104,34 @@
       {
         "op": "only_b",
         "a": null,
-        "b": "alls dienst, so bald also den derselben armen\nnit werd, und also lon erbenn, quem\nGrischen. S. verheißen . imprimis",
+        "b": "unter andern ist gestern und auch gerett worden\nwie das die äußerliche wort, tragend mit\nnitt aber Es so sey bedürend, das gebürt ich\nouch zu verantwerten, und sag also vil dargegen\nMit sol ich an dir, und die natur\nder, wan wir die sun von gott gebn, sorg.",
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "bann der usserletten worten, also dann denmena. Ist nitt myn verliwter, dem zu berichten. die innerlichen wort, so vorhin\narmer diß neysther sind, und wo der ußricht\nworten man zu geben wollen , den filicos\nbegriffs und argument, so mag er gantz\nworden für ein jobrigen , tum was ihn\nZoborg audat, dum Christi praevent vermittelt.",
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "mit kraft der worten zerichten, das\ndoch die wort an im selbst nicht vermögen\nso sagt der weise mann\nweise , Ecclesiastes plurimo , sind allenvögel Zimbi, do ist\nEs ist die menschliche Natur der ersten Geburt\nhalben in der bildnus, als er gegen Gott\nerschaffen ist, vast verdunkelt und verfinstert.",
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "impairere, adeo deger etiam remoriscere\nkommen, langsam hört, und den Glast Gott\nWahrheit, nicht bald angetan: durch bewegnis und hindernus des\nfleisch sind dem törichn menschen ,\netlichen brieff gegeben worden, nemlich die\nußerlichen von der glich welicher der manschen\nalls dienst, Ist in der kirchen so bald also den derselben armen\nnit werd, und also lon erbenn, quem\nBuchstab\nverheißen . imprimis",
         "similarity": 0.0
       }
     ]
   },
   "fine": {
-    "similarity": 0.2524,
+    "similarity": 0.2534,
     "words": {
       "a": 300,
-      "b": 215
+      "b": 213
     },
     "segments": [
       {
@@ -257,7 +257,7 @@
       {
         "op": "replace",
         "a": "iſt zoubery anders dann das man vermeint",
-        "b": "ihn vermittelt Zoborg audat dum Christi praevent"
+        "b": "ihn Zoborg audat dum Christi praevent vermittelt"
       },
       {
         "op": "equal",
@@ -297,7 +297,7 @@
       {
         "op": "replace",
         "a": "wyſe man Die wort der wyſen Eccle am letſten Capitel dz",
-        "b": "weise mann deren Zimbi do ist weise Ecclesiastes plurimo"
+        "b": "weise mann weise Ecclesiastes plurimo"
       },
       {
         "op": "equal",
@@ -307,7 +307,7 @@
       {
         "op": "replace",
         "a": "alle ſtimuli oder negel",
-        "b": "allenvögel"
+        "b": "allenvögel Zimbi do ist"
       },
       {
         "op": "equal",
@@ -447,7 +447,7 @@
       {
         "op": "replace",
         "a": "menſch als durch ſtimulos",
-        "b": "glich welicher der manschen Ist in der kirchen alls dienst so bald also den derselben armen nit werd"
+        "b": "glich welicher der manschen alls dienst Ist in der kirchen so bald also den derselben armen nit werd"
       },
       {
         "op": "equal",
@@ -467,7 +467,7 @@
       {
         "op": "replace",
         "a": "leer erkennen ſynen innerlichen meyſter vnnd empfächig werd der warheit Es můß ye voz im menſchen etwas erkantnus ſin ſoll er geleert mö gen werden wen man tuſent jar einem vnbekante wort fürhůb ſo wurd doch einer nichts deſter geleerter er ver ſtand dann ouch die wort Vnd ſo aber die wort verſten dig ſind wirt der menſch inwendig erwegt das er erken ne das vonn dem da geredt wirdt darzů ſind verordnet worden die wort vñ ſind jnen nit gebe ſonderlich krafft etwas vßzerichten wyter dann geſagt Aber der geyſt Gottes der da erlüchtet der gibt ſölche erkantnus Es wer ye vß der wyß dz wir dem vſſerlichen wort mer zů geben dann der Perſon die ſölliche vſſerliche wort redt Am",
-        "b": "lon erbenn quem Grischen S verheißen imprimis"
+        "b": "lon erbenn quem Buchstab verheißen imprimis"
       }
     ],
     "ops": 34,

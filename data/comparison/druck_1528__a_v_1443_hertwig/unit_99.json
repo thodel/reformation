@@ -8,7 +8,7 @@
       335
     ]
   },
-  "alignment_score": 0.1636,
+  "alignment_score": 0.1599,
   "coarse": {
     "paragraphs": {
       "a": 1,
@@ -23,11 +23,11 @@
     "similarity": 0.0
   },
   "sentences": {
-    "units": 12,
-    "matched": 4,
-    "only_a": 4,
-    "only_b": 4,
-    "similarity": 0.3675,
+    "units": 11,
+    "matched": 5,
+    "only_a": 3,
+    "only_b": 3,
+    "similarity": 0.3728,
     "pairs": [
       {
         "op": "only_a",
@@ -50,70 +50,64 @@
       {
         "op": "match",
         "a": "Zwingli\n[D]Iſer ſpruch Johannis am vj. cap. Das brot/zc. ſoll dheins wegs geteylt werdē/es hat ouch der\npfarrer in ſynem teylen der worten diß wörtly\n(welches) vßgelaſſen/das doch den gantzen ver\nſtand bringt/die wort lutend alſo.",
-        "b": "$ darzwuͤ// schenstande\nDiser Spruch / Johannis am 6ten das\nbrott /tc. sol deheinswaͤgs geteilt\nwerden / Es hatt ouch den Pfarrer\nIn sinem teylen der wortten /",
-        "similarity": 0.3333
+        "b": "$ darzwuͤ// schen stande\nDiser Spruch / Johannis am 6ten das\nbrott /tc. sol deheinswaͤgs geteilt\nwerden / Es hatt ouch den Pfarrer\nIn sinem teylen der wortten /",
+        "similarity": 0.3284
       },
       {
         "op": "match",
         "a": "Das brot das ich üch\ngebē wird iſt min fleiſch/welches fleiſch ich hingebē wird/ vmb das läben der welt.",
-        "b": "disß\nwortly weͤlches usgelassen / das doch\nden gantzen verstand bringt / die\nwort lutten allso / das brott\ndas ich uch gebenn wird ist min\nfleisch /",
+        "b": "disß\nwortlin weͤlches usgelassen / das doch\nden gantzen verstand bringt / die\nwort lutten allso / das brott\ndas ich uch gebenn wird ist min\nfleisch /",
         "similarity": 0.3556
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "woͤlliches fleisch / ich hinge // ben wird / für / umb  / das Leben der\nwellt / Hie sicht man das in\ndem 2 ten puncten eben von dem\nFleisch geredt wirdt /",
+        "similarity": 0.0
       },
       {
         "op": "match",
         "a": "Hie ſicht man/das in dē andern\npuncten/åben von dem fleyſch geredt wirt/von dē ouch\nin dem erſten geredt iſt.",
-        "b": "woͤlliches fleisch / ich hinge // ben wird / für / umb  / das Leben der\nwellt / Hie sicht man das in\ndem 2 ten puncten eben von dem\nFleisch geredt wirdt /",
-        "similarity": 0.36
-      },
-      {
-        "op": "only_a",
-        "a": "So nun der nachgēd punct ouch\nvom pfarrer erkent wirt/das er lute von dē fleiſch Chri\nſti in tod hingeben/vñ diß wörtli (welches fleyſch) dar=\nzwüſchen ſtande/anzeygt das fleych/dz im vordern teyl\nſtatt/ſo volgt das/wie der ander punct von dē getödtē\nlichnam Chriſti lutet/dz ouch der erſt den verſtand hab/",
-        "b": null,
-        "similarity": 0.0
+        "b": "von dem  Ouch In\ndem ersten / geredt / wlldt / ist /So nun\ndertueld nachgende punct  / ouch von dem\npfarrer ge erkendt wirdt /",
+        "similarity": 0.3721
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "von dem  Ouch In\ndem ersten / geredt / wlldt / ist /So nun\ndertueld nachgender punct  / ouch von dem\npfarrer ge erkendt wirdt /das er\nlutte  /",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "vont dem fleisch Cristi\nin den \"tod\" / hingeben/ und\ndisß woͤrtlin / woͤlches fleisch / $\nanzoͦigt / das fleisch das im\nvorderen teyl stat /",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "So volgt / das\nwie der ander punct  von dem\ngetoͤdten Lychnam  Christi / luͤttet\ndas ouͦch der Erst /",
+        "b": "das er\nlutte  / vont dem fleisch Cristi\nin den \"tod\" / hingeben/ und\ndisß woͤrtlin / woͤlches fleisch / $\nanzoͦigt /",
         "similarity": 0.0
       },
       {
         "op": "match",
+        "a": "So nun der nachgēd punct ouch\nvom pfarrer erkent wirt/das er lute von dē fleiſch Chri\nſti in tod hingeben/vñ diß wörtli (welches fleyſch) dar=\nzwüſchen ſtande/anzeygt das fleych/dz im vordern teyl\nſtatt/ſo volgt das/wie der ander punct von dē getödtē\nlichnam Chriſti lutet/dz ouch der erſt den verſtand hab/",
+        "b": "das fleisch das im\nvorderen teyl stat / So volgt / das\nwie der ander punct  von dem\ngetoͤdten Lychnam  Christi /",
+        "similarity": 0.3636
+      },
+      {
+        "op": "match",
         "a": "das die ſpyß/die er vns gebē werde/ſye ſin fleyſch getödt\nSo",
-        "b": "den verstand\nhab / das die Spys die  er uns\ngeben wede / sye sin fleisch getoͤdt / Es ist ouͤch nit gruͤndtlich suͤn //",
-        "similarity": 0.4211
+        "b": "luͤttet\ndas ouͦch der Erst / den verstand\nhab / das die Spys die  er uns\ngeben wede / sye sin fleisch getoͤdt /",
+        "similarity": 0.4444
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "ders wider den pfarrer / das Hie\nZwuͤren statt / dabo / Ich wirds\ngeben / dan es ein natuͤrlich Epana// phora Ist /",
+        "b": "Es ist ouͤch nit gruͤndtlich suͤn // ders wider den pfarrer / das Hie\nZwuͤren statt / dabo / Ich wirds\ngeben / dan es ein natuͤrlich Epana// phora Ist /",
         "similarity": 0.0
       }
     ]
   },
   "fine": {
-    "similarity": 0.3527,
+    "similarity": 0.3478,
     "words": {
       "a": 290,
-      "b": 192
+      "b": 193
     },
     "segments": [
       {
         "op": "replace",
         "a": "Schlußred CV pro mundi uita verſacht vñ ſchlüſt in jm ſinen lyb für vns gegeben werden zů erlöſung darum der Euangeliſt dz wort Dabo z würet in dem ſpruch anzücht dann er ye lut des erſten ſyn fleyſch lyblich geeſſen verheyßt Zum an dern bekent er die almechtigkeit darumb aber nit vol ge Gott vermag das darumb iſt es geſtand ich jm nit ab dann der Prophet ſagt alle ding die er hatt wellenn vnd ſtat nit mögen hatt er than im himel vnd vff er den diewyl vñ aber ſin wort håll lut vnd ob gott wil allweg der Chriſtlich verſtand alſo gewäſen wirt er nie mand von den vßtrucken wortē anderſt zůuerſtan in leiten Er hat ouch verheiſſen vñ das er verheyſſen hat hat er im nachtmal erſtattet darmit vñ ein gſchrifft die andre vßlege Zwingli D Iſer",
-        "b": "darzwu schenstande Diser"
+        "b": "darzwu schen stande Diser"
       },
       {
         "op": "equal",
@@ -172,18 +166,8 @@
       },
       {
         "op": "replace",
-        "a": "worten diß",
-        "b": "wortten disß"
-      },
-      {
-        "op": "equal",
-        "a": "wörtly",
-        "b": "wortly"
-      },
-      {
-        "op": "replace",
-        "a": "welches vßgelaſſen",
-        "b": "we lches usgelassen"
+        "a": "worten diß wörtly welches vßgelaſſen",
+        "b": "wortten disß wortlin we lches usgelassen"
       },
       {
         "op": "equal",
@@ -343,7 +327,7 @@
       {
         "op": "replace",
         "a": "der nachgēd",
-        "b": "dertueld nachgender"
+        "b": "dertueld nachgende"
       },
       {
         "op": "equal",
@@ -476,7 +460,7 @@
         "b": "fleisch geto dt Es ist ou ch nit gru ndtlich su n ders wider den pfarrer das Hie Zwu ren statt dabo Ich wirds geben dan es ein natu rlich Epana phora Ist"
       }
     ],
-    "ops": 37,
+    "ops": 36,
     "truncated": false
   }
 }

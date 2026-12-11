@@ -27,7 +27,7 @@
     "matched": 7,
     "only_a": 5,
     "only_b": 3,
-    "similarity": 0.3852,
+    "similarity": 0.3919,
     "pairs": [
       {
         "op": "only_a",
@@ -44,13 +44,13 @@
       {
         "op": "match",
         "a": "da er vonn eſſung ſines fleyſchs melldet / iſt\noffenlich das die Juden vermeint haben / ſy ſöllend jnn\neſſen vff die groben wyß /",
-        "b": "Aber betraͤffond das ander murrren\nda er von essen bines ly fleyschs melldett / ist offenlich / das die Juden vermeindt ha//",
-        "similarity": 0.3721
+        "b": "Aber betraͤffend das ander murrren\nda er von essen sines ly fleyschs melldett / ist offenlich / das die Juden vermeindt ha//",
+        "similarity": 0.4186
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "benn / si sollen inn essen / uff die groben\nwyß / alls so einer / Sunst flrisch essen\nwuͤrde / haben daby vermeindt /",
+        "b": "benn / si sollen inn essen / uff die groben\nwyß / alls so einer / Sunst fleisch essen\nwuͤrde / haben daby vermeindt /",
         "similarity": 0.0
       },
       {
@@ -80,7 +80,7 @@
       {
         "op": "match",
         "a": "Chriſtelich durch in vßge\nleyt (als dan̄ er ouch anzücht den ſpruch. Der da gloubt\nin mich habe ewigs låben) kan ich keinen wåg verneinen\nDoch in ſölchē verſtand /",
-        "b": "das solche wort mitsamt\nanderen nachvolgenden/ christenlich durch\nihn usßgelegt / alls dan er ouch an/// zuͤcht de Spruch / der da gloubt in\nmich habe ewigs leben /",
+        "b": "das solche wort mitsamt\nanderen nachvolgenden/ christenlich durch\nihn usßgelegt / alls dan er ouch an // zuͤcht de Spruch / der da gloubt in\nmich habe ewigs leben /",
         "similarity": 0.4286
       },
       {
@@ -122,7 +122,7 @@
     ]
   },
   "fine": {
-    "similarity": 0.3922,
+    "similarity": 0.3961,
     "words": {
       "a": 286,
       "b": 224
@@ -131,7 +131,7 @@
       {
         "op": "replace",
         "a": "Schlußred hieltend dan als von eine andern puren menſchen Sa rumb ſy ouch jn Joſephs ſun nampten",
-        "b": "Aber betra ffond"
+        "b": "Aber betra ffend"
       },
       {
         "op": "equal",
@@ -150,8 +150,18 @@
       },
       {
         "op": "replace",
-        "a": "vonn eſſung ſines",
-        "b": "von essen bines ly"
+        "a": "vonn eſſung",
+        "b": "von essen"
+      },
+      {
+        "op": "equal",
+        "a": "ſines",
+        "b": "sines"
+      },
+      {
+        "op": "insert",
+        "a": "",
+        "b": "ly"
       },
       {
         "op": "equal",
@@ -201,7 +211,7 @@
       {
         "op": "replace",
         "a": "fleyſch",
-        "b": "flrisch"
+        "b": "fleisch"
       },
       {
         "op": "equal",
@@ -594,7 +604,7 @@
         "b": "sollich"
       }
     ],
-    "ops": 47,
+    "ops": 48,
     "truncated": false
   }
 }

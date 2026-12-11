@@ -8,7 +8,7 @@
       339
     ]
   },
-  "alignment_score": 0.251,
+  "alignment_score": 0.2624,
   "coarse": {
     "paragraphs": {
       "a": 2,
@@ -27,7 +27,7 @@
     "matched": 8,
     "only_a": 4,
     "only_b": 0,
-    "similarity": 0.4392,
+    "similarity": 0.4459,
     "pairs": [
       {
         "op": "only_a",
@@ -56,13 +56,13 @@
       {
         "op": "match",
         "a": "sonder ein vßlegung was Chri-\nstus verstande/ durch das/ das er sich selbs das läbendig\nBrott genempt habe. Pfarrer von sant Gallen.",
-        "b": "was Cristus verstande / durch\ndas / das er sich selbs / das laͤbendig brot\ngenannpt habe\nen ego doso\npfarrer von Sant Gallen\nEs wil min mun Herr Meister Ulrich /",
-        "similarity": 0.549
+        "b": "was Cristus verstande / durch\ndas / das er sich selbs / das laͤbendig brot\ngenannpt habe\nen ego doso\npfarrer von Sant Gallen\nEs wil min Herr Meister Ulrich /",
+        "similarity": 0.56
       },
       {
         "op": "match",
         "a": "S will min herr Meyster Vlrich/ das dise wort\ndas Brot/ zc. söllend verstanden werden/ lut der\nvorgenden worten. Ich bin dz läbendig Brot/",
-        "b": "das dise wortt / das brott tc/ soͤllen ver // standen werden / lütt der vorganden wortten\nIch bin das läͤbendig brott /",
+        "b": "das dise wortt / das brott tc/ soͤllen ver // standen werden / luͤtt der vorganden wortten\nIch bin das laͤbendig brott /",
         "similarity": 0.3043
       },
       {
@@ -74,8 +74,8 @@
       {
         "op": "match",
         "a": "welches er=\nklärend der mißgloub der zanckenden Juden/ als sy sag=\nten. Wie mag diser sin fleysch vns gebē zeessen:",
-        "b": "ustruͤcktlich / vollfuͤrt / vnd ingesetzt\nhabe / Wellichs erkllaͤren / der missgloub\ner zanckenden Juden  / alls si sagten / wie mag diser sind fleysch vns geben\nzeͤessen /",
-        "similarity": 0.383
+        "b": "ustruͤcktlich / vollfuͤrt / vnd ingesetzt\nhabe / Wellichs erklaͤren / der missgloub\ner zanckenden Juden  / alls si sagten / wie mag diser sin fleysch vns geben\nzeͤessen /",
+        "similarity": 0.4255
       },
       {
         "op": "match",
@@ -104,10 +104,10 @@
     ]
   },
   "fine": {
-    "similarity": 0.4184,
+    "similarity": 0.4235,
     "words": {
       "a": 284,
-      "b": 194
+      "b": 193
     },
     "segments": [
       {
@@ -257,18 +257,8 @@
       },
       {
         "op": "equal",
-        "a": "min",
-        "b": "min"
-      },
-      {
-        "op": "insert",
-        "a": "",
-        "b": "mun"
-      },
-      {
-        "op": "equal",
-        "a": "herr",
-        "b": "Herr"
+        "a": "min herr",
+        "b": "min Herr"
       },
       {
         "op": "replace",
@@ -373,7 +363,7 @@
       {
         "op": "replace",
         "a": "hatt welches",
-        "b": "habe Wellichs erklla ren der missgloub"
+        "b": "habe Wellichs erkla ren der missgloub"
       },
       {
         "op": "equal",
@@ -397,18 +387,8 @@
       },
       {
         "op": "equal",
-        "a": "Wie mag diser",
-        "b": "wie mag diser"
-      },
-      {
-        "op": "replace",
-        "a": "sin",
-        "b": "sind"
-      },
-      {
-        "op": "equal",
-        "a": "fleysch vns gebē",
-        "b": "fleysch vns geben"
+        "a": "Wie mag diser sin fleysch vns gebē",
+        "b": "wie mag diser sin fleysch vns geben"
       },
       {
         "op": "replace",
@@ -556,7 +536,7 @@
         "b": ""
       }
     ],
-    "ops": 45,
+    "ops": 43,
     "truncated": false
   }
 }

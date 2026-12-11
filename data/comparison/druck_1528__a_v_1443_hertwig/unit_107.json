@@ -8,7 +8,7 @@
       346
     ]
   },
-  "alignment_score": 0.2394,
+  "alignment_score": 0.2465,
   "coarse": {
     "paragraphs": {
       "a": 1,
@@ -27,7 +27,7 @@
     "matched": 10,
     "only_a": 5,
     "only_b": 0,
-    "similarity": 0.4687,
+    "similarity": 0.4734,
     "pairs": [
       {
         "op": "only_a",
@@ -38,13 +38,13 @@
       {
         "op": "match",
         "a": "dann von ſtundan hernach volget. Welcher myn\nfleyſch iſſet vnd min bluͤt trinckt / der blipt in mir vñ ich\nin jm:",
-        "b": "$der verr // richtung\nwellcher nun min fleisch isst / und min bluͦtt\ntrinkt / der blybt in mir / vnd Ich In Iim/",
-        "similarity": 0.4186
+        "b": "$der verr // richtung\nwellcher nun min fleisch isst / und min bluͦtt\ntrinkt / der blybt in mir / vnd Ich In Im/",
+        "similarity": 0.4651
       },
       {
         "op": "match",
         "a": "hie ſehend wir eygentlich / das er durch ſin fleyſch\neſſen / nuͤt anders zeuerſt an gibt / weder vff jn vertruwet\nſin vñ verſichert /",
-        "b": "Hie saͤchen wir eygentlich / das er durch\nsin fleisch essen nutzit annderes zuͦverstan\ngibt, weder uff in vertruwt sin /",
+        "b": "Hie saͤchen wir eygentlich / das er durch\nsin fleisch essen nutzit annderes zuͦverstan\ngibt / weder uff in vertruwt sin /",
         "similarity": 0.5909
       },
       {
@@ -68,7 +68,7 @@
       {
         "op": "match",
         "a": "Hie ſehēd wir dz die gantze\nſum der verrichtung des menſchlichē gmuͤts gegen gott\nnuͤt anders iſt /",
-        "b": "der belibt Jn got / und Gott\nbelibt in ihm //Hie saͤhend wir\ndas die gantze sum $ des\nmontschlichen gemuͤtts gegen gott /",
+        "b": "der belibt Jn got / und Gott\nbelibt in ihm / Hie saͤhend wir\ndas die gantze sum $ des\nmontschlichen gemuͤtts gegen gott /",
         "similarity": 0.3721
       },
       {
@@ -80,7 +80,7 @@
       {
         "op": "match",
         "a": "vnd den ſo bliben wir in gott / vnnd gott in vns. Es\nvolgt ouch wyter. Glich wie min laͤbendiger vatter mich\ngeſendt hatt /",
-        "b": "unnd denn so blibenn\nwir in gott  und gott in uns / So volget auch wytter glych\nwie mich mein lebendiger  vat gesandt\nhatt allso auch  selber  leb ich 898\nvon des  vatters willen /",
+        "b": "unnd denn so blibenn\nwir in gott  und gott in uns / So volget auch wytter glych\nwie mich mein lebendiger  vat gesandt\nhatt allso auch  selber  leb auch ich\nvon des  vatters willen /",
         "similarity": 0.3509
       },
       {
@@ -122,7 +122,7 @@
     ]
   },
   "fine": {
-    "similarity": 0.3659,
+    "similarity": 0.3694,
     "words": {
       "a": 339,
       "b": 224
@@ -155,18 +155,8 @@
       },
       {
         "op": "equal",
-        "a": "in mir vñ ich in",
-        "b": "in mir vnd Ich In"
-      },
-      {
-        "op": "replace",
-        "a": "jm",
-        "b": "Iim"
-      },
-      {
-        "op": "equal",
-        "a": "hie",
-        "b": "Hie"
+        "a": "in mir vñ ich in jm hie",
+        "b": "in mir vnd Ich In Im Hie"
       },
       {
         "op": "replace",
@@ -431,7 +421,7 @@
       {
         "op": "replace",
         "a": "alſo la b ouch",
-        "b": "allso auch selber leb"
+        "b": "allso auch selber leb auch"
       },
       {
         "op": "equal",
@@ -441,7 +431,7 @@
       {
         "op": "replace",
         "a": "vmb",
-        "b": "898 von"
+        "b": "von"
       },
       {
         "op": "equal",
@@ -524,7 +514,7 @@
         "b": ""
       }
     ],
-    "ops": 40,
+    "ops": 39,
     "truncated": false
   }
 }

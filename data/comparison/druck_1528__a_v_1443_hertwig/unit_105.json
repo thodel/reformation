@@ -8,7 +8,7 @@
       343
     ]
   },
-  "alignment_score": 0.1756,
+  "alignment_score": 0.1794,
   "coarse": {
     "paragraphs": {
       "a": 1,
@@ -27,12 +27,12 @@
     "matched": 7,
     "only_a": 3,
     "only_b": 3,
-    "similarity": 0.4324,
+    "similarity": 0.4345,
     "pairs": [
       {
         "op": "only_b",
         "a": null,
-        "b": "erlernen wir das an den nachkommenden\nHaͤllen wortten, sin Cristi / warlich\nwarlich / sag Ich uͤch / welcher uff mich\nvertruwt /",
+        "b": "erlernen wir das an den nachkommenden\nHaͤllen wortten / sin Cristi / warlich\nwarlich / sag Ich uͤch / welcher uff mich\nvertruwt /",
         "similarity": 0.0
       },
       {
@@ -56,25 +56,25 @@
       {
         "op": "match",
         "a": "Vnnd damit er komlich entlöſe den ge=\ngenwurff/den ſy jm gethaan hatten/des brots halb/das\njnen in der wüſte geben was/ſo erklärt er ſich noch offen=\nbarlicher/vnd ſpricht:",
-        "b": "den si im\ngethanhatten / des brottshalb / das\nInen in der wuͤste geben was / So erklaͤrt\ner sich noch offenbarlicher /",
-        "similarity": 0.4906
+        "b": "den si im\ngethan hatten / des brotts halb / das\nInen in der wuͤste geben was / So erklaͤrt\ner sich noch offenbarlicher /",
+        "similarity": 0.5455
       },
       {
         "op": "match",
         "a": "Es iſt war/üwere vätter habend\ndas Mann oder himelbrot in der wüſte geeſſen/ſy ſind a=\nber geſtorben: diß iſt ein brot das vom himmel komen iſt/",
-        "b": "vnnd spricht / Es ist war vwer vaͤtter / haben\ndas Manna$oder Himmelbrott / in der wuͤste geessen\nsi sind aber gestorben /",
-        "similarity": 0.4
+        "b": "vnnd spricht / Es ist von vweren vaͤttern / haben\ndas Manna$oder Himmelbrott / in der wuͤste geessen\nsi sind aber gestorben /",
+        "similarity": 0.36
       },
       {
         "op": "match",
         "a": "das welcher von dem eſſe/nümermer ſterbe. Hie erfindt\nſich offenlich/das Chriſtus ſich ſelbs alleyn/deßhalb eyn\nbrot oder ſpyß genennet hat/dz er die eynig narung/ver\ntröſtung vnd ſicherheit der ſeel iſt:",
-        "b": "diss ist ein\nbrott das vom Himmell kommen ist / das welcher von dem esse / nim // mer stirbt / Hie erfindt sich offentlich\ndas Cristus sich selbs allein/",
+        "b": "diss ist ein\nbrott das vom Himmell kommen ist / das welcher von dem esse / nim // mer stirbt / Hie erfindt sich offentlich\ndas Cristus sich selbs allein /",
         "similarity": 0.3607
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "desß / halb / ein brott oder spyß genampt hatt / das er die einig narung vertroͤstung\nund sicherhyyt der Sel Ist /",
+        "b": "desß / halb / ein brott oder spyß genampt hatt / das er die einig narung vertroͤstung\nund sicherheyt der Sel Ist /",
         "similarity": 0.0
       },
       {
@@ -110,10 +110,10 @@
     ]
   },
   "fine": {
-    "similarity": 0.4023,
+    "similarity": 0.4047,
     "words": {
       "a": 295,
-      "b": 217
+      "b": 219
     },
     "segments": [
       {
@@ -308,23 +308,23 @@
       },
       {
         "op": "replace",
-        "a": "gethaan hatten",
-        "b": "gethanhatten"
+        "a": "gethaan",
+        "b": "gethan"
       },
       {
         "op": "equal",
-        "a": "des",
-        "b": "des"
+        "a": "hatten des",
+        "b": "hatten des"
       },
       {
         "op": "replace",
-        "a": "brots halb",
-        "b": "brottshalb"
+        "a": "brots",
+        "b": "brotts"
       },
       {
         "op": "equal",
-        "a": "das jnen in der",
-        "b": "das Inen in der"
+        "a": "halb das jnen in der",
+        "b": "halb das Inen in der"
       },
       {
         "op": "replace",
@@ -353,13 +353,13 @@
       },
       {
         "op": "equal",
-        "a": "ſpricht Es iſt war",
-        "b": "spricht Es ist war"
+        "a": "ſpricht Es iſt",
+        "b": "spricht Es ist"
       },
       {
         "op": "replace",
-        "a": "üwere vätter habend",
-        "b": "vwer va tter haben"
+        "a": "war üwere vätter habend",
+        "b": "von vweren va ttern haben"
       },
       {
         "op": "equal",
@@ -519,7 +519,7 @@
       {
         "op": "replace",
         "a": "ſicherheit",
-        "b": "sicherhyyt"
+        "b": "sicherheyt"
       },
       {
         "op": "equal",

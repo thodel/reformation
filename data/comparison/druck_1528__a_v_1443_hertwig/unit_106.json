@@ -8,7 +8,7 @@
       345
     ]
   },
-  "alignment_score": 0.2569,
+  "alignment_score": 0.2674,
   "coarse": {
     "paragraphs": {
       "a": 1,
@@ -23,11 +23,11 @@
     "similarity": 0.0
   },
   "sentences": {
-    "units": 16,
+    "units": 15,
     "matched": 7,
     "only_a": 5,
-    "only_b": 4,
-    "similarity": 0.4491,
+    "only_b": 3,
+    "similarity": 0.4535,
     "pairs": [
       {
         "op": "only_a",
@@ -68,7 +68,7 @@
       {
         "op": "only_b",
         "a": null,
-        "b": "von dem fleisch und bluͦtt im\nsacrament essen / So doch so haͤll / har// nach gatt / welcher  min fleisch isset\nund min blluͤtt trincket /",
+        "b": "von dem fleisch und bluͦtt im\nsacrament essen / So doch so haͤll / har// nach gatt / welcher  min fleisch isset\nund min bluͤtt trincket /",
         "similarity": 0.0
       },
       {
@@ -104,34 +104,28 @@
       {
         "op": "match",
         "a": "im Sacramẽt. Zum dritten/ſo hettẽ die Apoſtel/ſampt\nder Kilchen/die mit jm das Nachtmal begangẽ/in dem\nSacramentlichen eſſen/die erwaͤrbung des ewigen laͤbẽs\nſchon erlanget/vnnd waͤre der tod Chriſti an jnen uͤber=\nfluͤſſig geweſenn.",
-        "b": "Sampt\nder kilchen die mit ihm das nacht // mal begangen / In dem Sacrament\nlichen essen / die erwaͤrsung des ewigen\nleberns /",
-        "similarity": 0.4
+        "b": "Sampt\nder kilchen die mit ihm das nacht // mal begangen / In dem Sacrament\nlichen essen / die erwaͤrbung des ewigen\nlebens /",
+        "similarity": 0.4308
       },
       {
         "op": "match",
         "a": "Das aber wyter volgt in den woꝛten\nChriſti: Min fleiſch iſt warlich ein ſpyß/vnnd min bluͤt\nwarlich",
-        "b": "schon erlangett / und waͤre der\ntod Cristi al Inen uberfluͤssig/ gewaͤsen / das aber wyttr volgt /in\nden wortten Cristi min fleisch\nIst warlich ein spyß /",
+        "b": "schon erlangett / und waͤre der\ntod Cristi an Inen uberfluͤssig/ gewaͤsen / das aber wytter volgt / in\nden wortten Cristi min fleisch\nIst warlich ein spyß /",
         "similarity": 0.4681
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "unn min bluͦt\nwarlich ein trank / Sol glych alls\nwenig uff das Sanamet\"liche\"essen gezogen\nwerden als ouch die vorderen wort\ndan von stund an hernach  volget\n$nitt\nhaben\nHie ver //",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "wuͤndrett\nmich / £ im leben zur lesten zytt, dann wir eygenlich\nbehalten",
+        "b": "unn min bluͦt\nwarlich ein trank / Sol glych alls\nwenig uff das Sacrament\"liche\"essen gezogen\nwerden als ouch die vorderen wort\ndan von stund an hernach  volget\n$nitt\nhaben\nHie ver // wuͤndrett\nmich / £ im leben\nbehalten",
         "similarity": 0.0
       }
     ]
   },
   "fine": {
-    "similarity": 0.4429,
+    "similarity": 0.4578,
     "words": {
       "a": 336,
-      "b": 251
+      "b": 245
     },
     "segments": [
       {
@@ -231,13 +225,13 @@
       },
       {
         "op": "equal",
-        "a": "iſſet vnd min",
-        "b": "isset und min"
+        "a": "iſſet vnd min blu",
+        "b": "isset und min blu"
       },
       {
         "op": "replace",
-        "a": "blu t",
-        "b": "bllu tt"
+        "a": "t",
+        "b": "tt"
       },
       {
         "op": "equal",
@@ -531,23 +525,13 @@
       },
       {
         "op": "equal",
-        "a": "eſſen die erwa",
-        "b": "essen die erwa"
-      },
-      {
-        "op": "replace",
-        "a": "rbung",
-        "b": "rsung"
-      },
-      {
-        "op": "equal",
-        "a": "des ewigen",
-        "b": "des ewigen"
+        "a": "eſſen die erwa rbung des ewigen",
+        "b": "essen die erwa rbung des ewigen"
       },
       {
         "op": "replace",
         "a": "la bẽs",
-        "b": "leberns"
+        "b": "lebens"
       },
       {
         "op": "equal",
@@ -566,13 +550,13 @@
       },
       {
         "op": "replace",
-        "a": "Chriſti an",
-        "b": "Cristi al"
+        "a": "Chriſti",
+        "b": "Cristi"
       },
       {
         "op": "equal",
-        "a": "jnen",
-        "b": "Inen"
+        "a": "an jnen",
+        "b": "an Inen"
       },
       {
         "op": "replace",
@@ -597,7 +581,7 @@
       {
         "op": "replace",
         "a": "wyter",
-        "b": "wyttr"
+        "b": "wytter"
       },
       {
         "op": "equal",
@@ -627,10 +611,10 @@
       {
         "op": "insert",
         "a": "",
-        "b": "ein trank Sol glych alls wenig uff das Sanamet liche essen gezogen werden als ouch die vorderen wort dan von stund an hernach volget nitt haben Hie ver wu ndrett mich im leben zur lesten zytt dann wir eygenlich behalten"
+        "b": "ein trank Sol glych alls wenig uff das Sacrament liche essen gezogen werden als ouch die vorderen wort dan von stund an hernach volget nitt haben Hie ver wu ndrett mich im leben behalten"
       }
     ],
-    "ops": 50,
+    "ops": 49,
     "truncated": false
   }
 }

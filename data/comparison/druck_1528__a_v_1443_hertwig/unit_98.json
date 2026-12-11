@@ -8,7 +8,7 @@
       332
     ]
   },
-  "alignment_score": 0.1733,
+  "alignment_score": 0.1867,
   "coarse": {
     "paragraphs": {
       "a": 1,
@@ -23,11 +23,11 @@
     "similarity": 0.0
   },
   "sentences": {
-    "units": 10,
-    "matched": 1,
-    "only_a": 1,
-    "only_b": 8,
-    "similarity": 0.3043,
+    "units": 9,
+    "matched": 2,
+    "only_a": 0,
+    "only_b": 7,
+    "similarity": 0.3051,
     "pairs": [
       {
         "op": "only_b",
@@ -62,7 +62,7 @@
       {
         "op": "only_b",
         "a": null,
-        "b": "lyblich geessen hatt gott nienen// dert geredt / das und \"es\" lebendig\nmachet  Des anderen puͤnktun halb\nerkennen wir das got hallt das er\nverheissen hatt /",
+        "b": "lyblich geessen hatt gott nien// dert geredt / das und so wie  \"es\" lebendig\nmachet  / Des anderen puͤnkten halb\nerkennen wir das got hallt das er\nverheissen hatt /",
         "similarity": 0.0
       },
       {
@@ -72,30 +72,24 @@
         "similarity": 0.3043
       },
       {
-        "op": "only_a",
+        "op": "only_b",
+        "a": null,
+        "b": "desß // halb diss argument uffhört / wir\nErkennen in ouch allmaͤchttig sin / darus volgt aber nitt / Gott ver / mag das /",
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
         "a": "Aber\ndaruß volget nit/gott vermag das/so ist es ouch/dañ er\nmöchte die steyne sul zů Heliasen vñ predigende Johañ\nsen keren/sy sind aber darumb nit die predigenden/He=\nlias vñ Johannes/darzů thůt gott wider sin eygẽ wort\nnit/es wirt ouch wider sin eygen wort thůn/nitt für ein",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "desß\nhalb diss argument uffhört / wir\nErkennen in ouch allmaͤchttig sin / darus volgt aber nitt /ott ver-\nmag das /",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "darum  Ist \"es ouch\" dann\ner möchtte die Steinne  zuͧ Helias\nund predigend Johannsen  bekeren / Si\nsind aber darum niit die pridigenden\nHelias vnd / Iohanes / dar zuͦ / so thuͧtt",
-        "similarity": 0.0
+        "b": "darum  Ist \"es ouch\" dann\ner möchtte die Steinne  zuͧ Helias\nund predigend Johannsen  bekeren / Si\nsind aber darum niit die predigenden\nHelias vnd / Iohanes / dar zuͦ / so thuͧtt",
+        "similarity": 0.3059
       }
     ]
   },
   "fine": {
-    "similarity": 0.1818,
+    "similarity": 0.194,
     "words": {
       "a": 79,
-      "b": 218
+      "b": 220
     },
     "segments": [
       {
@@ -111,7 +105,7 @@
       {
         "op": "replace",
         "a": "vierde",
-        "b": "uns gott in im gibt versichert werden mitt sinem tod das vermerckt man So er spricht wollichs Fleisch Ich geben werd umb das leben der wellt sin fleisch Jn tod geben hatt die wellt la bendig gemacht lyblich geessen hatt gott nienen dert geredt das und es lebendig machet Des anderen pu nktun halb erkennen wir das got hallt das er verheissen hatt das er aber uns das fleisch sines"
+        "b": "uns gott in im gibt versichert werden mitt sinem tod das vermerckt man So er spricht wollichs Fleisch Ich geben werd umb das leben der wellt sin fleisch Jn tod geben hatt die wellt la bendig gemacht lyblich geessen hatt gott nien dert geredt das und so wie es lebendig machet Des anderen pu nkten halb erkennen wir das got hallt das er verheissen hatt das er aber uns das fleisch sines"
       },
       {
         "op": "equal",
@@ -180,8 +174,18 @@
       },
       {
         "op": "replace",
-        "a": "daruß volget nit gott vermag",
-        "b": "nitt ott ver mag"
+        "a": "daruß volget nit",
+        "b": "nitt"
+      },
+      {
+        "op": "equal",
+        "a": "gott",
+        "b": "Gott"
+      },
+      {
+        "op": "replace",
+        "a": "vermag",
+        "b": "ver mag"
       },
       {
         "op": "equal",
@@ -245,13 +249,13 @@
       },
       {
         "op": "equal",
-        "a": "die",
-        "b": "die"
+        "a": "die predigenden",
+        "b": "die predigenden"
       },
       {
         "op": "replace",
-        "a": "predigenden He lias",
-        "b": "pridigenden Helias"
+        "a": "He lias",
+        "b": "Helias"
       },
       {
         "op": "equal",
@@ -264,7 +268,7 @@
         "b": "Iohanes dar zu so thu tt"
       }
     ],
-    "ops": 17,
+    "ops": 18,
     "truncated": false
   }
 }
