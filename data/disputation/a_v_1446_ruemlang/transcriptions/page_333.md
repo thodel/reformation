@@ -1,16 +1,14 @@
 # Seite 333
 
-wings di alle von unser werbsicher werend
+Zwingli Alle von unser werbsicher werend
 disai, das alles ze besteken uss gottes wuͦrden
 bestetts, und nitt usß kraft, och gelaßtatter
-1
 usserlebnn von darumb solle ihre mittels
 instument gegen werd, dehein si gott wol
 verstand , wie das nitt , das si vollüngende
 instument siend, sonder das lerwolt si siend von
 Sinnoch buchstaben , allein der göttlichen wetter anzigen ) ,
 Wir habend imm actum 19. also Es warind
-Sontag den
 ettlich summen. Es tuͦch eß, obyß priesters, die
 werend gebir. Der understuͦndhertz, bi dem
 man deß herrn Jesu Sebastian, der von

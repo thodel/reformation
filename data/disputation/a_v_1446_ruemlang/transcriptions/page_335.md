@@ -1,8 +1,9 @@
 # Seite 335
 
+Zwingli
+Pfarer
 Wir acht aygnenß haben Lucius die uss der
 geben thät die tüfel ußgeben, vare
-S.
 bruchen bevolhend, wiss an strafft,
 das gott sich inlastz in unsere herren
 dann geler, dann wir zuͦ der koppen.
@@ -12,14 +13,12 @@ zwüngli unsere brüder ziehend kein ander schrifft .
 hernn, der unser neidig bewein, und
 doch, der wärckh och frünt, mitt diß
 ussprich, wirt und wirt sich gebend, so
-Berns
 selbs erkennen, das der sein herren, darus der
 mitt habend ußrichten, das si nechstenn
 gehept, dann (welichs her uns ist) so
 der wirt der ußreibung bruchen lobe, sy geseit
 der in namen Jesu, welichs ein ver
-auch
-deß gegen den ersten 15. vij. d. und 10.
+deß aber gegen den ersten 15. vij. d. und 10.
 minem wort werch si der tüfel ußmehren.
 Märe 16, so si in das usser worntz
 Burzen habend und mütſchte er das uſſrib-
