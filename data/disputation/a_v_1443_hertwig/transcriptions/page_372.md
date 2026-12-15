@@ -1,9 +1,9 @@
 # Seite 372
 
-tod geben, Coch wilIhhieren
-zuff wellichem wortt Matther
-der atrte Min herr pharrer
-Hafften wölle / vnnd sich daruff lassen /
+tod geben / Doch wil Ich hoͤren
+uff wellichem wortt Matthe
+oder Luca  Min herr pfarrer
+Hafften woͤlle / vnnd sich daruff lassen /
 woͤlle /
 pfarrer von Sant Gallen
 As den erftn sürtrag / mins hirn

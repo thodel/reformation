@@ -15,7 +15,6 @@ meist und thurn zuͦ verglichen, habind wir
 exod : 24 . Do er hatt genommen das buch deß
 pünden und gott gelyhn zuͦsörend dem volk.
 die do habend gesagt, alle der ding, so der herr
-velle .
 gatt, welle wir er und wach werden.
 gezogen. Also hatt er genommen das bluͦt, und
 usgespringen, in das volck und gesagt, das ist
@@ -28,8 +27,8 @@ der warheit hatt eß gendt. Das ist min
 bluͦt, deshalben, wie der wort lütend, usß
 allmeister und warheit Christi, verpang, wie
 so lechen, hie desz wai, wesenlich sin.
-zuͦsagen, usß der antwurt so gegeben ist, über der
+usß der antwurt so gegeben ist, über der
 wolte, das ist min lieb, so ouch inzogen und
 worden gegen deß alt gstan moͤcht man, hee ouch
-antwurt enpfer.
-haben und were billig .
+antwurt enpfer haben und were billig .
+Buchstab

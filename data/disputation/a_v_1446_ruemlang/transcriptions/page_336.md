@@ -1,5 +1,9 @@
 # Seite 336
 
+Zwinglj
+Pfarrer
+Zwingli
+N. 9aia.
 Der gantzen kilchen vnd soͤlichs da den mind bekant /
 vnd achte es ab nit kriegs wertt sin. /
 Zwinglj vff dise antwurtt sagen wir also das solicher
@@ -10,15 +14,12 @@ gloubt von herzen / vff Christum Jesum sez oder nitt /
 Darum ich wil min lieben christen hrn also fragen
 habind ir ein vngezwiffloten glouben vff den lebendigen
 suͦn gottes Christum Jesum /
-Pfarrer . Ja ob gott wil Ja .
-Zwingli .
-N. 9aia. /
+Ja ob gott wil Ja .
 fuͤrend vns ein blinden oder ein lamen her
 vnd sage mir zuͦ den selben blinden / im bi es ietz
 Respice / diß ist ein wortt chri vnd ist dabi
 verheisen / was die Appostel vnd prediger / die vnd
-andere wunder zeichen thuͦn
-werdind / So hatt er
+andere wunder zeichen thuͦn werdind / So hatt er
 nu / den glouben vnd das vsser wort bi einanderen
 vollstrecke mir / das das vsser wort bschech nach
 verheissen So ich nu doch nitt zuͦ versuͤchig red vnd

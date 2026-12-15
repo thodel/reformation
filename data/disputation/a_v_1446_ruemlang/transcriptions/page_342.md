@@ -1,22 +1,20 @@
 # Seite 342
 
-ſich
+Pfarrer
+Buchstab
+Pfarrer
 Ist Puren ouch, her beredt, soll mir des
 nit gelangen, do kum etliche dawider
 enpfangen, ob er hab dem forst ein glouben
 das in sin sind, ditz doch ledig lehen.
-dum
-nach
-und was gsin, darzuͦ, als da muͤß sy
+und dann was gsin, darzuͦ, als da muͤß sy
 selbs bewär (cornell, so nider nechsten
 erken das in das bluͦt scht usgeredt ist,
-sölle
-So wirt ich sin und meisterstock alsz
+So wirt ich sin und meisterstock alsz sölle si
 erst usgeredt worden, so wirt sin bewonuß
-der man
-das der wirtz, der wir sag, wesendich
+das  der man der wirtz, der wir sag, wesendich
 blut vor eins mitt gestat.
-Schwärer uff der abbringt, so nun herr doctor Karer
+uff der abbringt, so nun herr doctor Karer
 vermeltt, der wirt deß kelts nitt also zuͦ ugen
 ist welt üch gen der widerruͤrt, ouch uns
 von seinem freyen zu erschriben an do der herr .
@@ -25,25 +23,14 @@ das ist min bluͦt, was der korn siner jungen
 der gerichtett hab, och, was si trincken habend.
 dornoch wieder
 hußern, dess her berett, ist uß des deß
-S.
-der in
-wollen, gestichhen,
-frigare.
-1547.
+wollen, gestichhen, der in frigare
 wol ich ütz vonn, so da auß so wer frag, erwörg,
-das
-wo aber wir das vordrigen
+wo aber  das wir das vordrigen
 vorhin abrieben.
-ein dingen
-Heinrich
-Eyharr, gib ich an dem nüwen her doctor von wegen
+gib ich an ein dingen dem nüwen her doctor von wegen
 das 3. gegossen seyn . Ich hab der selbigen in die
-greden
-der gla und so er
-darumb nitt
-der gstalt erlärer,
-et de solle.
+der gla und so er greden
+der gstalt erlärer, darumb nitt et de solle.
 werdumb yest, von min vätter an schieden, und
-antwurte.
-begeren, witer alß vor, etc. Und die siger
+begeren, witer alß vor antwurte, etc. Und die siger
 wider sam.

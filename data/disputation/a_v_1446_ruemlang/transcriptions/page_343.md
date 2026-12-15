@@ -1,6 +1,8 @@
 # Seite 343
 
-S.
+Buchstab
+Pfarer
+prem.
 Es fragt hern Benedictt, was der her an
 Suter gereicht hab , gib ich im anwütt
 der krieg och den win, aber nitt schlecht
@@ -8,7 +10,6 @@ klich , sonder das er sin leden in damitt
 belle und si zuͦ den dankytagen
 jungen und
 man wegen versigelt ist, die an das
-prem.
 unser prudensß, ane crütz, ussachen.
 werden sey, wyr niemant leit, da wir
 selbs, so si meldend, das eß nun bluͦt
@@ -30,10 +31,7 @@ meinem jaren, verloren, aber damitt
 nitt. Das die wort, das, ist nun dair
 mitt, das bluͦt Christi gewesen seye, das
 kramer, onglouben, besorg, sacrament, deß
-S.
 waisen, onzwoffel der so nit Christum
 gütz den glouben nit ingepaiger ist
 den wurdent sich, weder diß gloubens noch
-der worten uss dem glouben.
-Christi plustend.
-1
+der worten uss dem glouben Christi plustend.

@@ -10,8 +10,8 @@ himmlen, sitzt zuͦ der gerechten deß vatters. Ist künfftig
 zuͦ richten die läbendig und todten, wie wir das klarlich
 hend Actorum 1. Viri galilei unnd Matth. 24 & 25.
 Vss dem allem folgen das dise wort nemend
-hin und essend, das ist min lieb, deßglichen ouch
-vom trinckgeschier ein andern verstend muͤsend han
+hin und essend, das ist min lib, deßglichen ouch
+vom trinckgeschier ein andern verstend muͤsßend han
 dann wir inen bißhͤar geben hand, sonder das
 sölichs nüt anderst dann ein lob und dancksagen
 deß todts und erlosung Christi sie, wor dann heiter

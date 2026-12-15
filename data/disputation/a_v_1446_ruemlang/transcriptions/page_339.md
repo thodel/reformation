@@ -1,13 +1,16 @@
 # Seite 339
 
 Zwinglij/
+Pfarrer
+Zwingli
+Pfarrer
+pfarer
 Jch trag die ghor deß Euangelij vnd thuͦn
-ouch daß
-wie herr pfarrer wortheischn
+ouch daß wie herr pfarrer wortheischn
 bie worm So er spricht jn die nasen
 wil ich das netz vßspreitn /
-pfarer/ ‖ Das wort ist ein liecht deß herren
-Zwingli/ Deß pfrers moͤgend si sich nitt annaͤmen/
+Das wort ist ein liecht deß herren
+Deß pfrers moͤgend si sich nitt annaͤmen/
 das Jhesus mit eim vßerlichn wort die
 vische in netz jnen bracht hab/ Da
 sy nitz anderst zůgethn etc (Sant petr
@@ -19,11 +22,11 @@ bewert sind / das si gmuͤgind dn lichna
 Chri jn das brot bringen / vnd bezüg
 mich das / vff ein iecklichn christenn laͤsers
 verstand/
-pfarer // ‖ Derglichn So wir geredt vnd geantwurt
+‖ Derglichn So wir geredt vnd geantwurt
 von krafft deß wort gots wirt ob gott wil
 die hoͤrend kilch vnd Christenlichn laͤser
 wol erkennen . /
-pfarer / Gotz gnad syg witer mitt vns Souil vnd
+Gotz gnad syg witer mitt vns Souil vnd
 vns von verglichung vß dem altn testamen
 zů den wortn deß nachtmals von dem lib
 Chri vnd siner gegenwirtikeit geursachet

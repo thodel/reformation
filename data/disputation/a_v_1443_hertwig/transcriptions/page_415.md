@@ -1,22 +1,19 @@
 # Seite 415
 
 Piytzg nthou / Auns
-D
-ein
-V sarres von Sant Galle
+xxviij
+Pfarrer von Sant Gallen
 Nach bsched unsas anfangs / wider die
 viend Schlussred / das us litt der
 wortten ds nacht mals Csti / einatten /
-cklich, duͤtch die Eugel ist
-vid
+cklich, duͤtch die Eugel ist und
 rulen beschriben wir den lyb Cristi
 wäselich vnn lyblich derglych
 blitt e pfachn vrsachet / vns zuͦ an
 disten vo dem lybzuͤred / die figur
 podi ae ir ͦ wöllche unsers ver //
 stardes Paulus enklaͤrt / i der
-den (shorntde an 3
-So er
+den (shorntde an 3 So er
 ristun dargegen stellet / nitt sollichen
 wortte / unsen Osterlan / Cristus /
 Ist uffgeopffert , wie si haben, waͤserlich

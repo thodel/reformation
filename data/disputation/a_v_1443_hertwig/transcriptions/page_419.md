@@ -1,13 +1,10 @@
 # Seite 419
 
-t
-so erfundt sich /
-nag erthrrott werd / das usserliche din
+8 gezigt
+nag erthrrott werd / so erfundt sich / das usserliche din
 zu Ertdn dien essen drchden nlch
-6
 lne begriffen wede Alls durch das
-chegehördoder8
-o nun aber der
+chegehördoder 8 o nun aber der
 lyb Cristi / hatt uns nitt mer sichtbar/
 lich gegen gehefch soͤlle wend / vnnd
 sol nach siner red / unsichtbanlich da sin /
@@ -22,8 +19,8 @@ nitt sinen geist wuͤrket / And Ich wolt
 och gern von einen andren waͤg
 der Erin drdg von nser wider /
 pparthy hören /
-sarrer von Sant
-Balten
+Pfarrer von Sant
+Gallen
 Antwürt Ich kürtz / das erdeg
 bescheche diech usserliche dug kar
 nitt weneine darbo aber eigen

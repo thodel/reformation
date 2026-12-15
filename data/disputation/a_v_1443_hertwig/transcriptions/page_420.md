@@ -16,12 +16,11 @@ alles zuͦ der Er gottes thuͦn Oůch
 zuͦ den Collossenseren 3°
 In allen vnseren wortten vnd wercken
 gott danck gesagt werden sol / von
-dem realen / sichtbarlich vnnd enpfintlich
+dem realen von / sichtbarlich vnnd enpfintlich
 woͤllen wir verziechen / biss vff sin
 witter erklaͤrung /
 Zwingli
-Damitt wir kuͤrtz ab der
-Sach
+Damitt wir kuͤrtz ab der Sach
 moͤchten komen wil Ich vss
 paůlo vnd vs selbs wortten Cristi
 vnssers heilands / von der figur

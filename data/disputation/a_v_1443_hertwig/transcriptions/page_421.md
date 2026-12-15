@@ -15,23 +15,19 @@ uss hie geistlich sin / So doch Cristis
 das liecht / das leben / un die warheyt
 das nin das ain / getoͤdt / und
 lyblich geessen Jst / zugt unns an / das
-der3ͦ Cristim Jesus getödt / von uns
+der3ͦ  herr Cristim Jesus getödt / von uns
 geistlich muͤsß geessen werden / das Ist
 f in vereren / dan somerr
 den lyblichen muͤsste lyblich geantt//
 würrt werd / Wurden gar vil unge //
 schickter ding mussen nachgrlasst
-word in Cllisto Josu
-e nit zuͤsagen
-danvon
-Jer worttn
+word in Cllisto Josu danvon
+e nit zuͤsagen Jer worttn
 risti halb , zoig Ich erstlichtam
-wie er sagt Jehanics
-Ich bin das
+wie er sagt Jehanics Ich bin das
 brett des laͤbens / Wolcher zu nir koupt
 dem wirdt niner mar Hurgren
-zie Ist offerbar / das
-ristus uurch
+zie Ist offerbar / das Cristus uurch
 as wort zu nir komne / verstatt In nich
 vertriwen und glouben / uss dem das
 von stuͤdan hounach vollgt / So er

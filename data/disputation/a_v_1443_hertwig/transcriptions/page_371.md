@@ -1,34 +1,34 @@
 # Seite 371
 
-n geist/ Nin saͤcht zu demvir /
-ta drach ouos die 2 nitt wött
-wer sinans sind / beschritzen
-werden Jn grist, un uuch gei/
-tichft werden in geist / allso
-auch das die atten geessen
-haben das eerlam nd
-aben gwarttet / das adelis
-das da ntt ine tt Hatt
-oben hawag namen die
-der welt / und so wirder
-de nacht alt / kiitt datt haltten/
-dasung in das sollichs llaͤmli
-sin uls geapet / ipt, o werden
-wierin glychenglonͤbeusen
-beschliss Jetz un den das min
-r ppfarrer sich lieber wil
-lassen findn,/ by Matthrdenn
-eia / denmeindt Ich /Eer solt ein
-klaren Sprie wil lieber zuͦ
+im geist/ Nun saͤcht zuͤ dem ver /
+stand nach das die 2 nitt wytt
+von einander sind   / beschnitten
+werden Jm geist / und ouͤch ge/
+touͤfft werden im geist / allso
+auch das die alten geessen
+haben das osterlamm und
+haben gwarttet / des lamlis
+das da mitt sine blutt Hatt
+soͤllen hinwaͤg "naͤmen" die suͤnd
+der welt / und so wir des
+Herrn nachtmal  alt  halten/ miitt dancki //
+sagung / das sollichs laͤmli
+fuͤr uns geopfert "worden" ist / so werden
+wir in glychem glouͤbem erfunden / zuͤm
+beschluͤss Jetz under / das min
+Herr pfarrer sich lieber wil
+lassen finden/ by Matthies dann
+Luca / vermeindt Ich / ersolt ein
+klarenden Spruͤch vil lieber zuͦ
 hand naͤmen / Matthaus spricht
-nit wenig wortern / das E
-min lyb / waͤr sicht abernit / dar
-mit kläreen worttegesprochen wuddt
-by anca / das ist n lys / der
-lir uͤch geben würdt / der zuͦsat,
-byn Eangelift gobt ene
-joden derda gom d bericht
-erpfachen wil / e klren verstand/
-und f̈rt dahr , das wir der
-brett / f̈r ein Sanaiet erkemmen
-muͤssen / des lyb Cristi / für unns
+mit wenig worten / das ist
+min lyb / waͤr sich aber nit / das
+mit klaͤreren wortten gesprochen wirdt
+by Luca / das ist min lyb / der
+fuͤr uch  geben wuͤrdt / der zuͦsatz /
+bym Eangelist gibt einem
+jeden der da gern einen bericht
+empfangen wil / ein klaren verstand/
+und fuͤrt dahin /  das wir das
+brott / fuͤr ein Sacrament erkennen
+muͤssen / des lyb Cristi / fuͤr unns
