@@ -23,11 +23,11 @@
     "similarity": 0.0
   },
   "sentences": {
-    "units": 16,
-    "matched": 4,
-    "only_a": 9,
-    "only_b": 3,
-    "similarity": 0.3679,
+    "units": 17,
+    "matched": 3,
+    "only_a": 10,
+    "only_b": 4,
+    "similarity": 0.3867,
     "pairs": [
       {
         "op": "only_a",
@@ -90,16 +90,22 @@
         "similarity": 0.0
       },
       {
-        "op": "match",
+        "op": "only_a",
         "a": "vñ\nhatts gelaͤſen / zuͤhoͤren dẽ volck die da haben geſagt. Alle\ndie ding ſo der herr hatt geredt /",
-        "b": "24 . Do er hatt genommen das buch deß\npünden und gott gelyhn zuͦsörend dem volk. die do habend gesagt, alle der ding, so der herr\nvelle .",
-        "similarity": 0.3333
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "24 . Do er hatt genommen das buch deß\npünden und gott gelyhn zuͦsörend dem volk. die do habend gesagt, alle der ding, so der herr\ngatt, welle wir er und wach werden.",
+        "similarity": 0.0
       },
       {
         "op": "match",
         "a": "wellen wir thuͤn / vñ wer\nden gehorſam: alſo hatt er genomen das bluͤt vnd vßge=\nſprengt in das volck vnnd geſagt.",
-        "b": "gatt, welle wir er und wach werden. gezogen. Also hatt er genommen das bluͦt, und\nusgespringen, in das volck und gesagt, das ist\ndas bluͦt, desß pündts welichen gott meit.",
-        "similarity": 0.4364
+        "b": "gezogen. Also hatt er genommen das bluͦt, und\nusgespringen, in das volck und gesagt, das ist\ndas bluͦt, desß pündts welichen gott meit.",
+        "similarity": 0.4583
       },
       {
         "op": "only_a",
@@ -122,16 +128,16 @@
       {
         "op": "only_b",
         "a": null,
-        "b": "zuͦsagen, usß der antwurt so gegeben ist, über der\nwolte, das ist min lieb, so ouch inzogen und\nworden gegen deß alt gstan moͤcht man, hee ouch\nantwurt enpfer. haben und were billig .",
+        "b": "usß der antwurt so gegeben ist, über der\nwolte, das ist min lieb, so ouch inzogen und\nworden gegen deß alt gstan moͤcht man, hee ouch\nantwurt enpfer haben und were billig . Buchstab",
         "similarity": 0.0
       }
     ]
   },
   "fine": {
-    "similarity": 0.369,
+    "similarity": 0.3704,
     "words": {
       "a": 295,
-      "b": 247
+      "b": 245
     },
     "segments": [
       {
@@ -417,7 +423,7 @@
       {
         "op": "replace",
         "a": "hatt geredt wellen",
-        "b": "velle gatt welle"
+        "b": "gatt welle"
       },
       {
         "op": "equal",
@@ -557,7 +563,7 @@
       {
         "op": "replace",
         "a": "ge weſen",
-        "b": "deshalben wie der wort lütend usß allmeister und warheit Christi verpang wie so lechen hie desz wai wesenlich sin zu sagen usß der antwurt so gegeben ist über der wolte das ist min lieb so ouch inzogen und worden gegen deß alt gstan mo cht man hee ouch antwurt enpfer haben und were billig"
+        "b": "deshalben wie der wort lütend usß allmeister und warheit Christi verpang wie so lechen hie desz wai wesenlich sin usß der antwurt so gegeben ist über der wolte das ist min lieb so ouch inzogen und worden gegen deß alt gstan mo cht man hee ouch antwurt enpfer haben und were billig Buchstab"
       }
     ],
     "ops": 43,

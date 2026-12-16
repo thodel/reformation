@@ -27,7 +27,7 @@
     "matched": 3,
     "only_a": 4,
     "only_b": 4,
-    "similarity": 0.4406,
+    "similarity": 0.4314,
     "pairs": [
       {
         "op": "only_a",
@@ -50,8 +50,8 @@
       {
         "op": "match",
         "a": "Sagē mir herr Pfarrer wʒ heyßt hie wort\nda er ſpricht / in dinem wort wil ich das netz vß=\nſpreiten.",
-        "b": "Zwinglij/ Jch trag die ghor deß Euangelij vnd thuͦn\nouch daß\nwie herr pfarrer wortheischn\nbie worm So er spricht jn die nasen\nwil ich das netz vßspreitn /",
-        "similarity": 0.3673
+        "b": "Zwinglij/ Pfarrer\nZwingli\nPfarrer\npfarer\nJch trag die ghor deß Euangelij vnd thuͦn\nouch daß wie herr pfarrer wortheischn\nbie worm So er spricht jn die nasen\nwil ich das netz vßspreitn /",
+        "similarity": 0.3396
       },
       {
         "op": "only_a",
@@ -62,7 +62,7 @@
       {
         "op": "only_b",
         "a": null,
-        "b": "pfarer/ ‖ Das wort ist ein liecht deß herren\nZwingli/ Deß pfrers moͤgend si sich nitt annaͤmen/ das Jhesus mit eim vßerlichn wort die\nvische in netz jnen bracht hab/",
+        "b": "Das wort ist ein liecht deß herren\nDeß pfrers moͤgend si sich nitt annaͤmen/ das Jhesus mit eim vßerlichn wort die\nvische in netz jnen bracht hab/",
         "similarity": 0.0
       },
       {
@@ -80,13 +80,13 @@
       {
         "op": "only_b",
         "a": null,
-        "b": "vnd bezüg\nmich das / vff ein iecklichn christenn laͤsers\nverstand/ pfarer // ‖ Derglichn So wir geredt vnd geantwurt\nvon krafft deß wort gots wirt ob gott wil\ndie hoͤrend kilch vnd Christenlichn laͤser\nwol erkennen .",
+        "b": "vnd bezüg\nmich das / vff ein iecklichn christenn laͤsers\nverstand/ ‖ Derglichn So wir geredt vnd geantwurt\nvon krafft deß wort gots wirt ob gott wil\ndie hoͤrend kilch vnd Christenlichn laͤser\nwol erkennen .",
         "similarity": 0.0
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "/ pfarer / Gotz gnad syg witer mitt vns Souil vnd\nvns von verglichung vß dem altn testamen\nzů den wortn deß nachtmals von dem lib\nChri vnd siner gegenwirtikeit geursachet\nhatt /",
+        "b": "/ Gotz gnad syg witer mitt vns Souil vnd\nvns von verglichung vß dem altn testamen\nzů den wortn deß nachtmals von dem lib\nChri vnd siner gegenwirtikeit geursachet\nhatt /",
         "similarity": 0.0
       },
       {
@@ -98,7 +98,7 @@
     ]
   },
   "fine": {
-    "similarity": 0.2286,
+    "similarity": 0.239,
     "words": {
       "a": 191,
       "b": 194
@@ -106,8 +106,28 @@
     "segments": [
       {
         "op": "replace",
-        "a": "Schlußred CXLII Capitel Auch die erſt Concluſion daru ob gott wil Chriſtenlich red gehalten worden Zwingli DAs Petrus ſprach in dinem wort wil ich dz netz vß ſpreyten beger ich von vnſerm brüder was vfferliche worts Petrus geredt hab zů des ne tzes inlaſſung Pfarrer von Sant gallen VJe es im text bſchloſſen mitt allem inhalt wil ich darzů nüt thůn noch daruon nemen vn jm die wort des Capitels zů antwurt laſſen Zwingli ICh",
-        "b": "Zwinglij Jch"
+        "a": "Schlußred CXLII Capitel Auch die erſt Concluſion daru ob gott wil Chriſtenlich red gehalten worden",
+        "b": "Zwinglij Pfarrer"
+      },
+      {
+        "op": "equal",
+        "a": "Zwingli",
+        "b": "Zwingli"
+      },
+      {
+        "op": "delete",
+        "a": "DAs Petrus ſprach in dinem wort wil ich dz netz vß ſpreyten beger ich von vnſerm brüder was vfferliche worts Petrus geredt hab zů des ne tzes inlaſſung",
+        "b": ""
+      },
+      {
+        "op": "equal",
+        "a": "Pfarrer",
+        "b": "Pfarrer"
+      },
+      {
+        "op": "replace",
+        "a": "von Sant gallen VJe es im text bſchloſſen mitt allem inhalt wil ich darzů nüt thůn noch daruon nemen vn jm die wort des Capitels zů antwurt laſſen Zwingli ICh",
+        "b": "pfarer Jch"
       },
       {
         "op": "equal",
@@ -157,7 +177,7 @@
       {
         "op": "replace",
         "a": "vß ſpreiten Pfarrer von sant Gallen",
-        "b": "vßspreitn pfarer"
+        "b": "vßspreitn"
       },
       {
         "op": "equal",
@@ -167,7 +187,7 @@
       {
         "op": "insert",
         "a": "",
-        "b": "ein liecht deß herren Zwingli Deß pfrers mo gend si sich nitt anna men"
+        "b": "ein liecht deß herren Deß pfrers mo gend si sich nitt anna men"
       },
       {
         "op": "equal",
@@ -267,10 +287,10 @@
       {
         "op": "replace",
         "a": "wäſenlich Nn ij",
-        "b": "bringen vnd bezüg mich das vff ein iecklichn christenn la sers verstand pfarer Derglichn So wir geredt vnd geantwurt von krafft deß wort gots wirt ob gott wil die ho rend kilch vnd Christenlichn la ser wol erkennen pfarer Gotz gnad syg witer mitt vns Souil vnd vns von verglichung vß dem altn testamen zů den wortn deß nachtmals von dem lib Chri vnd siner gegenwirtikeit geursachet hatt ist der gschrifft beuolhen Vff so lichs wellend wir anzeigen die wort deß kelchs"
+        "b": "bringen vnd bezüg mich das vff ein iecklichn christenn la sers verstand Derglichn So wir geredt vnd geantwurt von krafft deß wort gots wirt ob gott wil die ho rend kilch vnd Christenlichn la ser wol erkennen Gotz gnad syg witer mitt vns Souil vnd vns von verglichung vß dem altn testamen zů den wortn deß nachtmals von dem lib Chri vnd siner gegenwirtikeit geursachet hatt ist der gschrifft beuolhen Vff so lichs wellend wir anzeigen die wort deß kelchs"
       }
     ],
-    "ops": 17,
+    "ops": 19,
     "truncated": false
   }
 }

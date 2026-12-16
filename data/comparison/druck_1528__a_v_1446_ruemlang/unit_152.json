@@ -23,11 +23,11 @@
     "similarity": 0.0
   },
   "sentences": {
-    "units": 12,
-    "matched": 0,
-    "only_a": 7,
-    "only_b": 5,
-    "similarity": 0.0,
+    "units": 10,
+    "matched": 1,
+    "only_a": 6,
+    "only_b": 3,
+    "similarity": 0.3158,
     "pairs": [
       {
         "op": "only_a",
@@ -66,21 +66,15 @@
         "similarity": 0.0
       },
       {
-        "op": "only_a",
-        "a": "probiert aber\ndamit nit/das die wort/Das iſt min blůt/nit das blůt\nChriſti gewåſen ſye. Sz keiner on glouben dißers Sacra\nments (als ſy es benamſend) on zwyffel der/ſo in Chri=\nſtum durch den glouben nit yngepflantzet iſt/der würder",
-        "b": null,
+        "op": "only_b",
+        "a": null,
+        "b": "Buchstab\nPfarer\nprem. Es fragt hern Benedictt, was der her an\nSuter gereicht hab , gib ich im anwütt\nder krieg och den win, aber nitt schlecht\nklich , sonder das er sin leden in damitt\nbelle und si zuͦ den dankytagen\njungen und\nman wegen versigelt ist, die an das\nunser prudensß, ane crütz, ussachen.",
         "similarity": 0.0
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "S. Es fragt hern Benedictt, was der her an\nSuter gereicht hab , gib ich im anwütt\nder krieg och den win, aber nitt schlecht\nklich , sonder das er sin leden in damitt\nbelle und si zuͦ den dankytagen\njungen und\nman wegen versigelt ist, die an das\nprem.",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "unser prudensß, ane crütz, ussachen. werden sey, wyr niemant leit, da wir\nselbs, so si meldend, das eß nun bluͦt\ndas es an kein person worden sig, im ver¬\nbitten, 200000, so der herr gesagt hatt,\ntrinkend all daruß , das ist nümbluth\nhaber inen das gegebnen, so er den\ngeboͤtten und heisen trincken, bevolhen hatt.",
+        "b": "werden sey, wyr niemant leit, da wir\nselbs, so si meldend, das eß nun bluͦt\ndas es an kein person worden sig, im ver¬\nbitten, 200000, so der herr gesagt hatt,\ntrinkend all daruß , das ist nümbluth\nhaber inen das gegebnen, so er den\ngeboͤtten und heisen trincken, bevolhen hatt.",
         "similarity": 0.0
       },
       {
@@ -90,40 +84,24 @@
         "similarity": 0.0
       },
       {
-        "op": "only_b",
-        "a": null,
-        "b": "meinem jaren, verloren, aber damitt\nnitt. Das die wort, das, ist nun dair\nmitt, das bluͦt Christi gewesen seye, das\nkramer, onglouben, besorg, sacrament, deß\nS.",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "waisen, onzwoffel der so nit Christum\ngütz den glouben nit ingepaiger ist\nden wurdent sich, weder diß gloubens noch\nder worten uss dem glouben. Christi plustend. 1",
-        "similarity": 0.0
+        "op": "match",
+        "a": "probiert aber\ndamit nit/das die wort/Das iſt min blůt/nit das blůt\nChriſti gewåſen ſye. Sz keiner on glouben dißers Sacra\nments (als ſy es benamſend) on zwyffel der/ſo in Chri=\nſtum durch den glouben nit yngepflantzet iſt/der würder",
+        "b": "meinem jaren, verloren, aber damitt\nnitt. Das die wort, das, ist nun dair\nmitt, das bluͦt Christi gewesen seye, das\nkramer, onglouben, besorg, sacrament, deß\nwaisen, onzwoffel der so nit Christum\ngütz den glouben nit ingepaiger ist\nden wurdent sich, weder diß gloubens noch\nder worten uss dem glouben Christi plustend.",
+        "similarity": 0.3158
       }
     ]
   },
   "fine": {
-    "similarity": 0.3175,
+    "similarity": 0.3136,
     "words": {
       "a": 226,
-      "b": 215
+      "b": 214
     },
     "segments": [
       {
-        "op": "delete",
-        "a": "Schlußred rer entſcheydung vnd begåren wyter als vor antwurt die figur aber laß ich in ſiner wirde ſtan Ecolampadius",
-        "b": ""
-      },
-      {
-        "op": "equal",
-        "a": "S",
-        "b": "S"
-      },
-      {
         "op": "replace",
-        "a": "S",
-        "b": "Es"
+        "a": "Schlußred rer entſcheydung vnd begåren wyter als vor antwurt die figur aber laß ich in ſiner wirde ſtan Ecolampadius S S",
+        "b": "Buchstab Pfarer prem Es"
       },
       {
         "op": "equal",
@@ -203,7 +181,7 @@
       {
         "op": "replace",
         "a": "einer danckſa gung ynfüre Pfarrer von Sant Gallen D As",
-        "b": "den dankytagen jungen und man wegen versigelt ist die an das prem"
+        "b": "den dankytagen jungen und man wegen versigelt ist die an das"
       },
       {
         "op": "equal",
@@ -463,7 +441,7 @@
       {
         "op": "replace",
         "a": "gewåſen ſye Sz keiner on glouben dißers Sacra ments als ſy es benamſend on zwyffel",
-        "b": "gewesen seye das kramer onglouben besorg sacrament deß S waisen onzwoffel"
+        "b": "gewesen seye das kramer onglouben besorg sacrament deß waisen onzwoffel"
       },
       {
         "op": "equal",
@@ -503,10 +481,10 @@
       {
         "op": "replace",
         "a": "würder",
-        "b": "worten uss dem glouben Christi plustend 1"
+        "b": "worten uss dem glouben Christi plustend"
       }
     ],
-    "ops": 40,
+    "ops": 39,
     "truncated": false
   }
 }

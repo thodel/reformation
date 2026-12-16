@@ -8,7 +8,7 @@
       254
     ]
   },
-  "alignment_score": 0.1344,
+  "alignment_score": 0.1937,
   "coarse": {
     "paragraphs": {
       "a": 1,
@@ -24,10 +24,10 @@
   },
   "sentences": {
     "units": 9,
-    "matched": 3,
-    "only_a": 5,
+    "matched": 4,
+    "only_a": 4,
     "only_b": 1,
-    "similarity": 0.4727,
+    "similarity": 0.4714,
     "pairs": [
       {
         "op": "only_a",
@@ -42,22 +42,16 @@
         "similarity": 0.0
       },
       {
-        "op": "only_a",
+        "op": "match",
         "a": "Er hat ouch verheiſſen/vñ das er verheyſſen hat/ hat er im nachtmal erſtattet/darmit vñ ein gſchrifft die\nandre vßlege.",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "und obgottwil allweg von Christenlich verstand. also gewesen wirt, er niemant von den\nvßztrickts worten, anderst zuͦ verstan zu bitten\ner gott ouch verheisen und das er verheisen\nhatt, hatt er den nachtmal erpatett, damitt\nund ein gstrept, wo andern ußlegen.",
-        "similarity": 0.0
+        "b": "und ob gott wil allweg der Christenlich verstand. also gewesen wirt, er niemant von den\nvßtruckten worten, anderst zuͦ verstan zu bitten\ner gott ouch verheisen und das er verheisen\nhatt, hatt er im nachtmal erstattet, damitt\nund ein gschrifft die wo andern ußlegten.",
+        "similarity": 0.4
       },
       {
         "op": "match",
         "a": "Zwingli\n[D]Iſer ſpruch Johannis am vj. cap. Das brot/zc. ſoll dheins wegs geteylt werdē/es hat ouch der\npfarrer in ſynem teylen der worten diß wörtly\n(welches) vßgelaſſen/das doch den gantzen ver\nſtand bringt/die wort lutend alſo.",
-        "b": "Zwingli, diser spruch, do 6. das brot etc. Sol\nkains wegs geredt werden, es hatt ouch der\npfarrer in sinem teil den worten, diß\nworb, welches vßgelase das doch den\ngantzen ynwand bringen.",
-        "similarity": 0.4865
+        "b": "Zwingli, diser spruch, do 6. das brot etc. Sol\nkains wegs geredt werden, es hatt ouch der\npfarrer in sinem teil den worten, diß\nwoͤrtly, welches vßgelasen das doch den\ngantzen ynwand bringen.",
+        "similarity": 0.48
       },
       {
         "op": "match",
@@ -74,48 +68,44 @@
       {
         "op": "match",
         "a": "So nun der nachgēd punct ouch\nvom pfarrer erkent wirt/das er lute von dē fleiſch Chri\nſti in tod hingeben/vñ diß wörtli (welches fleyſch) dar=\nzwüſchen ſtande/anzeygt das fleych/dz im vordern teyl\nſtatt/ſo volgt das/wie der ander punct von dē getödtē\nlichnam Chriſti lutet/dz ouch der erſt den verſtand hab/",
-        "b": "Hie siehet man das\nIn den andern puncken, als von dem fleisch\ngerett gwert von dem oug in eder erst getreist,\nso nu der nachgender punkt auch von\npfarrer erkennen wirt, das er eine von\ndem fleisch schreibt im rodschen gab, und diß\nwortli welches fleisch dachwüstheit stands\nansagen, das fleisch, das ist vortan teil pars, so\nvolgt, das, wie der ander punckt, von\ndem gelychlichen schirm lüten, das ouch\nder erst den verstand hab, das der opigler\ner vnd geben, werde ouch zum fleisch\ngedöt jess ist ouch ubt gruntlich\nsunder noch dan pfarrer, das sie zeuͦven\nstat, das sich wirds geben. Dann es\nim anrichliche erpottichen ist. propositio",
-        "similarity": 0.3095
+        "b": "Hie siehet man das\nIn den andern puncken, aͤbe von dem fleisch\ngerett gwert von dem ouch in der ersten geredt ist\nso nu der nachgender punkt auch von\npfarrer erkennen wirt, das er eine von\ndem fleisch schreibt im rodschen gab, und diß\nwortli welches fleisch dar zwüschen  stands\nansagen, das fleisch, das ist vortan teil pars, so\nvolgt, das, wie der ander punckt, von\ndem gelychlichen schirm lüten, das ouch\nder erst den verstand hab, das der opigler\ner vnd geben, werde ouch zum fleisch\ngedöt /",
+        "similarity": 0.3836
       },
       {
         "op": "only_a",
         "a": "das die ſpyß/die er vns gebē werde/ſye ſin fleyſch getödt\nSo",
         "b": null,
         "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "ess ist ouch nit gruͤntlich\nsuͤnder noch dmn pfarrer, das hie zwuͦren\nstat, das sich wirds geben. Dann es\neine nauͤrchliche Epanaphora ist. propositio",
+        "similarity": 0.0
       }
     ]
   },
   "fine": {
-    "similarity": 0.38,
+    "similarity": 0.4275,
     "words": {
       "a": 290,
-      "b": 210
+      "b": 220
     },
     "segments": [
       {
         "op": "delete",
-        "a": "Schlußred CV pro mundi uita verſacht",
+        "a": "Schlußred CV pro mundi uita verſacht vñ ſchlüſt in jm ſinen lyb für vns gegeben werden zů erlöſung darum der Euangeliſt dz wort Dabo z würet in dem ſpruch anzücht dann er ye lut des erſten ſyn fleyſch lyblich geeſſen verheyßt Zum an dern bekent er die almechtigkeit darumb aber nit vol ge Gott vermag das darumb iſt es geſtand ich jm nit ab dann der Prophet ſagt alle ding die er hatt wellenn vnd ſtat nit mögen hatt er than im himel vnd vff er den diewyl vñ aber ſin wort håll lut",
         "b": ""
       },
       {
         "op": "equal",
-        "a": "vñ",
-        "b": "und"
+        "a": "vnd ob gott wil allweg der",
+        "b": "und ob gott wil allweg der"
       },
       {
         "op": "replace",
-        "a": "ſchlüſt in jm ſinen lyb für vns gegeben werden zů erlöſung darum der Euangeliſt dz wort Dabo z würet in dem ſpruch anzücht dann er ye lut des erſten ſyn fleyſch lyblich geeſſen verheyßt Zum an dern bekent er die almechtigkeit darumb aber nit vol ge Gott vermag das darumb iſt es geſtand ich jm nit ab dann der Prophet ſagt alle ding die er hatt wellenn vnd ſtat nit mögen hatt er than im himel vnd vff er den diewyl vñ aber ſin wort håll lut vnd ob gott wil",
-        "b": "obgottwil"
-      },
-      {
-        "op": "equal",
-        "a": "allweg",
-        "b": "allweg"
-      },
-      {
-        "op": "replace",
-        "a": "der Chriſtlich",
-        "b": "von Christenlich"
+        "a": "Chriſtlich",
+        "b": "Christenlich"
       },
       {
         "op": "equal",
@@ -145,7 +135,7 @@
       {
         "op": "replace",
         "a": "vßtrucken",
-        "b": "vßztrickts"
+        "b": "vßtruckten"
       },
       {
         "op": "equal",
@@ -189,33 +179,23 @@
       },
       {
         "op": "equal",
-        "a": "er",
-        "b": "er"
+        "a": "er im nachtmal erſtattet",
+        "b": "er im nachtmal erstattet"
       },
       {
         "op": "replace",
-        "a": "im",
-        "b": "den"
+        "a": "darmit",
+        "b": "damitt"
       },
       {
         "op": "equal",
-        "a": "nachtmal",
-        "b": "nachtmal"
+        "a": "vñ ein gſchrifft die",
+        "b": "und ein gschrifft die"
       },
       {
         "op": "replace",
-        "a": "erſtattet darmit",
-        "b": "erpatett damitt"
-      },
-      {
-        "op": "equal",
-        "a": "vñ ein",
-        "b": "und ein"
-      },
-      {
-        "op": "replace",
-        "a": "gſchrifft die andre vßlege",
-        "b": "gstrept wo andern ußlegen"
+        "a": "andre vßlege",
+        "b": "wo andern ußlegten"
       },
       {
         "op": "equal",
@@ -285,7 +265,7 @@
       {
         "op": "replace",
         "a": "wörtly",
-        "b": "worb"
+        "b": "wo rtly"
       },
       {
         "op": "equal",
@@ -295,7 +275,7 @@
       {
         "op": "replace",
         "a": "vßgelaſſen",
-        "b": "vßgelase"
+        "b": "vßgelasen"
       },
       {
         "op": "equal",
@@ -375,7 +355,7 @@
       {
         "op": "replace",
         "a": "puncten åben",
-        "b": "puncken als"
+        "b": "puncken a be"
       },
       {
         "op": "equal",
@@ -394,23 +374,23 @@
       },
       {
         "op": "replace",
-        "a": "dē ouch",
-        "b": "dem oug"
+        "a": "dē",
+        "b": "dem"
       },
       {
         "op": "equal",
-        "a": "in",
-        "b": "in"
+        "a": "ouch in",
+        "b": "ouch in"
       },
       {
         "op": "replace",
-        "a": "dem erſten geredt iſt",
-        "b": "eder erst getreist"
+        "a": "dem",
+        "b": "der"
       },
       {
         "op": "equal",
-        "a": "So",
-        "b": "so"
+        "a": "erſten geredt iſt So",
+        "b": "ersten geredt ist so"
       },
       {
         "op": "replace",
@@ -474,8 +454,18 @@
       },
       {
         "op": "replace",
-        "a": "fleyſch dar zwüſchen ſtande anzeygt",
-        "b": "fleisch dachwüstheit stands ansagen"
+        "a": "fleyſch",
+        "b": "fleisch"
+      },
+      {
+        "op": "equal",
+        "a": "dar zwüſchen",
+        "b": "dar zwüschen"
+      },
+      {
+        "op": "replace",
+        "a": "ſtande anzeygt",
+        "b": "stands ansagen"
       },
       {
         "op": "equal",
@@ -535,10 +525,10 @@
       {
         "op": "replace",
         "a": "ſye ſin fleyſch getödt So",
-        "b": "ouch zum fleisch gedöt jess ist ouch ubt gruntlich sunder noch dan pfarrer das sie zeu ven stat das sich wirds geben Dann es im anrichliche erpottichen ist propositio"
+        "b": "ouch zum fleisch gedöt ess ist ouch nit gru ntlich su nder noch dmn pfarrer das hie zwu ren stat das sich wirds geben Dann es eine nau rchliche Epanaphora ist propositio"
       }
     ],
-    "ops": 45,
+    "ops": 44,
     "truncated": false
   }
 }

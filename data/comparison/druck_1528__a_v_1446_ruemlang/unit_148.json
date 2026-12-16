@@ -8,7 +8,7 @@
       336
     ]
   },
-  "alignment_score": 0.1686,
+  "alignment_score": 0.1628,
   "coarse": {
     "paragraphs": {
       "a": 5,
@@ -23,11 +23,11 @@
     "similarity": 0.0
   },
   "sentences": {
-    "units": 15,
-    "matched": 2,
-    "only_a": 6,
-    "only_b": 7,
-    "similarity": 0.547,
+    "units": 14,
+    "matched": 4,
+    "only_a": 4,
+    "only_b": 6,
+    "similarity": 0.4707,
     "pairs": [
       {
         "op": "only_a",
@@ -48,40 +48,34 @@
         "similarity": 0.0
       },
       {
-        "op": "only_a",
+        "op": "only_b",
+        "a": null,
+        "b": "Zwinglj\nPfarrer\nZwingli\nN. 9aia. Der gantzen kilchen vnd soͤlichs da den mind bekant / vnd achte es ab nit kriegs wertt sin.",
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
         "a": "Vnd beuelchens von kürtze wegen den Actis. **Zwingli.**\nVff dise antwurt sagend wir also/Das sollicher\nwyß/nieman möcht wüssen ob er den lychtnūg\nChristi niesse oder nit:",
-        "b": null,
-        "similarity": 0.0
+        "b": "/ Zwinglj vff dise antwurtt sagen wir also das solicher\nwiß / nieman moͤchte wuͤssen ob er den lichten\nschoen saͤche oder nitt /",
+        "similarity": 0.3846
       },
       {
-        "op": "only_a",
+        "op": "match",
         "a": "dann wir einfaltigen nit\nmågend wüssen/ob der/der soliche wort spricht/waaren\nglouben vom hertzen vff Christum hab oder nit:",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "Der gantzen kilchen vnd soͤlichs da den mind bekant / vnd achte es ab nit kriegs wertt sin. / Zwinglj vff dise antwurtt sagen wir also das solicher\nwiß /",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "nieman moͤchte wuͤssen ob er den lichten\nschoen saͤche oder nitt / Dann wir aͤnliubigen / nitt\nmoͤgend wuͤssen /",
-        "similarity": 0.0
+        "b": "Dann wir aͤnliubigen / nitt\nmoͤgend wuͤssen / ob der / der soͤlche vom gantzen hertzen\ngloubt von herzen /",
+        "similarity": 0.3415
       },
       {
         "op": "match",
         "a": "dan ich\nwil min lieben brüder also fragen: Hast du rechten/vn=\ngezwyffelten glouben vff den låbendigen Sūn Gottes/ Christum Jesum?",
-        "b": "ob der / der soͤlche vom gantzen hertzen\ngloubt von herzen / vff Christum Jesum sez oder nitt / Darum ich wil min lieben christen hrn also fragen\nhabind ir ein vngezwiffloten glouben vff den lebendigen\nsuͦn gottes Christum Jesum /",
-        "similarity": 0.4
+        "b": "vff Christum Jesum sez oder nitt / Darum ich wil min lieben christen hrn also fragen\nhabind ir ein vngezwiffloten glouben vff den lebendigen\nsuͦn gottes Christum Jesum /",
+        "similarity": 0.4898
       },
       {
         "op": "match",
         "a": "**Pfarrer von Sant gallen.**\nOb Gott wil ja. **Zwingli**\nFürend vns ein blinden oder ein lamen har/vnd\nsage mir/zů dem selben blinden:",
-        "b": "Pfarrer . Ja ob gott wil Ja . Zwingli . N. 9aia. / fuͤrend vns ein blinden oder ein lamen her\nvnd sage mir zuͦ den selben blinden /",
-        "similarity": 0.6939
+        "b": "Ja ob gott wil Ja . fuͤrend vns ein blinden oder ein lamen her\nvnd sage mir zuͦ den selben blinden /",
+        "similarity": 0.6667
       },
       {
         "op": "only_a",
@@ -92,7 +86,7 @@
       {
         "op": "only_b",
         "a": null,
-        "b": "im bi es ietz\nRespice / diß ist ein wortt chri vnd ist dabi\nverheisen / was die Appostel vnd prediger / die vnd\nandere wunder zeichen thuͦn\nwerdind /",
+        "b": "im bi es ietz\nRespice / diß ist ein wortt chri vnd ist dabi\nverheisen / was die Appostel vnd prediger / die vnd\nandere wunder zeichen thuͦn werdind /",
         "similarity": 0.0
       },
       {
@@ -122,16 +116,16 @@
     ]
   },
   "fine": {
-    "similarity": 0.2528,
+    "similarity": 0.2434,
     "words": {
       "a": 193,
-      "b": 258
+      "b": 259
     },
     "segments": [
       {
         "op": "replace",
         "a": "Die vierdt red",
-        "b": "Der gantzen kilchen vnd so lichs da den mind bekant vnd achte es ab"
+        "b": "Zwinglj Pfarrer Zwingli N 9aia Der gantzen kilchen vnd so lichs da den mind bekant vnd achte es ab"
       },
       {
         "op": "equal",
@@ -305,12 +299,12 @@
       },
       {
         "op": "equal",
-        "a": "Gottes Christum Jesum Pfarrer",
-        "b": "gottes Christum Jesum Pfarrer"
+        "a": "Gottes Christum Jesum",
+        "b": "gottes Christum Jesum"
       },
       {
         "op": "replace",
-        "a": "von Sant gallen",
+        "a": "Pfarrer von Sant gallen",
         "b": "Ja"
       },
       {
@@ -320,18 +314,8 @@
       },
       {
         "op": "replace",
-        "a": "ja",
-        "b": "Ja"
-      },
-      {
-        "op": "equal",
-        "a": "Zwingli",
-        "b": "Zwingli"
-      },
-      {
-        "op": "replace",
-        "a": "Fürend",
-        "b": "N 9aia fu rend"
+        "a": "ja Zwingli Fürend",
+        "b": "Ja fu rend"
       },
       {
         "op": "equal",
@@ -394,7 +378,7 @@
         "b": "dabi verheisen was die Appostel vnd prediger die vnd andere wunder zeichen thu n werdind So hatt er nu den glouben vnd das vsser wort bi einanderen vollstrecke mir das das vsser wort bschech nach verheissen So ich nu doch nitt zu versu chig red vnd nitt zwifel er werde sich deß nitt vnderston Dann er wol wu ssen mag das er mitt dem vssern wort ouch disem glouben also nu tz vermag es sig den das gott geu lle so lichs ze wu rcken So hoff ich es sig vnserthalb kein span me da disen punckten das die vsseren wortt nu tzit wurckind sige ouch darinn nitt so glich der gloub da sig vnd habe damitt gnugsam fur das wort bracht nitt in der krafft wu rcke vnd verheisen Pfarrer"
       }
     ],
-    "ops": 27,
+    "ops": 26,
     "truncated": false
   }
 }

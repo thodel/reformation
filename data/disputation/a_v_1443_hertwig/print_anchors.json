@@ -3,7 +3,7 @@
  "base": "druck_1528",
  "method": "build_print_anchors.py: Alignment + Thesen-Landmarken + Handangaben + Terminalanker, linear interpoliert über beschriebene Seiten",
  "anchors_kept": 202,
- "anchors_dropped": 3,
+ "anchors_dropped": 4,
  "dropped": [
   {
    "ms": 327,
@@ -18,6 +18,12 @@
    "landmarke": "Sitzung 1528-01-15 vormittag"
   },
   {
+   "ms": 415,
+   "druck": 280,
+   "quelle": "hand",
+   "landmarke": "Sitzung 1528-01-17 vormittag"
+  },
+  {
    "ms": 524,
    "druck": 355,
    "quelle": "hand",
@@ -26,8 +32,8 @@
  ],
  "by_source": {
   "interpolation": 519,
-  "alignment": 196,
-  "hand": 3,
+  "alignment": 197,
+  "hand": 2,
   "landmark": 2,
   "terminal": 1
  },
@@ -2212,15 +2218,15 @@
   },
   {
    "page": 370,
-   "druck_von": 249,
-   "druck_bis": 249,
-   "quelle": "alignment"
+   "druck_von": 246,
+   "druck_bis": 250,
+   "quelle": "interpolation"
   },
   {
    "page": 371,
-   "druck_von": 248,
-   "druck_bis": 252,
-   "quelle": "interpolation"
+   "druck_von": 249,
+   "druck_bis": 249,
+   "quelle": "alignment"
   },
   {
    "page": 372,
@@ -2230,8 +2236,8 @@
   },
   {
    "page": 373,
-   "druck_von": 249,
-   "druck_bis": 253,
+   "druck_von": 248,
+   "druck_bis": 252,
    "quelle": "interpolation"
   },
   {
@@ -2485,8 +2491,7 @@
    "page": 415,
    "druck_von": 280,
    "druck_bis": 280,
-   "quelle": "hand",
-   "landmarke": "Sitzung 1528-01-17 vormittag"
+   "quelle": "alignment"
   },
   {
    "page": 416,
