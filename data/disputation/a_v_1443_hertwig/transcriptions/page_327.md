@@ -1,6 +1,6 @@
 # Seite 327
 
-iner gnad / mitt siner fritli keyt uber unnd / durch Jesum
+siner gnad / mitt siner fritli keyt uber unnd / durch Jesum
 Cristum / dan uss gnaden / sind ir selig word / durch den
 glouͤben / vnnd dasselbig nitt ussuch / Es Jst gottes gab / nitt
 uss den waken / uff das sich nitt Jemand rune / dann ir sinch
@@ -15,14 +15,14 @@ en / surch den glouͦben / vnd gantznitt usß den werken
 Eum andrn wil gott darnen nitt / das wirmuͤssig gen
 genn / vnd alles guͤtts hethun / underlassend / Sunders So wir
 glouben und gott hertzlich vertruͤwen / werden die werl
-gottes nitt vsabeliken / darum fromen Cristen / So trosten
-uch allein / der gnad gottes / der gerechttikeyt / vnnd volkem
-nen erlosung / vnnsers Herrn Jesu Cristi / vnd erkennen das
-alles / das damitt ir gelert sind / fur die sund genuͤgthun //
-und das rych gottes verdienen / Es sye Applas wychwasser /
-kirtzen brenpen / Ja Jn viner Sum / was derglyhen sin mag /
-ytell vergeblich / unnd Pein schatz des lydens Cristi / ein lestlog /
-iennt he got / lob / vinder Juenigteyt / Ainen /
+gottes nitt vßbeliben / darum fromen Cristen / So trosten
+vch allein / der gnad gottes / der gerechttikeyt / vnnd volkom
+nen erlösung / vnnsers Herrn Jesu Cristi / vnd erkennen das
+alles / das damitt ir gelert sind / fur die sund genuͤgthun /
+vnd das rych gottes verdienen / Es sye Applas wychwasser /
+kertzen brennen / Ja in einer Sum / was derglyhen sin mag /
+ytell vergeblich / vnnd dem schatz des lydens Cristi / ein lesterung /
+hiemitt sige got / lob / vnnd er in ewigkeyt / Amen /
 Der vierd Artickell //
 oder Schlusßred/
 Franziskus kolb / hatt gebehten / ab der

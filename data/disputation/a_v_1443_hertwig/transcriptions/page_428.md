@@ -1,5 +1,15 @@
 # Seite 428
 
+tsandelich tagen mitt I J das so si beduͤtten / das
+ouch das versihen gebuͤrrt sich ouch zuͦuerartwuͤrttn / vnd
+Halesiastts
+ultin
++Stimili
+oder na/
+gell
++dachell
+timiloch
+edenigd
 Snnder anden Ist gestern ouh Huͤtt gerdt
 word / wie das die ussrlichn wortt /
 nitlile
@@ -10,17 +20,11 @@ sag allso vil darzu /Man sal saͤchen unacht
 von gott giben sye / den den usselichen
 Awortten / alls Elementen / Jst nittier
 zurert verlichen /darn zubeduttenn /
-+Stimili
-oder na/
-+dachell
 Die Inenliche wortt / Se vorhin In der
 dem hertzn des auntstee sind / vn
 wo den usserlichn wörte merzu
 ge wurdt da sollichs beduͤttrs
 znd erndrens / So nag er gracht werd
-Halesiastts
-ultin
-gell
 fur ein n oubery / dan was ist zouͦber
 andas / da das na vermindt mitt
 trafft der wortt ußzerichtt / das doch
@@ -33,8 +37,6 @@ gegen gott geschaffe ist / vast verdieallet
 un verfistrett / allso das er / der rechtten
 aemister Criste langsan häͤrt /
 vnd denglast gottlicher warheyt miit
-timiloch
-edenigd
 billd anript / durch bewegusß vnd
 Ir
 Binderusss ifleischs / Sind dem thorech

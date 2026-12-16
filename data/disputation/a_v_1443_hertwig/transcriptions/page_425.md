@@ -11,15 +11,12 @@ dehiner andren lyblich versich //
 uug nachfrage das zoͤgen
 r illsnitt Schriffen, das aber
 das lyblich essn die del troste / za /
-i
 uttfren verstand an / das
-ebaps
-wort / fleisch Ist nitt mitz / haben wir
+wort / das fleisch Ist nitt mitz / haben wir
 nitt allei Iigezigen zu ener alerttig
 iders in edier bewärnss / das de
-nach geredt Ist / solttelt oßstrilnn
-ds ychnams
-risti / nit vertroft
+nach geredtc Ist / solttelt oßstrilnn
+ds ychnams Cristi / nit vertroft
 ssen / was trosts haͤtten wir dan / ir
 den Satrametlichenbrett / gebr wir
 die artwiert / das siaber orini
@@ -27,10 +24,7 @@ gin petuͤnt / das S ber / das wir
 gentutt nachgelassen haͤbe un
 nt erobrn mechn vattt Schrifft /
 sin dargebracht r
-P
-Habn goster/ egenllichan
-sir
-Das
+Habn goster/ egenllichan das
 der Eb Cristi / nitt usget eilt
 urde im nachtmal undhaben
 ir meidug dawwider der Scfrifft
