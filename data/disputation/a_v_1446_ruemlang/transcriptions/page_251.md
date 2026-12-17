@@ -1,6 +1,6 @@
 # Seite 251
 
-So nun aber, Wir von Christo Iesu ii ding
+So nun aber, Wir von Christo Iesu ji ding
 gloubend namlich Allmachtikeit unnd
 warheit Dann die wort deß herrn warheit
 sind Jo. 17. Diewil dann er uns verheisen

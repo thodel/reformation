@@ -1,8 +1,9 @@
 # Seite 430
 
 midas sebedutten,
-farrer von Sant Ballen /
-f den Jntrag / So die wortt verherssen
+Pfarrer von Sant Gallen /
+Uf den Jntrag / So die wortt verherssen
+oder bedütet, Dagegen wir allso, Gott
 der herr deselbig hatt Je vallwaͤg
 n altte vnn miwer Bestuden
 so er verhrissen hatt / oder bevolth
@@ -28,6 +29,3 @@ Aber das bydmn worten / die mitt/
 wurklich kafft des grists zugefuogt
 sye Sust wer die ußwͤdigftn
 und wert werig nuitzbar / von dem
-hn /
-r
-e

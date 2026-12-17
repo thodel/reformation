@@ -26,7 +26,7 @@ dem gelychlichen schirm lüten, das ouch
 der erst den verstand hab, das der opigler
 er vnd geben, werde ouch zum fleisch
 gedöt / ess ist ouch nit gruͤntlich
-suͤnder noch dmn pfarrer, das hie zwuͦren
-stat, das sich wirds geben. Dann es
+suͤnder noch den pfarrer, das hie zwuͦren
+stat,  Dabo das sich wirds geben. Dann es
 eine nauͤrchliche Epanaphora ist.
 propositio

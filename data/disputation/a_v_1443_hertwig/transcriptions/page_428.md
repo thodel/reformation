@@ -1,20 +1,19 @@
 # Seite 428
 
-tsandelich tagen mitt I J das so si beduͤtten / das
-ouch das versihen gebuͤrrt sich ouch zuͦuerartwuͤrttn / vnd
+Endlich
+ouch das
 Halesiastts
 ultin
 +Stimili
-oder na/
+oder nä-
 gell
-+dachell
+Stachell
 timiloch
 edenigd
 Snnder anden Ist gestern ouh Huͤtt gerdt
 word / wie das die ussrlichn wortt /
-nitlile
-tsandelich tagen mitt I J das so si beduͤtten / das
-ouch das versihen gebuͤrrt sich ouch zuͦuerartwuͤrttn / vnd
+tagen mitt I J nitlile das so si beduͤtten / das
+versihen gebuͤrrt sich ouch zuͦuerartwuͤrttn / vnd
 sag allso vil darzu /Man sal saͤchen unacht
 /die natur / der worttr wie Jich
 von gott giben sye / den den usselichen
@@ -38,7 +37,6 @@ un verfistrett / allso das er / der rechtten
 aemister Criste langsan häͤrt /
 vnd denglast gottlicher warheyt miit
 billd anript / durch bewegusß vnd
-Ir
 Binderusss ifleischs / Sind dem thorech
 möntschettlich hilff geben worden /
 Namlich die usserlichen wortt / durch

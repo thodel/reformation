@@ -16,7 +16,6 @@ nd Jie nitt glben Si delich kraͤfft
 rttwas ußzercht wytteran gesat ist
 Abr dergeist glttes der da er
 luͤchtett / der gilt solche erkantnuͤss
-E
 s waͤre Je usß der wyß / das wir
 de usser lichnwort / mer zuͦgeben /
 dan dern Person so solche usserliche
