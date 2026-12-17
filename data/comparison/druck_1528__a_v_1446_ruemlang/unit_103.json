@@ -23,11 +23,11 @@
     "similarity": 0.0
   },
   "sentences": {
-    "units": 11,
-    "matched": 5,
-    "only_a": 3,
-    "only_b": 3,
-    "similarity": 0.459,
+    "units": 13,
+    "matched": 4,
+    "only_a": 4,
+    "only_b": 5,
+    "similarity": 0.4163,
     "pairs": [
       {
         "op": "only_a",
@@ -56,7 +56,7 @@
       {
         "op": "match",
         "a": "cap. Ob wir aber glich söllichs mit vnser vnunfft nitt\nvernåmend/wie wir nitt wüssen/welches da ist der wåg\ndes geysts/ouch in was gestalt die bein in dem lyb der mü\nter zůsamen gefügt werden/der glichen wüssen wir nitt\ndie werck gottes Ecclesiastes am xj.",
-        "b": "als die verheißung hie Joh. 6. ob wir aber\ngleich söligem nitt mit vnser vernunfft bei\nniemand, wie wir nitt wissend, welches\nda ist der weg feß geists durch in was gefalln\ndie bein in dem lib der muͦter zuͦ samen\ngefügt worden.",
+        "b": "als die verheißung hie Joh. 6. ob wir aber\ngleich söligem nitt mit vnser vernunfft bei\nniemand/ wie wir nitt wissend /welches\nda ist der weg deß geists durch in was gefalln\ndie bein in dem lib der muͦter zuͦ samen\ngefügt worden.",
         "similarity": 0.4783
       },
       {
@@ -68,20 +68,20 @@
       {
         "op": "match",
         "a": "cap. Sagt min herr das\nby/Christus belibe by der gschrifft/als syne wort/ist war\nhafft:so wir es aber nit begryffen/söllend wir alle vnsern\nbstand in die dienstbarkeit Christi vndergebē/zun Cor=\ninthern in der ij.",
-        "b": "ist warhafftig\nso wirt es aber nit begriffend, söllend\nWir allen vnsern verstand in die diernst\nbarkeit, ob ir undergeben 2 cor 10.",
+        "b": "ist warhafftig\nso wirt es aber nit begriffend / söllend\nWir allen vnsern verstand in die diernst\nbarkeit/ ob ir undergeben 2 cor 10.",
         "similarity": 0.3548
       },
       {
         "op": "match",
         "a": "Epist. am x. cap. Dann vil so wir nitt\nglouben wurdent/werdē wir nit verston. Esaie am vij. cap. Dañ als himel vnd erden sind vnderscheiden/also\nouch vnsere gedancken/vñ die wåg des herrn.",
-        "b": "dann\nvil so wir nitt glouben wurdind/ wurdind werdend\nwir nitt verstan, Esai 7, dann alß himel\nund erden sind underscheyden, also ouch vnsere\ngedancken und die weg deß herrn.",
-        "similarity": 0.5231
+        "b": "dann\nvil so wir nitt glouben wurdind/ wurdind werdend\nwir nitt verstan/ Esai 7/ dann alß himel\nund erden sind underscheyden/",
+        "similarity": 0.3929
       },
       {
-        "op": "match",
+        "op": "only_a",
         "a": "Esaie. am\nlv. cap. Nun ist nechtig angezogen der spruch Johan. am\nvj. cap. Das brot/welches ich geben wird/ist min fleisch/",
-        "b": "Esaya\nnun ist mächtig anzogen der spruch des 5\nDas Brot, welches ich geben werde, ist min\nFleisch, welches ich geben wird für das leben.",
-        "similarity": 0.5
+        "b": null,
+        "similarity": 0.0
       },
       {
         "op": "only_a",
@@ -92,7 +92,19 @@
       {
         "op": "only_b",
         "a": null,
-        "b": "der wellt, sölle nitt geteilt werden. vermein aber ich sölichs recht beschechen ,\npfarrer von\nsant Gallen.",
+        "b": "also ouch vnsere\ngedancken und die weg deß herrn. Esaya\nnun ist mächtig anzogen der spruch des 5\nDas Brot/",
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "welches ich geben werde/ ist min\nFleisch, welches ich geben wird für das leben. der wellt, sölle nitt geteilt werden.",
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "vermein aber ich sölichs recht beschechen / pfarrer von\nsant Gallen.",
         "similarity": 0.0
       }
     ]
@@ -227,7 +239,7 @@
       {
         "op": "replace",
         "a": "wåg des geysts ouch",
-        "b": "weg feß geists durch"
+        "b": "weg deß geists durch"
       },
       {
         "op": "equal",
