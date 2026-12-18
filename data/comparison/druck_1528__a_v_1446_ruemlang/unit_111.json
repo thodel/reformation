@@ -23,28 +23,28 @@
     "similarity": 0.0
   },
   "sentences": {
-    "units": 12,
+    "units": 13,
     "matched": 5,
     "only_a": 5,
-    "only_b": 2,
-    "similarity": 0.405,
+    "only_b": 3,
+    "similarity": 0.424,
     "pairs": [
       {
         "op": "only_b",
         "a": null,
-        "b": "Allsosin\nPfarrer\nessen, das macht uns in gott wandlen, und\ndas leipliech essen nitt/ ußwelchem aber\nbewertt ist/ das brot und essen/",
+        "b": "Allsosin\nPfarrer\nessen / das macht uns in gott wandlen / und\ndas leipliech essen nitt/ ußwelchem aber\nbewertt ist/ das brot und essen/",
         "similarity": 0.0
       },
       {
         "op": "match",
         "a": "Die vierde\nbrot vnnd eſſen in dißem vj. Cap. genglich nitt genomen\nwirt für ein oſſer oder Sacramentlich Brot/ noch für dz\nlyplich eſſen/",
-        "b": "in disem\nsagsam original/ genglich nitt genomen\nwirt sinem usser och geantwortlich. erst, für ein das leiblich essen des leichnam\nund bluts christi/",
+        "b": "in disem\nsagsam original/ genglich nitt genomen\nwirt sinem usser och geantwortlich. erst / für ein das leiblich essen des leichnam\nund bluts christi/",
         "similarity": 0.3404
       },
       {
         "op": "match",
         "a": "des lichnam vnnd blůts Chriſti. Demnach\nals herr pfarrer anzeygt/ es ſtande hie diß wörtli Dabo/ dz\nyſt/ ich wird geben/",
-        "b": "demnach als herr\npfarer anzeigt , es standet hie diß wortli\nDabo ich wird geben/ des seye ein\nverheisends wort gstand wir gern/",
+        "b": "demnach als herr\npfarer anzeigt / es standet hie diß wortli\nDabo ich wird geben/ des seye ein\nverheisends wort gstand wir gern/",
         "similarity": 0.5116
       },
       {
@@ -54,12 +54,6 @@
         "similarity": 0.3871
       },
       {
-        "op": "only_a",
-        "a": "vnnd in ſumma ſo hoſſen wir/ yetzmal eygent=\nlich bewert ſin/ das hie in dem anzeygten ſpruch/ Vnnd\ndas brot aber/",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
         "op": "only_b",
         "a": null,
         "b": "Menscheit vmb das läben\nder welt werde in tod geben/ und in\nsumma , so hoffen wir , jetzial eigentlich\nbewert sin/",
@@ -67,9 +61,15 @@
       },
       {
         "op": "match",
+        "a": "vnnd in ſumma ſo hoſſen wir/ yetzmal eygent=\nlich bewert ſin/ das hie in dem anzeygten ſpruch/ Vnnd\ndas brot aber/",
+        "b": "das hie in dem angezeigten spruch\nvnd das brot aber / das ich geben wirt etc. kein sacramentlich brot verpheisen wirt /",
+        "similarity": 0.3902
+      },
+      {
+        "op": "only_a",
         "a": "das ich geben wird/ zc. dhein Sacra=\nmentlich brot verheyſſen wirt/ ouch das fleyſch Chriſti\nnit lyplich zeeſſen/ ſonder weſenlich vnd lyplichē/",
-        "b": "das hie in dem angezeigten spruch\nvnd das brot aber, das ich geben wirt etc. kein sacramentlich brot verpheisen wirt, ouch\ndas fleisch Christi nitt leplich zeessen, sonder\nwesentlich und liplichem zuͦ vnserm läben\ngedöt werden verheisen were/",
-        "similarity": 0.3667
+        "b": null,
+        "similarity": 0.0
       },
       {
         "op": "only_a",
@@ -78,10 +78,16 @@
         "similarity": 0.0
       },
       {
+        "op": "only_b",
+        "a": null,
+        "b": "ouch\ndas fleisch Christi nitt leplich zeessen / sonder\nwesentlich und liplichem zuͦ vnserm läben\ngedöt werden verheisen were/ \"Pfarrer\" Ein lange erklärung von herr Meister Ulrich\ningefuͤrt /",
+        "similarity": 0.0
+      },
+      {
         "op": "match",
         "a": "ſo ich zum teyl Chriſtenlich vnd gern\ngehört hab/ namlich damit vnſere hertzen vff\ndas hertzlich vertruwē in Chriſtum ingeleitet werdind\nyſt lieplich vñ mins verſtands Chriſtenlich erzellet.",
-        "b": "Ein lange erklärung von herr Meister Ulrich\ningefuͤrt, so ich zum teil christenlich und\ngern ghört hab namlich damitt unsern Vnsere\nherzen vff des herzlich vertuwe in christum\nirregeleitet werdend ist lieplich vnd",
-        "similarity": 0.4194
+        "b": "so ich zum teil christenlich und\ngern ghört hab namlich damitt unsern Vnsere\nherzen vff des herzlich vertuwe in christum\nirregeleitet werdend ist lieplich vnd",
+        "similarity": 0.4906
       },
       {
         "op": "only_a",
@@ -104,10 +110,10 @@
     ]
   },
   "fine": {
-    "similarity": 0.4147,
+    "similarity": 0.4184,
     "words": {
       "a": 253,
-      "b": 181
+      "b": 182
     },
     "segments": [
       {
@@ -422,8 +428,18 @@
       },
       {
         "op": "replace",
-        "a": "verheiſſen wirt zc Pfarrer",
-        "b": "verheisen were Ein lange erklärung"
+        "a": "verheiſſen wirt zc",
+        "b": "verheisen were"
+      },
+      {
+        "op": "equal",
+        "a": "Pfarrer",
+        "b": "Pfarrer"
+      },
+      {
+        "op": "insert",
+        "a": "",
+        "b": "Ein lange erklärung"
       },
       {
         "op": "equal",
@@ -496,7 +512,7 @@
         "b": ""
       }
     ],
-    "ops": 39,
+    "ops": 40,
     "truncated": false
   }
 }

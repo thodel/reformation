@@ -8,7 +8,7 @@
       265
     ]
   },
-  "alignment_score": 0.2832,
+  "alignment_score": 0.2867,
   "coarse": {
     "paragraphs": {
       "a": 1,
@@ -23,11 +23,11 @@
     "similarity": 0.0
   },
   "sentences": {
-    "units": 15,
+    "units": 16,
     "matched": 6,
     "only_a": 9,
-    "only_b": 0,
-    "similarity": 0.5175,
+    "only_b": 1,
+    "similarity": 0.4526,
     "pairs": [
       {
         "op": "only_a",
@@ -60,10 +60,10 @@
         "similarity": 0.0
       },
       {
-        "op": "only_a",
+        "op": "match",
         "a": "vnd verrichtung des men=\nſchen gemuͤts in gott) welcher nun in der liebe blipt / der\nblipt in gott / vñ gott in jm.",
-        "b": null,
-        "similarity": 0.0
+        "b": "Welicher nun in der liebi blipt\ndie blipt in gott und gott blipt in\nim/ hieer sechend wir das die gantz\nsum deß menschlichen gemüts gegen gott\nnützig anders ist /",
+        "similarity": 0.4151
       },
       {
         "op": "only_a",
@@ -74,44 +74,50 @@
       {
         "op": "match",
         "a": "weder ein vereiniguͤg des goͤttlichē geiſts\nmit vnſerm / durch den veſten gloubē / den wir zuͤ gott ha\nben /",
-        "b": "Welicher nun in der liebi blipt\ndie blipt in gott und gott blipt in\nim/ hieer sechend wir das die gantz\nsum deß menschlichen gemüts gegen gott\nnützig anders ist , dann weder ein ver-\nverenigung des göttlichen geists mitt vnserm\ndurch den vesten glouben, den wir zuͦ gott\nhaben/",
-        "similarity": 0.3478
+        "b": "dann weder ein ver-\nverenigung des göttlichen geists mitt vnserm\ndurch den vesten glouben, den wir zuͦ gott\nhaben/ vnd den so blibend wir in\ngott und gott in uns/",
+        "similarity": 0.48
       },
       {
-        "op": "match",
+        "op": "only_a",
         "a": "vnd den ſo bliben wir in gott / vnnd gott in vns. Es\nvolgt ouch wyter. Glich wie min laͤbendiger vatter mich\ngeſendt hatt /",
-        "b": "vnd den so blibedn wir in\ngott und gott in uns/ Es volgen\nauch weiter glich wie mich ein lebendiger\nvater gsendet hatt/",
-        "similarity": 0.5957
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "Es volgen\nauch weiter glich wie mich ein lebendiger\nvater gsendet hatt/ also läb ouch ich vmb des\nvatters willen/",
+        "similarity": 0.0
       },
       {
         "op": "match",
         "a": "alſo laͤb ouch ich / vmb des vatters willen / hie iſt wiſſenbar / das Chriſtus ſinen lichnam ſelbs nitt\ngeſſen hat /",
-        "b": "also läb ouch ich vmb des\nvatters willen/ Hie ist wissenbar\ndas Christus sinen lichnam selbs nitt\ngessen hatt , so er aber vnßer essen/",
-        "similarity": 0.7727
-      },
-      {
-        "op": "match",
-        "a": "ſo er aber vnſer eſſen vnd gehorſamen / ſinens\neſſen vñ gehorſame verglicht / ſo verſtond wir offentlich\ndas er vns hie dhein liplich eſſen fuͤrgibt /",
-        "b": "vnd\ngehorsam sinens essen und gehorsamen\nverglicht/ so verstand wie offentlich\ndas er vns hie/ kein liplich essen fürgibt\ndurch das wir in im/",
-        "similarity": 0.4898
+        "b": "Hie ist wissenbar\ndas Christus sinen lichnam selbs nitt\ngessen hatt / so er aber vnßer essen/ vnd\ngehorsam sinens essen und gehorsamen\nverglicht/",
+        "similarity": 0.4651
       },
       {
         "op": "only_a",
-        "a": "durch das wir\nin jm vnnd er in vns belibe / ſonder er redt hie allein von\nder vereinung des goͤttlichen geyſts mitt vnſern gemuͤ=\nten /",
+        "a": "ſo er aber vnſer eſſen vnd gehorſamen / ſinens\neſſen vñ gehorſame verglicht / ſo verſtond wir offentlich\ndas er vns hie dhein liplich eſſen fuͤrgibt /",
         "b": null,
         "similarity": 0.0
       },
       {
         "op": "match",
+        "a": "durch das wir\nin jm vnnd er in vns belibe / ſonder er redt hie allein von\nder vereinung des goͤttlichen geyſts mitt vnſern gemuͤ=\nten /",
+        "b": "so verstand wie offentlich\ndas er vns hie/ kein liplich essen fürgibt\ndurch das wir in im/ vnd er in\nuns belibe/",
+        "similarity": 0.375
+      },
+      {
+        "op": "match",
         "a": "grad wie ouch ſin menſcheit mit got vereinbaret iſt. Et hoc per comparationem, non per equiparationē. Jetzund an volgt wy\nter.",
-        "b": "vnd er in\nuns belibe/ sonder er rett hier allein\nvon der vereinigung deß gottlichen geists\nmitt unsern gemüten/ Grad wie ouch sin\nMenschheit, mit Gott vereinbart ist\net hoc per comparationem non per equipationem/",
-        "similarity": 0.4286
+        "b": "sonder er rett hier allein\nvon der vereinigung deß gottlichen geists\nmitt unsern gemüten/ Grad wie ouch sin\nMenschheit / mit Gott vereinbart ist\net hoc per comparationem non per equipationem/",
+        "similarity": 0.4706
       },
       {
         "op": "match",
         "a": "So wirt ouch der mich iſſet / vm minet willē laͤbē / hie\nſehend wir aber offentlich / dz erſt anzeygt iſt.",
-        "b": "jetzund\nan volgt witer. So wirt oach doch der mich\nisset/ vmb minet willen läben/ hie\nsechend wir aber offentlich das erst an\nzeyigt ist/ Namlichen das das geiſtlich\nder verrichtung",
-        "similarity": 0.4706
+        "b": "jetzund\nan volgt witer. So wirt ouch doch der mich\nisset/ vmb minet willen läben/ hie\nsechend wir aber offentlich das erst an\nzeyigt ist/ Namlichen das das geiſtlich\nder verrichtung",
+        "similarity": 0.5098
       },
       {
         "op": "only_a",
@@ -122,7 +128,7 @@
     ]
   },
   "fine": {
-    "similarity": 0.4648,
+    "similarity": 0.4686,
     "words": {
       "a": 339,
       "b": 186
@@ -281,7 +287,7 @@
       {
         "op": "replace",
         "a": "bliben",
-        "b": "blibedn"
+        "b": "blibend"
       },
       {
         "op": "equal",
@@ -475,13 +481,13 @@
       },
       {
         "op": "equal",
-        "a": "So wirt",
-        "b": "So wirt"
+        "a": "So wirt ouch",
+        "b": "So wirt ouch"
       },
       {
-        "op": "replace",
-        "a": "ouch",
-        "b": "oach doch"
+        "op": "insert",
+        "a": "",
+        "b": "doch"
       },
       {
         "op": "equal",

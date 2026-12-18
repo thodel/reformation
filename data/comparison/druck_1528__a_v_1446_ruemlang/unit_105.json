@@ -8,7 +8,7 @@
       258
     ]
   },
-  "alignment_score": 0.2262,
+  "alignment_score": 0.2341,
   "coarse": {
     "paragraphs": {
       "a": 2,
@@ -24,10 +24,10 @@
   },
   "sentences": {
     "units": 15,
-    "matched": 4,
-    "only_a": 8,
+    "matched": 6,
+    "only_a": 6,
     "only_b": 3,
-    "similarity": 0.4496,
+    "similarity": 0.5077,
     "pairs": [
       {
         "op": "only_a",
@@ -62,14 +62,14 @@
       {
         "op": "match",
         "a": "S will min herr Meyster Vlrich/ das dise wort\ndas Brot/ zc. söllend verstanden werden/ lut der\nvorgenden worten. Ich bin dz läbendig Brot/",
-        "b": "pfarrer\nZwingli\noch muneren\nEs wil min her Ulrich. Das dise\nwenn, das Brot etc. söllind verstanden werden lut\nder vorgenden worten.",
-        "similarity": 0.4783
+        "b": "pfarrer\nZwingli\noch muneren\nEs wil min her Ulrich. Das dise\nwort / das Brot etc. söllind verstanden werden lut\nder vorgenden worten.",
+        "similarity": 0.5217
       },
       {
         "op": "match",
         "a": "zc. Daruff aber min verstand ist/ das an disem ort mit dem\nwort Brot/ vheissen sye/ welchs er darnach in d Nacht\nmal vßtrucklich volfürt vnd ingesetzt hatt/",
-        "b": "Ich bin läbendig Brot\ndarauf aber min verstand ist/ das an disem\nort muitt dem wort brot, so heissen sige, welichess\ndarnach in dem nachtmal/",
-        "similarity": 0.4906
+        "b": "Ich bin läbendig Brot\ndarauf aber min verstand ist/ das an disem\nort muitt dem wort brot / so heissen sige /",
+        "similarity": 0.4583
       },
       {
         "op": "only_a",
@@ -78,51 +78,51 @@
         "similarity": 0.0
       },
       {
-        "op": "match",
-        "a": "hatt es d\nherr selbs erklärt mit ernstlichen wortē/ sagende/ war=\nlich warlich sag ich üch/ es sye dann sach das jr werdent\nessen/",
-        "b": "vßdrucklichen\nvollfürt und ingesetzt hatt, welches erklärend\nder mißglaub / der zangenden Juden , alß sie\nsagten. Wie mag diser sin fleisch und geben zessen\nhatt es der herr selbst erklärt mit ernstlichen\nworten, sagende warlich warlich sag ich vͧch\nes sage dann sach das ir wendind essen, das\nfleisch/",
-        "similarity": 0.4658
+        "op": "only_b",
+        "a": null,
+        "b": "welichess\ndarnach in dem nachtmal/ vßdrucklichen\nvollfürt und ingesetzt hatt / welches erklärend\nder mißglaub / der zangenden Juden / alß sie\nsagten.",
+        "similarity": 0.0
       },
       {
-        "op": "only_a",
+        "op": "match",
+        "a": "hatt es d\nherr selbs erklärt mit ernstlichen wortē/ sagende/ war=\nlich warlich sag ich üch/ es sye dann sach das jr werdent\nessen/",
+        "b": "Wie mag diser sin fleisch und geben zessen\nhatt es der herr selbst erklärt mit ernstlichen\nworten / sagende warlich warlich sag ich vͧch\nes sage dann sach das ir wendind essen /",
+        "similarity": 0.6071
+      },
+      {
+        "op": "match",
         "a": "das fleysch des suns des menschen/ vnnd werdent\ntrincken sin blůt/ so werdent jr nit habendz läben in üch/ vñ hernach:",
-        "b": null,
-        "similarity": 0.0
+        "b": "das\nfleisch/ deß sin deß mönsch vnd werdend trinken. sin blut, so werdend ir nit habend ze\nüch, vndt hernach/",
+        "similarity": 0.3902
       },
       {
         "op": "match",
         "a": "min fleysch ist warlich ein spyß/ vñ min blůt\nist warlich ein tranck: vñ wie min herr meynit dise Pericopa\nsie allein ein vßlegūg/",
-        "b": "deß sin deß mönsch vnd werdend trinken. sin blut, so werdend ir nit habend ze\nüch, vndt hernach/ min fleisch ist warlich\nspyß und min bluͦt ist warlich ein tranck.",
-        "similarity": 0.3636
+        "b": "min fleisch ist warlich\nspyß und min bluͦt ist warlich ein tranck. und wie nun herr meinet/ dise pericopa\nsige im keine  erklären ein vßlegig.",
+        "similarity": 0.64
       },
       {
-        "op": "only_a",
+        "op": "match",
         "a": "was Christus verstande/ vermein\nich die nachuolgenden wort/ gebens dem Christlichen lä=\nser vnnd zůhörer/ gnugsam zeuerston/ dann ye das wort\nDabo, begryffe die verheyssunge/ das ist das ich geben wird. Zwingli",
-        "b": null,
+        "b": "Was Christus\nverstande. Vermein ich die nachuolgenden worten\ngebens dem Chriestenliechn läser vnd zuͣhorer genug\nsam zu verstan . Dann er das wort dabo /",
+        "similarity": 0.4286
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "begriffen der verheissung, das ist, das eß genen\nwird. das minm lieber bruͦder meine / es\nsige brot/ das fleisch zum essen zertan im nacht\nmal/",
         "similarity": 0.0
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "und wie nun herr meinet/ dise pericopa\nsige im keine  erklären ein vßlegig. Was Christus\nverstande. Vermein ich die nachuolgenden worten\ngebens dem Chriestenliechn läser vnd zuͣhorer genug\nsam zu verstan .",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "Dann er das wort dabo / begriffen der verheissung, das ist, das eß genen\nwird. das minm lieber bruͦder meine, es\nsige brot/",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "das fleisch zum essen zertan im nacht\nmal/ verheisen und erkläre mitt den worten\nden Juden, och mürren dient uns mer weder\nsiner meinung, dann vor der selben worten\nda die Juden murreten hat Christus sich\nmitt vil Worten dargeben das er das\nlebendig brot were, das vom himmel herab",
+        "b": "verheisen und erkläre mitt den worten\nden Juden / och mürren dient uns mer weder\nsiner meinung, dann vor der selben worten\nda die Juden murreten hat Christus sich\nmitt vil Worten dargeben das er das\nlebendig brot were / das vom himmel herab",
         "similarity": 0.0
       }
     ]
   },
   "fine": {
-    "similarity": 0.3643,
+    "similarity": 0.3837,
     "words": {
       "a": 284,
       "b": 232
@@ -130,17 +130,37 @@
     "segments": [
       {
         "op": "replace",
-        "a": "Die vierdt mit dem wörtly Brot dann so er spricht vnd",
-        "b": "pfarrer Zwingli och muneren Es wil min her Ulrich Das dise wenn"
+        "a": "Die vierdt mit dem wörtly Brot dann so er spricht vnd das Brot aber Sicht man wol dz er widerum hinuff gadt zů dem Brot von dem er vor geredt hatt vñ hatt den sinn sam Christus spreche Sz jr aber wüssend wz dz Brot sye võ dem ich üch sag so ist",
+        "b": "pfarrer Zwingli och muneren"
       },
       {
         "op": "equal",
-        "a": "das Brot",
-        "b": "das Brot"
+        "a": "es",
+        "b": "Es"
       },
       {
         "op": "replace",
-        "a": "aber Sicht man wol dz er widerum hinuff gadt zů dem Brot von dem er vor geredt hatt vñ hatt den sinn sam Christus spreche Sz jr aber wüssend wz dz Brot sye võ dem ich üch sag so ist es dz ich meyn fleysch vm das läbē der welt wird in tod geben Es mag ouch hie nit ein Ayn tethon sin ἣν ἐγὼ δώσω Sonders dise gantze Pericopa oder sinn ist nit ein verheyssunge sonder ein vßlegung was Chri stus verstande durch das das er sich selbs das läbendig Brott genempt habe Pfarrer von sant Gallen S will min herr Meyster Vlrich das dise wort das Brot zc söllend",
+        "a": "dz ich meyn fleysch vm das läbē der welt wird in tod geben Es mag ouch hie nit ein Ayn tethon sin ἣν ἐγὼ δώσω Sonders dise gantze Pericopa oder sinn ist nit ein verheyssunge sonder ein vßlegung was Chri stus verstande durch das das er sich selbs das läbendig Brott genempt habe Pfarrer von sant Gallen S will",
+        "b": "wil"
+      },
+      {
+        "op": "equal",
+        "a": "min",
+        "b": "min"
+      },
+      {
+        "op": "replace",
+        "a": "herr Meyster Vlrich",
+        "b": "her Ulrich"
+      },
+      {
+        "op": "equal",
+        "a": "das dise wort das Brot",
+        "b": "Das dise wort das Brot"
+      },
+      {
+        "op": "replace",
+        "a": "zc söllend",
         "b": "etc söllind"
       },
       {
@@ -494,7 +514,7 @@
         "b": "das minm lieber bru der meine es sige brot das fleisch zum essen zertan im nacht mal verheisen und erkläre mitt den worten den Juden och mürren dient uns mer weder siner meinung dann vor der selben worten da die Juden murreten hat Christus sich mitt vil Worten dargeben das er das lebendig brot were das vom himmel herab"
       }
     ],
-    "ops": 37,
+    "ops": 39,
     "truncated": false
   }
 }

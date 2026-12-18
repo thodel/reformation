@@ -8,7 +8,7 @@
       332
     ]
   },
-  "alignment_score": 0.1858,
+  "alignment_score": 0.1814,
   "coarse": {
     "paragraphs": {
       "a": 2,
@@ -27,7 +27,7 @@
     "matched": 5,
     "only_a": 7,
     "only_b": 4,
-    "similarity": 0.4918,
+    "similarity": 0.4839,
     "pairs": [
       {
         "op": "only_a",
@@ -62,8 +62,8 @@
       {
         "op": "match",
         "a": "[E]r erſt ſpruch: Das brot das ich üch gebẽ wirt / iſt min fleyſch / welches ich vmb das labenn der\nwelt hingeben wird /",
-        "b": "Meister Uͦlrich Zwingli / Der erst spruch / das brott das Ich uch geben\nwird / Ist min fleisch / woͤllichs Ich\numb das leben der wellt \"hin\" geben\nwird /",
-        "similarity": 0.549
+        "b": "Meister Uͦlrich Zwingli / Der erst spruch / das brott das Ich vch geben\nwird / Ist min fleisch / woͤllichs Ich\nvmb das leben der wellt \"hin\" geben\nwurd /",
+        "similarity": 0.5098
       },
       {
         "op": "match",
@@ -74,7 +74,7 @@
       {
         "op": "match",
         "a": "Brot / vnd mit\ndem wort / (Min fleyſch / nit zů verſtan gibt / das er vns\nim brot ſin fleyſch lyplich welle zeeſſenn geben /",
-        "b": "nit zu verstan  gibt / das er uns\nsin fleisch im Brott  lyblich wolle\nzuͦ essen geben / Sunder er verstat\ndas durch das brott /",
+        "b": "nit zu verstan  gibt / das er vns\nsin fleisch im Brott  lyblich wolle\nzuͦ essen geben / Sunder er verstat\ndas durch das brott /",
         "similarity": 0.4
       },
       {
@@ -86,7 +86,7 @@
       {
         "op": "match",
         "a": "Das vermerckt man / ſo er ſpricht / Welches fleyſch ich\ngeben wird vmb das låben der welt: ſin fleyſch in tod ge=\nben /",
-        "b": "wollichs\nFleisch Ich geben werd / umb das\nleben der wellt / sin fleisch Jn tod\ngeben hatt / die wellt laͤbendig\ngemacht /",
+        "b": "wollichs\nFleisch Ich geben werd / vmb das\nleben der wellt / sin fleisch Jn tod\ngeben hatt / die wellt laͤbendig\ngemacht /",
         "similarity": 0.3256
       },
       {
@@ -104,34 +104,34 @@
       {
         "op": "only_b",
         "a": null,
-        "b": "lyblich geessen hatt gott nien// dert geredt / das und so wie  \"es\" lebendig\nmachet  / Des anderen puͤnkten halb\nerkennen wir das got hallt das er\nverheissen hatt /",
+        "b": "lyblich gessen hatt gott nien// dert geredt / das und so wie  \"es\" lebendig\nmachet  / Des anderen pünkten halb\nerkennen wir das got hallt das er\nverheissen hatt /",
         "similarity": 0.0
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "das er aber uns\ndas fleisch sines Suns veheissen\nhab lyblich zuͦ essen geben / das mag\nmitt Schrifft nitt bybracht werden /",
+        "b": "das er aber vns\ndas fleisch sines Suns veheissen\nhab lyblich zuͦ essen geben / das mag\nmitt Schrifft nitt bybracht werden /",
         "similarity": 0.0
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "desß // halb diss argument uffhört / wir\nErkennen in ouch allmaͤchttig sin / darus volgt aber nitt / Gott ver / mag das /",
+        "b": "desß / halb diss argument vffhört / wir\nErkennen in ouch allmaͤchttig sin / darus volgt aber nitt / Gott ver / mag das /",
         "similarity": 0.0
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "darum  Ist \"es ouch\" dann\ner möchtte die Steinne  zuͧ Helias\nund predigend Johannsen  bekeren / Si\nsind aber darum niit die predigenden\nHelias vnd / Iohanes / dar zuͦ / so thuͧtt",
+        "b": "darum  Ist \"es ouch\" dann\ner möchtte die Steinne  zuͧ Helias\nund predigend Johannsen  bekeren / Si\nsind aber darum niit die predigenden\nHelias vnd / Iohanes / dar zuͦ / so thuͦtt",
         "similarity": 0.0
       }
     ]
   },
   "fine": {
-    "similarity": 0.3652,
+    "similarity": 0.3574,
     "words": {
       "a": 251,
-      "b": 220
+      "b": 219
     },
     "segments": [
       {
@@ -162,7 +162,7 @@
       {
         "op": "equal",
         "a": "das ich üch gebẽ",
-        "b": "das Ich uch geben"
+        "b": "das Ich vch geben"
       },
       {
         "op": "replace",
@@ -182,7 +182,7 @@
       {
         "op": "equal",
         "a": "ich vmb das",
-        "b": "Ich umb das"
+        "b": "Ich vmb das"
       },
       {
         "op": "replace",
@@ -196,13 +196,13 @@
       },
       {
         "op": "replace",
-        "a": "welt hingeben",
-        "b": "wellt hin geben"
+        "a": "welt hingeben wird",
+        "b": "wellt hin geben wurd"
       },
       {
         "op": "equal",
-        "a": "wird Johannis",
-        "b": "wird Johannis"
+        "a": "Johannis",
+        "b": "Johannis"
       },
       {
         "op": "replace",
@@ -262,7 +262,7 @@
       {
         "op": "equal",
         "a": "nit zů verſtan gibt das er vns",
-        "b": "nit zu verstan gibt das er uns"
+        "b": "nit zu verstan gibt das er vns"
       },
       {
         "op": "insert",
@@ -352,7 +352,7 @@
       {
         "op": "equal",
         "a": "vmb das",
-        "b": "umb das"
+        "b": "vmb das"
       },
       {
         "op": "replace",
@@ -406,18 +406,8 @@
       },
       {
         "op": "replace",
-        "a": "lyblichenn",
-        "b": "lyblich"
-      },
-      {
-        "op": "equal",
-        "a": "geeſſen",
-        "b": "geessen"
-      },
-      {
-        "op": "replace",
-        "a": "hat",
-        "b": "hatt"
+        "a": "lyblichenn geeſſen hat",
+        "b": "lyblich gessen hatt"
       },
       {
         "op": "equal",
@@ -447,7 +437,7 @@
       {
         "op": "replace",
         "a": "låbendig macht Deß andren puncten",
-        "b": "lebendig machet Des anderen pu nkten"
+        "b": "lebendig machet Des anderen pünkten"
       },
       {
         "op": "equal",
@@ -482,15 +472,15 @@
       {
         "op": "equal",
         "a": "hatt Das er aber vns das",
-        "b": "hatt das er aber uns das"
+        "b": "hatt das er aber vns das"
       },
       {
         "op": "replace",
         "a": "fleyſch ſins",
-        "b": "fleisch sines Suns veheissen hab lyblich zu essen geben das mag mitt Schrifft nitt bybracht werden desß halb diss argument uffho rt wir Erkennen in ouch allma chttig sin darus volgt aber nitt Gott ver mag das darum Ist es ouch dann er mo chtte die Steinne zu Helias und predigend Johannsen bekeren Si sind aber darum niit die predigenden Helias vnd Iohanes dar zu so thu tt"
+        "b": "fleisch sines Suns veheissen hab lyblich zu essen geben das mag mitt Schrifft nitt bybracht werden desß halb diss argument vffho rt wir Erkennen in ouch allma chttig sin darus volgt aber nitt Gott ver mag das darum Ist es ouch dann er mo chtte die Steinne zu Helias und predigend Johannsen bekeren Si sind aber darum niit die predigenden Helias vnd Iohanes dar zu so thu tt"
       }
     ],
-    "ops": 36,
+    "ops": 35,
     "truncated": false
   }
 }
