@@ -11,7 +11,7 @@ vatter gesechen) das nun mencklich mercken
 mög/ das der vordrig verstand der worten
 Christi elich sie/ so erlenen wir das/ an
 an den nachkommenden  hällen zuͦ worten sin/ Christi do er
-spurn warlig / warlig, sag / es vͧch
+spricht  warlig / warlig, sag / es vͧch
 welicher in mich vertruwet der hatt
 ewigs leben/ hie sich nun jeder das
 Och gantz sinem den vorgenanten
@@ -23,7 +23,7 @@ ist nitt ein brot deß läbens/ vnd
 damitt er komenlich entlöse / den gegen
 wurff / den sy im getan hatten / deß brots
 halb  /das inen in der wüste geben was
-so erklärtn er sich noch offerbarlicher/ vnd
+so erklärt er sich noch offerbarlicher/ vnd
 Sprücher / es ist war / üwer vatter haben
 da man in der wüst gessen ghabt
 so sind aber gestorben / dieß ist ein brot

@@ -18,11 +18,11 @@ zuͦ allen sinen worten ervoerdert/ dann
 petrus matth 16. wil von christum hielt / do er
 sagt / du bist Christus  der son diß läben dig
 gottes / uff sölichs inn der Herr hoch lobte
-und an selig hieuß / so Christus aber meldet
+und an selig hieß / so Christus aber meldet
 von seinem künftigen  / leid / das er wurde
 für uns erstatten / dann hendn abwisen
 waren / hiß er inn einen Satan / usß welicher
-der glouben an Chhristus, versacht glouben aber/
+tat  glouben an Chhristus, verfacht glouben aber/
 dem evangelio/ aber da evangelio
 schlüßt zum bevelchnuß des gloubens
 zum andern frucht oder werk des

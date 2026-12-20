@@ -21,7 +21,7 @@ lich begerd / das wir inn christo und christus in
 uns sie / und das so die natürlich
 spis und tranck ist unserm fleisch glich
 dasselbig sie sin lib und bluͦt/ Durch den
-glauben vnd geisti vnser sel/ das aber der
+glauben vnd geist vnser sel/ das aber der
 einig geist mache vns in im sin/ Sol
 keinen wegs verleugnett werden dann
 alles / so der mensch vsßerlich duͦt sin ver

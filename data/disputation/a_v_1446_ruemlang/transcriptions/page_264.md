@@ -4,7 +4,7 @@ Durch den tod christi der ander durch das
 liplich essen sines fleisches vnd bluͦts im
 Sacrament/ zuͦm dritten / so hetten die Apostel sampt
 der kilchen / die mit im das nachtmal be
-gangen in dem sacramentlichen essen / die er ewer
+gangen in dem sacramentlichen essen / die er erwar
 bung deß ewigen läbens schon erlangett
 und wäre der tod Christi in inen vͧber
 flüssig gewesen/ Das aber witer volget

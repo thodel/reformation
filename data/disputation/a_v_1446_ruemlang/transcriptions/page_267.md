@@ -1,6 +1,6 @@
 # Seite 267
 
-und mins pfarers christlich apellet. Das aber
+und mins verstands christlich erzellet / Das aber
 her meister ulrich wil in disem herzen
 capitell / kein verheissung lassen beschechen sin /
 verlass ich mich so im nachtmal vollendet /
@@ -25,7 +25,7 @@ groben weiß/ als so einer sunst fleisch
 essen wurde  /haben darbi verneint vermeint / im
 so sin / fleisch werde geessen (diewil
 under innen das heil und seligkeit
-daran gebunden) wäre inen schwär,/ dann
+daran gebunden) wäre inen schwär/ dann
 sin fleischlich nach irem fleichslichen zustand.
 zuͦ essen wäre bald beschechen/ Witters
 So min herr meister Uli vermeint

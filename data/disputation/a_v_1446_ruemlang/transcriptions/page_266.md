@@ -12,15 +12,15 @@ und bluts christi/ demnach als herr
 pfarer anzeigt / es standet hie diß wortli
 Dabo ich wird geben/ des seye ein
 verheisends wort gstand wir gern/ es
-verheisset, aber nüzit anders weder
+verheisset / aber nüzit anders weder
 das christus sin menschheit (die er per
-erzdechen ab inferiore parte carne nempt)
+alleosim erzdechen ab inferiore parte carne nempt)
 des och etc. Menscheit vmb das läben
 der welt werde in tod geben/ und in
-summa , so hoffen wir , jetzial eigentlich
+summa / so hoffen wir / jetzial eigentlich
 bewert sin/ das hie in dem angezeigten spruch
 vnd das brot aber / das ich geben wirt etc.
-kein sacramentlich brot verpheisen wirt / ouch
+kein sacramentlich brot verspheisen wirt / ouch
 das fleisch Christi nitt leplich zeessen / sonder
 wesentlich und liplichem zuͦ vnserm läben
 gedöt werden verheisen were/

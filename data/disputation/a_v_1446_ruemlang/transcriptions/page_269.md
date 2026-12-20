@@ -1,6 +1,6 @@
 # Seite 269
 
-haben wir articul 16. Do der hüter Paulum
+haben wir apostel16. Do der hüter Paulum
 und Barnabam fraget/ ir herrn/ was ist not
 das ich thuo / uff das ich selig werde/ haben
 si im geantwurt/ gloub im den herrn jesum
@@ -25,5 +25,5 @@ läben/ mit gesundem verstand, weiß
 ich jezmal nit darüber ze fechten.
 Das aber meister Ulrich/ ingfürt
 hatt ein argument das heil wirds
-an ußearliche dingen stan/ vnd
+an ußerliche dingen stan/ vnd
 nitt an der gnad gottes. Weist aller

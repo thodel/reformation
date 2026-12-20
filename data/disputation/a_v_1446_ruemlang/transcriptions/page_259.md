@@ -2,16 +2,16 @@
 
 kommen war/ weliches vil ein ander
 brot  wäre das / das moses geben hette .
-Do nun die juden nitt verstuͦnden, wie er
+Do nun die juden nitt verstuͦnden / wie er
 das meinte/ das ist wie er ein brot oder
 spys wäre / so dutt er sich mit den
 worten vff und spricht / das ist aber der
 will des vaters der mich gesandt hat
 vatters das alleß das er mir gibt
-Och davon nüdig verliere, sonder daß
+Och davon nüdig verliere / sonder daß
 bim läben behalte/ den der letsten Zit/
 den duth sich christus aber clären uff/ was er
-meine muitt dem gäben/ was im der
+meine mitt dem gäben/ was im der
 vatter gäbe, und spricht also, das ist
 aber der will deß/ der mich gesandt hatte
 das ein jeder dan den der sun erkennen
