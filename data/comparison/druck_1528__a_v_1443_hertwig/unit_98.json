@@ -8,7 +8,7 @@
       335
     ]
   },
-  "alignment_score": 0.1599,
+  "alignment_score": 0.1636,
   "coarse": {
     "paragraphs": {
       "a": 1,
@@ -27,7 +27,7 @@
     "matched": 5,
     "only_a": 3,
     "only_b": 3,
-    "similarity": 0.3728,
+    "similarity": 0.3699,
     "pairs": [
       {
         "op": "only_a",
@@ -56,13 +56,13 @@
       {
         "op": "match",
         "a": "Das brot das ich üch\ngebē wird iſt min fleiſch/welches fleiſch ich hingebē wird/ vmb das läben der welt.",
-        "b": "disß\nwortlin weͤlches usgelassen / das doch\nden gantzen verstand bringt / die\nwort lutten allso / das brott\ndas ich uch gebenn wird ist min\nfleisch /",
-        "similarity": 0.3556
+        "b": "disß\nwortlin weͤlches usgelassen / das doch\nden gantzen verstand bringt / die\nwort lutten allso / das brott\ndas ich vch gebenn wurd ist min\nfleisch /",
+        "similarity": 0.3111
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "woͤlliches fleisch / ich hinge // ben wird / für / umb  / das Leben der\nwellt / Hie sicht man das in\ndem 2 ten puncten eben von dem\nFleisch geredt wirdt /",
+        "b": "woͤlliches fleisch / ich hinge // ben wird / für / vmb  / das Leben der\nwellt / Hie sicht man das in\ndem 2 ten puncten eben von dem\nFleisch geredt wirdt /",
         "similarity": 0.0
       },
       {
@@ -74,31 +74,31 @@
       {
         "op": "only_b",
         "a": null,
-        "b": "das er\nlutte  / vont dem fleisch Cristi\nin den \"tod\" / hingeben/ und\ndisß woͤrtlin / woͤlches fleisch / $\nanzoͦigt /",
+        "b": "das er\nhätte  / vont dem fleisch Cristi\nin den \"tod\" / hingeben/ vnd\ndisß woͤrtlin / woͤlches fleisch $\nanzoͦigt /",
         "similarity": 0.0
       },
       {
         "op": "match",
         "a": "So nun der nachgēd punct ouch\nvom pfarrer erkent wirt/das er lute von dē fleiſch Chri\nſti in tod hingeben/vñ diß wörtli (welches fleyſch) dar=\nzwüſchen ſtande/anzeygt das fleych/dz im vordern teyl\nſtatt/ſo volgt das/wie der ander punct von dē getödtē\nlichnam Chriſti lutet/dz ouch der erſt den verſtand hab/",
-        "b": "das fleisch das im\nvorderen teyl stat / So volgt / das\nwie der ander punct  von dem\ngetoͤdten Lychnam  Christi /",
-        "similarity": 0.3636
+        "b": "das fleisch das im\nvorderen teyl stat / So volgt / das\nwie der ander punct  von dem\ngetoͤdten Lychnam  Cristi /",
+        "similarity": 0.3377
       },
       {
         "op": "match",
         "a": "das die ſpyß/die er vns gebē werde/ſye ſin fleyſch getödt\nSo",
-        "b": "luͤttet\ndas ouͦch der Erst / den verstand\nhab / das die Spys die  er uns\ngeben wede / sye sin fleisch getoͤdt /",
-        "similarity": 0.4444
+        "b": "luͤttet\ndas ouͦch der Erst / den verstand\nhab / das die Spys die  er uns\ngeben werde / sye sin fleisch getoͤdt /",
+        "similarity": 0.5
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "Es ist ouͤch nit gruͤndtlich suͤn // ders wider den pfarrer / das Hie\nZwuͤren statt / dabo / Ich wirds\ngeben / dan es ein natuͤrlich Epana// phora Ist /",
+        "b": "Es ist ouͤch nit gruͤndtlich suͤn // ders wider den pfarrer / das Hie\nZwuͤren statt / dabo / Ich würd\ngeben / dan es ein natuͤrlich Epana// phora Ist /",
         "similarity": 0.0
       }
     ]
   },
   "fine": {
-    "similarity": 0.3478,
+    "similarity": 0.3437,
     "words": {
       "a": 290,
       "b": 193
@@ -202,17 +202,17 @@
       {
         "op": "equal",
         "a": "das ich üch",
-        "b": "das ich uch"
+        "b": "das ich vch"
       },
       {
         "op": "replace",
-        "a": "gebē",
-        "b": "gebenn"
+        "a": "gebē wird",
+        "b": "gebenn wurd"
       },
       {
         "op": "equal",
-        "a": "wird iſt min fleiſch",
-        "b": "wird ist min fleisch"
+        "a": "iſt min fleiſch",
+        "b": "ist min fleisch"
       },
       {
         "op": "replace",
@@ -242,7 +242,7 @@
       {
         "op": "equal",
         "a": "vmb das",
-        "b": "umb das"
+        "b": "vmb das"
       },
       {
         "op": "replace",
@@ -357,7 +357,7 @@
       {
         "op": "replace",
         "a": "lute von",
-        "b": "lutte vont dem fleisch Cristi in"
+        "b": "hätte vont dem fleisch Cristi in"
       },
       {
         "op": "equal",
@@ -372,7 +372,7 @@
       {
         "op": "equal",
         "a": "tod hingeben vñ",
-        "b": "tod hingeben und"
+        "b": "tod hingeben vnd"
       },
       {
         "op": "replace",
@@ -416,18 +416,8 @@
       },
       {
         "op": "replace",
-        "a": "dē getödtē lichnam",
-        "b": "dem geto dten Lychnam"
-      },
-      {
-        "op": "equal",
-        "a": "Chriſti",
-        "b": "Christi"
-      },
-      {
-        "op": "replace",
-        "a": "lutet dz ouch",
-        "b": "lu ttet das ou ch"
+        "a": "dē getödtē lichnam Chriſti lutet dz ouch",
+        "b": "dem geto dten Lychnam Cristi lu ttet das ou ch"
       },
       {
         "op": "equal",
@@ -441,26 +431,16 @@
       },
       {
         "op": "equal",
-        "a": "die er vns gebē",
-        "b": "die er uns geben"
-      },
-      {
-        "op": "replace",
-        "a": "werde",
-        "b": "wede"
-      },
-      {
-        "op": "equal",
-        "a": "ſye ſin",
-        "b": "sye sin"
+        "a": "die er vns gebē werde ſye ſin",
+        "b": "die er uns geben werde sye sin"
       },
       {
         "op": "replace",
         "a": "fleyſch getödt So",
-        "b": "fleisch geto dt Es ist ou ch nit gru ndtlich su n ders wider den pfarrer das Hie Zwu ren statt dabo Ich wirds geben dan es ein natu rlich Epana phora Ist"
+        "b": "fleisch geto dt Es ist ou ch nit gru ndtlich su n ders wider den pfarrer das Hie Zwu ren statt dabo Ich würd geben dan es ein natu rlich Epana phora Ist"
       }
     ],
-    "ops": 36,
+    "ops": 34,
     "truncated": false
   }
 }

@@ -24,10 +24,10 @@
   },
   "sentences": {
     "units": 12,
-    "matched": 6,
-    "only_a": 4,
+    "matched": 7,
+    "only_a": 3,
     "only_b": 2,
-    "similarity": 0.5198,
+    "similarity": 0.5372,
     "pairs": [
       {
         "op": "only_a",
@@ -42,58 +42,58 @@
         "similarity": 0.0
       },
       {
-        "op": "only_a",
-        "a": "So nun die Juden nit verſtůndend/wie\ner das meynte/das iſt/wie er ein brot oder ſpyß wåre/ſo\nthůt er ſich mit den worten vff/",
-        "b": null,
+        "op": "only_b",
+        "a": null,
+        "b": "kommen war/ weliches vil ein ander\nbrot  wäre das / das moses geben hette . Do nun die juden nitt verstuͦnden /",
         "similarity": 0.0
       },
       {
-        "op": "only_b",
-        "a": null,
-        "b": "kommen war/ weliches vil ein ander\nbrot  wäre das / das moses geben hette . Do nun die juden nitt verstuͦnden, wie er\ndas meinte/",
-        "similarity": 0.0
+        "op": "match",
+        "a": "So nun die Juden nit verſtůndend/wie\ner das meynte/das iſt/wie er ein brot oder ſpyß wåre/ſo\nthůt er ſich mit den worten vff/",
+        "b": "wie er\ndas meinte/ das ist wie er ein brot oder\nspys wäre / so dutt er sich mit den\nworten vff und spricht /",
+        "similarity": 0.72
       },
       {
         "op": "match",
         "a": "vñ ſpricht: Das iſt aber\nder will des vatters/der mich geſandt hat/das/alles das\ner mir gibt/ich daruon nůgid verliere/ſonders das by dẽ\nlåben behalte/in der letſten zyt.",
-        "b": "das ist wie er ein brot oder\nspys wäre / so dutt er sich mit den\nworten vff und spricht / das ist aber der\nwill des vaters der mich gesandt hat\nvatters das alleß das er mir gibt\nOch davon nüdig verliere, sonder daß\nbim läben behalte/",
-        "similarity": 0.481
+        "b": "das ist aber der\nwill des vaters der mich gesandt hat\nvatters das alleß das er mir gibt\nOch davon nüdig verliere /",
+        "similarity": 0.5818
       },
       {
         "op": "match",
         "a": "Jetz thůt ſich Christus\naber klårer vff/was er meine mit dem gebe/was jm der\nvatter gebe.zc. Vnnd ſpricht alſo:",
-        "b": "den der letsten Zit/ den duth sich christus aber clären uff/ was er\nmeine muitt dem gäben/ was im der\nvatter gäbe, und spricht also, das ist\naber der will deß/",
-        "similarity": 0.5283
+        "b": "sonder daß\nbim läben behalte/ den der letsten Zit/ den duth sich christus aber clären uff/ was er\nmeine mitt dem gäben/",
+        "similarity": 0.3636
       },
       {
         "op": "match",
         "a": "Das iſt der will des\nder mich geſandt hat/das ein yeder der den ſun erkennt/ vnd vff jnn trůwet/ewigs låben habe/vnnd das ich den\nbym låben behalte zur letſten zyt.",
-        "b": "der mich gesandt hatte\ndas ein jeder dan den der sun erkennen\nvnd vff dem truwt / ewigs leben haben/ und das ich den bim laͤben behalte/",
-        "similarity": 0.4667
-      },
-      {
-        "op": "match",
-        "a": "Als nun Christus in\nvorgenden worten jm ſelbs ſo vil zůgeben hat/das er ſich\nein thůrer brot macht/weder Moyses geben hette:",
-        "b": "zur lettsten zur zit/ als nun christus kommen inn\nvorgänd worten im selbs, so vil zuͦgebnen hatt/ Das er sich ein türer brot macht , weder\nMoses, geben hette, ouch so tür macht.",
-        "similarity": 0.6071
-      },
-      {
-        "op": "match",
-        "a": "ouch\nſo thůr macht/das wār ſich an jnn lieſſe/der hette ewigs\nlåben/habend die Juden gemurret/nit allein das er ſich\nein brot macht/ſonders ouch das er ſich ein troſt macht.",
-        "b": "das, wer sich an in ließe / der hette\newigs läben/ haben die Juden gemürrett\nnitt allein/ das er sich ein brot machen/",
-        "similarity": 0.5357
+        "b": "was im der\nvatter gäbe, und spricht also, das ist\naber der will deß/ der mich gesandt hatte\ndas ein jeder dan den der sun erkennen\nvnd vff dem truwt /",
+        "similarity": 0.4127
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "sonder ouch / das er jetz und trost machen/ Das erfinden/ sich an den nachgenden worten\ndas also stat/ Do murmeltten die Juden vmb\nsinet willen/",
+        "b": "ewigs leben haben/ und das ich den bim laͤben behalte/ zur lettsten zur zit/ als nun christus kommen inn\nvorgänd worten im selbs, so vil zuͦgebnen hatt/",
         "similarity": 0.0
       },
       {
         "op": "match",
+        "a": "Als nun Christus in\nvorgenden worten jm ſelbs ſo vil zůgeben hat/das er ſich\nein thůrer brot macht/weder Moyses geben hette:",
+        "b": "Das er sich ein türer brot macht , weder\nMoses, geben hette, ouch so tür macht. das, wer sich an in ließe /",
+        "similarity": 0.4091
+      },
+      {
+        "op": "match",
+        "a": "ouch\nſo thůr macht/das wār ſich an jnn lieſſe/der hette ewigs\nlåben/habend die Juden gemurret/nit allein das er ſich\nein brot macht/ſonders ouch das er ſich ein troſt macht.",
+        "b": "der hette\newigs läben/ haben die Juden gemürrett\nnitt allein/ das er sich ein brot machen/ sonder ouch / das er jetz und trost machen/",
+        "similarity": 0.5517
+      },
+      {
+        "op": "match",
         "a": "Das erfindt ſich an den nachgenden worten/da alſo ſtat: Da murmelten die Juden vmb ſinetwillẽ/das er geredt\nhatt/Jch bin das brot/das vom himmel komen iſt/vnd\nſprachend:",
-        "b": "das er gerett hatt/ ich bin\ndas brot, das vom himmel komen ist",
-        "similarity": 0.5
+        "b": "Das erfinden/ sich an den nachgenden worten\ndas also stat/ Do murmeltten die Juden vmb\nsinet willen/ das er gerett hatt/ ich bin\ndas brot, das vom himmel komen ist",
+        "similarity": 0.7213
       },
       {
         "op": "only_a",
@@ -283,7 +283,7 @@
       {
         "op": "replace",
         "a": "mit",
-        "b": "muitt"
+        "b": "mitt"
       },
       {
         "op": "equal",

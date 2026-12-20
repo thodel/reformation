@@ -23,11 +23,11 @@
     "similarity": 0.0
   },
   "sentences": {
-    "units": 16,
-    "matched": 4,
-    "only_a": 8,
-    "only_b": 4,
-    "similarity": 0.5339,
+    "units": 15,
+    "matched": 5,
+    "only_a": 7,
+    "only_b": 3,
+    "similarity": 0.4894,
     "pairs": [
       {
         "op": "only_a",
@@ -90,10 +90,16 @@
         "similarity": 0.0
       },
       {
-        "op": "only_a",
-        "a": "Du biſt Chriſtus j ſun des lebendigē gottes / vff ſöl\nlichs jn̄ der herr hoch lobte / vnd jn ſälig hieß:",
-        "b": null,
+        "op": "only_b",
+        "a": null,
+        "b": "dann\npetrus matth 16. wil von christum hielt / do er\nsagt / du bist Christus  der son diß läben dig\ngottes /",
         "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "Du biſt Chriſtus j ſun des lebendigē gottes / vff ſöl\nlichs jn̄ der herr hoch lobte / vnd jn ſälig hieß:",
+        "b": "uff sölichs inn der Herr hoch lobte\nund an selig hieß / so Christus aber meldet\nvon seinem künftigen  / leid / das er wurde\nfür uns erstatten /",
+        "similarity": 0.3111
       },
       {
         "op": "only_a",
@@ -104,19 +110,7 @@
       {
         "op": "only_b",
         "a": null,
-        "b": "dann\npetrus matth 16. wil von christum hielt / do er\nsagt / du bist Christus  der son diß läben dig\ngottes /",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "uff sölichs inn der Herr hoch lobte\nund an selig hieuß / so Christus aber meldet\nvon seinem künftigen  / leid / das er wurde\nfür uns erstatten /",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "dann hendn abwisen\nwaren / hiß er inn einen Satan / usß welicher\nder glouben an Chhristus, versacht glouben aber/ dem evangelio/",
+        "b": "dann hendn abwisen\nwaren / hiß er inn einen Satan / usß welicher\ntat  glouben an Chhristus, verfacht glouben aber/ dem evangelio/",
         "similarity": 0.0
       },
       {
@@ -128,7 +122,7 @@
     ]
   },
   "fine": {
-    "similarity": 0.4017,
+    "similarity": 0.4058,
     "words": {
       "a": 286,
       "b": 197
@@ -406,8 +400,18 @@
       },
       {
         "op": "replace",
-        "a": "jn ſälig hieß da",
-        "b": "an selig hieuß so"
+        "a": "jn ſälig",
+        "b": "an selig"
+      },
+      {
+        "op": "equal",
+        "a": "hieß",
+        "b": "hieß"
+      },
+      {
+        "op": "replace",
+        "a": "da",
+        "b": "so"
       },
       {
         "op": "equal",
@@ -437,10 +441,10 @@
       {
         "op": "replace",
         "a": "jn ein ſathan vß Ee ij",
-        "b": "inn einen Satan usß welicher der glouben an Chhristus versacht glouben aber dem evangelio aber da evangelio schlüßt zum bevelchnuß des gloubens zum andern frucht oder werk des gloubens ouch zum dritten mitt anhangenden zeichen Diser ouch zu einer bestätigung"
+        "b": "inn einen Satan usß welicher tat glouben an Chhristus verfacht glouben aber dem evangelio aber da evangelio schlüßt zum bevelchnuß des gloubens zum andern frucht oder werk des gloubens ouch zum dritten mitt anhangenden zeichen Diser ouch zu einer bestätigung"
       }
     ],
-    "ops": 31,
+    "ops": 32,
     "truncated": false
   }
 }

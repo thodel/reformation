@@ -23,11 +23,11 @@
     "similarity": 0.0
   },
   "sentences": {
-    "units": 13,
-    "matched": 4,
-    "only_a": 4,
-    "only_b": 5,
-    "similarity": 0.4487,
+    "units": 12,
+    "matched": 5,
+    "only_a": 3,
+    "only_b": 4,
+    "similarity": 0.4189,
     "pairs": [
       {
         "op": "only_a",
@@ -36,27 +36,21 @@
         "similarity": 0.0
       },
       {
-        "op": "only_a",
+        "op": "match",
         "a": "Am xv. tag Jenners. Pfarrer von sant Gallen. [M]In herr vnnd mitbrüder Weyſter Vlrich nach\nnechtigem fürtrag/wil in die allmechtigkeit nit\ngeredt habē/deñ gott gwüß nit alles das thüt/",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "Mittwoch vor Imbiss\nParrer von Santt Gallen\nMin Herr unnd mitbruͤder Meister Ulrich\nnach naͤchtigem fürtrag / wil in die all //",
-        "similarity": 0.0
+        "b": "Mittwoch vor Imbiss\nParrer von Santt Gallen\nMin Herr vnnd mitbruͤder Meister Vlrich\nnach naͤchtigem fürtrag / wil in die all //",
+        "similarity": 0.3273
       },
       {
         "op": "match",
         "a": "so er vermag/warumb aber sin wort lutet/vnnd was es\nverfacht/volstreckt er/als die verheissung hie. Joan. am\nvj.",
-        "b": "maͤchttikeyt nit geredt haben / dann gott\ngewuͤsß nitt alles das thutt So er\nvermag / warumb aber sin wort luttet\nund was es verfacht  vollsereckt er /",
+        "b": "maͤchttikeyt nit geredt haben / dann gott\ngewuͤsß nitt alles das thutt So er\nvermag / warumb aber sin wort luttet\nund was es verfacht  vollstreckt er /",
         "similarity": 0.4583
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "alls $\n$ die Verheissung Johannis / Hie / am  6 ten / ob wir aber\nglych sollichs mitt unsser vernunfft nitt\nvernaͤmend / wie wir nit wuͤssen  wöl //",
+        "b": "alls $\njohannis / Hie / am  6 ten / ob wir aber\nglych sollichs mitt unsser vernunfft nitt\nvernaͤmend / wie wir nit wuͤssen  wöl //",
         "similarity": 0.0
       },
       {
@@ -74,7 +68,7 @@
       {
         "op": "only_b",
         "a": null,
-        "b": "derglychen wuͤssen\nwir nitt die werck gottes Ecclesiastes\nam vj ͦ / Sagt min Herr darby/ Christus\nbelibe by der Schrifft /",
+        "b": "derglychen wuͤssen\nwir nitt die werck gottes Ecclesiastes\nam vj ͦ / Sagt min Herr darby/ Cristus\nbelibe by der Schrifft /",
         "similarity": 0.0
       },
       {
@@ -98,8 +92,8 @@
       {
         "op": "match",
         "a": "Esaie. am\nlv. cap. Nun ist nechtig angezogen der spruch Johan. am\nvj. cap. Das brot/welches ich geben wird/ist min fleisch/",
-        "b": "nun ist naͤchtig angezogen\nder Spruch Johannis am 6 ten  / das brot\nwellichs ich geben  wird / Ist min fleisch\nbeistung",
-        "similarity": 0.6364
+        "b": "nun ist naͤchtig angezogen\nder Spruch Johannis am 6 ten  / das brot\nwellichs ich geben  wird / Ist min fleisch\n$ die ver\nheissung",
+        "similarity": 0.6087
       },
       {
         "op": "only_a",
@@ -110,7 +104,7 @@
     ]
   },
   "fine": {
-    "similarity": 0.4096,
+    "similarity": 0.4056,
     "words": {
       "a": 296,
       "b": 202
@@ -144,17 +138,17 @@
       {
         "op": "equal",
         "a": "herr vnnd",
-        "b": "Herr unnd"
+        "b": "Herr vnnd"
       },
       {
         "op": "replace",
-        "a": "mitbrüder Weyſter Vlrich",
-        "b": "mitbru der Meister Ulrich"
+        "a": "mitbrüder Weyſter",
+        "b": "mitbru der Meister"
       },
       {
         "op": "equal",
-        "a": "nach",
-        "b": "nach"
+        "a": "Vlrich nach",
+        "b": "Vlrich nach"
       },
       {
         "op": "replace",
@@ -219,7 +213,7 @@
       {
         "op": "replace",
         "a": "volstreckt",
-        "b": "vollsereckt"
+        "b": "vollstreckt"
       },
       {
         "op": "equal",
@@ -228,18 +222,8 @@
       },
       {
         "op": "replace",
-        "a": "als",
-        "b": "alls"
-      },
-      {
-        "op": "equal",
-        "a": "die",
-        "b": "die"
-      },
-      {
-        "op": "replace",
-        "a": "verheissung",
-        "b": "Verheissung Johannis"
+        "a": "als die verheissung",
+        "b": "alls johannis"
       },
       {
         "op": "equal",
@@ -348,13 +332,13 @@
       },
       {
         "op": "replace",
-        "a": "das by",
-        "b": "darby"
+        "a": "das by Christus",
+        "b": "darby Cristus"
       },
       {
         "op": "equal",
-        "a": "Christus belibe by der",
-        "b": "Christus belibe by der"
+        "a": "belibe by der",
+        "b": "belibe by der"
       },
       {
         "op": "replace",
@@ -559,10 +543,10 @@
       {
         "op": "replace",
         "a": "welches ich geben wird für das låben der welt sölle nitt gereylt werden vermein aber ich söllichs recht beschehe diewil des wörtli Dabo Das ist ich wird geben zwey mal da stand wil ich also das das brott so er für vns hat ge ben in tod für das låben der welt åben das selbig hab er vns zů essen ingesetzt vn beuolhen lut des worts Luc am xxij",
-        "b": "beistung"
+        "b": "die ver heissung"
       }
     ],
-    "ops": 45,
+    "ops": 44,
     "truncated": false
   }
 }

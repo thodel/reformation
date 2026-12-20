@@ -8,7 +8,7 @@
       266
     ]
   },
-  "alignment_score": 0.2026,
+  "alignment_score": 0.2069,
   "coarse": {
     "paragraphs": {
       "a": 2,
@@ -27,7 +27,7 @@
     "matched": 5,
     "only_a": 5,
     "only_b": 3,
-    "similarity": 0.424,
+    "similarity": 0.4291,
     "pairs": [
       {
         "op": "only_b",
@@ -50,19 +50,19 @@
       {
         "op": "match",
         "a": "dz ſye ein verheyſſend wort/ geſtan wir\ngern. Es verheyßt aber nitt anders/ weder das Chri=\nſtus ſyn menſchheyt (die er per alleoſim ab inferiore parte carnem das\niſt fleyſch nempt) vmb das låben der welt werde in tod\ngebenn:",
-        "b": "es\nverheisset, aber nüzit anders weder\ndas christus sin menschheit (die er per\nerzdechen ab inferiore parte carne nempt)\ndes och etc.",
-        "similarity": 0.3871
+        "b": "es\nverheisset / aber nüzit anders weder\ndas christus sin menschheit (die er per\nalleosim erzdechen ab inferiore parte carne nempt)\ndes och etc.",
+        "similarity": 0.4127
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "Menscheit vmb das läben\nder welt werde in tod geben/ und in\nsumma , so hoffen wir , jetzial eigentlich\nbewert sin/",
+        "b": "Menscheit vmb das läben\nder welt werde in tod geben/ und in\nsumma / so hoffen wir / jetzial eigentlich\nbewert sin/",
         "similarity": 0.0
       },
       {
         "op": "match",
         "a": "vnnd in ſumma ſo hoſſen wir/ yetzmal eygent=\nlich bewert ſin/ das hie in dem anzeygten ſpruch/ Vnnd\ndas brot aber/",
-        "b": "das hie in dem angezeigten spruch\nvnd das brot aber / das ich geben wirt etc. kein sacramentlich brot verpheisen wirt /",
+        "b": "das hie in dem angezeigten spruch\nvnd das brot aber / das ich geben wirt etc. kein sacramentlich brot verspheisen wirt /",
         "similarity": 0.3902
       },
       {
@@ -110,10 +110,10 @@
     ]
   },
   "fine": {
-    "similarity": 0.4184,
+    "similarity": 0.422,
     "words": {
       "a": 253,
-      "b": 182
+      "b": 183
     },
     "segments": [
       {
@@ -263,12 +263,12 @@
       },
       {
         "op": "equal",
-        "a": "die er per",
-        "b": "die er per"
+        "a": "die er per alleoſim",
+        "b": "die er per alleosim"
       },
       {
-        "op": "replace",
-        "a": "alleoſim",
+        "op": "insert",
+        "a": "",
         "b": "erzdechen"
       },
       {
@@ -359,7 +359,7 @@
       {
         "op": "replace",
         "a": "verheyſſen",
-        "b": "verpheisen"
+        "b": "verspheisen"
       },
       {
         "op": "equal",

@@ -27,7 +27,7 @@
     "matched": 4,
     "only_a": 4,
     "only_b": 5,
-    "similarity": 0.4163,
+    "similarity": 0.4204,
     "pairs": [
       {
         "op": "only_a",
@@ -44,7 +44,7 @@
       {
         "op": "only_b",
         "a": null,
-        "b": "Mittwuchens vor mittag\nMin herr und mittbruder, hr vͦl\nrich märchgen hirnach/ wil an der almechtigkeit\nnitt gerett haben/",
+        "b": "Mittwuchens vor mittag\n$Min herr und mittbruder, hr vͦl\nnach nächtigem fürtrag / wil an der almechtigkeit\nnitt gerett haben/",
         "similarity": 0.0
       },
       {
@@ -56,20 +56,20 @@
       {
         "op": "match",
         "a": "cap. Ob wir aber glich söllichs mit vnser vnunfft nitt\nvernåmend/wie wir nitt wüssen/welches da ist der wåg\ndes geysts/ouch in was gestalt die bein in dem lyb der mü\nter zůsamen gefügt werden/der glichen wüssen wir nitt\ndie werck gottes Ecclesiastes am xj.",
-        "b": "als die verheißung hie Joh. 6. ob wir aber\ngleich söligem nitt mit vnser vernunfft bei\nniemand/ wie wir nitt wissend /welches\nda ist der weg deß geists durch in was gefalln\ndie bein in dem lib der muͦter zuͦ samen\ngefügt worden.",
-        "similarity": 0.4783
+        "b": "als die verheißung hie Joh. 6. ob vorwir aber\ngleich söligem nitt mit vnser vernunfft bei\nniemand/ wie wir nitt wissend /welches\nda ist der weg deß geists durch in was gefalln\ndie bein in dem lib der muͦter zuͦ samen\ngefügt worden.",
+        "similarity": 0.4565
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "Desglichen wüssend, wir\nnit die warh gottes botschafts II\nSagt nun herr anbi/ Christus blilbe bi\nder schrifft alß sinem wort/",
+        "b": "Desglichen wüssend  wir\nnit die werch gottes Ecclesiastices II\nSagt nun min herr dabi/ Christus blilbe bi\nder schrifft alß sinem wort/",
         "similarity": 0.0
       },
       {
         "op": "match",
         "a": "cap. Sagt min herr das\nby/Christus belibe by der gschrifft/als syne wort/ist war\nhafft:so wir es aber nit begryffen/söllend wir alle vnsern\nbstand in die dienstbarkeit Christi vndergebē/zun Cor=\ninthern in der ij.",
-        "b": "ist warhafftig\nso wirt es aber nit begriffend / söllend\nWir allen vnsern verstand in die diernst\nbarkeit/ ob ir undergeben 2 cor 10.",
-        "similarity": 0.3548
+        "b": "ist warhafftig\nso wirt es aber nit begriffend / söllend\nWir allen vnsern verstand in die dienst\nbarkeit christi undergeben 2 cor 10.",
+        "similarity": 0.3934
       },
       {
         "op": "match",
@@ -92,25 +92,25 @@
       {
         "op": "only_b",
         "a": null,
-        "b": "also ouch vnsere\ngedancken und die weg deß herrn. Esaya\nnun ist mächtig anzogen der spruch des 5\nDas Brot/",
+        "b": "also ouch vnsere\ngedancken und die weg deß herrn. Esaya\nnun ist mächtig anzogen / der spruch Joh 6\nDas Brot/",
         "similarity": 0.0
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "welches ich geben werde/ ist min\nFleisch, welches ich geben wird für das leben. der wellt, sölle nitt geteilt werden.",
+        "b": "welches ich geben werde/ ist min\nFleisch / welches ich geben wird für das leben. der wellt / sölle nitt geteilt werden.",
         "similarity": 0.0
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "vermein aber ich sölichs recht beschechen / pfarrer von\nsant Gallen.",
+        "b": "vermein aber ich sölichs recht beschechen / $pfarrer von\nsant Gallen.",
         "similarity": 0.0
       }
     ]
   },
   "fine": {
-    "similarity": 0.3919,
+    "similarity": 0.4283,
     "words": {
       "a": 296,
       "b": 199
@@ -128,13 +128,23 @@
       },
       {
         "op": "replace",
-        "a": "vnnd mitbrüder Weyſter Vlrich nach nechtigem fürtrag",
-        "b": "und mittbruder hr v l rich märchgen hirnach"
+        "a": "vnnd mitbrüder Weyſter Vlrich",
+        "b": "und mittbruder hr v l"
       },
       {
         "op": "equal",
-        "a": "wil",
-        "b": "wil"
+        "a": "nach",
+        "b": "nach"
+      },
+      {
+        "op": "replace",
+        "a": "nechtigem",
+        "b": "nächtigem"
+      },
+      {
+        "op": "equal",
+        "a": "fürtrag wil",
+        "b": "fürtrag wil"
       },
       {
         "op": "replace",
@@ -203,8 +213,18 @@
       },
       {
         "op": "equal",
-        "a": "Ob wir aber",
-        "b": "ob wir aber"
+        "a": "Ob",
+        "b": "ob"
+      },
+      {
+        "op": "replace",
+        "a": "wir",
+        "b": "vorwir"
+      },
+      {
+        "op": "equal",
+        "a": "aber",
+        "b": "aber"
       },
       {
         "op": "replace",
@@ -278,8 +298,68 @@
       },
       {
         "op": "replace",
-        "a": "werden",
-        "b": "worden Desglichen wüssend wir nit die warh gottes botschafts II Sagt nun herr anbi Christus blilbe bi"
+        "a": "werden der glichen wüssen",
+        "b": "worden Desglichen wüssend"
+      },
+      {
+        "op": "equal",
+        "a": "wir",
+        "b": "wir"
+      },
+      {
+        "op": "replace",
+        "a": "nitt",
+        "b": "nit"
+      },
+      {
+        "op": "equal",
+        "a": "die",
+        "b": "die"
+      },
+      {
+        "op": "replace",
+        "a": "werck",
+        "b": "werch"
+      },
+      {
+        "op": "equal",
+        "a": "gottes",
+        "b": "gottes"
+      },
+      {
+        "op": "replace",
+        "a": "Ecclesiastes am xj cap",
+        "b": "Ecclesiastices II"
+      },
+      {
+        "op": "equal",
+        "a": "Sagt",
+        "b": "Sagt"
+      },
+      {
+        "op": "insert",
+        "a": "",
+        "b": "nun"
+      },
+      {
+        "op": "equal",
+        "a": "min herr",
+        "b": "min herr"
+      },
+      {
+        "op": "replace",
+        "a": "das by",
+        "b": "dabi"
+      },
+      {
+        "op": "equal",
+        "a": "Christus",
+        "b": "Christus"
+      },
+      {
+        "op": "replace",
+        "a": "belibe by",
+        "b": "blilbe bi"
       },
       {
         "op": "equal",
@@ -288,7 +368,7 @@
       },
       {
         "op": "replace",
-        "a": "glichen wüssen wir nitt die werck gottes Ecclesiastes am xj cap Sagt min herr das by Christus belibe by der gschrifft als syne",
+        "a": "gschrifft als syne",
         "b": "schrifft alß sinem"
       },
       {
@@ -348,8 +428,18 @@
       },
       {
         "op": "replace",
-        "a": "dienstbarkeit Christi vndergebe zun",
-        "b": "diernst barkeit ob ir undergeben 2"
+        "a": "dienstbarkeit",
+        "b": "dienst barkeit"
+      },
+      {
+        "op": "equal",
+        "a": "Christi",
+        "b": "christi"
+      },
+      {
+        "op": "replace",
+        "a": "vndergebe zun",
+        "b": "undergeben 2"
       },
       {
         "op": "equal",
@@ -439,7 +529,7 @@
       {
         "op": "replace",
         "a": "Johan am vj cap",
-        "b": "des 5"
+        "b": "Joh 6"
       },
       {
         "op": "equal",
@@ -502,7 +592,7 @@
         "b": "beschechen pfarrer von sant Gallen"
       }
     ],
-    "ops": 39,
+    "ops": 48,
     "truncated": false
   }
 }
