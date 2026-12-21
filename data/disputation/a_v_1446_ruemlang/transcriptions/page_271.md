@@ -13,7 +13,7 @@ wern erst läbt s verstanden werden söllend
 pieren, oder mit, das er an disem ort
 deß sachen capitel, soͤlle och wisse
 verglichen verstanden werden.
-Ich ervordere für vnd für / an vnserem
+Zwingli Ich ervordere für vnd für / an vnserem
 lieben brůder das er bekenne / das die
 wort/ Vnd das brot aber das ich geben
 wird usw./ vns nitt ein lyblich brot / oder
@@ -24,7 +24,7 @@ wirt / vnd verman inn ietz kürzlich
 das er mit vßtruckten worten erkenne
 ob die genanten wort/ vns den tod Christi
 allein verheyssind/ oder das sacramentlich
-essen vnd den tod / Vnd so gwärn das
+essen vnd den tod / Vnd so färn das
 das er sölichs/ mit offner gschrifft
 bybringe dan wir mit mit eygnem
 gottes wort/ bybracht habend / das er

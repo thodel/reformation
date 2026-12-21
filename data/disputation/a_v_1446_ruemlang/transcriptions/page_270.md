@@ -1,6 +1,6 @@
 # Seite 270
 
-welt, das elementa, element sind/ so aber
+welt / das elementa / element sind/ so aber
 Sy habend göttliche wort und versprechung
 und sy sind vns tröstlich nitt von ir selbs
 natur oder Eigenschafft sonder von wegen
@@ -9,11 +9,11 @@ denn ouch meldet die Apostel in
 apostelich eßen / wurden das ewig läben
 schon erhollt haben/ vertan ich also.
 Wann das der herr anzeiget hatt / in der
-darreichung, so er sinen lib hatt geheissen
+darreichung / so er sinen lib hatt geheissen
 hatt er darzuͦ in/ welcher für üch
 geben wirt/ derglichen ouch wie min
 Lieber herr und bruͦder/ den spruch
-anzüchet/ Der do isset min
+anzüchet / Der do isset min
 fleisch usw./ gäbe er zu verstan/ vff inn
 vertruͦwet werden / verstan ich also / die
 niesung dises fleisches/ bezügett ein sonder

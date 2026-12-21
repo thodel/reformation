@@ -3,7 +3,7 @@
 past 8
 Deselb das Brot verstanden habend christum jesum im
 geist vnd glouben genoßen. Wir habend ouch
-aleß capittel mitt allen besundern stücken anzeigt.
+alleß capittel mitt allen besundern stücken anzeigt.
 dahär dienend/ das dise wort nützit verstend,
 vom liplichen oder sacramtlichen essen/ sondern
 verheisend vns den tod christi, die sicherheit vnsers
@@ -22,10 +22,10 @@ werden wir wol zuͦfrieden sin/ wo das nitt
 wirt es im nun nit nachgelaßenn/ das er reden
 welle/ es sie/ deß liplichen essens ein verheissends
 ort/ vnd aber das mit schrifften nit
-bewäre/ für, den ander punkt/ ouch
+bewäre/ für  den ander punkt/ ouch
 johannes geflissen hab zeersezen/ das ander euangelisten
 vssgelasen habind/ sagend wir das dasselb in
-vil trefflichen stücken beschechen sie , so aber
+vil trefflichen stücken beschechen sie / so aber
 Johannes hie von dem sacramentlichen essen
 nützlich handlett/ wie wir das grüntlichen
 uß dem text harfür bracht haben/ so bedarff es
