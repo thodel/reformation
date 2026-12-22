@@ -8,7 +8,7 @@
       276
     ]
   },
-  "alignment_score": 0.1888,
+  "alignment_score": 0.199,
   "coarse": {
     "paragraphs": {
       "a": 6,
@@ -23,11 +23,11 @@
     "similarity": 0.0
   },
   "sentences": {
-    "units": 10,
-    "matched": 4,
-    "only_a": 4,
-    "only_b": 2,
-    "similarity": 0.497,
+    "units": 11,
+    "matched": 5,
+    "only_a": 3,
+    "only_b": 3,
+    "similarity": 0.5416,
     "pairs": [
       {
         "op": "only_a",
@@ -50,49 +50,55 @@
       {
         "op": "match",
         "a": "jnen geben worden sin/sprechende: Vnser vät=\nter habend geessen himelbrot in der wüst etc. Das an=\nder brot ist dz wort Gottes/als sich Christus bezügt vß\nGott sinem himmelschen vatter/den Juden gebenn sin/",
-        "b": "Unser vatter habend geessen himelbrot, in der\nwüsti/ das ander brot ist das wort gottes alß\nsich christus bezügt von gott sinem himmlischen\nvatter den juden gäben sin/",
+        "b": "Unser vatter habend geessen himelbrot / in der\nwüsti/ das ander brot ist das wort gottes alß\nsich christus bezügt von gott sinem himmlischen\nvatter den juden gäben sin/",
         "similarity": 0.5625
       },
       {
         "op": "match",
         "a": "so er von dem selbigen also spricht: Moyfes hat üch nit\ngeben das brot vom himmel/aber min vatter gibt üch\nvon himmel das waar brot:",
-        "b": "so er von dem\nselbigen also spricht: Mises hatt üch nitt geben\ndas brot von himel, aber min vatter git\nüch von himel das war brot, wann das\nist das war brot, das vom himel herab ist\ngestigen vnd gitt des läben der welt etc./",
-        "similarity": 0.507
+        "b": "so er von dem\nselbigen also spricht: Moses hatt üch nitt geben\ndas brot von himel / aber min vatter gibt\nüch von himel das war brot /",
+        "similarity": 0.7308
       },
       {
-        "op": "only_a",
+        "op": "match",
         "a": "dann das ist das waar brot/ das vom himmel herab ist gestigen/vnd gibt das läben\nder welt.ꝛc. Das drit brot ist/das waar fleysch Gottes/",
-        "b": null,
-        "similarity": 0.0
+        "b": "wann das\nist das war brot / das vom himel herab ist\ngestigen vnd gitt des läben der welt etc./ Das\ndritt brot ist das warr vnß fleisch gottes das\ner sich verheisen hatt ze geben allen glöubigen /",
+        "similarity": 0.5625
       },
       {
         "op": "match",
         "a": "das er sich hat verheyssen zegeben allen glöubigen/so er\nalso spricht: Das brot das ich geben wird/ist min fleysch.",
-        "b": "Das\ndritt brot ist das warr vnß fleisch gottes das\ner sich verheisen hatt ze geben allen glöubigen, so er\nalso spricht/",
-        "similarity": 0.4186
+        "b": "so er\nalso spricht/ das brot das ich geben wer / ist\nmin fleisch etc./ Also ist hie zum ersten gsagt /",
+        "similarity": 0.5366
       },
       {
         "op": "match",
         "a": "Also ist hie zum ersten gesagt/von dem das geben ist/als\n                                                              ff",
-        "b": "das brot das ich geben wer, ist\nmin fleisch etc./ Also ist hie zum ersten gsagt,\nvon de das geben ist im vergangenen/",
-        "similarity": 0.5
+        "b": "von de das geben ist im vergangenen/ von dem / das er gitt / also im gegenwartigen\nund von dem das er geben wurde als in\nkünfftigem/",
+        "similarity": 0.3158
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "von dem, das er gitt, also im gegenwartigen\nund von dem das er geben wurde als in\nkünfftigem/ alß geschechen ist nach dem nachtmal\ndieweil nu dise wort johannis vnd die wort\ndeß vatters sich so vast einander verglichen\nbedörffen wir stracks keiner gloß nach inhalt\ndeß mandat wann das luter gotzwort so\nwir aber ein gloß hie müszen bruchen/",
+        "b": "alß geschechen ist nach dem nachtmal\ndieweil nu dise wort johannis vnd die wort\ndeß vatters sich so vast einander verglichen\nbedörffen wir stracks keiner gloß nach inhalt\ndeß mandat wann das luter gotzwort so\nwir aber ein gloß hie müsßen bruchen/",
         "similarity": 0.0
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "wurdend vil me anzenämen sin/ die glosene\nOrigenis/ Ciprarini/ Hilarii/ Jerionimi,\nAmbrosii/ Cerilli, Chrisostomi/ Theophilacti\nDie allsamen einträglich halten\nDie wort johannis vff das sacrament\neucharestiä, dienend mit sampt der\nganzen christelichen klichen diss ist min mei\nnung über die wort johannis",
+        "b": "wurdend vil me anzenämen sin/ die glosene\nOrigenis/ Ciprarini/ Hilarii/ Jerionimi,\nAmbrosii/ Cerilli, Chrisostomi/ Theophilacti\nDie allsamen einträglich halten\nDie wort johannis vff das sacrament\neucharestia /",
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "dienend mit sampt der\nganzen christelichen klichen diss ist min mei\nnung über die wort johannis",
         "similarity": 0.0
       }
     ]
   },
   "fine": {
-    "similarity": 0.3571,
+    "similarity": 0.3616,
     "words": {
       "a": 228,
       "b": 220
@@ -181,7 +187,7 @@
       {
         "op": "replace",
         "a": "Moyfes hat",
-        "b": "Mises hatt"
+        "b": "Moses hatt"
       },
       {
         "op": "equal",
@@ -205,18 +211,8 @@
       },
       {
         "op": "equal",
-        "a": "aber min vatter",
-        "b": "aber min vatter"
-      },
-      {
-        "op": "replace",
-        "a": "gibt",
-        "b": "git"
-      },
-      {
-        "op": "equal",
-        "a": "üch von",
-        "b": "üch von"
+        "a": "aber min vatter gibt üch von",
+        "b": "aber min vatter gibt üch von"
       },
       {
         "op": "replace",
@@ -371,10 +367,10 @@
       {
         "op": "replace",
         "a": "als ff",
-        "b": "nach dem nachtmal dieweil nu dise wort johannis vnd die wort deß vatters sich so vast einander verglichen bedörffen wir stracks keiner gloß nach inhalt deß mandat wann das luter gotzwort so wir aber ein gloß hie müszen bruchen wurdend vil me anzenämen sin die glosene Origenis Ciprarini Hilarii Jerionimi Ambrosii Cerilli Chrisostomi Theophilacti Die allsamen einträglich halten Die wort johannis vff das sacrament eucharestiä dienend mit sampt der ganzen christelichen klichen diss ist min mei nung über die wort johannis"
+        "b": "nach dem nachtmal dieweil nu dise wort johannis vnd die wort deß vatters sich so vast einander verglichen bedörffen wir stracks keiner gloß nach inhalt deß mandat wann das luter gotzwort so wir aber ein gloß hie müsßen bruchen wurdend vil me anzenämen sin die glosene Origenis Ciprarini Hilarii Jerionimi Ambrosii Cerilli Chrisostomi Theophilacti Die allsamen einträglich halten Die wort johannis vff das sacrament eucharestia dienend mit sampt der ganzen christelichen klichen diss ist min mei nung über die wort johannis"
       }
     ],
-    "ops": 28,
+    "ops": 27,
     "truncated": false
   }
 }

@@ -23,34 +23,40 @@
     "similarity": 0.0
   },
   "sentences": {
-    "units": 11,
+    "units": 12,
     "matched": 4,
     "only_a": 4,
-    "only_b": 3,
+    "only_b": 4,
     "similarity": 0.3904,
     "pairs": [
       {
         "op": "only_b",
         "a": null,
-        "b": "Der tag gavendig sprung des fleisches, ist der\nmüßen/ vsz welichem er verlichen vermeint. ich laß min autem exemplaria greca des\nevangelisten johannis\nvnd ich vff die translation Hieronimii\ngott verlich vns, abermals erkantnus der warheit\namen/",
+        "b": "Der tag gavendig sprung des fleisches, ist der\nmüßen/ vsz welichem er verlichen vermeint. $Zwingli ich laß min autem exemplaria greca des\nevangelisten johannis\n£Pfarrervnd ich vff die translation Hieronimii\n*Pfarrer von St.",
         "similarity": 0.0
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "als fürgetragen worden ist, fürdlich\nzuͦ einem guten verstand ettlichen sprüch vnd\nerklärungen/ vsß dem sechsten capittel johannis\nunsers verstandes dienend zuͦ den worten der\ninsatzung Desß nachmals desz herren wie in\nactis verfaßers/",
+        "b": "Gallen gott verlich vns / abermals erkantnus der warheit\namen/ als fürgetragen worden ist / fürdlich\nzuͦ einem guten verstand ettlichen sprüch vnd\nerklärungen/",
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "vsß dem sechsten capittel johannis\nunsers verstandes dienend zuͦ den worten der\ninsatzung Desß nachmals desz herren wie in\nactis verfaßers/",
         "similarity": 0.0
       },
       {
         "op": "match",
         "a": "Schlußred. zuͤ den worten der jnſatzung des Nachtmals des Herrn\nwie jn den Acten verfaſſet: ſo nun diſe ſchlußred myner\nherrn vñ brüder d predicantē/jn ordnung die vierde ver\nfacht/den Lyb vnd das blüt Chriſti/nit wäſenlich vnd\nlyplich jn dem Brot der danckſagung möge empfangen\nwerden.",
-        "b": "so nun die schlußend miner\nherren vnd bruͦder der predicant in ordnung\nDie vierde/ verfhacht den lib vnd das\nblut Christi/",
+        "b": "so nun die schlußend miner\nherren vnd bruͦder der predicant in ordnung\nDie vierde/ verfacht den lib vnd das\nblut Christi/",
         "similarity": 0.338
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "nitt wesentlich vnd lieblich\nin dem Brot der danksagung/ möge\nempfangen werden/ dargegen ich wie vormals\nsölichs mitt biblischer schrifft beider\ntestament wol bibrachte, wo möge werden\nvermein/",
+        "b": "nitt wesentlich vnd liplich\nin dem Brot der danksagung/ möge\nempfangen werden/ dargegen ich wie vormals\nsölichs mitt biblischer schrifft beider\ntestament wol bibrachte, wo möge werden\nvermein/",
         "similarity": 0.0
       },
       {
@@ -68,7 +74,7 @@
       {
         "op": "match",
         "a": "Ne=\nmend vnd eſſend/das iſt min Lyb. der glichen ouch den\nKelch genomen/vnnd danck geſagt/vnnd jnen geben\nſprechende:",
-        "b": "derglichen ouch den Kelch genommen\nund danck gesagt vnd jnen geben/ sprechende drinkendnd all daruß/ das ist\nZwingli\nPfarrer\npfarrer von san galle",
+        "b": "derglichen ouch den Kelch genommen\nund danck gesagt vnd jnen geben/ sprechende drinkendnd all daruß/ das ist\n$Zwingli\n£Pfarrer\n*pfarrer von san gallen",
         "similarity": 0.3636
       },
       {
@@ -98,16 +104,16 @@
     ]
   },
   "fine": {
-    "similarity": 0.3167,
+    "similarity": 0.3133,
     "words": {
       "a": 272,
-      "b": 189
+      "b": 194
     },
     "segments": [
       {
         "op": "replace",
         "a": "Schlußred",
-        "b": "Der tag gavendig sprung des fleisches ist der müßen vsz welichem er verlichen vermeint ich laß min autem exemplaria greca des evangelisten johannis vnd ich vff die translation Hieronimii gott verlich vns abermals erkantnus der warheit amen als fürgetragen worden ist fürdlich zu einem guten verstand ettlichen sprüch vnd erklärungen vsß dem sechsten capittel johannis unsers verstandes dienend"
+        "b": "Der tag gavendig sprung des fleisches ist der müßen vsz welichem er verlichen vermeint Zwingli ich laß min autem exemplaria greca des evangelisten johannis Pfarrervnd ich vff die translation Hieronimii Pfarrer von St Gallen gott verlich vns abermals erkantnus der warheit amen als fürgetragen worden ist fürdlich zu einem guten verstand ettlichen sprüch vnd erklärungen vsß dem sechsten capittel johannis unsers verstandes dienend"
       },
       {
         "op": "equal",
@@ -157,7 +163,7 @@
       {
         "op": "replace",
         "a": "ver facht",
-        "b": "verfhacht"
+        "b": "verfacht"
       },
       {
         "op": "equal",
@@ -187,7 +193,7 @@
       {
         "op": "replace",
         "a": "lyplich",
-        "b": "lieblich"
+        "b": "liplich"
       },
       {
         "op": "equal",
@@ -357,7 +363,7 @@
       {
         "op": "replace",
         "a": "der Kelch das nüw Teſta ment jn minem blüt das ſöllend jr thu n ſo offtmals jr werdent trincken jn miner gedechtnus Vß welchen jnge fürten gſchrifften wir vermeinen der lyb vnd das blüt Chriſti werde jn dem brot der danckſagung lyplich vñ wäſenlich empfangen ff iij",
-        "b": "Zwingli Pfarrer pfarrer von san galle"
+        "b": "Zwingli Pfarrer pfarrer von san gallen"
       }
     ],
     "ops": 26,

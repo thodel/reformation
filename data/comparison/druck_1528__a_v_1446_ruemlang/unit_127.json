@@ -23,11 +23,11 @@
     "similarity": 0.0
   },
   "sentences": {
-    "units": 13,
+    "units": 14,
     "matched": 4,
     "only_a": 5,
-    "only_b": 4,
-    "similarity": 0.4861,
+    "only_b": 5,
+    "similarity": 0.5087,
     "pairs": [
       {
         "op": "only_a",
@@ -56,7 +56,7 @@
       {
         "op": "match",
         "a": "Sacramet/die wort des nachtmals/weder klarer oder\ndůnckler machend. Den rechtē namen aber/wie es ouch\nder Paulus nempt/ſol es heiſſen Communio/das iſt gemein=\nſchafft/wie es ouch etwan die alten geheiſſen habē:",
-        "b": "aber/ wie es ouch der Paulus nempt sol\nes heissen communio, das ist gemeinschafft\nWie es ouch ettwa die alten geheissen habend\naber es den worten wie es geheisen ward\nWil ich mich in kein wort strit geben\naber vff das/",
+        "b": "aber/ wie es ouch der Paulus nempt sol\nes heissen communio / das ist gemeinschafft\nWie es ouch ettwa die alten geheissen habend\naber es den worten wie es geheisen ward\nWil ich mich in kein wort strit geben\naber vff das/",
         "similarity": 0.4935
       },
       {
@@ -68,43 +68,49 @@
       {
         "op": "only_b",
         "a": null,
-        "b": "die wort den verstand vnd\nsin, alsß si lutend mitt bringend/ dann\nwol erkent ich/ min herr doctor und aller\nsin glichverständig/",
+        "b": "die wort den verstand vnd\nsin / alsß si lutend mitt bringend/ dann\nwol erkent ich/ min herr doctor und aller\nsin glichverständig/",
         "similarity": 0.0
       },
       {
         "op": "match",
         "a": "als ſy lutent/mitbringent: dañ wol erkenn ich/min herr\nDoctor/vñ alle ſin glychuerſtendig/die Sacrament nit\nwellend zů vneeren/welche oberſte eer vnd vererung/ich\nmermal in ſinen vßgangne bůcheren/ſo er jnen gibt/gelä\nſen hab.",
-        "b": "die sacramentum nit\nwellen zuͦ nneren/ weliche oberste er/ vnd vererung ich\nMermal in sinen vßgangnen büchern, so er\ninen gibt geläsen hab/",
+        "b": "die sacramentum nit\nwellen zuͦ nneren/ weliche oberste er/ vnd vererung ich\nMermal in sinen vßgangnen büchern / so er\ninen gibt geläsen hab/",
         "similarity": 0.4839
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "Das sich aber min\nher doctor, verlaßt vff die wort luce er\nDo der kelch/ ein nüw testament\ngenamset wirt/",
-        "similarity": 0.0
       },
       {
         "op": "match",
         "a": "Das ſich aber min herr Doctor verlaßt vff die\nwort Luce xxij.cap.da der Kelch ein nüw Teſtamēt ge\nnamſet wirt/ſagt der Euāgeliſt nit/Es ſye ein gedenck\nzeychen des Teſtaments/ſonder heiſst es/das Teſtamēt\nim blůt/Verſtan ich/welcher ſich nit gern in wortkåpff\ngebē wil/hab bym Mattheo vnd Marco gnůgſame er=\nklårůg/die da ſagen/Das iſt min blůt.",
-        "b": "sagt der evangelist nitt\nEs sie ein gedenck zeichen deß Tapament\nsonder heissst es das Testament in blut\nverstan ich, welcher sich nitt gern in\nwortmämpf geben will, hab bimn mattheo\nund marcco gnugsame erklaͤgung die do\nsagen/",
-        "similarity": 0.4423
-      },
-      {
-        "op": "match",
-        "a": "Wyters fürt yn\nmin herr Doctor/das Teſtament in verzychůg der ſůn\nden/ſye allein im tod vñ ſterben Chriſti verſichert: wirt\njm",
-        "b": "das es min bluͦt. Witers\nfürt es min herr doctor/ das\nTestament in verzüchung der sünden sie\nallein tod oder und sterben christi versichert\nwirt im niemann darwider , dann so\nman die wort eigentlich besicht lutend\nsi/",
-        "similarity": 0.5246
+        "b": "Das sich aber min\nher doctor  /verlaßt vff die wort luce er\nDo der kelch/ ein nüw testament\ngenamset wirt/",
+        "similarity": 0.3765
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "das ist min bluͦt, weliches vergossen\nwirt zuͦ vergebung, der sünd. in\nwelichen worten/ das wort ist/ das\nwesen anzeigt/",
+        "b": "sagt der evangelist nitt\nEs sie ein gedenck zeichen deß Tapament\nsonder heissst es das Testament in blut\nverstan ich/",
         "similarity": 0.0
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "vff das argument\nvon dem touͦff ist mercklichem verstandig.",
+        "b": "welcher sich nitt gern in\nwortkämpf geben will / hab bimn mattheo\nund marcco gnugsame erklaͤrung die do\nsagen/ das es min bluͦt.",
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "Wyters fürt yn\nmin herr Doctor/das Teſtament in verzychůg der ſůn\nden/ſye allein im tod vñ ſterben Chriſti verſichert: wirt\njm",
+        "b": "Witers\nfürt es min herr doctor/ das\nTestament in verzüchung der sünden sie\nallein tod oder und sterben christi versichert\nwirt im niemann darwider /",
+        "similarity": 0.6809
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "dann so\nman die wort eigentlich besicht lutend\nsi/ das ist min bluͦt / weliches vergossen\nwirt zuͦ vergebung / der sünd.",
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "in\nwelichen worten/ das wort ist/ das\nwesen anzeigt/ vff das argument\nvon dem touͦff ist mercklichem verstandig.",
         "similarity": 0.0
       }
     ]
@@ -429,7 +435,7 @@
       {
         "op": "replace",
         "a": "wortkåpff",
-        "b": "wortmämpf"
+        "b": "wortkämpf"
       },
       {
         "op": "equal",
@@ -469,7 +475,7 @@
       {
         "op": "replace",
         "a": "er klårůg",
-        "b": "erkla gung"
+        "b": "erkla rung"
       },
       {
         "op": "equal",

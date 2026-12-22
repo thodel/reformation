@@ -8,7 +8,7 @@
       278
     ]
   },
-  "alignment_score": 0.1573,
+  "alignment_score": 0.1629,
   "coarse": {
     "paragraphs": {
       "a": 4,
@@ -23,47 +23,41 @@
     "similarity": 0.0
   },
   "sentences": {
-    "units": 14,
-    "matched": 3,
-    "only_a": 5,
-    "only_b": 6,
-    "similarity": 0.3521,
+    "units": 13,
+    "matched": 4,
+    "only_a": 4,
+    "only_b": 5,
+    "similarity": 0.3566,
     "pairs": [
       {
-        "op": "only_a",
-        "a": "**Die vierde**\n**Pfarrer von Appentzell.**\n[Initial F]Kommen Christen / es hat mīn herr Pfarrer vō\nSant Gallen / die klaren vnnd hällen gschrifft/",
-        "b": null,
+        "op": "only_b",
+        "a": null,
+        "b": "$Husschin / £Pfarrer von\nappenzell\nspruch uß inen harin gefürt / als aber herr\nButzer / in vergangnen tagen/ hatt harin gefürt\nEusebin vnd augustin darbi lass ichs beliben vͧber das\njohannis capitel.",
         "similarity": 0.0
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "Heußgen/ Pfarrer von\nappenzell\nspruch uß inen hsrin gefürt, als aber herr\nButzer, in vergangnen tagen/ hatt harin gefürt\nEusebin vnd augustin darbi lass ichs beliben vͧber das\njohannis capitel.",
+        "b": "$ HusschinEs hatt der schuͦlmaister under andern mäldung\ntan ettlichen falsch gloss / so von vms gescheche\nsind wir warten wie er die mitt der\nschrift vmbstossen/",
         "similarity": 0.0
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "Es hatt der schuͦlmaister under andern mäldung\ntan ettlichen falsch gloss, so von vms gescheche\nsind wir warten wie er die mitt der\nschrift vmbstossen/",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "sin andern red sind\ndurch meister ulrich abgeleinet/ Herr doctor, valens diß wil ich jetz sparen zuͦ veran\nwurten/ biß zuͦ abschluß diß artickels von\ndem Sacrament was ich in minem buͦchlin lase\nvsgan/",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "wil ich mitt warheit darbringen . fromme christen/ es hatt min her pfarer von\nsant Gallen gestern de clare vnd hällen\nschrifft johannes 6 anzogen/",
+        "b": "sin andern red sind\ndurch meister ulrich abgeleinet/ Herr doctor, valens diß wil ich jetz sparen zuͦ veran\nwurten/ biß zuͦ abschluß diß artickels von\ndem Sacrament was ich in minem buͦchlin hab lassen\nvsgan/",
         "similarity": 0.0
       },
       {
         "op": "match",
+        "a": "**Die vierde**\n**Pfarrer von Appentzell.**\n[Initial F]Kommen Christen / es hat mīn herr Pfarrer vō\nSant Gallen / die klaren vnnd hällen gschrifft/",
+        "b": "wil ich mitt warheit darbringen . £Pfarrer von Appenzell fromme christen/ es hatt min her pfarer von\nsant Gallen gestern de clare vnd hällen\nschrifft johannes 6 anzogen/",
+        "similarity": 0.3265
+      },
+      {
+        "op": "match",
         "a": "Joannis am vj. cap. anzogen / lutend also: Das\nbrot welchs ich üch geben wird zc. hargegen mit vil vm=\nschweyffenden redenn /",
-        "b": "zuͦ nemben also/ das brot welches ich üch geben werden/ hargegen mitt vil umbschweifend reden\nhatt meister/ Vͦlrich zuͦ sölichem text\nettwas herzuͦ tan/",
-        "similarity": 0.3478
+        "b": "zuͦ lutend  also/ das brot welches ich üch geben werden/ hargegen mitt vil umbschweifend reden\nhatt meister/ Vͦlrich zuͦ sölichem text\nettwas herzuͦ tan/",
+        "similarity": 0.3913
       },
       {
         "op": "only_a",
@@ -116,16 +110,16 @@
     ]
   },
   "fine": {
-    "similarity": 0.2843,
+    "similarity": 0.2864,
     "words": {
       "a": 193,
-      "b": 222
+      "b": 226
     },
     "segments": [
       {
         "op": "replace",
         "a": "Die vierde",
-        "b": "Heußgen"
+        "b": "Husschin"
       },
       {
         "op": "equal",
@@ -135,7 +129,7 @@
       {
         "op": "replace",
         "a": "Appentzell Initial F Kommen",
-        "b": "appenzell spruch uß inen hsrin gefürt als aber herr Butzer in vergangnen tagen hatt harin gefürt Eusebin vnd augustin darbi lass ichs beliben v ber das johannis capitel Es hatt der schu lmaister under andern mäldung tan ettlichen falsch gloss so von vms gescheche sind wir warten wie er die mitt der schrift vmbstossen sin andern red sind durch meister ulrich abgeleinet Herr doctor valens diß wil ich jetz sparen zu veran wurten biß zu abschluß diß artickels von dem Sacrament was ich in minem bu chlin lase vsgan wil ich mitt warheit darbringen fromme"
+        "b": "appenzell spruch uß inen harin gefürt als aber herr Butzer in vergangnen tagen hatt harin gefürt Eusebin vnd augustin darbi lass ichs beliben v ber das johannis capitel HusschinEs hatt der schu lmaister under andern mäldung tan ettlichen falsch gloss so von vms gescheche sind wir warten wie er die mitt der schrift vmbstossen sin andern red sind durch meister ulrich abgeleinet Herr doctor valens diß wil ich jetz sparen zu veran wurten biß zu abschluß diß artickels von dem Sacrament was ich in minem bu chlin hab lassen vsgan wil ich mitt warheit darbringen Pfarrer von Appenzell fromme"
       },
       {
         "op": "equal",
@@ -173,14 +167,14 @@
         "b": "anzogen"
       },
       {
-        "op": "replace",
-        "a": "lutend",
-        "b": "zu nemben"
+        "op": "insert",
+        "a": "",
+        "b": "zu"
       },
       {
         "op": "equal",
-        "a": "also Das brot",
-        "b": "also das brot"
+        "a": "lutend also Das brot",
+        "b": "lutend also das brot"
       },
       {
         "op": "replace",

@@ -23,23 +23,23 @@
     "similarity": 0.0
   },
   "sentences": {
-    "units": 9,
+    "units": 10,
     "matched": 2,
     "only_a": 2,
-    "only_b": 5,
-    "similarity": 0.4892,
+    "only_b": 6,
+    "similarity": 0.4827,
     "pairs": [
       {
         "op": "only_b",
         "a": null,
-        "b": "heußgen\nDer ort der sacramenten söllen nitt geschloßen\nwerden, das der lieb Christi in worten deß\nnachtmals/ verfasset werde, dann glicher\ngestalt/",
+        "b": "husschin\nDer ort der sacramenten söllen nitt geschloßen\nwerden / das der lib Christi in worten deß\nnachtmals/ verfasset werde, dann glicher\ngestalt/",
         "similarity": 0.0
       },
       {
         "op": "match",
         "a": "Die vierde\n\ndas der lyb Christi in worten des Nachtmals verfasset\nwerde/dann glicher gestalt wie sich min herr Doctor ins=\nlaßt vff Lucam/glicher maß gründen wir vnns vff die\nhällen sprüch vnnd beschribung Matthei vnnd Marci\nwelliche/allen vnglichen verstand mit jr klarheit abzü=\nletnen starck gnůg.",
-        "b": "wie sich min herr doctor/ inlaßen\nvff Lucam/ glicher maß gründen wir vns\nuff die hällen sprüch vnd beschribung\nMatthei vnd Marci weliche allen\nvnglichen verstand, mitt ir chlarheit abzu\nleinenen starck gnuͦg/",
-        "similarity": 0.5783
+        "b": "wie sich min herr doctor/ inlaßen\nvff Lucam/ glicher maß gründen wir vns\nuff die hällen sprüch vnd beschribung\nMatthei vnd Marci weliche allen\nvnglichen verstand /",
+        "similarity": 0.56
       },
       {
         "op": "only_a",
@@ -50,19 +50,19 @@
       {
         "op": "only_b",
         "a": null,
-        "b": "Es nimpt mich frömbd, warumb min\nherr pfarer/ ein abschüchen treit von dem\nwörtli sacrament/ das da so zu clarem verstand\ndiser materien dienett/",
+        "b": "mitt ir chlarheit abzu\nleinenen starck gnuͦg/ Hussschin Es nimpt mich frömbd / warumb min\nherr pfarer/ ein abschüchen treit von dem\nwörtli sacrament/",
         "similarity": 0.0
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "aber wir\ngebrauchend vns der nitt ungern dann\nwir mitt wellend sin/ die do begärend\ndie sacram̄en zuͦ waren/",
+        "b": "das da so zu clarem verstand\ndiser materien dienett/ aber wir\ngebrauchend vns der nitt ungern dann\nwir mitt wellend sin/",
         "similarity": 0.0
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "aber welten\nvast gern/ das man den naturlichen\ngöttlichen verstand in irem bruch hielte liebiger und\nverwerffen, daneben nit die nemen deß\ntestament Christi/",
+        "b": "die do begärend\ndie sacram̄en zuͦ waren/ aber welten\nvast gern/ das man den naturlichen\ngöttlichen verstand in irem bruch hielte liebiger und\nverwerffen, daneben nit die nemen deß\ntestament Christi/",
         "similarity": 0.0
       },
       {
@@ -74,28 +74,34 @@
       {
         "op": "match",
         "a": "vnnd namlich so Lucas den\nKelch nempt/dz nüw Testament/haben wir ein gewal\ntige anzeygung/das sölliches tranck ein gedenck zeychen\nsye des Testaments Christi/wie wol es das nüw Testa=\nment genempt wirt/dan vß der Epistel zun Hebreren\nvnd ouch vß dem Propheten Jheremie am xxxj.",
-        "b": "das nüw Testament haben\nwir ein Gwältige anzeigung das sölches\ntranck/ ein gedenck zeichen sig, deß testaments\nChristi/ wiewol es das nüw testament gnempt\nwirt, dann vsß der epistel zuͦ der Ebre\ner vsß dem propheten Hieremias 31. finden wir\ndas/ das Testament  und die büntniß",
-        "similarity": 0.4
+        "b": "das nüw Testament haben\nwir ein Gwältige anzeigung das sölches\ntranck/ ein gedenck zeichen sig / deß testaments\nChristi/ wiewol es das nüw testament gnempt\nwirt /",
+        "similarity": 0.4054
       },
       {
         "op": "only_a",
         "a": "Capi. finden wir das/das Testament vnnd pündtnus stat in\nverzichung der sünden/vnd ist aber sölliches Testament\noder ouch pündtnus/allein in dem tod vnd sterben vns\nsers herrn Jesu Christi versichert/vnd versiglet worden\nwie denn ouch die hertzen der glöubigen/allein also vol=\nkomenlich versichert werden/darby ouch können wir nit\nverneinen/dz die Sacrament im nüwen gesatz/nit ouch\nbedüren vnd figuren sind/wir müssen ye sagen/das der\ntouff",
         "b": null,
         "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "dann vsß der epistel zuͦ der Ebre\ner vsß dem propheten Hieremias 31. finden wir\ndas/ das Testament  und die büntniß",
+        "similarity": 0.0
       }
     ]
   },
   "fine": {
-    "similarity": 0.5045,
+    "similarity": 0.5033,
     "words": {
       "a": 258,
-      "b": 190
+      "b": 191
     },
     "segments": [
       {
         "op": "replace",
         "a": "Die vierde",
-        "b": "heußgen Der ort der sacramenten söllen nitt geschloßen werden"
+        "b": "husschin Der ort der sacramenten söllen nitt geschloßen werden"
       },
       {
         "op": "equal",
@@ -105,7 +111,7 @@
       {
         "op": "replace",
         "a": "lyb",
-        "b": "lieb"
+        "b": "lib"
       },
       {
         "op": "equal",
@@ -205,7 +211,7 @@
       {
         "op": "replace",
         "a": "gnůg Ecolampadius S",
-        "b": "gnu g Es"
+        "b": "gnu g Hussschin Es"
       },
       {
         "op": "equal",
