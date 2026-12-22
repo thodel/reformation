@@ -13,13 +13,13 @@ warheit haben vnd gnad/ Johannes 1. von den
 ceremonien gegen einander als beschnidung
 gegen den tauff/ laß ich mich nit in allein
 begäre ich schrifft darumb das mich zuͦ
-söllichen zuͦ verstanr vff Cerimonische
+söllichen zuͦ verstan vff Cerimonische
 art versichere/ Diewil der text/ deß
 Nachtmals/ so häll da stat/ Der worte
 das ist min lib/ das ist min bluͦt/
-Das es nitt also sie, so es der gerett
+Das es nitt also sie / so es der gerett
 hat/ der der gwalt und warheit gottes
-ist, begären ich vnderrichtung zuͦ empfangen
+ist/ begären ich vnderrichtung zuͦ empfangen
 vff den intrag von dem lämmli/ verstand
 ich/ wie dasselbig ist wesenlich/ Exodi 12.
 und liplich geossen worden/ glicher gstalt

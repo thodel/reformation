@@ -7,7 +7,7 @@ natur oder Eigenschafft sonder von wegen
 deß worts vnd der verheyssung Gottes / alß er
 denn ouch meldet die Apostel in
 apostelich eßen / wurden das ewig läben
-schon erhollt haben/ vertan ich also.
+schon erhallt haben/ vertan ich also.
 Wann das der herr anzeiget hatt / in der
 darreichung / so er sinen lib hatt geheissen
 hatt er darzuͦ in/ welcher für üch

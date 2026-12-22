@@ -1,16 +1,16 @@
 # Seite 283
 
-heußgen
+husschin
 Der ort der sacramenten söllen nitt geschloßen
-werden, das der lieb Christi in worten deß
+werden / das der lib Christi in worten deß
 nachtmals/ verfasset werde, dann glicher
 gestalt/ wie sich min herr doctor/ inlaßen
 vff Lucam/ glicher maß gründen wir vns
 uff die hällen sprüch vnd beschribung
 Matthei vnd Marci weliche allen
-vnglichen verstand, mitt ir chlarheit abzu
+vnglichen verstand / mitt ir chlarheit abzu
 leinenen starck gnuͦg/
-Es nimpt mich frömbd, warumb min
+Hussschin Es nimpt mich frömbd / warumb min
 herr pfarer/ ein abschüchen treit von dem
 wörtli sacrament/ das da so zu clarem verstand
 diser materien dienett/ aber wir
@@ -25,8 +25,8 @@ Dann si vns ouch dienet zuͦ offenbarung
 sölicher warheit/ und nämlich so lucas
 den kelch nempt/ das nüw Testament haben
 wir ein Gwältige anzeigung das sölches
-tranck/ ein gedenck zeichen sig, deß testaments
+tranck/ ein gedenck zeichen sig / deß testaments
 Christi/ wiewol es das nüw testament gnempt
-wirt, dann vsß der epistel zuͦ der Ebre
+wirt / dann vsß der epistel zuͦ der Ebre
 er vsß dem propheten Hieremias 31. finden wir
 das/ das Testament  und die büntniß

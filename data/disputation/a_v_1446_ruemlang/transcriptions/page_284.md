@@ -27,7 +27,7 @@ deß nüwen gsatz alß dann ist der touff vnd deß herrn nachtmal wo man moysen 
 christo verglichet do ist die figur alß wit/ von
 dem das da bedütet wirt/ als wie der schatten
 vnd das liecht/ wo mann aber ein Ceremonj
-gegen den andern hept do verhanden haben , do findt man gar
+gegen den andern hept do verhanden haben / do findt man gar
 nach glich bedütung/ Es hat die beschnidung
 inen bedütet / ein innerliche beſchnydung in
 geist römer 2. so bedütet vns der vsserlich

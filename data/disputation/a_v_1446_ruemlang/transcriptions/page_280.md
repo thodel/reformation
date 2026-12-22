@@ -1,8 +1,8 @@
 # Seite 280
 
-Heußgen
+£Husschin
 min blut deß nüwen testament/ welches
-für vil vergroßen wirt zuͦ vergibung der sünd
+für vil vergoßen wirt zuͦ vergibung der sünd
 dargelichen/ zuͦstimett den heilig paulus
 1. cor 11. das der her Jesu in der
 nacht alß er ward verraten habe der gestalt
@@ -19,12 +19,12 @@ welichem ingefürtt geschriften wir vermeinend/
 der lib und das blut christi werdend in
 dem brot der dancksagung empfangen
 liplich und wäsentlichen empfangen.
-Es hat min lieber bruͦder/ sich wieder
+£Husschin Es hat min lieber bruͦder/ sich wieder
 umb gewert zuͦ den worten johannis am v
 capittel/ das si im dienend/ deß bim ich
 im nitt gar abred/ Welte gott das
 Si von mencklichem wol verstanden worden
-ongezwifflret/ si würdend dienen zuͦ hinnä
+ongezwifflet/ si würdend dienen zuͦ hinnä
 mung vieler irsal. Aber die verheisung
 deß sacramentlichen brot/ findtt er an selbigem
 ort nitt/ so er aber nun kompt/ vff
