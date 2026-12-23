@@ -1,8 +1,5 @@
 # Seite 459
 
-3
-vnno
-6
 allen / dies s been sedens ouch dae vyond
 heissenn / Das pepurt sich ouch zeverantwurenn /
 Dmd sag alls vil daczo / man soll ansechen
@@ -15,8 +12,7 @@ vsserlichen worten / nie zuͦgeben / wirtt / dan eins
 soͤllichs bedutens vnnd erInnerus / so mag es ge //
 acht werden fur ein zoubery / Dann was ist
 Zouberij annders / Dann das man vermeintt
-Das
-aitt krafft / der worten / vssherichten /
+aitt krafft / der worten / vssherichten / Das
 Doch die worte an Im selbs nitt vermagen / als/
 iet der wysnan die wortt der wysenm/ Eelbesa
 ses am leste a as ssind ll stnnl oder

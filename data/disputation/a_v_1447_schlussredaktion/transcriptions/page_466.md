@@ -1,15 +1,12 @@
 # Seite 466
 
-v
-Die vierd schlusied
+Die vierd schlußred
 nin frams Chrisen / Su ve die vssn
-Das
-wore vernag / da das Inner nit ist
+wore vernag / da das Inner nit ist Das
 Demnacs isͦ anzat wr gotzu Abrabam geredt
 hab/ Ich bin din gott / Da habind / die wortt /
 Vrahamen zuͦbracht get mit allen sinen guͦtern //
-Das
-sagend wir das / dis ein gesuch ist/
+sagend wir das / dis ein gesuch ist/ Das
 n gon rhen fe vn zu eine
 vater ergeben / vnnd gemacht hatt / Das ist siner
 gnaden ginte / vnnd erwgnus / gewesen / Es vnnd
@@ -26,7 +23,7 @@ wir vor gsentt / vnnd sudtmall vnser widerpartt /
 sich Ires verstads vnnd erkrarung vff die alta
 verlißt / Wellen wir vns ouch vff die
 acta In vnser erklaͤrung gruͤnden lassen /
-pfarrer v. di.
+pfarrer v. S. g.
 f De ane ster veuchs aliwen
 n wie sy von vns geredt / gerlassen wir vns
 vff die acta / vff den soruch den geschichten /

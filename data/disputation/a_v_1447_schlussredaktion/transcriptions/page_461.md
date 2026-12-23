@@ -2,8 +2,7 @@
 
 Derselb hat Je vnd alweg / Im allien vnnd duch
 thestament so er verheissen hat / oder bevolchenn /
-das erstattnet / so sy haben gelutet
-Aas
+das erstattnet / so sy haben gelutet Aas
 Namlich hait er geredt / ein wort vnnd ist alles
 gemacht worden / Im xexij pfalmen / Dergliben
 ouch genesis / am xviij cap: by der vnfruchtbat
@@ -20,8 +19,7 @@ das der geist / ales In vns muͤsse wurcten ver //
 neinen wir nitt / wir glouben aber das by den
 worten / Die mitwurckend / krafft / des geists zuge //
 figt sig Sunst her die vsßwendig stim / oderlern
-wenns mitzbar /
-Ven der zenbery laß ich
+wenns mitzbar / Ven der zenbery laß ich
 den Jntrig In siner wirde / bleben / Soͤltend dn
 wort das nit mitringen / so sy luten /n.a
 haͤtend die Postell vnnd prediger vant //

@@ -1,23 +1,5 @@
 # Seite 456
 
-na
-beg r
-Dent
-ei eid
-syly
-onnden
-vnz mn
-wir
-wie
-vnssen
-u
-wiet
-mch
-erah
-gers
-er Jnf
-au
-xo 2
 Die vierd schlußred
 wir lisß vff sin zet vnverantwurt lissenn / beliben / Dann
 soͤllte In vsstheillung des lybs Christu vnns trost nit er //
@@ -25,7 +7,7 @@ wachssen / oder zuͦkomen / Was trost herten wir dan
 Jnn dem sewamentlichen brott we s eo nemen das
 ane w ku
 wir dem Christenlichen laͤser
-Wigly
+Zwinglij
 Die angthoigten wert / wether fal uͤch geben wut
 vnnd welches fuͤr uͤch vergo /sen wit / bewaͤrenn
 genthlich ellso / niet das hie verheissen Ceerde / dem //
@@ -43,8 +25,6 @@ liblichten versichrung nachfrage / Das zeigen / wir
 nen mitt schrifft an / Das aber das lyblichh
 essen De see se agend s nit ne vsan
 an das wort / Das flesch ist nit nut habenn /
-wr nit allein Inzogen / zuͦ uleutung sonndere zu int
+wr nit allein Inzogen / zuͦ empre uleutung sonndere zu int
 einee berernus / Das Demnich genedt isti sallte In
 Vschallung des lichnamb Christi nat vettistun
-ede
-lis

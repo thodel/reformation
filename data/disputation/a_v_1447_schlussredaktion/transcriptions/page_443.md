@@ -1,7 +1,6 @@
 # Seite 443
 
-dem
-Dan andbisen / art da ersfruist / Das er
+Dan an dem bisen / art da ersfruist / Das er
 Das wie brechen / sio die gud Des lichnend meign
 hristi / zeigt vnns gnug an durch de
 Vnsachlihen rede / die von stind an / herunh
@@ -11,14 +10,12 @@ Das wir / so dasselbig brot / mit einanderi breten
 sind die gemaind Des lichnams Christi das
 ist ein lyebliche der tropen / Das er dar //
 nach spricht ein brat vnnd ein lichnam /
-wir die menge / In den wert
-sind
+sind wir die menge / In den wert
 erkennen ich woll das er die kilchen / das
 Erot dempt er seilt aber deruff das
 e f saranachen l die
 Die kilch mit emnandern thellt / ein brott
-So er von stuͤnden
-vnnd ein lichnam sye //
+vnnd ein lichnam sye // So er von stuͤnden
 an spricht vnnd vrsach geptt warumb
 ah dr kiechen ein rot vnd ein lich
 nam genempt heige / Dann wir all mit //

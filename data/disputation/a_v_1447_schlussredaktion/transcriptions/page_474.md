@@ -1,7 +1,6 @@
 # Seite 474
 
-197
-Die vnnd schlusned
+Die vnnd schlusred
 anr die dia vstr wen / hrisß / abe velate si
 nin das nit zuͦ versuchuig red vnd n woffal
 er well sich des ni vnderstan, Dann er woll
@@ -13,9 +12,8 @@ Das er vermercke Das die vssern wortt /
 nutzit vermaͤgen / fuͤr oder haͤrzebringen / ob glich
 Der glos da sy vnnd valt damit Ir grind /
 hin / Das woret bringt mit Im / Das es be //
-2
 Duet oder verheisset /
-farer vn
+Pfarrer v. S. g.
 el de nit hendlet vsß dem wort vnd benelch
 gottes / Da ist zwermssen / das er den geist Christ
 nit has hatt er den geist Christ nitt / so ist
@@ -24,10 +22,8 @@ frag vom benden / antwurt ich illso / Das die gab
 des gloubens In mengerley gestallt wirt vstgethellt /
 vnnd eim Jegklichenn got mitheilt / al / Im gelt /
 Wierelll meisser vͤlrich Christum Jesum alß wol //
-Als petrus vnd
-prdiget / vnd den Crutigot /
+prdiget / vnd den Crutigot / Als petrus vnd
 Danens / xob got wilj ouch mitt guͦtein gpouben /
 Vndt desterninder hab ich nill gehoͤrt / das er
 Die limnen grad hal gemacht / vnd sin schatt
-Dergestallt haben /
-Die krancken gesundt //
+Die krancken gesundt // Dergestallt haben /

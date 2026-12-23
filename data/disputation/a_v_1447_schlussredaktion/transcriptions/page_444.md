@@ -1,32 +1,24 @@
 # Seite 444
 
-Das
-hem
-Derssen
-ad
-d
-hham
-dalt
-on srs
 die vierd schlußred
-1s
-e
 de lionane vnd brn Chist sond en
 eret vnnd ein lichnam siend
-Allchamer/
+Althammer
 Ich benl e vnd min aili/
 rung dem Christenlichen laͤstr
-zwingli
+Zwingli
 vnnd wir ouch
-V Wij tag Joners/ pfarer von di gadt ¬
+am V Wij tag Jenners/
+pfarer von S. galle.
 Nach alsched vnnsers anfaigs wder die
 viede stru Das vns lut der overen /
 es nnn
 dnaen v e w
+Den lyb Christi / wesenlich unnd lyblich der
 gachren sin en n n
 erst ven dem lid zurden / Die signr
 dald au n waͤte riftie vnised
-de hn
+Paulus erkläret Inn der ersten zun Chorinthern
 au v dai so en Christun Bargeten stert /
 v sehen d n iss
 t vfsene ve

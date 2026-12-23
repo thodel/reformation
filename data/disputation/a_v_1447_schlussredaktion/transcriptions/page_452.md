@@ -1,19 +1,11 @@
 # Seite 452
 
-anlic
-alt
-ghrnd
-Enit
-r le
-d
-4
-h
-ies vierd schlußtred
+die vierd schlußred
 emcl ist Cerise sch De salige nig sinen gest
 wurcket / zuͦgeben werden / vnnd ich wellt uͤch ouch
 gern ein ane en n Censer
 widerparthy hoͤren
-ofarrer von San gaten //
+pfarrer von Sant gallen //
 Intwurt ich krri Das enerch leschech
 Durch vfserliche ding kan ich nit verneinen / Dans
 Daber eigenauh voff die wort des geists vermerten
@@ -35,5 +27,5 @@ en Jistin a nen vnd ederken get dane gesygt
 werden soll / von den reden vnsichbarlich vnd vnen //
 pfindt lichwellen wir verziechen byß vff er wyter
 erklaͤrung
-Zwmga
+Zwingli
 Danit lon knrt ad der sach miͤcgten kien

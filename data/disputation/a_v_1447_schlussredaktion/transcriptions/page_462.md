@@ -1,7 +1,6 @@
 # Seite 462
 
-2
-Die vierd schlised ig t
+Die vierd schlußred
 eins Jegklichen gloutigen zun Romeen am / cap¬/
 gewussit / Das vnser plantzune vnnd aessrung
 nz ist Aber gott / der da gipt das wachsen
@@ -14,7 +13,7 @@ dan allein die verordnoten zuͦ dem ewigen lebenn //
 haben das worf votes / cloubt Inden geschichten der
 Epost: am xiij cap: ander Jutrag / lasß ich Jenumll
 bliben /
-wingli
+Zwingli
 Das gatz lles hiete / Das er vergeistet / bedarft
 og vne Beuet u effn der strnn st e ut
 Darumb / sonnder das so gesagt haben / Das vsser //
@@ -27,6 +26,5 @@ min by dem vssern wortt das gesshechen das
 bder so war der sun Cprichans vflgripffen
 von stund an / vnnd die wort gerett wirden / Das aber
 nit ist / unser her Christus Jesus begert /
-Aber
-Das er enthelt wurde von dem liden //
+Das er enthelt wurde von dem liden // Aber
 by dem vssern wortt ist die thatt nit gewesen

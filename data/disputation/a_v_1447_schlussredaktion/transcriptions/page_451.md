@@ -6,7 +6,7 @@ gereicht / vnnd wie Das bedutet wirt uͤber //
 trffen sin figur / Also ouch der lyb
 Chuist durc Das lam vns prethuriet
 vnnd anzeigt /
-Crolampdus
+Oecolampadius
 ras garben sy geistleln esfen Ist giuͦgsamlich
 bewert worden / vß dem vj cap: Jaha Jen
 vmot mer bewaͤrung Inzuͦfuren / Das aber

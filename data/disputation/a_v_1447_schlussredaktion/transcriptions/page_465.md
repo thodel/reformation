@@ -24,6 +24,5 @@ Im der boͤßt geist vsß einem besessnen ant wurt
 Iich kenn Jesum Ichkein Ponln wer sind aber
 Ir vnd viell der moͤnschi In sy / In dem
 der loͤß geist w vnnd hehwalluget vnndrgard
-sterrweder s
-das sy nacken vid
+sterrweder s das sy nacken vid
 verwundt vsß den huß entrinnen / Hie sich

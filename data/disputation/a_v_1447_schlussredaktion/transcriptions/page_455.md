@@ -12,9 +12,8 @@ ines suns sonnders das die Christen Jnder
 gemeind / zuͦsamen komend / vnnd das sy hemen/
 Im hertzen tragen / offenlich gegen den anndern
 glidern Inn dem nachtmall bezigen /
-pfatrer von sant /
-ver
-f an eister vlrichs des ung
+pfarrer von santg.
+Uf die verantwortung eister vlrichs des ung
 bambs vnnder Moyse vnnd so bedut wirt nit
 vnns Im xuwen thestament In Christ/
 verlengrung zeverhuten / bevelchens wir den/
@@ -27,7 +26,6 @@ welcher fuͤr uch geben wirt / vnnd werches ben
 fuͤr uͤch vergossen wirtt In sollichen sinen weren
 verstan wir die verheissung sin / allso mitt den
 worten / Christi vnd mit dem vsserlichen erwrach
-vnd wirt / so es Im geist vnnd glouben genossen/
-rechten
+rechten vnd wirt / so es Im geist vnnd glouben genossen/
 wirtt / der trost der Seelenn / von der In len
 Johannis / am vj cap: fleisch ist nit mutzswen

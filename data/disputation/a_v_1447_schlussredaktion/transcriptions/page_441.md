@@ -3,8 +3,7 @@
 gmimmen
 genempt hatt / a spricht er ein Brat vnd
 ein lichnam sind wir die menge / Mertt
-man hie erstlich/
-Dab er hie
+man hie erstlich/ Dab er hie
 menge r nn engt
 Die er vormalb genempt hat die gemeind vnd
 spricht Das die menge / sye ein brot vnnd
@@ -22,11 +21,8 @@ lblich ein lyb Christi wedind / Din
 ulches Dem glouben / vnd der warheit
 wder Ist vrsach / wir werdenh allen
 In einem geist eing / vnnd Inn einem goien
-6
 Der von dem geist kumpt / ber di
 lyblich essen / Des lichnsins Christi de
-Das
-einigkeit der kilchen / mache /
+einigkeit der kilchen / mache /  Das
 wag mnit keiner gschrifft Cibracht tridt
-Cat
-Daruß gruͤndtlich ermaͤssen wirt
+Daruß gruͤndtlich ermaͤssen wirt das

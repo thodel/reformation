@@ -1,6 +1,5 @@
 # Seite 463
 
-ast
 adr alr er chenr mit geanen / Der ve hessi bn
 erkennen sy / Das die allein das Euangeliu haben
 angenomen / die da von got zum ewigen laͤben beruff

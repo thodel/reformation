@@ -4,13 +4,10 @@ nit soͤlche
 ding bedutet
 haben
 wil ich vsß pauls vnnd deufels worten / Christi
-lands /
-vnnsers heyll:
-von der figur anzeigen vnd
+vnnsers heyll lands von der figur anzeigen vnd
 von der erindrung / oder nutzbarkeit / des fleischs
 Christi liblichen zeessen / vnd der figur oder be/
-Das paulus schript
-dutnus halb / zeig ich an
+dutnus halb / zeig ich an Das paulus schript
 zun hebreern am x cap: Das gsatz hat den
 schaten gehept der kuͤnfftigen guͤteren vnnd nit
 ein eingentliche bildnus / der dingen In den /
@@ -26,11 +23,9 @@ lichen / geessen muͦß werden / das ist vff In ver/
 truwet / dan so ver dem lyblichen muͤste lyblichen/
 geantwurt werden / wurden gar vill vngeschickter/
 dingen muͤssen / nachgelassen werden / In Christo
-Der
-Jesu dauon hie nitt zuͦ sagen ist /
+Jesu dauon hie nitt zuͦ sagen ist / Der
 worten Christi halb / zeig ich erstlich an / wie er
-Ich bin das brot
-seitt Johannis / am vj cap:
+seitt Johannis / am vj cap: Ich bin das brot
 des lebens welcher zuͦ mir kompt den wirtt /
 niemerme hungern / hie ist offenbar das
 Christus / durch das wortt zuͦ mir komen ver/

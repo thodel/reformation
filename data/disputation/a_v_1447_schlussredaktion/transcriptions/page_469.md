@@ -1,26 +1,24 @@
 # Seite 469
 
 Dor heden de vigleilg / raden late vnn ssen
-meto Oder Jove
-Dan ich die lieem
+meto Oder Jove Dan ich die lieem
 Christen sin / Die da wit mit demn herten genen
 zuͦ der gerechtigkeint / vnnd sollichs mitt dem und
 bebennend / vnnd bevelchens von kurtze wegenden
 actig
-wingli
+Zwingli
 Disantairt sagen wr alls / die
 soͤllicher wyß niemand moͤchte wuͤssen ob er
 Den lichnam Christu / messe oder nitt / Dam
 wir einfalligen / niit mogen wuͤssen / ob der der
-waren glouben vonchegen
-solliche wortt spricht /
+solliche wortt spricht / waren glouben vonchegen
 vff Christum hab / oder nitt / Dann ich will
 nun lieben bruͤder allso fragen hast du rechten
 vngeswyffellten glauben / vff den debendigen Su
 gottes / Christum Jesum
-pfarrer vndig¬
+pfarrer v. S. g.
 o gott willte
-gli
+Zwingli
 nrennd vns ein blinden oder ein Cnngn
 vnnd sage mir zuͦ denselben blinden / nun
 r s D ist ein rere Christ
