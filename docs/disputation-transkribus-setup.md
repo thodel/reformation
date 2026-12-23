@@ -68,6 +68,14 @@ cp config/disputation_transkribus.example.json config/disputation_transkribus.js
 - `document_id`
 - optional `status_preference` (z. B. `["FINAL", "GT"]`)
 
+### Welche Fassung einer Seite gilt
+
+Der Sync nimmt die Fassung mit dem höchsten Status, bei gleichem Status die
+neuste. Ein späterer automatischer Lauf (HTR, Upload eines Programms) verdrängt
+also keine DONE-Fassung. Speichert dagegen eine Person eine Seite nach dem DONE
+noch einmal, gilt sie als wieder geöffnet: Dann zählen nur noch diese und die
+späteren Fassungen. Erkannt wird das am `toolName`, den nur Programme setzen.
+
 ## Sync ausfuehren
 
 Abhaengigkeit (einmalig):

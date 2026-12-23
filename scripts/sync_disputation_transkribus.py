@@ -11,6 +11,7 @@ import argparse
 import hashlib
 import json
 import os
+import re
 import subprocess
 import sys
 import xml.etree.ElementTree as ET
@@ -274,6 +275,20 @@ def status_rank(status: str, preference: list[str]) -> int:
         return -1
 
 
+# What a recognition run or an automatic upload leaves in a version's toolName:
+# "TrHtr recognition 2.50.0 ...", "PyLaia decoding ...", "agentic_historian ...".
+# A person's save in Transkribus leaves none. Corrections made by a person on tei
+# come back through a tool ("agentic_historian korrektur") and count as a person's.
+MACHINE_TOOL = re.compile(
+    r"^(TrHtr|PyLaia|HTR|agentic_historian)\b(?!.*(korrektur|correction))|recognition|decoding",
+    re.IGNORECASE,
+)
+
+
+def saved_by_person(transcript: dict[str, Any]) -> bool:
+    return not MACHINE_TOOL.search(str(transcript.get("toolName") or ""))
+
+
 def pick_latest_transcript(page: dict[str, Any], status_preference: list[str]) -> dict[str, Any] | None:
     """Choose the transcript that best represents the current state of a page.
 
@@ -282,6 +297,11 @@ def pick_latest_transcript(page: dict[str, Any], status_preference: list[str]) -
     page - a re-segmentation writes a fresh NEW transcript with no text, and an
     automatic HTR pass can land after a human correction. Neither should
     supersede reviewed work just for being newer.
+
+    A person can, though: whoever saves a page again after it was DONE has
+    reopened it, and the DONE version is out of date from then on. The choice is
+    then made among that save and the versions after it (A V 1447, pages 3, 5
+    and 148 showed the superseded DONE text until 23.12.2026).
 
     Transcripts that carry no transcribed line are only considered when a page
     has nothing else, so an empty re-segmentation cannot blank a page.
@@ -297,6 +317,14 @@ def pick_latest_transcript(page: dict[str, Any], status_preference: list[str]) -
         if int(ts.get("nrOfTranscribedLines") or 0) > 0
     ]
     candidates = with_text or transcripts
+
+    if with_text:
+        reopened = max(
+            (int(ts.get("timestamp", 0)) for ts in with_text if saved_by_person(ts)),
+            default=None,
+        )
+        if reopened is not None:
+            candidates = [ts for ts in with_text if int(ts.get("timestamp", 0)) >= reopened]
 
     return max(
         candidates,
