@@ -8,7 +8,7 @@
       442
     ]
   },
-  "alignment_score": 0.1091,
+  "alignment_score": 0.1227,
   "coarse": {
     "paragraphs": {
       "a": 3,
@@ -27,7 +27,7 @@
     "matched": 3,
     "only_a": 5,
     "only_b": 5,
-    "similarity": 0.3956,
+    "similarity": 0.4187,
     "pairs": [
       {
         "op": "only_a",
@@ -56,7 +56,7 @@
       {
         "op": "only_b",
         "a": null,
-        "b": "h\nennd\nzri\nvnnd\nven eirem\ngrstlichen brot\nDie vierd schoustied\n10\ndr ellg petlu asß sinen aignen weorten auch vsß dtr\nkoff der warhei des geists bewertt wptt /",
+        "b": "ven eirem\ngrstlichen brot\nDie vierd schlußred\ndr ellg petlu asß sinen aignen weorten auch vsß dtr\nkoff der warhei des geists bewertt wptt /",
         "similarity": 0.0
       },
       {
@@ -68,7 +68,7 @@
       {
         "op": "only_b",
         "a": null,
-        "b": "noch psellen / vnd\nwit de eo rs\nvnnder die kilchen nienen benampset. Althamer / pfarrer konBarite\nanair ir dift anwnen richen In der ersten\nDexi tun geruhn aen p e red vin goer /",
+        "b": "noch psellen / vnd\nwit de eo rs\nvnnder die kilchen nienen benampset. Althamer / pfarrer von Santg. anair ir dift anwnen richen In der ersten\nDexi tun geruhn aen p e red vin goer /",
         "similarity": 0.0
       },
       {
@@ -92,34 +92,34 @@
       {
         "op": "match",
         "a": "Das Brot/das wir brechend/iſt dz nit\ndie gemeinſchafft oder vßteylūg des lybs Chriſti: Das\nander Brot/das die Chriſtenheit iſt/Brechen vnd eſſend\nwir nit:",
-        "b": "Das selb ist ait die kilch / oder gemeind von solchen\nspricht er Das brott / Das wir brechen / Ist das\nnit Du gemeinschafft oder vßscheillung des\nDas annder bret das die\nlybs Christ\nIstbrechen vnnd essen wir\nChristenheit /",
-        "similarity": 0.375
+        "b": "Das selb ist ait die kilch / oder gemeind von solchen\nspricht er Das brott / Das wir brechen / Ist das\nnit Du gemeinschafft oder vßscheillung des\nlybs Christ Das annder bret das die\nChristenheit /",
+        "similarity": 0.4333
       },
       {
         "op": "match",
         "a": "heiſst darumb ein brot/das ſy vonn einem brot\ndes Abentmals vnd Teſtaments Chriſti/nieſſend. Wie\nPaulus",
-        "b": "nit heistt darumb ein orot / Das sy von\neinem brot Des abendtmals vnnd thestaments\nwie paulus spricht / gristi / miessent\nDarumb sind wir ein brot /",
-        "similarity": 0.439
+        "b": "Istbrechen vnnd essen wir\nnit heistt darumb ein orot / Das sy von\neinem brot Des abendtmals vnnd thestaments\ngristi / miessent wie paulus spricht /",
+        "similarity": 0.45
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "Dis wir eine bras\nthalffts snd / oder von einem brot essen / i\nwingli // Das vnnser arten erde Si arbt hie antag\nI eo guig erochen / Das es min eindcn",
+        "b": "Darumb sind wir ein brot / Dis wir eine bras\nthalffts snd / oder von einem brot essen / i\nZwingli // Das vnnser arten erde Si arbt hie antag\nI eo guig erochen / Das es min eindcn",
         "similarity": 0.0
       }
     ]
   },
   "fine": {
-    "similarity": 0.2924,
+    "similarity": 0.3077,
     "words": {
       "a": 243,
-      "b": 229
+      "b": 225
     },
     "segments": [
       {
         "op": "insert",
         "a": "",
-        "b": "h ennd zri vnnd ven eirem grstlichen brot"
+        "b": "ven eirem grstlichen brot"
       },
       {
         "op": "equal",
@@ -129,7 +129,7 @@
       {
         "op": "replace",
         "a": "vierde lichs dem glouben vnnd",
-        "b": "vierd schoustied 10 dr ellg petlu asß sinen aignen weorten auch vsß dtr koff"
+        "b": "vierd schlußred dr ellg petlu asß sinen aignen weorten auch vsß dtr koff"
       },
       {
         "op": "equal",
@@ -228,8 +228,18 @@
       },
       {
         "op": "replace",
-        "a": "nienan benamſet Andreas Allchamer von Nürenberg Paulus in diſen anzognen ſprüchen",
-        "b": "nienen benampset Althamer pfarrer konBarite anair ir dift anwnen richen"
+        "a": "nienan benamſet Andreas Allchamer",
+        "b": "nienen benampset Althamer pfarrer"
+      },
+      {
+        "op": "equal",
+        "a": "von",
+        "b": "von"
+      },
+      {
+        "op": "replace",
+        "a": "Nürenberg Paulus in diſen anzognen ſprüchen",
+        "b": "Santg anair ir dift anwnen richen"
       },
       {
         "op": "equal",
@@ -413,13 +423,13 @@
       },
       {
         "op": "equal",
-        "a": "des",
-        "b": "des"
+        "a": "des lybs",
+        "b": "des lybs"
       },
       {
-        "op": "delete",
-        "a": "lybs Chriſti",
-        "b": ""
+        "op": "replace",
+        "a": "Chriſti",
+        "b": "Christ"
       },
       {
         "op": "equal",
@@ -433,28 +443,18 @@
       },
       {
         "op": "equal",
-        "a": "das die",
-        "b": "das die"
+        "a": "das die Chriſtenheit",
+        "b": "das die Christenheit"
       },
       {
-        "op": "insert",
-        "a": "",
-        "b": "lybs Christ Istbrechen vnnd essen wir"
-      },
-      {
-        "op": "equal",
-        "a": "Chriſtenheit",
-        "b": "Christenheit"
-      },
-      {
-        "op": "delete",
-        "a": "iſt Brechen vnd eſſend wir",
-        "b": ""
+        "op": "replace",
+        "a": "iſt Brechen vnd eſſend",
+        "b": "Istbrechen vnnd essen"
       },
       {
         "op": "equal",
-        "a": "nit",
-        "b": "nit"
+        "a": "wir nit",
+        "b": "wir nit"
       },
       {
         "op": "replace",
@@ -489,7 +489,7 @@
       {
         "op": "replace",
         "a": "Abentmals vnd Teſtaments Chriſti nieſſend",
-        "b": "abendtmals vnnd thestaments"
+        "b": "abendtmals vnnd thestaments gristi miessent"
       },
       {
         "op": "equal",
@@ -499,7 +499,7 @@
       {
         "op": "insert",
         "a": "",
-        "b": "spricht gristi miessent Darumb sind wir ein brot Dis wir eine bras thalffts snd oder von einem brot essen i wingli Das vnnser arten erde Si arbt hie antag I eo guig erochen Das es min eindcn"
+        "b": "spricht Darumb sind wir ein brot Dis wir eine bras thalffts snd oder von einem brot essen i Zwingli Das vnnser arten erde Si arbt hie antag I eo guig erochen Das es min eindcn"
       }
     ],
     "ops": 39,

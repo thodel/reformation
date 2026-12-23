@@ -8,7 +8,7 @@
       443
     ]
   },
-  "alignment_score": 0.1574,
+  "alignment_score": 0.1726,
   "coarse": {
     "paragraphs": {
       "a": 2,
@@ -27,7 +27,7 @@
     "matched": 5,
     "only_a": 3,
     "only_b": 4,
-    "similarity": 0.3742,
+    "similarity": 0.4074,
     "pairs": [
       {
         "op": "only_a",
@@ -44,7 +44,7 @@
       {
         "op": "only_b",
         "a": null,
-        "b": "dem\nDan andbisen / art da ersfruist / Das er\nDas wie brechen / sio die gud Des lichnend meign\nhristi / zeigt vnns gnug an durch de\nVnsachlihen rede /",
+        "b": "Dan an dem bisen / art da ersfruist / Das er\nDas wie brechen / sio die gud Des lichnend meign\nhristi / zeigt vnns gnug an durch de\nVnsachlihen rede /",
         "similarity": 0.0
       },
       {
@@ -62,77 +62,97 @@
       {
         "op": "match",
         "a": "Das\ner darnach spricht: Ein brot vnd ein lychnam/sind wir\ndie menge. In den wortten erkennen ich wol/das er die\nKilchen das Brot nempt/Er spilt aber daruff/das sy\ndeß vsseren Sacramentlichen brot halb/das die Kilch\nmiteinandern teylt/ein brot vnd ein lychnam sye.",
-        "b": "nach spricht ein brat vnnd ein lichnam / wir die menge / In den wert\nsind\nerkennen ich woll das er die kilchen /",
-        "similarity": 0.4058
+        "b": "nach spricht ein brat vnnd ein lichnam / sind wir die menge / In den wert\nerkennen ich woll das er die kilchen /",
+        "similarity": 0.4348
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "das\nErot dempt er seilt aber deruff das\ne f saranachen l die\nDie kilch mit emnandern thellt / ein brott\nSo er von stuͤnden\nvnnd ein lichnam sye //",
+        "b": "das\nErot dempt er seilt aber deruff das\ne f saranachen l die\nDie kilch mit emnandern thellt / ein brott\nvnnd ein lichnam sye //",
         "similarity": 0.0
       },
       {
         "op": "match",
         "a": "So er\nvon stundan spricht/vnd vrsach gibt/Warumb er ouch\ndie Kilch Ein brot vñ Ein lychnã genempt habe:",
-        "b": "an spricht vnnd vrsach geptt warumb\nah dr kiechen ein rot vnd ein lich\nnam genempt heige / Dann wir all mit //",
-        "similarity": 0.3415
-      },
-      {
-        "op": "match",
-        "a": "dañ\nwir all miteinander teylhafftig sind võ einem brot. Hie\nist aber ein ander Prosapodosis, dz ist ein vrsach in dem wört\nly/da er spricht/Dann/welches ein vrsach gibt/warum\ners genempt habe/Ein brot vñ Einen lychnam:",
-        "b": "einandern theillhafft sind von einen brat / hi/ aber ein ande n sagoa Das isten\nErsach Inn dem worth / Da er sprichtt\ndan welches ein vrsach gipt/",
-        "similarity": 0.303
+        "b": "So er von stuͤnden\nan spricht vnnd vrsach geptt warumb\nah dr kiechen ein rot vnd ein lich\nnam genempt heige /",
+        "similarity": 0.4762
       },
       {
         "op": "only_a",
-        "a": "yedoch\nso wirt hie des lychnãs Christi nit lyblich gedacht. Aber\ndes wirdt gedacht in einer sum̃/das wir die menge/das\nist die Christenlich gemeynd/ein gemeind des lychnams\nvnnd Blůts Christi sygend/ein Brot vnnd ein lychnam\nsygend.",
+        "a": "dañ\nwir all miteinander teylhafftig sind võ einem brot. Hie\nist aber ein ander Prosapodosis, dz ist ein vrsach in dem wört\nly/da er spricht/Dann/welches ein vrsach gibt/warum\ners genempt habe/Ein brot vñ Einen lychnam:",
         "b": null,
         "similarity": 0.0
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "warumb\neiß genampt habl / ein brott vnnd einen lichnn\ndachs w h des lichnns Chus\nnit leblich gedacht / Aber der wrt\ngedacht In einer Sum /",
+        "b": "Dann wir all mit // einandern theillhafft sind von einen brat / hi/ aber ein ande n sagoa Das isten\nErsach Inn dem worth /",
         "similarity": 0.0
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "Das wir die mengt\nDas i e erns e gen en gamn",
+        "b": "Da er sprichtt\ndan welches ein vrsach gipt/ warumb\neiß genampt habl / ein brott vnnd einen lichnn\ndachs w h des lichnns Chus\nnit leblich gedacht /",
         "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "yedoch\nso wirt hie des lychnãs Christi nit lyblich gedacht. Aber\ndes wirdt gedacht in einer sum̃/das wir die menge/das\nist die Christenlich gemeynd/ein gemeind des lychnams\nvnnd Blůts Christi sygend/ein Brot vnnd ein lychnam\nsygend.",
+        "b": "Aber der wrt\ngedacht In einer Sum / Das wir die mengt\nDas i e erns e gen en gamn",
+        "similarity": 0.3051
       }
     ]
   },
   "fine": {
-    "similarity": 0.4061,
+    "similarity": 0.4314,
     "words": {
       "a": 255,
-      "b": 203
+      "b": 204
     },
     "segments": [
       {
         "op": "replace",
-        "a": "Schlußred CXXXII Paulus spricht Darumb sind wir ein brot",
-        "b": "dem Dan andbisen art da ersfruist"
+        "a": "Schlußred CXXXII Paulus spricht Darumb sind wir ein brot das wir eins brots teylhafftig sind oder von einem brot essend ꝛc Zwingli Als vnser lieber brůder zwey brot hie anzeygt ist doch gnůg erfochten das es nun eins ist das",
+        "b": "Dan"
       },
       {
         "op": "equal",
-        "a": "das",
-        "b": "Das"
+        "a": "an dem",
+        "b": "an dem"
       },
       {
         "op": "replace",
-        "a": "wir eins brots teylhafftig sind oder von einem brot essend ꝛc Zwingli Als vnser lieber brůder zwey brot hie anzeygt ist doch gnůg erfochten",
+        "a": "ersten ort",
+        "b": "bisen art"
+      },
+      {
+        "op": "equal",
+        "a": "da",
+        "b": "da"
+      },
+      {
+        "op": "insert",
+        "a": "",
+        "b": "ersfruist Das"
+      },
+      {
+        "op": "equal",
+        "a": "er",
         "b": "er"
       },
       {
+        "op": "delete",
+        "a": "spricht",
+        "b": ""
+      },
+      {
         "op": "equal",
-        "a": "das",
+        "a": "Das",
         "b": "Das"
       },
       {
         "op": "replace",
-        "a": "es nun eins ist das an dem ersten ort da er spricht Das brot das wir brechend sye",
+        "a": "brot das wir brechend sye",
         "b": "wie brechen sio"
       },
       {
@@ -312,18 +332,18 @@
       },
       {
         "op": "replace",
-        "a": "lychnam sind",
+        "a": "lychnam",
         "b": "lichnam"
       },
       {
         "op": "equal",
-        "a": "wir die menge In den",
-        "b": "wir die menge In den"
+        "a": "sind wir die menge In den",
+        "b": "sind wir die menge In den"
       },
       {
         "op": "replace",
         "a": "wortten",
-        "b": "wert sind"
+        "b": "wert"
       },
       {
         "op": "equal",
@@ -392,18 +412,28 @@
       },
       {
         "op": "replace",
-        "a": "brot vnd ein lychnam sye",
-        "b": "brott"
+        "a": "brot vnd",
+        "b": "brott vnnd"
       },
       {
         "op": "equal",
-        "a": "So er von",
-        "b": "So er von"
+        "a": "ein",
+        "b": "ein"
+      },
+      {
+        "op": "replace",
+        "a": "lychnam",
+        "b": "lichnam"
+      },
+      {
+        "op": "equal",
+        "a": "sye So er von",
+        "b": "sye So er von"
       },
       {
         "op": "replace",
         "a": "stundan",
-        "b": "stu nden vnnd ein lichnam sye an"
+        "b": "stu nden an"
       },
       {
         "op": "equal",
@@ -596,7 +626,7 @@
         "b": "i e erns e gen en gamn"
       }
     ],
-    "ops": 49,
+    "ops": 52,
     "truncated": false
   }
 }
