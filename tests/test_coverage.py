@@ -76,7 +76,7 @@ def test_drucke_bekommen_keinen_eigenen_nenner():
 
 
 def test_der_befund_aus_70_steht_noch():
-    """Zwei Abschriften weit unter der Haelfte, drei fast vollstaendig.
+    """Alle fuenf Abschriften sind fast vollstaendig erkannt.
 
     Kippt das, ist entweder Text dazugekommen (dann gehoert #70 neu
     bewertet) oder die Messung ist kaputt - beides will gesehen werden.
@@ -86,13 +86,12 @@ def test_der_befund_aus_70_steht_noch():
     ihren Text nach Transkribus, der Sync holt ihn - A V 1446 Ruemlang am
     16.10. (70 → 547 Seiten), A V 1443 Hertwig am 24.10. (56 → 721).
     Erkannt heisst nicht ediert - das sagt der Vorbehalt im Viewer - aber
-    der Befund aus #70 gilt fuer beide nicht mehr. Kommen Schoeni und Cyro
-    an die Reihe, wandern sie hier in die zweite Liste.
+    der Befund aus #70 gilt fuer beide nicht mehr. A V 1444 Cyro und
+    A V 1445 Schoeni folgten im Dezember 2026.
     """
     data = json.loads(COVERAGE.read_text(encoding="utf-8"))["witnesses"]
-    for key in ["a_v_1444_cyro", "a_v_1445_schoeni"]:
-        assert data[key]["anteil_beschrieben"] < 0.5, key
-    for key in ["a_v_1443_hertwig", "a_v_1446_ruemlang", "a_v_1447_schlussredaktion"]:
+    for key in ["a_v_1443_hertwig", "a_v_1444_cyro", "a_v_1445_schoeni", "a_v_1446_ruemlang",
+                "a_v_1447_schlussredaktion"]:
         assert data[key]["anteil_beschrieben"] > 0.9, key
 
 

@@ -30,6 +30,14 @@ Fehlschläge). Ergebnis: die Ausgaben unterscheiden sich inhaltlich um
 5,3–7,5 % — nicht um die 42–53 %, die der Zeichenvergleich nahelegt.
 Methodik: [docs/semantic-divergence.md](docs/semantic-divergence.md).
 
+**Redaktionen** — `#/vergleich/redaktionen` zeigt, welchem Protokoll die
+Schlussredaktion (A V 1447) an welcher Stelle folgt: Vorschlag für ein Stemma,
+Verlauf über den ganzen Band, eigene Übersicht zur 4. Schlussrede und eine
+Synopse aller 629 Voten in sechs Fassungen. Gerechnet von
+`scripts/build_redaktionen.py`; von Hand gepflegt sind die Votenliste
+(`data/segments/voten_schlussredaktion.tsv`) und die Belege
+(`data/segments/redaktionen_befunde.json`).
+
 **Erschliessung** — Personenregister mit HLS-Verknüpfung,
 Bibelstellenerkennung, Konkordanz der Druckausgaben mit Segmenttiteln,
 seitenweiser Nachweis (Institution, Signatur, Public Domain Mark) und der
