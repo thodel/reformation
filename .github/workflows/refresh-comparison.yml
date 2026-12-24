@@ -109,6 +109,11 @@ jobs:
       - name: Refresh divergence heatmap
         run: python3 scripts/divergence_heatmap.py
 
+      # Which protocol the final redaction follows, vote by vote. Writes below
+      # data/comparison/redaktionen/ and does nothing if no text has changed.
+      - name: Refresh redactions
+        run: python3 scripts/build_redaktionen.py
+
       # Semantic annotation is added on top of the comparison output, so
       # regenerating a pair removes it. Re-embedding needs sentence-transformers,
       # which is too heavy to install on a daily job, so this reports the gap
