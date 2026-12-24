@@ -1,31 +1,30 @@
 # Seite 670
 
-28
-Die vij Schlussred,
-Paulus / adEchefas, Eo ist algestigen, zn den ni//
-dren teillen des Ertrichs, funden wir ein obren teil der
-hell, ein mittlen tril, vnd den aller nidristen teil,
-von dem obren teil haben / wir / ͦ Jegum ij ͦ capite/
-Der herr der toͤdt, vnd machet laͤbendig, Er fuͤrt
-zum hellen, vnd fuͤrt wider harus vondem mitt
-len tril der hellen, Schribt der Prophet Daund,
-Dfalmo pv. Herr duhist ielist miin dil / vn
-der nidren hille, Item wir finden ouch ein Statt
-der holl, zocharier vins Stat also geschribenn
-Mare di hast dine gefungnen vßcgefuͤrt In dem
-pi di estamone vsß der gruͤben darum di/
-hein wasser was, von der iidristen Statt der
-well, dar knn dahein erlosung Jst, Schribt tob
-Ich id hugmm vnd nitt mor irder harumb
-kien, In dem fuiserren ertrich, des da bidicrt /
-ist mtt dir fustiee die tadie Vssdem
-wie ich wirt hiben, zuglicherniß eda te
-die Srit die lilunut, Aes Ssan auch vl Stott
-den Gtriffin, Mann nemand zu himalmag kem¬
-mon Eiste et ader gecget, Serzugt der fri phtt
-Vaind, Heer wor wirdt Jngem Ju dmn haber /
-n nd gie andn e
-Der da Jnhat nur asen, vnd muͤrclt die gerich
-tchrit/Esalin eiij
-Masten Canch uge
-rti Jistargein ky nate ist ugen
+Die .vij. Schlußred /
+Paulus / ad Ephesios / Er Ist abgestigen / zuͦ den ni //
+dren teillen des Ertrichs / finden wir ein obren teil der
+hell / ein mittlen teil / vnd den aller nidristen teil /
+von dem obren teil haben wir .j. Regum .ij. capite /
+Der herr der toͤdt / vnd machot laͤbendig / Er fuͤrt
+zur hellen / vnd fuͤrt wider harus / von dem mitt //
+len teil der hellen / Schribt der Prophet Dauid /
+Psalmo .lxxxv. Herr du hast erloͤst min Sel / von
+der nidren helle / Item wir finden ouch ein Statt
+der hell / Zacharie .viiij. Stat also geschribenn /
+Herr du hast dine gefangnen vßgefuͤrt In dem
+bluͦt dins Testaments / vsß der gruͦben / dar inn de //
+hein wasser was / von der nidristen Statt der
+Hell / dar Inn dehein erloͤsung Ist / Schribt Job
+x. .j. Ich wird hingan / vnd nitt mer wider harumb
+kommen / zuͦ dem finsteren ertrich / das da bedeckt
+Ist / mitt der finstere des todes etc / Vsß dem
+wil Ich bewaͤrt haben / zuͦglicherwiß Als da syen
+vil Stett der belonung / Also Syen ouch / vil Stett
+der Straffen / wann niemand zuͦ himmel mag kom //
+men / befleckt oder gemaßgot / Bezuͤgt der Prophet
+Dauid / Herr wer wirdt Ingan In din Taber //
+nackel / vnd gibt andtwurt Im saͤlbs / Spricht /
+Der da Ingat ane masen / vnd wuͤrckt die geraͤch //
+tikeit / Psalmo .xiiij.
+Meister Vͦlrich Zwingli .
+Das In geschichten Im .j. capittel Ist anzogen /

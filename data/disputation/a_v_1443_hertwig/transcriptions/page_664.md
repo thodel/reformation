@@ -1,28 +1,28 @@
 # Seite 664
 
-Allein von dem laͤbenden wie clar
-ermaͤssen wurdt / Luce 12 / So du aber
-mitt dinem widersaͤcher / fur den fürsten
-gast / etc Ir huͤchler etc
+Allein von den / laͤbenden wie clar
+ermaͤssen wuͤrdt / Luce 12 / So du aber
+mitt dinem widersaͤcher / fur den fuͤrsten
+gast / d Ir huͤchler etc
 Buͦchstab /
 Dise wort Cristi / Sind ein gelychnuss /
-darum Si nitt allein vff die laͤbend
-dinen / Sunders ouch vff die abgestorb/
-nen / dan wie er hie sagt von der straff
-allso wurdt Si doͤrt ouch sin / vnnd
-Jst die straff des kaͤrkers / nitt ewig /
-alls die haͤll / alls wir haben Esaie
-24 / ‖ Si werden Jnbeschlossen Jn den
-kaͤrker / vnnd werd nach vil tagen heim/
-gesuͦcht / vnnd wurdt niendert funden
-das das woͤrtli kaͤrker ein ewige
-vffenthaltung beduͤtte /
-Oecolampadius
+Darumm Si nitt allein vff die laͤbenden
+dienen / Sunders ouch vff die abgestorb//
+nen / Dann wie er hie sagt von der Straff
+Allso wurdt Si doͤrt ouch sin / vnnd
+Ist die Straff des kaͤrkers / nitt ewig /
+Alls die haͤll / Alls wir haben Esaie
+24 / Si werden Inbeschlossen In den
+kaͤrker / vnnd werden nach vil tagen heim//
+gesuͦcht / vnd wuͤrdt niendert fuͤnden
+Das das wortli kaͤrker ein ewige
+vffenthalttung bedutte /
+Berch Ocolampadius
 Diser Spruch / by dem Propheten Esaya /
-dienett dem Schuͦlmeister buͦch nitt / dan
-an disem ort heimsuͦchen Jst nitt ein
+dienott dem Schuͦlmeister ouch nitt / Dann
+an disem ort heimsuͦchen / Ist nitt ein
 trostliche heimsuͦchung / Sunder ein
-straͤffliche / vnnd gatt diser spruch / vil
+straͤffliche / vnnd gatt diser Spruch / vil
 mer vff die verzwyffloten / vnnd die
-so ewige verdamnus verdienet haben
-dan vff die gloͤubigen / wo man die
+so ewige verdamnuss verdient haben
+Dann vff die gloubigen / Wo man die

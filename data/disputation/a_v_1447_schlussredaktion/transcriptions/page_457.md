@@ -1,29 +1,29 @@
 # Seite 457
 
-In was tross herenn wir dan Im sar/
-mentlichen bart geen aa de
-so aber primipim geliml , Das ist,/ Dae sy aar
-Das wir Inen nit nachgelasen / haben / vnnd nial
-erobern mogen / mitt schrifft fir darbracht recheich
-Wair haben geister offenlich anzeigt / Das derlich
-nam Christi nitt vßgetheillt werde / Im naft/
-mall vnnd haben sy Ir meynung dirwidez / der
-gschrifft vnnd dem laser bevolchen / vnnd orr
-len aber hut widerus vff dieselbe liblichte
-ußtheillung tringen / Die so offentlich wider/
-fochten ist der nidt desernunder
-ide die wr
-Das vnns gesonden trot verhesst geben weiden e//
-sye Inn dem lyblichen essen / oder Inn dem sarr //
+sin Was trosts hettenn wir dan Im sacra//
+mentlichen brot / gebenn wir die antwurtt / Das
+sy aber principium petunt, Das ist, Das sy aber
+Das wir Inen nit nachgelassen / haben / vnnd nitt
+erobern mogen / mitt schrifft fur darbracht rechnen
+Wir haben geister offenlich anzoͤigt / Das der lich//
+nam Christi nitt vßgetheillt werde / Im nacht//
+mall / vnnd haben sy Ir meynung darwider / der
+gschrifft vnnd dem laͤser beuolchen / vnnd wel//
+len aber hutt widerumb vff Dieselbe / libliche
+Vßtheillung tringen / Die so offentlich wider//
+fochten ist Aber nudt desterminder
+sagen wir allso / Das wir kein wort gotes habenn /
+Das vnns besondern trost / verheisse / geben werden / es
+sye Inn dem lyblichen essen / oder Inn dem sacra//
 mentlichen /
-Pfarrer
-Cit verlises vnne v dy vrattigt
-erkearung von vns wschechen / dan Chrisus vm
-abendmall beide ding zuͦsamen gesetzt / wort vnn
-lyb / geistlich mit dem hertzen vnnd leblich
-durch den nund genossen solle werden / Dan
-welcher soͤllichs empfliche / soll billich vff go
-vertruͤwen / Das thuͦnd wir ob gott will alle //
-Dan der zuͦ gott gder sinem wort oder zeichem
-zuͦgat soll gott glouben vnnd vertrumen / zn
-hebretrn / am xj ap Das der lyo nitt werd //
+Pfarrer /
+Wir verlassen vnns vff die vor angezoͤigte
+erklaͤrung von vns beschechen / dan Christus Im
+abendmall beide ding zuͦsamen gesetzt / wort vnnd
+lyb / geistlich mit dem hertzen vnnd lyblich
+Durch den mund genossen soͤlle werden / Dan
+welcher soͤllichs empfache / soll billich vff Ine
+vertruwen / (Das thuͦnd wir ob gott will alle)
+Dann der zuͦ gott oder sinem wort / oder zeichenn
+zuͦgat soll gott glouben vnnd vertruwen / zun
+hebreern / am xj cap: Das der lyb nitt / werde

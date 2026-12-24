@@ -1,26 +1,25 @@
 # Seite 52
 
-51
-hatt / Sprach er / wie mich der laͤbendig vatter
-vßgesennt hatt Also send ich vͤch / Marcus erclaͤrt Es
-Also / gand vß jn Alle welt / vnd prediend das
+hatt / sprach er / wie mich der läbendig vatter
+vßgesennt hatt also send ich üch / Marcus erclärt es
+also / gand vß in alle welt / vnd prediend das
 Euangelium / prediend das Euangelium allen creaturen /
-Lucas / es muͦß gepredigett werden jn sinem nammen / die
-buͦß vnd vergebung der suͤnd / vnd das jst das
+Lucas / es muͦß gepredigett werden in sinem namen / die
+buͦß vnd vergebung der sünd / vnd das ist das
 Euangelium / weliches Marcus also dartuͦt / wer
-gloubt vnd toufft wirt / der wirt selig / wer
-nitt gloubt der wirt verdampt / Alß vnd vß den
+gloubt vnd toufft wirt der wirt selig / wer
+nitt gloubt der wirt verdampt / alß vn vß den
 vmbstenden / deß handels / den die Euangelisten
-schribend / ist offenbar / das die schluͤssel deß richs
-der himmlen / sind die predig / deß Euangelij /
-Die suͤnd vffloͤsenn / vnd vertzichen / jst verkunden
-den gloͤubigen / das jnen jr suͤnd verzigen sind /
-durch Chrum / binden vnd vorbehalten die Suͤnd /
-jst verkhuͤnden dem vngloͤubigen das jm sine suͤnd
-vnuerzigen vnd vorbehalten sind / darumb hie / lit es
-bichtuatter das jr bewaͤrend / durch ander gschrifften
-das Chrus nitt ein einigs hopt sig / dann ob
-schon jr tusend Spruͤch / jnfuͤrend von dem lerer
-Ampt oder dienstbarkeit deß wortz werdend jr doch
-nitt probieren / das petrus oder jemant anderst / Ein hopt /
-sig / Also sind All zuͦgefuͤrt Spruͤch verantwurtet / ./
+schribend / ist offenbar / das die schlüssel deß richs
+der himmlen / sind die predig deß Euangelij /
+die sünd vfflösenn / vnd vertzichen / ist verkunden
+den glöubigen / das inen ir sünd verzigen sind /
+durch Christum / binden vnd vorbehalten die sünd /
+ist verkhunden dem vngloubigen das im sine sünd
+vnuertzigen vnd vorbehalten sind / darumb hie / lit es
+bichtuatter das ir bewärend / durch ander schrifften
+das Christus nitt ein einigs hopt sig / Dann ob
+schon ir tusend sprüch / infürend von dem lerer
+ampt oder dienstbarkeit deß wortz werdend ir doch
+nitt probieren / das Petrus oder iemant anderst / ein hopt /
+sig / Also sind all ingefürt spruch verantwurtet / ./

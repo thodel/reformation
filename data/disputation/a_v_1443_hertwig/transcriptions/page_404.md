@@ -1,33 +1,33 @@
 # Seite 404
 
-wecn nach worem verstand Bor uss Zran
-waren worttn gezwuͤngen würdt hlass
-Ich das nach / Sover eraber nitt den
-Wortlen vermeindte / das man glouben
-nusszte / dars hie das fleisch unn bluͤtt
-Cristi waͤslich lyblich n Sanag
-ment müsszte gessen werg / So ervoden
-In / das er wort Cristi anzoͤige /
-unns heissen der ammitten
-das wir glonben sollen odermuissen
-das hie syen flaisch un blott
-lyblich vnd wäselich geessen werd
-Pf Forrer
-Uff wordeng , erste slrichs / laiss
-snach / das alle voette / gotte /
-ggelobt werd solle vnd das mitt
-ichtter uszng und verglichn
-der Schrifft San moͤuugs wert
-der Schiifft der nasß aüthet
-enso es aitt, Eimn an dren wortt
-vitt erklart winde / g ermitt
-en ungeschykben sd dar
-Aber ich sülle Schrifft b
-volch uns bewlichn werde
-undvon vns gloübt / das der li
-risti waͤse lich elybli
-gesse werde / unsollichs geloubt
-Etg Ich dehnadye/ dan die vit
-malt angezognen / Ehatt das
-brott in die haid genomnen ei
+werden nach warem verstand der vsß sinen
+waren wortten gezwungen wuͤrdt / Lasß
+Ich das nach / Souerr er aber mitt den
+wortten vermeindte / das man glouben
+muͤsßte / das hie das Fleisch vnn bluͦtt
+Cristi waͤsenlich lyblich Im Sacra//
+ment muͤsßte gessen werden / So eruorderen
+Ich Inn / das er wort Cristi anzoͤige /
+die vnns heissen oder anmuͦtten /
+das wir glouben sollen oder muͤssen
+das hie syen Fleisch vnn bluͦtt
+lyblich vnnd waͤsenlich geessen werden
+Pfarrer /
+Vff eruorderung / Meister Vͦlrichs / lasß
+Ich nach / das allen wortte / gottes
+geloubt werden solle / vnnd das mitt
+rechtter vsßlegung / vnnd verglichung
+der Schrifft dann maͤngs wort
+In der Schrifft dermasß Luͤttet
+Wo es mitt einem andren wortt
+nitt erklaͤrt wurde / Truͤg es mitt
+Im ein vngeschickten sinn / das
+aber Ich soͤlle Schrifft bringen /
+In welchen vns beuolchen werde
+vnnd von vns gloubt / das der lyb
+Cristi waͤsenlich vnnd lyblich
+gessen werde / vnn sollichs geloubt
+Bring Ich dehein andre / dann die vil
+mals angezognen / Er hatt das
+brott In die haͤnd genommen etc
 Zwingli

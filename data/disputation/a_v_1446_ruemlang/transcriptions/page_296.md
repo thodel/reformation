@@ -1,35 +1,33 @@
 # Seite 296
 
-und wer be
-hiemit .
-Kapopia
-Andres Althamer von Wirtenberg, so wirt uns unwillig zuͦvogten
-von minem heren doctor Ecolampade, wirt ziechend
-Die von Pauli 1 cor. 10 mit formklich an
-sy lutend, sag ich, ob wir sonst kein
-Dem dien spruch, so war er doch gewaltig
-darwider der uß erlang, daß
-Bluts Christi im Abendmal, bin auch gewusst, das alle
-welt, den spruch nit fallen, wir
-für uns und lüt also der kelch, och es
-tranck , der benedingrige er nitt die gmein ,
-schafft , dass blutz hie . nach das brot das wir
-bruchen , und ist das nitt die gemeinſchafft
-deß libs egnen, es wissend alle, so nu kommen
-verstand haben deß kriegshischen was Rapensius
-bleissen , man lieb ein gelaßen aus verstattige
-alsß von 15 Paulus im kilchenhorm, das wir
-gebruͤchen, so er spricht, es hatt die von Marchnier
-und acharia, für gut angesechen ein gmeinstafft
-tuͦn, in der andern gelegen. Die da sind
-zeruſalenn , war eſt gemeinſſatpe da anders
-dann ein usspruch, das die den armen
-billich wolt sin und 2. cor, 8. wirt
-werdenns, wätherlich und ußwältig, lieber
-Ußruͤwig genommen, Elßs ouch her, der kilch, der
-dancksaginnen ich benedingen ist ein gemeinſchafft
-das eß ein ußtrilung deß bluͦtz Christi und des
-got, das wir sterben, ist ein uszerling desselben
-Christi. Hat min gar doctor mer mitt
-ſchrifft echtingen ein anderen pſtand , so wolland
-wir in herrn
+Andreas Althamer / Es wirt vns vnbillich zuͦtrochen
+von Nürenberg /
+von min herren doctor Ecolampadio / wir ziechend
+die wort pauli / .1 Cor. 10. nitt formcklich an wie
+si lutend / sag ich ob wir sust kein schrifft hetten
+Den disen einigen spruch / so wer er doch gwaltig
+gnuͦg zuͦ bewären die vßteilung deß libs vnd
+bluͦts Christi im Abenmal / bin ouch gwüß / das alle
+welt / den spruch nit fällen wirt / Es er ist stat /
+für vns vnd lut also / Der kelch / oder das
+tranck / der benediung den wir bediend ist er nitt die gemein //
+schafft / deß bluͦts Christi . vnd Das brot das wir
+brechen / vnd ist das nitt die gemeinschafft
+deß libs Christi / es wüssend alle so ein kleinen
+verstand haben deß kriechischen was Κοινονια Κοινωνία /
+heiß nemlich ein gemeinschafft ein vßteilung
+alß Ro. 15. paulus in glicher form das wort
+gebrucht / so er spricht / es hatt die von Macedonia
+vnd Achaia / für guͦt angesechen ein gemeinschafft
+zuͦ tuͦn / in die armen heligen Die da sind
+zuͦ Jerusalem / was ist gemeinschafft da anderst
+Dann ein vßteilung Das si den armen
+heilfflich wolten sin / vnd 2. Cor. 8. wirt
+widerumb / Κοινωνία Κοινονια für ein vßteilung oder für ein
+vßteilung genomen also ouch hie der kelch der
+dancksagung oder benediung ist ein gemeinschafft
+das ist ein vßteilung deß bluͦts Christi vnd das
+brot das wir brechen ist ein vßteilung deß libs
+Christi kan min herr Doctor mir mitt
+schrifften ertzwingen ein anderen verstand / so wellend
+wir im hören . /

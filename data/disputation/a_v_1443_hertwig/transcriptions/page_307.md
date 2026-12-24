@@ -1,28 +1,27 @@
 # Seite 307
 
-mitt bycht / rio / Pewitentz oder guͦtten
-wercken versümen / Sust wirdt in
-nach sinen werckengeden / vdnd in
-der tod Cristi / nitt mer nutz sin /
-diewyl er iu houpt sung vocharrott
-Derr
-artnuis Butzer
-Das der das ewig leben has /
-unnd Jm allso / dehein sind / entlich
-hab Ich gesagt / schaden moge / hatt Cristus
-elbs geredt / nitt destweniger / muͦss rechen/
-schafft geben werden / für einedes unntzet
-wortt / vnnd was vnrecht Jst / Aber in
-der rechenng wurdt Crristus / die sineen
-wie Parulus ad Cemanohͦ clarlich
-ssagt vertraͤtte / und durch sinen geist
-entlich gantz fron / vnnd fun selbz
-glych/ machen / das inen nach iren
-guͤtten wercken / die doch des Herden si
-werdn / vnnd nitt ir eygen / das ewigleben
-volkomenlich zuͦgestellt wierdt /
-Büchstab /
-ab unnsers werch / So nach einr pfhachung
-des touffs / uss den gloubli beschichen
-verdienstlich syen Spint maͤnecklich vndt
-Ing altten / vnnd miwen Cestament
+mitt bycht / ruͤw / Penitentz / oder guͦtten
+wercken versuͦnen / Suͤnst wuͤrdt Jm
+nach sinen wercken geben / vnnd Jm
+der tod Cristi / nitt mer nuͤtz sin /
+diewyl er Jn houptsuͤnden verharrott
+Martinus Buͤtzer
+Herr Das der / das ewig leben hab /
+vnnd Jm allso / dehein suͤnd / entlich
+hab Jch gesagt / schaden moge / hatt Cristus
+selbs geredt / nitt destweniger / muͦsß rechen //
+schafft geben werden / fuͤr ein Jedes vnnuͤtzes
+wortt / vnnd was vnrecht Jst / Aber Jn
+der rechnung wuͤrdt Cristus / die sinen
+wie Paulus ad Romanos 8uo clarlich
+sagt vertraͤtten / vnnd durch sinen geist
+Si entlich gantz fromm / vnnd Jm selbs
+glych machen / Das Jnen / nach Jren
+guͦtten wercken / die doch des Herren sin
+werden / vnnd nitt Jr eygen / das ewig leben
+volkommenlich / zuͦgestellt wuͤrdt /
+Buͦchstab /
+Das vnnsere werck / So nach empfachuͤng
+des touͤffs / vsß dem glouben beschechen
+verdienstlich syen / Spuͤrt wuͤrdt maͤnnecklich
+Jnn altten / vnnd nuͤwen Testament

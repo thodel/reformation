@@ -1,51 +1,36 @@
 # Seite 126
 
-Lutassen der personen gantz usin unnd wo der
-examinatae, und des predicanten von Straßburg mitt
-ein andeau ze handlen , haben , sölle diser zinn angestellt
-duen.
-werden und demnach inen gelegner zit einander darumb
-ze spruchen, wo aber herr procurator wider den
-schlùßreden ze widerfuchen wellend were, soͤge ime ettwas
-den predicanten mitt gottlicher straff ane laiter
-unbeschweiften, freilich zehandeln, uff görtz, so
-und darbi anzeug hatt der præmitige protestiert , wie ob dem unnd
-aber
-sonderlich mit volkomper pley zuͦ red, was
-der kleyger aber mitt
-nachvolgenden und
-zu der sach dienet vergönnen mög werden alsz uff einer
-fryen disputation, diewil dem biderblichen guͦtt zuͦge¬
-so zuͦ der sach sein.
-lassen , welle er weiter nitt dispensieren dann de
-Uta möchtend zu tück ußgan, und so im nitt bewilgett,
-nach noturfft jerlich mochte grachten werden, das
-er dasselb zetuod nitt gewüßt .
-so im ein gesagt
-gemachett und das mul verschlossen were .
-und
-S.
-S.
-S.
-S.
-das er wol i ge¬
-Den
-darum
-ließ
-mir
-worden
-ber
-S.
-M. Cuͦnrat Schmid, conventor zuͦ Eßnach in namen aller
-præsidenten protestiert , miner bekomm der persidennen
-meinung ist, den handel, so min herr procurator unnd
-Doctor Wolfgang Capito und Martinus Buser.
-predicanten zuͦ Straßburg gegen einandern, im ein yelang
-gehept, hie anzogen und geantwürtet, mitt vater wellend
-gestatten, vor der gemeind zu Bern, in angesachner
-disputāen zwoͤllantz und zevollsteckem dann vor ✳
-beiden
-S.
-als
-die
-auch
+antasten der personen gantz absin / vnnd wo der
+prouincial / vnd die predicanten von Straßburg mitt
+einanderen zehandlen / haben / sölle diser zit angestellt
+werden vnd demnach / inen gelegner zit einanderen darumb
+zeersuͦchen / wo aber herr prouincial / wider die /
+schlußreden / ze widerfechten willens were / sig ime erloupt
+gegen den predicanten mitt gottlicher schrifft one witer
+vmbschweiffen fr frilich zehandlen / vff sölichs so
+hatt der prouincial protestiert / wie ob vnnd
+vnd darbi anzougt
+das er wol ij ge//
+schrifften anzogen vnd
+die selbigen aber mitt
+nachuolgenden vnd
+anhengen erlütret
+so zuͦ der sach sins
+verstands notwen//
+digs
+souerr aber ime nitt volkommer platz zuͦ reden / was
+zuͦ der sach dienet vergönnen mög werden alß vff einer
+frien disputation die wil dem Butzer solichs hütt zuͦge//
+lasen / welle er witer nitt disputieren / dann die
+acta möchtend in truck vßgan / vnd so im nitt bewil//
+ligett nach noturfft zereden / möchte geachtet werden das
+er dasselb zetünd / nitt gewüßt so im ein gesatzt
+gemachett vnd das mul verschlossen were. /
+M. Cuͦnrat Schmid Comentür zuͦ Küßnach in namen aller
+presidenten protestiert miner herren der presidenten
+meinung ist den handel so min herr prouincial vnnd
+doctor Wolffgang Capito / vnd Martinus Butzer /
+predicanten zuͦ Straßburg / gegen einanderen nu ein zitlang
+gehept hie anzogen vnd geantwurtett / nitt witer wellend
+gestatten / vor der gemeind zuͦ Bern / in angesechner
+disputation zevollenden vnd zevollstrecken dann wer /

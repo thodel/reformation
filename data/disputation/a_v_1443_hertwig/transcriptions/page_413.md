@@ -1,32 +1,32 @@
 # Seite 413
 
-das nitt die gnüensast der der
-ußteildg ddes libs Ciisti / das 2
-biett / das die Criste heyt
-braͤchen undd essen wir nitt heisst
-darn eir brott / das si von einen
-brott des abenmals / vnnd iei
-tamerts Cristi nuͤssett / wie Pauͤlis
-pricht / darm sin d wir en bzott
-as wir eics brotts teyfhafftig sind /
-oder von einen brett esse
+Ist das nitt die gmeinschafft des oder
+ußteilung des lybs Cristi / das 2
+brott / das die Cristenheyt Ist /
+braͤchen vnd essen wir nitt / heisßt
+darumm ein brott / das si von einem
+brott des abenmaͤls / vnnd te //
+staments Cristi nuͤssett / wie Paulus
+spricht / darumm sind wir ein brott
+das wir eins brotts teylhafftig sind /
+oder von einem brott essen /
 Zwingli
-mittemandr
-Das unser lieber / Bruͦder / zwy
-brott Hie anzoͤigt / Jst vor genuͦg
-erfochtten / das es nin eins Ist / dan
-an dem erste ort / da er spricht
-Das vrot das wir aflh sye 6
-sie gemend dus eychas Cersti
-zoigt vns guog an durcdie
-ursachlichn rend / die von st /
-en harnach volgt / das Er
-vo demn brett redt das wirbtaͤ //
-en das er abr dalah
-gpeicht das wir / dasselb Reot
-Graͤchen Syen die gelnein des
-lybs Cristi uan ist ein
-liebliche der wopen das
-er damcanh spricht ebrott
-uid ein wychtunn Si dwir
-die maͤnge / in den wortt
+Das unser lieber Bruͦder / zwey
+brott hie anzoͤigt / Ist vor genuͦg
+erfochttenn / das es nun eins Ist / dann
+an dem ersten ort / da er spricht
+das Brot das wir essen braͤchen sye
+die gemeind des Lychnams Cristi
+zoͤigt uns gnuͦg an / durch die
+ursachlichen red / die von stund //
+an harnach volgt / das Er
+von dem brott redt das wir braͤ //
+chen / das er aber dannanthin
+spricht das wir so dasselb Brot
+mitteinandern
+Braͤchen Syen die gemein des
+lybs Cristi das Ist ein
+liebliche der Tropen / das
+er darnach spricht Ein brott
+unnd ein Lychnam / Sind wir
+die maͤnge / In den wortten

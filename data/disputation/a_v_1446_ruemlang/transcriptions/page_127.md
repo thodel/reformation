@@ -1,30 +1,30 @@
 # Seite 127
 
-von unsern herren von Bern zu Preden.
-verordnett sind über ir artickel und kranckheit
-wegs über einich erlei frömbder handlung unnd
-Spann, so jemand wider den anderen möchte
-haben, darumb wir uns begenden dem
-selbigen ampt allein zu dienen, aber minem
-herrn provincial Erlauben wir frisch ze reden
-und zedispuͦrieren , mitt den verdienen .
-von Bern wider ir fürgenomenen artikel, uß
-göttlichem wort nach ordnung und ansuchen
-miner herrn von Bern, damitt kein kertzen
-och gemein, kain person herysechen oder anderswo
-nitt werd angeordett, was eder glaub oder
-nitt glaub , darby wir inn ouch bittend
-flißig fleißlich das er sich deß witer undermann ,
-zerlüterung deß landes und von span, so er
-mitt den predicanten von Straßburg hatt, zuͦ
-andern ziten wol mogen vertrösten, quitt
-gschrifft oder muntlich.
-M. Cuͦnrat d. deß commer protestand für sich selbs, insonder
-Ich protestier mich hie, das mine herrn die pßidem
-dem praemica ein stillschweigen habend uffgeleit, oder
-abgeschlagen zereden und zedifüreren, sonder inn
-erloupt frei jaren und zerstürenn, nitt dann
-so dicanten wöler ir artickel inn ouch gebetten
-söllichs zetuͦn, umb mer erlüttenng willen, das
-die göttlich warhern dester lüte und heitwer
-eroffnett werde , im nitt mæ abgeschlagen ,
+von vnsern herrn von Bern zuͦ presidenten
+verordnett sind über ir artickel vnd keins
+wegs über einicherlei frömbder handlung vnnd
+spänn / so iemantz wider den andern möchte
+haben / darumb wir vns begebend / dem
+selbigen ampt allein zedienen / aber minem
+herrn provincial erloubend wir frig zereden
+vnd zedispuͦtieren / mitt den predicanten
+von Bern wider ir fürgenomnen artickel / vß
+göttlichem wort / nach ordnung vnd ansechen
+miner herrn von Bern / damitt kein kilch
+oder gemein / kein person hiezuͦgegen oder anderstwo
+nitt werd angetadlett / was ieder gloub oder
+nitt gloub / darby wir inn ouch bittend
+flißig flißlich das er sich deß witer vndernäm /
+zeerlütrung deß handels vnd den span so er
+mitt den predicanten von Straßburg hatt / zuͦ
+andern ziten wol mogen vertädingen durch
+gschrifft oder müntlich
+M. Cuͦnrat S: deß Comentur protestatio für sich selbs insonder
+Ich protestier mich hie das mine herrn die presidenten
+dem provincia kein stillschwigen habend vffgeleit oder
+abgschlagen zereden vnd zedispuͦtieren sonder imm
+erloupt fri zereden vnd zedispuͦtieren / mitt denn /
+predicanten wider ire artickel / inn ouch gebetten
+sölichs zetuͦn vmb mer erlütruͦng willen / das
+die göttlich warheit dester mer vnd heitarer /
+eroffnett werde / im nitt me abgeschlagenn

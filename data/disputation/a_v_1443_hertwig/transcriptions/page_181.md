@@ -1,46 +1,37 @@
 # Seite 181
 
-nach sinen geleilegenele /
-ann
-hie offenlich
-t gott / uund Ih nich bezug und protestir2 / vord
-den Promen Ccristen / das Jch mit
-wuͤssenn vn wille oder mitt kyb
-vn fraͤffeheyt / nitt wil oder beger
-fuͤr enaͤnen / wider den rechtte
-waren Crista lichen g louͤben /
-wider den rechtten verstund des
-eiligen gottswartts / vnd ob mie
-das begegmte / da gott vor sye/
-u wil ich das vonhetz widerrufft
-haben / wytter protestier Ich euch
-das dunch niuns Disputweri
-gemeigen
-willen / denguͤttsgeiligu Cistanlicher
-gliben / dehe nichteil sol eewach
-bnn Ich wil auch firr niemand
-sputier dan fur nich selbs / t
-hatt sich begeben / in ettlicher
-antwartte / dero die den dispe
-fiërt haid / von don Sprach
-Matthen / Ann Sechtzechenden
-da
-ristus zu Petro gespeo /
-mur
-chenn hatt, Ich gebedir die Schlissell
-was de bidest uff ert edch,/ wurdt
-gebuc in den Hyeman so
-da hab Ich zweyn pidten in
-der antwit verstande die Ich
-noch nitt anamen kan / zun
-ersten
-So syen da etro / die
-lissell under hewalt ver //
-issen / aber nitt sunderlich geben /
-ndens mit a dren aller
-uhanns g
-it
-mein Ich nach den
-leie des heiligen Petri / 20
-petri / erno capite /
-D
+nach sinem gelouben geuele / dann
+Ich mich bezug vnnd protestier / hie offenlich vor gott / vnnd
+den fromen Cristen / das Ich mit
+wussend / vnn willen / oder mitt kyb
+vnn fraͤffenheyt / nitt wil oder beger
+furzenaͤmen / wider den rechtten
+waren Cristanlichen glouben /
+wider den rechtten verstand des
+heiligen gottswortts / vnnd ob mir
+das begegnote / da gott vor sye /
+So wil Ich das vor Jetz widerrufft
+haben / wytter protestier Ich ouch
+das durch mins disputierens
+willen / den gottlichen gemeinen Heiligen Cristanlichen
+glouben / dehein nachteil sol erwach//
+sen / Ich wil ouch fur niemand
+disputieren dann fur mich selbs /
+Es hatt sich begeben / In ettlichen
+antwurtten / dero die da dispu//
+tiert hand / von dem Spruch
+Matthei / am Sechtzechenden
+da Cristus zuͦ Petro gespro//
+chen hatt / Ich wurd geben dir / die Schlussell
+was du bindest vff ertrich / wurdt
+gebunden sin In den himmeln ꝛc
+da hab Ich zweyen puncten In
+der antwurt verstanden die Ich
+noch nitt annaͤmen kan / zum
+ersten / So syen da Petro / die
+Schlussell vnn der gewalt ver//
+heissen / aber nitt sunderlich geben /
+Sunders mit andren allen
+Johannis xx cimo / mein Ich nach der
+lere des heiligen Petri / 2a
+petri / tercio capite /

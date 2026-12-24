@@ -1,29 +1,28 @@
 # Seite 718
 
-3ob
-wirii Schlusred
-das Sibichen virrer guten mrcld / volgt harnich /
-wer amn ding lort vnd dis thnt der niddt griss
-geicht In demn fichder hihen, Soinlichs virdt
-In den Jungen haͤlten erfuuden, dae vil mer naͤch
-dem fleisch, dann nich dem grist gemoigt sind zu ¬
-laben, Dann Js geschrilen Sert Erthesristes xij
-die Jugend vnd der will sind Schnod, darumb
-wae noet, das die, So ein goͤmilichen vnor haͤrten wa//
-ren fuangelischen glouben verknudten, dich nach
-fren leron erzeigten, Das aber Jugefuͤrt Jst,
-Das Er verbitten sir die tufels ler, gie Ich zu,
-naͤch der wiß, wie die krrenden / Martiam vnd Catia //
-ngethan haben, Semlichs lrschicht aber zu vnse ¬
-von zitten nitt wie vorgemeldet wann Ich fur
-mi persen, nitt klihen fan, das mir die Ee ver¬
-batten byr gesin, Ich lchtr Si eber mnii delle, durch
-geluber mogen verbertrnn
-Hrister Dlrich zwugli
-Aunn rnd Dachre rnischlchen / Jst dihem gelild
-kruch gewisen, Sunder ein glichsert, Darumb
-gt gistrt gat / Sum Jtrus rigt was
-nitt der Ackor Jn dinem gewilt, vnd so du Jnn
-verkeuft bast, So Jst das gelt aber Jndinem gewalt
-Iwaͤsen, In walchen worten wir morchen das Er
-da mcit geligt Eett auch das die astel, nitt
+Die .viiij. Schlußred /
+das Si Saͤchen uͤwere guͦten wercken / Volgt harnach /
+waͤr ein ding lert / vnd das thuͦt / der wirdt groß
+geacht In dem Rich der himlen / Soͤmlichs wirdt
+In den Jungen saͤlten erfunden / die vil mer nach
+dem fleisch / dann nach dem geist / geneigt sind zuͦ //
+laͤben / Dann Es geschriben Stat / Ecclesiastes .xijͦ.
+die Jugend vnd der will sind Schnoͤd / darumb
+was nott / das die / So ein soͤmlichen vnerhoͤrten wa //
+ren Euangelischen glouben verkundten / Sich nach
+Iren leren erzoͤigten / Das aber Ingefuͤrt Ist /
+Das Ee verbietten / sye des tuͤfels ler / gib Ich zuͦ /
+nach der wiß / wie die Irrenden Martiani vnd Tatia //
+ni gethan haben / Semlichs beschicht aber zuͦ vnse //
+ren zitten nitt / wie vorgemeldot / wann Ich fuͤr
+min person / nitt klagen kan / das mir die Ee ver //
+botten sye gesin / Ich haͤtte Si aber mir Saͤlbs / durch
+geluͤbde mogen verbietenn /
+Meister Vͦlrich Zwingli /
+Anania vnd Saphira verschlachen / Ist dehein geluͤbd //
+bruch gewaͤsen / Sunder ein glichßnery / Darumb
+Si gott gestraft hat / Dann Petrus Spricht / was
+nitt der Acker In dinem gewalt / vnd so du Inn
+verkouft hast / So Ist das gelt aber In dinem gewalt
+gewaͤsen / In welchen worten wir mercken / das Er
+da nuͤtzit gelopt hatt / ouch das die Apostel / nitt

@@ -1,31 +1,31 @@
 # Seite 460
 
 Die vierd schlußred
-Es miß vir Im maͤnscten atwvie erbantnnig n
-soel er gelert / moͤgen werdenn wen man thuͤsent
-Jar einem vmbekante / wort fuͤrhub / so wurd Doch
-einer nichts dester gelerter / er verstond / Dan ouh
-Die wortt / vnnd so aber die wortt 20
-verstendig sus wirtt der moͤnsch Inwendig er //
-wegt / das er erkenne / Das von dem da geredtt
-wirit / Darzuͦ sind verordnot worden die wort
-vnnd find Ind nit geben / sonderliche krafft ettwas //
-vsßerichten wyters dann gesagt // Aber der
-geist gettes / der da erluchtet / der gibt solche er //
-kantnns / Es wer Je vsß der woß / Das wir
-dem vsserlichen wort / mer zuͦ geben dan der
-person / die soͤliche vsserliche wort reden Samt
-Paulus spricht er sie nit appollo / sye ouch nudt wie
-sillt dan das vsserlich wolt / solche hoche krafft
-han vnnd solten die worg das machen / oder brin //
-gei / Das sy lucend / so wurdent die apostell vnnd
-ale prdager / zu hoe glenlig machten / dan
-ss reden Die wort Des gaubens / vnd wirde
-Der gloub denen zuͤgefugt welches alles ab dem
-weg ist A llso ist die würckung des
-hern / wie wirs haben / Marti am lesten cap:
-Die wort aber vnnd satramenten / tragend min
-die bedutnus
-pfarrer von Santg:
-eE den Intrag so die wort verheissend /
-oder beduten / n. Sagen wir allso / get der her
+Es muͦß Je vor Im moͤnschen / ettwas erkantnus sin /
+soll er gelert / mogen werdenn, wen man thusent
+Jar einem vmbekante / wort fur huͤb / so wurd Doch
+einer nichts dester gelerter / er verstand Dan ouch
+Die wortt / vnnd so aber Die wortt
+verstendig sind wirtt der moͤnsch Inwendig er//
+wegt / Das er erkenne / Das von dem da geredtt
+wirtt / Darzuͦ sind verordnot / worden / Die wort
+vnnd sind Inen nit geben / sonderliche krafft ettwas //
+vsßzerichten wyters Dann gesagt / Aber der
+geist gottes / Der da erluchtet / der gibt soͤlche er//
+kantnus, Es wer Je vsß der wyß / Das wir
+dem vsserlichen wort / mer zuͦgeben Dan der
+person / Die soͤlliche vsserliche wort redt / Sannt
+paulus spricht er sie nit appollo / sye ouch nudt, wie
+sollt dan das vsserlich wort / soͤlche hoche krafft
+han, Vnnd solten die wort das machen / oder brin//
+gen / Das sy lutend, so wurdent die apostell / vnnd
+alle prediger / all Ir zuͦhoͤrer gloͤubig machen / Dan
+sy reden / Die wort des gloubens / vnd wurde
+Der gloub denen zuͦgefuͤgt, welches alles ab dem
+weg ist, Allso ist die wuͤrckung des
+hern / wie wirs haben / Marci am lesten cap:
+Die wort aber vnnd sacramenten / tragend nun
+Die bedutnus
+Pfarrer von Santg:
+Vff den Intrag / so die wort verheyssend /
+oder beduten / etc Sagen wir allso / got der her

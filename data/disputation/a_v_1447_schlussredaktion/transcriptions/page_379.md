@@ -1,27 +1,27 @@
 # Seite 379
 
-fristelicen verstand zesse want bred be //
-thechenn / yter so nin her meister ve //
-trich vermeint / mitt dem wortt brott / habe er
-glouben / vnnd vertruͤwen vermeint / In Im lasß
-ichs gy den worten belibenn / Die da luter
-vnnd haill anzrigend / Das ist das
-wnrunll war dond hunll heras rntige vn
-git libenn der welt / Das soͤlliche worat /
-misamg anndern / nachnolgend Cherstilch duch
-Ine vsgeleit // Allsdan er ouch anzuchtden
-Opruch Der da glubt In mich haleewige
-lebenn / kin ich keinen weg vereneinen / Doch
-In soͤlchem verstannd / Das allen dem so sin /
-wort vermag In vertruwen ouch In trenneingen
-vnnd haltungen stugs willens sie / Aeso
-mitt den woret gloiben / ein ergelung vnstis
-hertzens / zuͦ allen sinen worten errvrdert / Dam
-petrus Mathei: xvj ͦcap: woll von Crist
-hiellt Da er sigt / Du bist Christuis
-Der sun des lebendigen gottes ofl solliche /in
-Der her hoch labte vnnd zrsalig beisß
-Christis aber meldet / von sinem kunfftigen liden /
-Das er wurde fuͤr vns erstrnuen Den hern
-abwisen wollt / huͤsß eo In ein Sachin vssß
-wllcher thatt glauben In Christum ver facht glon /
+fleischlichen verstannd zeessenn / waͤre balld be //
+schechenn / wyter so nun her meister Vͦl //
+rich vermeint / mitt dem wortt brott / habe er
+glouben / vnnd vertruwen vermeintt / In Im / lasß
+ichs by den worten belibenn /, Die da lutter
+vnnd haͤll anzoͤigend / Das ist das
+war brott / Das vom himell herab gestigen vnnd
+gipt laͤbenn der wellt / Das soͤlliche wortt /
+mit sampt anndern / nachuolgend / Christenlich durch
+Ine vßgeleit / Allß dan er ouch anzucht den
+Spruch / Der da gloubt In mich habe ewigs
+lebenn / kan ich keinen weg verneinen / Doch
+In soͤlchem verstannd / Das allem dem so sin
+wort vermag / In vertruwen ouch In treuwungen
+vnnd halltungen sines willens sie / Allso
+mitt dem wortt / glouben / ein ergebung vnnsers
+hertzens / zuͦ allen sinen worten eruordert /, Dann
+petrus Mathei: xvj cap: woll von Christo
+hiellt. Da er sagt /, Du bist Christus
+Der sun des lebendigen gottes / vff soͤllichs Ine
+Der her hoch lobte / vnnd In saͤlig hiesß / Da
+Christus aber melldett / von sinem kunfftigen liden /
+Das er wurde fur vns erstattnen / Den hern
+abwysen wollt / hiesß er Ine ein Sathan vsß
+welcher thatt glouben In Christum verfacht glou //

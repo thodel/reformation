@@ -1,33 +1,31 @@
 # Seite 73
 
-e
-Pfarrer /
-Alls Herr Borachtold / Predican
-miner gnadigen hern von Bernn / mich
-anzucht ich hab eben vil nachgelassen /
-In dem So Ich beken Cristun eln ennig
-houpt / in wollichem Ich nitt ubells
-gethn hab, Sunders wol gehandlitt
-nach der schrifft / dann In den gewallt
-Ist zumercken zwey ding / zu dem
-aller ersten / von sinem grossen gewalt
-siner all machttikeyt / fry ungedingten
-gewallt, dann er allein derIst,
-der da gibt, gnad / unnd glory / vnnd
-das wirdt er niemand annderer geben/
-zum anndereist zumercken / sin
-nachgelassner gewallt siner gottlichen
-verordnung / vnnd wie Herr Berchtold
-gesagt hatt, Er habe inen sin gott //
-lich wortt bevolchen / hatt er inen nche
-bevolchen durch sinen nachgelassne
-gewallt, So hand si In euch zubin //
-den unnd zuentbinden gehapt / nach sern
-sines göttlichen wortts /
-HBerchtolduis
-H
-Ein kurtze antwurt / Die Al //
-machttikeyt gottes / Bekennen wir
+Der Pfarrer /
+Alls Herr Berchtold / Predicant
+miner gnaͤdigen Herren von Bern / mich
+anzuͤcht / Ich hab eben vil nachgelassen /
+In dem So Ich bekenn Cristum ein einig
+Houpt / in woͤllichem Ich nitt ubells
+gethan hab / Sunders wolgehandlott
+nach der schrifft / dann in den gewallt
+Jst zuͦmercken zwey ding / zuͦ dem
+aller ersten / von sinem grossen gewallt
+siner allmaͤchttikeyt / fry ungedingten
+gewallt / dann er allein der Jst /
+der da gibt / gnad / unnd glory / unnd
+das wurdt er niemand annderen geben /
+Zum anndern Jst zuͦmercken / Sin
+nachgelasszner gewallt Siner goͤttlichen
+verordnung / unnd wie Herr Berchtold
+gesagt / hatt / Er habe Jnen / sin goͤtt //
+lich wortt bevolchen / hatt er Jnen ouch nun
+bevolchen / durch sinen nachgelasßnen
+gewallt / So hand si Jnn ouch / zuͦbin //
+den unnd zuͦentbinden gehapt / nach form
+sines goͤttlichen wortts /
+H Berchtoldus /
+Ein kurtze antwurt / die All //
+maͤchttikeyt gottes / Bekennen wir
 mitt dem pfarrer / unnd den Spruch
-So er Infuͤrt / das gott gnad vnnd
-Glory geben, ist für unns / dan das
+So er infuͤrt / das gott gnad / unnd
+Glory geben / Jst fur unns / dann das

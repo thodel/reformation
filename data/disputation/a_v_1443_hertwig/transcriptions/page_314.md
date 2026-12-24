@@ -1,41 +1,31 @@
 # Seite 314
 
-zloudten ir a niich / das ei ver
-ein rechtt goͤttlich werck / urn wuͤrn ninem
-nmelfhen Gatter gewallen / das ainnder
-alles / iist In der eillaͤrnug Herrnn
-obre
-erchtollden / / geugtaiglich erluͤttrett/
-Büchstal /
-r bringen mir zun zytten glosen / ane //
-volkomne schrifft / alls ouch gestern
-n der andern
-dr
-chlussred do
-Harin/ fürt iagcf / Soruch / Jet / i dis
-chlussred ouch diewend
-zu den
-Philippern / an iten uch ist geben
-zothund /
-Petri a e2 Cri
-vnss/
-tus hatt stir uihgelitt, da der
-„prima Johannis Senundo /
-delcher Er sppeicht, das er in /
-Cristo belibe / der sel wie Cristus
-gewandlat hatt ouch wandren / durch
-sulliche Scheifften auch genoͤgsenn /
-effenbar / das dir blysshrug gloub eind
-zu der bel
-nitt geig an / der Selikeyt ist / Ant/
-des
-wint mir uff dieselben /
-Spruchgister
-Igefürt / das Cristus lyden sye zuner-
-star / von den lydn das unis ott z
-schickt / vnnd nitt selbs erwoͤlle doch
-dine schrifft , dag hieby / das an Crisstun
-aglouͦben / Jn In halt / alles das
-Ind niiwen daistament geschriben
-tatt zuͤvolben n unnd anzenamen
-ee
+Gloubten ir an mich / das ein waͤr
+ein rechtt goͤttlich werck / vnnd wuͤrden minem
+Himelschen vatter gevallen / das annder
+alles / ist in der erklaͤrunng Herrnn
+Berchtollden / genugsamk uberflussigklich erluttrott /
+Buͦchstab /
+Ir bringen mir zun zytten glosen / ane
+volkomme schrifft / alls ouch gestern
+in der andern Schlusßred / do Ich
+Harin fuͦrt [...] dry Spruͤch / Jetz in dise
+Schlusßred ouch dienend / zuͦ den
+Philippern am j ten uch ist geben
+zethuͦnd / j a Petri am 2 Cri//
+stus hatt fur uch uns gelitten / [...]
+prima Johannis Secundo /
+welcher er spricht / das er in /
+Cristo belibe / der sol wie Cristus
+gewandlot hatt ouch wandlen / durch
+sollichen Schrifften / ouch genuͦgsam
+offenbar / das der bloß ein einig gloub
+nitt genugsam der zuͦ der sel Selikeyt ist / Ant//
+wurt mir uff dieselben dry Spruch gester
+Ingefuͤrt / das Cristus lyden sye zuͦver//
+stan / von dem lyden das uns gott zu
+schickt / unnd nitt selbs erwoͤllen / doch
+ane schrifft / Sag hieby / das ein Cristen
+glouben / In im halt / alles das
+so im nuwen Testament geschriben
+statt zuͦvolbringen unnd anzenaͤmen

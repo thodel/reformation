@@ -1,35 +1,31 @@
 # Seite 451
 
-gewaren ich
-bemerck ist, ouch die holtzgschrifft, doch 19
-da gantz. Amen.
-und sein mutter etwa bevolhen hatt
-den und gesprochen, er matten inen
-vor denen muͦter, spittigen lyt
-an selbem ort und ussz die fer stund hatt
-an si genommen in sin hut. Da ist aber
-und offelber das ussz brawlet waren sachen
-et Tigri per mane.
-So ist klarlich gnug auszige das das acta ,
-mir das vns gott gmacht hatt , ist gwalts
-vergebung unser stund und wer ein edlen
-erpannen in krafft und wesen kompt.
-Item den stirben , den des testamenten
-S.
-gmachten hatt. Das also: Egyen deß herren
-gotts aſtarben ist vnd das tistanen be-
-vestra, ut sine rod. Es ist gung
-offenlich erfunden, das nitt dann das
-fleissen Christum liplig giessen in der
-Testamen ist sonder ouch sin einen blut .
-mitt das Testament ist , sonder das , mitt dem
-Das Testament ist uffgricht wie erst und
-vor alpeso zu . Die testamenter aber oder
-ussrichtter sind, der spytel ist wol recht
-recher
-gerett , si vilend aber das testamentum vff
-das ist die vergäbe entlaßen der sünden
-wol lüten. 24. par. matt 26.
-das machet der sinder erorden soͤlle.
-S.
-Mare Ulmum.
+bewert ist bewären ich durch die helgen gschrifft Iois. 19
+da Christus am krütz geornet hatt sin testament
+vnd sin muͦter Maria beuolhen hatt
+Ioi vnd gesprochen Ecce mater tua / nim
+war diner muͦter / spricht der text
+am selben ort / vnd vß diser stund hatt
+er si genommen in sin huͦt / Da ist clar
+vnd offenbar das vß beuelch Christi Ioannes
+sol sin sin / ein zuͦgebner hüter Marie /
+3
+Es ist klarlich gnuͦg anzeigt das / das testa//
+ment das vnns gott gmacht hatt / ist gnädige
+vergebung vnnser sünd vnd wie ein iedes
+testament in krafft vnd wesen kompt /
+wenn der stirbt / der das testament
+gmacht hatt / das also Christus Iesus der sun sun
+gottes gstorben ist vnd das testament be//
+uestnett mitt sinem tod / Es ist ouch
+offenlich erfunden das nitt allein das
+fleisch / Christi liplich gessen nitt das
+testament ist sonder ouch sin eigen bluͦt
+nitt das testament ist sonder das / mitt dem
+das testament ist vffgricht wie erst vnd
+vormal gehört / Die testamenter aber oder
+vßrichter sind die apostel ist wol nitt recht /
+gerett / Si teilend aber das testament vß
+das ist die vergäbne nachlasung der sünden
+wie Luc. 24. stat Matt. 28. Marc. vltimo / das
+das nachlasen der sünd gebrediet sölle

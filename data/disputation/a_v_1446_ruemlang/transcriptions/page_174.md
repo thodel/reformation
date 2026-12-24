@@ -1,57 +1,34 @@
 # Seite 174
 
-173
-Item am sonntag nach mittag
-Do ward dis der pramen ussgriffen, das si spruch
-vor den erst mittel so vil galler und so irer
-und ist nit gignossen und nach packen,
-Der wieder wüssen , das er das kind lig und
-fürst sam etc.
-herr Daniel schatt , ich fach , so nun wëgen vermerckt
-Lippriester zuͦ gän, och dagegen werden in Christo, das ist der gottheir allem
-deßwegen .
-dem entscheid alle und die gottgair und da
-mississimis mittendis verum in Christo
-Am 2. tag iunii 66. a Christo natalis
-S.
-all angenemmen, sag ein joch, da Christi Christi,
-och nat der menschait allen, das acht
-also der gottleit vnd mittſchaft in der andere
-tuer
-Pomeridien in eage pasca.
-ring
-et
-etc .
-etwan
-lernen .
-d.
-lassen ,
-ist
-VIII .
-R .
-wunglus Christi. It is war, got und weiss
-zuͦ Kuss.
-dominorum Christi, his Christo ist nach beiden
-Ward herren lvogt der christlichen eibghr mitt
-dan erlittung das er auch der gotthein für ,
-fürnemlich und eigentlich das wesen aller
-S.
-ist und nach der menschheit das
-bestallend, gredt oppfer, das der guͦtlicher gerechtey
-mit uffünt hatt,
-mitt Greiffe iz bedannten des gegen per
-S. Jörg und Epistol zuͦ dem kloster
-für altst der andern straffen.
-s.
-Es hatt
-uff
-S. begeben worden
-L. seines bruders
-gott der verloren worden
-2
-Thun ein war gott und ernst
-ist rechnen.
-deus
-S.
-Christi letz kertz, so
-überigen nach der red mitt erlidē , wen
+Actum am sonntäg nach mittag /
+Do ward durch den [...] ußgerüfft das si verstanden
+wer den erst artikel so vil gehandlet und so ieman
+er noch nitt gnuͦg gschehen und noch starker schrifft
+darwider wüßt / das er das tuͦn mög und
+fürher stan / etc.
+Herr Daniel schatt / ich frag so nun iij ding vermerckt
+Lüppriester zuͦ gün // oder begriffen werden in Christo / das ist die gottheit allein
+dißwil //
+die mentschheit allein und die gottheit und die
+menschheit mitt einander vereint in Christo /
+nun ietz frag ich ob Christus nach der gottheit
+allein angenomen sig ein hopt / der christenlichen kilchen /
+oder nach der menschheit allein / oder nach der oder alß
+nach der gottheit und mentschheit mitt einander
+vereint in einiger einer person / nun
+Zwinglius Christus Jesus warer gott und mentsch
+darumb er ouch Christus Jesus heißt ist nach beden
+naturen ein hopt der christenlichen kilchen mitt
+der erlütrung das er nach der gottheit für //
+nemlich und eigenlich / das wesen aller /
+dingen ist / und nach der menschheit / das
+bezalend gedöt opfer / das die göttlichen gerechti //
+keit mitt uns versünt hatt bedorfft bedarff /
+nitt schrifft ich bede berüff zuͦ kontschafft // das gantz Evangeli //
+s Johannis und Epistel zuͦ den Ebreern fürnemlich /
+für alß die andern schrifften //
+Schatt / Es hatt min [...] [...] der wolgelert
+uff min frag [...] das
+Christus ein warer gott und mensch / sig ein
+hopt christenlicher kilchen / ist recht / aber das wörtli
+einig mag die red nitt erliden / wen /

@@ -1,43 +1,36 @@
 # Seite 459
 
-Zwingli, des der holtz, erbitt ich verstands, ir und
-S.
-geweset sig, nitt geleschen ist, erst nitt
-erbarn, waid, so von gott der herr geben
-vnd die ſelben ) da ligott ſind ir angenüfft ſind .
-der apostel ziten, mög sich gaistlich nitt erfunden
-er
-vor bestend, ouch gern nach des alles pfenning
-der der himmelisch vatter nitt gepflung hatt ussgeruͤret
-werde, so nu der gleych gewitt, also 600 stand,
-S.
-in göttlicher gschrifft nitt , erfinden werde , so hol es
-redlich ussgeruͤret werden, deß mittlers halb wannd
-wir uns der wercklich nutzit an, dann wir
-redend hie, alß die stüssred hatt, von Bern
-mittler den eim grossen ungezwiffelter fürster
-und fridmarchen zwüschett gott und uns, die
-aller
-das ist aber egen
-und leit der blyben.
-als also: „Wol Christus aber für uns gspilt
-ist also sol er etc. Derglich und gantz
-namlich siben ain verlicher, des Paulus,
-1 . Tomus 12. decembris . Und dem lehrn beyd
-allein bestriebt, der nog in disem zeruͦst und
-desshalb desz arguͦwern wol das erwert, das wir
-für einander bittſ sollend , diewol war im deßen zeit
-darruf
-ob von des anruefften färbott der, der
-desshalb diser zit sind wern nitt bewert.
-Mere. Das fraß uff dise duret, ob nitt der usserwaren
-lieber holtz, in hie alls aber unser mettiglich
-der siend,
-Zweygen antwurt, si sind unsern gleder, diß einß
-schriben halb , den si eßant an , besitzen , mitt nirß und
-zu nämen, der weger, als die wir tragend.
-und anruffen.
-laſend uns deshalb .
-uff den topt
-S.
-und
+Zwingli / Das der helgen fürbitt irs verstands ie vnd ie
+gewesen sig mag mag / mitt biblischer gschrifft nitt
+bibracht / werden dann das die muͦter gottes
+vnd die seligen die bi gott sind ie angerüfft siend
+zuͦ der Apostel ziten mag sich gentzlich nitt erfinden /
+wir lasend ouch gern gern nach das alle pflantzung
+die der himelsch vatter nitt gepflantzt hatt vßgerütet
+werde / so nu der heeligen fürbitt
+vnd anrüffen //
+alß sis verstand /
+in göttlicher gschrifft nitt erfunden were wirt so sol es
+billich vßgerütet werden / Deß mittlers halb nemend
+wir vns irer abteilung nützit an / Dann wir
+redend hie alß die schlußred hatt / allein von dem
+mittler / der ein gwüsser vngezwiffletter fürstender
+vnd fridmacher zwüschett gott vnd vns sie
+das ist allein allein Christus Jesus vnd lutet die schluß//
+red selb also / Wie Christus allein für vns gstorben
+ist / also sol er etc. Der glider vnd gantzen lich//
+nams halb / sicht ein ietlicher / das Paulus /
+.1 Corinth. 12. Die glider vnd den lichnam Christi /
+allein beschribt der noch in disem zit ist vnd//
+lasend vns deßhalb
+vff den text //
+deßhalb diß argument wol das bewert das wir
+für einander bitten söllend / diewil wir in diser zit
+sind / Aber das anrüffen anrüffen / oder fürbitt dero / die
+vsserthalb diser zit sind wirt nitt bewert /
+G. Murer Ich fragen vff dise inred / ob nitt die vsserwelten
+lieben helgen im himel alle alle samen vnser mittgli//
+der siend /
+Zwingli // Antwurt / Si sind vnsere glider / deß einigen
+gotz halb / den si ietzend an / besitzen / mitt niesen vnd
+innämen / der menglen halb / die wir tragend

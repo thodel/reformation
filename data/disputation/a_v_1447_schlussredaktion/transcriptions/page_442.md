@@ -1,34 +1,32 @@
 # Seite 442
 
-ven eirem
-grstlichen brot
 Die vierd schlußred
-dr ellg petlu asß sinen aignen weorten auch vsß dtr
-koff der warhei des geists bewertt wptt / hie zereden /
-Das die die eiell zarchen / mit einandern bruͤchen //
-ein kilchenn siennd wie obstatt / vnnd
-Derhall soͤllennd sy sich zy der gemeind vnnd kicchen
-Der goͤtzen dienern mienend tugen / noch psellen / vnd
-wit de eo rs
+der heillig paulus vsß sinen eignen worten ouch vsß der
+krafft der warheit des geists bewertt wyrtt / hie zereden /
+das die / die einerley zeichen / mitt einandern bruchen /
+ein kilchenn siennd etc wie obstatt / vnnd
+deshalb soͤllennd sy sich zuͦ der gemeind vnnd kilchen
+der goͤtzen dienern nienend fuͤgen / noch gsellen / vnd
+wirt hie das vßtheillen / des lyblichen lybs Christi
 vnnder die kilchen nienen benampset.
-Althamer / pfarrer von Santg.
-anair ir dift anwnen richen In der ersten
-Dexi tun geruhn aen p e red vin goer /
-ley brott Das ist die Chrisenluht gemeind in Christo
-dem labenndigen woret / erbuͤwen / Die da lept In frid
-ound enungera vnnd therb ecs ist / arer guer gchrist
-vnnd von dem bret / des nachtimabs des hern / Das //
-seiig brechhen wir vnnd theillens vß den brudkrn //
-Das selb ist ait die kilch / oder gemeind von solchen
+Althamer / Pfarrer von Sant G:
+Paulus in disen anzognen spruchen In der ersten
+Epi: zun Chorinthern am x cap: redt von zweyer //
+ley brott von einem geistlichen brot / Das ist die Christenlich gemeind In Christo
+dem laͤbenndigen wortt / erbuwen / Die da lept In frid
+vnnd einigkeitt / vnnd theilhafftig ist / aller guͤtter Christi
+vnnd von dem brot / des nachtmals des hern / Das //
+selbig brechen wir vnnd theillens vß den bruͤdern /
+das selb ist nitt die kilch / oder gemeind / von soͤlchen
 spricht er Das brott / Das wir brechen / Ist das
-nit Du gemeinschafft oder vßscheillung des
-lybs Christ Das annder bret das die
-Christenheit / Istbrechen vnnd essen wir
-nit heistt darumb ein orot / Das sy von
-einem brot Des abendtmals vnnd thestaments
-gristi / miessent wie paulus spricht /
-Darumb sind wir ein brot / Dis wir eine bras
-thalffts snd / oder von einem brot essen / i
-Zwingli //
-Das vnnser arten erde Si arbt hie antag
-I eo guig erochen / Das es min eindcn
+nit die gemeinschafft / oder vßtheillung des
+lybs Christi ? Das annder brot / das die
+Christenheit / Ist / brechen vnnd essen / wir
+nit / heist darumb ein brot / Das sy von
+einem brot des abendtmals / vnnd thestaments
+Christi / niessent / wie paulus spricht /
+darumb sind wir ein brot / das wir eins brots
+theilhafftig sind / oder von einem brot essen / etc
+Zwingli /
+Das vnnser lieber bruͦder zwey brot hie anzoͤigt
+Ist zvor gnuͦg eruochten / Das es nun eins ist

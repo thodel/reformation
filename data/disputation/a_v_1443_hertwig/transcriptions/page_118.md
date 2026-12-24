@@ -1,49 +1,30 @@
 # Seite 118
 
-3
-3
-o
-t
-by.
-o
-clih
-e
-bytt
-an
-ich
-IcF
-Ire
-a
-dehein urden widen den anden
-mi geschriben sschatt, dir wollt en
-sm fyrteylt
-unns gern zulegen / ob /
-wol Sinl orden waͤlen , in der
-Cristanheyt / das dieselbn nit einen Cristum
-nitt/
-bekundten / ein Cristim predigeten /
-nstt Jn Pinen Crristum glouͤbten /
-das doch wytt von der warhygt
+dehein orden wider den andren
+nie geschriben hatt / Er woͤllt ouch
+vnns gern zuͦlegen / ob schon zerteylt glych
+wol vil orden waͤren / in der
+Cristanheyt / das dieselben nit einen Cristum
+bekandten / nitt ein Cristum predigeten /
+nitt In Einen Cristum gloubten /
+das doch wytt von der warheyt ist /
 wir geben im ouch gar nitt nach
-ob wir schon glych allsamen
-alls dan die grottlich warheyt ist
-alls eus Jm herrn sind / das dar dir
-nun nit geistlichoden welllichsyen/
-nitt oderrs lrit / unnd ander
-persomen syen / dan sollche staͤnd
-unnd staͤt / in der Cristenhegts unns
-hant deheins waͤgs von einickeyt
-des herdo trenen / Vir ouch von
-wegn sollichs unnderscheidts der
-risten / uns gar dehenns wage
-Woin Herenn tremben / ouch in Sticken
-desgloubens / dehenns wags treimen / teyer
-lch erman uch aber
-Cromen risten
-Ir woͤllen eid hoch uff
-aͤchen haben
-uff dierecten Serten unnd uff die
-rechtten zertrener Cristalihei e
-de öchsten mickeyt /
-anfachen / vnnd die so sich in / Schicken des glou//
-bene / Fertrenen / ir haben Je gehert
+ob wir schon glych allsamen /
+alls dann die goͤttlich warheyt ist /
+alls eins im herrnn sind / das doch dar //
+umm nit geistlich oder weltlich syen /
+nitt odens luͤt / vnnd annder
+personen syenn / dann sollche staͤnd
+vnnd staͤt / in der Cristanheyt vnns
+gantz deheins waͤgs von einickeyt
+des herrnn trennen / wir ouch von
+wegen sollichs vnnderscheidts der
+Cristen / vns gar deheins wegs
+vom herrenn trennen / ouch in stucken
+des gloubens / deheins waͤgs teylen trennen /
+Ich erman uch aber frommen Cristen
+ir woͤllen ein hoch uff saͤchen haben
+uff die recten Secten / vnnd uff die
+rechtten zertrenner Cristanlicher einickeyt /
+vnnd die so sich in den hoͤchsten Stucken des glou //
+bens anfachen zertrennen / Ir haben Je gehoͤrt

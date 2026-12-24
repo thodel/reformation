@@ -1,34 +1,32 @@
 # Seite 183
 
-geleert werden, dann eben durch die predicanten
-dann in der usseren leut, einer wie der ander
-13. sonder allermaß meyend, wir eben daselbig
-beyugen, wie vor ists gesagt, ussz dem Paul, der
-geistlichafft richtts gallet, er sig vor er wolt und
-Hans Wer vil och wenig ir wellend. Es hatt
-ouch nitt die meinung in sachen des glaubens
-wie in usseren gebotten, gott hatt eben ein dingen, allen
-künftigem
-erwelt, ze glouben fürsäben, darumb wenn er das
-selbig offenbart so muͦß in sine houpt lesten sein.
-werd, das alle fürsich und herren glouben müstend
-Söllend di anderst selig werden , dis eith von Bern
-muͤß für sich glouben und daß wort gethon
-gwüß sin , was doch andere halten , erfundt sy in
-dem den willen gottes, so ist alle welschuldig
-daselbig anzenämmen. Des kilch von Bern gehört aber
-darumb niemant mit, sonder gott.
-unser werdelparen dem wort gottes durch uns
-fingersaßn nitt glouben wil, so dann iendert ein
-praus oder Jacobus wëre ein warer apostel vor
-welch wir unsern widerwerigen zuͦ guͦt, doch
-gern sölicher zuͦsung zuͦhören, zuͦ sölichem komen
-wo sind si aber, das aber herr Daniel sagt,
-der bapst sie darzu erwellt, ist nitt gnuͦg er¬
-müsste ouch dann Peters geist haben, dann der
-nachmärlich mentsch , verstän der göttlichen dingen
-mitt 1. 20. 21.
-1
-Fratres primus
-Die unter Schlußrad.
-bis nachvolget.
+gelert werden / dann eben durch die predicanten /
+dann in der vsseren ler ist einer wie der ander /
+1 Cor: 13 sonder allein mogend wir eben dasselbig
+bezügen / vor vor ists gesagt vß dem Paulo der
+geistlich richtets alles / er sie wer er welle / vnd
+siend wie vil oder wenig ir wellend / Es hatt
+ouch nitt die meinung in sachen deß gloubens /
+wie in vsseren gebotten / gott hatt eben ein ding / allen
+erwelten zeglouben fürgeben / Darumb wenn er eim hirten das
+selbig offenbart so muͦß in sinem hertzen beschlossen
+werden / das alle fürsten vnd herren glouben müsend
+söllend si anderst selig werden / Die kilch von Bern
+muͦß für sich glouben vnd deß wort gottes
+gwüß sin / was ioch andere halten / Erfunde sy in
+dem / den willen gottes / So ist alle welt schuldig
+dasselbig anzenämen / Die kilch von Bern / gebütet aber
+darumb niemant nüt / Sonder gott / Diewil aber
+vnser widerpart dem wort gottes / durch vns
+fürgetragen nitt glouben wil / So dann iendart ein
+Petrus oder Jacobus were / Ein warer apostel Christi
+welten wir vnsern widerwertigen zuͦ guͦt / ouch
+gern sölicher zügung zuͦ horen / Zuͦ sölichem / kommen
+wo sind si aber / das aber herr Daniel sagt
+der bapst sie dartzuͦ erwellt ist nitt gnuͦg Er /
+müste ouch sant Peters geist haben / dann der
+natürlich mentsch / verstan der göttlichen dingen
+nitt 1 Cor: 2. /
+Finis prime
+Die ander schlußred
+Hie nachuolget /

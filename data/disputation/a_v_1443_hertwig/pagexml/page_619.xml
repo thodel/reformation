@@ -1,241 +1,132 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15 http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15/pagecontent.xsd">
     <Metadata>
         <Creator>agentic_historian ruemlang</Creator>
         <Created>2026-10-24T00:05:15Z</Created>
-        <LastChange>2026-10-24T02:06:48.216+02:00</LastChange>
+        <LastChange>2026-12-23T20:03:03.175+01:00</LastChange>
         <Comments>{"arbiter": null, "geometry_from": "D", "models": {"A": null, "B": null, "C": null, "D": "kraken-bern-hertwig-v2"}, "models_present": ["D"], "pipeline": "agentic_historian ruemlang", "print_passage_score": 0.655, "summary": {"empty": 2, "single": 25}}</Comments>
     </Metadata>
     <Page imageFilename="Get" imageWidth="2479" imageHeight="3508">
+        <ReadingOrder>
+            <OrderedGroup id="ro_1798052583175" caption="Regions reading order">
+                <RegionRefIndexed index="0" regionRef="r_1"/>
+            </OrderedGroup>
+        </ReadingOrder>
         <TextRegion id="r_1" custom="readingOrder {index:0;}">
-            <Coords points="310,118 403,118 403,212 310,212"/>
-            <TextLine id="r_1_tl_1" custom="readingOrder {index:0;} atr {basis:empty; conf:0.00;}">
-                <Coords points="316,124 397,124 397,206 316,206"/>
-                <Baseline points="316,175 397,171"/>
+            <Coords points="611,1922 2336,1922 2336,3063 611,3063"/>
+            <TextLine id="r_1_tl_1" custom="atr {geometry:estimated;} readingOrder {index:0;}">
+                <Coords points="699,1928 828,1928 828,1995 699,1995"/>
+                <Baseline points="699,1976 828,1976"/>
                 <TextEquiv>
-                    <Unicode></Unicode>
+                    <Unicode>ode</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="r_1_tl_2" custom="atr {geometry:estimated;} readingOrder {index:1;}">
+                <Coords points="699,2002 785,2002 785,2069 699,2069"/>
+                <Baseline points="699,2051 785,2051"/>
+                <TextEquiv>
+                    <Unicode>ge</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="r_1_tl_3" custom="readingOrder {index:2;}">
+                <Coords points="2295,2112 2278,2108 2178,2104 2135,2081 2134,2081 2132,2081 2028,2100 1989,2071 1987,2071 1985,2071 1983,2071 1982,2071 1945,2085 1894,2069 1892,2069 1890,2069 1888,2069 1820,2095 1794,2073 1792,2073 1791,2073 1789,2073 1787,2073 1763,2085 1726,2061 1724,2061 1722,2061 1693,2061 1691,2061 1689,2061 1687,2061 1654,2085 1611,2058 1609,2058 1607,2058 1570,2056 1568,2056 1566,2056 1457,2083 1214,2077 1175,2058 1173,2058 1171,2058 1101,2071 966,2069 927,2036 925,2036 923,2036 701,2028 699,2102 697,2130 769,2132 771,2132 773,2132 775,2132 800,2114 851,2114 974,2116 1003,2139 1005,2139 1007,2139 1009,2139 1011,2139 1050,2122 1114,2122 1202,2147 1204,2147 1325,2151 1327,2151 1329,2151 1372,2139 1387,2151 1387,2153 1389,2153 1391,2153 1455,2155 1457,2155 1459,2155 1488,2143 1529,2155 1531,2155 1533,2155 1621,2141 1672,2159 1674,2159 1676,2159 1736,2151 1755,2165 1757,2165 1759,2165 1761,2165 1763,2165 1833,2145 2050,2151 2085,2169 2087,2169 2089,2169 2091,2169 2126,2155 2167,2167 2169,2167 2171,2167 2229,2157 2268,2173 2270,2173 2272,2173 2274,2173 2309,2157 2311,2155 2311,2114 2295,2112"/>
+                <Baseline points="699,2102 1015,2102 1397,2132 1894,2134 2311,2155"/>
+                <TextEquiv>
+                    <Unicode>Ist ein einiger mittler / vnd lert uns /</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="r_1_tl_4" custom="readingOrder {index:3;}">
+                <Coords points="666,2182 666,2213 771,2200 793,2215 795,2215 797,2215 799,2215 859,2213 861,2213 892,2198 1030,2198 1214,2202 1237,2217 1239,2217 1241,2217 1243,2217 1245,2217 1286,2206 1325,2227 1327,2227 1329,2227 1516,2215 1635,2233 1637,2233 1639,2233 1679,2217 1904,2239 1906,2239 1907,2239 1946,2219 2030,2223 2054,2243 2056,2243 2058,2243 2059,2243 2135,2231 2167,2243 2169,2243 2171,2243 2173,2243 2200,2231 2212,2241 2213,2241 2215,2241 2217,2241 2291,2233 2325,2247 2330,2219 2330,2178 2159,2176 2114,2153 2112,2153 2110,2153 2108,2153 2048,2171 1911,2171 1870,2151 1868,2151 1867,2151 1865,2151 1816,2167 1728,2167 1670,2139 1668,2139 1541,2139 1539,2139 1537,2139 1488,2161 1422,2161 1389,2134 1387,2134 1385,2134 1383,2134 1220,2151 1186,2130 1184,2130 1182,2130 1132,2130 1130,2130 1128,2130 1126,2130 1099,2147 1034,2126 1032,2126 1030,2126 1029,2126 1001,2135 882,2124 880,2124 878,2124 822,2141 715,2141 689,2124 687,2124 686,2124 684,2124 682,2124 666,2130 666,2182"/>
+                <Baseline points="666,2182 1062,2182 1572,2211 2330,2219"/>
+                <TextEquiv>
+                    <Unicode>fur ein andren / Ja vil mer / mitteinan //</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="r_1_tl_5" custom="readingOrder {index:4;}">
+                <Coords points="719,2192 648,2210 645,2276 1334,2307 2206,2330 2210,2330 2276,2311 2278,2301 2278,2258 2176,2241 2048,2221 1989,2219 1103,2196 787,2192"/>
+                <Baseline points="647,2260 919,2254 1268,2266 1292,2274 1767,2297 2278,2301"/>
+                <TextEquiv>
+                    <Unicode>dren zuͦbitten / ab die seligen anzuͦ //</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="r_1_tl_6" custom="readingOrder {index:5;}">
+                <Coords points="2108,2301 2106,2301 2044,2303 2042,2303 2040,2303 2011,2323 2001,2313 1999,2313 1997,2313 1995,2313 1964,2317 1937,2299 1933,2299 1913,2299 1896,2299 1868,2303 1863,2299 1855,2299 1835,2299 1816,2299 1796,2299 1777,2299 1769,2297 1724,2303 1713,2295 1699,2295 1685,2293 1588,2311 1525,2286 1524,2286 1522,2286 1520,2286 1518,2286 1487,2307 1377,2305 1334,2301 1303,2276 1292,2276 1290,2270 1165,2266 1163,2266 1161,2266 1159,2266 1126,2287 1048,2266 1046,2266 1044,2266 1042,2266 1040,2266 1005,2287 962,2287 915,2258 914,2258 912,2258 880,2256 863,2256 843,2256 824,2258 818,2258 666,2276 666,2326 664,2350 748,2354 791,2377 793,2377 795,2377 873,2365 894,2381 896,2381 898,2381 1056,2387 1058,2389 1101,2389 1101,2387 1103,2387 1159,2358 1223,2393 1225,2393 1264,2395 1266,2395 1268,2395 1340,2365 1469,2367 1488,2383 1490,2383 1492,2383 1494,2383 1496,2383 1516,2373 1629,2373 1685,2410 1687,2410 1689,2410 1691,2410 1781,2401 1841,2416 1843,2416 1845,2416 1847,2416 1948,2387 2052,2424 2054,2424 2056,2426 2102,2426 2102,2424 2104,2424 2165,2397 2315,2406 2319,2389 2319,2338 2173,2334 2110,2301 2108,2301"/>
+                <Baseline points="666,2326 1449,2354 1755,2377 2019,2375 2319,2389"/>
+                <TextEquiv>
+                    <Unicode>ruͤffen / da Ist noch dehein Schrifft fuͤr //</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="r_1_tl_7" custom="readingOrder {index:6;}">
+                <Coords points="684,2352 641,2375 643,2440 849,2465 1954,2486 1956,2486 2124,2482 2229,2478 2260,2471 2262,2459 2262,2420 2145,2391 1985,2379 1637,2369 1114,2358 884,2354 689,2352"/>
+                <Baseline points="643,2418 949,2414 1114,2414 1249,2430 1397,2432 1666,2453 2262,2459"/>
+                <TextEquiv>
+                    <Unicode>bracht / das er usß dem daniele</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="r_1_tl_8" custom="readingOrder {index:7;}">
+                <Coords points="660,2496 658,2510 990,2517 1025,2535 1027,2535 1029,2535 1030,2535 1064,2519 1103,2539 1105,2539 1106,2539 1342,2529 1362,2545 1364,2545 1366,2545 1368,2547 1401,2547 1401,2545 1403,2545 1432,2529 1463,2547 1465,2547 1467,2547 1693,2539 1839,2554 1841,2554 1904,2545 1933,2556 1935,2556 1937,2556 2036,2543 2118,2543 2137,2556 2139,2556 2141,2556 2143,2556 2145,2556 2186,2545 2221,2554 2223,2554 2225,2554 2319,2543 2321,2537 2317,2465 2262,2486 2210,2465 2208,2465 2206,2465 2204,2465 2157,2490 2116,2463 2114,2463 2112,2463 2110,2463 2108,2463 2034,2494 1902,2492 1831,2463 1830,2463 1828,2463 1685,2486 1479,2482 1424,2449 1422,2449 1420,2449 1418,2449 1264,2478 1167,2441 1165,2441 960,2438 958,2438 956,2438 954,2438 914,2467 863,2469 787,2465 684,2432 682,2432 680,2432 678,2432 676,2432 660,2441 660,2496"/>
+                <Baseline points="660,2496 1323,2516 1580,2531 2321,2537"/>
+                <TextEquiv>
+                    <Unicode>anzucht / dienott gar nuͤtt zuͦ der Sach</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="r_1_tl_9" custom="readingOrder {index:8;}">
+                <Coords points="2293,2537 2276,2537 2274,2537 2272,2537 2206,2564 2030,2562 1993,2547 1991,2547 1989,2547 1987,2547 1956,2560 1917,2537 1915,2537 1913,2537 1911,2537 1909,2537 1867,2560 1833,2560 1804,2545 1802,2545 1800,2545 1757,2551 1722,2533 1709,2533 1693,2533 1596,2554 1508,2554 1453,2523 1436,2523 1356,2551 1188,2516 1186,2516 1184,2516 1120,2545 1075,2514 1073,2514 1071,2514 1069,2514 986,2521 956,2512 954,2512 953,2512 951,2512 949,2512 923,2527 880,2510 878,2510 617,2506 617,2593 617,2615 680,2597 726,2621 728,2621 730,2621 732,2621 734,2621 773,2597 838,2607 839,2607 937,2601 956,2611 958,2611 960,2611 1007,2601 1087,2629 1089,2629 1091,2629 1198,2605 1257,2627 1258,2627 1260,2627 1340,2609 1412,2634 1414,2634 1416,2634 1418,2634 1477,2613 1559,2613 1627,2625 1629,2625 1699,2617 1810,2640 1812,2640 1814,2640 1859,2623 1917,2623 1966,2644 1968,2644 1970,2644 2323,2638 2325,2619 2325,2537 2313,2537 2293,2537"/>
+                <Baseline points="617,2593 997,2588 1522,2607 2325,2619"/>
+                <TextEquiv>
+                    <Unicode>Dann es Jn von den laͤbendigen geredt</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="r_1_tl_10" custom="readingOrder {index:9;}">
+                <Coords points="1738,2611 1718,2611 1699,2611 1689,2611 1646,2644 1601,2644 1580,2632 1578,2632 1576,2632 1516,2640 1467,2611 1465,2611 1463,2611 1461,2611 1459,2611 1416,2632 1383,2607 1381,2607 1379,2607 1377,2607 1375,2607 1354,2613 1321,2599 1311,2599 1214,2627 1134,2609 1132,2609 1130,2609 1101,2623 1069,2597 1067,2597 1066,2597 1064,2597 1062,2597 1015,2609 982,2595 980,2595 978,2595 816,2603 754,2593 752,2593 750,2593 724,2607 687,2593 686,2593 684,2593 682,2593 680,2593 668,2601 668,2673 668,2703 769,2703 769,2701 771,2701 828,2677 1005,2677 1175,2687 1177,2687 1179,2687 1202,2679 1225,2689 1227,2689 1229,2689 1346,2681 1467,2707 1469,2707 1580,2697 1744,2710 1746,2710 1748,2710 1796,2699 1995,2714 1997,2714 1999,2714 2044,2697 2102,2714 2104,2714 2106,2714 2108,2714 2167,2695 2176,2705 2184,2691 2182,2648 1824,2646 1787,2615 1785,2615 1783,2615 1750,2611 1738,2611"/>
+                <Baseline points="668,2673 783,2662 1073,2658 1401,2673 1506,2687 2184,2691"/>
+                <TextEquiv>
+                    <Unicode>Ist / die von dem Thirannen</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="r_1_tl_11" custom="readingOrder {index:10;}">
+                <Coords points="1635,2689 1615,2689 1607,2689 1547,2703 1504,2687 1498,2687 1488,2685 1457,2705 1414,2681 1412,2681 1333,2679 1331,2679 1329,2679 1260,2705 1194,2679 1192,2679 1122,2677 1120,2677 1118,2677 1069,2691 923,2671 921,2671 919,2671 851,2701 795,2679 793,2679 791,2679 789,2679 750,2699 721,2679 719,2679 717,2679 715,2679 660,2689 660,2742 660,2753 687,2753 732,2783 734,2783 736,2783 738,2783 740,2783 820,2755 900,2755 919,2769 921,2769 923,2769 925,2769 927,2769 954,2759 991,2786 993,2786 995,2786 1025,2788 1027,2788 1029,2788 1030,2788 1075,2761 1208,2761 1229,2777 1231,2777 1233,2777 1235,2777 1331,2765 1424,2779 1442,2794 1442,2796 1444,2796 1446,2796 1448,2798 1539,2798 1539,2796 1541,2796 1574,2779 1635,2800 1637,2800 1639,2800 1640,2800 1693,2784 1804,2800 1806,2800 1808,2800 1841,2784 1894,2804 1896,2804 1898,2804 1900,2804 1931,2792 1945,2804 1945,2806 1946,2806 1948,2806 2079,2808 2081,2808 2083,2808 2130,2792 2182,2810 2184,2810 2186,2810 2188,2810 2250,2786 2252,2781 2250,2730 2178,2730 2151,2710 2149,2710 2147,2710 2145,2710 2100,2718 2052,2693 2050,2693 2048,2693 2046,2693 1935,2724 1847,2724 1679,2720 1635,2689 1635,2689"/>
+                <Baseline points="660,2742 1066,2738 1522,2757 1662,2773 2252,2781"/>
+                <TextEquiv>
+                    <Unicode>genoͤttigett wurden / Man muͤsß war</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="r_1_tl_12" custom="readingOrder {index:11;}">
+                <Coords points="660,2800 658,2821 890,2821 915,2837 917,2837 919,2837 921,2837 923,2837 962,2823 984,2833 986,2833 988,2833 1120,2829 1145,2849 1147,2849 1149,2849 1260,2853 1262,2853 1346,2837 1375,2855 1377,2855 1379,2855 1381,2855 1383,2855 1411,2847 1522,2862 1524,2862 1525,2862 1576,2845 1644,2866 1646,2866 1732,2868 1734,2868 1736,2868 1738,2868 1754,2859 1796,2872 1798,2872 1800,2872 1802,2872 1839,2855 1886,2855 1907,2874 1909,2874 1911,2874 2075,2882 2077,2882 2079,2882 2106,2872 2165,2880 2167,2880 2169,2880 2171,2880 2188,2870 2297,2870 2299,2847 2299,2800 2221,2794 2219,2794 2217,2794 2215,2794 2184,2816 2147,2816 1974,2812 1915,2784 1913,2784 1911,2784 1909,2784 1886,2796 1861,2781 1859,2781 1857,2781 1855,2781 1853,2781 1783,2802 1699,2802 1676,2784 1674,2784 1672,2784 1670,2784 1668,2784 1623,2796 1586,2771 1584,2771 1582,2771 1580,2771 1455,2788 1420,2765 1418,2765 1416,2765 1414,2765 1412,2765 1358,2783 1321,2771 1319,2771 1317,2771 1253,2784 1194,2761 1192,2761 1083,2753 1081,2753 1079,2753 1029,2775 953,2759 951,2759 949,2759 917,2773 808,2744 806,2744 804,2744 802,2744 754,2767 660,2761 660,2800"/>
+                <Baseline points="660,2800 1921,2851 1980,2862 2299,2847"/>
+                <TextEquiv>
+                    <Unicode>naͤmen / wie das wortti Sanctus</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="r_1_tl_13" custom="readingOrder {index:12;}">
+                <Coords points="2192,2853 2190,2853 2188,2853 2186,2853 2145,2880 2054,2880 2040,2868 2038,2868 2036,2868 2034,2868 2032,2868 2030,2868 2017,2878 1925,2878 1890,2851 1890,2851 1870,2849 1851,2849 1831,2849 1816,2847 1777,2872 1695,2872 1600,2839 1598,2839 1578,2837 1525,2857 1492,2841 1490,2841 1488,2841 1451,2847 1434,2833 1432,2833 1430,2833 1428,2833 1294,2860 1237,2837 1235,2837 1233,2837 1231,2837 1167,2857 1056,2857 935,2820 933,2820 684,2814 684,2890 684,2921 726,2901 949,2903 990,2931 991,2931 993,2931 995,2931 1067,2923 1114,2936 1116,2936 1118,2936 1120,2936 1194,2913 1225,2936 1227,2936 1229,2936 1231,2936 1233,2936 1255,2931 1313,2948 1315,2948 1494,2952 1496,2952 1498,2952 1537,2933 1578,2954 1580,2954 1582,2954 1584,2954 1642,2936 1676,2952 1678,2952 1679,2952 1681,2952 1683,2952 1713,2931 1744,2942 1746,2942 1748,2942 1750,2942 1781,2933 1802,2950 1804,2950 1806,2950 1808,2950 1927,2938 1972,2952 1974,2952 1976,2952 1978,2952 2019,2933 2061,2968 2063,2968 2065,2968 2067,2968 2069,2968 2145,2935 2239,2946 2241,2946 2301,2938 2303,2913 2297,2866 2258,2878 2194,2853 2192,2853"/>
+                <Baseline points="684,2890 732,2882 923,2880 1321,2913 1635,2921 2120,2923 2303,2913"/>
+                <TextEquiv>
+                    <Unicode>Heilig / In der Schrifft allen Cristen</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="r_1_tl_14" custom="readingOrder {index:13;}">
+                <Coords points="1740,2923 1738,2923 1730,2923 1711,2923 1703,2923 1701,2923 1699,2923 1697,2923 1678,2938 1644,2925 1642,2925 1640,2925 1639,2925 1609,2938 1566,2919 1557,2919 1506,2946 1444,2946 1292,2929 1290,2929 1124,2935 1089,2913 1087,2913 1085,2913 1083,2913 923,2931 828,2899 826,2899 824,2899 678,2901 678,2954 676,2983 728,3007 730,3007 732,3007 734,3007 748,3001 775,3024 777,3024 779,3024 878,3026 880,3026 882,3026 949,3007 976,3028 978,3028 980,3028 1032,3030 1034,3030 1036,3030 1038,3030 1097,2995 1138,2995 1296,3001 1327,3020 1329,3020 1331,3020 1444,3034 1446,3034 1448,3034 1498,3007 1537,3024 1539,3024 1541,3024 1543,3024 1590,3007 1609,3016 1611,3016 1613,3016 1701,3011 1752,3050 1754,3050 1755,3050 1937,3053 1939,3053 1941,3053 1943,3053 1972,3034 2003,3055 2005,3055 2007,3055 2050,3057 2052,3057 2054,3057 2056,3057 2106,3020 2147,3034 2149,3034 2151,3034 2153,3034 2182,3022 2249,3032 2250,3032 2252,3032 2276,3022 2278,2991 2276,2944 2174,2935 2173,2935 2171,2935 2169,2935 2134,2962 2067,2962 2036,2944 2034,2944 2032,2944 2030,2944 2028,2944 2011,2958 1989,2940 1987,2940 1985,2940 1892,2933 1890,2933 1888,2933 1886,2933 1855,2954 1822,2936 1820,2936 1818,2936 1816,2936 1783,2948 1742,2923 1740,2923"/>
+                <Baseline points="678,2954 966,2962 1504,2993 1841,3001 2278,2991"/>
+                <TextEquiv>
+                    <Unicode>zuͦgelegt wurdt / alls sich erfindt /</Unicode>
                 </TextEquiv>
             </TextLine>
             <TextEquiv>
-                <Unicode></Unicode>
-            </TextEquiv>
-        </TextRegion>
-        <TextRegion id="r_2" custom="readingOrder {index:1;}">
-            <Coords points="362,126 673,126 673,1164 362,1164"/>
-            <TextLine id="r_2_tl_1" custom="readingOrder {index:0;} atr {basis:single-D; conf:0.50;}">
-                <Coords points="368,1053 497,1053 497,1158 368,1158"/>
-                <Baseline points="370,1115 497,1105"/>
-                <TextEquiv>
-                    <Unicode>edt</Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextLine id="r_2_tl_2" custom="readingOrder {index:1;} atr {basis:single-D; conf:0.50;}">
-                <Coords points="553,132 667,132 667,204 553,204"/>
-                <Baseline points="555,182 667,176"/>
-                <TextEquiv>
-                    <Unicode>H66</Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextEquiv>
-                <Unicode>edt
-H66</Unicode>
-            </TextEquiv>
-        </TextRegion>
-        <TextRegion id="r_3" custom="readingOrder {index:2;}">
-            <Coords points="633,2050 2336,2050 2336,3069 633,3069"/>
-            <TextLine id="r_3_tl_1" custom="readingOrder {index:0;} atr {basis:single-D; conf:0.50;}">
-                <Coords points="994,2056 2293,2056 2293,2173 994,2173"/>
-                <Baseline points="996,2095 1435,2120 1939,2124 2293,2138"/>
-                <TextEquiv>
-                    <Unicode>eingen nittber / vnnd lert vs</Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextLine id="r_3_tl_2" custom="readingOrder {index:1;} atr {basis:single-D; conf:0.50;}">
-                <Coords points="686,2124 2330,2124 2330,2243 686,2243"/>
-                <Baseline points="688,2173 1174,2175 1522,2202 2330,2213"/>
-                <TextEquiv>
-                    <Unicode>fur ein andun / in vil mer , mitt eran /</Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextLine id="r_3_tl_3" custom="readingOrder {index:2;} atr {basis:single-D; conf:0.50;}">
-                <Coords points="786,2186 1256,2186 1256,2281 786,2281"/>
-                <Baseline points="786,2245 1256,2256"/>
-                <TextEquiv>
-                    <Unicode>zubtttn</Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextLine id="r_3_tl_4" custom="readingOrder {index:3;} atr {basis:single-D; conf:0.50;}">
-                <Coords points="681,2246 916,2246 916,2383 681,2383"/>
-                <Baseline points="682,2318 916,2324"/>
-                <TextEquiv>
-                    <Unicode>riffen</Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextLine id="r_3_tl_5" custom="readingOrder {index:4;} atr {basis:single-D; conf:0.50;}">
-                <Coords points="639,2348 932,2348 932,2467 639,2467"/>
-                <Baseline points="641,2406 932,2410"/>
-                <TextEquiv>
-                    <Unicode>bracht,</Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextLine id="r_3_tl_6" custom="readingOrder {index:5;} atr {basis:single-D; conf:0.50;}">
-                <Coords points="1310,2202 2269,2202 2269,2330 1310,2330"/>
-                <Baseline points="1312,2266 1706,2285 2269,2291"/>
-                <TextEquiv>
-                    <Unicode>abi die selign azuͦ //</Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextLine id="r_3_tl_7" custom="readingOrder {index:6;} atr {basis:single-D; conf:0.50;}">
-                <Coords points="1423,2285 1918,2285 1918,2424 1423,2424"/>
-                <Baseline points="1425,2344 1729,2367 1918,2369"/>
-                <TextEquiv>
-                    <Unicode>och deses Jr</Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextLine id="r_3_tl_8" custom="readingOrder {index:7;} atr {basis:single-D; conf:0.50;}">
-                <Coords points="1228,2365 1438,2365 1438,2448 1228,2448"/>
-                <Baseline points="1230,2421 1438,2424"/>
-                <TextEquiv>
-                    <Unicode>as en</Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextLine id="r_3_tl_9" custom="readingOrder {index:8;} atr {basis:empty; conf:0.00;}">
-                <Coords points="1838,2424 1858,2424 1858,2487 1838,2487"/>
-                <Baseline points="1838,2450 1858,2450"/>
-                <TextEquiv>
-                    <Unicode></Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextLine id="r_3_tl_10" custom="readingOrder {index:9;} atr {basis:single-D; conf:0.50;}">
-                <Coords points="1930,2303 2316,2303 2316,2419 1930,2419"/>
-                <Baseline points="1930,2369 2316,2379"/>
-                <TextEquiv>
-                    <Unicode>hrifft fuͤr-/</Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextLine id="r_3_tl_11" custom="readingOrder {index:10;} atr {basis:single-D; conf:0.50;}">
-                <Coords points="1934,2390 2258,2390 2258,2479 1934,2479"/>
-                <Baseline points="1936,2452 2258,2454"/>
-                <TextEquiv>
-                    <Unicode>Daniele</Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextLine id="r_3_tl_12" custom="readingOrder {index:11;} atr {basis:single-D; conf:0.50;}">
-                <Coords points="656,2428 2308,2428 2308,2559 656,2559"/>
-                <Baseline points="659,2496 910,2494 1589,2524 2308,2527"/>
-                <TextEquiv>
-                    <Unicode>anzucht, dier ott gar mitt zu der Sach</Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextLine id="r_3_tl_13" custom="readingOrder {index:12;} atr {basis:single-D; conf:0.50;}">
-                <Coords points="643,2506 2326,2506 2326,2646 643,2646"/>
-                <Baseline points="645,2582 965,2576 1462,2596 2326,2609"/>
-                <TextEquiv>
-                    <Unicode>Daes in von den laͤbe dign gerrdt</Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextLine id="r_3_tl_14" custom="readingOrder {index:13;} atr {basis:single-D; conf:0.50;}">
-                <Coords points="762,2586 1470,2586 1470,2691 762,2691"/>
-                <Baseline points="764,2656 1089,2652 1470,2669"/>
-                <TextEquiv>
-                    <Unicode>/Die vo dem</Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextLine id="r_3_tl_15" custom="readingOrder {index:14;} atr {basis:single-D; conf:0.50;}">
-                <Coords points="782,2671 1349,2671 1349,2776 782,2776"/>
-                <Baseline points="782,2728 1349,2737"/>
-                <TextEquiv>
-                    <Unicode>ottigett wi</Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextLine id="r_3_tl_16" custom="readingOrder {index:15;} atr {basis:single-D; conf:0.50;}">
-                <Coords points="665,2745 1070,2745 1070,2827 665,2827"/>
-                <Baseline points="667,2798 1070,2806"/>
-                <TextEquiv>
-                    <Unicode>unen</Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextLine id="r_3_tl_17" custom="readingOrder {index:16;} atr {basis:single-D; conf:0.50;}">
-                <Coords points="741,2804 1004,2804 1004,2902 741,2902"/>
-                <Baseline points="743,2878 1004,2875"/>
-                <TextEquiv>
-                    <Unicode>heilig</Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextLine id="r_3_tl_18" custom="readingOrder {index:17;} atr {basis:single-D; conf:0.50;}">
-                <Coords points="1694,2632 2188,2632 2188,2720 1694,2720"/>
-                <Baseline points="1696,2681 2188,2685"/>
-                <TextEquiv>
-                    <Unicode>hirannen</Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextLine id="r_3_tl_19" custom="readingOrder {index:18;} atr {basis:single-D; conf:0.50;}">
-                <Coords points="1587,2697 2256,2697 2256,2835 1587,2835"/>
-                <Baseline points="1587,2763 2256,2771"/>
-                <TextEquiv>
-                    <Unicode>dan müss war</Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextLine id="r_3_tl_20" custom="readingOrder {index:19;} atr {basis:single-D; conf:0.50;}">
-                <Coords points="1164,2769 1953,2769 1953,2875 1164,2875"/>
-                <Baseline points="1166,2817 1953,2844"/>
-                <TextEquiv>
-                    <Unicode>wie das wortti</Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextLine id="r_3_tl_21" custom="readingOrder {index:20;} atr {basis:single-D; conf:0.50;}">
-                <Coords points="1205,2841 1363,2841 1363,2943 1205,2943"/>
-                <Baseline points="1207,2900 1363,2906"/>
-                <TextEquiv>
-                    <Unicode>der</Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextLine id="r_3_tl_22" custom="readingOrder {index:21;} atr {basis:single-D; conf:0.50;}">
-                <Coords points="2075,2774 2291,2774 2291,2882 2075,2882"/>
-                <Baseline points="2075,2851 2291,2841"/>
-                <TextEquiv>
-                    <Unicode>martig</Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextLine id="r_3_tl_23" custom="readingOrder {index:22;} atr {basis:single-D; conf:0.50;}">
-                <Coords points="1382,2842 2297,2842 2297,2954 1382,2954"/>
-                <Baseline points="1384,2906 1887,2917 2297,2912"/>
-                <TextEquiv>
-                    <Unicode>Schrifft/ allen Criste</Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextLine id="r_3_tl_24" custom="readingOrder {index:23;} atr {basis:single-D; conf:0.50;}">
-                <Coords points="684,2890 2273,2890 2273,3063 684,3063"/>
-                <Baseline points="686,2943 1554,2985 2273,2985"/>
-                <TextEquiv>
-                    <Unicode>zuͦgelegt vurdt / alls sich erfidt /</Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextEquiv>
-                <Unicode>eingen nittber / vnnd lert vs
-fur ein andun / in vil mer , mitt eran /
-zubtttn
-riffen
-bracht,
-abi die selign azuͦ //
-och deses Jr
-as en
-
-hrifft fuͤr-/
-Daniele
-anzucht, dier ott gar mitt zu der Sach
-Daes in von den laͤbe dign gerrdt
-/Die vo dem
-ottigett wi
-unen
-heilig
-hirannen
-dan müss war
-wie das wortti
-der
-martig
-Schrifft/ allen Criste
-zuͦgelegt vurdt / alls sich erfidt /</Unicode>
+                <Unicode>ode
+ge
+Ist ein einiger mittler / vnd lert uns /
+fur ein andren / Ja vil mer / mitteinan //
+dren zuͦbitten / ab die seligen anzuͦ //
+ruͤffen / da Ist noch dehein Schrifft fuͤr //
+bracht / das er usß dem daniele
+anzucht / dienott gar nuͤtt zuͦ der Sach
+Dann es Jn von den laͤbendigen geredt
+Ist / die von dem Thirannen
+genoͤttigett wurden / Man muͤsß war
+naͤmen / wie das wortti Sanctus
+Heilig / In der Schrifft allen Cristen
+zuͦgelegt wurdt / alls sich erfindt /</Unicode>
             </TextEquiv>
         </TextRegion>
     </Page>

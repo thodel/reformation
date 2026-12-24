@@ -1,44 +1,31 @@
 # Seite 584
 
-bb
-r der Schlussrnh vor denfegfir / danar
-vo den ders mien / wirdt hard
-vytter uff nn fürgeunemenng
-Das es en nissbruch sye / das lrochden
-Darksaggan zuͦbetten / Nriss Ichnitt
-das das bratt arebettet soll
-erd
-gestalt geg
-ber das so vir der der sarots
-olchs dehein Schrifft verbuͤttett /
-von nessengwegn / vrder beyden
-gestalten der Savan Is / sig Icsnit /
-gemein dan was die /Cristelich kilch / hrbah
-Samumpt
-achtn wil Ich euch haltten /
-ftolldys,
-Baichsteb
-Die
-s
-b
-hiie
-.
-s statt geschriben du solt gat
-sin herr abette, und I
-alleien /
-Diewyl in mittde
-wird
-heiner Schchrifftgi dre 1 Schlisßred
-ftbracht Ist / das der lyb L
-das blitt Cristi waseli ch
-denbrott der Irrsagn
-zhe/ So hol ostett agobettt
-er / danma vnde
-nruch
-nitt abeten sa das Sana / brött
-wollen hieit rit vrrachtet haben
-der vennerer / odie Savanep
-ders nach der lolch
-i halts und haadlen
-uchstab /
-Cristi
+In der Schlusßred von dem fegfuͤr / da man
+ouch von den Ceremonien / wurdt hand //
+len / wytter uff min fuͤrgenommen meinung
+das es ein misßbruch sye / das brott der
+danksagung anzuͦbetten / weiß Ich nitt
+das das brott angebettet solle werden
+Aber das so under der gestalt des brots Ist /
+wolchs dehein Schrifft verbuͤttott /
+von niessung wegen / under beyden
+gestaltten des Sacraments / sag Ich nit /
+dann was die gemein Cristanlich kilch / annimpt das
+macht wil Ich ouch haltten /
+Berchtolldus /
+Buͦchstab /
+Es statt geschriben du solt got
+din herrn anbetten / und Im
+allein dienen / diewyl nun mitt de //
+heiner Schchrifft In wider der 4 Schlusßred
+fuͤrbracht Ist / das der lyb / und
+das blutt Cristi waͤsenlich
+In dem brott der danksagung
+sye / So Sol es Je nitt angebettot
+werden / dann man wurde
+nuͤt anbetten dann das Sacramentlich brott /
+Wollen hiemit nit verachttot haben
+oder veruneren / die Sacrament
+Sunders nach der beuelch Cristi
+si halten und handlen
+Buͦchstab /

@@ -1,39 +1,31 @@
 # Seite 654
 
-bo
-teiklichen wirdt offobach / darn dertag
-6
-des Herru windt das eckdare / wen
-In dean fur erklaͤntwuͤrdt / vnn
-das wack eis Jettichen wie es sye /
-würdt das fur bewaͤren / Ob ettlichs
-werk belbe windt /das er darnoff
-hatt gebuͤwe / Er enpfacht die sber
-leda / ob ettlchs werl Eriech
-lydett lin schasenoder wüstigen
-r wurdt aber selig / doch allso /
-Alls durch das für
-Daulics / dagt
-sie nitt / von dem in / diserwillt
-den es Ist nitt heilse nch da
-Denfur der holl / dan dasselbig
-ewig
-Darchtoldus
-evilig Pols redt hie
-den
-von ibewaͤgng der Cer / vnd
-nitt von Faͤgfur / das Ist nitt unsen
-glos / Sader die wacheyt der
-vortt Pauli selbs / Er verwyst
-hen Coruthorn die Secken / da
-einen sich zepfe / der 2 Pauli
-der dritt apsollo beruͤmpt Wär
-Pauͤlus spricht Er / waͤr Ist
-p pollo Dielier fid si / durch wol
-list ir snd glaubig wordn / vid
-dassell wie der herr dare Je
-gold hatt / Ich hab gopflantzet / p/
-3
-uic
-3
-Sis
+Jecklichen wuͤrdt offenbar / dann der tag
+des Herrn / wuͤrdt das erklaͤren / wann
+es Jn dem fuͤr erklaͤrt wuͤrdt / und
+das werck eins Jetlichen wie es sye /
+wuͤrdt das fuͤr bewaͤren / Ob ettlichs
+werk beliben wuͤrdt / das er daruff
+hatt gebuwen / Er empfacht die be//
+lonung / Ob ettlichs werk brunnett
+Er lydett ein schaden oder wuͤstigung
+Er wuͤrdt aber selig / doch allso /
+Alls durch das fuͤr / Paulus / Sagt
+hie nitt / von dem fur diser wellt
+dann es Jst nitt heilsam / noch von
+dem fuͤr der hellen / dann dasselbig
+Jst ewig
+Berchtoldus
+Der heilig Paulus redt hie
+von der bewaͤrung der Ler / und
+nitt vom faͤgfur / das Jst nitt unser
+glos / Sunder die warheyt der
+wortten Pauli selbs / Er verwyst
+den Corinthern / die Secken / das
+einer sich Zephe / der 2 Pauli
+der dritt Appollo beruͤmbt / Waͤr
+Jst Paulus spricht Er / waͤr Jst
+Appollo / diener sind si / durch wol//
+lich Jr sind gloͤubig worden / und
+dasselb wie der Herr / Einen Jeden
+geben hatt / Jch hab gepflantzet / Ap//

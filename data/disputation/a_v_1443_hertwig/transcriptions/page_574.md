@@ -1,63 +1,42 @@
 # Seite 574
 
-53
-hothenn hatt, glych s woo ein Kirsteliche
-gereid sich hielt / uff das alleenaͤchst
-by der Jnsatzung uihars HernJesu Cristi
-ddem achenal / das sollichs söltie ent /
-tristich sin, wie vor gotts
-vadnn
-gnaden hatt
-der herra vilen ortteschen / Belib
-vore noch wol unagetast
-volkonen
-uir saͤ̈chen noch itt in so / offebnne
-der offen , gristh in nn aitt aber die Spruch
-bolng
-unnd
-wisst
-usß Appalipsi / tt verachtt werden
-reich si nit alleinuff vnerdthalb
-dar / sr dear vonder zyt hair der
-Abtratbng biss uff zubufft des
-durch den datkifft ,/ ver
-an wir nitt ein sedarliche Persen
-s ist zu goͤtto nasß vols erklärt
-Mar sich en ein zytt barg gesatz /
-A die Statt gotts / vnnd u
-wolchen der spostell Paulus 3
-den
-Cofsaler / le edüttet hatt / Mam
-nung
-werke /allein was sttlich autt a
-woblen ein
-ftte / die da ader gupt der
-sein
-Cristalskilchen / setzen dan / die Statt Cristi
-w
-Mmn soche waan ahyndert gattsle
-trige ler ketlihe/ tag, bissshar
-gebrlcht
-d word / undroch werd
-der Sacramet halbs d ader
-Seucken
-dt sich wol / wienan abtretten
-vonn glolben / ver les richt
-den
-loenAsie da
-daei tattsclabtrensy Rs Ist by
-nitt vem dam Appostell /
-glouͤbeno
-vpaltruf
-des globend / er Appostlh
-Hatts solbs erkedt
-dr
-orum
-sf
-ach
-.
-ah
-+
-er
-„
-iit
+gethan hatt / glych sam wo ein kirstanliche
+gemeind sich hielte / uff das allernaͤchst
+by der Insatzung unsers herren Jesu Cristi
+In dem nachtmal / das sollichs soͤltte ent //
+kristisch sin / wie von gotts gnaden
+der Herr an vilen ortten gnad hatt geschen / Belib
+von Im noch wol unangetast
+Wir saͤchen noch nitt ein so volkomnen offebaren
+geist / In Im / damitt aber die Spruch
+der offen //
+barung
+ussz Appalipsi / nitt verachtt werden /
+So reichen si nit allein uff vierdthalb
+Jar / Sunder von der zyt har der
+abtraͤttung bissz uff zuͦkunfft des
+herren / durch den Entkrifft / ver //
+stan wir nitt ein sunderliche Person
+Es Ist zuͦ guͦtter massz wol erklaͤrt
+War sich nun ein zytt lang gesatzt
+In die Statt gotts / vnnd uff
+welchen der Apostell Paulus zuͦ
+den Thessaler / beduͤttet hatt / Man
+merke nun / allein was ettlich lutt an //
+fechtte / die da woͤllen ein ander houpt der
+Cristanlichen kilchen / setzen dann Cristum die Statt Cristi
+Man saͤche an was gottsle //
+strige ler / Ettliche hundert Jar / bisszhar
+gebrucht sind worden / vnnd noch werden
+der Sacrament halben / vnnd ander Stucken
+Erfindt sich wol / wie man abtretten
+Ist vom glouben / unser ler richt
+zuͦ dem glouben / Wie da statt by
+vnnd
+wysszt
+nitt vom
+glouben
+dem Appostell / da er [...] abtrennung das Ist abtraͤttung
+von des gloubens / der Appostel
+hatts selbs erkendt / zuͦ den Ephesern
+Actorum

@@ -1,28 +1,27 @@
 # Seite 750
 
-enr
-So dszutiert hiemn, Alli get, gute, mit geurigtem
-willen zubewisenn,
-Nunksigung Din hain Crecgti lden hiber
-vsß beuelch hern Schuͤlthessen vnd lits der Statt
-Biernm, beschachenn
-Eruurdeten hoclgileeten, Edlon Ersamen wisen
-norren, vnd fremen christen, Irgyend von vnsern
-fruͤwen lieben lidtgnossen von Rurich, Cilar
-Basel, Schafchisen, Appem ell Gieln, Sant Gal
-len, Muthusen, gristlich vnd waͤltlich, ittburger
-oder von andren Stetten vnd landern So har vff
-dise difputaten gott zu lab vnsern grudigen herten
-ii guttem,/ erschnen sind, zufurdrung der war¬/
-hit Dusir gnidig horren, Schuͤlchas klain vnd
-grist diet So man naͤmpt dar Zrochundert, diser
-Eiblichen Stitt wern/ leurlchen mnd vngeschitenn/,
-Eem Eren vff dis aller hoͤchst zudanclen, das Ir
-mitt uwer elichen gegenwuͤrtikrit, gristimm kosten/
-mug vnd arbrit, Ir angesaͤchne disputaton, besuͤcht
-haben, vnd in all waͤg gebelffen, mitt allem vnrerom
-zuthaimn, Jr goklich fuenamen, christenlich zu voll¬
-strecken,/ Erbrtten sich himet allon vnd tedum
-rischiften vnd arsinen, Dalichs Jn dumlkirer wist
-niemar mer In verhassen, Suͤnders mett hochem
-flis, vnd genotgtem willen / zu allen zitten / vo wirt
+So disputiert haben / Alle zitt / guͦts / mitt geneigtem
+willen zuͦbewisenn /
+Dancksagung / Von Hern Berchtolden haller /
+vsß beuelch Hern Schulthessen vnd Rats der Statt
+Bernn / beschaͤchenn /
+Erwuͤrdigen hochgelerten / Edlen / Ersamen wysen
+Herren / vnd frommen christen / Ir syend von vnsern
+truͤwen lieben Eidtgnossen von Zuͤrich / Glaris /
+Basel / Schaffhusen / Appenzell / Bieln / Sant Gal//
+len / Muͤlhusen / geistlich vnd waͤltlich / Mittburger /
+oder von andren Stetten vnd laͤndren / So har vff
+dise disputacion / gott zuͦ lob / vnsern gnaͤdigen herren
+zuͦ guͦttem / erschinen sind / zuͦfuͤrdrung der war//
+heit / Vnser gnaͤdig herren / Schulthes klein vnd
+grosß Raͤt / So man naͤmpt die Zwoͤyhundert / diser
+loblichen Statt Bern / beuelchen mir vngeschicktenn /
+uͤwern Eren vff das aller hoͤchst zuͦdancken / das Ir /
+mitt uͤwer erlichen gegenwuͤrtikeit / grossem kosten /
+muͤg vnd arbeit / Ir angesaͤchne disputacion / besuͦcht
+haben / vnd In all waͤg geholffen / mitt allem uͤwerem
+zuͦthuͦn / Ir goͤttlich fuͤrnaͤmmen / christenlich zuͦ voll//
+strecken / Erbietten sich hiemitt / Allen vnd Jedenn
+Herschaften vnd personen / Solichs In danckbarer wiß /
+niemer mer zuͦ vergaͤssen / Sunders mitt hochem
+fliß / vnd geneigtem willen / zuͦ allen zitten / So witt

@@ -1,15 +1,14 @@
 # Seite 560
 
-undergäbe sich dem hälten wort gottes in waletigen
-wer uns billich vor ein harren solten. Welichs ouch der einig
-benlich und begeren unsern herren und vatter von Appenzell
-und die einichen ursach darumb verbehar gestemfindt ,
-derher, verderge geaden, sin heilig ewig unnd unverdienend
-widersprechlich wort, unser einigheil heil und trost.
-trülich und dapper zuͤ verkünden uff des, der
-namen gottes gebuͤsen werde, von yetz unnd in
-ewigkeit aman .
-Excepta per M. Eberardum
-Rontigerum, A. Scribis, Thumensem
-propria mea manu et per sese
-S.
+vndergäbe sich dem hälen wort gottes in welichem
+wir vns billich vereinbaren sölten welichs ouch der einig
+beuelch und begeren vnserer herrn und obern von Appentzell
+ist und die einig vrsach darumb wir hiehar gesant sind /
+der herr / verliche gnad / sin heilig ewig vnnd vn//
+widersprechlich wort / vnser einig heil heil und trost /
+trülich und dapfer zuͦ verkhünden vff das der
+namen gottes gebrisen werde / von yetz vnnd in /
+ewigkeit amen
+Excepta per Ms Eberardum
+Romiligerum A scribis Thunensem
+propria mea manu E R sst

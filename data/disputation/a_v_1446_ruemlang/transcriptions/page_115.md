@@ -1,36 +1,32 @@
 # Seite 115
 
-und luͤgster, das der guͦter
-stucke, worband und kurtzeren
-kommen, so bald aber der herr Jesus
-welter der im veldtlich ist her
-Luthertus lasse. So bewygt er, ist der
-Ungläubigen
-wider, und uß über die erhart
-statt, das man das mit ein anderm
-endennck und uffgängt, damit der
-ein fellig folck verjartt und von
-Der schrifft , gefüret werden möchte , also
-ist besche, deß die lüpten erst selbs
-Doch
-gepudert haben, wer, als beygind ir
-erstlich der hett geprochen, trüwlich
-Zurich, Kürsberg und aller der
-da aber der wederchrist
-bei dem orientalischen durch das mahmett
-und bi den occidensalessten durch das päpstlich
-regieren überhand genommen hatt, ist
-kommen wurden, darumb die völler in
-min herren der iude anhalten hatt und so vil
-bei uns das göttlich wort
-frommē bußen in behein erfribrochen
-S.
-hàtt , hatt der aber hinden zu allen
-güttli wider hofürbracht und uberwi
-seckli und intrang angenicht, welich
-da fürherr deß wirtz gewesen ist, gnaden
-on hatt er mitt den weltlichen gnaden
-das wir sy undericken understanden.
-Eberen uff die waiß handlett er eynder
-das wenigstehen
-diß krieger. Er uß
+vnd luͦgt er das die jrtumb nur
+starcker werdend vnd kein zertrennung
+komme So bald aber der herr Jhesus
+sin warheit die im vnlidlich ist här //
+für glantzen lasst / so bewegt der fürst der
+welt / sine vnglöubigen vnglöubigen über die er her //
+schett / das diser das / ener ein anderß
+erdenck / vnd vffbringt damitt das
+einfaltig folck verirrett vnd von
+der schrifft / gefüret werden möcht / also
+ist geschen / alß die Apostlen erst selbs
+geprediett haben / wie des das betzügend ire
+epistlen / die Acta Apostolorum / Tertulianus
+Ireneus / Eüsebius / vnd alle alte
+Lerer / Da aber der widerchrist
+bi den orientalischen durch den mahomett
+vnd bi den occidentalischen durch das Bäpstlich
+regiment überhand genommen hatt / ist
+kein wunder / das eins es die völker in
+einikeit der jrtumb / erhalten hatt / vnd so bald
+bi vns das göttlich wort / durch den
+frommen Hußen in behem erfür brochen
+hatt / hatt der alt alt find sin alten
+stückli wider herfürbracht / vnd vilerlei
+seckten vnd zertrennung angerichtett nemlich
+da friheit deß wortz / gewesen ist an andern
+orten hatt er mitt dem weltlichen gwalt
+das wort zuͦ vndertrucken vnderstanden
+Eben vff die wiß handlett er ietzunder
+nach vffgang deß Euangeli bi bi vns

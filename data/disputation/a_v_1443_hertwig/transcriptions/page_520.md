@@ -1,48 +1,31 @@
 # Seite 520
 
-gndt dddas brott alerdas
-eych gbben wind
-nin fleisch ddas
-IchEub das lechen der weellt gelde
-werrd / Pon hatt er sine wcherr
-nitt zuͤessevnd das linn der
-wellt / Sors in tod / Daruss vollgt
-das er daselbs nitt redt / vonn
-eg fleisch
-des von de stuy //
-besͦ oder gekrntziget / daruen ge //
-og gesagt hast sist , Vir geben ouchden
-worteen deher gloß, So bits wieler /
-e die wortt goͤttes / usß wertten gottes
-wrsten /
-Süchstab /
-ert
-In
-er
-6
-D
-b
-lter
-Bay
-3e
-ewyl wir das st Cappitteill Jo/
-hus / uff dorstan vschint / uff
-heyd Parthyen gag
-lasß Ihs byy
-en erlitrott
-rer atwt dasellig
-gdeen belibe / Sag wytter za vine
-leschlisß disur Schlusßred / diewyl
-Dars
-vundat/diser isptap
-tiehalb lütet / das nan sy
-risst
-hib
-luri wortt , mittt häll oust cheusß /
-lecee us erblaͤre / Bedukt mch
-biffchar / selichs at
-er das vor//
-oerspil beschechfi / Diewyl nin / die
-vier unagest vnd Pelis / So entruͤchtte //
-klich schriben / wil sch mich gensellen /
-vnderwifflichmachen,
+gredt / Unnd das brott aber das Ich
+uch geben wurd Ist min fleisch das
+Ich umb das leben der wellt geben
+wurd / Nun hatt er sinen lychnam
+nitt zuͦessen geben / vnnd das leben der
+wellt / Sunders In tod / daruß vollgt /
+das er daselbs nitt redt / vom zees//
+senden fleisch / Sunders von dem ster//
+benden / oder gekruͤtzigoten / daruon ge//
+nuͦg gesagt hast Ist / Wir geben ouch den
+wortten dehein gloß / Sunders wir ler//
+nen / die wortt gottes / usß wortten gottes
+verstan /
+Buͦchstab /
+Diewyl wir das 6t Cappittell Jo//
+hannis / uff donstag verschinen / uff
+beyd parthyen gegen einandren erluͤttrott
+lasß Ichs by miner antwurt daselbs
+geben beliben / Sag wytter zuͦ einem
+beschlusß diser Schlussred / diewyl
+das Mandatt diser disputa//
+tionhalb luͤttet / das man soͤll die tunk//
+len wortt / mitt haͤllen / schrifften spruͤchen / usß//
+legen und erklaͤren / Bedunkt mich
+bisßhar / semlichs nit / Sunder das wi//
+derspil beschechen sin / diewyl nun / die
+vier Euangelisten vnd Paulus / So eintraͤchtte//
+cklich schriben / wil Ich mich denselben /
+underwirfflich machen /

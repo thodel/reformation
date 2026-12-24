@@ -1,32 +1,32 @@
 # Seite 587
 
-Die fuͤnftr Schlussred¬
-treberren, Als denan / Sdas christlichen glubins naad
-nitt vollemenlich bericht, geschriben, das vns Christen,
-diß Opfer Christus gmigsam eir, von waͤgen, das vns
-nitt witter not eye, boͤch, kelber d zuopften, Sunder
-das wir andie Statt der alten opfeen, Christum das
-oberst opfer haben, der Sichtharlich/ In einem totdlich¬
-en lidlichen lib, ein mal, fur alles mentschlich Jr¬
-schlecht, am crucz vfgeopfret Ist worden, Daruon
-si den Rhabrieen un vnj vnd x. Christus eir
-ein mil Engengen, durch ein eigen blut, Endas hei //
-tthinndich err ein mal guopfit Er hile nitt
-einem opfer In die ewikrit vollendet die gehailige ¬
-ten welche wort aber nitt abthund, die Jenz Jehaͤrten
-gestalt die opfiet,/ So taglich Ender Maͤsß leschicht,
-Dann Paulus Schribt hie, wie Christus ein mal,
-von vnser sund wagen gestorben sxo vnd am Ceicz
-sin llit veegessen, Sich gilbe huͦpfrit, gott emnem
-hunebschen vaetter , wir ad Jo manor viͦ Cristus
-ist ein mal gestorben, von der suͤnd wigen u,
-Das ouch gegen geworffen Jst Christun hab
-gnt gechan frraller nat sund istdrruml antt
-nnit die wir nit timn bilken,/ dder ger fcg Ssan,
-Bunst winde niomnd vordanmit, Die lidhen Chri
-sti ist volloman gnuig fur alir matt einnd / t.
-dem der sich das trilhaftig macht, Als In der dretten
-Schlusnd ggsin emaigt ist, Dar nndir op¬
-fr i ist gnstlich, dum wir Christus mich
-dar didnung elch sodich / ist ein prnister en di
-wwibrit, Also Jst von noten, das Er ouch Jn die
+Die fuͤnfte Schlußred /
+Hebreern / Als denen / So des christlichen gloubens noch
+nitt vollkommenlich bericht / geschriben / das vns Christen /
+diß Opfer Christus gnuͦgsam sye / von waͤgen / das vns
+nitt witter not sye / boͤck / kelber etc / zuͦ opfren / Sunder
+das wir / an die Statt der alten opfern / Christum das
+oberst opfer haben / der Sichtbarlich / In einem toͤtdlich //
+en lidlichen lib / ein mal / fuͤr alles mentschlich ge //
+schlecht / am cruͤcz vfgeopfrot Ist worden / Daruon
+zuͦ den Hebreern am . viiij . vnd . x . Christus sye
+ein mal Ingangen / durch sin eygen bluͦt / In das hei //
+ligthumb etc / Er sye ein mal geopfrot / Er habe mitt
+einem opfer In die ewikeit / vollendot die geheiligo //
+ten / welche wort aber nitt abthuͦnd / die Jecz gehoͤrten
+gestalt des opfers / So taglich In der Maͤsß beschicht /
+Dann Paulus Schribt hie / wie Christus ein mal /
+von vnser suͤnd waͤgen gestorben sye / vnd am Cruͤcz
+sin bluͦt vergossen / Sich saͤlbs vfgeopfrot / gott sinem
+himelschen vatter / wie ad Romanos . vj o. Cristus
+Ist ein mal gestorben / von der suͤnd waͤgenn etc /
+Das ouch gegen geworffen Ist / Christus hab
+gnuͦg gethan / fuͤr aller welt suͤnd / Ist darumb nitt
+gnuͦg / das wir nuͤt tuͦn soͤllen / oder gar fry Syen /
+Sunst wurde niemand verdamt / Das liden Chri //
+sti Ist vollkommen gnuͦg / fuͤr aller welt suͤnd / Ja
+dem / der sich des teilhaftig macht / Als In der dritten
+Schlußred / gnuͦgsam anzoͤigt Ist / Das ander op //
+fer aber / Ist geistlich / dann wie Christus / nach
+der Ordnung Melchisedech / Ist ein priester In die
+ewikeit / Also Ist von noͤten / das Er ouch In die

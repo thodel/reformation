@@ -1,39 +1,42 @@
 # Seite 413
 
 Mentag vor Mittag
-Die gnad vnsers hern Jesu Chrj syg mitt vnß allen amen/
-Herr Gilg Murer/ Diewil gester vff die ban bracht ist
-worden/ wie das Melchisedech/ win vnd brott
-Buͦchstab/
-herfuͤrbracht vnd geoppffert vmb vnd deß zuͦ satz wegen/
-So/ er spricht Dann er ist gsin ein priester gott deß
-hoͤchsten Ist offenbarlich bijbracht Das Melchisedech/
-Chro muͦß verglichet werden/ deß opffers halb dann
-es ist nit gnuͦg das man ettlich verglichung hin
-thuͦ mitt Chro vnd Melchisedech/ sonder er
-muͦß Chro/ verglichet werden mitt dem opfer/ Nun So mag
-nuͤtzit anders vß der gschrifft dargthuͦn werden dann
-win vnd brott/ vnd in dem opfer/ muͤssend si
-verglichet werden Dann mitt dem tod mag mans
-nitt sprechen Denn wiewol Chrs mitt dem tod
-vffgeopfert ist worden das mag man Melchisedech/
-nitt zuͦ legen/ darumb so muͤssend si verglichet
-werden im opfer wie gsagt ist/
-Zwinglj Es ist gnug anzeigt das si Hieronimj fuͤrgelegten
-wort zierind das es nitt hat/ es stat allein
-er hab win vnd brot herfuͤrbracht so thund si
-imer dar hinzuͦ vnd geopffert/ Das aber bij
-diß wortlj zierind/ stat/
-dann stande/ das ist
-nitt/ weger greci noch Hebrei habens/ vnd ob es
-aber glich bi den Hebreern were So ist es doch
-nuͤtzit anders weder ein vßgangk der ‖ ἐκβασις
-gsin zuͦ laßen Söllichs Genesis. 14 eigentlicher
-Da stat nitt einer ‖ erfunden wirdt/ Das der ewig opferer wan er
-druͤckt es allso erats in
+Die gnad vnsers herren Jesu Christi sig mitt vns allen amen /
+Herr Gilg Murer //
+Buͦchstab /
+Diewil gester vff die ban bracht ist
+worden / wie das Melchisedec / win vnd brot
+herfübracht vnd geopffert / vmb von deß zuͦ satz wegen
+so er spricht dann er ist gsin ein priester gott deß
+höchsten ist offenbarlich bibracht das Melchisedech /
+Christo muͦß verglichet werden / deß opfers halb dann
+es ist nit gnuͦg das man ettlich verglichung hett
+tan mitt Christo vnd Melchisedech / sonder er
+muͦß Christo verglichet werden mitt dem opfer / so da mag
+nützit anders vß der gschrifft dargeben werden denn
+win vnd brot / vnd in dem opfer / müsend si
+verglichet werden Denn mitt dem tod mag mans
+nitt sprechen Denn wiewol Christus mitt dem tod
+vffgopfert ist worden das mag man Melchise /
+nitt zuͦ legen / Darumb so müsend si verglichet
+werden im opfer wie gsagt ist /
+Zwingli /
+Es ist gnuͦg anzeigt das si hin vnd für gottes
+wort zuͦtuͦnd / das es nitt hat / es stat allein
+er hab win vnd brot herfürbracht so tund si
+vmmer dar hartzuͦ vnd geopfert / Das aber hie
+diß wortli enim / das ist dann stande / das ist
+nitt / Neque greci neque Hebrei habent / Vnd ob es
+aber glich bi den hebreern were so ist es doch
+ἔκβασις
+nützit anders weder ein / [...] ein vsgang die
+person zuͦ beschriben / Genesis alß Genesis. 14 eigentlich
+Da stat nitt enim
+sonder et ille erat in
 Hebreo:
 Segnen bruchend Hebreer
-fuͤr/ dancksagen vnd
-guͤtsguͤnnen
-selbs ietz vffgeopfert werde wie im buͦch
-nach wirt Also/ wellend sis xpm von dem
+für / dancksagen vnd
+gott geloben
+erfunden wirt / Das demnach anzeigt wirt er
+habe nützit vffgopfert weder win vnd brot
+reden wir also / wellend sis verstan von dem

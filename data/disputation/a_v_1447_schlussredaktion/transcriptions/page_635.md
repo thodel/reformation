@@ -1,33 +1,30 @@
 # Seite 635
 
-omn
-1
-er darumb
-Di vj Schluͤssrid¬
-haben geschriben Egie ij: (trmand eim
-diget,/ So haben wair ein fuͤrspraͤchen vor gott dem
-vitter, Ersum christum Do nug die lieben heilicg¬
-en sein zuvel, zund gider Christi, vnd das hort
-Christus, fur vns bittet, worumb wolten dmn sich
-sire glider, ej nitt glichfoͤrnng machen, Jm
-gebalt, Das Er aber Spricht, Das buch Appchhlupfs,
-Der nitt ein billischbuch, vermeinen wir nein
-Dann allenthalb wo die Giblischen buͤcher, grtruͤckt
-werden In der kristenlichen kilchen, So Jst all¬
-wig damitt bigriffen das buch Apotalipsit, dan
-di gailih zingrlist dant tigmo/ het dus alb
-geschrikenn,
-rister derch zwnige
-er onm Glisenir rgrane wrsen set
-vnsir unlir furkiter,/ der fiistender Jahan
-nuirn snd auch dei haligen fuliter/ mit
-lar, vnd fuͤrstaͤnder, Dum wie allein, derdaget¬
-toe Sun Ist, din trd fuz vns etlicten get,/ Also mag
-nch dersell allem, vnsar mitler ein, So die Sati gen
-o gu neder intur vnd inson, vitt gott sind¬
-Ss haban Se den tod nitt fuͤr vns orlitten, So
-end s. ouch nitt vnser mitler, der maß win von
-miclern reden,/ Da Ee Spricht, worumb solten
-ͦ ei mtt glichferung ein, andernit edis thr
-nor zen Jst vnd S. nete vnd dis vns geitt mitt
-cinn wrt vnd chris, Christum zu eiem
+Die . vj . Schlußred /
+haben geschriben . jͣ . Johannis . ijͦ . So Jemand suͤn//
+digot / So haben wir ein fuͤrspraͤchen vor gott dem
+vatter / Jesum christum / So nun die lieben heilig//
+en Im himmel / sind glider Christi / vnd das hopt
+Christus / fuͤr vns bittot / worumb wolten dann sich
+Sine glider / Im nitt glichfoͤrmig machen / Im
+gebaͤtt / Das Er aber Spricht / Das buͦch Apocalipsis /
+Sye nitt ein biblisch buͦch / vermeinen wir nein /
+Dann allenthalb wo die Biblischen buͤcher / getruckt
+werden In der kristenlichen kilchen / So Ist all//
+waͤg damitt begriffen / das buͦch Apocalipsis / dann
+der heilig Euangelist Sant Johans / hat dasselb
+geschribenn /
+Meister Vͦlrich zwingli /
+Vff Sinen Silogißmum volgot nitt / Christus Ist
+vnser mittler / fuͤrbitter / oder fuͤrstender . jͣ . Johan//
+nis . ijͦ . So Sind ouch die heiligen / fuͤrbitter / mit//
+ler / vnd fuͤrstaͤnder / Dann wie allein / der da got//
+tes Sun Ist / den tod fuͤr vns erlitten hat / Also mag
+ouch derselb allein / vnser mitler sin / So die Saͤligen
+by gott / nach der natur vnd waͤsen / nitt goͤtt sind /
+So haben Si den tod nitt fuͤr vns erlitten / So
+sind Si ouch nitt vnser mitler / der maß wir von
+mitlern reden / Da Er Spricht / worumb solten
+Si Im nitt glichfoͤrmig sin / Andtwurt darumb das Jhe//
+ner gott Ist / vnd Si nitt / vnd das vns gott / mitt
+sinem wort vnd geheisß / Christum zuͦ einem

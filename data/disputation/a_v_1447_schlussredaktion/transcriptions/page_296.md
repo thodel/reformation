@@ -1,38 +1,27 @@
 # Seite 296
 
-wit
-mind
-gndite
-ben den
-di
-emend
-s
-gm
-et d
-8
-121
-Di ander Schlussred
-rocht zloͤnbigen gemeid, ouch dem ee gieren, das doch
-niden heist, Acterum /ij : Darein Bischoff n¬
-Das allas referier Ich mich vff der Atta/
-Aheibaldus huͦtter,
-nd naͤch dem lschar nitt witter amegen Jst / aac// 29
-torum am is In dem vorgenanten capittel, Spricht
-hr also / nd Jen empfilch Ich och gott, vnd dam
-wort suer In aden, der da maͤchtig Ist zu erbuͤwen
-vnd zugeben die Eilschift in allen gehauib getenn,
-Is welichem tert charlich volgt, die helscheft zu¬
-leren, En allen sinen vferwelten, clarlich gemerckt ,
-wis gat dinem gespone vnd gemachil der chri ¬
-stenlichen kilchen leuolchen n
-artinut bucher,
-ch frner nich danta, vnn disem angrznam
-r
-Mhribaldut huͦttro
-Ist mm negemacht, ind gb die zi Einem
-mlten laͤser, Os dis die Saczungender kilchen,
-nitt vsß dem geist gesin oyen, Damitt wil Ich
-Erschliessen, von kurcze vnd bitt wigen miner
-horren der Peesidenten,/ Aler gestern In der lange
-mmagen xiu Exmpel von die vnvermafgeten funel
-fruͦwen, / Marie ls ob man Jr hatte vner zuge¬
+Die ander Schlußred /
+rechtgloͤubigen gemeind / ouch dem regieren / das doch
+weiden heist / Actorum .ij. Deren Bischoff etc /
+Des alles referier Ich mich vff die Acta /
+Theobaldus huͦtter /
+Vnd nach dem bißhar nitt witter anzogen Ist / Ac //
+torum am .ij. In dem vorgenanten capittel / spricht
+Er also / vnd Jecz empfilch Ich uͤch gott / vnd dem
+wort siner gnaden / der da maͤchtig Ist zuͦ erbuwen /
+vnd zuͦgaͤben die Erbschaft / In allen geheiligotenn /
+vsß welichem text clarlich volgot / die Erbschaft zuͦ //
+leren / In allen sinen vßerwelten / clarlich gemerckt /
+was gott sinem gespons vnd gemachel / der chri //
+stenlichen kilchen beuolchen etc /
+Martinus buczer /
+Ich referier mich ad Acta / von disem angezognen
+spruch saͤlbs /
+Theobaldus huͦtter /
+Ist mir wolgemachot / vnd gib das zuͦ / Einem
+milten laͤser / Ob das die saczungen der kilchen /
+nitt vsß dem geist gesin syen / Damitt wil Ich
+beschliessen / von kuͤrcze vnd bitt waͤgen miner
+herren der Presidenten / Aber gestern In die laͤnge
+anzogen / Ein Exempel von der vnuermasgeten Junck //
+frowen Maria / Als ob man Ir haͤtte vner zuͦge //

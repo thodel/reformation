@@ -1,31 +1,28 @@
 # Seite 384
 
-Also ist auch, so mirs ert und
-witers erclären .
-383
-wirt.
-verlicht werden, wyrd das uß
-Datum Füßg. 2. aprilis anno 39.
-pfarrer
-Hoch und wolgelert, fürsichtig
-wisen, gädigen, gern und christleyb bruder, wie er
-hie sind, den beschluß, dass ich mich uff
-gester tag, oder veder jerlicher zebotten hab, mitt
-kuͦnzer meldung ùber die vieren anlyn ion und ich geseit
-also stat min gewisse erpinal, Hanns min beger, ist
-das mir niemann nütz vorrags ( gott wolle ( alt ) iet , sin gnad gebnn )
-namlich das ich bekenn mich uss fregelitten geschafften
-und erloͤren, etc., miner geliebter herrn und bruͦder. Zwüschend
-Erlampadi und Buseri, dergestalt betriben sin, des ich
-alsz sich zu der stund bestimmen und willens binn
-mich die gegen diser schlissend dergestalt
-nitt inzelasen, noch widerfechten guͦter hoffnung, die
-gnad gottes durch wirtche das lyter der wichen
-etlich vor, so stundardig eroffnen hatt, werde
-gegenwirtig handlen, mer und andern, ouch enttecken.
-was fuͤr ungezwifelt daran anzuͦ nāmen sig
-und wil also mir alle zit wittern bericht, mitt
-gottes wort vorbehelft haben. Und hiemit minem mätt
-hoff. So anders jetz gesessen, nöten uffgelegt, nit
-abgebrunnen haben, eelt sol ege alles in sinem
-gottlicher erlingigung und den churfürsten diser.
+Also ist auch verantwürt vnd wirt
+vilicht witer erclären witers erclären / werden das vß
+dem fünfften 2 Corin. anzogen ist . /
+Pfarer /
+[...] es an legen / Hoch vnd wolgelerten / fürsichtig
+wisen / gnädigen herren vnd christenlichen brüder wie ir
+hie versamlet sind / dem beschluß / deß ich mich vff
+gestern tag in de veder zeerzellen erbotten hab / mitt
+kurtzer meldung / über die vierd conclusion / gib ich also für /
+als also stat min gewüssne ietzuͦmal darumb min begeren ist
+das mir niemann nütz verarge / (gott welle / alltzit / sin gnad geben)
+Namlich das ich bekenn mich / vß fürgehalten gegenschrifften
+vnd erclärung / miner geliebten herren vnd brüder / Zwinglij
+Ecolampadij vnd Butzeri / dergestalt bericht sin / das ich
+(alß ich zuͦ der stund besinnen) vnd willens bin /
+mich di gegen diser schlußred der gestalt / wie getan
+nitt inzelasen / noch widerfechten / guͦter hoffnung die
+gnad gottes / durch weliche das liecht der warheit
+ettlich jar / so schinbarlich eroffnet hatt / werde im
+gegenwirtigen handel / mir vnd andern / ouch entecken /
+was für vngezwifelt daran / anzuͦ nämen sig /
+vnd wil also mir / alle zit / witern bericht / mitt
+gottes wort / vorbehalten haben / vnd hiemit minen mitt//
+hafften so an disem tisch gesessen / nichts vffgelegt noch
+abgenommen haben / bevilch sölichs alleß in summa /
+göttlicher erlüchtigung vnd dem Christenlichen läser . /

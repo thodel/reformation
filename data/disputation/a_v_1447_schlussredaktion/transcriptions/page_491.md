@@ -1,30 +1,28 @@
 # Seite 491
 
-Dechnus gelenn sy mitt andern warten / dae
-uslegung vnns Inn die hennd / oder min hain
-pfarrer sag her / was er nempt das nutse //
-stament Damit Die vonstieng verfichert wer
-den Dann so er den Chaͤren spruich / also
-verdunklet / mitt siner vnbewerten vßleungh
-owirtt er sin conssienz nit versichern / noch
-keines / Es wirtt sich aber erfinden / Das der /
-spruch kar fuͤr vnns ist / vnnd die Ap//
-stel woll nach vnnserm verstand / In begriffen
+dechnus / gebenn sy mitt anndern worten Die
+vßlegung vnns Inn Die hennd / oder min her
+pfarrer sag her / was er nempt Das nuw / the//
+stament / Damit Die conscientz versichert wer
+den / Dann so er den Claren spruch / allso
+verduncklet / mitt siner / vnbewerten vßlegung
+So wirtt er sin conscientz nit versichern / noch
+keines / Es wirtt sich aber erfinden / Das der
+spruch klar fur vnns ist / vnnd Die Apo//
+stell / woll nach vnnserm verstand / In begriffen
 hand /
-Pfarrer eis g.
-ff verantwuͤrting mine hern Doclons /
-uoer min Ingetrigne red / vill so durch
-Inn / furbracht verlasß ich den zuͦ horenden
-vnnd laͤsern / sollichs erkennen von dem woͤrt
-ly emmn / mit verglichung des spruchs paili/
-Derstan ich durch das wortt / einen So verhust
-wirtt / Dansie ein gnuͦg ame erklaͤrung der
-worten / so In einen sum vnnd verstand vnd
-ein gliche soch verstanden werden sol / von //
-wid
-der figur geneses am xvij ͦ cap:
-stuͤnd dergestallt wie vor angeztyt In ml
-Den
-ersten red / liesß ichs beliben /
-spruch Luch der krlch sie Das nune /
-hestament In minem brut Ist einem /s /
+Pfarrer v. s. g.
+Vff verantwurtung mins hern Doctors /
+Veber min Ingetragne red / vill so durch
+Inn / furbracht / verlasß ich Den zuͦhorenden
+vnnd laͤsern / soͤllichs erkennen / von Dem woͤrt//
+ly enim / mit verglichung Des spruchs pauli
+Verstan ich durch das wortt / enim. So verthuscht
+wirtt / Dan sie ein gnuͦgsame erklaͤrung der
+worten / so In einen sinn vnnd verstand vmb
+ein gliche sach verstanden werden soll / von /
+Der figur genesis am xvij cap: Wo da
+stuͤnd Dergestallt wie vor angezeygt In miner
+ersten red / liesß ichs beliben / Vff Den
+spruch Luce Der kelch sie Das nuw
+thestament / In minem bluͦt / Ist einem Jeg//

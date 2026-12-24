@@ -1,34 +1,33 @@
 # Seite 323
 
-gar nützit nutz ist. Siner mans ist
-wolte (dann wie die ir red und
-fuͦgben ket, fers och, der er in plausß
-brettschatt etc. Der selb Cilidig ir ayd drey
-bedorffen, es gschrifft, das der liegen Christi
-replitt grossen die sal tröste. Dann alle
-nott, und der schrifft allein dem gottlichen
-glaß zygen, wen, alsß von deis der
-Xiij axittel siss uff des xviij belatri
-kletz anzaigt wirt. Das aber erych ist
-der Conkloster selb nun allen seisen, denen
-nitt hie sach, wir sagend on zwiffel, das
-mitt allem danckbapstum umb
-wergen und alle gutät , die wagtt bewisse
-und das zuͦ aller zit, so von ouch das wir und
-darüber söllend sin, so er uns wellen
-helffen und uns in selben hochstryben
-ist erklaren, das wir den aller gedingen
-stand, so vil. Die dantzhag haben, under
-nit hat er rett, ist nitt alles, da eum
-erliefen Christ zo allen bi im selben gott lob und
-danck seer. So wiewol aber der, das er und alt
-ist si si zuͦsichs gott. Der kloster, vil
-oder vad er seind, sonder da die bleyssig
-im den gmeind irn erden und
-das si heimleich in hauß tragend, uffrecht
-gegen den anderen glidern geben und nacht
-befinden .
-Uff der verantwurtung U. Ulm.
-Desz lamb undervogt und so beden
-wirt mitt uns in filion besacceren.
-Pfarrer
+gar nützit nütz ist / So verr mans essen
+woltz ( Dann wir hie nitt reden von der
+fruchtbarkeit sines tods / den er im fleisch
+erlitten hatt ) die sele läbendig ze machen / darzuͦ
+bedarff es gschrifft / das der lichnam Christi
+liplich geessen die sel tröste / Dann aller
+trost / in der schrifft / allein den dem göttlichen
+geist zuͦgeben wirt / Alß von Jois dem
+xiiij capittel biß vff das xviij vilfälti//
+klich anzeigt wirt. Das aber anzogen ist
+der danckbarkeit halb / in allen spisen / dienet
+nitt zur sach / wir sagend on zwifel das
+man nitt allein / danckbar sol sin / vmb
+narung vnd alle guͦtät / die vns gott bewißt
+vnd das zuͦ aller zit / sonder ouch / das wir im
+danckbar söllend sin / so er vns widerwer//
+tikeit zuͦfügt / vnd vns im selben hochschetzen / das
+ist erkennen / Das wir der edlen kinderen gottes
+siend / Ro. 5. Die dancksagung aber / von dero
+man hie rett / ist nitt allein die / da ein
+ieclicher christ zuͦ aller zit / bi im selbs gott lob vnd
+danck seit / ist nitt allein die / da ein ieder
+Christ bi im selbs gott danck seit vmb
+den tod / sines suns / sonder da die christen
+in der gemeind zemen kommen / vnd
+das si heimlich im hertzen tragend / offenlich
+gegen den andern glideren glidern in dem nachtmal
+bezügend /
+Pfarer / vff Die verantwirtung M Uͦlrichs /
+Deß Lambs vnderwise / vnd so bedüt
+wirt mitt vns im nüwen testament

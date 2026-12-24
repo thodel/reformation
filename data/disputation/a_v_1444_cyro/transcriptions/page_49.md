@@ -1,41 +1,36 @@
 # Seite 49
 
-Antwurt / Da pau. vo d vnd sins
-glichen schribt / man soll sy hallten
+verantwurten / da pau. von Jm vnd sins
+glichens schribt / man soll sy hallten
 fuͤr diener chri vnnd schaffner das
-ist prediger der gheimmuss gotts
-in buchly l. m. art / Daran stat es noch
-der gschrifft blibt / was er gethan dz eim houpt
-buchly. antw / li. m. kurtz langt vff dz zuͤgniß ‖ mache
-werd dz der nam houpts S. peter vnd
-sin nachkomen mag geben werden witt
-zuͦ dem spruch iher 9 ca. den ich hie harin
-gefuͤrt von dem kuͤng Saul vnd g
-demselbigen den hrr gestrafft so stett
-hinder
-on alle gschrifft dz stund dm
-kuͤng
-das ampt der
-kuͤng boß kuͤng
-hatt zugehoͤrt vnd
-Saul eigenlichen / mag zuͦgeleitt
-werden / dem S. pet. oder eim old
-allen sinen nachkomen / er solle
-allein die vrsach siner vsserlicher re/
-gierng vnd sins gwalts alls wer
-der weltlich gwallt dz ouch von
-gott ist vtwas schwaͤchers vnd vnwirdiger
-eines soͤlichen namens dann dz vica/
-riat od statthallter ampt chri Jesu nit
-damit gnuͤgt sy dz S. pet. oder
-sin nachkomen nit moͤgind hoͤupter
-gnempt werden so doch ein zittlicher
-chlib ist allein dz geistlich hu er kon sy nenne dz
-sy hoͤupter sin
-D. pau. spr / der bapst nit chrs
-lutte sy bas / niemand kan die herzen ndern
-von dir ne ghnd alls chro die eer ghord
-y kinder vnd ist erkant gaͤbe die mitt
-gloͤbigen vnd
-dz sind die kinder abrahe die
-da die werck abrahe thuͤnd dauid ist erweckt vnd
+ist prediger der geheimnussen gottes
+nemlich dz h. euang / daran stat es noch
+dz er gschrifft bring / was er gethan dz es Jn zum houpt
+machen mog
+chrs ist allein der geistlich hr er kan sy endern dz
+sy krefftig sind S. pau. pe / ler bringt nitt chrs
+leite sy dan / niemand kan die hertzen endern
+dan er vnd gebend allso chro die eer dz lond
+sy binden id est erkennen gebunden die nitt
+gloͤben dan dz sind die kinder abrahe die
+die werck abrahe thuͤnd darumb so erwarten
+bichtv. antw / h. m. bucery / langt mich an zuͦ be//
+waͤren dz der nam eins houpts S. petern vnd
+sine nachkomen mog geben werden / Seitt
+zuͦ dem spruch 1 lb. 15 ca. den ich han harin
+gefuͤrt von dem kuͤng Saul vnd Jn
+denselbingen den ze verstossen so seytt
+Er on alle gschrifft dz nam houpt Saul den
+kung kuͤng der ein houpt dem kuͤng
+Saul eigentlicher / hab zuͦgehoͤrt vnd mog zuͦgeleitt
+werden / wen S. pet. oder einem old
+allen sinen nachkomen / er zellt
+allein die vrsach siner vsserlicher re//
+gierung vnd sins gwalts alls wer
+der weltlich gwallt der ouch von
+gott ist ettwas grossers vnd wirdiger
+eines solichen namens / wenn dz vica//
+riat oder statth. ampt chri / vermeint /
+darmitt gnuͦg sin dz S. pet. oder
+sine nachkomen nitt mogind houpter
+genempt werden so doch ein jetlichen

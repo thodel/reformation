@@ -1,35 +1,34 @@
 # Seite 218
 
-nitt In dem karker der erdichtten vorhell geluͤgen /
+nitt In dem kaͤrker der erdichtten vorhell gelaͤgen /
 Allein wie gesagt / die offenbarung gottlicher
-guͤtte Ist nachCristo haͤller uffgangen /
-darum er zuͦ sinen Iungeen sigt / Selig
-sind ir die da saͤchen / Mtatther die glyche
-nnss vom weytzenbornli Johanis 12 / hatt an //
-zoigt / das nach dem tod Criste /das Enangelin
-des rychs eist recht angan solt / wie ouch gescheclen
-Allso findt es sich / das unnser herr Josus
-Cristus / in allwag vor der kilchen gewaͤsen Jst
+guͤtte / Ist nach Cristo haͤller uffgangen /
+darumm er zuͦ sinen Jungern sagt / Selig
+sind Ir die da saͤchen / Matthei die glych//
+nuss vom weytzenkoͤrnli Johannis 12 / hatt an//
+zoͤigt / das nach dem tod Cristi / das Euangelium
+des rychs erst recht angan solt / wie ouch geschechen /
+Allso findt es sich / das unnser herr Jesus
+Cristus / In allwag vor der kilchen gewaͤsen ist /
 vnnd si nitt / vnnd er nitt Ist durch das ziechen
-des vatters ingelybott /
-anger /
-iemitt lieben fronnen Cristen / wil Jchmins
+des vatters Ingelybott /
+Saͤnger /
+Hiemitt lieben frommen Cristen / wil Ich mins
 disputierens diser Schlusßred / ouch anndren
-nachvollgend abstan / vnnd anndren so geschik//
-ter sind dann Ich statt geben / dan so man
-In diser disputation dehein schrifft der Hei //
-ligen lerer darff Infuͤren / dan allein
-Beblische schrifft / unnd ouch den berstand
-viblischer schrifft / nitt by den heiligen lerern
-suͤchen / weissich mitt zie zuschaffen / Harnb
-beulch Ich disern handell / diser schlusßredenhalb
-ouch min ingefuͤrtte manug / gott dem allmaͤcht /
-tigen / ouch gemeiner heilign Cristenlichen
-kilchen / was die harhun gelouͦbt / halttet / vnnd
-animpt / Begib Ich mich ouch demselben zuͦ
-geleben / dan Ero verheissen / unnd geben ist
-der geist der warheyt / So Jst ouch / 1ͦad
-Bhimeten z Ein Sul unnd grundtheste der
-warheyt /
-ristus hatt au atthe ultimo
-verheissen / Er wölle selbs by der kilchen sin
+nachuollgend abstan / vnnd anndren so geschik//
+ter sind dann Ich statt geben / dann so man
+In diser disputation / dehein schrifft der hei//
+ligen lerer darff Infuͤren / dann allein
+Biblische schrifft / vnnd ouch den verstand
+Biblischer schrifft / nitt by den heiligen lerern
+suͦchen / weiss Ich nuͤtt hie zuͦschaffen / harumb
+beuilch Ich disem handell / diser schlusßredenhalb
+ouch min Ingefuͤrtte meinung / gott dem allmaͤcht//
+tigen / ouch gemeiner heiligen Cristanlichen
+kilchen / was die harInn geloubt / halttet / vnnd
+annimpt / Begib Ich mich ouch dem selben zuͦ//
+geleben / dann Iro verheissen / vnnd geben Ist
+der geist der warheyt / So Ist ouch / jͣ ad
+Thimoteum 3ͦ Ein Sul vnnd grundtfeste der
+warheyt / Cristus hatt ouch Matthei ultimo
+verheissen / Er woͤlle selbs by der kilchen sin

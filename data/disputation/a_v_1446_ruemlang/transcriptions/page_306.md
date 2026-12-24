@@ -1,37 +1,36 @@
 # Seite 306
 
-Buchstab
-zuͦ erklärung diſers textes ist zuͦ mercken
-das Paulus in der gantzen gantzen apostel, der
-dortiger uß allen ursachen, wissentlich, degen in
-ain kind zuͦ bringen und diewil ir ettlich ouch noch
-gemeinschaft hatten mitt den abgöttiſten̄ , das dann
-auch zuͦ Vnainiker conett, so fürter sezt
-christenlicher ernckert, zoͤugt inen an, wer sie
-gemeinschaft haben , an dem lib und blütler
-darumb, si billich ungerern söllend sin und wende
-inen ouch für, wie sich doch selb bezügend, sölicher
-gemeinstafft in dem sacrament und sagt, ir
-red mitt üch als mitt den verstaͤndigen, das ist
-als mitt denen die da wol verstandt, was der
-vermant bedaͤtend, ist nitt der koch der Benedictus
-den wir benediend , ein gemeinßhaffa deß blütz
-Ehren, das ist er beruͤrt, das wir gemeincklich durch
-des bluͦt Christi erloszt sind, und aber ein
-das brot, das wir bruchen, ist, das nitt ein gemain schafft
-dis liebs thurn, das ist letzigt uns das lieber sind,
-der da gemeincklich. Darich den les Christe, das
-leben habend und glicher thue, sunder vercläre, er
-sich selbs und sag, die ursach dann, wie die lüt sind
-ein brot, ein leb, ist er gwüß, das wer nitt wissen,
-lich der sacramentlich brot sind, so sind veronaug
-nitt vnber och mitt dem bren , aber darumb sind
-wer geistlich im got, das wer all rechtfertig
-sind und gemeinßafft haben von dem himelsten
-und werden ouch hie gracht für ein bren.
-wol wir teilhaftig sind, ains saramonlichen
-kumpt, hernach witer einm exemplar
-spricht also sechend den spital nach dem fleisch
-ist es nitt, das die so essend, das opfer, sind
-gemeiner desz alters , das ist si habend all
-genemistaffel an eim alter, by dem si gott bitt.
+Huschin Zuͦ erclärung dises texts ist zuͦ mercken /
+das Paulus in der gantzen gantzen epistel die
+Corinther uß vilen ursachen zweispaltig / begert in
+einikeit zuͦ bringen / und diewil ir ettlich ouch noch
+gemeinschafft hatten mitt den abgöttischen das dann
+ouch zuͦ uneinikeit dienett So fürt er si zuͦ
+Christenlicher einikeit / zougt inen an / wie si
+gemeinschafft haben / an dem lib und bluͦt Christi
+darumb si billich ungetrent söllend sin / und wendt
+inen ouch für wie sich doch selb betzügend / sölicher
+gemeinschafft in den sacramenten / und sagt / Ich
+red mitt üch alß mitt den verständigen / das ist
+alß mitt denen die da wol verstand / was die
+sacrament bedütend / ist nitt der kelch der benediung
+den wir benediend / ein gemeinschafft deß bluͦtz
+Christi das ist er bedütet das wir gemeincklich durch
+das bluͦt Christi erlößt sind / und aber eins
+das brot das wir brechen ist das nitt ein gemeinschafft
+deß libs Christi / das ist betzügt uns das wir die sind
+die da gemeincklich durch den lib Christi das
+leben habend und glider Christi sind da erclärt er
+sich selb und sagt / die ursach dann wir die fil sind
+ein brot / ein lib / ist ie gwüß das wir nitt wesen//
+lich das sacramentlich brot sind / So sind wir ouch
+nitt under oder mitt dem brot / Aber darumb sind
+wir geistlich im brot / das wir all teilhafftig
+sind und gemeinschafft haben / von dem himelschen
+brot und werden ouch hie geacht für ein brot / die//
+wil wir teilhafftig sind eins sacramentlichen
+brotz / unnd kumpt hernach witer ein exempel
+spricht also / Sechend den Israel nach dem fleisch
+ist es nitt das die so essend das opfer / sind
+gemeiner deß altars / das ist si habend all
+gmeinschafft an eim altar / by dem si gott bitten

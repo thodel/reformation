@@ -1,41 +1,35 @@
 # Seite 180
 
-der gottlichen warheyt / wiewol es ist
-das
-mich nit un derstand , ertschan
-und littung zuͦgeben / vo disen schwaͤs
-rorr sponn hie zzugehen / din es miner
-kuͤnst / so sklein Ist uberlege sin wil /
-Diewyl vor zwölff hiadert haren
-unnd mer / somil heiliger gelerter
-mamen euch darur gehandlott /
-ertscheid vnd lcteh geber hand
-unn aber die Sach Jet / wider ir
-oankinen ist / diewol aber
-es mir schwär ist von solllchen
-langeubter unser vor dren
-glouͦben zesten / den wir in solan /
-ger gewerde vn besithug gehept hand /
-vedunckt nich nott sir / nach den
-ler des Heilige Petri / Arin
-PPetri tercio / das Ich auch rechnong
-geb vnon ho
-ber
-z unnd glon
-Ich darmn eniordrtt bii
-un wil das thuͦn / fe tlichun
-guͦttlich / mir vnn an oreu 0
-wwyttr er underwysunrg / alls der
-Hailig Paulus spricht ad Ba/
-lathas an v
-leli
-2 sölle eir
-andrs vl derwysen / in geist
-der Saͤnfftmöttikeyf / ich aitten aber
-ach alle auin
-vd
-Eremen Criste / wie ir hio ver //
-Amot sind / durch gotts wille
-was meirung dan Jeder sye / nitt
-on mich zezrdde ob Ichettwas
-wurde reden / das glych nt hed
+der gottlichen warheyt / wiewol es Ist
+das Ich mich nit vnderstand / entscheid
+vnd luttung zuͦgeben / von disen schwaͤ//
+ren spaͤnn hie zuͦgegen / dann es miner
+kunst / so klein Ist vberlegen sin wil /
+diewyl vor zwoͤlff hundert Jaren
+vnnd mer / souil heiliger gelerter
+mannen / ouch dar Inn gehandlott /
+entscheid vnd luttung geben hand /
+vnn aber die Sach Jetz wider In
+Span komen Ist / diewyl aber
+es mir schwaͤr Ist / von sollchenn
+langeuͤbtten vnnser vordren
+glouben zestann / den wir In so lan//
+ger gewerde vnn besitzung gehept hand /
+Bedunckt mich nott sin / nach der
+ler des Heiligen Petri / Prima
+Petri tercio / das Ich ouch rechnung
+geb / vnnd min hoffnung vnnd glou//
+ben / So Ich darum eruordrott bin /
+vnn wil das thuͦn / fruntlich vnn
+guͤttlich / mir vnn andren zuͦ
+wyttrer vnnderwysung / alls der
+Heilig Paulus spricht / ad Ga//
+lathas am vj ten / Ir soͤllen ein
+andren vnderwysen Im geist
+der Saͤnfftmuͤttikeyt / Ich bitten aber
+vch alle min herren vnnd
+frommen Cristen / wie Ir hie ver//
+sammet sind / durch gotts willen /
+was meinung dann Jeder sye / nitt
+an mich zezurnen / ob Ich ettwas
+wurde reden / das glych nit Jeden

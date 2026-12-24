@@ -1,46 +1,32 @@
 # Seite 486
 
-etwan
-tuus tuus.
-mitt brünnen und brach, erst gepredt.
-und welicher nit gloubt, der ist schon geret
-ouch pürerbar. Diesß bestät, das wir ein wäders
-gloubig och ungloubig, absterbend die gloubigen
-S.
-in der ewigen froͤwden, die ungloubigen in der
-verdannen. Das bestätiger, der herr witer, doch
-warlich sag ich üch, wir nun vor bär und
-glauben denn, der mich gesann hatt, da hatt
-das ewig leben , und kompt nitt in das gericht
-davor ir ist von Talheim abhandung truͦgen.
-her schlißend, ettwas nit uß, von dem jüngsten
-gericht , sonder zeige im das si her durch etc .
-gewissem ongerechten glauben empfangen, das
-er
-wächsend werdind unkommen viel vorholten
-so darum eß vallen, uff disen tag, sonder werdins
-an
-um, wo in gottes hand han, da an in der
-in des
-huldig, jung, lieber tug und vorgeliepter
-haffet händ besitzen , darinnen wir verstand das
-das schriben der glaum bey ein jungenngestorner
-gots leib und leibn willen inn eegfuer mit
-deßon, jetz jet daruß, wer inen helffen mögind.
-Wir hend 20 barfuͤgmesz lüt, 23 von dem
-am kurtz zuͦ dem secky sprach. Hirt
-wist die
-paradis,
-mitt wort diser sachen gehägen, wan wel jnn
-thun abragen, und ins fehfer nieman, solich
-und ander geschriften das der gloub
-undt pruͦndt in lehen Jesu. Die mir
-ersicher
-in
-redens und striden, er lasset erheischen mag
-dann nüt₎ verdamlichs ist an dem ,
-S.
-si
-S.
-S.
-S.
+mitt brünnen vnd braten braten erst gnuͦg tuͦn tuͦn müste müste /
+vnd welicher nitt gloubt / der ist schon gericht
+oder verurteilet / Daruß bestat das wir eintwäders
+glöubig oder vnglöubig absterbend Die glöubigen /
+in die ewige fröwd die vnglöubigen in die
+verdamnüß Das bestätiget der herr witer Jo: 5.
+warlich sag ich üch wer min wort hört / vnd
+gloubt dem der mich gesennt hatt der hatt
+das ewig leben / vnd kompt nitt in das gericht /
+sonder er ist vom tod zum leben hindurch trungen
+hie schlüßt Christus nit vß / von dem jüngsten
+gericht / sonder zeigt an das si hie durch den
+gwüssen ongezwifelten glouben anfachind selig
+werden / vnd werdind in kein kein vrteil / rach oder
+verdamnüß vallen / vff disen tod tod / sonder werdind
+vom tod in das leben gang gan / ja durch den tod
+hindurch ins in das / leben tringen vnd was si ver //
+hoffet händ / besitzen / daruß wir verstand das
+das sterben der glöubigen ein ingang ist in
+das leben / vnd kein rollen im fegfür nach
+disem zit zit Daruß wir inen helffen mögind /
+wir hend ein clare zügnüß Luc: 23. von dem
+schecher am krütz / zuͦ dem Christus sprach / hütt
+wirst du bi mir sin im paradiß / wo
+mitt wirt diser schecher gefäget wer wil in
+Christo abiagen / vnd ins fegfür triben / sölich
+vnd ander gschrifften bezwingend / das der glouben
+vnd das vertruwen in Christum Jesum / die türe sines sins /
+lidens vnd sterbens / kein fegfür erliden erliden mag
+Dann nitt nüt / verdamlichs ist an denen /

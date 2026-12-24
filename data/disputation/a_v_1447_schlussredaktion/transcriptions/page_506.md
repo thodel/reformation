@@ -1,43 +1,31 @@
 # Seite 506
 
-genn
-Dir
-hnat
-n
-6
-47
-vlusred
-Die 4
-2
-vnnd welle Inen alse sigen / welcher Iim ein
-goͤtzenmall erscheint / Der darff sich der con //
-stientz halb nutzit zeerInmern / So nuum vnder
-uͤch sund / Die das nachtumell Christi / mitt attwas
-Vngeslaicbte beliden / So sicht man woll das er/
-aom an ane vd ung zu dem
-mall komen / wie er ouch Inn den goͤtzen malen //
-erschinen vnnd verachten den tod vnnd die gemeind
-Christi vnnd habennd sy allß mit den worten
-nutzit bewertt/
-pfarrer vn sich
-i Cange er klarnns soeister vlrich hatt
-Ingefunt uͤber vnsere Iugefuͤrten spruch wie //
-vorange zeigt lassen wir den verstand / but jmer
-worten / dem lasenden erkeinen vff das ein
-egklicher sins suns gewuͤst, sy / Roma: xiiij
-Das er ader vermeun vansus neme as brott / Da ///
-runs sye es bagt / Is gewuß Das ein beuh
-der gschrifft ist/ Das mermals ein ding den
-namen behallt / Daruß es gemacht wirt / Als
-der Mionsch wirtt geheissen ertrich / Diewyl
-er vsß ertrich gestolliet ist gensis ijͦcap: ouch
-Der schlang Soys hatt begallten den namen /
-der text allso spricht
-Der ruͦten/
-Laraons hatt verschluckt / die
-Die rutt
-Ruten Der zouberer / Darzunb / die nampsing
-durch Meister vlrich Ingefurt / nit sondens pro//
-biertt/
-Derglichen ouch wir habem
-2
+Die 4. Slußred
+vnnd welle Inen allso sagenn / welcher Inn ein
+goͤtzenmall erscheint / Der darff sich Der con //
+scientz halb / nutzit ze erInnern / So nun vnder
+vͤch sind / Die Das nachtmall / Christi / mitt ettwas
+vngeschickte beladen / So sicht man woll Das er
+aͤben an Conscientz / vnnd ann erInnrung zuͦ Dem
+mall komen / wie er ouch Inn den goͤtzen malen /
+erschinen vnnd verachten / den tod vnnd Die gemeind
+Christi / vnnd habennd sy allso mitt den wortenn
+nutzit bewertt,
+Pfarrer v. s. q.
+Siny Lange erklaͤrung so meister vͦlrich hatt
+Ingefuͤrt / vber vnsere Ingefuͤrten spruch wie
+vorangezoͤigt lassen wir den verstand / lut siner
+worten / Dem laͤsenden erkennen vff das ein
+Jegklicher sins sinns gewuͤß, sy / Roma: xiiijͦ. /
+Das er aber vermeint Paulus nemme es brott / Da //
+rumb sye es brott / Ist gewusß Das ein bruch
+Der gschrifft ist, Das mermals ein ding den
+namen behallt / Daruß es gemacht wirtt / Als
+Der Moͤnsch / wirtt geheissen ertrich / Diewyl
+er vsß ertrich gestalltet ist, genesis ijͦ cap: Ouch
+Der schlang Moysi / hatt behallten Den namen /
+Der ruͦten So Der text allso spricht /
+Die ruͦtt Aaraonis hatt verschluckt / Die
+Ruͦten Der zouberer / Darumb / Die nampsung
+Durch Meister vͦlrich Ingefuͤrt / nit sonders pro //
+biertt, Derglichen ouch wir habenn

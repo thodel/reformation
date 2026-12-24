@@ -1,31 +1,29 @@
 # Seite 290
 
-iewyl
-ancus Caulus war
-da habe würdt das Hülelsch leren
-i Spys vnnd er verbiett / So würdt
-dchein Cristelich gemeind / sollichs niemer
-mer fürnamen , Es Ist abir vorge //
-agt / das die Cristan / fry willig
-vasten / In geein / vnnd sunder haben /
-darzu ermanet auli an inge//
-hognem ortt / Aber das vom flersthessen
-der Bychvatter Ingezogen hatt / würde
-noch lang aitt bewaͤren das die kilch
-flesch essen verbietten moͤg / Gott der
-Serr aber / hatts verbotte wie ouͦch
-wyntrucken / wo der nachst dadurch
-geergert wird / das ist am glauben vnnd
-lieb verhindrt / Sunster waͤrsdo halttet /
-das mau allerley essen mog / das wuͤrdt
-von Paulo geachtet alls ein starcker
-In gleuben / nnd den gott uffgeremnen
-hab / Antt des Sins / zu den Roͤmern /
-ervchalbenn,
-temaor Nitzer /aber
-ie sach / statt daruͤff
-ffür sich selbs / der bruch einicher Creaturen
-verbietten Jst des Tufells warck / vnnd
-wuͤrdt allso belibin , So lang die wort
-agaili war beliben / fry weillig aber
-sol der Crist / Ale ding zuͦ bessorang
+Diewyl Sanctus Paulus / war
+da haben wuͤrdt das Tuͤfelsch leren
+sind syen Spyß vnnd ee verbietten / So wuͤrdt
+dehein Cristanlich gemeind / sollichs niemer
+mer fuͤrnaͤmen / Es Ist aber vorge//
+sagt / das die Cristan / fry willig
+vasten / In gemein / vnnd sunder haben /
+darzuͦ ermanet Pauli an Inge//
+zognem ortt / Aber das vom fleischessen
+der Bychtvatter Ingezogen hatt / wuͤrdt
+noch lang nitt bewaͤren das die kilch
+fleisch essen verbietten mog / Gott der
+Herr aber / hatts verbotten wie ouch
+wyntrincken / wo der naͤchst dadurch
+geergert wuͤrd / das Ist am glouben vnnd
+lieb verhindrot / Sunster waͤr / do halttet /
+das man allerley essen mog / der wuͤrdt
+von Paulo geachtot Alls ein starcker
+Im glouben / vnnd den gott uffgenommen
+hab / Lutt des xiiij / zuͦ den Roͤmern /
+Martinus Butzer / aber
+Der erhalben / Die sach / statt daruff /
+fur sich selbs / den bruch einicher Creaturen
+verbietten / Ist des Tufells werck / vnnd
+wuͤrdt allso beliben / So lang die wort
+Pauli war beliben / fry willig aber
+sol der Crist / alle ding zuͦ besßrung

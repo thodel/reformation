@@ -1,35 +1,35 @@
 # Seite 132
 
-131
-prouincial, bruͤder jn Cristo / es hatt huͤtt
-den gantzen tag h. B. vil geleyttet vnd gezogenn
-hie vnd ein lange predig laßen hoͤren /
-vom jn thon vom ban vnd den
-schrifften verstand / So ward der erst
-artickel verlesen vnd sin gegen wurff begertt mitt
-gschrifften dawider gehandlet / vnnd kein geschwaͤtz
-verheißen / vnnd mitt gschrifft zereden
-syg hie angebotten etc / vnnd anders gar nitt
-jn gezogen worden /
-prouincial er prostier so er mit mer wider
-si soͤll antwurten der von Straßburg so well
-er nitt wyter handlen / So ward
-Aber mal er vnd gegenreder mitt gschrifft zehandlen geheissen
-prouincial er sye genoͤttigett vnd all
-sin huß gnoßen minen herren zegefallen vnd jn
-gehorsam sin von minen herren gnaͤdig herren weltlich
-vnd herren geistlich etc /
-Pfarrer jn dem namen herren Jesu Cristi Amen
-Appentzell
-Alß dann herr Berthold pfarrer miner g.
-herren von Bern von deß bans waͤgen
-ein lange vmbschweifende red gemaht
-Jn wellicher langen red / er doch bekent
-hett ein bann zuͦ sin / es syg ein pfarrer
-ald min pfarr welliches jch geren von Jm
-verstanden hab / dann der bann jst ein vß
+Prouincial / Er. fr. L. Crist / es hatt hütt
+den gantzen tag m. B. vil seltzner red ingen
+fürt vnd ein lange predig laßen hören /
+Nota min herr kan das iederman der
+schmützen abstand / do ward der erst
+artickel verlesen vnd vmb gotz willen begert mitt
+schrifft darwider zehandlen / vnnd kein personen
+antasten / vnnd mitt schrifft zereden
+sig niemant verbotten etc. / vnnd anders gar nit
+inzogen werden /
+Prouincial / er protestier so er nit mer wider
+si söll antwurten / die von Straßburg so well
+er witer nit handlen / da do ward
+aber mal er vmb gotz willen mitt schrifft zehandlen gebetten
+Prouincial das er für nieman disputieren vnd allein
+in siner person min herren zuͦ gfallen vnd im
+verbotten sin von minen sinen gnädigen herren weltlich
+vnd geltz geistlich etc. /
+Pfarrer
+Appenzell /
+In dinem namen herr Jesu Christ Amen
+Alß denn herr Berchtold predicant miner g.
+herrenn von Bern von deß bans wegen
+ein lange vmbschweifende red brucht
+in welicher langen red / er doch bekennt
+hett ein bann zuͦ sin / es sig ein pfarrer
+oder ein pfarr / weliches ich gern von im
+verstanden hab / denn der bann ist ein vß //
 schließung / der christenlichen gemeind /
-wellicher nitt gschechen mag on gwalt / So er
-dann anzücht ettlich mißbruͤch so ghalten
-sigend worden mitt dem [...] Beroch Jn
-der kilchen / mißbruͤch zuͦ versprechen bin jch
+welicher nitt geschehen mag on gwalt / so er
+denn anzücht ettlich mißbrüch so gehalten
+siend worden mitt dem kilchen bann oder mitt
+der kilchen / mißbrüch zuͦ versprechen bin ich

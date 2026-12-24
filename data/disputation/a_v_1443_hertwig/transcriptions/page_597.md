@@ -1,32 +1,33 @@
 # Seite 597
 
-Wachtter
-Dnis gnaͤdegn herr / harbe mich
-darzuͦ eruodrott / ist es uͤch nitt zewuͤsfe
-gethan / das wüssen mine Herrn wol /
-gidins/
-ir gnad unsars Herrn Jesi Criste/
-Sye nitt uns allen Ainen /
-Diewyl ein gantze Cristenliche gemennt //
-Je unnd Je / gehaltten hatt / das furbitt
-der hochgelebte In Efrowen Marie
-end de lieken vszewölten heiligen
-verwrndrott uns nitt ein wenig / das
-mn hir Preditaten / mitt den
-Iren ein sömliche Schliusßnd / haben
-lassen usigan / So doch Custs unser
-Aller bester schuͦlmeister uns wol zo
-nersten hatt geb / das villere / wer/
-den gebruht/ da nitt jederna zer
-wussen Ist / ob hi vor gett sye
-oder de mäntsce Mnlich Matthen
-Jittliche ber oder pfla //
-hzag die da nit tenpt vo gptt
-mine Himilsch vtter / die wuͤrdt
-vszgeruͤttett , So nun dise wer odermei /
-g der
-omlisun ettwan vor
-duchdt Daserd Jare eucheiweckt ist word
-vigilantimeuIst aber ußzgeruttet word / dise lange
-zytt / vnd Ist widernn an gen merr
-wrden / die ee der hochgiloblen gebare
+Waͤchtter
+Mine gnaͤdigen Herrn / haben mich
+darzuͦ eruordrott / ist es uch nitt zewuͤssen
+gethan / das wuͤssen mine Herrn wol /
+Egidius /
+Die gnad unsers Herrn Jesu Cristi
+Sye mitt uns allen Amen /
+Diewyl ein gantze Cristanliche gemend /
+Je vnnd Je / gehaltten hatt / das fürbitt
+der hochgelobten Junkfrowen Marie
+und der lieben ußerwoͤlten heiligen
+verwundrott uns nitt ein wenig / das
+min Herrn Predicanten / mitt den
+Iren / ein soͤmliche Schlußred / haben
+lassen ußgan / So doch Cristus unser
+aller bester schuͦlmeister uns wol zuͦ //
+uerstan hatt geben / das vil leren / wer //
+den gebrucht / da mitt Jedermann ze //
+wuͤssen ist / Ob esse von gott sye
+oder den moͤntschen / Namlich Matthei
+15to Ein Jettliche ler oder pflan //
+tzung die da nit kompt von gott
+minem himmelschen vatter / die wurdt
+ußgeruͤttott / So nun dise ler oder mei //
+nung der 6ten Conclusion ettwan vor
+Tusend Jaren / ouch erweckt ist worden
+durch den
+vigilantium /
+ist aber ußgeruttot worden / dise lange
+zytt / und ist widerumm an genommen
+worden / die ere der hochgelobten gebaͤre //

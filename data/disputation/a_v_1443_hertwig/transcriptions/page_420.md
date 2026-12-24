@@ -1,28 +1,28 @@
 # Seite 420
 
-min Herr doctor J hatt / ynfůrt by
-disem Sacramentlichen brott (wie ers nempt)
-uns der wolthat Cristi erindrensoͤllen
-verstan Jch allen Cristgloͤubigen
-nitt allein by disem brott / nach siner
-naͤmuͤg zethuͦnd sin / Sonders on under
-laͤssenlich / wie wir taͤglich unnd on un
-derlaͤssenlich der wolthatt Cristi ge
-niessen / dann by aller niessung / gott sol
-danck gesagt werden / vnd alle ding
-zuͦ der Ere gottes . beschechen i Chorinthiorum
-10 / Ir essend oder trinckend / sollend Jr
-alles zuͦ der Er gottes thuͦn Oůch
-zuͦ den Collossenseren 3°
-In allen vnseren wortten vnd wercken
-gott danck gesagt werden sol / von
-dem realen von / sichtbarlich vnnd enpfintlich
-woͤllen wir verziechen / biss vff sin
+min Herr doctor Inhatt gefuͤrt by
+disem Sacramentlichen brott (wie ers naͤmpt)
+vns der wolthat Cristi erIndren sollen /
+verstan Ich allen Cristgloͤubigen
+nitt allen by disem brott / nach siner
+nasung zehund sin / Sunders on vnder//
+laͤssenlich / wie wir taͤglich vnnd on vn//
+derlaͤssenlich der wothatt Cristi ge//
+nuͤssen / dann by aller essung / gott sol
+dank gesagt werden / vnnd alle ding
+zu der Ere gottes beschechen / 1a Chorinthern
+10 / Ir essen oder trinken / sollen Ir
+alles zu der Er gottes thun / ouch
+zu den Colossessensern 3o
+In allen vnsern wortten vnd werken
+gott dank gesagt werden sol / von
+den reden vnsichtbarlich vnnd vnempfentlich
+woͤllen wir verzuͤchen / biss uff Ir
 witter erklaͤrung /
 Zwingli
-Damitt wir kuͤrtz ab der Sach
-moͤchten komen wil Ich vss
-paůlo vnd vs selbs wortten Cristi
-vnssers heilands / von der figur
-anzoͤigen / vnd von der edlen ding
-oder nutzbarkeyt des fleischs Cristi
+Damitt wir kurtz ab der Sach
+moͤchtten komen / wil Ich usß
+Paulo vnnd desselbs wortten Cristi
+vnsers heilands / von der figur
+anzoͤigen / vnd von der ErIndrung
+oder nuͤtzbarkeyt des fleschs Cristi

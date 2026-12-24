@@ -1,41 +1,31 @@
 # Seite 352
 
-1
-S.
-won
-wolten inen erzeigt hatt.
-1
-und erfraget.
-des vorigerechnung
-sich zum ersten gryben annemen, etc.
-zuͦ Uspurg den sach betten muͦst.
-das si uns kainlich hauß lsend, was das nüw
-testament sitz und si daselbstz der helig pauli
-das s. wundet, das es das sie, das er bannhong,
-S.
-werde sin unsern maßvatten und unsern fröuden und
-unserer übertrettungen nimmer ma wenig dancken ,
-glaß ouch herre, ir stat, ob si des nachlasind,
-uff die sag, manen ich, das es nùt testament
-in verzichung und verglaßung der sind umblüten
-des Christi worden sat. 1501. Datum
-eburgat
-umget, uns von unß sind.
-Wüngli , so nun das Testament , ist die fr nachlaßung etc .
-sind , so ist schon erfochren , und unsere bruder
-gwüss gemayt, das so hie stat, das manck ist des
-nùt testament, das handt nùt das testament
-ist .
-daruß sie dann erlerwend, das das wort
-testament an der ort, ich wil ist, also zeichen
-des testamenten
-harr. Des das trunck nitt, es des nüw verstannt, sol
-Henrich
-darbi, verstande werden und zu gesagt in meinem Blut
-dann solich ... hall und klar
-tag, so er aget, des ist im blu, das nüwen
-testament werlich vergossen warden, zu sprich der
-sind, darus nach als, da sander litterem
-och den synodg Matthe Gützlieng erlört, als
-ursachet und bruͦder, vermeint,
-der tag
+woltat inen erzeigt hatt woltat / inen erzeigt / hatt / Das übrig erfindt
+sich inn der ersti erst / gegebnen antwurt
+Zwing Zuͦ vßtrag der sach bitt ich vnser lieben brüder
+das si vns kürtzlich heruß lasind was das nüw
+testament sie / vnd so dasselbig / der helig paulus
+Heb: 8. nemmet / das es das sie / Das er Barmhertzig
+werde sin vnsern mißtaten vnd vnsern sünden sünden / vnd
+vnserer übertrettung / nimmer mer werde dencken /
+alß ouch Hiere. 31 stat / Ob si das nachlasind etc.
+Pfarer / Vff dis frag antwurt ich das das nüw testament
+sie verzichung vnd nachlasung der sünd im bluͦt
+Jesu Christi / wie da stat .1 Jo: 1. Das bluͦt Jesu
+reiniget reiniget / vns von vnsern sünden /
+Zwingli // So nun das testament / ist die fri nachlasung der
+sünd so ist schon erfochten vnd vnsere brüder
+gwüß gemacht / das so hie stat Das tranck ist das
+nüw testament / das tranck / nitt das testament
+ist / Daruß si dann / erlernend / das das wort
+testament / an dem ort / alß vil ist / alß zeichen
+deß testamentz /
+Pfarrer / Das das tranck nitt sig das nüw testament sol
+darbi verstanden werden vnd zuͦgesetzt in minem minem bluͦt /
+Dann solichen verstand gar / hell vnd clar gitt
+Math: so er sagt das ist min bluͦt / deß nüwen
+testaments weliches vergossen wirdt zuͦ verzichung der
+sünden / Darumb nachmals / der handel nitt erobert
+oder der spruch Matthei gnuͦgsamlich erclärt / alß
+vnser her vnd Brüder vermeinen /
+Zwingli //

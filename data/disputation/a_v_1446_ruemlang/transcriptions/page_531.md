@@ -1,32 +1,32 @@
 # Seite 531
 
-Uff das anerst pünte, bicker und
-nemmen, so wyr, ut anderst erfunden
-dan das die so jetzger man wert
-hand, erlich und wol ehend, hieby
-geordnet mögent werden, welich ding
-Die gern noch zütt 8 tag falten. Es wer
-ouch kummen, fürburg mitt oßbarer
-schrifft, das kumen sol nach der
-lbdomen erkent , ouch kein propr iester mitt
-unwilligungen den kelch und wegenn
-hab, das ist ouch mit min meinung,
-das man allm ding zuͦ beschafft
-müse ordnen , alß in minet vorige
-Lirg uff red ✳ zum teil anzeigten
-kommen, annd beclag, das vor ist worden,
-ufirt hab und das der
-halb wart und an ze gedenckh.
-Zwingli. Namans hat broß und dem glept
-brother, das er hatt, glept gern. Das
-kern niemant abgeschlagen werd.
-verwunet, Christus selbs, so er spricht,
-Mathi 19, es ist mit niemanden deß
-fächtig, das ist der rämiker. Das uns
-verjechen Casparn
-gott nitt angesechen werden, uff Ulrichs
-wer pungend, ✳ j cor, ✳ lon, dant uns zuͦ
-umb gott , nitt vol zwünsen zu dingen ,
-der uns nitt geben sind, sonder entzeigt,
-allweg ein ussgang, das jetz aber wirt nach mögend.
-dammb hatt er ( die er gebn ) , das niemann in der
+Vff das hinderist püntli bückt vnd
+trüngt So wirt nitt anderst erfunden /
+dann das die so ietzen schon / wiber
+hand / erlich vnd wol lebend / hietzuͦ
+geordnett mögend werden / welichen bruch
+die greci noch hütt bi tag halten / Es wirt
+ouch keiner hie har / fürbringen mitt offenbarer
+gschrifft das kein Apostel nach dem er
+Christum erkent / Ouch kein priester mitt
+verwilligung der kilchen ein wib gnomen
+hab / das ist ouch nitt min meinung
+das man allein junge zuͦ bischaff
+müse ordnen / alß in miner vor jnge //
+fürten offt red / zum teil anzeigt wirt
+bi dem andren belib ich wie ichs vor in //
+gfürt hab vnd das die gelüpten siend ze //
+halten wirt vns anzeigt Judicum 11
+Zwingli /
+Ananias hatt btrogen vnd kein glüpt
+brochen dann er hatt kein glüpt geben / das
+reinikeit niemant abgeschlagen werd
+verneinet Christus selbs da er spricht /
+Matth. 19. Es ist nitt iederman deß
+fächig / das ist der reinikeit / das vns
+gott nitt versuͦchen / lase oder angefochten werden last über das
+wir vermogend / 1 Cor: 10. dient vns so dann /
+vns gott / nitt wil zwingen zuͦ dingen /
+die vns nitt geben sind sonder / ertzeigt
+allweg ein vßgang / durch den wir tragen mögind
+darumb hatt er die ee geben / das niemant in der

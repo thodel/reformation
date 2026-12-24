@@ -1,35 +1,30 @@
 # Seite 473
 
-Sarrer von Sant Ballen
-as thuͤnd wer ouch/
-mistag nach Miten /
-5
-Clrich zwuigli
-Affamvordruͤng unnstre geuͤnd harfur zertragzen
-geben wir im namnen gotts / dise antwurtt in vorab
-bittende / uss gottlicher gnad / vnns verliche / wider sin
-heilige wortt / miendert zuͦgedencken / damitt werer
-lerende / noch börende / uthitt usß tignem ratt für //
-naͤmmen
-Erstlich / das Cristus gesus unnser heland Ichen
-niss
-selbs allso geredt hatt / das brott gettes
-st das von himell kompt / vnnd derwelltdas
-leben gibt / an wollichen wortten wir mer //
-cken / das sich Cristus den laͤbendigmacher nach
-der gottlichen natzernaͤnet / So min die allein
-laͤbendig macht / vollgt das sin fleisch lyklich
-geaͤssen nitt laͤbendig macht / Suͤndes allei
-urch die wurktng des goͤttlichen geistes sin //
-fur vnn /
-unns gegloubt / dentod erlitten haben / Geollichs al
-aber nutzt annders Ist / dr weder fer durch
-sinen ted uff die erbaͤrmbd gottes lersichert
-sin / dan so gott sinen eigner Eun fur vnns
-geben hatt / das er unns mitt sim selbs versünte
-was möcht vns von Jm abgeschlagen werden /
-Vd manos
-8.
-aum ander / das er
-daselbs spricht / ich bin das brott des lol //
-beus / wollicher zuͦ mir kompt / i das Jst
+Pfarrer von Sanct Gallen /
+Das thuͦnd wir ouch /
+Samstag nach Mittag /
+M Vͦlrich Zwingli /
+Uff anvordrung unnsere grund harfur zertragen
+geben wir / Im namen gotts / dise antwuͤrtt / In vorab
+bittende / usß goͤttlicher gnad / vnns verliche / wider sin
+heiligs wortt / niendert zuͦgedencken / damitt weder
+lerende / noch hoͤrende / utzitt usß eignem ratt fuͤr //
+naͤmmen /
+Erstlich / das Cristus Jesus vnnser Heiland Johan
+nis 6to selbs allso geredt hatt / das brott gottes
+Ist das von Himell kompt / vnnd der wellt das
+leben gibt / An wollichen wortten wir mer //
+cken / das Sich Cristus den laͤbendigmacher nach
+der gottlichen natur naͤnnet / So nun die allein
+laͤbendig macht / vollgt das sin fleisch lyblich
+geaͤssen nitt laͤbendig macht / Sunders allein
+durch die wuͤrkung des goͤttlichen geistes / In
+unns gegloubt / fur unns den tod erlitten haben / wollichs
+aber Alles nuͤtzit annders Ist / dann weder fu durch
+sinen tod uff die erbaͤrmbd gottes versichert
+sin / dann / so gott sinen eignen Sun fur unns
+geben hatt / das er unns mitt sim selbs versuͤnte
+was moͤcht uns von Im abgeschlagen werden /
+Ad Romanos 8o / Zum andern / das er
+daselbs spricht / Ich bin das brott des laͤ //
+bens / Wollicher zuͦ mir kompt / ( das Ist

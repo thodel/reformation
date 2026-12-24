@@ -1,39 +1,30 @@
 # Seite 449
 
-Der ouch zoch von den letsten brachten worden,
-und billich, das aber kum gsin, völle ist und
-niemant sin wirt.
-Rouberg. Darob das die mess, für das best werck
-G. H.
-geachtt ist geworden, er kemlin muͦst und
-doch mitt sovil wederchristen wyter mess buͤchen.
-besindlett, wie bewent ist und der schulmeyster
-ende
-selbs ym teil beken, wie kund si es
-gruͦwel sin vor gott, so es nachmat
-dis spenn der tod Christi, hochgrachten, worten
-von den gloubigen, habend si ze gnuͦß von der
-schmaltz rüng.
-gelegen, grist, welicher grist der schmeltz
-deß lebens egen im der messen kein zügen.
-gott
-Weyns uff gester, Tugstan, Spruch, etc. Summa:
-anfang
-die da besächend, das opfer den
-bemaßen , als wir hoffend worden wir bei den
-selbigen lasten brenn, und empfaͤlend, den
-Ach und der christenlichen lüten und
-der messz gestanden ist, also ein
-lange zit nach ir haltyg den sprung, von
-uns vorgemelten und besächen, dien
-gantz christlicher und allgöttlich
-bitt, obgenant Otwaldig, heman, des der
-1
-S.
-apfer est, etc.
-S.
-geritten, das gott habe gleyt inden
-krieger, ettlich apstel, ettlich
-pagi etc.
-S.
-nideren, das erbs Christum und
+die ouch hoch von vor den nechsten geachtet werden
+vnd billich / das aber kein grüwel ist vnd
+nienart sin wirt /
+Bertoldus / Darumb das die mesß / für das best werck
+geachtett ist worden vor dem mentschen / vnd
+doch mitt souil widerchristenlicher mißbrüchen
+besudlett / wie bewert ist / vnd der schuͦlmeister
+selbs zum teil bekent wie kond konde si dann nitt
+ein grüwel sin vor gott / so das nachtmal
+deß herren der tod Christi / hoch geachtet wirt
+von den glöubigen habend si zügnüß von dem
+heiligen geist / welicher geist der schmelerung schmelerung
+deß lidens Christi / in der mesß kein zügnüß
+gitt
+G Murer Diewil vff gester gnuͦgsam spruch sind
+anzogen die da bestätigend / das opffer der
+mesß / alß wir hoffend werden wirs bi den
+selbigen lasen bliben / vnd empfälend den
+Actis vnd dem Christenlichen leser vnd
+diewil die mesß gstanden ist also ein
+lange zit nach inhaltung der spruch / von
+vns vorgemelt / vnd bestätiget durch
+die gantzen Christenheit / vnd all göttlich
+leren / volgt notwendig hernach das die
+mesß ein opfer ist dann paulus Eph. 4
+[...] spricht das gott habe gsetzt in die
+kilchen / ettlich apostel / ettlich propheten etc. /
+zuͦ einer erbuwung deß libs Christi vnd

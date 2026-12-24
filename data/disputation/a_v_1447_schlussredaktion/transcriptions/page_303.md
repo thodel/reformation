@@ -1,35 +1,32 @@
 # Seite 303
 
-De nnder Schluͤssred /
-der Mhestilenicruser angenemen die predig Pauli
-nitt alr ein ler einr monschen, Sunder ale das Jots
-wort Salbs, das was Es ouch, vnd der heileg geist
-het die bizuͤget vnd versiglit die Chessalanicensor
-Dio min ein ander geid kaͤme, oder Joch Schen ein
-kilchen, dir vns dasselb wort gots bringt, walen
-26
-wir Si geen hoͤren,
-Alepnit grid
-26
-Dar Barchted zu andtnurten iff min Jrd, zit vin
-als dann war Ist, dag der heilig geist mitt ander
-terr, weder das Christus lert, Hat aber damett noch
-nitt gnuͤgsamllich bewaͤrt, das der heilig geist, den
-nachkom inden In der heiligen christenlichen kilchen/
-nitt verkundt oder Jngesprochen habe Etnis die nit
-vggetruͤckten worten, Jn dem Euangelio, oder In den
-Epistlen, oder In den andren Eiblischen Schriften /
-Ensunderheit nitt begriften sye, So doch dir gerr
-trsus Saͤlbe Sprict, Ich hab uch noch vil zusigeni //
-Maͤtte Si der heilig geist, nitt mer gelert, dann
-ale vil In der Schrifft vnd Euangelio vergriften
-Ist, ulgtr die Christus dise vorred, Ich hie ach
-noch vil . vergaͤbens geredt hatte, Es waͤrr doch
-vor gmigsendtich geschrilen vnd gesatzt, vnnd
-waͤre gnuͤg, dis man as geschriben hebte, vnd wa/
-re der lerer uͤberflussig, Das Er aber das witter
-bruestiget vnd bestaͤtiget, matt der Schrift, Natheij
-vltuno, Lerend So alle dung, die Ich uͤch hab gebet /
-ten Crrurstigen Iin dise din glas nitt, dann das
-blibt noch Stan, Ich hie uͤch noch vll zusagen
-16
+Die ander Schlußred /
+die Thessalonicenser angenommen die predig Pauli /
+nitt als ein ler eins menschen / Sunder als das gots //
+wort Saͤlbs / das was Es ouch / vnd der heilig geist
+hat das bezuͤgot / vnd versiglot die Thessalonicenser /
+wo nun ein ander glid kaͤme / oder Joch Schon ein
+kilchen / die vns dasselb wort gots bringt / wellen
+wir Si gern hoͤren /
+Alexius grad /
+Her Berchtold / zuͦandtwurten vff min Red / gitt zuͦ /
+Als dann war Ist / das der heilig geist nuͤtt anders
+lere / weder das Christus lert / Hat aber damitt noch
+nitt gnuͦgsamklich bewaͤrt / das der heilig geist / den
+nachkommenden In der heiligen christenlichen kilchen /
+nuͤtt verkuͤndt oder Ingesprochen habe / Etwas / das mitt
+vsgetruckten worten / In dem Euangelio / oder In den
+Epistlen / oder In den andren Biblischen Schriften /
+Insunderheit nitt begriffen sye / So doch der herr
+Jesus Saͤlbs Spricht / Ich hab uͤch noch vil zuͦsagen etc /
+Haͤtte Si der heilig geist / nitt mer gelert / dann
+als vil In der Schrifft vnd Euangelio vergriffen
+Ist / So volgte das Christus dise vorred / Ich hab uͤch
+noch vil etc / vergaͤbens geredt haͤtte / Es waͤre doch
+vor gnuͦgsamklich geschriben vnd gesatzt / vnnd
+waͤre gnuͦg / das man es geschriben haͤtte / vnd waͤ //
+re der lerer uͤberfluͤssig / Das Er aber das witter
+beuestigot vnd bestaͤtigot / mitt der Schrift / Mathei
+vltimo / Lerend Si alle ding / die Ich uͤch hab gebot //
+ten / Beuestigen Im dise Sin glos nitt / dann das
+blibt noch Stan / Ich hab uͤch noch vil zuͦsagen /

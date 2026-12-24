@@ -1,9 +1,9 @@
 # Seite 187
 
-bitten uͤch all Christenlichen bruͤder wer disen Artickel
-vnderstand zewiderfechten / das sich ein ietlicher In sinem herzen
-erkhuͦnde / ob er sich der luteren warheitt zuͦ erfaren vnnd
-vnd derselbigen In Christenlicher liebi zuͦ berichten geneigt sye
-damitt das niemant Inn soͤliche grusamliche vnver/
-gebliche suͤnd valle vnd die bekanten warheitt widerstrebe /
-da vns all gott verhuͤte
+bitten üch all Christenlichen brüder die do disen artickel
+vnderstand zewiderfechten / das sich ein ietlicher in sinem hertzen
+erkhunde / ob er sich der luteren warheit zuͦ erfaren vnnd
+vns derselbigen in Christenlicher liebi zuͦ berichten geneigt sie
+damitt das niemant in die grusamlichen vnuer//
+geblichen sünd valle vnd die bekanten warheit widerstrebe /
+da vns all gott verbhuͦt.

@@ -1,39 +1,30 @@
 # Seite 548
 
-3
-# also //
-gms
-2
-Die vierd Clugeup
-22
-Das die erschuͤng / ein winderlarlich vertntkzn
-pauli gsin / ist ouch ein wundarbarliche offen //
-barung der heumnligkeit gottes / vnd spricht Ich
-wen das der see onst sich verstande / verzuk
-ist worden / bisß In druten himmell / vnd weis doch
-nit ob es dem moͤnschen beschechen ist Im
-leb oder vsserthab dem lys In welchen worten
-wir gsechen / Das paulus die himmelschen liecht
-vnd frend die Im gott verlichen hatt selbs / nit
-Acls ob Christus zu Im lyb //
-allso beducett /
-lich haras komen / sy / vnd spricht wyter Ic
-wesß ouch das er verzuͤcht ist / In das parades /
-numn ist wuͤssenbar das In as leblich palan/
-So niemend mer kuͤmpt / Dan got hatt / dat
-grrschrissten / vnd verhit das die moͤnschen ait
-dard kanen gese ii Desha
-e d
-warche ales alein oroent / Das
-d
-dicerschinung Ichu Christi / peilo besthethen
-se den das Christ lichnan
-Darund ne Dan an einem ort sie / Dan palis
-eh eken das er vshe e sie wus doch
-nit eigentlch o es mit sinem / lyo / ader an sinen
-Also albein geistlich ist
-lyd / beschechen sie //
-de erschinung / beschechen / Das ort Machen
-Hie oder dort ist Christus soll
-xxiiij fa
-nit von dem satrament verstanden werdenn /
+Die vierd Slußred
+Das die erschinung / ein wunderbarlich verzucken
+pauli gsin / ist, Ouch ein wundarbarliche offen//
+barung der heimligkeit gottes / vnd spricht also / Ich
+weisß Das derselb Moͤnsch (sich verstande) verzuckt
+ist / worden / bisß In dritten himell / vnd weis doch
+nit ob es dem moͤnschen beschechen ist / Im
+lyb / oder vsserthalb dem lyb / In welchen worten
+wir gsechen / Das paulus die himelschen liecht
+vnd freud Die Im gott verlichen hatt selbs / nit
+allso bedutett / Als ob Christus zuͦ Im lyb//
+lich harab komen / sy / vnd spricht wyter / Ich
+weisß ouch das er verzuckt ist / In das paradys
+nun ist wuͤssenbar / Das In Das lyblich para//
+dys niemend mer kumpt / Dan got hatt / Das
+verschlossen / vnd verhuͤt / Das die moͤnschen nit
+Dar In komen / genesis iij ca: Deßhalb para//
+dyß an disem ort genomen / wirt / fur freud / vnd
+wund / wellches alles allein bewertt / Das
+Die erschinung Jesu Christi / paulo beschechen
+nit soll gemessen werden / Das Christi lichnam
+Darumb me dan an einem ort sie / Dan paulus
+selbs erkent / Das er vffhin erhept / sie / wusß doch
+nit eigentlich / ob es mit sinem lyb / oder an sinen
+lyb / beschechen sie / Also allein geistlich ist
+Die erschinung / beschechen, Das ort, Mathei
+xxiiij ca: Hie oder doͤrt ist Christus soll
+nit von dem sacrament verstanden werdenn /

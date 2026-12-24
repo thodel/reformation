@@ -1,44 +1,32 @@
 # Seite 105
 
-den geist
-Esie Erkinndtnipt
-hatt / durch wöllichn dDie Bibell
-unch gebin Ist
-vaber mn
-rr dostor veastan wil / wir eh
-ouch
-5
-Aant Saul vells brucht
-vir pherkemen das die Schrifft
-das wort gottes furtaͤgt / So be /
-temen wir geren das der genistlict
-ouch die Schrifft vn alles / ouch
-gott selbs / zuurteilen / das i
-st zu
-ertennen hab / Ich wolt aber min
-r
-dactor , bedrchtte wal / das
-Paulus hie sagt / der geistlich
-nitt die versamuung der geistlichn
-n donilis habe alles zuricht
-tor /dan wie ei jeder gerechttun
-mes eignen gloubinr geliben muͤss
-llso muss er ouch die Shrifft
-unnd wort gottes / siur sich selbs i
-t urteilen unnd erkenen / Er waͤre sunstnit
-gottgeloͤuͤbig / des red er nit wisstte /
-hierus volget mum / das alle
-risten /
-Sammenthafft vnn
-unseiden/
-nders / alle ler zun ki
-obrn
-haben / woie das gar Cristenlich
-i kilch von BBern uff
-disß mal für genemen / hatt
-Cristen /
-alle
-drs ist die Cristi
-sind erch geistlich sind / dan si
-den geist
-isti hurbe,
+den geist die Sin Erkandtnisß
+hatt / durch woͤllichen Die Bibell
+vnns geben Ist / So aber min
+herr Doctor / verstan wil / wie es
+ouch Sant Paul / selbs brucht
+von zuͦ fuͤr erkennen Das die Schrifft
+das wort gottes fuͤrtraͤgt / So be //
+kennen wir geren / Das der geistlich
+ouch die Schrifft vnnd alles / ouch
+gott selbs / zuͦurteilen / Das Ist zuͦ //
+erkennen hab / Ich wolt aber min
+Herr Doctor / bedaͤchtte wol / das
+Paulus hie sagt / Der geistlich
+nitt die versammung der geistlichen
+Im Concilio habe alles zuͦricht //
+ten / Dann wie ein Jeder gerechtter
+sines eignen gloubens gelaͤben muͦß /
+Allso muͦsß er ouch die Schrifft
+vnnd wort gottes / fuͤr sich selbs
+vrteilen vnnd erkennen / Er waͤre sunst nit
+gottgeloͤubig / Des red er nit wusßte /
+Hieruß volget nun / Das alle
+Cristen / Sammenthafft vnnd
+sunders / alle ler zuerkennen zuͦurteilen
+haben / wie das gar Cristenlich
+Ein kilch von Bern / vff
+disß mal furgenommen hatt / Dann alle
+Cristen / Das Ist die Cristi
+sind ouch geistlich sind / dann si
+den geist Cristi haben /

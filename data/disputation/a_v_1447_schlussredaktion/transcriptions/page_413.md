@@ -1,27 +1,26 @@
 # Seite 413
 
-suns
-wiewoll der geist gottes anm allen ortenn / nicte
-desterunder wirt er durch Das wort vscge /
-thellt / Wie das bezuͤger die gschrifft In
-den geschichten der xij ͦ am xcap: Da
-petrus rde Die worden Jesn / Masorei
-vnnd dem glouͤben Inn In Ist der hellig
-gest / herab gefallen / uber alle die so da die
-wort horten / Dann vsß dem gehor
-Der woren des gloubens Der haillg geist
-Mutgethalt irtt / zun Calacheern am uicae
-vom spruch pauli vsß vnverstand minen gege
-der grieischen sprach Im wort vßtheillung /
-wirt / nun mitbruͦder hie verantwurten so
-Der sprach basß berichten /
-Andreas Allchamer
-von Nürrenberg
-As wirt vnns vbillich zuͦ trochen von
-minem her Doctor Erolampadis wir ziechen
-De wort pauly j ͦ Epist zun Chorn am ech
-nit formkluhan wie sy lutend Sag ich
-b w hl ee en den
-einigen spruch so wer er doch gewallig gnig
-zuͦbewaren die vscheillunng des lybr vnnd
-blu rist nn abnd m an gran
+wiewoll der geist gottes ann allen ortenn , nichts
+desterminder wirt er durch das wort vßge //
+theillt / wie das bezuget die gschrifft / In
+den geschichten / der xij b: am x cap: Da
+petrus redet . Die wort von Jesu / Nasareno /
+vnnd dem glouben Inn In Ist der heillig
+geist / herab gefallen / vber alle die / so da die
+wort horten / Dann vsß dem gehoͤr
+Der worten / des gloubens der heillig geist /
+Mittgetheilt wirtt / zun Galatheern / am iij cap:
+vom spruch pauli vsß vnuerstand / minen gegen
+der grieischen sprach / Im wort vßtheillung /
+wirt / min mitbruͦder hie verantwurten so
+der sprach basß berichtet /
+Andreas allthammer
+von Nurrenberg /
+Es wirt vnns vnbillich zuͦtrochen / von
+minem her doctor Ecolampadio / wir ziechen
+die wort pauly ja Epist: zun Chorin: am x cap:
+nit formgklich an wie sy lutend . Sag ich
+ob wir schon sunst kein gschrifft hetten / den disen
+einigen spruch so wer er doch gewalltig gnuͦg
+zuͦbewaͤren die vßtheillung des lybs vnnd
+bluͦts Christi / Im abendmall / bin ouch gewiß

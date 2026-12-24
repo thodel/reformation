@@ -1,35 +1,35 @@
 # Seite 431
 
-zauͦbery / lass ich den Jerag in sier
-wirde beliben / So haͤtte die Appostell
-undrediger Antwuͤrte wir der Herr
-hatt sine Appostell ußgesandt / vd
-hatt gesagt / gand un dpredigen das
-nangelimallen eatiren der da
-gloubt ec danse das Enagelie
-st en krafft gttes Ji heil einen
-Jes gloubign gewusß ist Ao
-das vnser flatzig ud waͤssr
-tuͤttz ist aber gott / der das wachsfe
-gibt , vn die krafft Min werd drech
-sie predigen ud venki digung des
-varttes nit all zuhorer silig / Abir
-die fon zu dere das wort goschickt
-Ist sage S5 by dene würdt es
-fuucht bge wil der ept dasselb
-mitt wer wortten ebbärtt / dan
-allein die verordr eten z0 dem Ewigen
-leben / haben das wort gattes golo ibt
-dore 3ͦ Audrer Jutrag / lass In
-Jetzmal beliben/
-Zwingli/
-solten die
+Zoubery / lasß Ich den Jntrag Jn siner
+wuͤrde beliben / So haͤtten die Appostell
+Solten die
 wort das
-nitt mitt/
-das silinh
+nitt mitt //
 bringen
-Das gott alles hallt das er veheisßt
-bedarff by uns dehiner kintschafft /
-der Span Jst ouch nitt darunn / Sin/
-der das si gesagt haben / das usser/
-lich wott biege eitt in das rs
+das si lutten /
+vnnd prediger ꝛc Antwuͤrtten wir der Herr
+hatt sine Appostell ußgesandt / vnnd
+hatt gesagt / gand vnd predigen das
+Euangelium allen creaturen / der da
+gloubt ꝛc dann Je das Euangelium
+Ist ein krafft gottes zu heil einen
+Jeden glouͤbigen gewuͤsß Ist / Ro 1
+das vnnser pflantzung vnnd waͤsserung
+nuͤtz Ist / Aber gott / der das wachssen
+gibt / vnnd die krafft / Nun werden durch
+die predigen vnnd verkuͤndigung des
+worttes nit all zuͦhoͤrer selig / Aber
+die so zuͦ denen das wort geschickt
+Ist / Esaye 55 / by denen wuͤrkt es
+frucht bringen / wie der Text dasselb
+nitt mer wortten erklaͤrtt / dann
+allein die verordneten zuͦ dem Ewigen
+leben / haben das wort gottes geloubt
+Actorum 13 / Andrer Jntrag / lasß Ich
+Jetzmal beliben /
+Zwingli
+Das gott alles hallt das er verheisst
+bedarff by vns dehiner kuntschafft /
+der Span Ist ouch nitt darumm / Sun //
+der das si gesagt haben / das usser //
+lich wort bringe mitt Jm / das es

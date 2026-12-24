@@ -1,36 +1,30 @@
 # Seite 495
 
-Aber niis erklaͤrug des 2 artikille /
-Danittalle harrdbng ae wytler
-krag / moͤchtte aet der hil
-gottes / uff hattig tag geerdet
-worh / Belch I
-Cred r
-Byn
-atwurt dag
-kirdrn
-des hadalls / dasslichn
-Crstahit
-thaffte abemaln der
-lases
-Mturar Sapzer
-Das thind wi ouch
-arer von Sauet Gallen
-1
-den
-artildes
-so beas von dan er Eftig Jst
-hirchtnn uber luͤbandy
-und todt / alls dbrna vor /
-nalsan gezogen Jst der Spruch Pauli
-urinn od Choruthios
-dis wir die ge daͤchtIs des
-Horn halt, Colrn bisß das
-er toapt / dllso fi trd
-werkerdn / dauns zeesten/
-st / daas wir soll eu sollcht
-worthat dus lyd s nicht
-Cristelicher halten das nachs
-nals / biss zu Inde der wellt
-Tihaltten nitt vnderlassen
-an Cristis in selbs das btrich
+Vber mine erklaͤrung des 2 artikells /
+damitt alle handlung ane wytter
+Jntrag / moͤchtte mit der hilff
+gottes / uff huttigen tag geendet
+werden / Bevilch Ich min red / vnnd
+antwurt dargegen geben zuͦ fuͤrdrung
+des handells / desßglich
+min mitthafften abermaln den
+Cristanlichen laͤser /
+Martinus Butzer
+Das thind wir ouch /
+Pfarrer von Sant Gallen
+Vff den 3 artikell des
+gloubens / von dann er kunfftig Ist
+zuͦ richtten vber laͤbendig
+vnd todten / alls dann an vor //
+mals an gezogen Ist der Spruch Pauli
+Prima ad Chorinthios 11
+das wir die gedaͤchtnusß des
+hern halten soͤllen / bisß das
+Er kompt / vnnd allso sin tod
+verkunden / daruß zuͦverstan
+Ist / das wir soͤllen solliche
+sin wolthat des lydens mitt
+Cristanlicher haltung des nacht //
+mals / bisß zuͦ Ende der wellt
+zuͦhaltten nitt vnderlassen
+dann Cristus Jm selbs das Ertrich

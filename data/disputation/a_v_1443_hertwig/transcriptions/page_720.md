@@ -1,63 +1,34 @@
 # Seite 720
 
-sser
-uur
-n
-Emnstf
-utrr
-Eng
-fait
-es
-Bürich
-iocs
-ses de
-Fue icts
-hch
-usbrr
-Itake
-Dedent
-rlt s
-schs
-gesus
-feos
-weellt
-Lerch
-Viras/
-hrht
-alht
-usl
-inbet
-Elie
-Unad
-den waͤg gottes / unnd dem Herrrn berertten ein ge //
-riost voll / unnd das predigen / mitt sorcht gottes
-has Cristus sinen Iun geen bevolchen hatt
-zupredigen im zugnuss zuͦgeben / das Cristus
-esus / unnser einig houpt / vnnd heiland / fur
+den waͤg gottes / vnnd dem herren bereitten ein ge //
+ruͤst volk / vnnd das predigen / mitt forcht gottes
+das Cristus sinen Jungern bevolchen hatt
+Zuͦpredigen / Im Zugnuss zuͦgeben das Cristus
+Jesus / vnnser einig houpt / vnnd heiland / fur
 vns gestorben / vnnd sinem himelschen vatter
 uffgeopfert am Cruͤtz / vnd erobrott allen die
-in vertruͤnten / vnnd sich sinen allein haltten
-forchtten / und lieben / das ewig leben / vnnddas
-wir darby Jnnger Cristi erkendt werden / So
+Im vertruͤwen / vnnd sich sinen allein haltten /
+foͤrchtten / vnd lieben / das ewig leben / vnnd das
+wir darby Junger Cristi erkendt werden / So
 wir einandren lieb haben / wie Cristus vns
-hatt lieb gehapt / darinn statt das gesatzt
-und propheten der recht war gottesdienst
-und ere silöllend ouch das volb gottes wytter
-nitt beladen / mitt eygenutzigen burdinen
-möͤntschlicher satzung / Sunders in getteswort
-truͤwlich vorgan / vnnd mitt unstraͤfflichem
-leben nach der ler Petri / Ein furbilld den
-hard sin / So werden ir / wenn orschinen wurdt
-der Ertzhirt / die unnerwaͤstnliche kron enpfa /
-Ichen / dassen zu hertzen, das gott redt Ezechie//
-lis 30 ͦ Smoͤntschen Sun / Ich hab dich dem
-Hus Israhell / zu einem waͤchtter bestellt /
-unnd was du uss minem muͤnd hoͤrest / mitt
+hatt lieb gehapt / darInn statt das gesatzt
+vnd propheten / der recht war gottesdienst
+vnd ere / Woͤllend ouch das volk gottes wytter
+nitt beladen / mitt eygennuͤtzigen burdinen
+moͤntschlicher satzung / Sunders In gottes wort
+truͤwlich vorgan / vnnd mitt vnstraͤfflichem
+leben nach der ler Petri / Ein furbilld der
+haͤrd sin / So werden Ir / wenn erschinen wurdt
+der Ertzhirt / die vnverwaͤsenliche kron enpfa //
+chen / vassen zuͦ hertzen / das gott redt Ezechie //
+lis 3o / O moͤntschen Sun / Ich hab dich dem
+huss Israhell / zuͦ einem waͤchtter bestellt /
+vnnd was du uss minem mund hoͤrest / mitt
 dem solt du si / von minen waͤgen warnen /
-waͤnn Ich zu dem gottlosen sprich / du muͤff
-muͤst des todts sterben / vnnd du Jin nitt war //
-nest / das du es im sagest / vnnd tn Jnn ver
-sinem gottlosen waͤsein warnest / damitt di Jn
-by liben behalttest / So wirdt der gottlos in
-siner eygnen missethatt sterben / sin bluͤtt aber
-wind Ich / von diner hand ervordren / das
+Waͤnn Ich zuͦ dem gottlosen sprich / du muͦss
+muͦst des todts sterben / vnnd du Inn nitt war //
+nest / das du es Im sagest / vnnd vo Inn vor
+sinem gottlosen waͤsen warnest / damitt du Inn
+by laͤben behalttest / So wurdt der gottlos In
+siner eygnen missethatt sterben / Sin bluͦtt aber
+wurd Ich / von diner hand ervordren / das

@@ -1,18 +1,15 @@
 # Seite 547
 
-keiner unser schlißred widersprechen
-haere
-laß ich bliben zum vorigen
-Item uff sonntag nach Vintennii nach mittags
-ist also gehandelt, als hiemach folgen
-et fœrwisſen
-Beroldus den beschluß in geschrifft, singelg, ursache
-S
-Ersamen fromen Christen, als dann wir erfordert sind
-vor unserm g herrn, egenant Berrn Regenspiller
-menklich hier in offener disputation zu geben
-geschrifft verhören vnd mitt hilff und gnad
-Gott erkunden, ob doch wir derselben die dann von
-gott gsy , vnd dieselbs göttliche warheit allein
-gemäß und einhellig geprediget habend, welches nun
-die fürgetragenen schlußreden nach aller
+keiner vnser schlußreden widersprechen. /
+Pfarrer / Ich laß es bliben bim vorigen. /
+Item vff Sonntag nach Vincentij nach mittag
+ist also gehandlett alß hienach volgett. /
+Bertoldus et Franciscus / den beschluß in geschrifft ingelegt vt infra /
+Ersamen fromen Christen alß dann wir ervordert sind
+von vnsern g herren einer Statt Bern rechnung aller
+mencklich hie inn offenlicher disputation zegeben die
+geschrifft verhören vnd mitt hilff vnd gnad
+gottes erkunden / ob doch wir derselben / die dann von
+gott ist / vnd dieselbs göttliche warheit allein / ge//
+mäß vnd einhellig geprediett habend / weliches nu /
+durch die fürgetragnen x schlußreden nach aller /

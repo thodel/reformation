@@ -1,36 +1,33 @@
 # Seite 567
 
-las ein einder epser Sye / dan Cristus
-der ras Cristus ver dan must
-ffgrophert niig werde / drs Spich
-halb
-evitlig smn 12 ͦ
-heorg Ceir fih
-A das dasselbig sig opfer /
-Dlas lyblich Mdisct opfer gewaͤsen Ist
-In altzs estanet / las oche
-erstlich / danielis et i/ hvnd luen
-f zͦ Sol man laͤsen /
-gidins /
-ristus hatt dise Schrifft angezogen /
-Sr heiligen Euagelio / udnag nitt
-Allein urrstah wers / dern Buchstaben
-ach von der uffhölng der, epfer der
-ders es mäss ouch / nach den
-geistlichen sin ver stand werde / von der
-letsten zyt /das wil Ich bewaͤren
-unch den vor ganant en danielen g
-da er spricht / das opfer wurdt uffsoren
-und der gruwell der eröd i wird
-waren odersin in zer pill vnd
-wurdt waͤren biss/ zuͦ ense / Hie hatt
-heitter geredt / damel / vor don letsten
-zyte des Edt krists / vnd den si
-ul eroͤdet werdn / der Repill / Daruor
-uns gott bchuͦtte / das wies nitt arfachen
-by ursern
-ste
-win gli/
-ye gesatzte zytt by daviell / so s
-Matther
-+
+Das ein ander opfer Sye / dann Cristus
+Oder das Cristus mer dann einist
+vffgeopfertt mog werden / Des Spruch
+Danielis am 12 / halb zoͤygen wir Inen
+an / das dasselbig aͤmsig opfer /
+Das lyblich Iudisch opfer gewaͤsen Ist
+Im altten Testament / das erfindt sich
+erstlich / Danielis 9 / et 11 / vnd Luce
+Matthei
+24 /
+21 / Sol man laͤsen /
+Egidius /
+Cristus hatt dise Schrifft angezogen /
+Im heiligen Euangelio / vnd mag nitt
+Allein verstanden werden / dem Buͦchstaben
+nach von der vffhoͤrung der opfer der
+Iuden / Sunders es muͤsß ouch / nach dem
+geistlichen sinn verstanden werden / von der
+letsten zyt / das wil Ich bewaͤren
+durch den vorgenanten Danielen 9
+Da er spricht / das opfer wurdt vffhoͤren
+vnd der gruwell der eroͤdung wurdt
+waren ader sin Im Tempell / vnd
+wurdt waͤren bisß zuͦ ende / Hie hatt
+heitter geredt / Daniel / von den letsten
+zytten des Endt krists / vnd denn so
+sol eroͤdet werden / der Tempell / Daruor
+vns gott behuͤtte / Das wirs nitt anfahen
+by vnseren zytten /
+Zwingli /
+Die gesetzte zytt bym Daniell / so si

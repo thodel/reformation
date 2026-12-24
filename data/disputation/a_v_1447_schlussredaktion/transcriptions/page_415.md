@@ -1,29 +1,29 @@
 # Seite 415
 
-Bandcer noch eugnen / Die kein tropue vmn In
-gebrucht werd / frag ich Ine ob seterorbe ouch
-ein fogus sig
+Benedicht noch leugnen / , Das kein tropus von Im
+gebrucht werd / , frag ich Ine ob senecdoche ouch
+ein tropus sig , /
 Pfarrer von Santgal:
-Iff die frag Dacler Eelampadn was ichJen //
-mall minse verstands sturlyaoazen nit abzeschlafen
-lutt vnnser voranzeipter erklerimns / soͤllichs aber
-vns den lyb vnnd das bluͦt Christi nit neͤmen
-Eit der comlustn) liblich vnnd westulich
-sollen /
-Oecolampadius
-Allß erfidt sich nin Das herzemedicht Jet
-verzatzet vnnd zuͦlasst hie ein lio pn zesin In
-denen worten / Das er gester vnnd zuͦm theill /
-ouch hunt klaͤrlich vermeint hatt vnnd also
-ist sin red nitt bestaͤnndig vnnd hatt / doch ouch
-dassellig nit bewirt vnd piet In das er noch
-Das bibrins Das es ein sunan dote so. Nemlich
-so vill das vnnder dem brot / oder In dem Crot
-Der lyb sie / mit glichfoͤrunger reden / oder schruft
+Vff die frag Doctor Ecolampadij weis ich Jetz //
+mall mins verstands / sinechdochen nit abzeschlachen
+lutt vnnser voranzoͤigter erklerung / soͤllichs aber
+vns Den lyb vnnd Das bluͦt Christi nit neͤmen
+( lutt der conclusion ) liblich vnnd weßenlich
+soͤllen /
+Ecolampadius
+Allso erfindt sich nun / Das her Benedicht / Jetz
+verJatzet / vnnd zuͦlasßt hie ein tropum zesin In
+Denen worten / Das er gester vnnd zum theill /
+ouch hutt klaͤrlich vermeint hatt vnnd also
+ist sin red nitt bestaͤnndig / vnnd hatt / Doch ouch
+Dasselbig nitt bewaͤrt . vnd pitt In Das er noch
+Das bibring / Das es ein sinechdoche sy , Nemlich
+so vill Das vnnder Dem brot / oder In Dem brot /
+Der lyb sie / mitt glichfoͤrmiger reden / oder schrifft /
 pfarrer von santg:
-Daruff antwurt ich bie vorule / vß dan
-worten panti In / Ep: zum Chorichern / am x rig
-vnnd Das brot welches woir brechen / oder vssuiie
-Ist es nit die vsttheillung des lybs Christ .
-Allso vermein ich / Ich hab den worten des nacgt
-o male kein verschnelering nochgeben / Sonnders
+Daruff antwurt ich wie vormals / vsß Den
+worten pauli In j Ep: zun Chorinthern / am x cap:
+vnnd Das brot welches wir brechen / oder vßteillen
+Ist es nit Die vsttheillung des lybs Christi / etc
+Allso vermein ich / Ich hab Den worten Des nacht /
+mals kein verschmeͤlerung nachgeben / Sonnders /

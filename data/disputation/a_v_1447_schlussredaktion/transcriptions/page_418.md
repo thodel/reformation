@@ -1,31 +1,31 @@
 # Seite 418
 
 Die vierd schlußred
-ist nin lyeb / hab ich hut gnuͦgsamlich geantwiͤrtt
-Darumb ich nch vff die acta verlassen
-was der verstand der worten / sin soͤlle. Es ware
-ein verlengerliche wideraͤffrung heger allso / von nm //
-nem hern / Doctor zuͦ fur drung der sach wyter
-gschrifft/ Worume die wort Das ist min
-leb vnnd Das ist min bluͦt / nnt allso soͤllen ver ///
-inden veden wi sy klan vnd stan lutend /
+ist min lyb / hab ich hutt gnuͦgsamlich geantwurt
+Darumb ich mich vff Die acta verlassen
+was Der verstand Der worten / sin soͤlle , Es waͤre
+ein verlengerliche wideraͤffrung beger allso / von mi //
+nem hern / Doctor / zuͦ furdrung Der sach wyter
+gschrifft / worumb Die wort Das ist min
+lyb / vnnd Das ist min bluͦt / nit allso soͤllen ver //
+standen werden / wie sy klar vnnd starck luttend / .
 Zwingli
-son vnserm verstand / halen wir offfgnulg verheisen/
-welbends ouch b got will) leisten die sachist
-aber noch nit va/ sonden an den end / Das s
-Ir siner oren / bewaͤrind / Dann das ortt
-paubi In, Exi zum Chorint / am Eropi trugt mi
-Das es ein serechdoche sein, ob man glich gemeinl
-oder gemeinffur durch vsscheilen chuͤßchie / noch
-volgt es nit das es muͦß ein senerhaortta sin / Dan
-Wen das brot glich westnlich vnnd substachzlich
-Der lichnam Christi wir wie die Baͤpsischingnns
-gallt / so wer doch aber der lichnam Chrigi
-vßgethailt vnnd wer Dorumb kein sinerh aoeger
-Dan aͤben das brot das ouch der lichnam Chrs
-Christi wer / das wurde vßsgetheillt vnd mag deß //
-holb der sum vnder dem brot / hie nit erzwum
-gen werden / vnd darumb so suchent ander schriff
+Von vnserm verstand / haben wir offt / gnuͦg verheissen
+wellends ouch ( ob got will ) leisten / Die sach ist
+aber noch nit Da / sonnder an Dem end / Das sy
+Ir sinechdochen / bewaͤrind / Dann Das ortt
+pauli In j Epi: zun Chorint: am x capi tringt nit
+Das es muͦß ein senechdoche sin / ob man glich gemeind
+oder gemeinsame / Durch vßtheillen thuschte , noch
+volgt es nit Das es muͦß ein senechdocha sin , Dan
+wen Das brot glich wesenlich vnnd substantzlich
+Der lichnam Christi waͤr , / wie Die Baͤpstisch meynung
+hallt / so wer Doch aber Der lichnam Christi
+vßgetheilt vnnd wer Dorumb kein sinechdocha
+Dan aͤben Das brot Das ouch Der lichnam / Christi
+Christi wer / Das wurde vßgetheillt / vnd mag Deß //
+halb Der sinn vnder Dem brot / hie nit erzwun //
+gen werden / vnd Darumb so suͦchent ander schrifften
 Pfarrer von santg:
-Die vilmalb angezigen / vnd verant wunrt belyb
-ich by dem spruch pauli vnnd will mich In /
+Wie villmall angezogen / vnd verantwurt belyb
+ich by Dem spruch pauli , vnnd will mich In /

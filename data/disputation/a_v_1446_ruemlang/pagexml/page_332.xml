@@ -1,183 +1,204 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15 http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15/pagecontent.xsd">
     <Metadata>
         <Creator>agentic_historian ruemlang</Creator>
         <Created>2026-10-16T10:52:53Z</Created>
-        <LastChange>2026-12-14T13:17:41.662+01:00</LastChange>
+        <LastChange>2026-12-23T20:04:23.739+01:00</LastChange>
         <Comments>{"arbiter": "gpt-oss-120b", "geometry_from": "A", "models": {"A": "qwen3vl-medieval-german-v3", "B": "trocr-kurrent-xvi-xvii", "C": "qwen3.5-4b-german-kurrent-xvi-xix-page-v1"}, "models_present": ["A", "B", "C"], "pipeline": "agentic_historian ruemlang", "print_passage_score": 0.669, "summary": {"agree_norm": 1, "llm": 26}}</Comments>
     </Metadata>
     <Page imageFilename="Get" imageWidth="2479" imageHeight="3508">
-        <TextRegion id="r" custom="readingOrder {index:0;}">
-            <Coords points="105,316 541,316 541,608 105,608"/>
-            <TextLine id="l_1" custom="readingOrder {index:0;} atr {basis:llm-A;conf:0.50;}">
-                <Coords points="549,411 198,411 198,294 549,294"/>
-                <Baseline points="200,374 491,352 549,353"/>
-                <TextEquiv>
-                    <Unicode>Ist aber von  gott</Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextLine id="l_3" custom="readingOrder {index:1;} atr {basis:llm-A;conf:0.55;} strikethrough {offset:0;length:9;}">
-                <Coords points="545,502 149,502 149,391 545,391"/>
-                <Baseline points="149,457 343,430 545,435"/>
-                <TextEquiv>
-                    <Unicode>abgesetzt in land</Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextLine id="r_1_tl_6" custom="readingOrder {index:2;} atr {basis:llm-B;conf:0.40;}">
-                <Coords points="122,454 333,454 333,617 122,617"/>
-                <Baseline points="128,527 250,502 322,496"/>
-                <TextEquiv>
-                    <Unicode>ufgesetzt</Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextEquiv>
-                <Unicode></Unicode>
-            </TextEquiv>
-        </TextRegion>
-        <TextRegion id="r_1" custom="readingOrder {index:1;}">
-            <Coords points="560,135 2258,130 2258,2311 509,2305"/>
-            <TextLine id="r_1_tl_3" custom="readingOrder {index:0;} atr {basis:llm-A;conf:0.45;} add {offset:25;length:6;}">
+        <ReadingOrder>
+            <OrderedGroup id="ro_1798052663739" caption="Regions reading order">
+                <RegionRefIndexed index="0" regionRef="r_1"/>
+            </OrderedGroup>
+        </ReadingOrder>
+        <TextRegion id="r_1" custom="readingOrder {index:0;}">
+            <Coords points="192,192 2258,192 2258,2293 192,2293"/>
+            <TextLine id="r_1_tl_1" custom="readingOrder {index:0;}">
                 <Coords points="526,198 2106,198 2106,306 526,306"/>
                 <Baseline points="528,263 1687,265 2106,275"/>
                 <TextEquiv>
-                    <Unicode>si welicher vertruw, die Bùrckh bevelchstatt.</Unicode>
+                    <Unicode>bi bi welicher Abraham / die bevelch bevelch hatt</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="l" custom="readingOrder {index:1;} atr {basis:llm-A;conf:0.50;}">
+            <TextLine id="r_1_tl_2" custom="readingOrder {index:1;}">
                 <Coords points="549,294 2162,294 2162,411 549,411"/>
                 <Baseline points="549,353 1115,362 2162,358"/>
                 <TextEquiv>
-                    <Unicode>wellen erpachen.</Unicode>
+                    <Unicode>wellen erstaten / hatt der her sin hand abgstelt</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="l_2" custom="readingOrder {index:2;} atr {basis:llm-A;conf:0.55;}">
+            <TextLine id="r_1_tl_3" custom="readingOrder {index:2;}">
+                <Coords points="549,411 198,411 198,294 549,294"/>
+                <Baseline points="200,374 491,352 549,353"/>
+                <TextEquiv>
+                    <Unicode>Ist aber von gott</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="r_1_tl_4" custom="atr {geometry:estimated;} readingOrder {index:3;}">
+                <Coords points="200,370 866,370 866,397 200,397"/>
+                <Baseline points="200,390 866,390"/>
+                <TextEquiv>
+                    <Unicode>abgestellt sin hand</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="r_1_tl_5" custom="atr {geometry:estimated;} readingOrder {index:4;}">
+                <Coords points="200,400 620,400 620,427 200,427"/>
+                <Baseline points="200,420 620,420"/>
+                <TextEquiv>
+                    <Unicode>abgestellt /</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="r_1_tl_6" custom="readingOrder {index:5;}">
                 <Coords points="545,391 2110,391 2110,502 545,502"/>
                 <Baseline points="545,435 978,446 1224,463 2110,456"/>
                 <TextEquiv>
-                    <Unicode>wie der rex mag, und es ist</Unicode>
+                    <Unicode>wie der text vermag / vom leiden Jesu</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_8" custom="readingOrder {index:3;} atr {basis:llm-A;conf:0.70;}">
+            <TextLine id="r_1_tl_7" custom="readingOrder {index:6;}">
                 <Coords points="561,487 2211,487 2211,590 561,590"/>
                 <Baseline points="563,553 778,545 2211,549"/>
                 <TextEquiv>
-                    <Unicode>Christi weisen mercklich, das er sin willen zu</Unicode>
+                    <Unicode>Christi / weißt mencklich das er sin willen in</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_10" custom="readingOrder {index:4;} atr {basis:llm-C;conf:0.50;} add {offset:20;length:7;}">
+            <TextLine id="r_1_tl_8" custom="readingOrder {index:7;}">
                 <Coords points="565,580 2158,580 2158,667 565,667"/>
                 <Baseline points="565,638 2158,638"/>
                 <TextEquiv>
-                    <Unicode>so welle si vatters gegeben vyllicht von der</Unicode>
+                    <Unicode>den willen / sins vatters übergeben gegeben von der</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_11" custom="readingOrder {index:5;} atr {basis:llm-B;conf:0.55;}">
+            <TextLine id="r_1_tl_9" custom="readingOrder {index:8;}">
                 <Coords points="547,668 2174,668 2174,766 547,766"/>
                 <Baseline points="549,721 1139,731 2174,723"/>
                 <TextEquiv>
-                    <Unicode>verheilung , weisst man wol das der se vom</Unicode>
+                    <Unicode>pheisung / weyßt man wol das der so som</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_12" custom="readingOrder {index:6;} atr {basis:llm-C;conf:0.50;}">
+            <TextLine id="r_1_tl_10" custom="readingOrder {index:9;}">
                 <Coords points="532,760 2225,760 2225,865 532,865"/>
                 <Baseline points="534,830 1039,820 2225,816"/>
                 <TextEquiv>
-                    <Unicode>eß wort gottes walt er in unfrüster</Unicode>
+                    <Unicode>deß wort gottes vilmal in die iij vnfrüchtbar</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_13" custom="readingOrder {index:7;} atr {basis:llm-B;conf:0.45;}">
+            <TextLine id="r_1_tl_11" custom="readingOrder {index:10;}">
                 <Coords points="549,843 2215,843 2215,954 549,954"/>
                 <Baseline points="551,919 1626,902 2215,904"/>
                 <TextEquiv>
-                    <Unicode>einig zu halten und rpe von dem vierten verlächtig</Unicode>
+                    <Unicode>ertrich infallen / vnd erst in dem vierden vilältig</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_14" custom="readingOrder {index:8;} atr {basis:llm-B;conf:0.60;}">
+            <TextLine id="r_1_tl_12" custom="readingOrder {index:11;}">
                 <Coords points="534,927 2252,927 2252,1048 534,1048"/>
                 <Baseline points="536,1009 2252,980"/>
                 <TextEquiv>
-                    <Unicode>Eurzue fürbringen , Adam alles , so die Apostlissanten</Unicode>
+                    <Unicode>frücht fürbringen / Dann alleß so die apostel tan</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_15" custom="readingOrder {index:9;} atr {basis:llm-A;conf:0.50;}">
+            <TextLine id="r_1_tl_13" custom="readingOrder {index:12;}">
                 <Coords points="555,1007 2190,1007 2190,1136 555,1136"/>
                 <Baseline points="559,1107 1580,1079 2190,1075"/>
                 <TextEquiv>
-                    <Unicode>lieber, hab si nitt uß ir selbs gever, an dem</Unicode>
+                    <Unicode>haben / haben si nitt vß in selbs sonder in dem</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_16" custom="readingOrder {index:10;} atr {basis:llm-A;conf:0.45;}">
+            <TextLine id="r_1_tl_14" custom="readingOrder {index:13;}">
                 <Coords points="543,1113 2227,1113 2227,1216 543,1216"/>
                 <Baseline points="545,1179 1392,1177 1817,1163 2227,1171"/>
                 <TextEquiv>
-                    <Unicode>dominus. Das ist im der kaiser gotes, gfaadt,</Unicode>
+                    <Unicode>namen / das ist in der krafft gottes / gehand //</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_17" custom="readingOrder {index:11;} atr {basis:llm-C;conf:0.70;}">
+            <TextLine id="r_1_tl_15" custom="readingOrder {index:14;}">
                 <Coords points="549,1202 2110,1202 2110,1309 549,1309"/>
                 <Baseline points="551,1264 904,1259 2110,1264"/>
                 <TextEquiv>
-                    <Unicode>lett gewaist ist das der usser wort, also</Unicode>
+                    <Unicode>lett / gewüß ist / Das die vsseren wort / alß</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_18" custom="readingOrder {index:12;} atr {basis:llm-B;conf:0.60;}">
+            <TextLine id="r_1_tl_16" custom="readingOrder {index:15;}">
                 <Coords points="534,1294 2129,1294 2129,1408 534,1408"/>
                 <Baseline points="534,1358 1328,1348 2129,1369"/>
                 <TextEquiv>
-                    <Unicode>mittel und Instrument zuͦ dess so gott wol</Unicode>
+                    <Unicode>mittel vnd instrument sind / deß so gott wil</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_19" custom="readingOrder {index:13;} atr {basis:llm-A;conf:0.55;}">
+            <TextLine id="r_1_tl_17" custom="readingOrder {index:16;}">
                 <Coords points="530,1387 2090,1387 2090,1500 530,1500"/>
                 <Baseline points="532,1445 2090,1461"/>
                 <TextEquiv>
-                    <Unicode>wer er sagen, durch die propheten und meister</Unicode>
+                    <Unicode>wie er sagt / durch die propheten vnd Moisen</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_20" custom="readingOrder {index:14;} atr {basis:llm-A;conf:0.60;}">
+            <TextLine id="r_1_tl_18" custom="readingOrder {index:17;}">
                 <Coords points="543,1478 2075,1478 2075,1588 543,1588"/>
                 <Baseline points="545,1538 2075,1545"/>
                 <TextEquiv>
-                    <Unicode>ich bin den gott, söliche uhrsorg, in den</Unicode>
+                    <Unicode>Ich bin din gott / söliche pheisung / in den</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_21" custom="readingOrder {index:15;} atr {basis:llm-C;conf:0.55;}">
+            <TextLine id="r_1_tl_19" custom="readingOrder {index:18;}">
                 <Coords points="547,1569 2112,1569 2112,1674 547,1674"/>
                 <Baseline points="547,1631 1217,1625 1951,1633 2112,1643"/>
                 <TextEquiv>
-                    <Unicode>künsen wort fürder und der gend mit</Unicode>
+                    <Unicode>kurtzen worten / fürend vnd bringend mitt /</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_22" custom="readingOrder {index:16;} atr {basis:llm-C;conf:0.65;}">
+            <TextLine id="r_1_tl_20" custom="readingOrder {index:19;}">
                 <Coords points="532,1652 2086,1652 2086,1757 532,1757"/>
                 <Baseline points="534,1740 714,1719 1046,1709 2086,1728"/>
                 <TextEquiv>
-                    <Unicode>gott mitt allen gnaden, so man in</Unicode>
+                    <Unicode>gott mitt allen sinen güteren / so man im</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_23" custom="readingOrder {index:17;} atr {basis:llm-A;conf:0.50;}">
+            <TextLine id="r_1_tl_21" custom="atr {geometry:placed;} readingOrder {index:20;}">
                 <Coords points="573,1734 2083,1734 2083,1864 573,1864"/>
                 <Baseline points="574,1794 947,1789 1477,1810 2083,1822"/>
                 <TextEquiv>
-                    <Unicode>damitt selig, gebe er des übrig sytel uch</Unicode>
+                    <Unicode>demütencklich gloübt das übrig befil ich</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_24" custom="readingOrder {index:18;} atr {basis:llm-A;conf:0.50;}">
+            <TextLine id="r_1_tl_22" custom="atr {geometry:placed;} readingOrder {index:21;}">
                 <Coords points="557,1806 1314,1806 1314,1950 557,1950"/>
                 <Baseline points="559,1878 1314,1866"/>
                 <TextEquiv>
-                    <Unicode>und ernstlich beyder.</Unicode>
+                    <Unicode>den christenlichen läser /</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_26" custom="readingOrder {index:19;} atr {basis:llm-B;conf:0.60;}">
+            <TextLine id="r_1_tl_23" custom="readingOrder {index:22;}">
                 <Coords points="1068,2165 1630,2165 1630,2287 1068,2287"/>
                 <Baseline points="1070,2229 1630,2243"/>
                 <TextEquiv>
-                    <Unicode>nach Mittag .</Unicode>
+                    <Unicode>Nach mittag. /</Unicode>
                 </TextEquiv>
             </TextLine>
             <TextEquiv>
-                <Unicode>undBùrckhsi welicher vertruw, die bevelchstatt.aber got wellen erpachen.in land, wie der rex mag, und es istobeſtellen ,1 .Christi weisen mercklich, das er sin willen zugegeben.so welle si vatters vyllicht von derverheilung , weisst man wol das der se vomeß wort gottes walt er in unfrüstereinig zu halten und rpe von dem vierten verlächtigEurzue fürbringen , Adam alles , so die Apostlissantenlieber, hab si nitt uß ir selbs gever, an demdominus. Das ist im der kaiser gotes, gfaadt,lett gewaist ist das der usser wort, alsomittel und Instrument zuͦ dess so gott wolwer er sagen, durch die propheten und meisterich bin den gott, söliche uhrsorg, in denkünsen wort fürder und der gend mitgott mitt allen gnaden, so man indamitt selig, gebe er des übrig sytel uchund ernstlich beyder.etc .nach mittag .</Unicode>
+                <Unicode>bi bi welicher Abraham / die bevelch bevelch hatt
+wellen erstaten / hatt der her sin hand abgstelt
+Ist aber von gott
+abgestellt sin hand
+abgestellt /
+wie der text vermag / vom leiden Jesu
+Christi / weißt mencklich das er sin willen in
+den willen / sins vatters übergeben gegeben von der
+pheisung / weyßt man wol das der so som
+deß wort gottes vilmal in die iij vnfrüchtbar
+ertrich infallen / vnd erst in dem vierden vilältig
+frücht fürbringen / Dann alleß so die apostel tan
+haben / haben si nitt vß in selbs sonder in dem
+namen / das ist in der krafft gottes / gehand //
+lett / gewüß ist / Das die vsseren wort / alß
+mittel vnd instrument sind / deß so gott wil
+wie er sagt / durch die propheten vnd Moisen
+Ich bin din gott / söliche pheisung / in den
+kurtzen worten / fürend vnd bringend mitt /
+gott mitt allen sinen güteren / so man im
+demütencklich gloübt das übrig befil ich
+den christenlichen läser /
+Nach mittag. /</Unicode>
             </TextEquiv>
         </TextRegion>
     </Page>

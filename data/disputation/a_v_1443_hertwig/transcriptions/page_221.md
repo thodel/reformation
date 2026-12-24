@@ -1,16 +1,15 @@
 # Seite 221
 
-Das Crists ly de sst / unnd sin geist lertt se/
-rhalben Si mir das guͦtt gebubt vnd haltett /
-alles aber min / das guett ist / halttet die Schrifft
-uberfluͤssig / darund nimpt si nichts an / das
-n der
-Crifft nitt ist / So dan er selbe
-bekennet / das es wider vnns / usß der schrifft nich /
-ermag / damitt er alle vnnser Schlussieden
-hrifft gemaͤsß / vnnd in Jro gegruͤn /
-dott bekeimet / Soltte er inen ouch gellben /
-van si die war Cristenlich kilch / geloubt
-unnd halttet / wie si der geist der wacheyt /
-annders mitt dern die Schrifft Junhaltet
-lernen mag
+Das Cristus by Ir Ist / vnnd sin geist leret si /
+derhalben Si nur das guͦtt geloubt und haltett /
+alles aber nun / das guͦtt Ist / halttet die Schrifft
+uberfluͤssig / darumm nimpt si nichts an / das
+In der Schrifft nitt Ist / So dann er selbs
+bekennet / das er wider unns / uss der schrifft nichts
+vermag / damitt er alle unnser Schlusßreden /
+der Schrifft gemaͤss / vnnd In Iro gegrun//
+dott bekennet / Soltte er Inen ouch geleben /
+Dann si die war Cristanlich kilch / geloubt
+vnnd halttet / wie si der geist der warheyt /
+annders nuͤtt dann die Schrifft Innhaltet
+lernen mag /

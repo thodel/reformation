@@ -1,36 +1,36 @@
 # Seite 297
 
-Gruͤssen.
-institui
-Zehent.
-Damitt man uff der ban halb, so wol ich
-ettlich in red sparn bess uff sin zet, wolt
-gern, das der widerpartig, das ouch dät.
-Es wil hen beredet noch leigen, das
-trost von in geburber werd. Frag ich, du
-ob sich doch, ouch ein trost sig.
-Pfarrer von Sant Gallen, der gehept er verstand, von wägen
-wirt anderst. Was uff die frag doctor Erasmus
-atti, waiß ich, Constal, nisi proximos evangelii
-ut abzeschähen, leut, unser vorangestrengen erklärung
-sölichs aber uns den leid und das guͦt eß
-nitt rämen uff (lüt der concilie) wesen,
-lich und liplich söllend, dann so
-institui. Ego erufuer sich inn des leer bandien von
-vererstett und zuͦloste, hie ann trostun zuͦsin,
-in deren worten, das er gester unzutredlich
-auch hütt, clarey vermaintt, und
-Also ist sin red mitt beständig und gott
-doch ouch dasselbig nitt liewort und bitt im
-das er des noch bebringt, das es ain sünch
-sige, nemlich sovil, das under ann
-Grot och in den brot, der les seyt, mite
-geleichen jöninger red och gstrifft.
-berichten. Inen es, wie vormals uss dem
-won parlent der eisz zuͦ dem eorn 9. lb. Und
-das von Wellingen wer brechend och uß erland
-ist, es nitt, wie usstendig, das es aber ich
-verstan, ich habe den won, das ich nach dem
-pſchmelerth nachgeben , sonder zuͦ uüngſind
-Verstand derselbigen , damit was nitt uff
-bapstisch an 2. waiß, 2. pfar, söliche worten,
+Hußschin
+Damitt man vff der Ban belib so wil ich
+ettlich in red sparen biß vff sin zit / welt
+gern das die widerpartigen das ouch dät /
+Es wil herr Benedict noch leügen das kein
+tropus von im gebrucht werd / frag ich in
+ob sinechdoche / ouch ein tropus sig . /
+Pfarrer von Sant gallen ja also er verstand ietz wüß er
+nitt anderst / Das vff die frag Doctor Ecolamp.
+adij / weiß ich ietzmal minß verstands Sinechdochen
+nitt abzeschlachen / lut / vnser vor angezeigten erklärung
+Sölichs aber vns den lib vnd das bluͦt Christi
+nitt nämen vff (lut der conclusio wesen //
+lich vnd liplich) söllend / Dann so
+Hußschin
+Also erfindt sich nun das herr Benedict ietz
+veriechett / vnd zuͦlaßt hie ein Tropum zuͦ sin /
+in denen worten das er gester vnd zum teil
+ouch ouch hütt / clarlich verneint hatt / vnd
+also ist sin red nitt beständig / vnd hatt
+doch / ouch dasselbig nitt bewert vnd bitt im
+das er das noch bibring / das es ein sinech //
+doche sig / Nemlich sovil Das vnder dem
+brot oder in dem brot der lib sig / mitt
+glichförmiger red oder gschrifft /
+Pfarr /
+Daruff gantwurt ist / wie vormals vß den
+worten pauli in der ersten zuͦ den Corinten . 10. vnd
+das brot welichs wir brechend oder vßteilend
+ist es nitt / die vßteilung deß libs Christi / also
+vermein ich / ich habe den worten deß nachtmals kein
+verschmelerung nachgeben / sonder zuͦ eim gsunden
+verstand derselbigen damitt man nitt vff
+sophisten art / in worten kempfe / söliche wort /

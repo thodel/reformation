@@ -1,29 +1,27 @@
 # Seite 65
 
-Da ist er gewaesen dz den ersten sententz gaͤben
-hatt / Jtem am 5. ca. actr. da ananias
-vnd saphyra hetten ein acker vkoufft
-vnd ettwas des gellts verholen oder
-dahinden behallten da hatt s. pet. den
-selbigen gestrafft mit dem gaehen tod /
-Jtem der innern regierung vnd ordnung
-halb hatt Er mit sampt den andern
-Apost mitt paulo woll mogen sagen
-Jch han vch in chro Jesu geboren durch
-das euangelium /
-Jtem actr. 2 / hatt er
+da ist er gewesen der den ersten sententz gaͤben
+hatt / Jtem am 5. ca. acto da ananias
+vnd saphyra hetten ein acker verkoufft
+vnd ettwas des gelltes verholen oder
+dahinden behallten da hatt S pet / die
+selbigen gestrafft mitt den goehen tod etc
+Jtem der iner regierung vnd ordnung
+halb hatt Er mitt sampt den andern
+Apost / mitt sant S / paulo woll mogen sagen
+Jch han uͤch in chro Jesu geborn durch
+das euangelium / Jtem acto. 2o / hatt Er
 dasselbig ampt ouch bewysen do Er sprach
-wuͤrckend ruͤwung vnd laend vch vwer
-ein iecklicher getoͤufft in den namen des
-heren Jesu / so werdend Jr empfahen den h.
-geyst / die gschrifften all vnd derglichen
-man noch moͤcht darbringen ‖ die sy all
-bewaͤrend dz s. pet hatt glich.
+wurckend die buͦß vnd wert vch vwer
+ein jecklicher getoͤufft in den namen des
+heren Jesu / so werden jr empfachen den h.
+geist / die gschrifften all vnd derglichen
+der sovyl. man noch mochte darbringen harbracht / moͤchten werden
+bewaͤrend dz der h. S. pet / hatt gellt
 gwallt empfangen vnd ouch denselbigen
-gebrucht /
-der regierung halb
-der h. kilchen / darumb Er mitt
+gebrucht / der regierung halb
+der h. kerchen / darumb Er mitt
 sampt den andern ist gesetzt ein
-fuͤrst vber alles erd / alls ps. 44 /
-wysgesagt ist da dauid spricht dir
-sind Suͤn geboren fur din vaetter
+furst vber alles Erd / alls ps. 44 /
+wysgsagt ist da dauid spricht dir
+sind Sun geborn fur dine vetter

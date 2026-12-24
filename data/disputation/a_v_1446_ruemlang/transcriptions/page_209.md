@@ -1,41 +1,34 @@
 # Seite 209
 
-Das der heilig christliß kloster gelt und
-gelegen ist und der bolg giso, biß ein
-und in ewigkeit werde , so nun desselbigen grosse
-und leer ist der geist der warheit, so
-er die kilchen der warten.
-Darumb die
-Spruch der kilchen, soͤllich an sondt frommen
-worden , alß die warheit , so dortgen on beiden
-pars 1. testab. 2.
-schribt
-Teckhenschenkens
-und mit empfangen hand, dergfrode diß
-gaißworn, hand ir des nitt ansprach, esß der
-wort, der menschen aber, als es warlich ist,
-des wern gon, werden der Tschabower zuͦ vorn
-paclagleyen, das si inen, won die er inen gsechen
-uß gott angenommen hand, nitt alschelworn
-ist mensch, sonder also das glognen und eisch
-doch nun ain guld, die christenheit, söllind
-ouch all andren chriſth belieben das von den ge-
-meum Christi gentem. Deinam nupt de
-christlicher krieger im nämen, nitt alsz doch
-menschworn, sunder daß des wort dess aigen
-grosen
-Berchtold, dem Christi, so man besicht, der evangelischen
-14 und 16 capitel, ouch am 12.
-so erfunden es sich, das wir wir inen glogend
-S.
-on erben erben also ouch einen ring bewisen
-und louff
-der man, das der heilig geist
-nitt eum andere der dann lehen gelert hatt,
-der kilchen gottes leutheit, biß daß sy 15000 uff
-der synn kriegsleyß bliben und wenn hatt
-volvus. Laudo
-Si hab das lang die ich botten
-und
-Uff den spurg der jngfer ist von Tienke
-wie das die kilch gottes, sich in vil und
+Das die heilig Christenlich kilch gelert vnd
+geregiert ist von dem helgen geist / biß ietz /
+vnd in ewikeit wirt . So nun derselbig geist
+vnd lerer / ist der geist der warheit so lert
+er die kilchen die warheit / Darumb die
+spruch der kilchen / billich an sond gnommen
+werden / alß die warheit / so doch der heilig
+Paulus . 1 Tessalo. 2 schribt / Im [...] schribt da ir
+von mir empfangen hand / die ghörd / deß
+gotz wort / hand ir das nitt empfangen alß das
+wort / der mentschen Aber as es warlich ist
+das wort gotz werden die Tessalonicenser von
+Paulo globt / das si sine wort die er inen gseit hatt
+vß gott angenommen hand / nitt alß das wort
+der mentschen sonder alß das gotzwort / vnd er ist
+doch nun ein glid der christenheit / so söllend
+ouch all ander christen billich das wort der ge//
+meinen christenheit / die man nempt die
+Christenlichen kilchen / an nämen / nitt alß das
+mentschen wort sonder alß das wort deß helgen
+geists /
+Berchtold / Fromen Christen / so man besicht den Euangelisten Joh
+am 14 vnd 16 capittel / ouch am 12 .
+so erfindt es sich das das wie wir ein gott hend
+ein erlöser / erloser also ouch ein einigen lermeister
+vnd lerer dermasen / das der helig geist
+nitt ein andere ler dann Christus gelert hatt
+der kilchen gottes fürtreit / deß daß ich mich vff
+die sprüch deß Euangelisten selbs / vnd meint Matt
+vltimo : lerend si halten die ding die ich botten han
+vff den dritt andern spruch der / ingefürt ist von Timotheo
+wie das die kilch gottes sig ein sul vnd

@@ -1,52 +1,33 @@
 # Seite 212
 
-hab
-worden .
-reden .
-und sag, der erbarer, ayßschlissend, von der kley des
-nitt clären ist, die hatt ußenthalb er, wort gottes, vil ann.
-genomen, der sprung Pauli et timothei, jaͤge an,
-Das die schrifft gnugsam ist Wißmacher zur felibert etc .
-Bietinger, in der antwurt den Berchtolden von Spriest, ehrenlos
-kirchthin mit heben gmeind wan das zu gegen
-von gegrundet ist und vil darmit geantwurten haben
-uff uch, do ich sprich, das die christenlich kirch
-ettwas hab gesetzt, deß dan got wonn nitt gegrüwt, sige
-das sig noch nitt, dung in keren mitt der schrifft
-sag ich, disz ist nit gesprochen, das die christenlich
-kirch, mir angenommen habe, dess nitt den gotz von
-gegrundet sye, sonder dz sin geschicht, er sol bewaren
-und die ettwas hab gesatzt, es geschewt, das nitt den gotz von
-gegrundet sye.
-que
-Den Bichmattter wil mir usstragen bybrrung
-das aber im zuͦstündt, alß das die kilch Christi ettwas
-uffgesatzt hette, das nitt den gotz von stund, darnach
-das die kilch labe kain sapung machen, usserthalb dem vorn
-gottes, ist heiter und kley jermassen uß dem sprung
-Ehren 29. vorgäbens, erand si mich so klarend, die
-und gott der menschen, wie den pfang anzaigen ist,
-ouch matt. 15.
-Bichinger, herr Barthold junht, mag an, das ich von im begärt,
-deßen mir zu stunde , bezu bringen , vermann ich das er dess
-siner hüttigen antwurt, bisringts gnug habe. Da er nach
-geben hatt, das der heilig christenlich kirch, wie S.
-Paulus sagt, ist ein Sul und Vestigung der Wahrheit
-und darbey gesagt, das er erstod, klag gegen der
-des wort gottuß. Das ich ouch sprich: Dannung
-man ich das nitt vor sich zu witeren bewendung
-durch
-von
-15
-des
-zum
-sie
-und
-kirchen
-3
-NB
-Ich
-Der
-februaria
-rechnung
-haben
+vnd sag der bekanten ersten schlüßred / Aber die kilch die
+nitt Christi ist die hatt vsserthalb dem wort gottes / vil an//
+genommen / Der spruch Pauli 2 Timoth . 3 . zeigt an
+das die schrifft gnuͦgsam ist wißmachen zuͦr selikeit etc. /
+Bichtiger / In der antwurt hern Berchtoltz so er spricht das die
+kirch christi nüt hab angenommen wan das in gotz//
+wort gegründt ist / vnd wil darmitt geantwürt haben
+vff das so ich sprich / das die Christenlich kirch
+ettwas hab gesetzt / deß im gotzwort nitt gegründt sig
+das sig noch nitt durch in bewert mitt der schrifft
+sag ich . Ich han nitt gesprochen / das die Christenlich
+kirch / nüt angenommen habe / deß nitt im gotzwort
+gegründt sig / sunder ich han gesprochen / er sol bewären
+das si ettwas hab gesetzt oder geordnett deß nitt im gotzwort
+gegründt sig /
+Berchtoldus / Der bichtuätter wil mier vfftrechen bizebringen
+das aber im zuͦstünde / alß das die kilch christi ettwas
+vffgesetzt hette das nitt im gotzwort stünde / Demnach
+das die kilch Christi kein satzung mache vsserthalb dem wort
+gottes / ist heiter vnd klar zeermessen vß dem spruch
+Esaie / 29 . vergäbens erend si mich so si lerend die ler
+vnd bott der mentschen wie im anfang anzeigt ist /
+ouch Matth . 15 .
+Bichtiger / Herr Berchtold zücht mich an / das ich von im begäre /
+deß mir zuͦ stunde / bi zuͦ bringen / vermein ich das er vß
+siner hüttigen antwurt bibringes gnuͦg habe / da er nach
+geben hatt / das die heilig christenlich kirch wie sant
+Paulus sagt ist ein sul vnd vestigung der warheit /
+vnd darbi gesagt das die christenlich kilch gegründt sig
+vff das wort gottes / das ich ouch sprich . / Darumb /
+mein ich das nitt not sig zuͦ witerer bewerung

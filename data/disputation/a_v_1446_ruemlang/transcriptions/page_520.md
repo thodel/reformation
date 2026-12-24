@@ -1,39 +1,35 @@
 # Seite 520
 
+vorgmalt ist vnd in keiner biltnuß / Dann die
+vsseren gstalt sechen / zimpt dem mentschen / Aber
+die innerlicht deß hertzens vnd gloubens mag der
+mentsch / nitt nitt in eim läbendigen mentschen gesechen /
+wir gschwigend / in einer todten biltnuß / wie wol
+das nitt dheins hett pannwürtz bedörffen / die sichtbaren
+ding von denen paulus ret Rom: 1. sind nitt
+die biltnüssen / die von mentschen henden gmacht
+sind sonder die biltnüssen die von der hand
+gotz gmacht sind ./.
 Buͦchstab /
-vorgaͤlt / es redt er bkuͤm / dann der
-vsseren gsalt sechen / zuͦm exem Monstrum / den
-die Jnnerliche deß hertzes vnd gloubens mag der
-nitt
-mensch / dz die liplich mensch gesechen
-mit gschweigend jn einer todt bildtnuß / wie wol
-darumb
-das hett pamwein bedoͤrffen / Die sichtbarn
-ouch in oculo paulo tot formis / sind nit
-die biltnuß / die von mentsch hand garten
-sind sonder die biltnuß die von der hand
-gots garten sind /
 Jch weiß sonders vß der gschrifft nitt witer
-darzuͦ zreden wann allein das si anfencklich
-sind vffgericht worden zuͦ vnderwisung der vngschickten
-menschen so die gschrifft nitt lesen koͤnnen Denselbigen
-werd die bilder / fuͤr die buͤcher anzeiget Diewil jr
-nun aber vil gemacht / vnd man si sust niemer
-zuͦ weisse zebruchen / Dann also fuͤr buͤcher zehan
-vnd man dermassen ein allenthalb vnderwiß das man
-wol waisse / das man die bilder nitt anbette
-noch mit goͤttlicher er sol haben sonder fuͤr
-zeychen
-zeychen zehan / Rät ich von wegen ergernuß zuͦvermiden
-si lasse zebliben hiemit wil doch disen artickel
+dartzuͦ zereden wann allein das si anfancklich
+sind vffgericht worden zuͦ vnderwisung der vngeschickten
+mentschen / so die gschrifften nitt läsen können denselbigen
+werden die bilder / für die bücher anzeigt / diewil ir
+nun eben vil gemacht / vnd man si süst nienert
+zuͦ weist zebruchen / dann also für zeichen zehan
+vnd man dermasen ietz allenthalben vndericht das man
+wol weißt / das man die bilder nitt anbetten
+noch mitt göttlicher er sol halten / sonder für
+zeichen zehan / Rät ich von wegen ergernuß zegeben / zeuermiden
+si lasen zebeliben Hiemitt wil ich disen artickel
 beschlossen hab han /
-wir wuͤssend wol das der widerspend die die
-bilder stuͤrmen bald muͤssend vffhoͤren / so man nu
 Z
-vß
-gottes wort recht sol lern die bilder darumb si
-Jnn bruch komen sind vnd man waisse das si
-nitt zuͦ vereren siend moͤg man si wol bhalten Ergernuß
-zuͦvermiden / bekennend wir ainer vnd ouch men-
-schliche guͦtduncken / Dann der gott der alle
-ding weiß vnd si beschriben d hatt wol gwuͤst
+Wir wüssend wol das die widerstend die die
+bilder stürmen / bald müsend vffhören / souerr man
+vß gottes wort reden sol / Aber die bilder / darumb si
+in ein inn bruch komen sind vnd man wüsse das si
+nitt zuͦ vereren siend / mög man si wol bhalten ergernuß
+zeuermiden / Erkennen wir einer red deß men //
+tschlichen guͦtdunckes sin / Dann der gott / der alle
+ding weißt Ee / vnd si beschechind hatt wol gwüßt

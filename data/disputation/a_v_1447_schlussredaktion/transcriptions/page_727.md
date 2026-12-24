@@ -1,32 +1,31 @@
 # Seite 727
 
-kalso
-2 2
-Diviiij . Schluͤsbred,
-dann S. haben Juf vindbruch wie rest gesagt Jst,
-das Si Sich vergangen mitt mutwillen, vndwellen /
-Zich dann verellichen, vnd haben aber den ersten gleu/
-brn gebrochon, das Jst, Si haiben zevnkrischet, oder
-vnerbeclich gelabt, Er vnd Si der Eenachgefrig ha/
-kon. Szin ouchdes ensachins zur kilhen keinen,
-Duam Si der gnn verlisnen mamen gewasen
-das dich Si nitt eyen gefin vnd haben also betrug
-eatlen, dae fseiuli deneisten glidken brichen /
-nndnlille dun
-tnden fn on den nanen / neden ili glligem
-hucten anaigt dir zur sillen dednung dienan //
-e ndich der aen tn
-runh dn n ka i e
-nn diso m nnschlichen gald zihe
-w Den dr benda hlu v ijn t
-Dhnstin vindenn den die Bunglun pridtem
-dar de fuͤrfanen nmtt hendersig chen (chonth
-vnd ridt artt vnden gelilden, dier vonden gnant /
-en n da n du n dneinfinu
-Est hindersich gem sii snons
-m
-tochanne lichstab /¬
-Erdigseigen dn distn vigen vndt
-nurt kie den lcholl inaainig ist nitt
-da aie di vn den rnistn die bern
-tstrunte v n de di glielen die an
+Die .viiij. Schlußred /
+dann Si haben In / einen bruch / wie erst gesagt Ist /
+das Si Sich vergangen mitt muͦtwillen / vnd wellen
+Sich dann vereelichen / vnd haben aber den ersten glou//
+ben gebrochen / das Ist / Si haben gevnkuͤschot / oder
+vnerberlich gelaͤbt / Ee vnd Si der Ee nachgefragt ha//
+ben / Si Syen ouch des ansaͤchens zur kilchen kommen /
+Sam Si der gantz verlaßnen wittwen gewaͤsenn /
+das doch Si / nitt syen gesin / vnd haben also betruͦg
+gethan / Das Ist also Paulo / den ersten glouben braͤchen /
+vnd wirdt hie des geluͤbds nuͤtzit gedacht / Dann
+In dem vfnaͤmmen der wittwen / werden alle gelegen//
+heitten anzoͤigt / die zur selben Ordnung dienen /
+Aber Paulus lert darby nitt / das man Inenn /
+einicherley geluͤbden soͤlle anmuͦten / Darumb so
+dienot diß Ort nitt / die mentschlichen geluͤbd zuͦbe//
+waͤren / Von der hand am pfluͦg / Luce .viiijo. redt
+Christus von denen / die das Euangelium predyenn /
+das die fuͤrfaren / nitt hindersich saͤchen Soͤllenn /
+vnd redt nitt von den geluͤbden / die von den ment//
+schen erdacht sind / dann In denselben fuͤrfaren /
+Ist hindersich gan /
+Sambstag
+Am XXv tag Jenners /
+Johannes buͦchstab /
+Vff die gestrigen red / Meister Vͦlrichen / Andt//
+wurt Ich kurtzlich also / Min meinung Ist nitt /
+das Paulus hie rede von den Priestern des alten
+testaments / Witter / das die geluͤbden des alten

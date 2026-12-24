@@ -1,42 +1,36 @@
 # Seite 93
 
-ein fuͤr vnsern vorfarn gebeten /
-abryse / Act. gester / xv . jn mit eynem Joch
-bitt / aber Jn me allgmein
-man wol daruff sech
-das
-wer doch die
-sind /
-die zertrennung Jn gmein
-vnruͦw anrichten / wie das liecht den
-gloͤuͤbigen / den globigen also moͤg sy
-schymbarlicher nit verborgen werd
-das so si Jn gloub vertruwten /
-Wir wisen aber zuͦ glouben Jn vnsern
-herren Jesum Christum allein / so fer dann
-volgt Jn / rechte ware lieb / das alle
-Christen / wie ein lib siend / vnser
-widerpart aber wil vns ouch vff d
-Bapstschaft vnd Concilia / die vil vnd offt
-wider ein ander beschlossen hand / vff die
-vaͤtter / deren kumer ist / der nit
-ouch sin eygne ler / an manchem
+einkeit vnsers vnbemaßgetten gloubens
+abrise / das gestä / ich im nie gern / Ich
+bitt aber im vnd all gmein das
+man wol daruff sech wer doch die
+siend / die zertrennung im glouben wie
+man rett / anrichten / wie das läben der
+gläübigen / der gloub ist Also mögen si
+schwerlicher nitt verletzett werden
+dann so si im glouben verirret werden
+wir wisend aber zuͦ glouben in inn vnsern
+herren Jesum christum allein / dohär dann
+volgen muͦß / rechte ware lieb / das alle
+christen / wie ein lib siend / vnser
+widerpart aber wil vns ouch vff den
+pabst / vff die concilia / die ie vnd ie
+wider ein andern beschlossen haben / vff die
+vetter / deren keiner ist / der nitt
+ouch sin eigen ler / an manchem
 ort geendert hab / wisen / in vnser
-eer vnd warheit kan ich har wol
-nit lasen
-sonder alle eynigkeit
-allweg Jn Jhesu Christo So vff vnser
-syten herren
-geistlich vnd weltlich /
-stenden / leyen vnd priester / die orden
-ouch vnzalichen vnderscheiden / sind alles voll
-secten vnd parthyen / die ouch ein
-andren toͤdtlich find sind / wie dan
-allen / zwuͤschen predicanten vnd barfuͦssern
-aller wellt kuͤndig / das lied Christi
-last uͤch nit betruͤben / kein suͤnd
-vff seyd / vnd besechen den spruch pauli
-Ro / 16. Jch erman aber uͤch
-Zum
-driten das von der ergernuͤß
-da anzogen / gib ich zuͦ zuͤgen / das
+eer ist weder knecht noch heer weder
+wib noch man sonder alle ein herr
+einer in christo Jesu so vff vnser
+gegen part geistlich vnd weltlich
+ordens vnd ander priester / die orden
+ouch vnzälichs vnderscheids / vnd alles voll
+secten vnd parthien / die ouch ein
+andern / tötlich find sind / wie das
+allein / zwüschett predieren vnd Barfuͦsern
+aller wellt kunt ist / darumb lieben christen christen
+lasst üch mitt lären worten kein brüllen
+vff setzen / vnd besehent den spruch pauli
+Ro / 16. Ich ermanen aber etc.
+Zum / dritten das von der ergernuß
+da anzogen / gib ich gern zuͦ zuͦ / das

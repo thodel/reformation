@@ -1,43 +1,39 @@
 # Seite 270
 
-k
-la /
-sst
-g
-Helia
-er
-Swoingli //
-Irfaemet / weber Herr pfarrer / damett die sach ze //
-kurtzott werde / so verst ind unns allso / die annder
-Schlussred hatt 2 gomieten / vnnd aklaͤrt
-der nachgend den vordren / vnnd ligen aber ir
+Zwingli /
+Ersamer / Lieber Herr pfarrer / Damitt die sach ge//
+kurtzott werde / So verstand vnns allso / Die annder
+Schlusßred hatt 2 puncten / vnnd erklaͤrt
+der nachgend den vordren / vnnd ligen aber Ir
 allein uff dem ersten / Merckend allso / Man Ist
-nitt darwider das ein Jede kilchhori / sich moge lIn
-Infallenden Sachen / nach gelaͤgenheyt vereinbanen /
-zebetten / fasten / allmuͤsen geben / vnnd anndren
-gottlichen werken / byspill / wo huͤngers tod / krug /
-davor unns gott behüͤtte Jn fallend / So mag die
-lich zuͦ Bielos vnnd Bollingen / unnd ein jere
-zusamen kommren sich vereinbaren / wir wollen
-uff dem tag / gottes wortt hoͤren / mittemnandren
-In gemeind betten / allmuͦsen geben / fastene
-das aber damitt ein andre kilch / mitt dem ge //
-bett unnd ansaͤchen / gebunden werd / oder ein
-anndre kilch dise burde / das Ist nitt / Sunders
-dise kilch / bindet dchein con sicent nitt / we /
-der si usß liebe / vnnd greist / sich uff ein zytt
-sollichs zethuͤnd / dan sunst darff kein kilch
-sole dise ding gebietten / dann si von goth
-gebetten sind / Aber zytt vnnd statt / werden
-on gott nitt gebotten / Suͤnder sind fry / So
-vollgett das sollich gebett / allein usserlich st /
-unnd so die kilch das usserlich nachlasßt /
-oder die liebe nitt mer erfordrett / so bindt
-das gebott die Constient, nitt mer / das wurdt
-offenbar / erstlich mitt faͤstagen / Jm altters de //
-stamt / die ouch allein zu ettwas zytten
-gebotten / vnnd widerdun nachgelassen wurdert /
-Sum andren / sichen wir das / hievor / Detorum
-D5 n dem gebott der kilchen / vnnd Appostelln /
-dariun sind zwey verbett / Ewig unnd vnab /
-gangklich/ zwey aber allein uff ein zytt /
+nitt darwider das ein Jede kilchhori / sich moge In
+Infallenden Sachen / nach gelaͤgenheyt vereinbaren /
+zebetten / fasten / allmuͦsen geben / vnnd anndren
+gottlichen wercken / byspill / Wo hunger / tod / krieg /
+Dauor vnns gott behuͤtte Infallend / So mag die
+kich zuͦ Belpp vnnd Bollingen / vnnd ein Jede
+zuͦsamen kommen sich vereinbaren / wir wollen
+uff dem tag / gottes wortt hoͤren / mitteinandren
+In gemeind betten / Allmuͦsen geben / fasten ꝛc
+Das aber damitt ein andre kilch / mitt dem ge//
+ij folia
+hec
+bott vnnd ansaͤchen / gebunden werd / oder ein
+anndre kilch dise binde / Das Ist nitt / Sunders
+dise kilch / bindet dehein conscientz nitt / we//
+der si usß liebe / vnnd geist / Sich uff ein zytt
+sollichs zethuͦnd / Dann sunst darff kein kilch
+soll dise ding gebietten / Dann si von gott
+gebotten sind / Aber zytt vnnd statt / werden
+von gott nitt gebotten / Sunder sind fry / So
+vollgott das sollich gebott / allein usserlich Ist /
+Vnnd so die kilch das usserlich nachlasßt /
+oder die liebe nitt mer erfordrott / So bindt
+das gebott die Conscientz nitt mer / Das wurdt
+offenbar / erstlich mitt fastagen / Im altten Te//
+stament / Die ouch allein zuͦ ettwas zytten
+gebotten / vnnd widerumm nachgelassen wurdent /
+Zum andren / saͤchen wir das / hieuor / Actorum
+15 / In dem gebott der kilchen / vnnd Appostelln /
+Darinn sind zwey verbott / Ewig vnnd vnab//
+gingklich / Zwey aber allein uff ein zytt /

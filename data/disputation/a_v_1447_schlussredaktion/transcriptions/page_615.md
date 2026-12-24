@@ -1,33 +1,31 @@
 # Seite 615
 
-Das
-2
-dir dalstil
-Dir fuͤnfei Sthlussred /
-gnt Syr vo wigen die zusiges, Cromomen, uin /
-en, kleidungen persinen ds in Ich mitt Schrift
-noch nitt gnigsam von Im vnderricht, Der kast¬
-lichen Maͤssgewanderhalb, haben mii glichforunge
-vor beduͤtins Si gesezt / Als Erodi xxviij.ͦ xxxv
-xxxiiij. vnd wie Mria magdalena, den glou¬/
-ben In Christum, mitt vsswandigen Sichtlaron
-worchen bistattet het, mer vij : also mag ouch
-ein Jotlicher christ, nich oniem willen, Jott mitt
-vsfwondi gen dingen, gaben vnd rremomen, Dienen,
-wer wol harum zu zitten, grosß misßbruͤch geult
-worden Der Suͤndenhalb vnd missbruchen / So von
-Im nitter Jngefuͤrt, legar Ich nitt zu beschiemon,
-Sunder Sigt Ich, das wie vel vnfuge daruon haben,
-wunn Jrnonnd v. geschriben Stat vnseir Sund
-haben vochendret der guten ding von vns, Das
-heichen Sseruͤm / Es Jst dhri nrichat degem lim
-nit digem wusten gatie / In dem aitlich¬
-de ln e on ie
-vnd enn gehlissen vnd eit ru llit das ander //
-onracht, vnd vondis nigen wirdt wamen das
-itucht vnd nnidt grtrncet un Jotlichn , dae die /
-nun drenen, darut hutter volget, das nie von gum/
-dan vnd nnusbenchen wrigen, nrumen hand¬
-Carchtoldus haller,
-Daulus I den Calechern am v ormant vns, das
-wie bestandig lliben sIn der hryheit, damitt vns
+Die fuͤnfte Schlußred /
+gott Sye / von waͤgen des zuͦsatzes / Ceremonien / Cruͤtz//
+en / kleidungen / personen etc / Bin Ich mitt Schrift /
+noch nitt gnuͦgsam von Im vnderricht / Der kost//
+lichen Maͤsßgewaͤnderhalb / haben wir glichfoͤrmige
+vorbeduͤtnis Im gesatzt / Als Exodi .xxviij.ͦ xxxv.ͦ
+.xxxviiij.ͦ vnd wie Maria magdalena / den glou//
+ben In Christum / mitt vsßwaͤndigen Sichtbaren
+wercken bestaͤttot hat / luce .vij.ͦ Also mag ouch
+ein Jetlicher christ / nach sinem willen / gott mitt
+vsßwendigen dingen / gaben vnd ceremonien / dienen /
+wie wol harinn zuͦ zitten / grosß misßbruͤch geuͤbt
+werden / Der Sundenhalb vnd misßbruͤchen / So von
+Im witter Ingefuͤrt / begaͤr Ich nitt zuͦ beschirmen /
+Sunder Sag Ich / das wir vil vnfuͦgs daruon haben /
+wann Jeremie .v.ͦ geschriben Stat / vnser Suͤnd
+haben verhindrot die guͦten ding von vns / Dess//
+glichen Osee .iiij.ͦ Es Ist dehein warheit / dehein barm//
+herzikeit / dehein wuͤssen gottes / In dem ertrich /
+Der fluͦch / die luginen / der todschlag / der Eebruch /
+der diebstal /
+Sind harin geflossen / vnd hat ein bluͦt / das ander
+erreicht / vnd von des waͤgen wirdt weinen das
+ertrich / vnd wirdt bekraͤnckt ein Jetlicher / der dar//
+inn wonen / darus heitter volgot / das wir von suͤn//
+den vnd misßbruͤchen waͤgen / vnruͦwen hand /
+Berchtoldus haller /
+Paulus zuͦ den Galathern am .v. ermant vns / das
+wir bestaͤndig bliben In der fryheit / damitt vns

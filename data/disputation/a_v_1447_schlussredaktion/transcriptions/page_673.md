@@ -1,32 +1,30 @@
 # Seite 673
 
-4
-Er das Jst Jn
-das grab
-2
-Die vij Schrussred
-in Jst gmust / dis Cersti da ingeouligm
-die En der gell waren, das Ist In ewiger verdannie
-nder heungesucht, noch erlist het,/ Sunders ler
-get allein, der vsß dem vetlangen genomen, die da
-des gettlichen angesichts bareulit waren,/ vnd aber
-gotzfoͤrchtig vnd gloͤubie n eraham / gewaͤsen waren mt
-Die het Er houngefucht vndarlost, Als. Detri
-iij ͦ capite, enesi xxxx Deducetis canos
-meos ad Jnferosuf as vss dem Ssalmen Jst in
-gezogen, Da saͤchen wir, Das zu den hellen fuͤren,
-vnd wider von den hellen fuͤren, miczit anders Jst,
-waͤder todten vnd labendig machen, Essa Er aler
-Spricht, Du hast min Sel, vsß der tieffen oder
-nideen hall erloͤst, lxxxvͦ Ssalm hat der
-Eabrasenus dehein omparctunm,
-Dittie Jchanes Donlnnaddun
-ist migen nden iso den vnij nittle die
-Procheten zicharie/ Ein Spruͤch, mitt Solchen
-worten / vnd ouch di In dem kluͤt dinas testa¬
-mante bast u gelaissen dune gefangnen v
-den Cisternen, In din da dahein wasser, Diser
-Dsruch zoi vnsan wir wir durch Christum /
-emrd schneen gehrennit de zunden / arlist
-sid welche gefrubinie verhlichet nidt, omer
-sisternan ddir Sumpf gen richen, da dehen
+Die .vij. Schlußred /
+Nun Ist gewuͤsß / das Christus die vngloͤubigen /
+die In der Hell waren / das Ist In ewiger verdamnis /
+weder heimgesuͦcht / noch erloͤst hat / Sunders Er
+hat allein / die vsß dem verlangen genommen / die da
+des goͤttlichen angesichts / beroubot waren / vnd aber
+gotsfoͤrchtig vnd gloͤubig / mitt Abraham gewaͤsen waren /
+Die hat Er heimgesuͦcht vnd erloͤst / Als .j.a Petri /
+.iij°. capite / Genesis .xxxxiiij°. Deducetis canos
+meos ad Inferos etc / Das vsß dem Psalmen Ist an//
+das Ist In
+das grab /
+gezogen / Da saͤchen wir / Das zuͦ den hellen fuͤren /
+vnd wider von den hellen fuͤren / nuͤtzit anders Ist /
+waͤder toͤdten vnd laͤbendig machen / Da Er aber
+Spricht / Du hast min Sel / vsß der tieffen oder
+nidren hell erloͤst / lxxxv°. Psalmo / Hat der
+Hebraismus / dehein comparatiuum /
+Doctor Johannes Oecolampadius
+Es Ist anzogen worden / vsß dem .viiij. capittel des
+Propheten Zacharie / Ein Spruch / mitt Solchen
+worten / Vnd ouch du / In dem bluͦt dines testa//
+ments / hast vßgelassen dine gefangnen / vsß
+den Cisternen / In den da dehein wasser / Diser
+Spruch zoͤigt vns an / wie wir durch Christum /
+vsß einer Schwaͤren gefencknis der suͤnden / erloͤst
+sind / welche gefencknis verglichot wirdt / einer
+Zisternen / oder Suͤmpfigen lachen / da dehein

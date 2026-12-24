@@ -1,34 +1,29 @@
 # Seite 37
 
-36
-Bucerus,
-Marning Buerus Lib. Br. 1-7 Chro-
-Ir wille d. xi.
-nach das er
-wenig datzuo wil
-E und wirt
-das Sie geschüfft etc.
-Gnädigern herrn Leben brüder Im herrn
-Demnach die ordnung miner gnädig herrn vermagt
-das wer ettwas zu erlutrung der warheit vermeint
-fürzebringen das derselbig sölle gehöm werden, so meiner
-ein
-sich vmb wenig zu ertz ingefürter gegenred, deß
-bichtuatters zu sagen, Hamlich das er von dem
-unndt, das miner gnädigen herren von Bern
-uff usszschriben vermag, das nur mitt gschreffn
-gehandlett werden sol, Es Er wil bewarenn das
-Ihme nitt das einig höpt sich der kirchen
-dann ob er woll nach dem gnaedrichen zufluss
-in sine glider, allein der kirchen hopt Sie, So sind
-doch ouch andere eigenschafft desz hopts, deren
-nach Sant Peter, und Pius nachkomen, mogen
-auch, hopter der kirchen gut werden, als da
-Oß wisen und leren, deß Ist aber aber ein
-zured, alß so einer bewärs wöllt, wer ettwa
-ein eigenschafft deß künig horts, das er darumb
-kung ware, alls ein kung sol der rechten und
-Satzungen, kündig sin, das sind auch sine rät
-und Doctores, si mogend (aber darumb nitt
-kung geheißen werden, sonder allem da, der
-vollen gewällt zeregieren hatt, also leren unnd
+Martinus Bucerus Lieb: Br: in Christo
+ir wellend vergut nemen das er ich ein
+wenig darzuͦ rede will in etc. und wir
+in deß sin geschrifft etc. /
+Bucerus / Gnädigen herren Lieben brüder im herrn /
+Demnach die ordnung miner gnädigen herrn vermag
+das wer ettwas zuͦ erlutrung der warheit vermeint
+fürzebringen das derselbig sölle gehört werden / So meine
+ich umb ein wenig zuͦ ietz ingefürter gegenred / deß
+bichtuatters zuͦ sagen / Namlich das er von dem
+abtritt / das miner g. herrn von Bern
+usß ußschriben vermag / das nur mitt gschrifft
+gehandlett werden sol / Es Er wil bewaren das
+Christus nitt das einig hopt sie der kirchen /
+Dann ob er woll nach dem gnadrichen influß
+in sine glider / allein der kirchen hopt sie / So siend
+doch ouch andere eigenschafft deß hopts / deren
+nach Sant Peter / und sine nachkomen / mogen
+ouch / hopter der kirchen gnent werden / alß da
+ist wisen und leren / Deß ist aber äben ein
+inred / alß so einer bewären wöllt / wer ettwa
+ein eigenschafft deß künig horte / das er darumb
+küng wäre / Allß ein kung sol der rechten und
+satzungen / kündig sin / Das sind ouch sine räte
+und doctores / si mogend aber darumb nitt
+küng geheisen werden / sonder allein der / der
+vollen gewallt zeregieren hatt / also leren unnd /

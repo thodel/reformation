@@ -1,44 +1,36 @@
 # Seite 200
 
-10
-der pery, Terrier und Spiecher böse gschworn widerben
-guͦt sey. Desglichen episcopi S. Iulii et in Elsob
-et adversario warhafftigkeit
-pastorem, pande, domino
-uf der schaffest diß 2. tag. 3. züte
-ir an wie daneyb und manders wirt gend.
-wegen ich tet, 1. traverses sind allweg länger
-gen. 2. desglichen actum 11. xviij. und am xx
-Warden ouch strifys zuopfüri als ob sy anderstwo in
-biblößter strifftig gefunden wurden ,
-Bucerus. Das ist alles unser
-Ist nitt gerett worden, das in der kirch gelegen hab.
-sonder zuͦ guͦt der gemaind ist er fürwortig an
-genommen worden, derglicher der apostel tag, wiewol
-der selbigen, verglicher massen angenommen und gwesen
-Darumb wer herinn ettwas geürtt.
-und der Constan gendett, der ist eum vorerstist.
-die andernn ort alle samen bringend mit wider
-mehrer schlüssend, wer redend, an selbs ouch viel
-S.
-preden, das von worten zuͦ worten in der biderb nitt
-ſtāt , es iſt aber du der bibli regründett .
-Büchstab. Lucas der evangelist, actum 15. jergt an der wurd,
-lung Pauli dant vil lauschafft, jecklich des rogs
-und spiecher, demnach also: „Faulig, ding wurdent si reden,
-und Cilien, besächett der kilch und geben.
-die gehort den spyteln und der eltern, etc. Nun ist
-mit anders das gunst wider, der gebott den apostolischen
-so und der eltern, wann der sagisch den spyteln
-Die anden leut, so im evangelio schriben
-standend, geltz söllend werden, und zuͦ Uxorg, der
-Erstlich ... geordnet sind
-S.
-so hie
-tagend capittel anzoͤigt were.
-Item von do die apostlen, durch der statt giengen, es
-S.
-1
-Den
-das
-laut
+den poeten Terentium vnd spricht Böse gschwetz verderben
+guͦt sitten / . Deßglichen Eph : 5 . zücht er in alß ob
+es anderstwo / warhafftenklich gschriben stand Stand
+vff dett der da du schlaffest Item 2 Timoth : 3 zücht
+er an wie Jannes vnd Mambres Moisi siend
+widerstanden . Item Titum : 1 . Cretenses sind allweg luger
+gsin etc. / deßglichen Actuum / tt xvij / vnd am xx
+werden ouch schrifften ingfürt alßob sy anderstwo in
+biblischer schrifften gefunden würden /
+Butzerus . /
+Das ist alleß gester verantwürt / deß suntags halben /
+ist nitt gerett worden das in die kirch gebotten hab /
+sonder zuͦ guͦt der gemeind ist er friwillig an //
+genommen worden / Derglichen der Apostel tag / wiewol
+die selbigen / nie glicher masen angenommen vnd gwesen
+sind / Darumb wer hierinn ettwas gebütett
+vnd die conscientz bindett der ist ein widerchrist /
+die anderen ort alle samen bringend nüt wider
+vnsere schlußred / wir redend an selbs ouch vil in
+predien / das von wort zuͦ wort in der bible nitt
+stat / es ist aber in der bibli gegründett . /
+Buͦchstab . /
+Lucas der Euangelist Actuum 15 . zeigt an die wand //
+lung pauli durch vil lanschafften / zeuerckünden das rich gotz /
+vnd spricht demnach also Paulus durch wandelt Siriam /
+vnd Ciliciam / bestätigett die kilchen vnd gebot / zehalten /
+die gebott der Apostlen vnd der elteren / etc. / Nun ist
+nüt anders das gnempt werde / die gebott der Apost //
+len vnd der elteren / Wann die satzungen der Apostlen /
+Die ane die anderen leren / so im euangelio gschriben
+standend gehalten söllend werden / vnd zuͦ regierung / der
+Christenlichen kilchen geordnett sind / weliches witer in
+nachgenden capittel anzöigt wirt / So Lucas vorgemelt / Sagt er also / spricht Lucas .
+Actum / Aber do die Apostlen / durch die stett giengen do

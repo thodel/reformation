@@ -1,38 +1,31 @@
 # Seite 136
 
-os Helffer / Herr uliich
-approbteren / die erste
-ienhart maͤder Schlusßred /
-vor unnd Connent zuͦ den predigen
-+srior / wer wie der erst ahtickell / durch
+Der Helffer / Herr uͦlrich
+H Lienhart maͤder
+approbieren / die erste
+Schlusßred /
+Prior unnd Conuent zuͦ den Predigern
+Prior / we wie der erst artickell / durch
 die Predicanten bewaͤrtt / naͤmme
-er an fur sin persen/ Ciestamlich
-Cäßmeister, beken den Artickell / fur
-sin Persen, Cristanlich / h habe dasselb
-Houpt allwaͤgen gepredigett / unnd
-was houpt en ner gepredigett / hab
-er gemeidt das gapt gemder
-ie Pberkeyt / So durch Cristum
-das recht houpt geregiert widt,
-Ist im fürgehaltten Hertt es darby lasser belib
-err Marp wie der Prior,
-die ubrihen
-erprer zollen / gemeinlich in Schrifft gestellt
-vermuͤdt/
-das si vnnd ir meynung begriffen werden
-ne bruͤder den adykell haltten wie er / syen aber nitt all hie /
-ged
-ychtvatter in der Insell / Bruͤder Alepuch
-grabert habe dehein predig in der Eydt //
-gnoschaffts gethan / verhoffe nitt / das
-offenlich / noch heinlich gethan, sye durch
-min Herrn / zuͦ den Ctottofus gethan /
-1
-st
-st
-er
-in
-ih
-8
-i
-e
+er an / fur sin person / Cristanlich
+Laͤßmeister / beken den artickell / fur
+sin person / Cristanlich / H habe dasselb
+houpt allwaͤgen gepredigott / unnd
+was houpt er mer gepredigott / hab
+er gemeindt das houpt gemeindt
+die Oberkeyt / So durch Cristum
+das recht houpt geregiert wuͤrdt /
+Ist im fürgehaltten hatt es darby lassen beliben
+Herr Marx wie der Prior /
+Soͤllen die ubrigen gemeinlich in Schrifft gestellt
+unnd ir meynung begriffen werden /
+der Prior
+vermeindt /
+das si//
+ne bruͤder
+den artickell haltten wie er / syen aber nitt all hie
+Bychtvatter in der Jnsell / Bruͦder Alexius grad
+graber / habe dehein Predig in der Eydt//
+gnoschafft gethan / verhoffe nitt / das
+offenlich / noch heimlich gethan / sye durch
+min herrn / zuͦ dem Gottshus gethan /

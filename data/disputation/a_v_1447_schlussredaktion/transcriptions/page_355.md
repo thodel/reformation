@@ -1,26 +1,26 @@
 # Seite 355
 
-em nrdtwendigs essem das dr memermer scede //
-sonnder allwegen nitz vnnd gut ist // vnnd
-e de asen gn nn m Der hern feyist mi
-zwungen / mitt allwegen / mtz sonnder ottwran schuad /
+ein nodtwendigs essenn / Das da niemer mer schaͤdlich /
+sonnder allwegen nutz vnnd guͦt ist / vnnd
+aber das essen Im nachtmall / Des hern fry ist / nit
+zwungen / nitt allwegen / nutz / sonnder ettwan schaͤd //
 lich ist / Es ist ouch wider vnsern vralltenn /
-erlernotten / glouben / der da spricht er ist vffel //
-farn / zuͦ den himeln siczt zuͦ der gerechten/
-Des vanters / ist kunfftigi zurichten ver de /
-lebenndige vnnd todten / Wie wir Das
-krarlich hend In den gestanben / d apostlen
-am erstenn cap: Smi baluilei vnd Mather
-am xxiij vnd xxv ͦ cap: // sß dem allein
-volgt / Das dise wortt nemend vnnd essennd
-Das ist min lab Deßglichen ouch vom trinck /
+erlernotten / glouben / Der da spricht er ist vffge //
+farn / zuͦ den himeln sitzt zuͦ der gerechtenn /
+Des vatters / ist künfftigklich zuͦ richten / vber die
+lebenndigen vnnd todten / Wie wir das
+klarlich hennd In den geschickten / der apostlen
+am erstenn cap. Viri Gallilei etc vnd Mathei
+am xxiiij vnd xxv cap. Vsß dem allem
+volgt / Das dise wortt nemend hin vnnd essennd
+Das ist min lyb / Deßglichen ouch vom trinck //
 schir / ein anndern verstannd muͤssen han / Dan wir
-Inen bisß har gebenn hannd / sonnders das saͤliche/
-nitt annders / Dann ein lob vnnd dancksagung
-des tods / vnnd erloͤsung Christi sye / Wie dann
-heitter durch paulum /n der ersten Epistell / zum
-Chorinthern an x vnd vj ͦ cap: erhaͤllten wiltn
-Benedichiit burhonwer pfarrll
-zuͦ Santhallen //
-olt erbarme sich vnnser vnnd gesteneris
-zunde ouch ann In vnns sin goͤttlichliecht ff
+Inen bisß har gebenn hannd / sonnders das soͤllichs
+nitt annders / Dann ein lob vnnd dancksagung /
+Des tods / vnnd erloͤsung Christi sie / Wie dann
+heitter durch paulum In der ersten Epistell / zum
+Chorinthern an x vnd xj cap. erhallten wirtt . /
+Benedictus burgouwer pfarrer
+zuͦ Santgallen /
+Gott erbarme sich vnnser / vnnd gesegne vns /
+zünde ouch ann / In vnns sin goͤttlich liecht / vff

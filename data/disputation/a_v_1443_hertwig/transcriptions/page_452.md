@@ -1,49 +1,38 @@
 # Seite 452
 
-3
-llso onch Jn den nachtwal ebscher
-das bluͤtt da war wa sselich / al
-dakfn
-Iich nitt red / so Ist es dach nitt / das
-verodntt / Siders an dem Crusz
-dan wir / haben Jchanis
-„Cda
-der herr wer dem glouben redt szio
-siiodemo dda bruugtin die figur
-der erhoͤchten Schlaig ad der wuͤste /
-ffenbart uns da / den heilich at
-gottes wil durch das wort des kruͤtz /
-wir das lelben und die erloͤseng
-enlanen / danzg vil schriffhtn ge//
-fürt moͤchttn werdn / Alls do /
-lossenses
-2/ ͦ das aagser
-gehaͤfft synd an / das ceitz
-handrn und s
+Allso ouch In dem nachtmal ob schon
+das bluͦtt da waͤr waͤsenlich / alls
+Ich nitt red / So Ist es doch nitt dahin dartzuͦ
+verodnett / Sunders an dem Cruͤtz
+dann wir haben Johannis 3ͦ / da
+der Herr von dem glouben redt / zuͦ
+Nicodemo da bringt er In die figur
+der erhoͤchten erinen Schlangen In der wuͤste /
+offenbart uns da den heimlichen rat
+gottes wie durch das wort des kruͤtz /
+wir das leben vnd die erloͤsung
+erlangen / dartzuͦ vil schrifften ge //
+fuͤrt moͤchten werden / Alls Co //
+lossenses 2ͦ / das unnser
+Suͤnd gehaͤfft synd / an das cruͤtz
+vnnd sunst In / diewyl aber all
+andren
 ortten
-unnd
-ern
-das star
-Allein /
-il abreallr
-domrd
-erfuolli wuͤndt alls es clarlich stat
-dden Hebreern / So guͦgt ung
-der wrr glorb / die ntrlich
-usszlaneng / So Es statt / das ist
-der kelch des nuͤrden arstamts
-uder eunch das Ist min blirtt des
-nu d
-Da
-staments / das wir
-voo somil / eilern / das wirhie
-haben ein verk udigen / durch den
-kelch der ddar ksarbg,/ was trosty
-wir epfachen solltten vnn demlyden
-desn Cristi, vn Ist kein nuiws,
-das man den pund oder Restament
-naͤmpt ein zeich des vnndes oder de//
-stambuts/ wie din das clarlich
-nesis
-schinbar ist / unnd Ich werd setz
-+
+vnnd
+das Testament allein In dem Tod
+erfuͤllt wuͤrdt / alls es clarlich stat
+Zuͦ den Hebreern / So gibt uns
+der war glouben / die natuͤrlich
+usßlegung / So es statt / das Ist
+der kelch des nuͤwen Testaments
+oder ouch das Ist min bluͦtt des
+nuwen Testaments / das wir
+souil da erlernen / das wir hie
+haben ein verkundigung / durch den
+kelch der danksagung / was trosts
+wir enpfachen sollten von dem lyden
+Jesu Cristi / vnnd Ist kein nuͤwes /
+das man dem pund oder Testament /
+naͤmpt ein zeichen des pundes oder Te //
+staments / wie dann das clarlich Genesis
+17 schinbar Ist / vnnd Ich werd setzen

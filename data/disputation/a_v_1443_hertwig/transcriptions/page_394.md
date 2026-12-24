@@ -1,22 +1,22 @@
 # Seite 394
 
-wod triken all dars das Istmir
-bluͤtt / werde uns mittgeteilt
+vnnd trinken all daruß das Ist min
+bluͦtt / werde uns mittgeteilt
 Zwingli
-so unnsen brider bcki dt / das die
-wort Johannisro Jesus hatt sy
-anklichet enit glych sind / deen
-wortt das ist mir lychda vnnd
-wil aber danitt bewürt habnn
-das die wortt söll verstach wed
-uder dembrot ist ner ay
-na So wurde J bas diene
-das das wasser in die krig
-gifasset Jst / vd ze win gewrcht
-weder diss ertt öllenlhiebe
-won dem anblasenun geist Cuist
-ritt brsuinder red haltt / dann es
-nitt zue sach dienott /
-Donstag vor Authonij
-nach Jmbes /
-Pfarrer von Sant Galllen /
+So unser bruͦder bekendt / das die
+wort Johannis 20 Jesus hatt si
+ankuͤchet & nit glych sind / denen
+wortten das Ist min lychnan / und
+wil aber damitt bewaͤrt haben /
+das die wortt soͤllen verstanden werden
+under dem brott Ist min Lych //
+nan So wuͤrde In bas dienen /
+das das wasser In die kruͤg
+gefasset Ist / vnnd ze wyn gemacht
+weder diss ortt / woͤllen hieby
+von dem anblasen vnnd geist Cristi
+nitt besunder red haltten / dann es
+nitt zur sach dienett /
+Donstag vor Anthonij
+nach Imbes /
+Pfarrer von Sant Gallen /

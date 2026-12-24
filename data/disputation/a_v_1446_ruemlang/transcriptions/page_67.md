@@ -1,46 +1,38 @@
 # Seite 67
 
-Berchtoldus. Der herr hatt bevolhen,
-gotlicher wort, ir erkenten oder apostol, als
-siner derren, wyr oder selbs glouben, gott
-haben s zu gehoer wirden , so wird das
-und nitt der ungebiger, der so selbs
-geben der spruch uß Lindow heissen, oder
-der ich thuͦn geden, nit ieclich erwerchen, dan
-der so unordenlich wandlett in üwer
-ster ergnusz sol gebannt unnd
-geschrifft werde matt 18. weliches
-ouch pauber zuͦ Como anstatt uss
-ihro ein fremde .
-ir hand, 1 chorus. Ich schriben, den nitt an
-16.
-lieb nitt da bei, das
-holtzlichs zuͦ
-ungwürtig, hie span.
-gestrafft, bestelt
-batt, etc., der sölichs getan hatt.
-unsern gern zuͦ Christi. Christi
-pfanden mitt einamen biß vnd das
-der krafft unsers hern zuͦ Christi
-zuͦ übrigen, den tüfel zum penden dess
-fleissig uff das an exiß selig und
-tag deß herrn. Her Sechen, unser
-das Paulus
-us eiger gwalt, so du
-und mandsend den pflegern
-Ja, da kraft unser herren in
-verhandlett, mitt einandern dem offnerleicht
-einen verbannett hatt, denuß ver al
-den pfarrer nitt erhaln mag, ain
-sonderlicher eigenen gwalt. Aber das pacht
-und Bischoffen beobben .
-vater.
-Appanell, alls herr Bernhardt anzücht
-vor ouch gerett ist, worden wir Christus zuͦ
-sinem chloster, et folgen, hab zuͦ Ulm
-der glouben zuͦ nachbesung der sünd.
-22. septembris, 1546.
-sein verkoüffen in der kirchen sie haben , sonst gott
-.
-heudt dato
-der sund
+Berchtoldus / der herr hatt bevolhen sin
+gottlich wort ze verkünden den apostel alß
+sinen dienern / wer dem selben glouben hatt
+haben si zuͦgesprochen vergebung der sünd
+und nitt den vergebung der sünd selbs
+geben der spruch uß / Timotheo / zeigt an den
+bevelch Christi / geben einer ietlichen kilchhöri das
+der so unordenlichen wandlett in unver //
+schemter ergernuß sol verbannett unnd
+ußgeschlossen werden / Matt. 18. weliches
+ouch Paulus zuͦ Corintho tan hatt alß
+ir hand 1 Cori 5. Ich zwar spricht er alß der mitt dem
+lib nitt da bin doch alß mitt dem geist
+gegenwirtig hab schon alß gegenwirtig ich sölichs im geist beschlossen
+über den der sölichs gtan hatt in dem
+namen unsers herren Jesu Christi in üwer
+versamlung mitt in minem geist und mitt in
+der krafft unsers herren Jesu Christi in
+zuͦ übergeben dem tüfel / zum verderben deß
+fleischs / uff das der geist selig werd
+am tag deß herren / hie sechen wir
+das Paulus nitt uß eignem gwalt sonder
+in dem namen unsers dni Jesu Christi
+ja mitt in der krafft unsers herren Jesu Christi
+versamlett / mitt einandern den offenlichen
+huͦrer verbannett hatt daruß aber al
+den pfarrer nitt erhalten mag / ein
+sonderlichen eignen gwalt / Petro dem pabst
+und bischoffen / bevolhen :
+Ap: Be Appentzell alß herr vater Berchtold anzücht
+vor ouch gerett ist worden wie Christus Jesus
+sinen apostlen / bevolhen hab zuͦ verkünden
+den glouben zuͦ nachlasung ablasung der sünd
+Herr spricht Christus hab bevolhen sinen
+jüngern zuͦ verkünden / das wort gottß und hatt
+zuͦ ablasung der sünden //

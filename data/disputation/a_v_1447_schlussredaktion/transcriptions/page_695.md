@@ -1,32 +1,31 @@
 # Seite 695
 
-tzulang
-Die ainj. Schluͤshred /
-So Er aber das nitt mil sigen, was dient dan slchs
-sin fagfuͤr zubewaͤren, Das In der penitoncz, etwas
-Ctraͤfflichs su muͤsse,/ reicht Sahin, das vnsor buͤs vf¬
-ligen, etnas solll hinnamen, das nitt sstidann go
-wir glich alles taͤten, das gott heist, dannocht sind wir
-vnntz Enecht, Das vns die gerachtikrit gottes, na/
-ben das barin her zkrit lere das vnser zethun, Sagen
-wir, das alle werct die beschaͤchen, gottlicher geraͤchti¬
-kit gnig zethind, Christurn vßliten, Aber die
-grichtelet der gliuens, gatet allan / mlics m
-lus Jin Remneen vnd Ckalachern, Sum Storchsten
-Mutet / Das ort Echannus v beirt dehain
-tistun Siaen bi b r e un e
-rden Sngen n uchn da incht tost
-eit vnnd tin derman ant kiern gl / bi est om kigtur
-Dieott ithe vj.ͦ Si dind tn holiern zuisen/
-vnide vider der nch dirt nchelissen, Schlust nitt
-Die htlich vund in thanernet neaden nichzelissen//
-Ban as Jst licnoff Jefifficnte dunsane vrung
-ls al / als wirdt nirmormarnaͤchgilissin, vnd orsn
-ist oauch kulichn d sind vnn der Jchaus am verdrn /
-ge it d hlichals min spricht, dar bet nider
-tagmcg ncht lan rune volft nit So het eratnmn
-vur Sunders tag vnd nacht sind die ganzvsteil¬
-lit das zutes, dann alle Jrtt Jst enitwaͤders tag oder
-nacht, Alss ouch hr mimpt Christus, zur, widt
-momer nacllsten, d Jnen abtnklung die ger
-i nd wat ns n r ndi her
+Die .vij. Schlusßred /
+So Er aber das nitt wil sagen / was dient dan solichs /
+Sin faͤgfuͤr zuͦbewaͤren / Das In der penitentz / etwas
+Straͤfflichs sin muͤsse / reicht dahin / das vnser buͦsß vf //
+legen / etwas soͤlle hinnaͤmmen / das nitt Ist / dann so
+wir glich alles taͤten / das gott heist / dannocht sind wir
+vnnuͤtz knecht / Das vns die geraͤchtikeit gottes / naͤ //
+ben der barmherzikeit / lere das vnser zethuͦn / Sagen
+wir / das alle werck die beschaͤchen / goͤttlicher geraͤchti //
+keit gnuͦg zethuͦnd / Christum vßlaͤren / Aber die
+geraͤchtikeit des gloubens / giltot allein / welichs Pau //
+lus zun Roͤmern vnd Galathern / zum Stercksten
+bezuͤgot / Das Ort .jͣ. Johannis .vͦ. bewaͤrt dehein
+faͤgfuͤr / So aber hie bezalung zuͦlang / von sinem Sinn zuͦ //
+reden / Sagen wir kurtzlich / das nitt volgot / Es Ist
+ein Suͤnd fuͤr die man nitt bitten sol / So Ist ein faͤgfuͤr /
+Das ort Mathei .xijͦ. Die Suͤnd In heiligen geist /
+werde weder hie noch doͤrt nachgelassen / Schluͤst nitt /
+Das Ettlich Suͤnd In Jhener welt werden nachgelassen /
+Dann es Ist locus a [...] [...] sufficienti diuisione / vermag
+als vil / als wirdt niemermer nachgelassen / vnd das
+Ist ouch kurtzlich / die suͤnd von dero Johannes am vordri //
+gen Ort redt / glich als So man Spricht / der hat weder
+tag noch nacht kein ruͦw / volgot nitt / So hat er etwan
+ruͦw / Sunders tag vnd nacht sind die gantz vßteil //
+lung des zittes / dann alle zitt Ist eintwaͤders tag oder
+nacht / Also ouch hie nimpt Christus / fuͤr / wirdt
+niemer nachgelassen / Die gantzen abteillung die hie //
+igen vnd doͤrt welt / vnd Spricht / Si werde weder hie

@@ -1,29 +1,28 @@
 # Seite 186
 
-2
-Die erst schevored
-protester ich mich vor mengklich Das her pre
-mintall die anred gehept a aber mengkrich
-weist / Das allweg dem beklagten zumpt ze //
+Die erst schlusred
+So protestier ich mich vor mengklich Das her pro //
+uinciall die anred gehept / Da aber mengklich
+weist / Das allweg dem beklagten zimpt ze //
 antwurten /
-Daersich pratester / mn zune aier fiy tereden / pro //
-testier oder / besug ich mch vor der gantzen gemeind /
-das Im woll zimpt zuͤreden Doch vsß goͤttes woͤrt /
-vnderlassen / sclmutz vnnd schmachred / wier dan
-miner herren presidenten verkundung Jen vss
-ersamen / Rhats empferch gehoͤrt ist / Da er sagt //
-Im zume besonnden nit gegen mir zereden / bezug
-ich mich aber vff die acta / Da Eolampadius vnd
-ich grad erst vns empoten haben / vsß gottes worct
-rechnung vnnser / lser zuͦgeben / Doch mit zuͦchten
-vnnd gots soͤrcht / gehandelt werd //
-Daes er aber beziget / Erwalte gern vnsere
-aller groͤste verfuͤrnus vnnd mangell Dem
-einfalltigen / christenlichen volck anzeigen / so
-verstrickt / man Ims / Bezug ich das wir solichs
-gern woͤllten hoͤren / mit gottes wort beschechen //
+Da er sich protestiert / Im zimme nit fry zereden / pro //
+testier oder bezug ich mich vor der gantzen gemeind /
+Das Im woll zimpt zuͦreden / Doch vsß gottes wort /
+vnderlassen / schmutz vnnd schmachred / wie dan
+miner herren presidenten / verkundung Jetz vsß
+ersamen / Rhats / empfelch / gehoͤrt ist . Da er sagt /
+Im zimme besonnder nit gegen mir zereden / bezug
+ich mich aber vff die acta / Da Ecolampadius vnd
+ich / grad erst / vns empoten haben / vsß gottes wortt
+rechnung vnnser / leer zuͦgeben /. Doch mit zuchten
+vnnd gots forcht / gehandelt / werd . /
+Das er aber bezuget . / Er woͤllte gern vnsere
+aller groͤste verfuͤrnus vnnd mangell dem
+einfalligen / christenlichen volck anzoͤigen /. so
+verstrickt / man Ims /. Bezug ich das wir soͤllichs
+gern woͤllten hoͤren / mit gottes wort beschechen /
 Das ouch woll sin mag ane alle lestrung vnnd
 schmach / wie Dann gester von Im gebrucht
-st
-Hatt wyter geoffult
-pfarrer von Sppentzell
+ist . /
+Hatt wyter geoffnet
+pfarrer von Appentzell

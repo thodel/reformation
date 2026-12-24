@@ -1,37 +1,33 @@
 # Seite 229
 
-Berolden.
-Wiewol diß schlüschred , so clar unnd in göttlichen
-geschrifft gegründt , das sich wol zu verwunden
-wie sy doch von mensenn gegriffen moͤge werden,
-Dieweil aber sùll er erger gevegiket
-unnd eignen werken verrüwend , oder ver-
-muͤten leidend oder dann verdiensten, so hoch aber
-das er ewiger seligkeit genaͤss sy, sind wir
-unversachett, deß schlußredt) stellen, welichs
-pauls . 1 C br . 1 also veſtigett Tomus Jesus
-uff und nach der wyßhait von gott, die
-gerächtikeit halb heilan achtung und erloͤsung uff
-das, wer sich rümbt, im herrn sich tuͦn, hiemit
-begriffen Paulus , die gantzen sum̄ vusers
-lebens, welches schon in wüssen werden unnd so
-underlassen werden, das selb verhoͤren und bezalan
-thuns isz vnser wißhett von gott gesant
-doctor uns lere mitt wort und dat, das
-das
-hinelsam wyschen unnd das er lot, das das
-unser wyßheit ist, dann todes ist in den
-sind all keyser der wyßheit gottes, das ist alles
-das uns nutz und vor ist zwüsenn zùm heil
-unser selig, fündend wer in Christum, dermaßen
-das alles so usserhalb den wyßheit thuͦn ist,
-S.
-sy wie schriben und heilig gachett, ab einer
-woll , vns nitt wyß nach gottselig mag
-machen. Unnd alle, die so den schaffen thon,
-ein andere wyßheit sy zuͦ gott gefürderten usspruch
-welten von ihrem dieb vnd mörder genant
-10. Darumb auch der ouch der vatter
-im schören gebott hatt Marti 17 . Er ist
-auch unser gerechtigen.
-Dann der wol wer.
+Bertoldus / Wiewol dise schlußred so clar vnnd in göttlicher
+geschrifft gegründt / das sich wol zuͦ verwundern
+wie sy doch von mengem gezwifflett / möge werden
+Diewil aber suil gerechti eigner gerechtikeit /
+vnnd eignen wercken vertrüwennd / oder ver //
+trüwen lerend / oder irem verdienst so hoch achten
+das er ewiger seligkeit gemäß sie / sind wir
+verursachett dise schlußred zestellen / weliche
+paulus / 1 Cor. 1 also vestigett Christus Jesus
+ist vns worden die wißheit von gott / die
+gerechtikeit hel heilmachung vnd erlösung / vff
+das wer sich rümbt / im herrn sich rüme / hiemitt
+begrifft paulus / die gantzen summ / vnsers
+läbens / welches stat in wüssen wercken / vnnd so
+vnderlassen wirt / dasselb versünen vnd betzalen
+Christus ist vnser wißheit von gott gesant
+das er vns lere / mitt wort vnd dat / die
+himelschen wyßheit vnnd das was er lert / das das
+vnser wyßheit sig / dann Coloss. 2. in im
+sind all schetz der wyßheit gottes / das ist alleß
+das vns nutz vnd not ist zewüssenn zuͦm heil
+vnser selen / findend wir in Christo / dermasen
+das alleß so vsserthalb / der wißheit Christi ist /
+Es sye wie schinbar / vnd heilig geachtett / es immer
+well / vns ist nitt wyß noch gottselig mag
+machenn / vnnd alle die so den schafflin Christo
+ein andere wyßheit / sy zuͦ gott zefürderen vfftringen
+wellen / von Christo dieb vnd mörder genant /
+Jois 10. Darumb ouch der ouch der vatter
+im zehören gebotten hatt / Matth. 17 / Er ist
+ouch vnser gerechtikheit / Dann die wil wir

@@ -1,33 +1,27 @@
 # Seite 535
 
-16
-bo
-wazeabe ist so nuͦß dis Darure der ntite
-Shristie ouch nit allenthallen sin / Dan die warsten
-aiit zur gotheit worden ist
-wir warten ouch
-zuͦ selcher herligkot ze tomen noch vnser mass da //
-ruͤms werden wir aber / nudtdest wenger dem
-lybnach an einem ortt sin //
-Das aberwyter
-Inzagen ist
-Wo der lyb Christi misse an
-einen ortt sin / burdi wegen Das er sillich
-theophorns / das ist ein gotreger genemgt werden /
+allenthalben / ist / so muͦß doch darumb der moͤnsch
+Christus ouch nitt allenthalben / sin / Dan die moͤnscheit
+nit zur gotheit worden ist Wir warten ouch
+zuͦ solcher herligkeit zuͦkomen / nach vnser maß da //
+rumb werden wir aber / nudt destweniger dem
+lyb nach an einem ortt sin / Das aber wyter
+Inzogen ist / Wo der lyb Christi muͤste an
+einem ortt sin / so wurde volgen / das er billich
+theophorus / Das ist ein gotreger genempt werden /
 soͤllt / Allß der nitt selb gott were / Da
-sagen wir nein zuͦ Er ist ein wartr gott vnd
-der gothent nachaelenchellen / Er ist abtr ouchen
-warer moͤnsch / Denselligen nach ist er alltets
-nuir an emnein ort zuͤmall/ Dan di goͤtlich gshrfft
-vie den moͤnschenn /. nit iders fugigt / vd
-walchen salcher fuͤrwurff schmacket nach ein
-stawaien Jotzune / Des wr doch viserl libs/
-alh
-prider / Dhus wage wellen gezigen haben /
-ob Die moͤnscheit in Christo mit der gotheitt
-vermischer waͤre / oder aber Christie kein warer
-nrisg Jevistt veire Es Dieteu gnn aih garude
-Das sy haͤr fur bracht haben / Das der her vsß
-dem grab vnd darnach zuͦ den zingeren alls die
-thur beschlessen woren / gugen ist Es stet / nit ge //
-schriben / Das er zum beschlosseen grab / oder dinh
+sagen wir nein zuͦ / Er ist ein warer gott / vnd
+der gotheitt nach allenthalben / Er ist aber ouch ein
+warer moͤnsch / Demselbigen nach ist er allweg
+nur an einem ort zuͦmall / Dan die goͤtlich gschrifft
+vns den moͤnschenn / nitt anders fuͤrgipt / vnd
+warlichen soͤlcher furwurff schmacket nach eim
+schwaͤren Irthumb / Des wir doch vnsere liebe
+bruͤder / Dheins wegs wellen gezigen haben / Als
+ob die moͤnscheit in Christo / mit der gotheitt
+vermischet waͤre / oder aber Christus kein warer
+moͤnsch gewaͤsen waͤre / Es dient Inen ouch gar nudt
+Das sy har fur bracht haben / Das der her vsß
+dem grab / vnd darnach zuͦ den Iungern allß die
+thur beschlossen waren / gangen ist / Es stat nit ge //
+schriben / Das er zum beschlosßnen grab / oder durch

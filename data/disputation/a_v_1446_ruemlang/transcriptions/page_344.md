@@ -1,39 +1,37 @@
 # Seite 344
 
-Kùnstig
-Auch bedaß loͤuffs und bey wort arg.
-hät nitt gmaͤrn, dann so inen eger
-S.
-Vites redet , wird es das der herr
-geheyt, sin blyb, ein gauderlicher trost, unser
-gewüsste sin, nitt truncken, nitt ampt, so
-es zu Iglichen wisz linder worden vergossen ist .
-piissimus visu suum de homine et literis
-ansthalt vns mitt der schrifft das die wochen
-mitt morgend och der gerehrt gegen gegeben .
-levee.
-uff
-frag, witer ye antwurt und
-antwurt zu bestätigen . Do ich gesagt hab den hr .
-haben ... ich es also klar , bi
-dem evangelischen, dan es gät also, das
-man den kaiser, es par, wie er nam sin
-bluͦt und dancken und gab in und sprach
-trückend all daruß. Das daruß kan er nitt
-14.
-anderst wol, wendt man von uff des vor¬
-gaid, won, das der herr und krieg genommen hab.
-gab ouch gentzlich henkendert, in nitt
-der trastuparen mitt dem bäpstler, die des
-Item drit: „Dor sprachend der herr hab, er der umbrachend
-dess unns dargevogt, aber die uffgegeb
-worn, daß herrn die erclärt, das dem
-gehoͤrd den apostel vorstereich, das in soͤnt
-ettwas dicklen gepracht bruder württ.
-von Ustridg weg bey Petersch diß doch ist
-Christi ( pf . & vorhin gezogen , das wir solches )
-empfarbend mitt allen in ein pfarherg der
-sorrenden, sonder ouch, wie des sy capittel,
-erschlagen, wann wer dienst und griß sinen
-üch bider mir
-der mit
+Ouch beideß touffs vnd deß nachtmals
+Christi nitt schämen / Dann so min herr
+D witer redet / wirt es das der herr
+geheisen sin bluͦt / ein sonderlicher trost vnser
+gewüßne sin nitt getruncken / mitt sampt so
+es zuͦ glicher wiß lut der worten vergossen ist
+zuͦ verzichung vnser sünd hieruff min herr D
+entscheid vns mitt der schrifft Das die wort
+nitt mitt tragend oder dar gereichet sig so si
+lutend /
+Huͦschin
+Vff sin frag witer zuͦ antwurten vnd min
+antwurt zuͦ bestätigen Do ich gesagt hab der herr
+hab im den kelch gen / find ich es also klar / bi
+dem euangelisten Dann es stät also eis er
+nam den kelch / es stat nitt er nam sin
+bluͦt / vnd danckt / vnd gab in vnd sprach /
+trinckend all daruß / das daruß kan ie nitt
+anderstwo hin gefierdt gelendt werden dan vff das vor //
+gänd wort / das der herr den kelch genomen hab /
+Ich gloub ouch gentzlich herr benedict hey nitt
+die Transsubstation mitt dem bäpstler die do
+Pfarrer dixit O Doctor
+ich belad mich
+der nit /
+Sprechend / der herr hab nitt die substantz
+deß wins dargereicht Aber die nachvolgende
+wort / deß herren die erclären das dem
+gehörd der Apostel verstentlich das im forhin
+ettwas dunckler zuͦ verstand bedütet würdt /
+von vßteilung wegen deß verdiensts deß lidens Jesu
+Christi / ist im vorhin gesagt das wir solichers
+empfachend nitt allein in empfachung der
+sacramenten sonder ouch wie das .6. capittel Joannis
+vßlegt / Wann wir durch den geist Christi /

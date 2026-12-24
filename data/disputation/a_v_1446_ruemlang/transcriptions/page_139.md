@@ -1,47 +1,35 @@
 # Seite 139
 
-glichen erbredig vast und ain ratland
-ist deß lieben, so vil man on spuren
-aber min bewären, werd unser schleiß
-redas scha.
-der apostel Letstensend die
-wolt nitt wol, doch, sunder der von
-haupt, obra erlichtett sinnd. Wie ouch
-all glouben, all christus daruß volget
-aber, das das ob all Christi herren
-unnd der kirchen, bruggend, daruff
-sich und andern hopt der kirchen, der
-Werlichs, so lebendig, neß und zeltrand.
-S.
-ad hoc praefecti adhorrerit et quorum ad
-Pfarrer , alß dan herr Barthold im chirn hatt ,
-wie die xij botten nitt sind bettoffen wolt
-wesentlich, hett es deß myß dörffen
-die
-dits et a son docteur
-nit an remedus gahn , haben aber das
-in der kirchen .
-d.
-Item herr hett der es sich gerett werden als
-Christlerech, wie wir wand, reden vom
-hopt, wie dann herr Berchtold gesagt,
-Ehrung, sig allerm das waislich leetald
-der xij both nitt verbrunbt jedermann ,
-über das Exemplum und bibel so
-von dem
-dienst mir
-meister Ulrich gerett, von der wort mit
-geben ,
-geben von der sum̄d durch das fenster
-erkennt ich eigentlich wol, das on all
-mittel , das das warf liste ist und
-der hertzog deß herren aber der st
-die da druzz truͦgt, das der
-tu
-hoffe ist er laßen mir vff 'sdant ein liecht
-sich ists ouch zuͦ
-S.
-fürig, miner
-Linspach, erkennen ich gott, den hern Jesum
-christus, im behalten und aller worten
-ain eyn zuͦsin. Aber doch nitt seig.
+glider läbendig macht vnd ein heiland
+ist deß libs / Daruß mag der pfarrer
+aber nüt bewären / wider vnser Schluß
+red ob schon die Apostel liechter sind der
+welt nitt wesenlich / Sunder die vom
+hopt Christo erlüchtett sind / Wie ouch
+all all glöubig / all Christen daruß volgett
+aber nitt das darumb all Christen höpter
+siend der kilchen / bringend clare schrifft
+das ein ander hopt der kilchen Sig
+welichs Si lebendig mach vnd ir heiland
+Sig / Ad hoc per fidem adhortamur Christiane ad hoc /
+Pfarrer / Alß dann herr Berchtold ingefürt hatt /
+wie die xij botten nitt siend liechter der welt
+wesenlich / hett es deß nütz dörffen im ist
+niemant derwider gesin / das er aber darneben das er aber in
+in gefürt gefürt hett das es Sig gerett worden Alle
+Christenlich wenn wir wend reden vom
+hopt / Wie dann herr Berchtold gesagt
+Christus Sig allein das wesenlich liecht vnd
+die xij botten nitt / gloubt iederman /
+Aber das Exemplum vnd bispil So
+meister Vlrich gerett / von dem liecht mir von dem / liecht mir
+geben geben von der Sunnen durch das fenster
+erkenn ich eigentlichen wol das on all
+mittel / das das war liecht ist vnd
+der Anfang deß liechtz / aber der schin
+der da durch tringt durch das fenster
+hoff ich er laß mirs mirs ouch ein liecht
+sin / Also ouch zuͦ infürung miner be//
+schlußred / erkenn ich gott den herrn Jesum /
+Christum min behalter / vnd aller welt /
+ein ein hopt zuͦsin / Aber das nitt Sig

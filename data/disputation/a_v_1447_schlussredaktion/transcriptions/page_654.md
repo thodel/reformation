@@ -1,36 +1,32 @@
 # Seite 654
 
-geirie
-Voh
-226
-Due vj Schlusßred,
-non kuangelien, Das wol vil namen, daren die kuen/
-gelia geschrilen haben, furgaben innd Aber dersol:
-ben Schrift Jst so kitlich gewaͤfen, vnd dem wi/
-von getr wort So vnglichfarmig, das di zuͤnger
-Christi / So vngeuͤndterler, nitt konnen verdacht
-ein, darumb Si vom christenlichen volct, nie
-sind angenomenn
-Johannus lichstab
-1
-on kurce wgen / lasß Icho / by miner vordrigen rod
-bliben, Sig also, Christus hat vus gebittenn.
-vetter vnd nter zu eren, Mart vij volget¬
-die Silichs ouch gethun lub, Darumb wir Chri¬ Er
-ston / omich sillich villen kren, die hochgelobten kin ¬
-schin vnd engen tnickfroͤen / Jariam, das den
-vns ouch trilh iffteg mach Er gnd / dero Sy voll t
-Luch ° Das wid ein Jigun haben Eudem alten /
-stnment von Cesalen die mitr dalnmo
-nie, giong zu Jrm dun dilomon, Etmas von
-dei zu n ndenet nn Daamon nd hrac
-nas llich, das
-Ich ain angesicht von die wende, ii: heguͦm
-e nlich d ur
-Darin / zu Jrin Sin Sprachen, Eung de/th
-hab gnad funden Jndinen ongen / vnd ales die
-fflt S. Schouch mrder dil fur de Ich Btten,
-vnd wi volck, fur welichs Ech ernstlich bettenn //
-if figue vndt anzeigt Ctaster vi: wiomtt
-wie Ich brschlos sen huben die Schluͤssred von
-furbitt der heiligen /
+Die .vj. Schlußred /
+nen Euangelien / Das wol vil namen / deren die Euan//
+gelia geschriben haben / fuͤrgaͤben sind / Aber dersel//
+ben schrifft Ist so kindtlich gewaͤsen / vnd dem wa//
+ren gots wort so vnglichfoͤrmig / das die Junger
+Christi / so vngruͤndter ler / nitt konnen verdacht
+sin / darumb si vom christenlichen volck / nie
+sind angenommenn /
+Johannes buͦchstab /
+Von kuͤrtze waͤgen / lasß Ichs / by miner vordrigen red
+bliben / Sag also / Christus hat vns gebottenn /
+vatter vnd muͦter zuͦ eren / Marci .vij°. volgot /
+das Er solichs ouch gethan hab / Darumb wir Chri//
+sten / ouch billich soͤllen Eren / die hochgelobten kuͤ//
+schen vnd ewigen Junckfrowen Mariam / das si
+vns ouch teilhafftig mach Ir gnad / dero si voll Ist /
+Luce .j°. Des wir ein figur haben In dem alten
+Testament / von Bersabee / der muͦter Salomo//
+nis / gieng zuͦ Irem sun Salomon / Etwas von
+Imm zuͦbegaͤren / Andtwurt Iro Salomon / vnd sprach /
+Begaͤr min muͦter / wann es Ist nitt billich / das
+Ich min angesicht von dir wende / .iij°. Regum
+.ij°. capite / Ja vollkommenlich wirdt die Junckfrow
+Maria / zuͦ Irem sun spraͤchen / O kung / Ob Ich
+hab gnad funden In dinen ougen / vnd ob es dir
+gfalt / So schenck mir die sel / fuͤr die Ich bitten /
+vnd min volck / fuͤr welichs Ich ernstlich bittenn /
+Dise figur wirdt anzoͤigt Hester .vij°. Hiemitt
+wil Ich beschlossen haben die Schlußred von
+fuͤrbitt der heiligenn /

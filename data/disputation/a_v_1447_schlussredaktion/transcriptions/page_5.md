@@ -1,31 +1,28 @@
 # Seite 5
 
-a
-In habenn ouch sin Jeden disputanten mitt namen
-vffzeichnet/  vnnd nach jeder Session/ alles Das
-je  verzeichnet/ Collationiert/ gegen ein andern ge//
-hept vnnd verläsen/
-Darzu was die Disputanten beider sidt vss Der
-presidenten nachlass In schrifft ingeleitt, Das
-haben die schreiber In die acten vervasst/ zwo
-prothestationen vsgenomen/ Mamlich fridlis
-Brunner von Glariis vnnd Melchior Thilmans
-von Lutsernn/ Dero meldung, bald harnach
-beschicht/ ende
-Desglychen etlich
-reden, so in Die fäder, komen, vnnd aber vss
-bewilligung/ beider partheyen vssthilcket/ Ouch
-sind vssgelassen der mertheill prothestationen/so
-nit  inn die fäderen geredt. Dessglichen sind
-die underschribungen/beider partheyen/ hierin nit
-vergriffen/ Damit die acten dest geschmückter/
-vnnd deer läser ou zuhörer nid verdrüssig
-wurden/ ouch die Ding so zu der sach nit gar
-dienstlich zeläsen vnnd hören/vnnd also Inn
-die acten allein/ das so zu dem handell dienete
-vergriffen/. Was die vier Schreiber wyter
-gehandelt/findt man in den Herren Presidenten/ab//
-red/so unser vom end dieser acten beschrieben stat/.
-4xb
-Es ist ouch darneben jedermann erloupt vnnd
-vergönnt uffzezeichnen/ was dan/disputiert
+Sy habenn ouch ein Jeden disputanten mitt namen
+vffzeichnet / vnnd nach Jeder Session / alles Das
+Je verzeichnet / Collationiert / gegen ein andern ge //
+hept vnnd verlaͤsen /
+Darzuͦ was die Disputanten beider sidt vsß der
+presidenten nachlasß In schrifft ingeleitt / Das
+haben die schriber In die acten vervasßt / zwo
+prothestationen vßgenomen / Namlich fridlis
+brunner von Glarus vnnd Melchior thilmans
+von Lutzernn / dero Meldung / bald harnach
+beschicht / etc Deßglichen ettlich
+reden / so Inn die faͤder / komen / vnnd aber vsß
+bewilligung / beider parthyen vßthilgket / Ouch
+sind vsßgelassen der Mertheill prothestationen / so
+nit Inn die faͤdern geredt . Deßglichen sind
+die vnderschribungen / beider parthyen / . HierIn nit
+vergriffen / Damit die acten dest geschmuckter /
+vnnd der laͤser ouch zuͦhoͤrer nit verdrussig
+wurden / ouch die ding so zuͦ der sach nit gar
+dienstlich zelaͤsen vnnd hoͤren / vnnd allso Inn
+die acten allein / Das so zuͦ dem handell dienote /
+vergriffen / . Was die vyer schriber wyter
+gehandelt / findt man In der hern presidenten / ab //
+red / so vnuer vom end diser acten beschriben stat /
+Es ist ouch Darneben Jederman erloupt vnnd
+vergoͤnt vffzezeichnen / was dan disputiert

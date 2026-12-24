@@ -1,26 +1,9 @@
 # Seite 558
 
-Bann uff des Hertzog gefryen, niemer mer zuͦ guͦtem
-vorgessen wordenn, bevelhind aller mencklich der
-gnad unnd dem friden gottes verstanden, alle
-dasz werden ich klen finger redner. Habs mögen darum
-jeder
-ſind
-quid
-wegen seines
-1525 .
-mittitur
-einen
-nicht
-ütten .
-so lieber
-fallen .
-daß
-einem ehrsamen
-elieſind
-das almoßen
-So lieber
-gleiches
-obrigkeit
-unnd Emmett sich hiemitt die
-Dippetition.
+Bern vff das höchß gefröwen / niemer mer zuͦ guͦtem
+vergessen werdenn / beuelhend aller mencklich der
+gnad vnnd dem friden gottes / verstands alleß
+baß weder ich kleinfüger redner / habe mögen dartuͦn .
+Amen .
+Vnnd endett sich hiemitt die
+disputation .

@@ -1,38 +1,31 @@
 # Seite 78
 
-47
-Bin
-gebrucht dan nitt ane / das Cristus Jm
-sollichen gewallt bevolchen hatt Hoffe ouch
+gebrucht / dann Bin nitt ane / das Cristus Im
+sollichen gewallt bevolchen hatt / hoffe ouch
 da werde nit erhaltten das der gewallt
-So bevolchen Jst / zubinden / unnd zu ert //
-binden, von der kilchen uffgehapt werde /
-so er dann anzeigt hatt ed hornithios
-prima / 3 Capite / in wöllichen worer
-er mir aber zufält, alls Ich verhoff
-ware / alls Paulus sprcht
-ermitt
-s ett gegenaltttg sye gesin
-mitt sinem lyb / unnders In dem
-geist / das der zustraffen der allso
-gebte in der unlutterkeyt / alls die hrei //
-den Das er denselben, ouch hab
-vyrend
-geben dem vpbhbe wöllicher
-Lept, den vordenigen angezoigten
-Lept / erklart unnd erlüttrett / vnnd
-den da nitt widerwerttig werd
-erfuͤnden / Alls Ich hoff /
-Berchtolld /
-Herr
-Herr pfarrer / ir stand unns zu/
-doch nitt unns Suͤnder der Schrifft
-wollche vnns lert / das Cristus eim
-bevelch geben hab, einer jeden kilchber
-oder pfurr / den unverschämpten sünder
-zuverbanen / wölche ußschlliessung
-n
-mitt ir bringt / ein
-begird unsuund bitter keyt
-damitt des lybs, nurthwill / gedamt
-unnd der sunder gefrüngn wurdt
+So bevolchen Ist / zuͦbinden / vnnd zuͦent //
+binden / von der kilchen vffgehapt werde /
+So er dann anzoͤigt hatt ad Chorinthios
+prima / 5to Capite / Im woͤllichen wortten
+er mir aber zuͦfaͤlt / alls Ich verhoff /
+Dann warumm / alls Paulus spricht
+Alls er nitt Do er nitt gegenwuͤrttig sye gesin
+mitt sinem lyb / Sunders In dem
+geist / das der zuͦstraffen sye / der allso
+lebte In der vnluͤtterkeyt / alls die hei //
+den / das er denselben / euch hab
+geben dem vygend vygend / In we woͤllicher
+Text / den vordrungen angezoͤigten
+Text / erklaͤrt vnnd erluͤttrott / vnnd
+dem da nitt widerwerttig werd
+erfunden / Alls Ich hoff /
+Herr Berchtolld /
+Heer pfarrer / Ir stand vnns zuͦ /
+doch nitt vnns / Sunder der Schrifft
+woͤllche vnns lert / das Cristus ein
+bevelch geben hab / einer Jeden kilchhoͤre
+oder pfarr / den vnverschaͤmpten sunder
+zuͦverbannen / woͤlche vsßschliessung
+mitt Ir bringt / ein Crutz vnnd bitterkeyt
+damitt des lybs begird vnnd muttwill / gedaͤmpt
+vnnd der Sunder getrungen wurdt

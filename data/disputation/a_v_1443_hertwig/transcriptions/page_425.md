@@ -1,36 +1,36 @@
 # Seite 425
 
-vetriwe en gostlih wiche die
-auch allen von dem geisthoipt/
-dsßhalb Si aber hie grntipin petut /
-Das er abr Sagt Si perrstenlz es
-aallso / das mag uns nct trösten /
-das das wirden frgcben das der
-gloub allso versichre das man
-dehiner andren lyblich versich //
-uug nachfrage das zoͤgen
-r illsnitt Schriffen, das aber
-das lyblich essn die del troste / za /
-uttfren verstand an / das
-wort / das fleisch Ist nitt mitz / haben wir
-nitt allei Iigezigen zu ener alerttig
-iders in edier bewärnss / das de
-nach geredtc Ist / solttelt oßstrilnn
-ds ychnams Cristi / nit vertroft
-ssen / was trosts haͤtten wir dan / ir
-den Satrametlichenbrett / gebr wir
-die artwiert / das siaber orini
-gin petuͤnt / das S ber / das wir
-gentutt nachgelassen haͤbe un
-nt erobrn mechn vattt Schrifft /
-sin dargebracht r
-Habn goster/ egenllichan das
-der Eb Cristi / nitt usget eilt
-urde im nachtmal undhaben
-ir meidug dawwider der Scfrifft
-und denla ser bevolchen / v wölle
-Abes huett wder uff dieselb
-lyllich usster kruge de so offe /
-lich widerfochtt Ist/ aber
-mzdestedn isagn wie allso/
-Das wir dehei wortt gottes haben
+vertruwen ein geistlich wurcken / die
+ouch allein von dem geist kompt
+desßhalb Si aber hie Principium petunt /
+das er aber Sagt Si verstanden es
+Allso / das mag vns nit troͤsten /
+das das wir inen fuͤrgeben / das der
+gloub allso versichre / das man
+deheiner andren lyblichen versich //
+rung nachfrage das zoͤigen
+wir inen mitt Schrifft an / das aber
+das lyblich essen die Sel troͤste / zoͤi //
+gen si mitt irem verstand an / das
+wort das fleisch ist nitt nutz / haben wir
+nitt allein ingezogen zuͦ einer inleittung
+Sunders zuͦ einer bewaͤrnusß / das den //
+nach geredt ist / soltte in usßteilung
+des Lychnams Cristi / nit vertrostung
+sin / was trosts haͤtten wir dann / in
+dem Sacramentlichen brott / geben wir
+die antwurt / das si aber Princi //
+pium petunt / das Si aber / das wir
+inen nitt nachgelassen haben / vnnd
+nit erobren moͤgen mitt Schrifft /
+fuͤr dargebracht rechnen / Wir
+haben gester eigentlich anzoͤigt dargethan das
+der lyb Cristi / nitt usßgeteilt
+werde im nachtmal / vnnd haben
+Si Ir meinung darwider der Schrifft
+vnnd dem laͤser bevolchen / vnnd woͤllen
+aber huͤtt wider uff dieselb
+lyblich usßteilung tringen / die so offen //
+lich widerfochten ist / aber
+nuͤtzdesterminder / sagen wir allso /
+das wir dehein wortt gottes haben

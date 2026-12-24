@@ -1,34 +1,32 @@
 # Seite 236
 
-lar wrdt / Jn was gestallt Cristus / eucg in was
-stallt Petrus oder sinenachkommen / houpter der
-kilchen genampt werden / vallt hin die Jrrthumn
-da man spricht / Ist Petrus unnser houͦpt / So
-Ist er ouch unnser erloser / Selikeyt / alls geredt
-st von Martein butzein / ouch andren sinem bruͦ//
+clar wurdt / In was gestallt Cristus / ouch In was
+gestallt Petrus oder sine nachkommenn / hoͤupter der
+kilchenn / genampt werden / Vallt hin die Irrthumm
+Da man spricht / Ist Petrus vnnser houpt / So
+Ist er ouch vnnser erloͤser / Selikeyt etc Alls geredt
+Ist von Marttin butzern / ouch andren sinen bruͤ//
 dern / Er spricht ouch / wo zwen oder dry /
-n sinem namen versanmott syen / das sit
-die kilchen mogen handlen nach den goͤttlichen
+In sinem namen versammott syenn / das sie
+die kilchen mogen handlen nach dem goͤttlichen
 wortt / das ouch die gantz kilch antrifft / das
-doch mitt ist / wann sunst Paulus unnd Bar //
-nabas nitt waͤren gan jezuͤsalem geschikt /
-von ettwas handellewaͤgen / das die kilch
-antraff / haͤttens wol in der versamnung zu
-Anthiochia ußgericht / So Paulus der doch ein uss //
-erwöͤllt vass was / vnnd sich ouch vermeindt den
-geiste gottes haben / vnnd das Euangelin nitt
-vom moͤntschen / Suͤrder von gott eupfangen /
-haͤttt es mogen mitt sinen bruͤdernzu Anthiochia
-der kilchen ußgericht haben / orsach genuͦg ist /
-das niemand mitzit sol machen / usß eignem ge //
-wallte / Suͤnders lassen langen / anden gewallt
-des kilchen / oder deren obren / darzu verordnott /
-Ir haben min / genuͤgsancklich / wie Cristus ein
-Iugelybt houpt sye /in williches gnad / Ichmich
-enpfolchen / vnnd in was gestallt die koͤlch / Ein fir //
-gesatzt houpt habe / deren Ichnich unnderwuͤrff /
-lich machen / vnnd belib bygemeinem verstand
-der Cristenlichen kilchen /
-Mattinus lützer /
-nd
-t
+doch nuͤtt Ist / Wann sunst Paulus vnnd Bar//
+nabas nitt waͤren gan Jerusalem geschikt /
+von ettwas handells waͤgen / das die kilch
+Antraff / haͤttens wol In der versammung zuͦ
+Anthiochia vßgericht / So Paulus der doch ein vß//
+erwoͤllt vasß was / vnnd sich ouch vermeindt den
+geist gottes haben / vnnd das Euangelium nitt
+vom moͤntschen / Sunder von gott enpfangenn /
+haͤtte es mogen mitt sinen bruͤdern zuͦ Anthiochia
+der kilchen vßgericht haben / Vrsach genuͦg Ist /
+das niemand nuͤtzit sol machen / vsß eignem ge//
+wallte / Sunders lassen langen / an den gewallt
+der kilchen / oder deren obren / darzuͦ verordnott /
+Ir haben nun / genuͦgsamcklich / wie Cristus ein
+Ingelybt houpt sye / In welliches gnad / Ich mich
+enpfolchen / vnnd In was gestallt die kilch / Ein fuͤr//
+gesatzt houpt habe / deren Ich mich vnnderwuͤrff//
+lich machen / vnnd belib by gemeinem verstand
+der Cristanlichen kilchenn /
+Martinus butzer /

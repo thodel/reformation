@@ -1,35 +1,34 @@
 # Seite 205
 
-man soͤcht, ob dermal die apostol nit erennt, die von
-wesen beschwer , si sölichs allein von der schwachē wegen
-uff ein zyt nachgelassen habend, och gebotten. hierumb lieber herr
-pfaren, och üch bitt, in wellend uns und die bescheeren
-mitt beladen mitt unnötigem arguieren , dann ist nützit
+man sicht das sidmal die apostel nie darmitt die consci //
+entzen beschwert si sölichs allein von der schwachen wegen
+vff ein zit nachgelasen habend oder gebotten hierumb lieber herr
+Pfarrer / ich üch bitt ir wellend vns vnd die beschwerten
+nitt beladen mitt vnnötigem arguieren / dann ir nützit
 erfechten mögend .
-Dedung einer herrn, so offenlich
-verlesen werd.
-habend unser gnädigen herren schultheis und rhat diser loblichen
-statt Bern , zu vermidung aller unruwen vnnd aller
-parthyg clagen, geraten und geordnett, das all all ir pfarrer sol
-sorgen und pelitanten in statt und land, ouch die so sonderbar
-loste gegenwirtig christenheit zethuͤben sind, deßgleichen all ander, so uff
-diser disputatio zedispürterm fürnämens wärend sich
-das chor verfügen und sich allda einer och veranderen
-porsig underschiden lassend unnd bittend, uff der pferant
-porsig wol gelerten nemer sind, mag der gegenwirtig sach
-berath und zwen die, versoch mer, erlesen, die in ira
-aller namen, weder der schlüßreden disputierten, briegeben
-so mag ouch ein yeder uff beiden parthien die sinenstüren
-denen schrifftlich oder muntlich geraten und beholffen sin
-unnd hofierbringen was zuͦ erkhandung göttlicher war¬
-hern dienst, denstlich ist allso nach vermog ussgeschriben
-mandats der disputation , es söllend ouch all Priester
-predicanten, pfarrer und besorgter von statt und land, so zuͦ
-und diser disputati ir verharren und nitt verucken.
-Ernamel.
-1
-emnach hatt Niclaus Manuel vogt zuͦ Erlach nachzühanden
-red getan und herumgestaͤssen, erwirdigen, geistlich
-Es sol niemant erachten, das unser gnädigen herren allen
-begierdig sind, das die fürgetragne artickel durch ir
-predicken sampt den lor, so er daruß fließend.
+Ordnung miner herren so offenlich
+verläsen worden /
+Habennd vnser gn : herren Schultheis vnd Rhat / diser loblichen
+Statt Bern / zuͦ vermidung aller vnruͦwen vnnd aller
+parthyg clagen / geraten vnd geordnett das all all ir pfarrer sel
+sorger vnd predicanten in Statt vnd land / ouch die so sonderbar
+vff gegenwirtig disputatz / beschriben sind / deßglichen all ander so vff
+diser disputation zedisputieren fürnämmens wärend sich in
+das Chor verfügen vnd sich allda / einer oder der anderen
+parthig vnderschriben lassend / vnnd sittmal vff der predicanten
+parthig / vil gelerter menner sind / mag der gegenteil sich
+beraten vnd zwen / dri / vier / oder mer / erkiesen die in irer
+aller namen wider die schlußreden disputieren / hienebent
+so mag ouch ein yeder vff beiden parthien die sinen stüren
+denen schrifftlich oder muntlich geraten vnd beholffen sin
+vnnd harfürbringen was zuͦ erkhundung göttlicher war /
+heit dientl dienstlich ist alleß nach vermog vßgeschriben
+Mandats der disputation / Es söllend ouch all priester
+predicanten pfarrer / vnd selsorger von Statt vnd land / biß zuͦ
+end diser dißputatz hie verharren vnd nitt verrucken . /
+Emanuel /
+Demnach hatt Niclaus Manuel vogt zuͦ Erlach / nachuolgend
+red / getan / vnd hie in geschrifft Erwirdigen gelerten
+Es sol niemant erachten das vnsere g . herren allein
+begirig syend / das die fürgetragnen artickel durch ire
+predicanten sampt der ler so sich daruß fliesend /

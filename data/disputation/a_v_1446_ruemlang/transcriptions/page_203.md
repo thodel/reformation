@@ -1,43 +1,41 @@
 # Seite 203
 
-Buczerus /
+Butzerus /
+Von der offenbarung gottes wie er zuͦ allen
+glöubigen in hertz rett / ist vorhin überflüssig
+durch M Vl: Zwinglj vnd mich
+anzeigett / derglichen ouch von den ordnungen
+der rechtglöubigen gemeind / ouch dem regieren
+Das doch weiden heist Actorum : 20 . dero bischoff /
+deß alleß referier ich mich vff die Acta .
 Pfarrer
-von der usser orden geben wie er jm selb
-gezuͤget uß der geschrifft ist vorhin uͤberfluͤssig
-gnůg von Vl: Zwingli vnd mir
-anzeigtt / Derglichen ouch von den ordnungen
-der rechtgloͤubigen gemeind / ouch dem regieren
-Das doch weiden heisse Actorum : 20 . Dero bischoff
-vff alleß referier ich mich vff die acta . /
-nach dem bůchstabn /
-vnd im witer nitt angehenckt Actorum . xx jn dem
-der
-ich uͤch gott vnd dem wortt siner gnaden der ‖ xxxij capitel Sprichtt er also vnd ietz befilch
-der
-do mechtig ist zuͦ erbuwen vnd zuͦ geben die
-erbschafft / vnder allen geheilgetten / vß welichen
-worten klerlich volgett das botschafft zuͦ thuͦn
-in allen sinen vß erwelen / klaͤrlich gmerckt
-wirt on suͤnd / spott vnd mackel die
-christenlich kilch
-Buczerus .
-Ich referier mich vff die acta vnd ob /
-angeczogen spruͤch bliben . /
-Pfarrer von Appenzell
-Jst mir wolgemeintt vnd
-gib das zuͦ dem milten leser / ob doch die
-Satzungen der kilchen / nitt vss dem geist / gsin siend
-Damitt wil ich beschliessen von kuͤrtzy vnd bitt
-euch min hern den predicantten von Costentz
-der lange anzogen ein exempel von vnser
-frowen / der Junckfrow Marien / Alß ob
-man jr hette jre er geschmelert / mag er
-wol joch offnen So sag ich darzuͦ /
-Maria die muͦter gotz ‖ achtt
-das ich / ‖ rein vnd kuͤsch
-soͤlchs nitt also /
-gredt / ‖ Das si sig ein Junck
-vnd veriechen /
-frow vor der purtt / vnd nach der purtt .
-kuͤsch in vnd nach der purtt . /
-Zwinglius . /
+Vnd nü nach dem bißher / weiter nitt anzogen ist / Actorum . xx in dem
+vorigen capitel der Spricht er also vnd ietz empfilch
+ich üch gott vnd dem wort siner gnaden der
+do mechtig ist zuͦ erbuwen vnd zuͦ geben / die
+erbschafft / in allen geheiligetten / vß welichem
+text klarlich volgett die Erbschafft zuͦ leren /
+in allen Sinen vsserwelten / klärlich gmerckt /
+Was gott sinem Spons vnd gmahel der
+Christenlichen kilchen empfolen etc. Ephis
+Butzerus .
+Ich Referier mich vff die Acta vmb disen
+angezognen Spruch selbs . /
+Pfarrer von App
+Ist mir wolgmacht vnd
+gib das zuͦ Aim eim milten leser / ob das die
+Satzungen der kilchen nitt vß dem geist / gsin siend /
+Damitt wil ich beschliesen von kürtz vnd bitt
+wägen miner herren der presidenten Aber gester in
+der lenge anzogen ein exempel von der vn //
+fermaßgetten Junckfrowen Marien / Alß ob
+man ir hette vner zuͦ zuͦgeleit / nach dem
+vnd ich verstan So Sag ich also darzuͦ / das ich
+das ich /
+Sampt minen dis //
+putanten /
+erken Mariam die muͦter gotz / vnd ouch
+wir all wie wir da sitzen / Das Si sig ein rein vnd vnbefleckt Junck //
+frow rein vnd vnbefleckt / vor der purt / vnd nach der purt . / der
+höchsten er vnd in der purt . /
+Zw Zwinglius . /

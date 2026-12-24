@@ -1,51 +1,32 @@
 # Seite 416
 
-mitt
-Aber es ist gnuͦg gsehen das Christus mitt sin selbs
-uffopfferen erfuͤlt hatt das Melchisedech
-mitt vsserem opffer beduͤtet hat Des onthalt
-proverbiorum 9 angezogt dient hie gar nitt /
-Sonder ist mer fuͤr vns vnd verlasend vns
-damit vff den Text /
-soͤll
-mit
-ilen
-da
-schriben
-en
-gschrif
-vns
-nt
-sichs
-ist
-ist
-gnommen
-aber /
-Huter Es ist nottwendig das ein ander opffer
-mitt Melchisedech / vnd Christi worten anzougt /
-dann der tod Christi / vnd Sittmal das si
-dasselbig mit der gschrifft nitt herfuͤrbringen
-moͤgend / So blibend wir wie vormals anzoͤgt ist
-vnd beuelchends den gschrifften der voraͤltren /
-vnd einer christlichen Concilischischen leser
-Zwingli Das es war sig das wir ein ander opffer
-im Christo / weder sinen tod anzougind / das redend
-si / vnd eruorderend wir si das si darumb gschrifft
+Aber es ist gnuͦg geseit das Christus mitt mitt sin selbs
+uffopferen erfüllt hatt das Melchisedeck
+mitt usseren opfer bedütet hat Deß orts halb /
+proverbio. 9 angezogen dient inen gar nitt /
+Sonder ist me für uns und verlasend uns
+darumb uff uff den text /
+G. Murer Es ist notwendig das ein ander opfer
+mitt Melchisedeck / und Christo werde anzeigt /
+dann der tod Christi und sittemal das si
+dasselbig mitt der gschrifft nitt harfürbringen
+mögend / so blibend wir / wie vormals anzeigt ist
+und bevelhends den gschrifften der notarien /
+und eim iecklichen Christenlichen leser
+Zwingli / Das es not sig das wir ein ein ander opfer
+in Christo / weder sinen tod anzeigind / das redend
+si / und ervorderend wir si das si darumb gschrifft
 bringend /
-H. Huter Darumb ists nottwendig das Melchisedech mitt
-dem tod Christi nit verglicht mag werden / vnd
-Sittemal Christus ist ein priester nach der ordnung
-Melchisedech / vnd es nit mag sin der tod /
-So bittend wir mine herren der widerpartig
-das sis nammend vss der gschrifft was opffer
-Melchisedech / vffgeopffert habe / das ewigklich sol
-wären
-Zwingli Es ist gnuͦg anzougt / das die vorbildungen dess alten
-Testaments / nitt vsserlichen in alle mass muͤssen
-nuͤwen vssgetruckt werden / ouch aber es wendet
-nitt vmb si / das ist entworffen vnd beduͤtt
-von
-muͤsse sonder die von albo werinen
-von
-es
-habt
+G. Murer Darumb ists notwendig das Melchisedech / mitt
+dem tod Christo nit verglicht mag werden / und
+sittenmal Christus ist ein priester nach der ordnung
+Melchisedech / und es nitt mag sin der tod /
+so bittend wir min herren der widerpartig
+das sis nämmind uß der gschrifft was opfer
+Melchisedech / uffgeopfert habe / das ewicklich sol
+wären das aber
+Zwingly / Es ist gnuͦg anzeigt / das die vorbildung deß alten
+Testaments / nitt usserlichen in alle maß muͦß im
+nüwen ußgetruckt werden / oder aber es werind
+nitt umbre / das ist entwerffung und bedüt//
+nüssen sonder die dan dan selbs welichs

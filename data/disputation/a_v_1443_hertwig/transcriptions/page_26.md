@@ -1,51 +1,46 @@
 # Seite 26
 
-25
-zubeharren / vnnd Jren zuͦerwartten/ mitt
-Inen zuͦhandlen /
-Darzuͦ erbothen ob Jemand ver/
-meindte Jr lere zuͦ Strassburg
-unchristenlich sin / dieselb zuverant//
+zuͦbeharren / unnd iren zuͦerwartten / mitt
+inen zuͦhandlen /
+Darzuͦ erbotten ob Jemand ver //
+meindte ir lere zuͦ Strasßburg
+uncristanlich sin / dieselb zuͦverant //
 wurtten /
-Ist angestellt / diewyl
-der doctor demnach kommen/
-Ulm/der predicant V sampt sinem gesellen / ouch er //
-luttrett / die Schlussreden / Chri//
-stenlich / und wohl gegruͤndt
-sin / habe die ͥ" zu ulm" gepredigett unnd
-sich erlütteret unnd approbieret bisß uff den vierden artickel/
-Memmingen/ " haben die predicanaten angezeygt" ir Herren von
-Memmingen /haben sie geverttiget
-zuͦzuhoͤrren / unnd diewyl der erst ar//
-tikel noch in der schrifft ge//
-gründt bekennen sie denselben / fur guͦtt
-und unnd  unge gerecht
-Ir namen
-Neinungen, haben si geüerttigott
-In der
-Fürderniss
-zurehören, unnd Diewyl der erst ar-
-tickel wol In der Schriffte ge-
-gründt, bekennen si denselben, für gutt
-unnd gerechtte,
-sne, ist erschinen, der Schulmeister,
-Von
-Hatt sich begeben, Ob er utzt gelert
-offenlich
-wij wol er nitt gepredigett, demselben
-jemand
-zuantwürtten, H Beken den Artickell
-unwistanlich
-fur gutt, unnd gerecht,
-Achttott
-Junders
-schulmeister
-habe den artickell
-in dero, Bekent oüch,
+Ist angestellt / Diewyl
+der doctor demnach kommen /
+Ulm / der Predicant / sich er //
+Sampt
+sinem ge //
+sellen /
+luttrott / Die Schlusßreden / Cri
+stanlich / unnd wol gegrundt
+sin / habe die zuͦ ulm gepredigott / unnd
+sich erluͤttrott / unnd approbiert bysß uff den vierden artick
+Memmingen / haben die predicanten angezoͤig ir herrn von
+Memmingen / haben si geverttigott
+ir namen
+in der
+fuͤrdernisß
+zuͦzehoͤren / unnd Diewyl der erst ar //
+tickell wol In der Schriffte ge //
+gruͤndt / bekennen si denselben / fur guͦtt
+be unnd rechtte gerechtte /
+Von Isne / Ist erschinen / der Schuͦlmeister /
+hatt sich begeben / Ob er utzit gelert
+wiewol er nitt offenlich gepredigott / demselben
+So
+Jemand
+uncristanlich
+achttott
+Sunders
+schuͦlmeister
 unnd
-gelert, sye urbüttig darinn antwurtt zu geben,
 aber sunst
-sye nitt har geuerttigott,
-geredt, unnd
-gelert habe,
-sye er bereyt,
+geredt / unnd
+gelert habe /
+sye er bereyt
+zuͦantwuͤrtten / Beken den Artickell
+sye nitt har geverttigott /
+fur guͦtt / unnd gerecht /
+Lindow / Bekend ouͤch / habe den artickell
+gelert / sye urbuttig darumm antwurtt zuͦgeben /

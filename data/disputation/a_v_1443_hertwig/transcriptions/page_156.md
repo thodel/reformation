@@ -1,56 +1,34 @@
 # Seite 156
 
-der presidenden red / vnnd des pronontlalh 3
-pretestation / stand davor / signo Isto /
-ommendur von kuͤsß nach / Jnna //
+der presidenten red / vnnd des prouincials
+protestation / stand dauor / Signo Isto /
+Commendur von kuͤsßnach / Inna //
 men der vier presidenten aller /
-mer Herrn der vresidenten mamice
-den handell / So min Herr Promeich /
-unnd dottor Wolff Capito / unnd Martimis
-bizer / predicanten zu Strasßburg / gegen
-einandren, min ein zytt lang gehept / hiean /
-gezogen / vnnd geantwuͤrtet / nitt wytter wollen
-gestatten / vor der gemeind zu Bern / in ange //
-Nichner disputatton zuvollenden vnnd zuvoll
-hreilken / dan wir vor unsernlzeren von
-Bern zuͦ Presidenten verordnott sind / uber
-ir Attickell / vnd dcheine waͤgs / uber eini //
-cherley frömbder handlung vnnd Spaͤn //
-So lemandts wider den anndren mochtte ha //
-ben / darum wirunns begeben / demselbigen
-Ampt allein zu dienen / Aber minem herrrn
-Pronmeial / erlouben wir fryg zuͤredn / vnnd
-zuͤdisputieren / mitt den predecanten vondern /
-wider ir fürgenommnen / Artickell / usß goͤttli //
-chem wortt / nach orduug vnnd an saͤchen mi //
-nier herrn vn Bernn / danitt dehem kilch /
-oder gemein / dehein person hie zuͦgegen / oder
+Miner herrn der Presidenten meinung Ist /
+den handell / So min herr Prouincial /
+vnnd doctor Wolff Capito / vnnd Martinus
+buͤzer / predicanten zuͦ Strasßburg / gegen
+einandren / nun ein zytt lang gehept / hiean //
+gezogen / vnnd geantwuͤrtet / nitt wytter woͤllen
+gestatten / vor der gemeind zuͦ Bern / in ange //
+saͤchner disputation zuͦuollenden / vnnd zuͦuoll //
+strecken / dann wir von unsern herrn von
+Bern / zuͦ Presidenten verordnott sind / uber
+ir Artickell / vnd deheins waͤgs / uber eini //
+cherley froͤmbder handlung vnnd Spaͤnn /
+So Jemandts wider den anndren mochtte ha //
+ben / Darumm wir unns begeben / demselbigen
+ampt allein zuͦdienen / Aber minem herrn
+prouincial / erlouben wir fryg zuͦreden / vnnd
+zuͦdisputieren / mitt den predicanten von Bern /
+wider ir fuͤrgenommen Artickell / usß goͤttli //
+chem wortt / nach ordnung vnnd ansaͤchen / mi //
+ner herrn von Bern / damitt dehein kilch /
+oder gemein / dehein Person hie zuͦgegen / oder
 anderschwo / nitt werde angetadlott / was Jeder
-geloub, oder nitt geloub / darby wir In ouch
-bitten flysßlich / das er sich desß wytter unnder
-naͤm / zuerluttrug des handells / vnnb den
-Span / so er mitt den predicanten von Strasßburg
+geloub / oder nitt geloub / darby wir inn ouch
+bitten flysßlich / das er sich desß wytter vnnder //
+naͤmm / zuͦerluͤttrung des handells / vmb den
+Span / So er mitt den predicanten von Strasßburg
 hatt / zuͦ andren zytt wol moge vertaͤdigen /
-durch schrifft oder mntlich /
-6 Is
-e
-Hemp
-Das
-E
-sch
-rug
-i
-rich
-e
-aobs
-stt
-Derso
-katts
-nit
-krych
-sir
-so
-E
-+
-hes
-tt
+durch schrifft oder muͤntlich /

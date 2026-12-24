@@ -1,25 +1,23 @@
 # Seite 388
 
-Iv .
-jetz bi uns nitt sin, mog leplich lassend wer nitt.
-das dann wir habend ussgerückte gschrifen . Actum 9
-witt Paulus van Jerüsalen mitt bamaßen werden , und do er
-nehett dem ihro hatt inn vergēn und glost vorbemel und
-So er fiel uff des erlich hört erem stimm zu imprechenden ,
-gavle, sonder was du recht mich wellicher spruch gar
-vor buͦs, vor er antwurt, ich bin ists den du dieret,
-erst, ✳ desschend ehristen, wie der herr Jesus vor damitt
-by Peinde was und mittdeßer minder gesessen ist , zu
-den gerichten gottes suns vatters in, Cornish Paulus auch
-anzeigen. Item den spruch wort, das so dann ettwas üch
-wirr sagen, die ist es, soͤlt ist er soͤllend ich nitt glauben
-disse wort wellend nitt verstanden werden von unserm
-Sacrament so wir gegend ehr ist am sacrament , under der
-gstalt wins und broi alsz, wie ungeswesstatt gloubend sin
-fleisch und blutſchin sunderget uff der letsten zeit , im
-welicher der herrn swarnett es werdend swere kummenuß
-und nübsal uff ersten, die noch nie stend gsin, von anfang
-verwoben , wie dann der text vor und nach bleiben
-anzoͤigt, das diser spruch nitt verstanden sol worden, gerett von
-disem sacrament, lob und blyb Christi
-S.
+ietz nitt bi vns nitt sin mög liplich lassend wir nitt
+nach dann wir habend vßgetruckte gschrifft Actuum 9.
+wie Paulus gan Jerusalem in Damascum wolt / vnd do er
+nahett Damasco hatt inn vmgeben ein glast von himel / vnd
+So er fiel vff das ertrich hört er ein stimm zuͦ im sprechende /
+Saule Saule was durechtest mich / welicher Sprach herr
+wer bistu Aber er antwurt Ich bin Jesus den du durech//
+test / Da sechend Christen wie der herr Jesus vor Damasco
+by Paulo was / vnd nütdester minder gesessen ist / zuͦ
+der gerechten gottes sins vatters Item 1 Cor. 15 Paulus ouch
+anzeigt / Item den Spruch Marc. 13. So dann ettwas üch
+wirt sagen hie ist Christus dört ist er / söllend irs nitt glouben /
+dise wort wellend nitt verstanden werden von vnserm
+Sacrament So wir sagend Christus ist im Sacrament / vnder der
+gstalt wins vnd brots Alß wir vngezwifflett gloubend sin
+fleisch vnd bluͦt zesin / Sunder gat vff die lettsten zit / In
+welicher derr herr si warnett / es werdend schwere kummernüß
+vnd trübsal vff erstan / die noch nie siend gsin / von anfang
+der welt / wie dann der texst vor vnd nach klarlich
+anzöugt / das diser Spruch nitt verstanden sol werden / gerett von
+disem Sacrament / libs vnd bluͦts Christi /

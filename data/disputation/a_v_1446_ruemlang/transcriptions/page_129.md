@@ -1,31 +1,29 @@
 # Seite 129
 
-Der provintial beklagt sich, er habe nitt jenay
-uff unser red in zuͦ antwurten, des unerstenlich
-und wider die warheit sich nunhabend wir
-sweren
-S.
-nichtz mitt im zuͦ tuͦn, dann aber, weder
+Der provincial beklagt sich er habe nitt platz
+vff vnser red in zuͦ antwurten / die vncristenlich
+vnd wider die warheit sig / nuͦn habend wir
+nichtz mitt imm zuͦtuͦn / dann das er souerr er wider
 die zwo ersten schlußreden an denen der gantz
-christenlich handel stat in unser kilchen bescriben
-und gehandelt hat, derohalb hatten wir unser
-Herrn von Bern gebetten inn ze beschriben , von
-dem habend wir allem mit im zehandeln begert.
-So aber er der gemeinen in red, weder der
-genom, christenlich, der wach siner alten gwallen
-on gschrifften , sugefüren hatt , ist von nöten ge-
-wesen dieselbigen zeverantwurten unnd des
-habend wir mit gstriffen und ernstlich
-den zwo ersten schlußreden getan, nun hatt er
-freien platz mit gschrifft, wider die zwo erst
-schlüssreden zehandlen, mag er das nitt so begegnet
-sin ganzes fürnämnen, mag er im so thuͦn
-So wirt er wer ander der hoptsachh. Also an
-allem das ich weder inn gerett hab , gesogen
-so er das nitt tuͦn wolt, wie es es ouch nitt
-vermag, siben jederman fall und clag, das
-sin gloub bar und allß sin tuͦn angestrifft, ist
-so dann aber die gschrifft alles gutz innfallen er¬
-kamer mencklich, was sin tuͦn und ler sye.
-Der er mitt gottlicher gstricht nitt weiß, verhaben
-und wie göttlich das unser, das er mit
+Christenlich handel stat in vnser kilchen beschriben
+vnd gehandlett hatt / derohalb hattend wir vnser
+g. herrn von Bern gebetten inn zebeschriben / von
+dem habend wir allein mitt im zehandlen begert /
+So aber er die gemeinen inred / wider die gemein
+gemein Christenlich ler nach siner alten gwonheit
+on gschrifft ingefüret hatt / ist von nöten ge//
+wesen dieselbigen zeuerantwurten vnnd das
+habend wir mitt gschrifft / vnd dienstlich
+den zwo ersten schlußreden getan / nun hatt er
+frien blatz mitt gschrifft wider die zwo ersten
+schlußreden zehandlen / mag er das nitt so ligt
+sin gantzes fürnämen / mag ers tuͦn so thüe
+ers / so wirt er wie an der der hoptsach also an
+allem das ich wider inn gerett hab / gesigen
+So er das nitt tuͦn wil / wie es er es ouch nitt
+vermag / sicht iederman häll vnd clar / das
+sin gloub ler vnd alleß sin tuͦn / an gschrifft ist /
+So dann aber die gschrifft alleß guͦtz innhaltet / er//
+kennt mencklich / was sin tuͦn vnd ler sie /
+die er mitt göttlicher gschrifft nitt weiß zeerhalten
+vnd wie göttlich das vnser / das er mitt

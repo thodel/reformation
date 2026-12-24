@@ -1,35 +1,35 @@
 # Seite 237
 
 Die verklaͤrung Meister Jacobs / wie er ver //
-Astan wil / das Cristus der kilchen in gelibet Jst /
-Nämmen wir an / das er aber wider hachar
-bringt / Petrus sye ein unnderhoupt / uber die
-kilch / darun / das im fürnaͤmlich benolchen sye /
-die Schaͤfflin Cristi zuͦweyden / ist vor genuͤgsen
-verantwürtt / Ein Appostell Jst er gewaͤsen / der
-nitt allein / noch alle / Schaͤfflin Cristi / wie In
+stan wil / das Cristus der kilchen in gelibet ist /
+Naͤmmen wir an / das er aber wider harfur
+bringt / Petrus sye ein unnder houpt / uber die
+kilch / darumm / das im fuͤrnaͤmlich beuolchen sye /
+die Schaͤfflin Cristi zuͦweyden / ist vor genuͦgsam
+verantwuͤrtt / Ein appostell ist er gewaͤsen / der
+nitt allein / noch alle / Schaͤfflin Cristi / wie Im
 ouch nitt moglich gewaͤsen / geweidott hatt /
-Suͤnder nitt anndren / vnnd hatt Panlus nit //
-gethan / dan er / darum er dehein houpt uber
-die anndren / mag genaͤmet werden / das er
-aber / wider min ant wurtt / dem Pronincial
+Suͤnder mitt anndren / vnnd hatt Paulus mer
+gethan / dann er / darumm er dehein houpt uber
+die anndren / mag genaͤmmet werden / das er
+aber / wider min antwurtt / dem Prouincial
 gegeben / diewyl Cristus ouch / vnnder zweyen
-oder dryen ist / In sinem namen versamnott
+oder dryen ist / In sinem namen versamnott /
 Ein jede gemeind gottes / sich entschliessen mog
-Was si glouͤben sol / furwürfft / Es solle dehr
-besundre gemein / das ein gantze kilch angatt
-beschliessen / unnd darum hätten die In an
-thiochzia / Paalum vnnd Barnabam / ganche//
-ruͤsalein geschickt / Aetorum 15 hieruff
-gib ich antwurtt / das unnsen hee /eister
-Jacob / bin straͤfflich Egempell furwürfft /
-alls dem ouch wir / sollen nachuollgen / So
-die in anthiochia haͤtten recht gehandlett /
-So hatten si / das wortt gottes / So inen Paulit
+was si glouben sol / furwuͤrfft / Es solle dehein
+besundre gemein / das ein gantze kilch angatt /
+beschliessen / unnd darumm haͤtten die in an //
+thiochzia / Paulum unnd Barnabam / gan Jhe //
+rusalem geschickt / Actorum 15 / hieruff
+gib Ich antwurtt / das unns hie / Meister
+Jacob / Ein straͤfflich Exempell furwuͤrfft /
+Alls dem ouch wir / sollen nachuollgen / So
+die in anthiochia haͤtten recht gehandlott /
+So hatten si / das wortt gottes / So Inen Paulus
 unnd Barnabas von Cristanlicher fryheyt
-hatten furgetragen / in Inen selbs ermaͤsst /
-vnnd angenommen / ane uffsaͤchen / uff arct
-der lutt / do aber ein uffrür / was worden /
-an zwyfell uff die boͤswilligen / vnnd die
-Immer das ansaͤchen / Petri / Jaobi vnnd an/
-drer In Ehernsalein / wider Paulum fur //
+hatten furgetragen / in Inen selbs ermaͤssen
+unnd angenommen / ane uffsaͤchen / uff ann //
+der lutt / So aber ein uffruͦr / was worden /
+an zwyfell uff die boͤßwilligen / vnnd die
+Immer das ansaͤchen / Petri / Jacobi unnd an //
+drer In Jherusalem / wider Paulum fuͤr //

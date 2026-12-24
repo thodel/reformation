@@ -1,50 +1,33 @@
 # Seite 72
 
-Zwinglius, Gruͦwen, Lieben herrn unnd bruͦder,
-in Christo, desir sittennmal der pfarrer von Appen
-die sach uff den gewalt des Bannes gefürt hatt
-wol ich zum keysern ettwas von dem bann sagen
-erſtlich iſt, wie man das guͦt, wie man in allen ſachen
-der zwelfbacht siner zuͦ den gsayten und rechten lanttschafft
-wie bis ouch zuͦ dem gsatz desz bannes loffend.
-das hatt Christus Matt, es in sölicher gestalt geben.
-ob aber din bruͦder weder doch sunder, so gang und
-straff inn zwüschett der und im allein. Hört er
-doch so hast du duren bruder gewunnen, höri er
-durch aber nitt , so nimm auch zwen zu dir ( damitt
-ein yede sach mitt zweyen oder drien jügen, magt bestät
-worden , und so er die überhörn , so sage der kilchenn
-überhörn er aber des kilchen, so forter
-inn als ainem herren oder publicanum hie erlernd,
-wer erfrag, das es kainem einigen zerugt zebrunnen,
-sunder allem ze warem. Deshalb die bapst und bischoff
-den bann mißbrauche habend , so sy offencklich vor der
-ganten gemeinde gewarnet, dann der warung
-Sie geheim und fruntlich beschechen sol , zum
-anderen, das ouch nitt iren, ob die ſannden ſöllend
-sonder allein warnē und bereit sin̄ , komtschafft
-zegeben, so es des sach ervordert. Zum dritten volgt
-eſſt, die warung der kilchenn ſo guͦtig unnd
-barmhertzig ist gott unnd so der unverschampt sich
-nitt der laſten wegen, dann ſol er erſt gehalt
-werden alß ein beiden und verubtian , daran man
-sachen, was nieman bannen ſol, noch mag, dann die
-ſam kilchhoͤrt oder pfarr ſampt dem pfarrer, och
-bißhoff vff das alloß ist vns nitt anderst
-S.
-der
-hendel
-d
-de
-d .
-über
-des
-nach
-allen
-etc .
-alles
-dann
-worden .
-kirchen
-20 .
-Herren
+Zwinglius / Getruwen lieben herrn vnnd brüder
+in Christo Jesu sittenmal der pfarrer / von Appen //
+zell / die sach vff den gwalt deß bannes gefürt hatt
+wil ich zum kürtzisten ettwas von dem bann sagen /
+erstlich ist hie not das glich wie man in allen sachenn
+die zwifelhafft sind / zuͦ den gsatzten vnd rechten / louffe /
+wir hie ouch zuͦ dem gsatzt deß bannes louffend /
+das hatt Christus Matt: 18 in sölicher gestalt geben /
+ob aber din bruͦder wider dich sündett / so gang vnd
+straff inn / zwüschett dir vnd im allein / hört er
+dich so hast du dinen bruͦder gewunnen / hört er
+dich aber nitt / so nimm einen oder zwen zuͦ dir damitt
+ein iede sach mitt zweyen oder drien zügen / moge bestät
+werden / vnd so er die überhört / so sage der kilchenn
+so halt inn überhört er / aber die kilchen / so halt
+inn alß einen heiden / oder publicann hie erlernend
+wir erstlich das es keinem einigen zimpt zebannen /
+sunder allein zewarnen / deßhalb die bapst vnd bischoff
+den bann mißbrucht habend / so sy offencklich vor der
+gantzen gemeind / gewarnett / dann die warnung
+inn geheim vnd früntlich beschechen sol / Zum
+andern / das ouch nitt zwen oder dry bannen söllend /
+sonder allein warnen / vnd bereit sin / kontschafft
+zegeben / so es die sach ervordert / Zum dritten volgt
+erst die warnung der kilchen so gütig vnnd
+barmhertzig ist gott / vnnd so der vnverschampt sich
+nitt der lastern wegert / dann sol er erst gehalten
+werden alß ein heid / vnd publican / daran man
+sicht das niemant bannen sol noch mag dann die
+gantz kilchhöre / oder pfarr sampt dem pfarrer / oder
+bischoff vff das alleß ist vns nitt anderst /

@@ -1,39 +1,30 @@
 # Seite 666
 
-3
-D
-Cin
-33
-bbs
-wirh
-ouch f den wndt psalmo, 14
-für us von dem kaͤpter min Sel / und
-Wiewyl dehein volbemne schrifft har //
-fur windt gebracht / das das wörtli
-kaͤrker / ei ewige giffankuss
-widt diser rept / nach mine fin-
+ouch finden wirdt Psalmo / 141 /
+fuͤr uß von dem kaͤrker min Sel / und
+Diewyl dehein volkomne schrifft har //
+fuͤr wuͤrdt gebracht / das das woͤrtli
+kaͤrker / ein ewige gefanknisß sye /
+wuͤrdt diser Text / nach minem fuͤr //
 geben vest beliben /
-colampadnis /
-byt
-an besachen dem prophets Esayatt
-was vor vnd nach gange / so wurdt
-wol erfind / Ob dise auin glos /
-i frömbde sye oder nitt / in dem
-u
-salmen / Nag man
-dem Aittell desselbn Psalmen
-wol vermeken / was der danid
-versta hab / durch den faͤrkar /
-den
-derilb Psahin hatt ein solche wber /
-ufft, der verstand danid da srr
-er was In der hule / don wölchem
-wol zuͤnermerken / das der danid
-begert hatt / von Saul erledigett
-werd / vnnd von siner anfaͤchttung
-Wothe anfaͤchttig er eine kaͤcker näm
-met , allso ouch / So wir baͤtten / disen
-usalinen Begen wir von unnsern
-geistlichr vynden / vnd anfaͤchttn
-gen erlösst werden So ouch der Schuct
-meister / den kaͤrker der verdampte nitt
+Ecolampadius /
+Man besaͤche by dem Propheten Esaya
+was vor und nach gange / So wurdt
+sich wol erfinden / Ob dise min glos /
+ein froͤmbde sye oder nitt / In dem
+141 Psalmen / Mag man
+usß dem Tittell desselben Psalmen
+wol vermerken / was der dauid
+verstanden hab / durch den kaͤrker / dann
+derselb Psalm hatt ein solche uber //
+schrifft / der Ein verstand dauid / da
+er was In der huͤle / Von woͤlchem
+wol zuͦuermerken / das der dauid
+begert hatt / von Saul erledigott zuͦ //
+werden / vnnd von siner anfaͤchttung /
+wolche anfaͤchttung er einen kaͤrker naͤm //
+met / Allso ouch / So wir baͤtten / disen
+Psalmen Begern wir von unnsern
+geistlichen vynden / und anfaͤchttun //
+gen erloͤsßt werden / Wo ouch der Schul //
+meister / den kaͤrker der verdampten nitt

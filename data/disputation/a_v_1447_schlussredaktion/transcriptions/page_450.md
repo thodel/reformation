@@ -1,33 +1,30 @@
 # Seite 450
 
-Cassenn
-lig vnsen
-Ceust
 Die vierd schlußred
-geerefflen bat/ Dan auie die alen gr beblig osten //
-lam aͤfferft / mit vngeboͤlffeltem hrot / Also wiel
-das wn in vnse gonbnn Chistum e
-gseestlufft ein / mit denen / die ein dugeffalet brot
-sind Das aber hei Bendicht saͤgt wie
-Die dr fei vnd d gs o
-geiemsso bin gekinr nud wor / so gamn
-gegen Cerimonij will verglichen / so habennd die
-allten / Das osterlam lyblich gessen mit der Danck
-ens Irer erlisung Dls halen ouch wir
-vnsen enn n banen dr sireret
-ere s iun den n sgus vnsen diten
-aber in n din Sa doann du riasung kib
-n en n e r en wnden
-am Cran vnnd dunch vonseaglaben
-Pfarrer von santg.
-Ir an cun Dicbi Eiheapid aren Jnczag /
-zereranwidaen net erkecuung der dambs gun
-o e den natenal Des hern gebrucht sol
-weden es mt vi hrder alen die a/
-g ech vse guns las m
-shrffn nee nden ae geen he ssend
-so nun Caere n dae siramentlis bt
-vns Das lden vnnd tads Christu / ersnnernt wir
-ve messden vnd ernneen Das wesen seller dant
-vnnd alle liele / sinen dester wolkomenlicher Inm
-pun enein Dan diaen vden den sy
+gehoͤlffelten brot / Dan wie Die allten Ir lyblich oster //
+lam assendt assenn / mitt vngehoͤlffeltem brot / Allso will
+er Das wir Inn vnserm glouben / In Christum, soͤllen
+geselschafft han / mitt Denen / Die ein vngeheffellt brot
+sind / Das aber her Benndicht sagt / wie
+Das Die figur vnnd Das Da gefguryrt ist / soll
+glichmessig sin, gefellt mir woll / so er Cerimonij
+gegen Cerimonij will verglichen / so habennd Die
+allten / Das osterlam lyblich gessen mit Der Danck //
+sagung Irer erloͤsung Allso hallten ouch wir
+vnnser Cerimonien vnd vnser Dienst / In brechung Des sacramentlichen
+brots / mitt Dancksagung / vnserer erloͤsung / Die figur
+aber / Das Durch Das lemblin / Die erloͤsung furbe //
+Dut wirt / ist Inn Christo selbs erfullet worden /
+am Crutz vnnd Durch vnnsern glouben etc
+Pfarrer von santg:
+Vff antwurt Doctor Ecolampady allen Intrag /
+zeverantwurten mitt erklaͤrung Der Dancksagung
+so by Dem nachtmall Des hern / gebrucht soͤll
+werden / weis ich nit vill zewider / allein Das be //
+ger ich / zuͦversichrung vnnsers gloubens basß mit
+gschrifft erklaͤrt zewerden / Das glouben sye essend /
+so nun (allß ers nempt /) Das sacramentlich brot /
+vns Des liden vnnd tods Christi / erInnernt / wie
+vill me / soͤllte vns erInnern / Das wesen selber, Damit
+vnnd alle liebe / sinen Dester wolkomenlicher Inn
+vnns erklaͤrt / Dann Die allten / vnder Dem Moyse

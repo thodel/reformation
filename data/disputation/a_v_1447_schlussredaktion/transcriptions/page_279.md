@@ -1,32 +1,32 @@
 # Seite 279
 
-Die ander Schlußsred,
-Das man Jr Smung Sriffir hltr, dum gutritzn
-J das mon Sy In oflen dingen, oller forchtr , dn
-gott, wie mag diser mitt sanem huffen, anderts
-dann der gruͤwel, der Sich gesiczt het, om die Satt
-gatie / das It Jn der Hristgloubigen hetzem alr
-xin vnd Damielie, viii: vnd die Zerstro irt nid
-den Ceremenen, damitt Si dester nnder warna//
-men, was da redte Jnnerlich das ewig wort mitt ter
-Eo nͤne lunge nil zuerzillen, dire Scheidlichen in
-oruch, vnd gruͦsamlichen ibgotteezen, di ale wle
-allintlillen refilt ist, durch manschen deczingem/
-Dnd Daruiml So hrmnen vnd bitten lch uͤch alt
-Christenlich bender, die de Sison artickel vnderstand
-zuͦ viden fichten, w dich ki Jittlicher Jͦ lum
-huzen arkinde, Ie ze bich der litnu ruachit
-o fuen vnd vne densilben, In Christenlicher le
-zubertin grig n Dae da md
-En die risemlichend vnduargaͤludin vnnd relr, ind lichen
-der ertanten warhatt wideestrlll, Da vie allig //
-vor behute,
-Johanns buchstab, Schul¬
-meister zefungenn
-Indan ven die gal/zen disfetikit / nnd att 12
-himalschen heras / Amen, Doml Ich/ en
-hochgeklumften glitten worten, vor welichen
-vns dant Paulus, zu den Colessenser am ij ge wor
-waret het, dimitt nitt verfuͤrt gillen werden,
-nitt bericht noch gebruͤcht bin / wil Ich kueczlich
-die Cchrift angriffin Vnd die nin aich an/
+Die ander Schlußred /
+das man Ir Satzung / Stiffer halte / dann gottes gebott /
+Ja das man Si / In allen dingen / uͤbler foͤrchte / dann
+gott / waͤr mag diser mitt sinem huffen / anders sin /
+dann der gruͤwel / der Sich gesatzt hat / An die Statt
+gottes / das Ist In der Christgloͤubigen hertzen / Mathei
+.xxiiij.o vnd Danielis .viij.o vnd die Zerstroͤwt mitt
+den Ceremonien / damitt Si dester minder warnaͤ //
+men / was da redte Innerlich das ewig wort mitt Inen
+Es naͤme lange wil Zuͦerzellen / die Schaͤdlichen miß
+bruͤch / vnd grusamlichen abgoͤtteryen / So alle waͤlt
+allenthalben erfuͤlt Ist / durch menschen Satzungenn /
+Vnd darumb So Ermanen vnd bitten Ich uͤch all
+Christenlich bruͤder / die da disen Artickel vnderstand
+Zuͦ widerfaͤchten / Das Sich Ein Jettlicher In sinem
+hertzen erkunde / Ob Er Sich der lutren warheit Zuͦ //
+erfaren / vnd vns derselben / In Christenlicher liebe
+Zuͦberichten / geneigt Sye / Damitt das niemand /
+In die grusamlichen vnuergaͤbnenlichen Suͤnd valle / vnd
+der bekanten warheit widerstraͤbe / Da vns all / gott
+vor behuͤte /
+Johannes buͦchstab / Schuͦl //
+meister Zofingenn /
+In dem namen der heiligen dryfaltikeit / vnd alles
+himelschen heres / Amen / Diewil Ich / In
+hochgebluͤmbten glatten worten / vor welichen
+vns Sant Paulus / Zuͦ den Colossensern am .ij. ge //
+warnot hat / damitt nitt verfuͤrt soͤllen werden /
+nitt bericht noch gebrucht bin / wil Ich kurtzlich
+die Schrift angriffen / Vnd das wir ouch / an //

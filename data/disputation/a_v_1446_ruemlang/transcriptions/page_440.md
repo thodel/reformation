@@ -1,65 +1,30 @@
 # Seite 440
 
-imperfecto .
-usß Daniele, wie ſy der
-hyſtori
-söllend erfült werden in den
-iij jaren, und ouch bi der jepstag desß
-sagen.
-alpals ist personen klar gulden vor herren
-aber, durch Schülmeyſter,
-zů erklärung d’Prophetien vß Apocalipſi
-muter .
-letstn mitt ane schutz, weder ach t mit
-unverstand.
-uffand, er ist jung, vier wellendt
-verzicht
-S.
-Le bürgerlichen herren hatt gletz sein
-wo dem Chrístliche hand, gotz hielt uff
-nun
-unser herren
-das aller nächst bi der falsen unsern herrn
-Jesu Christi im dem Nachtmahl das gelegen
-die herpstisch gsin. Wie von gantz andern
-den herren verlonten und falt geraten, das
-von ihm wol vnangelaßen , wir seyſe d
-noch nit
-y etwas e g so cum volkommen
-1546.
-ist den
-damit aber die
-Sprüch vß Apocalipſi nit veracht werden
-Rüchard si nitt allem uff 4 jar geben.
-von der zeit häc , der abirettung auff die zu
-kùnfftigen desz herren ✳ vntz der kùngkhaft
-pfand ✳ wie man wol beruͤrt ist ✳
-ob ist zuͦ guͦter mas wol erlan ✳ wer sinne
-enthalten gesetzt hat an die par gotes
-S.
-und uß, wann der apostel Paulus zuͦ
-der
-2
-liber
-gelüten, man merckte, alle worten
-colend.
-qui bonus labor seculo .
-lieb anfertzen, aber do sein anderer herrn
-der churfürstlicher
-Christenliß, klotter.
-aber ward da oben .
-Buchstab.
-15.
-Tag .
-daß
-1525
-the
-1.
-die
-wenn .
-des
-nihil
-sicque
-laut
-des
-d .
+Die prophetien vß Daniele / wie si der
+histori Histori nach nach söllend erfüllt werden in den
+iiij jaren / und ouch bi der zerstörung deß
+tempels ist schon schon klar gnuͦg verantwirt / Das
+aber / durch den schuͦlmeister Buͦchstaben // ingefürt wirt
+zuͦ erclärung der prophetien vß Apocalipsi
+gschicht nitt on schmach / wie er ouch mit mitt
+unverstand unverstand / ( er ist jung wir wellend im
+verzichen ) in sinem büchli getan hatt / glichsam
+wo ein Christenliche gmeind / sich hielte uff
+das aller nächst nächst bi der insatzung vnsers hern vnsers herren /
+Jesu Christi in dem nachtmal Das sölichs
+sölt / Entichristisch / sin / wie von gantz gnaden
+der herr an an vilen orten gnad hatt getan / blib
+von im wol unangetast / wir sechend
+noch noch nitt nitt / so ein volkomen geist geist / der
+offenbarung in in im im / Damitt aber die
+Sprüch vß Apocalipsi nitt verachtet werden
+So reichend si nitt allein uff iiij jar / sonder
+von der zit här / der abtrettung / vff vff die zuͦ /
+künfft deß herren / durch den Entikrist Entichrist /
+verstand wir nitt ein sonderliche person /
+es ist zuͦ guͦter maß wol erclärt / wer si nu
+ein zitlang gsetzt hatt an an die statt gottes
+und uff wen der apostel Paulus. zum zum Tessalonicenser
+gedütet / Man merckt / nu allein was ettlich
+lüt anfechtet Die da wellend / ein ander houpt
+der / Chri Christenheit Christenlichen kilchen // geben wellend dann Christum

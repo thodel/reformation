@@ -1,36 +1,34 @@
 # Seite 162
 
-zerdhen
-mich gaͤntzlich nit verfürt / auch mir
-nitt geloubt / Sunders nachden si /
-min ler / die mit an si ders
-gottes ist / glych wie die / Jstraheler
-in Berea /
-Astorum gen / gegen
-dem höttlichen wortt gehapt / Cen
-das gehört furhin / zuͤm vierden blatt / vnnd diserm e
-die wachafft, unnnd goͤttlich erfun /
-den haben
-e nit nin Suͤnders
-gottes wortt / vnnd meinuig angenem //
-men, dem erstlich angehangt,/ gott
-hab lob / Bund sich somib gott geben/
-gach der / anfaͤngklichen kaͤlchen / Sitten /
-nnd erdiig / resormiert vnd gestaltet
-vnangesaͤchen /alle moͤntschliche ler /
-das aber Ich von In angezogen / Sam
-Ich mich / des geists / der Schrifft / beruͤmpt/
-beschicht mir warlich unguͦttlich / vnnd
-bezug das uff alle mitie schrifftn / vnnd
+Das gehoͤrt furhin / zum vierden blatt / vnnd diserm
+zeichen
+mich gaͤntzlich nit verfuͤrt / ouch mir
+nitt gelouͤbt / Sunders nach dem si /
+min ler / die nit min suͤnders
+gottes Ist / glych wie die / Ißraheler
+In Beroea / Actorum xvijͦ / gegen
+dem goͤttlichen wortt gehapt / vnn
+die warhafft / vnnd goͤttlich erfun//
+den haben / Sye nit min Sunders
+gottes wortt / vnnd meinung angenom//
+men / Dem erstlich angehangt / gott
+hab lob / Vnnd sich souil gott geben /
+nach der / anfaͤngklichen kilchen / Sitten /
+vnnd ordnung / reformiert vnd gestaltet
+vnangesaͤchen / alle moͤntschliche ler /
+Das aber Ich von Im angezogen / Sam
+Ich mich / des geists / der Schrifft / beruͤmpt /
+beschicht mir warlich vnguͤttlich / vnnd
+bezuͤg das / uff alle mine Schrifften / vnnd
 die so mine predigen / gehoͤrt haben /
-Bitt hienitt / Herrn Pronineialu von
-ffraͤffnen unwaren reden / sich goumen /
-und allein des goͤttlichn worts ze//
-haltten / da mitt die zytt / nitt unmitz //
-lich verzert werd / Ecolampadis /
-unnd miner ler / rechnung / würdt meuck //
-lichem gegeben / ob gott wil / mitt erust /
-vnnd zucht / lfir in fürfarender
-Disputation / Soverr man die / mitt
+Bitt hiemitt / Herrn Prouincialn von
+fraͤffnen vnwaren reden / sich gouͤmen /
+vnnd allein des goͤttlichen worts ze//
+haltten / Da mitt die zytt / nitt vnnutz//
+lich verzert werd / Ecolampadius /
+vnnd miner ler / rechnung / wuͤrdt menck//
+lichem gegeben / ob gott wil / mitt ernst /
+vnnd zuͤcht / hifur In fuͤrfarender
+disputation / Souerr man die / mitt
 liebe gottes / vnnd der warheyt / vollstrecken
-wuͤrdt E
+wuͤrdt etc /

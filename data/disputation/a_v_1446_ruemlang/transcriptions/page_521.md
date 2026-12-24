@@ -1,43 +1,35 @@
 # Seite 521
 
-Wirt man bilden uffjetz an treffenten orten.
-das si nach du ster varen wirdind. Claro hatt
-ins ouch wort, in wer usß fernen
-sagt wellend, wer mogendt wol behalten, gonn
-nittvoren ✳ und wellends damitt an
-gewart₎ orten behalten ✳ unnd verglich alsz der sin
-tochter, losser zuͦ allen uffkeit und spricht darzuͦ
-ir weisze wol, das si recht tuͦn sol, ✳ welicher
-gern, bi gfor ist, der kumpt umb zuͦ der gfar
-ecclesiasten zuͦ. Deshalb wer wol wüssend, war der
-bilder ghörend , am bau ort da si der yetz
-halb einig anzug geben, ✳ darzuͦ ist dis
-klagen pottig wirt, also an allen ersten
-das sich an dero erkünd, wenig ire vergertend
-vertrösten.
-schwer von Ippangk. Das der christenlicher kleyner
-be dem edlen
-S.
-S.
-abherum die belber ist offen vorhanden gsein , in den
-gangner her doz übrig nach gemerter christian
-erbsten, lieber, und spruch der hätt inen fraw
-gefert, werde bilnißen lürenden, er solt der mittvord
-gern schreiben.
-der macht, etc. Sich ouch nitt alle gletzniß
-die daißen heimals , so man besticht den
-beschluß , die a red 80 resolvieren , er sich selbermitt
-Zegen
-herr
-Ust unser beid, so er spricht, und weist, sie
-mitt anbette, muͤst ein narratigen nechsten
-siggen, an do han ich in fùr sinen gott ger
-lib
-in schmid
-und also gottseye er bewysen. In der
-Da umbert, also etc., alle Gott zuͦ
-sollen .
-wir syg
-zuͦ merck, so ma,
-an seiten, also die hˀtzog haben, eidt, der das fùr
-gott, aber der gleypt rot und helff, und im
+wenn man bilder vffricht an treffenlichen orten /
+das si nach der zit vereert würdind / darumb hatt
+ers ouch verbotten wenn nu wir vß fürwitz
+sagen wellend / wir mögends wol bhalten / so man
+si nitt vereere / vnd wellends / damitt an
+gewarten orten behalten / duͦnd wir glich alß der sin
+tochter / laßt zuͦ aller vppkeit / vnd spricht dartzuͦ
+si weißt wol das si recht tuͦn sol / welicher
+gern gern bi gfar ist / der kumpt vmm in inn der gfar
+Ecclesiastici 3. / deßhalb wir wol wüssend war die
+bilder ghörend / an kein ort da si der vererung
+halb / einigen anzug geben / dartzuͦ ist die
+klarheit gottes wort / also an allen orten erschinen
+das sich an dero abtuͦung / wenig me veregerend /
+Pfarer von Appenzell /
+Das anritzen / der Christenlichen kilchen
+abzetuͦn die bilder / ist offen vorhanden gsin / in ver //
+gangner zit doch allweg / nach gemeiner Christenlicher
+kilchen / beliben / den spruch den hütt M Frantz in //
+gefürt / wider die biltnüß lutenden / du solt dir / nitt werden
+dir machen / ein gschnitz och graben / gschnitten bild / ouch nitt alle glichnüß
+die da ist in himel etc. / so man besicht den
+beschluß / diser red / so resoluiert / er sich selber nitt
+zegan zegan / vff vnsere bild so er spricht / du wirst si
+nitt anbetten / müst ein narrechtiger mentsch
+sin gsin der do holtz och stein für sinen gott hett
+ghept / vnd also inen inen göttlich er bewisen / in der
+biltnuß Dann anbetten ghört allein gott zuͦ /
+bi den bildern
+ist das
+zwei ding ist der sind zuͦ mercken so man ein bild
+anbetet alß die heiden habend tan / die das für
+ire götter habend ghept Rat vnd hilff von in

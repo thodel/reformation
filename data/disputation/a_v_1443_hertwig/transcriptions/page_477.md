@@ -1,37 +1,36 @@
 # Seite 477
 
-3
-um Sobenden / woͤllen / wur ouch anzeͤgt
-Haben,/ das ortt Matthei / 2 ͦ / da
-Cristus die fuͤr falschr prophiten anzo
-Du Cristim hie oder dert wurd zoͤuhen
-sann wolche inn / im brott zölgn / die zbin
-Iunfur Jrrlicher an weder die /die El
-spraͤchen / Er ist Jm huss oderer Jst Jm velld //
-wir nuͤn durchliecht So gewalttiger
-atten der Schrifft gezwungn werten
-dise wert das Jst nii bychna nit
-zuͦversten von de lybbun wäselichn
-lyb Cristi erkeren wir / das dise
-wortt einen andren sinn / weder wäselich/
-haben muͤssen / unnd so von menklichn
-Aler Cristen / ouch mitt der kintschaff
-Sauliprior ad Conchit ap ͦͦClas
-Istli in altten Testark eiin
-vorbedict tuss gewaͤsen ist des rechttn
-ans Cristi wollchs nitt allein
-die Jszraelir / uss Egipte gefeͤrt, sin /
-das vie gaitzn wellt , ufß gewalt
-des tisil vo undanusß erlisßt
-hatt So erkrne wir / das derheiggeist
-durch die die Schrifft geschribe ist /
-2ͦ Petri 1 ͦ / In dem muͤnd Cristi Jesu /
+Zum Sibenden / woͤllen / wir euch anzoͤigt
+haben / das ortt Matthei / 24 / da
+Cristus die fuͤr falsche propheten anzoͤigt
+die Cristum hie oder dort / wuͤrden zoͤigen
+Dann wolche Inn / Im brott zoͤigen / die zoͤigen
+Inn / fuͤr Irrlicher an / weder die / die da
+spraͤchen / Er Ist Im huß oder er Ist Im velld /
+So wir nun / durch liecht So gewalttiger
+ortten der Schrifft gezwungen werden
+dise wort das Ist min lychnam / nit
+zuͦuerstann von dem lyblichen waͤselichen
+lyb Cristi erkennen wir / das dise
+wortt einen andren sinn / weder waͤselichen
+haben muͤssen / vnnd so von menklichen
+Aller Cristen / ouch mitt der kuntschaff
+Pauli priore ad Corinthos Cap 5to / das
+Osterlamm Im altten Testament ein
+vorbeduttnusß gewaͤsen Ist des rechtten
+Lamms Cristi Wollichs nitt allein
+die Iszraeler / usß Egipten gefuͤrt / Sun //
+ders die gantzen wellt / usß gewalt
+des tufels vnd verdamnusß erloͤsßt
+hatt So erkennen wir / das der heilig geist
+durch die die Schrifft geschriben Ist /
+2a Petri jͦ / In dem mund Cristi Jesu /
 die wort gebrucht hatt / die er ouch
-vormals / n der vorbeduͤtt 8 dank //
-agung gebrucht , Damitt er / in allen
-men wortsen / althunnd eupfinh
-wurd / Nun statt yodi er sallso /
-unnd ir werd das Estilam allso essen
-uwer laͤnde sollen gurtct sin / uwer
-ach an u ver fusse und stb
-uwern haͤih / er werden euch
+vormals / In der vorbeduttenden dank //
+sagung gebruchtt / damitt er / In allen
+sinen wortten / Atthmend empfunden
+wurd / Nun statt Exodi 12 / allso /
+vnnd Ir werden das Osterlamm allso essen /
+uwer laͤnde sollen gurtet sin / uwer
+schuͦch an uwern fuͤssen / vnd stab
+In uwern haͤnden / Ir werdens euch

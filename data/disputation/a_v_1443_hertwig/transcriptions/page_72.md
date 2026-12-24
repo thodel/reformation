@@ -1,50 +1,30 @@
 # Seite 72
 
-\ Sprich
-Jch nuͦn
-darzuͦ
-Statt
-dabo
-non
-do /
-gewallthaber
-Cristus Matthei am xvjo /
-Petro geben hab / ‖ Er hatt Jm si ver/
-heissen / vnnd Johannis am xxten /
-allen Jungern geleistett / So er spricht /
-wem Jr verzuͤchen etc Darum wurde / nitt
-ein houpt sin / zuͦbinden vnnd zuͦloͤsen
+Cristus Matthei am xvjͦ /
+Petro geben hab / Sprich Jch nun darzuͦ Statt dabo non do / Er hatt im si ver //
+heissen / unnd Johannis am xxten /
+Allen Jungern geleistott / So er spricht /
+wenn ir verzuͤchen etc darum wurde / nitt
+ein houpt sin / zuͦbinden unnd zuͦloͤsen
 Sunder sovil hoͤupter alls Cristus
-bevolchen hatt Johanis am xxten
-zuͦ
-binden vnnd zuͦloͤsen / Darzuͦ so bedoͤrfft
-es der antwurt gar nitt / Dan der
-pfarrer selbs ein guͦtte luͤttrung
-hett
-geben / ‖ Das
-Petro bevolchen
-Cristus ‖ gewallt
-hatt / die Schlussell / ‖ der wort
-Jnn /
-gottes / vnnd ‖ gesatzt zuͦ einem Fuͤrnemen
-‖ sins goͤttlichen ‖
-verkuͤnden des ‖
-worttes gottes /
-‖ von hertzen ‖
-Das lassen wir Jm gern zuͦ /
-Dan mitt dem wort gottes /
-werden die gloͤubigen versichert
-Das Jnen gott die Suͤnd verzigen
-hatt / durch
-Cristum / Darum
+bevolchen hatt Johannis am xxten zuͦ
+binden unnd zuͦloͤsen / darzuͦ so bedoͤrfft
+es der antwurt gar nuͤtt / dann der
+pfarrer selbs ein guͦtte luttrung
+geben hatt / das Cristus Petro bevolchen
+hatt / dien Schlussell / gewalt des wort
+gottes / unnd Jnn gesatzt zu einem furnaͤmen
+gewallthaber verkunder des sines goͤttlichen worttes gottes /
+das lassen wir Jm von hertzen gern zuͦ /
+dann mit dem wort gottes /
+werden die glouͤbigen versichert
+das Jnen gott die Jr Suͤnd verzigen
+hatt / durch Cristum / darum
 Jst gott der allein der die Sund
-verzicht / die Appostell verkuͤnden
-die
-die verzuͤchung der Suͤnd vnnd ver
-der Suͤnd / alls diener /
-halttung ‖ darumb dhein ‖
-Darum ‖ hie ‖ sundrer gewallt der
+vezucht / die Appostell verkunden
+die verzuͤchung der Suͤnd unnd die ver
+halttung der Suͤnd / alls diener /
+darum hie der dehein sundrer gewallt der
 Statthalttung Cristi hie bevolchen /
-Jst /
-Jst / hie ‖ vnn ‖ nott / anndre schrifft /
+Jst / hie nun Jst nott / anndre schrifft /
 zuͦbringen /

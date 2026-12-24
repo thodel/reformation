@@ -1,24 +1,24 @@
 # Seite 51
 
-bucher Jch hab vorhin gsagt dz die
-angezogtn spruͤch vor lang vnnd
-vilfaltig ouch vor vnwisen völcklin
-gnuͦgsam verantwurt worden
-vnnd hab darzuͦ gschrifft vordert
-das dz buͤrgerlich gsatz Jnn ein
-houpt der kirchen mache /
+buch ant / Jch hab vorhin gsagt dz die
+anzogne gspruͤch von binden vnd
+entbinden ouch von weiden sollend
+gnuͦgsam verantwurt werden
+vnd hab Jetzo gschrifft vordert
+das der beuelch pe / Jnn zum
+houbt der kirchen mache /
 dieselbe gschrifft hatt der
-licentiat noch nit herfuͤr
-bracht / wil mich darfuͤr
-huͤtn Jch gebe an gschrifft zuͦ
-das saul ein houpt Jn
-Jsrael gewesen sy vnnd petr
-oder nachuolger apostel moͤge
-kein houpt der kirchen (nach
-dz gschrifft lutend) genempt
-werden / so doch lut gschrifft
-von Jm anzogen ist dz petr
-ein diener genampt sy vnnd
+bichvatter noch nit herfur
+bracht / vnd mist doch mir
+zuͦ / Jch gebe on schrifft zuͦ
+das Saul ein houpt in
+Jßrael gewesen sy vnd pet /
+Aber noch eincher apost muge
+kein houpt der kirchen / (nach
+der schrifft zuͦ reden) genempt
+werden / so doch die schrifft
+von mir anzogen ist dz pe. /
+ein diener genampt sy vnd
 dhein houpt / Saul aber
-ein houpt darumb bekent
-daby das der weltlich gwalt
+ein houpt vnnd bekenn
+daby das der geistlich gwalt

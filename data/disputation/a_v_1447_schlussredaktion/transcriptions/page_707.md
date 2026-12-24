@@ -1,31 +1,30 @@
 # Seite 707
 
-De viij Schlussnd,
-Crtzin,/ vor wolichen man gott / vnd dr alfrsemlum
-helligen hat vereret, Darumb man der laͤbendigen
-heiligen hie vff ertrich / nitt geachtet, haben wir
-vorguisacte Schlusßred geprediet
-Dohannes buchstab,/
-Hre bidern hilb: die Dianzubetten gzen, odie zu hren
-mitt gobtlicher Er, der menning wirdt obgot wil
-Echom Christen ein / wir gaben Jiij alten Lista/
-mant, Crodi i: Das wysis zwon Cherube laist
-ertio
-machen vfff die archt Cerglichen Jmj luͤch gum
-capitr vijͦ Dieselben sand allein fur bildtnus ge¬/
-achtet worden, vnd nitt fuͤralgott, darumb sind
-De nitt vorbotten gefun, Dishlichen der krin Schlint ,/
-dieml Je Ist gefin,/ Als ein higne vnd zuchen, Ist
-Er bliben / Aber nach dem Ehr angebetten Jst worden /
-het Jnn hrichtt der kung Jud zechrichen: em¬ 2002
-eegum vnj ͦ ca. Darmub i Christelcbr matt
-schen drne nieder Ekantnus gottis hand / vnd
-ner heligen / vnd aber Simitt gesaͤchen hand, mogen
-wir auch Jre Ertnus haben, So Silus Sricht
-nu sbir n gntre undt
-ersachen, So mandas warnumpt, hi den geshichten /
-der Schopfnug der welt, Als wir wir dan Schipfer
-niit grsichen haben, vnd aber die geschepft sachen,
-lich dng nit eichen si durh
-die belder bedutet werden, magen wir dero zuge ¬/
-dachtnis haben dir bilder
+Die .viij. Schlusßred /
+Goͤtzen / vor welichen man gott / vnd die abgestorbnen
+heiligen hat vererot / Darumb man / der laͤbendigen
+heiligen hie vff ertrich / nitt geachtot / haben wir
+vorgesagte Schlusßred gepredyot /
+Johannes buͦchstab /
+Der bildern halb / das Si anzuͦbaͤtten syen / oder zuͦ Eren
+mitt goͤttlicher Er / der meinung wirdt ob got wil
+dehein Christen sin / Wir haben Im alten Testa //
+ment / Exodi .xxvͦ. Das Moyses zwen Cherub / liesß
+machen vff die Arch / Derglichen Im buͦch tertio Regum /
+capite .vijͦ. Dieselben sind allein fuͤr bildtnus ge //
+achtot worden / vnd nitt fuͤr abgoͤtt / darumb Sind
+Si nitt verbotten gesin / Deßglichen der Erin Schlang /
+diewil Er Ist gesin / Als ein figur vnd zeichen / Ist
+Er bliben / Aber nach dem Er angebaͤtten Ist worden /
+hat Inn Ezechias der kuͤng Juda zerbrochen .iiijͦ.
+Regum .viij. ca. Darumb wir Christenliche ment //
+schen / diewil wir die Erkantnus gottes hand / vnd si //
+ner heiligen / vnd aber Si nitt gesaͤchen hand / mogen
+wir ouch Ire biltnus haben / So Paulus Spricht
+Ad Romanos .jͦ. das vnsichtbar waͤsen gottes / wirdt
+ersaͤchen / So man des war nimpt / by den geschichten
+der Schoͤpfung der welt / Also wie wir den Schoͤpfer
+nitt gesaͤchen haben / vnd aber die geschoͤpft saͤchen /
+zuͦglicher wiß / So wir die ding nitt saͤchen / So durch
+die bilder beduͤtot werden / mogen wir dero zuͦ ge //
+daͤchtnis / haben die bilder /

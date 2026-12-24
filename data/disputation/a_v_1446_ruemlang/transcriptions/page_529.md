@@ -1,36 +1,31 @@
 # Seite 529
 
-bischoff sin.
-Das, die alten von Zürichs
-lebens wegen erwelt wurden die wahren
-hettind, laßend wir das aber gut leben.
-sollen, das es der vester vermußt
-trüw und röffe den gonstern und sech
-ist, ist des bestumb nitt anders aber
-gebunden wollend hieb gar müth hier-
-mindet.
-Froschouer.
-wider lob, uff ir zügend. Das ir
-Zuͦgs.
-Soll zu diser glartzen zu Rosten werden ,
-zert als an sein den schulmeister
-genommen und muß nun junge
-bischoffen machen, wie bissher mit den
-pfaffen gemacht, es ist aber zuͦ der
-selben lùt, also das die schirmen
-Der großart ler und wüssen gewesen
-bei dingen und alle bestaffen, weder
-bedarbar, es solt der bischoff lechen lùtten
-söllt von dem, mentschen erkennen wir.
-das die jungen deß letsten rünger verloren
-fellend, wohin der erley, lassend wer aber acht
-Das dient aber nicht, das er bestätt
-darum nicht soll ein Weib haben, sondern
-die jung halten, so er die bischoffen
-in
-doirs, so ich gebett, tatt, wagen, darzuͦ
-eher wird. Herzen aber sterben
-dann bestraf, er sei Zvingath alt, gar vil
-vor allen ab argwan, ein eigen was haben
-So laßend uns nitt weyter gryesen. Wider gott.
-und so der vor lechen bischoff erloubt
+ein bischoff sin / Das die alten von züchtigs
+lebens wegen erwelt wurdind die wiber
+hettind / lasend wir das alter gut bliben
+so verr man das alter verstat / den ernst
+trüw und riffe der gotzforcht und sitten
+sust ist das bistumb nitt an das alter
+gebunden Wellend hiebi gar nütz für//
+mündet mün der haben / leffner freffner jugend / Das zuͦ
+denselben ziten nitt glerten junge gwesen siend /
+zeigt uns an sam der schuͦlmeister
+vermeine / man müße nu junge ze//
+bischoffen machen / wie bißhar mitt den
+pfaffen gebrucht / Es ist aber zuͦ der
+selben zit / alß man in inn allen gschichten
+findt / grösere ler und wüssen gewesen
+bi jungen und alten bischoffen / weder /
+sidarhar ie das der bischoffen liecht lüchten
+sölle vor den / mentschen erkennen wir /
+das die jungen deß liechtz ringer ver//
+fälend weder die alten / lasend wir aber nach /
+das dient aber nitt das ein bischoff
+darumb nitt söll ein wib haben / sonder / er
+sie jung oder alt / so er die bischofflichen
+dotes / sitten sitten oder gaben hatt / mag er darzuͦ
+erwellt werden / hierinn aber schirmpt
+den bischoff / er sie jung oder alt / gar vil
+vor allem al argwon / ein eigen wib haben /
+so lasend uns nitt witziger sin weder gott /
+und so der die Ee den bischoffen erloubt /

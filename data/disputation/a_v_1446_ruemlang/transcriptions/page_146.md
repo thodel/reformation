@@ -1,67 +1,35 @@
 # Seite 146
 
-einem och vorbinden in der ehrenlosen
-De han ich 4 punken nider antwurt verstanden.
-die ich acht, ir landtaman, zum ersten,
-so seyt der pene der schlußel und gwalt un
-beliben, sonder
-heisen, sonderlich aber nitt geben,
-allem auren hoc 20. mein ich auch dar etc. , deß
-heligen Peter, 2. Peter, 3. Gott ist trüw etc.
-verzöllen, so in verhören, mitt worten
-us hab verheisen den gwalten der
-so verliess, schluͦssen, hertzog von
-in den
-Meister, also hab er doch sonderweg geben
-1
-einwäders von stund an och so : 21 datum zum
-hatt er in vˀfugt, er in hin, und soll
-Spisen herr Mäffeli
-Denen Matth 18 . Do
-Johann
-hatt Christus ouch ablosigen von sinem leid, dann
-gwalt geben, schutz und gebennn, was ir
-sunder uß dem eynich, das wir bunden
-dem herren
-S.
-halt sich
-Murer Gori ,
-ouch in der himel.
-Aber Matth. 16. Do hatt er petro verheisen
-ennd in vil himmel
-Berchtoldus. Die langen vordern lass ich vallen und
-d. Spruch. Matt. 15. anzo 9. gebich der
-antwurt. Demnach hatt inn namen aller apostol
-den herrn gewünerett, und also der
-verheisung der schließle in irer aller vame
-anpfangen. Do 28. hatt inn Christus sampt
-ermant, der schäffly zuͦ werden, das aber vom
-bruch und entsetzung matt. 18. gschriben stat
-in dißen tag gnugsein erklären , das es der
-kilchen gfaͤr syg, und legen hernn.
-Meister Martinus. Ich wern diser tyen meye dise
-1
-usszegung nitt erleden.
-darumb, das er si
-alle gefraget, heig und penis allen. Er sy all
-grauwenn zeig.
-das darumbes zu aller
-kirchen
-ß
-vider
-Den
-28 .
-ich
-in disere
-werden .
-d .
-d .
-und
-unter
-17 .
-2 .
-ich
-zu
-Io
-recano.
-x
+ertrich das wirt bunden in den himeln etc.
+Do han ich ij punckten in der antwurt verstanden
+die ich noch nitt annämen kan / Zum ersten /
+So sige / da petro die schlüßel und gwalt ver//
+heisen / sonderlich aber nitt sonderlich geben aber sonder mitt
+allen andern / Jo : 20 . Mein ich nach der ler / deß
+helgen petri / . 2 petri : 3 . gott ist trüw er
+verzücht sin verheisung nitt wie er petro
+sonderlich den gwalt der hab verheisen den gwalt der schlüßel heig ver//
+heisen also hab ers die im den ouch sonderlich geben
+eintwaders von stund an oder Jo : 21 das er Christus inn
+hatt erkent und gen für ein hirten und söll
+spisen sine schäffli Denn Matth : 18 . Do
+hatt Christus ouch allen sinen iungern zvor samentlich den /
+gwalt geben zebinden und zu entbinden Was ir
+binden uff dem ertrich das wirt bunden uff
+dem himel dem ertrich das wirt bunden in dem himel
+Aber Matth : 16 . do hatt er petro verheisen
+binden in vil himmlen /
+Berchtoldus / Die langen vorred laß ich vallen / und
+zuͦ dem spruch Matt : 16 anzogen gib ich die
+antwurt Petrus hatt in namen aller apostel
+dem herren geantwürtett / und also die
+verheisung der schlüßlen / in irer aller namen
+empfangen Jo : 21 . hatt inn Christus sins ampts
+ermant die schäffli zuͦ weiden das aber vom
+binden und entbinden Matt : 18 gschriben stat
+ist diß tag gnugsam erklärt / das es der
+kilchen geseit sig / und / legit textum /
+Meister Niclaus / Ich mein diser text möge dise
+ußlegung nitt erliden darumb das er si
+all gefragett heig und petrus allein für si all
+geantwurt heig / das darumb er inen allen

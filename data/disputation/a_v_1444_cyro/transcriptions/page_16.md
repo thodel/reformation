@@ -1,48 +1,51 @@
 # Seite 16
 
-bißhar dir houpt der Christenlichen
-kilchen / vngesetzt / antwurt ze
-gaͤben / Jedes Jrer red antwurt
-zegaͤben / zuͦ
-presidenten / die iiij bischoff ervordret
-Darnach die ort der Eydgnoschafft
-vnd zuͦgwandten /
-Des Roff schlichs
+bißhar die grund der Christenlichen
+kilchen / Jngesagt / antwurt ze
+gaͤben Jeden etc. eins Jeden antwurt
+zegaben / etc.
+Presidentenn / die 4 bischoff ervordert
+darnach die ort der Eydgnoscht
+vnd zuͤgwandten /
+des [...] vff sollichs
 Hatt meyster Cuͦnrad schmid von Zuͤrich
-Cornelius zuͦ kuͤßnach adstipulat
-et adprobat offerens [...] diffendere
-vnd fuͤr gfasst das sy gschickt mit darwider ze reden
-luth
-wil solichs erhallten mit h. gschrifft
-fridlj brunner von glarus deß
-glath syne [...] gschrifft vf dluͤt ze zuchen
-lutzer vry
-Schwitz / vnd
-Har vnd vrj predicant nut ze reden /
-walldt huͦt / fechten die approbirt / bezuͤgett dar //
-absehend vnd
+Comendur zuͤ kuͤßnach / adstipulatr
+et adprobat offerens noie oim deffendere /
+dan sy geschickt nitt darwider ze reden
+vnd fur christen
+lich
+sonders erhallten mitt h. gschrifft
+Fridlj bruner von glarus Erschinen
+hatt sin meynung in schrifft Jngeleit etc. [...]
+presidenten Jngeschriben
+hat vnnd der predicant nitt ze wider//
+fechten die approbiert / bezuͤgett dar//
+wider nitt ze thuͤnd / mitt erpietten Jeden
+darumb antwurt ze gaͤben / Basell /
+lutzern / vry
+Schwitz / vnder//
+walden zug /
+absentes vnd
 niemand
-geruͤfft
-wirt
-wil sin
-lutung in
-gschrifft
-legen /
-doch
-wider nit ze thund / mitt erpietten Jedem
-darab antwurt ze gaͤben / baßell /
-Oecolampadius mit widerfechten / wolle
-Er vnd sin mitbruͤder sin ler beret
-tristlich zehallten die erste sin red
-koͤnne antwurt ze gaͤben der dz
-ervodert / vnd ob preside nachlaße
-zuͦ erlutrung des artickels ze reden
-her Statts.
-von solotern
-Hatt kein
-vrsach
-So er koͤnne kein wyl etlich [...] waͤgen ab //
-Jst Jm erlopt lut der ordnung
-gemellis
-Spittalls
+geantwurt
+Oecolampadius nitt widervechten sonders
+Er vnd sin mittbruͤder semlichs glert
+kristlich gehallten die erste slusred /
+bereitt antwurt ze geben der des
+ervordert / vnd ob presidenten nachlassen
+zuͤ erlutrung des artickells ze reden
+sye er bereitt die wyl ettlich meynen das sy ab//
+strung
+Jst Jm erloupt sampt denen die Jm
+geuellig /
 vacat
+wil sin
+lutrung in
+gschrifft
+Jnlegen /
+doch
+her Statts.
+von soloturn
+Hatt die
+in forma /
+Redt allso /

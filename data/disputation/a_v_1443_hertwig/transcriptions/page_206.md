@@ -1,44 +1,35 @@
 # Seite 206
 
-hannder
-houͦpt
-haben
-octor
-romlapadns
-vnderwysung so bed ckt mich
-eister Möclaus wölle ein
-r
-asch
-vn der dem
-einhen houpt , nitt das er die
-wierdikeyt Cristi / einer Creatur
+Doctor Ecomlapadius
+Zuͦ vnnderwysung so bedunckt mich /
+Meister Niclaus woͤlle ein annder houpt haben
+vnnderscheid machen / vnnder dem
+einigen houpt / nitt das er die
+wuͤrdikeyt Cristi / einer Creatur
 woͤlle geben / aber sunst ein Re //
-giment Jnn donstbanlicher wyß
-fein eitzige Personn / lls
-Petrum, alld sile nachkenden
-eien Bapste / Ain solt aber
-er enmaͤssse
-das erer haupt
-zustuͤnde / allen glidern zudiene
-Sin ist das ruch Cristiwytt /
-gatt von uffgan den
-bs
-o ndergan / oa Jst dehen
-watir / die allern sollihe diensteackeyt
-ie vewwalttt hab / oder ouch veralttlen
-mog , wie wir mnontsten bles
-sind
-o wurdt ouch villgen / das
-Cristus / nitt warhafftig wäre gewaͤ//
-vo er das einer Person / be//
-nolchen haͤtt / vnnd wich aber inergent
-eifnid / das ei perso / solliche
-dienstlackeyt gefuͤrrt hab / dare
-auch gott vil Aßpstelherwaͤllt hatt
-vnd allso ouh uff die wyss wie
-er daruon reden wil / wölcho duc dir
-hrifft nitt weys, schickt sich ait das
-wir nebn undem eynigenhöpt ut
-f esu Cristo / en annder geifflich
-Monachaeny oder ein annderle vn der
-georduet einzig horpt Enfuͤren /
+giment In dienstbarlicher wyß
+uff ein eintzige Personn / alls
+Petrum / alld sine nachkomenden
+einen Bapste / Nun solt aber
+er ermaͤssen / das einem houpt
+zuͦstuͤnde / allen glidern zuͦdienen /
+Nun ist das rych Cristi / wytt /
+gatt von uffgang der Sunn bisß
+zuͦ nidergang / vnn Ist dehein
+creatur / die allein sollche dienstbarkeyt
+Je verwaltet hab / oder ouch verwaltten
+mog / wie wir moͤntschen bloͤd
+sind / So wuͤrdt ouch vollgen / das
+Cristus / nitt warhafftig waͤre gewaͤ //
+sen / Wo er das einer person / be //
+volchen haͤtt / vnnd wir aber niergent
+erfunden / das ein Person / sollche
+dienstbarkeyt gefuͤrt hab / darumm
+ouch gott vil Appostell erwoͤllt hatt /
+vnnd allso ouch uff die wyß / wie
+er darvon reden wil / woͤlche doch die
+Schrifft nitt weyß / schickt sich nit das
+wir neben vnn dem eynigen hoͤpt / guͦt
+Jesu Cristo / ein annder geistlich
+Monachi / oder ein annder Re vnnder //
+geordnet einzig houpt / Infuͤren

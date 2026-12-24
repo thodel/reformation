@@ -1,42 +1,40 @@
 # Seite 396
 
-villich
-wörglycht usst Heren Bemeden Jmed
-vastach nöcht werh / dar wir uff un //
-sei vnrfft buwen / vnnd spitzf sikeyt
-us biflisun / Dor juledSabb
-des ͦ aggpittells der ersten zͦ den
-hornitem / da wir gesprochen hattn
-solle untuͤscht werden / gemensang s
-oder ein geveisthaffsuigt urse Bauder
-Allthammer / Es söllesteltn
-gehrissen / verd wil such behelffen das
-hatzsch wöttlis Laͤcarie Min
-werg wir uns ach lassen uff
-alle verstar lign der Sprachen
-as wie es zu hat vonl Rtist,
-schen stat / v Strag, Eh gemein
-chafft vn gesellschafft unn ubt ein
-ustilng / nan saͤ̈che das wottlin
-uomnbrdnen haͤr an / So Ist kein er
-der nitt mer den agehage hatt
-zuleren / der weyst das k kaut
-ist alls vil alls gemein / uoske
-Alls vil alls mittgesell s
-Aber sallsan hartn gezugen von
-wöttlin kactrie, haben ouch im
-ein gemeinschafft vnn landet sich mer
-uf genei /dan ussßteylli / man
-mag in zweyerley wag gemoischaff
-Haben in eine dinn / das vbenun
-s uer dag das wenige ist
-dan wir , allso lirg wirlhaben
-genenschafft thmnaͤmen de dar
-uuch genie schafft Jn ustgben des
-gnaͤdn nanenn wer Criste / all mitt
-kabetos
-die gemein
+villich verglycht uss Herrn Benedicten Inred
+verstanden moͤcht werden / das wir / uff un //
+ser vernunfft buwen / unnd spitz fundikeyt
+uns beflyssen / der Inred halb
+des x Cappittells der ersten zuͦ den
+Chorintern / da wir gesprochen haben
+Es solle vertuscht werden / gemeinsame
+oder ein gemeinschafft / Zeigt unser bruͦder
+Allthammer / Es soͤlle ein ußteilung
+geheissen werden wil sich behelffen des
+Griegschen woͤrtlis κοινωνίαν Nun
+werden wir uns ouch lassen uff
+alle verstaͤndigen der Sprachen /
+das wie es In latin vnnd Tuͤtt //
+schen stat / uff Im trag / Ein gemein //
+schafft vnnd gesellschafft vnnd nitt ein
+ußteilung / man saͤche das woͤrttlin
+vom brunnen haͤr an / So Ist keiner
+der nitt mer dann angefangen hatt
+zuͦ leren / der weyst das ko κοινος
+Ist alls vil alls gemein / vnnd κοινωνος [...]
+Alls vil alls ein mittgesell Ich die spruͤch
+die gemein //
 schafft mitt
-In haben /
-durch allt /
+Im haben /
+aber / allsamen harIn gezogen vom
+durch Allt //
 hammer
+woͤrttlin κοινωνίαν haben ouch Im
+ein gemeinschafft / vnnd landet sich mer
+uff gemein sin / dann ussteylen / man
+mag In zweyerley waͤg gemeinschafft
+haben In einem ding / das uber uns
+Ist / vnnd In einem ding das weniger Ist
+dann wir / Allso mogen wir haben
+In gemeinschafft In Innaͤmen der gnaden / vnnd
+ouch gemeinschafft In ussgeben die
+gnaden naͤmen wir Cristen all mitt

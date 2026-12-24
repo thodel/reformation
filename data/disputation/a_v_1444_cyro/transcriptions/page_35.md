@@ -1,36 +1,36 @@
 # Seite 35
 
-ein houpt sye / das er darhuͤte sinem lyb
-vnser herr darumb lieber vatter /
-darumb befelhend Jhesu Christo die
-ere vnd lassend in das houpt blyben
-wyl doch sach das jnn noch vß h.
-gschrifft noch sunst vß anderen solich
-houptschafft zuͦgeben mag werden /
-buchseger
-not. h. berchtold hat mir ein antwurt
-geben die jch selbs zuͦvor jm wol zuͦgsagt
-des sich guͦtzlich mit darumb jch
-sye vnd dz bekenn
-dz Christ der jnnerlich leben sye
-jnerlich laͤben der kilchen sye dz dem
-lyb laͤben
-all gnad jnfuͤrt / antwurt buchseger
-das houpt stat nit allein vff dem jnfluß des
-glouben
-dz in das leben allso jnfuͤrt
-sonders Es hat ouch die Eygenschafft
-den lyb ze regieren / jn sinen vßern
-wercken vnd uͤbungen / so nun
-Christ sin sichtbarlichen lyblich gegen /
-wertigkeyt wellt vffnemmen jn
-den himel / beducht jn guͦtt hats
+ein houpt sye / das Er das heil sinem lyb
+gebe // darumb lieber vatter /
+darumb b. gebend christo die
+Eer vnd lassend jn das houpt blyben
+es sy dan sach das Jr mitt gsch.
+bybringen dz eincher creatur sollichen
+eygenschafft zuͦgegeben mog werden /
+bichtiger
+Ant. H. berchtold hatt mir ein antwurt //
+ten die Er Jm selbs zemorgen sovyl zuͦ guͦtt
+das Er danckett
+Jch bin gentzlich nit darwider
+dz chrs der jnflus sye vnd das laͤben
+sye vnd gnad
+gnadrich laͤben der kilchen sye von dem
+glich leben sye / antwurt bichtiger
+alle gnad jnflust /
+das houpt stat nitt allein vff dem menschlichen lyb
+das jm das leben allein Jnfliessen soͤlle
+den menschen lebendig ze machen
+sunders Es hatt ouch die Eygensch.t
+den lyb ze regieren / in sinen vssern
+wercken vnd uͤbungen / So nun
+chrs sin sichberlichen lyblich gegen /
+wurtigkeitt wollt vffnemen in
+den himel / beducht in guͦtt hats
 ouch than dz Er sinem einigen
-lyb / dz jst der h. Christenlichen
+lyb / dz ist der h. Christenlichen
 kh. hie vff erden satzte ein durch den
-alls durch sin verordnet ge /
-houpt
-setzt Statthallter regieren
-wellte / vnnd wysen jn dem tugent /
-lichen Christl. leben / das Er
-das gethan habe / so zoͤget jo die
+zu Er alls durch sin verordnets ge //
+setzt houpt houpt vnd Statthallter regieren
+wollte / vnnd wysen in einem tugent //
+lichen Christlich. leben / das Er
+das gethan habe / es zeuget jo. die

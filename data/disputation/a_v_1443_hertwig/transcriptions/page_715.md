@@ -1,30 +1,28 @@
 # Seite 715
 
-di
-Flüsßred / hatt nemand
-wider solliche dispuͤtienen woͤllen
-Duchstab/
-sumn beschluss / Hiennitt wolld war
-All unser redn beschlossen / und
-den Cistenliche luͤser vrnmandt
-haben / zuͦbetrachtten, wie uff unser
-geguparthy / vil hochgelertraldtlen
-vnd by vns / dchein Sindes gets
-lertter nan anitt Ist / damitt alle
-achen us zuͤdienerd / uff das geschikt//
-lichost dargetha wurde / So habe
-wir selichs ouch vornach nie gebrurcht
-noch geubt / darinn wir Alle Crisch /
-bitten / an unser einfalttikeyt dugutt tur/
-zchaben/ vnd uns / so wir nitt allwaͤ-/
-ge bin schaͤrptten geantwurtt hälten
-uverzuͤchen den bine jettliche / so sollicher
-sachen nit wol geibt / So Jlendt ufff
-einen JJed gegwurff, schwärlichn
-atwurtn kan / Gott ker es alles zum
-besten/ Fiat, Fiat
-Darrer ton lppitzelt
-undawürsf
-gemeiner Cristalichn
-kilche / wil auͤch ailleen Schlusßreden so E
-bisßhar gehaltt sind / Gerene Criselchikich
+Uff dise Schlusßred / hatt niemand
+wider solliche disputieren woͤllen
+Buͦchstab /
+Zum beschlusß / Hiemitt wollen wir
+all unser reden beschlossen / und
+den Cristanlichen laͤser vermandt
+haben / zuͦbetrachtten / wie uff unser
+gegenparthy / vil hochgelertter Lütten
+sind / und by uns / dhein Sünders ge//
+lertter man nitt Ist / Damitt alle
+sachen / us zuͦdienend / uff das geschikt//
+lichest dargethan wurden / So haben
+wir solichs ouch vornach nie gebrucht
+noch geuͤbt / Darumm wir alle Cristen
+bitten / an unser einfalttikeyt für guͦtt
+zehaben / und uns / so wir nitt allwaͤ//
+gen bim schaͤrpsten geantwurtt haͤtten
+Zuͦuerzuͤchen Denn Einen Jettlichen / so sollicher
+sachen nitt wol geuͤbt / So Jlendt uff
+einen Jeden gegenwurff / schwaͤrlichen
+antwurten kan / Gott kere es alles zum
+besten / fiat / fiat
+Pfarrer von Appatzell /
+Ich underwurff mich / gemeiner Cristanlichen
+kilchen / wil ouch by by allen Schlusßreden So
+bisßhar gehalten sind / Gemeiner Cristanlichen kilchen

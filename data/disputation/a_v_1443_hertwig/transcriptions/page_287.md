@@ -1,32 +1,30 @@
 # Seite 287
 
-heiligen /
-das sye wytt von der Crisalckilchen
-dan si wurdt vont dem Heillgen
+etc das sye wytt von der heiligen Cristanlichen kilchen
+dann si wuͤrdt von dem heiligen
 geist geregiert
-Büzer
-Darum so vollgett / das disers
+Buͤtzer
+Darumm so vollgett / das disers
 die Cristlich kilch / nitt sin mag /
-die sollchs gebottin hatt / unnd
-wil uͤch ein claren Sillggisum uss
-de wortten auli detzen/
-vollich die Ee undS
-verbiette / sind vor glouben
-abgetroten / unn brligen kiffels
-ler / die Cowiflia vn dprelate
-Jr / für Cristalichkilch zellen /
-habein Spyß / unnd ee vorbotten /
-darnmn si / voi glonben abgetraͤtten
-unnd dehein Crstalich kilch gewaͤsen /
-Cychtvatter
-der red / stgile
-ho man Je der kürtzebegerts in
-der fe so schwaͤre sach / Sovol begent /
-wil Ich kurtzlich / uff die red /
-Martini buerers allso mitwut
-geben / das die Satzungen der Heili-
-gen Cristalicheikilchen die da sind von
-abbruch der Spyß / der ee / der jest /
-vnnd annder derglychen von den
-Heiligen Cristalich kulch gesatzt /
-nitt sind satzun gen der ungloubigen
+die sollchs gebotten hatt / vnnd
+wil uch ein claren Sillogismum / usß
+den wortten Pauli setzen /
+wollich die Ee vnnd Spysß
+verbietten / sind vom glouben
+abgetraͤtten / vnnd bringen tuffels
+ler / die Concilia / vnnd prelaten
+so ir / fur Cristanlich kilch zellen /
+haben Spyß / vnnd ee verbotten /
+darumm si vom glouben abgetraͤtten
+vnnd dehein Cristanlich kilch gewaͤsen /
+Bychtvatter
+So man Je der kuͤrtze der red / souil begertt / in
+der se so schwaͤren sach / Souil begert /
+So wil Ich kurtzlich / uff die red /
+Martini buͤtzers allso antwurt
+geben / das die Satzungen der heili //
+gen Cristanlichen kilchen / die da sind von
+abbruch der Spyß / der ee / der fest /
+vnnd annder derglychen / von der
+heiligen Cristanlichen kilchen gesatzt /
+nitt sind satzungen der ungloubigen

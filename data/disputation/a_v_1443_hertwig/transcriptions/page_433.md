@@ -1,33 +1,32 @@
 # Seite 433
 
-Darby dekenen das den gleuͤbhtoder
-gottes wortt all ein die nnamen /
-In vor gott berioͤfft sind / da geben
-ich gewunem / das das usser wert
-sollichs nit thutt , dn das usser
-wort Ist Je nitt gett , si ders allein
-ein usserlich wortt / und ein bedittn
-des gätttlichn wallers / DDie harzn
-gezogdn Schrifftn / lass ich vb
-fürtze ungeffrett / dan si uns / nitt
-inen dienen , das zu den Roͤmern
-statt / das Euagelin Ist die kraff /
-gottes / ene Jrn globen z heyl / bis
-das shusaiee / 55 / dientt uns / da / dee
-usser wort des Ehiangeli Ist nit
-die krasft gettes ssubes das usser
-wort / das erklart us allein / Die
-kafft / die gott dach sen Sun
-Sͦ un samhryl gewückt hatt /
-Pfaner / von Sant debe
-bech des ersten / das sisby vnseren
-wortten / dars widerspil erfide / Be/
-ulche wir den Borend Onluserd
-dum Apraham dugefert
-t der Cept 22ͦer
-sölle naͤnn Si
-sölle
-Jan uff In das detrich 2By
-wolche Abrahan doen bevelch
-Hott wölle errstatten / ( Ist aber duch
-von gott sin hard abgeteltt / wie die
+darby bekennen das dem glouben / oder
+gottes wortt allein die annaͤmen /
+die von gott beruͤfft sind / da geben
+si sich gewunnen / das das usser wort
+sollichs nit thuͦtt / dann das usser
+wort Ist Je nitt gott / Sunders allein
+ein usserlich wortt / vnnd ein beduͤttung
+des goͤttlichen willens / die harzu
+gezognen Schrifften / lasß Ich vmb
+kurtze vngeaͤffrett / dann Si vns / nitt
+Jnen dienen / das zuͦ den Roͤmern
+statt / das Euangelium Ist die krafft
+gottes / einen Jeden gloubenden zum heyl / ouch
+das Esaiee / 55 / dientt vns / dann / das
+usser wort des Euangelij Ist nit
+die krafft gottes Sunders das usser
+wort / das erklaͤrt vnns allein / die
+kafft / die gott durch sinen Sun
+zuͦ vnnserm heyl gewuͤrkt hatt /
+Pfarrer / von Sant Gallen /
+Namlich des ersten / das sich by vnseren
+wortten / das widerspil erfinde / Be //
+uelchen wir den hoͤrenden vnnd laͤsenden
+Jn vom Abrahamm Jngefert
+Sagt der Text 22 / Er
+soͤlle naͤmen Sin Sun / vnd soͤlle
+gan uff Jn das Ertrich ꝛc By
+wolchen Abraham den beuelch
+hatt woͤllen erstatten / Ist aber durch
+von gott sin hand abgestellt / wie die

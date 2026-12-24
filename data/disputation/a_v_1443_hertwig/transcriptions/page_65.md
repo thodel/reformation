@@ -1,31 +1,28 @@
 # Seite 65
 
-adert
-Ist er ein Jenntzig houpt
-Bytters des wörttlis halb, schrifft
-forschen / ist wöllen uffenlich ein wort
-zanck / wider unnser gradige herren
-Bern mandat Infuren /
-on
-das gib Ich / unnsern wurdigen
-Herrn den Presidenten zuerkennen /
-unnd der gentzen gemein gottes / hie
-versammott
-ychtvatter
+Ist er ein eintzig houpt /
+Wytters des woͤrttlis halb / schrifft
+forschen / Ist woͤllen offenlich ein wort
+zanck / wider vnnser gnaͤdigen herren
+von Bernn mandat Infuͤren /
+das gib Ich / vnnsern wurdigen
+herren den Presidenten zuͦerkennen /
+vnnd der gantzen gemeind gottes / hie
+versammott /
+Bychtuatter /
 Herr Martti buzer / Sagt zum
-letsten Ich kämpff mitt wortten
-Darzu sag Ich / Es ist ein annder
-kanpten mitt wortten / unnd
-kaupfen mitt dem gotts wortt /
-die Leptall, die Herr Mat
-dahür bracht hatt / Sagen von einen
-mittler, Ich reden nitt von einem
-mittler, die Schlussred Lütte
-si huttet
-ouch nitt darvon
-ders von
-einen houpt ist gewouss das
-das houpt / züschen dem lyb
-hab gestern
-nitt mittlitt Ich s//
-zuͦgelassen / unnd noch das
+letsten Ich kaͤmpff mitt wortten
+darzuͦ sag Ich / Es Ist ein annder
+kaͤmpfen mitt wortten / vnnd
+ein
+annders
+kaͤmpfen mitt dem gottes wortt /
+die Text all / die herr Martti
+dahaͤr bracht hatt / Sagen von einem
+mittler / Ich reden nitt von einem
+mittler / die Schlusßred luttet
+ouch nitt daruon / Sunders Si luttet von
+einem houpt / Ist gewusß das
+das houpt / zwuschen dem lyb
+nitt mittlett / Ich hab gestern
+zuͦgelassen / vnnd lasß noch zuͦ / das

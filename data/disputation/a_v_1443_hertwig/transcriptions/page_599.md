@@ -1,30 +1,31 @@
 # Seite 599
 
-Paulis der soricht i derliste Eppest
-Cornithios 1r / das wir alle saien
-ind glider in Cristo / Num Ist die ey/
-geschafft der glider / das eins dem an //
-dien behilfflich sol sin / des werden nitt
-ußgeschlossen / die licben ußerigoͤltn
-lign i de himell, ern
-belilen allwaͤg glyder Cristi
+Paulus der spricht In der Ersten Eppistel
+ad Corinthios 12 / das wir alle samen
+sind glider In Cristo / Nun ist die ey //
+genschafft der glider / das eins dem an //
+dren behilfflich sol sin / des werden nitt
+ußgeschlossen / die lieben ußerwoͤltten
+heiligen In dem himmell / dann
+si beliben allwaͤg glyder Cristi
 des Herrn /
-Vächtter
-ieler Herrr / Sydt und ir anzoͤnst
-hailig
-eder
-Hard,/ die fürlitt der Seligen zuͦder
-zytt de apposteln / So bigere wir
-Clas Jr ungdie anzoͤig/ uss gottlicher
-rifft /
-gidins /
-pricht, wir sind alle glider/ wie Ich
-vor ingezogen hab /
-wingli
-as der Hiligen ficlitt Jres ver //
-sardes Je vnd Je/ gewäͤser sye / mag
-nitt ziblischer Schrifft nitt bybarst
-werd / dn das die muͤtt gottrens
-die silign de luy gott sind Jr a
-gerfft yen z dor Appostoll zyften /
-nag sich gentzlich nitt erfiaden
+Wachtter
+Lieber Herr / Sydt und Ir anzoͤugt
+hand / die fürbitt der
+heiligen
+oder
+Seligen zuͦ der
+zytt der apposteln / So begeren wir
+das Ir uns die anzoͤugen uß gottlicher
+Schrifft /
+Egidius /
+Spricht / wir sind alle glider / wie Ich
+vor Ingezogen hab /
+Zwingli
+Das der Heiligen fürbitt Ires ver //
+standes Je und Je / gewaͤsen sye / mag
+mitt Biblischer Schrifft nitt bybracht
+werden / dann das die muͤtt gotts / unnd
+die seligen die by gott sind Je an //
+geruͤfft syen zuͦ der Appostell zytten /
+mag sich gentzlich nitt erfinden /

@@ -1,34 +1,34 @@
 # Seite 724
 
-zestan / unnd sollich widerfaͤchtter zubestrytten /
+zestan / vnnd sollich widerfaͤchtter zuͦbestrytten /
 unnd die gehandlote warheyt / die so erlich
 clar / uff der erlichen gottlichen disputation
-Harfur bracht Ist / nitt gottes wort zuhandt /
-haben / Es sol euch / uwer Ersem wyscheyt nitt
-bekuͤmbren / das wenig der hochbenampten dorter
-die dem Baschuͤm vorfaͤchtten / zuͦ gegen,
-Jan ob si glychnitt personlich / sind sidech /
-mitt Irer ber / Argumenten vnnd geuͤnden /
-gegenwurttig gewaͤsen / das alle die bekeinen /
-sie Irer schrifften belaͤsen sind / zoigen hie //
-mitt vwer Ersam wyscheyt an / das sunst
-annder schellt unnd schinachwortt / /alls Egeen
-unzuͤchttig verschinaͤlerung / vnnsers beduͤnkens
-nit zuverantwurtten syen / wir sollen gern
+harfur bracht Ist / mitt gottes wort zuͦhandt//
+haben / Es sol ouch / uwer Ersam wyßheyt nitt
+bekuͤmbren / das wenig der hochbenampten doctor
+die dem Bapsthuͦm vorfaͤchtten / zuͦ gegen /
+dann ob si glych nitt personlich / sind si doch /
+mitt Irer ler / Argumenten vnnd gruͤnden /
+gegenwurttig gewaͤsen / das alle die bekennen /
+die Irer schrifften belaͤsen sind / zoͤigen hie//
+mitt uwer Ersam wyßheyt an / das sunst
+annder schellt vnnd schmachwortt / (Alls Egken
+unzuͤchttig verschmaͤlerung) vnnsers beduͤnkens
+nitt zuͦuerantwurtten syen / Wir sollen gern
 lyden / So man uns umb gottes willen schmaͤcht /
-hoverr die warheyt damitt nitt geschmaͤcht /
-Suͤnders geestutt wurdt / dann was sollen
-die so uberwuͤnden sind /in Jren eignen con//
-stienthen annders thuͤn / weder iren schmertzen
-mitt wybischem schelken ußwerffen / unnd
-harwidernn,/ waͤr ist so unwys / der nitt
-merke / so ungeburliche reden / nitt usß vertruͤw //
-tein / Sunders verzwyfflotem hertzen kommen /
-iertun freun wissherrn vnnd bruͦder /
+Souerr die warheyt damitt nitt geschmaͤcht /
+Sunders geuestnott wurdt / dann was sollen
+die so uberwunden sind / In Iren eignen con//
+scientzen annders thuͦn / weder Iren schmertzen
+mitt wybischem schelken ußwerffen / Vnnd
+harwiderumm / waͤr Ist So unwyß / der nitt
+merke / So ungeburliche reden / nitt usß vertruw//
+tem / Sunders verzwyfflotem hertzen kommen /
+Hierumm fromm wyß herren vnnd bruͤder /
 Gebe uch der gott / alles fridens / vnnd
-trstes / waren vesten glouͦben / standthaffte
-In allemn guͦttem zuͤnaͤmmen / In einem Cri /
-stanlichen leben / Sampt uwern unnderthanen
-unnd bevolchnen / das er uwer oberkeyt / allso
-nach gottes willen bewaltten / das ir sampt
-den vwrern / unnd allen glouͤbigen / frölich
+trostes / waren vesten glouben / standthaffte
+In allem guͦttem zuͦnaͤmmen / In einem Cri//
+stanlichen leben / Sampt uwern vnnderthanen
+vnnd beuolchnen / das Ir uwer oberkeyt / allso
+nach gottes willen bewaltten / das Ir sampt
+den uwern / vnnd allen glouͤbigen / froͤlich

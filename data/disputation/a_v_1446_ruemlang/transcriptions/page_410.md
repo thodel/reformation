@@ -1,48 +1,39 @@
 # Seite 410
 
-worden .
-Barolod
-sich.
-nit opfert muͤß folgen dess buͦch Ludtys der
-etwas hab geopferen. Es wirt ouch nit kumanschafft
-bebracht, das Melchior got und win, nitt
-vor hab uffgeroffert, under der sach so vilzhalb heiter
-hat, gantz wann der texn heiter spricht, er ist gsin
-propter das 1. deß gotts
-Zuͦghoͤren hat Joͤrgen
-Dem von
-Wir bekennen mitt dergstifften, das in Elcby oder
-eum pręcor, diß allerheytzyg hattes sy gsin. Das aber
-er tragen hab brot und win uffgeopfert, ad
-verhin gott der herrn, erforder ich nit in der eren
-durch den spiller, erster an yor meisters hatt, sech
-benuͤgen, das er anzyege, müllyse, ein paster
-disß allen höchsten gottes, daruß dannach wol verstand
-leiche wirt, uss bed leich gely und hin
-so leche, regier, guͦter und landen ir hand, den
-Spurg uff ühen fürnämen an yor. Amen.
-das messopfer
-und der hoffstät, so gebürt in üch
-vorum
-des ir phernn, wo welt, redt und von
-gegriffen habe.
-Diewil ir nit findend, witer achsturen,
-sternum geopfert hab und her aber heiter stat, doch
-er brot und man herfür hab geraß und
-ist, darast des seligen, er prister, nach in gst
-ist, der ouch in den gstalt wein und brav
-discher uffgepferen ist muͦß folgen, das graf Magd.
-und wers, ouch uffgepfer werd
-tuegen
-ander
-dann sunst von im kein ander, opfer ansetzen
-wir, vermittt wil ich diß schiettig der
-welt, ledig, etc. Leser empfelchen.
-beytlen. Es ist vog nit, obvatter, des mertisdeg hatt
-gryffenn, win und brot, dann der hälben
-komen, won diß trost sichs nitt unß
-bringend, luter andere gestossen. Amen.
-haben .
-d
-heute
-in
+nit opfert muͦß volgen das ouch Melchisedec /
+ettwas hab geopfert / Es wirt ouch mit keiner gschrifft
+bibracht / das Melchise brot vnd win / nitt
+vor hab vffgeopfert e vnd er Abrahe sömlichs herfür
+hab getragen / wann der text heiter spricht / er ist gsin
+ein priester deß obersten gotts / dem von nöten ouch
+zuͦghört hatt zopfern /
+Bertoldus
+Wir bekennen mitt der gschrifften das Melchizedeck /
+ein priester deß aller höchsten gottes sig gsin das aber
+er Abrahe hab brot vnd win vffgeopfert oder
+vorhin gott dem herren / erfindt sich nit in dem text
+durch den schulmeister anzogen Moises hatt sich
+benügt das er anzeigte. Melchise: ein priester
+sin deß aller höchsten gottes / daruß demnach wol ver //
+merckt wirt / vß dem heiligen paulo wohin
+söliche figur düte vnd lenden ir hand den
+spruch vff üwer fürnämen anzogen damitt [...] zuͦ //
+beweren das meßopfer das meßopfer / So gebürt nun üch
+das ir probieren wo Melchisedeck win win vnd brot
+geopfert habe
+Buͦch.
+Diewil ir ir nit findend was er nach sinem prie //
+stertum geopfert hab vnd hie aber heiter stat / das
+er brot vnd win herfür hab getragen vnd das er
+ist darnach das Christus ein priester nach im gsin
+ist / der ouch im der gstalt wins vnd brotz
+bißhar vffgeopfert ist muͦß volgen das herfürtragen
+brot vnd wins / ouch ein op vffgeopfert werd
+Dann niemann niemann sust von im kein ander opfer anzeigt
+wirt / hiemitt wil ich diß schrifft der figur figur
+Melchisedech dem leser empfelen. /
+Bertoldus /
+Es ist noch nitt bibracht das Melchisedeck habe
+geopfert win vnd brot Dann der hällen
+klaren wort deß text sölichs nitt vermag
+bringend ein andere gschrifft / Dann der ist

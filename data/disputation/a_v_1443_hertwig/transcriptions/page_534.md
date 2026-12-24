@@ -1,46 +1,29 @@
 # Seite 534
 
-3
-des hochttn
-statt nit vngllen dar
-ann so er dasselbig nit hatt soͤllen
-opffenn/ hatn es
-wyses / wol us
-gelassen / Ayttor syal die
-lng Melchisedus / anders nütt ist/
-und erfurh nug werde / dan das ern
-geopffert hatt / wy und brett
-muͤsßJe volgen / Sytteal Custr
-nach siner odalug ein P riest
-genapt wurdt Jn Rwikiyt / So mussß
-er Je ouch / Ettwas haben ie Saulis
-ribt / das er epffere / Mag andes
-hit Harfr brucht vnd
-mitt BByb
-lischer schrifft / daitt die figenn
-und das so ledit wurdt / verglycht
-uge werdn /
-achtolldas /
-vor
-het
-ses
-ut
-pr
-Eet
-anntt wir uss dem Spa komen
-und
-edenen urstatd / wie
-ristus Sye en Prester nach
-er
-da
-Melchosedenh / Eu/
-klarts der Heilig Haulus zy den
-Obreeen /
-uim asten Heisst
-Nelchisedech / En king der gerechtti-/
-keyt , Allso Ist Cristus/ bir ki
-der gerechttikeyt / za er
-n gerchttikeyt
-a
-st selbs vuch
-ad Corith/
+des hochsten statt nit vergeben dan /
+dann so er dasselbig nit hatt soͤllen
+opffern / hatt es Moyses / wol uß //
+gelassen / Wytter sytenmal die ord //
+nung Melchisedech / anders nuͤt ist /
+und erfunden mag werden / dann das er
+geopffert hatt / wyn und brott / So
+muͦsß Je volgen / Syttenmal Cristus
+nach siner odnung ein priester
+genampt wurdt in Ewikeyt / So muͦsß
+er Je ouch / Ettwas haben / wie Paulus
+schribt / das er opffere / Mag anders
+nit harfuͤr bracht werden / mitt Byb
+lischer schrifft / damitt die figur
+und das so beduͤt wuͤrdt / verglycht
+moge werden /
+Berchtolldus /
+Damitt wir usß dem Span komen
+und Jederman verstand / wie
+Cristus sye ein Priester nach
+der ordnung Melchisedech / Er //
+klarts der heilig Paulus zu den
+Hebreern / 7ͦ / zum ersten / heisßt
+Melchisedech / Ein kuͤnig der gerechtti //
+keyt / Allso ist Cristus / Ein kunig
+der gerechttikeyt / ja er ist selbs unns
+sin gerechttikeyt 1a ad Corinth / 1ͦ

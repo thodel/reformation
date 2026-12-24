@@ -1,29 +1,28 @@
 # Seite 475
 
-werch
-Wir ouch ghatle am voj cig Jmfuͤgen gen /
+wir ouch Mathei am xxj cap: Im fuͤgen boum
 vnnd verendrung des bergs / Dann alle die
-Ding / so wi werden / begeren pitend / vnd geaile
-verdent werden / wir empfachen / vnd bevelchen
-oͤllichs abermalls den aclis /
+Ding / so wir werden / begeren / pittend / vnd gleuͤbig //
+werdent werden / wir empfachen / vnd beuelchen
+soͤllichs abermalls Den actis /
 Zwingli
-Das die gab des geocbens viben vderstchadlth
-merer oder ninder geben werde / erkennen wer
-woll / Aber dis arguneent / oder gegenwurff
-wurd allein reichen vff die groͤsse des gloͤtbens
+Das die gab des gloubens / vilen vnderscheidlich
+merer oder minder geben werde / erkennen wir
+woll / Aber dis argument / oder gegenwurff
+wurd allein reichen vff die groͤsse des gloubens
 vnnd nit vff das vermogen des vsserlichen
-worte / Dann so der gloub das vernns/
-vnnd nitt das vsser wortt / So chiben wir
-recht vnnd sind sy von Irein spruch getringen
-Das das vsser wortt / soͤllich vermagen / hab / als
-sy anzaͤigent von wundlizeichen / die von Petro ge //
-wurtet vnnd durch mch gloubigen nit gewirckt
-sind agih die d vnserer vordrigr
-meynung frstaͤtet Dann die wunder
-zulendeder an minen glaben nch Cand rstr/
-wor stond / Deßhall ablr ze meynung ze rine /
-lyt / Dan die krofft der wunderwercken
-nitt an vnserm glacben / sonnders an der will
-gottes stand / Davon hie nuͤdt stat / Ist nach not //
-durfft zereden // vnnd send die ort die
-Christus von starcken genlen d ni Darwder
+worts / Dann so der gloub Das vermag /
+vnnd nitt das vsser wortt, So haben wir
+recht / vnnd sind sy von Irem spruch getrungen
+Das das vsser wortt / soͤllich vermogen / hab / alls
+sy anzoͤigent, von wunderzeichen / die von petro ge //
+wurckt / vnnd durch mich glouͤbigen nit gewurckt
+sind, Sag ich das / Die red vnsere vordrige
+meynung bestaͤtet Dann die wunder
+zeichen werck / weder an minem glouben noch am vssern
+wort stand / Deßhalb aber Ir meynung ze ruck
+lyt, Dann die krafft der wunderwercken
+nitt an vnserm glouben / sonnders an der wall
+gottes stand / Davon hie nudt stat, Ist nach not //
+durfft zereden / Vnnd sind die ort Die
+Christus vom starcken glouben redt nit Darwider /

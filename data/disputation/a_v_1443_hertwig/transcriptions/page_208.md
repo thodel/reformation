@@ -1,36 +1,27 @@
 # Seite 208
 
-Predicanten war ir meyug sye inge /
-mmelttem Arkickell / oOodie kilchge //
-borem werde / uss dene wortsall
-simen der usß einn besondern
-Gerchtoldis
-s
-Distr Nibirshatt Ingef rrt ilange ein
-red
-daruff ein fürtzo antwürtt
-Die kilch gottes / Ist geboren,/ usß dem
-ort gottes / das gott laͤbendig m acht
-aret in da unsere hertzen
-völihs in der warheyt / dehen ni //
-ens
-han das usserlig
-got oderdie Schrifft
-inobi
-am ersten Taptittell /
-In
-n der
-gepredi
-begrif
-eister Nichanh
-fetrn
-blibt den / das ingefprochen
-Pytter würd ich bewegt / usß der
-Schrifft / das eine Cristalichmoͤntschen
-ettwas mer zuhaltte / unnd zegloubir
-ym den in der Ryblichen schrif
-hertter ustruckt sye / Alls dann lie
-wölffbitten anzuͦig en Pauliis
-„ jeninda,
-ada Honothen / pruna Heinndo /
-8
+Predicanten / was ir meynung sye in er ge//
+melttem Artickell / Ob die kilch ge//
+borenn werde / usß denen worts allein /
+oder usß einem besondern /
+samen /
+Berchtoldus
+Meister Niclaus hatt Ingefuͤrt ein lange
+red / daruff ein kuͤrtze antwuͤrtt /
+Die kilch gottes / Ist geboren / usß dem
+wort gottes / das gott laͤbendig macht /
+Ja redt in da vnnsere hertzen /
+woͤlche in der warheyt / dehein ann//
+ders ist / dann das vsserlich gepredi//
+got oder die Schrifft in ir begrifft /
+Jacobi am jten / In der jten Petri
+am ersten Cappittell /
+Meister Niclaus
+Wo blibt dann / das ingesprochen
+Wytter wurd Ich bewegt / usß der
+Schrifft / das einem Cristelichen moͤntschen
+ettwas mer zuͦhaltten / vnnd zeglouben
+sye dann in der Byblischen schrifft
+heitter ußtruͤckt sye / Alls dann die
+Zwoͤlffbotten anzoͤugen / Paulus
+ad Thimotheum prima Secunda / Secundo /

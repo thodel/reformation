@@ -1,41 +1,35 @@
 # Seite 655
 
-pollo hitts becossen, Aber gott hatt
-das uffwarssten geben
-weder der da pflanlzet wochder
-da beguͤsst ertwas / Suͤnder gott
-der das uffwarsse guͤbt / der
-Aber pflirchet / vader da be /
-Ast ei ner wir der ander
-eklicher abir windt sin lon
-pfachen rach sieen arbeyt / den
-bir stid gottes gehilffen / ir sind
-gottes ackewall / und gebuw / Ich
-har gotles gad dir mir gebe
-hab engend galegt / alls
-ein wyser kuͤwmerster / Ein andr
-buwt /dariff / Ein Jettlicher aber
-achr zuͦ / Wie er dar ff buͤwe //
-Ssowil das Edast antrifft
-nag niead dehel adens seh
-weder das gesant Jst Ceist Jesey
-nn Jenand der lerend die zu /
-Hörer allso gendes uff Crist
-da so scho das für der vervoll //
-Ig kompt / So wenig wider si
-enag / Alls das Eelimetisch für /
-n golld Silder vnd Edell gesten /
-bligt es am tag, wie trt ulich
-der ler er, das
-gottes eibn
-das wertt
-Ek mittde wort
-Hatt
-Diewyl es er / das lebn
-dann gotts verliesse /
-das wortt gottes /
-o aber Jemand /
-o hinlassig lerte
-das usß zuvällyger verfoll In / die
-zuͦhörend bfiele / nitt anders dan
-wie das holtz / hw / und stuipfeln
+pollo hatts begossen / Aber gott hatt
+das uffwachssen geben / So ist nun
+weder der da pflantzet noch der
+da beguͤsßt ettwas / Sunder gott
+der das uffwachssen gibt / der
+Aber pflantzet / und der da be//
+guͤsßt / ist einer wie der ander
+Ein Jeklicher aber wurdt sin lon
+Empfachen nach siner arbeyt / dann
+wir sind gottes gehilffen / Ir sind
+gottes ackerwerk / und gebuw / Ich
+von gottes gnaden die mir geben
+ist / hab den grund gelegt / Alls
+ein wyser buͤwmeister / Ein andrer
+buͤwt / daruff / Ein Jettlicher aber
+saͤche zuͦ / Wie er daruff buͤwe /
+dann sovil das fundament antrifft
+mag niemand dehein anders setzen
+weder das gesatzt ist Cristus Jesus
+So nun Jemand der lerenden die zuͦ//
+hoͤrer allso gruͤndet uff Cristum /
+da so schon das fuͤr der vervoll//
+gung kompt / So wenig wider si
+vermag / Alls das Elementisch fur /
+in golld Silber und Edellgestein /
+So ligt es am tag / wie truwlich
+der lerer / das volk mitt dem wort
+gottes erbuwen hatt / diewyl es ee / das leben
+dann das wortt gotts verliesse / So aber Jemand /
+das wortt gottes / So hinlaͤssig lerte
+das usß zuvaͤlliger verfollgung / die
+zuͦhoͤrenden abfielen / nitt anders dann
+wie das holtz / hoͤw / und stupfeln

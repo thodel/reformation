@@ -1,30 +1,29 @@
 # Seite 187
 
-Jn Dinem namen her Jesu Christ Amenn /
-Alls dan her Berchtold / predicant miner Heren
+In Dinem namen her Jesu Christ Amenn /
+Allß dan her Berchtold / predicant miner herren
 von Bernn / von des Banns wegen / ein lange /
-vmbschweiffende red brucht / Jnn wellicher /
+vmbschweiffende red brucht / Inn wellicher /
 langer red / Er doch bekent / hatt / ein Ban zuͦsin /
-Ess sye ein pfarrer / oder ein pfarr / wellichs ich
-gernn von Jm verstanden hab / Dann der
-Bann ist ein vssschliessing / der christenlichenn
-gemeind wellche nit geschechen mag / on gewalt /
-So er dann anzuͤcht ettlich missbruͤch / so ge//
-hallten / syen worden / mit dem Bann / oder nitt /
-der kilchen / missbruͤch zeversprechen / bin ich
-Er wellich / Christenlich straff /
-nit hie
-ungen / einem Christenlichen Rhegiment gezemen
-Lob ich vnnd dasselb sy zuͦloben bezuͤgt vns
-das ann die heillig gschrifft / actorum xx° cap:
-wellche allso lutt / Hannd uͤch acht / vnd der
-gantzen herd / Das ist der Christenlichen ver
-samlung / Jnn wellcher uͤch der heillig geist
-hatt gesetzt Byschoff / zuͦ regieren die kilchenn
-gots / wellche er hatt uͤber komen / mit sinem
-Rhosennfarben bluͦt / Es hatt ouch paulus gseit
-zuͦn Ephesien / am iiij cap: Das Christus hab
+esß sie ein pfarrer / oder ein pfarr / wellichs ich
+gernn von Im verstanden / hab / Dann der
+Bann ist ein vßschliessung / der christenlichenn
+gemeind welcher nit geschechen mag / on gewalt /
+So er dann anzucht etlich mißbruch / so ge //
+hallten / sien worden / mit dem Bann / oder nitt .
+Der kilchen / mißbruch zeversprechen /. bin ich
+nit hie . Aber loblich / Christenlich straff //
+ungen / einem Christenlichen Rhegiment gegeben /
+Lob ich vnnd / dasselb sy zuͦloben / bezugt vns
+Das ann die heillig gschrifft / actorum xxͦ cap:
+wellche allso lutet /. Hannd vͤch acht vnd der
+gantzen herd /. Das ist der Christenlichen ver //
+samlung / Inn welcher vͤch der heillig geist
+hatt gesetzt / Bischoff / zuͦ regieren / Die kilchenn
+gots / welche er hatt vͤberkomen / mit sinem
+Rhosenfarben bluͦt / Es hatt ouch paulus gseit
+zun Ephesern / am iiij cap: Das Christus hab
 gesetzt ettlich zwoͤlff potten / ettlich propheten /
 ettlich euangelisten / ettlich hirten / vnnd ouch lerer
-zuͦ erbuwung des / goͤttlichen diensts vnnd
-des lybs Christi etc Jnn wellchen worten /
+zuͦ erbuwung des / goͤtlichen diensts vnnd
+Des lybs Christi etc Inn welchen worten /

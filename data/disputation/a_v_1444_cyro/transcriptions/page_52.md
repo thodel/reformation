@@ -1,39 +1,38 @@
 # Seite 52
 
-unergluftieh wer ist dee De
-ve l Eit Cristlie walt er
-asso vl dis grister vllc Die
-gemuster den hatt Aaes al lun
-vnnd wienezu solchn / walt
-wie iger dus enagelias
-welchs ghoͤchst apt erl
-po / gevest) ist/ Awon n
-ekreffti des dier gestlgher
-Ifwal dt herte It azeiget
-vn wodet haet darat
-vn S lichtv dewart Domeg
-x xtse/ odler ncherap gwallt
-Der
-hott oder gobt die Certzin
-ue e aJe
-2
-v wirt er os ewwert Erei
-Das er ho It der kirche
-v zcs ist S ho pt don ea be ist
-amp wad frotz / ed saͤlig Cachn Oo
-wr otehde
-we ach l inw
-bech
-wrif aift
-hart moͤth das vrteyllund die snnfftige
-uu langer ha vn de enget
-d pfre
-rid gebuttn g gridt wer dep
-wen wol
-36
-isto hab / v drvsserliche
-derkilcht
-wgerg gdt/
-2
-x b pt hhher
-hle
+vnuerglichlich mer ist dann der
+weltlich / geistlich gwalt aber
+ist vber die geister vber die
+gemuͤtter den hatt Chrs allein
+vnnd dienend zuͦ solchen gwalt
+die pdiger des euangelions
+welchs dz hoͤchst ampt aller
+apo. gewesen ist / allweg vnn
+vnkrefftig wo der geistlich her sin
+gwallt in den hertzen nitt erzeiget
+vnd eroͤiget hatt / darumb
+wan der bichtv bewaͤren werd
+dz S pe. oder eincher apo / gwallt
+hatt oder ghebt die hertzen
+ze aͤndern vnd from ze machen
+so wirt er ouch bewert haben
+das er ein houpt der kirchen
+sye / Chrs ist dz houpt / dan es kan sust
+niemand from / vnd saͤlig machen dan
+chrs / vnd beger darumb gschrifft das chrs pet
+beuelch in zum houpt mache /
+bichtv. antw wer vmbschweiff macht
+dz m buch
+hatt mich
+mins langer
+red gebetten
+wer woll
+mitt minder
+gnuͦg gsin /
+das vrteyllend die vernunfftigen Jch
+han von dem regiment vnd petro
+am anfang gredt wer mich rechter recht
+verstanden hab / von der vsserlicher
+regierung der kilchen gredt / wer
+von dem Jnnerlichen regment
+so kumpt mR. bu. her

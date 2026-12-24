@@ -1,45 +1,34 @@
 # Seite 549
 
-iss da/ aber doch der klarlich
-das widespil / ußgetrukt ist
-Büchstb
-Aff dengezenunff
-Damlobent
-den eb wern sintwirt
-ch kiͤrhlich allso / Paulus / hatt
-den hebrer / lls dere so dih
-rstenlich glalbes och nit volkgen
-Mlich bericht geschuben / das uns Cris
-disß opfer Cristis / genuͦgsen sye /
-ver weg
-dach us nitt wytter nott
-ye / Bek / kälber e zuopferen
-dars das wira der Statt der altten
-opprun
-ristinn das oberst apfer / haͤben
-ep sichtbarlich i ede tidelichen
-lydliche li Ein mal for aller
-tschlich
-geschlecht / am kiutz
-uffgerpfert ist worden / daruon zo
-en Hebreern a8 / di0 / Cristus
-sye ein mal Jugan / dürch sin
-ygn bluͤttin das heihigtl
-Er
-ser ein mal geopfrt , Er habenitt
-ere apher i dieewikeyt / vollet
-die geheilgeten wolcht wort aber
-nitt abthurd / die jetzehunten gestaltt
-es apf erb
-So taͤglichin der mass
-beschicht, dan Paulus
-sr
-vibte
-e
-vi Cristus ii tral / vor stnd les/
-pestorlen sye und a kint sin
-blütt vargosse / Sich i selbs uffgephtt
-gott sinen /
-val zertterwie
-Ad Bromanss/
-nstis Ist ein
+heissen / das aber doch der klaͤrlich
+das widerspil / vsßgetruͤckt Ist
+Buͦchstab
+Vff den gegenwurff vff vsß Paulo hatt
+zuͦ den Hebreern / Antwurt
+Ich kuͤrtzlich allso / Paulus / hatt
+den Hebreern / alls denen So des
+Cristenlichen gloubens noch nit volkom//
+menlich bericht geschriben / das vns Cristen
+disß opfer Cristus / genuͦgsam sye /
+von wegen / das vns nitt wytter nott
+sye / Boͤck / kaͤlber etc zuͦopfern / Sun//
+ders das wir an der Statt der altten
+opfern Cristum das oberst opfer haben /
+der sichtbarlich In einem toͤdtlichen
+lydlichen lyb / Ein mal fur alles
+menschlich geschlecht / Am kruͤtz
+vffgeopfert Ist worden / darumm zuͦ
+den Hebreern am 9 / vnd 10 / Cristus
+sye ein mal Inngangen / durch sin
+eygen bluͦtt In das heiligthuͦm / Er
+sye ein mal geopfert / Er habe mitt
+einem opfer In die ewikeyt / vollendet
+die geheiligoten / wolche wort aber
+nitt abthuͦnd / die Jetzgehoͤrten gestaltt
+des opfers / So taͤglich In der maͤsß
+beschicht / dann Paulus schribt hie /
+Wie Cristus ein mal / von vnnser suͤnd we//
+gen gestorben sye / vnd am kruͤtz sin
+bluͦtt vergossen / Sich selbs vffgeopfert
+gott sinem Himelschen vatter / wie
+ad Romanos 6to Cristus Ist ein

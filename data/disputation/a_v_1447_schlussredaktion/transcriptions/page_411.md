@@ -1,29 +1,28 @@
 # Seite 411
 
-u
-Doen wog vwen antzu rden zulisthinen
-wir sund noch von uͤch warten / soͤlliche /
-bewaͤrung/
+Dhein weg / vͤwere artt zuͦreden / zuͦbeschirmen /
+wir sind noch von vͤch warten / soͤlliche
+bewaͤrung /
 Pfarrer von S. gallen
-Iff die anntwurt sy suchind die eer gitt
-vnnd den naurlichen verstand Ist vnnser
-antwurt / Das kein besserer verstand fambract
-werden mag / dann gschrifft mit gschrifft
-zuͦ erklaͤren In wellchem die heillgen Enange//
-listen einmtengklich nutsampt Dem puub
-die wort des nachtmals beschriben / vnd kemner
-bedutlicher en gedenken Die aberst eer rd niendert
-gotes ist / so er sich lut sines worts / vns nit
-theilt / vnnd ist Im nit vnsers verstande)
-vnerlich / so sin lyb Im orat / genomen vnnd
-sin glut Im win getruͤncken / v er doch
-sine gepot / vns taͤglich v nd inngkeit uͤbertieten
-lasset / von der art zereden hatt min her docben
-nochmalls / kein soͤllich glichnus vfff der red
-usß der schrifft furbracht Als wir von
-dem bbasst vnd von der vereinten gothent /
-zuͦ der moͤnscheit Im moͤgen ouch dar /
-gegen zu wyterer erklerung fuͤr geworffenn
-werderm die fuͤren zuigen / In den geschihen
-der xijͦ am ij cap: ouch Die thub Maten
-am in Cap: vom Secher sigt niemend roan
+Vff die anntwurt sy suͦchind die eer gottes
+vnnd den naturlichen / verstand / Ist vnnser
+antwurt / Das kein besserer verstand furbracht
+werden mag / dann gschrifft mitt gschrifft
+zuͦ erklaͤren / In wellchem die heilligen Euange //
+listen einmuͤtengklich / mit sampt dem paulo
+die wort des nachtmals beschriben / vnd keiner
+bedutlicher red niendert anemen gedencken / Die oberst eer
+gotes ist / so er sich lutt sines worts / vns mit /
+theilt / vnnd ist Im nit (vnsers verstands)
+vnerlich / so sin lyb Im brot / genomen / vnnd
+sin bluͦt Im win getruncken / So er doch
+sine gepot / vns taͤglich vnnd vß guͤtigkeit vͤbertreten
+lasset / von der art zereden / hatt min her doctor
+nochmalls / kein soͤllich glichnus vsß der red
+vsß der schrifft furbracht Als wir von
+dem blaßt vnd von der vereinten gotheitt
+zuͦ der moͤnscheit / Im mogen ouch dar /
+gegen / zuͦ wyterer erklerung fur geworffenn
+werdenn / die furen zungen / In den geschichten
+Der xij b: am ij cap: ouch die thub Mathei
+am iij Cap: vom Becher sagt niemand nach

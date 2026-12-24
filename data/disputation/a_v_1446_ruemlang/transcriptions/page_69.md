@@ -1,49 +1,35 @@
 # Seite 69
 
-249.
-1
-In praedecunt spiritu
-hett mitt im nitt allain nit in der
-wort gottes
-mit dem spruch
-gla
-sohn
-zuͦ
-namlich
-bin ich wol mitt zu
-et gestare
-wa das im ren pfar hat wider des
-nitzsin, dan er gott wil, niemer
-der worten, das hall wirt gon
-ist
-weliches ) Eines richers dorff fand es
-gericht ist, das er das ewig wort, aber
-der
-msspursand der gestreffe daselb
-erwörstet, er göttlich ußlaß und so
-her Berchtold miner spruch so ich das
-anzogen usß dem lyden evangelio, ouch usß
-paulo und do sy im gewalt
-und gott, sinem gunigen lieblichen bitt, spricht
-er, es sey im ein bevoll gesindt.
-der, der
-allen
-kriegen erger.
-verhalten , was weilen derselb ist dieselbe ,
-bann ettlich uss banne wolten und in das
-des
-gern von Pelican und B. gehoͤrt, hat deß
-der erstellte kelt zuͦger, das si ein
-empfaͤl hab zuͦ Bannen, dann bishar
-den iren giffo gen Schneß en gfoͤser
-beschwerd ghept hab, als si gemeinlichem
-der bar der kilch. Gott und mal.
-so nun ietz klärlichen gehöre ist , von der kann
-muͦß ußlat, folgen und gwalt daruff
-vestiklich bestand und nitt armen von
-dem gwalt der christenleut kochen.
-Berchtold herren ußin es gen Albrichten
-und zuͦ kreyen, etc. Der sach sol der
-pfarrer, gemerckt, usß dem evangelio
-vfatt s. 10 . Wie es ein gestalt vmb
-etc. Bann legig, er ist von kyrchens willen
+App / Alß min her predicant spricht ich
+habs mitt im / nitt allein mitt im sonder
+mitt dem geschrifft wort gottes / sprich ich in dem einen
+bin ich wol mitt im mitt namlich dem gotzwort
+wa das ein rechten verstand hett wider das
+nit ze sin dann ob got wil nieman ist
+der wider das häll wort gotz sig /
+weliches keins richters dorff dann es
+gericht ist durch das ewig wort. Aber
+der mißverstand der geschrifft derselb
+ervorschett ein göttlich ußlegen und so
+herr Berchtold mine sprüch so ich hab
+anzogen uß dem heilgen Evangelio ouch uß
+Paulo / und das selb gnempt ein gewallt
+den gott sinen jüngern bevolhen hatt spricht
+er / es sig nu ein bevelch gesin das
+die / die in der kirchen / ergernüß geben oder
+sündettind dieselben wie dann dasselb ist dieselben verbannen / weliches ich doch
+gern von dem predicanten von B gehört hab das er
+der cristenlichen kilchen zuͦgit das si ein
+empfäl hab zuͦ verbannen / dann bißhar
+der arm gispon guͦ Christi ein grosen
+beschwerd ghept hab / alß si gemeint haben
+von dem ban der kilchen / sitt undmal
+so nu ietz klärlich gehört ist von dem bann
+muͦß uß not volgen / ein gwalt darumb ich
+vestencklich bestand und nitt abwich von
+dem gwalt der Christenlichen kilchen /
+Berchtoldus frommen Christen / zuͦ guͦt allen zuͦhörern
+und zuͦ kürtzerung der sach sol der
+pfarer vermercken uß dem Evangelio
+Matt: 18. wie es ein gestalt umb
+den bann heig er ist von Christo bevolhen /

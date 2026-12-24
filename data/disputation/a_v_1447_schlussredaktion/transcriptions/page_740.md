@@ -1,33 +1,30 @@
 # Seite 740
 
-i
-3
-Distlisßhrun vrngtidin illen
-rsimen froͤmen Christen, Ols dann nii ervondee
-sind, von vnsern gnadigen herton euer Gtatt Rzen/
-Rechnuung allermencllich hie In offner disputacin
-zi
-zugaͤben, die geschrift Shoͤren, vnd mitt hilff
-vnd gnad gottes, erluͤnden, Os doch wir derselben,
-die dann von gott Jst / vnd die salls goͤttlich warheit/
-allein, gemaͤß vnd einhaͤll gepredeget haben, wel ¬
-cheb mun, durch die furgetrignen zathen Schluͤss¬
-reden, nach aller lange, vnd des handels notturtt
-brsthachen, In hoffiung Es werde Sich / by allen
-Cristenlichen hertzen / So der warheit / mitt gelaß :
-nem gemit begirig eykinden, das wir nitt vss
-hochgellisnor furmig / Als ob mir fur ander glett
-etwas nuws, dor Er gottis widrch , vnd gottlich¬
-ein wort vngemas zu vnserm nuitz vnd eigner /
-Er solich warheit zuͦ predten vorulsachet errd,
-Sunder allein die Er gottil, vnd heil aller fremen
-gloubegen Eefunders einer lollichen Stalt vnnd
-dtschift dern, zufurdron, Duchermaͤssen, vo v
-Das Schwaͤr gruarlich ampt, darumb wir ge¬/
-ten hoit wuer grosfen lechnungt oruordest worden /
-Sind wir genoͤtiget, also trungenlich vnd erust¬
-lich / mitt tugen vnd vnfugen, mitt ruche vnd
-haͤnftnutikeit, das huangelium Jesi hristi
-ach dem wir von gott begnͤadot, harkuͤr zetragen,/
-Vnd namlich zu dem ersten, das wir vsß grosser
-erbaͤrmed vnd gnad gottrs / erfunden habenn
+Beschluß Hern Berchtolden hallers /
+Ersamen frommen Christen / Als dann wir eruordrot
+sind / von vnsern gnaͤdigen herren einer Statt Bern /
+Rechnung allermencklich hie In offner disputacion
+zuͦgaͤben / die geschrift ver zuͦhoͤren / vnd mitt hilff
+vnd gnad gottes / erkunden / Ob doch wir derselben /
+die dann von gott Ist / vnd die saͤlbs goͤttlich warheit /
+allein / gemaͤß vnd einhaͤll gepredigot haben / wel //
+ches nun / durch die fuͤrgetragnen zaͤchen Schluß //
+reden / nach aller laͤnge / vnd des handels notturft
+beschaͤchen / In hoffnung / Es werde Sich / by allen
+Christenlichen hertzen / So der warheit / mitt gelaß //
+nem gemuͤt begirig / Erfinden / das wir nitt vsß
+hochgeblaßner fuͤrwitz / Als ob wir fuͤr ander gelert /
+etwas nuͤws / der Er gottes widrig / vnd goͤttlich //
+em wort vngemaͤß / zuͦ vnserm nutz vnd eigner
+Er / soliche warheit zuͦpredyen / verursachot syend /
+Sunder allein die Er gottes / vnd heil aller frommen
+gloͤubigen / besunders einer loblichen Statt vnnd
+Landtschaft von Bern / zuͦfuͤrdren / Ouch ermaͤssen /
+Das Schwaͤr geuarlich ampt / darumb wir ge //
+gen gott / einer grossen Rechnung eruordrot werden /
+Sind wir genoͤtigot / also trungenlich vnd ernst //
+lich / mitt fuͦgen vnd vnfuͦgen / mitt ruͤche vnd
+saͤnftmuͤtikeit / das Euangelium Jesu christi /
+nach dem wir von gott begnadot / harfuͤr zetragen /
+Vnd namlich zuͦ dem ersten / das wir vsß grosser
+erbaͤrmbd vnd gnad gottes / erfunden habenn /

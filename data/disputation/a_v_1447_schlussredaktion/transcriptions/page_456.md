@@ -1,30 +1,30 @@
 # Seite 456
 
 Die vierd schlußred
-wir lisß vff sin zet vnverantwurt lissenn / beliben / Dann
-soͤllte In vsstheillung des lybs Christu vnns trost nit er //
-wachssen / oder zuͦkomen / Was trost herten wir dan
-Jnn dem sewamentlichen brott we s eo nemen das
-ane w ku
+wir bisß vff sin zyt vnverantwurt lassenn / beliben / Dann
+soͤllte Inn vßtheillung des lybs Christi vnns trost nit er //
+wachssen / oder zuͦkomen / Was trost hetten wir dan
+Inn dem sacramentlichen brott ( wie sy es nemmen ) Das
+annder aber so angezogen wirt / vmb kurtze willen beuelchen
 wir dem Christenlichen laͤser
-Zwinglij
-Die angthoigten wert / wether fal uͤch geben wut
-vnnd welches fuͤr uͤch vergo /sen wit / bewaͤrenn
-genthlich ellso / niet das hie verheissen Ceerde / dem //
-ablichen essen vertrosfung oder vermanng das sy
-mih darnder sud / Dan i teigend an / dis der lus //
-nam Christ / vnnd sin blibt fir onnser sind Inn /
-tod geben vendune Dun nimpt sin tid niemand die
-sund ab / Den so snm Jue vertrmrt swirtt Num ist
-vertruͤwen ein geistlich wurckung die ouch albemn/
-von dem gest kumpt Deß halb sy aber hie gmr/ gn/
-otunt / Das er aber sei sy veistandins alls/ das
-mag vnns nii trostenn / Das / das wir Inen fugeben
-das der gloub alss versicher das man demer anndtrn/
-liblichten versichrung nachfrage / Das zeigen / wir
-nen mitt schrifft an / Das aber das lyblichh
-essen De see se agend s nit ne vsan
-an das wort / Das flesch ist nit nut habenn /
-wr nit allein Inzogen / zuͦ empre uleutung sonndere zu int
-einee berernus / Das Demnich genedt isti sallte In
-Vschallung des lichnamb Christi nat vettistun
+Zwingly
+Die angezoͤigten wort / welcher fur vch geben wirt /
+vnnd welches fur uͤch vergossen wirt / bewaͤrennd
+gentzlich allso / nitt das hie verheissen werde / Dem //
+liblichen / essen vertrostung oder vermanung das sy
+ouch darwider sind / Dann sy zoͤigend an / das der lich //
+nam Christi / vnnd sin bluͦtt fur vnnser sund Inn
+tod geben werdint / Nun nimpt sin tod niemand die
+sund ab / Den so Inn Ine vertruwt wirtt, Nun ist
+vertruwen ein geistlich wurckung / Die ouch allein
+von dem geist kumpt Deßhalb sy aber hie principium
+petunt / Das er aber seit / sy verstandints allso. Das
+mag vnns nitt troͤstenn / Das / das wir Inen furgeben
+Das der gloub allso versichre / Das man keiner anndern
+liblichen versichrung nachfrage / Das zoͤigen / wir
+Inen mitt schrifft an / Das aber das lyblich
+essen / Die Seell troͤste / zoͤigennd sy mit Irem verstand
+an / Das wort / Das fleisch ist nit nutz / habenn
+wir nit allein Inzogen / zuͦ einer Inleittung sonnders / zuͦ
+einer bewernus / Das demnach geredt ist / soͤllte In
+vßtheillung des lichnams Christi nitt vertroͤstung

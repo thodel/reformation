@@ -1,32 +1,28 @@
 # Seite 674
 
-2
-1
-20
-Dir vij. Schlußserd,
-wasser vnd trist Jnm Ist, vnd bedutet nitt esgent¬
-lich vff dir abwaͤsende Straff, naͤch dem laͤben / wie¬
-wol wir ouch durch den tod Christi, von der ewigen hell
-erloͤst sind, dann daewil der barmcherzig gott von
-vne Solich gegeuwurtig arkeichal, heid genomen hat,
-vnd wir Christo durch den glauben, Jngepftamtzpt
-gind, finder wir vsß der wirdierit dis verdiensts,/
-der blutvergiessens Jesu Christi, naͤch vemlaͤben
-den tlouligen noch vrtril noch Sereff vorhanden sin /
-Estouchamogen worden, Ein andrer Spruch,
-2
-fob der Jst glatt nitt wider vns, Sunder vl/
-mer fur vns,/ Da Job littot, Cas mich das Ich
-vorhein lirein min Schmaͤrcen, Er Ich hiig
-fnd vnd mit nuider tinn zu dem funsteren ordt¬ vd
-richt Sann der heileg Job, wil zin busuertileit,
-nitt Jndas kuͤnftig liben Scaren, vnd zeͤigt an
-das dasalls, denen s: her vnbuͤsuertig sind Ein
-e oie vehunden, die herist nitt dis
-tagfur¬
-Cristir Jmne mamberge,
-Ie lisas llbon, wrr Ich as engefaͤrt hab, nnd
-Dlaulcs as die Schrift,
-rister Dlrich zwingli,
-ie momand zu humil kom dann der aia/
-masen eir lissen wir nact / Aer dir reunkrit
+Die .vij. Schlußred /
+wasser vnd trost Inn Ist / vnd beduͤtot nitt eigent//
+lich vff die abwaͤsende Straff / nach dem laͤben / wie//
+wol wir ouch durch den tod Christi / von der ewigen hell
+erloͤst sind / dann diewil der barmherzig gott / von
+vns Solich gegenwuͤrtig arbeitsaͤlikeit genommen hat /
+vnd wir Christo durch den glouben / Ingepflantzot
+sind / finden wir vsß der wirdikeit des verdiensts /
+des bluͦtvergiessens Jesu Christi / nach dem laͤben /
+den gloͤubigen noch vrteil noch Straff / vorhanden sin /
+Es Ist ouch anzogen worden / Ein andrer Spruch /
+Job .x°. der Ist glatt nitt wider vns / Sunder vil
+mer fuͤr vns / Da Job bittot / Laß mich / das Ich
+vorhin bewein min Schmaͤrtzen / Ee Ich hinweg
+gang / vnd nitt wider komm / zuͦ dem finsteren erdt//
+rich / Dann der heilig Job / wil sin buͦßuertikeit /
+nitt In das kuͤnftig laͤben Sparen / vnd zoͤigt an /
+das daselbs / denen so hie vnbuͦßuertig sind / Ein
+ewiger gruͤwel vorhanden / das heist nitt das
+faͤgfuͤr /
+Meister Hans mannberger /
+Ich lasß es bliben / wie Ich es Ingefuͤrt hab / vnd
+beuilch es der Schrift /
+Meister Vͦlrich Zwingli /
+Das niemand zuͦ himmel komm / dann der ane
+masen sye / lassen wir nach / Aber die reinikeit

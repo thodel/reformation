@@ -1,29 +1,28 @@
 # Seite 679
 
-Cristenliche lieb vordrett / Sunder das wir
-nitt jn vnglouben fallen / vnd Jst dar
-vmb / nitt wider die Epistell durch
-den Schuͦlmeister an gezogen /
+Cristanliche lieb vordrott / Souerr das wir
+nitt in unglouben fallen / und ist dar //
+umm / nitt wider die Exempell / durch
+den Schuͦlmeister angezogen /
 Buͦchstab /
 Die hoffnung / von dero Paulus hie
-sagt / Jst denen / So Jm faͤgfuͤr sind
-nit abgeschlagen / vnd
-Jst Herr
-Berchtolden gefuͤrtte red / gar nitt
-wider mich / dan wir hoffnung ha /
-ben / wann wir si fuͤrsi bitten / Si
-sigen der vßerwoͤltten /
+sagt / ist denen / So im faͤgfuͤr sind
+nit abgeschlagen / und ist herr
+Berchtolds ingefuͤrtte red / gar nuͤtt
+wider mich / dann wir hoffnung ha //
+ben / darumm wir si fuͤrsi bitten / Si
+syen der ußerwoͤltten /
 Berchtolldus
-Es Jst genuͤgsam erklaͤrtt Jm anfang
-diser Schlußred das woͤlcher gloubt
-Jn Cristum Jesum / werde nitt komen
-Jn das gericht / Sunder vom tod / jn
-leben hindurch tringen Johannis 5 Cap
-Bij den klaren wortten Pauli lassen
-wir es bliben /
+Es ist genuͦgsam erklaͤrt Im anfang
+diser Schlusßred das welcher gloubt
+In Cristum Jesum / werde nitt kommen
+in das gericht / Sunder vom tod / Im
+leben hindurch tringen Johannis 5 to /
+By den klaren wortten Pauli lassen
+wir es beliben /
 Buͦchstab
-Wie Jch es vormals verantwurt
-hab / darbij blib Jch / vnd referier mich
-beuilch mi es der gschrifft / ‖ ad Acta /
+Wie Ich das vormals verantwurt
+hab / darby belib Ich / und referier mich
+ad Acta / beuilch mir es der Schrifft /
 Berchtoldus
-Deß referieren wir vns / ad Acta /
+Das So referieren wir vns / ad Acta /

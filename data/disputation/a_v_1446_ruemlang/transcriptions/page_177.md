@@ -1,40 +1,37 @@
 # Seite 177
 
-mentschhein ,
-en ich all den und menschen sal
-gott. Nisi videt hic inducere piorum
-originis de qua apud Nerobergos, des abe
-hiehar nitt dienett. Darzuͦ dienend der von
-die Joh . 1 . Timoth 6. erst hab anxogen das
-da thun aben den herberg, aber der gwaltig
-S.
-erst für wolteys, wie thie des
-wer hopt ennd gen wirt.
-Vale.
-Min alle ding underwas gela, so dunck
-mich ich bringen verstanden uß eynem wort
-Ulrich , zwüglich das die fürsten , werden
-herren, so sind er
-bega miner kischer zuͦ Rapfenswil, die gader
-Giehoffen abi .
-urspris, herr Joch. Christi, so g. mitt uß
-illam etc. Das thun sige unserm
-hopt, den uns lätendig, noster, singend
-und Bernhertzen und mitt teils. Ist war
-Das aber dabei nitt sölle sum ein geistlicher
-gwalt och regiment, mag nitt erscheigt
-mitt erzoͤigen werden, dann paules zuͦ
-Ich spreche das aller gwalt von gott seye
-den gislig gwalt ist ein gartten, der wol der
-Christoffen hatt geworen , darumb sols niemann
-Wolfspurg, er hette den comitior Cleo, stifft
-in der kirchen .
-köngklich.
-iunio
-erlütett, den jetz bitt inn, das er den kilchspel
-parum wol besach, wo 13. eden tag under
-vig
-miner ✳ Paulus zum Rein, ✳ nempt mir uss er
-spricht, alluͦg gewalt ist von gott und das
-er nitt alles genär hab , den Weltlichen
-gewalt. Beging ich uß dem verganden, worten pandit
+er ouch allein der [...] menschheit mentschheit / halb sin
+hopt gnent / Nisi velit hic inducere prioritatem
+originis de qua apud Theologos / das aber
+hiehar nitt dienett / Darzuͦ dienend die wort
+die ich .1. Timoth: 6. erst hab anzogen das
+da Christus allein der heilig / allein der gwaltig
+oder fürst / für welichs wir do hie das
+wort hopt bruchen / gnent wirt /
+volet valet /
+Schatt: nun alle ding underwegen gelan so dunckt
+mich ich heig verstanden uß ietzigen worten M
+Ulrich: Zwinglis das die fürsten / werden ge
+halten für höpter / Do stuͦnd er ab ..
+Gilga Mirer kilchher zuͦ Rapferßwil / Die gnad
+unsers herrn Jesu Christi. sig mitt uns /
+allen amen // Das Christus sige unser einig
+hopt der uns läbendig macht sin gnad
+und barmhertzikeit uns mitt teilt / ist war
+das aber dabi nitt sölle sin / ein geistlicher
+gwalt oder regiment / mag mitt der schrifft
+nitt erzöugt werden / denn Paulus zuͦ Ro:
+13 13 13. spricht das aller gwalt von gott sige /
+der geistlich gwalt ist ein gwalt gsin die wil die
+Christenheit hatt gweret / darumb / sols niemant
+widersprechen / er hette den heitere clare / schrifft
+grichisch: abijt /
+darwider /
+Berchtold / Bützerus / herr Gilga argument ist gester gnuͦgsam
+erlütrett aber ich bitt inn das er den helgen
+Paulum wol besächs / Ro: 13. iederman sig underte
+nig etc. /
+Mirer : Paulus zuͦn Röm: nimpt nüt uß er
+spricht / aller gwalt ist von gott / und das
+er nitt allein gemeint hab / den weltlichen
+gwalt / bezüg ich uß den volgenden worten Pauli /

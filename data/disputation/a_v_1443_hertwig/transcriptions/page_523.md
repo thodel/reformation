@@ -1,37 +1,36 @@
 # Seite 523
 
-Wber nr Ist sin eigns handtschrifft zie har
-geschikt wordn / darhu er sich widrett har //
-zuͦkommen / lasst sich hoͤren / Alls eb Ju
-die zytt zu kiͤrtz angesetzt sye / Er kenne //
-nitt fliegen / vnnd sind aber jetz schier bry
-wochen verschinen / das im / nun briͤff, uber //
-antwurt ist worden / darum er wel ange-/
-flogen / hatte moͤgen harkommen / Oberdas
-hatt Iun min lieber Herr vunnd bruͦder
-Meister vbrich / lang darvor / uff die dis
-pntation ervordrtt / desshalben er sich der
-gytthalb / nitt beblagen mag / darnach schänt
-er in sinembrieff / die Cristanliche disputatun
-schillt si katzersch / unnd schlecht mir vilrichtter
-kur vor wollichen er mitt mir disputeren
-wolle / wil allso das Viteil / der schriffin
-von der Cristenlichen gemein / uf
-and er
-richtter waͤnden / hollichs dich der Schrifft
-gantz wider / wie in vergangnetagen /
-genuͤgsamklich gehortt worden ist / Darzuͦ
-hatt er selbs vornals / anlichtter zuͦ Laden dis/
-putiert / getz aber / wil er unverwaͤgert richt /
-ter haben / darum er leeder schrifft nich Een/
-vell der Schrifft hatt / So er min / nitt hie
-unnd Ich gegen Im nichts handlen kan//
-Bezug Ichmich offenlich / vor diser gemeind
-gottes / das Ich erbuttig bin / dem egken
-vnnd manklichem minerler / atwurt
-zuͦgeben / weiss Si ouch mitt gottlicher schrifft
-zuerhaltten wo mir ein fryer sichrer Platt be//
-stimpt wirdt verhoff allso / Es werc all frbmn
-verstandig Cristen erkennen das die sach / an mir
+Aber mir Ist sin eigne handtschrifft / hie har
+geschikt worden / darInn er sich widrott har //
+zuͦkommen / Lasszt sich hoͤren / Alls ob Im
+die zytt zuͦ kuͤrtz angesetzt sye / Er konne
+nitt fliegen / vnnd sind aber Jetz / schier dry
+wochen verschinen / das Im / min brieff / uber //
+antwurt Ist worden / darum er wol ange //
+flogen / haͤtte mogen harkommen / Vber das
+hatt Inn min lieber herr Vnnd bruͦder
+Meister uͦlrich / lang darvor / uff die dis //
+putation ervordrott / desshalben er sich der
+zytthalb / nitt beklagen mag / Darnach schaͤnt
+er In sinem brieff / die Cristanliche disputation /
+schillt si kaͤtzersch / vnnd schlecht mir / vil richtter
+fur vor wollichen er mitt mir disputieren
+wolle / wil allso das vrteil / der Schrifft
+von der Cristanlichen gemein / uff ander
+richtter waͤnden / Wollichs doch der Schrifft
+gantz wider / wie In vergangnen tagen /
+genuͦgsamklich gehoͤrtt worden Ist / Darzuͦ
+hatt er selbs vormals / an richtter zuͦ Baden dis //
+putiert / Jetz aber / wil er unverwaͤgert richt //
+ter haben / darum er weder schrifft noch Exem //
+pell der Schrifft hatt / So er nun / nitt hie
+Ist / vnnd Ich gegen Im nichts handlen kan /
+Bezuͤg Ich mich offenlich / vor diser gemeind
+gottes / das Ich vrbuttig bin / dem egken
+vnnd mancklichem / miner ler / antwurt
+zuͦgeben / weiss Si ouch / mitt gottlicher schrifft
+zuͦerhaltten / wo mir ein fryer sichrer Platz be //
+stimpt wurdt / verhoff allso / Es werden all fromm /
+verstaͤndig Cristen erkennen / das die sach / an mir
 nitt erwunden hatt / Sunder das Ich mer /
-den ch schulldig gewäsen wär / gethan hab /
+denn Ich schulldig gewaͤsen waͤr / gethan hab /

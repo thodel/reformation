@@ -1,33 +1,30 @@
 # Seite 421
 
-den gley, oppfaren. Dann das obrapt apper
-haben der Siehrbarbioben im Lindingkirchen
-er, er oder fier allß waisßchleggs ysthet
-krieg uffgeopffert, ist worden davon zum
-Hebrei 9. 2. 10. 6. 8. 9. evangelizatissimo.
-durch sin eignen pluͦr, in des heilig tuͦn etc.
-Er sye ein
-opfer in der ewigen volandt der schlechtten
-werdile, wirt aber nitt abruͦden, die jetz
-gesönen gepalten, eß opferen, so rächtig juncker
-Messen gestrichen, dann Paulus streit her
-wir darvon e mal von vnser sünd wegen
-goben sige und in kein sin keren gegeben.
-sich selb uffgeopferet, gott summa: Sölless vatter
-wir von 6 lb. ist ein vil gott
-von der stund wegen etc. Das buͦch geß
-geworffen ist , das etwas habquirg gern fir
-alder wolt.
-d ist, darumb nitt gsung.
-Das wir mit trun sollend och gar fristand
-dise wirt niemˀ nit werden. Das ich
-dann ist volkomen, für aller wort sind
-da so der jetz diß schafften machen, also in
-der dritten strengen und gnugsam ansetzen, eß
-Das ander opfer, als es geistlich, lanndtag
-Oben nach der ordnung Meltydorff ist ain
-priester in der ewecken. Also esys von üch
-das er ouch in die eweckere am Oopfer satt.
-der
-und gestern volgetagt ist .
-beiden
+der alten opfern / Christum das obrist opfer
+haben / der sichtbarlich in eim tödtlichen lidlichen
+lidlichen / lib / ein mal für alleß menschlichs gschlecht
+im krütz vffgeopfert ist worden davon zun
+Hebre: 9 et 10 Christus sig ein mal ingangen
+durch sin eigen pluͦt . in das heiligtuͦm etc. /
+Er sige ein mal opferen geopfert er hab mitt einem
+opfer in die ewikeit volendet die geheilgetten /
+weliche wort aber nitt abtuͦnd / die ietz
+gehörten gstalt deß opfers / so täglich in der
+meß beschicht Dann paulus schribt hie
+wie Christus ein mal von vnser sünd wegen
+gstorben sige vnd im krütz sin bluͦt vergossen /
+sich selb vffgeopfert / gott sinem himelschen vatter
+wie Ro: 6: Christus ist ein mal gstorben /
+von der sünd wegen etc. / Das ouch gegen //
+geworffen ist das Christus hab gnuͦg getan für
+aller welt sünd ist darumb nitt gnuͦg
+das wir nüt tuͦn söllend oder gar fri siend
+sust wurd niemant verdamt / Das liden
+Christi ist volkomen gnuͦg gnuͦg für aller welt sünd
+ja dem der sich deß teilhafftig macht / alß in
+der dritten schlußred gnuͦgsam anzeigt ist /
+Das ander opfer aber ist geistlich / Dann wie
+Christus nach der ordnung Melchisedech ist ein
+priester in die ewikeit also ists von nöten
+das er ouch in die ewikeit ein opfer hab
+davon hütt vnd gester vil gesagt ist /

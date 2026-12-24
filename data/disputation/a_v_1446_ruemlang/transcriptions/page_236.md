@@ -1,61 +1,38 @@
 # Seite 236
 
-Buchstab, kein frömbder, ghs nimm ist an. Ich begehe
-mich der schrifft dienst mich verhar angesin
-und der tag dry jarnn wen fuͤren kyrde, 1 par
-schriben das gott iur angesaß und ysernsten
-der gebresten hebammen, die der kieber mag
-der gebott praemis, nitt wol umbbringen,
-Spreist der vogt Basels, das gott dem herrenn
-umb sömlicher gott wider hett huͤser, gelluwen
-Daniel. 4. sar er gesprochen ze und krieg
-erledig der sinnd mitt dem allmaͤsen. Sprecht
-den gester, dawid an 1 und 2 viij pachum
-er
-ist han min herren ze tuͦn die gartzicken
-umb den wider glemmeß werden. Darum diser iij
-Spurg, auß vorigen tagen ist guͦgen bebracht, das
-die gütten werk , verdienstlich ſind ,
-Guisenis . Uff das am Exodi Wiewol es nitt weiter nüt
-und so
-mitt
-ist (dann gnuͦg gsagen ist) wir unsern werck
-von gott belouett werden, doch so wil der herreß
-buchstabenn. Daselbig ouch der Memming gebotten, so
-hatt ich begäben, do die hebammen gott gesörichtett,
-haben, das ire verstand den knöbern gen Israel
-hußer gmacht worden etc. Das ist der gesellaten
-gewert, dann es stat, lagen nitt erheut.
-das andern domiliept ouch nitt wider uns
-Dann ja billich ist, das der von gott bann
-herzyket on langett ratt, das er widerumb
-min nachsten ouch barmhertzen gewesen.
-Gantz
-damit ist aber noch nit bewärt das
-ſelbigen werck, die göttlich barmhertzigkeit ver glichen
-möchte, sonder es belybt alles gnad. Wie
-No 374. Kleinlich anzeigt wirt, das
-es alten gfaad sige und neit vermanen.
-auch
-nicht
-habe
-dienen
-gliebens
-Das
-S.
-erk
-pius
-sie wolte
-des Kürsis
-solte
-des
-einen
-1546.
-riben .
-könne .
-den
-— .
-wider
-22 .
-verum
-und
+Buͦchstab /
+kein frömbde gloß nimm ich an / ich behilff
+mich der schrifft durch mich vorhär anzogen
+und die ich ietz harin wirt füren Exodi 1 stat
+gschriben das gott hatt angesehen den verdienst
+der hebraischen hebammen / die / die kinder nach
+dem gebott pharaonis / nitt wolten umbbringen /
+spricht der text daselbs das gott den hebammen
+umb sömlicher guͦtät willen hett hüser gebuwen
+Daniel: 4. hatt er gsprochen zuͦ dem küng
+erledig din sünd mitt dem allmuͦsen / spricht
+der prophet dauid am 1c und xviij psalmen
+ich han gleitt geneigt / min hertz ze tuͦn die gerechtikeit
+umb der widergeltnüß willen / Durch dise iij
+sprüch auch vorangezogen ist gnuͦgsam bibracht das
+die guͦten werck / verdienstlich sind /
+Butzerus /
+Uff das am Exodi. wiewol es nitt wider uns
+ist / dann gnuͦg gsagt ist / wie vnsere werck
+von gott belonett werden / doch so wil der hebreisch
+buͦchstaben daselbig auch die meinung geben / es
+hatt sich begäben do die hebammen / gott geförchtett
+haben das inen / verstand den kindern der Israel /
+hüser gmacht worden sind Das ist ire gschlecht
+gemert Dann es stat Lahem nitt lahen /
+und להם
+nitt להן
+Das ander ort Danielis ist ouch nitt wider uns /
+Dann ie billich ist das der von gott barm //
+hertzikeit erlangett hatt / Das er widerumb
+gegen sinen nechsten / ouch barmhertzikeit bewise /
+Damitt ist aber noch nitt bewert das die
+selbigen werck / die göttlich barmhertzikeit verglichen
+möchten Sonder es blipt alles gloub gnad / wie
+Ro: 3 et 4 klärlich anzeigett wirt / Das
+es alleß gnad sig und nitt verdienter lon

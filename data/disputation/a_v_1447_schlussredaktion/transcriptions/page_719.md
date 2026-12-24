@@ -1,32 +1,31 @@
 # Seite 719
 
-6
-Aevin / Sclluissrid
-glild vfamer, Sundens das geler di Schild u/
-ne,/ das die Christen vsß friem willen, Jre gutter
-Ender gemeind galen, dawalt Oamas Jesachen ein
-Dam Er ouch smi gutter hittr tn grmaind gaͤbunm /
-dis aber nit nas vmb der gittlif, vnd kilschas
-willen vnd Er vn get gestift, Dam Sotrus
-et ni t igen denhligen
-hust zu biten / Dmnmachauͦnaten ii rastg
-die i ne de litrige mli, gich gnidt eind
-vnd vne scheint greilde milln, Crumich /e.
-fantfr adtrs atlon an gue getne fsn dnmn der
-nirmand get, dum wrlchem as gott giet, So Jst
-lurrt lhrin e e di kinae vffaur andern
-Cuhie zit Dischill Silch gelil de haihrit /
-mar oin vermastenhrit / nreder emi gite dernst ge//
-sen Jst wallen her runigen helligen kinch
-friescheft nezt entpgenhalen / or Prulus
-Opriet vnrhi tnd r en bien
-nng n li u st eisar
-vrelchet ein wedir gabrant neden, Diß Jst a
-grmem veloub allerdwren, die Sich hlech reinhrit vn/
-Dustendin hzchru nd clnr dach rngenasst einist
-ompfinden funr wrilicht tonliche digen gelils vrr/
-mig Znm endien htt manand geredtz das ei
-Cistloff muͤß ein vrd haben, Sonomallt dar di/
-stcboff nat romllich libt / So dil Jr ein inb halen //
-d ni ei Cisthicfen, Das dir alten / vm zuch/ daber
-t ib n e uden de nen acben
+Die .viiij. Schlußred /
+geluͤbd vfnamen / Sunders das gebar die Schuld Ana //
+nie / das die Christen vß fryem willen / Ire guͤtter
+In die gemeind gaben / Da wolt Ananias gesaͤchen sin /
+Sam Er ouch sine guͤtter haͤtte In gemeind gaͤbenn /
+das aber nitt was / vmb der gottlose / vnd falschen
+willen / ward Er von gott gestraft / Dann Petrus
+Spricht also / waͤr hat uͤch zwungen / dem heiligen
+geist zuͦ liegen / An welchen worten wir verstand /
+das Si vmb des betrugs willen / gaͤch getoͤdt sind /
+vnd vmb deheins geluͤbds willen / Demnach / so
+Reinikeit halten / allein ein gab gottes Ist / dann die
+niemand hat / dann welchem es gott gibt / So Ist
+Reinikeit loben / glich als da Einer / vff eins andren
+Seckel zert / Deßhalb Solich geluͤbd der Reinikeit /
+mer ein vermaͤssenheit / weder ein gots dienst ge //
+waͤsen Ist / wellen hie / der ruͤwigen heiligen Junck //
+frowschaft / nuͤtzit entzogen haben / Aber Paulus
+Spricht / wann sich aber Jemand nitt rein halten
+mag / So vereeliche Er Sich / Dann es Ist besser /
+vereelichot sin / weder gebraͤnt werden / Diß Ist ein
+gemein vrloub aller deren / die Sich glich reinikeit vn //
+derstanden haben / vnd aber darby / vngemaͤsse brunst
+empfinden / fuͤr weliche komliche dehein geluͤbd ver //
+mag / Zum andren hat niemand geredt / das ein
+Bischoff muͤß ein wib haben / Souerr aber der Bi //
+schoff nitt reinklich laͤbt / So Sol Er ein wib haben /
+oder aber nitt ein Bischoff sin / Das die alten / von zuͤch //
+tigs laͤbens waͤgen erwelt wurden / die wiber haͤtten /

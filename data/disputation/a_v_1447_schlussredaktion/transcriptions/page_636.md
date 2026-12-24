@@ -1,29 +1,27 @@
 # Seite 636
 
-269
-Dae vij Schrissnd
-mitler vorhrist, vnd abar der biligendehemenn /
-Dach buch Apocalipfis, Sia Johanns huangeliste/
-wirdt mitt dezemer Schrift noch history sybragt
-Eidine miran /
-26
-ab meister Serich zulist gestrochen zat,/ das
-Puch Apocalipfie, moge nitt bewaͤrt werden mitet
-billischer Schrift, wirdt Jm nitt helffen, Dann
-glicher wist. walt Ich zuͦ en Sprichen vnd tins
-frigen w. Er mitt billischer Schrift lybem¬
-ten wilt daß kung lun Jn ganng wraͤr to/
-haumo, deschlichen andren puchirn ouch/ Das Er
-ha e lun g
-en en d d
-hrun die gitt ki vne vnten / ne Is beman
-ven das Dorlichs wol zu ghouhen Jst , dann das ai
-mantsth hir vff eetrich, fur den andern bittet,
-is de l l
-vn din gelig en e n t
-geomen, nd Cormthib vn.
-soister dlrich zvingli
-n simn end lrschrft pnlife, zagt vs
-unig an die hs nt toenn die Eunngelisten
-st dir alfo lutet, Apoclipsal des halligen Jo¬
-hanis throlegi, Ich geschirig der lerern, Allr
+Die . vj . Schlußred
+mittler verheist / vnd aber der Saͤligen deheinenn /
+Das buͦch Apocalipsis / Sye Johannis Euangeliste /
+wirdt mitt deheiner Schrift noch History / bybracht /
+Egidius murer /
+Das meister Vͦlrich zuͦlest gesprochen hat / das
+Buͦch Apocalipsis / moge nitt bewaͤrt werden mitt
+biblischer Schrift / wirdt Im nitt helffen / Dann
+glicher wiß / welt Ich zuͦ Im Spraͤchen / vnd Inn
+fragen / wo Er mitt biblischer Schrift bybrin//
+gen welt daß Euangelium Johannis / waͤre Jo//
+hannis / deßglichen andren buͤchern ouch / Das Er
+aber gesprochen hat / Ob glich die vßerwelten heiligen
+Im himmel / glider Christi syen / volgot darum nitt
+harnach / das Si gott fuͤr vns bitten / wil Ich bewaͤ//
+ren / das Soͤmlichs wol zuͦ glouben Ist / dann das ein
+mentsch hie vff ertrich / fuͤr den andren bittet /
+beschicht vsß bruͤderlicher liebe / welche liebe /
+von den heiligen Im himmel / niemer mer wirdt
+genommen . jͣ . ad Corinthios . xiijͦ .
+Meister Vͦlrich zwingli /
+Der Nam vnd vͤberschrift Apocalipsis / zoͤigt vns
+gnuͦg an / das Es nitt Johannis des Euangelisten
+Ist / der also lutet / Apocalipsis des heiligen Jo//
+hannis theologi / Ich geschwig der lerern / Aber

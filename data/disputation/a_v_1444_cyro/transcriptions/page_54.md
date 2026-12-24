@@ -1,34 +1,31 @@
 # Seite 54
 
-53 /
-ouch ‖ vber widmen wiren Christenliche
-kilch bekandt ist als nacher dz druͦchung
-der Christenlichen gestallt ouch regireren
-eroffnet wirt / will ouch daby ein
-mal od ij gemeldet vßbruch wider
-gerechtvertiget noch verantwurt haben /
-es ist aber clar dz sin exepcion ouch
-nit exepcion die vnsinung odge sel
-betrifft / darvmb hoffen ich nit bedorff
-sin mit dz ich s peters verzuͤckung //
-vng suͤlche daus wischen ouch vber in
-spruch / wyter bewaͤren doͤrff /
-blibt by dem spruchen /
-prior die bruch antwurten /
+oder ouch vber die Jnnern / wen dieselbigen
+durch bekandtnuß oder vsser verJechung
+denen denselbigen statth. oder regierern
+eroffnett wirt / will ouch daby ein
+mal oder ij gemeldett mißbruch / weder
+gerechtvertigett noch verantwurt haben /
+es ist aber clar dz sund vergeben oder
+nitt vergeben die conscientz vnd oder seel
+antrifft / darumb hoffen ich ich bedorff
+sin nudt / dz ich S peters Jner regie //
+rung / vber keinen menschen oder ober //
+keitt / wyter bewaͤren doͤrff /
+blibt by denen spruchen /
+morn die bruͤder antwurten /
 Apt von gottstatt
-Conmendur zuͦ kuͤßnach
+Commendur zuͦ kuͤßnach
 presidenten
-niclaus manuel soll vocieren /
-bis
-h berchtold sin red in
-schrifft inleitt
-president offen / nach dem
-lut sige die sy vor haben so den
-dienstlich deß ouch bescheide die so disputieren
-wellen sige mehen
-sy zuͦ mochen
-so vo ratlich
-vnd behuͤlffig sin mochen / vnd nieman
-zuͦ sin ermanste kilchen
-allein ze samen bezwungen sin /
-en
+niclaus manuel soll euocieren /
+bett /
+h. berchtold sind red in
+gschrifft Jngleit /
+President / denen offneten / nach dem
+die gebett pdicanten die by Jnen haben so Jnen
+dienstlich das ouch hinwider die so disputieren
+wellen presiden red han Jeder
+zuͦ Jnen mogen nemmen / so Jnen ratlich
+vnd behollffen sin mogen / vnd niemand
+hinfur [...] [...]
+allein ze kommen bezwungen sin /

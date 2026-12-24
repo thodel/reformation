@@ -1,38 +1,32 @@
 # Seite 556
 
-Du vieid hluͤfßrod
-29
-pfarrer vm Diperzelt vnnser maitgnosß sychlisß har
-wider all schlusreden Ingelassen / vnd dieselben zewider //
-fechten / vndernomen hatt / Dem gedachten / psarrer per //
-sonlich widerstand zetchund / In allenn artigklen der
-schensr den wer vnsene grossen wilbens gsin /
-16
-vnd Im sin vermeint geeuwurff mit hilem Ele //
-ein wort gotes / aleleinen oder vmbgestissen / Die
-wyl ager vnser lieb herren vnnd bruͤder predr //
-Der aerign euen tafernn Sane andern geerens slliche
-beschor gnuy samlichtiennd geschicktlichigechen / Dam
-Wir koͤnnen haͤtten. Geben wir Inen die eer gern
-vnnd lassende gern allso by demsteben beliben / Alct
-soͤlichen anhang / Das wir vns hie offenlich bezuͤgett
-vnd protestiert habenn wellenn / Das wir die
-brnd In der zechen chlußreden ir Christenlich gegauͤndet globen
-gschrifft
-hallten / vnnd predigott hand Ouch mit der hillff
-gottes wyter mitt vlysß vnnd erust thuͦn werden //
-Inwelther bkandtnuß glicher maß stattn Her Machns
-kessler / vfarrer vff geisß geis Inn Appeihell vnser
-bruͤder der von sin sebs wegen / vsß velwillgung
-siner kilchen / hye zuͦgegen / statt / vnd bereyt were
-sines geoubens vnd predigens rechnung zuͦgeben / S6
-Jemando sollichs von Im begertr /
-Wir moͤchten
-auh genenlng lden / Der psaͤrrer / biesse sin vn/
-olot
-schrifflich scalechr dorthuͦs anstam vnnd beffere
-vnd vndergebe sach den gben wot oe In welichen
-wir vns billich verein biren soͤlen orllichs outh
-Der einig bevelch vnd begeren / vnser hern vnd obern
-Von
-Penzer ist vnd die eung vnsoch di //
+Die vierd Slußred
+pfarrer von Apenzell vnnser mittgnosß / sich bisß har
+wider all schlußreden Ingelassen / vnd dieselben zewider //
+fechten / vndernomen hatt / Dem gedachten / pfarrer per //
+soͤnlich widerstand zethuͦnd / In allenn artigklen / Der
+schlußreden / wer vnsers grossen willens gsin /
+vnd Im sin vermeint gegenwurff / mitt haͤlem Clar //
+em wort gottes / abzeleinen oder vmbzestossen . Die //
+wyl aber vnser lieb herren / vnnd bruͦder predi //
+canten der [...] Diser loblichen statt / Bernn / Sampt andern / gelertten / soͤllichs
+bißhar gnuͦgsamlicher / vnnd geschicktlicher gethan . Dann
+wir koͤnnen haͤtten . Geben wir Inen Die eer gern
+vnnd lassends gern allso by demselben beliben / . Mitt
+soͤllichem anhang / Das wir vns hie offentlich bezugett
+vnd protestiert habenn wellenn / Das wir Die
+zechen schlußreden / fur Christenlich vnd In der gschrifft gegruͤndet / gloͤben
+hallten / vnnd predigott hand / Ouch mit der hillff
+gottes / wyter mitt vlysß vnnd ernst thuͦn werden /
+In welcher bekandtnuß glicher maß statt Herr Mathias
+kessler / pfarrer vff geisß geis Inn Appenzell / vnser
+bruͦder Der von sin selbs wegen / vsß verwilligung
+siner kilchen / hie zuͦgegen / statt / vnd bereyt were
+sines gloubens vnd predigens / rechnung zuͦgeben / So
+Jemands soͤllichs / von Im begerte Wir moͤchten
+ouch gemeinlich liden / Der pfarrer / liesse sin vn //
+schrifftlich schlecht Darthuͦn anstan . vnnd bessere loßte
+vnd vndergebe sich Dem haͤlen wort gotes / In wellichen
+wir vns billich vereinbaren soͤllten . wellichs ouch
+Der einig beuelch vnd begeren / vnser hern vnd obern
+Von Apenzell ist . vnd Die einig vrsach da //

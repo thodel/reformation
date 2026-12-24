@@ -1,35 +1,30 @@
 # Seite 294
 
-er
-1
-1o
-120
-Die ander Schlussred,
-fundtschaft geben, das Sich die Sezngen der Acostlon
-Syen / Namlich gegen der Sunned vfgangi batten/
-von dem kinder teuff, wie man dacby Solli fragen
-vnd andtwucten, Den Suntag nitt vff den Sabech,
-naͤch zudischer Art halten, die direyg tiͤgig tasten /
-Suchde Jleit fur de todten vnd dirzlichen,
-artinus buczer,
-28
-nsarr hallt Schrifft wider aillls Jugezigen, ist
-O Dlo ssonses, ii So las min niemand i, Jtem
-das End das gesitzes sst die lieb, was Sich iff die
-ucht, If deo senst, Naimnen wir oich in was nitt
-das land wir faren,
-hohannes buchstib¬
-ioml Ich anzezugt hab / das mnn Stzidig ist¬
-di Sacungen de Apestlin zuhilten vnd mir
-nitt Schrift bricht nidt, wae dersillen Sazumm
-Jo Sen, vnid aber lainlich puncten, durch nuͤch
-anpgen Dsden Saczuingen der Apschen komnen ein
-vor zwoͤlfhundert fuͦren vnd mer bescheilen/ sug
-Ich uch vff den hachglerten Scolumpi dium, dir
-dolichs fin ande arust by Jgnati Einem Ji
-gie Johnedie Euanglistn by Drigrir vnd
-andren, erfunden werden, Brilch hiemitt min
-enzug, dem vnparthisschen lasor
-Dattinus guzer
-s Jr Schrift der niet Schrift widet vns haben /
-Ceferter Ich vns ad acta¬
+Die ander Schlußred /
+kundtschaft gaͤben / das diß die saczungen der Apostlen
+syen / Namlich gegen der sunnen vfgang baͤtten /
+von dem kinder touff / wie man darby soͤlle fragen
+vnd andtwurten / Den suntag nitt vff den sabath /
+nach Judischer Art halten / die vierczigtaͤgig fasten /
+Ouch die gebaͤtt fuͤr die todten / vnd derglichen /
+Martinus buczer /
+Vnsere haͤlle schrifft / wider alles Ingezogen / Ist
+ad Colossenses .ij. So laß nun niemand etc / Item
+das End des gesaczes Ist die lieb / was sich vff die
+zuͤcht / vsß dero fluͤst / Naͤmen wir ouch an / was nitt /
+das land wir faren /
+Johannes buͦchstab /
+Diewil Ich angezoͤigt hab / das man schuldig Ist /
+die saczungen der Apostlen zuͦhalten / vnd mir
+nitt schrift bracht wirdt / was dieselben saczun //
+gen syen / vnd aber soͤmlich puncten / durch mich
+anzogen / vsß den saczungen der Apostlen kommen sin /
+vor zwoͤlfhundert Jaren vnd mer / beschriben / zuͤg
+Ich mich / vff den hochgelerten Oͤcolampadium / der
+soͤlichs / fuͤr ander vß weist / by Ignatio Einem Jun //
+ger Johannis des Euangelisten / by Origene vnd
+andren / erfunden werden / Beuilch hiemitt min
+Inzug / dem vnparthijschen laͤser /
+Martinus buczer /
+Ob Ir schrift oder nitt schrift / wider vns haben /
+Referier Ich vns ad acta /

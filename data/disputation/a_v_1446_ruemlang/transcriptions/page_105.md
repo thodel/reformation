@@ -1,30 +1,29 @@
 # Seite 105
 
-13
-Actum am fünften tag war fritag
-vor Mittag tas
-Buger Da gad d gt u al
-Sewel ich gester zu eu beschluss ytt de hen
-danckett hab, das uifre widerpart so schnistele
-shhenn ist gund ennanett vnft demnd
-und drt jet wider ze err unsere anmun
-Ihpam vnd sich aber dacf der Datror be¬
-schwaret hatt so wil ich hie de klag uad in g¬
-schrifft vonasettt de woarien nach mir
-H gr ordg u lege lutet allso dem
-Ehiechtigen gott sig lob und danck fronden
-Christenn ✳ das er fin warhert die uns soherrlch
-geschirmett und gebnn hatt das diser so hochgelorn
-Docfor, in smmer wider uns so langer red einig
-gschriffen nitt fürbracht hatt, ✳ sonder allein uns
-uss fälen unf menglen der mentsthn ✳ wider
-meiner guädigs herrn mandet ✳ bepert uns ✳ den
-einnältigen zu horer, verdacht zu machen so mitt
-schrifft vom gwalt der kilchen, her solte gehandlett
-werdn ✳ lieben fronen Christen ✳ lasts euch nitt irren
-und bekumbern, hienach seder unser antwirt daruff
-zu vernämmen, werdend ir horen ✳ wie schrifft und
-warhen blos er sy der baptisch huff und bitt
-ouch uch uff das aller flisigist den dector er wolle
-nitt aetretten dann sin red gestellett ist als
-os er uns den Angel lasfen wefls
+Actum am fünfften tag was fritag
+vor mittag deß gantzen tagß /
+Butzer / Die gnad deß herren sig mitt vns allen amen
+diewil ich gester zuͦ einem beschluß / gott dem herren
+danckett hab / das vnsere widerpart / so schrifftloß
+gehört ist / vnd ermanett vnser antwurt yetzund
+vnd ermanett yetz wider ze komen vnsere antwurt
+zuͦ vernämen vnd sich aber deß der Doctor be//
+schwerett hatt so wil ich hie die selbig red in ge//
+schrifft vervassett den notarien nach miner
+g. herren ordnung inlegen / lutet also / Dem
+allmechtigen gott sig lob vnd danck / frommen
+Christenn / das er sine warheit die vns so herrlich /
+geschirmett vnd geben hatt / das diser so hochgelerter
+Doctor / in siner wider vns so langer red / einig
+gschrifft nitt fürbracht hatt / sonder allein vns
+vß fälen vnd menglen der mentschen / wider
+miner gnädigen herren mandat / begert vns / den
+einualtigen zuͦhörer / verdacht zuͦ machen so mitt
+schrifft vom gwalt der kilchen / hie sölte gehandlett
+werden / lieben frommen Christen / lasts eüch nitt irren
+vnd bekümbern / hienach wider vnser antwürt daruff
+zuͦ vernämmen / werdend ir hören / wie schrifft vnd
+warheit bloß / er sie / der Bäptisch huff / vnd bitt
+ouch üch vff das aller flisigist / den Doctor / er welle
+nitt abtretten / dann sin red gestellett ist alß
+ob er vns den angel lassen welle /

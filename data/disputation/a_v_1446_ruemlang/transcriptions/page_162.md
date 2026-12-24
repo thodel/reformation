@@ -1,64 +1,36 @@
 # Seite 162
 
-161
-gleich
-Nun iſt
-S.
-underwysig so beduncker nit. Welts
-woll ein ander hopt hat, veder oder ainig hopt
-nicht, das er
-de Wirdiker schrif , einer
-Creatir woll gebnn , aber fußerum regment
-im dienstbarlichen wissz uff ein einzigen person
-alsdann Petrus och Sinn mt. knederbätzen muͤset.
-aber er erlaſſen , das ein bopen zu ſtünd , aller
-glaeden zuͦ dienen, nun ist das ring, hie wer.
-gar vor uffgangen der sind biss zu nidergang
-und ist kein traur, der allum soliche dienst
-barkeit etc . verlaut hab , oder ouch verwalten mög
-wie wir menschen blybend, so wirt auch
-folgen des ehrren nitt warhafftig, wor gewesen.
-wo er das einen person , belibhen hett , und
-War aber nirgend erfinden das ein person
-Söliche dienstbarkeit pfarrt hab , darumb
-ouch gott vil apostel erwellt hatt , und also ouch
-wir
-uff der wessenn er damitt, reden, welich welche
-dorby die schrifft nitt wüßen Stricken sich
-das wir mit unsern eignen herren
-andern geißlich monatl . oder andergeordett
-einzig hopt in hütten etc.
-der ander mückel der russen concilis, lut
-also die kirch ist uß den gotzworten geborn.
-Uffrag ich, Sondel, Margreli gestalt, des sy von
-an der schrifft gefunden wirt, zum eysten des
-ewig worten zöy pria im anfang was
-das worten , deren zu andern das gschrieben waren alß
-Im 9. th. von Buͦ wurdent wyter 50
-in der bebel stat. Ouch umb 15
-Spieben , alles das geschriben ist , daß vns zu
-und underwysung gschriben, in das
-gretz wir so nit er predert unnd
-den anderen underwist und ber als
-zurem
-nisi
-habe
-aber
-1537 .
-nitt
-etlicher
-vnd
-☽
-eben .
-Hr .
-it .
-und
-nisi
-1425 .
-zu
-57 .
-2 .
-bruch
-darby
-beschehen.
-von
+[...] Zuͦ underwisung so beduncket mich M niclas
+well ein ander hopt han / under dem einigen hopt
+nitt das er die werdikeit Christi / einer
+Creatur well geben / aber sust ein regiment
+in dienstbarlicher wiß uff ein einzigen person
+alß petrus oder sin nachkome der ein Bapst / nu solt
+aber er ermessen / das eim hopt zuͦ stünd / allen
+glideren zuͦ dienen / nu ist das rich Christi wert /
+gar gar von uffgang der Sunnen biß zuͦ nidergang
+und ist kein creatur / die allein söliche dienst//
+barkeit ie verwaltet hab / oder ouch verwalten mög /
+wie wir mentschen blöd sind / So wirt ouch
+volgen das Christus nitt warhafftig wer gwesen /
+wo er das einer person / bevolhen hett / und
+wir aber nirgen erfinden das ein person /
+Sölche dienstbarkeit gefürt hab / darumb
+ouch gott vil Apostel erwellt hatt / und also ouch
+uff die wiß wie er darvon / reden wil weliche
+doch die schrifft nitt weißt Strickt sich nitt
+das wir nebent unserem einig einigen hopt Christo ein
+ander geistlich Monarchi oder ein undergeordett
+einizig hopt infüren /
+Senger / Der Ander artickel der ersten conclusio / lut
+also / die kirch ist uß dem gotz wort geboren /
+Da frag ich Sidmal mengerlei gstalt deß gotz wort
+in der schrifft / befunden wirt / zum ersten das
+ewig wort / Johannis prima / Im Anfang was
+das wort / Item zum anderen das gschriben wort / alß
+min g heren von Bern mandat wißt / so
+in der Bibel stat / Ouch Paulus Ro. 15
+Spricht / alleß das geschriben ist / ist uns zuͦ
+ler und underwisung geschriben / Item das
+gerett wort so einer prediett / unnd
+den anderen underwißt und lert alß /

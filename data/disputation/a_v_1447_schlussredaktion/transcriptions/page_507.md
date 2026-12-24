@@ -1,32 +1,28 @@
 # Seite 507
 
-frene / an ha vorwrernd Inlist/
-Das holltz Inn sim brot. Da dur
-Das wortt broth lyb verstanden / wirdett
-hette woll derfur / were es an Disem ortt
-Der verstand paubi / Alsy wie ers namp
-sett brot / hette / er ouch meldung than / des
-Worts win /
-von dem zeichen ingefuͤrt
-Lassen wir alls argumenten rakionis den
-hoͤrenden vnnd lesenden / darumb erkennen /
-wingh
-Dir erkennen luell Das offt ein dics
-den namen / des behept / Daruß es gemacht ist/
-Dann wo
-Das dient aber / hieher niit /
-der lichnean Christ vsß dem brott genab
-wer e die ver wendlingden
-wer
-susstam / Des krat In die siestenz gelich
-welchte verses tanzung
-nams Christi
-mitt vns nit er demeid vnd tend das
-rech vnnd Christenlich / Dan wo Im an //
-derst / so were mit alben das geschlicht oder
-Dam Lrhine anenomen / sonder / auch
-Das geschlrcht oder somen der korns wie
-vor gnugsam erkurt ist / Den Spruich
-Mhereme am ( ͦ Der erwas ein eindern
-sum hatt weder gememlich wirt angezeygt
-bed arff keins verantwurtes / Dan nach
+Jheremye, am xj cap: wir wellend Inlassen /
+Das holltz Inn sin brot, etc Da durch
+Das wortt brott lyb verstanden, wirdett, Ich
+hette woll Darfur / were es an Disem ortt
+Der verstand pauli / Also wie ers namp
+sett brott / hette er ouch meldung than / Des
+worts win / von dem zeichen ingefuͤrt
+Lassen wir alls argumenten rationis Den
+hoͤrenden vnnd lesenden / Darumb erkennen /
+Zwingli
+Wir erkennen woll Das offt ein Ding
+Den namen / Des behept / Daruß es gemacht ist /
+Das dient aber / hiehar nitt / Dann wo
+Der lichnam Christi vsß Dem brott gemacht
+wer, So wer hie Die verwandlung der
+substantz / Des brots In die substantz des lich //
+nams Christi / welche versubstantzung
+sy mitt vns nitt erkennend / vnd thund Das
+recht vnnd Christenlich / Dan wo Im an //
+derst, so were nitt allein Das geschlecht oder
+Sam Abrahams angenomen / sonder / ouch
+Das geschlecht oder samen / Des korns wie
+vor gnuͦgsam erklaͤrt ist, Den Spruch
+Jheremie am xj / Der ettwas ein andern /
+sinn hatt / weder gemeinclich wirt angezoͤigt
+bedarff keins verantwurtes / Dann nach

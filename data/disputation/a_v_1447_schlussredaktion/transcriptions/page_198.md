@@ -1,30 +1,26 @@
 # Seite 198
 
-1
-11
-16
-Die eit Schasid
-ewocd meinand
-lichem wort asy ich zogen wider miht
-owiten vnnd empfrlich mich als de
-egegen d agen e vn der
-heillgen gschrifft / einenn Jogklichen chrisen /
-lichen laͤser fuͤr min person //
-winly
-AIh hab Die vitel / i angegen
-Das ich daruff Das gotlich wott
-gruͤnden welet. soders dem einfaltgen
-Durch woll erkandte / ding / wie ouch den
-heilligen paulo gevallt / zun Roͤmern am
-Cap: Inleitung geben / Das gotlich wortt /
-Deser hun gennei Dennach si en
-de pfa ge den herren umn Phistn
-inen behallter vnnd aller wellt / ouch ein
-houpt sin / Dis sind alle wort des pfarrer /
-Als / sy hie vorstand / Hieby lob ich / den
-got / Der da verheissen hat Wenn
-man In pute / so wel er erhoͤren / Das
-er vff den huttigen tag erhoͤrt hat / die
-fromnen Christen zuͦ Bernn / Die Inn Jenz der
-tagen / so offt / engstlich gepaten haben die
-vnstern gertzen zeerluchten / Das der
+Die erst Schlußred /
+lichem wort / werd niemand so ich zogen wider mich
+bewaͤren vnnd empfilch mich allso Den //
+goͤtlichen worten So ich zogen hab / von Der
+heilligen gschrifft / an einenn Jegklichen christen //
+lichen laͤser fur min person. /
+Zwingly
+ICh hab Das Bispell / nit anzogen
+Das ich Daruff / Das goͤtlich wortt
+grunden wellt, / sonnders Dem einfaltigen
+Durch woll erkandte / Ding / wie ouch dem
+heilligen paulo gevallt / zun Rhoͤmern am
+j Cap: Inleitung geben / Das goͤtlich wortt /
+Dester haͤler zeverstan / Demnach so erkent
+Der pfarrer got Den herren / Jesum Christum
+sinen behallter / vnnd aller wellt / ouch ein
+houpt sin / Dis sind alle wort / Des pfarrers /
+Als sy hie vorstand. Hieby lob ich Den
+got / Der Da verheissen hat / wenn
+man In pitte / So well er erhoͤren / Das
+er vff Den huttigen tag erhoͤrt hat, Die
+frommen Christen zuͦ Bernn / Die Inn Jetz der
+tagen / so offt / engstlich gepaͤten haben Die
+vinstern hertzen zeerluͤchten / Das der

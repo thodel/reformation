@@ -1,42 +1,41 @@
 # Seite 483
 
-Das warlebenstand / Jn der wertri //
-wen iCrist das warlhimell
-brott / vd lert si dan wytter / wie
-sollche sattign
-spysng bischeche
-a lich so se zie werd / der
-grist wen der gest Ist derda
-debendig macht / ie wyl sinoch die
-Persor Cristi lyblich sache / wurde
-vil von der geka d
-ss und
-tiosug des geistes gefinbrett / wie
-ouch derherr Ineselbs sagt /by Jn
-diseen Eangelisten / ch / Es syedan
-das ich hinwag gog / Sokompt
-er hiöster der Heiliegast nitt
-nin Jst der geist der da laͤban /
-dig nache dier geist / der von
-ustu gesa dt wirdt /vd
-Aact hie lbe sig nac v
-stott mitt vorstnklich nachn wiewot
-ch eines geistes wiͤck so Ist u
-volgt harnach das kileisch ist
-nittz / vodstatt nach ein Bieregsch
-wort li dar big obr
-mung / alls das kraͤfftige a gar nit itz
-das daen zuenerst ien ist / unnde
-nacherhoischg gege wurttigvater
-vor dero wir Jotz rech / Es sye wyt
-von das / das wir das wekig
-gottlich fleisch / Sst untz nap
-aber allso wie der Herr selbs
-geredt hatt Spraͤchen wir das
-es vnnt sye dan es nitt dazu
-vorontt ist / vwrrd allso
-des wille geatg vermïsstt / ds
-er das Edill fleisch zu solihn
-die vernei /
-welt er
-s
+das war leben stand / in dem vertri//
+wen in Cristen das war himell//
+brott / und lert si dann wytter / wie
+sollche sattigung und spysung bescheche .
+Namlich so inen geben werd / der
+geist dann der geist ist der da
+lebendig macht / die wyl si noch die
+Person Cristi lyblich sachen / wurden
+si vil von der erkandtnuss / und
+kustung des geistes gehindrett / wie
+ouch der herr inen selbs sagt / by in
+disem Euangelisten / 16 / Es sye dann
+das Ich hinwaͤg gang / So kompt
+der troster der Heilig geist nitt
+Nun ist der geist der da laͤben//
+dig macht / der Geist / der von
+Cristo gesandt wurdt / und
+statt hie laͤbendig machen und
+statt nitt verstaͤntlich machen wiewol
+es eines geistes wurckung ist unnd
+volgt harnach das fleisch ist
+nutz / unnd statt noch ein Griegsch
+woͤrtlin darby οὐδέν
+das kraͤfftiget ja gar nit nutz /
+die vernei//
+nung / alls
+wolt er
+sagen /
+das dann zuverstan ist / vnnde
+nach erheischung der gegen wurttig materi
+von dero wir Jetz reden / Es sye wytt
+von uns / das wir das wurdig
+gottlich fleisch / Sunst unnutz naͤp//
+ten / aber allso wie der Herr selbs
+geredt hatt / Spraͤchen wir das
+es unnutz sye dann es nitt darzuͦ
+verordnett ist / und werden allso
+des willen gottes vergwusset / das
+er das Edell fleisch zuͦ sollchen

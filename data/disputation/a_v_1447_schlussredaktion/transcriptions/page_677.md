@@ -1,33 +1,31 @@
 # Seite 677
 
-D
-2
-Dir vij Schlusred,
-oder gebesseret werden, Dagen wir des gloubens halb
-also,/ Das diss der Jecht vklounen gloub Ist, Da man
-wirdr Cpostil Jchanng vj ͦ Sechri pvj ͦ gliubt
-das Jesus Christuo, der Sun des laͤbendigen gots
-eyr vnd vnser eye Aber Jn dem grauben, da giet/
-gott Einem thuerre werl neder dam andren, Er
-Sitt oih tare glirn end her / Jr rich din nisan
-warcken vnd gloͤukane / die Er vor gaben hat, ver aler
-Solceir gloub nitt ist, hrbrnnen wi das nitt fur
-rinen glauben, Dischalb dom erston gliuben, bilchrit
-agt ie olg i tnsaln de klinsten ist,
-urdrug Jn vnglenben chn hich grstn wuh
-git, vnd grister In Canl nrder dir di hhnubin get¬
-Do wuͤdt dir veddampt, dann alles das nit rss
-zlien stound dir vnriget adannnot run
-a i gin fei ger bet e nit i
-damn sriflien dis Christur Jasun dir Su gottib
-ware, Sunder ob das, das Er Sach, Cristus ware
-end rucht dis vtt uffd wvillauriheit das vson.
-lchen hluline er achnnuhall aia Jnden
-ounigen nrte, gliulen wir den werten Christi,
-Den das llut Christu nscgt allis das ab dis m
-hinderhiben andir Luchnug, Das Christus zum
-fungeng grdt het wilt rieleur dient
-vusge ae zu vnserli, dan di se tungling¬
-Enn zu Christi aue gloulen, vnd hett abir vl urch
-dich aklein nicl, de Jnn an sinom Schelcl oder get,/
-nit angriffen, da nundir erkrnnerdet herian,
+Die .vij. Schlusßred /
+oder gebesserot werden / Sagen wir des gloubens halb
+also / Das disß der Recht volkommen gloub Ist / Da man /
+wie die Apostel Johannis .vjͦ. Mathei .xvjͦ. gloubt /
+Das Jesus Christus / der Sun des laͤbendigen gots
+sye / vnd vnser sye / Aber In dem glouben / da gitt
+gott Einem thuͤrere werck weder dem andren / Er
+gibt ouch thuͤrer glory vnd Ere / Je nach der maß der
+wercken vnd gloubens / die Er vor gaͤben hat / wo aber
+Solcher gloub nitt Ist / Erkennen wir das nitt fuͤr
+einen glouben / Deßhalb dem ersten glouben / saͤlikeit
+begegnot / ob glich Einer Im selben / der kleinsten Ist /
+Harwiderumb Im vnglouben / ob Er glich grosse werck
+hatt / vnd groͤssere / In Specie / weder der da glouben hat /
+So wirdt der verdampt / dann alles / das nitt vsß
+glouben / Ist suͤnd oder vnrecht / Ad Romanos .xiiijͦ.
+Da Petrus Im mer zwiflot hat / hat Er nitt an
+dem zwiflot / das Christus Jesus der Sun gottes
+waͤre / Sunder ob das / das Er Sach / Christus waͤre /
+vnd reicht das nitt / vff die volkommenheit des waͤsen//
+lichen gloubens / Der Rechnung halb eines Jeden
+vnnuͤtzen worts / glouben wir den worten Christi /
+Aber das bluͦt Christi / waͤscht alles das ab / das wir
+hinder haben an der Rechnung / Das Christus zum
+Juͤngling geredt hat / wilt volkommen sin etc / dient
+vns gar wol zuͦ vnser ler / dann diser Juͤngling /
+kam zuͦ Christo ane glouben / vnd hatt aber vil werck /
+doch allein werck / die Inn an sinem Schalck oder gyt /
+nitt angriffen / da nun der erkenner der hertzen /

@@ -1,43 +1,38 @@
 # Seite 109
 
-faͤbtig erfunden / Nun zuͦm letsten
-daran ouch der gantz handell statt / was
-durch die kilch zuͦuerstan sye / der
-man nach / dem wort Cristi / des
-Jrrenden bruͦder / faͤl vnnd man
-gell anzoͤigen sol / Jst Jm recht / vnnd
-billich geantwurt worden / das solche
-kilch / Ein Jede gemein vnd versan
-der Cristen Jst / die wol vsser
-lich Jm fleisch / aber nitt nach
-dem fleisch leben / da Si den geist
-Cristi haben / derselbigen nun
-sol man anzoͤigen den bruͦder
-der vber / die besundre vnnd bezuͤgte
-warnung / Sines Jrrthums nitt hab
-woͤllen abstan
-ouch die gemein
-veracht
-tet / Jnn
-fuͤr ei
-nen hei
-vff das Jn
-straff / vnnd ver
-warn / vnd wo er Si ouch
-vnnd / er
-fuͤr eien froͤmd sye
-von der gemeind gottes / wie etwan
-den halt / by den Juden die zollner
-te /
+faͤltig erfinden / Nun Zum letsten
+daran ouch der gantz Handell statt / was
+durch die kilch Zuͦuerstan sye / Der
+man nach dem wort Cristi / Der
+Irrenden bruͤder / faͤl unnd man //
+gell anzoͤigen sol / Ist Im recht / unnd
+billich geantwurt worden / Das solche
+kilch ein Jede gemein / unnd versam
+der Cristen Ist / Diewol usser //
+lich Im fleisch / Aber nitt nach
+dem fleisch leben / Dann Si den geist
+Cristi haben / Derselbigen nun
+sol man anzoͤigen den Bruͦder
+Der ubere die besundre unnd bezuͦgte
+warnung / Sines Irrthungs nitt hab
+woͤllen abstan uff das Im
+ouch die gemein Sf straff / unnd ver //
+warne / unnd wo er die Si ouch
+veracht //
+tet / Inn
+fuͤr ei //
+nen hei //
+den halt //
+ten /
+fur unnd einen der froͤmbd unnd der sye
+von der gemeind gottes / wie dann
+by den Juden die zollner
 der Roͤmer gehaltten wurden /
-das aber min herr doctor
-hatt /
-dargegen gearguiert / Ein solliche
-sundre gemein / koͤnne Jrren /
-darum sye diss ort von sun
-derbarlichen gemeinden / nitt zuͦ
-verstan /
-wo min herr doctor nitt
-Jn dem lieben Cristen
-geloͤben
-welt / So mercken doch Jr / das
+Das aber min Herr Doctor
+dargegen gearguiert hatt / Ein solliche
+sundre gemein / konne Irren /
+Darumm sye disß ort von sun //
+derbarlichen gemeinden / nitt Zuͦ //
+uerstan / In den lieben Cristen
+Wo min Herr Doctor nitt
+welt geloͤben So mercken doch Ir / das

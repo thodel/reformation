@@ -1,33 +1,32 @@
 # Seite 656
 
-220
-Dawvij Schlissnd
-Hechielenn/ am / xvij: Ich nal witt den tod dis bunders /
-Sunder das Efr Sich bekere, vnd laͤbe, So der will get¬
-tes Ist, das wir ven Sunden entledi get werdenn
-So Sind die Saligen, nitt wider den willen gotteb,
-Sunder Jn oinem willen bestaͤtet worumb wolten
-dann die glider, Dich nitt verglichen dem hopt, mitt
-getten, Als wir haben Lucr an pn, dimanen
-nitt, vnd wiben nitt, vnd mogen fuͤrhin nitt Sterben,
-Si Sind glich den Euglen, vnd sind Sun gottes,
-vnd So min der fugel, dienstbr Jst, vnd ltet¬
-So ortenonte die deligen / Si diden Jngeen zlich eind,
-Itam Si mii zuͦden hailigen gand / vnd dir kilchen
-genusuchen, dasbln insar greit zu vnfictenn,
-Ist nit nur nsich dann nmi heen der ain gig
-nis / Grnesis ieviij. So Sich verwundrst zacos
-von enn legarstit vnd Sprch, dur tuchtse
-it dise St hnr Ist nit anders dum das huis
-gutes / vnd tor des humalo, Christur Jst ouch een
-tampel kanenn Dnd de huligen upistel .
-trus vnd Johannes sind Jntaunel gangen, In
-Dar munden Srund dis gebats cn vnd hit Cri /
-stug / an winiem ort mer wunderwercl gewurcet
-dun am andern, Etei: dgum vii : capitr haben
-wr vie der Dalomont dund vordem altar des
-herren, mit vßgestrickten oder gespanten hainden,
-vnd Spraich, Dherr min gott, Sich an das gebatt
-dins Enichtes, vnd erher das lolgesang / nd galaitt
-Waͤlchas din kurcht bitt her vordir, vffdas dine
-ougen ffen syen,/ tag vnd nacht, uber disers hub
+Die .vj. Schlußred /
+Ezechielem / am .xviij. Ich wil nitt den tod des sunders /
+Sunder das Er sich bekere / vnd laͤbe / So der will got//
+tes Ist / das wir von suͤnden entlediget werdenn /
+So sind die saͤligen / nitt wider den willen gottes /
+Sunder In sinem willen bestaͤtot / worumb wolten
+dann die glider / sich nitt verglichen dem hopt / mitt
+bitten / Als wir haben Luce am .xx. etc / Si mannen
+nitt / vnd wiben nitt / vnd mogen fuͤrhin nitt sterben /
+Si sind glich den Englen / vnd sind suͤn gottes /
+Vnd so nun der Engel / dienstbar Ist / vnd bittet /
+So bitten ouch die saͤligen / so si den Englen glich sind /
+Item so wir zuͦ den heiligen gand / vnd die kilchen
+heimsuͦchen / daselbs vnser gebaͤtt zuͦ verfuͤrenn /
+Ist nitt ane vrsach / dann wir haben des ein gezuͤg//
+nis / Genesis .xxviij°. Do sich verwundrot Jacob
+von siner laͤgerstatt / vnd sprach / O wie forchtsam
+Ist dise statt / hie Ist nuͤt anders / dann das hus
+gottes / vnd tor des himmels / Christus Ist ouch In
+tempel kommen etc / Vnd die heiligen Apostel Pe//
+trus vnd Johannes / sind In tempel gangen / zuͦ
+der nuͤnden stund des gebaͤts etc / Vnd hat Chri//
+stus / an einem ort mer wunderwerck gewuͤrckt /
+dann am andren / Item .iij°. Regum .viij°. capite / haben
+wir / wie der Salomon stuͦnd vor dem altar des
+herren / mit vßgestreckten oder gespanten haͤnden /
+vnd sprach / O herr min gott / sich an das gebaͤtt
+dins knechts / vnd erhoͤr das lobgesang vnd gebaͤtt /
+welches din knecht bitt hie vor dir / vff das dine
+ougen offen syen / tag vnd nacht / vͤber disers hus /

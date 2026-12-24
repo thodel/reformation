@@ -1,36 +1,36 @@
 # Seite 522
 
-eroͤrtern wil / oder ob dz holtz vnd stein zeuereren sy
-moͤgen / oder etwarumb die dardurch beduͤt werden / Als
-Juppiter vnd Hercules / Also sol man keine eren
-dann es wer abgoͤtterij / Es hett ouch kein
-christen / Also ich hoff die bilder nie also
-gehept etc / Den spruch lut vnd geschriben / Deu . 4 .
-Jr soͤllend flissig huͤten uͤwere selen Dijen sahen ir nitt
-gesechen ettliche glichnuss Jn dem tag an welichen
-der herr mitt uͤch gerett hett jn Horeb vsz mitte
-des
-des fuͤr etc / Da clarlich zuͦ mercken ist das gott
-nitt gerett hatt von der figur Christi Alsz wir
-ietz habend dann allein von siner gottheit / die da
-nitt abzebilden ist / vnd so do er gesprochen hatt Jr
-hand kein glichnuss gesehen / was doch das fuͤr
-vnnd war ouch der rouch das wulklin zewissen gab
-von siner gottheit /
-Zwingli ‖ Wiewol dise Jnred vsserthalb nitt biblischer
-gschrifft harbracht / Deszhalb si nach angezeigter
-form verantwurt solt werden / lassend wirs doch bi
-der antwurt bliben / Wie h . kramer Ratt
-von Zuͤrich bischoffs von Costantz Jn der
-maten geben hatt / Das ort Deut : 4
-Dient vns / dann gott wil also reden / Jr habend
-miner kein bildnuss nie gesechen / Darumb
-soͤllend jr mich ouch nitt verstellen / vil
-weniger sol man einige creatur zuͦ vererenn
-verbilden / Hic valet locus a maiori / Dann so
-man den nitt verstellen sol / der allein gott vnd
-zeuereren ist vil weniger sol man verstellen die
-nitt zeuereren sind alsz gott / Es sol ouch hie
-gewuͤsst sin / das wir erst bilder habend vffgerichtt
-nach / das wir die fuͤr goͤtt vnnd helffer habend vff
-geworffen
+eruordern alß od ob das holtz och stein inen helffen
+möcht / och creaturen die dardurch bedüt werden / alß
+Juppiter vnd Hercules etc. / also sol man keine han
+dann es wer abgottarig / Es hett ouch kein
+Christen / alß ich hoff die bilder nie also ghept /
+gehept etc. / Den spruch hütt ingefürt / Deu: 4.
+ir söllend flisig hüten üwere selen etc. / vnn hapt ir nitt
+gesechen ettliche glichnüß in dem tag an welichem
+der herr mitt üch gerett hett in Oreb in inn mitten
+von vmm / dem für etc. / da clarlich zuͦ mercken ist das gott
+nitt gerett hatt von der figur Christi alß wir
+ietz habind dann allein von siner gotheit / die da
+nitt abzebilden ist / in dem so er gsprochen hatt ir
+hand kein glichnuß gesechen / was doch das für da der
+vnd was was / ouch der rouch da / klarlich zeuerston gab
+von siner gotheit /
+Zwingli
+Wiewol dise ler vß fabers nitt biblischer
+gschrifft harbracht deßhalb si weder angezeichnett
+noch verantwürt solt werden / lasend wirs doch bi
+der antwürt beliben / die ein ersamer Rat
+von Zürich bischoffen von Costentz in der
+matery geben hatt / Das ort Deut: 4
+dient vns / dann gott wil also reden / ir haben
+miner kein bildnüß nie gesechen darumb
+söllend ir mich ouch nitt verbilden / vil //
+weniger sol man einige creatur zuͦ vererung
+verbilden / Hic valet locus a maiore / Dann so
+man den nitt verbilden sol / der allein gott vnd
+zeuereren ist vil weniger sol ander verbilden / die
+nitt zeuereren sind alß gott / Es sol ouch hie
+gewüßt sin / das wir erst bilder habend vffgericht
+nach dem wir die für gott vnd helffer habend vff
+gworffen

@@ -1,51 +1,42 @@
 # Seite 41
 
-wie er
-unnd wei wol werd
-gesagt wird mir kommen
+vnnd zwei mal ward im gesagt weid mine lemmer
 oder schaff
-bemal ich zwischen zewich zu erstoffen
-1. Dese geschüfft holt
-und seiner da er getzha
-ich vest vnd gegsag
-bewern, des und verschikligen gg
+beual im zwei mol zeweiden sine schaff
+vnd lemer / da meiner gnügsam
+bewern / das vnd vesteklich gnüg sin
+Dise geschrifft halt
+ich vest vnd gnügsam
+sin
 das
-Peter und Edt wegkommen
-s
-Statthalter Thri habind empfangen den
-gwalt uff eiden zu buden und entbunden
-zu wisen und leren das gehört der weiden
-1.o zu bieren und verberg
-Dorann han etc.
-disen und
-vorgesert, gut der gstifft zedelten mu
-ist klein
-regen (die man des hopii 11 rog 15 de)
-dem kleinen warenst, spracz Samuel zu Sanis
-im wort gottes, so die Elen wort zu
-uss oder
-g do bist die worden 2 höpt
-disa
-in dem geschlechten prael, ~ 066
-Die hürmärtsch kopen da vatter,
-geschrifft
-Busserus uff die mög gegen damitt das
-helig wären gottes ernstlich gehandlett ward wir
-minen binder nach ordnung ge¬
-die
-antwurm werden, das solte bewäre, da
-bichtmatter, das Samen Petrus bemelten
-in moge zu enn hopen der kirchen vermachen
-daz hatt er anzogen das 15 capittel dass
-ersten buys samelis, do gemeldett wird
-das got den saul zu eim hopt diss volks
-gesyett habe, do solt er aber merck das
-samen ein usserlicher regent von Gott
-gehegett, gewesen rytt, vnd dess hoptj art
-Solchs usserlich regeneri hatt bewisen
-können, so man aber rett nach paulo
-von der Cristewitzer gemeind, welches da
-und Hl. de Im gericht müwgeboren ein
-göttlich löb fürend, weliches niema
-dem Illen den herr verurten mag
-B.
+Sant peter vnd ander nachkomend
+Statthalter Christi habind empfangen den
+gwalt vff erden zuͦ binden vnd entbinden
+ze wisen vnd leren das gehört dem weiden
+zuͦ / zuͦ bieten vnd verbieten / Dauon han ich
+vorgeseit / git der gschrifft disen vnd / andern / vnd
+regieren / den namen des hopts ist klar // 1 Reg: 15 do /
+du klein warest / sprach Samuel zuͦ Saul
+im wort gottes do du klein warest in
+vsß oder
+dinen ougen do bist du worden ein hopt
+in den geschlechten Israel / Amos 6
+Die fürnämesten hopter der volker /
+Butzerus vff die anzogen sprüch geschrifft / damitt das
+heilig wort gottes ernstlich gehandlett werd wirt
+durch mine brüder / nach ordnung ge //
+antwurt werden das solte bewären / der
+bichtuatter / das Sant petrus beuelch
+im möge zuͦ eim hopt der kirchen zuͦ machen
+dazuͦ hatt er anzogen das 15 capittel deß
+ersten buͦchs Samuelis / do gemeldett wurd
+das gott den Saul zuͦ eim hopt deß volks
+gesetzett habe / do solt er aber mercken das
+Saul ein / vsserlicher regent von gott
+gesetzett / gewesen ist / vnd deß hopts art
+in solchem vsserlichen regement hatt bewisen
+können / so man aber rett nach paulo
+von der Cristenlichen gemeind welichs do
+sind alle die im geist nüwgeboren ein
+göttlich läben fürend / weliches nieman
+dann allein der her verlichen mag

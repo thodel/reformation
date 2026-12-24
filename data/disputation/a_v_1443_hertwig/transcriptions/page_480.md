@@ -1,46 +1,34 @@
 # Seite 480
 
-glouben / und so die wort offenlich erfürch
-warn wider erandre sin / nach dem
-eiste asaͤche So ber iffe wir dir
-acllic
-gelich des gloubes / mitt denI rstrn //
-ment der Schrifft zuürkeyben / Möchtten
-wol noch vil ner gene anzoigen
-sie wir aber von kurte wegen erspa //
-ven,
-farrer
-en A Ingelegte Probatron
-Huͦ volkonner eiklaͤln / des firnaͤm /
-mens betraͤffe die 4 loncliston
-Ingoffrirt eetlich Spruch / uss
-vhanis vrn als orblärt / Beelch
-heit wie vor / vn der wolchen riner
-o Mnlich das fltisch
-nocth
-ssi bilka
-der geist Ist / der uns selig "matht,
-usß wolche allen wir nster
-ullchs nitt verfach e den zuwider/
-ein der lyblichen missang des lyb Cristi
-der sollichs / von fliischlichem urtrih
-eder verstand / dan flerschlich was
-Du zwyfeln Inn en Sim sifosephs
-wie eriine / sin fle sch nchtte geb
-zuessen / derin andren vil sachn / vil/
-Saberraturliche thattn eierffurtt
-durchg aan des rotn mörsIr
-aysnen des hi ellbrotts / und ar-
-Sa we dewerken/ durch Meysen verfasset
-ol mindie fige, adr bed tten
-6
-3
-sch
-5
-+
-e
-3
-ie
-Ee
-hodens
-nn
+glouben / vnd so die wort offenlich erfunden
+werden / wider einandren sin ( nach dem
+ersten ansaͤchen ) So beruͤffen wir die
+welich raͤdlichen des gloubes / mitt dem Jnstru //
+ment der Schrifft zuͦ urteylen / Moͤchtten
+oder
+brieff
+wol noch vil mer grunden anzoͤigen
+die wir aber von kurtze wegen erspa //
+ren /
+Pfarrer
+Fromen Uff Jngelegte Probation
+zuͦ volkomner erklaͤrung / des furnaͤm //
+mens betraͤffend die 4 Conclusion
+Sind Jngefuͤrt ettlich Spruch / usß 6to
+Johannis vormals Erklaͤrt / Beuelchen
+wir wie vor / vnder wolchen einer
+Ist . Namlich das fleisch Ist nitt nuͤtz
+der geist Ist / der vns selig laͤbendig macht /
+usß wolchen allen wir verstan
+sollchs nitt verfachen / oder zuͦwider //
+sein / der lyblichen nuͤssung des lyb Cristi
+Sunder sollichs / von fleischlichem urteil
+oder verstand / dann fleischlich was
+zuͦ zwyfeln / Jnn ein Sun sin Josephs
+wie er Jnen / sin fleisch moͤchtte geben
+zuͦ essen / der Jn andren vil sachen / vil
+ubernaturliche thatten eroffnott / Jn
+durchgang des roten mers / Jn
+spysung des himmellbrotts / vnd an //
+dren wunderwerken / durch Moysen verfasset
+Sol nun die figur / oder beduͤttung

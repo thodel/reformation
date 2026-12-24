@@ -1,52 +1,29 @@
 # Seite 448
 
-5 die ableinng / So min Herr dortor
+Uff die ableinung / So min Herr doctor
 vermeinet die wortt des kelchs / nitt allso
-zuͤnesstan sin / wolt Ich gern demuͤttemklich
-auch eins von Inn fraͤgen zunt scheiden
-da der Herr gesagt hatt / truken
-ill daruß / Spraͤchend / das Jst min bluͤtt
-Was der Herr sinen Jen geren darge //
-reicht hab / oder was si gett kenhabe
-AE
-8
-E.
-tuc
-3
-Wer
-3
-dcs
-sc
-Fe
-ait
-U
-e
-e
-Bih
-harver-
-Sib Ich antwirtt nine Herus Cortenn
-von wehender Jn gezognen figur
-+hab dieselben I die Actageb
-v
-so Jch
-aklaͤret/
-dand
-galen
-recht Jidack bin dieselben
-nittnatt dieselben wyt//
-In wyttttcher zuerflheinen
-eutschaidle
-colampadins
-unnd begeren wytter
-Alls vor / slass die figur n ir wuͤrde
-stan
-santwutt olamgadins /
-das ir uͤch wöllen verziech der
-et
-vil iIch uͤch
-uff defrag
-von stuͤd ansantwurtze / wv aber
-das nitt / wollen wir / das vordrirg
+zuͦuerstan sin / woͤlt Ich gern demuͤttenklich
+ouch eins von Im fragen zuͦentscheidung
+da der Herr gesagt hatt / trinken
+all daruß / Spraͤchend / das Ist min bluͦtt
+Was der Herr sinen Juͤngern darge //
+reicht hab / oder was si getrunken haben
+Ecolampadius
+Allso Herr Benedict Ist uch Lieb
+das Ir uch woͤllen verziechen / der
+Ingefuͤrten figuren / So wil Ich uch
+von stuͤnd an uff uwer frag antwuͤrtten / Wo aber
+das nitt / willen wir / das vordrig
 vorhin abrichtten
-Also HerrBenedic Ist uch lieh
-Ingefütte fign
+Pfarrer /
+Gib Ich antwuͤrtt minen Herren doctorn
+von wegen der Ingezognen figuͤr
+Ich hab dieselben In die Acta geben
+vnnd so Ich recht Indenck bin / dieselben
+erklaͤret / vnnd darumm nitt nott dieselben wyt //
+ter zuͦerscheinen holen vnnd begeren wytter
+In wytter /
+entscheidung /
+Alls vor / lasß die figur In Ir wuͤrde
+stan /
+antwurt Ecolampadius /

@@ -1,46 +1,29 @@
 # Seite 148
 
-der N.
-rentt
-et pop
-onch
-am
-den 8
-berif
-a ist
-Obr.
-all
-handen
-57
 Die erst Schlußred
-beschuͤtzen / Zum andern lieben Christen / Die //
-wyl der pronimnal gar ernstlichen tringet  den
-vnuͤberwindtlichen Spruch / der geistlich richts
-alles / i a ad Corinthos ij ͦ cap: Das von eijn Jeden
-Christen verstanden werden muͦß / die wyl niemandes
-Christi ist / der nit sin geist habe / zum Rhoͤmern
-am viii cap: Da hat der provincial aus
+beschutzen . Zum andern lieben Christen / Die //
+wyl Der prouincial gar ernstlichen tringet Den
+vnurberwindtlichen Spruch / Der geistlich richts
+alles / 1ͣ ad Corinthios ijͦ cap: Das von eim Jeden
+Christen verstanden werden muͦß / Diewyl niemands
+Christi ist / Der nit sin geist habe / Zum Rhoͤmern
+am viij cap: Da hat Der prouincial ane
 gschrifft soͤllichen herlichen / spruch vnderstanden
-weim
-ze verduͤncklen / vnd das mit zwe zweyen fragenn / die
-erst / So der geist alle Christen / muͤsse lerenn /
-vnd one den geist des hern vnnd eygnem ver //
-stand des götlichen worts / kein gloub gehapt
-Warumb wir dan so
-werden mog /
-vyssigk den nuͤw erwachsßenen glouben predigen
-welche frag / fromen / Christen ob sy nit  sye
-ein offne  Calumnia vnnd laͤres vmbtriben soͤllend
-Ir alle vrtheillen / Es ist auch allen Christen bekant
-Das wo got nit lert / alle predig vergebenn
-Noch dennost / Hat, got  der her
-sind /
-disß ordnung ho Damit dester mer lieb vnnd
-einigkeit vnnder den Christen bestuͤnde gewellet
-Das sy einandern on vnderlasß wysen vnnd leren
-welche ordnung gotes gar klaͤrlich
-soͤllten
-durch den paulum / am dritten capitell Daten zum
-Chorinthern / Epist: pri: beschriben ist. Das ortt
-will ich uͤch laͤsen
-wer ist nun paulus
+zeverduncklen / vnd Das mit zwo zweien fragenn / die
+erst / So Der geist alle Christen / muͤsse lerenn /
+vnnd ane den geist Des hern / vnnd eignem ver //
+stand Des goͤtlichen worts / kein gloub gehapt
+werden mog / Warumb wir Dan so
+vlyssigk Den nuw erwachssnen glouben predigen
+welche frag / fromen / Christen ob sy nit sie
+ein offne Calunia vnnd laͤres vmbtriben / soͤllend
+Ir alle vrtheillen / Es ist ouch allen Christen bekant
+Das wo got nit lert / Alle predig vergebenn
+sind / Noch dennost / Hat got Der her
+Disß ordnung ha Damit dester mer lieb vnnd
+einigkeit vnnder Den Christen bestuͤnde gewellet /
+Das sy einandern on vnderlaß wysen vnnd leren
+soͤllten . welche ordnung gotes gar klaͤrlich
+Durch Den paulum / am Driten capitell zum
+Chorinthern Epist: priͣ: beschriben ist / Das ortt
+will ich vͤch lesen . wer ist nun paulus

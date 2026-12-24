@@ -1,26 +1,26 @@
 # Seite 276
 
-Die ander Schlussrd,
-ie kiech Christi, machet nitt gesahz vnd lott
-aur gettes wort, Deshalb all monschen dazun¬.
-gen, So man nampt der kilchen bott vns
-nitt witter bindend, dann Si In gettlichem
-wort gegruͤndt vnd botten vind¬
-Meister frantz kolb
-nnd vnd feid von gatt demn vetteg/ vnd vnsaem
-herren Jsu christi / mon Chriwlten
-s f d n dr cd
-In dee Eisten vnser Schlußreden, gnugsunklich
-erlutrot het, wie da Sie der Christenlich Jrureid
-dero das einig hapt, er Christus Jrsus, Nach
-lit des andren Crtichle, vnsers vralten Eristen¬
-lichen glaubens, der ibe lutrt / Ich gloub In Jesum
-Sinen einigebernen Sun, vnsorn herren, mercet
-moncllich vnseen hairren vnser hopt, vnsern hei¬
-lind, vnsern libendigmacher, vnsern anthilter¬
-wasern rugeu vithef vnd kermwister, den vndd
-dcheinen andem, wider Jn humel nach iff ertrich.
-abennen wir, En diserm bliben wir, dehenns an¬
-dren Stim heiren wir, wie dann diser otichel
-nigsamflich, mitt gmatiger geschrifft er¬
-litit ist ond ganz ungezwiflet / bj denenn¬
+Die ander Schlußred,
+Die kilch Christi, machot nitt gesatz vnd bott,
+ane gottes wort, Deßhalb all menschen Satzun //
+gen, So man nempt der kilchen bott, vns
+nitt witter bindend, dann Si In goͤttlichem
+wort gegruͤndt vnd botten Sind,
+Meister frantz kolb,
+Gnad vnd frid von gott dem vatter, vnd vnserm
+herren Jesu christo, Amen, Vßerwelten
+gottes fruͤnd, Nach dem min bruͦder Berchtold,
+In der Ersten vnser Schlußreden, gnuͤgsamklich
+erluͤtrot hat, was da Sye die Christenlich gemeind,
+dero das einig hopt, sye Christus Jesus, Nach
+lut des andren Artickels, vnsers vralten kristen //
+lichen gloubens, der also lutet, Ich gloub In Jesum
+Sinen eingebornen Sun, vnsern herren, merckt
+mencklich, vnsern herren, vnser hopt, vnsern hei //
+land, vnsern laͤbendigmacher, vnsern enthalter,
+vnsern einigen Bischof vnd lermeister, Den, vnd
+deheinen andren, waͤder In himmel noch vff ertrich,
+bekennen wir, In diserm bliben wir, deheins an //
+dren Stimm hoͤren wir, wie dann diser Artickel,
+gnuͤgsamcklich, mitt gwaltiger geschrifft, er //
+luͤtrot Ist, vnd gantz vngezwiflot, by denenn,

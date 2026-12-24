@@ -1,33 +1,28 @@
 # Seite 564
 
-raͤch Iren den das Ceagelin gottes / das
-das apfor der heyde / agenaͤn
-geheiligett durch den Heilch go st
-gedrns
-scye
-as uns geartwirt ist worden das
-rein epfer / syen die gloubigen mitt
-Ire bittes nid derglych Anag Hie
-nit verstan werden / Clan alle unser
-gertiftikeyt / Jst usuber vor gett /
-Alls si selbs nred sind / vnd ouch
-Sseivas dasselb bezuͦgt / dann
-t ottwaͤ dig das en adas
-reir epfer werde gebe das deszen
-1
-d
-gluchförig sye
-artinsutzer
-shalb Sapt Saulus / gehailiget
-dan herlige / geist / in voran /
-gehoͤrt wortten / So wed die hatzn
-wordre silbs u
-ih
-/durch den glouben
-rein / Riton / 15 ͦ Ad Romanos ir /
-gidins /
-as Herr Marhenus, gegntwipit
-ehatt / urd spricht / wir syer unrei
-uso /hirtzen So werd win der
-geheiligott durch den heilign gist /
-nag nitt verstacg wern von der heilih
+reich Inen dar das Euangelium gottes / das
+das opfer der Heyden / angenaͤm sye /
+geheiligett duͤrch den heiligen geist /
+Egidius
+Das vns geantwurt Ist worden / das
+rein opfer / syen die gloubigen mitt
+Irem bette / und derglychen mag hie
+nit verstanden werden / dann alle unser
+gerechtikeyt / Ist unsuͤber vor gott /
+Alls si selbs anred sind / und ouch
+Esayas dasselb bezuͤget / darumm
+So Ist nottwaͤndig das ein ander
+rein opfer werde geben das disem
+Text glychfoͤrmig sye
+Martinus Butzer
+Desßhalb Sagt Paulus / geheiliget
+durch den heiligen geist / In voran //
+gezoͤigten wortten / So werden die hertzen
+von Inen selbs unrecht unrein / durch den glouben
+rein / Actorum / 15 / Ad Romanos 12 /
+Egidius /
+Das Herr Martinus / geantwurt
+hatt / und spricht / wir syen unrein
+In unser hertzen / So werden wir doch
+geheiligett durch den heiligen geist / Es
+mag nitt verstanden werden von der heilig

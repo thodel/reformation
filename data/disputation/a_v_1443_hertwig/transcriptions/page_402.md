@@ -1,32 +1,31 @@
 # Seite 402
 
-Allthamer
-nnser antwurt hatt I noch niet abbeo /
-h diewyl wir clarlich dargethan
-habten / das die ein gemeischafft verstande
-werden sol onn wil es nochclilicher
-darchon Min laͤs nitt wer de
-den luet selbs / sür ud sr ued
-wurdt nit vollgen darrff / an einen
-ade et oder mer / ddient die ger
-erschafft oder gesellschafft zür ußteil
-igozmusses / hie ouf allso verstrnb
-wera / die ert so wir habe n /
-ggezogn besunder uss Johanne / zoͤgen
-ms, clarlich anser / geweusthafft
-sin geeischffta ber nitt die ußteil
-diek hiehaͤr gar mitt d
-weiger der beschliss / der
-ppostll u den Choichte da es
-statt, die geweischafft des Heiligen
-geists / Sertuitt uch allen / st die
-ushteil ig nitt unser / Aber wir ha /
-ben eir gehellschafft i epfachn
-sollchs geistes / des Hatt man
-h a denn Shilippeman2
-appittell / Ist zerdert en gesellschafft
-des geists
-Allthamer
-vnndenuͤrff, mines unnd sine usele //
-gag dem Cristarlichen läser
+Vnnser antwurt hatt er Allthammer noch nuͤt abbro//
+chen / diewyl wir / clarlich dargethan
+haben / das die ein gemeinschafft verstanden
+werden sol / vnn wil es noch clarlicher
+darthun / Man laͤß nitt mer dann
+den Text selbs / fuͤr vnnd fuͤr / vnnd
+wuͤrdt nit vollgen daruff / an einen
+andren ort oder mer / dient die ge//
+menschafft oder gesellschafft zuͦr vßteilung
+Ergo / muͦsß es / hie ouch allso verstanden
+werden / die ort so wir haben an//
+gezogen besunder vsß Johanne / Zoͤigen
+vns / clarlich / vnnser gemeinschafft an /
+Sin gemeinschafft aber mitt die vßteilung
+dient hiehaͤr gar nuͤtt / vnn noch
+weniger der beschluͤsß / der 2
+Eppistell zuͦ den Chorinther / da es
+statt / die gemeinschafft des Heiligen
+geists / Sye mitt vch allen / Ist die
+vßteilung nitt vnser / Aber wir ha//
+ben ein gesellschafft In epfachung
+sollichs geistes / des hatt man
+ouch zuͦ den Philippern am 2
+Cappittell / Ist zendert ein gesellschafft
+des geists / etc
+Allthammer
+Ich vnnderwuͤrff / mine vnnd sine vßle//
+gung dem Cristanlichen laͤser
 Zwingli

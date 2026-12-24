@@ -1,38 +1,33 @@
 # Seite 551
 
-sesodi 1ir/ Numer
-lch ehedrtt das taͤglich uffopfern / So
-der grasß beschicht / dan sin etlich
-kigie des gesatzes / Eitwas in Niwe
-hastrt oeditt hatt So Paulus
-beicht / ab habreos 10 / das gesat
-hatt den schattn von den zuͦtif
-dangen
-t
-Matins Satzer
-Cas der Schülueist die Hebier ze
-zigen hatt / si sye in gloiben / noch
-ubell biricht gewaͤsen chut er
-unrecht der Bugu
-dei sanli / nach / a
-10 / ahedenket aber an die vordrige
-tag st walchn ir erlichtett so bis
-zurnd des lappittelle / Sir anche/
-das er meidt, Paulus / habe min /
-Die epfer des altte gesatzes / wollen
-unkräfftig anzoͤden vnnd were mitt
-en / So err ndir opher verwinrffet
-naͤscsopfer nitt euch verworffe /
-o wolle er werken uff disen Sillgisen
-ristus hatt mitt eine epler / die
-geheiligetn / das ist erwöltt gottes
-ewikeyt vollendett / Biss sid bie
-wort des appostelb / S Sinn
-volleddett / das Ist usgenacht / So würdt
-alles arders opferen / nusse vergeben sin
-und so nan meucht / Alls die maͤss //
-opserer fuͤrgebe E
-Helffe
-den Crieste
-nuͤss he clarlloch vollgen, das
-ey
+Exodi 12 / Numeri 28 /
+ouch beduͤtt das taͤglich vffopfern / So
+In der maͤsß beschicht / dann Ein Jetliche
+figur des gesatzes / Ettwas Im Nuͤwen
+testament beduͤtt hatt / also Paulus
+spricht / ad Hebreos 10 / das gesatzt
+hatt den schatten von den zuͦkunfftigen
+dingen etc /
+Martinus Butzer
+Das der Schuͦlmeister die Hebreer ge//
+zigen hatt / Si syen Im glouben / noch
+vbell bericht gewaͤsen thuͦt er Jnen
+vnrecht / der zuͤgnuͤsß Pauli / nach / am
+10 / Gedenket aber an die vordrigen
+tag / In wolchen Ir erluͤchtott etc bisß
+zuͦ end des Cappittells / Zum andren
+das er meindt / Paulus / habe nun /
+die opfer des altten gesatzes / wollen
+vnkraͤfftig anzoͤigen / vnnd werde mitt
+dem / So er ander opfer verwuͤrffet
+Sin maͤsßopfern nitt ouch verworffen /
+So wolle er merken vff disen Sillogismum
+Cristus hatt mitt einem opfer / die
+geheiligoten / das Ist erwoͤltten gottes
+In ewikeyt vollendott / disß sind die
+wort des Appostells / Sind Si nun
+vollendott / das Ist vsßgemacht / So wuͤrdt
+alles anders opferen / muͤssen vergeben sin
+vnd so man meindt / Alls die maͤsß//
+opferer fuͤrgeben / Es helffe den Cristen
+So muͦsß Je clarlich volligen / das es

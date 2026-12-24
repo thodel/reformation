@@ -1,35 +1,35 @@
 # Seite 334
 
-Pfarrer
-ist uß gnad und mitt yedernß. Daruff ein große tod
-den meister, etc., etc. Gschrib ist, das si aber ayre
-das sich gott also inlasse och zuͦgebringt komme, mitt allen
-sinen guͦtern, wie man den geben, so erlornē wir
-aber, das gott, de dem glouben wort und zuͦgebrug
-ist das und das das unser wort nützit bringt.
-dann ver vergessenn. Uns siemal unsern liebdienern
-sich irs ypracht und erklärung uff die lera plisst
-wollend wir vnsanz uff die acta , zum vnßer ,
-artlicher gmeind, lasen.
-Uff der antwurt M. Ulrichs, der wort etc. was
-von uns gewidottet, volher weisß uff die acta.
-uff eˀdpruͦf, und 19 were der selbig ist angefuͤrt
-mit weder hälffren, eyn vorgruͤss uss dem
-anhang der worti des deßelbigen nitt ußzgenommen
-handlett habend. Das beyüget die wort, ich erkenn
-disem und Paulum weiß ich, ir aber vor sind, ir
-doruß der messgleits zorn und thörnach endelstand
-possumus. Dan der da nitt uss
-geben handlet, den handlett, nitt davor, an übel
-das besigel die wurdigen herrn Matth.
-Der hertz sag, herr herr, wer habend in dinem
-ware wysgesagt und in allem, waiß die
-ussgraben, so siens aber uß reych geben nitt
-den hatt, umb 80 gelfen etc. Woch beschafften diener,
-dann der junge tibi selbs den tüfel uss den
-belszeren mitt ußrichten von wegen deß menschlichen
-Was der von Matt 17 clerlich jar tag der
-gehabt ouch geben, den 14. warlich, darnein
-sag ich üch, der do gebent minem, die
-wern, so ich tuͦn, wann er ouch tuͦn und
-geirre, danckher glouben alles davon. Wie besß
+ist vß gnad vnd nitt verdienst / daruff ein grosen teil
+der epistel zun Ro. gschriben ist / Das si aber anzeigett
+das sich gott also inlasse oder zuͦherberg komme / mitt allen
+sinen güteren wen man im gloub / so erlernen wir
+aber / das gott bi dem glouben wont / vnd zuͦherberg
+ist / Jo: 14. vnd das das vsser wort nützit bringt
+dann wie vorgeseit / vnd Sidmal vnser widerpart
+sich ires verstands vnd erclärung vff die Acta verlasst
+wellend wir vns ouch vff die Acta / in vnser
+erclärung ggrünt verlasen /
+pfarrer /
+Vff die antwurt / M. Vͦlrichs / Alle wort etc. / wie
+si von vns geredett verlasen wir vns vff die Acta /
+vff den spruch Actorum 19 / wie der selbig ist ingefürt
+nitt not wider zeäffren / ist aber gwüß vß dem
+anhang der worten das die selbigen nitt / vß glouben ge //
+handlett habend / das bezügett die wort ich erkenn
+Jesum / vnd paulum weiß ich / ir aber wer sind ir
+daruß der mißgloub irer / den hörenden vnd lesenden
+gnuͦgsam verstendig / Dann der da nitt vß
+glouben handlett / der handlett mitt dem wort gotts übel
+das bezügend die wort deß herren / Matth: 7
+Die do ouch sagen / herr herr wir habend in dinem
+namen wißgesagt vnd in dinem namen die
+tüfel vßgetriben / so si es aber vß rechtem glouben nitt
+tan hatten sind si gehisen worden boßhafftig diener /
+dann die jünger Christi selbs den tüfel vß dem
+beseßnen nitt vßtriben von wegen deß mißglou //
+bens / wie die wort Matth: 17 hell a clarlich zeigen der //
+gestalt ouch Jo. 15. Joannis 14. warlich warlich /
+sag ich üch / der do gloubt in mich / die
+werch so ich tuͦn / wirt er ouch tuͦn / vnd
+grösere / durch den glouben alleß samen / wie deß

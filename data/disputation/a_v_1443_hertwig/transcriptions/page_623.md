@@ -1,39 +1,29 @@
 # Seite 623
 
-ein andre HarJ sore zarharie/
-statt llso geschbige das der Eugen
-gotts afacht / vd sprichtt / herr der
-stharon wie lang eibaruust du dich
-hitt er uber Jer sl
-ud die Sett
-a / wider wölliche du erürnt
-bist / vnd das Ist Jetz das Seben zuget
-dare / unde
-Jen Eugell / der
-eir / ant wirtt
-tir
-met inradrt,
-gotte undtrastliche wortt / hie hab
-wir aber Eschafft / das die Eu gell
-mögen faͤr vnd bitten /
-colampaduns /
-iser Soruch Sachane / ist von
-ulmeister duch nitt verstanden/
-Es statt nitt da / das der Eigell
-gebetten hab / Es statt anf nit dar
-das gcb gatt si gebett erhört hab
-st aber ein
-das ist
-für geben
-sollichern
-Sche matisn
-ustht gesicht durch
-swatt des Engells
-windt derPropfet gelert / das by die
-zytt / der widerbure
-g
-Jherusalein
-schon vorhand sye / Es möcht einen / alls bard/
-unwurense wort / Alls bittendr wort
-Hiernss namen /
-Istie /
+ein andren harin fuͤren / Zacharie jo
+statt allso geschriben / das der Engell
+gotts anfacht / und sprichtt / Herr der
+scharen wie lang erbarmist du dich
+nitt be uber Jerusalem und die Stett
+Juda / wider woͤlliche du erzuͤrnt
+bist / und das Ist Jetz / das sibentzigost
+Jare / unnd der Herr / antwurtt
+dem Engell / der In mir In mir redet /
+guͦtte und troͤstliche wortt / Hie haben
+wir aber kuntschafft / das die Engell
+mogen fur uns bitten /
+Ecolampadius /
+Diser Spruch Zacharie / Ist vom
+Schuͦlmeister ouch nitt verstanden /
+Es statt nitt da / das der Engell
+gebetten hab / Es statt auch nit da /
+das geb gott sin gebett erhoͤrt hab
+Es Ist aber ein Schematismus
+das Ist In dem gsche gesicht durch
+furgeben der sollicher wortt des Engells
+wurdt der Prophet gelert / das by die
+zytt / der widerbuwung Jherusalem
+schon vorhanden sye / Es moͤcht einer / alls bald
+unwursende wort / alls bittende wort
+Hierusß naͤmen /
+Buͦchstab /

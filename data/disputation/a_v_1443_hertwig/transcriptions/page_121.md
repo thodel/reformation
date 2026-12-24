@@ -1,40 +1,32 @@
 # Seite 121
 
-verstand suͤll werd So Jst von ‖ von noͤten /
-aber nitt / Ob einer sin naͤchsten
-beleidigott oder erzuͤrnt / Ob gelich
-andern
-wol derselb / Jnn / oder einen
-nitt Jm verhoͤren woͤlti / das
-darumb ein gemein Concilium
-ver
-sammott vnnd gehaltten werd
-dann Jn kleinen haͤndlen den
-glouben nitt haͤfftig beruͤrend oder
-sunst / deheiner anndren kilchen
-Jst man wytter noͤttig / Aber Jn
-hochen stucken des gloubens / vnnd
-wo sich halsstarckig zertrennus wider
-Cristanliche einikeyt zweyen / vnnd dehein
-einige kilchen hoͤren woͤllen / Jst
+verstand soͤll werd Es Ist harun
+aber nitt von noͤten / Ob einer sin naͤchsten
+beleidigot / oder erzuͤrnt / Ob gelich
+wol derselb weder Inn / oder einen
+mitt Inn verhoͤren woͤlte / das
+Darun ein gemein Concilium ver //
+samwott vnnd gehaltten werd
+Darun In kleinen haͤndlen den
+gloͤuben nitt haͤfftig beruͤrend oder
+sunst / deheiner anndern kilchen
+Ist man wytter noͤttig / Aber In
+hochen stucken des gloubens / vnn
+wo sich halsstarckig zertrennuͤer //
+Cristanlicher einikeyt zweyen / vnnd dehein
+einige kilchen hoͤren woͤllen / Ist
 von noͤten / der gemeinen Cristaͤlichen kilchen
-Jn sollichen haͤndlen / vnnd schwaͤ
-ren loͤuffen zuhandlen / damitt nitt
-die einikeyt der Cristanlichen
-kilchen Jn
-vil Secten / vnnd Jn vil rotten zerteilt
-vnnd zertrent werden / Alls wir Jetz
-leyder vorhand saͤchen /
-Marthin Luͤtther
-So hatt Je
-Dni wittembergisch
-kilchen beredt / Er habe den recht
+In sollichen haͤndlen / vnnd schwaͤ
+ren louͤffen zuͦhandlen / Damitt nitt
+die einikeyt der Cristanlichen kilchen / In
+vil Secten / vnn In vil rotten zerteilt
+vnnd zertrent werden / alls wir Jetz
+heyder vorhand saͤchen / Es hatt Je
+Marthin Luͤtther Sin wittenbergische
+kilchen beredt / Er habe den recht //
 ten waren glouben / vnnd verstand
-der Schriffte /
-sine anhaͤnger Jm Tütschen land
-So hatt
-Jm sollich statt / vnnd glouben geben
-anhengig kirchen /
-dergelichen alle
-solchs /
-Meister Vlrich Zwingli
+der Schrifftte / Dergelichen alle
+sine anhaͤnger Inn vestencklich
+khafft krefftencklich statt / vnnd glouben geben
+anhangent vnnd g geben /
+Es hatt Meister Vͦlrich Zwingli

@@ -1,32 +1,31 @@
 # Seite 449
 
-So fragt Herr Benedict / was der
-Herr den Jungern gereicht habe / Gibe
+Es fragt herr Benedict / was der
+herr den Jungern gereicht habe / Gib
 Ich Im / antwurtt / den kelch oder den
-wyn / Aber nitt schlechtlich / Sunders
-das er sin lyden / Inen damitt bevelche /
-vnnd si zuͦ einer dancksagung Infuͤre /
+wyn / Aber nitt schlechtlich / Suͤnders
+das er sin lyden / Inen damitt beuelche /
+vnd si zuͦ einer dancksagung Infuͤre /
 Pfarrer
-Ferrer
-Das vnnser Puͤndtnuͤß am
-Crutz versichert worden sye / wurdt nie
-verneinen mand / lutt der wortten selbs / So si
+Von we Das vnnser Puͤndtnisß am
+Crutz versichert worden sye / wuͤrdt nie//
+mand luͤtt der wortten selbs verneinen So si
 mellden / das Ist min bluͦtt / das es am
-crutz vergossen sye / In woͤlchen wortten
-so der Herr gesagt hatt / Trinckend
+cruͤtz vergossen sye / In woͤlchen wortten
+so der herr gesagt hatt / Trincken
 All daruß / das Ist min bluͦtt / hab
-er Inen das gegeben / So er Inen dar
-gebotten / vnnd geheissen trincken bevolchen
-hatt / Darum das disers wortt / den
-Sinn vnd verstand / nitt haben moͤgen /
-Begeren wir dargegen Schrifftlichen
-vnnderrichttung / die vns vor soͤllichem
-verstand In vnnser gewuͤßne
-versichren moͤgen / Das der Herr
-mitt soͤllichen wortten / trincken das /
-vßgeteilt hatt / So er darnach am
-Crutz vergossen hatt / von der vß
-teilung waͤgen / vß Petro vnnd
-der Epistel zuͦ den Hebreern / kan
+er Inen das gegeben / So er Inen dar//
+gebotten / vnnd geheissen trincken beuolchen
+hatt / darum das disere wortt / den
+Sinn vnd verstand / nitt haben mogen /
+Begeren wir dargegen Schrifftlich vnn//
+derrichttung / die uns von soͤllichem
+verstand In vnsere gewuͤsßne
+versichren mogen dann der herr
+mitt sollichen wortten / trincken das /
+ußgeteilt hatt / So er darnach am
+Cruͤtz vergossen hatt / von der uß//
+teilung waͤgen / usß Petro vnnd
+der Eppistell zuͦ den Hebreern / kan
 niemand verneinen / Probiert aber
 darmitt nitt / das die wort / das

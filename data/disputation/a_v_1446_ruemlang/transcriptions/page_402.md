@@ -1,57 +1,29 @@
 # Seite 402
 
-40
-eigene handgeschrifften hochar geschickt worden darum er ſich
-weder Johan Zeckonen lassen sich hören, alß ohnen der
-zit zuͦ kurtz angezeigt sye, er komme nitt koͤlegen und tuͦnd
-aber ietz schier in yoncken verschinen, das ist min brieff
-überantwurt ist geworden, darumb er wol angefogenn.
-hett mögen harkomen, über das hatt inn nun Leberherr
-und bruͦder min glich lang darine uff die dispu
-erordert, deshalb er sich der zehalb nitt beklagen.
-noster
-mag, darnach schribt er uns in sinem brieff, den
-Christenlicher Disputarien schile si börzerstl und scriben
-mir vil rechter für, vor welichen er nitt mer
-Dispürenn welle, wil also das urtel der schrifft von
-der christenlichen gemeinde uff ander richten werd,
-welichs dorby der schriffter gantz , wider ( wie in vergangne )
-tage, gnuͦgsamlich, hierin drey ist, darinn hatt er selbs
-vormals an richter zuͦ Baden dispuieren, ietz aber von
-wil er unruͤwiger richter haben, darumb er werden
-schafft, noch exemplar der gschrifft hatt, so er nu nitt hie
-ist, und ich gegen im nichtz handlen kan, beguͦg ich
-mich offenlich vor diser gemeind, gottes, das ich verbuͦtig
-zuo dem edblen und mencklichem miner lar anwurt
-zugeben, weiß sy ouch mitt göttlicher schrifft zuͦ erhalten.
-wo mir ein frier scherer, ob er bestimpt wirt,
-verhofft, also ab werd, ab fromm, verstaͤndig christen
-S.
-erkommen, das die sach an mir nitt erwunden hatt.
-sonder das ich ime dann ich schuldige gewesen wer
-gern hab.
-stilstand
-b .
-und ett
-den werde
-etc .
-in
-und
-sich
-S.
-das
-gescheiden .
-feste
-an vnd
-mittren .
-seiner
-werden .
-worden .
-und
-worden .
-werden .
-was
-und
-Das
-schreiben
-in
+eigne handgeschrifft hiehar geschickt worden darinn er sich
+widert hiehar zekommen / Laßt sich hören alß ob im die
+zit zuͦ kurtz angesetzt sie / er konne nitt fliegen / vnd sind
+aber ietz schier iij wuchen verschinen das im min brieff
+überantwurt ist worden Darumb er wol angeflogen
+hett mögen harkommen / über das hatt inn min lieber herr
+vnd bruͦder M. vͦlrich lang daruor vff die dispu//
+tation / eruordert / deßhalben er sich der zithalb nitt beklagen
+mag / Darnach schent er vns in sinem eim brieff die
+Christenlichen disputation schilt si kätzersch vnd schlecht
+mir vil richter für / vor welichen er mitt mir /
+disputieren welle / wil also das vrtel der schrifft von
+der Christenlichen gemeind / vff ander richter wenden /
+welichs doch der schrifft gantz wider / wie in vergangnen
+tagen gnuͦgsamclich ghört worden ist / Darzuͦ hatt er selbs
+vormals / an richter zuͦ Baden disputiert / ietz aber / von
+wil er vnuerwegert richter haben / darumb er weder
+schrifft / noch exempel der gschrifft hatt / So er nun nitt hie
+ist vnd ich gegen im nichtz handlen kan / betzüg ich
+mich offenlich / vor diser gemeind gottes / das ich vrbüttig
+bin / dem Eckken vnd mencklichem miner ler antwurt
+zegeben / weiß sy ouch mitt göttlicher schrifft zuͦ erhalten /
+wo mir ein frier sicherer blatz bestimpt wirt /
+verhoff also / es werden all fromm / verständig Christen
+erkennen / das die sach an mir nitt erwunden hatt /
+sonder das ich me dann ich schuldig gewesen wer
+getan hab.

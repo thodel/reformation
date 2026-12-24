@@ -1,45 +1,31 @@
 # Seite 586
 
-1
-ugess gebt
-giduns/
-iewyl uff gestir / genuͦgsen / mch
-agezign / die da bestaͤtti //
-senn / das upfir dermaͤss / Alls wir un //
-hoffe / darn Ceir es / by daselli //
-Iulasin bilib / unnd bemelchen
-artis /und den Crusta
-lasser / os dirwyl die näss
-tih ist allso la
-ytt wach
-alteig der Sprucs Schrifft / vor
-uis vorgeelt / and bistattigit
-nich digartz
-nnd
-all gottlich lyner / dir sollich
-allso urstin 5 haen elgt
-nottwandig / harnach das all nass
-n opfr Ist / dre
-sppricht, das gott
-habr gsat I die kilichen Eetlich
-pposall / Ettlich Srpfis
-dubiweeg ohllye e
-siewyl diche wr w gutt
-gisatzt i dir kilf ist wid di
-Cass gsern tbiss
-argn at
-uff wie
-oglich s, das
-ct
-it warhaffftig sye / den ist
-ert gssproch Mattfun ulen
-Ir leblli by us bille bssz
-der wellt n un
-Hatt
-by
-ch
-uff
-dis
-Litt
-e
-+
+Zuͤgnuͤsß gibt
+Egidius /
+Diewyl uff gestern / genugsam spruch
+sind angezogen / die da bestaͤtti //
+gen / das opfer der maͤsß / alls wir ver //
+hoffen / werden wir es / by deselbi //
+gen lassen beliben / und beuelchen
+den Actis / und dem Cristenlichen
+laͤser / und diewyl die maͤsß ge //
+standen Ist / allso lange Zytt / nach
+Innhaltung der Spruch Schrifft / von
+uns vorgemelt / und bestattigit
+durch die gantze Cr und
+all gottlich lerer / die sollich
+allso verstanden haben / volgt
+nottwendig harnach das die maͤsß
+ein opfer Ist / dann P zu
+den Eph 4t spricht / das gott
+habe gesatzt In die kilchen / Ettlich
+Appostell / Ettlich Propheten / Zuͦ
+einer erbuwung des lyb C unn
+Diewyl disser lerer von gott
+gesatzt In die kilchen Ist wider die
+maͤsß gesin bisß uff unser Zyt
+mag nit moglich sin / das si
+nit warhafftig sye / dann Cristus
+Hatt gesprochen Matthei ultimo
+Er wolle by uns beliben bisß zu
+end der wellt / unn Johannis 14 hatt

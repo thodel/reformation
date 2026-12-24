@@ -1,40 +1,30 @@
 # Seite 128
 
-Crepitus artuum .
-ereden, dann
-den handel und span so
-er mit den Predicanten
-von Straßburg hatt.
-darüber wir nitt schriben sind.
-Niclaus Brieffers protestation. Ir habend herr
-.
-Prouincial (wie ir gesprochen) zween scripturæ
-anzoͤigt, aber darbi vil angesagenn, wie non
-fürnüt scripture sed facti . Namlich den handel
-So sich mitt den predicanten Strasburg ver¬
-bussen hatt betreffende, dessglichen habend die
-predicanten, Capito und Martini, Bützer
-ouch harfürgebracht ✳ und soͤlichen disen handel
-wie ein Ersamet Rat und Presidenten nit
-Wider .
-zu lassen an dise disputation vorzügen unnd
-vermischen sonder sol allein gehandlet werden.
-was da dient für oder wider die schlußred
-der predicanten, wie vorgemeldett ist, witer
-herr Prouincial, damitt ir nitt missverstandend.
-eins Ersamet Rat und der Presidenten Meinung
-üwer wurde ist erlangt ze diszputeren mitt der
-erbotten geschrifft , und nitt allem mitt gschrifft die mitt
-geirat und uszgetruckten worten, ir wider die
-schlußrad der predicanten, sonder ouch mitt geschrifft
-uss welicher ir darum und anzogen mögend.
-das uss derselbigen gschrifft warhafttenklich volge¬
-das der sig, weder der schlüßend der plenck.
-Capito unnd Büseren protestierenn
-Brispurg protestiert zuͦ Marburg und
-Capiconis .
-reden .
-S.
-des
-etc .
-Den
+zereden / denn den handel vnd span so
+er mitt den predicanten von Straßburg hatt /
+darüber wir nitt presidenten sind / .
+M. Niclaus Brieffers protestation . Ir habend herr
+provincial (wie ir gesprochen) zwen locos scripture
+anzougt aber darbi vil angezogen / que non
+fuerunt scripture sed facti . Namlich den handel
+so sich mitt den predicanten ze von Straßburg ver//
+luffen hatt betreffende / Deßglichen habend die
+predicanten W. Capito vnd Martinus Butzer
+ouch harfürgebracht / vnd sölichen disen handel /
+wil wir ein ersamen rat vnd die presidenten nitt
+zuͦ lassen in dise dispuͦtation witer inzüchen vnnd
+vermischen sonder sol allein gehandlet werden
+was da dienet für oder wider die schlußred
+der predicanten wie vorgemeldett ist . witer
+herr provincial / damitt ir nitt mißuerstandend
+eins ersamen ratz vnd der presidenten meinung
+üwer würde ist erloupt ze disputieren mitt der
+helgen geschrifft / vnd nitt allein mitt gschrifft die mitt
+heitaren vnd vßgetruckten worten sie wider die
+schlußreden der predicanten / sonder ouch mitt geschrifft
+vß welicher ir dartuͦn / vnd anzougen mögend
+das vß derselbigen gschrifft warhafftenklich volge
+das da sig wider die schlußred der predicanten .
+D. Capito vnnd Butzerus protestierennd
+Butzerus protestiert in namen sin vnd
+Capitonis

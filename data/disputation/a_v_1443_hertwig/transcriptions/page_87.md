@@ -1,36 +1,32 @@
 # Seite 87
 
-Articlen
-unnd das In andier digen nach also
-gebrucht weden
-Unnd sind allso / uff beyden sydten
-gesassen
-Demnach Jst Hanift beruifft waden / Herr
-henradt trayer dator Gheologus
-mmmstuer
-Prommial redage, Brdens /
-Der ist gestanden / vnnd hatt angezaigt
-sine
-Schlusßreden Cristenlich
-unnd nitt gottles sin / Sunders sich all//
-wagen vnnder worffen, Cristenlichen
-kilchen erkantnuss /
-Bermeindt ein Statt Strassburg / nitt
-geschmützt haben,
-Die keyserlichen Regenten, / mitt
-denen von Strasßbug / verschaffen
-Inn faren zelassen /
-Erbotten uom die 1 Schlusßreden
-mlich
-zudisputieren wo das
-nitt wo es inen genalt, vnnd
+Vnnd das In andren dingen Articlen ouch allso
+gebruͤcht werden /
+Vnnd sind allso / uff beyden Sydten
+gesaͤssen /
+Demnach Ist Haruff beruͤfft worden / Herr
+Conradt traͤyer Doctor Theologus
+Prouincial Prediger Augustiner / Ordens /
+Der Ist gestanden / vnnd hatt angezoͤigt
+sine jc Schlusßreden / Cristanlich
+vnnd nitt gottlos sin / Sunders sich all//
+waͤgen vnnderworffen / Cristanlicher
+kilchen erkantnusß /
+Vermeindt ein Statt Strassburg / nitt
+geschmuͤtzt haben /
+Die keyserlichen Regenten / mitt
+denen von Strassburg / verschaffen
+Im faren zelassen /
+Erbotten vmm die jc Schlusßreden
+zuͦdisputieren / wo das zimlich
+nitt wo es Inen geualt / vnnd
 vor einem richtter /
-strantwurt den Gischoff von Losen
-von wegen sines usbelibens / usß
-verbott des keysers / das er nitt dispn /
-tieren solle /
-Erbotten für sich selbs zu disputieren
-nitt in namen des bischoffs / noch dere von fri //
-bura / vnnd was er disputiere / wölle er / der //
-ristenlichen kilchen vnnderwuͤrffig machen / vnnd
+Verantwuͤrt den Bischoff von Losen
+von wegen sines usßbelibens / usß
+verbott des keysers / das er nitt dispu//
+tieren soͤlle /
+Erbotten fur sich selbs zuͦdisputieren /
+nitt In namen des bischoffs / noch dere von fri//
+burg / vnnd was er disputiere / woͤlle er / der
+Cristanlichen kilchen vnnderwuͤrffig machen / vnnd
 Concilien /

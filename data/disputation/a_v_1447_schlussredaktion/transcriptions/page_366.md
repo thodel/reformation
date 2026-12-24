@@ -1,30 +1,30 @@
 # Seite 366
 
-Die vierd schlußsred
-flesch Im bron / pessen Im nachtmall verheisen /
-vnnd erklaͤrts mitt den wortten / oder muͦdren
-der znden / dient vns mer / weder siner meynung
-Dann vor denselben worten / da die zuͦden mur //
-vetenn / Matt Christus sich mitt vill worten dar //
-gelenn das er das laͤbonndig brot waͤre / Das
-vom himell herab komen waͤre welches vyll
-ein ander brott / weder / Das / Das Moyses geben
-heite / da aum die znden nit verstaͤnden / wie
-er das meinte / Das ist wie er ein brot oder
-Spyß waͤr/ So thut er sich mitt den worten
-pff vnnd spricht / Das ist aber der wiel des
-viters der mich gesandt hatt / Das alles das
-er nuir gist ich Darhon nuitziet verlierere sades
-Das by dem leben behallte Inn der lesten zeteJen
+Die vierd schlußred
+fleisch Im brott / zeessen Im nachtmall verheissen /
+vnnd erklaͤrts mitt den wortten / oder murren
+der Juden / dient vns mer / weder siner meynung
+Dann vor denselben worten / Da die Juden mur //
+retenn / Hatt Christus sich mitt vill worten dar //
+gebenn Das er das laͤbenndig brot waͤre / Das
+vom himell herab komen waͤre / welches vyll
+ein annder brott / weder / Das / Das Moyses geben
+hette / Da nun die Juden nit verstuͦnden / wie
+er das meinte / Das ist / wie er ein brot oder
+Spyß waͤr / So thuͦt er sich mitt den worten
+vff / vnnd spricht / Das ist aber der will des
+vatters / Der mich gesandt hatt / Das / alles das
+er mir gibt / ich daruon / nutzit verlierere / sonders
+Das by dem leben behallte / Inn der lesten zyt. Jetz
 thuͦt sich Christus aber klaͤrer vff / was er meine
-mit dem geben / was Im der vatter gebe / c.
-vnnd spricht alls das isß der wilr des
-der mich gesandt hatt / Das ein jeder der
-den vnn erkennt vnnd vff In trmet/ ewigs leben /
-habe / vnnd das ich dem bim leben / behallte / zur/
-lesten zyt Allß nun Christus Inn ver //
-genden worton Imselbe so vll zuͦgeben hatt / Das er
+mitt dem gebenn / was Im der vatter gebe / etc
+vnnd spricht allso das ist der will des
+der mich gesandt hatt / Das ein Jeder Der
+den sun erkennt / vnnd vff In truwt / ewigs leben
+habe / vnnd Das ich dem bim leben / behallte / zur
+lesten zyt / Allß nun Christus Inn ver //
+genden worten / Im selbs so vill zuͦgeben hatt / Das er
 sich ein thurer brot macht weder moses geben hette //
-ouch so thur macht / Das wer sich an Im liesse //
-der hete ewigs leben / habennd die Juden gemurtt
-nit allein das er sich ein brot macht sonders ouch
+ouch so thur / macht / Das wer sich an Im liesse /
+Der hette ewigs leben / Habennd die Juden gemurret
+nitt allein das er sich ein brot macht / sonnders ouch

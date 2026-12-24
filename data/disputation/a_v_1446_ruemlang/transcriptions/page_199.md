@@ -1,46 +1,37 @@
 # Seite 199
 
-vberbracht
-Actum nennag
-vor mittag.
-Die von Seon, Petri de Geli ꝫ von
-S.
-monach Conrad uff vns Christ
-sonder allein, uff die so die brüch und gewohnheiten
-deß gſatzes noch verbrend , das aber Christoph
-verstoßen, gen Sann gottsh beschar, eß nitt
-unbillig wider der unghorsamē und da
-eigenüßen vergeben geringe ſind , das aber der
-widerchrist semlichs getan sol haben
-nitt war hie der Widerchrist verstanden sol werden
-S.
-Bürcher
-ob der Bapst oder ander sie
-Wir lassandt bliben , bi dem vrtel der glubigen
-wann
-domino
-das ein lùtˀ getrot lantritte alle christen
-derglychen haben wir ouch in den Grossen
-und den
-So lass ich nieman gwysen machen,
-spisß och trunck etc. Diewil dann die offislentz
-ler verbütett , an sondere tag die gwissen
-nun
-der glöubigen zu binden, so letz am tag, das
-den widerchristlich wandē, soͤliche understanck
-und besst, was der widerheist. Wir es bätts
-hingenomen hatt.
-Diewil ir gester haben zuͦ geben, dem sonn amtag und
-xij botten tag von der kilchen mögen uff sin
-worden mögend auch clise stück bestan , das aber
-ich gefragt, ob der bapst wäre, der widerchrist
-wolt ich mitt biblißchen müssen darwider grett hab
-witer
-Lönspang, der sag zuͦgriffen, das wer ouch anders
-schreiben in der billen mitt begriffen zuͦ gfengnachten
-ordnung und leon dienend, ouch halten,
-ein jede geſch
-domino Galgen Paulo, 1. cor. 15. Das an anyntz
-Büchstab .
-Buchstab
-ein
+Actum Mentag Actum Mentag
+vor mittag /
+Buͦchstab
+Die wort Sancti pauli Ad gal : 4 von tagen
+monaten etc. Dienend nitt vff vns Christen
+sonder allein / vff die so die brüch vnd gwonheiten
+deß gsatzes noch übtend / Das aber Chrützgeng
+vastagen etc. bim bann gebotten bißhar ist nitt
+vnbillich / wider die vnghorsamen vnd die so
+ergernüssen zegeben geneigt sind / Das aber der
+widerchrist / semlichs getan sol haben / verstan ich
+nitt wer hie der widerchrist verstanden sol werden ob
+der ob der bapst oder ander siend . /
+Bützer
+Wir lassends bliben / bi dem vrteil der glöubigen
+das wann / das ort der zun galatar antrifft alle christen /
+derglichen haben wir ouch zuͦ den Colossern : 2 .
+So lassen land nun üch niemant gwüssen machen etc. über /
+spiß oder tranck etc. Diewil dann die christlich
+ler verbütett / an sondere tag die gwüssen
+der glöubigen zuͦ binden so lit am tag / das nur nur
+der widerchristlich gwalt sölichs vnderstanden hatt
+vnd heisst vnß der widerchrist / wer ie sölichs
+fürgenommen hatt . /
+Buͦchstab /
+Diewil ir gester haben zuͦgeben / den Sonnentag vnd
+xij botten tag / von der kilchen mögen vff sin gsetzt
+worden / mögend auch dise stuck bestan / das aber
+ich gefragt / ob der Bapst wäre der widerchrist /
+wolt ich mitt biblischer schrifft darwider gerett haben
+Aber witer an der sach zuͦ griffen / das wir ouch andre
+schrifften in der Bibli nitt begriffen zuͦ Christlicher
+ordnung vnnd
+ler / dienend / ouch halten mögen vnd in zeigen / find ich
+bim helgen paulo / 1 Cor : 15 . das er anzücht /

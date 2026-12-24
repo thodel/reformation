@@ -1,32 +1,31 @@
 # Seite 694
 
-210
-Dae vi Schlussrad,
-Hrister Vlrich zwngli//
-i geme Sin dee Pfaprirs arzninent val / das
-wir fnd vnser guͤnd, misten fung thin / vnnd
-deschalb das faͤgfur bewaͤren, vnd Jst aler vorhar
-gnntanzeigt dis Christun vnser orlesir, bezlung
-mittler, errfuner , allein Jst, wie dann In vorgan¬
-den Shenu snnden gnigsm azagt, Cas aler d
-ind gestraft, vnd das geboren kind gestoclen, vr/
-walt darumb dehein fagfue, Dann Soliche Straft,
-hie In zitt beschachen Jst, Si Ist ouch nitt ein kr¬
-zalnug der sund, noch erwaͤrben der gnid gottes¬
-Brnn Erur eidnngru sind grlichwichtig dar kunft /
-gen ie dr vns get wirdt eroffnen, Aer die
-tinien kgt due Junt de gmnen gischreen zi / de
-mitt Ervne bawar, vnd Jn gehorsame Erett/
-d on n rn i vn der truosl du
-wir wuͤssen das die trubsal, gedult mathen, gedult
-aber bewaͤrnug, vnd die bewaͤrnug beuigt beffinung,
-vnd die boffnug bringt vns nitt zuschandenn i
-Das Ettlich vordampt worden, Jst war, aber die
-vngloͤubigen, daruon gmig gesagt, was bewaͤrt aler
-das, das ein fagfur gyr, Das die kind nitt suilig
-moͤchten werden and den touff, Jst mit, wil aber
-har nitt gedisputiert worden, Das wir orlost gion
-Ban Christe, vnd danocht auch Steeben muͤssen, vnd
-Eranchheit liden, Sicht dem glich, Sam der ptarrer
-engen welle d lfug Christri nit vllanei
-Soder lillich tod , nitt ouch wverde hantgrnamenn /
+Die .vij. Schlusßred /
+Meister Vͦlrich Zwingli /
+Die gantze Summ des Pfarrers argument wil / das
+wir fuͤr vnser suͤnd / muͤssen gnuͦg thuͦn / vnnd
+deschalb das faͤgfuͤr bewaͤren / vnd Ist aber vorhar
+gnuͦg anzoͤigt / das Christus vnser erloͤser / bezalung /
+mittler / versuͤner etc / allein Ist / wie dann In vorgan //
+den Schlusßreden / gnuͦgsam anzoͤigt / Das aber Da //
+uid gestraft / vnd das geboren kind gestorben / Be //
+waͤrt darumb dehein faͤgfuͤr / Dann Soliche Straff /
+hie In zitt beschaͤchen Ist / Si Ist ouch nitt ein be //
+zalung der suͤnd / noch erwaͤrben der gnad gottes /
+dann keine lidungen sind gelichwichtig der kuͤnfti //
+gen Er / die vns gott wirdt eroffnen / Aber die
+truͤbsal / fuͤgt vns gott / als sinen geschirren zuͦ / da //
+mitt Er vns bewaͤr / vnd In gehorsame behalt /
+ad Romanos .vͦ. wir ruͤmen vns der truͤbsalen / dann
+wir wuͤssen das die truͤbsal / gedult machen / gedult
+aber bewaͤrnus / vnd die bewaͤrnus bringt hoffnung /
+vnd die hoffnung bringt vns nitt zuͦschandenn etc /
+Das Ettlich verdampt werden / Ist war / aber die
+vngloͤubigen / daruon gnuͦg gesagt / was bewaͤrt aber
+das / das ein faͤgfuͤr sye / Das die kind nitt saͤlig
+moͤchten werden ane den touff / Ist nuͤt / wil aber
+hie nuͤtt gedisputiert werden / Das wir erloͤst syen
+von Christo / vnd danocht ouch Sterben muͤssen / vnd
+kranckheit liden / Sicht dem glich / Sam der pfarrer
+sagen welle / die erloͤsung Christi sye nitt volkommen /
+So der liblich tod / nitt ouch werde hingenommenn /

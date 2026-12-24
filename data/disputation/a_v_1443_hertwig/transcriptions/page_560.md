@@ -1,39 +1,33 @@
 # Seite 560
 
-elbleszer /
-Das er spricht Es korn niemand zum
-attee / de sobe den das ir der vatter
+das er spricht Es kann niemand zum
+vatter sun / Es sye dann das In der vatter
 zuche / darwider sind wir nitt / Sunder
-eir bibtn gott den Herrn i Apt
-dor Heilignaͤss haltten in fin / dar
-lden Sines Suns / das vns der vatter /
-gutleklich / zu Im zuche wolln / vd
-veolle das nt tho uusß unsem
-gewalt eder eig ner natür / Suͤnders
-muͤtt hilff / der gnad gottas /
-Mnimnn izer
-wele, Es thuͤnd alle Cristen / E
-hatt igefragt, was der die st sye gewuͤsen /
-da von Amas aetornn 13melldott
-Sag ich / Es ist ein eistlich gebet gewasen
-da das betten / allwag genie
-aste / der Schufft gesatzt wuͤndt
-ch so Jst ern / die vib
-der Cer
-mittgangn / darn melldet (nag
-Prophit und lerer / nitt aber Sar erdo
-tis / das Jst epferer / was er aber für //
-geworffe hatt /
-Crase Artwrodanm
-st sich zuͦverwendre/ dan aisßsar ha/
-berisi / eder allen vordollmetst
-die
-Jcherommo zuͦ schuben öltn
-beliben / Por habe zwey häll er ort
-agezöygt / do mar sicht /das ein dienst
-hie sol verstem werdn/
-Paulus nan/
-net die wweltlich obie Aytergus
-das Jst die er gottes / Sol opfren heifhen
-3
-+
+wir bitten gott den Herrn Im Ampt
+der heiligen maͤsß / und haltten Im fuͤr / das
+lyden Sines Suns / das vns der vatter /
+gutteklich / zuͦ Im zuchen woͤlle / und
+woͤllen das nit thuͦn usß unserm
+gewalt oder eigner natuͤr / Suͤnders
+mitt hilff / der gnaden gottes /
+Martinus Buͤzer
+Solchs thuͦnd alle Cristen / Er
+hatt wytter gefragt / was der dienst sye gewaͤsen /
+da von Lucas Actorum 13 melldett /
+Sag Ich / Es Ist ein ernstlich gebet gewaͤsen /
+dann das betten / allwaͤg gemeinlich zum
+fasten / In der Schrifft gesatzt wuͤrdt
+doch so Ist ouch / die uͤbung der ler
+mittgangen / darumm melldet Luͤcas /
+Propheten / und lerer / nitt aber Sacerdo //
+tes / das Ist opferer / das er aber fuͤr //
+geworffen hatt / Erasmum Roterodamum
+Ist sich zuͦverwundren / dann bisßhar ha //
+ben si / by der alten verdollmetschung die
+Si Jeheronimo zuͦschriben woͤllen
+beliben / Wir haben zwey haͤller ort
+angezoͤigt / do man sicht / das ein dienst
+hie sol verstanden werden / Paulus naͤn //
+net die weltlichen obren Lyturgus
+Λειτουργοὺς
+das Ist diener gottes / Sol opferer heissen

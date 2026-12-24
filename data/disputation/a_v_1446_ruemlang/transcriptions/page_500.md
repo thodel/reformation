@@ -1,54 +1,32 @@
 # Seite 500
 
-Si mitt verlosen , so wie man abermals ſagt
-wie er gold silber und eerlyssen uffruͤwenn
-hatt
-und wirt nach sinem herren, der dem
-empfahen, so aber erman werk überantwurt
-wenn, so sind si holtz, holz und stumpfen uss
-und wowol der predier , am pfach eider dero
-so er gelan hatt , so wirt doch er selig werden
-Do er durch das für allen anfechtung vn
-vermacht im glouben turgestungen. Darus
-deiste die botten, ler und predien, das
-fundamenten ist Christus, des werck, vogerbuwen.
-wert sind, der das wort hoͤrend und anmaͤnd.
-vor 19. dann ir nitt nun werck in gott
-dem herrn. Das für ist anfechten, g. p. Volgung
-und dieweyg, welliche herstan ist, allen
-gloubenß tag 13. ich werben, den 17. teil feren.
-durchs für und wird sie brand , wird
-Silber brant Wien , doch wird six biere wochen
-das gold gebenn, wenn sy, ob gold, aller selber
-und erlegsten sind der, so das wort
-gottes angenommen etc . dan leder das todtendus
-e das si davon stündind, holtz hat unnd
-stumpfen, und ich sun lenger gloubend, so
-aben die anferzung kompt und sich des hir
-trusol
-der und pvolgen gelegen. Schallend
-Se sathin , wie holtz und sie pfle von für
-also ihr usß dem text Pauli , als bait und
-klag , das er mitt
-von Hegenrott
-sonder von der für den pflegen
-len wolle ,
-umb der
-herren
-und
-der
-ins
-und
-freund
-buben
-einen
-des
-2
-wesen
-in
-2
-das
-über d
-werde
-fürwenden
-hand
+si nitt verlasend / so wirt man abermals sechen
+wie er gold silber und edelgstein uffbuwen
+habe hatt / und wirt nach sinem buwen den lon
+empfachen / so aber iemantz werck verbrennen
+wirt / so sind si holtz höw und stupflen gsin
+und wiewol der predier / ein schaden lidet dero
+so er gelert hatt / so wirt doch er selig werden
+so er durch das für aller anfechtung vn//
+verruckt im glouben trungt tringt / Darumb
+heist hie buwen leren und predien Das
+fundament ist Christus / das werck / das da buwen
+wirt / sind die das wort hörend und annämend
+1 Cor 19. sind ir nitt min werck in gott
+dem herren / ? Das für ist anfechtung vervolgung
+und durechtung / weliche heilsam ist allen
+gloubigen Zach. 13. ich wirt den dritten teil füren
+durchs für / und wird si brennen / wie das
+silber brent wirt / ich wird si probieren wie
+das gold probiert wirt / Das gold aber silber
+und edelgstein / sind die / so das wort
+gottes angnommen hend / und ee den tod littend /
+e das si darvon stündind / holtz höw unnd
+stupflen / sind die ein zitlang gloubend / so
+aber die anfechtung kompt und sich das für
+der trübsal trübsal und vervolgung erhebt / so fallend
+si dahin / wie holtz und stupflen vom für
+Also ist vß dem texst pauli selbs heiter und
+klar / das er nit vom fegfür rett
+sonder von dem für der verfolgung umb der
+ler willen /

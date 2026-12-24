@@ -1,37 +1,28 @@
 # Seite 613
 
-+
-aazaria
-das me arn 6 der masf ger
-schrile ist ein leyltng und ler
-Das die abpescheide vergablich lallen
-wrh souch nit erhoͤrt / ob si glych baͤtten
-und dient die meb ng vs i und
-nitt din inen / vind ist ein sa /obel/
-Gott hatt sich hase lb vorgebilldet
-urch Abraham / durch den la //
-harn ein Jeg der uff gott vertiucert /
-dnn Souil vermag /
-i robirest
-des , durch deu Aychen due kind er
-ser wellt / vnd wil anzsigen
-das dieuff gott vertrüwt sind / von
-s an / So si usß diser
-doe
-e
-sherhen
-gect
-ͦ dy koEn
-e aber nach Srn grsten in Bise
-zytt lenen werch e wenklich ver dampt /
-nd würdt hie Abrahen critt siin
-n Perseren agezogn / Sudes woie
-gesagt
-geettes
-Er einbedittete Pocson
-tittwochen
-st vor raͤten unnd Nunr-
-gern / mitt den weidertouͤffern gehandlott /
-nnd allso / die disputation / desselben/
-tags angeseellt
-eustag hru vor Jmbes /
+Das Luce am 16 / Der masß ge //
+schriben / Ist ein Inleyttung vnd ler /
+das die abgescheidnen vergaͤblich baͤtten
+werden / ouch nit erhoͤrt / ob si glych baͤtten
+vnd dient die meinung / vns an vnd
+nitt den Inen / vnd Ist ein Paroboli
+Gott hatt sich ha selb vorgebilldet
+durch Abraham / Durch den La //
+zarum ein Jeden der uff gott vertruwt /
+dann Souil vermag / לעזריה Lazaria Cui roburest
+deus / Durch den Rychen die kinder
+diser wellt / vnnd wil anzoͤigen
+das die uff gott vertruwt sind / von
+stund an / So si usß diser zyt scheiden
+In die schosß vnd froͤud gottes komen
+die aber nach Iren glusten In disem
+zytt leben werden ewenklich verdampt /
+Vnd wuͤrdt hie abraham nitt fuͤr
+sin Person angezogen / Sunders wie
+gesagt Ist fuͤr ein beduͤttete Person
+gottes /
+Mittwochen Ist vor raͤten vnd Bur //
+gern / mitt den widertouffern gehandlott /
+Vnnd allso / die Disputation / desselben
+tags angestellt
+Donstag fruͤ vor Imbes /

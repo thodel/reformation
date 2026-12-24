@@ -1,49 +1,44 @@
 # Seite 33
 
-auſer
-Ihre geschäftigt, alß er so wold das Ihr das sehr
-E gestrefft, vorgemeldet, sagt, begre der wil untern, in de Stücken vndt
-beruffen, Im uß den
-Der bichtiger erben Clos ummeustanden nitt da
-gzeit erzeugt, das
-und bern deßen erklärung
-bins das gnädige hoch¬
-Berchtolden
-Jhag hier ved hab der Bif¬
-Summa
-Bertoldus
-zu sich wil zäßliß und bestätigett mitt 4
-Spruch der geschrifft, deß ob zu großen danck
-weiß wir ihren das fliß halb sig das
-hopt der christlichen gemeind doch so manglet
-das wir spreche er sig ein einighept
-Diewol zu Einem Spruch durch zu anzogen von der
-hapt der kilch, das wörden einig geweldett
-werde, gib ich zu geanwurt, das noch
-eigne ermessen in geschrifft und der eigen schaffen
-deß hopen, an ee eerlich die glaubig pstandigist
-das Churs sig das einig hocht do das
-gelegen paulus spiritu zu Ephef: s. das
-Churs Selbs Sÿ ein haeland Suns libs, darumb
-gemeße werden
-nach Sölichs keiner zeitin zu gleich
-pung mitther haubt, es habe sonder dem
-trus und obstehen das wörth einig
-mitt worden mitt gemeldett ist so lutreten daz
-er apostel das eh das nu hopt sey das
-er das heil s in lib geben darz lieber Vatter
-gbd. 70. de er und läserd zu das ein
-hocht, lieber es sey do sagen, das zu mitt
-Geschüffte bibungen das empferej matu-
-soliche eigenstafft mögen zu gebr worden
-Der Bichinger Herr B. Hatt 2m anno anno
-er gich spül zu gu
-die er zu halb zu
-gündig dawider
-er dorkett, und er sich
-GadütIn Rëbisch
-das Thun das zu schliff und
-der kilchen von der all gaden zu plüßen.
-das hoge stat mitt allen uff der mentschen das
-eo lib
-fleißen höll, es hatt auch die
+Im anfang alß er zuͦ gebe das Christus vnser das hopt
+sig / begert diewil vnicum einig in der stücken vnd
+geschrifften vorgemeldett
+begriffen im vß der
+gschrifft zezeigen / das
+Christus das einig hopt
+sig
+Der bichtiger prior Das vnicum standt nitt dar
+vnd begert deß ein erklärung
+Bertoldus /
+Berchtoldus Im anfang siner red hab der Bich.
+zuͦ [...] teil vnser schlußred bestätigett mitt 4
+sprüch der geschrifft / deß ich im grosen danck
+weiß wie christus deß influßhalb sig das
+hopt der christelichen gemeind Doch so manglett
+im das wir sprechen er sig ein einig hopt
+Diewil in keinem spruch durch in anzogen von dem
+hopt der kilchen / das wörtli einig gemeldett
+werde / gib ich im zeantwurt / das nach
+eignem ermessen der geschrifft vnd der eigenschafft
+deß hoptz ein ie ietlicher der gloubigen verstandig ist
+das Christus sig das einig hopt dann der
+heilig paulus spricht zun Ephes: 5. das
+Christus selbs sig ein heiland sins libs / darumb
+mag sölichs keiner creatur zuͦ gemeßen glich werden
+primus nitt vnser hübt / noch papa sunder alein
+Christus vnd obschon das wörtli einig
+mitt worten nitt gemeldett ist so lutrett das
+der Apostel das Christus darumb ein hopt sig das
+er das heil sim lib gebe darumb lieber vatter
+gebend Christo die er vnnd lasend im das einig
+hopt bliben / es sig dann sach / das ir mitt
+geschrifft bibringett das einicherlei creatur
+söliche eigenschafft möge zuͦ geben werden
+Der Bichtiger Herr B. hatt im mir antwurt geben /
+die er im selbs zuͦ nor geben / so vil zuͦ guͦt
+[...] er danckett / vnd er bin sig gäntzlich nitt darwider
+das Christus deß influß vnd das gnadrichen läbens
+der kilchen von dem all gnaden inflüßt /
+Das hopt stat nitt allein vff dem mentschen das
+es lib / das es ime das läben allein
+inflüßen söll / es hatt ouch die

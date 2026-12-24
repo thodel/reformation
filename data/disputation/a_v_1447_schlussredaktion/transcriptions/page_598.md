@@ -1,31 +1,27 @@
 # Seite 598
 
-55
-22
-Di fuͤnfer Schlussred
-lien, gr mag nitandars, nich dn fligucg der
-gotflichen larir,/ gerstanden worden, dann das gein
-opfer, der zirt fronlichnem vnsers hevren Jesu Chri¬
-sti / In dem Aamipt der hetligen, Nass
-14
-Martinuis luczer¬
-uich erbri dcerift risa andergarth richennidt /
-lich Jst bewaͤrt, das die, Maͤsß Schein opfer sin mag,
-darumb So wirdt diß det / Slachir, So vm einem
-reien vnd angenanen opfer gottes redt, In de¬
-heinen wig verstanden werden,
-gnduis murer,
-27
-Mlichne der Erachet, rrdt her nit vn Jnnalichem
-Opfer, dann worumd, Er hat vormals geredt,
-ven dem vsserlichen opfer der fuden, damthin go/
-degt Er ein opferi das an di Stitt gil kennon dar
-opfer dar fuden, das Ist anders nitzit gesin, Als
-eischar diser Prophit ist ißglligt vnden, dann
-das Sein opfer, wie vembs Jesigt Ist,
-Mattinus liczer¬
-Ist vn gesagt deml de usß dchrn apfie ein
-Ran, wic vsß Paulo vlecflusseg bewaͤrt Jst, So
-mag diß art, von der Masß nitt verstanden wer¬
-den, Eolege Es von der Naͤsß vsß, gloch wer di
-welle,
+Die fuͤnfte Schlußred /
+kern / Hie mag nuͤt anders / nach der vßlegung der
+goͤttlichen lerer / verstanden werden / dann das rein
+opfer / der zart fronlichnam vnsers herren Jesu Chri //
+sti / In dem Ampt der heiligen Maͤsß /
+Martinus buczer /
+Durch haͤlle Schrift / vnser widerparth vnuͤberwindt //
+lich Ist bewaͤrt / das die Maͤsß dehein opfer sin mag /
+darumb So wirdt diß Ort Malachie / So von einem
+reinen vnd angenaͤmmen opfer gottes redt / In de //
+heinen waͤg verstanden werden /
+Egidius murer /
+Malachias der Prophet / redt hie nitt von Innerlichem
+Opfer / dann worumb / Er hat vormals geredt /
+von dem vsserlichen opfer der Juden / dannathin so
+Seczt Er ein opfer / das an die Statt sol kommen / der
+opfer der Juden / das Ist anders nuͤczit gesin / Als
+bißhar diser Prophet Ist vßgelegt worden / dann
+das Rein opfer / wie vormals gesagt Ist /
+Martinus buczer /
+Es Ist vor gesagt / die wil die Maͤsß dehein opfer sin
+kan / wie vsß Paulo uͤberfluͤssig bewaͤrt Ist / So
+mag diß ort / von der Maͤsß nitt verstanden wer //
+den / Es lege Es von der Maͤsß vß / glich wer da
+welle /

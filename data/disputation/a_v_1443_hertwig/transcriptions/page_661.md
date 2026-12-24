@@ -1,33 +1,31 @@
 # Seite 661
 
-Jn dn geltstock Jst ouch ein arme wittfrow komen /
-hatt Jn gelegt zwey oͤrtlin /
-Das hatt baß geuallen / dan
-dero / die vberfluͤssikeyt Jngelegt
-habe / Das Jch soͤll probiern
-das ein faͤgfur sye / hoff Jch gethan
-habe / hab aber noch dehein
-heittre gschrifft gehoͤrt / das soͤllichs
-nitt sye / vnd soͤllichs wytter zuͦ
-bestaͤtten / Nimm Jch fuͤr mich die
-wort Cristi Matthei 5
-So der Herr Spricht / vertrag
-dich mitt dinem vyend balld / die
-wyl du noch vff dem waͤg bist /
-Damitt dich nitt din widersaͤcher
-geb / dem richtter / vnd der rychtter
-sinen dienern / vnnd lege dich Jn
-den kaͤrker / Fuͤrwar sag Jch dir /
+In den gelltstok / Ist ouch ein arme wittfrow kommen /
+Hatt Ingelegt zwey oͤrttlin /
+das hatt gott baß gevallen / dann
+dero / die usß uberfluͤssikeyt Ingelegt
+legt haben das Ich soͤll probieren
+das ein faͤgfur sye / hoff Ich gethan
+haben / hab aber noch dehein
+heittre schrifft gehoͤrt / das sollichs
+nitt sye / unnd soͤmlichs wytter zuͦ//
+bestaͤtten / Nimm Ich fuͤr mich die
+wort Cristi Matthei 5to
+So der herr Spricht / Vertrag
+dich mitt dinem vyend balld / die//
+wyl du noch uff dem waͤg bist /
+damitt dich nitt din widersaͤcher
+geb / dem richtter / und der rychtter
+sinen dienern / unnd lege dich In
+den kaͤrker / Fuͤrwar sag Ich dir /
 das du nitt wurdest haruß gan /
-So lang biß du bezalest den
-mindtsten quadranten / Durch disen
-kaͤrker muͦß hie verstanden werden /
-mittle
-Ein vffenthalttung zwuͤschen
-Himell / vnd hell / das Jst das
-faͤgfuͤr / dan so er nitt haruß wurdt
-gan / biß er bezalt hatt / So wurdt
-er darnach haruß gan / So er be/
+So lang bisß zuͦ du bezalest den
+mindtsten quadranten / durch disen
+kaͤrker / muͦsß hie verstanden werden /
+Ein mitte mittle uffenthaltung zwuͤschen
+himmell / und hell / das Ist das
+faͤgfuͤr / dann so er nitt haruß wurdt
+gan / bisß er bezalt hatt / So wurdt
+er darnach haruß gan / So er be//
 zallt hatt
 Berchtolldus /
-gott

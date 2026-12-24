@@ -1,62 +1,34 @@
 # Seite 428
 
-Das er sprächen, der sibysenner sig nitt
-uffgelöſſe sprich ich
-so in der sachsen pfruͦnd, waiß wort
-erkantnuß , so spreched vor , das zu den gschrifft geritten
-witt von zweierlei opferd₎ bgt zum ersten
-von dem opfer, als da verbrenckt ist, sich
-Ehe. Ich deß ledigen künig Caselbde uffgepferg
-ist nit sacramentlich, wie vor sagend, und ist
-wegen
-denn mal geseßen, volkommen gächen, imm
-ererkert, und also ist es war, das Christus nieman
-tag, ettlich uffgepferet werden, alsß wenig
-alsß verdeßelten. Die ander uffgefangen ist
-geistlich, der gott dem vatter der erpe uffgezogen
-wir widerumb fürgehalten , als repurgonim mitt
-dem hochwirdig₎ suranta , in dem ampt
-der herren messen und des diss war sich so
-erschienen, mitt disem eyd angezogen spurg,
-Actum 17. docht. Er antwirt g. h. Martinus
-Beyer. Es stande nit appferm, sonder davon.
-anwaͤrt ich das es heitt bis statt opfern
-und ist Volmersper, diß der tag und wolger
-bath, kaiser, Rösterodenn, der an allen
-ze eröffel, die sich wolbeschwiget hatt und uß
-unser zeyt und die kertziss sprach wol
-habend
-man ist, das habend wir yenen ingnuͤss
-sind exemplar hiegegenwirrig , das aber gere
-Morg, bäger, spricht abstande dienen. Wie
-der alte tunsz lathafft woltend wir perd
-der
-an Der
-wisse, was das selbig für ein
-der ist ewer gester. Yt. Wern, erkenntnusß
-der wercher.
-S.
-G. W.
-D .
-nitt .
-D.
-der
-haben .
-15 .
-14 .
-und
-ihm
-es
-von
-33
-voli .
-worden .
-3 .
-nihil
-ihm
-worden .
-teris .
-1547.
-Den
-das .
-Da
+h Murer
+Das er spricht Der Silogißmus sig nitt
+vffgelößt sprich ich das er gnuͦgsam vffgelößt wer
+so man die sach recht verstünd / aber zuͦ merer
+erkantnüß so sprechen wir / das in der gschrifft gerett
+wirt von zweierlei opferung Christi Zum ersten
+von dem opfer das da verbracht ist durch
+Christum am holtz deß heilgen krütz / Dieselbige vffopferung
+ist nit sacramentlich wie wir sagend / vnd ist
+allein ein ein mal geschehen / volkomme gmacht / in
+ewikeit / vnd also ist es war das Christus nümman
+mag lidlich vffgopfert werden / alß wenig
+alß widersterben / Die andere vffopferung ist
+geistlich da gott dem vatter die erste vffopferung
+wirt widerumb / fürgehalten oder representiert mitt
+dem hochwirdigen sacrament / in dem ampt
+der helgen Meß / vnd das diß war sie so
+bezüg ichs / mitt disem ietz angezognen spruch /
+Actor: 13. Do hatt mir antwurt geben h Martinus
+Bützer / Es stande nit opferen sonder dienen /
+Antwurt ich das es heiter hie stat opferen
+vnd ist vertolmetschet durch den hoch vnd wolge //
+lerten Erasmum Roterodamum Der an allen
+zwifel die sach woll besichtiget hatt vnd noch bi
+vnseren ziten lept vnd der kriechischen sprachen wol
+erfaren ist / deß hend deß habend wir zuͦ ein zügnüß
+sin Exemplar hiegegenwirtig / Das aber herr /
+Martinus Bützer spricht es stande dienen / wie
+der alte tranßlatz hatt / Weltend wir gern
+wüssen was das selbig für ein ein emsicklicher emsiger /
+dienst gwer gsin zuͦ merer erkantnüß
+der warheit /

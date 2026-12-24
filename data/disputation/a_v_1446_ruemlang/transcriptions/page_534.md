@@ -1,38 +1,34 @@
 # Seite 534
 
-tum och laster land uß S. A. Schey, spetzt durlug
-Wolister, im land an der pfleyß legt und fechter
-ich gesant, der ist nitt geschickher und rich gotz
-nu ist bevolchett, wer das leben her
-s.
-Den
-vermeint nüt anders von dem statt das
-In 2. parte finisatt commode.
-Zwingen, handen strubt nitt von dem bischoff, och pręster dasß
-altt testaments sonder von den beschaffen, der
-Christi kaiser der geschriben 2.
-alt Rueder, der gelys selb och war
-das die gleip er deß altztestamen rämen
-Merenwil usser substanzehe gaben gewest.
-od, ✳ wie nun der einspätzig chleppen
-opfer uffgethun haben, also habend ouch die gliept
-nec
-uffgehoͤrt, dann das end das sy das ist egen
-Demnach ist das gleypt der Nazarenn gewesen,
-der sind ouch ein badenuß gwesen, Christi und
-der acta, ist nicht also ein ewiger
-genanten
-leger gewesen, alß hi uns der geistlich
-Sonder es ist zickig gewesen, und hatt einer
-nach Linsin mögen deßelbige ordnung verlaßen .
-nun etc. Demnach so ist gwiß, wie wer
-minem under dem gantz suͦnd handen under
-der gnad des der gelyser menschen kein ander
-lept sol, noch mag ein, woh das glept, daß
-gloubens, des, das da der mensch, durch den
-glouben gott vermächlet ist, wo der glouben
-da wirt der mesch kein andre
-och andern veriecht, wach dessen in dem
-pro
-glober, aber wüst er, er hab gott
-Wein zur
+tuͦn och lasen hand mögen so Christus / spricht Luc: 9
+welicher sin hand an den pfluͦg legt vnd hinder //
+sich gesicht / der ist nitt gschickt zuͦ dem rich gotts
+nuͦn ist hindersich gsechen wie das Christus hie
+vermeint nüt anders dann von dem stan stan / denn das
+im einer fürhatt gnommen /
+Zwingli
+Paulus schribt nitt von den bischaffen och priesteren deß
+alten Testaments / sonder von den bischoffen der
+Christenlichen kilchen der glüpt halb / 1 Timoth. 5.3
+Ad Titum primo / der glüpten halb sagen wir /
+das die glüpte deß alten Testaments zuͦm
+merenteil vssere substantzliche gaben gewesen
+sind / wie nuͦn die substäntzlich och liplich
+opfer vffgehört haben also habend ouch die glüpt glüpt /
+vffgehört / dann das end end deß gsatz gesatzes / das ist Christus /
+Demnach ist das glüpt der Nazareern / gwesen
+die sind ouch ein bedütnüß gwesen Christi / vnd
+ist dennocht / ir glüpt / nitt also ein ewig
+glüpt gewesen / alß bi vns der gnempten gemeinten / geistlichen
+sonder es ist zitlich gewesen / vnd hatt einer
+nach siner zit mögen dieselbig ordnung verlasen
+Num: 6. Demnach so ist gwüß wie wir
+nümmen vnder dem gsatz sind sonder vnder
+der gnad das der Christen mentsch kein ander
+glüpt sol noch mag tuͦn / weder das glüpt deß
+[...] /
+gloubens das ist da der mentsch / durch den
+glouben gott vermächlet ist / wo der gloub ist /
+da wirt der mentsch kein andere profession
+och orden veriechen / weder deßin in dem er
+gloubt Dann er weist wen wem / er gloubt hatt /

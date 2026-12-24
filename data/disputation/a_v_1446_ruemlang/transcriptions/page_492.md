@@ -1,63 +1,34 @@
 # Seite 492
 
-oder cisterma.
-uß dem brünnen, und der künig wasser. Diser spruch
-zeigt uns an, wer wer durch Christum uß einer frowen
-gefenckniß den kinden odißen ſind , woraben
-gfenck, es verlietten wert ainer, etc. Gestrauch lachend
+uß dem brunnen oder cisterna / in dem do kein wasser / Diser spruch
+zeigt uns an wie wir durch Christum uß einer schweren
+gefencknuß der sün sünden erlößt sind / weliche
+gefencknuß verglichen wirt einer cisterna oder lachen
+sumpfige lachen do kein wasser und trost inn ist
 und dütet nitt eigentlich uff die abwesende straff nach
-dem leben, wiewol wer ouch durch den tod thun
-von der ewigen hell erloͤssen sind. Dan diewil
-der Badenrygg Gott, von uns sölsse yetz werden.
-Irovergelegenner hatt und wer durst der
-fanden, des unvˀsengn̄, so pfleg wir ussz
-der warheitn̄, ich vˀkùnst, ich solt versechen
-verricht wegen straff vorhanden sein , Es ist ouch
-an och wol und spruch, des er der ist
-glatt mit wider und sonder vil mer für uns
-Do hob bittet, laß mich das ich vorhin beret.
-summa summaque,
-min sinen, so ich hin weg gang und nitt
-Christum
-wellen etc. etc. dem pfarr Zürich
-An der
-kellig gos wol inn bispitler nit ein tag
-Künfftig läben Sparer vnd jart an das da
-selbenn , dem so hie vorauß frowen sind , ein
-ewiger gruͤwol von handen des keyser, nitt
-das sey.
-Ich bin es dergstifft, wer uß Ingert her
-on meister
-Zwinglii. Das nieman yedermelkam dann der
-.
-er gelachen, da dein water und trost inn ist.
-vertrih nach
-in
-morch etc . habenden den gläubigen noch
-d.
-Sig . Ab laßend wir yetzen vor de remkein
-kompt guͦtt ussz vnserm libd noch liden ,
-sonden gott ist, dar da gricht, mecht ir.
-Hässers uff der anfang von dem Bernckh hört
-jungfrow damitt ist kurtzletz also: Wer Christus
-unsern einig gnuͦg tuͦn sey. Ist dyr der botten
-von
-2.
-1620 .
-und
-d.
-die
-haben .
-und
-worden .
-die
-in
-3 .
-vester.
-4.
-kinder
-Wabberger
-kirchen
-ihm
-etc .
-S.
+dem läben / wiewol wir ouch durch den tod Christi
+von der ewigen hell / erlößt sind / Dann diewil
+der barmhertzig gott / von uns sölche gegenwertige /
+arbatseligkeit gnommen hatt und wir durch den
+glouben / Christo ingepflantzt sind / pfinden finden wir uß
+der wirdikeit / deß verdiensts / deß bluͦtvergiesen
+Jesu Christi / noch nach dem läben / den glöubigen noch
+urtel urtel / noch noch straff vorhanden sin / Es ist ouch
+anzogen worden ein ander spruch / Job x / der ist
+glatt nüt wider uns / sonder vil mer für uns
+do Job bittet / laß mich das ich vorhin bewein
+min schmertzen / ee eb ich hin weg gang und nitt
+wider komm zuͦ dem finster finstern ertrich ertrich etc. / Dann der
+helig Job wil sin buͦßfertikeit nitt in das
+zuͦkünfftig läben sparen / und zeigt an das da
+selbs / denen so hie unbuͦßfertig sind / ein
+ewiger grüwel vorhanden / das heißt nitt
+das fegfür. /
+Mannberger / Ich bevils der gschrifft wie ich ingefürt han /
+Zwingli / Das nieman zuͦ himel kan dann der / on masen on masen
+sig sol lasend wir nach / aber die reinikeit
+kompt / nitt uß unserm läben noch liden /
+sonder gott ist der da grecht macht Ro: 8. /
+Buͦchstab / Uff den anfang vom hern Bertolden hütt
+ingefürt antwürt ich kürtzlich also / Wie Christus
+unser einig gnuͦg tuͦn sie / ist inn der dritten

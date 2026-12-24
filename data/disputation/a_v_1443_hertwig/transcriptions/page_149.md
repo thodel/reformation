@@ -1,33 +1,32 @@
 # Seite 149
 
-versampt heisser solle / Blesseet hatt
-furgeben / das in gemeinen sine
-wol nitt ott sye / eing gemein
-E
-omilien zuͤerwartten / Sunders es
-mog ein Jede gemei gottes / slche
-raffen, aber so es den glouben
-belange / So soe die Sach nit durch
-ein hede geneind / Sunders einge
-mein Conelin uszerichtten / da //
-nit nit dise kilchein meindeng an//
-naͤme / vnnd das arider darch
-widerspil / vnn werde allso zuge/
-licht zertreneng und spaltt g wie
-er dess heipels wyß / die kolch zu
-dyttenbeg vnnd zurich / so des
-Sanamentshalb nisshaͤllig sid
-angezogenn / Hieruff Ist ni ant /
-wurt, zi dem erste n / das si
-Inred an schrifft Ist / vnn desshall
-diss ort mit mot sorant wurtten /
-der Regt ist tlar / das er redt
+versamnot heissen solle / vnd haben hatt
+furgeben / Das Jn gemeinen sunden
+wol nitt nott sye / eins gemeinen
+Concilien zuͦerwartten / Sunders es
+mog ein Jede gemein gottes / solche
+straffen / Aber so es den glouben
+belange / So sye die Sach nit durch
+ein Jede gemeind / Sunders ein ge//
+mein Concilium uszerichtten / Da//
+mit nit dise kilch / ein meinung an//
+naͤmme / unnd das annder das
+widerspil / und werde allso zuͦge//
+richt zertrennung unnd spalttung / wie
+er desß exempels wyß / die kilch zuͦ
+Wyttenberg unnd Zurich / So des
+Sacramentshalb misßhaͤllig sind
+angezogen / Hieruff Jst min ant//
+wurt / Zuͦ dem ersten / das sin
+Jnred on Schrifft Jst / und desßhalb
+disß ort nit not zuͦverantwurtten /
+Der Text Jst klar / das er redt
 von der gemein / wollicher der
-dig ebruden noge von ane
-eden angeben werdn / zu wil
-der Growimialsselber / vn der den
-anen Sund / dises erts ouch
-buͤtzery vnn falsche ler verstand haben/
-arus der vollgt das er solliche
-zuurteilen auch einbe jedn Criste
-muss zuͦ geben / danach dem gebitt
+Sundig bruͦder moge von einem
+Jeden angeben werden / So wil
+der Provincial selber / under dem
+namen Sund / dises orts ouch
+kaͤtzery und falsche ler verstanden haben /
+Daruß dann vollget Das er solliche
+zuͦurteilen ouch einem Jeden Cristen
+muͦsß zuͦgeben / Dann nach dem gebott

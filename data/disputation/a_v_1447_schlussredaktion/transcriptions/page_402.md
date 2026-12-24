@@ -1,31 +1,31 @@
 # Seite 402
 
 Die vierd schlußred
-De ist nin bee / wer sicher aber nit / Dis untt klares
-worten gesprochen wirtt / by Euc/ Das ist min heo
-Derand om gebene wnt der zuͦsan by dem luan //
-gelisten gipt einem zeden der da geru ein berichit
-enlachenn oe / ein klen veistand vnd fuͤrt dosin
-Das wir Das brot fur om sermen erkeunen mussen
-Des lebs Christi In tod fuͤr vns geben / Doch wil
-ich hoͤren vff welchein wortt Ltathei / oder Lute
-min hei pfower sften w vnnd sich daff
-lassen well
-pfarrer von Santg:
-Iff den ersen faͤrtoag mins gern dechrs werub
-ich stanchen trag vone weit anameit Erkonnend
-alle Christenlich geleren / das wort satr ament die
-woͤret des nrchtialls weder klaͤrer oder dumnfller
-machend Den rechnen namen aber wie es oh der
-pnlnd ng s e hessen onnn Daeit
-geneinschafft wis es ouch erwan die aen gebesgen /
-e s gcheissen wd
-will ich mich Inn dhein worttstrit geben allein vff
-Das die wort den verstand vnnd simm ollß sy dicet
-nithrungen Dann woll erkenn ich min her derlot
-vnnd alle sin glich verstenndig die sacrament nitwellen/
-zuͦ vnteren / welches oberster eer / vnnd vererung
-ich mermall In sinen vßgangnen bichern / so er Inen /
-gipt gelesen hab / Das sich aber min her doctor ver //
-lasset / vff die wort Luce am xxij cap: Da der
-kerch ein duno thestament genampsst wirt sygt der
+Das ist min lyb / wer sicht aber nitt / Das mitt klaͤrer
+worten gesprochen wirtt / by Luc. Das ist min lyb
+Der fur vch gebenn wirt / Der zuͦsatz by dem Euan //
+gelisten gipt einem Jeden der da gern ein berichtt
+empfachenn will / ein klaren verstand / vnd fuͤrt dohin
+Das wir das brott / fur ein sacrament erkennen muͤssen
+Des lybs Christi / Inn tod fur vns geben / Doch will
+ich hoͤren / vff welchem wortt Mathei / oder Luce
+min her pfarrer hafften well / vnnd sich Daruff
+lassen well /
+Pfarrer von Santg.
+Vff den ersten furtrag mins hern doctors / worumb
+ich schuchen trag vom wort Sacrament / Erkennend
+alle Christenlich gelerten / Das wort sacrament Die
+wortt des nachtmalls / weder klarer oder dunckler
+machend / Den rechten namen aber / wie es ouch der
+paulus nempt / soll es heissen Communio Das ist
+gemeinschafft wie es ouch ettwan die allten geheissen /
+haben / Aber ob den worten wie es geheissen werd /
+will ich mich Inn dhein worttstrit geben / allein vff
+Das die wortt / den verstand vnnd sinn allß sy lutent
+mitbringent / Dann woll erkenn ich min her doctor
+vnnd alle sin glich verstenndig / Die sacrament nit wellen
+zuͦ vneeren / welche oberste eer / vnnd vererung /
+ich mermall In sinen vßgangnen buͤchern / so er Inen /
+gipt gelesen hab / Das sich aber min her doctor ver /
+lasßt / vff Die wort Luce am xxij cap. Da der
+kelch ein Nuw thestament genampset wirt sagt Der /

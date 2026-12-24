@@ -1,26 +1,26 @@
 # Seite 427
 
-Cristi lybluch gesse werdithellen
-wig gat e vagesg rnd san
-dan so user Nnd si lyblich
-nd / undntzit dan lyblichs esse
-gen, v epfndtlich / woird
-vollgn / das wi dinlychran Criste //
-byblichr apfündtlichesse misfstze
-er geist ist der da läͤbendgwacht
-npfelchen das eicheirie geu / der da
-glotibnassigen vestand hatt /
+Cristi lyblich geessen werde / Erkennen
+wir gar ein vngefuͤge red sin /
+dann so vnnser muͤnd sin lyblich
+sind / vnnd nutzit dann lyblichs essen
+mogen / vnnd empfindtlich / wurde
+vollgen / das wir den lychnam Cristi
+lybliche empfindtlich essen muͤsßten
+der geist ist der da laͤbendig macht
+Empfelchen das ouch einem Jeden / der da
+gloubmaͤssigen verstand hatt /
 Pfarrer
-wir mn haben / die hadlung
-Je zigr den tis
-bevolcchn inn sach haben a der
-Er Ebaͤsg zügetrig, B
-nlich Jetz i der lelssee /
-red herelih wi allen dinen
-o von gottgelirt werkswas
-das wrrt osfentlich wertt
-isst vermog / und sin verstand /
+So wir nun haben / die handlung
+der figur den Actis
+bevolchen vnnd sich haben ander
+Erklaͤrung zuͦgetragen / Vnnd
+namlich Jetz in der letsten
+red / Bevelchen wir allen dennen
+So von gott gelert werden / was
+das wort offentlich wortt der
+Schrifft vermog / vnd sin verstand /
 Zwingli
-Dir beuelchen es ouch denen de
+Wir bevelchen es ouch denen / So
 von gott gelert sind
-Oecolampadius
+Ecolampadius /

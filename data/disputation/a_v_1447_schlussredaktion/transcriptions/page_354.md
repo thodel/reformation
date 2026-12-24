@@ -1,30 +1,30 @@
 # Seite 354
 
 Die vierd Schlußred
-at atrister grantz kab die vund
-schlusred vnnd gruͤnd derselbenn
-eroffnet allß hernach volgt / //
-iebenn paefrnd. Ich pitten uͤch ernscgch
-vmb gottes willen das ir och ab nachgender
-schlußred niet wellennd ergern / oder ein schuchen
+Hatt Meister Frantz kolb die vierd
+schlußred vnnd grund derselbenn
+eroffnet allß hernach volgt . /
+Liebenn gotsfrund . Ich pitten vch ernstlich
+vmb gottes willen / das ir vch ab nachgender
+schlußred nitt wellennd ergern / oder ein schuchen
 enpfachen / oder vns darfur achten / das wir
-ein eist greind ruwis vugereute harfur zellnngen sonen
-Die grosen vngesteichen nuistbruͤch so in die christemlich
-nn n nsid
-e e
-schlußed allso zuͦ abennen / wie sy den lutet / Jemluch
-Dad der lys vnnd blut Cbristi wesenlich
-vnnd lyblich in dem bryt der dancksagng
-defue werdit mag mitt iblische ge //
-Das bewyß
-chnit aner gsthriftt frremaich sohannns am
-vn een
-Desal nsin nun art graclenn wn dan wn //
-bssler gemunlu ven sanden Do wrm disen Sern //
-men fleists vnnd klut wesennlich messend // wyter
-n n n es ndn
-Dan das rsend nn beisch vnnd teinckend nin llit //
-ogend zv nit Ingan Inn das rych der himelu / ttem
-wer de Jsst mun fleisth vnnd trmickt min bruͦt der /
+ein lust habind / ettwas vngehoͤrdts harfur zebringen / sonder
+Die grossen vngeschickten mißbruch / so in die christennlich
+gemeind gewachssen / sind / wider den rechten / waren verstand /
+Des goͤttlichen worts / vns zwingent vnnd tringent dise
+schlußred allso zuͦ bekennen / wie sy denn luttet / Nemlich
+Das der lyb vnnd bluͦt Christi wesenlich
+vnnd lyplich in dem brot der dancksagung
+empfangen werdint mag mitt Biblische ge //
+schrifft nitt bibracht werden . Das bewyß
+ich mitt lutter gschrifft / furnemlich / Johannis am
+vj Cap. Das fleisch ist gar nudt nutz / verstand geessen /
+Deßhalb Christus Je nitt hatt gewellenn / wie dan wir
+bisßhar gemeinlich verstanden / Das wir in disem Sacra //
+ment fleisch vnnd bluͦt / wesennlich niessend / wyter
+In vor angezoͤigtem Capittell / Johannis am vj / Es sie dan
+Dan das Ir essend / min fleisch vnnd trinckend / min bluͦt /
+Mogend Ir nit Ingan Inn das rych der himeln / Item
+wer da Isset min fleisch / vnnd trinckt min bluͦt der /
 blipt Inn mir vnnd ich Inn Im / Item waͤr da mich
-isset der lebt ouch von minentwegen giewirtt anzeigt
+isset / der lebt ouch von minent wegen / Hie wirtt anzoͤigt

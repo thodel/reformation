@@ -1,8 +1,44 @@
-<?xml version="1.0" encoding="UTF-8"?><PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15 http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15/pagecontent.xsd">
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15 http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15/pagecontent.xsd">
     <Metadata>
         <Creator>Transkribus</Creator>
         <Created>2026-01-27T10:30:08.405+01:00</Created>
-        <LastChange>2026-01-27T10:30:08.405+01:00</LastChange>
+        <LastChange>2026-12-24T06:44:16.989+01:00</LastChange>
     </Metadata>
-    <Page imageFilename="p326.jpg" imageHeight="3508" imageWidth="2479"/>
+    <Page imageFilename="p326.jpg" imageWidth="2479" imageHeight="3508">
+        <ReadingOrder>
+            <OrderedGroup id="ro_1798091056990" caption="Regions reading order">
+                <RegionRefIndexed index="0" regionRef="r_1"/>
+            </OrderedGroup>
+        </ReadingOrder>
+        <TextRegion id="r_1" custom="readingOrder {index:0;}">
+            <Coords points="1792,198 2223,198 2223,541 1792,541"/>
+            <TextLine id="r_1_tl_1" custom="readingOrder {index:0;}">
+                <Coords points="1886,204 1800,241 1798,292 1974,329 2048,335 2054,335 2089,333 2163,305 2165,290 2161,249 2106,233 1931,204"/>
+                <Baseline points="1800,282 1945,286 1974,298 2165,290"/>
+                <TextEquiv>
+                    <Unicode>r dz gsagt</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="r_1_tl_2" custom="atr {geometry:placed;} readingOrder {index:1;}">
+                <Coords points="1921,389 1921,409 1958,444 1958,446 1960,446 1962,446 1964,448 2026,448 2026,446 2028,446 2030,446 2071,411 2139,407 2139,389 2137,329 1980,341 1962,325 1962,323 1960,323 1958,323 1956,323 1921,323 1921,389"/>
+                <Baseline points="1921,389 2139,389"/>
+                <TextEquiv>
+                    <Unicode>hen / vnd</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="r_1_tl_3" custom="atr {geometry:placed;} readingOrder {index:2;}">
+                <Coords points="2079,500 2077,512 2213,535 2217,506 2212,444 2182,461 2151,461 2116,422 2116,420 2114,420 2112,420 2081,419 2079,500"/>
+                <Baseline points="2079,500 2217,506"/>
+                <TextEquiv>
+                    <Unicode>uns</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextEquiv>
+                <Unicode>r dz gsagt
+hen / vnd
+uns</Unicode>
+            </TextEquiv>
+        </TextRegion>
+    </Page>
 </PcGts>

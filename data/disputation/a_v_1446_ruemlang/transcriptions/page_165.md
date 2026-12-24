@@ -1,50 +1,35 @@
 # Seite 165
 
-so in beblester schrifft begriffen ist, werde
-und möchte, eüch gebetten und beyge
-ettwas uß den bruch der hertz Rüssleiß
-kilchen und übrigen sy, an uns kommen, etc.
-wungen. Disß wort solt Timotheus,
-resteret.
-S.
-schrifft, wirt es dann
-Zürich.
-gefallen geden
-per hatt also verfolgt, ist nitt rots wirtschriestenn, verjecht
-schrifft Ist imybar zu lären , weliches aber
-der sum̄ Pauli Gerglichnitt ist dann mitt
-dem pstand möchten man in füren , das ein jede
-Cristo
-schafft unser wär zuͦ
-weliches
-doch kumma, wäg, mag erlitt₎ worten, sunder
-der sum paule ist der, ein eidt schrifft
-die von gott angefallen ist, also vermag
-auch der leger, er ist doch nüggar zuͦ der
-Hiebi frommen, heiß merck, über des
-das der pstand unser bruͦder der parvagus
-noch ir ettwat usserchen kan, das das si grett
-habe iſt usß der göttlich zum geblassnen ge-
-schrifft und bewordens allso, das von gott
-S.
-geblasen ist, des hand si für göttliche gestrafft
-doch, nit an inschlüß, das ir den herrn Christi
-deßin, alle prophetien getoͤr haben, da ouch bessern
-uff gestanden, Juni 15. deshalb si kum
-nider trüwen der offnende an naien.
-die ich vˀhien bruchend, das man da
-widig sin , dem das vor ehengschriben ist .
-S.
-biss uff und ouch, das die fridlich be
-begriffen, den mütter mag tuͦn, hocherbetz
-im
-domino
-werch, das ich hern Christo Jörgen geson, der
-lechen deß gfaßn und alsß geists nitt eroffett
-sis , wie
-etc .
-Von
-mitt geschriben vnd
-worden .
-sig.
-Rùschett
+Dann so in biblischer schrifft begriffen ist / Mein
+ich man möchte ouch probieren vnd bezügen
+ettwas vß den brüchen der heligen christlichen
+kilchen vnd übungen / nitt geschriben vnd / so an vns kommen sind
+Zwingli . Diß wort Secunda Timoth: 3. ein ietliche
+schrifft wie es dann meister Nicl meister Niclaus / gmeldet
+hatt ist nitt recht vertütscht / er hatt also ver //
+tütschett / ein ietliche
+schrifft ist nützbar zuͦ leren / Welichs aber
+der Sinn Pauli gentzlich nitt ist dann mitt
+dem verstand möchte man infüren das ein iede
+schrifft nützbar wäre zuͦ leren leren / Welichs
+doch keinen weg mag erlitten werden / Sunder
+der Sinn pauli ist der / ein iede schrifft
+die von gott ingeplasen ist / Also vermag
+ouch der text / die ist doch nützbar zuͦ der ler /
+hie bi frommen christen mercken üwer lieb
+das der verstand vnser brüder der predicanten
+noch iemerdar vffrecht stat / das / das si grett
+haben ist vß der göttlich in geblaßnen ge //
+schrifft vnd herwiderumb alleß das von gott
+in geblasen ist das hand si für göttliche gschrifft
+doch mitt dem inschluß das in dem heren Christo
+Jesu / alle prophetien gehört haben / ja ouch biß
+vff Johansen / Luce: 16. deßhalb si keine
+nüwe nümer der offenbarung an nämen /
+Die da ützit bringend das vor christo da
+widrig sie / dem / das vor Christo gschriben ist /
+biß vff in / ouch ouch / dem das die handlung Christi
+ergriffen / dann nützit mag me me herfür bracht
+werden das dann in heren Christo Jesu Alß in dem
+liecht deß gesatzes vnd deß geists / nitt eroffett
+sie /

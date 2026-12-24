@@ -1,43 +1,39 @@
 # Seite 620
 
-+
-d
-hrag
-ir
-betenen
-der Sppiseldes heilign Ptili
-and Corithids
-Süchstab
-n der
-as Cristus unser einiger mitt der
-urd urs laͤbe binlert für einam
-dre zuliten / ist senlichs dentodtn nitt
-abgeschlag / diewil Jr euch dehoin
-dttre Shrifft daen habe, der
-melis zougt us a
-as er syr vo Hmll harab gestigen
-ken nitt wol uff einluͤb oigen P
-diemen / Santus Pitris hatt
-mih gesprchn 2
-patri1 Copite /
-Ich wnnd aber filsß t bern das
-uch ene/ an klch haben nach minen
-as iir aller diser de ige/
-dachtusß thuͤgen / Hie hatt sich Sant
-petr sbigil mitt Ire ettwas zo
-Ha deen nach setns tod, /
-das Cristes,
-ein genig-
-sa mer mitt /
+by der Eppistell des heiligen Pauli
+In der 1 ad Corinthios 1 / In der
+2 ad Col Corinthios 1ͦ / ꝛc
+Buͦchstab
+Das Cristus unser einiger mittler
+ist / und uns laͤbendigen lert fuͤr einan
+dren zuͦbitten / ist semlichs den todten nitt
+abgeschlagen / diewyl ir ouch dehein
+heittere Schrifft darum haben / der
+Spruch / Danielis zoͤigt uns an
+das er sye von himmell harab gestigen /
+kan nitt wol uff einen laͤbendigen
+dienen / Sanctus Petrus hatt
+ouch gesprochen 2ͣ Petri 1ͦ Capite /
+Ich wird aber flysß ankeren / das
+Ich uch empsiklich haben / nach minen
+tod / das ir aller diser dingen ge//
+daͤchtnisß thuͤgen / Hie hatt sich Sant
+Petrus begeben / mitt Inen ettwas zuͦ//
+handlen nach sinen tod /
+Berchtolldus /
+Ich frag
+ob ir
+bekennen /
+das Cristus /
+ein genuͦg//
+samer mitt//
 ler sye /
-der 1
-r as ich Cochiis 1o / 2
-enchtolldus /
-Ist genuͤgsen anzoͤigt / des
-Cristus unser elliger mittler ist / dess
-Buͤchstab / dalb wir dehens adrm nittlers
-n sch be //
+Buͦchstab /
+Ja Ich be//
 kenns /
-hedorffen / das Sprach, Damels Salb/
-en visuon / u d gasichtisse / vnd
-eischin /itt das Sie Hellig
+Es ist genuͦgsam anzoͤigt / das
+Cristus unser einiger mittler ist / desß //
+halb wir deheins andren mittlers
+bedorffen / des Spruch / Danielis halb /
+ist ein vision / und gesicht gsin / und
+erschinung / Nitt das die heligen

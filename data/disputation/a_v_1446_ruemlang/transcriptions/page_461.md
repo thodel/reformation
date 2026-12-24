@@ -1,36 +1,31 @@
 # Seite 461
 
-Dan wir hand gschriben . 1 Jois 2 . So ieman
-sündiget so haben wir ein fürsprech vor
+Dann wir händ gschriben . 1 Joa 2 . So iemann
+sündiget so haben wir ein fürsprechen vor
 gott dem vatter Jesum Christum So nun die
-lieben helgen In himel sind vnd Jren hopten
-vnd das hopt Jhesus für vnß bitt warumb
-wolten dann sich sine glider Jm nitt glich/
-foͤrmig machen Jm bett Das er aber spricht/
-das buͦch Apocalipsis sie nitt ein biblisch
-buͦch vermeinen wir nein Dann allenthalb
-wo die Biblischen buͤcher getruckt werden/ Jn der
-Christenlichen kirchen so ist allweg da mitt
-vergriffen das selbig buͦch Apocalipsis Dan der
-heilig Euangelist Sant Joes hatt dasselbig be/
+lieben helgen im himel sind glider Christi
+vnd das hopt Christus für vns bitt warumb
+wolten denn sich / sine glider im nitt glich //
+förmig machen im bett Das er aber spricht /
+Dd. pria. / das buͦch Apocalipsis sie nitt ein biblisch
+buͦch vermeinen wir nein / denn allenthalb
+wo die biblischen bücher getrückt werden / in der
+Christenlichen kilchen so ist allweg damitt
+vergriffen das buͦch buͦch Apocalipsis Dann der
+heilig Euangelist Sanctus Joannes hatt dasselbig be //
 schriben /
-Vff sine schlussreden volget nitt Christus ist
-vnser mittler fuͤrbitter / ouch fürstender
-1 Jois . 2 . so sind ouch die seligen mittler
-fuͤrbitter vnd fuͤrstender / dan wie allein der
-der gottes sun ist den tod für vnß erlitten
+Zwingli / Vff sinen sillogismum volget nitt Christus ist
+vnser mittler fürbitter / och fürstender
+1 Joannis . 2 . so sind ouch die heiligen / mittler
+fürbbitter / vnd fürst fürstender / dann wie allein der
+der gottes sin sun ist den tod für vns erlitten
 hatt / also mag ouch derselb allein vnser mittler
 sin / So die seligen bi gott nach der natur vnd
-wesen nitt gott sind so habennd si den tod
-für vnß nitt erlitten so sind si ouch nitt
-seelig machen
-vnsere mittler / wie wir von mittler reden /
-Da er spricht warumb soͤlten si Jm nitt glich/
-foͤrmig sin / Antwurt Darumb das er warer
-nitt
-vnd darumb gott mitt
-gott ist vnd si
-sinem wort vns verheissen hatt das Jch in einem
-mittler verheissen vnd leere das selb
-Domino prouinciali /
-Zwingli /
+wesen / nitt gött sind / so habend si den tod
+für vns nitt erlitten so sind si ouch nitt
+vnsere mittler demast dermaß / wir von mittler reden /
+Da en er spricht warumb sölten si vns im nitt glich //
+formig sin / Antwurt Darumb das einicher
+gott ist vnd si nitt nitt / vnd das vns gott mitt
+sinem wort vnd geheiß / Christum zuͦ ein einem
+mittler verheißt vnd aber der seligen

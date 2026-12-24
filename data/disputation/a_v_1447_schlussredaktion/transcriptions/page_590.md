@@ -1,43 +1,30 @@
 # Seite 590
 
-prilen
-n
-Erdessit
-k
-Och
-send
-d
-aal ee
-len
-andic
-24o
-Die funftr Schlusß red
-Bolich das horren opfer, sin tod auch, taglich In allen
-oferwelten biß zu der Suͤnden gar absterlen, geubt,
-zu wilchem Opter, dan vns Saulus ad toraas
-die emanet, gedenckt sin ouchiad Colissensis
-Ass Ist ouch gendtiut vff die figur des Sster¬
-Eamlis, vnd das taglichen Opferb tein gesiczt, Chri¬
-stus Est ein mal gestolben / ensers warrs vsterlant¬
-l vnd vertritt nns aber vor dem vptter tahlich, So
-Dollen ouch wir vnfer echen lib vnd damcl ,: ouch taͤg
-lich vfoen lichs lis zn vns die gust Cheri /
-sti Jesu vnsers einigen vnd ewigenopterres,
-Oes dem allein wirdt har nitt vol¬/
-wuͤrcket,
-gm, dis ein leb vnd llnt en der / fess ist tig.
-rich gropfeet worden, Ir habt des dchei beuelch,
-vndd wiedt Jn Christo aur dag, die figur elchi¬
-sodi ind alr nder gmiasim orfilt ein wir
-vn uberflustig angezeigt ist.
-Eohannas lichstab¬
-ae Piuli den ptienamn et ah hischrben, ist
-lu gnuig die Er tein eit din vndnschnd gebem
-Dar ofrrabn deir mis vidt hernachriter /
-duich Proheten / vnd aich das munz testimant
-amgigt, Es Jst noch nitt, Inder zed hern,/ Martin
-buczers, harfur bracht, vff min vorgelne andt¬
-widet, das dee lib Christi, nitt mog vfgeopfrot wor¬
-den, die gegeuwuͤrff So Er geben hat, wallen
-nr hianach bae verandtmuntenn,
-1
+Die fuͤnfte Schlußred /
+Solich des herren opfer / sin tod ouch / taͤglich In allen
+vßerwelten / bisß zuͦ der Suͤnden gar absterben / geuͤbt /
+zuͦ welchem Opfer / dann vns Paulus ad Romanos
+. xij o. ermanot / gedenckt sin ouch / ad Colossenses . j o.
+Also Ist ouch geandtwurt / vff die figur des Oster //
+laͤmlis / vnd des taͤglichen Opfers Im gesaczt / Chri //
+stus Ist ein mal gestorben / vnsers wares Osterlam //
+li / vnd vertritt vns aber vor dem vatter taͤglich / So
+Soͤllen ouch wir / vnser eygen lib / vnd danck / ouch taͤg //
+lich vfopfern / welichs alles In vns / der geist Chri //
+sti Jesu / vnsers einigen vnd ewigen opferers /
+wuͤrcket / Vsß dem allem / wirdt gar nitt vol //
+gen / das sin lib vnd bluͦt / In der Maͤsß / muͤsse taͤg //
+lich geopfrot werden / Ir habt des dehein beuelch /
+vnd wirdt In Christo aue das / die figur Melchi //
+sedech / vnd alle andre / gnuͦgsam erfuͤlt sin / wie
+vor vͤberfluͤssig angezoͤigt Ist /
+Johannes buͦchstab /
+Das Paulus den Hebreern hat also geschriben / Ist
+clar gnuͦg / Das Er Inen hat den vnderscheid gaͤben /
+Das opfer aber der maͤsß / wirdt hienach witter /
+durch Propheten / vnd ouch das nuͤw testament
+anzoigt / Es Ist noch nitt / In der Red hern Martin
+buczers / harfuͤr bracht / vff min vorgebne andt //
+wurt / das der lib Christi / nitt mog vfgeopfrot wer //
+den / die gegenwuͤrff / So Er gaͤben hat / wellen
+wir hienach bas verandtwurtenn /

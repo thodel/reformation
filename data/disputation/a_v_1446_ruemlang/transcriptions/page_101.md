@@ -1,46 +1,36 @@
 # Seite 101
 
-Ber fur [...] widertoͤuffer vnd der ge/
-lich selyen ane ein vnd gme
-odo
-zwenigeschge
-unglich sich aen den mer
-von dastheil habe ein kleide ort
-alle
-der halb vndscheid nieman nateil
-vnd schad sin mag / Sunderlich Ditz
-vnsers In treffelich stuck vnsers
-vnbefleckten globens / vnd es ist der
-grost schaden vnd das hoͤchst vffsatz zeben
-erst uff vns ein / Bringet har das
-alle Concilia bißhar / wider sich selbs
-gsetzt vnd widereinander gehandlett
-han In So er Jetzto wil zun stucken
-globens / abred sin vnd kein weg
-lasse er vns ouch da er vor
-darbi ist wol ist wor Das ein
-malschatz
-anden punckten belangn vor [...] eich
-gsaeit / zitz vnd ettwa ein Concilium hinweg
-thuͦn das durch ander gsetzen vnd gethon hatt
-das si ouch guͦtz fuͦg vnd recht haben /
-Das es nit gsetzet den glouben mitt
-beruͤre / Indere zit vnd ander
-sitten schaffen der menschen andere rechte
-en vndern / vff Den dritten punckten ‖ nach ‖ dem
-hutte
-heren D fuͤrgeworfen
-Da [...]
-hatt wie das soͤlicher text Matti 18
-vstanden sol werden von einer ieclich
-einigen kirtzen vnd christenlischen gmeind
-vnd hatt das vß / kirtzen besam
-lung
-vns darzu
-vnd sagen darzuo ein [...] vnd euch
-des / si von kein
-der kirtzen
-gstan
-gstraft werden den die heren
-Inn seien / So er ditz nit hoͤrt So
-nimm einen oder zwen zuͦ dir vnd so er
+Der fünfft widertöuffer / vnd der ge//
+lichen seltzner namen gern werden vnd
+derglichen namen sich namen / oder zum wenigesten gnent werden / die nitt
+allein vnderscheid haben in kleidren denn
+der selb vnderscheid niemants nachteil
+vnd schad bringen mag / sonderlich sich
+trennend in treffenlichen stücken vnsers
+vnbefleckten gloubens / vnd do ist der
+gröst schaden vnd das höchst vffsechen zehaben
+es zeigt vns ouch an an M. Butzer / wie das
+alle concilia bißhar / wider sich selbs
+gsin vnd wider einandren gehandlett
+des ich im so er verstan wil inn stücken
+gloubens / abred bin / vnd keins wegs
+bestan / er wirtz ouch niemer mer
+darbringen / wol ist war das in
+andren punckten / belangen malstatt wolstatt eigen
+personen / zit er ettwa ein concilium hinweg
+tan das deß ander gesetzt vnd gmacht hatt
+deß si ouch guͦtz fuͦg vnd recht haben /
+dann es im gesetzen den glouben nitt
+beruͤren / Andere zit vnd ander
+eigenschafften der menschen andere recht
+eruordren / vff den dritten punckten.
+Da hütt hütt min herr D fürgewent
+hatt / wie das sölicher text Matt. 18.
+verstanden sol werden von einer ietlichen
+einigen kirchen vnd christenlichen gmeind
+vnd hatt das M. Butz. bessert
+vnd sagt der text tringt vns darzuͦ / bringt es dahin
+das es ie von keiner andren kirchen
+verstanden mög werden denn der herr
+der seit / so er dich nitt hört so
+nim einen oder zwen zuͦ dir vnd so er

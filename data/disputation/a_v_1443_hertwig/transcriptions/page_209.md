@@ -1,40 +1,35 @@
 # Seite 209
 
-unnd ad itum primo / die d
-habe ettwa gelert und gepredigt
-dburch red / durch bruch, Annden
-verkibt / alls Si ouch / von anndern
-glert / vnnd habe nitt llwagen
-hrifft epde
-ourh
-mzaigt / ch mein
-sie kolch sye gesn vor dem
-uangelid vnnd der zwölffbotern
-hrifft, vnnd werd ouch in ewig
-keyt beliben / So dohein Sichrifft
-mer sye / Ite er ad himotin
-pricht aulus / Ein Jellicth
-hrifft dee von got i gesproch
-Ist / Jst nutzlich zleren und zoun/
-derwysen Nun Ist eil geschrbnn nach
-der Bibleschen Schrifft
-durch die
-lieben Heilihi Rilürtie vnd er-
-kandtusß /Biblishe Schrifft, Mer
-nchgot der huͤlig geistiiage
-Inen ds Iugesproche haben / Suͤnderllc
-die Schrifft / die von gemeine Cristanli/
-kilchn angenumen Ist / Es statt
-oich geschabe douum/ ain go
-o
-dv
-nid Jr söllen halt
-ie die gebott der zwoͤlff botten /
-und die bruch der aolttern / Schrilt
-inthioE
-ouch Panulus prors Ho sa
-piten / Ich lob uch mine bruͤder / das
-In allen dugen mir Indenck
-nd / alls Ich uͤch, mine gebott geben
+vnnd ad Titum primo / da Si
+haben ettwan gelert vnnd gepredigt
+durch red / durch bruͤch / Anndern
+verkuͤndt / alls Si ouch / von anndern
+glert / vnnd haben nitt allwaͤgen
+Schrifft darumm anzoͤugt / Ich mein
+ouch die heiligen kilch sye gesin vor dem
+Euangelio / vnnd der zwoͤlffbotten
+Schrifft / vnnd werd ouch in ewi//
+keyt beliben / So dehein Schrifft
+mer sye / Itt 2a ad Thimoten
+3o / Spricht Paulus / Ein Jecklich
+schrifft die von got in gesprochen
+Ist / Ist nuͤtzlich zuͦleren vnnd zuͦ un//
+derwysen Nun Ist vil geschriben nach
+der Biblischen Schrifft / durch die
+lieben Heiligen zuͦluͤttrung vnnd er//
+kandtnuͤsß Biblischer Schrifft / Mein
+Ich ouch / got der heilig geist / moge
+Inen
+das die Ingesprochen haben / Sunderlich
+die Schrifft / die von gemeiner Cristanlich
+kilchen angenommen ist / Es statt
+ouch geschriben Actuum / am xv
+vnnd xvj / vnnd ir soͤllen halt//
+ten die gebott der zwoͤlff botten /
+vnnd die bruͤch der aͤlttern / Schribt
+ouch Paulus Prioris Chorinthiorum / am
+xjten / Ich lob uch mine bruͤder / das
+Ir In allen dingen min Indenck
+sind / alls Ich uch / mine gebott geben
 hab / verheisßt inen darby / die ann//
-dren durg / wil Ich uch ordnen, wen
+dren ding / wil Ich uch ordnen / wenn

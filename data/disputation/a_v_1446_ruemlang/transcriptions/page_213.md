@@ -1,38 +1,35 @@
 # Seite 213
 
-Das ich die satsch den letzten christenleigen kilchen
-der uff die warheit und gaißwort also gepredt
-ist, wem bewag, so si doch hatt, der selb gepur uss
-si egiert, were der nitt faͤlen kain
-aber meiner, das der christenlich krieg
-etwas uffgesetzt hab, deß handt gotzwen nitt
-gegenwirtig
-das aber deniß volgs daselbs
-der christlichen selen und Christi meyster
-Nitt söllend angenommen werden,
-mitt heiternn und glicher worten in den stifft
-gegründt ſeend och begriffen . Dasſelbſt were
-sich nitt befunden, so och etzwas unser herren
-in den hohen geist geben hatt. Das er sich in den
-in alle warheit, daruß wern vogtt, das der
-sazung der helg christenheit ass wenig soellend
-menistern gebott och mensen tant gutt ward.
-alsz der, wan drey person och der evangelist
-och an xij botten , das man schon ins wetten
-vil prämen. Die, won die gott durch sie
-gerett hatt, so doch si all och ain ieder an sunderlichen
-nitt mer niggend sin, wenn die gantz genemand
-Tegisterger.
-Damitt wer die keltz nitt uffhalten, so sagends
-der bichtvatter waß im dorten die christenlichs
-kilch heisse, wölten, uns lenger erklären
-das umb den kirchengs alle rechten gläubigen stud .
-Bischoffer, so herr Marbeyer mich fragtt, das ich sagte,
-Was ich durch die kirchen verstand, moͤnt
-mir sich gnuogsamklich vererklären, das der
-widerpacher hie die rechtgeschafften lehniss oder
-glouben, für die kilchen balten halten, daruff
-ich antwurt des ich und min partig
-Alle des, die in der halgen christenlichen kilchen
-und
-Gupanus.
+Das ich die satzungen der helgen Christenlichen kilchen /
+die vff die warheit vnd gotzwort also gegründt
+ist witer bewäre so si doch hatt den helgen geist vß
+dem si regiert wirt der nitt fälen kan / so
+er aber meint / das die Christenlich kirch
+ettwas vffgesetzt hab / deß in dem gotzwort nitt
+gegründt sig / Das aber daruß volge das die
+satzungen der christenlichen kilchen von Christen mentschen
+nitt söllend angenommen werden / wo si weiß ich nitt
+mitt heiteren vnd glichen worten in der schrifft
+gegründt siend oder begriffen / Dasselbig wirt
+sich nitt befinden so doch Christus vnser heiland
+ir den helgen geist geben hatt / das er si in leite
+in alle warheit / Daruß witer volgett / das die
+satzung der helgen christenheit alß wenig söllend
+mentschen gebott oder mentschen tant gnempt werden
+alß die wort der propheten oder der Euangelisten
+oder der xij botten / wie ob man schon mich recht /
+wil vernämen / die wort die gott durch si
+gerett hatt so doch si all oder ein ieder insunderheit
+nitt mer mögend sin wenn / die gantz gemeind
+Christenheit /
+Butzerus Damitt wer die kilch nitt vffhalten / so sag vns
+der bichtuätter waß im doch die christenliche
+kilch heisse / Wir haben / vns lengest erklärt
+das vns die kirch / alle rechtglöubigen sind
+Bichtiger So herr Mar . Bützer mich fragett das ich sage
+was ich durch die kirchen verstand / Meint
+mir sie gnuͦgsamklich vor erklärt das die
+widerparthig die rechtgschaffnen Christen oder
+glöubigen / für die kilchen halten halten daruff
+gib ich antwurt das ich vnd min parthig /
+alle die / die in der helgen Christenlichen kilchen

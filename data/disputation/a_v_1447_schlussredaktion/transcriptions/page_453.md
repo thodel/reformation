@@ -1,32 +1,29 @@
 # Seite 453
 
-nit soͤlche
-ding bedutet
-haben
-wil ich vsß pauls vnnd deufels worten / Christi
-vnnsers heyll lands von der figur anzeigen vnd
-von der erindrung / oder nutzbarkeit / des fleischs
-Christi liblichen zeessen / vnd der figur oder be/
-dutnus halb / zeig ich an Das paulus schript
-zun hebreern am x cap: Das gsatz hat den
-schaten gehept der kuͤnfftigen guͤteren vnnd nit
-ein eingentliche bildnus / der dingen In den /
-worten pauli / vermercken wir das die ding
-die Im allten thestament / bedutet haben / alß sy
-gewaͤsen sind / dann sy sind ein schatten gewaͤsen
-deß halb was dort lyblich gewaͤsen / ist Muͦß
-hie geistlich sin so doch Christus das liecht
-das laͤben vnnd die warheit ist Das nu das
-lamb getoͤd vnnd lyblich geessen ist zeigt vns
-an das der her Christus Jesus getoͤd / von vns geist/
-lichen / geessen muͦß werden / das ist vff In ver/
-truwet / dan so ver dem lyblichen muͤste lyblichen/
-geantwurt werden / wurden gar vill vngeschickter/
-dingen muͤssen / nachgelassen werden / In Christo
-Jesu dauon hie nitt zuͦ sagen ist / Der
-worten Christi halb / zeig ich erstlich an / wie er
+will ich vsß paulo vnnd deinselbs worten / Christi
+vnnsers heylands / von der figur anzoͤigen vnd
+von der erIndrung / oder nutzbarkeitt / Des fleischs
+Christi liblichen / zeessen / vnd der figur oder be //
+dutnus halb / anzeig ich an Das paulus schribt
+zun hebreern am x cap: Das gsatz / hat den
+schaten gehept der kunfftigen guͤttern vnnd nit
+ein eingentliche bildnus / Der dingen In den /
+worten pauli / vermercken / wir Das die ding
+Die Im allten thestament / bedutet haben nit solche ding bedutet haben / allß sy
+gewesen sind, Dann sy sind nu schatten gewaͤsen
+Deßhalb was dort lyblich gewaͤsen / ist, Muͦß
+hie geistlich sin / so doch Christus das liechtt
+Das laͤben vnnd die warheit ist / Das nu das
+lamb getoͤd vnnd lyblich geessen ist / zoͤigt vns
+an Das der her Christus Jesus getoͤd / von vns geist //
+lichen / geessen muͦß werden / Das ist vff In ver /
+truwt / Dan so ver dem lyblichen muͤste lyblichen /
+geantwurt werden / wurden gar vill vngeschickter
+Dingen muͤssen / nachgelassen werden / In Christo
+Jesu dauon hie nitt zuͦsagenn ist / Der
+worten Christ halb / zoͤig ich erstlich an / wie er
 seitt Johannis / am vj cap: Ich bin das brot
-des lebens welcher zuͦ mir kompt den wirtt /
-niemerme hungern / hie ist offenbar das
-Christus / durch das wortt zuͦ mir komen ver/
-statt In mich vertruwen vnnd glouben / vss dem
+Des lebens / welcher zuͦ mir kompt den wirtt /
+niemerme hungern / Hie ist offenbar Das
+Christus / durch das wortt zuͦ mir komen ver //
+statt / In mich vertruwen vnnd glouben / vsß dem

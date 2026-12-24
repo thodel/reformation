@@ -1,53 +1,31 @@
 # Seite 488
 
-zevolfuͤren.
-im unser lieber und von dem keyt
-ein
-nitt wern zeigleng, in dan gmel
-und das von gottes arm, desshalb all unser
-fryß, das hiezu ze schen vergeben ist.
-Dem nach mittag samstag.
-man sagen: „Hegelarii, erwirdigen herrn, diewil er die söltischen
-Prio 709.
-vorhanden ist, des fester antreffende, bduckt mich
-es syge, wie ein anzügung deß frenes, wann der
-vernüfft , angsaͤben̄ , das da statt geschriben herum .
-Do habend die apostel, so roßzullem herr
-über das
-das ich
-ob ein werckh widerumb gen in diser zit, darumb
-voll Israel hatt er den grannvor. Es ist nitt in
-üwern erkunig. Die jet och ongeweckt, das nun
-vatter, gott hatt im sinen gwalt. Desglichen so
-spricht Paulus d. 1. 1542. Es hat kraft ouch, ne
-geschehen, doch et mir gescheinen, so sprich
-Ertzherren, in evangelio Io. 14. in dem hùs nùn.
-vatters sind vil worden
-das haus deß vatters
-ist zweifaltig eins der belonung und ist das rich
-vertruwte, die g löb der engel, das ander hüt
-Ist das fuͦs der straffung von dem, do sprechen
-Paulus, das ephechos, er ist abgezin, si den ander
-des ertrags fuͦß, wie ein oberer leel der
-aber
-hell, im mittlan teil und den aller nidersten
-wyl von den oberen teil haben wir (keyser und
-Der hat der todt und machet lätendag, er
-zun hellen und fürt
-mitten, sol der klen schriber den
-Fratres
-d .
-und
-der David.
-Bach.
-5 .
-und
-oberſchon
-den
-aus
-2
-wenn
-ob
-und
-ein
-etc .
+in vnschuld zeverfüren zevolfüren / vnd von dem künff //
+tigen nitt witer sorgfeltig sin dann sovil
+vns das wort gottes lert / Deßhalb all vnser
+fliß / das fegfür zelöschen vergebens ist /.
+Actum Nach mittag Samstag . /
+Mannarger /
+Hochgelerten / Erwirdigen herren diewil vnd die conclusion
+vorhanden ist das fegfür antreffende / bdunckt mich
+es sige me ein anzüchung deß freues wann der
+vernunfft / angesechen das da stat geschriben Actuum 1.
+do habend die apostel [...] gsprochen zuͦ dem herren / herr /
+ob du werdist widerumb gen / das ri in diser zit das rich dinem
+volk Israel hatt er inen geantwürt Es ist nitt in
+üwerm erkennen die zit oder ougenblick / die min
+vatter gsetzt hatt in sinen gwalt / deßglichen so
+spricht Paulus 1. Cor 2. Es hatt kein oug nie
+gesechen noch kein or nie gese gehört etc. so spricht
+Christus im Evangelio Jo: 14 In dem hus mines
+vatters sind vil wonungen / Das hus deß vatters
+ist zwiffaltig / eins der belonung vnd ist das rich
+der himlen die 9 kör der englen / Das ander hus
+ist das hus der straffung von dem do spricht
+Paulus ad Ephesios: er ist abgestigen zuͦ den nidern
+teilen / deß ertrichs / finden wir ein obern teil der
+hell / ein mittlen teil / vnd den andern aller nidersten
+teil vnd den obern teil haben wir 1 Reg: 2 Dominus etc.
+der herr der tödt vnd machet läbendig / er
+fürt zuͦ in hellen vnd fürt wider vß / von dem
+mittlen teil der hellen schribt der prophet David /

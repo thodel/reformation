@@ -1,33 +1,31 @@
 # Seite 333
 
-36
-1
-Die dritt Schlussdd
-Als Si tet, vilgot zchier harnach am picapitesd
-der Eugch zu Cornelis hab gesprochen,/ Sin gebaͤtt vnd
-Allinsen sind vfgestigen In die Jedachtiur zun
-dagangesicht gottis Derglichen wirdt ouch fun
-den by dem gaͤligen man Thobia / So Er spricht,
-mitt dem Allnusen vnd glouben werden abgereini/
-get da sund
-Martinuͦg Buczer
-gattthibin iller, Est de Rrt clar, diliss Jns
-gliben, Dorvaling gelaͤtt vnd allniusen, sind von
-gott anginamen muͤrden / E dtet alir nitt, dae /
-Jnt damntt itirag burdenet hett, dae eine nitt
-zettlich gnnd varglicht gettin E Ist ach nitt
-vbes horrdt von erlie Mrwl diesalb nistotz nitt
-cullisch ist, dig nittt glub vnd allnuisen, die zu
-den Jewaniget vnden/ Dunm Jt mor mmn gett
-n n n n l
-enist J morde labe gitis en vng zunimgt/
-ii huli un da git
-zusinden in vnn enundit nudt Di Ci
-arist ilt ise en de llarug hern
-Bachteden gutt ind ni man aur ndlis tn /
-wan man aber Schen allie das githan hettr das
-noch vns dhriner grmnicht lit, was senn gelatten It
-noch dannocht waͤre Er ein vnmner kurcht, vnd
-alle eine guͦten worch die moͤchten de gnd gottro
-rich nratzergeichene zuden en nnd alli gite mat
-nitt vnser, gunder des geist gottes, In vns wurclen
+Die dritt Schlußred /
+Als Si tet / volgot schier harnach am . x . capitel / das
+der Engel zuͦ Cornelio hab gesprochen / Din gebaͤtt vnd
+Allmuͦsen / sind vfgestigen In die gedaͤchtnis / für
+das angesicht gottes / Der glichen wirdt ouch fun //
+den by dem saͤligen man Thobia / So Er spricht /
+mitt dem Allmuͦsen vnd glouben / werden abgereini //
+got die sünd /
+Martinus buczer /
+Der Thabita halber / Ist der Text clar / da laß Ichs
+bliben / Cornelius gebaͤtt vnd Allmuͦsen / sind von
+gott angenommen worden / Es Stat aber nitt / das Er
+gott damitt / etwas abuerdienot haͤtte / Das sine waͤrck /
+goͤttliche gnad verglichot haͤtten / Es Ist ouch nitt
+übel geredt von Thobia / wiewol dieselb History nitt
+Biblisch Ist / das mitt gloub vnd allmuͦsen / die sün //
+den gereinigot werden / Dann Je mer man gott
+gloubt / vnd den glouben / mitt den wercken der liebe
+bewist / Je mer die liebe gottes / In vns zuͦnimpt /
+Je lieber wir dann gott gewünnen / Je mer / begird
+zuͦ sünden / In vns gemindrot wirdt / Der Schuͦl //
+meister solt flissig mercken / die Erklaͤrung hern
+Berchtolden / guͦtte werck muͦs man ane vnderlaß tuͦn /
+wann man aber / Schon alles das gethan haͤtte / das
+noch nie deheiner gemoͤcht hat / was Im gebotten Ist
+noch dannocht waͤre Er ein vnnüczer knecht / vnd
+alle sine guͦten werck / die moͤchten die gnad gottes /
+noch nitt verglichen / Zuͦ dem so sind alle guͦte werck
+nitt vnser / sunder des geist gottes / In vns würckend

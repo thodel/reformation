@@ -1,35 +1,14 @@
 # Seite 80
 
-Der provincial beruͤfft worden, hatt er sich deß
-ersten protestiert, das er nitt hie disputieren wolle, in
-namen der statt fleiburg noch Gines obernn des
-daselb bischoffs von Losonß, doch zuͦ erg minem g herr von
-bern , welle er für sich solts wirden die x schlüßreden
-friben, allein siner personhalb und susz für monat
-anders , und was er allda vnförnnlichs handlen wolle ,
-er allweg selichs gebürt, buckt, cristeleicher kilch
-und gemeinem concilio vnderworffen hab und dersich disen
-gewisen .
-tibi
-Der
-welches
-die
-erben
-und
-habe
-worden .
-kirchen
-regis
-noch
-vor herren
-vor
-22 .
-frecken ,
-worden
-solten .
-funden .
-einichen
-gewesen .
-1692 .
-S.
-nicht
+Alß der prouincial berüfft worden hatt er sich deß
+ersten protestiert / das er nitt hie disputieren welle / in
+namen der statt Friburg / noch sines obern deß
+bischoffs von losen deßhalb /
+nitt har /
+doch zuͦ erung minen g hern von
+Bern / welle er für sich selbs wider die x schlußreden
+fechten / allein siner person halb vnd sust für niemant
+anders / vnd was er allda vnförmlichs handlen welle
+er allweg sölichs gebürer oberkeit / Cristenlicher kilchen
+vnd gemeinen Concilio / vnderworffen haben vnd die sich lasen
+wisenn

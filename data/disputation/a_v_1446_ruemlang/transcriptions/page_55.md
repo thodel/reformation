@@ -1,38 +1,32 @@
 # Seite 55
 
-[Anlagestrich]
-Wirt der Bichmatter mitt Longuam
-dann es gnädige Herren, ieg mitt der geschüfften
-bewerne ist und in der
-Spintz
-sich anderst mit erfunden hatt, wann erben
-pennis ein hohen sig da begrund wir ge-
-schrifft umb da nit der hafft das
-mußt) 2 bewaren,
-zum anderen das er sich beklagen er möge
-unser verantwurg mitt vasse, beduncken
-vnnd unbillich dann wir sinn lange und
-gesper getan haben müßen vermässen unnd
-verantwurij.
-Bitteger das der beeligen
-prij moge gehe
-klar
-werden ein hopen ist gg bette gstur hatt nit
-Burger das naggeb das stul recht möge
-zuo hopt gemacht worden und gnedigliche werd von
-in der geschrifft
-ein gwat und regeer g ses küng
-rits das im Sant paa den gwalt
+Wirt der Bichtuatter nitt lougnen
+Dann es gnuͦgsam ietz mitt der geschrifft
+bewärt ist vnd in selben sinen sprüchen
+sich anderst nüt erfunden hatt / warumb aber
+Petrus ein hopt sig / Da begerend wir ge //
+schrifft vmb Da lit der hafft das
+müst ir bewären /
+Zum andern das er sich beklagt er mög
+vnser verantwurten nitt vassen / bedunckt
+vns vnbillich Dann wir sin lange red
+gester gantz haben müsen veruassen / vnnd
+verantwurten /
+Bichtiger das der heilig S. Petrus möge geheissen
+werden ein hopt ist gnuͦg bewert klar / gester bewert hatt mir
+M. Butzer das nachgeben das Saul recht mög
+ein hopt genempt werden in der geschrifft // vnd gnempt werd von
+dem gwalt vnd regierung sines künig
+richs das nun sant Peter den gwalt
 empfangen hab soliche regierung über die
-schafft thu zu über dasselbig mag
-bawerit werden uss klaren reyten namlichen
-matt: 10. hatt Ihme Süwenjünger, gwalt
-geben, über die bösen unremmen geist, das
-Si die ussztribūd und über de kanck
-heiz das si die Sall tl. Xund machend
-Petrus hatt dises fürmerlicher und
-treffenlicher geübt, wenn wir von unsern
-beiland selb tösend Actum 5. Des kranck
-wurd uff die gassen gelegt zu Im
-bettlin, uff das so parus käm
-[Anlagestrich]
+schaff Christi zuͦ üben dasselbig mag
+bewert werden vß klaren texten namlich
+Matt: 10. hatt Christus sinen jüngern / gwalt
+geben / über die bösen vnreinen geist / das
+si die vßtribend vnd über die kranck
+heiten das si die selben all xund machend /
+Petrus hatt dises fürnemlicher vnnd
+treffenlicher geübt wenn wir von vnserm
+heiland selb läsend Actum .5. Die kranck
+wurden vff die gassen gelegt in iren
+bettlin / vff das so Petrus käm

@@ -1,48 +1,34 @@
 # Seite 185
 
-clar an / adder frag des Herrn
-wen sage irder Ich
-Petrus imame ir aller geartwurt
-dan
-hand ir
-die Jr / vordre,
-3
-s
-rifft
-Spracht
-der Herr ufesus / zu den xi
-wölde ir uch abtraͤtten /
-Antwuͤ̈rt Petrus,/ Herr
-zn wi sölfen vonr gan
-hast, de w artt
-des ewign lebens / on wir
-glouben un habe ekendt
-Cristuns E
-das dar bist dee San
-des lebidign gatter /
-5
-3
-o haben ir ein heittre
-rifft / da der Herr die Schlusselh
-allen geleist Hatt Johanisn
-geist /e
-Danen den Heiagen
-n usß / dem allen
-ane/ noch mitt wider unser
-lußßren
-fugefuͤrt ist / diee
-mer in der Schrifft fuch wirdt
-as ettwa/ wen verheisse /
+clar an / an der frag des herren /
+wenn sage Ir / der Ich sye / Do hatt
+Petrus Innamen Ir aller geantwuͤrtt
+wie ouch beschechen / Johannis am
+6to / da hand Ir Schrifft
+die Ir dann vordren / Es Sprach
+der Herr Jesus / zuͦ den xij
+woͤllen Ir ouch abtraͤtten /
+Antwuͤrt Petrus / Herr
+Zuͦ wem soͤllen wir gan
+Du hast die wortt
+des ewigen lebens / vnn wir
+glouben vnn haben erkendt
+Das du bist der Cristus ein Sun
+des lebendigen gottes / Zuͤm
+2ten So haben Ir ein heittre
+schrifft / Da der Herr die Schluͤssell
+allen geleist hatt Johannis am
+xxten Naͤmen den heiligen
+geist / etc vsß dem allen
+samen / noch nuͤtt wider vnser
+Schlusßreden Ingefuͤrt Ist / dann
+mer In der Schrifft funden wirdt
+Das ettwan / wenigen verheissen /
 Ist worden vnnd aber vilen ge //
-alls Mach leistet /8
-e / Do hatt
-wie auch beschechee / Johans an
-Sprach der
-Derr zuͦ
-Petro und Andrea / voll /
-d nir nach, Ich wind voss
-uͤch machen fischer der mibttschen
-uin werren urch de
-Propheten Jheregun /n ge //
-All Appostell grischer genant /
-an +
+leistet / alls Matthei am 4den Sprach der Herr zuͦ
+Petro vnnd Andrea / voll //
+gend mir nach / Ich wuͤrd vsß
+vch machen fischer der mentschen
+Nuͤn werden duͤrch den
+Propheten Iheremian am xvj
+All Appostell fischer genannt /

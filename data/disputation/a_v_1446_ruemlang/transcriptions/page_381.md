@@ -1,35 +1,31 @@
 # Seite 381
 
-doch man daß glich, wie man
-veri
-woll so gut, es den gar nütlich
-er von des sin, das er zuͦ ein mal
-an vil tag liplichst mögen , darumb
-wellend ouch vˀjechen, die vor des herren
-dem nachmal gesprochen, wie onch es
-guͦt lauren, nit erzeigen.
-harr, über mens erledig, biß andern anckerg, damit
-aller handlung, irs were mag, moͤchten
-mitt der helffen gottes uff heittig tag geraden
-werden, so vilg ich nun red und vertrauwen
-gegen die eredung des landes, desgleichen
-Luthaffy, item vil, den dreyß tag lster.
-Buͦchssen das du end wer ouch.
-Peter.
-und der kirchen
-den dritten mickel disz gloub und den
-er kiffig
-zuͦ üch üch er hädige und
-notten, also der voral angriffen, der sprüch
-1. aprilis 1535.
-desz herrn taln so blibend, biß das er keiner
-also sum oder so kung daruß zuͦ ußraͤgen.
-das wir söllend ✳ soͤlich gnädig
-dasz gebus, unser christidlicher hellig deß
-Noch als biß in laßt er und der wort
-zuͦ holtz et underlasen, dann Christi
-im selb das rüwig ewig ufgeschriben
-Weiß nitt abgeschlachtt, hatt sonder söllend
-der wort, an disen an Werongen.
-von einer harlichen gnädigen järkunfft
-und Sittlardschen rotsch, spruch worden.
+Doch man näm diß glich wie man
+well so bringt es doch gar nüt nüt das
+der war lib christi / darumb zuͦ ein mal
+an vil orten liplich sin möge / Darumb
+wellend ouch sölches die wort deß herren
+im nachtmal gsprochen wie ouch sust
+gnuͦg gnuͦg bewert / nit anzeigen
+Pfarrer / über mine erclerung deß andern artickels damitt
+alle handlung / on witer intrag / möchte
+mitt der hilff gottes vff hüttig tag geendet
+werden / beuilch ich min red vnd antwurt dargegen dargegen
+geben zuͦ fürderung deß handels / deßglichen min
+mithafften aber mal dem christenlichen leser ./
+Butzer das duͦnd wir ouch /
+Pfarrer / Vff dem dritten artickel deß gloubes von dann /
+er künfftig ist zuͦ richten über lebendige vnd
+todten alß dann vormal angezogen ist / der spruch
+pauli 1 Cor 11. Das wir die gedechtnuß
+deß herren halten söllend / biß das er kompt vnd
+also sin tod verkünden Daruß zuͦ verstan
+ist Das wir söllend / sölich sin wolthat
+deß lidens / mitt Christenlicher haltung deß
+nachtmals / biß an an das zuͦ dem end der welt
+zuͦ halten nit vnderlasen / Dann Christus /
+im selb das ertrich ertrich vnsichtbarlicher
+weiß nit abgeschlagen hatt / sonder söllend
+die wort / an disem ort wie ouch vorn ./
+von einer herrlichen gwaltigen zukünfft
+vnd sichtbarlicher eroffnung verstanden werden

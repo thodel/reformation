@@ -1,47 +1,31 @@
 # Seite 642
 
-de
-ts
-e
-gewallt der Reiern was / wirde wider/
-binse / uff das gibt er im ati //
-wurt Es statt uch nit zuͦ zewihe /
-vnd voͤll die zyt leder augeblok / die der vathen
-unnd ouch
-nitt im
-eignd gewalt bhaltt hatt Nipt
-ristus , Litt den wortren Hir / das
-wir uocs nitt soabder tfftigen
-ne bebade / Sder uff
-u verheissug lasse soh /
-acht oben daruff
-awent /
-wooll /
-wordn ei
-pfanher die krafft des bone
-grists e
-ain er spraͤch / losen
-was ich uch sag / Ich wocheiss
-uch den geist / So fragen ir moch
-alo ddas
-lach rych / das lassen
-srnsten
-walle / v drichtteuch / zu uff die
-zuͦbisft des gists Ond hatt allso
-risdis nitt aller den fgeren / Sun //
-durs anch sin eigo muͤtter dchemer
-ohanis
-fewit woͤllen gstaten von der nit /
-ter ist h
-itt gehort / von de
-g eae
-haben wir das er Petto abschlug
-iegnieren,
-as erd / wd ted Jahnn is zewuffen
-2ͦ
-dd wendt nitt dise ot / de/
-lein faͤgfr bewuͤrt / dain inwust
-/das alle dielCristo Jesu
-sterben / by Cristo jeslaͤbenacs ad
-Binanos 8 / zͦ Cornthioren j ͦ capite /
-Wir haben Berlesiastin s apils
+gewallt der Roͤmern was / wurde wider//
+bringen / Vff das gibt er Inen ant//
+wurt / Es statt uch nit zuͦ zewissen
+die zyt vnnd vaͤll oder ougenblik / die der vatter
+In eignem gewalt bhaltten hatt Nimpt
+Cristus / mitt den wortten hin / das
+wir vns nitt froͤmbder kunfftigen
+dingen beladen / Sunder uff sin wol wort
+vnd verheissung lassen sollen / vnd
+spricht oben daruff / Ir werden en//
+pfachen die krafft des kommenden
+geists etc Samm er spraͤch / losen
+was Ich uch sag / Ich verheisß
+uch den geist / So fragen Ir mich
+vmb das Zyttlich rych / das lassen
+vallen / vnd richtten rusten uch / Zu uff die
+Zuͦkunfft des geists / Vnd hatt allso
+Cristus nitt allein den Jungern / Sun//
+ders ouch siner eignen muͦtter deheiner
+furwitz woͤllen gstaten / von der muͦt//
+ter Ist hutt gehort / von den Jungern
+haben wir das er Petro abschluͦg
+das end / vnd tod Johannis zewussen /
+Johannis 21 / Vnnd wurdt mitt disem ort / de//
+hein faͤgfur bewaͤrt / dann wir wus//
+sen / das alle die In Cristo Jesu
+sterben / by Cristo Jesu laͤben vnnd ouch mitt Im regnieren / ad
+Romanos 8 / 2ª Corinthiorum jͦ capite /
+Wir haben Ecclesiastici 19 capite

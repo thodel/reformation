@@ -1,30 +1,30 @@
 # Seite 443
 
-Dan an dem bisen / art da ersfruist / Das er
-Das wie brechen / sio die gud Des lichnend meign
-hristi / zeigt vnns gnug an durch de
-Vnsachlihen rede / die von stind an / herunh
-volget / Das eir von dem Brot redt die
-wir brechen / Das er aber vannechen spristen
-Das wir / so dasselbig brot / mit einanderi breten
-sind die gemaind Des lichnams Christi das
-ist ein lyebliche der tropen / Das er dar //
-nach spricht ein brat vnnd ein lichnam /
-sind wir die menge / In den wert
-erkennen ich woll das er die kilchen / das
-Erot dempt er seilt aber deruff das
-e f saranachen l die
-Die kilch mit emnandern thellt / ein brott
-vnnd ein lichnam sye // So er von stuͤnden
-an spricht vnnd vrsach geptt warumb
-ah dr kiechen ein rot vnd ein lich
+Dan an dem ersten / ort / Da er spricht / Das brot
+Das wir brechen / sie die gnad gmeind Des lichnams
+Christi / zoͤigt vnns gnuͦg an Durch die
+vrsachlichen rede / Die von stuͤnd an / hernach
+volget / Das er von dem Brot redt Das
+wir brechen / Das er aber dannethin spricht /
+Das wir / so dassylbig brot / mit einandern brechen /
+sind Die gemeind Des lichnams Christi Das
+ist ein lyebliche Der tropen / Das er Dar //
+nach spricht ein brot vnnd ein lichnam,
+sind / wir / Die menge / In den worten
+erkennen ich woll Das er Die kilchen / Das
+brott nempt / er spillt aber Daruff Das sy
+Des vssern sacramentlichen / brotz halb / Das
+Die kilch mit einanndern theillt / ein brott
+vnnd ein lichnam sye So er von stunden
+an / spricht vnnd vrsach giptt, warumb
+er ouch Die kilchen ein brott vnnd ein lich //
 nam genempt heige / Dann wir all mit //
-einandern theillhafft sind von einen brat / hi/
-aber ein ande n sagoa Das isten
-Ersach Inn dem worth / Da er sprichtt
-dan welches ein vrsach gipt/ warumb
-eiß genampt habl / ein brott vnnd einen lichnn
-dachs w h des lichnns Chus
-nit leblich gedacht / Aber der wrt
-gedacht In einer Sum / Das wir die mengt
-Das i e erns e gen en gamn
+einandern theillhafft sind / von einem brott / hie
+ist aber ein ander prosapodosis, Das ist ein
+vrsach Inn Dem woͤrtly / Da er sprichtt
+Dann / welches ein vrsach gipt, warumb
+erß genampt habe / ein brott / vnnd einen lichnam
+Jedoch so wirt hie Des lichnams Christi
+nit lyblich gedacht / Aber Des wirt
+gedacht / In einer Sum / Das wir Die menge /
+Das ist / Die Christenlich gemeind / ein gemeind

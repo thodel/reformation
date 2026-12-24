@@ -1,43 +1,40 @@
 # Seite 102
 
-nd son
-lonffl
-181
-behabb uthor wil so hags der eirz
-heng szlisse , das das  age
-kirh unditt eungann gemild sin weg
-od söll dan er nitt abtref vglich
-erwant da eer n h sg ort
-aus gnand eegel, das ettwa 1on s jan
-lähn werden ich sag aber lbs sölicher
-Sprich von ewigr krrh und vo
-eemem contilio ppanssore werd re
-it aber itt harns srannuth das so
-albweh wo ewesfer wesce erzörng
-on e tt iu hör woltn
-och beleihiget eriszan glez der hlb wrde
-Oos damee grre sovcsei In solatt
-oc gehaln werd, hamb un bla
-hendle eer gbeben nitt häffnig errurh
-of sus beder andrer kilz wit
-istigis ma witer nötig aber zu
-hochn sufk zgbebes uud wo si ghalsen,
-sarckign zerte erhüstelligen ekee
-weie und erneig kerg hört
-fellend ist von 1ö1 der ge
-sustd lich korch u soliche handleudd
-Saharse, i itt it
-den cheistelich kirhn vil sackn undi
-vil retth zemilt und zevr wid rht
-abider
-wir er
-wir er hr vor hanh seye Es hatt er
-Luter sin wittelbergisce bert
-ert er hab dd war regu era d
-gsteeder striffen seefglich dder s
-hinger im breffen eken gatt wnd
-gebe ged, bs hatt unf Ulrichz
-unher trüwen z bedgose und zur
-berec s iu sige der retzt vstand die
-geschufft unnd habe doz gar beb
-wege hnn pstand der screfft und diewel
+derselben nitt hören wil so sags der kirchen
+häruß schlüßt . M. Burg: das das ein einige
+kirch vnd nitt ein gemein concilium sin mög
+och söll / dann ie nitt allweg möglich
+zuͦ erwarten / da so einer in sin nechsten sündett
+eins gemeinen concilium / das ettwa über jc jar
+möcht werden / ich sag aber das sölicher
+spruch von einiger kirchen vnd von
+gemeinem concilio verstanden söll werden es /
+ist aber nitt harumb von nöten das do
+allwegen / wo einer sinen nechsten erzörnt
+och beleidiget vnd ob schon glich derselb weder
+in noch einen mitt im hören wolte /
+das darumb ein gemein concilium versamlett
+och gehalten werd / harumb in kleinen
+handlen den glouben nitt häfftig berüren
+och suͦst / keiner andrer kilchen witer
+nötig ist man witer nötig / aber in
+hochen stucken sgloubens vnd wo si gehalß /
+starckig zertrenner / christenlicher einikeit
+zweien / vnd kein einige kirchen hören
+wellend / ist von nöten der gemeinen
+christenlichen kirchen in sölichen handlen vnd
+vnd schweren
+löuffen /
+zehandlen / damitt nitt die einikeit
+der christenlichen kirchen in vil secten vnd in
+vil rotten zerteilt vnd zertrent werd welchs
+wir ietz leider vor ougen sechend Es hatt ie
+M. Luter sin Wittenbergische kirchen
+berett / er hab den waren rechten glouben vnd
+verstand der schrifft / deßglichen alle sine
+anhänger im krefftenklich statt vnd
+glouben gend / Es hatt M. Uͦlrich Z.
+vnser trüwen l. eidgnossen von Zürich
+berett / bi im sig der recht verstand der
+geschrifft vnnd haben doch gar keins
+wegs / kein verstand der schrifft vnd diewil

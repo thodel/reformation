@@ -1,40 +1,36 @@
 # Seite 478
 
-3
-mitt ul issen, das Ist der uberthritt des henn
-ie saͤhen wir / das das ostulam nitt dah
-uberhipfen der der uberschritt was / Sun //
+mitt yl essen / das Ist der uberschritt des herrn
+Hie saͤchen wir / das das Osterlamm nitt das
+uberhipfen oder der uberschritt was / Sun //
 der das / das vest oder hoch zyttlicher tag / an
-dem /r d. wideren gott dankch/ des uber/ m
-scheitts / da er si uberheipfft hatt vd
-ar Egipten erst gebir s erschlagen / das
-das lbr genut wurdt / der ubeschritt
-bain das es ein gemen masß / oder
-sserlich / Saran lich spyß was wie/ der
-mirn gewein lich maͤttele
-dre brucht
-uff derselbe unksagng ud ver /
-nag dises wort ist/
-stt / hebraite
-An dem ort allso vil/ Als es ift ein
-gedachtnss es ist ein figur / Eo Jst ein
-beduͤttnuͤss / daruß wir eigenlich sachen
-das ouch die gegewurttigen wortt
-das ist nu llychidan luutrrt
-arlers wolle / weder das fist / und
-das brott/ das an hest de darksagen
-Harn getragen wurdt / nitt der nass
-genabwerd / dr lychnn Crissi
-das si derselb wäͤselich und lyblich
-yen / dar er / vn Ar dere wustlich
-und lyblich geessen werd / Sunders
-das si das gel
-heichn sye, das
-nachtnal harn getragen wurdt /
-das dolbe diette / und ey figur oder
-widrraͤfflig sye / des Cuchhans Cristi
-fn uns getodt / hie wern unser ge //
-gesuͤcher verletzt , vnd meine Es
-Hye ei fräͤffer / das wartist / durch
-bedutte ztolli ersch etn / dargen
-wur sagen / verletzt si das wort bedltto /
+dem vnd man widerumm gott danket / des uber //
+schritts / da er si uberhipfft hatt vnd
+der Egipten erstgebornen erschlagen / das
+das lamm genannt wuͤrdt / der uberschritt
+wuͤrdt / darumm das es ein gemein masß / oder
+usserlich / oder Sacramentlich spyß was / wie
+mann gemeinlich mittenandren brucht
+uff derselben danksagung vnd ver //
+mag dises wort Ist / הוא / Hebraice
+An dem ort allso vil / Alls es Ist ein
+gedaͤchtnusß / es Ist ein figur / Es Ist ein
+beduͤttnusß / daruß wir eigenlich saͤchen /
+das ouch die gegenwurttigen wortt /
+das Ist min lychnam nuͤtzit
+anders woͤllen / / weder das fest / vnd
+das brott / das am fest der danksagung
+harumm getragen wuͤrdt / mitt der masß
+genampt werden / der lychnam Cristi
+das si derselb waͤsenlich vnd lyblich
+syen / oder er / vnder denen waͤsenlich
+vnd lyblich geessen werden / Sunders
+das si das gemein zeichen syen / das
+Jm nachtmal harumm getragen wuͤrdt /
+das do beduͤtte / vnd ein figur oder
+wideraͤffrung sye / des Lychnams Cristi
+fur vns getoͤdt / Hie werden vnser ge //
+gensaͤcher verletzt / vnd meinen Es
+sye ein fraͤffen / das wort Ist / durch
+beduͤtten zuͦ vertollmetschett / dargegen
+wir sagen / verletzt si das wort beduͤtten /

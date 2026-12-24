@@ -1,29 +1,28 @@
 # Seite 683
 
-Jchs Jetzmal beliben /
+Ichs Jetzmal beliben /
 Buͦchstab /
-Jch weyss sunders vss der Schrifft nitt
+Ich weisß sunders usß der Schrifft nitt
 wytter darzuͦ zereden / dann allein /
-das si anfencklich sind vffgericht wor/
-den zuͦ vnderwysung der vnge/
-schickten Mentschen / So die Schrifften
-nitt laͤsen koͤnnen / denselben waͤren
+das si anfenklich sind uffgericht wor //
+den zuͦ underwysung der unge //
+schikten moͤntschen / So die Schrifften
+nitt laͤsen konnen / denselben waͤren
 die billder fuͤr die buͤcher anzoͤigt /
-diewyl Jro nu eben vil gemacht /
-vnd man si sunst niendertz zuͦ
-weysst zuͦbruchen dann allso fuͤr
-zeichen zehaben / Vnd man demnach /
-ja Jetz allenthalb vnderricht / das
-man wol weysst das man die bill/
-der nitt anbetten noch in goͤttli/
-cher er sol hallten / Sunder fuͤr
-zeichen zehaben / Ratt Jch / von
-wegen ergernuͤss zuͦ weren vnd zuͦ /
-vermyden si lassen zuͦbeliben / hie/
-mit wil
-Jch disen artickell
+Diewyl iro nun eben vil gemacht /
+und man si sunst niendert zuͦ
+weisßt zuͦbruchen / dann allso fur
+zeichen zehaben / und man dermas //
+sen Jetz allenthalben underricht / das
+man wol weist das man die bill //
+der nitt anbetten noch uff mitt goͤttli //
+cher er sol haltten / Sunder fuͤr
+zeichen zehaben / Ratt Ich / von
+wegen ergernuͤsß zuͦ geben und zuͦ //
+vermyden si lassen zuͦ beliben / hie //
+mit wil Ich disen Artickell
 beschlossen haben /
 Zwingli /
-Wir wuͤssen wol / das die wi/
+Wir wuͤssen wol / das die wi //
 derstaͤnd / die die Billder schirmen
-balld muͤssen vffhoͤren / Souerr man
+balld muͤssen uffhoͤren / Souerr man

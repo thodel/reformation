@@ -1,29 +1,28 @@
 # Seite 618
 
-26
-Di funftr Schisßed /
-vergott, So das nachtmaldis harren, der ted Christi /
-hoch grachtot wirdt von den gloͤubigen, haben di
-zuͤgeuß vondem hailigen grist, welicher geist, der
-Schmelernig des lidens Christi Jnder Mass,
-dehein zugnis git,/
-Mristen Jchanmas mamingir,
-diewil vnd das mchtmal Christi / grnant wirdt
-Cona / vnd danclfigng , So wirdts ach gonant
-ein Restiment Christi, Ncthei xxj Diewil
-as nun ai tastamont genant wirdt, Sohet aii
-hetlich testament, ein volkfuͤrer, Erecutorein, Das
-aber die Apostel vollsreckt vnd vollfuͤrt haben
-das testament Christi, bewaͤren Ich durch die hei¬
-ligen Schrift fehannis: vij : Do Christus am
-Dnz gemeret het gei testamentz vnd ein muiter
-Mauam bruolchen Jchamm, vnd gesprichenn
-kir nter tin min enn din muiter, Dpricht der/
-tirt nnsillin det vnd aish diser Stund / acttr
-Di grumnan Jn ein git, Da Ist lir vnd fhinlir¬
-das vss beuelch Christi, Johannes zol suj,/ ein
-zugalner huͦter, Marie
-Mristir Derich zwinhli//
-tst clilich Jnug anzoiget dae das Cistamant,
-das vns gott gemacht hat, Ist gnaͤd/ ge pirgab¬
-muͤg vnser suͤnd, vnd wlr ein Jedrs Rastament,
+Die fuͤnfte Schlusßred /
+vor gott / So das nachtmal des herren / der tod Christi /
+hoch geachtot wirdt von den gloͤubigen / Haben Si
+zuͤgniß von dem heiligen geist / welicher geist / der
+Schmelerung des lidens Christi In der Maͤsß /
+dehein zuͤgnis git /
+Meister Johannes mannberger /
+Diewil vnd das nachtmal Christi / genant wirdt
+Cena / vnd dancksagung / So wirdts ouch genant
+ein Testament Christi / Mathei. xxvj. Diewil
+es nun ein testament genant wirdt / So hat ein
+hetlich testament / ein vollfuͤrer / Executorem / Das
+aber die Apostel vollstreckt vnd vollfuͤrt haben
+das testament Christi / bewaͤren Ich durch die hei //
+ligen Schrift Johannis. xviiij. Do Christus am
+Cruͤtz / gemerot hat sin testament / vnd sin muͦter
+Mariam / beuolchen Johanni / vnd gesprochenn /
+Ecce mater tua / nim war din muͦter / Spricht der
+text am selben Ort / vnd vsß diser Stund / hat Er
+Si genommen In sin huͦt / Da Ist clar vnd offenbar /
+das vsß beuelch Christi / Johannes sol sin / ein
+zuͦgaͤbner huͤter Marie /
+Meister Vͦlrich zwingli /
+Es Ist clarlich gnuͦg anzoͤigt / das das Testament /
+das vns gott gemacht hat / Ist gnaͤdige vergaͤb //
+ung vnser suͤnd / vnd wie ein Jedes Testament /

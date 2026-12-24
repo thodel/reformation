@@ -1,34 +1,30 @@
 # Seite 268
 
-eled
-ih
-mff
-ss
-og
-Die erst schoustred
-verantwuͤrt Ein apostell ist er gewesen / Der nitt
+Die erst schlußred
+verantwurt Ein apostell ist er gewesen / Der nitt
 allein noch alle schaͤffly Christi / wie Im ouch nit mog //
-er
-pnlus ne than Dan er / Dorunb er kein houpt
-n gee werden Das e c
-weider min antwuͤrt dem prounrat gegeben / dierdr
-s vnr d s
-nnen ve samlet ein zede gemenn gottr sech ern //
-elle den besoundre gemein das ein ganze geimnem
-n en di ang al
-ann e n e n n n i on
-lemn geschicht In der geschichten der apo: am
-Dai
-bere vnnster a en sn reer erwnst
-alle den ouns wor sillen nachuolgen / So diet
-mhonn rechen henen / gehandellt / so herten sy das
-wort gottes so Inen paulus vnd Bornabas von
-Christenlicher hryheiten / hatten / fuͤrgeragen / Inm
-Inen seles ermessen vnnd angenomen / an vffsechenn /
-d nder lut Do aber ein vffri was wordenn /
-anzwysfell durch die baͤßwilligen / vnd die Jumgr
-Das ansechen Petri Joctl vnd anderer In Jherusa //
-lem wider panlum furwarffen / Hatt sich paulus
-vnnd Barnabes gern begeben / der sachen fͤr die //
-selbigen zekomen / vill lieber hettet er aber gezept/ Sy
-vn wyter fragen sinem einfahigen gottes wort glotben
+lich gewesen / geweidet hatt / sonder mit andern / vnd hat
+paulus me than Dan er /. Darumb er kein houpt
+uͤber Die anndern / mag genennet werden / Das er aber
+wider min antwurt Dem prouincial gegeben / Diewyl
+Christus ouch vnder zweyen oder Dryen ist / In sinem
+namen versamlot / ein Jede gemein gottes sich ent //
+schliessen moge / was sy glouben soll / furwurfft eß
+solle kein besonndre gemein / Das ein gantze gemein kilch
+an gottes angat beschliessen / vnnd Darumb hetten Die
+In Anthiochia / paulum vnd Barnabam / gan Jherusa /
+lem geschickt / In Der geschichten Der apo: am
+xv cap: Hieruff gib ich antwurt / Das vns
+hie meister Jacob ein straͤfflich exempell furwuͤrfft
+Allß Dem ouͦch wir soͤllen / nachuolgen / So Die In
+Anthiochia recht hetten / gehandellt / so hetten sy Das
+wortt gottes / so Inen paulus vnd Barnabas von
+Christenlicher fryheitten / hatten / furgetragen / Inn
+Inen selbs ermessen / vnnd angenomen / an vffsechenn
+vff ander lutt. Do aber ein vffruͦr was wordenn /
+an zwyffell Durch Die boͤßwilligen / vnd Die Innen
+Das ansechen / petri / Jacobi vnd anderer / In Jherusa //
+lem / wider paulum furwarffen / Hatt sich paulus
+vnnd Barnabas gern begeben / Der sachen fur Die //
+selbigen zekomen / vill lieber hetter er aber gehept. Sy
+on wyter fragen sinem einfaltigen gottes wort glouben

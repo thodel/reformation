@@ -1,32 +1,32 @@
 # Seite 293
 
-auch nitt , da , in dem brot das wir brechen und
-wenn ir gbar glich, so wer sin, im ußlegung her
-by gebung) wie vorgn und von herren und
-aber ein etc. Anlütter gerett, wie es gebürt von
-Sacramenten zu reden. Desß wer uß den nachkomend
-wegen ouch wol verstan mögend, so da volge, dann
-wir fil sind etc. Bon und man lib, diewil wir
-all onuß Bern verhafftig sind. Uten wir verleigung
-nitt in kommen weg , das wir essend dem lib æba
-nodtung sin blibt, aber des ruͦd, wer geysen
-guͦtz, etc., glouben, dann es denen gotz und den glouben
-so wir glouben, das wir durch das leden got
-dem herrschen vatter pfingstind mitt dorduͦch des
-verglouben, das ander der brot wesenlich
-sag, den lib thuͦn, och lüptlich, das uber her
-Baveten, wen in sin, den spurch, do 15.
-das gen Bern hab angegäser, och angebbeise, und
-gepfrochten, in den namen, es der lechen geist, stand
-wir aber eins nitt, das der ussentlich arm ehr
-sig dermaßen , angebloßen den apostoll , das der eten
-sig weislich der heilig geist, so hatt es ouch
-nitt die meinung das in dem alten , ver-
-leich und lüptlich zu gesin, ward der helig geist
-oder apostol, dann so der geist gottes an allen
-Iß so dorff sölichen helgen geist, kunig zuͦ führen.
-ab hatt aber der herr Christus mitt den usserlichen
-ze verstan geben. Wie er inen uß siner
-göttlichen krafft ( das peist see in die gensin brie-
-ruͦws der glichnuͦß. Dienend üch in kein wagn
-Üwers am 10. und zuͦ beschennen. Wie sin aber
+ouch nitt da / in dem brot das wir brechen vnd
+wirt im eben glich so not sin / sin vßlegung hie
+bi zebringen / wie vorhin / vnd wirt hie von vns
+aber eins / artlicher gerett wie es gebürt von
+Sacramenten zuͦ reden / deß wir vß den nachkumenden
+worten ouch wol verstan mögend / so da volgt / dann
+wir fil sind ein brot vnd ein lib / diewil wir
+all einß brotz teilhafftig sind / Item wir verlöugnen
+nitt in keinen weg / das wir essend den lib Christi
+vnd trincken sin blut aber das tuͦd wir geistlich
+durch den glouben / dann es daran gelegen wer da gloubt
+so wir glouben / das wir durch das lid Christi gott
+dem himelschen vatter versünt sind / nitt dardurch das
+wir glouben das vnder dem brot wesenlich
+sig der lib Christi / oder liplich / das aber herr
+Benedict witer infürt / den spruch Jois 20.
+das der herr hab angegeistet oder angeblasen / vnd
+gsprochen zuͦ in nemmend hin den helgen geist / gstanden
+wir aber eins nitt / das der vsserlich atem Christi
+sig dermasen / angeblasen den apostell / das der atem
+sig wesenlich der heilig geist / so hatt es ouch
+nitt die meinung das in dem aten / we //
+senlich vnd liplich zuͦ gefürt werd der helig geist
+den aposteln dann so der geist gottes / an allen orten
+ist / so darff sölcher helger geist / keins zuͦfürens
+es hatt aber der herr Christus mitt dem vsserlichen
+zeichen zuͦ verstan geben / wie er inen vß siner
+göttlichen krafft / den geist geb in ire hertzen hie //
+rumb die glichnuß / dienend üch in kein weg
+üwere art zuͦ reden zuͦ beschirmen / wir sind des

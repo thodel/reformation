@@ -1,43 +1,27 @@
 # Seite 266
 
-les
-Diewyl Ich angezugt hab / dasman
-thuͤlldig ist / die sachugu der Apposteln
-zuͦhaltte un mir nit Schrifft blachtt
-wuͤrdt / was dieselben satzugen syen /
-unnd aber selich pr
-cken / durnch
-gen, uss den Satzngen der Apzo //
-steln vommen sin / vor zwoͤlff Hlin /
-dertJare vnnd mer beschriben / zux
-nuch , uff den hochgelerten , dero
-lan padnn / der seilichs für ander
-weyst By ignatto / Einen Jun //
-ger Johamis / des Euangelisten /
-by Brigene vn andren erfuͤnde
-werden, Benilch Hiemitt nin Jir
-Dem vnparthigischen läser /
-Marti mir
-Düzer
-r schrifft, oder nit Sch
-wider uns haben, eferier / uns
-ad atta /
-h
-faner von Appetzell /
-Uf die meillg / mus Soruchs, S
-s Ingefürt hab /
-s Audran
-nid legnatur in ne donis / Ppel /
-n
-61
-ii Ich wil losen / was
-der herr / in nür wurdt reden in
-+
-5
-ytt
-b
-in
-nd
-tich
-Fe
-e
+Diewyl Ich angezoigt hab / das man
+schulldig Ist / die satzungen der Apposteln
+zuͦhaltten vnn mir nit Schrifft brachtt
+wuͤrdt / was dieselben satzungen syen /
+vnnd aber semlich puncten / durch mich
+anzogen / usß den Satzungen der Appo//
+steln kommen sin / vor Zwoͤlff hun//
+dert Jaren vnnd mer beschriben / Zuͤg
+Ich mich / uff den hochgelerten / Eeco//
+lampadium / der semlichs fuͤr annder
+usß weyßt / By Ignatio / Einen Jun//
+ger Johannis / des Euͤangelisten /
+by Origene / vnn anndren erfunden
+werden / Bevilch hiemitt min Inzug
+dem vnparthigischen laͤser /
+Martinus Butzer /
+Ob Ir schrifft / oder nit Schrifft
+wider vnns haben / Referier Ich vnns
+ad acta /
+Pfarrer von Appatzell /
+Uff die meinung / mins Spruchs / So
+Ich Ingefuͤrt hab / Ad Audiam
+quid loquatur In me Dominus / Psal//
+mo 88 / lxxxiiij Ich wil losen / was
+der herr / Inn mir wuͤrdt reden / In

@@ -1,45 +1,41 @@
 # Seite 247
 
-hie mitt der warheit bekennen, so
-handlen, ir muͦß well, das wir gottig unß
-weder unser schlußreden noch wider diser
-verweren.
-Vnsere brüder und stirpe versprach bekannt
-habt juge ein ritter jürgiß, ei der holtz
-Paulo Eph . 2 . Dr. gott der da rieth ist
-in barmhertzkait etc.
-Benedictus Ingeler. Der bestliss vor ditz schlußred uff dem
-pfarrer Josch von Appenzell. Der handel nun
-pess vndiensten, eß wol alltrett durch Paulum, episcopo
-Gott der gereicht ist von Barmherzigkeit durch sin
-große lebli damitt er uns geliebett hatt, der wir tod
-worangen den studen hatt er uns nitt. Christum
-gemachvoͤgheit. Wie wider den vierden
-und schlußreden , gedispurlare
-artickel.
-E. Benedictus gemacht mitt Christo etc. Dem usß gach sind ir selbig worden
-vnd hatt vns mitt im vffenrecke vnd gsetzte in das himelstils
-wesen durch Christum, uff daber Jörgtz in den zukumfegen ziten der über
-schwencklicher rechnung siner gnad mitt siner früntlicher über und bürge
-Jesum Christum, dann ußgratz sind, ir selig, word durch den glouben und
-darselb nitt ussz vich , es ist gottes gab , wie uss dem wercken uff das sich nitt
-yeman tuͦng, denn ir sind im werck gestafften, ouch deßn̄ schensuͦ
-guͦten wercken zuͦ werckenn gott, ungsu vor beruͤrt hatt, das wir
-darumb wandlen soͤllend. Her sehend ir heiter und lüt
-das uns gott fürkomen hatt, mitt siner liebs und gnad. Conter
-noch sunder warend wa ist dan unseren verdienst , uss gnedig mitt Christum
-und durch Christum machett er vmb läbendig, selig und uffentwick,
-in des heimelsch Cristan durch den glouben und gantz nitt uss den wercken
-zum andern̄ wil gott darumb nitt des wir müsig gangends unnd
-alles
-guͦtzen, armen underlasend, sonder wo wir gloubend und gott hertzig
-vennium ) werden die werck gottes nitt ussgeben ) darumb frommen
-Christen , so wöstend ich allen̄ den gnad gottes der gerechtigkeit und
-volkommen erlosung, unsers hern Jesu Christi, und erkennend, das
-alles das damitt ir gellten stadt für der sind gnuͦg tuͦn und
-das rech gottß verdiener, es se gehenß, nechstossen kloster, graven,
-ja in ainer summa, was derselbigen sin mag. Icel vorgeberg
-und dem schatz deß lebens
-lob vndt in euttem
-Thommein lefing. Hiemitt syg gott
-sprechend alle annemmen.
+hie mitt der warheit bekennend so
+handlen ir nütz wider das wort gottes noch
+wider unsere schlußreden noch wider disen
+unsere brüder und sölcher unser üwerer bekantniß
+haben ja ir ein richen zügniß bi dem helgen
+paulo Eph: 2. Der gott der da da rich ist
+in barmhertzikeit etc. /
+Bertoldus Ingeleit Der beschluß der ditten schlußred uff den
+pfarrer Joseph von Appentzell / Der handel un //
+sers verdiensts ist wol erlütrett durch paulum / Eph: 2
+gott der do rich ist von barmhertzikeit durch sin
+grose liebi damitt er uns geliebett hatt / da wir tod
+warende in den sünden hatt er uns mitt Christo lä //
+Hienachvolgett wie wider den vierden
+artickel und schlußreden / gedisputiert
+ist
+bendig gemacht mitt Christo ( denn vß gnaden sind ir selig worden )
+und hatt uns mitt im ufferweckt und gsetzt in das himelschen
+wesen durch Christum / uff das er zöugte in den zuͦkünfftigen ziten die über //
+schwenckliche richtumb siner gnad / mitt siner früntlikeit über uns durch
+Jesum Christum dann vß gnaden sind ir selig worden durch den glouben und
+dasselb nitt vß üch / Es ist gottes gab / nitt vß den wercken / uff das sich nitt
+yemant ruͦme / denn ir sind sin werck geschaffen durch Jesum Christum zuͦ
+guͦten wercken zuͦ welichen gott uns zuͦ vor bereitet hatt das wir
+darinnen wandlen söllend / hie sechend ir heiter und Clar
+das uns gott fürkommen hatt / mitt siner liebe und gnad / da wir
+noch sünder warend wo ist dann unser verdienst / vß gnaden mitt Christo
+und durch Christum machett er uns läbendig selig und ufferweckt uns
+in das himelsch wesen durch den glouben / und gantz nitt vß den wercken
+Zum anderen wil gott darumb nitt das wir müsig gangend / vnnd
+alleß guͦtz zetuͦn underlasend / sonder so wir gloubend und gott hertzlich
+vertrüwen / werden die werck gottes nitt vßbliben / darumb frommen
+Christen so tröstend üch allein der gnad gottes der gerechtikeit / und
+volkomnen erlosung unsers herren Jesu Christi / und erkennend das
+alleß das / damitt ir gelert sind / für die sünd gnuͦg tuͦn / und
+das rich gottes verdienen es sie ablaß wichwasser kertzen brennen
+ja in einer summ was dergelichen sin mag / Itel vergeblich
+und dem schatz deß lidens Christi ein lestrung hiemitt sig gott
+lob und er in ewikeit sprechend alle Amen /

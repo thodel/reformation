@@ -1,33 +1,31 @@
 # Seite 570
 
-238
-Die fünfte Schlussred,
-widumen vnd Jnhalt Jr Pfründen, Zum drittenn,
-Das an glauben vnd liebe, souil an vsswendigen früch¬
-ten erkendt mag werden, von Priesteren, die Eins
-Ergerlichen laͤbens sind, die Maͤss all tag gehalten
-wirdt, Heist das nitt, die Sacrament van gott Inge¬
+Die fuͤnfte Schlusßred,
+widummen vnd Innhalt Ir Pfruͤnden, Zum drittenn,
+Das an glouben vnd liebe, Souil an vsßwendigen fruͤch //
+ten erkendt mag werden, von Priestern, die Eins
+Ergerlichen laͤbens Sind, die Maͤsß all tag gehalten
+wirdt, Heist das nitt, die Sacrament von gott Inge //
 setzt, verlestren, Zum vierden, Das Jaͤrlich den
-Leÿen die Sacrament verbotten werden, So Si Jn er¬
-7 vv
-gernus laͤben, vnd die Pfaffen, Ob Si schon die boͤ:
+Leyen die Sacrament verbotten werden, So Si In er //
+gernus laͤben, vnd die Pfaffen, Ob Si Schon die boͤ //
 sten sind, all tag die Sacrament handlen, Zum
-fünften, Das die Maͤss, gott gaͤb wie der pfaff, all¬
-waͤg güt sÿe, den laͤbendigen vnd den todten heilsam,
-So doch das gericht gottes, nitt vber die Insatzung Chri¬
-sti kumpt, Sunders vber den, der es vnwirdig brucht,
-Zum Saͤchßten, Der bracht vnd unkosten der maͤss
-kleidung, In gold Silber Siden Samat, welches
-dem glouben widrig, darumb das verdienst darum
-gesücht wirdt, vnd der liebe, das den Armen So¬
+fuͤnften, Das die Maͤsß, gott gaͤb wie der pfaff, all //
+waͤg guͤt Sye, den laͤbendigen vnd den todten heilsam,
+So doch das gericht gottes, nitt vͤber die Insatzung Chri //
+sti kumpt, Sunders vͤber den, der es vnwirdig brucht,
+Zum Saͤchßten, Der bracht vnd vnkosten der maͤsß
+kleidung, In gold Silber Siden Sammat, welches
+dem glouben widrig, darumb das verdienst darinn
+gesuͤcht wirdt, vnd der liebe, das den armen So //
 lichs abgezogen wirdt, Zum Sibenden, das die
-Pfaffen mitt der Maͤss, gemeinlich, weder gott
+Pfaffen mitt der Maͤsß, gemeinlich, weder gott
 noch der welt, vergaͤbens dienen, Sunders vil mer,
-vmb der Presenz vnd Pfründen willen, Ouch vss
-git, Jch geschwjg die vile der Pfründen, damitt
-die wittwen hüser gefretzt sind, Nun Jst der
-git Ein ware abgoͤtterÿ, Es mag ouch hierin, de¬
-hein Exempel vss der Schrift, bracht werdenn, 16
+vmb der Presentz vnd Pfruͤnden willen, Ouch vsß
+git, Ich geschwig die vile der Pfruͤnden, damitt
+die wittwenhuͤser gefretzt sind, Nun Ist der
+git Ein ware abgoͤttery, Es mag ouch hierin, de //
+hein Exempel vsß der Schrift, bracht werdenn,
 Zum achtenden, Das das wort gottes verhindrot
-wirdt, So die Epistlen vnd Euangelien, Jn froͤmb¬
+wirdt, So die Epistlen vnd Euangelien, In froͤmb //
 der Sprach gesungen vnd gelaͤsen werden, darus die

@@ -1,60 +1,35 @@
 # Seite 98
 
-S.
-Wümlich mittler, Lien und mitt
-der kilch von Wettedberg, diß muͦß er einer
-An disen fall vertragen haben, und got bew, biß
-der stetten beruͤrend, deß gleichen deß gaists
-derschafft, und sagen, der Luter er seig
-den sach gwüß und wüssers sun.
-widerfertigung versichert, seind und geträwen
-christlicher einigkeit und wüss das
-jener dein Geist des Herren und was
-geist er in ... namlich Meister
-Ulrich
-S.
-Saepe etiam audere, videatur.
-ich zu des von wegen der christlichen
-verlangen, dann er den handel
-bewysend ist, Hinwiderumb, so sagt
-Ulrich zuͦ, er sorg, der sach gwüß und hab
-der waren recht , ist deßwegen werden
-in sölicher anckl mit Bernachty fromen
-Lieb, Christi, ... sölich hochgelert
-so hofft ich dich zu geben
-da erst 5 jar erwarten ist, und einer
-S.
-namlich der lieber, welcher
-mitt glouben, greb mög, nitt ledig werden.
-Meister Ulrich Z. Ort nit under
-Wälitz zu der statt des hochwirdigen
-Sacrament, wo ist denn der ...
-die sich berumen, darumb so die
-geschreibt, vermeind, ir pstor, och was
-1695 .
-einschiter zuͦ alwegen.
-diß handel fürnemmen, ob ſy ſagen
-weltz, er sol zuͦ den streffen gom und
-einen brieffs ..
-der manorherren, was er zuͦ geben
-schuldig wer, wa er an deß wüssen
-haben, so
-1
-so gelan und
-liben .
-S.
-ihm
-worden .
-wider zu
-es
-I .
-58
-B .
-Das
-fauli .
-de
-Ebris
-und
-statt
-ein
-Ihro
+Nämlich mitt dem Luter vnd mitt
+der kilchen von Wittenberg / eß muͦß ie einer
+in disem fal vnrecht haben denn si ie beid sich
+der schrifft beruͤmend / deß glichen deß geists
+der schrifft / nu sagt der Luter er sig
+der sachen gwüß vnd wüß das sin
+widerpartigen / verfürer siend vnd zertränner
+christenlicher einikeit / vnd wüß das bi
+inen kein geist deß herren sig / vnd was
+geist er inen zuͦ leit / namlich meister
+Uͦlrich Z. sampt den andren / vnderlaß
+ich zmelden von wegen der christenlichen
+versamlung hie / denen ie der handel nitt
+vnwüssend ist / herwiderumb / so sagt meister
+Uͦlrich Z. er sig der sachen gwüß vnd hab
+den waren rechten verstan deß rechten glouben /
+in sölichen artickel / nu betrachten frommen
+lieben christen diewil sölich hochgelert
+so häfftig sich im glouben zweiend der
+do erst in x jaren erwachsen ist / vnd einer
+seit namlich der Luter / welicher im
+nitt glouben geb mög nitt selig werden
+meister Uͦlrich Z. seit nüt minder
+namlich in dem stuck deß hochwirdigen
+sacraments / wo ist dann der geist deß
+si sich beruͤmend / dardurch si die
+geschrifft vermeinend zuͦ verstan / oder was
+sol ein fromer einualtiger christ schrifft
+in disem handel fürnämen / ob si sagen
+wolten / er sol zuͦ der schrifft gan / vnd
+darin erforschen erforschen was er zuͦ glouben
+schuldig wer / wie kan er deß wüssens
+haben so sich so hochgelert vnd so

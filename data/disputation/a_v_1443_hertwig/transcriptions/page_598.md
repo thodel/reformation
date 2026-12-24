@@ -1,55 +1,38 @@
 # Seite 598
 
-in Cristi vnnder lieben heligen
-Watun uns billich alle szubelie
-geratten sin sol / das aber die Eonlision /
-gett für
-Paltet / Cristus sye für as ge //
-sorben das gloube wir all / So aber
-wytter furgewaͤndt wuͤrdt / Allso sol
-Ir bruͤder
-biten
-tus /
-ein einger mittler und fursprach /
-awnschen gett es Bedarff ein vn /
-derscheidg Mlich das in der
-Schrifft uindt erfuͤndn/ zweyerley
-mittler/ zu dem asten / ist ein einiger
-mittler / der vnns erlösst hatt / vnnd
+im Cristi vnnd der lieben Heiligen /
+darumm uns billich allen zuͦbeliben
+geratten sin sol / das aber die Conclusion jo
+Jnhaltet / Cristus sye fuͤr uns ge//
+storben / das glouben wir all / So aber
+wytter furgewandt wuͤrdt / Allso sol
+ein einiger mittler vnnd fuͤrsprach /
+zwuschen gott etc / Bedarff ein un//
+derscheidung / Namlich das in der
+Schrifft wurdt erfuͤnden / zweyerley
+mittler / zuͦ dem ersten / ist ein einiger
+mittler / der vnns erloͤsßt hatt / vnnd
 annders niemand / weder Sant Paulus
-noch Sant itras / go allsso Jst
-es war / das en buͤnger nuttlerist / di
-Her Jesus Cristus dar dab das
-er uns erlösst hatt uͦ dem 2 mal /
-Wundt ein mittler erfurd Jn der Schroͤff
-nitt das er us erlösst habe / Sunder
-das er gott funr vs bitten moge /
-das ist unntlich in allen Eppistilln
-tes heiligen zwölfflotter / Pali
-das er sich erdibt zu dem aller erste
-Hur die nitsth zuͤbittn iu de e
-er schribt,
-glych ogert er
-ouch / das mittell der fürbitheng von
-Anndren montschen / n der andren
-Eppistell / zu den dhessaleicensten
-Dappite / 8 das aber die laͤbendigen
-Hie uff tetrich , mogen gott für unns liten
-dann so mogen auch die im Hamll
-gott für vos bicte / das bewaͤr Ich allso
-10
-ahe
-e
-ih
-ver
-nit
-nt
-u
-sith
-bich
-es
-6
-De
-er
-U
-be
+noch Sant Petrus / vnnd allso ist
+es war / das ein Einiger mittler ist / der
+Her Jesus Cristus darumb das
+er uns erloͤsßt hatt / zuͦ dem 2ten mal /
+wuͤrdt ein mittler erfunden in der Schrifft
+nitt das er uns erloͤsßt habe / Sunder
+das er gott fuͤr uns bitten moge /
+das ist kuntlich in allen Eppistelln
+des heiligen zwoͤlfflotten / Pauli /
+das er sich ergibt zuͦ dem aller ersten
+fuͤr die moͤtschen zuͦbitten zuͦ denen
+er schribt / dessßglychen Begert er
+ouch / das mittell der fuͤrbittung / von
+anndren moͤntschen / in der andren
+Eppistell / zuͦ den Thessalonicensten
+3 Cappite / das aber die laͤbendigen
+Ir bruͤder
+bitten
+gott fuͤr
+uns /
+Hie uff ertrich / mogen gott fuͤr vnns bitten /
+darumm so mogen ouch die Im Himmell
+gott fuͤr uns bitten / das bewaͤr Ich allso

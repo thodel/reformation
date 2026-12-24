@@ -1,36 +1,33 @@
 # Seite 603
 
-mittler
-bitten moͤgen / dan wir haben ge/
-schriben / 1 a Johanis 2 o / So Jemand
-suͤndigott /
-vor / So haben wir ein fuͤrsprechen
-by gott dem vatter Jesum Cristum /
-So nun die lieben heilgen Im himell
-sind glider Cristi /
-vnd das
-houpt Cristus / fuͤr vns bittet /
-Warumb woltten dan sich / Sine
-glider In nitt glichfoͤrmig machen
-Im gbett / das er aber spricht / das
-buͦch appocalipsis / Sye nitt ein Bib/
-lisch buͦch bekennen wir nein / dan
+bitten mogen / dann wir haben ge //
+schriben 1a Johannis 2o / So Jemand
+sundigott / So haben wir ein fürsprachen
+by de vor gott dem vatter / Jesum Cristum /
+So nun die lieben Heilgen Im / himmell
+sind glider Cristi / und das
+Houpt Cristus / für uns bittet /
+Warumb woltten dann sich / Sine
+glider Im nitt glichfoͤrmig machen
+Im gebett / das er aber spricht / das
+buͦch Appocalipsis / Sye nitt ein Bib //
+lisch buͦch vermeinen wir nein / dann
 allenthalb wo die Biblischen buͤcher
-getrukt werdent In der kristenlichen kilchen
+getrükt werden In der kristanlichen kilchen
 So Ist allwaͤg damitt begriffen
-das Buͦch appocalipsis / dan der
-heilig Ewangelist / Sant Johans
-hatt dasselb geschriben /
+das Buͦch Appocalipsis / dann der
+Heilig Euangelist / Sannt Johans
+hatt dasselb geschriben //
 Zwingli
-Vff sinen Sillogismum / vollgott nitt
-Cristus Ist vnser mittler fuͤrbitter
-oder fuͤrstaͤnder 1 a Johanis 2 o / So
-sind ouch die heiligen fuͤrbitter vnd
-fuͤrstaͤnder / dan
-allein
-ll wer der da
-gottes sun Ist / den tod fuͤr vns er/
-litten hatt / allso mag ouch derselb
-allein vnser mittler sin / So die seligen
-by gott nach der natur / vnd waͤsen
-nitt gott sind / So haben si den tod
+Uff sinen Sillogismum / vollgott nitt
+Cristus Ist unnser mittler fürbitter
+oder fürstaͤnder 1a Johannis 2o / So
+sind ouch die heiligen fürbitter
+mittler
+oder und
+fürstaͤnder / dann alle wie allein der da
+gottes sun Ist / den tod für uns er //
+litten hatt / Allso mag ouch derselb
+allein unnser mittler sin / So die seligen
+by gott nach der natur / und waͤsen
+nitt goͤtt sind / So haben si den tod

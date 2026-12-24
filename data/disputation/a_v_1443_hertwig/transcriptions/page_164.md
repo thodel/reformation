@@ -1,44 +1,29 @@
 # Seite 164
 
-13
-gottlichen diensts / vnnd
-erbuͤwang der /lybs Cristi / Bin wöllichen
+erbuwrung des goͤttlichen diensts / vnnd lybs Cristi / In woͤllichen
 wortten / da clarlich anzogen wuͤrdt /
-allen Cristglouͤbigen mömschen / waͤr
-da / regieren sölle / die kilchn gottes / ir
-hatt nitt gesigt / das Jettlicher / allein / solle
-regieden / nach sinem gevallen / unnd das
-kurtz / damitt unnd Ich leb / den bevelch
-durch unnser gnaͤdign Herrn /
-beyden Parthyen gebenn ist / Sich ouch
-darnach sollen flyssen / wyttschweif
-reden,/
-zuͦ der sach nitt dienend
-zuͤunderlassen /
-til
-4
-e
-3
-afu
-en
-3
-hey
-it
-5
-s
-err Cerchtolld,
-don den gewallt sol man
-ifftlich versta eir bevelch/ unnd
-nachett nitt mer ein houpt / darn
-die Dienstbarkeyt des wortts /
-ie Schrifft So der upfarer
-ngezogen hatt / usß der geschucht
-der Botten n
-ten wie/
-der Halig geist / hatt Bischoff ge /
-atzt ziregieren die genend got/
-tes / sol er eigentlich verstan / was
-die Schwifft, ein kischoff nampt /
-dann das wörtt bii egentklch /
-heisst ein waͤchtter / der den schaͤfflin
-vorstande / unnd si regiere alls ein
+allen Cristglouͤbigen moͤntschen / waͤr
+da / regieren soͤlle / die kilchen gottes / Er
+hatt nitt gesagt / Das Jettlicher / allein / soͤlle
+regieren / nach sinem geuallen / etc vnnd das
+kurtz / Damitt vnnd Ich leb / dem beuelch
+So durch vnnser gnaͤdigen herrn /
+beyden Parthyen geben Ist / Sich ouch
+darnach sollen flyssen / wyttschweiffig
+reden / So zuͦ der sach nitt dienend /
+zuͦunderlassen /
+Herr Berchtolld /
+Von dem gewallt sol man
+schrifftlich verstan ein beuelch / vnnd
+nachett nitt mer ein houpt / Dann
+die dienstbarkeyt des wortts /
+Die Schrifft So der pfarrer
+Angezogen hatt / vsß der geschicht
+der Botten am xxten / wie
+der heilig geist / hatt Bischoff ge//
+satzt zuͦregieren die gemeind got//
+tes / Sol er eigentlich verstan / was
+die Schrifft / ein Bischoff naͤmpt /
+Dann das woͤrttlin eigenttlich /
+heisßt ein waͤchtter / Der den schaͤfflin
+vorstande / vnnd si regiere alls ein

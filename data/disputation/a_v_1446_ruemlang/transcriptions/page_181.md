@@ -1,34 +1,34 @@
 # Seite 181
 
-Unser forst, so ist er ouch unser erloͤsen
-selig kerr dicit als gerett ist von marty
-Basser ouch ander siner südli. Er spreche ouch
-wo zwen och drig zu sinem namen versamlet
-siend, und sy die kilch mögent handlen nach dem
-göttlichen wort, das ouch der gantz kilch anriffe
-das doch nüt ist, dann sunst Paulus und Barnabas
-nebes nitt warend gen spyßlau bschicken von Ottwberg
-handels wegen, das die kilch anruffen hetten, wie
-in der versamlung ir anrichen ussgericht, so Paulus
-der doch ein usserwelt vasz was ) und sich ouch
-vermeint, das grist gottes han und das evangelium
-läum nitt von menschen, sonder von gott im
-empfangen , gotts mögen mitt sinen brüdern̄
-zu Antiochien der Kilchen uszgericht han.
-ursach gnuͦg ist, das niemant mit solmachen
-uss eignem gwalt underlasen langen an
-den gwalt der kilchen oder der obrn
-darzuͦ verordnett. Ir hend inn gnuͤgsamlich
-wie thuns ein ingeliebtt kompt, sich in weliches
-gnad ich mich empfolen , und in was gstalt
-die kilch an fürgesetzt, so lange herzu ich mich
-Underwürfflich machen , und blib by gemeinem
-verstand der christenlichen kilchen.
-Bützens, des verklärung meister Jacobus, wie er verstan
-wol das Christus der kilchen ingelobt ist, nüwend
-wir an , das er aber wider herfürbringen anno sie im
-underhoft, über die kilch, darumb das im für
-nemlich bevolhen sie , die schäffli Christi zu werden , ist vor
-gnuͦgsam verantwort , ✳ ein apostel ist er gewesend , der nitt
-allain noch alle schäffli thun, wie im ouch nitt mag
-gewesenn, gewendet hatt, sonder nitt andern unnd
+vnser hopt so ist er ouch vnser erlosung erlöser
+seligkeit etc. / alß gerett ist von Marti
+Butzer ouch ander siner brüder Er spricht ouch
+wo zwen oder drig in sinem namen versammlett
+siend / das sie sy die die kilch mögend handlen nach dem
+göttlichen wort / das ouch die gantz kilch antrifft
+das doch nüt ist / wann sust Paulus vnnd Bar //
+nabas nitt warend gen Jerusalem gschickt von ettwas
+handels wegen / das die kilch antraff / hettends wol
+in der versammlung ze Antiochia vßgricht so Paulus
+der doch ein vßerwelt vaß was / vnd sich ouch
+vermeint den geist gottes han / vnd das Euange //
+lium nitt vom mentschen sonder von gott em //
+pfangen / hetts mögen mitt sinen brüderen
+zuͦ Antiochien / der kilchen vßgericht han /
+vrsach gnuͦg ist das niemant nüt sol machen
+vß eignem gwalt sonder lasen langen an
+den gwalt der kilchen / oder dero obern
+dartzuͦ verordnett / ir hend nu gnuͦgsamlich
+wie Christus ein ingelibett houpt sie / in weliches
+gnad ich mich empfolen / vnd in was gstalt
+die kilch / ein fürgesetzt houpt heige / der ich mich
+vnderwürfflich machen / vnd blib by gemeinem
+verstand der christenlichen kilchen /
+Butzerus Die verclärung Meister Jacobs wie er verstan
+wil das Christus der kilchen ingelibet ist / nämmend
+wir an / das er aber wider herfür bringt Petrus sie ein
+vnderhopt / über die kilch / darumb das im für //
+nemlich beuolhen sie / die schäffli Christi zuͦ weiden ist vor
+gnuͦgsam verantwurt / Ein Apostel ist er gewesen der nitt
+allein noch alle schäffli Christi / wie im ouch nitt moglich
+gewesenn / geweidet hatt / sonder mitt andern / vnnd

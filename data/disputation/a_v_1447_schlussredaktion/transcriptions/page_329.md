@@ -1,33 +1,32 @@
 # Seite 329
 
-1
-Die dritt Cchruissred/
-stus allein volbricht hat das marcl vnser erlofund/
-darumb Jst dehein iitt verdienst, Noch verdtenst der
-dem worcl der erlofung vnd ewiger Saͤlcrit Jemaß er
-Hiemitt soͤllen aber all from / christen veestan, daz dar
-wort gottes, allenthall vns ermandt, zu den wert/
-ken vnd fruͤchten des grists, vnd die vnser glaub
-vnd liebe bezuͤgen, ad Jenanog /j ͦ Aber vn dem
-vertruͤwen, vnd epgen geseichigem annamen dir
-wertlen, warnot vnd bedroͤwt vnz alle schrifft,
-diutronomi viiji Esin . itu i etim
-vnd der heer mitt einel grichnig vem phariseer
-der da aett ein hebrecher, oder nitt ein rouber was,
-Sunders darumb gott lobt vastit, verzchendet
-aelein guti Jn ginen engen gericht vnd fun
-vnd ven dem zollier, dor an zin brust Schlichend /
-zich fur die gnd gottes, als ein gundier beruͤft, vnd
-vnr damn chartfien gereͤchturtiget sß dan trompch
-gung,/ Alse virzicht zich Paulus aller rmerg //
-rgrit nd cht i i i die r h
-stamn gewinne, ad thilicpenses n. zu Can
-anden eollen ale ricgtit gorsch werden
-zu de iri gro ithei i pr ie
-Socund d Criuthug vnd licbe auch lessr /
-run vn sten, Dann diet werden der
-montschen keunen/ das wie Jnnger Christi
-sind Se wit ei andren licbhaben, vnd alle
-worcl So nitt dahin raichen, zind vor gott Ite/
-Das aber an vil orten dee Schrift, den wercken
-der lon vecheissen wirdt, Als Mathri v
+Die dritt Schlußred /
+stus allein volbracht hat / das werck vnser erloͤsung /
+darumb Ist dehein mittverdienst / Noch verdienst der
+dem werck der erloͤsung vnd ewiger saͤlikeit gemaͤß sye /
+Hiemitt soͤllen aber all fromm christen verstan / das das
+wort gottes / allenthalb vns ermandt / zuͦ den werc //
+ken vnd fruͤchten des geists / vnd die vnser gloub
+vnd liebe bezuͤgen / ad Romanos . j.o Aber von dem
+vertruͤwen / vnd eygengesuͤchigem annaͤmen der
+wercken / warnot vnd bedroͤwt vns alle schrifft /
+deutronomij . viiij.o Esaye . x.o Ad Titum . ij.o et . iij.o
+vnd der herr mitt einer glichnus vom phariseer /
+der da nitt ein Eebrecher / oder nitt ein rouber was /
+Sunders darumb gott lobt / vastot / verzaͤchendot
+all sin guͦt / Ietz vor sinen ougen gerecht vnd fromm /
+vnd von dem zollner / der an sin brust schlachend /
+sich fuͤr die gnad gottes / als ein suͤnder beruͤft / vnd
+vor dem phariseo / geraͤchtuertigot vsß dem tempel
+gieng / Also verzicht sich Paulus / aller siner ge //
+raͤchtikeit / vnd achtots fuͤr kat / vff das Er Chri //
+stum gewuͤnne / ad Philippenses . iij.o Zuͦ dem
+andren soͤllen alle werck / richtig gericht werden
+zuͦ der Er gottes / Mathei . v.o prima ad Corinthios . x.o
+Secunda ad Corinthios . v.o vnd liebe ouch besse //
+rung vnsers naͤchsten / Dann daby werden die
+mentschen kennen / das wir Iunger Christi
+sind / So wir einandren liebhaben / Vnd alle
+werck / so nitt dahin reichen / sind vor gott Itel /
+Das aber an vil orten der schrift / den wercken
+der lon verheissen wirdt / Als Mathei . v.o

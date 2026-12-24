@@ -1,55 +1,33 @@
 # Seite 114
 
-S.
-113
-meisterlich damit im prider orten onfertigung
-Uffenthalten haben, das sie fürgeben Sant Dominicus
-haben und unser lieben Frau erlangt, das
-predici nuncius evangelicam pedunett verda
-so fründen man inn gneichen, bürgern und
-sant Franciscus, jedoch alle baptisten usß
-dem foggier näre, sind das jetzglose
-vorteil und absunderung von gemeynen glouben
-und waren christlichen glouben, um kurze willen
-S.
-laß ich fallen, so söllicher Stück etwa
-den , per in eral wol bekant , wir machend
-gott und alles zuij , zuvor schrifften , allen glauben
-geglich genommen, nun lugend wer die find
-der rotten oder seckten anrichten, dann wir nit
-zuverantwurt haben, was ander törchtig, oder
-sölt lüt fürnäme, das aber dergummal
-dan das erspünden, so die warheit dess
-vff den plan wider kommen ist, sich
-vil secky erheben, gern wolte das
-einem
-evangelion von mit daminicken und
-rechsgeschafften | eieb lënt , & darby nach
-erwahre ich üch fromen, geystlichen
-bedencken das wen deß actum , ich bin
-mitt lb
-und frid zu senden, sonders das
-schweren , das dan sein willen der vatter
-der vatter, weich und ain seger etc. ouch
-das wort Pauli, ob aininand zu
-damitt
-irn 19. kent. Damitt die worten
-offenbar werden , da , so der ſtärk gewapr
-S.
-verfiest der wort in irms,
-S.
-loquarit hactenus et ipsa et studecham
-ist .
-das
-6
-und
-haben .
-sein .
-id
-4
-des
-an 2 b
-gartrini
-vor
-2 .
-der
+narrenteil damitt in predier orden ein zitlang
+vffenthalten / das si fürgäben Sant Dominicus /
+hab / von vnser Lieb. frowen / erlangett / das
+kein predier münnch / ewigklich verdammett werde
+So findt man in gronicken büchern das
+Sant Franciscus / jerlich alle barfuͦser vß
+dem fegfür näme / Sind das nitt grose
+vorteil vnd absünderung von gemeinen glöubigen
+vnd waren christenlichen glouben / vmb kürtze willen
+laß ich fallen sölicher stück ettwa manches einß
+dem / provincial wol bekant / wir machend
+gott / vnd alleß guͦtz / Luter schrifft / allen gloubigen
+gentzlich gemein / nuͦ luͦgend wer die siend
+die rotten oder seckten anrichten dann wir ie nitt
+ze verantwurten haben was ander torechtig oder
+böse lüt fürnämen / das aber der provincial
+vß dem / das ietzunder so die warheit deß
+euangeli vff den plan wider kommen ist / sich
+vil seckten erhäben gern wolte das heilig
+ewangelion so nüt dann ware einikeit / vnd
+rechtgeschaffne lieb leert / verdacht machen
+Erman ich üch frommen christen zuͦ
+bedencken das wort deß herren / Ich bin
+nitt kommen frid zuͦ senden sonder das
+schwert / das der Sun wider den vatter
+der vatter wider den Sun sige / etc. Ouch
+das wort Pauli / es müsend zer //
+trennung kommen damitt damitt die bewärten
+offenbar werden / dann so der starck gewapnett
+vnd fürst der welt / im jrtumb / disen hoff sinen hoff
+bewart hatt so ists ein schedlicher frid frid /

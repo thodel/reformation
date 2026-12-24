@@ -1,30 +1,30 @@
 # Seite 459
 
-allen / dies s been sedens ouch dae vyond
-heissenn / Das pepurt sich ouch zeverantwurenn /
-Dmd sag alls vil daczo / man soll ansechen
-die natur / vnnd artt der wortt wie vill Inen //
-von gott geben / sig / Dann den vsserlichen worten
-Alls clementenn / Ist nit nie verluwen / dan zuͦ
-Bbeduten Die Innerliche wort / so vorhin Inn
-dem hertzen des moͤnschen sind / vnnd wo den
-vsserlichen worten / nie zuͦgeben / wirtt / dan eins
-soͤllichs bedutens vnnd erInnerus / so mag es ge //
-acht werden fur ein zoubery / Dann was ist
-Zouberij annders / Dann das man vermeintt
-aitt krafft / der worten / vssherichten / Das
-Doch die worte an Im selbs nitt vermagen / als/
-iet der wysnan die wortt der wysenm/ Eelbesa
-ses am leste a as ssind ll stnnl oder
-negell / Es ist die moͤnstlich natur der erstenge //
-purt holben / Inn der bildnus / allß er gegen gott er //
-schoͤffen ist vast verduncklet vnnd vepfunsertt /
-Allso Das er den rechten lermoͤister Chrisum
-langsam hoͤrt / vnnd den glast göttlicher wir //
-heir nit balb aniumpt / durch bewegutis vnnd /
-hunderuns des fleische / sind dem thorechten min /
-en ettlich hillff gegeben worden / Nemlich di
-vsserliche wortt / durch welche der minsch ale
-Durch stimutt vnnd negell / allß In / Im selbs /
-rnnert werd vnd ls leer ene snen Jme
-lichen Meister / vnd empfenzis werd / der worzen//
+allein / Das so sy beduten Sonders ouch Das Sy ver//
+heissenn / Das gepurt sich ouch zeverantwurtenn /
+Vnnd sag allso vill darzuͦ / man soͤll ansechen
+Die natur / vnnd artt der wortt / wie vill Inen /
+von gott geben / sig / Dann den vsserlichen worten /
+Alls elementenn / Ist nit me verluwen / Dan zuͦ
+beduten / Die Innerliche wort / so vorhin Inn
+Dem hertzen des moͤnschen / sind / vnnd wo den
+vsserlichen / worten / me zuͦgeben / wirtt / Dan eins
+soͤllichs bedutens vnnd erInnerns / so mag es ge//
+acht / werden fur ein zoubery / Dann was ist
+zoubery annders / Dann das man vermeintt
+mitt krafft / Der worten / vsßzerichten / Das
+Doch die wortt an Im selbs nitt vermogen / also
+sagt der wysman die wortt der wysenn, Ecclesia//
+stes am lesten cap: Das sind allß stimuli oder
+negell / Es ist die moͤnstlich natur der ersten ge//
+purt halben / Inn der bildnus / allß er gegen gott er//
+schaffen ist / vast verduncklet vnnd verfinstertt
+Allso Das er den rechten lermeister Christum
+langsam hoͤrt / vnnd den glast goͤttlicher war//
+heitt nit bald annimpt / Durch bewegnus vnnd /
+hindernus des fleischs / sind dem thorechten moͤnsch
+en / ettlich hillff gegeben / worden / Nemlich die
+vsserliche wortt / Durch welche der moͤnsch alls
+Durch stimulos vnnd negell / allß In / Im selbs /
+erInnert werd / vnnd allso leer erkennen sinen Inner//
+lichen Meister / vnnd empfechig werd / Der warheit /

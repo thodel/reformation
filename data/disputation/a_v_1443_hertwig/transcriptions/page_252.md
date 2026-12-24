@@ -1,45 +1,34 @@
 # Seite 252
 
-56
-t vegeaͤndten
-der maͤsß unnnd ileischlichehrich / von
-key
-lybbicher genenwuti,/ Cristi gesatzt
-oJst eich in vorganden atwiert /
-ten Anzoigt, wie wytt die kilch gotten
-rrer nog / Eoist gewaͤse die
-zytt der eirdthet Jet vil Jar
-rechtter erduug gettes / daren
+der maͤsß / vnnd fleischlichen verwundten Irrthum / von
+lyblicher gegenwuͤrtikeyt Cristi gesatzt
+Ist / So Ist ouch In vorganden antwuͤrt //
+ten Anzoͤigt / wie wytt die kilch gottes
+Irren mog / Es Ist gewaͤsen die
+zytt der blindtheytt / Jetz vil Jar
+usß rechtter ordenung gotes / Darinn
 hatt er aber gott / die sinen
-dan nitt entlich nt verlusse / / das die
-möglich
-gewäsen
-erwöͤlte in Jrrchn belidn Matthen
-ant gun
-darzo so haben
-offt etlichr gloder rder kolch
-nitt gewüss / das doch ander
-wol gewusst halben uist
-allso ddie warheyt bs der kibch
-allwag belibn / Aberhuitt gly
-cher nass by all en alidern
-der kilcher / unnd bitt uͤch / das ir uf
-der Bann beliben / unnd uff das umbschwriffen
-bezug Ich mich / nitt mer zuant wuͤrtten /
-nale
-ehuillmeister /
-Denr Martin büzer / Jatt ein
-han
-nder Mäsfwaͤgen
-aag allso / die kilch, gubt gott / vnnd
-siner wurdgemutter vil wortt zu /
-de In Byblischen Schrifften / nitt ver //
-griffn sind / gloub damocht / vn //
-ser gegeneparthy verwerff dieselb
-nitt / alls Pater Ingeneus /
-I
-3
-mh
-rtt
-ri j
-er
+entlich nit verlassen / das die
+Dann nitt
+moglich
+gewaͤsen
+erwoͤltten In Irrthum beliben / Matthei
+am xxiiii / Darzuͦ so haben
+offt ettliche glider der kilchen
+nitt gewuͤsst / das doch ander
+wol gewuͤsst habenn / vnnd Ist
+allso die warheyt by der kilchen
+allwaͤg beliben / Aber nitt gly //
+cher masß by allen glidren
+der kilchen / vnnd bitt uch / das Ir uff
+der Bann beliben / vnnd uff das umbschweiffen
+bezug Ich mich / nitt mer zuͦantwuͤrtten /
+Schuͦllmeister /
+Herr Martin buzer / Ich hatt ein
+anlasß gethan / von der Maͤsß waͤgen
+Sag allso / die kilch / gibt gott / vnnd
+siner wuͤrdigen muͦtter vil wortt zuͦ /
+die In Byblischen Schrifften / nitt ver //
+griffen sind / gloub dannocht / un //
+ser gegenparthy verwerff dieselben
+nitt / Alls Pater Ingenitus /

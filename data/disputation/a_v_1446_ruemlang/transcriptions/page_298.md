@@ -1,35 +1,35 @@
 # Seite 298
 
-ist
-verhören ,
-Das vogt als er und pater in kloster, Christi
-trostis halb aber, Das da sie wie aſter angezogen gelles
-der usslegend trapuͦs sin, der wir lygig in witzal
-anzenommen als davon gerett und geschrieben, laß ich
-kriegs wegen tag, diß zuͦ witterm berichten.
-Es ist kein sophisteri, ob wirt und pflichtlich uff
-Es wär aber ein sophistery
-wo , man einander waren ſie andere darſtube .
-och auch ein andren pstand uss der schrifft vn
-bewährlich, wollen die Wort von Libr Benedict
-wie ob gesagt ist, haben nicht in ...
-unter dem Brot sollen ein ...
-pfin, es stät her och weni ist denn sin mit
-under dem brot ist, es ist auch an derselben an
-eiden, ysenlich gnugsam, hab wir der egenossen
-sind , vnder den sacramentlichen brot nitt
-begriffen wirt ſind .
-uff fünarij zu Scolenpali , beger ich keine wort
-für die andern darzu schreiben , ob ein andern verstand
-von schrifft fürbumben . Dann so ich hab , die wort
-desz nachtmals , erklären , mitt dem spruch Pauli
-tor. 10. kan es mit unsschifflich sin, derglichen
-durch daran gochen ußlegung von im wochen
-mals nit beschechen, dann die wirt, och
-ist min lib, dan lib het mittragend und
-wellend und hiemit in kumen von lanpff
-geben, also ettwa von den schuͦleren wol gangen
-worten, etc. Illamen, das der herren worten
-bides. Dan es ir darvon sölen werden, der erst
-min lib, so vil soͤlle gelten, och des habint min lib
-och das ist mines lieb herren uff des der gewister
+deß nachtmals mitt dem paulo erklärt deß
+Tropus halb aber / Das da ist wie gester angezogen sölle
+der vßlegend Tropus sin / die wort figürlich im nachtmal
+anzenämen anzenämen / alß davon gerett vnd geschriben / laß ich
+keines wegs nach / biß zuͦ witerem bericht /
+Hußschin
+Es ist kein sophisterig / [...] gnauw vnd gflißklich vff
+die wort mercken mercken / es wer aber ein sophisterig
+wo man ein ander wort für andere darschüben
+oder ouch ein anderen verstand vß den Schrifften vn //
+bewerlich / wolan die wort von herr Benedict
+angezogen wie ob gsagt ist halten nitt in inen / das
+wir vnder dem brot / söllend ein gmeinsame Christi
+verstan / es stat hie das wörtli ist / vnd stan nitt
+vnder dem brot ist / es ist es ist ouch an im selbst am
+ieden verstentlich gnuͦgsam das wir / die Christen
+sind / vnder dem sacramentlichen brot nitt
+begriffen wirt sind . /
+Pfarrer /
+Vff fürtrag D Ecolampadij / beger ich keine wort
+für die andern darzuͦ schüben schüben / oder ein anderen verstand
+on schrifft fürbringen / Dann so ich hab / die wort
+deß nachtmals / erklärt / mitt dem spruch pauli
+1 Cor. 10. kan es nitt vnschrifftlich sin / dergelichen
+sines sinns sinns bewärung oder vßlegung von im noch //
+mals nitt beschechen / Dann die wort / das
+ist min lib / Den lib Christi mittragend vnd
+wellend vns hiemitt in keinen wort kampff
+geben alß ettwa von den schuͦlleren vil gezangett
+worden ist / Allein das der sin der worten
+belib / Dan es ie bewärt / sölt werden / das ist
+min lib / sovil sölle gelten alß das bedüt min lib /
+oder das ist mines libs / zeichen vff das die gwüsne

@@ -1,60 +1,33 @@
 # Seite 722
 
-10/
-De
-deil
-3e
-E
-Bc
-gel
-Darth
-Beͤttg
-Bide
-Abe
-sa
-ssch
-Eersple
-scheries
-ists
-das
-f
-mtte
-nd Je
-Ztof
-6
-mrcttt
-braict
-hatt
-It
-alts
-uch der Herr wurdt kinden / allso thuͤn / Ja er
-wurdt uch / uber alle siie guͦtter setzen / So aber
+uch der herr wurdt finden / allso thuͦn / Ja er
+wurdt uch / uber alle sine guͤtter setzen / So aber
 Ir untruͤwlich / dem gesind gottes vorstand /
-unnd die schafflin gottes / die Jr weyden
+unnd die schafflin gottes / die Ir weyden
 soltten / schaͤrend / vnnd beschwaͤrend / mitt den
-truͤncknen / truncken sind / mitt den huͤrern
-louffen / vnnd allso muͤttwillen mitt dem
-gesind gottes / So sind gewoͤsß das der herr/
-Ir uch sinen Jum aller mintsten versä//
-chen / kommen wurdt / vnnd uch ze boden richt /
-ten zerschmaͤttern / unnd vwern lon geben
-mitt den ungleubigen das fassen zuhertzen
-dan gott uch / nitt umbsunst / so getruwlich
-warnett / in Suma / suͤchend die ere gottes
-vnnd das heyl uwer schaͤfflin / vnnd thuͤnd
-das usß liebe / die da gatt usss reinem hertzen
-guͦtter gewuͤssne / vnnd von ungefaͤrbtem
-glouͤben / So werden Ir ein gnaͤdigen gott/
-erfaren / Hientt bitten wir alle die / So dis//
-Puͤtiert haben / vnnd die schrifft harfur ge//
-tragen / uff dem gegenteyl / wollend Jn
-dehemen waͤg an vnns zuriten / So wir inen
-mitt ruchen wortten begegnott waͤren / dnn
-sollichs an alle bitterkoyk beschechen sin, de //
-zugen wir an gott den rechtten lichtter / vnd
-ermanen si / vnnd all frbmn Cristen / wollen
-gett dem Kuͤnig der ewikeyt dem vnvergaͤngt /
-lichen / vnsichtbaren vnnd allein wysen, die /
-ere in ewikeyt geben / vnnd sichCristo Jesu / unn //
+truͤncknen / truncken sind / mitt den huͦrern
+louͤffen / vnnd allso muͦttwillen mitt dem
+gesind gottes / So sind gewuͤsß das der herr /
+So Ir uch sinen zum aller mintsten versaͤ//
+chen / kommen wurdt / vnnd uch ze boden richt//
+ten zerschmaͤttern / vnnd uwern lon geben
+mitt den ungloubigen / das fassen zuͦ hertzen
+dann gott uch / nitt umb sunst / so getruwlich
+warnott / In Summa / suͦchend die ere gottes
+unnd das heyl uwer schaͤfflin / vnnd thuͦnd
+das usß liebe / die da gatt usß reinem hertzen
+guͦtter gewuͤsßne / vnnd von ungefaͤrbtem
+glouben / So werden Ir ein gnaͤdigen gott
+erfaren / hiemitt bitten wir alle die / So dis//
+putiert haben / vnnd die schrifft harfur ge//
+tragen / uff dem gegenteyl / wollend In
+deheinen waͤg an unns zuͤrnen / So wir Inen
+mitt ruchen wortten begegnott waͤren / dann
+sollichs an alle bitterkeyt beschechen sin / Be//
+zugen wir an gott den gerechtten richtter / und
+ermanen si / vnnd all fromm Cristen / wollen
+gott dem kuͤnig der ewikeyt / dem unuergaͤngk//
+lichen / unsichtbaren unnd allein wysen / die
+ere In ewikeyt geben / vnnd sich Cristo Jesu / unn//
 serm einigen houpt / trost / vnnd heiland / mitt
-gelassner demitt / unnd warem glouben unnder /
+gelasßner demuͦtt / vnnd warem glouben unnder//

@@ -1,61 +1,51 @@
 # Seite 49
 
-d
-Unnd hab Zet
-vorantwurt werden
-S. S.
-er nordrott
-das die brüelch-
-cisti
-Petristini
-Petri Sant Petter, zu einem haupt
-der kilchen mache, dieselb
-schrifft hatt der bycht
-vatter „ mich nitt Harfur bracht, das holt
-in
-nur zu
-unnd gelesst doch
-16
+verantwurt werden / unnd hab Jetz Ich
+eruordrott / das die beuelch Cristi Cristi
+Petri Sant Pettern petri / Inn zuͦ einem houpt
+der kilchen mache / dieselb
+Schrifft hatt der Bycht
+uatter noch nitt harfur bracht / das Solt
+unnd gibt misszt doch fuͤr mir zuͦ / das
+Ich / gebe an Schrifft / zuͦ
 das
--gebe-
-zu
-das
-zehen, an
-Schrifft, Chor für züche,
 Saul ein
-orbe
-hoüpt das Petrus, und siner Nachkommen
-In Ißian moge deheim Haupt der kilchen
-Hell ge-
-wäsen nach der Schrifft zureden
-99
-sye
-nampt werden, So doch
+houpt
+In Iszra //
+hell ge //
+waͤsen
+sye /
+harfur zuche /
+das Petrus / aber unnd sine Nachkommen
 noch
-die gschrifft
-von mir anzey
 einicher
-appostell gen Ist, das Petrus ein diener
-genampt sye, unnd deheim
-valet
-Henpt, Sail aber ein Haupt
-daby-
-unnd beken, aber das der geiste
-lich gewallt unverglychlich
-mer?
-sye kirchen dan der wöltlich
-Geistlicher gewallt, Ist aber
-über die geister, über die
-muotter, denen hatt Cristins
-gewillt
-allein unnd dienen zu demselben
-Ich sollichen
-Die Prediger des Evangelij hoff
-gewallt, wöllichs das höcht ampt aller
-Appostell gewäsen, Allwäg
-unkräfftig, wo der geistlich her
-gewallt,
-Die k
-ufft mitt erzoigott hat
-In den herzen h unnd
-erögt.
+appostell /
+moge dehein houpt der kilchen
+nach der Schrifft zuͦreden ge //
+nampt werden / So doch
+die geSchrifft von mir anze //
+gen Ist / das Petrus ein diener
+genampt Sye / unnd dehein
+houpt / Saul aber ualet ein houpt
+unnd beken / aber daby das der geist //
+lich gewallt unuerglychlich
+sye hoͤcher mer Ist dan der weltlich /
+Geistlicher gewallt / Ist aber
+uber die geister / uber die ge //
+muͤtter / denen hatt Cristus
+allein
+gewallt
+unnd dienen zuͦ
+sollichem
+gewallt
+denselben
+die Prediger des Euangely helffen
+woͤllichs das hoͤchst ampt aller
+Appostell gewaͤsen / allwaͤg
+unkraͤfftig / wo der geistlich Herr
+Sin krafft gewallt /
+In den herzen
+nitt erzoͤigott
+unnd
+eroͤigt
+hatt /

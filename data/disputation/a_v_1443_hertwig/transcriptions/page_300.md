@@ -1,37 +1,32 @@
 # Seite 300
 
-antwuͤrtt / vonnd dieselbegen ortt selber / das er aber
-des Spruchhalber adr Ssimotren / Ein miwor
-glos In gefürtt hatt / ane gruͤnd der Schrifft
-das er zuverstan sye /von denen / So spyß / vnnd
-he verbietten, der meing irrchn Niezeferen
-woͤllen wir ouͤch gern annamen Allein
-Er lass unns by den wortten Panli/ der
-de / vnnd Spys vebietten / sin tufelscheffche 3
-ler Orkennet hatt so die ouch von Cristo
-gentzlich abzuͤcht / d Colossenses
-lewyl da sin vermeindte kilch / wie er
-selbs bekendt / die spys verbutt / Es sie min
-ych zu ettlicher iytt, So ligt Je am tag
-das si Nifellsche ler fürgibt / wie kali
-das nuen guͦtter meindg beschechen / waͤr
-wil Binen gifft zetlinken geben / der
-meinnag im zehelffen / dawitt die sach
-eendet werde / So referieren wir un
-uff die angerogne Spruch Er wirdt
-bilch auch nit entschilldigen / von
-sollchen da Eehalb / darnn das di
-die elb nitt strags verbuͤtt / Sunders
-wordrot das sii verlabt wrde / dan
-ann
-Paulus Heistt tiifellsche ler /
-den bruͤch settlicher creatuͤren / alls unheig
-lig verwaͤrfffen / zoigt an / die ursach / die er
-darsetzt / den alle Creatur gottes Ist guͦtt
-wund nitt verwärfflich , Abes daruon Hie //
+antwuͤrtt / vnnd dieselbigen ortt selber / das er aber
+des Spruchshalber ad Thimoten / Ein nuwe
+glos Ingefuͤrtt hatt / ane grund der Schrifft /
+das er zuverstan sye / von denen / So spyß / vnnd
+Ee verbietten / der meinung Jrrthum Inzefuͤren /
+Woͤllen wir ouch gern annaͤmen / Allein
+Er lasß unns by den wortten Pauli / der
+Ee / unnd Spyß verbietten / Ein tuͤfelsche sche
+ler Erkennet hatt beliben / die ouch von Cristo
+gentzlich abzuͤcht / ad Colossenses 2ͦ /
+die wyl dann sin vermeindte kilch / wie er
+selbs bekendt / die spyß verbutt / Es sie nun
+glych zuͦ ettlicher zytt / So ligt Je am tag /
+das si tuͤfellsche ler fuͤrgibt / wie kan
+das nun guͦtter meinung beschechen / Waͤr
+wil Einem gifft zetrincken geben / der
+meinung im zehelffen / damitt die sach
+geendot werde / So referieren wir unns
+uff die angezognen Spruͤch / Er wurdt
+sin kilch ouch nit entschulldigen / von
+sollichen der Eehalb / Darum das si
+dieselb nitt strags verbuͤtt / Sunders
+vordrot das si verlobt werde / dann
+Sant Paulus heißt tuͤfellsche ler /
+den bruͤch ettlicher creaturen / alls unhei//
+lig verwaͤrffen / zoͤigt an / die vrsach / die er
+darsetzet / den alle Creatur gottes ist guͦtt /
+unnd nitt verwaͤrfflich / Aber darvon Hie//
 nach wytter an sinem ortt /
-Bychtnatter
-krie
-ttey,
-er
-beliben
+Bychtvatter

@@ -1,31 +1,30 @@
 # Seite 356
 
-its ouch niemers
-Die vierd schlussend
-das wir erkennen, sinen weg, Amen, So nu
-die viere schlußred lutter Das der lijs vnnd Das
-blutt Christi wesenlich vnnd leblich In een Brot
-der dancksagung einfangen overden mog mit Bibli¬
-scher ysthrifft mitt bebracht werden. Dangegenn
-Ich nu vnne min mithafften, sollichs der verschrifft
-nitt entgegen, sonnders mitt ysundern verstand der
-geschrifft woll mocht bebracht werden, Diewyll vnd
-vnnser heilland Christus, Die dien so er vff dem
-extrich hatt, gelevert vnnd than welchem den himelsten
-patter zuemis hebben, hatt, Agathen am xvi copi¬
-das ist min geliepter Sinn, Inn ick mir habewol¬
-gefallen, den hörenne Alls er hatt wellen vffhe¬
-ben, Das allt thestament vnnd anheben ein nuws
-Hart er vfgeschickt, sine apostell zu predigen, die dinge
-so sy gehortt, habenn vnnd gesechenn, Johannus In
-Der ersten Epist: an 1 car: keine andern prediger
-anzunemen dan so Christus hatt verorenot Dan
-niemand, annderst den vatter erkent, dann der Ruij
-Inne wem erf. hatt croffnet, Dann sinen apostlen
-Die er hatt vß gesandt zu predigenn, Das er Inenn
-durch den geist hatt eroffnet, Das er aber Inen er
-offnet hart ist Inn der ystchrifft verfasset, namlich
-Christum Jesum den cantzgeten den Judenn ein
-Ergerms een heiden, een thorheit, den bprufften
-aber die krafft gottes oo wir min aber von
-Christo Jesu, zwej dins glaubende, namtlich all¬
+Die vierd schlußred
+das wir erkennen / sinen weg / Amen . So nu
+Die vierd schlußred luttet Das der lyb vnnd Das
+bluͦtt Christi / wesenlich vnnd / liblich In dem Brot /
+Der dancksagung emfangen werden / mog mit Bibli //
+scher gschrifft nitt bibracht werden / . Dargegenn
+ich nu vnnd min mithafften / soͤllichs der gschrifft
+nitt entgegen / sonnders mitt gsundem verstand / Der
+gschrifft woll moge bibracht werden / . Diewyll vnd
+vnnser heilland / Christus / Die ding so er vff dem
+ertrich hatt / gelertt vnnd than / welchem der himelsch /
+vatter / zugnus geben / hatt / Mathei am xvii cap: /
+Das ist min geliepter sun / Inn dem ich mir hab wol //
+gefallen / Den hoͤrennd / . Alls er hatt wellen vffhe //
+ben / Das allt thestament / vnnd anheben ein nuws / .
+Hatt er vßgeschickt / sine apostell zuͦ predigen / Die ding
+so sy gehoͤrtt / habenn vnnd gesechenn / Johannis In
+Der ersten Epist: an 1 cap: keine andern prediger
+anzuͦnemen / Dan so Christus hatt verordnot . Dan
+niemand / annderst Den vatter erkent / Dann der sun /
+vnnd wem erß hatt eroffnet / hats ouch niemand / Dann sinen apostlen
+Die er hatt vßgesantt / zuͦ predigenn / . Das er Inenn
+Durch den geist / hatt eroffnet / Das er aber Inen er //
+offnet hatt / ist Inn der gschrifft / verfasset / Namlich
+Christum Jesum Den crutzgoten / Den Judenn ein
+Ergernus den heiden / ein thorheit / Den beruͤfften
+aber die krafft gottes / . So wir nun aber / von /
+Christo Jesu / zwey ding gloubend / Namlich all //

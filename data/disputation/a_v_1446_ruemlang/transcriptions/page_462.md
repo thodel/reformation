@@ -1,53 +1,33 @@
 # Seite 462
 
-komen. Das buͦrg apolystisch, sie das
-kägeliste, vort mitt kernen gstrifft uch
-F. pręsebitatem
-Das in Ul. zuͦ letst geprobtat, das
-buch, apocalypses, myr, litt bewon worden.
-Bibliſchergschrifft, wer im nit helffen
-Welti
-die glicher weiss und sy zu im sprach vil
-an frag, wo er nitt Bibester gschrifft
-bruchen wolle , das erkentlich wer sy
-dergleych an den büchern ouch, das er
-aller gsprochen hett, ob er sig, wie uss ewerly tag
-in himel wider lesen stand, welichs umb
-nitt Heinrich das s gott für uns
-S.
-wol ich bewerend des sùmlichs wol
-ze glouben ist. Dann das ein mensch hie
-uff einich für den andern bittet gestelt werden .
-brüd edichte liebe , welche bebe , von den herren
-in himel niemer mer wirt, ge annd
-Gorit. 13.
-Der man vnd übergschrifft Apocalipses
-zeigen usgnug an , das zu nitt zey des
-Engelssberg, der also luter, apocalypses deß
-heiligen herren Theodori, ich gschwig der herrn
-Aber der heligen fribett uss g. d. 13. datas
-das si in der liben stand, die von der heilig
-nitt gann, werde stetter glich alß vil fals
-Voral das gnquemmen von letzend und desgleichen
-Von herren nicht die liebe ufftheber war der dan
-s.
-himel habend, die ain ewige wunn
-und frantlichiss in allen leid und kummeniss
-Sondere es were kriegßhier. Der lieber
-7. junii .
-2
-lib
-kirchen
-deren
-bei
-herren
-75
-2
-der
-Rath.
-en
-und
-oder
-gleich
-ichs
-müttige
+keinen Das buͦch Apocalipsis sie Joannis
+Euangelisti / wirt mitt keiner gschrifft och
+histori bibracht
+G. Murer . / Das M Vl. zuͦ lettst gsprochen hatt das
+buͦch Apocalipsis / möge nitt bewert werden
+mitt biblischer gschrifft wirt im nüt helffen /
+Denn glicher wiß wil welt ich zuͦ im im sprechen vnd
+in fragen wo er mitt biblischer gschrifft bi //
+bringen welte Das Euangelium Joannis were Joannis
+derglichen von andern büchern ouch / Das er
+aber gsprochen hett ob glich / die vßerwelten helgen
+im himel / glider Christi siend / volgt / darumb darumb /
+nitt her hernach / das si gott für vns
+bitten wil ich beweren das sömlichs wol
+zeglouben ist / Dann das ein mensch hie
+vff ertrich für den andern bitett / geschicht vß
+brüderlicher liebi / welche liebe / von den helgen
+im himel niemer mer wirt genommen
+1 Cor: 15 . 13 .
+Z Der nam vnd übergschrifft Apocalipsis
+zeiget vns gnuͦg an / das si es nitt Joannis deß
+Euangelisten sig / Der also lutet / Apocalipsis deß
+heiligen Joannis Theologi / ich gschwig der lerern /
+Aber der heligen seligen fürbitt vß 1 Cor . 13 darumb
+das si in der liebi siend / die von den heiligen
+nitt gnommen werde / stritet glich alß vil alß
+vormal das argument vom lichnam vnd den glidern
+Dann hie nitt die liebi bschriben wirt die die
+seligen im himel habend / die ein ewige wunn
+vnd freüwd ist on alleß leid vnd kummerniß
+Sonder es wirt hin hie beschriben die / liebe

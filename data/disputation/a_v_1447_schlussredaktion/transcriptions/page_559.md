@@ -1,40 +1,34 @@
 # Seite 559
 
-Her Marcus pfarrer zuͦ Soͤngen / vff anzug
-des
-der selb herr Marx
-alß Collatorn vnd
-Comendurs zuͦ kuͤßnacht hatt sich offenlich be //
-lechenherren der gmelt
-kant / das er das Euangelium gepredigot hab /
-pfarr zuͦ Soͤngen
-vnnd alle Cerimonien abgestellt / So vill Im moͤg //
+Her Mathias pfarrer zuͦ Soͤngen / vff anzug Des
+Comendurs zuͦ kuͤßnacht Alß Collatorn vnd
+lechenherrn der gnempt
+pfarr zuͦ Soͤngen /
 vmb rechenschafft
-aber des sacraments halb / hab er
-lich /
-der ler
-vs den Euangelisten Matheo / Marco Luca / Johe
+der ler hatt sich der selb herr Math offenlich be //
+kant / Das er Das Euangelium gepredigot hab /
+vnd alle Cerimonien abgestellt / So vill Im mog //
+lich . Aber Des sacraments halb / hab er
+vsß den Euangelisten Matheo / Marco Luca . Joe
 vnnd paulo den buͦchstaben annders nit verstan //
-den / vnd also gepredigot wie der pfarrer von
-vnnd wie derselb bericht /
-sant gallen /
-also syg er ouch / durch meister vlrich vnnd
-ander bericht benuͤge Sich der erklaͤrung
-vnnd wie er hieuor vff
-woll /
-dem ersten handt vest gewesen / Allso
+den / vnd also gepredigot / wie Der pfarrer von
+sant gallen / vnd wie Derselb bericht /
+also sig er ouch / Durch meister vͦlrich vnnd
+ander bericht / benuͤge Sich / Der erklaͤrung
+woll / vnd wie er hieuor vff
+Dem ersten handt vest gewesen . Allso
 well er Jetz ouch by diserm / vest / vnnd
-handt hafft sin / so vill Im got sin hilff
+handt hafft sin / so vill Im got sin hillff
 verlicht etc
-Conradus Som von fosenacker
-predicant zuͦ Vlm hatt
-nach uolgend red offenlich gethon
-vnd demnach ingeleit vß nachlaß
-der presidenten
-In ist ouch vrkunt bewillgt deß
+Conradus Som von Rotenacker
+predicant zuͦ Vlm / hatt
+nachuolgend red offenlich gelaͤsen
+vnd Demnach ingeleit vsß nachlasß
+Der presidenten
+Mitt dem Cursiuen Setzend das
 Fromen Christenlichen / lieben hern vnd bruͤder
-ich bin nitt der meynung hie / das ich die schlußred
+ich bin nitt der meynung hie / Das ich Die schlußred
 widerfechten welle / sonders hallt ich sy fur christenlich
-vnd In goͤttlicher gschrifft so woll gegruͤndet / das
-weder thuͤffell noch moͤnschen ettwas darwider
-vermoͤgen / Darzuͦ hab ich die selbigen einer christenlichen
+vnd In goͤttlicher gschrifft so woll gegrundet / Das
+weder thuffell noch moͤnschen ettwas Darwider
+vermogen / . Darzuͦ hab ich / Dieselbigen einer christenlichen

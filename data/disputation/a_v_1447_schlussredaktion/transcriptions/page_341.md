@@ -1,32 +1,31 @@
 # Seite 341
 
-Ob
-Dir dirt Schruissed /
-dem lison , vnd thu gits / wirwol Sch niß vnd aer
-kenn vss Paule, All vnser hoffnung In gott zuheben
-Also Sprachend, Ein Solche zoffnung haben wir diat
-Christum zu gott, Mitt das wir gnuͤgsam syen, In
-trachten otiag von vng,/ als vss vns Sundel vnser
-gnugsunfrit Ist vsß gott, In welichen worten vns
-Paulus zu den Coruitheen In der andern am iij. lett
-das wir bollen frkrumnen das alles gmig thim von
-tett harkumpt, vnd von vns nitt als von vns,/ Den
-sellen tept So hr klarlich angesichen wirt, So min
-etwas heist vnd Rat Einem mentschen, gits zitim/
-zulaͤben In dem willen dines Schopfers,/ Das Jst,/ den
-sielon fuͤnderni gaben, geschiclt urchen gegen vn
-serin erloser, Das haben wir klarlich anzengt von
-unsorn worcken, An der andern Epistel, vnd am
-1capittel fetri, Darumb lieben bruͤder keren flissan
-uff das Jr durch dir gitte werl, werden michen
-zuwiss uwire beriffnig vnd vree vfermelluch
-v wlichem vlget S. vnser guten woit vnd
-wertl, nitt der grad gots , vns eehilflich werden gi
-Bonan vnd wirder vne ralle ntt zuschitlannt
-Die Cristet von appanzall¬
-vnd In grem namen fter folei¬
-n ndernu is t i eendnd mn
-lich Sund gelitten, Jehoͤrt Est wrden von minem
-renferre die ein Ich al zufriden, gott ge lab//
-gas dis en vnem lend uͦt gegt nicg vormech
-arnach der lang zu ckel, gelricht Jnder Jad, den
+Die dritt Schlußred /
+dem boͤsen / vnd thuͦ guͦts / Wie wol Ich weiß vnd er //
+kenn vsß Paulo / All vnser hoffnung In gott zuͦheben /
+Also Spraͤchend / Ein Solche hoffnung haben wir durch
+Christum zuͦ gott / Nitt das wir gnuͦgsam syen / zuͦ //
+trachten etwas von vns / als vsß vns / Sunder vnser
+gnuͦgsamkeit Ist vsß gott / In welichen worten vns
+Paulus zuͦ den Corinthern In der andern am .iij. lert /
+das wir soͤllen Erkennen / das alles gnuͦg thuͦn von
+gott harkumpt / vnd von vns nitt als von vns / Den //
+selben text / So Er klarlich angesaͤchen wirt / So man
+etwas heist vnd Rat / Einem mentschen / guͦts zuͦtuͦn /
+zuͦlaͤben In dem willen Sines Schoͤpfers / Das Ist / den //
+selben fuͤrdernis gaͤben / geschickt machen gegen vn //
+serm erloͤser / Das haben wir klarlich anzoͤigt von
+vnsern wercken / An der andern Epistel / vnd am
+.j. capittel Petri / Darumb lieben bruͤder keren fliß an /
+vff das Ir / durch die guͤtte werck / werden machen
+gewuͤsß vͤwere beruͤffung / vnd vͤwer vßerwellung /
+Vsß welichem volgot / So vnser guͤten wort vnd
+werck / mitt der gnad gots / vns behilflich werden sin /
+Souerr vnd wir die / vns saͤlbs nitt zuͦschribenn /
+Die Priester von Appenzell /
+vnd In Irem namen Her Poley /
+Dir andtwurt / Christus fuͤr die Erbsuͤnd vnd wuͤrck //
+lich Suͤnd gelitten / gehoͤrt Ist worden von minem
+hern Pfarrer / des bin Ich wol zuͦfriden / gott Sye lob /
+Hab dasselb / In vnserm land nitt gehoͤrt noch vermerckt
+Darnach der lang zirckel / gebrucht In der Red / den

@@ -1,35 +1,33 @@
 # Seite 335
 
-Zwingli
-Pfarer
-Wir acht aygnenß haben Lucius die uss der
-geben thät die tüfel ußgeben, vare
-bruchen bevolhend, wiss an strafft,
-das gott sich inlastz in unsere herren
-dann geler, dann wir zuͦ der koppen.
-und verlesend uns wie unser herren und
-hinan uff der Aar.
-zwüngli unsere brüder ziehend kein ander schrifft .
-hernn, der unser neidig bewein, und
-doch, der wärckh och frünt, mitt diß
-ussprich, wirt und wirt sich gebend, so
-selbs erkennen, das der sein herren, darus der
-mitt habend ußrichten, das si nechstenn
-gehept, dann (welichs her uns ist) so
-der wirt der ußreibung bruchen lobe, sy geseit
-der in namen Jesu, welichs ein ver
-deß aber gegen den ersten 15. vij. d. und 10.
-minem wort werch si der tüfel ußmehren.
-Märe 16, so si in das usser worntz
-Burzen habend und mütſchte er das uſſrib-
-geubgehebt , so volgott aber , das si red
-nüt gründ hatt , da si sprechen , das usser
-von obingen nitt zu des herren landtvogt
-brieffen, so si
-Pfarer uff züch und panwürdig, unser mittbrüder
-ist mencklichem wüssend, das es gott wol
-vor Christo, fud und sin Jesu begiram.
-und darumb von sinen vom land, ward
-wir beith oder unglöubig so rath wir von
-Machameto oder Joue. Dan ich die bekenn
-bewiss, im, och mit der frykeit, etc.
+wir ouch bezügniß haben Luc: 9 die vß dem
+glouben Christi die tüfel vßtriben / von
+Abraham bevelhend wirs der schrifft Dan
+das gott / sich inlaße in vnsere hertzen
+durch den glouben / haben wir / zuͦ den Eph: 3.
+vnd verlasend vns wie vnser herren vnd
+brüder vff die Acta /
+Zwingli / vnsere brüder züchend kein andre schrifft
+harin dan die vnser meinung bewären / näm
+lich das / die würckung oder frücht / nitt deß
+vsserlichen worts siend sonder deß gloubens / so
+si selbs erkennen / das die sün Jephe Sceus / darumb die
+tüfel nitt habind vßtriben / das si nit glouben
+gehept / Dann / ( welichs für vns ist ) si
+die wort der vßtribung brucht haben / ich gebüt
+dir im namen Jesu / welichs ein wort
+deß botz gebotz deß herren ist vß dem mund Christi. Im
+minem namen werden si die tüfel vßtriben
+Marc: 16 / So si nu das vsser wort ge //
+brucht habend / vnd nütz dester me das vßtriben
+gevolgett hatt hatt / So volgett aber / das ir red /
+nitt grund hatt / da si sprechen / das vsser
+wort bringt mitt im das es lütet vnd
+verheißt / So si nu /
+Pfarer vff inzug vnd verantwurtung / vnser mittbrüder
+ist mencklichem wüßend / das ob gott wil
+wir Christi sind vnd sin zuͦ sind begerend
+vnd darumb von sinen wort redend / Werend
+wir heiden oder vnglöubig so retten wir von
+Machameto oder Joue / Dann ich die bekenn
+Christen sin / die mitt dem hertzen glouben / zuͦ

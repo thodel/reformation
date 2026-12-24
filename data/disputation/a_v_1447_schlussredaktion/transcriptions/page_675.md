@@ -1,29 +1,29 @@
 # Seite 675
 
-Die vij Schlissred/
-humpt nitt vsß vnserm laͤben, oder liden, Sunder
-gett Jst dir da geraͤcht mach,/ Ad umans viij:
-zehannas buchstal¬
-Et den erting ven ger Brcheeden Eut Jeige/
-fuͤrt, Vndtwurt Ich kurchich also, wir Christus
-enser eung grugtis Jst endir drettenn
-Schluͤss red, gnugfam derandtwrt, Es Spricht
-Sant Paulus, pruͤna ad Cornithis vij deshlichen
-Calethas vo daz die, So den Sunden dis fleischs/
-Der di eind hue gitikrit, vnluiter krit, nid
-zunfg, hissunhengouch, Can Selchr, dae lich
-di hurlin nitt kistzen worden,/ Sosprttzt Cher¬/
-stin athiiii das mon rechnung mͤsst gu/
-ben, von einem Jeden vnmiczen wort, Nun Jst nitt
-ein Jrcllich vnnnz wort, Sin hoptfuͤnd, darumb
-oucz ettlch vnnud wort diemet horthunden eind
-aegoreniget muͦssen werden, dann Esaris Spaiczt
-e der wegwidt hilig gomt, dar li
-flicke wirdt durckkun nitt gan, wie wuͤssen
-auich das dar montsch, mg glouben, vnd doch ot/
-wan niet volkoin rnlich, Dum Christus / athei/
-xiiisͦ an Jetro nitt einen ganzen voflonmnen geom
-den funden het/ So Er zu En Sprich / odu tlein
-gouliger, worninb hist din gezwiflet / Clich
-ale lagder mentsch glouken / end diach nitt
-si frefftig, das Er Jn glouben vollomon ir
+Die .vij. Schlußred /
+kumpt nitt vsß vnserm laͤben / oder liden / Sunder
+gott Ist / der da geraͤcht mach / Ad Romanos .viij°.
+Johannes buͦchstab /
+Vff den anfang / von hern Berchtolden huͤtt Inge//
+fuͤrt / Andtwurt Ich kurtzlich also / wie Christus
+vnser einig gnuͦg tuͦn sye / Ist In der drittenn
+Schlußred / gnuͦgsam verandtwurt / Es Spricht
+Sant Paulus / prima ad Corinthios .vj°. deßglichen
+ad Galathas .v°. daz die / So den Suͤnden des fleischs /
+Als da sind / huͦry / gitikeit / vnluterkeit / nid /
+zangg / hasß etc anhangen [...] / Das Solche / das Rich
+der himlen nitt besitzen werden / So Spricht Chri//
+stus / Mathei .xij°. das man rechnung muͤsse gaͤ//
+ben / von einem Jeden vnnuͤtzen wort / Nun Ist nitt /
+ein Jecklich vnnuͤtz wort / Ein hoptsuͤnd / darumb
+ouch / ettlich vnnuͤtze wort / die nitt hoptsuͤnden sind /
+abgereinigot muͤssen werden / dann Esayas Spricht
+.xxxv°. Der waͤg wirdt heilig genempt / der be//
+fleckt wirdt durch Inn nitt gan / wir wuͤssen
+ouch / das der mentsch / mag glouben / vnd doch et//
+wan nitt volkommenlich / Dann Christus / Mathei
+.xiiij°. an Petro nitt einen gantzen volkomnen glou//
+ben funden hat / Do Er zuͦ Im Sprach / O du klein
+gloͤubiger / worumb hast du gezwiflot / Glich
+als wol / mag der mentsch glouben / vnd doch nitt
+so krefftig / das Er Im glouben volkommen sye /

@@ -1,34 +1,33 @@
 # Seite 157
 
-Des Commendurs oeotestation
-fur sich selbs / In sun derheyt /
-chPprotestier mich hie / das min Herrn die
-Presdenten / dem prommeial dehein stillschwei//
-gen haben uffgelegt eder abgeschlagen zuͦrech
-unnd dispntieren / Sunders im erloubt / fry
-zureden / vnnd zuͦ disputieren / mitt den pre//
-dicanten wider ir Artickell / Inn ouch gebetten
-sollichs hethuͤnd / umb mer erluttrung willen
+des Commendurs protestation
+fur sich selbs / In sunderheyt /
+Ich protestier mich hie / das min herrn die
+presidenten / dem prouincial dehein stillschwi //
+gen haben uffgelegt oder abgeschlagen zuͦreden
+vnnd disputieren / Sunders im erloubt / fry
+zuͦreden / vnnd zuͦdisputieren / mitt den pre //
+dicanten wider ir artickell / Inn ouch gebetten
+sollichs zethuͦnd / vmb mer erluttrung willen
 das die gottlich warheyt dester mer / vnnd
-heiterer eroffnott werde / im nitt mer ab//
-geschlagen zured / den den handell / vnnd
-san / So er mitt den predicanten z von
-Strassburg hatt / daruber wir nitt Pre //
+heiterer eroffnott werde / Im nitt mer ab //
+geschlagen zuͦreden / denn den handell / vnnd
+span / So er mitt den predicanten zu von
+Strasßburg hatt / daruber wir nitt Pre //
 sidenten sind /
-Protestation / errn Mi //
-clansen brieffers /
-Ir haben Herr Promneral wie Jr ge //
-ssprochen/ 2 luss scripture angezugt / Aber
-darby vil in gezogen, gue non fuerunt
-Scripture sed facti /Namlich den handell
-so sich mitt den predicanten zu Strassburg
-verliffen hatt betraͤsfende / dessoglychen a-/
-ben die predicanten / docor laͤpcto / vnnd
-Martimns butzer / ouch harfur gebracht / vnnd
+Protestation / Herrn Ni //
+clausen brieffers /
+Ir haben herr Prouincial / ( wie ir ge //
+sprochen / ) 2 locos scripture angezoͤigt / Aber
+darby vil Ingezogen / que non fuerunt
+Scripture sed facti / Namlich den handell
+So sich mitt den predicanten zuͦ Strasßburg
+verluffen hatt betraͤffende / desßglychen ha //
+ben die predicanten / doctor Capito / vnnd
+Martinus butzer / ouch harfur gebracht / vnnd
 sollichen disen handell / wil ein Ersamer
-ratt / unnd die presidenten / nitt zu lassen In
-Ast
-dise dispntationhuczuͤchen / vnnd vermischen /
-nnder sol allein gehandlott werdn / Was
-da dienott / fur oder wider die Schlusßred
-der predicanten / wie vorgemelldott Jst /
+ratt / vnnd die presidenten / nitt zuͦlassen In
+dise disputation wytter / zuzuchen / vnnd vermischen /
+Sunder sol allein gehandlott werden / was
+da dienott / fur oder wider die Schlusßreden
+der predicanten / wie vorgemelldott ist /

@@ -1,34 +1,34 @@
 # Seite 322
 
-Als ſie geweſen ſind , dann sich will zu ſtatten
-Deßhalb , was dönnlich gewißen ist
-muͤß lieber gspiech, so dost Christus das
-erst, das aber vil die warheit ist, das nun doch
-land, geredt und deplach gelesen ist.
-an, das der herr Eggen iets treier von uns
-griß gegen Wolden das, ist uch
-wenn dann sovort oder leplicher muͤßt
-vilich ganen und wurdend gar vil
-ungeſchickten dieben , müſe waszgelasſen worden
-in Christi. Davon her nitt jynger ist.
-den worten Christi halb zieg, üch erstling.
-wer er seer. Datum 6. ich und der barbier, et
-liebenn. Verlieber, zuͦ mir komen und wenn
-nimmer mor hingey, heripott bar das
-reben, durch das wir zuͦ mir kommen, uffart
-in mög vertrüwen und glouben, usß demm
-von sunden, nachvolgt so er syezt, welicher
-ministros, domino vero ministro
-der usß ist bis Lontzbach, 1. comum exto. Pars tot tropis in
-dem worten vermerket wir , das alle die
-Christi komend, das eß in
-vermeld, alsz der wort selbs ayn weg
-lütennd kumme hinyn, ir lieber, vogt,
-nach andern trostgang och beschuengen, deshalb
-halt, das trosten, dass vilichessens och leib, leben
-neglecta spiritu meo gratia apud de
-Gest ist der da läben dig matten. Datum
-fleisch, ist gar meyta nutz. Hie hoͤrend
-wirt offelicher, das irs alle gryt gnuͦg muͦß
-das der lebendig recht und zum fleiß
-(oder in daselbs von Kùnftig ver)
+Alß sie gewesen sind / dann sie sind nun schatten
+gewesen / Deßhalb / was dört liplich gewesen ist
+muͦß hie geistlich sin so doch Christus das
+liecht / das leben und die warheit ist / das nun das
+lamb / gedöt / vnnd liplich geessen ist / zeigt vns
+an / das der herr Christus Jesus gedöt / von von vns
+geistlichen muͦß geessen werden / das ist vff in
+vertruwen / Dann so verr / der liplichen müsse müsse
+liplichen geantwirt werden / wurdind gar vil
+ungeschickter dingen / müsen nachgelasen werden
+in Christo Jesu / Dauon hie nitt zesagen ist /
+Der worten Christi halben / zeig ich erstlich an
+wie er seit / Jois 6. ich bin das brot deß
+läbens / welicher zuͦ mir kompt der wirt
+nimmer mer hungern / hie ist offenbar das
+Christus durch das wort zuͦ mir kommen / verstat
+in mich vertruwen und glouben / vß dem / das
+von stunden harnachuolgt so er spricht / welicher
+in mich vertruwt / der wirt nimmer mer
+dürsten / ist hie Kaiψωsis .i. commixtio / pars to tropus in
+dem worten vermercken wir / das alle die
+So zuͦ Christo Jesu kommend / das ist in im
+vertruwend / alß die wort selbs offenlich
+lütend keinen hunger me habend / noch durst /
+nach andern tröstgengen oder spesungen / deßhalb hin//
+falt / das trösten deß liplichen essens deß libs Christi
+Derglichen spricht er am selben capittel / der
+geist ist der da läbendig machett / Das
+fleisch ist gar nützit nütz / hie hörend
+wir offenlichen das es allein geist sin muͦß
+das do lebendig macht / vnnd sin fleisch /
+( dann er daselbs von sim / fleisch rett )

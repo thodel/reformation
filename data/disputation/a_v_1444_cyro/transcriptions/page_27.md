@@ -1,50 +1,39 @@
 # Seite 27
 
-Einer presidenten
-gfragt ob gschrif
-oder nit /
-gschrifft darwider
-president manglet anzogen
-ob er
-gschrifft hab /
-bricht / anfenglich gfragt / was
-er fur ein Christenlichen halltet
-wie ob geantwurt / vnd zim
-im wort gottes das ist der
-er hallt den j slus / vsser
-gschrifft dargleit die selbe
-daruͤber
-stosse vmb / aplich Concilia hallte
-er daby belyben / vnd glouben /
-nutz anders gmfacht x
-ob gschrifft hab / nein
-will bliben wie die Cristenli
-vnweg der Cristenheit kirchen
-hab vnd nit
-kirch vnd
-sy glouben /
+durch presidenten
+gfragt ob gschr geschrifft darwider
+old nitt / president / mandat anzogen /
+vnd ob Er gschrifft hab /
+berchte / anfenglich gfraget / was
+Er fur die Christen kilchen halltett
+wie ob geantwurt / vnd grund
+Jm wort gottes das ist der
+Jnhallt der j sluß / gnuͦgsam
+gschrifft dargeleitt die selbe
+stosse vmb / caplan Er hanns Concilia hallten
+vnd daby belyben / vnd glouben /
+biß anders gemacht etc
+ob gschrifft hab / nein nein /
+well blyben wie die Christenl kirch vnd
+mererteyl der christenheitt / concilys glouben /
+her hans von murten
 den Ersten artickel grecht
-her vlrich der hilffren
+her vͤlrich der helffren
 hallt fur christenlich vnd
-grecht
-her hans maͤder / prediger /
-Prediger hievoꝛ gnugsā erklert
-kirch peinlich nit kan
-widerpartig stellen / hallten
-fur sin geist /
-lisimeyster erkendt
-den j
-fur sin geist christenlich / hallt
-daruͤb
-artickell
-d selb
-bisher gepredigt / vnd was
-bisher
-bisher nit were gepredigt / hab er fur
-d selb
-wie aber kunff so bschluss syn / was recht
-Bisher geprediget wirt / bschuss
-vnd
-probieren
-gschrifft
-stelle /
+grecht /
+lienhart maͤder / Prediger /
+Prediger / prior gnugsam erklert
+durch predicanten nitt kan
+hindersich stellen / hallten
+fur sin person /
+leßmeyster / erkendt den j artickell
+fur sin person christenlich / hab dz selb
+wie vnser predicanten vnd
+houpt allwegen geprediget / vnd was
+andern erklert / hallten
+houpt Er mer geprdiget / hab Er gmeind
+dis fur sin person / nut anders
+die oberkeitt so durch chrm das recht
+[...] zuͦ stell gschrifft
+houpt geregiert wirt / schrifft gschrifft
+stellen vnd presentieren

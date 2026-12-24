@@ -1,30 +1,30 @@
 # Seite 414
 
-erken Ich wol / das er die kilchen das brott nacapt
-ir spilt aber hanurff / das syde
-usser Sarrametlichen notts hald / der
-die kolch mitteinendre teylt / ein brot
-de tichnan sye / S even
-Nndan seift dorsan gilt
-wermn en sie filchei/E biot / ie
-unden sycch i genapt Habe / dan
-wir all ntheio dren teilen vor
-einen brot / Hie ist aberen andre
-prysapedosis ddas ist ei ursach /
-I den wöttli / da ee spricht / denn
-wolchs ei ursach gibt, warer
-zus gerapt hab vi brot de
-aychrn Je Soch so wïrdt hie / des
-uchnans Cristi / Rblich nitt ge //
-dacht / aaber dess wurdt gebacht
-in eirer S jdas gonn die
-meage das ist die Cristaligeren
-gemeug des aehnas v
-blatts Cristi / sen Eii Aret/
-vnd er chnen sye,
-Althammer
-beuilch aberm aln / Si ve
-Erklagg / dem Cistalichen
-laser/
+erkenn Ich wol / das er die kilchen das brott naͤmpt
+Er spilt aber daruff / das si desß
+usser Sacramentlichen Brotts halb / das
+die kilch mitteinandren teylt / ein brot
+vnnd ein Lichnam sye / So er von
+stundan spricht vnnd ursach gibt
+warumm er ouch die kilchen / Ein brot /
+vnnd ein Lychnam genampt habe / dann
+wir all mitteinandren teylen von
+einem brot / hie Ist aber ein andre
+Prosapodosis / das Ist ein ursach /
+In dem woͤrtli / da er spricht / dann /
+woͤlchs ein ursach gibt / Warumm er
+vns es genampt hab ein brot vnnd ein
+Lychnam / Jedoch so wuͤrdt hie / des
+Lychnams Cristi / Lyblich nitt ge//
+dacht / Aber desß wuͤrdt gedacht
+In einer Summ / das wir die
+maͤnge das Ist die Cristenlich gemein
+Ein gemein / des Lychnams vnnd
+bluͦtts Cristi / sye / Ein Brot /
+vnnd ein Lychnam sye /
+Allthammer
+Ich beuilch abermaln / Sin vnnd min
+Erklaͤrung / dem Cristenlichen
+laͤser /
 Zwingli /
-Dund wu / ouch/
+Vnnd wir / ouch /

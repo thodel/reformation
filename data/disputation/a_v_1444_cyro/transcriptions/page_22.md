@@ -1,49 +1,37 @@
 # Seite 22
 
 vacat
-harwider treyger / hat an
-buͤchly dar Jn er sy beyd
-doctor Capito da vnzancgt hat vnd sich
-vnd Bucer vrbuͤttig gmacht zuͦ
-erougen
-verantwurtung / vnd der
-dannen zuͦ straßburg etlich artickel gestelt
-vonn danen
-vmb deß die statt zuͦ entschuldigen
-Da durch geantwurt ds er mit gschrift
-sich
-vff sollichs er nit erschinen
-vnd diewyl m. h. ein loblich christenlich
-disputation angsehen / habe sy sich dar /
-a mit vilen Canzelpredigen
-ds
-Fuͦrgnomen
-gfuͤgt
-m. h. angenem sy widr antwurt
-vmb ds er vber voriger geschriben haben
-mit erbuͤttung in jrem costen /
-jn
-alherverfuͤgt vnd [...] ‖ sich mit inen
-jrem costen
-alher
-zuͦ Eer gottes vnd furdrung dr war /
-heit /
-Deßglich doctor thoman sich hochlich berumpt / laßt
-ds er mit
-hochlich
-lassen / mit erbietung
-begierd
-gschriften
-vnd erber mit gschrift
-sy arbeitt / ds sy uß gschriften /
-glicher gstallt sy hoffen / konnen vnd wol
-noch mit dißthin so sy berufft / sy //
-vnd wol
-sol
-waͤrte / das sy noch komen / berait /
-wellen so sy zuͦ straßburg thon hie
-hie
-mit allen laster
-straßburg thon hie
-verantwurten / vnnd biß vßtrag
+buͦch vß lassen gan / darwider treger ein schmach
+buͤchly darin Er sy behemsch
+vnd ketzerisch gescholten
+worden
+vnd das wyst hin /
+allein sin ze [...] / vnd der
+gmeind zuͦ straßburg schmechlich / sy
+vnd bucerus Inen vnd der statt zuͦ vnschuld
+darwid Er geantwurt / Er nitt hin wider
+vff sollichs Er nie dhein
+antwurt geben
+vnd diewyl m g. h. ein christelich
+disputation angesechen / habe sy sich har //
+gefuͤgt abgeuertigett mitt Ir hrn willen
+treger handlung furzenemen
+hie ze Erschinen
+vnd so er sy In nitt
+nitt funden m h. angeruͤfft erlangt vnd geantwurt das /
+Ir g. vmb den treger geschriben haben
+mitt erpiettung in Iren costen /
+zuͦ Eer gottes vnd furdrung d war //
+heitt
+deßglichen doctor / hatt sich hochlich zuͦ Im lassen
+murner mit worten vnd schrifften
+lassen / hochlich mercken / Im geschriben
+vnd so Er nitt Erschinen /
+glicher gstallt / m h. ankert / verhoffen wie wol
+sy so trachlich Er //
+pietten nitt abslache
+noch nitt Erschinen / sind sy doch sine / er //
+warten / das sy noch komen / bereitt.
+die leer so sy zuͦ straßburg than hie
+ze verantwurten / vnd biß vßtrag
 der disputatz hie ze verharren /

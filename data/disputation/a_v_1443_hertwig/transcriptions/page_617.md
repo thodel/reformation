@@ -1,40 +1,32 @@
 # Seite 617
 
-oder
-gesellt
-as glych alls wol unhalt / das
-wir llaͤbtn dichen itt machttes bitten
-lls die sode / das aber die
-milgen betten habe wirk Ischas
-Danielis 4
-so allso statt /
-e war der wachtter vnd dar
-heilig Ist abgestnen von liell
-dollgt scher darff harnach / Es
-tgesatzt in das urteil der waͤchtten
-ond die red der heili und das bitt
-t heytter anoͤgt das die
-Heilgun in hinell baͤtten
-erchtolldus /
-ff das erst / vollgot Litt
-die Selige bitters nittfür uns
-der
-Cristus ist ein einger mittler
-Sann sollen wir r̈tt fur ein anden
-bitte / Schrifft zowt a / das Cristit
-in einger zuttler / vnd lit vs
-fur ein andlin / Ja vil wer / miitteinen /
-izubtttn
-ruffen,
-bracht /
-Abi die selign anzuͦ /
-da Ist noch desen Jchtifft fürh
-das er usß der daniele
-anzucht, diemott gar mitt zu der Sach
-Dan es zu von den läbe dig gendt
-Ist / die vo dem ihirannen
-geröttigett wuden / Mar müss war
-uinenj wie das wortti SSartig
-heilig
-der Schrifft allen Cristt
-zuͦgelegt vurdt / Alls sich erfidt /
+vns glych alls wol verhalten das
+wir laͤbendigen nitt mochtten bitten
+alls die todten / das aber die
+heilgen bitten / haben wir kuntschafft /
+Danielis 4t / So allso statt /
+Nemm war der waͤchtter vnd der
+heilig Ist abgestigen vonn himell
+vollgt schier daruff harnach / Es
+Ist gesatzt oder gestellt In das vrteil der waͤchttern
+vnd die red der heiligen vnd das bitt
+hie Ist heytter anzoͤigt das die
+heilgen Im himell baͤtten /
+Berchtolldus /
+Uff das erst / vollget nitt
+die Seligen / bittent nitt fuͤr vns
+oder Cristus Ist ein einiger mittler
+darum sollen wir nitt fuͤr ein andren
+bitten / Schrifft zoͤigt an / das Cristus
+Ist ein einiger mittler / vnd lert vns /
+fur ein andren / Ja vil mer / mitt einan //
+dren zuͦbitten / Aber die seligen anzuͦ //
+ruͤffen / da Ist noch dehein Schrifft fuͤr //
+bracht / das Er usß dem Daniele
+anzucht / dienott gar nuͤtt zuͦ der Sach
+Dann es zu von den laͤbendigen geredt
+Ist / die von dem Thirannen
+genoͤttigett wurden / Man muͦsß war
+naͤmen / wie das wortti Sanctus
+Heilig / In der Schrifft / allen Cristen
+zuͦgelegt wurdt / alls sich erfindt /

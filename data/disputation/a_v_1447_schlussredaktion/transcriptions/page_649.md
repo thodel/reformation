@@ -1,34 +1,30 @@
 # Seite 649
 
-6
-20
-Dir aij Schlishred¬
-Jehannas buchstab,
-geschalen/
-r Ier dugichen bil / dig llltie Jce fndenn en
-Jeb xxxiijjͦ Dis Dliu ein frund Jobs, dem Job ein
-lat git, damitt Job ven siner widerwaͤrtckrit, entled:
-get waͦde, vnd Spricht, So da windt ein hugel zu //
-derd fuͤr Jnn eine redt vss der glichen, vnd verkundt
-die from kit des montschen, vndtsich ubie Jnn er
-parmen, vnd sagen,/ Erlidig Jnn,/ demitt h nttt b//
-stig Indir serstoͤrungn, de holn wir kundtschift /
-das die bugel mogen fut vns betten, wie vl mer
-die heiligen, So Sanctus Paulue Spricht/ ͦ ad (
-mithie vj ͦ wuͤssen Jr nitt, das wir die Eugel vr¬/
-trillen werden, nand mn dien engel solichen
-gwalt wie vil mor haben gmalt die, So uͤber by
-vrteillen werden,
-Doetn Jchanas derlunidat /
-2
-e Spruch angrzigen iss tis, zuzt eichnit dacen /
-dis den Englen zu gaben werd, bitt, oder fuͤrlitt
-AAber uil niee das der bugel omam, der otirs
-vorkuͤnde, vnd so Eraftenklich vnder niß vnd lirl e
-das des montsch karnach, gntt dncherrin bitt, dirml
-Er vnndem Engel kenrgt worden Jst, vnd also ie¬
-lang die brrm hortzi krit gettes, darumb bodtent
-uͤch der Spruch gar mit, dann wetter ouch harnach
-vegt, diege demn ntschen vre nichissin / vnd
-Einlcht dimn Engil, das Iiv Jnn helif mitt sinem
-dernst,/ Als wir m Ssalmien orch haben,/ An¬
+Die .vj. Schlußred /
+Johannes buͦchstab /
+Wie Ichs dargethan hab / daby blib Ich / Ich find geschriben Im buͦch
+Job .xxxiijo. Das Heliu ein fruͤnd Jobs / dem Job ein
+Rat git / damitt Job von siner widerwaͤrtikeit / entledi //
+got wurde / vnd Spricht / So da wirdt ein Engel sin /
+der da fuͤr Inn eins redt vsß der glichen / vnd verkuͤndt
+die fromkeit des mentschen / wirdt sich vͤber Inn er //
+barmen / vnd sagen / Erledig Inn / damitt Er nitt ab //
+stig In die zerstoͤrung etc / Hie haben wir kundtschaft /
+das die Engel mogen fuͤr vns bitten / wie vil mer
+die heiligen / So Sanctus Paulus Spricht .ja. ad Co //
+rinthios .vjo. wuͤssen Ir nitt / das wir die Engel vr //
+teillen werden / Hand nun dien engel solichen
+gwalt / wie vil mer haben gwalt die / So vͤber Si
+vrteillen werden /
+Doctor Johannes Oecolampadius /
+Der Spruch angezogen vsß Job / zuͤcht sich nitt dahin /
+das den Englen zuͦgaͤben werd / bitt / oder fuͤrbitt /
+Aber vil mer / das der Engel erman / oder etwas
+verkuͤnde / vnd so kreftenklich vnderwiß vnd lere /
+das der mentsch harnach / gott den herren bitt / diewil
+Er von dem Engel bewegt worden Ist / vnd also er //
+lang / die barmhertzikeit gottes / darumb So dient
+vͤch der Spruch gar nuͤt / dann witter ouch harnach
+volgt / das gott dem mentschen wil nachlassen / vnd
+beuilcht dem Engel / das Er Inn Erloͤß mitt sinem
+dienst / Als wir Im Psalmen ouch haben / An //

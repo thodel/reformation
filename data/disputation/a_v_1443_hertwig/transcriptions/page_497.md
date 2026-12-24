@@ -1,40 +1,32 @@
 # Seite 497
 
-zu einem cristanlichen bescheid /
-Hatd/
-ee die wrt geredt / des nachti /
-nals / vor snerlen elfart
-e dieworttedes nachtnal
-sinck lieiclseliltt entgegen
-des
-Deer Butzer
-in Herr ffarrer, der vor/
-meirdt / der z
-tizoh ortikell
-nen demien er E
-og
-uchtten e Anritt ardre schriffti
-die an anzoͤgn / das der
-Henr lyblich vo uns
-3
-wattor gragen ist undd est zum
-gericht widderkfflig / bruet
-nitt wers dan/ das der Heur
-niitt mer sicht binlich lyblich
-by uns sye / und schlagef att
-li
-as er uge by vos sin
-lyb/ /ber doch unsichtbalich
-sariff sagn wir / wer lili//
-ee ly der eialttign haͤlen
-nd darre schrifft diens
-azolgn E sye vo uns in
-vater lyblich g ange /
-habe die wllt velass
-die Schrifft lerht vns nit von
-dur nttlen wys das er lyb //
-lich vnlgoch vnsichtbrlich by
-uns syet Paͤlus haͤter sunst
-iettwss
-aiech woltsstue wort
-+
+zuͦ einem cristanlichen bescheid /
+So er die wort geredt hatt des nacht //
+mals / vor siner himmelfartt
+syen die siner himelfart des wortten des nachtmals
+nitt entgegen /
+Martinus Butzer
+Min herr Pfarrer / der ver //
+meindt / der 3 anzogen artikell
+von dannen er kunfftig Ist zuͦ //
+richtten etc Mitt andren Schrifften
+die dann anzoͤigen / das der
+Herr lyblich von vns zum
+vatter gangen Ist / vnd erst zum
+gericht wider kunfftig / bringet
+nitt mer / dann / das der Herr
+nitt mer sichtbarlich lyblich
+by vns sye / vnd schlaͤget nitt
+ab / das er moge by vns sin
+lyblich / Aber doch vnsichtbarlich
+Daruff sagen wir / wir beli //
+ben by der einvalttigen haͤllen
+vnnd durren schrifft die vns
+anzeigen Er sye von vns zum
+vater lyblich gangen / vnd
+habe die wellt verlassen
+die Schrifft lert vns nitt von
+der mittlen wyß das er lyb //
+lich vnnd doch vnsichtbarlich by
+vns sye / Paulus / haͤtte sunst
+ouch wol / uff sine wort ettwas daruff

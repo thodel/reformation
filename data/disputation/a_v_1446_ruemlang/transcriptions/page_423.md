@@ -1,33 +1,30 @@
 # Seite 423
 
-Das alß gern wellen unckrefftig an reych.
-und wolle mit dem, so er anderwyter
-unwürfft sin messopfenn mit ouch umb
-wirten, so well er, macker, uff den selbigen
-g. d. Obren hatt mitt C. Opfer, der
-heiligen. Daruß ewerlich gottes in ewcklichen
-vollenden. Disß sind die wort das apostolisch
-als sie nu vollenden das ist uffgmacht
-wirt alliß anders pferen, muͤßt verordnet
-und davon merkt, selbs verwissen
-apferer fürgen) es beliste und christi. So
-muß ir heilig folgen , das es etwan
-opfer nitt vollendet hab, also ist
-an. Mit den gnuͦgern wer überflüssig.
-antwurten ist. Davon ouch deß onn Pauli
-Allerß affer und deshalb ouch des werschafft
-verwirffen ist, das er aber usß sölichem
-uns jagen, er satt, ob lig, sine roggeng
-und so vilget, das ver mir dörffen
-Ist die ober dritten schlüssend gryffet
-vartwirt. Witer er ansechen, wer
-in jede ewigen opferrer vnd opfer habnn
-So sie, Christo,
-wird derselben tod, nitt des ewigen pfars
-S.
-sider und muͤß tryben,
-opfer daruff, geben werde, die antwurt,
-opfer, das ist der tod Christi ist
-S.
-ist wol
-und den keinen verbrieft ward
+deß alten gsatz wellen vnkrefftig anzeigen /
+vnd werde mitt dem so er andere opfer
+verwirfett / sin meßopfern nitt ouch ver //
+worffen / so well er mercken vff disen sillo //
+gismum . Christus hatt mitt einem opfer die ge //
+heiligten das ist erwelten gottes in ewikeit
+vollendet / Diß sind die wort deß apostels
+sind si nun / vollendet das ist vßgmacht
+so wirt alleß anders opfern / müsen vergebens
+sin / vnd so man meint / (alß die meß
+opferer fürgeben) es helfe den christen . so
+muͦß ie clarlich volgen das es Christus
+opfer nitt vollendet hab / also ist
+ouch mitt dem gnuͦgtuͦn wie überflüßig
+anzeiget ist / Darumb durch diß ort pauli
+alleß opfer vnd deßhalb ouch das meßopfer
+verworffen ist / Das er aber vß sölchem
+vns ingefüret hatt / hab heb Christus für vns gnuͦg ge //
+tan so volget das wir nüt dörffen
+tuͦn / Ist bi der dritten schlußreden gnuͦgsam
+verantwurt / Witer hatt er anzeiget wir
+müsend ein ewigen opferer vnd opfer haben
+so sie Christus nun ein mal gstorben darumb so
+werd derselbig tod / nitt das ewig opfer sin
+sonder man müß teglich in der der meß erst
+opfern / Daruff geben wir die antwurt / vnser
+opfer das ist der tod Christi erstin ist wol
+nun / vff ein mal am krütz volbracht worden

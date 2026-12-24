@@ -1,38 +1,30 @@
 # Seite 577
 
-Die schrifft , uirch Herrn Egeidun
-nd Herrn Johag n Boͦchstab /
-Alls atreffrid das opfer
-dernaͤs
-zuͦtt und gester nach det laͤnge / vis
-hrifft dar Ithan / mli
-his de
-and ander E
-Mil
-ailarchee danicl
-5
-o die recht verstad
-werg / genuͦgsacklich an kag bracht
-laspher demaͤsß / gema
-un wortt gottes / alls Ich vertruͤre
-und underwurff nch/ gemeiner
-Cristanlichen kilchen / wolch nitt gl//
-bnig waͤre dem Gottswortt gesin
-wei gli
-dir haben all uiser lag gehoͤrt
-wollcher sich selbs zzu eren
-zurgh
-dar
-bitttt / demsölle nan Esthafft rit
-hrden / werlinl
-herr ufarrer
-auch gar zi ede richter Jrarht
-nge waͤr es Obe elchn hatt / ader
-ies vrce Es gesten wend/
-desschalb es / wol by dem gewen
-n darscheben Boliber warr wir
-dzugen us / uff dieva glorligen
-verstind der schrifft habe,
-Pfaͤrer von Appazell /
-sot / min Sach / wie Ach gerelt hab
-eehoffen damett nutzit verhönt haben
+Die schrifft / durch Herrn Egidium
+und Herrn Johannem Buͦchstab /
+Alls antreffend das opfer / der maͤss
+huͤtt und gester nach der laͤnge / vil
+schrifft dargethan / Namlich Mel //
+chisedech Malachiam / Danieln
+und ander etc So die recht verstanden
+werden / genuͦgsamklich an tag bracht
+das opfer der maͤss / gemaͤss zuͦ sin
+dem wortt gottes / Alls Ich vertruͤwe /
+und underwuͤrff mich / gemeiner
+Cristanlichen kilchen / wo Ich nitt glych //
+foͤrmig waͤre dem Gottswortt gesin
+Zwingli
+Wir haben all unser tag gehoͤrt
+wolicher sich selbs zuͦ einem zuͤgen dar //
+buͤttet / dem soͤlle man kuntschafft nit
+truwen / So aber min Herr Pfarrer
+sich ouch gar zuͦ einem richter macht
+Luge waͤr es Im beuolchen hatt / oder
+In sines vrteils gestan werd /
+desshalb es / wol by dem gemeinen
+underschriben beliben waͤre / Wir
+bezugen uns / uff die da gloubigen
+verstand der schrifft haben /
+Pfarrer von Appazell /
+Ich setz min Sach / wie Ich geredt hab
+verhoffen / damitt nuͤtzit verhoͤnt haben /

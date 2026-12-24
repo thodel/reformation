@@ -1,36 +1,33 @@
 # Seite 578
 
-serden
-had
-wonag
-242
-hanen Schlissnd
-Am xxj tan
-ene
-Eidiuns muter,
-Die gnad vnsere herren Jesu Christi, dyr mitt
-vns allen, omon, Diewil gestern, vff die ban
-kracht Jst worden, wie das Melchisedich, win vnd
-brot harfuͤr gebracht, vnd geopfret,/ von dis zusan¬
-es waͤgen, So ErSpricht dann Er Jst gefin Ein
-Priester gottes des hoͤchsten, Jst offenbatlich by
-bracht, das Melchisedech, Christo muß verglichok
-werden, des opfers halb, dannes Jst nitt gnuph,
-das man ettlich perilichung hat gethan, mitt Chri¬
-sto vnd Melchisedech, Sunders Er muß Christo
-veeglichet worden mitt dem Spfor, da mag muitzit
-anders vsß der Schrift dargeben werden, dann
-win vnd bret, vnd In dem opfer muͤssen Si ver¬
-glichet werden, dann witt dem tod mg mans nitt
-oprachen, dum niral Cristus mitt dem tod rf
-geopfrot Jst worden, das nag mun alchisedich
-nitt zulegen, darumb mussen Si verglichet wer //
-dan Een ocfer wit zesigt Jt
-rister Vlrich wingli
-Ist gnuͤg amaigt, das Si fur vnd fuͤr, got¬
-tes wort zutund, das Es nitt het, Es Stat alloin
-sr hab win vnd brot harfür bracht ,/ So tund S.
-Binerdar darin, vnd gropfert Dasaber hir dist
-woͤttli Emin das Jst dann, Stande, das Jst nitt,
-nea greti naz gebrei habent, vnd ob es aber glich
-eden ttelrerin waͤre, So Jst es doch muzat an¬
+20
+mentag /
+Die fuͤnfte Schlußred /
+Am xx tag Jenners
+Egidius murer /
+Die gnad vnsers herren Jesu Christi / Sye mitt
+vns allen / amen / Diewil gestern / vff die ban
+bracht Ist worden / wie das Melchisedech / win vnd
+brot harfuͤr gebracht / vnd geopfret / von des zuͦsatz //
+es waͤgen / So Er Spricht / dann Er Ist gesin Ein
+Priester gottes des hoͤchsten / Ist offenbarlich by //
+bracht / das Melchisedech / Christo muͦß verglichot
+werden / des opfers halb / dann es Ist nitt gnuͦg /
+das man ettlich verglichung hat gethan / mitt Chri //
+sto vnd Melchisedech / Sunders Er muͦß Christo
+verglichot werden mitt dem Opfer / da mag nuͤtzit
+anders vsß der Schrift dargeben werden / dann
+win vnd brot / vnd In dem opfer muͤssen Si ver //
+glichot werden / dann mitt dem tod mag mans nitt
+Spraͤchen / dann wiewol Christus mitt dem tod vf //
+geopfrot Ist worden / das mag man Melchisedech
+nitt zuͦlegen / darumb muͤssen Si verglichot wer //
+den Im opfer / wie gesagt Ist /
+Meister Vͦlrich zwingli /
+Es Ist gnuͦg anzoͤigt / das Si fuͤr vnd fuͤr / got //
+tes wort zuͦtuͦnd / das Es nitt hat / Es Stat allein /
+Er hab win vnd brot harfuͤr bracht / So tuͦnd Si
+Immerdar darzuͦ / vnd geopfert / Das aber hie diß
+woͤrtli Enim / das Ist dann / Stande / das Ist nitt /
+neqz greci neqz Hebrei habent / vnd ob es aber glich
+by den Hebreern waͤre / So Ist es doch nuͤtzit an //

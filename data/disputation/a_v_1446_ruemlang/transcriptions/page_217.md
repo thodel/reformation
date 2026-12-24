@@ -1,38 +1,38 @@
 # Seite 217
 
-Hertzog Hans, so volgott sagend, wir. Das besenden
-die christenlich recht nit sin mag, die sölichen
-gebotten hat und wol euch ein claren, seligsten
-nun vſſ den worten Pauli bruder , welichs
-er und spiß pletz sind vom glouben ab.
-garren und bringend tüfels kor, die concilia
-und platz, so ir für christenliche kilchherren
-habe spys und er potten. Daniehers
-von glouben abgeritten und
-christlichen recht gewesen.
-Burger. So man er der kürste spered, sovil begert,
-Kilch.
-So wil ich kurtzlich uff der red warnen,
-beyers also antwurt gan, das die satzung, die
-herren Christenlicher, kley, die da sind von
-appruch der spisz, dar es der vesz unnd
-ander derglichen von der hagen christenlichen
-kriegen gesetzt, nitt sind, satzung der ungloubigen
-noch den tüfel, sonder in den schriften im
-genommen, für gut gehalten und denen der lewt
-liess uff ziten, pören, vernüffentligem
-und rechterclag geordnet, das aber, das sich
-und was der gliehen möchten müßen , in der
-schrifft gegündtend. Das haben wir an vil
-bewaren
-orien, daß zuͦsunderger zuͦ bewegen, und
-Aller stuck, als unnd yelang, y verleßen
-bestimmen.
-marchen und die orn anjingen, da die
-selben lütiger gerichten lede. In achttag
-ein eelichen frommen, gehorsamer, treister
-werde sich sölicher ordnung der christenherren
-nitt beschweren, in dem vertruwen des
-regieren den heilig grist der helgen christlichen
-recht zuo kumen beschwerlichen oder unbillichen
-egissem.
+Butzer /
+Darumb So volgett Sagend wir Das dises
+die Christenlich kilch nitt sin mag die Sölichs
+gebotten hatt und wil ouch üch ein claren Silogiß //
+mum uß den worten pauli setzen / Weliche
+ee und Spiß verbieten sind vom glouben ab //
+Silogißmus /
+getretten und bringend tüfels ler / die Concilien
+und prelaten So ir für Christenliche kilchen zellen
+haben Spisen und Ee verbotten / Darumb sind
+Si vom glouben abgetretten und kein
+Christenliche kilch gewesen /
+Bichinger /
+So man ie der kürtze / der red / sovil begerett
+So wil ich kurtzlich uff die red Martini
+butzers also antwurt gen Das die satzungen der
+helgen Christenlichen kilchen / die da Sind von
+abpruch der Spiß / der Ee / der vest / unnd
+ander derglichen / von der helgen Christenlichen
+kilchen gesetzt / nitt sind / Satzungen der unglöubigen
+noch der Tüfel / Sonder in der schrifft im
+gemein / für guͦt gehalten und durch die Christen
+lichen uff ziten / personen / vernüfftencklichen
+kilchen /
+und rechtencklich geordnett / das aber / dise stück
+und was der glichen möchten sin / in der
+schrifft gegründt sind / Das haben wir an vil
+orten / daß insunderheit zuͦ bewärung bewären / von
+Allen stucken / das wurd zuͦ lang / Jtz wil aber
+ettlichs / bestimen bestimmen / und die ort anzöugen / da die
+selben für guͦt geachtet sind / In der hoffnung /
+ein ietlicher frommer guter gehorsamer christen
+werde sich Sölcher ordnung der Christenheit
+nitt beschweren / in dem vertrüwen das der
+regierer der heilig geist / die helgen Christenlichen
+kilchen zuͦ keiner beschwerlichen oder unbillichen

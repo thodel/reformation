@@ -1,43 +1,36 @@
 # Seite 544
 
-knecht
-knecht und der bestmüteten, im ist der
-.
-christlich glouß, mit ainem soelichen stand veraiden,
-dem wolt der beilmeister also ingenomen
-Es solt bliben eum, erdor etc. oder stand uß, er
-wirt
-brieffe, eß so wurd er abredt, eß
-geben, damitt werd ich abgschaffen.
-also beschließt des argument, ouch mitt
-uber das
-das bei ichs der gschrifft ( ein kotts helles )
-S.
-degh so gehandlet ist.
-Gastius
-und wir uns
-Berchtoldus.
-S.
-Meister Ambrosius Blätzer, lieber frommen, deheisem behabend unser
-herren von Bern einen ersamen rur zu Costenschifflich ansehen
-langet und gebetten ettwas uss irem pietenten silber uff diß
-32 loblich Christenlich dispittieren , so dann ietzunden den
-übung und gemach zuͦ glücklichem end. Gott hab lob,
-louffen ist , zu verordnen , weliches minen herren von
-Costentz, im zuͦ frümberchen wolgefallen geren
-also ain erbene ratzbottschafft und mich mitt derselbigen
-hergekommen , kegenewirtt habhabend , mitt keinem
-sondern bauelch üyters wieder yemant bezuhand lang
-1
-Dann allein wo D. Jörg Eckb , so dann von den übrigen
-Und Cuͦnrath son Predicanten zuͦ Ulm, minen lieben
-bruͦdern, och Georg Muͦwendorffer, Peter Ordens zuͦ Rotenburg
-wohl, der durch meine gnädigen Herren von Bern sich
-ernstlich und trungenlich gefordert ist, kommen, were
-S.
-willes gewesen in beider schmach schriftlich darum sy
-zum teil, mine Herren von Costentz zum teil ouch
-min person sonderlich mitt frevel und der
-unwahr, angetastet habend, mündlich und uff des
-aller keinesß obyelammen. Der sast warlich nitt
-wort, sindel des si geschrifftlich verantwurtett und
+knechten / vnd der beschnittenen / nun ist der
+Christlich gloub / nitt eim an söliche stend gebunden
+dann wolt der schuͦlmeister also arguieren
+Es solt bliben ein ieder im in dem stand alß er
+berüfft ist / so wirt wurd / er alle Christen / so zum
+glouben berüfft werden die ab der diß ts / abgschachen
+also beschlüst das argument ouch nitt
+B
+Ich beuils der gschrifft hiemitt vnnd über das alleß
+das g so gehandlet ist . /
+Huschin
+Bertoldus
+vnd wir ouch /
+Meister Ambrosius Blärer ingeleitt Lieben frommen Christen Es habend vnser g
+herren von Bern einen ersamen rat zuͦ Costentz schrifftlich ange //
+langett vnd gebetten / ettwarn vß iren predicanten / allher vff diß
+ir loblich Christenlich disputation so dann ietzund in
+übung vnd binach zuͦ glucklichem end / ( gott hab lob ) ge //
+louffen ist / zuͦ verordnen / welichs minen herren von
+Costentz inen zuͦ früntlichem wollgefallen getan vnnd
+also ein erbere ratzbottschafft vnd mich mitt derselbigen
+harzekommen / abgeuertigett habend / mitt keinem
+sondern beuelch ützit wider yemant hie zuͦ handlen
+dann allein wo D. Joes Eckk / so dann von M Vlrich
+Z. vnd Cuͦnraten Som predicanten zuͦ Vlm / minen lieben
+brüdern / och Georg Nüwdorffer predier ordens zuͦ Rot //
+wil / der durch mine g. herren von Bern sich harzefügen
+ernstlich vnd trungenlich geuordert ist / kommen / were
+ich willens gewesen / ir beider schmach schrifften darinn sy
+zum teil / mine herren von Costentz / zuͦm teil ouch
+min person sonderlich / mitt freuel vnd der
+vnwarheit / angetastett habend / muntlich vnd vff das
+aller kürtzest abzuͦ leinen / die süst warlich nitt
+wertt / sind das si geschrifftlich verantwurtett / vnd /

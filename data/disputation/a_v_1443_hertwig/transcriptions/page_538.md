@@ -1,43 +1,25 @@
 # Seite 538
 
-gesin en lig der gerochttikeyt / gediss ordrng
-rch
-derrn Auchteleh
-ofuirt
-verneine wir mitt / das er aber gsproch
-itt /
-wir fundn su wipt nitt / das
-Helchisedch Abrache/ won / und brott
+gesin ein kung der gerechttikeyt / etc dise ordnung
+durch Herrn Berchtoldum Ingefuͤrt
+verneinen wir nitt / das er aber gsprochen
+hatt / Wir finden Im Text nitt / das
+Melchisedech Abrahe / wyn / und brott
 uffgeopfert habe / das haben wir nitt
 vomals / vermeindt / Suͤnders / Er habe
-es uffgeopfert / ott den allmaͤchttgn
-i Lob vin zu ere / unn des worttdig
-wegn / das darby statt / Er
-Priste des hoch
-iin/
-gF
-uine Priester zu / das er apfer
-Hatt
-er ni wyr und brott hurfr ge
-hagen/ vor des weg / ldass er prie //
-un
-ler ist gse / nuͤsßas ir / fopfert
-haben / dn diss wortkli/ eii / gabt
-vrsach, wardn ets Sube herfur
-getragn
-erchtolldus/
-Avwwrered / schlustt nit wider vus
-Dantag Selistram hin/
-ufftas,
-gedin
-3
-ls
-Et
-tt
-s
-ch
-wet
-tch
-b
-ech
-che
+es uffgeopfert / Gott dem allmaͤchttigen
+zuͦ Lob unn zuͦ ere / von des worttlis
+wegen / das darby statt / Er Ist gesin
+Ein Priester des hochsten und nun ghort
+Einem Priester zuͦ / das er opfere / hatt /
+er nuͤn wyn und brott harfuͤr ge//
+tragen / von des wegen / das er prie//
+ster Ist gesin / muͦss es Je ouch geopfert
+haben / dann diss worttli / enim / gibt
+ursach / warumm ers habe harfuͤr
+getragen
+Berchtolldus /
+All vwere red / schluͤsst nut / wider vns /
+Mentag Sebastiani / fruͤ /
+Buͦchstab /
+Egidius

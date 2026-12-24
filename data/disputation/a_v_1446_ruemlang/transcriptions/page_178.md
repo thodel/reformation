@@ -1,58 +1,39 @@
 # Seite 178
 
-144
-und
-S.
-dar .
-ihn
-kirchen
-1.
-ad
-wir
-volk .
-so er spricht ein verliche sel sol gehorsam
-aus den höchern gwalten , wann nunnen ein
-gwalt sölle, er ein weltlich, so hetti Paulus, der
-red mit ür
-Berchtoldus, ich vertrauwen
-eracht entdecken .
-Leben freund, gras, das antwurt halb respondit
-und uff den lant
-redt, des ichs Pauli von 13 ietz ordentlich
-verlesen. Darzu so tuͦnd ir an spise gwalt dann
-Paulus von 13, von er welicher gottes recht uß referiert ist.
-ab und
-Das Paulus von 13 mit allem gerett habe
-von dem weltlichen gwalt, ist offembar
-gnug, doch so beyg ichs witer usß der uner
-Bepistel ad Corinthios 10. cap.
-Wann ich ettwas mer, er sölte suchen,
-von unserm gwalt hie beruͤrindt sich Paulus.
-von irem gwalt, das im er gerett und denn
-geistlichen gwalt. Darumb so sol es nitt werden
-prister werden. Der bätter, den heiterer schrifft
-die dasselbig uszrichten.
-Berchtolden. Das ein gwalt sig im der kilchen, aber wie
-noch nit vernemen, nach verstand der stifft
-welicher gwalen darumb kein anderhohen
-nachtt, sader vil mer ist es ein desti
-barker und der spruch der herrn zit gefertigt
-burg, ordnet daselbs, so solle
-Zürich.
-und so ich ettwas witer
-Gott der herr
-Spensa
-de
-Tuus
-S gwalt , welches gotts der herr
-zuͦ bessern und nitt zuͦ verderben, weliches
-paulus atque omnium rei viri apostolę gratias
-predien und iedem by iren ussprüchen,
-und ist got und gar mit vater und
-schrybend, dess ich hievor üch mit allweg als vatter
-Nüw. Das harr bösgroben spricht, es sige ein gütter
-gewalt, der da von gott geben ist. Zuͦ
-arbuwung, dardurch wir söllind
-wort gottes , nüm ich an
-so neuen vo maßen .
-ſie
+So er spricht ein ietliche sel sol gehorsam
+sin / den höchern gwalten / wann nummen ein
+gwalt sölt sin der weltlich / so hetti paulus der
+red nüt dörfen /
+Berchtoldus / ich referieren Lieben fromen Christen / doch antwurt halb referieren ich
+Referier ich mich ad lucam Acta / vnd vff den klaren
+text deß helgen pauli Rom 13 ietz ordenlich
+verläsen / dartzuͦ so tuͦnd ir der schrifft gwalt dann
+paulus hie / von der weltlichen oberkeit rett / deß referier ich
+mich ad acta /
+Murer / Das Paulus Rom 13 nitt allein gerett habe
+von dem weltlichen gwalt / ist offembar
+gnuͦg doch so bezüg ichs witer / vß der andren
+Epistel ad Corinth. 10 cap: Do So er spricht
+wann du so ich ettwas mer / er / sölte suͦchen
+von vnserm gwalt / hie berümbt sich Paulus /
+von irem gwalt / das ist ie gerett von dem
+geistlichen gwalt. darumb so sol es nitt wider /
+sprochen werden man hette dann heitrere schrifft
+die dasselbig vßtruckte. /
+Berchtoldus / Das ein gwalt sig im der kilchen / haben wir
+noch nie verneint / nach verstand der schrifft
+welicher gwalt darumb kein ander hopt
+machett sonder vil mer ist es ein dienst //
+barkeit vnd der spruch den herr Gilg fürher
+bringt / erdütret dasselbs so paulus spricht
+vnd so ich mich ettwas witer mich rümen berüm / von
+dem gwalt. welchen gott der herr / vns der her geben hatt
+zuͦ besseren vnd nitt zuͦ verderben / weliches
+paulus / alß ein nüwer Apostel gottes mitt
+predien vnd verkünden deß wortz vßgericht hatt
+vnd ist gantz vnd gar nüt wider vnser
+schlußred. deß ich referier ich mich allweg ad acta /
+Murer / Das herr Bergtoldt spricht / es sige ein geistlicher
+gwalt / der da von gott geben ist / zuͦ einer
+erbuwung / dadurch wir söllend verkünden das
+wort gottes / nim ich an so nun ein

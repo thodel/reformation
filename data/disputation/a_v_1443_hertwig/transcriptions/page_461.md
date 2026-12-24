@@ -1,35 +1,30 @@
 # Seite 461
 
-onun das Costnent Ist die frugen
-nachlas
-refochtten
-der Sund / So Jst schon
-und unser bruͤder gewiͤs
-gemacht / das so Hie statt / das trank
-das nuro Cestament / das trauck nitt
-It das estemeitt ist / Daruss
-si
-dan erlermen / das das wortt hista /
-ment an dem ert / alls vil ist / Alle
-zichen des Zestaments /
-faner
-as das trank / nitt sye das nuͤw Aestamen
-sol darby verstand werd / in v d
-zigesetzt in mine bli
-und tbndan sollcher
-verstand,/ gar haͤll / gibt
-Mattheus
-er spricht / das ist nin bbutt des
-mwesistaments woͤlchs uigossen
-wirdt zuverzuchng der Sund dann
-nahnaln der ha dell nittt erbrot /
-der der Sprich Matthei genuse/
-aklich erklirt / alls user hrer en
-Heuͤder vermeindt
-wingli
-aser eear ist da,/ or
-das tranki das vestanet sye /
-unn nitt darun / Wo mitt das Cistane
-Oberkommen sye / Wir schlachn nitt
-ab / das uns die nachlasstder Sid
-ventt dem vergoss den blit Cristi
+So nun das Testament Ist die fryge
+nachlassung der Sund / So Ist schon
+erfochtten / vnnd unser bruͦder gewuͤsß
+gemacht / das so hie statt / das trank
+Ist das nuͤw Testament / das tranck nitt
+Ist das Testamentt Ist / Darusß si
+dann erlernen / das das wortt Testa//
+ment an dem ort / alls vil Ist / alls
+zeichen des Testaments /
+Pfarrer
+Das das trank / nitt sye das nuͤw Testament
+sol darby verstanden werden / Inn und
+zuͦgesetzt Inn minem blutt / Dann sollcher
+verstand / gar haͤll und clar gibt Mattheus
+So er spricht / das Ist min blutt des
+nuwen Testaments / woͤlchs vergossen
+wurdt zuͦ verzuͤchung der Sund / Darum
+nochmaln der handell nittt erobret /
+Oder der Spruch Matthei genuͦg//
+sanklich erklaͤrt / Alls unser herr und
+Bruͦder vermeindt
+Zwingli
+Unnser Span Ist darum / ob
+das trank / das Testament sye /
+vnnd nitt darum / Wo mitt das Testament
+uberkommen sye / Wir schlachen nitt
+ab / das uns die nachlassung der Sund
+uns mitt dem vergossnen blut Cristi

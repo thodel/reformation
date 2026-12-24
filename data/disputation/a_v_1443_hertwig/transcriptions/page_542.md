@@ -1,42 +1,28 @@
 # Seite 542
 
-nach / das die näss ein opfer ist
-wigle//
-er wortten alb / Garsis t11 vnrlas
-se wir vns / uff den ept
-der
-Craghalb wie Cristus nach der ordrng
-Melchisedechdi prüester sye / Ist gester
-ennd huͤtt genuͤg gesagt / das wir
-Helchisedech dor tuester des obiehtn
-otts / usserlich epfer / uffgeopfert Allso
-hatt sih sels Cristus Jess denlhöcher
-ngett uffgenpfert /dann Cristus ist
-dem Melchisedechnitt darun glych ge //
-aͤnitt / das er wyn und britt hab uff //
-gerpfert, der aber Cristus / haͤtte
-Allein misse / wyn und brott / ader
-serlicho opfer uffopfern / wie ouch
-Melchisererg / diesilb allein uffge //
-ophert hatt und itt sich selbs / Abenbs /
-gmoͦg gesagt / das Cristus mitt
-salbs uffopfere, Erfüllt hatt,
-das Pelchiedech, mitt ussem epfren
-beduͤttott hatt / des ertsfalb Prevetbiorn
-angezigen, dient Jle gar nitt /
-nnders ist mer für unns vnnd verlassen
-unns darum an den Bep /
-gidins /
-Ei
-3
-3
-3
-e
-Sf
-6
-eh
-i
-Iis
-t
-e/
-I
+nach / das die maͤss / ein opfer Ist /
+Zwingli
+Der wortten halb / Genesis 14 verlas//
+sen wir uns / uff den Text der
+fraghalb wie Cristus nach der Ordnung
+Melchisedech Ein priester sye / Ist gester
+unnd huͤtt genuͦg gesagt / das wie
+Melchisedech der priester des obresten
+gotts / usserlich opfer / uffgeopfert / Allso
+hatt sich selb Cristus Jesus dem hoͤch//
+sten gott uffgeopfert / dann Cristus Ist
+dem Melchisedech nitt darinn glych ge//
+naͤmet / das er wyn und brott hab uff//
+geopfert / oder aber Cristus / haͤtte
+Allein muͤssen / wyn und brott / oder
+usserliche opfer uffopfern / Wie ouch
+Melchisedech / dieselben allein uffge//
+opfert hatt unnd nitt sich selbs / Aber es
+Ist gnuͦg gesagt / das Cristus mitt
+sin selbs uffopferen / Erfuͤllt hatt /
+das Melchisedech / mitt ussern opfern
+beduͤttott hatt / des ortshalb Prouerbiorum
+9 / angezogen / dient Innen gar nitt /
+Sunders Ist mer fuͤr unns / unnd verlassen
+unns darumm an den Text /
+Egidius /

@@ -1,33 +1,32 @@
 # Seite 710
 
-zer
-Dar vij Schluisrnd
-an krin ort da di de vrernngkilb, einigen amit
-gaͤben, Darzu Jst die clarheit gottes worts, Also
-an allen orten erschinen, das Sich an dero abthim,
-wonig mer verergren,
-tnit vnsin //
-hrobaldug huter,
-as anrittin der Christonlichen kilchen / bzitimn die
-vbilder, Jst off verhanden gesin, En vergangner zit,
-Doch allwaͤg nach gemoiner christenlicher kilchen
-bliben, Der Opruͦch, So hictt meister francz tuge¬
-furt, wider die biltnug, nitend, Du golt die nitt
-machen werden, ein gegraben geschnczt bild, ouch
-nitt alle glichnus, die da Jst Ji himel n, Do
-man besicht den beschluss difer red, So resolviert
-Ee Sich Selber, nitt zugan vff vnser bild, So hr
-Opricht, du wirst Si nitt anbatten, must ein nir¬
-rachti ger montsch sin gofin, der da boltz oder Stein,
-fuͤr Sanen gott haͤlt gehept, vnd Jnen also goͤttlich
-Er bewisen, dani anbatten gehoͤrt allein gott zuͦ/
-zu morclen Jst by den bilderen / So man ein bild
-anbattet, al die heiden haben gethin, die das fur
-Ere goͤtter haben gehapt, Rit vnd hilff von Inen
-ervordret, Als ob das holtz oder Stein, Jm helften
-moͤchten, oder Creaturen die dadurch beduͤtot wer¬
-den, Als Juppiter vnd ttercules, Also sol man
-Degeiie haben, dann es waͤwre abgoͤttwy, Es hat
-ouch dehein Christ als Ich haft, die bilder nie also
-gitt / ie Den Spouch hutt Jngefurt, Drutr ¬/
-nonij, iii: Ir rollen flissig huten vͤwer Selenn
+Die .viij. Schlußred /
+an kein ort / da Si der verernung halb / einigen anzug
+gaͤben / Darzuͤ Ist die clarheit gottes worts / Also
+an allen Orten erschinen / das Sich an dero abthuͦn /
+wenig mer verergren /
+Mitt Cursivo
+Theobaldus huͤter /
+Das anritten der Christenlichen kilchen / abzuͤtuͤn die
+Bilder / Ist offt vorhanden gesin / In vergangner Zit /
+Doch allwaͤg nach gemeiner christenlicher kilchen
+bliben / Der Spruch / So huͤtt meister frantz Inge //
+fuͤrt / wider die biltnus / lutend / Du solt dir nitt
+machen werden / ein gegraben geschnitzt bild / ouch
+nitt alle glichnus / die da Ist Im himmel etc / So
+man besicht den beschluß diser red / So resolviert
+Er Sich Selber / nitt Zuͦgan vff vnser bild / So Er
+Spricht / du wirst Si nitt anbaͤtten / muͤst ein nar //
+rachtiger mentsch sin gesin / der da holtz oder Stein /
+fuͤr Sinen gott haͤtt gehept / vnd Inen also goͤttlich
+Er bewisen / dann anbaͤtten gehoͤrt allein gott Zuͦ /
+Zuͤ mercken Ist by den bilderen / So man ein bild
+anbaͤttot / alß die heiden haben gethan / die das fuͤr
+Ire goͤtter haben gehapt / Rat vnd hilff von Inen
+eruordrot / Als ob das holtz oder Stein / Im helffen
+moͤchten / oder Creaturen die dadurch beduͤtot wer //
+den / Als Juppiter vnd Hercules / Also sol man
+deheine haben / dann es waͤre abgoͤttery / Es hat
+ouch dehein Christ als Ich hoff / die bilder nie also
+gehapt / etc . Den Spruch huͤtt Ingefuͤrt / Deutro //
+nomij . iiijͦ . Ir soͤllen flissig huͤten vͤwer Selenn /

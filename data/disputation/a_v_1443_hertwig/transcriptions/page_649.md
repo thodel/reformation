@@ -1,36 +1,35 @@
 # Seite 649
 
-he und unser sye / aber in den glou /
-be da gilt gott eine thuwre wert weder
-den andren / Er gilt auch fhirer
-glory und ere / Je nach der mass der
-verden vd glolben die er vor
+sye und unser sye / Aber in den glou //
+ben da gilt gott einen thuͤrre werk weder
+den andren / Er gilt ouch thuͤrer
+glory und ere / Je nach der masß der
+werken / und gloubens die er vor
 geben hatt / Wo aber solcher gloub
-tt ist / irkinen wir das nitt fur
-einn glouben / desshalb dem Ersten
-glouben / Selikeyt begegnott , ob
-lych einer in selben / der kleinstn
-Harwideren Jm unglouben /
-Ob er glych grosse werck hatt / vnnd
-nsperir grossere / weder der / da glouben hatt /
-wuͤrdt der verdampt / dan lle
-das nitt uss gelouben Ist / Ist suͤnd
-der vrrecht , ad Eo manos 1 j / da
-desruͤss in mer zwyfflett hatt / hatt
-ee nitt an den zwyfflett das
-Cristus
-us der Sen gotts ware / Suͤnder /
-Ob das / das err sach / Cristus wäre
-und reicht das nittuff die / volkoinen/
-heyt des wasenlichen gloubens / der
-kiochtnghalb eines Jed unnntze worts
-gelouben wir den woits Cristi / aber
-das lluͤtt Cristi waͤscht alles das
-Ab / das wir hinder habin an der
-chnung / das Cristus zzum Jngling
-geredt hatt wilt volkommen sin
-siert us gar wal zu unser ler //
-en diser Sgling / kan zuͦ Cristo
-an glouben / und hatt aber vih
-werk / doch allein werk / die In
-an sinem schall oder gytt nittan/
+nit ist / Erkenen wir das nitt fuͤr
+einen glouben / desßhalb dem Ersten
+glouben / Selikeyt begegnott / Ob
+glych einer in selben / der kleinsten
+Ist / Harwiderum im unglouben /
+Ob er glych grosse werk hatt / und
+groͤssere / in specie weder der / da glouben hatt /
+So wuͤrdt der verdampt / dann alles
+das nitt usß gelouben ist / Ist suͤnd
+oder unrecht / ad Romanos 14 / da
+Petrus in mer zwyfflett hatt / hatt
+er nitt an dem zwyfflott das Cristus
+Jesus der Sun gotts waͤre / Sunder /
+Ob das / das er sach / Cristus waͤre /
+und reicht das nitt uff die volkommen //
+heyt / des waͤsenlichen gloubens / der
+Rechnunghalb eines Jeden unnutzen worts /
+gelouben wir den worten Cristi / aber
+das bluͦtt Cristi waͤscht alles das
+ab / das wir hinder haben an der
+rechnung / das Cristus zum Jungling
+geredt hatt wilt volkommen sin etc
+Dient uns gar wol zuͦ unser ler /
+dann diser Jungling / kam zuͦ Cristo
+an glouben / und hatt aber vil
+werk / doch allein werk / die Jnn
+an sinem schalk oder gytt nitt an //

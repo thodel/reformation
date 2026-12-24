@@ -1,26 +1,26 @@
 # Seite 64
 
-den gwallt enpfangen hab soͤlliche
-regierung vber die schaff xpi Zuͦ vben
-dz soͤllichs mag bewaͤrt werden vß claren
-tugten warhafft / math. 10 / hatt Jhus
-sinen Jngern gwallt geben vber die
-boͤsen vnreinen geist dz sy die vßtriben
+den gwallt empfangen hab / solliche
+regierung vber die schaff chri / zuͦ vben
+dz selbig mag bewaͤrt werden uß claren
+texten / namlichen / math. 10 / hatt chrs
+sinen Jungern gwallt geben vber die
+boͤsen vnreinen geist / dz sy die ußtriben
 vnd vber die kranckheitten dz sy
-dieselbigen all gsund machen / pet
-hatt Crps fuͤrnemlicher vnd treffnlicher
-geuͤbt denn wie wir vnsern Heiland
-selb leren lesen actum. 5. die krancken
-wurden vff die gassen gleitt jn jren
-bettlin vff das so pet kaͤm das sin
-schatt etwan ein vß jnen bescheinigete
+dieselbigen all gsund machen / Pet /
+hatt dises furnemlicher vnd treffenlicher
+geuͤbt wen wir von vnserm heiland
+selb leren lesen acto. 5o / die krancken
+wurden uff die gassen gleitt in jren
+bettlin / uff das so pet. kaͤm das sin
+schatt ettwan ein uß jnen beschetigote
 vnd sy entledigett wurden jrer
-kranckheitt / actum. j. jst pet. vffgestanden
-vnder den andern vnd hatt fuͤrgeleitt
-den mangell der Zal der apostel
+kranckheitt / acto. jo ist pet. uffgestanden
+vnder den andern vnd hatt furgeleitt
+den mangell der zal der apostel
 vnd durch gschrifft bewert dz es
-nott werj ein an Judas statt Ze erwellen
-Jtem jn dem j. Concilio actum 15 / da gfragt
+nodt werj ein an judas statt ze erwellen
+Jtem in dem jo. Concilio acto 15 / da gfragt
 ward ob man die gebott vnd beschwerdng
-des allten gesatzt soͤllte vff leggen / denen
-die bekert wurden vß der heideschfft
+des allten gesatt sollte uff legen / denen
+die bekert werden uß der heidenschft

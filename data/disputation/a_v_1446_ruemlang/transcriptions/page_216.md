@@ -1,65 +1,37 @@
 # Seite 216
 
-Pfister sunder oder
-Matter, 18. capittel, wer des kilcher nitt hören, der
-sol der sun, alsß ein herd, und alsß ein sabbuor.
-et
-2
-uß der volgnt, das der heilig christolich krieg
-et ieret Christi virque gloriam in Christo
-und got jahren.
-Büppens deß sprunghabens. Item 16. ich hab üch noch vil zuͦ sagen
-Bichri.
-Ist vorhin geannomen, referier mich deß an der peter
-Der (dero aysu) halben aber der er incher bringt
-alsz kirchen satzung von underscheid der tagen und
-ersten
-heysen sagend, das sechs deß tüfelss apung sind,
-beldß hällen sprunge. Tewoche 4. Das er aber
-anherzogen hatt, den spruch, an (Timoth. 5. die do
-sünden straff, vor jederman etc. so lechts ijs ouch im verstand
-deus
-hand anntwurt überflüsig er klerer und lieber ding
-S.
-der aidgnossen Matthi 10 die straff an
-christenlicher gemaind ernstlich sol gefan werden
-uss dem allen aber ist noch mit bewaren
-doch der war christenliche gmeind ein einigen
-gebölli machen mögen, das die gewüßen hand
-sible , und doch in göttlichem wort nitt klern ,
-grind habe, sölichs in hütt und pesser zum
-Memorial verantwurt bit der acta .
-Das der sprüch, so 18. grysem letst verantwurt, sag
-das bestan ich nitt, und so man sagt, das die under
-schrib, er tagß der spescher etc. Gerud, daß tüfels, sypigen
-ggen und befrygt Christi und sprang zuͦ Tematzen.
-Uff den antwurt ich das der selbig spruch nit sagt
-von der christenlichen kilch, also da kler der tag
-der da spricht: Der Geist sagt aber offenlich
-das er sy und das spurg etc. Das sig wir u.
-der heiligen christenlichen kilch, so di wir von
-gelegen, geist geerger.
-d.
-d
-ist .
-allein
-ein
-auch
-esse
-les
-gutt
-einem
-des
-solle
-lib
-der
-und
-ober
-der
-wie
-Furer
-von
-5
-habens.
-und
-und
+Matth : 18. capittel / wer die kilchen nitt hört der
+Sol dir sin / alß ein heid / und alß ein zallner /
+offner sünder oder /
+uß dem volgett das die heilig Christenlich kilch und oder
+ein ietlich christ mentsch gebunden ist der kilchen satzung
+und bott zehalten /
+Butzerus
+Deß Spruchs halben Jo: 16. Ich hab üch noch vil zuͦ sagen
+Ist vorhin geantwurt / referier mich deß an die acta /
+Die nun Dero satzungen halben aber die er inher bringt /
+Alß kirchen Satzungen / von underscheid der tagen und
+Spisen Sagend ir wir / das Solchs / deß Tüfels satzung sind /
+lüt deß hällen Spruchs : 1 Timoth: 4. Das er aber
+inherzogen hatt / Den Spruch / an 1 Timoth: 5. Die do
+sünden straff vor iederman / etc. Soliches ist ouch in vor //
+ganden antwurten überflüßig erklärt / Nemlichen das nach
+der Ordnung Christi Matth: 18. die straff in
+Christenlicher gemeind ernstlich Sol gehalten werden /
+uß dem Allen aber / Ist noch nüt bewart /
+das die war Christenliche gemeind ein einigs
+geböttli machen mög / Das die gewüssen binden
+Sölle / und doch in göttlichem wort nitt klaren
+grund habe / Sölichs ist hütt und gester zum /
+merenmal verantwurt lüt der Acta
+Bichinger .
+Das der Spruch . Jo : 16 gnuͦgsamlich verantwurt Sig
+das bestan ich nitt . und So man sagt das die under //
+scheid der tagen der Spisen etc. Sind deß tüfels satzung
+gsin und bringt harzuͦ den Spruch zuͦ Timoth: 4 .
+Uff den Antwurt ich das der selbig Spruch nitt seit /
+von der Christenlichen kilchen alß da klar der text
+anzöugt / der da Spricht der geist sagt aber offenlich etc.
+das do zuͦ den letsten tagen etc. / das Sig wit von
+der heiligen Christenlichen kilchen / dann Si wirt vom
+helgen / geist geregiert /

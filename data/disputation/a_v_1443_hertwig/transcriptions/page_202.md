@@ -1,35 +1,30 @@
 # Seite 202
 
-ouch
-Paulus wytter Prima Chorinthio
-am 12ͦ / Jn der kilchen sind gubernationes /
-Wo nun regierungen sind / muͤssen
-da
-sin
-wuͤrt / Jtem
-regierer vnd der geregiert
-Zuͦ den Hebreern / am letsten Spricht
-der Heilig Paulus / Sind Jngedenck /
-uͤwer fuͤrgesetzten / So Jr achten / das
-end Jres lebens / vollget nach Jrem glou /
-ben nach / Sind gehorsam uͤwern Pre /
-laten vnnd fuͤrgesetzten / vnnd sind Jnen
-vnnderwuͤrfflich / dan si wachen fuͤr
-uͤch / vnnd muͤssen gott rechnung fuͤr
-uͤch geben /
+auch Paulus wytter / Prima Chorinthiorum
+12ͦ / In der kilchen sind gubernationes /
+Wo nun regierungen sind / muͤssen sin
+regierer und der da geregiert wuͤrdt werden / Item
+zuͦ den Hebreern / am letsten Spricht
+der Heilig Paulus / Sind ingedenck /
+uwer fuͤrgesatzten / So ir achtten / das
+end ires lebens / vollget euch irem glou //
+bennach / Sind gehorsam uwern Pre //
+laten vnnd fuͤrgesatzten / vnnd sind Jnen
+vnderwuͤrfflich / dann si wachen fuͤr
+uch / vnnd mussen gott rechnung fur
+uch geben /
 Berchtoldus /
 An dem / das Meister Niclaus
-anzuͤcht / vom Jnlyben / gesicht man
+anzucht / vom inlyben / gesicht man
 offentlich / das er bekent / das Cristus
-das einig houpt / leben / vnd krafft
-Jst / vnnd wil doch nitt veriaͤchen /
-das Cristus / vnnser houpt / leben
+das einig houpt / leben / vnnd krafft
+ist / und wil doch nitt verJaͤchen /
+das Cristus / unnser houpt / leben
 vnnd krafft sye / Sunders naͤmpt
-das ein Jnlybunng / So doch dhkein
-appostell / allso redt / Cristus
-Jst vnns Jngelybet /
-Sunders vil
-mer / wir sind Cristo Jngelybet /
-Zum andern / den Spruch vsß den
-Ephesiern am 4ten / hatt er Jm selbs
-uffgeloͤsßt mitt nachuollgenden wortten
+das ein inlybung / So doch dehein
+Appostell / allso redt / Cristus
+Ist unns Jngelybet / Sunders vil
+mer / wir sind Cristo ingelybet /
+Zum andern / den Spruch usß den
+Ephesiern am vten / hatt er im selbs
+uffgeloͤsßt / mitt nachvollgenden wortten

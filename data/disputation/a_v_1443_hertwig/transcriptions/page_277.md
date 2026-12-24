@@ -1,40 +1,33 @@
 # Seite 277
 
-Perr Berchtolld / zuantwuͤrtten/
-uff min red / gibt zuͦ / alls den warist
-das der heilig geist / nit annders lere //
-weder das Cristus leyt / hatt aben
-darmitt / noch nitt genuͦgsancklich
-bewaͤrtt / das der Heilig geist / der
-nachkommend in der beligen Cristali
-lilchen / mitt verkundt eder Jngesprocher
-habe / Ettwas / das mitt ustruckten
-wortto in dem Euangelie oder In
-der Eppistlen / oder in den anndter
-Byblischen
-chrifften, in suͤnderheyt
+Herr Berchtolld / zuͦ antwuͤrtten
+uff min red / gibt zuͦ / alls dann war Ist /
+das der heilig geist / nuͤt annders lere /
+weder das Cristus lert / hatt aber
+darmitt / noch nitt genuͦgsamcklich
+bewaͤrott / das der heilig geist / den
+nachkommenden In der heiligen Cristanli //
+chen kilchen / nitt verkundt oder Ingesprochen
+habe / Ettwas / das mitt ußtruckten
+wortten In dem Euangelio oder In
+den Eppistlen / oder In den anndren
+Byblischen Schrifften / Insunderheyt
 nitt begriffen sye / So doch der Herr
-sus, / selbs spricht / Ich hab uch / noch vil
-haͤtte si der Heilig geist /
-Jesagen / Egelei
-nutt mer / dan alls vil iin den
-rifft der / duangelis vor begriffe vnnd
-Ist /So vollgte / das Cristus dice
-vorred / Ich hab S uͤch noch vil ec
-vergebens geredt haͤtte / Es waͤ̈re doch
-vor genuͦgsancklich geschriben vnd
-gesatzt / vnnd waͤre genuͦg das man
-hailts
-es geschriben vnnd ware der herer
-das er
-uber flässug Es wi
-eber das
-Prifft
-eiwenernaot Einitt der ewetergeanzwenchtgett vcfd desigch
-Hatthei ultimo / leren si alle
-dinig / die ich uͤch hab gebotten / Be //
-vestigen im dise sin glos , mitt /
-dan das blibt noch stan / Ich hab
-uch noch vil zesagen/
-Munng nach Mhannh
-tt
+Jesus / selbs spricht / Ich hab uch / noch vil
+zesagen / etc haͤtte si der heilig geist /
+nitt mer / gelert dann alls vil In der
+Schrifft des unnd Euangelio vor begriffen
+Ist / So vollgte / das Cristus dise
+vorred / Ich hab uch noch vil etc
+vergebens geredt haͤtte / Es waͤre doch
+vor genuͦgsamcklich geschriben unnd
+gesatzt / unnd waͤre genuͦg das man
+es geschriben haͤtte unnd waͤre der lerer
+uberfluͤssig Es wurdt das er Aber das
+wytter bestaͤttigott bevestigott vnnd bestaͤttigott mitt der Schrifft
+Matthei ultimo / leren si alle
+ding / die Ich uch hab gebotten / Be //
+vestigen Im dise sin glos / nitt /
+dann das blibt noch stan / Ich hab
+uch noch vil zesagen /
+Montag nach Mittag /

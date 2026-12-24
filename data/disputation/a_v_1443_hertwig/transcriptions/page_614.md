@@ -1,34 +1,32 @@
 # Seite 614
 
-uchstab /
-Den Spruch bire is / von Herren Egndien
-furgetratgen / lass Ich allso beliben / hatt wyt //
-ter In selden Cappittell / Cristus / gesprothen
-achend uch fruͤnd usß den gett der dist
-Heyt,
-uff das so ir naglen verd / Si
-w indie ewige tabernackell naͤmen/ /
-un noge vns keine / usß ir eygnen krafft
-in die erign tabernackill naͤmen dan
-allein mitt furbitt / fur das So wir Ine
-bewisen haben uff demertrich / mitt all //
-ud warchelikeyt /
-6
-eustolldus
-ristus redt von den laͤb duge
-hilge die arnuͤtt u o gebrascen
-dlyg / dere wir keilen soͤll en/
-nsrer zyttliche hab / damitt so Cir
-durch den tod / vor vewalttigng
-das zyttlichen guͦtts abgestossen werdr
-uns igfrane in die enuge/
-tabernackell / nitt si / sunder gott /
-umb desß will en das wir Prie gpthan
-haben Jn sine namen / dan si werd
-gezugusß geben unsenn glauben
-en wie durc de libe a
-gewurkt hand, vnnd wie Cristis fesus
-beschechn Jst / alles das wir den armen
-bewysen, Allso ouch, wurdt die wider
-gelttag inen zuͦglegt,/ die doch alleit
-gott thuͤtt/
+Buͦchstab /
+Der Spruch Luce 16 / von herrnn Egidien
+furgetragen / lass Ich allso beliben / hatt wyt//
+ter Im selben Cappittell / Cristus / gesprochen
+Machend vch fruͤnd uss dem guͦtt der bosz//
+heyt / uff das so Ir manglen werden / Si
+vch In die ewigen tabernackell naͤmen /
+Nun mogen vns keine / uss Ir eygnen krafft
+In die ewigen tabernackell naͤmen / dann
+allein mitt fuͤrbitt / fur das So wir Inen
+bewisen haben uff dem ertrich / mitt all//
+muͦsen vnd Barmhertzikeyt /
+Berchtolldus
+Cristus redt von den laͤbendigen
+heilgen die armuͦtt vnd gebrasten
+dar lyden / denen wir teilen soͤllen
+vnnseer zyttliche hab / Damitt so wir
+durch den tod / von verwalttegung
+des zyttlichen guͦtts abgestossen werden
+Si vns uffnaͤmen In die ewigen
+tabernackell / nitt si / Sunder gott /
+vmb dess willen das wir Inen gethan
+haben In sinen namen / Dann si werden
+gezuͤgnuss geben vnserm glouben /
+den wir durch die liebe an Inen
+gewuͤrkt hand / vnnd wie Cristus Jesus
+beschechen Ist / alles das wir den armen
+bewysen / Allso ouch / wurdt die wider//
+gelttung Inen zuͦglegt / Die doch allein
+gott thuͦtt /

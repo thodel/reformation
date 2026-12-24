@@ -1,34 +1,33 @@
 # Seite 399
 
-Buchstab.
-Der tranß Lopationensis, dienend
-und wol uff die wort, das si das brot
-das ich üch geben wirt, ist min flaisch
-wann nach minem pffand, so moͤcht
-das nach ußlegung der luterischen art
-bescher, vererpietiert, mit zuͦ denen verglichen.
-diß ware deß nacht als so man dieselbigē
-an alle glosz, so (halten) wirt, das byr nitt
-mir sonder die gestalten geſecbnn .
-Zwitschly das in xi s. ist da ùber zuͦ gendn̄
-des thurn der wort, da er gerett hatt
-das bin das lebendig botten. Hat wellen
-wern
-ußlegen, wie si zuͦ vorstan und
-uffe gerett, und des brot aber, das ich
-üch yeben werd, ist min fleisch das ich
-umb leben den welt geben werd, nun
-hatt er sinem lechman nitt zuͦ essen geben.
-umb das läben der welt senden in reden
-dains volgs, doch daselber nitt rett von
-beschenden fleisch , sonder von dem sterbenden
-och gekrüntzgeten, dann guͦg gesert ist.
-wir gebend ouch den worten kein gheß, sonder
-wir kommen, da wern gottes usswegn̄, gottes
-wusten.
-Burgstab. Hiervil wer, das si capittel, jörg uff
-Donstag usst etc. Uff beid partien gegen
-audere reludat. Lasß gots bi meyer antwurt
-daselbs geben beliben , sagen wen zu eim
-beschluß diesen Schluss und diewol des
-Mandat dieser Disputation luter
+Buͦchstab / . /
+Der Tranßsubstantiation halb Dienend üch zuͦ
+vns wol zuͦ / die wort Johannis .6. Das brot
+das ich üch geben wirt ist min fleisch etc.
+wann nach minem verstand so möcht
+das nach vßlegung / Der luterischen art
+bißhar gedisputiert / nüt zuͦ dienen derglichen
+die wort deß nachtmals / So man die selbigen
+an alle gloß / sol halten / wirt das brot nitt
+mer / Sonder die gestalt gesechen
+Zwingli . / Das ort Jo: 6. ist da oben gnuͦg erclärt
+das Christus die wort / Da er gerett hatt
+ich bin das läbendig brot etc. / hat wellen
+vßlegen wie si zuͦ verstan werind vnd hett hatt /
+also gerett / vnd das brot aber das ich
+üch geben werd / ist min fleisch das ich
+vmbs läben der welt geben werd / Nun
+hatt er sinen lichnam nitt zuͦ essen geben
+vmb das läben der welt sonder in tod /
+daruß volgt das er daselbst nitt rett vom
+zeessenden fleisch / sonder von dem sterbenden
+oder gekrützigetten Dauon gnuͦg geseit ist /
+wir gebend ouch den worten kein gloß / sonder
+wir lernen / die wort gottes vß worten gottes
+verstan /
+Buͦchstab Diewil wir das 6 capittel Johannis vff
+Donstag verschinen / vff beid partien gegen ein
+ander erlütert / laß ichs bi miner antwurt
+daselbs geben / beliben / sag witer zuͦ eim
+beschluß diser schluß red Diewil das
+Mandat diser disputation halb luter /

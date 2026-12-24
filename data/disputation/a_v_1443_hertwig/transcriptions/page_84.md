@@ -1,43 +1,41 @@
 # Seite 84
 
-as
-36
-Weder den / der sich mitt fraͤffnem ungottlichem laben /
-vorlin dargegeben hatt / das man wol sicht / das er
-ein Prund gotts nitt ist / denselben hatt man aber
-by der gemeind oder kilchen gelassen / biss zu dem
-ussatz / desshalb er nach dem usseren ansachen / glych
-Alls wol ein glid der kelchen / gerechnett ward /
-Alls der aller fromest / Aber by gott was er nitt zon /
-Er truge dan rechtten waren ruwen und glouͤben
-im hertzen / wollichs nitt wol sin mag / neben so
-fräͤffnem unnerschamptem wasen / wiewol der zuͦ
-Cormtho / von stundan nach dem ban sich traͤffenlich
-gebesserett / vnnd geruwott hatt / ist ein zeichen / das
-Aber die gottlich gnad die inn hatt lassen vallen
-Widerumb uffgericht hatt / desshalb das widerun
-uffnäͤmen / Eo von gott beschechen ist weder von der
-kilchen / darusß ober vollgott / das die ußgesezt wer //
-den die vor von gott verschupffott sind / vnnd die
-widerumb ingenommen die vorhin von gott begna //
-dett sind hierumb nämet min Paulus das
-ussetzen von der gantz gemeind / Ein usserliche
-verderbnuss, darum das der vormals byder kilchen
-was / von allen bruͦdern erkendt wurdt / Ein unge //
-horsam kind / vnnd glid des volk gottes / unnd Ist
-allso der ban ein eroffnng des bösen / der die gan //
-tzen kilchen verergern mag / Lamitt die kilch ver //
-gouͦme / vnnd der boß gezuchttigett werde / das aber
-der pfarrer von Appazell / fur unnd für daruff tringt /
-der Ban sye ein gewallt / den gott den montschen /
-hab gegeben / vnnd vermeindt damitt Calls Ich
-wol merck ein annder houpt des gewallts
-Inzefuͤren / ist ein Jrrung / dann der gewallt zuͦ/
-bannen ist der gewallt Cristi / alls Paulis clar
-anzoͤugt / So er spricht mitt der krafft unsers
-Herrn Jesu Cristi / desshalb alle so bannen / nach
-dem geist Cristibannen werden / oder aber / Es ist
+Weder den / der sich mitt fraͤffnem vngottlichem laͤben /
+vorhin dargegeben hatt / das man wol sicht / das er
+ein fruͤnd gotts nitt Ist / denselben hatt man aber
+by der gemeind oder kilchen gelassen / bisß zuͦ dem
+ussatz / desßhalb er nach dem usseren ansaͤchen / glych
+Alls wol ein glid der kilchen / gerechnott ward /
+Alls der aller froͤmmest / Aber by gott was er nitt fromm /
+Er truͤge dann rechtten waren ruͤwen vnd glouben
+Im hertzen / wollichs nitt wol sin mag / neben so
+fraͤffnem vnverschamptem waͤsen / Wiewol der zuͦ
+Corintho / von stundan nach dem bann / sich traͤffenlich
+gebesßrott / vnnd geruͤwott hatt / Ist ein zeichen / das
+aber die gottlich gnad / die Inn hatt lassen vallen /
+Widerumb uffgericht hatt / desßhalb das widerumm
+uffnaͤmen / Ee von gott beschechen Ist weder von der
+kilchen / daruß aber vollgott / das die ußgesetzt wer //
+den / die vor von gott verschupffott sind / vnnd die
+widerumb Ingenommen die vorhin von gott begna //
+dott sind / Hierumb naͤnnet nun Paulus das
+ussetzen von der gantzen gemeind / Ein usserliche
+verderbnusß / darumm das der vormals by der kilchen
+was / von allen bruͤdern erkendt wurdt / Ein vnge //
+horsamm kind / vnnd glid des volk gottes / Vnnd Ist
+allso der bann ein eroffnung des boͤsen / der die gan //
+tzen kilchen verergern mag / Damitt die kilch ver //
+gouͤme / vnnd der boͤß gezuchttigott werde / das aber
+der pfarrer von Appazell / fur vnnd fur daruff tringt /
+der Bann sye ein gewallt / den gott den moͤntschen
+hab gegeben / vnnd vermeindt damitt (alls Ich
+wol merck /) Ein annder houpt des gewallts
+Inzefuͤren / Ist ein Irrung / dann der gewallt zuͦ //
+bannen / Ist der gewallt Cristi / alls Paulus clar
+anzoͤugt / So er spricht mitt der krafft vnsers
+herrn Jesu Cristi / desßhalb alle So bannen / nach
+dem geist Cristi bannen werden / Oder aber / Es Ist
 ein gewallt vnnd fraͤffen / Setze der pfarrer / das ein
-kilchery gantz und gar gottlos sye / und den Herrn
-Jesum Cristum nitt erkenne / vnnd gange zu derselben
-kilchen / vnnd sage ser haben göͤtzen / unnd abgottery /
+kilchery gantz vnd gar / gottlos sye / vnd den herrn
+Jesum Cristum nitt erkenne / vnnd gange zuͦ derselben
+kilchen / vnnd sage sir haben goͤtzen / vnnd abgottery /

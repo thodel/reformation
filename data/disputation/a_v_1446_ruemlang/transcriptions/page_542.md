@@ -1,33 +1,21 @@
 # Seite 542
 
-S.
-und
-den
-im
-ein
-laßen .
-des
-in
-1576 .
-S.
-Bibere.
-haben .
-Unnd miner herrn och ich mitt schriben und ander lüt
-mitt lesen deßhalb bemut werden ,
-mit dester wenigter wo ouch sust jemant unnd insunderheit
-ettwas von Costentz herzuͦ gegen were, der da vermann,
-das ich of daraufend , mine geliebten brüder und mittenbeiter ,
-im worten Costentz ettwas geben oder gepredict hetten,
-den jetzund , bei gedisponierten ✳ artikel habber , das uneristlich
-vnd dem worte gottes widrig war , ( wir mich dann selchem
-umbellich reden, so ettlich her ußgiestend, y genaͤklich anlangend.
-den oh deßelbigen bitt ich, unns getruͦb er und brüderlicher
-liebi wollen , so liebs hat in anhören der gelerten und hoch verhotten ,
-ſtändigen , herfür zmachen , wil ich darumb mitt gottes
-hilff und harvilligung den erwirdigen herren der yederman
-fünstliche brüderliche und in allwege christenliche antwürten
-also .
-haben, deß ich mich ouch als hiemit vor allen mencklichem
-zugegen , bezügett vnd proceßern wol haben , damitt sich
-nachmal niemann guden möge, das er mich zuͦ rechtmäßigen
-hert erschienen und aber der mangel an mir gewesße
+Blarer /
+Vnnd miner herren och ich mitt schriben vnd ander lüt
+mitt läsen deßhalb bemüt werden /
+Nüt dester weniger wo ouch süst iemant vnnd insunderheit
+ettwar von Costentz hie zuͦ gegen were / der da vermeinte /
+das ich och die andern / mine geliebten brüder vnd mittarbeiter /
+im wort zuͦ Costentz / ettwas gelert oder geprediett hettind /
+der ietzund / hie gedisputierten / artickel halber / das vncristlich
+vnd dem wort gottes widrig were / ( wie mich dann seltzam
+vnbillich reden so ettlich hie vßgiesend gloubklich anlangend / )
+den och dieselbigen bitt ich vmb gottis er vnd brüderlicher
+liebi willen / sölichs hie in anhören der gelerten vnd hochver /
+ständigen / herfür zetragen / wil ich darumb mitt gottes
+hilff vnd bewilligung der erwirdigen herren der presidenten
+früntliche brüderliche vnd in allweg Christenliche antwürt
+geben / deß ich mich ouch also hiemitt vor allermencklichem / hie //
+zuͦgegen / betzügett vnd protestiert wil haben / damitt sich
+nachmal niemant güden möge / das er mich zuͦ rechtuertigen
+hie erschinen / vnd aber der mangel an mir gewesen sie /

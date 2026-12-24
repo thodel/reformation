@@ -1,46 +1,29 @@
 # Seite 510
 
-ve
-t
-wor
-vi
-e
-iteviten
-kenten
-ice
-e nac
-emoͤn
-2
-mniche
-2
-Di plistrnd
-2
-ist Da ist kein higer noch duist / nach
-wyterer versichrung oder trostung oder aber / die
-soIm geist angefangen haben / misttent erst Im
-fleisch ouch lyblich geessen trost suchen / vnd
-gevolkonnet werden / wellichs doch von
-Paulo zun galathern / am iij ͦ ca/ gettholtenn
-wirtt / So er spricht Sellend Ir Im fleisch
-erst volkomet vnnd gemacht werden So Ir
+Die 4. Slußred
+ist ) Da ist kein hunger noch durst / nach
+wyterer versichrung oder trostung / oder aber / die
+so Im geist angefangen haben / muͤßtent erst Im
+fleisch ouch lyblich geessen trost / suͦchen / vnd
+gevolkommet werden / wellichs doch von
+paulo / zun galathern / am iij ca: gescholtenn
+wirtt / So er spricht wellend Ir Im fleisch
+erst volkommet vnnd vßgemacht werden So Ir
 Im geist habend angehept / Deßhalb wir vsß
-glouben / vnnd sichtrung gottes sechend / Das
-dns Cein sichen / sonder glonben / wer neinend
+glouben / vnnd sichrung gottes sechend / Das
+vns kein sechen nutzet / sonder glouben / wir nemend
 Dan essen / fur glouben / Andre stuͤcke mitt
-dinen angezeͤgt / vßß dem vj fbis: ist nitt
-Aum detten
-nott wyter zeaͤfften,
-Das Christus Mnach dem die Jnden durch
-das wort ofsen / mitt dem er doch vertru //
-wen zeverstan gab / Daniff fiellend das er
-meinte man nste sin fleisch lyeblich essen /
-Inen die antwurt gipt / Der geist ast der
-Da lebeidig macht / Das fleisch ist gar kein
-mutz
-Dun wussend wir vngezwifselt
-Das das fleisch Christi vill nutzes gebracht
-Aber getoͤdt //
-vmf) so vill vns gott Inn
-inemn lebenn / vnd wandell ein Christenlich leben
-Darin vrgeoeder hott / Wer liplig zeessen /
-ist es ken nui na / den es nusß alln geisd
+denen angezoͤgt / vß dem vj Jois . ist nitt
+nott wyter zeaͤffren . Zum dritten
+Das Christus ( nach dem die Juden durch
+das wort essen / mitt dem er doch vertru //
+wen zeverstan gab / . Daruff fiellend das er
+meinte man muͤste sin fleisch lyblich essen )
+Inen die antwurt gipt . Der geist ist der
+Da lebendig macht / Das fleisch ist gar kein
+nutz . Nun wussend wir vngezwiffellt
+Das das fleisch Christi vill nutzes gebracht /
+Aber getoͤdt / vnnd so vill vns gott Inn
+sinem lebenn / vnd wandell ein Christenlich leben /
+DarIn vorgebildet hatt / Aber lyblich zeessen /
+ist es kein nutz nitt / Dan es muͦsß allein geist

@@ -1,40 +1,36 @@
 # Seite 79
 
-Prouincial/
-20
-dmn pastoris
-er will sich piten vnd vnderwissen
-vil tag an gnad / sovil deszglichen
-er siue vrbuͤtig / mit worten /
-fuͤr vch todten das er sich an disputation
-biblij vnd gmen concilio wil lasen / wyse
-Prouincial/ vf dz erst der ersten schlusred halb / die da
-alle gnad vnd guͤte vss der heilg cristnlichen kilchn
-das die selb ouch lüt vnd from vetter
-ouch statt vch nitt vnwissentlichen / vnd aber /
-verstand der da durch di herren fuͤrgnomen /
-derselbig ist zwiuelig vnd vn warhafftig
-danne ich denen zuͦ lutung diser schlusred
-dise zwo schlusred dargegen setz wil vss
-das
-nemlich die erst Die heilig cristn
-kilch kilch / die durch den geist Irs gmahels
-vnd Spons ewenklichen erhalten vnd regiert
-wirt / also si die stim desz froͤmden nitt
-hoͤrt also ist Ir radt Irem Spons vnd gmachel
-Christo froͤmbd / woͤlicher Ir stim nitt hoͤrt /
-Die Ander harwider Si dann von Anm
-al samen /
-Cristen lichen herdt salb von den Cristn
-lichen ein bit vnd keyser abstuͤndin
-vnd bis her die concil vnd gmeinsame
-ist der warheit / der hoͤchst gwalt In
-sachen desz gloubens zuͦ handlen fundn
-wirt Vnd diewil aber bed ietzgemelt schlusred
-soͤlichs verneinen vnd allein das einig
-wort gottes In handlen gloubens richter
-woͤllen sin / So wil ich das kuͤrtzlichen
-wider soͤlich schlusred zuͦ beuestung der
-minen Ietzo darthun So dick vnd
-vnd in sime
-vil Irrung vnd zwiuelhafft
+prima protestatio
+Prouincial / Item er will disputieren vnd vnderwürfflich
+wel nach eim gemeinen concilio deßgelichen
+der gebür oberkeit / vnd was er vn
+förmlich handlen das er sich ein Cristenlich
+kilchen vnd gemein concilio wel lassen wisen
+Prouincial /
+sag zuͦ ersten der zweien schlußreden halb / die da
+belangend vnd berürend die heilig Cristen kilch /
+das die selben nach lut vnd form vnd den
+buͦchstaben nach nitt vncristenlich sind aber ir
+verstand / der da durch si wirt fürgnomen /
+derselbig ist irrisch vnd vnwarhafftig
+darumb ich dann zur lüterung gemelter schlußred
+dise zwo schlußred dargegen setzen wil / vnd ist
+das nemlich die erst Die heilig Cristen
+lich kilch / die durch den geist irs gmahels
+vnd Spons ewencklich erhalten vnd regiert
+wirt / alß si die stimm deß frombden nitt
+hört also ist ir vnd irem Spons vnd gmahel
+Christo frombd / welicher ir stimm nitt hört /
+Die ander harumb si dann von der
+Cristenlichen herd alß zertrenner all zertrenner / [...] von der Crist
+lichen einikeit vnd ketzer absünderet
+vnd bi iren die ein sul Sul vnd gruntuest
+ist der warheit / der höchst gwalt in
+sachen deß gloubens zuͦ handlen funden
+wirt vnd diewil aber bed ietzgemelt schlußred
+Sölichs verneinen vnd allein das einig
+wort gottes in handlen deß gloubens richter
+wellend sin / So wil ich das kürtzlichen
+wider sölich schlußred zuͦ beuestigung der
+minen also darthuͦn / So dick vnd
+vil vnd sich zweiung vnd zwitracht

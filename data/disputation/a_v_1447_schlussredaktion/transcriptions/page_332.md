@@ -1,47 +1,27 @@
 # Seite 332
 
-ser
-r
-rer
-von
-Ir schin
-zorddes
-tenide
-woted /
-rdindge
-piti
-ken n
-sin Jat
-ardeete
-risl
-der
-ichen
-Itt mlt
-4
-zo
-Di dett Srlistrd
-wirdt Christus die ennd wir kankliig adtiomaner
-viijj clarlich sagt, vrtritten, vnd durch binen geist/
-Si entlich ganch from vnd sein ilbs glich machen,
-das Inon, nach Jren griten warclen, die doch des her
-ren sin werden, vnd Evitt Er etgen, das einig la:
-ben volkomonlich zugestilt wirdt,
-tohannis buchstib /
-Cas vnsiee wertl, so nich amcfachnig das toufs/
-dem glouben beschaͤchen, vordunstlich gten
-v
-wrdt moncllich Jm alten vnd nimen CJrstament /
-ofinden, Als Christus Spricht athri am vi: der
-da tut den willen aminz humelschen vatters, der
-wirdt gan Jn das Rich dir hinlen, Attnum am
-x hat Rhilita / vmb der guten wartken willen,
-die S. gethan hatt, verdieudt, von gancto fotr /
-Earncheien lich von demn tod reinckt worden /
-Martinus buͦczer
-Ef de eist ist de andtmunt gelin In die ar/
-klarnung heon Cerchtolden, Die ander beuigt da nitt
-das Chait Jr vferwicbung verdint habe,
-hehannes buchstab¬
-Pu acllyrug vnd bistatung miner ver angrgnan
-schritten eig Ich. das darl geschriben gtaf, das
-Diwird vill utter wirclei, vnd ellnuisen gaben,
+Die dritt Schlußred /
+wirdt Christus die sünd / wie Paulus ad Romanos
+. viij . clarlich sagt / vertraͤtten / vnd durch sinen geist /
+Si entlich gancz fromm / vnd Im saͤlbs glich machen /
+das Inen / nach Iren guͦten wercken / die doch des her //
+ren sin werden / vnd nitt Ir eygen / das ewig laͤ //
+ben volkommenlich zuͦgestelt wirdt /
+Johannes buͦchstab /
+Das vnsere werck / so nach empfachung des toufs /
+vsß dem glouben beschaͤchen / verdienstlich syen /
+wirdt mencklich Im alten vnd nüwen Testament /
+erfinden / Als Christus Spricht Mathei am . vj . der
+da tuͦt den willen mins himelschen vatters / der
+wirdt gan In das Rich der himlen / Actuum am
+. x . hat Thabita / vmb der guͦten wercken willen /
+die Si gethan hatt / verdienot / von sancto Petro
+barmherczenklich von dem tod erquickt werden /
+Martinus buczer /
+Vff die Erst / Ist die andtwurt gaͤben In der er //
+klaͤrung hern Berchtolden / Die ander bringt das nitt /
+das Thabita Ir vferweckung verdienot habe /
+Johannes buͦchstab /
+Zuͦ erklaͤrung vnd bestaͤtung miner vor angezognen
+schriften / sag Ich / das darby geschriben stat / das
+Si waͤre voll guͦtter wercken / vnd allmuͦsen gaͤben /

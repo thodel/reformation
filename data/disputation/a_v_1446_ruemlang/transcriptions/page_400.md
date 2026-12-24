@@ -1,43 +1,32 @@
 # Seite 400
 
-uben .
-und
-Das man soll der dunckler von mitt Haller
-schrifften vßlegen und erklären
-bischer, so söchs nit sonder das wertiget
-geschechen sein , das die von dem vatter von
-angelisten umb diewil in der in
-aägletsch und Paulus, so entragt, übergstet
-wil ich mich den selbstigen unterwirffig machen
-All unser leer und red ist auch allein der
-darum lassen wir alle Christgläubigen
-erkennen.
-Wir machts von Sengen, subitoet ir zwingen
-wie er von den nudgost so den von
-aller predert. Fride, wol er jetz im uff der
-beständig im mit hilff gottes, wie er lichen
-ein
-Ulrich Zwingli und ander lechen.
-werch sig, da er vor. Ott Caspitspand etc.
-Den Mathias von Sanger uff anzig maister Cuͦnraden
-hat sich offenlich bekannt das er
-das Evangelium gepredigt hab und alle Ceremonien abgestellt
-so viel im möglich, aber das Sacrament halb, habe er vß den
-Mattheo, Marco, Luca, Ioannes und Paulo
-den Buchstaben anders nicht verstanden und also
-wie der Pfarrer von Sankt Gallen und
-wie der selbe Bericht also sei er auch durch
-und ander Ulrich Zwingli, Bericht, benüge sich der
-de
-erklärung wol, und wie er davor uff dem ersten
-handt gewesen, sy wolle er iest ouch vest und
-hand hat sin, so vil Gott sin helff verdien
-deren
-worden
-und
-ten
-und
-hatt
-etwas
-worden
-reden
+Das man söll die duncklen wort mitt hällen
+schrifften vßlegen vnd erclären dunckt mich
+bißhar semlichs nit sonder das widerspil
+geschechen sein / Das die wort die vnnd der vier
+euangelisten / vnd diewil nun die iiij
+euangelisten vnd paulus so eintrachtenklich schriben
+wil ich mich derselbigen vnderwürffig machen
+Zwingli
+All vnser ler vnd red ist ouch aller der
+Dv pres.
+selben Darumb lasend wir alle Christgloubigen
+erkennen /
+Herr Mathis von Sengen / Subscribier Jen Zwinglin /
+wie er von den [...] so der von S.
+gallen predert hab also wel er ietz nun vff den
+beständig sin mitt hilff gottes / wie er durch
+M vͦlrich Zwingli vnd ander bericht /
+worden sig dan er vor nitt bessers verstanden etc.
+Herr Mathis von Sengen / vff anzüg Meister Cuͦnrat deß
+Comentürs von Küsnach / hatt sich offenlich bekant das er
+das Euangelium geprediet hab / vnd alle Cerimonien abgestelt
+Souil im moglich / Aber deß sacramentz halb / hab er vß den
+Euangelisten Mattheo Marco Luca / Johanne vnd paulo /
+Den buͦchstaben anders nitt verstanden / vnd also ge//
+prediet wie der pfarrer von sant gallen / vnnd
+wie der selb bericht Also sig er ouch durch M
+vͦlrich Zwingli vnd ander bericht / bericht / benüge sich der
+erclärung wol / vnd wie er daruor vff dem ersten
+hantuest gewesen Also welle er ietzt bi diserm ouch vest vnnd
+hanthafft sin / Souil im gott sin hilff verlicht /

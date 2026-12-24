@@ -1,50 +1,34 @@
 # Seite 130
 
-It
-at
-n
-t
-58
-tentz Juigst gehalttt / alls käczeritt
-verdampt / das die Cristenlich gemennd
-syen ni ddu verdnoten hin ewigen
-leben Sodoch
-Sant Paulustrit
-alles Schrifft an visten zu
-eden ömerngeschriben wolliche der hatt /
-Herr vewondrioh Hatt / die hatt er
-oi ouch beruͤfft fon vnd heilt
-r goinacht / da ist min eilar/ das de/
-Pronndeial filch / sich vermaͤssen Hatt /
-das haͤlle wort gottes abzet
-Daru/
-nitt von unten / sollich vrte
-einickliche abzistricken / Aber
-uff solliche Jured von Comiben /
-wil ich nit mer antwirt geben
-man bringg harin was ma
-wöllei / man dn bringe dan
-geacht werden möchtten
-Die olt
-besch tzen
-Sollichen irt
-Friffn
-d
-An der lieber
-Cristen die wyl der Prominal
-gar einstlichen truget / den vn //
-luͤberwitlichen Spruch / der geist //
-lich rücht alles / piigris
-tas von pinen jede
-Cilsten
-verstandn werdn mußs diewyl
-niemandn
-zisti
-Ist/ der nit
-i geist haben wind / ad /
-Iomanos8
-o hatt den
-Pronimich/ air schrifft / Sallo
-chen herlichen Spruch , vn derstanh
-zuner dunckle /annd das mitt
-zoeyen fragen / di e eist /
+stentz Jungst gehaltten / alls kaͤtzerisch
+verdampt / das die Cristenlich gemeind
+syen nun / die verordnoten zum ewigen
+leben / So doch Sant Paulus mit
+aller Schrifft am viijten zuͦ
+den Roͤmern geschriben hatt woͤlliche der
+Herr verordnot hatt / Die hatt er
+ouch beruͤfft / fromm vnnd heilig
+gemacht / Da Ist nun clar / das des
+Prouincial kilch / sich vermaͤssen hatt /
+Das haͤlle wort gottes abzethuͦn / Darum
+nitt von unnoͤten / sollich urteil
+mencklichen abzuͦstricken / Aber
+uff solliche Inred von Concilien /
+wil Ich nit mer antwurt geben
+man bring harin was man
+woͤlle / man dann bringe dann Schrifft
+Die geacht werden moͤchtten Sollichen Irthum
+beschuͤtzen Zum annder lieben
+Cristen Diewyl der Prouincial
+gar ernstlichen tringot / den un //
+uberwintlichen Spruch / Der geist //
+lich richt alles / Prioris ad Cor /
+2o / Das von einem Jeden Cristen
+verstanden werden muͦß / Diewyl
+niemand Cristi Ist / Der nit
+sin geist haben wurd / ad /
+Romanos 8o / So hatt der
+Prouincial / ane schrifft / Solli //
+chen herlichen Spruch / understanden
+zuͦuerduncklen / vnnd das mitt
+zweyen fragen / Die erst /

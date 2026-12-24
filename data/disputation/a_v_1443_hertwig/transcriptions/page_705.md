@@ -1,33 +1,31 @@
 # Seite 705
 
-ff die gestrigen red Merster vͤlrich/
-Antwürt Ich Ertzlich allso / Min meing
-Ist nitt / dar Poulis hie rede / von den pre/
-tein des altin Restarns / ulyttr, das
-die gelibden dor abtnn hestemets / glych
-wi die opfer ab gagen syen / hestand ich
-nitt / wan das die opfer des gesatz es ab //
-gangen syen,/ werdt bezuͤgt / in denss salnug
-Ig Aber niendent statt / das alle gelibden
-hinwaͤg gerdmen syen / Es stat aberge //
-sthriben , Ealesiastes
-o du gott ettwas
-hast verlobt / Solt dn das nitt verhindre
-zuleysten, wann gott muͤsshalt / Ein un //
-truͤwe / und dorechttige verheissun / desst/
-gelichen psalnmo Ig / weist der hoch
-se din geluͤbd / uns Psalmo / 30
-Helobe und leiste dem hern uwerm
-gott / wytter / das wir Crists In der gnad
-kein gelubd mer soͤllen / nochmogen khim /
-dan die geluͤbd des gloibens vermein Ich
-dan Saitus Palis der ouch den
-glouben / Ja ein volkomme gehapt hatt //
-hatt sin houpt in Cenchreis beschoren/
-Wann er hatt ein geluͤld gehapt / Sagt der
-5
-egt / Art onn h Is ane zweyfell
-nitt wider gott gesin / den Spruch 1anhi /
-mother Stollasß Ich by minen fürgeben
-beliben / Seaol Jetzal /
-wugli
+Uff die gestrigen red Meister uͦlrichen
+Antwuͤrt Ich kuͤrtzlich allso / Min meinung
+Ist nitt / das paulus hie rede / von den prie//
+stern des alten Testaments / Wytter / das
+die gelubden des alten Testaments / glych
+wie die opfer abgangen syen / Gestand Ich
+nitt / Wann das die opfer des gesatzes ab//
+gangen syen / wurdt bezugt / In dem psalmen
+49 / Aber niendert statt / das alle gelubden
+hinwaͤg genommen syen / Es stat aber ge//
+schriben / Ecclesiastes 5to / So du gott ettwas
+hast verlobt / Solt du das nitt verhindren
+zuͦleysten / wann gott misßfalt / Ein un//
+truwe / vnd dorechttige verheissung / desß//
+gelichen psalmo 49 / Leist dem hoͤch//
+sten din geluͤbd / vnnd psalmo / 75
+Geloben vnd Leisten dem Herren uwerm
+gott / wytter / das wir Cristo In der gnad
+kein geluͤbd mer soͤllen / noch mogen thun /
+dann die geluͤbd des gloubens / vermein Ich
+dann Sanctus Paulus der ouch den
+glouben / Ja ein volkommnen gehapt hatt /
+hatt sin houpt In Cenchreis beschoren /
+Wann er hatt ein geluͤbd gehapt / Sagt der
+Text / Actorum 18 Ist ane zwyfell
+nitt wider gott gesin / den Spruch ja Thi//
+mothei 5to Lasß Ich by minen fuͤrgeben
+beliben / Souil Jetzmal /
+Zwingli

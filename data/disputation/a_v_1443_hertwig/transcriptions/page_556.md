@@ -1,50 +1,33 @@
 # Seite 556
 
-gidnns /
-ie widergebaͤchtniss Crösti / sins lydes
-hend sterlans / mag gerant werden nach der
-schrifft ei taͤglich opffer / dan wiewol
-sst nitt staͤtt niit usgtruktn wortzen
-hiilicten Enan gelio eder
-di
-schrifften ir sölle Cristum uffopfen in
-der mäss/
-gitte z
-So haben wir dech / drss
-guss
-in de grschicht
-ppostili / Ain
-er
-drychu Cappittell
-Statt allso / Es sind ettlich gesin Jn
-der kilch zu Anthiochia
-" unnd so
-dieselbign geopfert hand / Bot denhherrn
-hand gfastet / hatt gesyrih der
-ilig gei
-naban / vn
-Prit
-ire, Sar
-Sar ln in das werck
-zi wolchen Ich si beruͤfft hab / hie mag
-nitt a ders famlich nach ders
-Burgebn werden / alls wir
-Allen das opfer der maͤss
-ri
-+
-ffer d
-Mirrn uͤtzer
-och stat der Sillogisiib / das
-mitt geopfert werden nag / darn ob
-o schrifft uffbracht werden nücht
-l glych oe widerge dachtnss ein
-epfer mmet / das doch gar aitt Ist
-nich denocht nocht man nit siger
-tiigdlich danon zuͦrenn / das die naͤss
-nacheropterte / das ort 5 Actorn
-agezogenn / das luͤttet allso / Alls si aber
-den hern dienten und fastchen statt
-d
-56
-3
-sid
+Egidius /
+Die widergedaͤchtnisß Cristi / sins lydens
+und sterbens / mag genant werden nach der
+schrifft ein taͤglich opffer / dann wiewol
+Es nitt statt mit ußgetrukten wortten
+im heiligen Euangelio oder in andren
+schrifften ir soͤlle Cristum uffopfern in
+der maͤsß / So haben wir doch / desß
+guͦtte zuͤgnuͤsß / in den geschichten der
+Apposteln / am dryzehenden Cappittell
+Statt allso / Es sind ettlich gesin in
+der kilchen zuͦ Anthiochia ꝛc / unnd so
+dieselbigen geopfert hand / Gott den herrn
+und hand gefastet / hatt gesprochen der
+heilig geist / Sundret mir / Bar //
+naban / und Saulum in das werck
+zuͦ welchem ich si beruͤfft hab / hie mag
+nitt anders formlich nach der Schrifft
+dargeben werden / alls wir hoffen / dann
+allein das opfer der maͤsß /
+Martinus Buͤtzer
+Noch statt der Sillogismus / das
+nitt geopfert werden mag / darum ob
+schon schrifft uffbracht werden moͤcht /
+die glych die widergedaͤchtnisß ein
+opfer naͤmet / das doch gar nitt ist
+noch demnocht moͤcht man nit sagen
+eigenlich darvon zuͦ reden / das die maͤsß
+macher opferten / das ort 13 Actorum
+angezogen / das luttet allso / Alls si aber
+dem herrn dienoten und fasteten / statt

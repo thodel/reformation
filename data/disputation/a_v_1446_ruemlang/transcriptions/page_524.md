@@ -1,42 +1,34 @@
 # Seite 524
 
-.
-Diser schlüssred ist so heiter und blait gottend
-wort, das sy mit vil und langer red bedarff,
-Aller Christi ist zuͦ wüssen, das den leig stand
-vorgeott, ongsezt ist, etc. 1. und 2. capittel,
-und darvon niemann ussgnommen wer dann
-Der herrn Matt 19. ußsampt namlich der
-do unregendig sind, zuͦ der ee, esst von
-Müren lieb gesonnen, ettlich von der meinsten
-uffnempt, ettlich die sich selbs verstuͦck habend,
-umb des rey gottes wollen, so vlyt von wöten
-das niemant die er verbott mag werd,
-dann das wort künftig und an ee leben
-Vasset nitt jederman, sonder denen obgenanten, ist
-Datum her ouch Paulus Spitzer, 1. aprilis 7.
-De inckhern hab ich kum gott dess genanten
-wer wol dann on er yelben geraten. Also ouch
-1 timoch. 3. Es sol ein bischoff unstrafflich
-umb webs man etc. Der gmein
-hus wol fürstand der eptissane kinder hab,
-mitt aller redlicheitt also auch tod bin præs
-dieweil dann der gstifft, elichen stand niemant
-verhört, niemant uszmensen, dann die ligen
-usnimpt wer offennlich und der hertz Paulus
-vnder ander ergestrafft , ein patt bischoffs , ouch pfarrer
-mit
-mitt usszenkentworn, weder, das er so volget
-wirt, so ich glibes, ret 1 cor. 1. das die
-Er überth ist deß tüfels bar und der jürgen
-vict
-gesettē, daruss einmesse wer, den erstrocklich
-ist, und des bischoffs regimany, das nieman
-in der bischofereichen in ist zuͦ gelopt, wie
-ungeachtet
-ungeachtet
-Beroibey
-S.
-auch
-und
-accionum
+Bertoldus /
+Dise schlußred ist so heiter vnd clar in gottes
+wort / das si nitt vil vnd langer red bedarff
+allen Christen ist zuͦ wüssen / das der elich stand
+von gott ingsetzt ist Gen: 1. vnd 2 capittel /
+vnd daruon niemant vßgnommen wirt / dann
+die Christus Matt: 19 vßnimpt namlich die
+do vntagenlich sind zuͦ der Ee / also von
+muͦter lib geboren / ettlich von den mentschen
+verschnitten / ettlich die sich selbs verschnitten habend
+vmb das rich gottes willen so volgt von nöten
+das niemant die Ee verbotten mag werden
+dann das wort künsch sin vnd on ee leben /
+vasset nitt iederman / sonder denen es geben ist /
+Dannenhar ouch paulus spricht / 1 Cor: 7. von
+den Junckfrowen hab ich kein gebott deß herren
+wer wil dann on Ee zeleben gebieten Also ouch
+1 Timoth. 3. Es sol ein bischoff vnstrafflich
+sin / eins wibs man / etc. / der sinem eignen
+hus wol fürstand der ghorsame kinder hab /
+mitt aller redlicheit / Also ouch ad Titum primo
+Diewil dann die gschrifft / Elichenstand niemant
+verbüt / niemant vßnimpt dann die Christus
+vßnimpt wie obgemelt / vnd der helig Paulus
+vnder andern eigeschafften eins pfar bischoffs och pfarres
+mitt mitt vßgetrückten worten meldet / die Ee so volget
+wie paulus selbs ret 1 timoth: 4. das die
+Ee verbieten ist deß tüfels ler vnd der irrigen
+geisteren / daruß ermessen wer wirt / der erschrockenlich
+irtumb deß bäpstlichen regimentz das niemant
+zuͦ dem Bischofflichen ampt ist zuͦgelasen / wenn
+der / der on Ee lebt / vngeachtet vngeachtet

@@ -1,40 +1,30 @@
 # Seite 97
 
-louben
-geist / zu lrab des naͤchsten / vnd leber
-An
-le gott gefünt wurdt / wölche
-o mittthiot dan das Cristus verhin
-ir würctt / en allso alle
-gelider nach influss des einig
-onpts handlott / Cond lassh sea
-das
-auch gemelldett Ist / wie den
-gerechttn de dehen gesatzt sye gestlt
-dan haulus in unnsern
-huachr achttm oet/ fritt wnn gerochtten
-In sollicher wyss /
-ugellich
-nnderb ven
-ei gristlichen das ist von den
-voisten redt
-dqwddq
-Droneal /
-samen / Frorne Cistun
-mun Herr odor / waͤndt füre
-das diser
-noh
-PPanli
-oer allso sagt / den geoechten
-Sa
-geistlichen richt niemand / Eer rücht
-bet alle dug / wiesollchs
-völle verstund wed von einen
-ed Coristen der da hatt de
-geust As Herrn empfangen
-os den von seneien
-ristanlichen versamblg verstandis
-werdt, da ich drhes waͤgs
-widersar̈ch
-ders vollit
-hass wie vormals anzugt
+geist / zuͦ lieb des naͤchsten / unnd lieben glouben
+an gott gefuͤrt wurdt / woͤlche
+nuͤtzt thuͦt dann das Cristus vorhin
+In Ir wuͤrckt / unnd allso alls
+gelider nach Influͤsß des einigen
+houpts handlott / unnd lasß stan /
+das ouch gemelldott ist / wie den
+gerechtten die dehein gesaͤtzt sye gestellt
+dann Paulus an unnserem
+fuͤrbrachtten ort / nitt vom gerechtten
+In sollicher wyß / Sunders eygenlich von
+den geistlichen das ist von den
+Cristen redt /
+Provincial /
+Ersamen / Fromme / Cristen
+min herr Doctor / waͤndt fuͤr
+das diser Spruͤch Pauli
+So er allso sagt / den gerechtten
+geistlichen richt niemand / Er richt
+aber alle ding / wie das soͤllichs
+soͤlle verstanden werden von einem
+Jeden Cristen / der da hatt den
+geist des Herrn empfangen
+darum es dann von gemeinen
+Cristanlichen versamnung verstande
+wuͤrdt / dem Ich deheins waͤgs
+widersprich / Suͤnders vollgt
+haruͤß / wie vormals anzoͤigt ist

@@ -1,34 +1,25 @@
 # Seite 197
 
-Den Behtoll
-bin / nit Mristahacoler ens
-das min au Jar haͤe , Eim
-uig volkomen / genuͦgsann
-houpt der kolt
-5 sye/ das ist
-rristus , vnd nitt der Bapst /
-M Jnod chdelich
-6
-hanstag
-ach wlittag /
-Ceister Niclaus der Singer
-offnigen/
-bemn miren Estis alernn
-risti /
-win Herrn
-die
-en / Alls
-educant
-lassered / f̈rgenmen
-hand / en eing hor
-Cristen
-Jesim
-erter
-prich / Herr Berchtold / erhedt
-it mor eins
-eir obresten Ehertten/
-unnd haupt der kilhen
-B
-ristum
-alls ein war ingelaibet houͦpt
-der kilch Cristenlichkilchen
+Herr Bechtold
+Ich bin / mit Meister Jacoben / eins /
+das nun xv Jar haͤr / Ein
+einig volkommen / genuͦgsam
+houpt der kilchen sye / das Ist
+Cristus / vnd nitt der Bapst /
+M Jacob / Edlebach
+Ich Sprich / Herr Berchtold / erkendt
+sich / mit mir eins sin / So
+erkenn / Ich ein obresten Hirtten
+vnnd houpt
+der kilchen / vnnd Cristum
+alls ein war Ingeleyibet houpt
+der kilch Cristanlichen kilchen
+Samstag /
+Nach Mittag /
+Meister Niclaus der Saͤnger
+Zoffingen /
+In dem namen vnnsers Lieben Herrnn
+Jesu Cristi / Amen / Alls
+min Herrnn die predicanten
+In Ir Schlusßred / fuͤrgenommen
+hand / ein einig houpt zuͦsin / Jesum Cristan//

@@ -1,33 +1,30 @@
 # Seite 386
 
-dader cua
-geluͤmn ist vnd
-leschribt
 Die vierd schlußred
-zean vnd en die nzgschrfh nt habent Jut
-den anndern punckten / Das sich Joh gevlissen hab
-d elen vslasen ad
-agend wir das dassell Inm vill troffenlichen
-stukln Beschochen sn So aber Jobanns hie von
-Den stramentlichen essen nithit handlet wie
-w de d den d hafubraen
-eiben / sobedarff eo keine red das man hr sige//
-zabannes his der hu erklaung thon / Dann zes//
-an dem ortt die predig Jesu Christi vnpers or/
-sr er dac
-sogins Chist wi guͦgsan gehertist /
-Pfarrer von Sant Gallen
-amit vnnd alle lenngrung vernitten / Der
-bispell halb / durch nin her vnnd bruͦder Inge //
+ortt / vnnd aber das mitt gschrifft nit bewertt / Fur
+den anndern punckten / Das sich Joh, gevlissen hab //
+ze ersetzenn / Das annder euangelisten vßgelassen habind /
+sagennd wir das dassell Inn vill treffenlichen
+stucken beschechen sie / So aber Johannes hie von
+Dem sacramentlichen / essen nutzit handlet / wie
+wir denn grundtlichen vsß dem text harfurbracht
+haben / so bedarff es keiner red / Das man hie sage /
+Johannes / hab des hie erklaͤrung than / Dann Joh:
+an dem ortt die predig Jesu Christi vnsers be //
+hallters / beschribt Die das euangelium ist vnd beschribt, nitt das sacrament der danck //
+sagung Christi wie gnuͦgsam gehoͤrt ist. /
+Pfarrer von Sant gal:
+Damit vnnd alle lenngrung vermitten / Der
+bispell halb / Durch min her vnnd bruͦder Inge //
 fuͤrt von dem luten vnnd zuͦ der predig gan
 mit sampt annderer erzellung / lasß ich In siner
-wirde beliben Das so ich Im hutt
-zu bestannng siner erklarung geredt ist hell
-ese nnd annden bewan vsseithall des
-Ingebrachten / acht ich Jetzmall / vnnotig / vnnd
-lasßes byminer fuͤrtragner erklarng derhallen
-Jen beliben / mitt angedingter vordriger bevelchnus /
-Samit vnnd wir zuͦ den rechten worten / des
-Insa des hern nachtmalle / komen / mogennd
-beinlchs vnnd vndergibs wie vormalls /
+wirde beliben / Das so ich Im hutt
+zuͦ bestaͤtigung siner erklaͤrung / geredt ist / hell
+verfasset / vnnd anndere bewaͤrung vsserthalb des
+Ingebrachten / acht ich Jetzmall / vnnoͤtig / vnnd
+lasß es by miner furtragner erklaͤrung / Derhalben
+Jetz beliben / mitt angedingter vordriger beuelchnus /
+Damit vnnd wir zuͦ den rechten worten / Des
+Insatz des hern nachtmalls / komen / mogennd
+beuilchs vnnd vndergibs wie vormalls. /
 Zwingli

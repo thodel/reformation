@@ -1,30 +1,30 @@
 # Seite 689
 
-Dir vij / Schlussd
-Ctraff, Also wirdt Si dort ouch ein, vnd Ist die Stratt
-Der kerckers, mit wig/ Als dir hell,/ delg wir haler
-kfayx pxiiij. Si werden Jubeschlossen In den kerker,
-vnd werden nich vil tagen heungefuͤcht, vnd wirdt
-niendert funden, das das woͤrtli kerker, ein ewige
-vfenthaltung bedute,
-Critn kenmn diclunedus
-ilu Cpruch e dam Crapgiten Esij. dant am
-Shulmeister orch nitt, dum an disem et, heun /
-fuchen est mit ein trostliche heunsuchung, Sundar
-ein Strafliche, vnd gat diser Spouch, vilmer vff
-die verzwifloten, vnd die So ainge verdannus vor
-dienot gaben, dann vff die gloͤubigen, wo man
-di Allegory wlt annamen, Dann der tept het al¬
-fo vnd In dem tag / So wuͤrdt der herr heunfuch¬
-ei, uͤber die Sutterschaft das himels, In der hoͤche
-vnd uͤber die kuͤng des Ertrichs, vff dem Ertrich,
-D wil Er te dagen, das gott die vpind der kin/
-dar Ehrahel, vnd der gloͤubigen, Ctriffen werde
-im ist nie wussind das Sliche end, dig
-orisug mft varten gind, vnd srgt dis Si ch
-grstrift eei eedin vnd Si warden vnsam
-nit i ein buschal In der geubru vnd worden in
-schlissen Jnden kerker, vnd also nach viltagen,
-Pede knnder gotis, von Jnm vochin durchacztung
-arlicten haben, duch di hrungisuͤcht vnd gestratt
-norden / vnd oo das votril gottel, vor anhept an
+Die .vij. Schlusßred /
+Straff / Also wirdt Si doͤrt ouch sin / vnd Ist die Straff
+des kerckers / nitt ewig / Als die Hell / Als wir haben
+Esaye .xxiiijo. Si werden Inbeschlossen In den kerker /
+vnd werden nach vil tagen heimgesuͦcht / vnd wirdt
+niendert funden / das das woͤrtli kerker / ein ewige
+vfenthaltung beduͤte /
+Doctor Iohannes Oecolampadius /
+Diser Spruch / by dem Propheten Esaya / dienot dem
+Schuͦlmeister ouch nitt / dann an disem Ort / heim//
+suͦchen Ist nitt ein trostliche heimsuͦchung / Sunder
+ein Straͤfliche / vnd gat diser Spruch / vil mer vff
+die verzwifloten / vnd die / So ewige verdamnis ver
+dienot haben / dann vff die gloͤubigen / wo man
+die Allegory welt annaͤmmen / Dann der text hat al//
+so / vnd In dem tag / So wuͤrdt der herr / heimsuͦch//
+en / vͤber die Ritterschaft des himmels / In der hoͤche /
+vnd vͤber die kuͤng des Ertrichs / vff dem Ertrich /
+Da wil Er Ie Sagen / das gott die vyend der kin//
+der Israhel / vnd der gloͤubigen / Straffen werde /
+Nun Ist wol wuͤssend / das Soliche fyend / der
+erloͤsung nitt warten sind / Vnd sagt / das Si also
+gestraft soͤllen werden / Vnd Si werden versam//
+not / wie ein buͤschel In der gruͦben / vnd werden be//
+schlossen In den kerker / vnd also nach vil tagen /
+So die kinder gottes / von Inen vorhin durchaͤchtung
+erlitten haben / Ouch Si heimgesuͦcht vnd gestraft
+werden / vnd so das vrteil gottes / vor anhept an

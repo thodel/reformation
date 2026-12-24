@@ -1,8 +1,5 @@
 # Seite 225
 
-ta
-bis
-nutag / na/
-a
-lich
-gerechttiksyt mitt vnns versünt hatt //
+Acta uff Sunntag / nach
+Imbis /
+lich gerechttikeyt mitt vnns versuͤnt hatt /

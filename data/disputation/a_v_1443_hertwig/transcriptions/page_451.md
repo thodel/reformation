@@ -1,45 +1,35 @@
 # Seite 451
 
-anndeschweolin gereftert end gleuͤdet
-woren / dan usf das vowand wort
-das der herr den belch gefamen hach
-gloub auch gentz
-err Bentt /
-setze nitt die Aran substantationfmͤtt
-den Baͤpstlern / die da spraͤchen /
-der
-Herr hab die Substat, des wyns
-ntt dargereicht / Aber nin die nach /
-vollgendewortt des hern / die eys
+annderschwo hin gereferiert vnd gelendet
+worden / dann uff das vorgand wort
+das der herr den kelch genommen hatt
+Ich gloub ouch gentzlich Herr Benedict
+setze nitt die Transuͤbstantiation mitt
+den Baͤpstlern / die da sprachen / der
+Herr hab die Suͤbstantz des wyns
+nitt dargereicht / Herr doctor Ich belad mich dero nitt / Aber nun die nach//
+vollgende wortt des herrn / die er//
 klaͤren das / dem gehoͤrd der Appo
-telen verstantlich / das n vorhin
-ettwas doller / beduͤttett wuͤrd / von
-usteiling wegen des verdiensts / vilstrs ob Pes lyhe
-Herrn Jesi wisti Ist Jm vörhin
-gesagt / das wir solchs enpfachenitt
-allen in epfachg der Scranestun
-nders we das s Cappvttell Johan
-nuis yßhegt/ Geanwin durchden
-ri
-geist j das vortriiwen i E vistum
-manfffer
-Haben Es waͤre sinist /e
+stelen verstaͤntlich / das Inen vorhin
+ettwas dunckler / beduͤttott wuͤrd / von
+ußteilung wegen des verdiensts des lydens vnsers [...]
+Herrn Jesu Cristi / Ist Im vorhin
+gesagt / das wir solchs enpfachen nitt
+Allein In enpfachung der Sacramenten
+Sunders wie das 6 Cappittell Johan//
+nis ußlegt / Wann wir / durch den
+geist Cristi das vertruwen In Cristum
+haben / Es waͤre suͤnst [...] manchem
 ubell gesagt / der solchs trosts beroubt
-waͤre, das sol ouch hie ve enoͤkt
-werd / das unser Suͤnd / uns verge ///
-ben sind / Alls das bluͤt Cristi am
-kictz vergossen vnd dahin sol sich
-eanden
-unser gloub kerdj Boi wussen
-wol das / das bliott unsers Herrn
-su Cristi wuͤrdig houch da Cristus
-noch ein kind was / und beschaͤtten
-warde / Aber des bliͤttuezgiess en //
-iner
-Cristi In der kindtheyt Pder
-beschrydy Ist nittdaf vredertt
-worg urser nustenz gr zluersichenn
-Herr docter
-Fbelid
-mich der
-nitt /
+waͤre / das sol ouͤch hie vermerkt
+werden / das vnser Suͤnd / vns verge//
+ben sind / Alls das bluͦt Cristi am
+kruͤtz vergossen / vnd dahin sol sich
+unser gloub lenden waͤnden / wir wuͤssen
+wol / das / das bluͦtt vnsers Herrn
+Jesu Cristi wuͤrdig Ist ouch da Cristus
+noch ein kind was / vnd beschnitten
+warde / Aber das bluͦttuergiessen
+Cristi In der siner kindtheyt In der
+beschnydung Ist nitt dahin verordnett
+worden vnser conscientz gar zuͦuersicheren

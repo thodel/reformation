@@ -1,56 +1,33 @@
 # Seite 434
 
-und beruͤr lands der rantschaffner, der erst
-Witer mag nach miner vorgebnen Distinction
-ein andere gschrifft beruͤberwurt werden,
-namlich Daniel 17. und die hofen werden
-bößlich handlen und all bösen werden es nitt
-unsern, über der gley werdenbs piet und van
-einhellige
-S.
-den zit hin, so da ain ewig gmainder verantwurt, das
-stat, gfar und wirt gleypt sin, der grüwelder
-ordnüge j. sag g. und bXXX des ist
-alsz vil alsß 4 jar. Hie hett gerett der 4. pfar
-Daniel von der lettsch sich also entwyts
-welicher spruch ouch anjage ist, einig khum
-matt. etc. und bittend, das er sprichet,
-es sig nit sin uffer und das werde uffgeben
-kommen .
-wegen den letst 30 und 31 tag nitt
-kommlichen nach recht verstanden geschrift
-ein ander opfer anzeygen, als ich hoff, dann
-allein das opffer
-Zwingli so gnugsam gehört ist, das kein ander
-opfer sein tag werde von onn zwider
-oben vor der apostel deß weynach dings
-mass ich des des erst und er uffer sich
-er gedacht habend, so ist gwiß, das aller
-kannstuffen der uss der alten testament herfùrach
-wir nitt bewåren mag, das ein ander
-opfer, sie weder dehyn, uch des dehyn worten
-.
-ein sy mögen uffgepferet werden. Dess
-sprißs.
-12. fallen.
-gen, des daselbig
-predigers .
-wie inen
-Tigurum.
-S.
-S.
-S.
-S.
-S.
-hatt
-Fr .
-Den
-an
-D .
-wesen .
-und
-von
-Ego
-ein
-17
-16 .
+vnd beuelends den rechtgschaffnen Christen
+G. Murer /
+Witer / mag nach miner vorgegebner Distinction
+ein andere gschrifft herfürbracht werden /
+Nemlich Daniel . 12 . vnd die bosen werden
+bößlich handlen / vnd all bösen werdends nitt
+verstan / aber die gelerten werdends verstan / vnd von
+der zit hin so da anweg hin weg / gnommen wirt werden das
+stät opfer / vnd wirt gsetzt sin der grüwel der
+erödung jm tag / ijc vnd lxxxx das ist
+alßuil alß iiij jar / hie hett gerett der prophet
+Daniel von den lettsten ziten deß entchrists
+welicher spruch ouch anzogen ist durch Christum
+Matt. 24 . vnd sitenmal das er spricht
+Es sig ein stät opfer vnd das werde vffghaben
+werden in der lettsten zit kan kan man / vnd mag nitt
+kommlichen nach recht verstandner gschrifft
+ein ander opfer anzeigen alß ich hoff dann
+allein das opfer der meß /
+Zwinglius .
+So gnuͦgsam gehört ist / das kein ander
+opfer sin mag weder Christus ouch weder
+Christus noch die Apostel deß worts och dings
+meß / och das / das nachtmal ein opfer sig
+ie gedacht habend / so ist gwüß / das alle
+kuntschafft die vß dem alten Testament herfürzogen
+wirt / nitt bewären mag / das ein ander
+opfer sie weder Christus / och das Christus me me /
+den einist möge vffgeopfert werden Deß
+spruchs Daniel . 12 halb / Zeigen wir jnen
+an / das dasselbig einsig opfer

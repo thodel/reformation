@@ -1,38 +1,34 @@
 # Seite 289
 
-In wachenin fasten / Jn künschegt In Heilikzyt
-in langmttikeyt i Itl Johelis
-an lid Cappittell / Sagt gott der
-Herr / Bekerrn uch zu nür //
-gantze vwerem hertzen In vasten
-in weynen / In klagen / e dafund
-vilstuck /die man hin vnnd bär
-haliten / von der künscheyt
-da haben wir / prima Choruthiom /
-Cappittt da luttet das Halb Cappittell
-von der kuͤnscheyt zuͦhaltten /
-us
-disen wenigen uss vilen / angezoͤigen
-pten / Ist guͦtt zumercken / das
-die Satzuchn der heiligen Cristen /
+In wachen In fasten / In kuͤnscheyt In heilikeyt
+In langmuͤttikeyt etc Item Johelis
+am 2n Cappittell / Sagt gott der
+herr / Bekeren uch zuͦ mir / In
+gantzem uwerem hertzen In vasten
+In weynen / In klagen / etc da sind
+vil stuck / die man hin vnnd haͤr
+findt etc haltten / von der kuͤnscheyt
+da haben wir / prima Chorinthern 7mo /
+Cappittell / da luttet das halb Cappittell
+von der kuͤnscheyt zuͦhaltten / usß
+disen wenigen usß vilen / angezoͤigten
+Texten / Ist guͦtt zuͦmercken / das
+die Satzungen der heiligen Cristan//
 heyt / der Stuckenhalb / die erzellt
-sind / imn der sten
-moter / amn Ite
-Eppistellzuͦ hi //
-DCappittell / das
-ettlich die von glouͦbti abtraͤtten /E
-nitt sollen geacht werden aufelsch
+sind / In der j ten Eppistell zuͦ Thi//
+moteo / am 4te Cappittell / das
+ettlich die vom glouben abtraͤtten / etc
+nitt sollen geacht werden Tuͤfelsch
 Stattuta / So doch die genantten
-werck / vn uͤbigen / In der Schrifft
-guͤtt genampt sind / osso schon / von
-der Heiln istnlichenkilhen / vnb
-der Ordung willen / vernünfftecklich
-ind
-gesatztsuitt zu beschwaͤdd der gehorsa/
-men vnd der guitten / Sun dens alls
-guͦttlich zeachtten Ist umb nuit / vnnd für//
-druͤng / zu dem guͦtten / uffgesatzt Ist /
-wensi weist wol / das der gerecht /
-nach der menden Sant Paulinitt
-Jst / vnder dem gesaczt /
-Gizer
+werck / vnn uͤbungen / In der Schrifft
+guͦtt genampt sind / Ob si schon / von
+der heilgen Cristanlichen kilchen / vmb
+der ordnung willen / vernuͤnffterklich
+gesatzt sind nitt zuͦ beschwaͤrd der gehorsa//
+men vnnd der guͦtten / Sunders alls
+guͤttlich zeachtten Ist / vmb nutz / vnnd fuͤr//
+drung / zuͦ dem guͦtten / uffgesatzt Ist /
+wenn si weißt wol / das der gerecht /
+nach der meinung Sant Pauli / nitt
+Ist / vnder dem gesatzt /
+Buͦtzer

@@ -1,29 +1,29 @@
 # Seite 667
 
-vij Schlusßred¬
-Ist Schon vrurtailt / Daruig lestit, Das nii ait¬
-nadlie geuͤlig oder zonzlouͤbig absterbin, Die zloͤili
-gmn Jndie en gen frind, die vnglinbigen / en der ver
-dannung, Das bistaͤtiget der herr witter Johennig
-vͦ warlich sag Ich uͤch, war min wort hoͤrt, vnd
-gloubt dem der mich gesindt het, der hat das ewit
-leben, vnd kumpt nitt In das greicht, Sunder
-Er Ist von tid zun liben hindurch tenngenn,
-Hie Schlust Christus nitt vß vmn dem tungsten
-gnicht, Sunder zyigt an, die di her durch din
-gnistin vng nften glulen, anfachen ralig
-worden, vnd vorden Jn Schrin vrteil lach odre ver //
-dannut vallen, vff disen tod Suͤnders werden
-vom tod Jndis laben gam, Jadilrchdented / tndas
-laiben truͤgen, vnd wag Se verheft haben, bisizen
-Darus wir verstand , das das Storken der glou
-bgen, Ein Jngag Jst en das liben vnd schem
-tollen Jm Jrgkur naͤch disem zitt, Darue vr
-Iuen helffen wogen wir haben ein klier zug¬/
-nie auer mj vondem Schacher imn vouz / In
-dem Cristus Sprich nuͤtt wirst du by mit srn en
-dem Paridis womitt wirdt diser Sthicher geti¬
-git wan e tnn Christo binin vnd endas tag¬
-fur triben, Solich vnd ander Schriften bezinigen,
-das der gloub, vnd das vertruͤwen In Christumtte¬
-fum die huitl snis lidrus vnd Saͤrbens, dehein
+Die .vij. Schlußred /
+Ist Schon verurteilt / Darus bestat / Das wir eint //
+waͤders gloͤubig oder vngloͤubig absterben / Die gloͤubi //
+gen In die ewigen froͤid / die vngloͤubigen / In die ver //
+damnus / Das bestaͤtigot der herr witter / Johannis
+.v. warlich sag Ich uͤch / waͤr min wort hoͤrt / vnd
+gloubt dem / der mich gesandt hat / der hat das ewig
+laͤben / vnd kumpt nitt In das gericht / Sunder
+Er Ist vom tod zum laͤben hindurch trungenn /
+Hie Schluͤst Christus nitt vß von dem Juͤngsten
+gericht / Sunder zoͤigt an / das Si hie / durch den
+gwuͤssen vngezwifloten glouben / anfachen saͤlig
+werden / vnd werden In dehein vrteil Rach oder ver //
+damnus vallen / vff disen tod / Sunders werden
+vom tod / In das laͤben gan / Ja durch den tod / In das
+laͤben tringen / vnd was Si verhoft haben / besitzen /
+Darus wir verstand / das das Sterben der gloͤu //
+bigen / Ein Ingang Ist In das laͤben / vnd dehein
+Rollen Im faͤgfuͤr / nach disem zitt / Darus wir
+Inen helffen mogen / wir haben ein klare zuͤg //
+nis Luce .xxiij. von dem Schacher am Cruͤtz / zuͦ
+dem Christus Sprach / Huͤtt wirst du by mir sin / In
+dem Paradis / womitt wirdt diser Schaͤcher gefaͤ //
+got / wer wil Inn Christo abiagen / vnd In das faͤg //
+fuͤr triben / Solich vnd ander Schriften / bezwingen /
+das der gloub / vnd das vertruͤwen In Christum Je //
+sum / die thuͤre sins lidens vnd Staͤrbens / dehein

@@ -1,37 +1,34 @@
 # Seite 647
 
-ap,ir , das na rechung nies
-be vor ern Jern veteuwort d
-st nit ei Joklich ut vort E
-ouptsid / daum auch ettlich enitze
-olt die nitt ho
-sid
-Algerampt nisse werden, dan
-richt z der wag Powedt
-Ekie
-eilig genastgat/ der deslechet wurd
-dur in ntt gan / ebir wüssen
-ouch / das der mofsch nag glouben ,
-und doch ettwan ritt volk eli /
-ain Cristus Matther 1t / a
-Dhetro ritt kine gantze volkome
-globe fun hatt / so erzu dn
-prach /du klen gleuͤbigerwaren
-ast di gezwyfflett / Glych alls
-wol nag der nsch glouben
-vd doch t so krafftig / das er
-ir glouͦben volkommersye / wan
-Matthei 10 ve den
-hed
-Eiplig gesagt wirdt der alle gebott
-gehaltte hatt / Sprach daroch Cristh
-wiltt d wobo nen sin / Chan
-vnnd verttorff alles das de hast /
-mend gibs den Andd / hiebi/ Is ze /
-gloicle / winder ir glig allso
-Are alle hoiptsin gestarben / eor
-er o verdaps waͤre word / urd
-damocht nitt volkome gesi / vnd
-ob er glych itt verdapt wäre gefiu
-Hatte er denocht für das wbrig ge //
-veingott wogeardn ud darnach
+Cap / 12 / das man rechnung muͤsse ge//
+ben von einem Jeden unnutzen wort / Nun
+Ist nit ein Jeklich unnutz wort Ein
+houptsund / darumm ouch ettlich unnutze
+wort die nitt houptsunden sind /
+abgereiniget muͤssen werden / dann Esaias
+spricht 35 der waͤg wuͤrdt
+heilig genampt genant / der befleckt wuͤrdt
+durch In nitt gan / wir wuͤssen
+ouch / das der moͤntsch mag glouben /
+und doch ettwann nitt volkommelich /
+dann Cristus Matthei 14 / an
+petro nitt Einen gantzen volkommne
+glouben funden hatt / do er zuͦ Im
+sprach / O du klein gloubiger warumm
+hast du gezwyfflott / Glych alls
+wol mag der moͤntsch glouben /
+und doch nit so krafftig / das er
+In glouben volkommen sye / wann
+Matthei 19 von dem glouben
+Iungling gesagt wuͤrdt der alle gebott
+gehaltten hatt / Sprach dannoch Cristus
+zuͦ Im wiltt du volkommen sin / Gang
+vnnd verkouff alles das du hast /
+unnd gibs den armen / hieby ist ze//
+glouben / wann der Iungling allso
+ane alle houptsund gestorben / das
+er nit verdampt waͤre worden / und
+dannocht nitt volkommen gesin / und
+ob er glych nitt verdampt waͤre gesin /
+hatte er dennocht fuͤr das ubrig ge//
+reinigott moge werden und darnach

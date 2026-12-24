@@ -1,42 +1,32 @@
 # Seite 146
 
-3
-36
-des glouͤbens um erst von einem Conaillo
-zu erwarten / das doch / wie
-er unf es
-beschript, nie uff erdenJst / van nomer sewasen
-mer werch wuͤrdtlitt siner / lpriten /
-wunderred / die allso luͤttet / Edan
-so nitt geschecchen mag /
-Nün vermeicken hie / dis der Pronnial
-die gewoin kilch haltet / alle getwuͤfften
-wo Ist min he ein Comibun
-gehaltten word / ey assen ssi / et anthontate
-tusß gefaͤll unn bevelch / oden gewallt
-wie dan er selbs Antoritas verduͤtt/
-schen wil / aller getruͤfften gesalt/
-ten worden / was haben die Jn/
-India
-gehäll, oder gewalt dem
-unilio zu Constant gegeben / da
-frylïch nitt vil sin d dis da
-wissen ob Constant ern Stat
-oder ei ihrer sye / dar
-fromen wristen zu der
-zu der Schrff die macht wy
-Schriff
-spricht
-Paulus zzu der stlikeyt und leret
-alles guͦtt osterioreond ach
-nicten / 30 / vnn der verstad aber
-dene
-Schrifft, muͤsse alle kinder
-gottes klog / un einsalt iy den vat /
-goͤttlichen
-ter bittder sined
-nnen der J
-glsgeist
-ann bottet
-vorsagen kan / darmit ist verantwurt
-des dtennubsrag / we der erifalei
+des gloubens von erst von einem Concilio
+zuͦerwartten / das doch / wie er es
+beschript / nie uff erden gewaͤsen ist / und niemer
+mer werden wurdt / lutt siner / lxvjten
+wunnderreden / Die allso luttet / etc. Dann
+so nitt geschechen mag / etc.
+Nun vermercken hie / das der Provincial
+die gemein kilch haltet / alle getouͤfften /
+Wo Jst nun Je ein Concilium
+gehaltten worden / ex assensu / et authoritate
+usß gehaͤll unnd bevelch / oder gewallt
+wie dann er selbs Auctoritas verduͤtt//
+schen wil / aller getouͤfften gehalt//
+ten worden / was haben die in
+India gehaͤll / oder gewalt dem
+Concilio zuͦ Constantz gegeben / Da
+frylich nuͤtt vil sind / die da
+wissen ob Constantz ein Stat
+oder ein Thier sye / Dann
+fromen Cristen zuͦ der Schriff
+zuͦ der Schrifft / die macht wyß / spricht
+Paulus zuͦ der selikeyt und leret
+Alles guͦtt Posteriore ad Thi
+moten / 3o / und den verstand aber
+der Schrifft / muͤssen alle kinder
+gottes kluͦg / und einfaltig den vat//
+ter bitten der sinen goͤttlichen geist
+nieman der Jm darum bittet
+versagen kan / Darmit ist verantwurt
+des Provincials frag / wo der einfaͤltig

@@ -1,46 +1,36 @@
 # Seite 484
 
-lyblicn Esse nit hatt woͤlle ver/
-orie / hierg fund Hie sine bewärss
-nitt widder die aidng gottus / Ist
-auch nitt dar gelegen das schen
-Es statt ein rigscher artikill
-dar by der Hatt i siner
-kaffti / dis erche
-r
-Ettwas wytters
-wie wirg ouch haben an ansans Era//
-gely Johrnis /
-er
-mstn
-das wortli sJtt ddarby statt
-tt
-afang was das
-wortt / tiaͤ/ oDerol iih goesnot Bas /
-das ist ein
-Artikell s Dder thuͤtt uns nin
-soil / das wir erkeedas eben
-das wert / was by gott, urd wie
-da witt statt by dem darle geist /
-ain geist, und Ist doch den geist
-risei Ser a labee dig nacht
-Ist es euch nitt uondtn
-Das ey de Carttli fleisch stande
-un Fleisch / Hieren sin usszlenn
-oer lsagt der christluch versta ll /
-ye dehen nutz / ist ein gezdge
-los / aen redt der Herr nochen
-wort da ucht das Cippittell
-spra/in en S s de wrt die ch ves
-chend
-red / unnd der geist / dsnd das
-lebn das Jst wie ich vn
-hab / allso gelacbn v
-sagt
-verlrilben
-nacht urs laͤbehafftig / und zuigt
-an den gest gottes I us / wöl
-s So ei Brist Ir sin Hertze
-versichrtt Jst würdt or sich des trist
-gern wol berigen la/
-en
+lyblichen Essen nit hatt woͤllen ver//
+ordnen / hierum tuͦnd hie sine bewaͤrniss
+nitt wider die ordnung gottes / Ist
+auch nitt daran gelegen das schon
+das woͤrtli min nitt darby statt
+ἡ
+Es statt ein Griegscher artikell
+ἡ dar by der hatt In siner
+krafft / das er tuͤtt uns Ettwas wytters
+wie wir ouch haben am anfang Euan//
+gely Johannis / Im anfang was das
+wortt / καὶ ὁ λόγος ἦν πρὸς τὸν θεὸν / das Ist ein
+Artikell ὁ der thuͤtt uns nuͦn
+souil / das wir erkennen das eben
+das wort / was by gott / vnd wie
+da nitt statt by dem namen geist /
+min geist / und Ist doch der geist
+Cristi der da laͤbendig macht
+So Ist es auch nitt vonn noͤten
+das by dem woͤrttli fleisch stande
+min fleisch / Hierum sin usszlegung
+So er sagt der fleischlich verstand
+sye dehein nuͤtz / Ist ein gezwungne
+glos / unn redt der Herr noch ein
+wort da / unn zucht das Cappittell
+In ein Summ spraͤchend die wort die Ich uch
+red / Sind der geist / unnd sind das
+leben / das Ist wie Ich uch gsagt
+hab / Allso gelouben unn vertruwen /
+macht uns laͤbenhafftig / und zuͤgt
+an den geist gottes In uns / woͤl//
+ches So ein Crist In sinen hertzen
+versichrett Ist / wuͤrdt er sich des trosts
+gern wol benuͤgen lassen

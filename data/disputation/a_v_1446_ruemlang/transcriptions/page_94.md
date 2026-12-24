@@ -1,72 +1,37 @@
 # Seite 94
 
-13.
-S.
-werdigen, nit guͦt tag, oder
-und rathen
-et a meum. Das
-sol sich aber bi uns mitt minen mee
-bi den verdorpant, an Belialingen
-erfinden , und zum lattpp daran ouch der
-Ist fudel stat, was pling der kertz zuͦ
-verstanden sey , dèr
-in der
-tag demm wort.
-Der 1. jar das bruder fäl und mögel
-anzoͤunden sol, ist in rege und allig
-alwont worden, bis söliche kertz und reden
-S.
-und ysenlig der cryst, der
-wol ußerlich
-fryß her, mitt unß
-und pliesß liebt, das si den giest Christi hat
-den selbigen nun solten mäinig und bruͦder
-der über der sunder und besigter
-warumb
-des jartags mitt hatt wellen, obstät.
-Uff des joung der gnad straff und
-und wo er sechens verachtet
-gewonung
-und sin eyn herren halb und einem dechtfrombd
-S.
-bei den
-von der gemeind gethon, wer dann
-euch, die Zollender, verwerfen
-gehalten wurd. Das aber
-S.
-haben .
-angereern hattenn söliche sündere
-das
-Einsidlen
-der 6. tag deß
-er sonderlich gnaden nitt zuͦ
-verstorben , zu der lieben trifft , wo nun
-etc .
-letsten
-nit wolt gloubeͤ ſo
-merck, das ir, das diß ort und sölicher
-worden
-und biter woruß ist, genaͤpt
-nisi
-zuͦ Wiedicker und erdenstisch
-alsß bald, etc. Und den 6.
-Kegen
-zuͦ , nach vorgem des waren eracht
-gaber möge , dan Eberlich derwegen
-kint von verlassen gmaindt, aber die
-bruder etc.
-daß
-vnſers
-15 .
-15 .
-kro
-den
-des
-und
-und
-1
-5
-D
-ſind
-kro
-wolle
+schwerer ergernüß nitt sin mag / denn die
+lüt vom rechten einigen glouben abwisen / das
+sol sich aber bi vns nitt niemer mer
+bi der widerpart aber vilualtigen
+erfinden / nu zum lettsten daran ouch der
+gantz handel stat was durch die kirch zuͦ //
+verstan sig / deren man / nach dem wort
+christi der irrenden brüder fäl vnd mängel
+anzäigen sol / ist im recht vnd billich ge //
+antwürt / worden / das söliche kirch ein iede
+gemein vnd versamlung der christen ist / die
+wol vsserlich im fleisch aber nitt nach
+dem fleisch läbett / dann si den geist christi hatt
+derselbigen nu sol man anzäigen den bruͦder
+der über die sündare vnd bezügte
+warnung sins irrtumbs nitt hatt wellen abstan
+vff das in ouch die gemein straff vnd
+verwarne verwarne / vnd wo er si ouch verachtett
+inn für ein heiden halti / vnd einen der frömbd
+sig von der gemeind gottes / wie dann
+bi den / Juden / die zollner der Römer
+gehalten wurden / das aber min herr D
+dogegen arguiern hatt ein sölche sündare
+gemeind könnde irren darumb sig diß
+ort von sonderlichen gemeinden nitt zuͦ
+verstan / in dem lieben christen wo min
+herr D nitt wolt glouben so
+mercken doch ir / das disen ort von sölicher
+gemeind / luter wort vnsers heren Jesu christi / verstanden
+werden muͦß / zuͦ welicher ein ieder christ
+alß bald komen vnd den / so er im gsicht
+sündigen / nach vorgender warnung an //
+geben möge / dann klerlich der text
+lutert wie vorlesen sündett aber din
+bruͦder etc. /

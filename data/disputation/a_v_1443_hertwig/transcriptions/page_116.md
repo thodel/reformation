@@ -1,47 +1,31 @@
 # Seite 116
 
-1
-sich so hochgelirt, unnd so
-Haffeulich geubt In der
-der Schrifft / vnnd geists
-fich vnnd sich / Sotraffenluch
-hrifft
-kerimen / fich allso zweyen, dar
-um an zwyfel ei jettlicher Crist
+So sich so hochgelert / vnnd so
+traffenlich geuͤbt in der Schrifft
+sich vnnd die sich der Schrifft / vnnd geists So traͤffenlich
+beruͤmen / sich allso zweyen / dar //
+umm ane zwyfel ein jettlicher Crist
 wol ermaͤssen mag / das da
-mit mihzers / vn dazid mütt
-ewuͤssers / dan zuͤbeliben by
-nikegt / hy der Heiligen Cristenlichkilchen
-dan Je der geist gottes Ist nitt
-iin geist den zwegg nung unnd
-ziegtracht , er ist dargeist der
-oinikeyt / Derrer / diewyl von
-den wider parthy Je das verhatzet
-ist wordn / das die Schrifft sol ger/
-ürteilet werden
-o sagt Marttin
-Buͤtzer / Es habe hitt min Herr
-doctor wolffgang
-apito / nitt
-an Schrifft geredt / das der apt
-Matthei / Am peinten redt von
+nutz nuͤtzers / vnd darzuͦ nuͤtt
+gewuͤssers / dann zuͦbeliben by ei //
+nikeyt / by der Heiligen Cristanlichen kilchen
+dann Je der geist gottes ist nitt
+ein geist der zweyuͤng vnnd
+zweytracht / Er ist der geist der
+einikeyt / Verrer / diewyl von
+den widerparthy Je das verJatzet
+ist worden / das die Schrifft sol ge //
+uͤrteilet werden / So sagt Marttin
+Buͤtzer / Es habe huͤtt min herr
+Doctor Wolffgang Capito / nitt
+an Schrifft geredt / das der Text
+Matthei / am xviij ten redt von
 der suͤnd / Ich hatt aber nit gesagt /
-das der doctor darum an Schrifft
-redte / das der dept sagt von der
-Sund / darum hatt Ichaberg
-sagt das den Poctorredte e
-schrifft / das er ußgeschlossen hatt
-de glouben / unnd saͤgt dis
-ot/
-olte nit verstand vom werden
-glouͤben / wiewol sin Bruder
-hal
-3
-de
-er
-le
-3
-bes
-t
-as
-g
+das der doctor darumm an Schrifft
+redte / das der Text sagt von der
+Sund / darumm hatt Ichs aber ge //
+sagt das der Doctor redte an
+schrifft / das er vßgeschlossen hatt
+den glouben / vnnd sagt disen
+Text / soͤlte nit verstanden werden vom
+glouͤben / Wiewol sin Bruder

@@ -1,43 +1,27 @@
 # Seite 420
 
-liben .
-nun
-und
-etc .
-und
-pon
-guten
-viel
-diser
-Verw .
-Mosen
-per
-rechnung
-Büssend
-So der her spricht, duͦnd mir das zuͦ
-gebettinß uß hätt. Das tuͦn nitt. Apferm
-heißt wirt ouch durch Paulen 1. cor 11. gnugsam.
-erfurt, do er spricht: „Sonst ir von deß von
-Esßend etc. Und wie wol ussgegen
-gegriffen ettwa fùr offenn genomen wart, so
-dar darbi was min uffers bessenn
-schafft odsgelichen. Her ist aber hall, das nun
-bessern heissen, der zuͦsich halb ist vergesagt.
-das si mitt allen schrifft unngestast sind
-bitt hern Bernn, Berner, Berner, übergeben,
-Buchstab, Diewil ir zuͦlasend, das acera ouch attura
-heiß opfern, wer uns her ouch zuͦglaßen.
-1698 .
-Bertschy. Was ist das für ain consens, leere heist
-zugegraben .
-etwa an einem Ort von Weg eins zugegesagten
-wurde offern. Darum muß es hier auch uffgenommen
-heißt, da doch klarlich das Widerspiel vergetruckt
-Vff die gegenwürff vß Paulo zu den Hebräern
-antworten ich fürstlich also paulis hab er probmad
-alsdann, so eß dawiderleit, glöens uff nitt
-vollendet unterricht gestorben. Das umb erheiter
-opfer Christo gässen syg von wegen des
-uns nitt witer tot seig bokk belben
-opfaren. Sonder das wir an der pater
-S.
+Bützerus So der herr spricht / duͦnd mir das zuͦ
+gedechtniß ist häll / das tuͦn nitt opfern
+heißt wirt ouch durch paulum 1 Cor .11. gnuͦgsam
+erclärt do er spricht / so offt ir von dem brot
+עשה עשה essend etc. / vnd wie wol Assa in der
+gschrifft ettwa für opfern genomen wirt so
+stat doch darbi was man opfere alß ein
+schaff oder dergelichen / hie ist aber häll / das tuͦn
+essen heißt der zuͦsetz halb ist vor gesagt
+das si mitt häller schrifft vmmgstosen sind
+lut hern Berchtold declaration über dise schlußred
+Buͦchstab Diewil ir zuͦlasend das facere ouch ettwa
+heiß opfern / wirt vns hie ouch zuͦgelasen /
+Bützerus was was ist das für ein consequens facere heißt
+ettwa an eim ort von weg eins zuͦgesetzten
+wortlis opfern / Darumb muͦß es hie ouch opfern
+heißen / da doch klärlich das widerspil vßgetruckt
+ist
+Buͦchstab / Vff die gegenwürff vß dem paulo zun Hebreern /
+antwurt ich kürtzlich also paulus hab den Hebreern /
+alß denen so erst christenlichen glöubens noch nitt
+volkomenlich vndericht gschriben / das vns christen
+diß opfer Christi gnuͦgsam sig von wegen / das
+vns nitt witter not sig böck kelber etc. ze //
+opfern / sonder das wir an die statt /

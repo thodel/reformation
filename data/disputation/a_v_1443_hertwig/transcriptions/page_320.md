@@ -1,56 +1,34 @@
 # Seite 320
 
-st
-+ nitt
-gehërt /
-noch
-Die antwürtt / Cristus / fur die Sum Erb
-sund / vn wurcklich sind gelitt ge ///
-von
-hertt ist worden / drrch anmelhekrn
-farrer / des be Ich wol zuͤfrid,
-gptt sye lob / hab dassn Jnt
-wes
-unsern land / darnach
-der lang zirckell gibrucht in der
-vendeittt / red / dem eboctn gehorsam
-o
-assnd
-bormals,
-busß zewurcke Ist hi psthlichab /
-eredt / unnach , verdienst schlachn ni/
-Ab / aber nitt guͤtte werck / was usss
-dem Richstabn odr geist sye
-geredt / letPauͦliis Ein ange /
-hogen/5
-chpei
-bon ane herrn
-Pfarer / schlunht dawitt ab / unns
-das veroneen vnd wie billich, gibtz
-Cristo war sein Heiland
-vond wie Petrus i der Ersten
-von glonben / dumach in der
-rir Epistell / ven wercken usst
-en glonidn saggt /sind gutewerkr
-Aapschlich azoͤugt / verdwonstlich
-Aber sin / ist nit bewärt / un mitt ge //
-chribenn das er
-ganze
-hatt / Sagt die Schuͤfft ,lieberfarcht
-allcs,
-erdie
-nddergbichn tallt ers J
-kraͤfffen, So es niit In unnswt
-wie verartwürt ist / wucken / Sinders
-der uns Jr lebt Cristus jesus
-der weck zu die geschechen / den glauben
-zubewysen unsel anttgloubigen /
-Ptener
-6
-u
-i
-3
-es
-n
-en
-tn
+Die antwuͤrtt / Cristus / fur die Sun Erb//
+sund / vnnd wurcklich sund gelitten / ge//
+hoͤrtt Ist worden / durch von minen Herrn
+Pfarrer / des bin Ich wol zuͦfriden /
+gott sye lob / hab dasselb vor In nit
+verstanden In unnsern land / nitt gehoͤrt / noch vermerckt / darnach
+der lang zirckell gebrucht In der
+red / dem botten gehorsam zuͦ sund
+buͦsß zewuͤrcken Ist huͤpschlich vormals / ab//
+geredt / vornach / verdienst schlachen wir
+Ab / aber nitt guͦtte werck / was usß
+dem Buͦchstaben oder geist sye
+geredt / lert Paulus Im ange//
+zogen / Schpruͤch / von minen Herrn
+Pfarrer / schlacht damitt ab / unns
+das vermogen / und wie billich / gibts
+Cristo unnserm heiland zuͦ /
+unnd wie Petrus In der Ersten
+von glouben / demnach In der
+2n Eppistell / von wercken usß
+dem glouben sagt / sind guͦtte werck
+hupschlich anzoͤugt / verdienstlich
+Aber sin / Ist nit bewaͤrt / vnnd nitt ge//
+schriben / das er den Psalmen / anzogen
+hatt / Sagt die gantze Schrifft / Liebe forcht
+unnd derglychen / alls Stallt ers In unnser
+kraͤfften / So es nit In unns wardt waͤre
+wie verantwuͤrt Ist / wuͤrcken / Sunders
+der uns In lebt Cristus Jesus
+die werck zuͦ die geschechen / den glouben
+zuͦbewysen unnsern mittgloubigen /
+Pfarrer

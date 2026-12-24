@@ -1,30 +1,30 @@
 # Seite 311
 
-Die ande Schluͤssrid/
-gistin Ich niet / vnd So man eigt, dar die vndasten dn
-tagen vnd dpisen Syen des tifels Saczing gesin/ vnd
-brangt henzei den Shruch Jubi ad chimo / am ini
-ff den endtmit Ich die desellit ich nitt last
-der christenlichen kelchen, Als di clarder teyt aminder
-der da Opricht, Der geist Sagt aber offenlichn, dass
-witt von der heiligen christenlichen kilchen, dann de
-wirdt von dem heiligen geist goregiert,
-sartinut buczer,
-aruins di veget dis disans die christlich kilch nige
-mag, die Slichs gebotten het / vnd wil uͤch ein klaren Si
-logsunum vss dn warten Pauli Satzen / wilich die
-Ee vnd Spiß verbieten, Sind vom gloͤuben abgetratten/
-vnd bringen tüfels ler, Die Concilia vnd Proltten, So sJe
-fuͤr christlich kilch zellen, haben Spiß vnd he vetbotten /
-darumb Si vom glauͦben abgetratten, vnd dehein
-hristlich kilch gewaͤsen,
-Llecius grad
-Do min Ji der kurge der Ind ligatt endir Ss Schin //
-ron dach, S wil Ich kurclich, vffdie hed artim
-ouczers, also andtnuͤrt gaben, Das die Sungen der
-heiligen christlichen kilchen, die di sind vou ablruch de
-Dpiss der Ee,/ der frst, vnd ander der glichen, von der
-helligen christlichen kilchen gesit, nitt eind Sazum/
-gr de vngenecgin, nics die Cufte Sundire In dir deit
-In gemein fuͤr guͦt gehalten, vnd durch die christen
-lichen filchen vff zitten porsonen, verminftintlch
+Die ander Schlußred /
+gestan Ich nitt / vnd so man sagt / das die vnderscheid der
+tagen vnd spisen / syen des tuͤfels satzung gesin / vnnd
+bringt harzuͦ / den spruch Pauli ad Thimo. am .iiij.
+vff den andtwurt Ich / das derselbig spruch nitt sagt von
+der christenlichen kilchen / als da clar der text anzoͤigt /
+der da spricht / Der geist sagt aber offenlich etc / das sye
+witt von der heiligen christenlichen kilchen / dann si
+wirdt von dem heiligen geist geregiert /
+Martinus butzer /
+Darumb so volgot / das disers die christlich kilch / nitt sin
+mag / die solichs gebotten hat / vnd wil uͤch ein klaren si //
+logismum / vsß den worten Pauli setzen / welich die
+Ee vnd spiß verbieten / sind vom glouben abgetraͤtten /
+vnd bringen tuͤfels ler / Die Concilia vnd Prelaten / so Ir
+fuͤr christlich kilch zellen / haben spiß vnd Ee verbotten /
+darumb si vom glouben abgetraͤtten / vnd dehein
+christlich kilch gewaͤsen /
+Alexius grad
+So man Je der kuͤrtze der Red begaͤrt / In der so schwaͤ //
+ren sach / so wil Ich kurtzlich / vff die Red Martini
+butzers / also andtwurt gaͤben / Das die satzungen der
+heiligen christlichen kilchen / die da sind von abbruch der
+spiß / der Ee / der fest / vnd ander derglichen / von der
+heiligen christlichen kilchen gesatzt / nitt sind satzun //
+gen der vngloͤubigen / noch der Tuͤfel / sunders In der schrifft
+In gemein / fuͤr guͦt gehalten / vnd durch die christen //
+lichen kilchen / vff zitten / personen / vernuͤnfftenklich

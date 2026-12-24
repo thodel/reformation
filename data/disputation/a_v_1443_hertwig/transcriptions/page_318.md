@@ -1,42 +1,33 @@
 # Seite 318
 
-Pela guns amsteiner /
-Waltther
-klarer, Matthias kesseler vonapenze
-Alls uil den dutten artikell belangott /
-so hatt unnser wer Pfarrer von Appa //
-zell / Crnstun mit vil vedienst unrsein iii
-heiland gezogen uff die Eebsind / dunitt
-dm voͤleil vil verdienst / Jn mamherley
-san vil wyssverordnott unnd fier geben/ des be //
-ortten
-gere wir en urbnd der Schnifft
-Sfarrer von Apptzell /
-n dere aen Her Cef Criste
-Amen / In dem alls si mich anzuͦchen
-die dry / so wider mich stand / von ni //
-nen here von appazell / Namlich
-hab gelert / vnnd gepredigttt Cristus
-Hab allein für die erbsuͤnd gelitten / unnd
-missen wir surist umb unser Sund ouch
-ettwas thiin, weis Ich nienden der fund
-für unsgelittn hab / fur die Erbsund /
-dan Jesiom Cristum allein / wirssen
-i abes / das der ettwan einenndren
-der fur die Erbsuͤnd gelicten haben t
-DDamitt nitt abgeschlagen / das er fun
-die /
-ja ll /
-Erbsind / vnnain der sid
-gelitten hab / vnn unns erloͤsst / das wie
-aber / euch messen etlwas thiar / dant
-wir nit laͤr kischinen / Ermandt er uns
-sinen gelotte gehorsan zuͦsind / guͦtts
-e
-wurcken und zethun / Alls Pslino / z0
-derlina o malo / etfat benn / Neig dich
-von dem boͤfen unn th goͦtts / wiewocl
-den
-zoͤigen
-In
-an /
+Pelagius amsteiner / Waltther
+klarer / Matthias kesseler / von apenze
+Alls vil den dritten artikell belangott /
+So hatt unnser Herr Pfarrer von Appa//
+zell / Cristum mit vil sim verdienst unnsern
+Heiland gezogen uff die Erbsund / damitt
+dem voͤlckli vil verdienst / in mancherley
+wyß an vil ortten verordnott unnd furgeben / des be//
+geren wir ein Urkund der Schrifft
+Pfarrer von Appazell /
+In dinem namen Her Jesu Criste
+Amen / In dem alls si mich anzuͤchen /
+die dry / so wider mich stand / von mi//
+nen Herren von Appazell / Namlich etc
+Ich hab gelert / unnd gepredigott etc Cristus
+hab allein fuͤr die Erbsuͤnd gelitten / unnd
+muͤssen wir sunst umb unnser Sund ouch
+ettwas thuͦn / weiß Ich nieman der fund
+fuͤr unns Je gelitten hab / fur die Erbsuͤnd /
+dann Jesum Cristum allein / wussen
+Si aber / das der ettwan einen andren
+der fur die Erbsuͤnd gelitten haben den zoͤigen mir an /
+damitt nitt abgeschlagen / das er fur
+unnser die Erbsuͤnd / unnd all annder Suͤnd
+gelitten hab / unnd uns erloͤsßt / das wir
+aber / ouch muͤssen ettwas thuͦn / damit
+wir nit laͤr erschinen / Ermandt er uns
+sinen gebotten gehorsam zuͦsind / guͦtts ze//
+wurcken unnd zethuͦn / Alls Psalmo / 36
+Declina a malo / et fac bonum / Neig dich
+von dem boͤsen unnd thuͦ guͦtts / wiewol

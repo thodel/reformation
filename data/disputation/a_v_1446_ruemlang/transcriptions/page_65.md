@@ -1,40 +1,36 @@
 # Seite 65
 
-Appenzell.
-Als herr Berchtold predicat miner
-wo bi mich anzucht, ich habe vil nachge
-S.
-loster. Ir den 5. ich haben Christum ein
-sese
-welicher ich nitt übels gottshaus
-wo gehandelt, nach der geschrift, dann
-den glaat 2 ß zu mercken in dienen auß
-erst von sinem großen gwalt siner übergangen
-tigkeit für ungedungen gewalt, dann er allein
-der ist, der do gilt gnad und glory und doch
-wirt er niemands ander geben
-Sedam ist zuͦ recht sin nachgebesser groben
-siner gottlichen verordnung und wie her
-Bertholt, gseit hatt erhad ir in gottlich
-wort böhnen, hett er inen in kappen
-durch sin nachgelaßen gwalt , so hand si
-ouch, so ouch und zuͦtund gern maß seien.
-uff min getten, minen gottlichen won.
-Berchtold und Kuyg, wern der allmachtig
-Johannem
-gottes bekennet, wir mitt dem pfarr und dem
-spruch, so er in sinen, das got uff und und
-gäl, so für uns dann das ist sin gadt.
-das er uns versicht, der sind und uns
-sölliche sin gnad von kubtt durch für
-Thosel, der den hus, woy aber sind
-also guͦtt uss Pauls gehoͤrt ist, das in von
-ist Paulus. Wur ist also dann ellenn
-gemer, deß der gloubt hand, den da
-planyett, der da begruͤssig ist, mit Gott geliept
-gott, ob dehain dann ob syen die pristern
-spitts, inspurdind, diß ver und mich
-wöret mir nitt gnuͦg, beslag ich dich, der
-minem herren durch den glouben ußigen.
-gott ist, der den uffgut und niemann
-passez
+Appentzell
+Alß herr Berchtold predicant miner g. herren
+von B. mich anzücht ich hab eben vil nachge//
+laßen / in dem so ich bekenn Christum ein einig hopt /
+In welichem ich nitt übels getton han sonder
+wol gehandlett nach der geschrifft dann in
+dem gwalt ist zuͦ mercken / ij ding deß
+ersten von sinem großen gwalt siner allmech//
+tikeit fri vngedingten gwalt dann er allein
+der ist der do gitt gnad vnd glori vnd das
+wirt er niemant anders geben
+Sodann ist zuͦ mercken sin nachgelaßner gwalt
+siner göttlichen verordnung vnd wie herr
+Berchtolt / geseit hatt er hab inen sin göttlich
+wort bevolhen / hett er inen nun empfolen
+durch sin nachgelaßnen gwalt / so hand si
+ouch zuͦ binden vnd zuͦ entbinden gehan nach form
+deß euangelions etc. sines göttlichen worts /
+Berchtold / ein kurtz antwurt die allmechtikeit
+gottes bekennen wir mitt dem pfarer vnd dem
+spruch so er infürt das gott gnad vnd glori
+geb / ist für vns dann das ist sin gnad /
+das er vns verzicht die sünd vnd vns
+söliche sin gnad / verkündett durch sine
+apostel die dann sins worts diener sind
+alß hütt vß Paulo gehört ist 1 Cor: 3 wer
+ist Paulus wer ist Apollo dann allein
+diener deß dem ir glouben hand / der da
+pflantzett der da begüßt ist nüt gott aber
+gitt das dihen / Dann ob schon der priester
+spricht ich absoluier oder entbind dich von dinen sünden
+wirt mir nitt gnuͦg geschechen ich sig dann
+in minem hertzen durch den glouben versichert
+gott ist der / der vfftuͦt vnd niemant

@@ -1,34 +1,34 @@
 # Seite 374
 
-In der verglychdg aben Moys und Cristi
-ist gewuss / das wir Jeszml / lecht
-honn warheyt haben / vnd gnad / Johanis
-von den Ceremonken ge ean/
-dien alls bescheydung gehdruntruͤst
-lass Ich mtih nitt in / aillein b
-hrifft darem / die mich zuͦ sollichen
-zuvastan / uff Ceiemonische art
-versichere / diewyl der Rept / dess
-nchtmals so haͤll da statt / der wort //
-ten das ist miu lyb/ das Jst min
-blutt / ddas es nitt allso sye So es der
-geredt hatt, dier dda gewalt vr s
-wnrteyt gette / Ist beeren ich unnder /
-richttug zuen pfachen ff den Jtrag
-von dem claͤsumle / Bersten Ich / wie
-aisselbig Jst wäserlich Eeedi / an
-r vnn lyblich genossen wordn, geli//
-her gestaͤllt / Sollen win ouch / das
-anli Crisinn / so unbemabelt Jst
-a PPotri an/ ͦ ouch Iohnittan
-waͤsenlich unnd lyblich mis sen
-uff das Cristru Jesus, das war
-amn / dem vorvergangn schatten gl
-issig sye / zibeschluss Ich woͤlle / m̈ch
-by Matheo Clieber find lasser / Jst
-war / darby wil ich aber /man
-in den wortten, wollcher E ucl
-gegeben wurdt / glychermass zuͦ ecklaͤrung
-gern haben / wie euch den PPaulun /
-In der Sn Cheriche / n 2
-wil geen allso beliben / Ey Matttu
+In der verglychung aber Moysi und Cristi
+Ist gewuͤss / das wir Jetzmal / Liecht
+tren warheyt haben / und gnad / Johanis
+1o von den Ceremonien / gegen einan //
+dren alls beschnydung gegen dem touff /
+lass Ich mich nitt In / allein byge begeren Ich
+Schrifft darum / die mich zuͦ sollichen
+zuͦuerstan / uff Ceremonische art
+versichre / diewyl der Text / dess
+nachtmals so haͤll da statt / der wort /
+ten das Ist min lyb / das Ist min
+bluͦtt / das es nitt allso sye So es der
+geredt hatt / der da der gewalt und
+warheyt gottes Ist / begere Ich unnder //
+richttung zuͦenpfachen / Uff den Intrag
+von dem laͤmlin / verstan Ich / wie
+disselbig Ist waͤsenlich Exodi / am
+12 / vnn lyblich genossen worden / geli /
+cher gestaͤllt / Sollen wir ouch / das
+Lamli Cristum / so unbemakelt Ist
+1a Petri am 1 / ouch Johanis / am
+1 waͤsenlich vnd lyblich nuͤssen
+uff das Cristus Jesus / das war
+Lam / dem voruergangen schatten glych
+maͤssig sye / Zuͦbeschluss Ich woͤlle / mich
+by Mattheo lieber finden lassen / Ist
+war / darby wil Ich aber / Lucam
+In den wortten / wollcher fur uch
+gegeben wurdt / glychermass zuͦerklaͤrung
+gern haben / wie ouch den Paulum
+In der 1 zun Chorinther / am 2
+wil gern allso beliben / by Mattheo

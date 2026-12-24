@@ -1,37 +1,34 @@
 # Seite 176
 
-EWnd oacl anzaͤgt
-Das er sin amzognen
-geischrifffe mitt nach //
-golgenden anhengen
-erlutret zuͦ der sach
-sins verstamll mit
-wendig
-6j
-Die ert chlusred
-erloupt gegen Dem predicanten / mit
+Die erst schlusred
+erloupt / gegen Den predicanten / mit
 heilliger gschrifft ze Disputierenn /
-vnd on wyter vmbschweffen frylich
-n.
-zehandlen /
-Doctor futrlrds fregters
+vnd on wyter vmbschweiffen frylich
+zehandlen / etc
+Doctor Cuͦnrads treigers
 protestatz
-ff soͤllichs hatt der provinciat protestiert
+Vff soͤllichs hatt Der prouincial protestiert
+(. wie ob.)
+vnd darbi anzougt
+das er sin anzognen
+geschrifften mitt nach //
+uolgenden anhengenn
+erlutret zuͦ der sach
+sins verstands not //
+wendig. /
 vnnd so verr Im nit vol //
-wie ob )
-kommer platz zuͦreden / was zuͦ der sach die //
-nen vergonnen moge werden / Alß vff einer
-fryen / Disputation Die wyl dem Bucer
-soͤllichs hut zuͦgelassen / welle er nit di //
-putieren / Dan Die acta moͤchten Inn
-truck vßßgan vnnd so Im nit bewilligett
-nach netturfff zereden / moͤchte geachtett
-werden / Das er dasselb zethuͦnd nit ge //
-wuͤt / so Im ein gesatz gemacht / vnd Das
-mul verschlossen waͤre / Hienach redtent
-die presidenten / Allß hernach volgt /
-Comentur zuͦ
-Meister Cunred sch min pcit
-bspralt / gersodent Innamen aller presidenten /
-Amner herren der presidenten mieymng ist /
-den handell so min her provincial / vnnd
+kommer platz zuͦreden / was zuͦ Der sach Die //
+nen / vergonnen moge werden / Alß vff einer
+fryen / Disputation. Diewyl Dem Bucer
+soͤllichs hut zuͦgelassen / welle er nit Di //
+sputieren / Dan Die acta moͤchten Inn
+truck vßgan vnnd so Im nit bewilligott
+nach notturfft zereden / moͤchte geachtett
+werden / Das er Dassell zethuͦnd nit ge //
+wußt / so Im ein gesatz gemacht / vnd Das
+mul verschlossen were /. Hienach redtent
+Die presidenten / Allß hernach volgt /
+Meister Cuͦnrad schmid pre Commentur zuͦ
+Kuͤßnacht / president Innamen aller presidenten /
+Miner herren Der presidenten meynung ist /
+Den handell so min her prouincial / vnnd

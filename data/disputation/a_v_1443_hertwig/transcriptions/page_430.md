@@ -1,31 +1,31 @@
 # Seite 430
 
-midas sebedutten,
+nun das si beduͤtten /
 Pfarrer von Sant Gallen /
-Uf den Jntrag / So die wortt verherssen
-oder bedütet, Dagegen wir allso, Gott
-der herr deselbig hatt Je vallwaͤg
-n altte vnn miwer Bestuden
-so er verhrissen hatt / oder bevolth
-Das erstattot / So si haben geluettott / lle
-nanlich / hatt er geredt en wort /vn
-st alles gmacht word / Psaln
-zr, Derglychen ouch / Denestis 16 /
-ier by der unfrüchtbaren dara / bracht
-Die verheissung nitt dem vrheiss
-las / dan by gatmutt schwars Js
-ouch Esaye / an 36 / Min wort das
-da usgat von mine mnrd , das
-werdt ritt zuͦ miir baͤr komden Sirder
-wirdt tho v erstattn / darzd
-hes hab wöllen / darzu Ich ers hab
-ußgesandt / dan daglychen euch / dem
-Saul huolchen ward / die Hmalechiter
-zuertödten litt der verheisss dg ward
-der sig Jm erstatttte s ander inzug
-das dergest alles uns muͤsse geukf
-verneinen wir nitt wir glouben
-Aber das bydmn worten / die mitt/
-wurklich kafft des grists zugefuogt
-sye Sust wer die ußwͤdigftn
-und wert werig nuitzbar / von dem
+Uff den Intrag / So die wortt verheissen etc
+oder beduͤtten etc / Sagen wir allso / Gott
+der Herr / derselbig hatt Je vnd allwaͤg
+Im altten vnd nuwen Testament
+So er verheissen hatt / oder bevolchen /
+das erstattet / So si haben geluttott / alls
+namlich / hatt er geredt ein wort / vnd
+Ist alles gemacht worden / Psalmo
+32 / derglychen ouch / Genesis 18 /
+der by der unfruchtbaren Sara / bracht
+die verheissung mitt dem verheissnen
+Isaac / dann by gott nuͤtt schwaͤrs Ist /
+ouch Esaye / am 55 / Min wort das
+da ußgat von minem mund / das
+wurdt nitt zuͦ mir laͤr komen / Sunder
+Es wurdt thuͦn vnd erstatten / darzuͦ
+Ich es hab woͤllen / darzuͦ Ich es hab
+ußgesandt / dann derglychen ouch / dem
+Saul bevolchen ward / die Amalechiter
+zuͦertoͤdten lutt der verheissung / ward
+der sig Im erstattett etc Ander Inzug
+das der geist alles In uns muͤsse wurken
+verneinen wir nitt / Wir glouben
+Aber das by den wortten / die mitt//
+wurklich krafft des geists zuͦgefuͤgt
+sye Sunst wer die ußwendigsten
+vnnd wort wenig nuͤtzbar / von der

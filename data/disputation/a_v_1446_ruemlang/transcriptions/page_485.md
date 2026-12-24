@@ -1,28 +1,25 @@
 # Seite 485
 
-Hie nachvolgett, wie wider dis sibenden
-Schlußred ist
-Berckh. Diese schluͦß red ist zum rechtgruͦchen beweren
-in der dritten, da wir bekunend, hernn unser
-tüngt wißheit geremiker , erlösung unnd
-erhaltung für aller welt sind, so folgt es
-von nitt, das kein ander gnuͦgin und
-beyden für die ſund de abſtorb . werdſetum
-sein mag , dann das ich lebet
-S.
-andern 6. spricht, der herr Christo hat
-gott der welt lieb gehept, das er sin
-in dem
-sum gab , uff das alle die ihn in dem
-glouben nit penden wer­den d, sunder das
-ewig leben habind. Denn gott hat gnuͦg
-sum nittgsein in die Welt , obser der Welt
-Sonder das die welt die
-leg
-wird wer an dem, so er der von nit
-gericht , wie aber nitt glaubt der ist schon ge-
-riſe , hie ist offenbar , das dann glömbſt
-volget .
-das ewig leben, nach inen abscherd usß diser zit
-nun aber, were des leben nitt ewig, wann
-Die arme sol erst ein lange zit im eyder
+Hie nachvolgett wie wider dis sibenden /
+schlußreden gehandlett ist /
+Berchtold
+Dise schlußred / ist zum teil gnuͦgsam bewert
+in der dritten da wir bekennend Christum vnser
+einige wißheit gerechtikeit / erlösung vnnd
+bezalung für aller welt sünd / so volgt es
+von nöten das kein ander gnuͦgtuͦn vnd
+bezalen für die sünd den abgstorbnen nach zetuͦn
+sin mag / Dann das liden Christi / Zum
+andern Johannis 3. spricht der herr also hatt
+gott die welt lieb gehept / das er sin
+einigen sun gab / vff das alle die die in in so in inn /
+gloubend / nitt verloren werdind / sonder das
+ewig leben habind / Denn gott hatt sinen
+sun nitt gsent in die welt / das er die welt
+richte sonder das die welt durch in selig
+werd wer an in gloubt der wirt nitt
+gericht / wer aber nitt gloubt der ist schon ge //
+richt / hie ist offenbar / das dem glöubigen volget
+das ewig leben / nach irem abscheid vß diser zit
+Nun aber / were das leben nitt ewig / wann
+die arme sel erst ein lange zit im fegfür

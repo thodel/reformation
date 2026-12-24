@@ -1,396 +1,244 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15 http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15/pagecontent.xsd">
     <Metadata>
         <Creator>agentic_historian ruemlang</Creator>
         <Created>2026-10-24T00:05:15Z</Created>
-        <LastChange>2026-10-24T02:06:48.047+02:00</LastChange>
+        <LastChange>2026-12-23T20:03:03.092+01:00</LastChange>
         <Comments>{"arbiter": null, "geometry_from": "D", "models": {"A": null, "B": null, "C": null, "D": "kraken-bern-hertwig-v2"}, "models_present": ["D"], "pipeline": "agentic_historian ruemlang", "print_passage_score": 0.723, "summary": {"empty": 9, "single": 38}}</Comments>
     </Metadata>
     <Page imageFilename="Get" imageWidth="2479" imageHeight="3508">
+        <ReadingOrder>
+            <OrderedGroup id="ro_1798052583092" caption="Regions reading order">
+                <RegionRefIndexed index="0" regionRef="r_1"/>
+            </OrderedGroup>
+        </ReadingOrder>
         <TextRegion id="r_1" custom="readingOrder {index:0;}">
-            <Coords points="25,141 2205,141 2205,2976 25,2976"/>
-            <TextLine id="r_1_tl_1" custom="readingOrder {index:0;} atr {basis:single-D; conf:0.50;}">
-                <Coords points="1831,147 1930,147 1930,246 1831,246"/>
-                <Baseline points="1832,198 1930,194"/>
+            <Coords points="159,202 2214,202 2214,2980 159,2980"/>
+            <TextLine id="r_1_tl_1" custom="readingOrder {index:0;}">
+                <Coords points="181,343 181,350 477,335 495,343 496,343 498,343 500,343 543,329 586,344 588,344 590,344 592,344 637,325 861,323 917,339 919,339 921,339 1200,319 1247,331 1249,331 1251,331 1253,331 1255,331 1276,319 1362,319 1405,333 1407,333 1409,333 1411,333 1412,333 1426,321 1463,331 1465,331 1467,331 1469,331 1500,315 1531,329 1533,329 1535,329 1537,329 1539,329 1563,313 1611,327 1613,327 1615,327 1617,327 1642,313 1664,325 1666,325 1668,325 1670,325 1705,313 1752,327 1757,300 1755,241 1726,231 1724,231 1722,231 1541,245 1490,224 1488,224 1487,224 1422,237 1403,226 1401,226 1399,226 1397,226 1395,226 1377,233 1344,208 1342,208 1340,208 1272,208 1270,208 1268,208 1266,208 1200,251 1091,251 991,214 990,214 904,214 902,214 900,214 851,239 804,216 802,216 746,216 744,216 742,216 740,216 701,243 623,218 621,218 619,218 617,218 615,218 557,259 496,247 495,247 493,247 491,247 473,261 356,261 327,239 325,239 323,239 321,239 319,239 290,251 249,224 247,224 245,224 177,224 181,343"/>
+                <Baseline points="181,343 405,319 676,309 1757,300"/>
                 <TextEquiv>
-                    <Unicode>b</Unicode>
+                    <Unicode>Vollgt ein erklarung Ecolomapadij / des ortts</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_2" custom="readingOrder {index:1;} atr {basis:single-D; conf:0.50;}">
-                <Coords points="52,1748 70,1748 70,1829 52,1829"/>
-                <Baseline points="52,1798 70,1798"/>
+            <TextLine id="r_1_tl_2" custom="readingOrder {index:1;}">
+                <Coords points="1483,309 781,313 526,321 228,346 165,360 173,450 241,456 247,456 1689,419 1693,417 1722,391 1722,381 1720,333 1693,309"/>
+                <Baseline points="173,438 327,413 600,397 732,397 966,381 1722,381"/>
                 <TextEquiv>
-                    <Unicode>8</Unicode>
+                    <Unicode>danielis 4to / Wo man aber die schrifft</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_3" custom="readingOrder {index:2;} atr {basis:single-D; conf:0.50;}">
-                <Coords points="31,1814 103,1814 103,1894 31,1894"/>
-                <Baseline points="31,1870 103,1870"/>
+            <TextLine id="r_1_tl_3" custom="readingOrder {index:2;}">
+                <Coords points="190,512 190,512 378,502 424,510 426,510 428,510 485,491 518,491 541,506 543,506 545,506 547,508 629,508 629,506 631,506 703,483 777,483 810,498 812,498 814,498 816,498 849,481 902,493 904,493 906,493 935,477 1001,477 1042,495 1044,495 1046,495 1048,495 1050,495 1073,475 1699,475 1701,452 1695,409 1527,411 1506,399 1504,399 1502,399 1500,399 1498,399 1496,399 1477,413 1418,393 1416,393 1414,393 1344,405 1288,391 1286,391 1284,391 1167,413 1093,393 1091,393 1089,393 991,395 990,395 956,413 921,397 919,397 917,397 857,399 855,399 853,399 830,419 652,405 650,405 648,405 588,428 496,409 495,409 493,409 491,409 491,411 473,424 413,420 411,420 409,420 407,420 370,444 187,448 190,512"/>
+                <Baseline points="190,512 450,483 898,459 1701,452"/>
                 <TextEquiv>
-                    <Unicode>Als</Unicode>
+                    <Unicode>gruͤntlich ersuͦchett / So hatt es den verstand /</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_4" custom="readingOrder {index:3;} atr {basis:empty; conf:0.00;}">
-                <Coords points="50,1962 79,1962 79,2085 50,2085"/>
-                <Baseline points="50,2040 79,2040"/>
+            <TextLine id="r_1_tl_4" custom="readingOrder {index:3;}">
+                <Coords points="362,495 343,496 323,498 304,500 302,500 251,520 206,510 206,512 204,510 187,508 190,592 190,610 323,610 323,608 325,608 417,582 489,602 491,602 493,602 495,602 496,602 545,569 586,569 639,569 678,596 680,596 682,596 684,596 742,594 744,594 746,594 777,569 799,586 800,586 802,586 804,586 806,586 808,586 826,571 845,584 847,584 849,584 851,584 853,584 882,572 974,586 976,586 978,586 1042,551 1317,543 1397,551 1399,551 1401,551 1430,541 1467,569 1469,569 1471,569 1473,569 1531,567 1533,567 1578,547 1601,559 1603,559 1605,559 1607,559 1664,537 1730,559 1732,559 1734,559 1779,557 1779,537 1771,471 1611,475 1543,457 1541,457 1539,457 1537,457 1494,481 1352,485 1274,459 1272,459 1270,459 1208,461 1206,461 1204,461 1167,485 1091,473 1089,473 1087,473 1044,493 982,469 980,469 978,469 976,469 927,491 898,473 896,473 894,473 892,473 824,475 822,475 820,475 793,496 769,477 767,477 765,477 763,477 693,479 691,479 580,514 518,514 483,493 481,493 479,493 477,493 475,493 444,504 409,491 407,491 405,491 370,493 362,495"/>
+                <Baseline points="190,592 647,545 1009,532 1652,530 1779,537"/>
                 <TextEquiv>
-                    <Unicode></Unicode>
+                    <Unicode>disß ist in verschaffung der waͤchttern gesprochen /</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_5" custom="readingOrder {index:4;} atr {basis:single-D; conf:0.50;}">
-                <Coords points="31,2132 87,2132 87,2229 31,2229"/>
-                <Baseline points="35,2194 87,2190"/>
+            <TextLine id="r_1_tl_5" custom="readingOrder {index:4;}">
+                <Coords points="395,572 389,572 368,588 344,578 343,578 341,578 339,578 337,578 309,600 181,598 185,658 185,672 220,684 222,684 224,684 360,662 420,678 422,678 424,678 426,678 428,678 456,656 522,645 567,674 569,674 571,674 572,676 606,676 606,674 608,674 610,674 666,639 734,639 765,654 767,654 769,654 771,654 773,654 800,635 910,633 958,654 960,654 962,654 964,654 966,654 993,637 1241,623 1301,654 1303,654 1305,654 1307,654 1309,654 1352,625 1393,650 1395,650 1397,650 1399,650 1520,648 1522,648 1524,648 1555,625 1658,645 1660,645 1752,639 1754,621 1750,555 1716,541 1715,541 1713,541 1711,541 1709,541 1676,561 1621,553 1619,553 1494,567 1446,537 1444,537 1442,537 1440,537 1438,537 1397,551 1305,539 1303,539 1301,539 1299,539 1260,569 1220,574 1147,545 1145,545 1095,545 1093,545 1023,547 1021,547 941,582 910,563 908,563 906,563 904,563 851,569 826,555 824,555 822,555 820,555 818,555 818,557 802,571 775,555 773,555 771,555 769,555 767,555 726,588 611,559 610,559 608,559 606,559 604,559 582,576 537,576 535,576 533,576 500,594 457,594 413,571 395,572"/>
+                <Baseline points="185,658 648,621 1052,608 1362,608 1754,621"/>
                 <TextEquiv>
-                    <Unicode>t</Unicode>
+                    <Unicode>unnd Im gespraͤch der heiligen erfragt / hie ist</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_6" custom="readingOrder {index:5;} atr {basis:empty; conf:0.00;}">
-                <Coords points="54,2217 66,2217 66,2303 54,2303"/>
-                <Baseline points="54,2278 66,2278"/>
+            <TextLine id="r_1_tl_6" custom="readingOrder {index:5;}">
+                <Coords points="202,726 202,744 261,752 263,752 417,728 471,734 473,734 580,719 600,728 602,728 604,728 703,713 758,736 760,736 762,736 763,736 765,736 765,734 787,717 822,721 824,721 826,721 828,721 828,719 839,709 1013,715 1015,715 1079,701 1151,709 1153,709 1155,709 1157,709 1169,699 1184,711 1186,711 1188,711 1190,711 1192,711 1194,711 1216,695 1266,695 1389,715 1391,715 1668,707 1668,691 1662,635 1403,641 1360,617 1358,617 1356,617 1354,617 1301,645 1268,617 1266,617 1264,617 1140,617 1138,617 1079,619 1077,619 1075,619 1040,650 991,654 958,639 956,639 954,639 953,639 923,648 892,625 890,625 888,625 886,625 783,629 781,629 779,629 767,639 724,631 723,631 721,631 719,631 703,645 664,633 662,633 660,633 658,633 656,633 600,666 516,637 514,637 512,637 510,637 508,637 461,672 413,672 374,656 372,656 370,656 368,656 366,656 339,674 305,652 304,652 302,652 300,652 298,652 198,678 202,726"/>
+                <Baseline points="202,726 871,691 1292,684 1668,691"/>
                 <TextEquiv>
-                    <Unicode></Unicode>
+                    <Unicode>offenbar / das doch dehein melldung des gebetts</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_7" custom="readingOrder {index:6;} atr {basis:empty; conf:0.00;}">
-                <Coords points="54,2291 71,2291 71,2348 54,2348"/>
-                <Baseline points="60,2326 70,2324"/>
+            <TextLine id="r_1_tl_7" custom="readingOrder {index:6;}">
+                <Coords points="419,715 380,740 304,730 302,730 300,730 298,730 276,746 196,746 200,804 200,806 263,824 265,824 266,824 518,816 520,816 545,802 559,814 561,814 563,814 565,814 567,814 588,802 598,812 600,812 602,812 604,812 606,812 608,812 639,787 674,785 750,785 787,804 789,804 791,804 793,804 795,804 822,781 1163,775 1208,797 1210,797 1212,797 1214,797 1216,797 1251,775 1317,793 1319,793 1321,793 1323,793 1375,771 1424,789 1426,789 1428,789 1430,789 1485,775 1646,783 1648,783 1650,783 1689,765 1689,756 1683,705 1329,715 1272,691 1270,691 1210,691 1208,691 1110,711 1050,697 1048,697 1046,697 978,721 896,701 894,701 779,705 777,705 775,705 756,723 732,707 730,707 728,707 726,707 724,707 697,721 563,711 561,711 559,711 557,711 524,736 496,717 495,717 493,717 428,715 419,715"/>
+                <Baseline points="200,804 843,762 1689,756"/>
                 <TextEquiv>
-                    <Unicode></Unicode>
+                    <Unicode>geschechen ist / vnnd dienott disß argument</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_8" custom="readingOrder {index:7;} atr {basis:empty; conf:0.00;}">
-                <Coords points="36,2287 85,2287 85,2424 36,2424"/>
-                <Baseline points="36,2361 85,2361"/>
+            <TextLine id="r_1_tl_8" custom="readingOrder {index:7;}">
+                <Coords points="204,804 202,802 185,800 189,877 189,896 280,884 463,888 465,888 467,888 520,869 567,886 569,886 571,886 572,886 637,861 674,875 676,875 678,875 680,875 723,857 791,857 814,869 816,869 818,869 820,869 822,869 838,855 855,865 857,865 859,865 861,865 890,853 956,863 958,863 1112,847 1163,867 1165,867 1167,867 1169,867 1239,849 1395,861 1397,861 1399,861 1424,849 1498,849 1500,849 1502,849 1504,849 1527,834 1605,853 1607,853 1609,855 1652,855 1652,853 1654,853 1656,853 1676,839 1705,851 1707,851 1709,851 1711,851 1713,851 1728,838 1728,826 1722,779 1623,781 1566,762 1564,762 1563,762 1561,762 1510,785 1467,765 1465,765 1463,765 1461,765 1420,779 1397,763 1395,763 1393,763 1391,763 1214,793 1179,771 1177,771 1175,771 1173,771 1062,787 1011,775 1009,775 1007,775 966,777 964,777 962,777 941,795 898,779 896,779 894,779 892,779 890,779 865,800 799,787 797,787 795,787 765,802 699,797 697,797 617,812 590,791 588,791 586,791 584,791 582,791 580,791 565,802 549,791 547,791 545,791 543,791 541,791 465,816 397,802 395,802 393,802 391,802 364,822 305,822 206,804 204,804"/>
+                <Baseline points="189,877 888,834 1728,826"/>
                 <TextEquiv>
-                    <Unicode></Unicode>
+                    <Unicode>Inen hiehaͤr Im grund nicht / dann der pro//</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_9" custom="readingOrder {index:8;} atr {basis:single-D; conf:0.50;}">
-                <Coords points="35,2406 71,2406 71,2456 35,2456"/>
-                <Baseline points="35,2440 71,2440"/>
+            <TextLine id="r_1_tl_9" custom="readingOrder {index:8;}">
+                <Coords points="1543,828 1524,828 1506,838 1471,834 1469,834 1467,834 1465,834 1428,857 1373,857 1340,836 1338,836 1336,836 1334,836 1235,857 1192,838 1190,838 1188,838 1186,838 1184,838 1155,859 1128,843 1126,843 1124,843 1122,843 1120,843 1106,855 1093,843 1091,843 1089,843 1087,843 1009,845 1007,845 1005,845 1005,847 984,867 941,873 843,851 841,851 799,853 797,853 795,853 795,855 763,882 740,884 707,884 672,859 670,859 668,859 666,859 596,861 594,861 539,892 446,894 370,878 368,878 366,878 333,890 304,873 302,873 300,873 298,873 270,875 268,875 266,875 266,877 235,904 200,904 204,953 204,980 346,970 348,970 350,970 378,951 395,960 397,960 399,960 459,949 493,960 495,960 496,960 498,960 500,960 518,945 535,956 537,956 539,956 541,956 543,956 576,943 746,953 748,953 845,931 904,949 906,949 908,949 910,949 912,949 947,927 986,941 988,941 990,941 991,941 993,941 993,939 1011,923 1095,921 1231,921 1255,935 1257,935 1258,935 1260,935 1262,935 1264,935 1297,914 1364,929 1366,929 1368,929 1428,914 1481,929 1483,929 1485,929 1607,925 1609,925 1637,912 1705,921 1707,898 1699,845 1617,847 1549,828 1543,828"/>
+                <Baseline points="204,953 1058,904 1707,898"/>
                 <TextEquiv>
-                    <Unicode>+</Unicode>
+                    <Unicode>phett wil allein sagen / das das urteil schon /</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_10" custom="readingOrder {index:9;} atr {basis:single-D; conf:0.50;}">
-                <Coords points="33,2457 85,2457 85,2541 33,2541"/>
-                <Baseline points="35,2508 83,2504"/>
+            <TextLine id="r_1_tl_10" custom="readingOrder {index:9;}">
+                <Coords points="206,1052 397,1046 432,1058 434,1058 436,1058 438,1058 440,1058 440,1056 456,1042 563,1040 625,1073 627,1073 629,1073 631,1073 660,1064 721,1085 723,1085 724,1085 726,1085 867,1025 915,1025 949,1038 951,1038 953,1038 1017,1027 1085,1050 1087,1050 1089,1050 1091,1050 1153,1015 1262,1060 1264,1060 1266,1062 1334,1062 1334,1060 1664,1046 1666,1046 1730,1019 1730,980 1722,925 1559,931 1535,917 1533,917 1531,917 1529,917 1469,929 1453,919 1451,919 1449,919 1448,919 1446,919 1405,937 1336,910 1334,910 1333,910 1331,910 1276,939 1186,939 1155,919 1153,919 1151,919 1099,919 1097,919 1052,921 1050,921 1048,921 1019,945 958,925 956,925 954,925 953,925 890,960 859,962 767,964 740,951 738,951 736,951 674,964 631,941 629,941 580,941 578,941 576,941 512,964 485,947 483,947 481,947 479,947 426,949 424,949 422,949 385,974 323,958 321,958 319,958 317,958 263,982 204,962 206,1029 206,1052"/>
+                <Baseline points="206,1029 1342,974 1730,980"/>
                 <TextEquiv>
-                    <Unicode>S/</Unicode>
+                    <Unicode>uber den kung Nabuchodonosor ergangen</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_11" custom="readingOrder {index:10;} atr {basis:single-D; conf:0.50;}">
-                <Coords points="35,2526 87,2526 87,2627 35,2627"/>
-                <Baseline points="35,2594 87,2594"/>
+            <TextLine id="r_1_tl_11" custom="atr {geometry:estimated;} readingOrder {index:10;}">
+                <Coords points="206,1634 375,1634 375,1701 206,1701"/>
+                <Baseline points="206,1683 375,1683"/>
                 <TextEquiv>
-                    <Unicode>h</Unicode>
+                    <Unicode>sye /</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_12" custom="readingOrder {index:11;} atr {basis:empty; conf:0.00;}">
-                <Coords points="204,2149 287,2149 287,2307 204,2307"/>
-                <Baseline points="217,2281 287,2276"/>
+            <TextLine id="r_1_tl_12" custom="readingOrder {index:11;}">
+                <Coords points="1964,2365 1958,2311 1888,2311 1849,2282 1847,2282 1845,2282 1726,2282 1724,2282 1722,2282 1720,2282 1720,2284 1701,2305 1559,2321 1488,2289 1490,2377 1492,2401 1516,2395 1553,2414 1555,2414 1557,2414 1559,2414 1561,2414 1580,2401 1642,2416 1644,2416 1646,2416 1761,2389 1837,2406 1839,2406 1841,2406 1843,2406 1843,2404 1853,2397 1929,2401 1931,2401 1933,2401 1964,2383 1964,2365"/>
+                <Baseline points="1490,2377 1964,2365"/>
                 <TextEquiv>
-                    <Unicode></Unicode>
+                    <Unicode>Berchtolldus /</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_13" custom="readingOrder {index:12;} atr {basis:single-D; conf:0.50;}">
-                <Coords points="316,2200 440,2200 440,2291 316,2291"/>
-                <Baseline points="320,2264 440,2260"/>
+            <TextLine id="r_1_tl_13" custom="readingOrder {index:12;}">
+                <Coords points="243,2280 243,2293 304,2299 305,2299 374,2284 440,2293 442,2270 436,2211 378,2217 354,2200 352,2200 350,2200 305,2200 304,2200 302,2200 241,2221 243,2280"/>
+                <Baseline points="243,2280 317,2268 442,2270"/>
                 <TextEquiv>
-                    <Unicode>hrag</Unicode>
+                    <Unicode>Ich frag</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_14" custom="readingOrder {index:13;} atr {basis:single-D; conf:0.50;}">
-                <Coords points="228,2276 429,2276 429,2361 228,2361"/>
-                <Baseline points="228,2330 429,2330"/>
+            <TextLine id="r_1_tl_14" custom="readingOrder {index:13;}">
+                <Coords points="226,2338 226,2350 298,2362 300,2362 381,2344 411,2354 415,2328 411,2287 337,2278 335,2278 333,2278 331,2278 319,2289 300,2282 298,2282 296,2282 222,2293 226,2338"/>
+                <Baseline points="226,2338 415,2328"/>
                 <TextEquiv>
-                    <Unicode>chIr</Unicode>
+                    <Unicode>ob ir</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_15" custom="readingOrder {index:14;} atr {basis:single-D; conf:0.50;}">
-                <Coords points="198,2336 454,2336 454,2430 198,2430"/>
-                <Baseline points="202,2394 454,2383"/>
+            <TextLine id="r_1_tl_15" custom="readingOrder {index:14;}">
+                <Coords points="204,2402 204,2428 292,2412 419,2416 420,2416 422,2416 461,2401 461,2385 457,2350 198,2342 204,2402"/>
+                <Baseline points="204,2402 461,2385"/>
                 <TextEquiv>
-                    <Unicode>betenen</Unicode>
+                    <Unicode>bekennen /</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_16" custom="readingOrder {index:15;} atr {basis:single-D; conf:0.50;}">
-                <Coords points="538,2151 702,2151 702,2256 538,2256"/>
-                <Baseline points="541,2204 702,2196"/>
+            <TextLine id="r_1_tl_16" custom="readingOrder {index:15;}">
+                <Coords points="436,2387 397,2408 319,2408 302,2397 296,2397 284,2397 251,2414 198,2408 202,2461 202,2477 231,2490 233,2490 235,2490 341,2469 547,2473 549,2441 543,2387 452,2387 436,2387"/>
+                <Baseline points="202,2461 549,2441"/>
                 <TextEquiv>
-                    <Unicode>har</Unicode>
+                    <Unicode>das Cristus /</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_17" custom="readingOrder {index:16;} atr {basis:single-D; conf:0.50;}">
-                <Coords points="196,2386 551,2386 551,2487 196,2487"/>
-                <Baseline points="198,2450 551,2438"/>
+            <TextLine id="r_1_tl_17" custom="readingOrder {index:16;}">
+                <Coords points="962,2416 198,2463 198,2527 337,2543 954,2551 982,2543 982,2529"/>
+                <Baseline points="198,2514 483,2502 953,2533 982,2529"/>
                 <TextEquiv>
-                    <Unicode>das Cristes/</Unicode>
+                    <Unicode>ein genuͦg//</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_18" custom="readingOrder {index:17;} atr {basis:single-D; conf:0.50;}">
-                <Coords points="188,2456 489,2456 489,2543 188,2543"/>
-                <Baseline points="190,2508 489,2502"/>
+            <TextLine id="r_1_tl_18" custom="readingOrder {index:17;}">
+                <Coords points="210,2588 210,2611 385,2588 424,2597 426,2597 428,2597 524,2592 524,2566 518,2510 479,2510 477,2510 475,2510 473,2510 448,2529 422,2510 420,2510 419,2510 417,2510 415,2510 413,2510 413,2512 387,2535 325,2539 276,2517 274,2517 272,2517 204,2521 210,2588"/>
+                <Baseline points="210,2588 356,2572 524,2566"/>
                 <TextEquiv>
-                    <Unicode>en genigte</Unicode>
+                    <Unicode>samer mitt//</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_19" custom="readingOrder {index:18;} atr {basis:single-D; conf:0.50;}">
-                <Coords points="192,2512 522,2512 522,2617 192,2617"/>
-                <Baseline points="196,2574 522,2562"/>
+            <TextLine id="r_1_tl_19" custom="readingOrder {index:18;}">
+                <Coords points="200,2638 200,2660 268,2660 286,2675 286,2677 288,2677 290,2677 292,2677 381,2673 383,2673 385,2673 401,2660 422,2677 428,2638 426,2588 383,2595 370,2584 370,2582 368,2582 366,2582 307,2582 305,2582 304,2582 302,2582 278,2601 255,2593 253,2593 251,2593 200,2603 200,2638"/>
+                <Baseline points="200,2638 428,2638"/>
                 <TextEquiv>
-                    <Unicode>samer mitt /</Unicode>
+                    <Unicode>ler sye /</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_20" custom="readingOrder {index:19;} atr {basis:single-D; conf:0.50;}">
-                <Coords points="186,2580 442,2580 442,2675 186,2675"/>
-                <Baseline points="188,2632 442,2625"/>
+            <TextLine id="r_1_tl_20" custom="readingOrder {index:19;}">
+                <Coords points="190,2730 190,2745 315,2744 339,2761 341,2761 343,2761 344,2761 457,2744 496,2753 500,2718 495,2664 426,2666 401,2648 399,2648 397,2648 395,2648 393,2648 391,2648 391,2650 376,2666 360,2656 358,2656 356,2656 354,2656 352,2656 302,2669 274,2646 272,2646 270,2646 268,2646 187,2646 190,2730"/>
+                <Baseline points="190,2730 500,2718"/>
                 <TextEquiv>
-                    <Unicode>ler sye /,</Unicode>
+                    <Unicode>Buͦchstab /</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_21" custom="readingOrder {index:20;} atr {basis:empty; conf:0.00;}">
-                <Coords points="739,2153 780,2153 780,2213 739,2213"/>
-                <Baseline points="739,2196 780,2196"/>
+            <TextLine id="r_1_tl_21" custom="atr {geometry:estimated;} readingOrder {index:20;}">
+                <Coords points="190,2750 562,2750 562,2818 190,2818"/>
+                <Baseline points="190,2799 562,2799"/>
                 <TextEquiv>
-                    <Unicode></Unicode>
+                    <Unicode>Ja Ich be//</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_22" custom="readingOrder {index:21;} atr {basis:single-D; conf:0.50;}">
-                <Coords points="1133,2291 1965,2291 1965,2426 1133,2426"/>
-                <Baseline points="1135,2381 1965,2359"/>
+            <TextLine id="r_1_tl_22" custom="atr {geometry:estimated;} readingOrder {index:21;}">
+                <Coords points="190,2826 427,2826 427,2893 190,2893"/>
+                <Baseline points="190,2874 427,2874"/>
                 <TextEquiv>
-                    <Unicode>meuchtolldas /</Unicode>
+                    <Unicode>kenns /</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_23" custom="readingOrder {index:22;} atr {basis:single-D; conf:0.50;}">
-                <Coords points="791,2422 2100,2422 2100,2568 791,2568"/>
-                <Baseline points="793,2529 1121,2520 2100,2518"/>
+            <TextLine id="r_1_tl_23" custom="readingOrder {index:22;}">
+                <Coords points="1062,2533 1062,2564 1167,2541 1218,2543 1239,2562 1241,2562 1243,2562 1245,2564 1323,2564 1323,2562 1325,2562 1327,2562 1350,2543 1399,2537 1471,2553 1473,2553 1475,2553 1477,2553 1502,2537 1574,2547 1576,2547 1578,2547 1580,2547 1590,2539 1681,2558 1683,2558 1685,2558 1687,2558 1687,2556 1707,2539 1754,2535 1775,2554 1775,2556 1777,2556 1779,2556 1804,2558 1806,2558 1808,2558 1810,2558 1841,2535 1874,2535 1876,2521 1870,2443 1787,2457 1785,2457 1783,2457 1761,2475 1701,2461 1699,2461 1697,2461 1695,2461 1695,2463 1681,2477 1557,2477 1477,2445 1475,2445 1342,2445 1340,2445 1294,2457 1292,2457 1290,2457 1290,2459 1268,2478 1206,2457 1204,2457 1202,2457 1200,2457 1198,2457 1171,2480 1060,2480 1062,2533"/>
+                <Baseline points="1062,2533 1163,2525 1876,2521"/>
                 <TextEquiv>
-                    <Unicode>ist genugssm anzoͤigt / des</Unicode>
+                    <Unicode>Es ist genuͦgsam anzoͤigt / das</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_24" custom="readingOrder {index:23;} atr {basis:single-D; conf:0.50;}">
-                <Coords points="619,2527 2199,2527 2199,2644 619,2644"/>
-                <Baseline points="621,2607 1710,2588 2199,2605"/>
+            <TextLine id="r_1_tl_24" custom="readingOrder {index:23;}">
+                <Coords points="1892,2521 1726,2523 703,2554 662,2568 664,2629 754,2644 2091,2646 2206,2646 2208,2611 2208,2525 1931,2521"/>
+                <Baseline points="664,2615 1473,2597 1514,2597 1925,2595 2208,2611"/>
                 <TextEquiv>
-                    <Unicode>Cristus vnser elliger mittler ist / dess</Unicode>
+                    <Unicode>Cristus unser einiger mittler ist / desß //</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_25" custom="readingOrder {index:24;} atr {basis:single-D; conf:0.50;}">
-                <Coords points="149,2601 2053,2601 2053,2757 149,2757"/>
-                <Baseline points="153,2722 434,2718 772,2689 1543,2660 1908,2656 2053,2664"/>
+            <TextLine id="r_1_tl_25" custom="readingOrder {index:24;}">
+                <Coords points="1847,2605 592,2609 551,2611 561,2728 2042,2699 2059,2689 2059,2669 2054,2617 1851,2605"/>
+                <Baseline points="561,2714 793,2695 812,2695 1383,2673 1543,2660 2059,2669"/>
                 <TextEquiv>
-                    <Unicode>Buchstab / Halb wir dehens Ardrd nittlens</Unicode>
+                    <Unicode>halb wir deheins andren mittlers</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_26" custom="readingOrder {index:25;} atr {basis:single-D; conf:0.50;}">
-                <Coords points="198,2732 479,2732 479,2877 198,2877"/>
-                <Baseline points="198,2819 479,2819"/>
+            <TextLine id="r_1_tl_26" custom="readingOrder {index:25;}">
+                <Coords points="1693,2666 777,2693 645,2707 641,2712 643,2786 826,2806 832,2806 2192,2790 2194,2749 2194,2677 2174,2666"/>
+                <Baseline points="643,2763 927,2757 1056,2759 1333,2736 1436,2736 1660,2744 1972,2740 2194,2749"/>
                 <TextEquiv>
-                    <Unicode>Ibe //</Unicode>
+                    <Unicode>bedorffen / des Spruch / Danielis halb /</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_27" custom="readingOrder {index:26;} atr {basis:single-D; conf:0.50;}">
-                <Coords points="196,2839 394,2839 394,2952 196,2952"/>
-                <Baseline points="196,2898 394,2898"/>
+            <TextLine id="r_1_tl_27" custom="readingOrder {index:26;}">
+                <Coords points="309,2728 185,2734 190,2855 245,2876 931,2888 941,2888 1884,2884 2102,2827 2102,2802 2097,2747 2083,2745 1656,2734 315,2728"/>
+                <Baseline points="190,2831 473,2818 641,2831 1134,2821 1329,2808 1884,2816 1909,2816 2102,2802"/>
                 <TextEquiv>
-                    <Unicode>tenns /</Unicode>
+                    <Unicode>ist ein vision / und gesicht gsin / und</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_28" custom="readingOrder {index:27;} atr {basis:single-D; conf:0.50;}">
-                <Coords points="538,2677 1345,2677 1345,2804 538,2804"/>
-                <Baseline points="541,2769 897,2749 1176,2749 1345,2739"/>
+            <TextLine id="r_1_tl_28" custom="readingOrder {index:27;}">
+                <Coords points="1966,2812 1373,2814 202,2843 200,2903 202,2936 582,2974 588,2974 2032,2972 2036,2970 2141,2915 2145,2884 2145,2831 2097,2820 2081,2818"/>
+                <Baseline points="200,2903 378,2903 545,2921 828,2897 1338,2884 1568,2888 1691,2874 1911,2874 2081,2882 2097,2882 2145,2884"/>
                 <TextEquiv>
-                    <Unicode>hedorffen / das Sp</Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextLine id="r_1_tl_29" custom="readingOrder {index:28;} atr {basis:single-D; conf:0.50;}">
-                <Coords points="1368,2664 2195,2664 2195,2774 1368,2774"/>
-                <Baseline points="1370,2736 2195,2743"/>
-                <TextEquiv>
-                    <Unicode>mh / Damelishalb</Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextLine id="r_1_tl_30" custom="readingOrder {index:29;} atr {basis:single-D; conf:0.50;}">
-                <Coords points="567,2747 2100,2747 2100,2873 567,2873"/>
-                <Baseline points="569,2823 2100,2802"/>
-                <TextEquiv>
-                    <Unicode>Ist en visuen, und gesechtisen / und</Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextLine id="r_1_tl_31" custom="readingOrder {index:30;} atr {basis:single-D; conf:0.50;}">
-                <Coords points="534,2815 1632,2815 1632,2970 534,2970"/>
-                <Baseline points="536,2908 895,2892 1632,2882"/>
-                <TextEquiv>
-                    <Unicode>eischiung / itt das Si</Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextLine id="r_1_tl_32" custom="readingOrder {index:31;} atr {basis:empty; conf:0.00;}">
-                <Coords points="1727,2848 1772,2848 1772,2925 1727,2925"/>
-                <Baseline points="1727,2882 1772,2882"/>
-                <TextEquiv>
-                    <Unicode></Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextLine id="r_1_tl_33" custom="readingOrder {index:32;} atr {basis:empty; conf:0.00;}">
-                <Coords points="1819,2807 2079,2807 2079,2966 1819,2966"/>
-                <Baseline points="1821,2880 2079,2878"/>
-                <TextEquiv>
-                    <Unicode></Unicode>
+                    <Unicode>erschinung / Nitt das die heligen</Unicode>
                 </TextEquiv>
             </TextLine>
             <TextEquiv>
-                <Unicode>b
-8
-Als
-
-t
-
-
-
-+
-S/
-h
-
-hrag
-chIr
-betenen
-har
-das Cristes/
-en genigte
-samer mitt /
-ler sye /,
-
-meuchtolldas /
-ist genugssm anzoͤigt / des
-Cristus vnser elliger mittler ist / dess
-Buchstab / Halb wir dehens Ardrd nittlens
-Ibe //
-tenns /
-hedorffen / das Sp
-mh / Damelishalb
-Ist en visuen, und gesechtisen / und
-eischiung / itt das Si
-
-</Unicode>
-            </TextEquiv>
-        </TextRegion>
-        <TextRegion id="r_2" custom="readingOrder {index:1;}">
-            <Coords points="145,198 1784,198 1784,1091 145,1091"/>
-            <TextLine id="r_2_tl_1" custom="readingOrder {index:0;} atr {basis:single-D; conf:0.50;}">
-                <Coords points="151,204 1760,204 1760,356 151,356"/>
-                <Baseline points="155,333 737,302 1760,292"/>
-                <TextEquiv>
-                    <Unicode>Dollgt ein erklarng Eeolomapadu / des ortts</Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextLine id="r_2_tl_2" custom="readingOrder {index:1;} atr {basis:single-D; conf:0.50;}">
-                <Coords points="153,337 452,337 452,457 153,457"/>
-                <Baseline points="159,424 452,399"/>
-                <TextEquiv>
-                    <Unicode>damlis</Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextLine id="r_2_tl_3" custom="readingOrder {index:2;} atr {basis:single-D; conf:0.50;}">
-                <Coords points="760,308 1725,308 1725,415 760,415"/>
-                <Baseline points="762,384 976,376 1725,376"/>
-                <TextEquiv>
-                    <Unicode>Wo man aber die schrifft</Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextLine id="r_2_tl_4" custom="readingOrder {index:3;} atr {basis:single-D; conf:0.50;}">
-                <Coords points="186,391 1704,391 1704,526 186,526"/>
-                <Baseline points="190,500 933,454 1704,444"/>
-                <TextEquiv>
-                    <Unicode>gruͤntlich ersuͤchett / So hatt es den verstand /</Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextLine id="r_2_tl_5" custom="readingOrder {index:4;} atr {basis:empty; conf:0.00;}">
-                <Coords points="196,514 240,514 240,617 196,617"/>
-                <Baseline points="206,580 238,576"/>
-                <TextEquiv>
-                    <Unicode></Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextLine id="r_2_tl_6" custom="readingOrder {index:5;} atr {basis:single-D; conf:0.50;}">
-                <Coords points="401,459 1778,459 1778,590 401,590"/>
-                <Baseline points="401,555 1150,524 1778,526"/>
-                <TextEquiv>
-                    <Unicode>st In verschaffug der waͤchttern gesprochen /</Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextLine id="r_2_tl_7" custom="readingOrder {index:6;} atr {basis:single-D; conf:0.50;}">
-                <Coords points="177,541 1753,541 1753,676 177,676"/>
-                <Baseline points="179,650 712,611 1357,605 1753,613"/>
-                <TextEquiv>
-                    <Unicode>unnd im gesprach der heiligen erfragt / hie lst</Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextLine id="r_2_tl_8" custom="readingOrder {index:7;} atr {basis:single-D; conf:0.50;}">
-                <Coords points="194,619 1665,619 1665,740 194,740"/>
-                <Baseline points="196,723 613,696 963,684 1665,686"/>
-                <TextEquiv>
-                    <Unicode>offenbar / das doch dehem melldung des gebetts</Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextLine id="r_2_tl_9" custom="readingOrder {index:8;} atr {basis:single-D; conf:0.50;}">
-                <Coords points="202,731 339,731 339,847 202,847"/>
-                <Baseline points="206,797 339,793"/>
-                <TextEquiv>
-                    <Unicode>gesch</Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextLine id="r_2_tl_10" custom="readingOrder {index:9;} atr {basis:single-D; conf:0.50;}">
-                <Coords points="559,692 1692,692 1692,799 559,799"/>
-                <Baseline points="561,770 933,756 1692,752"/>
-                <TextEquiv>
-                    <Unicode>st / vnnd dienett diss argument</Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextLine id="r_2_tl_11" custom="readingOrder {index:10;} atr {basis:single-D; conf:0.50;}">
-                <Coords points="184,791 645,791 645,908 184,908"/>
-                <Baseline points="188,865 395,861 645,842"/>
-                <TextEquiv>
-                    <Unicode>Inen hiehaͤr</Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextLine id="r_2_tl_12" custom="readingOrder {index:11;} atr {basis:single-D; conf:0.50;}">
-                <Coords points="654,764 1729,764 1729,865 654,865"/>
-                <Baseline points="656,840 1083,824 1729,824"/>
-                <TextEquiv>
-                    <Unicode>Im gruͤnd nicht / dann der Pro//</Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextLine id="r_2_tl_13" custom="readingOrder {index:12;} atr {basis:single-D; conf:0.50;}">
-                <Coords points="251,832 1706,832 1706,962 251,962"/>
-                <Baseline points="253,941 741,919 902,904 1706,896"/>
-                <TextEquiv>
-                    <Unicode>hett wil allein sagen / das das urtell schon /</Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextLine id="r_2_tl_14" custom="readingOrder {index:13;} atr {basis:single-D; conf:0.50;}">
-                <Coords points="202,908 1735,908 1735,1085 202,1085"/>
-                <Baseline points="204,1022 1098,976 1733,966"/>
-                <TextEquiv>
-                    <Unicode>wer den kunp Nabuchodonosor agangen</Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextEquiv>
-                <Unicode>Dollgt ein erklarng Eeolomapadu / des ortts
-damlis
-Wo man aber die schrifft
-gruͤntlich ersuͤchett / So hatt es den verstand /
-
-st In verschaffug der waͤchttern gesprochen /
-unnd im gesprach der heiligen erfragt / hie lst
-offenbar / das doch dehem melldung des gebetts
-gesch
-st / vnnd dienett diss argument
-Inen hiehaͤr
-Im gruͤnd nicht / dann der Pro//
-hett wil allein sagen / das das urtell schon /
-wer den kunp Nabuchodonosor agangen</Unicode>
+                <Unicode>Vollgt ein erklarung Ecolomapadij / des ortts
+danielis 4to / Wo man aber die schrifft
+gruͤntlich ersuͦchett / So hatt es den verstand /
+disß ist in verschaffung der waͤchttern gesprochen /
+unnd Im gespraͤch der heiligen erfragt / hie ist
+offenbar / das doch dehein melldung des gebetts
+geschechen ist / vnnd dienott disß argument
+Inen hiehaͤr Im grund nicht / dann der pro//
+phett wil allein sagen / das das urteil schon /
+uber den kung Nabuchodonosor ergangen
+sye /
+Berchtolldus /
+Ich frag
+ob ir
+bekennen /
+das Cristus /
+ein genuͦg//
+samer mitt//
+ler sye /
+Buͦchstab /
+Ja Ich be//
+kenns /
+Es ist genuͦgsam anzoͤigt / das
+Cristus unser einiger mittler ist / desß //
+halb wir deheins andren mittlers
+bedorffen / des Spruch / Danielis halb /
+ist ein vision / und gesicht gsin / und
+erschinung / Nitt das die heligen</Unicode>
             </TextEquiv>
         </TextRegion>
     </Page>

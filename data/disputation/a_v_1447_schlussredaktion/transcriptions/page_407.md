@@ -1,31 +1,28 @@
 # Seite 407
 
-bseder order eus
-wie ir sagtn ist der
-lyb vnd das bbit
-Am Wij cay
-krff / at der worten vsgengebt ed //
+krafft / lutt der worten / vßgetheillt / werde /
 Oecolampadius
-Jer pfanren och hawgeen / Die rlassed ven
+Her pfarrer Ich hoͤrt gern / Das ir lassend vallen /
 Das das woͤrtly ist nitt wesenlich genomen
-werde/ Vso dermassen / das das bra
-goͤtlichem wesen vereind art werd / Ir ne //
-mend aber ein figurliche red an / Das ist bols
-vie heissen / vnnder dem brot / ist der he
-vnde denwin st das blut / so volgt m/
-off vwer red / Das das brot nit ist der
-hes vnnd de win nit ist Das blit siter
-edenfiguͤrliche red bringent Ir nun by / mitt
-schrifften / Dan der spruch will uͤchmint
-allso klar sin wie ir hand fuͤrgen /
-e n pfarrer von Sant gallen
-ff die nechscgen frignn dortois e
-Campadij nit not mit warten wider zuͦ ifferm
-vrsachet mich zuͦ diser antwurt / Im gegeten //
-Der sri pei zun hene v
-Das bot wehee ir brechen Ist das d
-vstheillung / des lebs Christ Dann die we
-mit den nndern aenis / oder alridenlon v
-Danz e Daruf ir sigen Doch vnd
-werffen wir atlwoeg vnsern verstand / emner chr /
-tenlicher erkeig ven ogen de olangis
+werde / Also dermassen / Das das brot /
+goͤttlichem wesen vereinbaret werd / Ir ne //
+mend aber ein figurliche red an /. Das ist Sols
+vill heissen / vnnder dem brot / ist der lyb /
+vnder dem win ist das bluͦt / so volgt nun
+vff uͤwer red / Das das brot nit ist der
+lyb / vnnd der win nit ist das bluͦt, sonder vnder Inen (wie ir sagt) ist der lyb vnd das bluͦt soͤlche
+figurliche red bringent Ir nun by / mitt
+schrifften / Dan der spruch will uͤch nummen
+allso klar sin / wie ir hand furgen /
+Am XVj tag Jenners.
+Pfarrer von Sant gallen /
+Vff die nechstgen frag mins her doctors Eco //
+lampadij nit not mitt worten wider zuͦ aͤffernn
+vrsachet mich zuͦ diser antwurt / Im gegeben /
+Der spruch pauli ja zun Chorinthern x cap: vnd
+das brot welches wir brechen / Ist das nit die
+vßtheillung / des lybs Christi / Dann die wysse
+mit den anndern accidentijs / oder accidentibus vns
+Darzuͦ vrsachet / Daruff wir sagen / (doch vnder
+werffen / wir allweg vnsern verstand / einer chri /
+stenlicher erklaͤrung) / vermogen / die obangezog

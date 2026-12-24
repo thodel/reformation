@@ -1,41 +1,36 @@
 # Seite 455
 
 Nach mittag
-jung wechter, erwidderfrawen. Gruͤtz, so hat
-pußner zuͦ Schenck, der lichtiger von Brugg, noch der ander
-Erbarm
-offtlich gepredter weisens, das der widerprachers
-tag der minung hernn ander,
-zuͦ letst ouch seegelägen hatt, Hanns
-ich inn ankommen und beger, wo er sölicher
-meng uff wir, die gnad und ursach
-angesechen, so wol ist in fürsten, dannait ge
-trungen.
-also der in holt, siner predt, uff das
-errett und ruff der seligen aufrocklig
-e
-Tigurum
-uß der kaiser guͦt. Nachkommen usß demm ortt das tel
-mitt deß worten, wie doch indes nachabens
-sprochen hab , zum volcher lassend aus nëfe in den
-hiewol, so wen sig gott unser erbarmen und
-hatt zuͦ verstan, etc. Wir indes nitt hab gesprochen,
-lasend uns zu gott rüffen , sonder in die himel
-so wart sich gott unser erbarm, hett welhen
-gheßen. Das mitt unrecht syg zuͦ gott ouch
-Erheig aber, vermanett, das volck zeruffen
-in die himel, was da der himel siend, so
-bervon er uss der 18 psalmen, der himel ver
-kundt, bin lob, uß dem er vermeint, das
-sind die seligen hellig inn himel. Amms
-beger ich zuͦ wäser, es er mag der meint
-S.
-Lottstetten, kilchherren zu Brugg, ersamen her Dieterl und ich einworer
-nur im
-von dem Biderman antwurt geben
-miner predes halb, so an aller gelys tag zu Brugg
-zu dem trüsterlich volck geschah, antristend
-der hochgelobten junckfrouwen Marie und aller gottes
-helgen fürbitt, ob ich dis nachmoch verjeche, muͦtt
-verwüst, ich wie do semal ich geleret hab, also verjechen
-S.
+Hans wechter / Erwirdi: frommen / Christen Es hatt
+purßman zuͦ Schenck /
+enberg. /
+der Lütpriester kilchherr von Brugg wider disen artickel
+offenlich geprediet welichs ich dem widersprochen hab /
+nach lut miner g hern mandat / we//
+liches zuͦ lettst ouch an si gelanget hatt / Darumb
+ich inn ervordern / vnd beger / wo er sölicher
+meinung noch wär sine gründ vnd vrsachen
+anzezeigen / so wil ich im früntlich antwurtt gen /
+also der inhalt / siner predie / trugen trungen / vff das
+fürbitt vnd anrüffen der seligen / anfancklich
+vß dem Erst andern ersten / buͦch Machabeorum vß dem 4 14 2 mach capittel
+mitt den worten wie das Judas Machabeus / ge//
+sprochen hab / zuͦm volch lassend vns rüfen in die
+himel / so wirt sich gott vnser erbarmen. Vnd
+hatt zuͦ verstan gen / wie Judas nitt hab gesprochen
+lasend vns zuͦ gott rüffen / sonder in die himel
+so wirt sich gott vnser erbarmen / hett wol zuͦ//
+glasen / Das nitt vnrecht sig zuͦ gott ouch
+rüffen / Er heig aber / vermanett das volk zerüffen /
+in die himel / was aber die himel siend da
+bewert er vß dem 18 psalmen. Die himel ver//
+künden din lob / vß dem er vermeint das
+siend die seligen oder helgen im himel / Darumb
+beger ich zuͦ wüssen / ob er nach der meinung sig
+Lottstetter kilchherr zuͦ Brugg / Ersamen ho Diewil vnd ich ervordert
+bin von dem biderman / antwurt zegeben /
+miner predie halb so an aller helgen tag zuͦ Brugg
+zuͦ dem christenlichen volk beschehen / antreffende
+der hochgelopten junckfrowen Marien vnd aller gottes
+helgen fürbitt / ob ich die nachmals verieche / oder nitt /
+Antwurt ich wie dozemal ich gelert habe / also verieche

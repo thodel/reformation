@@ -1,34 +1,29 @@
 # Seite 63
 
-Bo / her / schultheß es hatt vn kirchen
-lythfruͤd ein glichnus die er
-harfuͤrt brucht dz wie ein
-houpt vnd ein diener mitt mancher
-siner
-syn in eim rych / vnd so man die
-glichnuß halltett gegen vnser redde
-so wyll er damitt bewaͤren das pet /
-ein diener vnd ein houpt syg das er
-ein diener syg wirtt der luthre nitt
-lougnen / dan es sichselbs mitt der
-gschrifft bewert ist vnd in allen sinen
-spruͤchen sich anders nit erzugt hatt
-warumb aber pe / ein houpt sy da begeren
-wir
-gschrifft vß / da lit der hafft dz
-muͦßtu zuͦ bewaͤren / zum 2ͦ / dz er
-sich beclagt er moͤg vnser verant /
-wurten nit fassen bedunckt vns nit
-billich dan sy lanck vnd gester
-gethon haben wir nuͤtzen wyssen
-von ganttwurt
-buchsinger / das der h s / pet / moͤge geheissen
-werden
-ein houpt ist gnuͦg clar / gester
-hatt min meg bruͦder das verstanden
-dz wol moͤge nit recht gnemps
-werden
-ein houpt in der gschrifft
-von reigerung vnd gwallt wegen
-sins richs /
-nun s / pet /
+B. fro. [...] es hatt ein kurtzen
+bscheid die glichnus die Er
+harfure bringt dz einer ein
+kung hertzog hertzog vnd ein diener sy mitt einander
+syn in ein rych / vnd so man die
+glichniß halltett gegen vnserm handel
+so wyll Er damitt bewaͤren das pet.
+ein diener vnd ein houpt syg das Er
+ein diener syg / wirt der bichter nit
+loͤugnen / dan es gnuͦgsam jetz mitt der
+schrifft bewert ist / vnd in allen sinen
+spruchen sich anders nit erfunden hatt
+warumb aber pe. ein houpt sy da begaͤren
+wir schrifft vmb / da lit der hafft dz
+muͤst jr bewaͤren / zum 2o / dz Er
+sich beclagt Er mog vnser verant//
+wurten nit fassen bedunckt vns vn//
+billich dan sin lange red gester
+gethon haben wir muͤssen vassen
+vnd verantwurten
+bichtiger / das der h S. pet / mug geheyssen
+werden ein houpt ist gnuͦg clar / gester
+hatt mir m. bucerus das nachgeben
+dz Saul recht mag recht genempt
+werd ein houpt in der gschrifft
+von regierung vnd gwallt wegen
+sines kungrichs / dz nun S. pet /

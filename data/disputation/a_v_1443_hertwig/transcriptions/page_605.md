@@ -1,41 +1,31 @@
 # Seite 605
 
-nie uff atrich / sur den / andie hittet
-licfez
-Beschicht usß Gruder /cleber / wilche
-lebe dier von den Heilichen
-mer-
-mell / moner, wurdt gern den
-So
-ingli/
-er named uenschrifft appe //
-talipsis zaͤgt urs genuͦg a / Clas
-Esnitt JJohanus des Cagelisten
-st / der allso luͤttet
-des hailigen Joha s
-geschwig der Cerprr
-AAppotalipsih
-gheblogi/
-Abier der heilig
-tlig furbitt / usß dererst Eppistelland Cornthies
-Dandn das sis
-der lirbr sye
-sie von den Hilg itt geinmen
-werde / Stryttet glych alls vil / Alls
-vornale das argnnet vor
-lychra vnd de glider/ drn
-nir nitt die liebo beschribeen wirdt
-ie die selig
-6
-imwell Har
-eu /die ei ewige win vnd
-red Is
-etl nner
-alles leyrd / vnnd
-Ser ess windt
-Hie leschrt be dis lyebe die wir
-votschen J disem zytt haren /
-Ad heisttt das wort die wele
-windt nitt wn dae geele / tt
-allso by Paulo / gAder die lilhe
-faͤllt nitt/ und anlassen unns /
+hie uff ertrich / für den andren bittet
+Beschicht uß Bruͤderlicher liebe / woͤlche
+liebe die von den heiligen Im
+himmell / niemer mer wurdt genommen
+1a ad Co 13 /
+Zwingli
+Der nam und uberschrifft Appo //
+calipsis zoͤigt uns genuͦg an / das
+Es nitt Johannis des Euangelisten
+Ist / der allso lüttet / Appocalipsis
+des heiligen Johannis Theologi / Ich
+geschwig der lerern / Aber der heiligen
+seligen fürbitt / uß der ersten Eppistell ad Corinthios
+13 / darumm das si / In der liebe syen
+die von den heilgen nitt genommen
+werde / Stryttet glych alls vil / alls
+vormaln das Argumment von
+Lychnam / und den glidern / dann
+hie nitt die liebe beschriben wurdt
+die die selig In himmell ha //
+ben / die Ein ewige wunn und
+froͤud Ist / an alles leyd / und
+bekümmernuß / Sunnder es wurdt
+hie beschriben die liebe die wir
+moͤntschen In disem zytt haben /
+und heisst das wort die Liebe
+wurdt nitt von Inen genommen / nitt
+allso by Paulo / Sunnder die liebe
+faͤllt nitt / und annlassen uns /

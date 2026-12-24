@@ -1,44 +1,34 @@
 # Seite 242
 
-wytt vonnir keret / Mtich nien / mitt moͤntschen
-gebott vnnd lere sörchtet / Sich darum wurd Ich/
-noch mer wunder / nitt dissem volk began /
-wunderbarlich unnd seltzam / das die wyscheyt
-siner kluͤgen / zu grund faren / vnnd der verstand
-siner verstaͤndigen / zuͦ beden gan windt /
-Diss sind die wortt des Herrn / die sich in
+wytt von mir keret / Mich nun / mitt moͤntschen
+gebott vnnd lere foͤrchtet / Sich darum wurd Ich /
+noch mer wunder / mitt disem volk began /
+wunderbarlich vnnd seltzam / das die wyßheyt
+siner kluͦgen / zuͦ grund faren / vnnd der verstand
+siner verstaͤndigen / zuͦ boden gan wurdt /
+Disß sind die wortt des Herrn / die sich in
 gegenwurttiger zytt vor ougen erzoigen / wie
-sich die so montschen satzungen gementhieltten /
-So vnverstanden am wort gottes abremren /
-Diewyl mi gott der herr mitt wil / das wir
-im nenderhintt dienen / nach unnserm gutt
-beduncken / dentronom 1r sJa Eo das / das
-wir hoch achtten / Ein gruͦwell vor gott
-st /aute 16 dap / So kan / vnnd mag /
-in jettbicher frommer Crist ermaͤssen / von
-vollicher kilch / oder versamnung die syen /
-die von aller wellt / woͤllen geacht / unnd
+sich die so montschen satzungen gern enthieltten /
+So vnuerstanden am wort gottes abrennen /
+Diewyl nun gott der Herr nitt wil / das wir
+im niendert mitt dienen / nach vnnserm guͦtt
+beduncken / deutronomij 12 / Ja So das / das
+wir hoch achtten / Ein gruͤwell vor gott
+Ist / Luce 16 Cap . So kan / vnnd mag /
+Ein Jettlicher frommer Crist ermaͤssen / von
+wollicher kilch / oder versamnung die syen /
+Die von aller wellt / woͤllen geacht / vnnd
 genampt sin / vaͤtter in der geistlikeyt /
-Mteister vnnd richtter uber das gottlich wortt /
+Meister vnnd richtter vber das gottlich wortt /
 Item die sich angenommen haben / dem
-voll gottes / mitt troͤwuͤng ewiger verdam
-nuͤng zuͦbietten / vnnd zuverbietten / die
-ding / die unns / gott / weder gebotten / noch
-verbotten hatt item die da gewoͤllen ha//
-ben / das man ir satzuͤng styffer haltte /
-dan gotts gebott / Ja das man si / In allen
-dingen vbler förchtte dan gott / Waͤr mag
+volk gottes / mitt troͤwung ewiger verdam//
+nung zuͦbietten / vnnd zuͦuerbietten / die
+ding / die vnns / gott / weder gebotten / noch
+verbotten hatt / Item die da gewoͤllen ha//
+ben / das man ir satzung styffer haltte /
+dann gotts gebott / Ja das man si / in allen
+dingen vbler foͤrchtte dann gott / Waͤr mag
 diser mitt sinem huffen / annders sin / dann
 der gruͤwell / der sich gesatzt hatt / an die
-Satt gottes / das ist in der Cristgloubigen
-Herzen /atther 25 / unnd damelis8 Cap
-3
-he
-he//
-4
-bet
-en
-ster
-6
-I
-in
+Statt gottes / das Ist in der Cristgloubigen
+Herzen Matthei 24 / vnnd danielis 8 Cap

@@ -1,35 +1,34 @@
 # Seite 525
 
-wir min sächen / vnd erfaren / uss dem ersten in //
-satz deshern nachtmal / das si die maͤss näm/
-men / ob Cristus da geopfert hab / der sich
-zuͦppffern bevolchen / dan so wir albe dug
-von wortt zuͤ wortt ermaͤssen / So erfindt es
-such / das Cristus / ein gemeine gedaͤchtnuss //
-allen Cristen / des einest verbrachtte opffens am
-Cruct in sinem nachtmal bevolchen hatt/ Er
-pricht/ Naͤmend Essend / das Heisßt nitt
-opfein / dancksagen heist nitt opfein / de
-tuͤngern geben zuͦessen / Heisst nitt opfem /
-Sellchs thien zugedenken / vnd verkunden den
-od des herren / heisßt nitt opfem / Elouben
-das Cristus sin lyb hab geben / sin unns in
-tod / unnd sin bluͤtt vergossen / zuͦvergaͤbn
-der sund / nitt im nachtmel / Sunder emn crnt
-Heisszt nitt opfern / zuͦ dem nachtmal des herrn
-kommen wir / das wir unnsern glouben be //
-zuͦgen vnnd unns bruͤderlicher liebe arbiettend /
-Alls nuttglider des lybs Cristi / das Jst aber
-nitt opfern / Allso erfindt sich uss den wortten
-unnd der thatt Cristi / Im nacht mal / das er
-niitt geopfert noch uns zuͦo pfren beulchen /
-hatt / Rim anndern / der da opfert / Seh
-wurdigersin / dan das er opfert / dann das
-epfer Ist umb des opfrenden willten / ange //
-näm vordem angesicht gottes / Gott hatt an/
-gesaͤchen / den Abell / unnd sie gaben
-die //
-wyl min die priester / Cristum woͤllen /
-gott dem vatterr / uffopffern / fur laͤben dige/
-unnd tod / So muissen si je besser sin / doten Bii //
-stucs ob si schon / die boͤsten waren / ad hebrers
+wir nun saͤchen / vnd erfaren / usß dem ersten In //
+satz des herrnn nachtmal / das si die maͤsß naͤm //
+men / ob Cristus da geopfert hab / oder sich
+zuͦopffern bevolchen / dann so wir alle ding /
+von wortt zuͦ wortt ermaͤssen / So erfindt es
+sich / das Cristus / ein gemeine gedaͤchtnisß /
+allen Cristen / des einest verbrachtten opffers am
+Cruͤttz In sinem nachtmal bevolchen hatt / Er
+spricht / Naͤmend Essend / das heisßt nitt
+opfern / dancksagen heisßt nitt opfern / den
+Jungern geben zuͦessen / heisßt nitt opfern /
+Sollichs thuͦn zuͦgedenken / vnd verkunden den
+tod des herrnn / heisßt nitt opfern / Glouben
+das Cristus Sin lyb hab geben / fur vnns In
+tod / vnnd sin bluͦtt vergossen / zuͦvergaͤbung
+der sund / nitt Im nachtmal / Sunder am crutz /
+heisßt nitt opfern / zuͦ dem nachtmal des herrnn
+kommen wir / das wir vnnsern glouben be //
+zuͤgen / vnnd vnns bruͤderlicher liebe erbiettend /
+Alls mittglider des lybs Cristi / das Ist aber
+nitt opfern / Allso erfindt sich / usß den wortten
+vnnd der thatt Cristi / Im nachtmal / das er
+nitt geopfert noch vns zuͦopfern bevolchen
+hatt / Zum anndern / der da opfert / Sol
+wurdiger sin / dann das er opfert / dann das
+opfer Ist vmb des opfrenden willen / ange //
+naͤm vor dem angesicht gottes / Gott hatt an //
+gesaͤchen / den Abell / vnnd sine gaben / die //
+wyl nun die Priester / Cristum woͤllen /
+gott dem vatter / uffopffern / fur laͤbendig
+vnnd tod / So muͤssen si Je besser sin / dann Cri //
+stus ob si schon / die boͤsten waͤren / ad Hebreos

@@ -1,35 +1,31 @@
 # Seite 517
 
-das er Iren / sin waͤstlichen lyb /
-Blütt erd flesch / v der der gestalb//
-des brotts us wyns zessen giebe
-hab fidt nan dargethen / Jni
-uchen , ord ug der natir / an den
-Der da ubernatrlich gebore Ist / alls
-ser gloib clarlich anzaigt ist /
-oberen uss der
-frören arie
-vore lass es allso E
-ufft biliben
-gelegter
-Balltherus,
-ligt rtt anwerSchriss /
-r hinr vechechen / das wir / der
-getoͤdten oder krutzgetn rychram
-Nin hatt er erpfi Stlich ge //
-litten / So musszten wir in ouch
-epfundtlich esse,
-Ptarrer von Appatzell
-Prage Ich Imn , ob doch Cristu sein
-andren lyb hab / de i den er
-gelitte / gestorbn / v
-ͦ hdell gefa //
-re Ist / oder ober mer dann eins lyb gehapt
-ab /
-Vallcherns/
-er bedorff nich nitt fragn, gtern
-datwurt, uff nin Sillogisin
-Os derlichn
-Cristi /lyblich r
-apfuotlich gessen werde /
-gelegten Schrifft, das wöllenti
+das er Inen / sin waͤsenlichen lyb /
+Bluͦtt vnd fleisch / under der gestallt
+des brotts vnnd wyns zuͦ essen geben
+hab / findt man dargethan / In miner
+Ingelegten Schrifft / Was woͤllen Ir
+suͦchen / ordnung der natur / an dem
+der da ubernaturlich geboren Ist / alls
+unnser gloub clarlich anzoͤugt Ist /
+Geboren uss der Junkfrowen Marie etc
+vnnd lass es allso by Ingelegter
+Schrifft Coppy beliben /
+Walltherus /
+Es ligt nitt an uwer Schrifft
+Ir hand verJaͤchen / das wir / den
+getoͤdten oder krutzgoten Lychnam
+essen / Nun hatt er enpfindtlich ge //
+litten / So muͦssten wir In ouch
+enpfindtlich essen /
+Pfarrer von Appatzell /
+Fragen Ich Inn / Ob doch Cristus / ein
+andren lyb hab / dann In dem er
+gelitten / gestorben / vnd zuͦ himmell gefa //
+ren Ist / oder ob er mer dann einen lyb gehapt
+hab /
+Walltherus /
+Ir bedorffen mich nitt fragen / gebenn
+Antwurt / uff min Sillogisimum /
+Ob der Lychnam Cristi / lyblich vnnd
+enpfindtlich gessen werde /

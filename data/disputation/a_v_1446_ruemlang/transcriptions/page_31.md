@@ -1,27 +1,26 @@
 # Seite 31
 
-willen, die das hocht hatt über die glider
-deß liben das es die andern glider wisett und
-regiern, in den usseren wercken, zu dem
-andern (das die göttlich geschrifft, anzeigt)
-(das Thrus) ouch hatt gesetzett Einen statthalter
-der gemeinen kilchen) hie uff erden, (deß
-gwalt auch in dem himel krafft hatt, von
-dem hand wir, Jois primo, da Andrees
-sinen bruoder Simonem zu dem herrn Jesu für
-und sprach vor hand messeam funden,
-Da der herr Jesus Simonen Ansach do
-Sprach er Clubist Simon ein Sun vois
-Du Wirst, furhin herr heisen Cephas, Clas
-wirn ussgelegt Petrus, Tephas ist griechisch
-und ledurch ain hopp, Item Matt. 16.
-du bist Petrus und uff den felsen wird
-Ich buwen nun kirch keltz, und die
+willen / die das hopt hatt über die glider
+deß libs das es die anderen glider wisett vnd
+regiert / in den vsseren wercken / zuͦ dem
+anderen das die göttlich geschrifft / anzeigt
+das Christus ouch hatt gesetzett einen statthalter
+der gemeinen kilchen hie vff erden / deß
+gwalt ouch in dem himel krafft hatt / von
+dem hand wir / Jois primo / da Andreas
+sinen bruͦder Simonem zuͦ dem herrn Jesu fuͦrt
+vnd sprach wir hand Messiam funden /
+Da der herr Jesus Simonem ansach do
+sprach er duͦ bist Simon ein sun Jois /
+duͦ wirst / fürhin hein heisen Cephas / das
+wirt vßgelegt Petrus / Cephas ist griechisch
+vnd bedüt ein hopt / Item Matt. 16.
+duͦ bist Petrus vnd vff den felsen wird
+ich buwen min kirch / kilch / vnd die
 porten der helle werden dir nitt mögen
-widerstan, und der werd ich geben des
-schlüsseren deß richs der himmlen, unnd
-alles das an wirst buch uff erden, das
-wirt gebüngen sin in den himlen unnd
-was du entbindest uff erden, das wirt
-anbringen in den heubn,
-vendidit purkrecht
+widerstan / vnd dir wird ich geben die
+schlüssel deß richs der himmlen / vnnd
+alleß das du wirst binden vff erden / das
+wirt gebunden sin in den himlen vnnd
+was duͦ entbindest vff erden / das wirt
+entbunden in den himlen /

@@ -1,44 +1,30 @@
 # Seite 476
 
-Burg.
-solichs ansechens sind, wo man von glouben,
-wil darvon
-d.
-S.
-söll und die neunsten
-sind.
-et
-geliepten guͤttern, kaysen,
-er gegegraffte, ouch aportyete.
-datto so hatt siz der schulmeister nüt zu beklagt
-Diewil wir bluͦtz sind, söllind wir uns
-diß ortreffe, so der swester in kertz brucht und
-so ver von der falligen würtz traten wäsen.
-wir nitt wolich evangelii verfolgen haben, so
-dorbi aufuch w. 24 , das wol etc . haben mögten
-gstriben und die so da sagend, das der potalyss
-ett sige, das deß evangelisch der sagend ouch, das
-der Kestel zuͦ Oͤsterrich, mit paule sey u.
-werchen heptel, unser schutzgantzen, was man
-verstand aller gmeind hatt wider etc . meß
-das sie nitt ein opfer sig .
-Wingwi wir bruchend gefu , das de Christenlich
-kilig briefen aber, edles in sinem werd, es
-ſind bürcher zu alij Testament , weliche XX
-S.
-der schweils, der summa, der heliger gschrifft
-mir habend aug und vester zuͦ bewaren etc. Wir
-wordung erloupaden, gartt ist, also sind
-ohne
-von Tistan der beweinß der
-kilchen, ist mitt des bawären, der inen den
-biß pfl . seinden das lewaren aller resten staubig
-er suchen, dero korns, wer nitt nämend,
-bewonuß verschwert, funden deß glauren
-verworffen wer, nitt gleg, wer ouch der weber
-in der kibis nitt vorworffen werdend .
-So
-der
-des
-1671 .
-Herr
+sölichs ansechens sind / wo man von glouben handlen
+wil das man man vß sölichen büchern / kontsch bringen bringen nämen
+sod söll / die nempt vnd die nempt man / Agiographa / och vnd Apocrypha /
+darumb so hatt sich der schuͦlmeister nüt zuͦ beklagen /
+Buͦch. Diewil wir Christen sind / söllend wir vns
+deß behelffen / so die Christenlich kilch brucht vnd
+so wir von der selbigen würden tretten / wüsten
+wir nitt welich euangeli wir sölten halten / so
+doch erfunden wirt / das wol x haben euangelia
+gschriben / vnd die so da sagend das Apocalipsis
+nitt sig Johannis deß Euangelisten. die sagend ouch das
+die Epistel zu den Hebreern nitt pauli sig vß
+welicher epistel vnser gegen parthig nach irem
+verstand allen gründ hatt wider die Meß
+das si nitt ein opfer sig /
+Zwingli Wir bruchend gern / das die Christenlich /
+kilch brucht Aber iedes in sinem werd Es
+sind bücher im alten Testament / weliche die
+kinder Israels / zuͦ inn der summ / vnd zal / der heligen gschrifft
+nie habend angnomen / ützit zuͦ bewaren etc. / wie
+vor durch Ecolampadium gerett ist / also sind
+ouch im nüwen Testament / die bewerniß der
+kilchen / ist nitt das bewären der ie neu kumenden /
+bischoffen sonder das bewaren aller recht gloubigen
+Die bücher / dero kontsch wir nitt nämend
+in bewerniß der schweren hendlen deß gloubens
+verwerffen wir nitt / glich wie ouch die wiber
+in der kilchen nitt verworffen werdend So

@@ -1,37 +1,34 @@
 # Seite 625
 
-ab / soͤlle sin / alls ein richtter schytt jn
-sachen des gloubens / vnnd dero buͤcher dcheins /
-Andre buͤcher werd gelaͤsen / darumb
-abgeschla ‖ gen / ‖ das si eintweder guͦtt Exempell oder ouch
+uns / soͤllen sin / alls ein richttin schytt In
+sachen des gloubens / unnd dero buͤcher deheins
+wurdt
+Inen
+abgeschla //
+gen /
+Andre buͤcher werden gelaͤsen / darumm
+das si eintweder guͦtt Exempell oder ouch
 ermanung haben / Aber doch nitt
-soͤllichs ansaͤchens sind / Wann man
+sollichs ansaͤchens sind / Wo man
 vom glouben handlen wil / das
-vsß soͤlchen Buͤchern kuntschafft naͤmen
-soͤll / die naͤmpt man
-Apocripha / vnnd darumb hatt
-sich der Schuͦlmeister nuͤt zuͦbeklagen /
+usß solchen Buͤchern kuntschafft naͤmen
+soͤll / die naͤmpt man Agiographa
+und Apocrypha / unnd darumm hatt
+sich der Schuͦlmeister nuͤtt zuͦbeklagen /
 Buͦchstab
-Diewyl wir Cristen sind / Soͤllend
-wir vns desß behelffen / So die Cri/
-stenlich kilch brucht / vnnd so wir von
-derselbigen wurd traͤtten / wuͤsßten
+Diewyl wir Cristen sind / Sollen
+wir uns desß behelffen / So die Cri //
+stanlich kilch brucht / und so wir von
+derselbigen wurden traͤtten / wuͤsßten
 wir nitt woͤllich Euangelia / wir
-soͤltten haltten /
-So doch erfunden wirdt
-das wol zehen haben
-geschriben / vnd
-die
-Euangelia
-so da sagen
+soͤltten haltten / So doch erfunden wurdt
+das wol zehen haben Euangelia
+geschriben / und die so da sagen
 das Appocalipsis nitt sye Johannis
-des
-Euangelisten / die sagen ouch / das
-die Eppistell / zuͦ den Hebreern / nitt
-Pauli sye vsß woͤllicher Eppistell
-vnser gegenparthy / nach jrem verstand
-Allen grund hatt / wider die maͤsß das
+des Euangelisten / die sagen ouch / das
+die Eppistell / zu den Hebreern / nitt
+Pauli sye / usß woͤllicher Eppistell
+unser gegen parthy / nach Irem verstand
+Allen grund hatt / wider die maͤsß / das
 si nitt ein opfer sye
 Zwingli
-/ wurdt
-jne

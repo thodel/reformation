@@ -1,48 +1,37 @@
 # Seite 110
 
-„6
-diss ortt / on solliche r gemeind / lutt
-er
-se wortt unsers Herr esu Cristi /
-verstande werdn mu/
-e lt
-wöllicher
-ei jeder Crist / Bauballi kommen /
-unnd so er zu sicht suͤndigen / nach
-vorgander warlg angeben
-dan der
-moge
-aifs
-vorgeleisen / claclif
-nittet / des frrens halb aber / Beken
-Es Ist dehein gemein uff erde wenn
-lych moglich waͤr / das alle Cristen
-off den gantzen erdboden szosamen
-kaͤmen / das se nitt in vilen din
-n rren mohin / Es wurdt
-Ir weiner sin / Im wuͤrdt gebifren
-zuͦbetten, Herr vergib unns gnnser schuͤlld
-Do un suͤnd / da ouch irrthum /
-alnn Ich vorgesagt hab nach der
-ler eali / rir der gerecht
-inemegnen jlouben liebt / allso
-nuss er ouch sin eygen urt eil
-unnd verstand des göttlichn orttes
-haben wie koͤnd ichh aiber Agen
-+
-gloub minel errn CDotteunwen
-h nach mit erkadt Haͤtte / was
-sin red war /
-arne hatt
-es die gestallt / din
-muͤss Minne sit
-Jeder Crist
-selbs writt Paulo
-wuͤssen / mitt woͤlliche er glpufet
-habe
-So aben ein
-wrist
-V Sundi /
+disß ortt / von sollicher gemeind / lutt
+Das der wortt unnsers Herren Jesu Cristi /
+verstand werden muͦsß Zuͦ woͤllicher
+ein Jeder Crist / so alls balld kommen /
+unnd so er In sicht sundigen / nach
+vorgander warnung angeben muͦss moge
+Dann der Text vorgelaͤsen / clarlich
+luttet /
+Sundi //
 gett aber
 din
-bruͤder
+bruͦder
+ꝛc
+Des Irrens halb aber / Beken
+Ich / Es Ist dehein gemein uff erden / wenn
+glych moglich waͤr / Das alle Cristen
+uff dem gantzen erdboden / Zesamen
+kaͤmen / Das si nitt In vilen din //
+gen Irren mogen / Es wurdt Je
+Ir keiner sin / Im wuͤrdt gebuͤren
+Zuͦbetten / Herr vergib unns / unnser schulld /
+Wo nun sund / da ouch Irrthum /
+Dann Ich vorgesagt hab / nach der
+ler Pauli / wie der gerecht In
+sinem eignen glouben lebt / Allso
+muͦsß er ouch sin eygen urteil
+unnd verstand des goͤttlichen worttes
+haben / wie koͤnd Ichs aber sagen / Ich
+gloub minen Herren Doctorn / wenn
+Ich noch nitt erkandt haͤtte / was
+sin red waͤre / Darum hatt
+es die gestallt / Ein Jeder Crist
+muͦsß fur sich selbs mitt Paulo
+wussen / mitt woͤllichen er gloubtt
+habe / So aber ein Crist

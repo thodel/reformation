@@ -1,48 +1,29 @@
 # Seite 264
 
-vun
-It ge
-wei
-eih
-en
-syc
-al
-mad
-attd
-e
-vegnn
-gi
-rs
-Bo
-1o
-Die erst schlißred
-Crstsin / sisund in denn dugen / Die gat/
-zuge se w e n n
-gerds Das wes ich bewiren vsß dem heillgen fnan //
-Da gott der
-gelisten Luce am xvii cap:
-her hatt gesprochen / Smnon / Spmon / nan
-war ems a v die
-er uͤch rutert / Wie den watzen / Dotr
-ich hin fur dich petenn / Das din gloub nitt /
-Mie hend
-faͤll vnnd du ettwan bekert /nc
-Par ofenliain we a isie en wrster gsan
-Der Sugs gesen gett dem allmechtigen / Ago
-ouch Christus / Das oberst houpt ist / der
-gaten hristenheit Inn denen / dungen dieda
-Namlich da/
-gegen gat / werden verhandlet /
-er geserichen hatt Erwer fuͤr In putten / das
-sin glous nit vffher Ppstrus aber wirdt ver //
-glicht vnnd verstanden / Durch den priser
-Baronem / Ddan wie demselbgen /empfllen//
-wie Das Isragelsch we iewl Ssen
-gieig vff den Berg / Rchyvay mit gott dem
-allmechtigen zereden /
-Allso hatt Christus
-ouch empfolen dem heilligen / Sant Perro / kurust
-Das er sallie sin ein verwaiset / des volcht vid
-verhrigen / Das ampt gott des hern / SSo er het
-gesprochen / bestattige dine hruͤder /
+Die erst schlußred
+wurst sin / sin mund In denen dingen / Die gott
+zuͦgehoͤren / Dise fygur wirt erfuͤlt In Christo vnd
+petro / Das will ich bewaͤren vsß dem heilligen / Euan //
+gelisten Luce am xxij cap: Da gott der
+her hatt gesprochen / Symon / Symon / nim
+war / Sathanas hatt uͤch eruordert / Vff das
+er uͤch ruͤterte / Wie den weitzen / Aber
+ich han fur dich pettenn / Das din gloub nitt
+faͤll vnnd Du ettwan bekert / etc Hie hend
+wir offenbarlich / wie Moyses ein obrester gsin
+Der Sinagog / gegen gott dem allmechtigen / Also
+ouch Christus Das oberst houpt ist / Der
+gantzen Christenheit / Inn denen / dingen die da
+gegen gott / werden verhandlot / Namlich da
+er gesprochen hatt / Er well fur In pitten / Das /
+sin gloub nit vffhoͤr. / Petrus aber wirdt ver //
+glicht vnnd verstanden / Durch den priester
+Aaronem / Dan wie demselbgen / empfolen
+was / Das Ißrahelisch volck / Diewyll Moyses
+gieng vff den Berg / Synay mit gott dem
+allmechtigen zereden / Allso hatt Christus
+ouch empfolen dem heilligen / Sant petro / furuß
+Das er soͤllte sin ein verwaͤser / Des volcks / vnd
+verbringen / Das ampt gott des hern / So er het
+gesprochen / bestaͤttige Dine bruͤder /
 Berchtoldus

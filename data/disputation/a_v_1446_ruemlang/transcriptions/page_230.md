@@ -1,60 +1,36 @@
 # Seite 230
 
-mit rechtgeschriften ußrichten können von wegen
-unser verlöbten namit ouch nitt haben das gott von uns
-wordern und weliches ein rettlich im by im selb erfarnen
-so volgt, das der schrifftz der gerichtikeit unnd
-gericht gottes, uns erschricke und verdammt, anzeigt
-das nu der gerechtikeit gottes gnuͦg beschechs, hatt
-gott der vatter, usß rechtem grund siner gnad sinen sun
-gsenn, das er werckt, der gerettikait, bsolt und
-erbstung, dero so gottes barnhertzen verwillenn.
-Sölicher gnad underpfand ist Christus, etc. S. S.
-mitt uns, wen wil wider rück. Das es aber got mit
-und hab, vernamen wir daruß, das er sinen eignen
-sun nitt verhonett, sonder den für uns all gebenn
-hatt. Wie mocht es sin, das er nitt alle ding
-uns mit inn gäbe, wo wir der außerweltigen Gottes
-schuldigen ( gott Ist bis der da rechtsuerigtt ) , war wil
-verdammen. Item ist die der gesterben ist, dawil mer der
-uffenwurd ist, welchais ir gerechten gottes unnd
-vertritt und hie vonnemand ir fromen herren, das
-gott sin gnädig verheissen und sin liebe gegen uns
-sinem eignen sun, besiglett, so er in tod für uns geben ist.
-zum andern, wen wil der ußwerckh beschuldigen
-So gott , der ist der si rechtuprimgett umb Cristus
-willen, in sun hatt gott der vatter ein wolgefallen,
-Es ist ouch kein namen underm himel in dem uns
-des heil widerfar, dann der namen unsers herren
-Iesu Christi, actorum 4. Dann er hatt sich selbs für
-vndt geben , vff das er vns X erlöszer von aller ,
-boschen und leid etc. Er spricht ouch nitt, wan ein aller
-geſchikt , dann er iſt die begnädigung für vnser ſind
-und nicht für unser Sünd allein, sondern für den ganzen
-welt, sondern Ioh. 2. Sölich und verglichen gegenwort habend
-uns bewegt mit dieser Schlussrede zu bekennen, das
-Aber bis allem unsern griffen gerechtigkeitt.
-erlangen
-die
-kein
-8
-beide
-Es ist
-—
-17
-mitten
-der
-in
-das
-vor
-bess
-sal
-lassen
-ben
-ist
-machen
-Ehr
-ſans
-haar
-ist
-wir
+nüt rechtgeschaffens vßrichten könnenn / von wegen
+vnser verderbten natur ouch nitt halten das gott von vns
+vordert / etc. weliches ein iecklich in by im selbs erfart /
+so volgt das die scherffe / der gerechtikeit vnnd
+gricht gottes / vns erschreckt vnd verdambt / anzougt /
+das nu der gerechtikeit gottes gnug bescheche / hatt
+gott der vatter / vß tieffem grund siner gnad / sinen sun
+gsent / das er werdt die gerechtikeit / loßgelt vnnd /
+erlösung / dero so gottes barmhertzikeit vertrüwennd /
+Sit sölicher gnad vnderpfand ist Christus Ro. 8. so gott
+mitt vns / wer wil wider vns? das es aber gott mitt
+vns hab / vernämen wir daruß das er sinen eignen
+sun / nitt verschonett / sonder den für vns all geben
+hatt / wie mocht es sin das er nitt alle ding
+vns mitt im gäbe / wer wil die vsserwelten gottes be //
+schuldigen? gott ist hie der da rechtuertigett / wer wil
+verdamnen / Christus ist hie der gestorben ist ja vil mer der
+vfferweckt ist / welicher ist zur gerechten gottes / vnnd /
+vertritt vns / hie vernämend ir frommen Christen / das
+gott sin gnädig verheisen / vnd sin liebe gegen vns / mitt
+sinem eignen sun / betzügett / so er in tod für vns geben ist /
+Zuͦm andern wer wil die vßerwelten beschuldigenn
+so gott / der ist der si rechtuertigett vmb Cristus
+willen / in im hatt gott der vatter ein wolgefallen /
+Es ist ouch kein namen vnderm himel in dem vns
+das heil widerfar / dann der namen vnsers herrn
+Jesu Christi / Actorum 4. dann er hatt sich selbs für
+vns geben / vff das er vns e erlößte / von aller /
+boßheit ad titum. 2. Er spricht ouch mitt namen von aller
+boßheit / dann er ist die begnädigung für vnser sünd
+vnd nitt für vnser sünd allein / sonder für der gantzen
+welt sünd / 1 Jo. 2. Sölich vnd derglichen gotzwort / habend
+vns bewegt / mitt diser schlußred / zebekennenn / das
+Christus sig allein vnser wyßheit gerechtikeit /

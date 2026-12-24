@@ -1,71 +1,33 @@
 # Seite 370
 
-verstand by diesen
-selbs oder nit dardebi, so
-est
-364
-nutzbar also ouch, der lyb Christi nit allein
-gecrütziget, sonder ouch lyblich gewesen, mit
-S.
-dem gross mitt ainig sin kum
-dann wo delli
-sind, das wortli nun fleisch, es kum neit, wort
-wol entschlossen.
-Künglich zu antwurus uff die ersten und herr
-verreden, sag ich, das in allen ußlegung der stett
-wir wol wytter söllend, was vor und
-noch gar, unnd also mitt der uszlegung uff den
-ban brb in ist kffer
-Das hier in diße
-kappittel und gfallen wert von Esslingen, derß
-Christi Christi herren, groeinen, sich ouch der wort
-der lobiger schlag ußstallt und so ouch lehnen.
-vom sinen fleiß redt. So wird her in diser worten
-sin fleist nitt ussgelassen, er doch so wellend
-wer oder verer besetzen, als eß was eum eignuß
-under vilen, der inn gar deß herren von wegen
-den geraten, wort und entprechsetz doch ettweg, la
-darab, laß aber und si der pottend von Ertzen
-empfangen, so erclart Christus: „Wo ist wort
-und sagt in frag, wiss erget uff das etc.
-dochter von sinem fleisch gwalt hatt, das es
-Grosser so hat wenden. Und sagt er künige abgericht
-brother frag, wolt er ir erstendend buͦch des
-suo
-wettsen uffsagen, do er fort was, und erhebt
-zu reden .
-die redt, wil ich übersagen, so ich herren
-handel ver. Wirt ir üch dan̄ ouch nigeren, diß
-verum
-wolt er hochfrelich wurd sonder so ir empfangen ,
-werch ir die richter
-zum
-2 .
-in cute .
-sonst so
-in
-und
-geben .
-kirchen
-deß
-Den
-Hod
-Das
-über
-ouve
-einen
-und
-laugnen
-in diser
-kro
-ungerechten
-14 ß
-ihm
-hatt
-worden .
-Den
-gewesen .
-wusten
-etc .
-stach.
-visch.
+für sich selbs aber mitt der liebi so ist si
+nutzbar also ouch / der lib Christi nitt allein ge //
+krützgett / sonder ouch liplich genossen mitt
+dem geist nitt onnütz sin kan mag / So vil ist vnser verstand by disem Spruch / Dann wo detli
+stünd das wortli min fleisch ist kein nütz weren
+wir wol entschlossen . /
+Huschin
+Kürtzlich zuͦ antwurten vff die ersten Inred Herr
+Benedicten sag ich das In allen vßlegungen der schrifft
+wir wol warnämen söllend was vor vnd
+nach gat / vnd also mitt der vßlegung vff der
+ban beliben / nun ist kuntlich / Das hie In disem
+kapittel red gehalten wirt / von essung deß
+fleisch Christi hierumb gebürt sich ouch dise wort /
+vff den selbigen schlag vßzelegen / vnd so ouch Christus
+von sinem fleisch redt so werde hie in disen worten
+sin fleisch nitt vßgeschlossen / ie doch so wellend
+wir den text besechen Eß was ein ergerniß
+vnder vilen / den jüngeren deß herren / von wegen
+der geretten wort vnd ergerten sich doch ettlich nitt
+darab / nach dem / vnd si den verstand von Christo
+empfiengend So erclärt Christus sin wort / witer
+vnd sagt In frages wiß ergert üch das ? vermeinen
+das er von sinem fleisch gerett hatt / das es
+geessen solt werden / vnd setzt ein kürtze abge //
+brochene frag / Wolan so Ir sechend den sun Sun deß
+menschen / vffstigen / do er fort was / vnd erfült
+die red / nitt / wil Im Innen aber sagen / so ich gen
+himel var / wert ir üch dan ouch ergeren / Alß
+welt er sagen / frelich ia nein sonder so Ir empfangen
+den / geist gottes helgen geist / werden Ir in richlich erkennen /

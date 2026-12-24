@@ -1,46 +1,47 @@
 # Seite 428
 
-Endlich
+Vnnder andren Ist gestern ouch huͤtt geredt
+worden / wie das die usserlichen wortt /
+tragen mitt Inn nitt allein das so si beduͤtten / das
+Sunnderlich
 ouch das
-Halesiastts
-ultin
-+Stimili
-oder nä-
-gell
-Stachell
-timiloch
-edenigd
-Snnder anden Ist gestern ouh Huͤtt gerdt
-word / wie das die ussrlichn wortt /
-tagen mitt I J nitlile das so si beduͤtten / das
-versihen gebuͤrrt sich ouch zuͦuerartwuͤrttn / vnd
-sag allso vil darzu /Man sal saͤchen unacht
-/die natur / der worttr wie Jich
-von gott giben sye / den den usselichen
-Awortten / alls Elementen / Jst nittier
-zurert verlichen /darn zubeduttenn /
-Die Inenliche wortt / Se vorhin In der
-dem hertzn des auntstee sind / vn
-wo den usserlichn wörte merzu
-ge wurdt da sollichs beduͤttrs
-znd erndrens / So nag er gracht werd
-fur ein n oubery / dan was ist zouͦber
-andas / da das na vermindt mitt
-trafft der wortt ußzerichtt / das doch
-i wort aniren selbs nitt vermogen
-allso sagt der wyß man die wört
-der wysen / Sind alls stachell / Es Jst
-die möntschliche natur / der ersten
-gebinthalbe / in der billdmisß / alls er
-gegen gott geschaffe ist / vast verdieallet
-un verfistrett / allso das er / der rechtten
-aemister Criste langsan häͤrt /
-vnd denglast gottlicher warheyt miit
-billd anript / durch bewegusß vnd
-Binderusss ifleischs / Sind dem thorech
-möntschettlich hilff geben worden /
+si verheissen
+geburt sich ouch zuͦverantwurtten / vnd
+sag allso vil darzuͦ / Man sol saͤchen
+an / die natur vnd art der wortten / wie fil
+Inen von gott geben sye / dann den usserlichen
+wortten / alls Elementen / Ist nitt mer
+zuͦvert verlichen / dann zuͦbeduͤtten /
+die Innerliche wortt / So vorhin In da
+dem hertzen des moͤntschen sind / vnd
+wo den usserlichen wortten mer zuͦ//
+geben wuͤrdt dann sollichs beduͤttens
+vnd erIndrens / So mag er geacht werden
+fuͤr ein zouͤbery / dann was Ist zouͤbery
+anders / dann das man vermeindt mitt
+krafft der wortten ußzerichtten / das doch
+die wort an Inen selbs nitt vermogen /
+Allso sagt der wyß mann / die wort
+der wysen / Sind alls stachell / Es Ist
+Ecclesiastes
+ultimo
+Stimuli
+oder naͤ//
+gell /
+die moͤntschliche natur / der ersten
+geburthalben / In der billdnisß / alls er
+gegen gott geschaffen Ist / vast verduͤnklet
+vnd verfinstrott / allso das er / den rechtten
+Lermeister Cristum langsam hoͤrt /
+vnd den glast gottlicher warheyt nitt
+balld annimpt / durch bewegnisß vnd
+hindernisß des fleischs / Sind dem thorechten
+moͤntschen ettlich hilff geben worden /
 Namlich die usserlichen wortt / durch
-wollche der wutsch / alls dierchrs
-Stachell /Allso in iin silbs erindrrtt
-werd / vn allso leine erkenn Sinenn
-ennedichen Meister / vnd erpfachig
+wollche der montsch / alls durch
+Stachell
+Stachell allso In Im selbs erIndrott
+Stimulos
+oder naͤgell
+werd / vnd allso lerne erkennen Sinen
+Innerlichen Meister / vnd enpfaͤchig

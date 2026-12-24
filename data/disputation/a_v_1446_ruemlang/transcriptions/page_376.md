@@ -1,51 +1,30 @@
 # Seite 376
 
-dingen gesen, allend, das weter fergwerffen, ist
-hand, das er es mit dem vatter, so do mógen
-wol sin, es im koͧfft an worten, das nachtes
-uns leplichen ußtreben in der, deß schliester
-nitt dann wiewol der gotshert noch egenant
-Nitt der vatter eins ist so beredet,
-Metschier, ein vorwartschriber, mitt der
-wuche unvermeister, undt das er wort
-Meßleiter, Es, das so, wert er uch
-S.
-nun
-disz messerig leb.
-et
-Tuus
-Item, so blist wol, daß sie sag,
-verbi ein fleiß vom wort angewunen
-augusti
-aber noch deost et warheyt, de
-daruff bestahn unser hoffnung , das mit unser
-unser bekert.
-deß an den unsern lieben und geliebten
-sinen fleiß glich weder diewil er unser
-flissz unnsre war natur angenommen
-und zo solchen herckar gebracht hat, v.
-ùber matten, och hett er die uf
-end gewuͤrken, der mag, das man es
-nitt hette gelassen, ein warer menschlicher lieber
-sin. Dem also ist aber note allerthalben
-doch wirtig gsin, es ist ain regenstraffe, der
-göttlich. Waiir, der geltz inßm jngeliept
-bey ouch nitt, es ist gar wyt vonn
-einandern, das ein oug zuͦ mal uber gestalt
-wasser und ewerm von vilen orten empfachß
-worden, den das ein wort
-S.
-domino
-1695 .
-d.
-de
-und
-deren
-ist .
-15.
-und
-ein
-der
-sohn .
-den 24 .
-worden .
+jünger gessen habend / das witer für gworffen ist
+Christus sig eins mitt dem vatter darumb möge er
+wol sin lib / in krafft der worten / deß nachtmals
+vns liplichen vßteilen / im brot / diß schlüsset
+nitt dann wiewol der gotheit nach Christus /
+mitt dem vatter eins ist so blibt doch sin
+menschheit ein ware menschheit / mitt der
+gottheit vnvermischet vnd sin lib ein warer
+menschlicher lib / darumb so wirt er nach art art /
+deß menschlichen libs nun nun an an ein eim ort sin
+mögen / sin lib ist wol alß si sagen Caro
+ver verbi / ein fleisch vom wort angenommen /
+Aber noch denost ein ein war fleisch / vnd
+daruff bestat vnser hoffnung / das ouch vnser
+fleisch in der vnsterblikeit vnsterblikeit vnd seligkeit
+sinem fleisch glich werde / Diewil er vnser
+fleisch / vnsere ware natur / angenommen
+vnd zuͦ sölcher herrlikeit gebracht hatt / vil
+über natürliche ding hatt er hie vff
+erden gewürckt Aber aber nichts das sinen lib
+nitt hette gelassen / ein waren menschlichen lib
+sin / Dermasen ist aber nitt allenthalben
+gegenwirtig gsin / es ist ein eigenschafft der
+göttlichen / natur / Die glichnussen ingefüret
+rimend sich ouch nitt / es ist gar wit von
+einandern / das ein oug zuͦ mal viler gestalt
+vasse / vnd ein wort von vilen oren empfangen
+werden Dann das ein warer

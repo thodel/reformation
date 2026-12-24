@@ -1,36 +1,38 @@
 # Seite 21
 
-20
 vacat
-Capito von Straßburg / dz die Christenliche kilch
-Wie der artickel verklert / hallt in
-dar inn die kilch zuͦ straßburg
-die J
-lich d [...] alle dise Christen
-liche leer sy geprediget /
-da
-die disputaten
-drey
-wider barmhertzigkeit anlangen
-Doctor treger zuͦ fryburg / in
-mer dar sy dz sy sy an /
-spruͤchig / dz syner [...] xiiij Jar / jo
-Captito
-vil schluͤßred vßga [...] fryburg
-klagt nit gnuͦg noͤtlich
-erbotten vntleert haben dar dz
-sich vff Jnen wol halten die
-kilch zuͦ straßburg in so glout
-sich erbotten wider ze disputieren /
-vnd ouch die darzuͦ an
-gschickt / licht ein rat sy /
-moͤcht er anzehuͦche dwyl
-dz sich bringt / dz sich vff
-sy Jnen bewußt / die artickel
-dz sich nit gschrift iß
-ze erhallten / dz angschlagen /
-so ist es wenig dardurch nit
-delangt sy vnd bitt von straßburg
-doch vorhin nit vorbehallten
-so es zuͦ in g [...] iß / ‖ vff sollichs sy in anfang vff Jnen
-gsin /
+Capito von straßburg / d hrn Christenlichen bruͦd
+wie der artickell erklert / hallt ein
+stan
+Im so
+treger
+komen
+gmeind d kilch zuͦ straßburg
+Im Ist sy alls wie verhallten sind vnd alls dise Christen
+disputation
+anlangett
+vnd den predigett / hr mittbrud
+hrn
+In vnd bucer hargefertigett /
+Doctor treger zuͦ fryburg / vnd
+murner wo sy Erschinen sy an //
+sprechen / dan treger im xxiiij Jar / j C
+vyl slußreden vßgan lassen / fryburg
+benampt mitt anhang menklichen
+erpotten antwurt geben wo Er
+sicherung geben / vnd haben / die
+kilch zuͦ straßburg im spar gleitt
+sich erpotten wider ze disputieren /
+vnd ettlich der raten zuͦ im
+gschickt / letst vnd Rat her /
+mogt In anzesuͦchen dwyl
+Er sich beruͤmpt / In sicherung
+ze geben bereitt / die artickell
+ze erhallten / Im sicherung zuͦgseitt ec
+Er abgeslagen /
+Entschuldigung darthan nitt
+Erlaupt sin von bischoff von straßburg
+doch vorhin nitt vorbehallten
+sonders Ein schmach
+vff soͤllichs sy ein ermanung an gmein
+Eidgnon /

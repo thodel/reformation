@@ -1,33 +1,28 @@
 # Seite 611
 
-rptan
-2
-36
-Die funfei Schlisfred/
-Lhraibrdus huter
-shd min Dach en gndt arssendeffmn
-Damitt mihzit
-verhoͤnt haben
-Am tap
-sinners
-Mriseu Jchnnie miuukczir¬
-2
-n nonni domun men, Michilirter / arndegen
-herren, Diemil dise niterj, antriͤffrnder die waͤs,/
-des ein offer xir oder nitt, wiewel zum toil, gnug¬
-sun daruon dispntuigt waͤro, Sobegegust mir ein
-Opruch Pulbi ffiuinem beduncken dimend vff
-dis nicterj, welchen Spouch faulus Schribt ad
-tabreos liit ilso, Rin Jetlicher Bischif eder hach¬
-er pristir, vsß den mrntschen vfgzumn, wudt
-din monescheih gegen gitt fuchesit / darumb dis
-Er ocfer gaben vnd opfer fuͤr de vund wilche
-chrift ouch. durch volenffende histonz dies dtrn tr /
-stumonte , ngreigt vrdt, Namlich sueri pv
-Dt ilss, Daren was dtan, zwuͤschen dimlabnder
-gin nd den tidern end na ligns nd den chicg
-eit vfgehilt, Jn wlichen luden Etstinen Canl
-vnd Muna, val ledutit hiben vnd brmaͤrt,
-das dien, Mass ein ofer eir,
-Pachtildus hiller,
-ailus zu din ftabrrem im v. verflichet das
+Die fuͤnfte Schlußred /
+Theobaldus huͦter /
+Ich Setz min Sach / wie Ich geredt hab / verhoffen /
+Damitt nuͤtzit verhoͤnt habenn / Am xxj tag
+Jenners
+zinstag
+Meister Johannes mannberger /
+In nomine domini amen / Hochgelerten erwuͤrdigen
+herren / Diewil dise matery / antraͤffende die Maͤsß /
+Ob Si ein opfer sye oder nitt / wiewol zum teil / gnuͦg//
+sam daruon disputiert waͤre / So begegnot mir ein
+Spruch Pauli / In minem beduncken / dienend vff
+dise matery / welchen Spruch Paulus Schribt Ad
+Hebreos .vͦ. lut also / Ein Jetlicher Bischof oder hoch//
+er priester / vsß den mentschen vfgenommen / wirdt
+den mentschen gegen gott fuͤrgesetzt / darumb das
+Er opfre / gaben vnd opfer fuͤr die Suͤnd / welche
+Schrift ouch / durch vorlouffende histori des alten te//
+staments / angezoͤigt wirdt / Namlich Numeri .xvjͦ.
+Stat also / Aaron was Stan / zwuͤschen den laͤbendi//
+gen / vnd den todten / vnd hat gebaͤtten / vnd die plag
+hat vfgehoͤrt / In welichen beiden Historien Pauli
+vnd Numeri / wil beduͤtot haben vnd bewaͤrt /
+das die Maͤsß ein opfer sye /
+Berchtoldus haller /
+Paulus zuͦ den Hebreern am .v. verglichot das

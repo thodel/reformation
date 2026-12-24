@@ -1,61 +1,36 @@
 # Seite 386
 
-Pfarer von Appenzell, Wemptin und Essend, das ist meinen besten
-offt und mengmal des tags gehandelt, vil geschrifften
-angezaigt mitt red und antwurt dagegen Schäbenten Ulrich
-Zwingli das wörtli ist und ander mitt im wellen allweg uff süten
-ziechen, alsß ob man sprechen solte, das wir nun lib etc. demselben
-etwas eingelegt mit seiner declaration zu bewahren, das wir
-ist uff lüten, welche declaration ich in Christum und das
-alß ich hoff mitt guter ursach, namlich so die evangelischen
-Mathi Marcus und Ludach die meldung schund und unser
-inen allen dien kumen uff eüch ußgeben, beschechen, das
-usserhalb dass Paulus ouch mit iren fridenn, rispungen, daruff
-wol zu verstern ist, cum ierlich ad Christen mantstē, wann die
-meinung dess hern wir uff dritten gewesen es wir her angezogen
-worden ettlicher under inen hette es uff dritten angezoͤigt.
-und ußgeteilt, dann soͤlt man das wörlis ist hier uff eüch
-nemen, wo sy sagend, möchte uns wol stand daruß entspringen.
-an unserm ungeliepffletten glouben an andern orten so man
-auch also, wenn die welte nämlich ... Das wort ist fleisch
-werd zuͦ lüten. 2. Heitt ist uns geborn der behalter der welt.
-soͤlt im an disem baild, och das wörlis ist für bedurt genomen
-werden, was uns dauss möcht anstan in kriegsfriger zit. Item
-von dem spruch, zo 6 fleisch ist nitt nütz, gester nach
-den lange, durch Benedictum Pfarrer etc. sam galben dargenn etc.
-nen meister Ulrich mitt siner declaration und verstand, iuchen
-uff des fleisch thun, welichen sinen verstand ich nitt annemen
-dann deherr Jesus Christi rett schlechsenklich flipp ist kein
-lasst haruß das wortliyn, so er doch vor allweg und
-der Meientel, wo er von sinem kleyshvett gesprochen, nun fleisch
-daby wol zuͦ vesten ist, was der herr nitt von sinem fleisch
-gerott hatt, sonder von dem fleischlichen verständ, lasß der herr ouch
-anzu­ge für matt . 16. fleisch und blüthand dic das nitt groffen ,
-baren sonder min vatter, da im heiml ist, dessgleichen ouch falden
-1. cor. 15. Do er sige fleisch und bluͦt, mögmend des recht
-gottes nitt beseyn etc. Rom, 6. des wyschen deß fleischs
-S.
-S.
-hiehin
-in
-S.
-selbige
-dich
-lugen
-ist
-Weil
-den
-nach
-werden .
-Ist
-zuͦ
-1.
-ein
-in
-Zurich.
-erweltiges
-können .
-den
-1.
-erkennen
-und
+Pfarer von Appenzell Nempt hin vnd essend Das ist min lib Ist
+offt vnd mengsmal dißtags gehandlet vil gschrifft da
+angezöugt mitt red vnd antwurt dargetan So aber M Uͦlrich
+Zw. das wörtli ist vnd ander mitt im wellend allweg vff düten
+ziechen Alß ob man sprechen solte Das düt min lib etc. / Am selben
+ettwas ingelegt mitt siner declaration / zuͦ bewaren das wörtli
+ist vff düten / weliche declaration ich nitt annimm vnd das
+alß ich hoff mitt guͦter vrsach / Namlich So die dri euangelisten
+Matth. Marcus vnd Lucas / die meldung thuͦnd / vnd vnder
+inen allen drien / keiner vff düten vßgeleit / deßglichen das
+vßerwelt vaß Paulus ouch mitt inen zuͦbimpt / zuͦstimpt / daruß
+wol zuͦ verstan ist / eim ietlichenn christen mentschen / wenn die
+meinung deß herren wäre vff düten gewesen es were heiter angezöugt
+worden / ettlicher vnder inen hette es vff düten angezöugt /
+vnd vßgeleit / Dann sölte man das wörtli ist hie vff düten
+nemmen wie sy sagend / möchte vns wol schaden daruß entspringen
+an vnserm vngezwiffletten glouben / an andern orten So mans
+ouch also nemmen welte Namlich Jo. 1. das wort ist fleisch
+worden Item Luc. 2. hütt ist vns geboren der behalter der welt /
+Sölte nun an disen beiden orten / das wörtli ist für bedüten genommen
+werden / was vns daruß möchte entstan in künfftiger zit / Item
+von dem Spruch / Jo. 6. fleisch ist nitt nütz / gester nach
+der lenge / durch Benedictum pfarrer zuͦ Sant gallen dargetan etc. /
+wir Meister Uͦlrich mitt siner declaration vnd verstand züchen
+vff das fleisch Christi / welichen sinen verstand ich nitt annimm
+Dann der herr Jesus Christus rett / schlechtenklich fleisch ist kein
+nütz / laßt haruß das wörtli min / So er doch vor allweg vnd
+der merenteil wo er von sinem fleisch rett gesprochen min fleisch etc. /
+Daby wol zuͦ verstan ist das der herr nitt von sinem fleisch
+gerett hatt Sonder von dem fleischlichen verstand / Alß der herr ouch
+anzügt Petro Matt. 16. fleisch vnd bluͦt hand dir das nitt geoffen//
+baret Sonder min vatter der im himel ist / deßglichen ouch Paulus
+1 Cor. 15. Do er sagt fleisch vnd bluͦt mögend das rich
+gottes nitt besitzen etc. / Rom. 8. Die wyßheit deß fleischs

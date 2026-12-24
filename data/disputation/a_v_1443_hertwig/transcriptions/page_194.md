@@ -1,39 +1,33 @@
 # Seite 194
 
-13+
-Irina petrr ttgaunto / darnn
-Hand ir / Ein scrifft wider unser
-Bhuss
-So beungen die
-eister dacob
-Alls Herr Berchtold Jnhar suͤcht
-zubewaͤren
-ristun , nitt alle Peto /
-ders alle die Schluisell uelrr
-heassen haben / vnd das inssomlicher
-gestallt / das Petro / usß son licher ursach /
-dord den alndrer alle verheisse
-habe / das Patrus In verheche
-habe / Ein Sun sin des labendi
-en gottes / das die adre
-mun allgloubt haben / wilddas
-beworen Johanis
-da petrus
-nair aller namen spucht hofamis
-zuͦ wenn werd wir ga dn Hast
-die wort des lebens / wöllichs
-Joha nis virts an sten mitt mag pbieren
-das an disen ort / Su all ein sellchen
-vesten glouben gehapt habe diewyt
-doch das deheie glouben hatt /
-lls
-rïstus anzeigt , an
-danselben ortt, Einer unnder uch
-t dder wfell / vnd obes schen
-allso wäre wie Herr Berchtolld
-sagt / So statt die Schrifft uffrechter
-hatt gespprochen da bist
-Petrus
-dir wird Ichgeben die Schlissell
-des rychs, eCristus haͤtte wal
-mogen spruchen / ich wids uch
+Prima petri [...] quinto / darum
+hand Ir / Ein Schrifft wider unser
+Schlussred / So bringen die /
+Meister Jacob
+Alls Herr Berchtold Inhar zuͤcht
+zuͦbewaͤren / Cristum / nitt allein Petro /
+Sunders allen die Schlussell ver //
+heissen haben / vnd das in somlicher
+gestallt / das Petro / usß somlicher ursach /
+und den andren allen verheissen
+habe / das Petrus im veriechen
+habe / Ein Suͤn sin des laͤbendi //
+gen gottes / das die andren
+nun all gloubt haben / wil das
+bewaͤren Johannis 6te / da petrus
+in ir aller namen spricht Johannis
+zuͦ wemm werden wir gan / du hast
+die wort des lebens / woͤllichs
+ort Johannis am 6ten nitt mag ꝓbieren /
+das an disen ort / Si all ein soͤllchen
+vesten glouben gehapt haben / diewyl
+doch Judas dheinen glouben hatt /
+alls Cristus anzoigt / an
+demselben ortt / Einer vnnder uch
+Ist der Tuͤfell / vnd ob es schon
+allso waͤre wie Herr Berchtolld
+sagt / So statt die Schrifft uffrecht / Er
+hatt gesprochen du bist Petrus
+dir wurd Ich geben / die Schlussell
+des rychs / etc Cristus haͤtte wol
+mogen spraͤchen / Ich wurds uͤch

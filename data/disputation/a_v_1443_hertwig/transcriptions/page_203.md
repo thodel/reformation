@@ -1,55 +1,34 @@
 # Seite 203
 
-unnd obrer
-wiewol er dieselbe uss hatt woller ha /
-sen /zin dertte / dirwil er Pr
-laten wil habrn
-was doch sondein
-usß der bringe / Herfaisiar
-Sichrifs
-ollther
-Pprblaten
-ten
-„ ten
-Ed
-ender Prela
-der Spruch
-der Pisten Eppistellzn de
-Forintherga
-den / zucht er hart
-In bestaͤttigeder wyß / So es doch ein
-Cas wollefrag ist des Appostells Paulihkrn
-Ir / sol
-mitt der ruͦtten zuͦ uͤch sEommen
-oder mitt liebe / und saͤufftmͦttigem
-geist, was die rutt sye / Erklaͤrt
-n v
-appittelbach olgend /
-Nanlich das ess sye der Bann / über
-den offentlichen hiren / der by den
-hormtenn was / daruon genͦg
-gesagt ist /
-gter Bringt
-er einn Sprch / uss der nnndem
-den
-fpricher
-So
-zo den a nal kett
-oricht haulus / wuͤrd Jch
-uch nit ubersachnn das gebuͦrt
-d sbirn Gettlich Hirten
-das
-Aniemand//
-Ir offrre laͤstren /
-nitt / übenselche zustraffen
-ders schyye / vnd de volck
-ire sund anzoͤtge /
-e
-in
-ten
-Spruch die er bragt /
-usß ver jten
-in den Vfurithe
-von den regieregde
-Betrifft das weltlich Regiment,
-und Oberkeyt / dan dasselbig
+wiewol er dieselben / usß hatt woͤllen las //
+sen / zum dritten / diewyl er Pre //
+laten wil haben In der kilchen / vnnd obrer So
+bringe usß der Sichrifft harfuͤr was doch syen die namen sollcher prelaten der Prela //
+ten / Zum 4ten der Spruch
+usß der Ersten Eppistell zuͦ den
+Chorinthern / am 4den / zucht er harf
+In bestaͤttigender wyß / So es doch ein
+frag Ist des Appostells Pauli / was wellen Ir / sol kum
+Ich mitt der ruͦtten zuͦ uch kommen
+oder mitt liebe / vnd saͤnfftmuͤttigem
+geist / was die ruͦtt sye / Erklaͤrt
+er Im vten Cappittell nachvolgend /
+Namlich das es sye der Bann / uber
+den offentlichen huͦrer / der by den
+Chorintern was / darvon genuͦg
+gesagt ist / Zum 5ten / Bringt
+er einen Spruch / usß der anndern
+zuͦ den Chorinthern / am 13 / So
+Ich zuͦ dem 2ten mal komm
+Spricht Paulus / wurd Ich
+uch nit ubersaͤchen / das gebuͤrt
+Im / vnnd Einem Jettlichen hirten
+das er In offnen lastren /
+niemand nitt / ubersaͤche zuͦstraffen /
+Sunders schrye / vnnd dem volck
+Ire sund anzoͤige / Zum 6ten
+Die Spruch / die er bringt /
+usß der 1ten zuͦ den Chorinthern
+am xij / von den regierungen
+Betrifft das weltlich Regiment
+vnnd oberkeyt / dann dasselbig

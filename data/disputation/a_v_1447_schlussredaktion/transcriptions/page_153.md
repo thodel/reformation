@@ -1,28 +1,25 @@
 # Seite 153
 
-sälig machen will Die allten helgen lerer
-haben vom fryen willen vnd andern stuken
-mer schwär Jrthumb In gschrifften verfochten
-Darumb verwürfft sy aber niemands recht/
-sinnigs/
-Diewyl Jr endtlich meynung ge/
-wäsen die eer gots zesuͦchen/ Es ist vns ouch
-hertzlich leid Das sich Jemands von vns
-trennet/ secten/ vnd parthyen machet/ Min
-lieben bruͤder/ Meyster uͦlrich zwingli vnd
-Ecolampadius/ habend frilich nie keim
-gedancket/ der sich nach Jnen genennet
-hat/
-Das ist ouch kundtlich vom luter
-Darumb die widerpart soͤlliche namen
-erdencket/ Ecolampadisch/ zwinglisch vnnd
-der glichen/
-wir wysend vff den
+saͤlig machen will / Die allten helgen lerer
+haben vom fryen willen / vnd andern stucken
+mer schwaͤr Irthumb / In gschrifften verfochten
+Darumb verwuͤrfft sy aber niemands recht //
+sinnigs / Diewyl Ir endtlich meynung ge //
+wesen / Die eer gots zesuͦchen . Es ist vns ouch
+hertzlich leid / Das sich Jemands von vns
+trennet / secten / vnd parthyen machet / Min
+lieben bruͤder / Meister vͦlrich zwingli vnd
+Ecolampadius / Habend frilich nie keinn
+gedancket / Der sich nach Inen genennet
+hat / Das ist ouch kundtlich vom luter
+Dorumb die widerpart / solliche namen
+erdencket / Ecolampadisch / zwinglisch vnnd
+derglichen / wir wysend vff Den
 einigen Christum vnnd sechent lieben fromen
-Christen/ Diewyl man vns achten soll/
-demnach so wir leren/ vnd nit dem/
-nach das dorecht vnd boͤse lüt mis/
-handlen/ Das vnns gar vngütlich be/
-schicht so man vns zuͦmisset wir machind
-Rotten vnd secten/ wir predigent doch
-Man soͤlle nur an einen got glouben/
+Christen / Diewyl man vns achten soll /
+demnach so wir leren / vnd nit dem //
+nach Das dorecht vnd boͤse luͤt miß //
+handlen / Das vns gar vnguͤtlich be //
+schicht so man vns zuͦmisset . wir machend
+Rhoten vnd secten . wir predigent doch
+Man soͤlle nur an einen got gloubenn /

@@ -1,52 +1,33 @@
 # Seite 108
 
-In disen brieffschleifenden zeiten der provincial
-klärlich an daß vndt anjündig auch an schrifft
-was der churknechtin und ir hus und pfar
-aber her drey die kilchen, das gern annemen
-und der gannd guͦt friden getrüffen werden
-Oster stracks wider, das wir gottes ghandlet
-haben schware iren und abgotteren angenommen.
-wie das in dem hl tagenden ämbdudem sie dispu
-Item, mitt dem herren gottes wort, Ebrasti werden sol
-Costzen,
-hatt ouch das artiklen zuͦ uffschryben.
-Kasper
-kaiserisch platt, das der christenlich genemmen
-sind um die verordnett₎ zum frantweg ) läbn̄
-do doch dann Paulus mit aller schrifft und
-8
-zuͦ Roͤm geschriben hatt, welicher der gen yord
-ett hatt , ✳ die hatt er ouch berüfftet fröm und
-heilig ist, also, das in under das den minen
-als kurtz sich verscher hat, das holtz
-Vorritt wegen
-Wir gottsg, ob jemand darumb nitt vermittet
-solich urtel neigblibich abzuͦstricken. Vertruw
-uff soliche inred von concilien , wil ich nimmer
-antwurt geben, man muge harum wissen
-Woll , es sige dann die schrifft , die gantzen
-worden, mögen solcher gerade beschützen.
-Item jeder lieb zuog , dawen der pauwirt
-gar ernstlichst, das er den unvarenlichen
-Sprüg (der gipleich recht alleß) 1. concilium, das
-von eim eedh Christi verstaulch werden muͦß.
-Gewel nie an Christi ist. Der nitt gnuͦgäst
-habe, wie so, so hab der gemell der
-schreifft, so ist gericht, sprüch und anstat
-sein, allen und des mitt zweyen fragen.
-liben .
-des
-wienach
-intervolget .
-kirchen
-herbe
-behalten .
-Gias
-und
-arch
-S.
-als
-mitt ein
-arm
-und
+In diser letsten schlußreden zeigt der prouincial
+klärlich an das vns anzuͦnämen sig ouch on schrifft
+was die Christen kilchen / angenomen hab / vnd verstat
+aber hie durch die kilchen / das gemein concilium
+vnd den gemeinen huffen der getöufften / weliche
+offt stracks wider das wort gottes gehandlett
+haben schwere irrtumb vnd abgötterien angenomen
+wie das in den nachgenden artickeln diser disputa
+tion mitt dem hellen gottes wort erbracht werden sol /
+So hatt ouch das concilium zuͦ costentz Costentz iungst gehalten iungstgeh iungst gehalten alß
+kätzerisch ketzerisch verdamett / das die christenlich gemein
+siend nun die verordnetten zum [...] ewigen läben
+So doch sant paulus mitt aller schrifft am
+8 zun Rö: gschriben hatt / weliche der herr verord //
+nett hatt / die hatt er ouch berüffett fromm vnd
+heilig gemacht / da ist nun klar / das deß prouinci //
+als kirch sich vermessen hatt das heili häle
+wort gottes abzetuͦn darumb nitt von vnnoten vnnöten
+solich vrteil menigklich abzuͦstricken Aber
+vff soliche inred von Concilien / wil ich nimmen
+antwurt geben / man bring harinn waß man
+well / es sige dann die schrifft / die geacht
+werden möchte solchen irrtumb beschützen /
+Zum andren lieb christen / diewil der prouincial
+gar ernstlich tringett / den vnüberwindtlichen
+spruch / der geistlich richt alleß .1 Cor: 2. das
+von eim ieden christen verstanden werden muͦß
+diewil niemant christi ist / der nitt sin geist
+habe Ro: 8. Do hatt der prouincial on
+schrifft solchen herrlichen spruch / vnderstanden zuͦ
+vertuncklen vnd das mitt zweien fragen

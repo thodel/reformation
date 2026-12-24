@@ -1,36 +1,30 @@
 # Seite 547
 
-zuwider sol nan lassen belliben us
-bia fft der Spruch Sautti Pauli
-den Ploli /
-ͦ und it / in der
-vrn Schlussred genuͦgse anzeigt
-rid erlittrtt
-Mannduagrer /
-Aur en arder sollin wir bitten / das
-lewaͤrt aber nitt / ddas die maͤss
-i dero durch das verweidt wider /
-opfer, gott gelestrott würdt / Ein guͦtt
-werck sye / aehs sind ouch die zuͦsat
-i nachtal / durch di Bapstlichen
-ethan / böß / vnd der eren gottes zu /
-wider / wie in der Erllaͤng diser
-chlußßred / vrsen Bro der Barchtold
-nuͦgsen azoͤgt hatt / das ane
-stI handlg / der 2
-red / ouch genuͤgsen eiklaͤret
-Büchstab /
-Schlisst
-Pan den zuisatzen / Hab Ich vorhin
-gesagt / diwyl Si / nitt offner Schro
-mitt were unbgestossen lass
-Ihs belibe
-nitwurten wytter / uff hetrn Birchtolds
-zung , das
-stics gesproche hab /
-hund das slohus
-er ze lacht
-ge mitt opfren, fnd Ich / das ettlich der
-Jebtaischen
-prach brricht / das facere
-ouch ettwem opfrenheisßt / doch setz en
+zuwider sol man lassen beliben / usß
+krafft der Spruch Sancti Pauli zuͦ
+den Phili / 3 / vnd 4to / In der
+andern Schlusßred / genuͦgsam anzoͤigt
+vnd erlittrott
+Martinus Buͤtzer /
+Fur ein ander sollen wir bitten / das
+bewaͤrt aber nitt / das die maͤsß
+In dero durch das vermeindt wider//
+opfer / gott gelestrott wuͤrdt / Ein guͦtt
+werck sye / Es sind ouch die zuͦsaͤtz
+zum nachtmal / durch die Baͤpstlichen
+gethan / boͤß / vnd der Eren gottes zuͦ//
+wider / wie In der Erklaͤrung diser
+Schlusßred / vnser Bruͦder Berchtold /
+genuͦgsam anzoͤigt hatt / das ander
+Ist In handlung / der 2ten Schlusß//
+red / ouch genuͦgsam erklaͤrt
+Buͦchstab /
+Von den zuͦsaͤtzen / hab Ich vorhin
+gesagt / diewyl Si / mitt offner Schrifft
+nitt werden vmbgestossen / lasß Ichs beliben /
+Antwurten wytter / vff Herrn Berchtolds
+Inzug / das Cristus gesprochen hab /
+Thuͦnd das zuͦ miner gedaͤchtnusß
+Sye nitt opfern / find Ich / das ettlich der
+Hebraischen sprach bericht / das facere
+ouch ettwan opfern heisßt / doch setz Ich

@@ -1,37 +1,31 @@
 # Seite 267
 
-woͤllicher wortten der Prophet
-anzoͤigt / ein vffsaͤchen zuͦhaben vff
-den geist
-/ gottes wie dan
-gester nach der laͤnge / daruon
-woͤllicher
-geredt Jst worden /
-erselb
-geist gottes / by der gespons vnnd
-gemachel Jesu Cristi Jst / vnnd
-belibt / Vnnd so nun Satzung
-vnnd ordnungen Jn der kristen /
-lichen kilchen gebrucht / vnd angesaͤchen
-sind / vnd gelert / nit vnzimlich
-sin dann alls wir haben
-Jn der
-2
-en
-Eppistell am 2
-Cappittell zuͦ Thimotheo da
-er spricht allso / Empfilch dise
-ding / den Cristgloͤubigen moͤngschen
-woͤliche werden sin geschickt / die an /
-dren zuͦleren / oder beuelchen / das si
-aber haben ein beuelch / probier Jch
-das durch die geschicht / der zwoͤlff
-botten / am xx ten / haben vch / ein
-vffsaͤchen vnd der gantzen Herd /
-Jn woͤllicher vch der Heillig geist
-gesatzt hatt / Bischoff oder Hirtten /
-zuͦregieren die kilchen gottes / woͤliche
-er / vberkomen hatt / mitt sinem bluͦtt
-Jn woͤlchem klarlich anzoͤigt wuͤrdt / das
-zuͦregieren / der kilchen
+woͤllichen wortten der Prophet
+anzoͤigt / ein uffsaͤchen zuͦhaben uff
+das wort den geist gottes wie dann
+gester nach der laͤnge daruon
+geredt Ist worden / wollicher wie derselb
+geist gottes / by dem gespons vnn
+gemaͤchell Jesu Cristi Ist / vnnd
+belibt / vnn so nun Satzungen
+vnnd ordnungen In der Kriste//
+lichen kilchen gebrucht / vnn angesaͤchen
+sind / vnnd glert / nit vnzimlich
+zesinn / dann alls wir haben
+an / der 2n Eppistell vnn 2n
+Cappittell Zuͦ Thimotheo / do
+er spricht allso / Ha Enpfilch dise
+ding / den Cristgloubigen moͤntschen
+welche werden sin geschickt / die an//
+dren zuͦleren / oder bevelchen / das si
+aber haben ein bevelch / Probier Ich
+das durch die geschicht / der Zwoͤlff
+botten / am xxten / haben uch / ein
+uffsaͤchen vnn der gantzen herd /
+In wollicher uch der heilig geist
+gesatzt hatt / Bischoff oder hirtten /
+zuͦregieren die kilchen gottes / woͤlche
+er / uberkomen hatt / mitt sinem bluͦtt etc
+In woͤlchen klarlich anzoͤigt wuͤrdt / das
+zuͦregieren / der kilchen etc
 Martinus Butzer /

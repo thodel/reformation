@@ -1,38 +1,31 @@
 # Seite 658
 
-sye / wurde Ich by dero bliben / die In dryen
-teylen der wellt / alls In asia / affrica
+sin / wurde Ich by dero beliben / Die In dryen
+teylen der wellt / alls In Asia / Affrica
 vnnd Europa / ob den tusend Jaren gebrucht
-Ist worden / wil wytter antwurten vff
+Ist worden / Wil wyter antwurten uff
 den Inzug des Schaͤchers
 Berchtoldus /
-Der Schuͦlmeister klagt sich / Einer gloß
-vber den Spruch pauli Ingefürt /
-So doch nuͤtt anders weder die ey-
-genliche wort pauli / mitt Irem natur-
-lichen sinn allen gschrifften gemaͤß harfür tra-
-gen sind / wurdt sollichs erkennen
-ein Jetlicher Cristenlicher laͤser / das
-er vom tag des herren / harfür bringt
+Der Schuͦlmeister klagt sich der einer gloss
+vber den Spruch Pauli Ingefuͤrt /
+So doch nuͤtt anders weder die ey//
+genliche wort Pauli / mitt Iren natur//
+lichen sinn / allen gschritten gemaͤss harfuͤr tra//
+gen sind / Wurdt sollichs erkennen
+ein Jettlicher Cristenlicher laͤser / Das
+er vom tag des herrn / harfuͤr bringt
 Es sye eins Jecklichen absterben / vnnd
-probiert es mitt paulo / ja Thessa-
-lonicenses
-5to /
-verfuͤrt er sich selbs /
-dan paulus von dem Jungsten tag
-daselbs redt / Wir aber / verstand durch
-den tag des herren / den tag / darinn
-vns gott bewaͤrt / heimsuͦcht /
-vnnd
-offenbar machet / wie wir erbuwen
-syen / dan In dem abscheid /
-offenbar eins Jetklichen /
-wurdt nitt Jederman / wie er ein werck
-gottes sye /
-So aber der herr vns besuͦcht
-mitt dem kruͤtz / so werden
-die gedancken
-vnsers hertzen vffgethan / hiemitt dient
-der Spruch / gantz vnnd
-faͤgfuͤr
-gar nuͤtt zum
+probiert es mitt Paulo / 1a Thessa//
+lonicensium 5to / verIrret er sich selbs /
+Dann Paulus von dem Jungsten tag
+dasellbs redt / Wir aber / verstand durch
+den tag des Herrn / Den tag / darInn
+vns gott bewaͤrt / heimsuͦcht / vnnd
+offenbar machet / Wie wir erbuwen
+syen / Dann In dem abscheid / eins Jettlichen /
+Wuͤrdt nitt Jederman / offenbar wie er ein werk
+gottes sye / So aber der herr vns besuͦcht
+mitt dem krutz / So werden Die gedanken
+vnnsers hertzen uffgethan / Hiemitt dient
+der Spruch / gantz vnd gar nitt Zum
+faͤgfur

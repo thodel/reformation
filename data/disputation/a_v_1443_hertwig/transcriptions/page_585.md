@@ -1,38 +1,32 @@
 # Seite 585
 
-Diewel Ich halt den tiib Crist
-eder der gestallt des brotts / u
-nit Jen brott / vnd denselbigen anbett
-Hab ich wwider das
-ebett nt
-gehar dlott / Sinders gethan das nin
-daren gebotten wirdt /
-Bytter
-das die maͤss ein gruͤwell sye vor get
-daren si gross geachttett wurdt ge//
-Nan Ich nitt,
-a der gestallt ech
-t das nach tar Crist
-Nach Jren
-bruch ouch das uffopfern Cristi / am
-krutz beschechen ei gruͤwell genapt möchtt
-weren / die ouch hoch vor den st
-geachttet werdn / und billich / das ber
-ehoin grwell Ist / an Liemersir
-wurdtt
-erchtoldus/
-ain das die naͤss / fur das
-obest werk / geachttvt Jst worden
-vor den möntsn vnd doch nitt
-soril ẅdernistdichs nissruchen
-besuͤdlett, wie bewaͤrt ist
-und der
-chulliueister sills teyl bebet
-Worr kode Si en itt en griwell
-vwr
-bygett / So das nacht al des
-hheir der tod Crristi / hochgeachttot
-wrdt vor den glorbigen / haben
-zugusß von dem hiiligen geist
-woͤlchergist den schaleg des
-lydans Cristir in der mäss gehen
+Diewyl Ich halt den lyb Cristi
+under der gestallt des brotts / vnd
+nit Im brott / vnd denselbigen anbetten
+hab Ich wider das j gebott nit
+gehandlott / Sunders gethan das mir
+darinn gebotten wuͤrdt / Wytter
+das die maͤss ein gruͤwell sye vor got
+darum si grosß geachttott wurdt ge//
+stan Ich nitt / dann der gestallt ouch
+das nachtmal Cristi nach Iren
+bruch / ouch das uffopfern Cristi / am
+krutz beschechen / ein gruͤwell genampt moͤchtt
+werden / die ouch hoch vor den moͤntschen
+geachttot werden / vnd billich / das aber
+dehein gruwell Ist / vnn niemer sin
+wurdt /
+Berchtoldus /
+Darum das die maͤss / fur das
+best werk / geachttot Ist worden
+vor den moͤntschen / vnd doch mitt
+souil widercristenlichen misßbruchen
+besuͤdlott / wie bewaͤrt Ist / vnd der
+Schuͦllmeister selbs zum teyl bekent
+Wie koͤnde Si dann nitt ein gruͤwell
+sin by vor gott / So das nachtmal des
+Herrn der tod Cristi / hochgeachttot
+wurdt von den gloubigen / haben
+Si Zuͤgnuͤsß von dem heiligen geist
+Woͤlcher geist der schmaͤlung des
+lydens Cristi / In der maͤss dehein

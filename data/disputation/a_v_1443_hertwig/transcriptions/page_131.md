@@ -1,33 +1,30 @@
 # Seite 131
 
-der geist alle Cristen misseheren
-vnnd ane dem geist des
-Herr
-un eygnen verstand des / gittlich
-wortts / dchein glouͦb /gerlih a
-word mog/ warnn wir darr
-flyssy
-de mu del wachssner
-glouͤben predigen / wolliche fa
-romen Crristen ob si nit sye
-ein offnie Caluma / vnnd laͤ//
-res vnibtrybe, elen ir alle
-urteilen / Os Jst doch allen
-risten bekandt / das wo gett
-nitt wn alle predigen verge le
+So der geist alle Cristen muͤsse leren
+vnnd ane den geist des Herrn
+vnn eygnen verstand des goͤttlich
+wortts / dehein gloub gehapt geacht
+werden mog / warum wir dan
+so flyssig / den nuͤw erwachssnen
+glouben predigen / welliche frag
+Fromen Cristen ob si nit sye
+ein offne Calumnia / vnnd laͤ//
+res vmbtryben / soͤllen Jr alle
+vrteilen / Es Jst doch allen
+Cristen bekandt / das wo gott
+nitt lert / alle predigen verge
 bens sind / Noch dennocht
-hatt gott der Herr die oid
-nung haber roll
-Di anit
-dester mer lieb vnnd einkeyt
-under den Cristen bestuͤnder
-It abengtwöllet das si eiandrenen vnder,
+hatt gott der Herr die ord /
+nung haben woͤllen damit
+dester mer lieb vnnd einikeyt
+vnnder den Cristen bestuͤnde
+haben gewoͤllet
 woͤllen
-lusß wusen und leren
-völliche ordnno
-gottes ger clärlich durh
-Pauluͤm / am ersten Cappitteb
-Chornosgescchribn/ ist / das ortt wif
-uch lasen/
-är ist min
-Paulus / wär ist Appolle /
+das si einandren an vnnder//
+lasß wysen vnnd leren
+soͤlten / woͤlliche ordnung
+gottes gar claͤrlich durch
+Paulum / am ersten Cappittell
+ad Chorintios geschriben Jst / das ortt wil
+Jch uch laͤsen / waͤr Jst nun
+Paulus / waͤr Jst Appollo / etc

@@ -1,30 +1,29 @@
 # Seite 629
 
-Der Sacefte Scheuisserd¬
-Ans waͤhtir /
-un vff holichs, Als Er dann siucht / wir n.
-nadigen horren mandet wist vff die Siben Sicrament
-vnd ander Ceremomen, Oprich Ich zei derzu, Cablost/
-Mandat miner gnadigen herten, das dum Cristonlich
-vnd goͤttlich Jst, halt golichs nitt Jnn, darumb Ich Im
-Das nit gestandig bu, Allimn das col man peedgen //
-mie in vnd lischn huf
-fuclracht ung vnden, Dieue berif Er eij Cridge,
-arouch das buch Machebiornn, hoch eillische Schritt
-wil dach der Jndas mit anders, dann das man soͤlle
-riffmn Jugitt, der senn hull wanr, As ouch der
-Daphet Sund thut ein vnd xxij ssalmem
-da e Siucgt rei die here hi hig mne enten vf
-der dur wanast en den hiulen, Such vne hoistus lart
-ectin chu v vter vnser der du list zn ham¬
-lon, So nuͦn he zine tolle ludlchen get din ge ¬/
-vrten saer giselscheft, mag Ich vnd wal das ouch
-nthun, nunen Cristrulcbi binden vnd hertien ger
-Mtae Erhannas littstattes /
-ie Ich mich begaͤten hab, wil Ichs ouch laͤssin lli/
-ben, dann Ich mich ein nitt versichen hab, mitt Jm
-minder
-zudistutieren, noch vl n din hochgelerten da /
-zugegen, Sunders allirch minen glouben offen¬
-c in vrruchen rff vndermnisung lessers
-Knie nochtie /
+Die Saͤchßte Schlußred /
+Hans waͤchter /
+Nun vff Solichs / Als Er dann Inzuͤcht / wie miner
+gnaͤdigen herren mandat / wise vff die Siben Sacrament /
+vnd ander Ceremonien / Sprich Ich nein darzuͦ / Das lest
+Mandat miner gnaͤdigen herren / das dann Christenlich
+vnd goͤttlich Ist / halt solichs nitt Inn / darumb Ich Im
+des nitt gestendig bin / Allein das sol man predgen /
+was mitt goͤttlicher warhafftiger vnd Biblischer Schrifft
+fuͤrbracht mag werden / Darus bewise Er sin Predgi /
+waͤr ouch das buͦch Machabeorum / Joch biblische Schrifft /
+wil doch der Judas nuͤt anders / dann das man soͤlle
+ruͤffen Zuͦ gott / der Im himmel wone / Als ouch der
+Prophet Dauid / thuͦt / Im .jc. vnd .xxij. psalmen /
+da Er Spricht / Zuͦ dir herr hab Ich mine ougen vf /
+der du wonest In den himlen / Ouch vns Christus lert
+baͤtten Mathei. vj°. vatter vnser / der du bist In him//
+len / So nun Er sins teils beuolchen hat den ge//
+lerten siner geselschafft / mag Ich / vnd wil das ouch
+wol thuͦn / minen Christenlichen bruͤdren vnd herren hie /
+Her Johannes lottstetter /
+Wie Ich mich begaͤben hab / wil Ichs ouch lassen bli//
+ben / dann Ich mich sin nitt versaͤchen hab / mitt Im
+Zuͦ disputieren / noch vil minder mitt den hochgelerten da
+Zuͦgegen / Sunders allwaͤg minen glouben offen//
+lich Zuͦ veriaͤchen / vff vnderwisung bessers /
+Hans waͤchter /

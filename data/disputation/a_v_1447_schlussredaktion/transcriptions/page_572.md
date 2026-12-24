@@ -1,31 +1,30 @@
 # Seite 572
 
-237
-Die funfte Thlusred,
-von den Opfern des alten testaments, dann die Othon
-In Christo vollendot vnd erfult sind, Als Ir Ien
-gehort haben, vss den Hebreern am. x. capittel 1 16
-Oann wir min ein Opfer, Ein Opfrev, vnd ein altar,
-der Christus Ist, ad Febreos. xiii. bekennen, Ir
-werden ouch vergabens Jufuren, die Opruch vsch den
-Propheten, versoije amt. xviijtt. xvjc. txvj. Co:
-phonie am. iii. Malachie anc. i. vnd. iij. die dann
-reden, von den opfren allen christen gemein, dann
-dieselben sind unsere lib, ad Romanos. xijo. Opfer
-des lobs, Psalmo. l.o vnd dienstbarkeit bruderlicher
-liebe, ad febreas xiii.o wir werden ouch nitt
-mer hören von dem gewalt der kilchen, Oann bij
-der ersten vnd andern Ihlussred, gnug daruon
-gesagt Ist, Carzu lext Paulus, das das nachtmal
-allen christen gemein, In der gemeind gehalten
-solle werden, Oarumb was dese Schlussred wider:
-fachten welle, bringe klare Christ, damitt die
-gemeind gottes, mitt vinnigen worten mitt bela¬
-den werde,
-Johannes bijchstab
-In dem namen der heiligen drijualtikeit, vnd alles
-Shunelsthen heres, mien, wie finden bij dem
-Propheten dauid, Psalmo. 1. viii. dessglichen zu
-den Hebreern anj. vii. Das Christus Ift Indi¬
-ewikeit ein priester, nach der Ordnung Melchi¬
-sedoch, derselbigen Melchisedoch, ein künig zu Sij¬
+Die fünfte Schlußred /
+von den Opfern des alten testaments / dann die Schon
+In Christo vollendot vnd erfült sind / Als Ir Jetz
+gehoͤrt haben / vsß den Hebreern am .x. capittel /
+Dann wir nun ein Opfer / Ein Opfrer / vnd ein altar /
+der Christus Ist / ad Hebreos .xiijo. bekennen / Ir
+werden ouch vergaͤbens Infuͤren / die Sprüch vsß den
+Propheten / Esaye am .xviiij. .lvj. [...] .lxvj. So//
+phonie am .iij. Malachie am .j. vnd .iij. die dann
+reden / von den opfren allen christen gemein / dann
+dieselben sind vnsere lib / ad Romanos .xijo. Opfer
+des lobs / Psalmo .lo. vnd dienstbarkeit bruͤderlicher
+liebe / ad Hebreos .xiijo. Wir werden ouch nitt
+mer hoͤren von dem gewalt der kilchen / Dann by
+der ersten vnd andern Schlußred / gnuͦg daruon
+gesagt Ist / Darzuͦ lert Paulus / das das nachtmal
+allen christen gemein / In der gemeind gehalten
+soͤlle werden / Darumb waͤr dise Schlußred wider//
+faͤchten welle / bringe klare Schrift / damitt die
+gemeind gottes / mitt vnnützen worten nitt bela//
+den werde /
+Johannes buͦchstab /
+In dem namen der heiligen dryualtikeit / vnd alles
+himelschen heres / Amen / Wir finden by dem
+Propheten dauid / Psalmo .jc.viiijo. dessglichen zuͦ
+den Hebreern am .vij. Das Christus Ist In die
+ewikeit ein Priester / nach der Ordnung Melchi//
+sedech / Derselbig Melchisedech / ein künig zuͦ Sa//

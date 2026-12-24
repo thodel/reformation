@@ -1,41 +1,34 @@
 # Seite 345
 
-1
-domino pia.
-15
-lienen brüder .
-nohr haben , Ego
-vor fùg menschen
-wir sye übel gsagt, des schiltags trost
-benedel wer, doch sol ouch hier vormalt
-werden das unsere sünd umb vergebnüdind
-S.
-das bluͦt Christi am kren, vogster und
-dahin bliegen unser glaub beiden wir
-wüssend wol, das das bluͦ unsern heren
-Gastius vordig ist, ouch der christianus
-und was und bestett₎ wurd, ✳ aber dan
-beger, vogtst. gr. Im. L. K. Rechter.
-Der beſtindung iſt mitt darum verordnet .
-worden , bußen onseinem darzu versprochen , also
-ouch in der nachmal, och schan des
-bluͦt, ✳ da wir wesenlich ✳ das ich nitt
-red , so ist es doch mitt dahin ver-
-ordnett von gott, sonder an dem kren
-dann wir habend ✳ so ✳ z ✳ so den herrn von
-der glouben rett zuͦ wiedero, so er eyn
-in
-an 2. die siger deß erhoͤchtigen schlangen
-an den wüsten offenbart uns da dann
-herlichen rat gotts, wie durch des wort
-deß kly, wie des läben und erloͤsger.
-langend, darzuͦ verstuͦfft, gsin, mich
-noch Goß. 2.
-des unsern lieb gehept
-selb an des kurtz und andandern
-und die wil, aber des Testamenten allein
-der tod erfüllt, wirt vor 26 kleren, 26 paner
-im haber . So gibt uns uber
-wargen der natüdlich ußlegen, so
-es par, das ist der klich deß milten
-legtmann , och auch das ist , nun blt daß
+Do. pria.
+das vertrüwen in Christum haben / Es
+wer sust menchen sust menchem / übel gsagt / der sölichs trosts /
+beroubt wer / Das sol ouch hie vermerckt
+werden das vnsere sünd vns vergeben sind
+Alß das bluͦt Christi am krütz vergossen vnd
+dahin sol sich vnser gloub lenden / wir /
+wüssend wol das das bluͦt vnsers heren Jesu
+Christi / wirdig ist / ouch do Christus noch ein
+kind was / vnd beschnitten würd / Aber das
+bluͦt vergiesen Christi in siner kindtheit in
+der beschnidung ist nitt dahin verordnet
+worden / vnser conscientz gar zuͦ versicheren / Also
+ouch in dem nachtmal / ob schan das
+bluͦt / da wär wesenlich / das ich nitt
+red / so ist es doch nitt dahin ver //
+ordnett von gott / sonder an dem krütz
+dann wir habend / Jo: 3. Do der herr von
+dem glouben rett zuͦ nicodemo / do bringt
+er im / die figur deß erhöchten eerinen / schlanges
+in der wüste / offenbart vns da den
+heimlichen rat gottes / wie durch das wort
+deß krütz krütz / wir das läben vnd erlösung er //
+langend / darzuͦ vil schrifft gefürt möcht
+werden Coloß: 2 /. Das vnsere sünd gehefft
+sind / an das krütz / vnd and andern ort
+vnd diewil / aber das Testament allein in
+dem tod erfüllt wirt / wie es klarlich stat
+zun hebre. so gibt vns der
+wor glouben / die natürlich vßlegung so
+es stat / das ist der kelch deß nüwen
+testaments / oder ouch das ist / min bluͦt deß

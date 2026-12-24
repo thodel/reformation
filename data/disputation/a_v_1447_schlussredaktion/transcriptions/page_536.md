@@ -1,49 +1,29 @@
 # Seite 536
 
-n
-pis
-ri
-een
-wen
-d
-em
-wbn
-e
-nahfe
-sesid
-kentaie
-rn
-5
-23
-Die #. Surnd
-en hris dnnasede amn di h duch
-Den
-besch lostis theib zun Jungern kamen sie / sonder am
-en die th beschlossenwend / Dochinan
-e
-gorundt Das der war lyv Christi drnns ze
-ein mall an vill orten billich sen noge / Darunb
-wellen ouch soͤlches die wortt / des hern Im
-nachtmmel gesprochen wie ouch suͤnt gug bewtt
-nit anzoigen
-pfarrer vi / 3
-Ober mine serklaͤruig des andern artigkells
-Damit alle handling ans wyter Jutrag moͤchte mit
-der hillff gottes / vff huttigen tag geendet werden
+Die 4. Slußred
+Den stein haruß komen sy / oder ouch das er durch
+beschloßne thur zun Iungern komen sie / sonnder am
+Abend allß die thur beschlosßen warend / Doch / man
+nem disß glich wie man well / so bringt es doch
+gar nudt / Das der war lyb Christi drumb zuͦ
+eim mall / an vill orten / liblich sin moge / Darumb
+wellen ouch soͤlches die wortt / Des hern Im
+nachtmall gesprochen / wie ouch sunst gnuͦg bewert /
+nit anzoͤigen /
+Pfarrer v. s. g.
+Vber mine erklaͤrung des andern artigkells /
+Damit alle handlung ane wyter Intrag moͤchte mit
+der hillff gottes / vff huttigen tag geendet werden /
 beuilch ich min red vnd antwurt dargegen zuͦ
-fuͤrdrung des handels deßglichen nin mitthafften
-Abermalls dem Christenlichen Caͤser /
-buter Das
-Das thuͤnd wir ouch
-sfarler vi
-Iff den Dricken arigtere des glombens von
-Danien er kunfftig ist zu richten / uͤber die
-Als dan vormals
-lebenden vnd taden / 3
-adegen ist der spruich paubi / Ex zuͦ gherncgh
-Das oe De gedechnus / Des
-am vj cas
-vnnd
-hern hallten / sollen / bisß er kimpt
-Daruß zeverstan
-also sin tod verkinden /
+furdrung des handels / Deßglichen min mitthafften
+Abermalls dem Christenlichen laͤser /
+Butzer Das
+Das thuͦnd wir ouch /
+Pfarrer v. s. g.
+Vff den dritten artigkell des gloubens von
+dannen er kunfftig ist zuͦ richten / uͤber die
+lebenden vnd toden / etc Alß dan vormals
+angezogen ist / Der spruch pauli 1a Ep. zun Chorinth:
+am xj ca. Das wir die gedechtnus / Des
+hern hallten / sollen / bisß er kumpt / Vnnd
+also sin tod verkunden / Daruß ze verstan

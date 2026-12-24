@@ -1,36 +1,33 @@
 # Seite 237
 
-Suͤnst wer es kein gnad / Das wir ouch
-anderi oͦr: haben / doch wer vͤberig gnuͦg
-der einig spruch Ro: 3. So halten wirs nu
-das der mentsch gerechtueriget werde on zuͦtuͦn
-der wercken deß gsatztz / allein durch den glouben
-Das aber vß dem hundert xvijj psalmen anzogen
-ist / stat nitt Im hebreischen / wie es anzeigt
-ist / Sonder also / Jch hab / min hertz geneigett
-ze tuͦn dine sitten Ewencklich / entlich /
-das ist Jmer / fuͤr vnd fuͤr /
-Diß hand wir
-alß / geantwurt zuͦ erklaͤren die Jnzognen
-spruͤch / Sunst wer kein antwurt von noͤten
-gewesen Dan Si nitt bringend / das wir
-die seligkeit vß vnß verdienend / old gnuͦg
-tuͤn / Das vnsere werck / die gaben gottes
-verglichen / welicherlei verdienst wir nach der
-gschrifft allein verneinend :-
-Die erluͤtrung der hebreischen gschrifft halb wird
-jch nitt gnoͤtigett anzenemen / So ist ouch das
-nitt min meinung das man moͤge / vß
-den einigen wercken / vsserhalb deß christenlichen
-gloubens selig werden / Jch sag aber / das der gloub /
-ouch ein werck sige /
-Jo: 6. Sprachend die
-Juͤnger zuͦ Christo / was werdend wir tuͦn / das
-wir wuͤrckend die werck gottes Antwuͤrt
-Jhesus / Das ist das werck gottes das Jr Jn
-den gloubend / den er gesant hatt Welichem
-glouben / nachuolgen muͤssend die werck Jo: 8.
-hat er gesprochen / Sind Jr suͤn abrahe so tuͦnd
-die werck abrahe Jr Ja: 2. der gloub on die werck / ist tod / Ja es hatt Christus
-sinn
+Sust wer es kein gnad / Das wir ouch
+vndecimo Ro: haben. doch wer überuß gnuͦg
+der einig spruch Ro: 3. so halten wirs nu
+das der mentsch gerechtuertigett werde on zuͦtuͦn
+der werck deß gesatzes / allein durch den glouben
+Das aber vß dem 1c und xviiij psalmen anzogen
+ist / stat nitt im hebreischen wie es anzogen
+ist Sonder also / ich hab min hertz geneigett
+zuͦ tuͦn dine sitten Ewencklich / entlich /
+Das ist immer für und für / Diß hand wir
+allein geantwurtett zuͦ erklären die inzognen
+sprüch / sust wer kein antwurt von nöten
+gewesen Dann si nitt bringend / Das wir
+die seligkeit vsß uns verdienend / old genuͦg
+tuͦn / Das unsere werck / die gaben gottes
+verglichte / welicherlei verdienst wir nach der
+schrifft allein verneinend :
 Buͦchstab /
+Die erlütrung der hebreischen gschrifft halb wird
+ich nitt genötigett anzenämen / so ist ouch das
+nitt min meinung das man müge / vsß
+den einigen werchen / vsserhalb dem christenlichen
+glouben selig werden / ich sag aber / Das der gloub /
+ouch ein werck sie / Jo: 6. sprachend die
+iuden zuͦ Christo was werdend wir tuͦn / Das
+wir verbringend die werck gottes / Antwurtett
+Jesus / Das ist das werck gottes das ir in
+den gloubend / Den er gesent hatt / welichen
+glouben nachuolgen müsend die werch Jo: 8.
+hatt er gesprochen / sind ir sün abrahe so tuͦnd
+die werck Abrahe in summa so hatt Christus

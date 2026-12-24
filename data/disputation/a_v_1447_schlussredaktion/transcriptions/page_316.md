@@ -1,45 +1,33 @@
 # Seite 316
 
-rise
-we
-vn
-sie
-ant
-vte
-rnnde
-vndand
-nsan
-ochnd
-r n
-1i
-Die ander Schluͤshred/
-das onthiltnug oder allruch der dung darum bestimpt /
-git die / vnd darumb zu dediung der kilchen, die
-den heiligen geist het, vnd vff das gotewort wol
-milt zu iten ordnan, Dsas Er abir Sagt, mir stand
-Iu bewaren, das die christlich kilch, Ein Sul vnnd
-hrund die warhatt, Selichs zu vebiiten hab, Sag Ich¬
-das das langost lwaͤrt sst / bo bewart Jst, das die
-vosamlung der gloͤubigen, den halligen geist hat¬
-also kreftenklich, das Christus Spricht nitr am x
-Der vͤch hoͤrt dir hert mich, vnd der uͤch vorschmaͤcht /
-der verschmuͤcht much, Jtein athri am xxij . vff
-dan dene ess vand gesessende Ehanser vnd die
-Schziber, died biͤnden zsimen Schira vnd vntreglich
-sindin ligen die vff dir Shultern der monschen/
-en mit frem nunsten fuger, bnigen Si die
-nitt, Das Si Sagen, das halten vnd tund aber nach
-fern wercken billon Jr nitt tun d meiclein tet
-lcher fuomn Christ, das Christus vnsor her dier
-wort hat geridt zu Sinen Jnugern, die Er doch
-dan adten gefutt hmme get zu ulurung
-du kilchen Jndem minen gesit vnd digt tuon
-dich dd eindrrn gud S vnd vtriglich vnd
-die So Si nfeigen, die Sageins vnd zund es nitt /
-Er wolts aber dar nb, von der gehorsame nitt absolne ¬
-ren, Sunders Er Sprach, haltends vnd tuͤnds, da
-Ist Als mch beduclt, klaret huttrer tept, das die
-Bannugen vnd dndnungen du christlichen bilchen
-aillich In demmitikit, Sollen angenomen worden,/
-vnd nich vermegen gehilten werden, vorheft ouch/
-das die bewonung Christi In der hailegen christen¬
+Die ander Schlußred /
+das enthaltung oder abbruch der ding darinn bestimpt /
+guͦt sye / vnd darumb zuͦ Ordnung der kilchen / die
+den heiligen geist hat / vnd vff das gotswort wol
+mag zuͦ zitten ordnen / Das Er aber sagt / mir stand
+zuͦ bewaͤren / das die christlich kilch / Ein sul vnnd
+grund der warheit / Solichs zuͦ verbieten hab / Sag Ich /
+das das langost bewaͤrt Ist / So bewaͤrt Ist / das die
+versamlung der gloͤubigen / den heiligen geist hat /
+also kreftenklich / das Christus spricht Luce am . x .
+Der vͤch hoͤrt / der hoͤrt mich / vnd der vͤch verschmaͤcht /
+der verschmaͤcht mich / Item Mathei am . xxiij . vff
+dem stuͦl Moysi / sind gesaͤssen die Phariseer vnd die
+Schriber / die binden zesamen schwaͤr vnd vntraͤglich
+burdin / legen die / vff die schultern der menschen /
+Aber mitt Irem minsten finger / bewegen si die
+nitt / Das si sagen / das halten vnd tuͦnd / Aber nach
+Iren wercken soͤllen Ir nitt tuͦn / Da merck ein Jet//
+licher frommer Christ / das Christus vnser her / dise
+wort hat geredt zuͦ sinen Jungern / die Er doch /
+vsß dem alten gesaczt genommen hat / zuͦ erbuwung
+der kilchen In dem nuͤwen gesaczt / vnd sagt Inen
+doch / die burdinen sind schwaͤr vnd vntraͤglich / vnd
+die so si vflegen / die sagens / vnd tuͦnd es nitt /
+Er wolts aber darumb / von der gehorsame nitt absoluie//
+ren / Sunders Er sprach / haltends vnd tuͦnds / da
+Ist / Als mich bedunckt / klarer heittrer text / das die
+saczungen vnd Ordnungen der christlichen kilchen /
+billich In demuͤtikeit / soͤllen angenommen werden /
+vnd nach vermogen gehalten werden / verhoff ouch /
+das die bywonung Christi / In der heiligen christen//

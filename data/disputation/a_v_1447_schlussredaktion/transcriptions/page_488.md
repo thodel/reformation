@@ -1,34 +1,30 @@
 # Seite 488
 
-peen
-o0
-4
-Die vierd sohuszed rot
-Die brin / Des miwen thusteamens / genauptwaden
-sie zeverftan / allß geschriben / ist. genesus / am xvij
-mitt soͤllichen worten / es soll beschutten werdenn /
-Alles menliches ggschlocht / vnnd Ir solend be //
-stand d das
-einzeichen de nde zonschen mir id
-uih hie meret ein Jesklicher zuͦ hoͤrend vnnd
-ouch laser Dist sich der thert des punder
-sober vstletet es sie allen ein zenhen / stinde
-hie Inn den woͤren / des nachtmals / es ist ein
-zeichen des thetamente / ader bluts so moͤcht Ich
-ann disem orit versichert sin / So aber statt
-hal on albe vstlegung / Das ist min bluͦt/ Des
-nuwen thestaments / vnnd nitt ein bedinung her/
-Dottor / so ist vnsere gavisene noch nitt versichert
+Die vierd schlußred
+Das bluͦt / Des nuwen thestaments / genampt wurdet /
+sie zeverstan / allß geschriben / ist genesis / am xvij
+mitt soͤllichen worten / es soll beschnitten werdenn /
+Alles menliches geschlechs / vnnd Ir soͤllend be //
+schniden / Das fleisch uͤwer vorhut / vff das
+es sy ein zeichen des punds zwuͤschen mir vnd
+uͤch / hie merckt ein Jegklicher zuͦhoͤrend vnnd
+ouch laͤser / Daß sich der thext des punds
+halb / selber vßleitt / es / sie allein ein zeichen / stuͤnde
+hie Inn den worten / des nachtmals / es ist ein
+zeichen des thestaments / oder bluͦts so moͤcht Ich
+ann disem ortt / versichert sin / So aber statt
+haͤll on alle vßlegung / Das ist min bluͦt / Des
+nuwen thestaments / vnnd nitt ein beduͤtung her
+Doctor / so ist vnsere gewuͤßne noch nitt versichert
 einen andern verstand zuͦzelassen / von dem ort
-Die schlußred /
-Icterum pelit puitligia
+Iterum petit principia vff die schlußred /
 Das da nit sy wesenlich vnnd lyblich das
 fleisch vnnd bluͦtt Christi / Haben wir dar //
 gegen gestellt / zuͦ einer bewaͤrung Matheum
-vnnd paulum mitt Iren / worten / Dan je gott
-almechng / vnnd wathafftig / So ist ze doch zum
-wort des kelchs / Das woͤrtly eim zuͦgesetzt / welches
-ein beuestigung / vnnd erklaͤrung ist by wercher
-eclarung Der woͤrtlys eum wall zuͦnerstan ist
-Das man trickerr
-Golampadis
+vnnd paulum mitt Iren / worten / Dan Je gott
+almechtig / vnnd warhafftig / So ist Je doch zum
+wort des kelchs / Das woͤrtly enim zuͦgesetzt / welches
+ein beuestigung / vnnd erklaͤrung ist, by welcher
+erklaͤrung / Des / woͤrtlys enim / woll zuͦuerstan ist
+Das man trinckett,
+Eccolampadius

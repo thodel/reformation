@@ -1,33 +1,31 @@
 # Seite 46
 
-soͤllichn gwallt hab sich allso wyt gestreckt
-das er ouch sins nachkhomnn habn moͤgn
-bischoffs wyß nitt
-machen ein houpt der kirchen / Ist der gstallt
-ad Zeherearen luce 5 sprach Jhs zuͦ petro
-Petrum
-fuͤr dz schiff in die tuͤffe vnd spreittn ewre
-netze vß zuͦ vachen denn in die vß/
-legung Chrysostomi vber dise stelen allthn/
-lert dz ist / gloubs du sy
-suͤchend den h. prelat khein andre
-gschrifft dan biblisch / Jhs xps hatt
-houpt
-clarlich zuͦ verstan gebenn das petrus
-gewallt sollt haben die tuͤffy dz die/
-sputatien vffzuͤloͤsen / luce / 22 / sprach
-Jhus zuͦ pet Jch han fuͤr dich gebettn
-vnnd du etwan bekert bestaͤtigt dine
-bruͤder / math / 16 du bist pet / vnd
-vff den velsen wirt Jch buwen min
-kirchen vnd die portn der hell werdnd
-Jro nit mogen widerstan vnd dir
-wirt Jch geben die schluͤssel des richs
+soͤllichen gwallt hab sich allso wyt verstreckt
+das er Jm oder sine nachkommen habe mogen
+machen ein houpt der kirchen / er verhoffe sovyl gott
+gnad
+gebt dz
+er vnderstadt
+zebewaren / luce 5. sprach chrs zuͦ petro
+fuͤr dz schiff in die tieffe vnd spreittend vß
+vwer netz zuͦ vachen / wen ein die vß//
+legung chrisostomi gelten soͤllte allsbil//
+lich // ist vns gewert durch
+president dem. h. mandat / dhein andre
+gschrifft dan biblisch / daruff chrs hatt
+clarlich zuͦ verstan geben das petrus
+gwallt sollt haben die tieffe der di//
+sputation uffzuͦloͤsen / luce. 22. sprach
+chrs zuͦ pet. Jch han fuͤr dich gebetten
+vnnd du ettwan bekert bestaͤtigt dine
+bruͤder / math. 16 / du bist pet. vnd
+uff den velsen wirt Jch buwen / min
+kirchen / vnd die porten der hell werden
+wer nitt mogen widerstan vnd dir
+wirt Jch geben die slussell des richs
 der himeln vnd alles dz du
-wirst bindn vff erden das wirt ge/
-bundn
-sin in den himeln vnd dz du
-erloͤst vff erden / das wirt
-erloͤst in den himelen Joh / am
-21 / da sprach der hr zuͦ pet / Simn
-ichen
+wirst binden uff erden / das wirt ge//
+bunden sin in den himelen vnd dz du
+entbindest uff erden das wirt
+entbunden / in den himeln / Joh. am
+21. da sprach der hr zuͦ pet. Simon

@@ -1,28 +1,27 @@
 # Seite 633
 
-Der Sichst Schlustred,
-Dar gliden vndzangen lichnane hall, dicht kin
-fetlicher, das Paulus prinaad Corin xij ͦ Die
-glider vnd den lichnam Christuallein beschribt, der
-noch Indisem zitt ist, laͤssen vns des vff den tept,
-wnd gelisen, Caßhall dissargnuent wol das le¬
-waͤrt das wir fur ein andren bitten gollen, Siewil
-wir Jn diser zitt sind, Aber das anruffen vnd
-finitt dero / do ossert diserm zt eind / vuirdt nit
-bewaͤtt,
-gidiue muͦer,
-Ich fragen vff difr kured, ab niat die vßacwalten
-haligen tin hunel all, onfor muͤthlider gzon /
-Cristir Derch zwinzer/
-18
-Andemit, Si eind ruser geider / das ainigen gate //
-hall den di trzuͤndan kifign, nittmasten vnd
-In naͤmem Der maͤngkenhalb die wirtragen Jn
-diferm zitt, Sind Se nitt mor vnser mittglider,
-Dann die heiligen gottes, beruͤrt Schein huzuoch ar¬
-bt noch Schmerz mar/ nie Eli Ctit Ceshall
-dinitt dir glideru eind / vn dendtaulus engeuntem
-ort redt,
-Ehidrs mucar
-die luben heiligen mitthluder Christi sind, So
-muͤssen Si ouch vnsere glider ziij, dum es tst als
+Die Saͤchßte Schlußred /
+Der glidern vnd gantzen lichnams halb / Sicht Ein
+Jetlicher / das Paulus prima ad Corin . xijͦ . Die
+glider / vnd den lichnam Christi / allein beschribt / der
+noch In disem zitt Ist / lassen vns des vff den text /
+werd gelaͤsen / Deßhalb disß argument / wol das be//
+waͤrt / das wir fuͤr einandren bitten soͤllen / diewil
+wir In diser zitt sind / Aber das anruͤffen vnd
+fuͤrbitt dero / So vssert diserm zit sind / wirdt nitt
+bewaͤrt /
+Egidius murer /
+Ich fragen vff dise Inred / ob nitt die vßerwelten
+heiligen Im himmel / all / vnsere mittglider syen /
+Meister Vͦlrich zwingli /
+Andtwurt / Si sind vnser glider / des einigen gots//
+halb / den Si Jetzund an besitzen / mittniessen vnd
+In naͤmen / Der maͤnglen halb die wir tragen In
+diserm zitt / Sind Si nitt mer vnser mittglider /
+Dann die heiligen gottes / beruͤrt dehein hitz noch ar//
+beit / noch Schmertz mer / wie Esaye Stat / Deßhalb
+Si nitt der glidern sind / von denen Paulus an genantem
+ort redt /
+Egidius murer /
+So die lieben heiligen / mittglider Christi sind / So
+muͤssen Si ouch vnsere glider sin / dann es Ist als

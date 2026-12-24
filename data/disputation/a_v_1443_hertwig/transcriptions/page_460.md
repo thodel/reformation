@@ -1,55 +1,29 @@
 # Seite 460
 
-6
-zug der Schris harfur bracht miogen
-wadn, dlls E podisir das dar
-sn / das snn / udd nittdestennnder
-ward gedaͤchtnsß gehaltt / des
-der herr getttsn der wolthat erzoigt hatt / das
-Jven brg fdt sich i der erstgben antwurt /
-Anr
-wingli /
-ustrag der Sach Butt Ich v ser
-luben uinder / das si uns kurtzli
-harus lassen was das mur tistatV
-+
-ge 1
-un so dassebeig der Heili Paulih
-as gebrers
-naet das es das
-ye / das er ban hertzig werde sin / vn
-ser misszthiten / und Aanseee sunnden
-in unsern ubertraͤttn / nener
-mer werde gedirken alls euch Ifire //
-mie 3i statt / Ob si das nachlassen /
-4
-s
-farrer
-die frag antwant Ich / das das mun
-tament
-ye verzychng und nach//
-lasseg der S
-In bbuͤtt Jrsu Cristi
-wie da statt / 1 / Jo / 1 ͦ Cappstt / das
-bluͤtt Jesu reinggett uns von unsein
-wule
-hi
-met
-der
-das
-woi
-en
-Vos
-6d
-re
-ze
-blitt
-Caach
-le
-nast
-hes
-A
-las
-aabt
-bie
-nh
+Inzug der Schrifft harfur bracht mogen
+werden / Alls Exodi / 12 / Was das
+lamm / das lamm / und nittdesterminder
+ward gedaͤchtnusß gehaltten / desß So
+gott in der wolthat erzoͤigt hatt / das
+der Herr
+inen
+ubrig findt sich in der erstgeben antwurt /
+Zwingli /
+Zuͦ ußtrag der Sach Bitt Ich unser
+lieben Bruͤder / das si uns kurtzlich
+haruß lassen was das nuͤw testament
+sye / unn so dasselbig der Heilig Paulus
+ad Hebreos 8ͦ / naͤmmet das es das
+sye / das er barmhertzig werde sin / un//
+sern misßthaten / und unsern suͤnden
+unn unsern ubertraͤttungen / nemer//
+mer werde gedencken / alls ouͤch Jhere//
+mie 31 statt / Ob si das nachlassen /
+Pfarrer
+Uff die frag antwurt Ich / das das nuͤw
+Testament / sye verzychung und nach//
+lassung der Sund Imm bluͦtt Jesu Cristi
+wie da statt / 1a / Jo / 1ͦ  Cappite / das
+bluͦtt Jesu reinigett uns von unsern
+Sunden /
+Zwingli

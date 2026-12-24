@@ -1,44 +1,35 @@
 # Seite 153
 
-Edebach.
-Meister Jacob, gott oder allertag, selig, uns
-und
-zukom ist sind worden
-gnaden heren Rüschofen,
-Wolgeren erwarsam, wyl lieb Christi
-wie da anhöngen ist , bin ich noch nitt
-berichten , das die schhlüßel alle jungenn
-sonnder allen spens pcheisen, bywond das
-antwurt, so ouch inzüg der geschrifften, so dem
-herr Berchtold hett wellen, bewären, pater
-abenn nitt verheisen sin, sonder allen zucht
-jungen jörg, etc. Damitt ers bewarn wol, das
-Zvinglium
-wie da Christus zuͦ Illeus gloriarum hett, ward
-darnoch von mir wichen, das ungnutt
-bewaren. Wiewol Petrus imm allerwaren
-gewonhett daselbs, das er darumb
-Er habend her ouch in die selm sol beiben.
-hieg och phister im aller waren, dem
-Paurus Io. S. Spricht und abder varn.
-te
-wann sotten wir gan. Hie aber
-mitt zins
-erhertzet, alle zü hand. Der werd ich gern de
-schlüssel etc. Das er dann inhar zert
-S.
-an 4. yr heige,
-zwaien gosern. Ich wird üch machen vischer
-der mantschen und hiegs doch nacht
-andern geleystett, das doch nüt
-dann, wie er die christodict
-erkennen kan
-kirch. Des er, der am 19. tag
-doch am 20. jar aller gwalt. geben hatt stund zuͦ uß uß
-so er spricht, werd der herczgeist wern
-16
-da niemant abred ist , daszu
-aller gmeiniger gesetzter sye, das er aber dune
-und andren die schlüßel verheisen , da
-geliepsett heige, das zeige schrifft nitt gärt,
-an. Sünden zöuge die schrifft an das Jois von
+Meister Jacob Edlibach Edlibach / gott der allmechtig verlich uns sin
+gnad und erkantniß sines worts Amen
+Wolgelerten Erwirdigen / herren / wyß / gnädig lieb herren / und fromen Christen
+wie da anzöugt ist / bin ich noch nitt
+bericht / das der schlüßel allen jüngeren
+sonder allein petro verheisen sie / und die
+antwurt s ouch inzüg der geschrifften so dem
+herr berchtold hett wellen / bewären / petro
+allein nitt verheisen sin / sonder allen / zücht
+inher Jois. 6. damitt ers bewaren wil das
+wie da Christus zuͦ allen jüngeren gsprochen hedt / wend
+ir auch von mir wichen etc. / mag nitt
+bewären / wiewol petrus in aller namen
+geantwurt hett daselbs / das er darumb
+Christus hie auch in die schlüßel bevolhen
+heig oder verheisen in aller namen / denn
+petrus Jo: 6. spricht in aller namen zuͦ
+wem sotten wir gan / hie aber spricht redt rett
+Christus mitt im allein zuͦ im / dir wird / ich geben die
+schlüßel etc. das er dann inher ziet matt. 4
+ich gib dir matth / am 4 Er heige nuͦ nuͦ vier
+zweien geseit / Ich wird üch machen vischer
+der mentschen und heigs doch nachi
+anderen geleistett / das doch nütz zür sach
+dienett / denn wir er kennend die Christenlich
+kirch / erkennend / das er Jois am 19 am 20 / das Christus
+Jois am: 20. inen allen gwalt / geben hatt sünd zuͦ verzichen
+so er spricht / Nemend den heligen geist wem
+ir sünd etc. / da niemant abred ist das es zuͦ
+allen jüngeren geschechen sie / das er aber darumb
+den andern die schlüßel verheisen / da
+geleistett heige / das zeigen schrifften nitt heiter
+an / sunder zöugen die schrifften an das Jois ultimo

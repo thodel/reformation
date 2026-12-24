@@ -1,43 +1,36 @@
 # Seite 103
 
-gann
-eingrn
-Perten
-se beid auf kilth glse frwn  v
-zortiolt sud iu gbebt und z a
-mild zuwenden si habend adr gestadt
-der schrifft, und wir sch gelehtn
-und wir gstickt si beid sein is
-weklich but und offberlis
-sol  für vndtir auh söleg
-zor ud virbeien im
-uh vor glebe elighen werden so
-werden wir mitt allen ergbbe
-sondt 4s gbebdu vhe
-scheisheit hab wr de orch
-besrochen in de unfrlig behanr
-land die sich abgewrt und geheden
-haben von e bin dershristelich
-firg ul ert be s ir i ettlig
-han hacb ertret und zuwrlhd
-damb ich aber als hot bettsund
-er at wilhabe am ersatt
-eihr leblich spatt kan
-das si hotz zu hen wasse wellend
-wir sedlich wir eheilig dabeg
-sich abinhünde von ein kindt
-d und wol
-schriflich e
-mitt dezit dasiss chtil
-3
-und schaden erwerschen nört wollt di
-it laß ain behand starffen wysen
-szwen bewege, da ee nttgg
-sist Wie
-win kien ind lettst
-oenöngen hatt, das welicher allen
-geben des egg user gm us
-pelis eten vnderlis habsob
-ergeis
-Iandr nt grag des
-daselbis helig wurd, domif
+die beid einig einigen kilchen also zertrent zertrent vnd
+zerteilt sind im glouben vnd zuͦ beden
+teilen fürwenden / si habend den verstand
+der schrifft / vnd wie hoch gelert
+vnd wie gschickt si beid sind ist
+mencklichem kunt vnd offenbarlich
+sol nu für vnd für ein söliche
+zertrennung vnd vneinikeit in
+vnserem waren glouben erlitten werden so
+werden wir nitt allein ein glouben /
+sonder 4 . 5 . glouben in vnser
+christenheit haben / wie dann ouch
+beschechen in dem vnseligen behemer
+land / die sich abgewent vnd gesündert
+haben / von einikeit der christenlichen
+kirchen / vnd ietz bi jc jaren in ettlich
+schantlich secten zertrent vnd zerteilt sind /
+darumb ich abermals hoch betten vnd
+ermant wil haben an ersame
+gemeind diser loblichen statt Bern
+das si hoch zuͦ hertzen vassen wellend /
+wie schedlich wie nachteilig da sig
+sich ab zuͦ sünderen von einikeit der
+gantzen christenlichen gemeind / vnd was
+inen mitt der zit daruß nachteil
+vnd schaden erwachsen möchte / wellend sich
+nitt lassen ein behend starck listig
+schwetzen bewegen / dann ie nitt gnuͦg
+ist wie M. Butzer zum lettsten
+anzöigt hatt / das welicher allein
+gloubt / das Christus vnser herr vns
+selig gmacht vnd erlöst hab / ob
+er glich im andren irr gieng des
+derselbig selig wurd / dann nitt

@@ -1,18 +1,18 @@
 # Seite 270
 
-Die erste schlussred
-Erfunde sy In dem / den willen gottes So
-ist alle wellt schulldig / dasselbig anzenemen /
-die kilch von Bernn / gepuͤtet aber darumb
-niemand / nuͤdt / sonnder gott Diewyll aber
+Die erste schlußred
+Erfunde sy In dem / den willen gottes / So
+ist alle wellt schulldig / Dasselbig anzenemen /
+die kilch von Bernn / geputet aber darumb
+niemand / nudt / sonnder gott / Diewyll aber
 vnser widerpartt / dem wortt gottes / durch
-vns fuͤrgetragen / nitt glouben will So dan
+vns furgetragen / nitt glouben will / So dan
 Jendert ein petrus oder Jacobus waͤre ein warer
-Apostell Christi wellten wir vnser wider //
+Apostell Christi wellten / wir vnser wider //
 wertigen zuͦ guͦt / ouch gern soͤllicher zuͤgung zuͦ
-hoͤren zuͦ soͤllichem ze kuͤmen wo sind sy
-aber das Her Daniell sagt der Bapst sye
-darzuͦ erwellt / ist nit gnuͦg / er muͤsste ouch
+hoͤren zuͦ soͤllichem zuͦ kummen / wo sind sy
+aber das Her Daniell sagt der Bapst / sye
+darzuͦ erwellt / ist nit gnuͦg / er muͤßte ouch
 sant peters geists haben / Dan der naturlich
-moͤntsch verstat der goͤttlichen dingen nichts
-zuͦn Corinthern In der Ersten Epistell am ij cap:
+moͤnschs / verstat der goͤttlichen dingen nichts
+zun Corinthern / In der Ersten Epistell am ij cap:

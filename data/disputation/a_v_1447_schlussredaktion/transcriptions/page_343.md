@@ -1,32 +1,32 @@
 # Seite 343
 
-Dr
-Die dritt Schruͦssn
-Alifrdi off nin brne i klande dirube hrint
-hittr Ich geacht, Er silte vns vufere wercl, ouch verdienst /
-lich laͤsln ein, die so vss glouben koien, Eewire ein
-wnd Sach So ein sunder, vmb gin mitwillin, vnd/
-in fen liben willen, battite Jastete / zib allmrusen
-das Jm dar noit ein poͤlte verdienstlich gegen gottn
-vnd das So vsß sinen gnaden, Dß lab Ich ein Eron
-pel von dem Eunnig Ezichia / am iiij buch , an dem ij /
-capittil, da hr krick Jst gsin vnd zuͦ fin tun dar
-Prchet fhitas, Oprich ze en du wirdst sterken //
-vnd wirst vett laͤben,/ do kirt Er sin angesaͤcht ge //
-gen der nand vnd bet den gerram, Sprichendei, cch
-hitt dich du wollest augedenck zum, wir Ich gewandrat
-hab vor die In der watheit Jn einem volkommen horn/
-en nlige ich vrdie gethim hab, Diem clatlich
-nichlet die vendanseni dr dee Erochaie getzen
-ait dl e Eh
-unn isan dsen enzi
-prin die heten din e n brhend, knn de
-ndrunb vndeit hachr dem furt inae vortt
-e ene d n di tren
-n ie un mcht vnd wid nich ziti
-dir dinen tihen funichen fir, Jern assdim her
-ligrn fungli nd un xiij Der herr Christih
-rodt von / Saria magdalena / Sihat gewurckt on
-ei amolen i n lchen wetten clilich
-amzengt wirdt das gat der herr das werll hat ge
-wsdd tungen verworffen hatt / vnd
+Die dritt Schlußred /
+Als Er dann / vff min Spruch / gar Jlends daruͤber springt /
+haͤtte Ich geacht / Er soͤlte vns vnsere werck / ouch verdienst //
+lich lassen sin / die so vsß glouben kommen / Es waͤre ein
+arme Sach / So ein suͤnder / vmb sins muͦtwillen / vnd
+sins boͤsen laͤben willen / baͤttote / fastote / gaͤb allmuͦsenn /
+das Im das nitt sin soͤlte verdienstlich gegen gott /
+vnd das So vsß sinen gnaden / Deß hab Ich ein Exem //
+pel von dem kuͤnig Ezechia / am .iiij. buͦch / an dem .ij.
+capittel / da Er kranck Ist gesin / vnd zuͦ Im kam der
+Prophet Esayas / Sprach zuͦ Im / Du wirdst Sterben /
+vnd wirdst nitt laͤben / do kert Er sin angesicht / ge //
+gen der wand / vnd bat den herren / Spraͤchende / Ich
+bitt dich / du wellest Ingedenck sin / wie Ich gewandlot
+hab vor dir In der warheit / In einem volkommen hercz //
+en / welichs Ich vor dir gethan hab / Darus clarlich
+nachuolget / Die verdienstnis die der Ezechias gethan
+hat / mitt dem / als der Text anzoͤigt / Ezechias hat
+geweinot / mitt grossem weinen / Ee vnd dann Esayas
+von Im gangen Ist / enmitten In den hof / da Ist die
+stimm des herren werden zuͦ Im Spraͤchend / ker dich
+widerumb / vnd sag Ezechie dem fuͤrer mines volcks /
+Ich hab din gebaͤtt erhoͤrt / vnd angesaͤchen din traͤchen /
+vnd hab dich gesund gemacht / vnd wird noch zuͦtuͦn
+Zuͦ dinen tagen / fuͤnfzaͤchen Jar / Jtem vsß dem hei //
+ligen Euangelio Luce am .xiiij. Der herr Christus
+redt von Maria magdalena / Si hat gewuͤrckt ein
+guͦt werck In mir etc / In welichen worten clarlich
+anzoͤigt wirdt / das gott der herr / das werck hat ge //
+lobt / das Ettlich der Junger verworffen hatt / vnd

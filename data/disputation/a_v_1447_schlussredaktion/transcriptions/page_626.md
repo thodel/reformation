@@ -1,34 +1,27 @@
 # Seite 626
 
-26
-1
-ie batsstr Schluͤssred,
-Christus Ist illai fur vns gestuben/ Also
-bol Er ein einiger mitlir vnd fursprich, zwuschen
-gitt dem vetter , vnd vns gloubigen, angerft werden,
-Prune
-Deßhall all ander mitler vnd fursprachen vsserthalb
-dichrem gitt anten vn vne ann gund die Schrift
-Ocr
-hewriffum, Snundatrn
-thlußrd
-v
-Erlarneg
-Caister fum kill/
-aua Dar / isͦ iete Christus est der, di kin
-sund ne gethan bitt Ind Jst Jt pinem maͤnd, dr¬
-hem betrug ins efuͤnden, Darumb zigt hy to¬/
-hamiz vij Jm mchtun,/ dar tust dsir ngdt
-ware Eamen, Er geltr aler mit ans Ji, dehein vrsach
-das todis, die sich kein hetlig mie hat mygen be
-rumen, ad Echesios ij wann von netur waren
-wir all kindie des zus, Si hebon all Sich muͦssen
-bekrimen vnd Sprachen / vregil vns vnser Schulo¬
-Ale veie ven geken vnsern Schuͤldnren, Daruub
-Christus alkein / vnd nirmand anders fue vis gr¬
-stolben Est Dshall Er allein ein mittler zruschen
-gtt enddem montschen Jst Cristin Jifur gott
-vnd montsch, prina ad Mhiotheumiij. Durch
-welichen wir allein magen keinen zu dem vatter,
-Ergnunt vuij Ad Echefulii: Daruunb wir, Jn
-allen vnsem anfachtungen / vnd beschniden, zu
+Die Saͤchste Schlusßred /
+Wie Christus Ist allein fuͤr vns gestorben / Also
+sol Er ein einiger mittler vnd fuͤrspraͤch / zwuͤschen
+gott dem vatter / vnd vns gloͤubigen / angeruͤfft werden /
+Deßhalb all ander mitler vnd fuͤrspraͤchen vsserthalb
+diserm zitt anzuͦruͤffen / von vns / ane grund der Schrift
+vfgeworffenn / Prima Petri
+Meister frantz kolb /
+Prima Petri. ij. capite / Christus Ist der / der kein
+suͤnd nie gethan hat / vnd Ist In sinem mund / de //
+hein betrug nie erfunden / Darumb sagt Er / Jo //
+hannis. xiiij. Im nachtmal / Der fuͤrst diser welt
+waͤre kommen / Er haͤtte aber nuͤt an Im / dehein vrsach
+des todes / des sich kein heilig nie hat mogen be //
+ruͤmen / ad Ephesios. ij. wann von natur waren
+wir all kinder des zorns / Si haben all / Sich muͤssen
+bekennen / vnd Spraͤchen / vergib vns vnser Schuld /
+Als wir vergaͤben vnsern Schuldnern / Darumb
+Christus allein / vnd niemand anders / fuͤr vns ge //
+storben Ist / Deßhalb Er allein ein mittler zwuͤschen
+gott vnd dem mentschen Ist / Christus Jesus / gott
+vnd mentsch / prima ad Thimotheum. ij. Durch
+welichen wir allein mogen kommen zuͦ dem vatter /
+Johannis. xiiij. Ad Ephesios. ij. Darumb wir / In
+allen vnsern anfaͤchtungen / vnd beschwaͤrden / zuͦ

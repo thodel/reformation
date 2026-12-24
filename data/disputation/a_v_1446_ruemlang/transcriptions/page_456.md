@@ -1,50 +1,33 @@
 # Seite 456
 
-Ius
-Sehe nochmal
-Ich hab mich dymal uff der
-herrn gemeiner carpfelß erbsten, ouch an miner
-gnaden herren handen verlesen und verman ich
-hab christenlich und glorsamklich gehandlet. Hiemit
-beruͦch ich im zuͦ christieren, den megletern,
-denn ich bin denen ich mich underschribnn hab
-wicht er, fromme Christoff, seligen, als er dem münster
-vor miner gnaden herren handen wiss uff die siben
-Sacramen ) und ander ceremonis
-Sprich ich nein
-dargen, das leest handen miner gnaden herren und dann
-Christaliz und göttlich ist , halt sölichs nitt dem
-Darumb ich im deß nitt gstandig bin , allein ( das )
-sol man preden, was mitt gottlicher warhaftiger
-und bibliſcher gſtifft mög fürgebracht worden muß
-bewesen sin predig, wer ouch das bitt, nachkommen
-noch biblißliches gschrifft , wil doch den Judae nitt
-anderst, wann das man soll ruͦffen, sy gott, der
-im himmel wons , als ouch der pfleger David
-gut
-jus 14 pfalten. Da er spricht zuͦ,
-her han ich mine ougen uff, der du wuest
-botten .
-in dem himlen , ouch uns überg betten , welches
-Vatter unser der ain best zum herren, so nu er
-sins teils bevolhen hatt oder gelagener pottzg
-mag, eß und wil des ouch wol nehmen, minen christen
-bruder und herrn hier
-Wie ich mich begeben hab, wil ichs ouch laßen
-beliben, dann ich mich si nitt verſtehen hab
-mitt im zuͦ disputieren, nach vil min oder mitt
-den hochgeburten, daselbstigen, sonder allweg minem
-gnaden offelich zuͦ verziehen uff underwisung
-cessaris.
-worden
-und
-17.
-und
-die
-als
-worden
-es
-lib
-von
-und
-des
+ichs nochmal Ich hab mich dozemal / vff die
+helgen gemeinen christenlichen kilchen / ouch an miner
+gnädigen herren mandat verlasen / vnd vermein ich
+hab christenlich vnd ghorsamcklich gehandlet / Hiemitt
+bevilch ichs zuͦ disputieren / den megletern
+denn ich bin / denen ich mich vnderschriben hab
+Hans wechter fromme Christen / vff sölichs alß er denn inzücht /
+wie miner / g / hern mandat wise vff die siben
+sacrament vnd ander cerimonien Sprich ich nein
+darzuͦ / das lettst mandat miner g. herren das dann
+christenlich vnd göttlich ist / halt sölichs nitt inn
+Darumb ich im deß nitt gstendig bin / allein das
+sol man predien / was mitt göttlicher / warhafftiger
+vnd biblischer gschrifft mög fürgebracht werden Daruß
+bewise er sin predie / wer ouch das buͦch Machabeorum /
+ouch joch biblische gschrifft wil doch der Judas nitt
+anderst wenn das man / söll rüffen zuͦ gott der
+im himel wone / alß ouch der prophet David
+duͦt im jc xxij psalmen Da er spricht zuͦ die dir /
+herr han ich mine ougen vff / der du wonest
+in denn himlen / Ouch vns Christus lert betten Matth: 6.
+Vatter vnser der du bist inn himlen / So nu er
+sins teils bevolen hatt den gelerten siner parthig /
+mag ich vnd wil das ouch wol tuͦn / minen christen//
+lichen brüdern vnd herren hie /
+Lottstetter / Wie ich mich begeben hab / wil ichs ouch lasen
+beliben / Dann ich mich si nitt versechen hab /
+mitt im zuͦ disputieren / nach vil minder mitt
+den hochgelerten da zegegen Sonder allweg minen
+glouben offenlich zuͦ veriechen / vff vnderwisung
+bessers. /

@@ -1,30 +1,30 @@
 # Seite 370
 
 Die vierd schlußred
-werei dac ales em en geistich esen ist Daes
-ager Christus vnns soͤlichs mitt sinen eignen worten
-klar machte / So spricht er oben / druff vnnd
-Das brott aber Das ich uͤch gebeim wirtt / Das
+welches doch alles allein / ein geistlich essen / ist / Das /
+aber Christus vnns soͤllichs mitt sinen eignen worten
+klar machte / So spricht er oben / druff / vnnd
+Das brott aber Das ich uͤch gebenn wirtt / Das
 ist min fleisch / Das fleisch das ich gebenn wirt
-umb das lebenn / der wellt / Hie vermercken wir //
-Dan der pfarrer / die nachgenden wortt / hrtt ze //
-kundtschafft pottenn / Das die zuden mitt dem
-wortt sins fleischs / vnnd hingeben werdenn /
-noch Inn grosseren zwyͤffell / gefuͤrt werden / Dan
-sy vor verstannden hatten / was ey durch brott //
-meinte / So er aber Jetzuntan / dassels sin fleisch
-nempt / werdenn sy vndulltiger werder vor //
-vnnd muͤrren / alls / wie mag vns der
-sin fleisch zeessen gebenn / Allßo spricht nun
-Jestus zuͦ Inen // Warlich warlich sag ich/
-uch / es sit dam das Jr asstd das fleisch
+vmb das lebenn / der wellt / Hie vermercken wir /
+Dann der pfarrer / die nachgenden wortt / hatt ze //
+kundtschafft pottenn / Das die Juden mitt dem
+wortt sins fleischs / vnnd hingeben / werdenn /
+noch Inn groͤssern / zwyffell / gefuͤrt werden / Dan
+sy vor verstannden hatten / was er durch brott /
+meinte / So er aber Jetzuntan / dasselb brot sin fleisch
+nempt / werdenn sy vndulltiger / werder / vor /
+vnnd murren / allso / Wie mag vns der
+sin fleisch zeessen gebenn / Allso spricht nun
+Jesus zuͦ Inen / Warlich warlich sag ich
+uͤch / es sie dann Das Ir essend Das fleisch
 des suns des menschen / vnnd trinckent das
-bluͦtt / so werdent Ir das lebenns Ich uͤch nitt
+bluͦtt / so werdent Ir das lebenn / Ich uͤch nitt
 habenn / Hie verwundert mich / Das gedachter /
-vnnser brider die wortt / verstott / von dem
-fleisch vnnd bruͦtt Im sarrament essen /
-doch so hill hernach gatt / welcher nin
-fleisch isset / vnndmin / bluͦtt trimcbet der hatt //
-Das ewig leben / den wied ich Im lebenn
-behallten zur lesten zit Dann wir eigentlichen /
-wuͤssen Das Christus nit liblich gessen /
+vnnser bruͦder die wortt / verstatt / von dem
+fleisch / vnnd bluͦtt / Im sacrament essen / So
+doch so haͤll hernach gatt / Welcher nun
+fleisch isset / vnnd min / bluͦtt trincket Der hatt /
+Das ewig leben / Den wird ich Im lebenn
+behallten / zur lesten zyt, Dann wir eigentlichen /
+wuͤssenn Das Christus nit liblich gessen /

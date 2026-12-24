@@ -1,56 +1,32 @@
 # Seite 530
 
-Büchstas
-n dem nabe dderheilg / duvalzikeyt /
-dalles himellschn Heres / Aneen
-Die findn by dem slghet
-Ssalr 1og / desßchlgich
-Daid
-obrerrn 3 das Cristus
-ͦ den
-In die
-ewikeyt / Ein priesterr nach der ord sa
-Helchisedech / dersellich Milchisdech
-kuͤnig zu Salein / hatt Abrahe
-harfür getragen Brott und wyn / Inn
-gebediot lnd gsproch Cesegit sye
-A braham / ddem höchst gott/ der
-geschaffen hat/ ei ellzych v d atrich
-veesis 1 4 ͦ Diewylin das Har-
-kürgfragen brett vnd wyr ist ei
-iger Cisti gesin / alls da abe
-magezeigt / Sonussench vollgen / das
-ristus ouch ettwas habe gebrucht / das
-ich de Melichisedech / glychförnig
-genacht habe / vnd wie Melchisench
-Hatt Abr ahePrott vnd wyn
-Harfir getragd / alls ein gpffer ailso
-Ist bisßhar olelyb weisti / E gestellt
-des brotts uffgeopfert wordn /
-Senhtolldus
-De
-It
-uc
-Daoch
-ch
-3
-3
-d
-s
-I
-e
-D
-tie
-gech
-ies
-stt
-I
-I6
-De Mclhiserech sye ein fy gint
-risti /
-und
-Cristug er
-lchn
-nach der ndn MAlchise / lert
-Parlus z dehe wreiͦ Cas
-Aber elchisedech / habe brott
+Buͦchstab
+In dem namen der heilgen driualtikeyt /
+und alles himellschen heres / Amen
+Wir finden by dem propheten Dauid
+psalmo 109 / desßgelychen zuͦ den
+hebreern 7ͦ das Cristus ist in die
+ewikeyt / Ein priester nach der ordnung
+Melchisedech / derselbig Melchisedech
+Ein kunig zuͦ Salem / hatt Abrahe
+harfuͤr getragen Brott und wyn / Inn
+gebendiet vnd gsprochen / Gesegnet sye
+Abraham / dem hoͤchsten gott / der
+geschaffen hatt himmellrych und ertrich
+Genesis / 14 / diewyl nun das har //
+fuͤrgetragen brott und wyn / ist ein
+figur Cristi gesin / alls da oben
+angezougt / So muͦsß ouch vollgen / das
+Cristus ouch ettwas habe gebrucht / das
+sich dem Melchisedech / glychfoͤrmig
+gemacht habe / vnd wie Melchisedech
+hatt Abrahe Brott / und wyn
+harfuͤr getragen / alls ein opffer allso
+ist bisßhar der lyb Cristi / in gestallt
+des brotts uffgeopfert worden /
+Berchtolldus /
+Wie Melchisedech sye ein figur
+Cristi / und Cristus ein priester
+nach der ordnung Melchisedech / lert
+Paulus zu den hebreern 7 / das
+aber Melchisedech / habe brott

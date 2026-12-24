@@ -1,44 +1,31 @@
 # Seite 259
 
-unnd dancksie
-anstlich gebett / begerngenfür alle
-möntscher
-theim 2 s
-Bin
-Burut
-as sich haltett / nitt der zweyen
-angezog
-ottheet
-Manlich dar
-von gott / gebtm / ist / das warf
-tig / vnnd elich , ersaͤnist/ das er
-aber epen pells wyss inhar zucht
-sollich, wie Ei bisshaͤr gebrucst
-ein zytt by ener odsud gebotten
-worden sud / das Siud nitt vonegett
-e
-glästten
-von fasttugen fyrtagn vnnd
-ritzgaͤnge, Sachb wir / das
-dean haren
-der vor
-sund
-dem widercrist uff kombnn sid
-ursach das volck / dadurch
-ven gott dem Herden / uff die nicht
-tigen Eleiert / vn weltlich
-atzubg abgehurt sind / denn
-haben eentlig
-den/
-6
-he logerden der
-Anndren gefalttrn / des vernan
-mar de
-Spruch Pilid /
-en Galathorn / er
-o
-uͤn aber / so ir gett erkent ha //
-ben
-hutt die kilc
-das er aber anegen
-habesolche dug ge//
+enstlich gebett / begerungen unnd dancksagung fuͤr alle
+moͤntschen etc 1a ad Thimo//
+theum 2o /
+Bucerus
+Was sich haltett / Lutt der zweyen
+angezognen Spruch / Nammlich das
+von gott / gelert geoffenbaret / ist / das warhaff//
+tig / vnnd erlich / ersam ist / das er
+aber exempells wyss Inhar zucht
+von fastagen fyrtagen / vnnd
+Cruͤtzgaͤngen / Sagen wir / das
+sollich / wie si bisßhaͤr gebrucht
+ein zytt / by einer todsuͤnd gebotten
+worden sind / das Sind nitt vonn gott
+dem Herren / Sunder von
+dem widercrist uff komen / sind
+Ursach das volck / dadurch /
+von gott dem herren / uff die nicht//
+tigen element / und weltlich
+satzungen abgefuͤrt sind / dann
+haben einen tag Heiliger dann den
+andren ghaltten / Des vernem
+man den Spruch Pauli zuͦ
+den Galathern / Am 4to
+Nun aber / so ir gott erkent ha//
+ben etc Das er aber anzogen
+den text
+geloͤsen
+hatt die kilch hab solche ding gott /

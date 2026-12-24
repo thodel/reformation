@@ -1,36 +1,33 @@
 # Seite 689
 
-wolle / So vollgt vor niten das niedan
-die ke vorbetlen mag voreen /dan
-das wort / kusch si / und an ee
-leben vasset rtt Jeder r / Suͤnder
-denen es geben Ist / dannenhar auch
-Paulus spricht ja ad Coͤrthos
-von dnesngfron hab In
-hein gebett des hornen Wär wil
-dan / en ee zulebe gebietten / Allso
-uch gaulus /hinother / 3 Cappite / Es
-sol en bischeff vnstraͤfflich sin / Eins
-wybs man e der sins Eygur hiss
-wol fürstande / der gehorsa e kindir
-hab / mitt aller redlikeyt / allso
-ouch ad iten
-1ͦͦ Cappite, diewöl
-dan die Schrifft Eelich stand /
-niemand verbütt / niemand uß upt
-n die
-nistis usz Apt, wie ob /
-geelldett / ud der heilig Paulus
-under andren eyge schaffte eus / bischoffs
-oder pfariecs mikt ußgetrickten wortte
-bo mall det die ee / So voͤllgt wie
-Phaulis
-selbe redt /1ͦ himother
-das die Er veeliete Jst des Bifels
-lee und der irrgen geister / darus
-ermaͤssen wutdt / dar Erschrkelich
-derthe / das Baͤpstlich regilets
-das niead zuͦ bem Nischoffliche
-Aupt ist zuͤgelinsss ddan der
-v aes lebts vngeachtott / was
-werruͤchten lebus er sinst waͤres damitt
+willen / So vollgt von noͤten das niemand
+die Ee verbotten mag werden / dann
+das wort / kuͤsch sin / und an ee
+leben vasset nitt Jederman / Sunder
+denen es geben ist / dannenhar ouch
+Paulus spricht 1a ad Corinthios
+7 / von den Jungfrowen hab Ich
+kein gebott des Herrnn / Waͤr wil
+dann / on ee zuͦleben gebietten / Allso
+ouch paulus 1a Ep Thimotheo / 3o Cappite / Es
+sol ein bischoff unstraͤfflich sin / Eins
+wybs mann &c der sinem Eygnen huß
+wol fuͤrstande / der gehorsame kinder
+hab / mitt aller redlikeyt / Allso
+ouch ad Titum 1o Cappite / diewyl
+dann die Schrifft Eelichen stand /
+niemand verbuͤtt / niemand ußnimpt
+dann die Cristus ußnimpt / wie ob//
+gemelldott / und der Heilig paulus
+under andren eygenschafften eins bischoffs
+oder pfarrers mitt ußgetrukten wortten
+bemelldot die ee / So vollgt wie
+Paulus selbs redt / 1o Thimothei 4to
+das die Ee verbietten ist des Tuͤfels
+ler / und der Irrigen geister / daruß
+ermaͤssen wuͤrdt / der Erschrokenlich
+Irrthum / des Baͤpstlichen regiments
+das niemand zuͦ dem Bischofflichen
+Ampt ist zuͦgelassen / dann der
+so an ee lebte / ungeachttott / was
+verruͦchten lebens er sunst waͤre / damitt

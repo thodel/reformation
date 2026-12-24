@@ -1,31 +1,31 @@
 # Seite 627
 
-Da Carsst Schruissred
-mallem gollen lanffon, rutten vnd Schrzen / wie Er/
-nns dan ermandt Nathrix: Dann Erder einig Jst
-In dem gott der Simelsch vetter, htt sin wolgeuallenn
-Maethei: xvij. Darumb dchein andrer, angrrift oel
-werden, Si einem fuesprachen, von vns groul i zenn/
-dann Er allein, Diewil nuun, wider so vilfaltige haͤl¬
-e dchrist zusir iniger milen vnd daligncher titn
-Christu, Jnlinge Jnt,/ naͤbend sich gistrt est: vnnd
-nir blan geuͤnd der Schrift /att abein vnrzachen nptt¬
-helffee edacht / Ja by eiem Jetlichen ellinden bild.
-sticleii, gat man trost vnd hilf gesuͤcht, vnd Jst dir
-grne nndt viel ihhittirz noeden, Die dum Rr /
-stef vnd Chistun nung gricht alen, Jrmar
-vfgricht ind astitet Darmb mii arirsichit
-snd, dise Schlußsrrd, wir J. S. geeit hilnn/
-zuperdgen
-Hane nicgter von Schomlechert¬
-pursman,
-mird gmn frimen Christon/ Ee art der klcher
-won Srugg, vider disen aticbil offmnlicbgepeedyt /
-wolches Je Sum vudersprochen hab,/ nach lit ninar
-enedigen herren nandet walches zulist ouch om
-Si gelanget hatt Darumb Ich Jnn ervoddarnn
-vnd begaͤr wo Er golicher meinung noch waͤre, did
-rund vnd irsichen anzueigen ml tch Jm
-fondtlich andt nt haben / As dar tncit
-euar pudyu, trunfru iff das furditt vnd anrit
-fin der Salgen, anfancllich vss dem ersten luch
+Die Saͤchßte Schlußred /
+Im allein soͤllen louffen / ruͤffen vnd Schryen / wie Er
+vns dann ermandt Mathei xj°. Dann Er der einig Ist /
+In dem gott der himmelsch vatter / hat sin wolgeuallenn /
+Mathei: xvij°. Darumb dehein andrer / angeruͤfft sol
+werden / Zuͦ einem fuͤrspraͤchen / von vns gloͤubigenn /
+dann Er allein / Diewil nun / wider so vilfaltige haͤl//
+le Schrifft / vnser einiger mittler vnd Saͤligmacher Jesus
+Christus / Jecz lange Zitt / naͤbend sich gestelt Ist / vnnd
+ane allen grund der Schrifft / nitt allein vierzaͤchen nott//
+helffer erdacht / Ja by einem Jetlichen ellenden bild//
+stoͤcklin / hat man trost vnd hilf gesuͦcht / vnd Ist die
+gancze welt / voll abgoͤttery worden / Des dann Bi//
+schof vnd Pfaffen / wenig geacht haben / Ja mer
+vfgericht vnd bestaͤtot / Darumb wir verursachot
+sind / dise Schlußred / wie Ir Si gehoͤrt habenn /
+Zuͦpredgen /
+Hans waͤchter von Schenckenberg /
+pursman /
+Erwirdigen frommen Christen / Es hat der kilcher
+von Brugg / wider disen Artickel offenlich gepredyot /
+welches Ich dann widersprochen hab / nach lut miner
+gnaͤdigen herren Mandat / welches Zuͦletst ouch an
+Si gelangot hat / Darumb Ich Inn eruordrenn /
+vnd begaͤr / wo Er solicher meinung noch waͤre / Sine
+gruͤnd vnd vrsachen anzuͦzoͤigen / So wil Ich Im
+fruͤndtlich andtwurt gaͤben / Also / Der Innhalt
+siner predyen / trungen vff das fuͤrbitt vnd anruͤf//
+fen der Saͤligen / anfaͤncklich vsß dem ersten buͦch

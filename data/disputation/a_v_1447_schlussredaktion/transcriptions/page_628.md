@@ -1,34 +1,31 @@
 # Seite 628
 
-265
 Die Saͤchßte Schlußred /
-Machabeorum . iiij . capite / mitt den worten / wie
-das Judas Machabeus / gesprochen hab zuͦm volck / las-
-send vns ruͤffen Jndie himel / So wirdt Sich gott
-vnser erbarmen / vnd hat zuͦ verstan gaͤben / wie
-Judas nitt hab gesprochen / lassend vns zuͦ gott ruͤffen /
-Sunders Jn die himel / So wirdt Sich gott vnser er-
-barmen / vnd wol zuͦgelassen / das nitt vnrecht sye /
-zuͦ gott ouch ruͤffen / Er habe aber das volck ermanot /
-zuͦruͤffen Jn die himel / was aber die himel syen /
-bewaͤrt Er vß Psalmo . xviij . Die himel verkuͤnden
-er
-din lob / vß dem vermeindt / das syen die Saͤligen oder
-heiligisten himel / darumb begaͤr Jch zuͦwuͤssen /
-ob Er noch der meinung sye /
+Machabeorum. iiij°. capite / mitt den worten / wie
+das Judas Machabeus / gesprochen hab Zum volck / las//
+send vns ruͤffen In die himmel / So wirdt Sich gott
+vnser erbarmen / vnd hat Zuͦ verstan gaͤben / wie
+Judas nitt hab gesprochen / lassend vns Zuͦ gott ruͤffen /
+Sunders In die himmel / So wirdt Sich gott vnser er//
+barmen / Hat wol Zuͦgelassen / das nitt vnrecht sye /
+Zuͦ gott ouch ruͤffen / Er habe aber das volck ermanot /
+Zuͦruͤffen In die himmel / was aber die himmel syen /
+bewaͤrt Er vsß Psalmo. xviij°. Die himmel verkuͤnden
+din lob / vsß dem Er vermeindt / das syen die Saͤligen oder
+heiligen Im himmel / darumb begaͤr Ich Zuͦwuͤssen /
+Ob Er noch der meinung sye /
 Her Johannes lottstetter /
-kilcher zuͦ Brugg /
-iewil vnd Jch eruordrot bin / von dem biderman /
-Andtwurt zuͦgaͤben / miner Predgi halb / So an al-
-ler heiligen tag zuͦ Brugg / zuͦ dem Christlichen volck
-beschaͤchen / antraͤffende / der hochgelobten Junckfrow-
-en Marie / vnd aller gottes heiligen fuͤrbitt / ob Jch die
-Nochmals veriache oder nitt / Andtwurt Jch / wie
-dozemaln Jch gelert habe / Also veriache Jchs noch-
-maln / Jch hab mich do zemaln / vff der heiligen
-gemeinen Christlichen kilchen / ouch in miner
-gnaͤdigen herren Mandat / verlassen / vnd vermein /
-Jch hab kristlich vnd gehorsamklich gehandlot /
-Hiemitt beuilch Jchs zuͦ disputieren den mergeler-
-ten / dann Jch bin / denen Jch mich vnderschriben hab /
-2
+kilcher Zuͦ Brugg /
+Diewil vnd Ich eruordrot bin / von dem biderman /
+Andtwurt Zuͦgaͤben / miner Predgi halb / So an al//
+ler heiligen tag Zuͦ Brugg / Zuͦ dem Christlichen volck
+beschaͤchen / antraͤffende / der hochgelobten Junckfrow//
+en Marie / vnd aller gottes heiligen fuͤrbitt / Ob Ich die
+Nochmals veriaͤche oder nitt / Andtwurt Ich / wie
+dozemaln Ich gelert habe / Also veriaͤche Ichs noch//
+maln / Ich hab mich dozemaln / vff die heiligen
+gemeinen Christlichen kilchen / ouch an miner
+gnaͤdigen herren Mandat / verlassen / vnnd vermein /
+Ich hab kristlich vnd gehorsamklich gehandlot /
+Hiemitt beuilch Ichs Zuͦ disputieren den mer geler//
+ten / dann Ich bin / denen Ich mich vnderschriben hab /

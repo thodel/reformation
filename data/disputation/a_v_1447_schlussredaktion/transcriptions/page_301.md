@@ -1,34 +1,33 @@
 # Seite 301
 
-3
-Die ander Schlußs brid
-be ckt Eeien dt Snidt hruchken
-nochnt, dym Jr wridt nit rden vn sen ole/
-Er rnendazuir de funtut lug d d
-vkunden die ding die kinnftig eind Cisen guͤst
-lwer, ntit Christus vnser herr, Siner kilchen, iid
-zichen oder zwenczig Jrr, Sunders In einikeit gar
-Ichannig am xvij. Ich nind min vetter lieten / nd
-E wirdt uch geben den ondren trister, das Jrly it
-llib Jn ewikrit, Oss den Spruͤchen vnd derhlichen
-wie di dann Jn dem xiiij xv. vnd xvj cnpilli
-tohannie ampigt sind, Sacherot der heiligt Paulie
-All fran̄ kristen, das Jnen die christenlich kllch ich
-nerde falen / vnd das Jnder j Fristel zu Thinch
-am iijͦ de Er Opricht, Dise ding Schrib Ich die
-un Sun Thunother, In der hoffnung lild zu der
-zekomen, Ob Ich aler verlangretr, die du wuͤffes
-wie du golt oder muͤst wandlen In dem huͦs gattes
-das lybendigen, das da Ist die gemein kilch des
-libendigen gottes, Eein Buͦl vnd leuestigug der
-wachrit / Vsß disem verstat ein Jeder christen
-mensch, das dir hailig christenlich kilch, gelit lach
-gnegiert Ist tn dem heiligen geist, bisstez vn
-In eikeit wirdt, So nun dersilbig grist vnd lach
-Ist dee grist der narheit, Solart er die kilchen de
-warheit, Darumb dir Spruch der kilchen, billich vn
-vns amgenamen goͤllen werden, ls die warhait/d
-doch dar haͤlig Paulur / In piorij Cristel si din
-Ahissalonicensern, an dem ij cap: den hasselin/
-cruͦser Schribt / d Jr von mr emfangen geid/
-die gehaͤrd dis gitenarts, hand Jr das nitt empfin
+Die ander Schlußred /
+der warheit kommen wirdt / So wirdt Er uͤch leren alle
+warheit / dann Er wirdt nitt reden von Im Saͤlbs / aber
+Er wirdt reden / alles das Er wirdt hoͤren / vnd wirdt uͤch
+verkuͤnden die ding / die kuͤnfftig sind / Disen geist vnd
+lerer / hat Christus vnser herr / Siner kilchen / nitt
+zaͤchen oder zwentzig Jar / Sunders In ewikeit gaͤben /
+Johannis am .xiiij. Ich wird min vatter bitten / vnd
+Er wirdt uͤch gaͤben den andren troͤster / das Er by uͤch
+blib In ewikeit / Vsß den Spruͤchen vnd derglichen /
+wie Si dann In dem .xiiij. xv. vnd .xvj. cappittlen
+Johannis anzoͤigt sind / Sicherot der heilig Paulus /
+All fromm kristen / das Inen die christenlich kilch nitt
+werde faͤlen / vnd das In der .j. Epistel zuͦ Thimothe
+am .iij. da Er Spricht / Dise ding Schrib Ich dir
+min Sun Thimothee / In der hoffnung bald zuͦ dir
+zekommen / Ob Ich aber verlaͤngrote / Das duͦ wuͤssest /
+wie du solt oder muͦst wandlen In dem hus gottes
+des laͤbendigen / das da Ist die gemein kilch des
+laͤbendigen gottes / Ein Sul vnd beuestigung der
+warheit / Vsß disem verstat ein Jeder christen
+mensch / das die heilig christenlich kilch / gelert vnd
+geregiert Ist / von dem heiligen geist / bisß Jetz / vnd
+In ewikeit wirdt / So nun derselbig geist vnd lerer
+Ist der geist der warheit / So lert Er die kilchen die
+warheit / Darumb die Spruͤch der kilchen / billich von
+vns angenommen soͤllen werden / als die warheit / So
+doch der heilig Paulus / In siner .j. Epistel zuͦ den
+Thessalonicensern / an dem .ij. cap. den Thessaloni //
+censern Schribt / Da Ir von mir empfangen hand /
+die gehoͤrd des gotsworts / hand Ir das nitt empfan //

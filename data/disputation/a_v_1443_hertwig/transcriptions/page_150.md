@@ -1,33 +1,32 @@
 # Seite 150
 
-33
-Cristi so sol eir Jeder / Sur suͤndigen Cruͦder
-straffen / das tan er nnnit billich
-chun / Er hab in dan vor recht und
-billich / alls ein Suͤnder vnn Jrrigen
-geuͦrteilet / zu dem anndern / diewil
-n möntschliche inred / by den eifältig
-eir schyn michtte haben / Als ob mer
-eimkiyt Jn glouͦben zuhoffen waͤre /
-wor die Sachen des gloubens / durch ein
-enein Comilln ertscheiden wuͤrden /
-o eiman Ich uch lieben Cristen Ir
-wöllnd in derck sin / dess Su dn
-huͤtt uss höttlicher schrifft / lihaͤll
-undclar hab dergefhan Melich
-das rechtter verstas des wort
-gottes vnn enikeyt des gloubens
-urch dehen huffe der moͤnt
-schn die von in selbs liigner sind
-gefurrt werdnmag / Sunder
-wir missen durch den geist gottes /
-in hertzn ein Jeder san sich selbs
-versichert werd/ disß begegut nün
-ertlich / allen die gott zuun ewigen
-leben verordurtt hhatt / dari er beruͤfff
-silche / nracht si fidin unnd selig
-ad MNemanoschur / drneben aber
-wie huͤtt gesagt / nag ein kilch /
-ettliche eit der Schrifft ander
-vorstan / dann die anndre wie den
-schicht von disen Spruch, das ist
+Cristi so sol ein Jeder / Sin sundigen bruͦder
+straffen / Das kan er numme billich
+thuͦn / Er hab Jmm dann vor / recht unnd
+billich / Alls ein Sunder und Jrrigen
+geurteilet / Zuͦ dem anndern / Diewyl
+sin moͤntschliche Jnred / by den einfaͤltigen
+ein schyn moͤchtte haben / Als ob mer
+einikeyt Jm glouben zuhoffen waͤre /
+wo die Sachen des gloubens / durch ein
+gemein Concilium entscheiden wurden /
+So erman Jch uch lieben Cristen Jr
+woͤllend Jndenck sin / Desß So Jch Jch uch
+huͤtt usß goͤttlicher Schrifft / haͤll
+vnnd clar hab dargethan Namlich
+das rechtter verstand des wort
+gottes und einikeyt des gloubens /
+durch dehein huffen der moͤnt//
+schen die von Jn selbs lugner sind
+gefurdret werden mag / Sunder
+wir muͤssen durch den geist gottes /
+Jnn hertzen ein Jeder fur sich selbs
+versichert werden / disß begegnot nun /
+entlich / allen die gott zum ewigen
+leben verordnott hatt / Dann er beruͤfft
+solche / macht si fromm unnd selig
+ad Romanos 8uo / Darneben aber
+wie huͤtt gesagt / mag ein kilch /
+ettliche ort der Schrifft annders
+verstan / dann die anndre / wie dann
+geschicht von disem Spruch / Das Jst

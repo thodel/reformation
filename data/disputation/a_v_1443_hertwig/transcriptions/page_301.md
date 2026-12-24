@@ -1,37 +1,34 @@
 # Seite 301
 
-Pe
-gestan Jc
-Jres vert
+Herr Martin Buͤtzer / Sagt uch zoͤigt uff Ich
+hab ein nuwe glos / uber das Cappitell zuͦ
+Thimoteo harfuͤr bracht / darzuͦ sag Ich /
+wie er gesagt hat / Sag Ich nein / das ist der
+verstand / von altterhar / der heiligen Cristan//
+lichen kilchen / alls wol gegruͤndt / im
+disem text / alls sin ußlegung / referier
+vnnd wie si
+mins verstan//
+des nitt ge//
+standen / Allso
+gestan Ich
+Ires ver//
 standes
-er dritt Artickell /
-Perchtoldunr /
-gt vc
-err MartenNbutzer / zügt uff/
-hab ein nuiwe glos / uber das Cappitell z
-nimotes harfür bracht / darzu sa
-wie er gesagt hat / Sag Ich nein / das Jst der
-verstand / von altterhar / der heiligen Cyistan
-unnd wiesi lichen kolchen alls wol gegruͤndt / J
-mins versten / dig ein tert / alls sin Ifflegung leseier
-des nittge/
-standen /allst
 ouch nitt
-mich / uff denselben tept / vnnd die Schrifft /
+mich / ouch uff denselben text / unnd die Schrifft /
 mitt dem wil ich nun zemal beschlossen
-haben / vnnd der Schrifft bevelchenn / Bio
-testier mich aber / das ich alles das , Sb ch
-hie geredt hab / vnnderwürffegder straff
-unnd besszrig / der gemerrnn Cristallchikilchen
-nach / denlifeyt
-wo die hienach / wisampt wuͤrdt / vre/
-wier
-büttig wo ich dess gewisen /
-zuͦcer rit
+haben / unnd der Schrifft bevelchen / Pro//
+testier mich aber / das ich alles das / So Ich
+hie geredt hab / vnnderwuͤrffig der straff
+unnd besßrung / der gemeinen Cristanlichen kilchen
+wo die nach ordenlikeyt hienach versamnot wuͤrdt / ur//
+buͤttig wo Ich desß gewisen wird zuͦcorri//
 gieren unnd zuͦbessern / bin Ich willig /
-er allmaͤchttig ewig gett de unns
-dinech sin gnad eroffnet hatt die
-warheyt der ersten zareyer Schliss
-rede / der wille uns fuuͦren / durch
-sinen geist / du ware verstand / vnnd
-liecht der dritten wollche / allso
+Der dritt Artickell /
+Berchtoldus /
+Der allmaͤchttig ewig gott / der unns
+durch sin gnad eroffnot hatt die
+warheyt der ersten zweyer Schluͤsß//
+reden / der woͤlle unns fuͤren / durch
+sinen geist / Zuͦ warem verstand / vnnd
+liecht der dritten / wellicher allso

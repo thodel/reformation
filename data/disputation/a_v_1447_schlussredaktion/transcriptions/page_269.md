@@ -1,32 +1,31 @@
 # Seite 269
 
-Such hievor am
-viij hlaitt /
 geben. Allso were vill besser gsin ein kilch von
-Berim hette Das gewisß wortt / gotes von Ire
-predianen / anenemen Das ouch anzeyse
-Dill gethan habenn / an wyters befragen /
+Bernn hette das gewisß wortt / gotes von Iren
+predicanten / angenomen / Als ouch an zwyffel
+vill gethan habenn / an wyters befragen / So
 aber Je ettlich gewesen sind / Die daruber
-ouch annder lutt zehoͤren begert haben / vst
-dise disputatz angestchen worden / nit das
-Jemand me durch vns vnd wen vnser viel
-thusent werendt / vnnd all gelerter vnd hren
-dan sant Paulus In goͤtlichen dingen nage
-gelert werden / Dan eben durch die preti //
+ouch annder lutt zehoͤren begert haben / Ist
+dise disputatz angesechen / worden / nit das
+Jemand me durch vns / vnd wen vnser vier
+thusent werendt / vnnd all gelerter vnd frommer
+dann sant Paulus In goͤtlichen dingen moge
+gelert werden / Dann eben durch Die predi //
 canten / Dann In der vssern ler ist / einer
-wie der ander / In derj Epist / zum Cheng
-am xcap: sonnder allein mogen wir Dasser eben
-big bezuigen/ vor Ists gesagt vß paulo der
-geistlich richt alles / er sie wer er welle vn
-sye wie vill oder wenng Ir wellen / Es
-hat ouch nitt die menung in Schen /
-des gloubens / wie In vssern gepoten got //
-her eben ein ding allen erwellten / zuͦglouben
-fuͤrgeben / Darumb wenn er eim hirten //
-dassellig offenbart / so muͦsss/ In sinem
-herigen beschlosten / werden Das ale frs
-vnnd herren / glouben mussen / sollen sy
-anders soͤlib werden /
-die kilch von den
-muͦß fuͤr sich glauben / vnd des wort geth
-gewuͤsß sin was Joch anndre hatt
+wie der ander / In der j Epist: zun Chorinth:
+am x cap: sonnder allein mogen wir eben dassel //
+big bezugen / vor Ists gesagt vß paulo der
+Suͦch hieuor am
+xxviij Blatt /
+geistlich richt alles / er sie wer er welle / vnd
+sye wie vill oder wenig Ir wellen / Es
+hatt ouch nitt Die meynung in sachenn /
+des gloubens / wie In vssern gepoten / gott
+hett eben ein ding allen erwellten / zuͦglouben
+furgeben / Darumb wenn er eim hirtenn /
+dasselbig offenbart / so muͦsßs In sinem
+hertzen beschlossen / werden / Das alle fursten
+vnnd herren / glouben muͤssen / soͤllen sy
+anders soͤlig werden / die kilch von Bern
+muͦß fur sich glouben / vnd des wort gotes
+gewuͤsß sin was Joch anndre halten

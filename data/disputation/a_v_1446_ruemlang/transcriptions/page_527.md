@@ -1,33 +1,30 @@
 # Seite 527
 
-Danon wurden die alt betagtesten
-darzuͦ geordnet / damit an disers lüt erfuͤlt
+Darumb wurdend die alten vermechleten man
+dartzuͦ geordnet / damitt und dester ee er erfült
 wurdind / die wort Christi do er spricht
-Matthei 5. Also sol luͤtten uͤwer liecht vor
-denen mentschen das sy sechend uͤwere guͦten
-mer /
-werck etc volgt hernach wer nun uffloͤst
-vnd das lert / der wirt grosß geachtet In
-dem rich der himlen / Nun lyt wit Inn
-den dingen / Als erfunden die vil mer nach
-dem fleisch / dan nach dem geist gericht sind
-zuͦ leben / wie geschriben stat Eclesiastes 12
-Die Iugend vnd der wollust sind schnoͤd /
-darumb was not / das da so ein suͤmlicher
-ufsatzt ward bischof so da geschickt
-sy nach Irem leben erzeigen / Das aber Inzfuͤrt
-ist das Ee verbieten syg deß
-thuͤfels ler gib ich zuͦ nach der wyß wie
-da Irrend Marciani vnd Tatiani gethan
-aber beschechen /
-hand / So lyt nitt zuͦ vns hie nitt
-wie vorgemeldet / wann ich fuͤr min
-person nitt klagt han / Das mir die Ee
-verbotten syg gsin Ich het si aber mir selbs
-durch gluͤpt moͤgen verbieten /
-Anania vnd
-Saphira verschlahen Ist
-kein gluͤpt bruch gewesen / sonder ein
-glichsnerige da do si gott gestrafft hatt Dan
-Petrus spricht was nitt / der acker In dinem
-gwalt vnd so du Inn verkoufft hast /
+Matth: 5. Also sol lüchten üwer liecht vor
+denen mentschen das si sechend üwer guͦten
+werck etc. volgt hernach wer der ein ding lert
+und das tuͦt / der wirt groß geachtet in
+dem rich der himlen / sömlichs wirt in
+den jungen sälten erfunden / die vil mer nach
+dem fleisch / dann nach dem geist geneigt sind
+zuͦ leben / wann es gschriben stat Eclesiastes 12
+Die jugend und der will sind schnöd /
+darumb was not / das die so ein sömlichen
+unerhörten waren Euangelischen glouben verkünten
+sich nach iren leren erzeigten / das aber ingfürt
+ist Das Ee Ee verbieten sig deß
+tüfels ler gib ich zuͦ / nach der wiß / wie
+die irrenden Marciani und Tatiani getan
+hand / sömlichs aber beschicht / gschicht aber zuͦ unser zit nitt
+wie vorgemeldet / wann ich für min
+person nitt klagen kan / Das mir die Ee
+verbotten sig gsin / ich het si aber mir selbs
+durch glüpt mögen verbieten /
+Anania und Zaphira verschlachen ist
+kein glüpt bruch gewesen / sonder ein
+glißnerig darumb si gott gestrafft hatt / Dann
+Petrus spricht was nitt der acker in dim
+gwalt / und so du inn verkoufft hast /

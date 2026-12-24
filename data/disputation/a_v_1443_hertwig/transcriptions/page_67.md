@@ -1,50 +1,33 @@
 # Seite 67
 
-wir ouch die andre
-Haben
-Deff
-vedntwürt
-i angezogen
-won
-das ei
-aber
-darby den
-Sruch zu den
-zömern
-nn xxx
-er den
-Cristas Ein diener der
-beschnydung / anzucht / vermeinden
-genampt
-wie Cristus darby auch der
-wurdt
-kilche houpt sye /
-mege
-alls ouch Petrus E
-beyd ein diener unnd houpt
-der kilchen sin, diss ist ii
-ouch mer dan zeüvil, man min
+dess haben wie ouch die andren
+von im angezogen verantwurtt / das er
+ouch aber darby den Spruch zuͦ den
+Roͤmern Am xvden von
+da Cristus Ein diener der
+beschnydung genampt
+wurdt anzuͤcht / vermeinende /
+wie Cristus darby ouch der
+kilchen houpt sye / moge
+alls ouch Petrus / E
+beyd ein diener / vnnd houpt
+der kilchen sin / diss ist im
+ouch mer dann zevil / nun nun
 langest verantwurtt / Diewyl
-Samt aller gschrifft die vr //
-fanng des gelouben gibt / das
-Jesus
-Cristus
-ser Herr
-allein dem heiligen geist geben
-unnd allso sin kilchen recht le //
-türe
-ren, und regenen magt dar
-er dan allein dar Houpt
+Sampt aller schrifft die er //
+fanung des geloubens gibt / das
+Cristus Jesus vnnser Herr
+allein dem Heiligen geist geben /
+vnnd allso sin kilchen recht le //
+ren / vnnd regieren fuͤren mag / darum
+er dann allein das Houpt
 der kilchen bekend werden
-nun-
-mog
-enuss von allen dien
-ein funcklin Cristanlichs gelouben
-je enpfangen haben das aber
-der Bychtvatter, / die Schrifflider
+mog / muͦss / von allen die nun
+ein funcklin Cristanlichs geloubens
+Je empfangen / haben / das aber
+der Bychtvatter / die Schrifftlich ver
 antwurttung / uff sine anzogne
-ort verameindt / nitt anzenammen
-gebürot hen nach niner Herrn
-Mandatt, mitt geschrif
-hreyitt, wen
-se nitt anzenämmen / darzethuͦnd /
+ort vermeindt / nitt anzenaͤmmen
+Gebuͤrot [...] im noch miner Herrn
+Mandatt / mitt geschrifft / wann
+se nitt anzenaͤmmen waren darzethuͦnd /

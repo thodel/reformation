@@ -1,31 +1,29 @@
 # Seite 178
 
-mn
-Esoandernism er
-loupt fryge
-reden vnd
+Die erst schlusred
+zyten woll moge verthaͤdingen Durch schrifft
+oder mundtlich. /
+Des Commendurs
+protestatz Insondere /
+ICH Protestier mich hie Das mine
+herren Die presidenten Dem prouincial
+kein stillschwigend habend vffgeleit / oder /
+abgeschlagen zereden / vnnd Disputieren /
+sonders Im er
+loupt fry ze //
+reden vnd di
 sputieren
-30
-die erst schlusred
-Zyten woll moge verthadingen Durch schrifft
-Doder nundtlich /
-Des Comendars
-protestatz Insonderes /
-Vh Protester mich hie Das minne
-herren die presidenten Dem provinciat
-kein sillschwigend habend vffgelett / oder /
-abgeschlagen zereden / vnnd disputieren / mit
-den predicanten / wider Ire artigkell / Inn
+mit
+Den predicanten / wider Ire artigkell / Inn
 ouch gepaͤten soͤllichs zethuͦnd / vmb mer
-erlutrung willen / Das die goͤttliche war //
-heit deser mer vnnd heiterer eroffnen
-werde / Im nit nie abgeschlagen / zereden / denn
-Den hanndell vnnd Span / so er mit den
-predicanten von Straßtburg hatt / Daruber wir
-mit presidenten sand //
-Merister Nctlaus briefens
-protestatz
-IIr habend er provnial (wie Ir gesprochen
-Aber
-zwen Locos sch stripture angezaͤigt
-Daby vill Ingezogen / gur aion fuermmt soriptucr
+erlutrung willen / Das Die goͤttliche war //
+heit Dester mer vnnd heitterer eroffnet
+werde / Im nit me abgeschlagen / zereden / Denn
+Den hanndell vnnd span / so er mit Den
+predicanten von Straßburg hatt / Daruͤber wir
+nit presidenten sind. /
+Meister Niclaus brieffers
+protestatz /
+Ir habend her prouincial (. wie Ir gesprochen
+zwen Locos sch scripture angezoͤigt / Aber
+Daby vill Ingezogen / que non fuerunt scripture

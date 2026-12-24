@@ -1,38 +1,32 @@
 # Seite 81
 
-Den
-indet,
-zuverbamen Ouch nitt dem prelaten
-oder Bischo
-gaptt allein / dan er ein einge/
-Herson ist / Sunders der kilchn /
-So Cristue bezugen in lerung
-sines wortts / vnnd vollgnug
-desselben, in willicher der offen
-Sunder wonhafft Allso hatt
-die Römischekilch, das Ist
-versambig der gloubigen
-daselbs / ein bevelch dem Hapt
-zuverbannen So er ein unnde //
-schämpter Sunder ware / derge //
-lichn bevelch hatt ein kilch von
-D ern / von
-Appazell unnd wo
-bekendt
-man
-Cristum Eendte wie
+zuͦverbannen / ouch nitt dem prelaten
+Bapst oder Bischoff allein / dann er ein einige
+person Ist / Suͤnders der kilchen
+So Cristum bezuͤgen / In hoͤrung
+seines wortts / vnnd vollgung
+desselben / In wollicher der offen
+Suͤnder wonhafft vnnd suͤndet / Allso hatt
+die Roͤmische kilch / das Ist
+versamlung der gloͤubigen
+daselbs / ein bevelch dem Bapst
+zuͦverbannen So er Ein vnver //
+schaͤmpter Suͤnder waͤre / derge //
+lichen bevelch hatt ein kilch von
+Bern / von Appazell / vnnd wo
+man Cristum bekendt bekendt / wir
 sollen ouch darby ermaͤssen
-warn der Bun vor
-risto bevolchen sy nitt gellt
-schullden Inzuzuchen oder amne //
-drer zythlicher Händlen willen
-wie er dan i genaelichen
-missbruch ist gesin lusßhär Sün/
-ders allein umb der offnen Sünd /
-unnd ergemuss wllen Nun
+warum der Bann von
+Cristo bevolchen sy / nitt gellt //
+schullden Inzuͦzichen oder ann //
+drer zyttlicher haͤndlen willen /
+wie er dann In gevarlichen
+misßbruch Ist gesin / bisßhar / Suͤn //
+ders allein vmb der offnen Suͤnd
+vnnd ergernisß willen / Nun
 ligt es am tag das alle So
-mtt den Ban bisßlarvn
-gungn all suffer Hpiler
-Hurer Bluttvergiesser / iin
-offnen unverschampten Sunden
-sitzen lasse unnd zu einer
+mitt dem Bann bisshar vmb
+gangen / All Suͤffer / Spiler
+Huͦrer / Bluͦttvergiesser / In
+offnen vnverschampten Suͤnd
+sitzen lassen / vnnd zuͦ einer

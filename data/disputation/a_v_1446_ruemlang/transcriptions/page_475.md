@@ -1,37 +1,29 @@
 # Seite 475
 
-es ouch nitt, so gott sin Gott erhoͤrt
-schirmen
-Es ist aber e Schenaiß etc., das ist in dem
-gstelen, ding furgeleg, sölicher wort, daß ougen
-wenn der sppen stellen, das der in der
-widerbùwung gerußalen , versthon vorhandig
-unverscheiden
-es möcht einer alsß bald unverscheiden wort
-alsß bittende von heruß ämmen.
-Büchsers, der gschrifft, durg mit ir gsin laß ergeben
-blosen, trost, ane alle glaß bliben.
-sunst, so bitt₎, war ein eerster, letzter, coper, das er
-die gschripen mit pstand wellt und
-warum, woruff die prohertz reden.
-Biegel. Wer nötz noch her kaysch usß treu
-barmh. Machabend und evangelische gelassen
-mans uns nitt zu
-schulmeister
-ist. Der scholmeister gelt wissend, das der
-buͤcher, so beider bebel zuͦsamen gsagt sind.
-und erstred habend, und seind nitt
-glichs gebricht, ettliche buͤcher, anderst
-erkent
-Wo man von den glaiden reden wil,
-das man im
-ß dorff anziehen werden.
-sicher, der wertz haptt ganwir, der
-sie vns söllend sind wie ein pietsten kan im
-sorg, daß gloups und dero burgerkrieg
-von sie abgeschlagen , andere bürcher werden
-gelesen , darvon das sie ein morades zur Exempel
-habend ,
-octobris, ecce.
-haben doch nicht
-obri
+es ouch nitt / da gott sin bett erhört hab. /
+Es ist / aber ein schemarißmus schematismus / das ist in dem
+gsicht / durch fürgebung sölicher wort deß engels
+wirt der prophet gelert / das die zit der
+widerbuwung Jerusalem / nun schon vorhanden sig
+es möcht einer alß bald vnwirschende vnwürssende wort
+alß bittende wort hieruß nämmen /
+Buchstab Die gschrifften durch mich in gefürt laß ich bim
+blosen text / ane alle gloß bliben /
+Huͦschin / So bitten bitten wir ein ietlichen Christenlichen leser / das er
+die gschrifft mitt verstand welle lesen / und
+warnämmen / woruff die propheten reden /
+Buͦchstab / Wir möchten noch han kontsch vß tobia /
+baruch / Machabeorum / und Apocalipsi so lassen
+mans vns nitt zuͦ /
+Huschin / Der schuͦlmeister schuͦlmeister solt wüssen das die
+bücher so bi der bibel zuͦsamen gsetzt sind
+ein vnderscheid habend / vnd sind nitt
+glichs gewichts / ettliche bücher sind darzuͦ ver //
+orden ordnett / wo man von dem glouben reden wil
+daß man zügniß dörff anziechen wider die wider
+secher / die werden gnempt canonici / darumb das
+si vns söllend sin wie ein regel oder richtschit in
+sachen / deß gloubens / vnd dero bücher keins
+wirt im abgeschlagen Andere bücher werden
+gelesen / darumb das si eintwäder guͦt Exempel
+oder ouch ermanung habend / Aber doch nitt

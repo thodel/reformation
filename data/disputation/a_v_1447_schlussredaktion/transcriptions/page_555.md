@@ -1,34 +1,27 @@
 # Seite 555
 
-Ir Dorffen mich nit hraigen / gebed ant //
-wurt vff min Sillegifumn̄ / ob der lichnam
-Crist holich rid eupfendtlih gesen wede //
-pfarrer v. Apen¬
-Do er mich frae os der lyb Christi Ca
-lblich vnd empfndtlich de gesen werd Sprich
-Sonnders die gestallt vnder welgen
-ich nein
-er wesenlich mitt fleisch vnd mit bluͦt ist/
-Ind das hal ich gnuͦgsam darthon Veserer
-mch edernns vff nn Dargelegtt gschriftn
-Wallcherus klyr
-Vin evnt enpfndtncey sen d isten
-nit Im sorament /
-pfarrer v Apen /
-Wois ichs vor
-Echrier nuich acto/
-Also ouch I hie.
-beschlossen hab /
-Walltherus Chlar¬
-Echr auch
-6
-ollagenis anschn pndent/ 2
-zuͦ tragen / Daltherus Claͤrer
-Du cacsin/
-pfarver zuͦ hundwyr all von
-Appetell protestatt :
-hoͤcht
-rwurdig hf un vnd wolgchrt hirsteng wß heron
-Dewyl der
-Cromen Christen
-3
+Ir Doͤrffen mich nit fragen / gebend ant //
+wurt vff min Sillogismum / ob der lichnam
+Christi lyblich vnd empfindtlich gessen werde /
+pfarrer v. Apen:
+Do er mich fragt ob der lyb Christi Da
+lyblich vnd empfindtlich da gessen werd / Sprich
+ich nein / Sonnders die gestallt / vnder / welcher
+er wesenlich mitt fleisch vnd mit bluͦt ist /
+Vnd Das hab ich gnuͦgsam Darthan Referier
+mich widerumb vff min Dargelegte gschrifft
+Walltherus klar
+Wirtt er nit empfindtlich geͤssen / So ist er
+nit Im sacrament /
+pfarrer v. Apen:
+Referier mich acta / Wie ichs vor
+beschlossen hab / Also ouch I hie. /
+Walltherus Chlar:
+Ich ouch
+Cum cursiuo
+Pelagius am stein predicant /
+zuͦ trogen / Waltherus Clarer
+pfarrer zuͦ hundwyl all von
+Appenzell protestatz. /
+Erwurdig herrn hoch vnd wolgelert / fursichtig / wyß herren
+frommen Christen / Diewyl Der

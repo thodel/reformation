@@ -1,42 +1,31 @@
 # Seite 186
 
-amn dah Si mitt den netz
-des wortt gottes / inunn
-hie mortsch vacher sollten / vnnd
-desshalb der gewallt, der Mutthei
-am werden von zweezen geredt / würdt
-allen benolch / Ist / brrichei Schrifft beringe
-wider dae
-Shlüsßed / dan die
-ir igefrt haben Pbewaͤren
-wett /
-Maste Hilarte
-lin fïrnene Iist gosirn / an
-goͤden/
-lich gewallt den
-etrd Sinder
-Siflsilgeb
-sye /ubin vn zir tei hyrenn
-das mag erzöig/ das
-mei zun teyCazeigt haben
-wirdt es ruchttig sim wird er
-uwer Schlinss ied / vn das
-Ir vil anyzoͤegt / mitt
-Petrus
-wie er fe si
-5
-stt
-suir sii all geantwiat
-hab / dient nitt zu disser Sach zu den
-nich das den Scpruch fohanist
-r Sprachrn
-i
-Cr istus / habe
-da petro geleist / vallen andre
-gern die Schluͤssell / Sprich
-allso/ das derselb zu der Sundri
-Ienn verhessung Petri, Mahheisan
-den / nit dienen anag / dnr
-die wort und Spruch sund ungli/
-ni
-Himmeln
+Darum das Si mitt dem netz
+des wortt gottes /
+die mentschen vachen sollten / vnnd
+desshalb der gewallt der Matthei
+am vierden von zweyen geredt / wuͤrdt
+allen beuolchen Ist / bruchen bringen Schrifft
+wider die Schluͤsßredt dann die
+so Ir Ingefuͤrt haben bewaͤren
+nuͤtt /
+Meister Niclaus
+Min fuͤrnaͤmen Ist gesin / an //
+zuͦzoͤugen das Petro Sunder //
+lich gewallt der Schlussell geben
+Sye / zuͦbinden / vnn zuentbinden In himmeln wenn
+Ich das mag erzoͤigen / Das Ich
+mein zuͤm teyl erzoͤigt haben / So
+wirdt es richttig sin wider
+vwer Schluͤsßred / vnnd das
+Ir vil anzoͤigt / mitt Schrifft
+wie er selbs petrus fur si all geantwurt
+hab / dient nitt zuͦ diser Sach zuͦ dem
+Sprich das der Spruͤch Johannis xxmo
+So Ir Spraͤchen / Cristuͤs / habe
+da petro geleist / vnn allen andren
+Juͤngern die Schluͤssell / Sprich Ich
+allso / das derselb zuͦ der Sundri //
+gen verheissung petri / Mathei / am
+xvjden / nit dienen mag / Dann
+die wort vnnd Spruͤch / sind vnglych

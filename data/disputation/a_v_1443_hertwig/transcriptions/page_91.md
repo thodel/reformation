@@ -1,36 +1,32 @@
 # Seite 91
 
-Schlissred dise zu e Schlussreden /
-dargegen setzen wil / vnnd ist das
-namlich die erst
-die heilig Cristenlich kilch die
-durch der gest jie genachells und
-gespons enecklich erhalten und
-geregiert wurtt / dulls Si die Stin
-des Frömbden nit hört / allsosst
-vesp
-ir und iren Spaic unnd eter //
-machell
-Cristo frömbd wellicher
-ir Stimnit hörtt
-Die annder harrn Si daen von
-der Cristenlichen herd ls zertra/
-ner Cristenlichereinibeyt unnd
-kätzer absuͤndrett / unnd by Iro die
-ein Sul / unnd grundtfest Ist
-der wabheyt, der hochst gewallt
-In Sachn des gloubens zehandlen /
-befinden werdt, vn diewir aber
-beyd Jetzbenampt Schlussrede / sollich
-eine
-verneinen und allenn / das ei nach
-wort gottes in handlen des glöͤt//
-brus richtter wöllen sin / So wil
-Ich das kurtzlichen wider sollichen
-Schlussred zubenestignn der
-snen allso darthun, so dick
-und
-unnd vil / so sich zweynng oder zry //
-tracht zutragt / in unnsern waren
-unbeflenten glouͤben / ist von nöten
-das do ein richtter fuͤnden werd / der
+Schlusßred dise zwo Schlusßreden /
+dargegen setzen wil / Vnnd Ist das
+namlich die erst /
+Die heilig Cristanlich kilch / Die
+durch den geist Irs gemachells vnd
+gespons ewecklich erhalttenn / vnd
+geregiert wuͤrdt / Alls Si die Stim
+des froͤmbden nit hoͤrt / Allso Ist
+Ir / vnnd Iren Spons gespons vnnd ge//
+machell Cristo / froͤmbd wellicher
+Ir Stim nit hoͤrtt /
+Die Annder / Harenn Si dann / von
+der Cristanlichen herd / Alls zertraͤn//
+ner Cristanlicher einikeyt vnnd
+kaͤtzer Absuͤndrott / vnnd by Iro die
+ein Sul / vnnd gruͤndtfest Ist
+der warheyt / der hoͤchst gewallt
+In Sachen des gloubens zehandlen
+befunden wurdt / Vnd diewyl Aber
+beyd Jetz benampt Schlusßreden / sollichs
+verneinen / vnnd Allein / das einich einig
+wort gottes / In haͤndlen des glou//
+bens richtter woͤllen sin / So wil
+Ich das kurtzlichen / wider sollichen
+Schlusßred zuͦbeuestigung der
+minen Allso darthuͦn / So dick
+vnnd vil / So vnnd sich zweyung oder zwy//
+tracht zuͦtragt / In vnnserm waren
+vnbeflecten glouben / Ist von noͤten /
+Das do ein richtter funden werd / der

@@ -1,39 +1,32 @@
 # Seite 288
 
-nd
-ged
-m
-vn
-vind
-vnder
-2
-1
-Drnde belussnd
-vff lin bringen vnd Oprechen Is werde In geschrist
-nitt erfunden, das Si entlich an Junckfeoͤw hliban
-sie vnd Ermaͤssen nitt, Das fage am vij Capittil
-lso Stat, Darumb wirdt uch gott Ein wunderzeich
-in gaͤben, Noͤmand war, Es wirdt Ein tochter
-empfachen vnd gebaͤren, vnd din nam wirdt ein
-Emannel / was waͤre es fue ein wuͤnderzeichen,
-das kin tochter oinpfienge vnd gebaren So doch alle
-die empfichen vnd gebaͤren, auch Junchfroͤwen
-sind gewasen, Aber das Jst ein wunder, das
-wun Rimiclfrair ompfache vnd ein Junckfroͤw blibr,
-das Si gebaͤre vnd tint froͤw klibe,/ So Jm nun
-also, So volget, das Si vor vnd nach der geburt, Em
-funkfein garisin,/ dum dis ist ein wunder /
-m nun ndt darwidee haben Indir Schritt,
-worumb dal nn Sigen, das Ir ewige Junck
-froͤnschift, ntt kevalt mogt werdenn, In der
-Schrift So doch das bewaͤlt wirdt, das Si emptem/
-en vnd gcbnon het rnunsiter tucktrunrsthift /
-vnd n i gste hu danit
-uh du cl ie dille ridt as mudt
-das zustnn degiin nn orken vnnd
-Eichielis am xxvvij. cati
-trhns kuchstl
-Ver ger watti luner eg zugilen, de Damntig
-nd wilfzitten tig, vfgesiht ein wordris von der
-krchen frcrit mch wann allie die / So die airch
-heotet vnd nit gestrige nider s getomiet tich//
+Die ander Schlußred
+117
+vff ban bringen / vnd Spraͤchen / Es werde In geschrift
+nitt erfunden / das Si entlich ein Junckfrow bliben
+Sye / vnd Ermaͤssen nitt / Das Esaye am vij. Capittel
+also Stat / Darumb wirdt vͤch gott Ein wunderzeich//
+en gaͤben / Naͤmend war / Es wirdt Ein tochter
+empfachen vnd gebaͤren / vnd Sin nam wirdt sin
+Emanuel / was waͤre es fuͤr ein wunderzeichen /
+das Ein tochter empfienge vnd gebaͤre / So doch alle
+die empfachen vnd gebaͤren / ouch Junckfrowen
+sind gewaͤsen / Aber das Ist ein wunder / das
+ein Junckfrow empfache / vnd ein Junckfrow blibe /
+das Si gebaͤre vnd Junckfrow blibe / So Im nun
+also / So volgot / das Si / vor vnd nach der geburt / Ein
+Junckfrow gewaͤsen / dann das Ist ein wunder /
+So wir nun nitt darwider haben In der Schrift /
+worumb Sol man Sagen / das Ir ewige Junck//
+frowschaft / nitt bewaͤrt moge werdenn / In der
+Schrift / So doch das bewaͤrt wirdt / das Si empfan//
+gen vnd geboren hat vnuerserter Junckfrowschaft /
+vnd nuͤtzit das Si geschwecht Sye / Hierzuͦ dienot
+ouch / das Luce j. Si Selber redt / wie wirdt
+das zuͦgan / So Ich dehein man erkenn / vnnd
+Ezechielis am xxxxiiij. capi.
+Johannes buͦchstab /
+Als her Marti butzer / hat zuͦgaͤben / den Sunntag
+vnd zwoͤlfbotten tag / vfgesetzt sin worden von der
+kilchen / froͤwt mich / wann alles das / So die kilch
+haltet / vnd nitt gestrags wider das gotswort fich//

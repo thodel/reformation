@@ -1,42 +1,35 @@
 # Seite 255
 
-eben sollichs bedacht / das das volck zesamen kaͤme
-rechtglou
-vnnd des glouͤbens der appostell /
-sampt den zittlichen gaben
-das wortt verkhuͤndett wurde
-Ist aber nie gemaͤssen / das solch
+eben sollichs bedacht / das das volk zesamenkaͤm
+vnnd des gloubens der Appostell /
+sampt den goͤttlichen gnaden / dur
+das wortt erzundrott wuͤrden /
+Ist aber nie gewaͤsen / das solch
 fyren fuͤr ein nottwaͤndig
-gebott / das die conscientz
-binden solt / gehalten werde
-Zuo aber wyther antwurt
-Ist vor ouͤch anzoͤigt / was
-da nottwaͤndig fluͤsst
-vsß dem gebott gottes / lieb
-gott von gantzem hertzen vnnd
-din naͤchsten alls dich
-selbs /
-Schrifft
-Jtem
-alls
-was sich
-vsß der
-nottwaͤndig be
-schliessen wirt / Pater da / das / Ingenitu
-sin
-den vatter vngebornen / den
-Sun dem vatter glych /
-vnnd derglychen das erken
-nen wir / In goͤttlicher Schrifft
-gegruͤndt / die
-Baͤbstlich kilch
-aber / hat vns vffgebrochen /
-das nitt allein vsß dem
-wortt gottes Jn der Schrifft
-verfasßt nitt fluͤsst / Sunder
-Es wuͤrdt offenbar / dem
-selben widrig erfunden /
-Schuͦlmeister /
 by den
+rechtglouͤ //
 bigen /
+gebott / das die conscientz
+binden solt / gehalten werden / Die
+Summ aber vnnser antwuͤrt
+Ist vor ouch anzoͤigt / was
+da nottwaͤndig fluͤsst
+usß dem gebott gottes / lieb
+gott von gantzem Hertzen / vnnd
+din naͤchsten / Alls dich
+selbs / Item was usß der
 gesetzt
+Schrifft nottwaͤndig be //
+schlossen wirdt / alls Patrem [...] esse Ingenitum
+den vatter vngeboren sin / den
+Sun dem vatter glych /
+vnd derglychen das erken //
+nen wir / In goͤttlicher Schrifft
+gegruͤndt / die Baͤbstlich kilch
+aber / hat vns uffgetrochen /
+das nitt allein usß dem
+wortt gottes In der Schrifft
+verfasst nitt fluͤsst / Sunder
+Es wuͤrdt offenbar / dem //
+selben widrig erfunden /
+Schulmeister /

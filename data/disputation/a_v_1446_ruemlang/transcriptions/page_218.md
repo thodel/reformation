@@ -1,59 +1,36 @@
 # Seite 218
 
-satzung, hette och wiste, daß hertzog Esslinger
-das gott die heilig straffe und gnäd Rome etc.
-Es ist guͦt, nitt fleisch essen und nit
-wintencken noch ettwas anders, etc.
-bruder gangen wirt, alsß vastung halb unnd
-ettlicher anderer übrung, wiewol volkomen
-den sträffer ist, ✳ mein ich, ob sig unns keins
-2 . Cor : 6 . Do 2 also apricht zuͤ Sölland vmb
-selbs im allen den heren erzeigen, allß der diener
-gottes, so vil gedult, in tugälikkeit etc.
-notikeit zu augstikon zu grüder , zuge-
-leckessen, in uffreüw, in arloren, in warten
-helli
-in künfftiger. An vasß, an langmütik,
-S.
-tag 2. sagen gott der herr. Er kenend üch.
-zu mir im gaißen üweren herren anvasten.
-im warmen zu klagen x ) von der künftigen
-habend von 1 Cor . 7 Da lutett das halb capital von der
-einscheyen zehalten etc. Uß dem wenig usß
-vilten angezeigten worten, ist gern zuͦ mercken.
-das der satzung der helgen christiherer der stetten
-halb, die entzellt sind, an der erst erstel zuͦ Ternoch.
-Das ettlich die von glouben abretten etc. Nitt
-soͤllend geachtet werd, nüfflich, daruß so doch die
-genanten werck und v. ainigen, inn der schrifft
-guͦt geseit sind, ob si schon von der helgen christen
-Glichs k. g. von 6 der ordnung wollen , vermüfften ,
-klichen gesayt sind, mitt zuͦ bestärer der schryben
-und den grysonder alsß geerlig zuͦ achten, eß
-umb nutz und fürdruͤg zuͦ dem guͦten stoff
-gesetzt ist, wenn si wäser wol, das der
-genomen, noch och meinung gar pauly nitt
-S.
-under
-von Bern etc. gsin.
-de
-des
-d .
-und
-ribige
-der
-haben .
-zu
-b .
-deren
-davon .
-all .
-etiam
-viel
-deren
-die
-kirchen
-wegen
-den
-Herren
-den
+Satz Satzungen / leite oder wise / Deß fleisch essens
+halb hatt die heilig schrifft ein grund Rom: 14 .
+Es ist ist guͦt / nitt fleisch essenn und nitt
+wintrincken noch ettwas anders in dem din
+bruͦder geergert wirt / deß vastens halb unnd
+ettlicher anderer übungen wie wol vil in
+der schrifft ist / mein ich es Sig umb kürtze
+willen gnug / Der Spruch Sant Pauli in der
+2 Cor: 6. Do er also Spricht ir wie wir Söllend uns
+selbs in allen dingen erzeigen / Alß die diener
+gottes / in vil gedult / in trübsälikeit in
+nötikeit in angstikeit in Strichen / in ge //
+fencknissen / in uffrurungen / in arbeiten / in wachen
+in künschheit /
+in vasten / in helikeit helikeit in Langmütikeit etc.
+Jtz Joelis 2. Sagt gott der herr / bekerend üch
+Zuͦ mir in gantzem üwerem hertzen / in vasten /
+in weinen / in klagen etc. / Von der künschheit
+habend wir 1 Cor: 7 Da lutett das halb capittel von der
+künschheit zehalten etc. Uß disen weinig uß
+vilen angezeigten texten / Ist guͦt zuͦ mercken /
+das die satzungen der helgen Christenheit der stücken
+halb / die ertzellt sind / in der ersten epistel zuͦ Timoth: 4.
+Das ettlich die vom glouben abtretten etc. / nitt
+Söllend geachtet werden tüfelsch Statuten So doch die
+genanten werck und übungen / Inn der schrifft
+guͦt genempt sind / ob Si schon von der helgen Christ //
+enlichen kilchen / umb der ordnung willen / vernüfften //
+klichen gesetzt sind / nitt zuͦ beschwerd der Ghorsamen
+und der guͦten Sonder alß gütlich zuͦ achten ist /
+umb nutz und fürderung zuͦ dem guͦten uff //
+gesetzt ist / wann Si weißt wol das der
+gerecht nach der Meinung Sant pauli nitt
+ist under dem under dem gsatz /

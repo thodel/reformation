@@ -1,42 +1,31 @@
 # Seite 480
 
-we
-sib
-tenn
-gaute
-1o
-end wirt ver
-uͤwen
-20o
-die vierd schhlußtred
-ncenid Je wanddls Dedehen hen st
-Vn getruͤncken / Das man allso rechuung vassen moͤcht //
-Wber vnnser
-sellche figur daher dienen /
-pundtnus ist allein am Crunz versichert worden / nach
-Dem ewigen Rhatt gottes / der sin eingeboren Sun
-vmb siner vndssprechenliche geh orame willen bisß
-vnnd
-Inn tod / hinan / die erwellten geben / hatt/
-aber Inn der zyt Ist sollch vschenlun vnnd be //
-prentzung einem jeden vechiwen worden So er mitt
-Der snad des heilligen / geffbewegt / vnnd gehelget
-wrtt wie nin ouch verset den gruͦs ptri in suter
-Epistell sßechao aeiia vnnd In der Epistel zum
-Helreern / am ix cap: richlich / Darvon gesigt wirtt
-Darumnd sodhe ir von hen vendic ansagen hie //
-heisns nit runpt Aber das ist war / salche gnad
-gocts vnnd vs e lung / wurdt vns heie verkiudigtt / do/
-rumb man ouch gott danckt / sagt / Ich vermein onc
-her Benedicht soll mir das nitt leugnen / Das keiner
-ollich saramen empfachen / soll / er hab / Dann vorhin
-ein glouben / Das Im sin suͤnd durch das liden Christn
-Das
-verzigen / siend / Dann das gehoͤrt daczu
-sich der mensch selbs bewaͤre / prabiere In der ersten
-zun Chorincheren / am xj cap: so min der moͤmsth
-erkennt / Das Ime das bluͦt schon vßgetheilt ist So
-wirtt sich sin red nitt schichen / Alß soll es Im
-aler erst vßgecheilt werden / so wirt sin bewernns
-das de wen oder tun dem win siswefenlich blit
-Aber eins / nitt gesten /
+Die vierd schlußred
+nachtmall / Es habenn ouch Die Juden kein bluͦtt Dar /
+von / getruncken, Das man allso rechnung vassen moͤcht /
+sollche figur daher dienen / Aber vnnser /
+pundtnus ist allein am Crutz versichert worden / nach
+Dem ewigen Rhatt gottes / Der sin eingeboren Sun
+vmb siner vnvßprechenliche gehorsame willen bisß
+Inn tod / hinan / Die erwellten geben / hatt vnnd
+aber Inn Der zyt Ist soͤllche vßtheillung vnnd be //
+sprentzung einem Jeden / verluwen worden vnd wirt verluwen / So er mitt
+Der gnad des heilligen geist geists / bewegt / vnnd gehelget
+wirtt / Wie man ouch verstett den gruͦs / petri in siner
+Epistell / aspersio sanguinis vnnd In der Epistell. zun
+Hebreern / am ix cap. richlich / Daruon gesagt / wirtt
+Darumb soͤlche figur von her Benedicht anzogen / hie //
+her / sich nit rimpt. Aber das ist war / soͤlche gnad
+gottes / vnnd vßtheillung / wurdt vns hie verkundiget / do //
+rumb man ouch gott danckt / sagt / Ich vermein ouch
+her Benedicht soͤll mir das nitt leugnen / Das keiner
+soͤllich sacrament empfachen soll / er hab / Dann vorhin
+ein glouben / Das Im sin sund durch das liden Christi
+verzigen / siend / Dann das gehoͤrt darzuͦ / Das
+sich der moͤnsch selbs / bewaͤre / probiere In der ersten
+zun Chorinthern / am xj cap: so nun der moͤnnsch
+erkennt / Das Ime Das bluͦt / schon vßgetheillt ist, So
+wirtt sich sin red nitt schicken / Alß soͤll es Im
+aller erst vßgetheillt werden / so wirt sin bewernuß
+Das der win oder Inn dem win sie / wesenlich bluͦt
+Aber eins / nitt gesten. /

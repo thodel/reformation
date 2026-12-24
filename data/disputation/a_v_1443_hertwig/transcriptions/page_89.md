@@ -1,22 +1,22 @@
 # Seite 89
 
-Ee In
-Uff sollichs / hatt der Prouinal pr //
-testiert / wie wie ob / Dund soverr Imn nitt
-volkommer flatz / zuͦreden / was zu der Sach
-dienett / vergonnen moge werden / Allso
-uff einer fryen disputation, diewyl
-dem Butzer / sollichs huͤtt zuͦ gelassen
-wöͤlle er nitt disputieren / dann die dieta//
-möchtten in truck ußgan / vnnd so im
-nitt bewilligett / nach notturfft zuͦreben /
-möchtte geachttet werden / das er dassel
-zethund nitt gewüsst e. So Jm eiin
-gesatzt gemacht, vnnd das mil beschlussen
-ware /
-Daruff die Presidenten / ouch sich ouͦch
-Protestierten / wie harnach vollgett /
+Uff soͤllichs / hatt der Prouincial pro//
+testiert / wie wie ob / Vnnd souerr Imm / nitt
+volkommner platz / zuͦreden / was zuͦ der Sach
+dienott / vergonnen moge werden / Alls
+uff einer fryen disputation / diewyl
+dem Butzer / sollichs huͤtt zuͦgelassen /
+So Imm
+woͤlle er nitt disputieren / dann die Acta /
+moͤchtten In truck usßgan / vnnd so Im
+nitt bewilligott / nach notturfft zuͦreden /
+moͤchtte geachttot werden / das er dasselb
+zethuͦnd nitt gewuͤsßt etc. So Im ein
+gesatzt gemacht / vnnd das mul beschlossen
+waͤre /
+Daruff die presidenten / ouch sich ouch
+protestierten / wie harnach vollgott /
 Die obre Protestation / vnnd die anndren
-all / werden hienach begriffen, / zu ende / der
-handlung / des Prommmals / by disem zeichen
-Jolio
+all / werden hienach begriffen / zuͦ ende / der
+handlung / des Prouincials / by disem zeichen
+folio 31 /

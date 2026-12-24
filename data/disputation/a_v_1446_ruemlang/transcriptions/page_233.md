@@ -1,33 +1,32 @@
 # Seite 233
 
-Bürystas in dem unnd verthecht criamlikon, die
-vilmaͤbrigen spricht durch den herren Bartholh etc . 71 . vorderfahren
-wir nitt. Das wol aber, etc. Der kurtzer uff
-samstag neclst verschynen dem hochgeben Der
-von Friburg geantwurt und gesprochen, wohochend
-des Christi sin eigner herland wir so hertzlich
-er nach dem worn das ewig läben , vnd wird
-an der stund mit schaden, soemlichs nach irem
-verstand gestorben, wider die wirtin, so er
-Gheit. Att. 12. von einem erlichen unnuͤtzigen
-Wovon das der menschen reden werden , si dauon ryd
-und
-geben zum ad tag disz gulden . 1 apr . 4 , so den
-geraten, kum lohely wer. Wo watz dann der
-botschaffig und der sunder bliben, chaschman.
-Diewil wer nu von einem ich vnusen worden
-miend rechnung geben, und der geret, sporn
-lieb boshalß were, wie wir es dann dem
-sumbar gan, so sechs Paulus Spuͤckenn, 6000
-er söllend nitt daran, weder des hüner synem
-ander offtlich, sunder in werend, des ich der
-gnaden gesin, wol ist, ob war, so einer in
-einen ungeben bisshar gelapt, dem glouben nitt
-ſampt dem touff , anſich wäre , würden unſm
-sünden, so er vorhar gern mit schaden, wo
-aber der mensch nach dem ruffe zuͦ Hugsveld
-verbett, muͦß er sich gegen gott mitt dochter ruͦw
-pottitenn, ob guͦtz wercken, versuͦnen, auch wie
-im nach sinen wercken geben , vnd wirt dan
-der tod, eckly, nitt mer muͦss im, er wolt er
-dem hoptguͦt verharren.
+Buͦchstab In dem namen der heilgen driualtikeit amen. die
+vilualtigen spruch durch h Berchtolden inzogen widerfechten
+wir nitt / Diewil aber h ver Butzer vff
+donnstag nechst verschinen dem hochgelerten doctor
+von friburg geantwurett vnd gsprochen / wo er gloube /
+das Christus sin einiger heiland wäre so hette
+er nach dem wort das ewig läben / vnd wurden
+im die sünden nüt schaden / Sömlichs nach minem
+verstand gestracks wider die wort Christi lutet so er
+spricht Matt. 12. von einem ietlichen vnnützen
+wort das die menschen reden / werden si dauon rechnung
+geben in dem tag deß gericht vnd 1 petr. 4 / so der
+gerecht kum behalten wirt / wo werden dann der
+boßhafftig vnd der sünder beliben oder erschinen /
+Diewil wir nu von einem ieden vnnützen wort
+müsend rechnung geben / vnd der gerecht schwar
+lich behalten wirt / wie wirt es dann dem
+sünder gan / so sanctus Paulus spricht 1 Cor. 6
+ir söllend nitt irren weder die huͦrer Eprecher
+ander offenlich sünder etc. werdend das rich der
+himlen besitzen / wol ist das es war so einer in
+einem vnglouben bißhar gelept den glouben mitt
+sampt dem touff / ansich näme / wurden im sin
+sünden so er vorhar getan / nüt schaden / wo
+aber der mentsch nach dem touff in houptsünd
+vallett / muͦß er sich gegen gott mitt bicht / rüw
+poenitentz oder guͦten wercken / versünen / sust wirt
+im nach sinen wercken geben / vnd wirt im
+der tod Christi nitt mer nütz sin diewil er
+inn hoptsünden verharret /

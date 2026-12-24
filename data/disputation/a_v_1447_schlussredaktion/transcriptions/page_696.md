@@ -1,30 +1,28 @@
 # Seite 696
 
-227
-29
-arvi Salisnd¬
-aich ditt nichglissem, fir nemer vnd ist pcophri
-sie Jrsune mun gnem, Empfelchen vnser lir vnd vor¬
-stand ouchallen Chrischloubigen, vnd nitt dee Baͤrsti /
-schen kilchen zu vrtailenn /
-fohannes kuchstab,
-ie miseir, So dntedten nach leschachen, gand uch
-zumtail gruͤnd Jnden Brthern / ocf vm hern Crich
-telden ein mong geedt, Chrnase xxviii
-wirdt angezoigt, wie Jesech die begrebung gnies
-votters Jn dem Cananrischen ettrich / mitt groster /
-kig, Siben tag legangen hib, darml es der Schritt
-nitt nidrig Jst, den todten nach , ouch Sibenden zu/
-halten, So Nofes vnd vron sind gestorben, Ist
-fetwaͤdrer drissig tag, vonden kindern von Jsrahel/
-beweiit worden, Sumneri x vnd deutronomis
-xiiij mlichem nitt nidreg Jst, uch die dris¬
-sigesten zuhalten, Das alirdar heiligen apistel¬/
-nitt haben Jarzitt begangen, Jst Schantt zu ver¬
-wundren, dann Si mistten In alle waͤlt vß gan,/
-das huangelim zu vorkunden,/ damtt vnd erfuͤlt
-wunde, die rochaty / So der Prophet Cand / gesprch¬
-enhet, Jn alles hrtrich Est vßgangen Ir gethen,
-Ssalmo , xviij. Jst aber Soͤmlichs beld nach Jren
-stten angefangen, Cresillit kuͤndtschest tch
-ssliß, dann So Jagiml mit giltot, Dan n¬
+Die .vij. Schlusßred.
+noch doͤrt nachgelassen / fuͤr niemer / vnd Ist periphra//
+sis Ipsius nunquam / Empfelchen vnser ler vnd ver//
+stand / ouch allen Christgloͤubigen / vnd nitt der Baͤpsti//
+schen kilchen zuͦ vrteilenn /
+Johannes buͦchstab /
+Die Aͤmpter / So den todten nach beschaͤchen / hand ouch
+zum teil grund / In den Buͤchern Moysi / von hern Berch//
+tolden ein wenig gemeldt / Genesis .xxxxviiij.
+wirdt angezoͤigt / wie Joseph / die begrebnis sines
+vatters / In dem Cananeischen ertrich / mitt grosser
+klag / siben tag begangen hab / darumb es der schrift
+nitt widrig Ist / den todten nach / ouch sibenden zuͦ//
+halten / Do Moses vnd Aaron sind gestorben / Ist
+Jetwaͤdrer drissig tag / von den kindern von Israhel /
+beweinot worden / Numeri .xx.o vnd deutronomij
+.xxxiiij.o welichem nitt widrig Ist / ouch die dris//
+sigosten zuͦhalten / Das aber die heiligen Apostel /
+nitt haben Jarzitt begangen / Ist sich nitt zuͦ ver//
+wundren / dann si muͤßten In alle waͤlt vßgan /
+das Euangelium zuͦ verkuͤnden / damitt vnd erfuͤlt
+wurde / die Prophecy / So der Prophet Dauid / gesproch//
+en hat / In alles Ertrich Ist vßgangen Ir gethoͤn /
+Psalmo .xviij.o Ist aber soͤmlichs bald nach Iren
+zitten angefangen / Dieselbig kundtschaft Ich
+vsßlaß / dann si Jetzmal nuͤt giltot / Dann Lu//

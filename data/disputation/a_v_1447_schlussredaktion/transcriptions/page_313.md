@@ -1,31 +1,30 @@
 # Seite 313
 
-Die ander Schluͤssned
-am iiij. cap: Das Ettlich, die vem glauͤben altrthend
-nitt eillen gracht norden Crifelsch Schuͦta / So dih
-die genanten werck vnd vͤlungen In der Schrift i
-gmant vnd Se Si Shon von der halligen christun
-lichen kilchen umb de Sedinuch willin virmunfenlit
-gesuit vind,/ tt Iu lischwerd der gehersanen vnd der
-zuten Sunders all guͦtlich zeachten gsti oml min
-vnd figdruͤng zu dem guͦten / ofgelizt st, wom
-Di weist ml dis dir gericht nach der mring tub
-nitt kstander den gesuzt
-artinut bunzye
-6
-Dim Sintue Paulut, war hilin wirdt, das
-uf ban va wif vudse vbaten d
-dehein christenlich gemeind, Shichs miemer uag
-furnamen, Es Jst aber vorgesigt, das die christen
-fr willig vasten Jn gemein vnd vunder haben
-Daru iunait Paulur an Jngengnem dit/ Der
-Das vom flrisch isson, der bihtvrtter In geugen het //
-wirdt noch lang nitt bewaͤren, das dir kilch, flaisth
-essen verbiten ingg, Gett der herr aber, hets voelittris n
-nie ouch wantruncken, wo der nachst dedurch geiegit
-wirdt das Jst am glaulen vnd liebe verhandrtt /
-Sumst wir da hiltet das man allerlih essen nigi
-der wirdt von Paulo grachtot als ein Starckre sem
-glouben, vnd den gitt vfgenamen hab, lit das / pin
-cap In den Joͤmern, Die Sch Stat daruff,
-Jur dich Sales den bruch mcher crattucen
+Die ander Schlußred /
+am .iiij. cap. Das Ettlich / die vom glouben abtraͤtten etc /
+nitt soͤllen geacht werden / Tuͤfelsch statuta / so doch
+die genanten werck / vnd uͤbungen / In der schrifft guͦt
+genant sind / Ob si schon / von der heiligen christen //
+lichen kilchen / vmb der ordnung willen / vernuͤnfftenklich
+gesatzt sind / nitt zuͦ beschwaͤrd der gehorsamen vnd der
+guͦten / sunders als guͤtlich zeachten Ist / vmb nutz
+vnd fuͤrdrung zuͦ dem guͦten / vfgesatzt Ist / wann
+si weist wol / das der geraͤcht / nach der meinung Pauli /
+nitt Ist vnder dem gesatzt /
+Martinus butzer /
+Diewil Sanctus Paulus / war haben wirdt / Das
+tuͤfelsch leren syen / spiß vnd Ee verbieten / so wirdt
+dehein christenlich gemeind / solichs niemer mer
+fuͤrnaͤmmen / Es Ist aber vor gesagt / das die christen /
+fry willig / vasten In gemein vnd sunder / haben /
+Darzuͦ ermanot Paulus an Ingezognem ort / Aber
+das vom fleisch aͤssen / der bichtvatter Ingezogen hat /
+wirdt noch lang nitt bewaͤren / das die kilch / fleisch //
+essen verbieten mog / Gott der herr aber / hats verbotten /
+wie ouch wintrincken / wo der naͤchst dadurch geergrot
+wurdt / das Ist am glouben vnd liebe verhindrot /
+sunst waͤr da haltet / das man allerley essen moge /
+der wirdt von Paulo geachtot als ein starcker Im
+glouben / vnd den gott vfgenommen hab / lut des .xiiij.
+cap. zuͦ den Roͤmern / Die sach stat daruff /
+fuͤr sich saͤlbs / den bruch einicher creaturen

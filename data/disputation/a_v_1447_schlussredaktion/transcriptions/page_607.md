@@ -1,32 +1,32 @@
 # Seite 607
 
-De fuͤnste Schlisßrad¬
-verstande, Dieml min Christu, Bolich wott get
-gesigt , zu dmien zuͤngeen ,/ de / Jnn fragten, wonn
-sin zukunft wuͤrid sin, hat Er Inen dise wort, vn
-mzaigug gesigt val Ics hir mns toll verstanden
-haben, das der gruͤwal der Jorstoruig gyr die Zersto
-rung vnd huͦ naͤnnung din iss, vndaler etemo /
-nien, wan wir Jnderthilb liblischen shriften, Als
-Actorum xiijͦ als vorgemeldet, ouch vssarthalb den selben
-billischen Schriffen, Enndtschaft haben, das die Apo/¬/
-stel geopfret, die Ist Nas gehapt hand, Ergar also
-von vnser gegeuparthy vns ein far, oder ein zet an¬
-zuzeigen, sidt der zchat des Apostlen,/ das das hach¬
-wudi Datrament des lels Christi, nitt fur ein epfer
-gehailten Eir worden Sag mine verstands wuter
-Darii, das es allein vmb der suͤnd willen, Iin ztlut
-vffiren werde,
-Dictor Jchennas
-ecrlampadins,
-ie Prechetion vsß Damele we Sider wistici mch
-Sollen erfult werden, En den virdhalb Jaren, vnd
-ejder gerstorung die Rampils, Jst Schen cli gnig
-berundt wurt, Das aber durch den Schilmristet
-Buchstab Jngefurt wigdt, zu erklaͤrnng der Peo¬
-phettin vsß Apocalipfi, laschicht nitt mie Schnach
-wie Er ouch mitt vnuorstand Er Jst Jung wir
-wellen funz verzichen) Jn sinem buchlin gethan hat //
-glich gam wo ein christliche gemeind, Sich hielte
-Iff das aller nichst by der Jnseczung vnsers her
-ren crsuͦ Christi, zildem nachtmal, das Solichs
+Die fuͤnfte Schlußred /
+verstande / Diewil nun Christus / Soliche wort hat
+gesagt / zuͦ Sinen Jungern / da si Inn fragten / wann
+sin zuͦkunft wurde sin / Hat Er Inen dise wort / zuͦ
+anzoͤigung gesagt / Wil Ich hie mins teils verstanden
+haben / das der gruͤwel der zerstoͤrung sye / die zerstoͤ//
+rung vnd hin naͤmung der Maͤsß / vnd aller ceremo//
+nien / wann wir Inderthalb biblischen Schriften / Als
+Actorum .xiijͦ. als vorgemeldot / ouch vsserthalb denselben
+biblischen Schriften / kundtschaft haben / das die Apo//
+stel geopfrot / das Ist Maͤsß gehapt hand / Begaͤr also
+von vnser gegenparthy / vns ein Jar / oder ein zitt an//
+zuͦzoͤigen / sidt der zithar der Apostlen / das das hoch//
+wirdig Sacrament des libs Christi / nitt fuͤr ein opfer
+gehalten sye worden / Sag mins verstands witter
+darzuͦ / das es allein vmb der suͤnd willen / Ein zit lang /
+vfhoͤren werde /
+Doctor Johannes
+Oecolampadius /
+Die Prophetien vsß Daniele / wie Si der Histori nach /
+Soͤllen erfuͤlt werden / In den vierdhalb Jaren / vnd
+by der zerstoͤrung des Tempels / Ist Schon clar gnuͦg
+verandtwurt / Das aber durch den Schuͦlmeister
+Buͦchstab / Ingefuͤrt wirdt / zuͦ erklaͤrung der Pro//
+phetien vsß Apocalipsi / beschicht nitt ane Schmach /
+wie Er ouch mitt vnuerstand (Er Ist Jung / wir
+wellen Ims verzichen) In sinem buͤchlin gethan hat /
+glich sam / wo ein christliche gemeind / Sich hielte
+vff das aller naͤchst by der Insatzung vnsers her//
+ren Jesu Christi / In dem nachtmal / das Solichs

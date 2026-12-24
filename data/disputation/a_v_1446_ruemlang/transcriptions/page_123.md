@@ -1,44 +1,34 @@
 # Seite 123
 
-Wolgart allm überkend, doch deß der
-heilig christlich, erst ist, dero ein
-thun mitt den bapptist, die uss den wern
-gottes gewir nitt uß bestiluß der catechismus
-der ir selben bleibt, der tag felet, vertrage
-sachen, was alle wolt lauss thuͦn. Ir wern vor
-dern vogtursul offen. Ittem für üch und die
-fùr andere kirchen recht, sachn̄ und minen
-und nütt von der concilia oder bapstlichen
-kirchen darumb wollind ir zu götlicher
-und allein bestandige einigkeit kommen
-lasend vött Leben hoff , da kein scharff
-leistung gschworen der nechsten uff den
-überüsschafften und besuͦdletter getruwe
-der Baͤppler abziechen, sonder geb ruͦw und
-statt, und wir desz die üch gestrafft und
-ditz, das bluͦt sin ostung, dùr erkachet
-geantwurt, hoͤrend, wie die sinen, die froͤmbd
-der sich selber zuͦgand. Wer ich griffen,
-und sonder hoͤrend der lerpelge sinen
-und lebendig machende sinen
-desz ein
-hern Uͦlwer selber irste chresti, derdo
-fürsten kaupt zuͦ mir nitt zuͦ nemen.
-parthalter oder convilien sonder zu mir
-alle, die ir gelad sind, och wie ich erquitt
-S.
-biten zu huren haben sich geflissen und waren
-wie der er am win unser lieben bruͦder
-Franciscus Kolb und Berchtolden Haller deß
-wider
-darzu worden
-strafft daran
-das brott gegen Gott ,
-manigklich durch Haller
-ler vseindt sind
-cr
-1686
-in faucibus varius
-beversammen
-christenheit und frid, die wil dan die gfallen
-sine fidem.
+wolfart allein vermerckend / das deß die
+heilig christenlich / kirch ist / dero einig hopt
+Christus / nitt der bapst ist / die vß dem wort
+gottes geboren nitt vß beschluß der concilia
+die in selbigen blipt der och lebt / vnange//
+sechen / was alle welt sust thüe / ir wert vor
+dem richterstuͦl Christi / Jesu für üch vnd nitt
+für andere kirchen rechenschafft geben müsen /
+vnd nitt von der concilia oder bapstlicher
+kirchen darumb wellend ir zuͦ göttlicher
+vnd allein bestandiger einigkeit kommen
+so lasend üch lieben Christen da kein scharff
+listig geschwetz der menschen vff die
+überuß heßlich vnd besuͦdlette gemeinde
+der bäpstler abziechen sonder geb zuͦ rum vnd
+statt dem wort deß der üch geschaffen vnd
+durch das bluͦt sins suns dür erkaufft
+hatt / hörend nitt die stimm der frömbden
+die sich selber suͦchend wie irs griffen
+müsend sonder hörend die liepliche stimm
+vnd lebendigmachende stimm deß einigen
+hirten üwer selen Jesu Christi / der do
+spricht kompt zuͦ mir nitt zuͦn minen
+statthalter oder concilien sonder zuͦ mir
+alle die ir beladen sind ich wil üch erquicken
+zuͦ disem zuͦ füren füren haben sich geflissen üwre
+trüwe diener am wort vnsere lieben bruͦder
+Franciscus Kolb vnd Berchtoldus Haller deß
+si vnd wir menigklich durch häll
+schrifft dartzuͦ dartzuͦ tuͦn vnd zuͦ bewisen
+hie versamlott sind / die wil dan die [...] ler /
+deß provincials / mit sinen sundern

@@ -1,33 +1,30 @@
 # Seite 701
 
-o
-ad Afureteun / Ou solt verniden die sterck
-Iungenwittfraͤre / die sich geigen gott verlolt
-and, Soricht allso / so s/ aack sch
+jo ad Thimoteum 5to du solt vermyden die Junk
+Jungen wittfrawen / die sich gegen gott verlobt
+hand / Spricht allso / so si vnkuͤnsch //
 lich hand gelebt / So wollen si sich
-risto vermaͤchlen / vnd haben
-die verdamiss / dan si den ersten
-glouben oder gelubd unnutz genacht
-har / loch vil mindder wurdt sol/
-lichs den Ppriestern / nachchasse / die
-isn irem altte komen siind / vnnd
-somlichs thun oder lassen hand
-moge/ So Cristus spricht nch e
-Polcher si hand an den pfluͤg
-ligt / vnd hudersich sicht / der Jst
-nitt geschikt zu den rych gotts / Nuͤn
-hindersich saͤchen / wer Cristus
-Hie vermeirdt nitt anders da vor
-dem stan / das Jm einer für hatt
-genomen/
-wingli
-PDaulas schribt nitt von den Bi //
-s oder Priester das alltbe Re
-stanufs Sder vord en Pischoffen
-der tistmlichen kilche / 1
-moten 3
-d
-ad Ritum ͦ der gelub-
-denhalb / sagen wir / das die gelu lden
-des altte aestanets um meren
-teyle / usserlich suostantzlich gabl ge//
+In Cristo vermaͤchlen / vnd haben
+die verdamnisß / dann si den ersten
+glouben oder geluͤbd vnnuͤtz gemacht
+hand / noch vil minder wuͤrdt sol //
+lichs den Priestern / nachglassen / die
+zuͦ Irem altter komen sind / vnnd
+somlichs thuͦn oder lassen hand
+mogen / So Cristus spricht Luce 9
+Wolcher sin hand an den pfluͦg
+legt / vnd hindersich sicht / der Ist
+nitt geschikt zuͦ dem rych gotts / Nun
+Ist hindersich saͤchen / wie Cristus
+hie vermeindt nuͤtt anders dann von
+dem stan / das Im einer fuͤr hatt
+genommen /
+Zwingli
+Paulus schribt nitt von den Bi //
+schoffen oder Priestern / des allten / Te //
+staments Sunder von den Bischoffen
+der kistanlichen kilchen / ja ad Thi //
+moteum 3o / ad Titum / jo der geluͤb //
+denhalb / sagen wir / das die geluͤbden
+des alten Testaments zum meren
+teylen / usserlich substantzlich gaben ge //

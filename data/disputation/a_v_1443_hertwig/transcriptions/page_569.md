@@ -1,37 +1,30 @@
 # Seite 569
 
-Ciertsalb Jar /
-wingli/
-Ob glych die uch noch opferten / S
-Jst doch die krafft des ussnen opferstzen
-gernmen Wiewol hieby/ gemeinlich
-die Jnden / durch die ganten welt nin
-sich selbs erkenen das Su Er Priesterthin
-ba nitt rer erkonen / So iu ir
-Priestethuͤnzi ist / alls sich orcha
-din
-an er thatt befi dt eg
-st venh gewuͤs
-das / dieerdung uffopfens hin //
-gelone
-d Hebreost d
-halb och in fr und far bestatt /
-Das daniel / von den Indischan
-opfer verstatt redg /
-gidins /
-mag nit vnrstand
-werch von ein
-dapfer der Ind / dan ob glych dassil/
-lig nach ir Ordeen
-Hätte uffge /
-hortt / so mag darm nitt vollee
-das hie adisen eit von deselbi //
-go geredt werde / den dar danich
-shibt
-das es alle verde uffforn
-unendthalb Jar / Hienitt wil Ich bi //
-milchn hab / der
-hrifft / ndem
-cistanlichen lüser / Basyemu ds
-3
-zwityli
+vierthalb Iar /
+Zwingli
+Ob glych die Iuden noch opferten / So
+Ist doch die krafft des vssern opfers hin//
+genommen / Wiewol hieby / gemeinlich
+die Iuden / durch die gantzen welt hin
+sich selbs erkennen das Si Ir Priesterthuͦm
+thumm nitt mer erkennen / So nun Ir
+Priesterthuͦm hin Ist / Alls sich ouch mit
+an der thatt befindt / So Ist ouch gewusß
+Das ouch die ordnung des [...] des vffopfers hin//
+genommen Ist / Ad Hebreos 7 / Desß//
+halb noch von fuͤr vnd fuͤr bestatt /
+Das Daniel / von dem Iudischen
+opfer verstatt / redt /
+Egidius /
+Es mag nit verstanden werden / von dem
+opfer der Iuden / Dann ob glych dassel//
+big nach Ir ordnung haͤtte vffge//
+hortt / So mag darumm nitt vollgen
+Das hie an disem ort von demselbi//
+gen geredt werde / dann Der Daniel
+Spricht schribt Das es allein werde vffhoren
+vierdthalb Iar / Hiemitt wil Ich be//
+uolchen haben / der Schrifft / vnd dem
+Cristanlichen laͤser / Es sye dann das
+Ich w
+Zwingli /

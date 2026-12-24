@@ -1,35 +1,30 @@
 # Seite 476
 
-1
-sls
-2
-Die vierd schlußrch
-ab
-Pfarrer vi
-Dir wuͤsendt / waie Das die wort des wliste
+Die vierd schlußred
+Pfarrer v. s. g.
+Wir wuͤssendt woll Das das wortt des Moͤnsch
 en / allß eins moͤnschen nitt vermag Aber so
-wir handlen / vsß dem bevelch vnnd wort gottes/
-so thuͦt es mit allein natturliche ding / Sonnders
-kber naturliche Das eroffner sich Inn dem
-wort so petrus / Dem hern antwurt, gepieter
-durch die ganze nacht arbeitend / haben wir mchs
-gefaigen In dinem wort aler / wil ich vß gpannen
-voß so soͤllichs chan haben /
-Das nerz
-ins vschris i de vsse
-Alss moͤcht zuͦgesuͤrt werden / der spruch, ep:
-petri am, dap vnd zun kaͤinern am / xscap : ouch
-Die erst tontligen / Darumb / ob got will) chri //
-steulch red gehallen worden //
-zwinglo //
-Da petresereed en dinen wert wll ich
-Dae ne vn kee vn vnse bder
-wis vslanhen wors petrius gendt hibe zuͦ der
-netzes Jnlassung/
-offarer vn s ./
-Die es Im texd verfasst mit allein Juh altt //
-wil ich diczu nuͤde schuͦ / Noch daruon nemen /
-vnd Jm die wort des Captello zuͦ antwurt
-lassen/
-wigli/
-Ich trie du peten de ennfolien vnd ln
+wir handlen / vsß dem beuelch vnnd wort gottes
+so thuͦt es nitt allein natturliche ding. Sonnders
+vͤber naturliche. Das eroffnet sich Inn dem
+wort / so petrus / Dem hern antwurt, gepieter /
+durch die gantze nacht arbeitend / haben wir nichts
+gefangen / In dinem wort / aber / will ich vßspannen
+Das netz / Allß sy soͤllichs than haben /
+Habenn sy vmbschlossen / ein grosse vyle der vischen
+Also moͤchte zuͦgefuͤrt werden / Der spruch 1 Ep:
+petri am 1 Cap: vnd zun Roͤmern am x cap: ouch
+Die erst conclusion / Darumb / (ob got will.) chri //
+stenlich red gehallten / worden. /
+Zwingli
+Da petrus sprach / In dinem wort will ich
+Das netz vßspreiten / beger ich von vnserm bruͦder
+was vsserlichen worts petrus geredt / habe / zuͦ des
+netzes Inlassung. /
+Pffarer v. s. g.
+Wie es Im text verfasset mitt allem Inhalltt /
+will ich darzuͦ nuͤdt thuͦn / Noch daruon nemen /
+vnd Im die wort des Capitells / zuͦ antwurt
+lassen.
+Zwingli /
+Ich trag die person des einfalltigen vnnd bin

@@ -1,42 +1,31 @@
 # Seite 473
 
-Schstag, 6. 12. Erkennend.
-Berolden, ir des elten eingesprochen, über
-Hussab, da ist bekenn.
-anfang
-des herren
-Bernn, es ist gesagt, der herren unser
-einiger mittler, desshalb wir kein ander mittwuch
-bedörfft. Deß spruchs, dawider sölle ist ein
-vision pstiren und achthung zu mitt das dann
-helgen apt von Fivel werind kommen, oder
-durch einigen der engel, der (als ouch ander so vil)
-angerichtet , der spruch porri Dieer par
-zuͦ sinem fürwort, dann er also
-luͦter ich wol aber pliß guͦm, das ir
-allerhalb haltind. Ich meint ußgang.
-soͤlichs im gedastmeß zehalten, dann wer
-S.
-sal
-bend nitt den klygen haben gelegen, da wir
-bisind
-sy eine da bekant die kafft und zu künfft .
-unser gnadiger herr zuͦ Costenzen.
-Wer söchs dargegen etc. Daselbs blib doch der
-gstriben 108. 33.
-S.
-S.
-Das klein
-fründen, Jöbs, etc. Jol, Anna, rar, geben, damitt
-soll von siner widerwenttet erlediget wurde ,
-und spricht, so da wirt ain engel sin, der
-da für inn eins reden uß deren glichen
-und pluͦndet die frommkeit deß menschen
-wurt sich über inn erbaren und sag, ob es im
-damitt er nitt abstig an der zer stung etc. Hie
-hand, wer beschafft, das die Engel mögend,
-für uns bitten
-une
-Witwe mit
-der heren
-Zug.
+Bertoldus / bekennen ir / Ich frag ob ir bekennend / das Christus ein gnuͦgsamer mittler
+sig
+Buͦchstab ja ich bekenns /
+Bertoldus / Es ist gnuͦgsam gnuͦgsam erzeigt anzeigt / das Christus das Christus vnser
+einiger mittler / deßhalb wir keins andern mittlers
+bedörffen Deß spruchs Danielis halb ist ein
+vision / gesicht / vnd erschinung gsin nitt das die
+helgen erst von himel werind kommen sonder
+durch durch die engel / die (alß ouch ander) visionen
+angerichtet / Der spruch petri Dienet gar
+nüt zuͦ sim fürnämen Dann er also
+luͦtet Ich wil aber fliß duͦn / das ir
+allenthalben habind nach minem vßgang
+sölichs im gedechtnüß ze halten Denn wir
+hend hand / nitt den klugen fablen fablen / gevolget da wir
+üch kunt dan hand hend / die krafft vnd zuͦkunfft
+vnsers herrn Jesu Christi //
+Buͦch.
+Wie ichs dargeton han / dabi blib ich. Ich
+find gschriben Job. 33. Das Heliu Eliu / ein
+fründ Jobs / dem Job ein rat gibt damitt
+Job von siner widerwertikeit erlediget wurde /
+vnd spricht / So da wirt ein engel sin der
+da für inn eins / reden / vß deren glichen
+vnd verkündet die fromkeit deß mentschen /
+wirt sich über in erbarmen vnd sagen / erledig inn
+damitt er nitt abstig in die zerstörung etc. / hie
+hend wir kuntschafft / das die engel mögend /
+für vns bitten / wie vil mer mer / die heilgen so

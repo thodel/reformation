@@ -1,39 +1,31 @@
 # Seite 486
 
-36
-soltte der nett wys / und mittill wüfsen /
-sinen lyb / mygen mitteylen / in krafft
-der offtangezign wortee / da alls
-er natirlich / geboren / und gelebett hatt /
-Jurch Meistir eolrichen Ace 2 a
-gezogen allso doeglych hatt er
-vil ubprnaturlichr sung Jmlyb
-gewurkott usß goͤttlichorkrafft vn
-Nacht / alls da I
-sie gest
-der ußteilng dieen bröther ui /
-der die v dg aertscchn ue o das
-v uberbliben vinech dor wie
-wir uss ordn gottrs v der natu
-itt uisern dalche / die vile der
-wrtstihen nuren suucche / An dirr
-en bng Ist / odar zwey / dei er wort
-de
-Allso so wir
-btracht denso sollichs ledt / vd
-diewil es do dir liellfartt
-beschichaffs Soltas er das wort
-e
-uffgesarn / sollichn Litt eitgegn sin
-artuts Bicher
-as woir die Artikell der
-gloubes vor rezellet / anzuch,
-Dantt zuͦbewären as der lyb Crisi
-nitt noge lyblich, fbrott gessen
-werden / hatt uns ouch Parlus sj ad
-horinthof
-vorsach yege ben do
-er eben var nacht al rrdt / vnd
-ghortt
-nẅil/n
-oren
+soltte der nitt wyß / und mittell wuͤssen /
+sinen lyb / mogen mitteyllen / In krafft
+der offtangezogen wortten / dann alls
+er naturlich / geboren / und gelebett hatt /
+durch Meister Uͦlrichen Luce 2° / an//
+gezogen allso detglychen hatt er
+vil ubernatuͤrlicher ding Im lyb
+gewuͤrkett usß goͤttlicher krafft unnd
+macht / Alls da Ist die geschicht
+der ußteilung dien der 5 broͤtter un//
+der die v ds moͤntschen ane das
+so uberbliben dann wie
+wir usß ordnung gottes unnd der natur
+mitt unsern ougen die vile der
+moͤntschen mogen saͤchen und nun
+ein oug Ist / oder zwey / Ein wort
+Ist / unn vil hoͤrt / In vil / oren gehoͤrtt Allso so wir
+betrachten / denso sollichs redt / vnnd
+diewyl es vor der Himmellfartt
+beschechen Ist Sol das wort / er Ist zum himel
+uffgefaren / sollichen nitt entgegen sin
+Martinus Buzer
+Das wir die Artikell des
+gloubes vor erzellet / anziechen
+damitt zuͦbewaͤren das der lyb Cristi
+nitt moge lyblich / Im brott gessen
+werden / hatt vns ouch Paulus 1 a ad
+Chorinthios ursach gegeben / do
+er eben vom nachtmal redt / unnd

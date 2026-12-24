@@ -1,35 +1,36 @@
 # Seite 25
 
-propst Chorherren
-Jnnderlachen / nemo /
-techan
-Camarer
-durch den presdentr
-erordnt / Jabstenth / vff Caspar
-arzat /
-Stifft hinn wellen / propst den
-ersten artickell nit widersprechen
-chorhern wie der propst / j artickel
-guͦt vnd grecht
-Senger / berchtoldus dahinerordet
-Jacob yro willen / adprobrt /
-Roͤnstal / adprobat /
-herr vlrich
-rost
-ysenstenn /
-Stenn /
-Schuͤrmyer /
+Propst Chorh etc
+Jn nuwenburg / nemo /
+treger
+Murner
+eruordert durch den presidenten / absentes / vff Capitos
+anzug /
+Stiffthrn allhie / propst den
+Ersten artickell nit widerfechen
+thieby wie der bropst / j artickel
+guͦtt vnd grecht /
+Seger / berchtoldus doch eruordert
+vmb gots willen / adprobiert /
+Roͤmerstal / adprobat /
+her vlrich
+Jost
+ysenschmid /
+Steimetz
+Schurmeyer /
 bongarter /
-Caplann
-tischmacher grecht vnd guͦtt
-schertzer / absens /
-Schaller / betten vnd gloubt
-den artickell vnd gnad im
+Caplanen
+teschemacher grecht vnd guͦtt /
+thimotheos / absens /
+Schaller / bekenn vnd gloubt
+den artickell vnd grund im
 wort gottes
-walthart guͦt /
-gfalt im deßhalb wol / das
-mibus kleberger / vbel ghapt aber nidester
-noch uͤb alle in stat fallen wir
-sind es gwont
-daz wirt ein houpt hat
-vnd im kriegten ein houptman allso sol
+walther guͦt /
+niclus kleberger / gualt im deßhalb wol / das
+Chrs dz houpt aber nuttdestmind
+noch eins alls ein statthallten wie
+sye es
+[...]
+Ein yetlich regimentt ein houpt hatt
+vnd in kriegen ein houptman allso sol
+das geistlich regiment ein statthallter han

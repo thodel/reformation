@@ -1,40 +1,29 @@
 # Seite 250
 
-der Sispietatieu vbeteflüssig anzeigt
-hatt/
-vnnd
-rrthuͤm-/
-ben /
-hüllmeister /
-ie Iwen Artickell / vornein Ich nitt /
-Hatt mir aber noch nitt anaigt
+der Disputation / uberfluͤssig anzoͤigt
+hatt /
+Schuͦllmeister /
+Die zwen Artickell / vernein Ich nitt /
+Er hatt mir aber noch nitt anzoͤigt
 wo si unns gebotten / zeglouben /
-Pytter / So die heilig Cristalichkilch/
-heilig / vn das hochwarde //
-anament des lyb / und blfts
-Cristi / das opfer der noͤsß das
-gebett fir tyd vn laͤbendig / wie
-durch guuͤgsrnen kuntschafft be//
-wysen / by xe daren / gewaͤrt
-hatt / un das soltte vnrecht sinp
-wurde volgen das jet / die hrilig
-Cristenlich kilch wider den ange //
-Iken pimen und Artickell
-des gloubenstmitt heilig waͤre
-gesin / dann alls / Cristus syricht
-Johanisch
-die agend
-Sind von ddem Tufell / der
-Da Jst li genhafftig vnnd vatter
-dersellen / Abye die warhe
-von Cristo / Johanis
-n
-De
-E
-+
-n
-an
-„
-sit
-sie
-Fer
+Wytter / So die heilig Cristanlich kilch /
+Ist heilig / vnnd das hochwurdig
+Sacrament des lybs vnnd bluͦtts
+Cristi / das opfer der maͤsß / das
+gebett fuͤr tod vnnd laͤbendig / wie
+durch gnuͦgsamm kuntschafft be //
+wysen / by xvC Iharen / gewaͤrt
+hatt / vnnd das soͤltte unrecht sin
+wurde volgen / das Ietz die heilig
+Cristanlich kilch wider den ange //
+zoͤigten puͤnkten vnnd Artickell
+des gloubens nitt heilig waͤre
+gesin / Dann alls Cristus spricht
+Johannis 8o / Die Luͤgen
+vnnd
+Irrthuͤm //
+ben /
+Sind von dem Tuͤfell / der
+da Ist luͤgenhafftig vnnd vatter
+derselben / Aber die warheyt /
+Ist von Cristo / Johannis

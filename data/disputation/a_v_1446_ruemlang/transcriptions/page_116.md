@@ -1,36 +1,33 @@
 # Seite 116
 
-115
-diener / wo er die weltlich oberkeit / zuͦ yhr
-diensten predigen / ist nitt erung / nach beweyst
-er sins herren vnd vnuertrett ein der vn-
-billich hendel anrichten / das wol do gott
-also haben / damitt das die sinen lern vff
-kein menschen sechen / sonder vff die vsßgiessung
-deß heiligen gists / inwendig im hertzen / dann ieder
-muͦß von gott gelert / vnd in sinem hertzen
+dütschen / wo er die weltlich oberkeit / zuͦ ver //
+bieten das predig ampt nitt bringen mag / bewegett
+er sunst irrige vnd verwirrett lüt die vn //
+billichen zertrennung anrichten / das wil dann gott
+also haben / damitt das die sinen leren vff
+kein mentschen sechen / sonder vff die versicherung
+deß heiligen geist / inwendig in hertzen / ein ieder
+muͦß von gott gelert / vnd in sinem hertzen /
 also versichert sin / das er wo nitt allein ein
-concilium / nitt allein die gantze welt sonder
-ouch die engel von himel / mitt zeichen vnd
-wunderen / ein anders fuͤrgeben / das er mitt
-Paulo si verfluͦchen doͤrffet / Soͤlichs hab ich
-liebsten / christen wellen zuͦ antwurt geben
-vff den inzug deß prouincialen / do er v̈ber
-den haͤllen spruch / der geistlich das ist ein
-ieder christ / sol alleß richten / in gefuͤrt hatt
-bezuͤg mich aber das ich soͤlicher kainer mer /
-verantwurten wil / bringt er gschrifft so findt
+concilium / nitt allein die gantze welt / sonder
+ouch die engel vom himel / mitt zeichen vnd
+wundern / ein anders fürgeben / das er mitt
+Paulo si verfluͦchen dörffett / Sölichs hab ich
+Lieb: from: christen / wellen zuͦ antwurt geben
+vff die inreden deß provincials / abzuͦtriben
+den hällen spruch / der geistlich das ist ein
+ieder christ / sol alleß richten / in gefüret hatt /
+bezüg mich aber das ich sölicher keiner mer /
+verantwurten wil / bringt er schrifft so find
 er antwurt / bringt er eigen red / so findt
-er stillschwigen / Damitt aber v̈wer lieb / nach
-der danpff menschlicher red / die hertzen
-wider in die lebhen / goͤttlicher warheit /
-gemeldett
-erluͤchtigen moͤge / so wil ich das capitel S.
-pauli / amm andern / 1 Cor: 2 / v̈wer lieb
-verlesen / vermanen aber mitt fliß / das
-ir hafften / daran / lern vnd pruͤffen vß
-als vns / nitt allein den grund
-deß
-prouincialen sonder allen vermeinten
-gwalt deß Bapsts vnd der concilien zuͦ
-fuͤrschriben / der articklen deß gloubens so si
+er stillschwigen damitt aber üwer lieb / nach
+dem tampff mentschlicher reden ire hertzen
+wider in dem liecht / götlicher warheit /
+erlüstigen möge / so wil ich das gemeldett gemeldett ort
+Pauli / amm andern 1 Cor: 2 / üwer lieb
+verlesen / vernämen aber mitt fliß / dann
+der hafft / daran lit vnd stürtzett einß
+mals vmb / all nitt allein die inred
+deß provincials sonder allen vermeinten
+gwalt deß Bapsts vnd der concilien in
+fürschribung der artickeln deß gloubens so si

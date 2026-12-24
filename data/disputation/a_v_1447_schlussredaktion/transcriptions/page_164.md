@@ -1,35 +1,27 @@
 # Seite 164
 
-an
-alles
-hen
-mcitit
-nee
-voate
-53
 Die erst schlusred
 gemein kilch halltet / alle getoͤufften / wo ist
-nun je ein con cuiu gehallten worden / er
-assen su / et auc Cocitate / vsß gehaͤl vnnd be //
-nelch / dder gewallt / wie er dan Dab //
-selbs / ant tocitas verthuͤschen will / aller go //
-toufften gehalten worden / was habend die
-In Inaia / gehaͤll oder gewallt / Dem Concilio
+nun Je ein concilium gehallten worden / ex
+assensu / et auctoritate / vsß gehaͤl vnnd be //
+uelch / Oder gewallt / wie er dan das //
+selbs / auctoritas verthuschen will / aller ge //
+toͤufften gehallten worden / was habend die
+In India / gehaͤll oder gewallt / dem Concilio
 zuͦ Constantz gegeben / Da frilich nit vill
 sind / Die da wuͤssend / ob Costantz ein
-stat / oder ein thier sye / darumb fromen
-Christen zuͤr spchrifft / zuͤr gschrifft die macht
-wyß / spricht paules vnde zur saͤligkeit /
-vnd leret alles guͦts / zum thimotheo an lesten
-Eo Epist aj cap vnnd den verstand / aber der gschrifft /
-amuͤssend alle kinder gottes / klug vnd einfalltig /
-Den vatter pitten / der sinen guͦten geist / nie //
-mand / der In darumb pitter versagen / kan
-Damit ist verantwurt / des provincials frag /
+stat / oder ein thier sye / Dorumb fromen
+Christen zur schrifft / zur gschrifft die macht
+wyß / spricht paulus vnnd zur saͤligkeit /
+vnd leret alles guͦts / zum thimotheo am lesten
+2a Epist iij cap: vnnd den verstand / aber der gschrifft /
+muͤssend alle kinder gottes / kluͦg vnd einfalltig /
+Den vatter pitten / Der sinen guͦten geist / nie //
+mand / Der In dorumb pittet versagen kan /
+Damit ist verantwurt / des prouincials frag /
 wo der einfalltig rechten verstand suͦchen soll /
-Doch die gelerten In vilen Dingen / misß //
-haͤlig sind / Aber doch wie gesagt / well ich
-kunder gotes sind / niemer mer In houpstucken
-des gloubens /
-Nun zum lesten uuan Das
-wort Mathei am xviij ͦ cap: betreffend / Da
+So doch die gelerten / In vilen dingen / miß //
+haͤlig sind / Aber doch wie gesagt / wellich
+kinder gottes sind / niemer mer / In houpstucken
+Des gloubens / Nun zum lesten nun Das
+wort Mathei am xviij cap: betreffend / Da

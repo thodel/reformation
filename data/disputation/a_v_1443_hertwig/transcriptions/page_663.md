@@ -1,34 +1,30 @@
 # Seite 663
 
-beren / das er sich mritt im versüne /
-darntt die beleydigng / nitt werde
-hracht fur den obriste richteer gott /
-und derselb dan sperache / Du
-scha kkhafftiger kuecht / Ich ab die
-alle din schullb nachgelassen /
-diewyl du nich battest / Sorttest
-dn dich dan nittouch erbarme uber
-dine mittbnecht ,/ wie Ich mich din
-erbarnet hab / vnd demach derrichtter
-dich waͤrffe Inde ewign kärker /
-Allso mitt der glychnuͤss des rechtten
-da der schulltner ersorgen muͤsß / ewige /
-vanckuss, ermandt uns der Herr
-das wir vns vereibaen nit unsarm
-naͤchsten / damitt das wir nit den
-ewige hor und straff vrrvallt /
-unnd wurdt hie gannuͤtt gerdt
-om faͤgfur / Sunders vil mer dar
+keren / das er sich mitt Im versuͤne /
+Damitt die beleydigung / nitt werde
+bracht fur den obristen richtter gott /
+und derselb dann spraͤche / Du
+schalkhafftiger knecht / Ich hab dir
+alle din schulld nachgelassen /
+Diewyl du mich battest / Soͤlttest
+du dich dann nitt ouch erbarmen / vber
+dinen mittknecht / Wie Ich mich din
+erbarmet hab / und demnach der richtter
+dich waͤrffe In den ewigen kaͤrker /
+Allso mitt der glychnuͤsß des rechtten
+Da der schulldner ersorgen muͦsß / ewige
+vaͤncknuͤsß ermandt vns der Herr
+Das wir vns vereinbaren mit vnnserm
+naͤchsten / Damitt das wir nit den
+ewigen zorn und straff veruallen /
+Vnnd wurdt hie gantz nuͤtt geredt
+vom Faͤgfuͤr / Sunders vil mer dar//
 wider /
-Guchstab
-Die gnuͤg es dargechan sye / das dehein
-laigfür sye / Beulch Jets de läser /
-hrag
-erbe
-ser Sprun
-Archtolden Sieby ob di/
-atther
-S0 ͦ allein
-vor den laͤbedign sag eder von
-den todte /
-uerhtoldus
+Buͦchstab
+Wie gnuͦg es dargethan sye / Das dehein
+Faͤgfuͤr sye / Beuilch Ichs den Laͤser /
+Frag Herren Berchtolden hie by / ob di//
+ser Spruch Matthei 5to / Allein
+von den laͤbendigen sag oder von
+den todten /
+Berchtoldus

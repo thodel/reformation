@@ -1,35 +1,32 @@
 # Seite 211
 
-bruchen der Heiligen Cristallcghikilchen
-Jotvnnd
-unnd uͤbungn/ / an " sastonen sind /
-unnd nitt geschriben /
-wunpli/
-iss wortt / Seninda ad Rhimo
-theum
-es
-in jettliche Schrifft
-wie / dan Meister Niclaus ge //
-melldet hatt / Jst nitt recht geduttscht
-r hatt allso ver duttscht
-in jettliche Schrifft Ist mitztar
-zileren wälchs aber der sin
-Dauli /geutzlich nitt Jst / dan
-mitt en venstand nodchtte nan
-fere das ein JJede Schrifft
-niͤtzbr ware zule ren / välichs
-doch i heinewan / mag
-erlitten werden Sa das der Sin
+bruchen der Heiligen Cristanlichen kilchen /
+vnnd uͤbungen / So an vnns So kommen sind /
+vnnd nitt geschriben /
+Zwingli /
+Disß wortt / Secunda ad Thimo
+theum 3o / Ein Jettliche Schrifft
+wie es dann / Meister Niclaus ge//
+melldot hatt / Ist nitt recht geduͤttscht /
+Er hatt allso verduͤttscht
+Ein Jettliche Schrifft Ist nuͤtzbar
+zuͦleren / Woͤlchs aber der Sinn
+Pauli / genntzlich nitt ist / dann
+mitt dem verstand moͤchtte man
+Infuͤren / das ein Jede Schrifft
+nuͤtzbar waͤre zuͦleren / Woͤlchs
+doch in dehemen waͤg / mag
+erlitten werden Sunders der Sinn
 Pauli / Ist der / Ein Jede schrifft
-die von gett Iuteblasen Ist / allso
-vermag auch der Hept/ die
-olch ntzbar zuͦ der weee / hieby
-Fromen Cristen, merckt uwer lieb das
-der verstand / unnser bruͤder der Pre //
-dicarten , noch Jnmmerdar uffrecht
-tatt / ddas / das si geredt habun / Jst
-u der goͤttlichzngeblassnen
-schrifftes un herwidern alles
-das von gott Iugeblusen Ist / ha//
-gcteirt ad til
-in salss
+die von gott Ingeblasen ist / allso
+vermag ouch der Text / die
+Ist ouch nuͤtzbar zuͦ der lere / hieby
+frommen Cristen / merckt uwer lieb das
+der verstand / vnnser bruͤder der Pre//
+dicanten / noch Immerdar uffrecht
+statt / das / das si geredt haben / Ist
+usß der goͤttlich Ingeblasßnen
+Schrifften vnnd herwiderumm alles
+das von gott Ingeblasen ist / ha//
+gehort ad folium
+2tum subsequens

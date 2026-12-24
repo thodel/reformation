@@ -1,36 +1,36 @@
 # Seite 342
 
+Doch vermein ouch / herr Benedict / söll mir deß
+nitt gelöugnen / das keiner soliche sacrament
+empfachen sol / er hab dan forhin ein glouben
+das im sin sünd durch den das liden Christi / verzichen
+sind / und dann das ghört darzuͦ das der mentsch sich
+selbs bewär . 1 Cor. 11. So nun der mentsch
+erkent das im das bluͦt schon vßgeteilt ist
+So wirt sich sin red nitt sticken alß solts sölle es im
+erst vßgeteilt werden So wirt sin bewernüß
+Das der win der win oder in dem win sig wesenlich
+bluͦt aber eins nitt gstan /
 Pfarrer
-Buchstab
-Pfarrer
-Ist Puren ouch, her beredt, soll mir des
-nit gelangen, do kum etliche dawider
-enpfangen, ob er hab dem forst ein glouben
-das in sin sind, ditz doch ledig lehen.
-und dann was gsin, darzuͦ, als da muͤß sy
-selbs bewär (cornell, so nider nechsten
-erken das in das bluͦt scht usgeredt ist,
-So wirt ich sin und meisterstock alsz sölle si
-erst usgeredt worden, so wirt sin bewonuß
-das  der man der wirtz, der wir sag, wesendich
-blut vor eins mitt gestat.
-uff der abbringt, so nun herr doctor Karer
-vermeltt, der wirt deß kelts nitt also zuͦ ugen
-ist welt üch gen der widerruͤrt, ouch uns
-von seinem freyen zu erschriben an do der herr .
-gesagt hatt, er und alle lauss sp rechend.
-das ist min bluͦt, was der korn siner jungen
-der gerichtett hab, och, was si trincken habend.
-dornoch wieder
-hußern, dess her berett, ist uß des deß
-wollen, gestichhen, der in frigare
-wol ich ütz vonn, so da auß so wer frag, erwörg,
-wo aber  das wir das vordrigen
-vorhin abrieben.
-gib ich an ein dingen dem nüwen her doctor von wegen
-das 3. gegossen seyn . Ich hab der selbigen in die
-der gla und so er greden
-der gstalt erlärer, darumb nitt et de solle.
-werdumb yest, von min vätter an schieden, und
-begeren, witer alß vor antwurte, etc. Und die siger
-wider sam.
+Vff der ableinung So min herr Doctor Con
+vermeintt / die wort deß kelchs nitt also zuͦ verstan
+sin / Welt ich gern demütencklich ouch eins
+von im fragen zuͦ entscheidung do der herr
+gesagt hatt / trinckend all daruß Sprechend /
+das ist min bluͦt / was der herr sinen jüngern
+dar gereichett hab / oder was si trüncken habind /
+Darnach witer /
+huͦschin
+Alsohs Herr / Benedict / ist üch lieb das der jr
+üch wellen verzichhen üwer inzognen figuren der inzognen figuren / so
+wil ich üch vonn stund an vff üwer frag antwurten
+wo aber das das nitt so wellend wir das vordrige
+vorhin abrichten
+Pfharrer /
+gib ich antwurt minem minem herr Doctor von wegen
+der ingezognen figur ich hab der selbigen in die
+fetra geben vnd so ich si recht ingedenck bin
+der gstalt ercläret darumb nitt darumb nitt not deselben /
+widerumb zeerhalen in witere entscheidung / vnd
+begeren witer alß vor antwurt / vnd dan lan die figur
+in siner jr würde stan /

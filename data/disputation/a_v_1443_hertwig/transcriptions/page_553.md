@@ -1,35 +1,33 @@
 # Seite 553
 
-Vsnlalis / e des taͤgliche ophrich
-gesuzt,
-ristus Ise ein ah
-jestoale visas wares usterlaͤli//
-idvwrtintt uis aber vor dem datte
-laͤglich, so solle auch wir dser
-kifen lob / an dark ech tagle
-uffo fren / wöllichs alles /
-aus dor geist Cristi Jesu / vn
-as eirg / vnd erigen apferers / wür
-tett / uss dem all ein wirdt gar nit
-wollg das sin lys ue oblott / J
-vor nuiss nuͤsse / kaglich geopfert wer
-habt des dehein benelch / unnd
-wirdt in Cigsto an das / die k
-Melchisedech
-und alle ade
-gengsbn erfullt si ,/ wie vor uber / ge
-flussig anzrgt ist/
-Düchstab/
-Das Paulus den Hebieern / hat allso
-geschriben / Ist clar genͤg / das er inen
-hatt den underschend gebe / das epfer
-aber der maͤss / wrdt hienach wytter
-surch Pprophete / udeuch das mag
-estanet arzeigt / Es Ist noch mitt
-in der red herrn Martti buctzers
-arfür bracht / uff min vorgebre
-artwuͤrtt / das der lyb Cristi / nitt moh
-uffgeopfut wech / die gegewurff
-ergeben hatt / wolle wir hienach
-das vrrartwurten /
-Butzer
+Oͤsterlamlis / vnd des taͤglichen opfers
+Im gesatzt / Cristus Ist ein mal
+gestorben vnnsers wares osterlaͤmlins
+vnd vertritt vns aber vor dem vatter
+taͤglich / so sollen ouch wir vnnser
+eigen lyb / vnd dank / ouch taͤglich
+vffopfern / woͤllichs alles / In
+vns der geist Cristi Jesu / vn//
+sers einigen / vnd ewigen opferers / wuͤr//
+kett / vsß dem allem wuͤrdt gar nit
+vollgen / das sin lyb vnd bluͦtt / In
+der maͤsß muͤsse / taͤglich geopfert werden
+Ir habt des dehein beuelch / vnnd
+wirdt Im Cristo an das / die figur
+Melchisedech / vnd alle andre
+genuͦgsam erfuͤllt sin / Wie vor vber//
+fluͤssig angezoͤigt Ist /
+Buͦchstab /
+Das Paulus den Hebreern / hatt allso
+geschriben / Ist clar genuͦg / das er Jnen
+hatt den vnderscheid geben / das opfer
+aber der maͤsß / wuͤrdt hienach wytter
+durch Propheten / vnd ouch das nuͤw
+Testament anzoͤigt / Es Ist noch nitt
+In der red Herrn Marttin buͤtzers
+harfur bracht / vff min vorgebne
+antwurtt / das der lyb Cristi / nitt mog
+vffgeopfert werden / die gegenwurff
+So er geben hatt / wollen wir hienach
+das verantwurten /
+M Butzer

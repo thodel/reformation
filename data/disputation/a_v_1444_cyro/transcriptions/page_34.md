@@ -1,42 +1,32 @@
 # Seite 34
 
-vff gehoͤrt am man
-33
-kilchen Als sy veruolget xps das houpt sy hatt er
-begaͤrt [...] vnd mit
-der kilchen mit schrifften vorgemeldet bezuͤgen
-Buͦchstab
-dzer schrifften ertzeygen
-das xps dz einig
-darzuͦ / da
-der kilchen houpt sye
-Im anfang siner Red / hatt er zuͦ
-guͦter theil erzeygt / sin Red vnd er
-stetiget mit iiij sprüchen / der schrifft
-da
-Des im
-großn danck weyß / So nu
-xps des in fluss halb
-sy
-das houpt
-dz kilchli sin vnd doch so mag lut
-Im dz wort sprechen er sy ein einig
-houpt Dwil der spruch durch in
-azogen vom houpt kilchli / das
-wort einig gemeldet wirt / gib
-Ich im zuͦ antwurt / das nach
-rechtem wüssen der schrifft vnd eygenschafft
-des houpts / ein jegklicher gloͤbiger
-verstendig ist das xps sye das
-einig
-houpt Dwil pa spricht / Ephe . v /
-dz xps selbs sy ein heiland sins lybs
-darumb mag sollichs dhein creatur
-zuͦ gemässen werden
-petr . ist nit vnser
-heiland . der bapst sunder xps allein
-xps vnd ob schon das woͤrtly
-einig
-mit worten nit erlutert
+vff gehoͤrt ann man etc
+bichtv. Als er verwilgett chrs das houpt syn hatt er /
+begaͤrt diewyl erluterung des worts vnicum / einig nitt
+in den stucken vnd schrifften vorgemeldett begriffen /
+vß der schrifften ze erzoͤugen / das chrs dz einig
+houpt sye /
+hieruff Berch. fromen furgeliebten Christen
+Jn afang siner Red / hatt er zuͦ
+gutten teyll / vnser schlus red be//
+stettigett mit iiii gspruch spruch der geschrifft geschrifft
+des ich im grossen danck weiß / wie
+Chrs des Influs halb sy das houpt
+der Christenl. gmeind / doch so manglet
+Jm dz wir sprechend Er sy ein einig
+houpt dwyl in dhenem spruch durch in
+anzogen von dem houpt der kilch das
+wort einig gemeldet werd / gib
+Jch Jm zuͦ Antwurt / das nach
+eignem Ermessen der grifft vnd Eygeschafft
+des houpts / ein Jeclichen gloubigen
+verstannlig ist das chrs sye das
+einig houpt dann h. pa spricht, Ephe. 5 /
+dz Chrs selbs sy ein heiland sins lybs
+darumb mag sollichs dheiner creatur
+Zuͦgemaͤssen werden / pet. ist nitt vnser
+heiland . der bapst etc sonders allein
+chrs vnd ob schon das woͤrtly
+einig mitt worten nitt erlutert
 ist so erlutert doch das der
-apostel das darfür dar
+apostell das er chrs da

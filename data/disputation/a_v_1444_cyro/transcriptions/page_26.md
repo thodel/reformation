@@ -1,67 +1,50 @@
 # Seite 26
 
-25
-Er
-So ist so es Cunr bregentzer
-Greiff berchtoldus [...] vnd [...] kopff d[...] ergriffen
-das er [...] [...] / das chas mit [...]
-dar
+Er [...] verstande wie her niclaus
+[...] christum fur ein houpt
+Daruff her berchtoldus hatte gred [...] vnd den bapst fur sin [...]
+das Er Er [...] schlafft das chrus nitt gnugsam
 darzuͦ
-wer
-nit hielt / vnd geblase hat
-darzuͦ durft / sy [...] [...] vnd [...] vnd
-notturfft
-sy /
-Er
-es weert hieß Das chas mit [...]
-[...]
-Im
+notturfftig
+sye /
+fur ein houpt erzeige der christenheitt / vnd des bapsts leer
+spricht / sitz daoben vß vnd darumb hie
 hie vff erden hab /
-sin statthallter von noͤten sye /
-berchtoldus angezogen das der
-bestaͤndig
-artickell des sacraments / vnd des
-cristus [...]
-berchtoldus Chus Jesus ist zů himel
-[...]
-Jm
-gfaren / vnd aller gwallt geben
+Ein statthallter von noten sye /
+Berchtoldus anzogen das Er der bestaͤndig
+im artickell des sacraments / vnd des
+gunstig sye /
+berchtoldus
+Chrus Jesus ist gan himel
+gfaren / vnd Jm aller gwallt geben
 Jm himel vnd vff erden /
-denen gwallt fuͤrt Er durch
-geyst
-sin [...] in den hertzen aller
-aller
-gloͤubigen wie er dan verheissen
-hatt / mathei vltimo dz er well
-sy vnd blyben bis [...] der
-wellt wie gstatt dan [...]
-de leer
-argument das er nit by vns
-sy / her alus er sye zů himel / hans das
-sinen syt er sy zů himel /
-sprach er ja /
-berch / ob er nit
-ist nit tillgt
-by vns vs christen hertzen sydt her
-noͤten
-in sinem geyst sye daby er belyben /
-sin will hie belyben vff dem vrteyl
-der Christenlichen kilchen wie bis har
-gsin Jn Eim concilio zuͦ basel / costantz
-Theobaldus wytter
-berchtoldus j artickell gelaͤsen / gfragt
-gellt
-wie du
-du
-by d kirch
-wider /
-ob er daby belyben / ja /
-Cunr
-so verwunder Jn wol
-was Christenliche
-kilchen / Cunr [...] der Christenlichen
-menschen / gfragt ob das wort gottes
-sy der j artickell / ja / wes sy sich
-wesen
-troͤste / des wort gottes / berch so sy [...]
-vnder Christum [...]
+denn gwallt furt Er durch
+sin geist geyst in den hertzen aller
+gloubigen wie Er dan verheissen
+hatt / math. vltimo dz Er well
+by vns blyben bis Ennd der
+wellt wie bstattd dan solcher das vwer
+argument / das Er nitt by vns
+sye / her niclus Er syge anhin darumb das
+man seyt Er sy im himel / berch ob Er nitt
+vor geredt / sprach Er Ja / [...] ist nitt tilkett
+her hans von diessenhouen Eyd than
+nach vnd den Eyd gtan daby Er belyben /
+sin will ze belyben by den merteyl
+der Christenlichen kilchen wie byßhar
+gloubt vnd die Concilia zuͦ basel / costantz vnd
+gehalltten wysend
+berchtoldus j artickell gelaͤsen fragtt
+ob Er daby belyben / Ja h. hans weder Ja noch
+hallt
+wie die
+kristenlich
+kilch /
+vor jm
+Jaren
+was Christenlich
+kilchen / die hertz der Christenlichen
+mentschen / fragt ob das wort gottes
+sye der j artickell / Ja / wes sy sich
+troͤste / des wort gottes / berch so sind
+wir heissen eins

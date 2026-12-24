@@ -1,35 +1,30 @@
 # Seite 359
 
-och gsprächen und ist meyastembar schulden
-das er die von Bern geschlagen und vertragen
-worten sollen .
-unseren vertrat hab. Die letsten von Pauli
-welcher aber ist und redt, so wirt es
-bissen und trincke zu selbst ein Vrteil oder
-den 10 .
-dermeyß, so er den lechen
-entschriben, habend dem sinn, das
-weltiger her d. Weynold, etc., dankhag, gar
-Unde uff die spenn Christo Jesus nitt rett,
-Wirtenwen ist der schryt das nachmal mitzieren
-anders, weder ein ander gemein mal er
-einen brieff
-scheyne, den tod Christi nemen, etc.
-Worli
-sohns zu deren streit gesprochen werden .
-alsß wir vormal gnuͦg haben anseyn, das
-Wem man vom tod ligen rett, so rechend
-die præsentibus kagelstand Apostl . Datum
-durch das wortli lichnam , es erfunden
-sich ouch, etc. oder alles, won sy den
-min lechenn, botten, lind des zu ge
-darzwüß nun werden wir in der Geblisse
-dancktagen der lycham, sonder dan rad
-um liegmann erlitten , also urscheiden der
-so her im nachtail nitt recht
-glouben, erstren, so lechenn, es ist tod
-dann mit, das ist er scheyn, inn man
-Es lieber ouch mög, fielen den
-Wan vor sich zum andern .
-wer etlich dann an, das er die
-committer te aurem. Dominus es
+och gstochen und ist nütz dester minder schuldig
+das er die von Bern gschlagen und ver//
+uneren uneret hab / Die letsten wort wort pauli pauli /
+welicher aber isst und trinckt / unwirdecklich /
+isst und trinckt im selbs ein urteil oder ver//
+damnüß / so er den lichnam Christi deß herren nitt
+entscheidet / habend den sinn / das
+welicher zuͦ dem nachtmal oder dancksagung gat
+und uff den herren Christum Jesum nitt recht /
+vertruwt ist / der schetzt das nachtmal / nützit
+anders / weder ein ander gemein mal / er
+schetzt den tod Christi nienan nienan hin / welicher tod
+und uns bi dem wörtli lichnam ze verstan wirt geben
+Alß wir vormal gnuͦg haben anzeigt / Das
+wenn man vom tod Christi rett / so redend
+die propheten / Euangelisten und Apostel / Dauon
+durch das wortli lichnam / es erfindt
+sich sich ouch in in den selbs worten Christi das ist
+min lichnam / [...] tuͦnd das zuͦ ge//
+dechtnüß min / werden wir nitt geheisen
+dancksagen dem lichnam sonder dem tod
+am lichnam erlitten / Also entscheidet der
+so hie im nachtmal nitt mitt rechten
+glouben erschint den lichnam / das ist tod
+Christi / nitt / das ist / er schetzt inn nienan
+hin / Es sicht sicht ouch mich für den den
+naturlichen sinn an / Das er die
+Corinther hie anrüre / Darumb das si

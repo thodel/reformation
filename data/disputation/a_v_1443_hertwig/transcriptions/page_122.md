@@ -1,56 +1,32 @@
 # Seite 122
 
-He
-er
-he
-ser
-nift
-8
-il
-f
-sin
-E
-ib
-ennnigen
-abgewaͤnt
-unnd
-unnser geteutr / weben Eyltzue von zuͤzich
-beredt, Ey in sye der recht verstand Per6
-der Schrifft vnnd haben dechder
-deheinen
-hens waͤgs / de rechtten vorstand /
-der
-V unnd zer//
-teilt
-chriftt / vnd diewyl
-die beyd / kilhen / allso zertrent
-and im glouͦben / unnd zu beid
-teylen furwandien / Sy haben i
-den verstand de
-rifft,
-unnd wie hochgelert / vnnd wie ge //
-chin knnd vnnd offein barhssol /
-ei
-min für vnnd für sollig
-tredg un unerkyyt / in unn //
-wae
-serm / glouͤben erlitten werden / So
-werden win nit allein einenglailen
-Sunder vier fuse glonben
-In unnsern Cristlichh 8 haiben / wie den glauhen
-auch beschechen in den unselicen/
-Bohemer land / die sichohgesundratt
-haben von einikeit
-le
-ristkilch
-dnn Jetz by huͤndert Jaren / in
-ettlich schäntli
-veten
-Herttent unnd hzeiteilt sind / herrn
-Ich abermals gerhoch gebetten
-unnd ernandt wil haben / Em
-einliche gemei diser lablich en
-Satt E
-das Suͦ hoch zuͦ hertzen fassen
-wollen wie schaͤdlich wie nachteili
-da sye / sich abzfundren / von einu
+Vnnser getruwen Lieben Eydtgnossen von Zuͤrich
+beredt / by Inn sye der recht verstand
+der Schrifft / vnnd haben doch gar de //
+heins waͤgs / den rechten deheinen verstand
+der Schrifft / vnnd diewyl
+die beyd einigen kilchen / Allso zertrent vnnd zer // teilt
+sind Im glouͤben / vnnd zuͦ beiden
+teylen furwaͤnden / Si haben
+den verstand der Schrifft /
+vnnd wie hochgelert / vnnd wie ge //
+schickt si beyd syen / Ist menckli //
+chen kuͤnd vnnd offenbarlich Sol
+man fuͤr vnnd fuͤr ein soͤllich zer //
+trennung vnn vneinikeyt / In vnn //
+serm waren glouben erlitten werden / So
+werden wir nit allein einen glouben
+Suͤnders vier fuͤnff glouben
+In vnnserm Cristalichen glouͤben haben / wie dan
+ouch beschechen In dem vnseligen
+Boͤhemer land / die sich abgewaͤndt vnnd abgesundrott
+haben von einikeyt Cristanlich kilch
+vnn Jetz by huͤndert Jaren / In
+ettlich schaͤntlich Secten
+zertrent vnnd zerteilt sind / herun
+Ich abermals ge hoch gebetten
+vnnd ermandt wil haben / Ein
+erliche ersame gemein diser loblichen Statt Bern
+das Si hoch zuͦ hertzen fassen
+woͤllen / wie schaͤdlich wie nachteilig
+da sye / sich abzuͦsuͤndren / von eini //

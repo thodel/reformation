@@ -1,32 +1,32 @@
 # Seite 213
 
-er Spruͤchenhalb von mir angezogen uss
-der Schrifft,/ der oberkeythalb/ hatt Herr
-Berhtolld mir geantwurtt / Si dienen ab //
-lein uff die welltlich Oberkayt / mein Ich
-nein / dan aulus ad hebros ultimo
-Gar heytter vonden furgrsalzken redt
-die das wort gottes verkun ouch den
-Dpruch Aterum 20 / uon mir anzogen
-Harumb verlass Ichmich uffden Crister/
-lichenlaͤser /
+Der Spruͤchenhalb von mir angezogen uss
+der Schrifft / der oberkeythalb / hatt herr
+Berchtolld mir geantwurtt / Si dienen al //
+lein uff die welltlich oberkeyt / mein Ich
+nein / dann Paulus ad hebreos ultimo /
+Gar heytter von den furgesatzten redt
+die das wort gottes verkuͤnden / Ouch der
+Spruch Actorum 20 / von mir anzogen
+harumb verlass Ich mich uff den Cristen //
+lichen laͤser /
 Berchtolldus
-Alle Jngefuͤrtte Schrifft / Sagen min von der
-dienern der gemeind gottes / wie uss vil schriffn
-ten / min offt bewaͤrtt / wie dan ouch Bi //
-schoff / das Jst waͤchtter sind / die die kilch
-miit dem wort gotte regieren sollen / das
-Ist weyden / dan Attorumn 2ͦ statt / gorttwn
-darumb volgett nitt Cristus wurdt ein Bischoff
-genampt vnnd ouch der kelchen diener / dareren
-mopen si ouch huͤupter genaupt werden /
-houpt zuͦsin / vordrott mer / weder ein waͤcht /
-ter oder hirzt zusin / die kilch Jst ein lyb //
-darumb hatt fsi auch mn ein houpt Cristuͤm
-der ouch nitt schlecgt ein Bischoff / Sundis
-ein Bischoff unser Selen genampt waͤrdt /
-damitt die Inerlich sorg / vnnd versachtig
-er Selen / So durch den geist beschicht / vnnd
-Cristo allein zuͦstatt / vermerkt wurdt /
-Der noatschen bischofflich Ampt / Ist auch wol
+Alle Ingefuͤrtte Schrifft / Sagen nun von der
+dienern der gemeind gottes / wie uss vil schriff //
+ten / nun offt bewaͤrott / wie dann ouch Bi //
+schoff / das Ist waͤchtter sind / die die kilch
+mit dem wort gotts regieren sollen / das
+Ist weyden / dann Actorum 2ͦ statt / ποιμενειν
+darumb volgott nitt Cristus wurdt ein Bischoff
+genampt unnd ouch der kilchen diener / darumm
+mogen si ouch haͤupter genampt werden /
+houpt zuͦ sin / vordrott mer / weder ein waͤcht //
+ter oder hirrt zuͦ sin / die kilch Ist ein lyb /
+darumb hatt Si ouch nun ein houpt Cristum /
+der ouch nitt schlecht ein Bischoff / Sunders
+ein Bischoff unser Selen genampt wuͤrdt /
+damitt die Innerlich sorg / vnnd versaͤchung
+der Selen / So durch den geist beschicht / unnd
+Cristo allein zuͦ statt / vermerkt wurdt /
+Der mentschen bischofflich ampt / Ist ouch wol
 umb der selen willen / So es aber alles statt

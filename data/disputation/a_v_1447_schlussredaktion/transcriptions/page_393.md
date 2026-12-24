@@ -1,29 +1,29 @@
 # Seite 393
 
-will Den Inhallt / diser wert / Das o
-sich dernnass hallt / wie sich gepuͤrtzuhalltenn /
-wo dasatrament sind / Da werden wir ein
-gemeud Rnee Jn dan vom Bacran ensara
+will / Den Inhallt / diser wort / Das er
+sich dermaß hallt / wie sich gepurt zuͦhalltenn /
+wo da sacrament sind / Da werden wir ein
+gemeine Regell finden vonn Sacramenten sacra //
 mentlich zuͦreden / Allso das by Jedem
-sicrament / zwey dug begriffen werdent / etwas
-Das da bediner / wirt vnnd ettwas das da
-bediet wirt / alls Iun sem touff beducet vns
-Das wasser die gnad des heilligen geists vnd
-die widergebaͤrung Des haben wir
-px allen sinmenen Das etlich sonderliche holte
-geheimnus vnnd treffenliche leer vns firgeft
+sacrament / zwey ding begriffen werdent / etwas
+Das da bedutet / wirt vnnd ettwas das da
+bedutet wirt / alls Inn dem touff / bedutet vns
+Das wasser / die gnad des heilligen geists vnnd
+Die widergebaͤrung / Des haben wir
+by allen sacramenten / Das ettlich sonderliche hoche
+geheimnuß vnnd treffenliche leer vns furgeßt
 werden / mit vsserlichen zeichen / Damit wir
-hon den vsserlichen dngen hoch vffgefurtwen /
-dent Inn die erkantnus der verborgnen / hein/
-lichen lerg / Wa man nn acht wirtt
-nemen / die art der satrament / So wirt es
-sich nit schlussen / hie vsß denen fuͤrgenomen
-wortenn / Das man muß vff legen / Das kret //
-ist wesnach der dys Shrist vnnd so urdi
-andern Euangelisten / alls Luca vnnd pauli //
-heben gegen dem Maches vnd aarto / So werden
-wir vss den klaren / spruͤchen / die spruch //
-da eiwei / duceler sand nogen basß erkeien
-so will ich nun hoͤren von minem bruͦder vft/
-wellchen worten / er allso vschafften well /
-vnnd Im darunch wyter antwurten
+von / den vsserlichen dingen / hoch vffgefuͤrt wer //
+dent / Inn die erkantnus / der verborgnen / heim //
+lichen lere / etc wa man nun acht / wurtt /
+nemen / Die art der sacrament / So wirt es
+sich nit schliessen / hie / vsß denen fuͤrgenommen
+wortenn / Das man muͦß vsßlegen / Das brott
+ist wesenlich der lyb Christi / vnnd so wir die
+anndern Euangelisten / alls Lucam vnnd paulum
+heben / gegen dem Matheo vnd Marco / So werden
+wir vsß den klaren / spruchen / Die spruch so
+Da ettwas / dunckler sind / mogen basß erkennen
+so will ich nun hoͤren / von minem bruͦder / vff
+wellchen worten / er allso vast hafften / well /
+vnnd Im darnach wyter antwurten /

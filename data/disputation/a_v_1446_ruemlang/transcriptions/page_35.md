@@ -1,43 +1,37 @@
 # Seite 35
 
-noch grundtstein
-vnd/
-Das er sin kilchen regiere / fůre jn ein
-vngstrafflich leben / er ist ouch vnser wißheit
-dadu vor er vns
-jr fåld
-1 Cor. 1.
-so wir jm volgen es sige der tag
-Ja was Cristenlichen låbens / nun der Bapst
-gfůrt hab / so er sinen Soͤldneren ablasß gitt
-Christenlich blůt zůuergissen die gschrifften
-ouch
-zeigen gnůgsam an wer der Statthalter
-Christi sige nach sinen liplichen abwesen
-er spricht Jo. 16. Jch sag v́ch die warheit
-das ich von v́ch gang
-es ist v́ch nutz
-dan so ich nitt von v́ch gang so wirt
-der troͤster nitt zů v́ch komen So ich aber
-von v́ch gang wird ich jn zů v́ch senden
-Sechend lieben frůnd Christi das der geist
-gottes verwaltet das rich Christi jn siner
-kilchen vnd fůrt si jn ein einig rich
-rechtgschaffen christenlich låben / es erschint
-sich wol bim heligen paulo ad Gal. 5.
-weles die fruͤcht desß geists sind die vns
-kein creatur geben mag Der spruch Jo. 1
-jm ersten harzogen / lutet also Du
+Das er sin kilchen regier vnd füre zuͦ eim
+tugentrichen läben / er ist ouch vnser wißheit
+1 Cor. 1. darumb wirt vns nüt fälen
+so wir im volgend es ligt am tag
+zuͦ was cristenlichem läben vns der Bapst
+gefürt hab / so er sinen söldneren ablaß gitt
+Christenlich bluͦt zeuergiesen die gschrifft
+zeigt vns gnuͦgsam an wer der statthalter
+Christi sig nach sinem liplichen abwesen
+er spricht Jo. 16. Ich sagen üch die warheit
+es ist üch nütz das ich von üch gang
+dann so ich nitt von üch gang so wirt
+der tröster nitt zuͦ üch komen So ich aber
+von üch gang wird ich in zuͦ üch senden
+Sechend lieben fromen christen das der geist
+gottes verwaltett das rich Christi inn siner
+kilchen / vnd fürt si zuͦ eim tugentrichen
+rechtgschaffnen christenlichen läben / es erschint
+sich wol bim heligen paulo ad galat. 5.
+weles die frücht deß geists sind die vns
+kein creatur geben mag Der spruch Jois
+am ersten harinzogen / lutett also du
 bist Simon ein sun Jona du wirst
-gnempt Cephas (weliches vertuͤtschet
-wirt / ein felsen sige denominatiue a
+genempt Cephas weliches vertütschett
+wirt / ein felser sig denominatiuum a
 petra / das vermag nitt das petrus ein
-houpt sige petrus ist ouch ein stein / nitt
-desß fundaments Ouch nitt ein Egstein /
-Sonder der vffbuwen wirt vff das
-fundament welichs Christus ist / wie
-in siner ersten epistel bezuͤget
-er selbs
-cap. 2. das wir all soͤllend erbuwen
-werden zů eim hus gottes als låbendige
-stein / Vß disem verstand wirt das
+hopt sig petrus ist ouch ein stein / nitt
+deß fundamentz ouch nitt ein eggstein
+oder grundstein /
+sonder der vffbuwen wirt vff das
+fundament weliches Christus ist / wie
+er selbs inn siner ersten epistel bezügett
+cap. 2. das wir all söllend erbuwen
+werden zuͦ eim hus gottes alß läbendig
+stein / daruß gnuͦgsam verstanden wirt das

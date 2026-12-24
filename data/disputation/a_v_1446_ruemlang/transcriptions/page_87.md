@@ -1,33 +1,25 @@
 # Seite 87
 
-ouch müsts urteile beredt, ir alle die
-teilt, mag nitt folgen, dann die
-den red iſt , das er vrkriben verblossen das
-verkomen ist.
-nach der gestreit
-alsz der gewüsslich und geist gotus
-nit geworfelt werden, der kirch georg
-der genant gotz haben.
-das es
-die uszuschließen hab .
-Sag, wie er sich sig, et irden besindern
-tag der glouben. Hie och anderswo
-wolche, dann es ain
-Gry ge
-S.
-das si im fleißt ist und aber nitt
-der fleiß nach läbtt, und ist wol
-ussrichten, schuldig von doch die gellten
-ding der gräso gotters urteilt, welischer
-urteil sich allem stuckt wider der sunder
-bruͦder
-dann der egen Spieß, wenn die eß
-widerredt, weder die 2. in faͤlt aber
-der glouben erlangen, latt si nitt
-untrüwen sunder der gestrefff
-nach
-zuͦ Jörgen, was irrig
-S.
-und doch nach der glegenempe
-disß gloubend.
-nach mittag, das baden.
+ouch möchte vrteilen / diewil er alle ding
+vrteilt mag nitt volgen / dann die art
+der red ist das er vrteile alleß das
+so zuͦ vrteilen ist / nun mag die gschrifft
+alß die gewüßlich von geist gottes ist
+nitt gevrteilt werden / der kirchen das ist
+der gemein gotz halben / die vßzuͦschliesen hab
+sagen wir aber das das es sig ein iede besundere
+versamlung der glöubigen / hie oder anderstwo
+welche darumb ein gemein gotz genempt ist
+das si im fleisch ist vnd aber nitt
+dem fleisch nach läbett / vnd ist wol ein
+vsserlich versamlung aber doch die allein
+durch den geist gottes vrteilt / welicher
+vrteil sich allein strecke wider die sünder
+dann der herr spricht / wann din bruder bruͦder
+sündett wider dich etc. in fälen aber
+den glouben belangen / hatt si nitt
+zuͦ vrteilen sunder der geschriffte
+nach anzuͦzeigen was irrig sig oder
+nitt / vnd das nach der glichmase
+deß gloubens //
+Nach mittag Die eadem

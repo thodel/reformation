@@ -1,33 +1,30 @@
 # Seite 660
 
-366
-es schaͤchershalb / bedarff deheier
-Antwirt ouch was vom gloucben
-har in Ist gezoge / dn es dchein hag /
-fur erobiert / uenn naͤcht nach da lange
-durch Mieistern Tluͤchen erluͤttrott /
+Berch
+Des schaͤchershalb / bedarff deheiner
+antwurt ouch was vom glouben
+HarIn Ist gezogen / Dann es dehein faͤg//
+fur probiert / vnnd naͤcht nach der lange
+durch Meistern Vͦlrichen erluͤttrott /
 Das aber wir spraͤchen / All todten
-dienst / syen widrig der liebe / darum
-das si uberflüssiger für die rychen bescho /
-un fur die are die Se
-nitt stifften / ligt am tag / dan so der
-lch nitt verhoffets / das im sollich todten
-dienst / fuͤrderlicher dienten / dann dens
-Armen wirde er es balld underlassen /
-ob schon Jehen fidelin gsprochen
-wuͤrd, Es wuͤrt nott sin das ir
-zun ersten probieren / das ein fagfin
-ye / und so dasselb beschicht / so wöllen
-wir dan besaͤche / wie den Selen
-darusszuhelffen sye
-uchstab /
-as die rychn / usß Irem guͦtt / mer
-thuͤgen dan die aien / vnnd der
-arm / lutell darz gibt / So er sallichs
-wenöͤchtte woͤltte er es ouch thin / dess
-wir enn byspil wogen an / uss
-dem duangelio arer 1r, da//
-risus sach ,/ die rychen die vil leyten
-tich
-Pe
-8
+dienst / syen widrig der liebe / darumm
+Das si vberfluͤssiger fuͤr die rychen besche//
+chen dann fur die armen die Si
+nitt stifften / ligt am tag / Dann so der
+rych nitt verhoffete / Das Im sollich todten
+dienst / fuͤrderlicher dienten / dann den /
+armen / wurde er es balld vnderlassen /
+ob schon Zehen fidelium gsprochen
+wuͤrden / Es wuͤrdt nott sin / Das Ir
+Zum ersten probieren / Das ein faͤgfuͤr
+sye / vnd so dasselb beschicht / So woͤllen
+wir dann besaͤchen / wie den Selen
+daruss Zuͦhelffen sye
+Buͦchstab /
+Das die rychen / vss Irem guͦtt / mer
+thuͤgen dann die armen / vnnd der
+arm / lutzell darzuͦ gibt / So er soͤllichs
+vermoͤchtte / woͤltte er es ouch thuͦn / Dess
+wir ein byspil mogen namen / vss
+dem Euangelio Marci 12 / Do
+Cristus sach / die rychen / Die vil legten

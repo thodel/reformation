@@ -1,33 +1,29 @@
 # Seite 39
 
-buchstiger /
-antw. darff
-Ir hand vil
-genuͤg dargethan /
-gschrifft darbracht / die nit wol
-zeerzellen / die all die bewaͤrend
-woll das chrs die h. chri kilch
-selbs leert vnnd regiert / doch nit
-buchj zwi vnnd toch kilche laͤse /
-was Er geredt lass Er im nach /
-bzw Er das nachlass / ist er das geschrifft
-stat er da
-darnach
-gert / Er hab nit bewaͤrt
-das chrs als dz vnschichtbar houpt
-mit regiere die h. christen kilchen /
-durch sin gsetzten statthallter
-dyser spruch keins bewert hab ‖ dz chrs nit die klch regiere ‖ durch ein statthallter den
-Er gesetzt hab in dem zitlichen ‖ laͤben /
-berchj. j petrus end / stribat / colossis 1a /
-da haben wir nach der lengi
-bewaͤrt
-dz chrs sy das einig
-houpt / der sin kilchen leit .
-regiert / fuͤrt vnd bringt Sy
-vs zitlichem laͤben dz keiner
-creat muglich ist das
-Er alier furwaͤnd / von eim
-gsetzten statthallter dz soͤllichs
-oupt
-gelaͤsen
+bichtiger /
+antw. daruff / Jr hand vyl
+gschrifft darbracht / vnd grund dargethan / die nitt nod
+ze erzellen / die all die bewaͤrend
+woll das chrs die h. kh kilch
+selbs lert vnnd regiert / [...] fuͤrt
+ouch zuͦ einem togentlichen laͤben /
+vnd was Er geredt laß Er jm nach /
+derob Er das nachlaß / [...] [...] bapst
+geret sagt er Ja / Er hab aber noch nit bewaͤrt
+das chrs als dz jnfliessen [...] houpt
+nitt regiere die h. Christ. kilchen /
+durch sin gesetzten statthallter /
+diser spruch keiner bewert hab
+dz chrs nit die kh regieren
+durch sinen statthallter den
+Er gesatzt hab in ein tugenlich
+laͤben /
+berch. j / slusred verlaͤsen / scribatur / conclusio / ja /
+da haben wir nach der laͤnge
+bewaͤrt dz chrs sy das einig
+houpt / der sin kilchen lert .
+regiert / fuͤrt vnd bringt zuͦ
+einem togelichen laͤben dz keiner
+creatur moglich ist das
+Er aber furwaͤnd / von einem
+gesetzten statthallter dz sollichs

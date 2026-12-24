@@ -1,43 +1,33 @@
 # Seite 612
 
-dr
-I
-r
-uch
-ss
-s
-3
-Itch
-wurer /
-Das wolten Jr daris schliesse / das
-as viser vattr abrafen nitt bikelt
-hatt / vnn Israhi /das ist zu verstan /
-von der Person / und obs glych allso
-Waͤre / das wir eich mogen zu geben
-das die altte vötter / nitt alle ding
-haben gewisst i der vorhrlels
-vil mer doch / mogen si / wuͦssen Jm
-Simmmell / dan wie jehanes schrilt
-m Haile Cieanglol das Jst das ewig
-leben/ das sich dicheiige gott erkeriten
-si nin gott erkene / iunsun ell
-wie wolrie si nit ettlihhe arbes Sinp
-erkeren Jn Cristo
-wingli
-Das wortt Jannis hatt den Sinn
-das diss fuͤre zu demewigen leben
-gott ekein unn Jrsum Cristnn vas
-dient Aber das uff die Sch lrosßred
-1
-n
-gidins
-bystorbn, allestrn /
-Diewyt der Bych niun Liice 1s / Belelttn/
-hatt i der Hill / für die nie uff
-ertrich vil mer solle wir glalle / das
-die ußzerwöltteli hell gott fi
-uns bitten ugen /
-woungli
-von unng
-nonthe
-uffertlich,
+murer /
+Was woͤllen Ir daruss schliessen / das
+vns vnser vatter abraham nitt bekendt
+hatt / vnnd Iszrahel / das Ist zuͦuerstan /
+von der person / vnd obs glych allso
+waͤre / das wir ouch mogen zuͦgeben
+das die altten vaͤtter / nitt alle ding
+haben gewisszt / In der vorhell /
+von vnns
+moͤntschen
+uff ertrich /
+Vil mer doch / mogen si es wussen Im
+himmell / dann wie Johannes schribt
+Im heilgen Euangelio Das Ist das ewig
+leben das si dich einigen gott erkennen
+So si nun gott erkennen / Im himmell
+wie woltten si nit ettliche andre ding
+erkennen In Cristo
+Zwingli
+Das wortt Johannis hatt den Sinn /
+das diss fuͤre zuͦ dem ewigen leben
+gott erkennen vnnd Jesum Cristum / was
+dient aber das uff die Schliesszred
+Egidius
+Diewyl die abgstorbnen / alle Namlich
+Diewyl der Rych mann Luce 16 / Gebetten
+hatt In der hell / fuͤr die hie uff
+ertrich vil mer sollen wir glouben / das
+die uszerwoͤltten Im himmell gott fuͤr
+vns bitten mogen /
+Zwingli

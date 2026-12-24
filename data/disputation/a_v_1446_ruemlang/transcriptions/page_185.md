@@ -1,33 +1,32 @@
 # Seite 185
 
-in welichem ich eum wolgruͤben hab, den
-söllend ir hören , welicher einiger sum , den
-synen hett verbotten , das si sich nitt söllend
-lassen, nennen meister uff Dietrich, ouch
-keinen andern meister bekennen dann inn allen
-Matt. 23. Er hett ouch den sinen empfelhen,
-das si mit andern soellend predlen und leren, dann
-das er inen gebotten hatt, Matth. Ulrico, Gruͤnli
-—
-So halten wir inn nachgendem teil desz andernn wirktheils ,
-das aller manschen satzungen, so man würt
-der kilchen gebott, uns nitt witer bindend, dann sy
-in göttlichem wort gegründett und gebotten sind ,
-Ja sölich satzungen sonder an das wort gottes
-sind vns von Christo verbotten matt 15 und
-ouch von gott. Eßais 29. Spruch der herr
-also darumb, das er sich des vells zu mir
-nachtt, mich mitt sinem mund und laffgern
-zelebend und doch im hern bet von inen keren,
-Mich mir mitt mentschen gebotten und ler
-fürgert, sich darumb werd ich noch in
-wunder mitt disem volk begon wunder¬
-sölich und soltman, das der wissheit siner
-klugen zu grundfaren , und der verstand siner
-verständigen zu boden gan wirn . Diß sind den
-worten deß herren, die sy in gegenwurtiger zu
-vor augen ergangen, wie sich die so menschen
-satzungen gern entheilen so unerstand in vor¬
-gottes abrennen , die will nu gott der herr
-mit wil, das wer und einer mitt dienen
-Zuag unserm
+sun in welichem ich ein wolgeuallen hab den
+söllend ir hören / Welicher einiger sun / den
+sinen hett verbotten / das si sich nitt söllend
+lassen nemmen meister vff ertrich / ouch
+keinen andern meister bekennen dann inn allein /
+Matt: 23. Er hett ouch den sinen empfolhen
+das si nüt anderst söllend predien vnd leren dann
+das er inen gebotten hatt Matth: vltimo / Harumb
+so halten wir inn nachgendem teil deß andern artickels
+das aller mentschen satzungen so man nempt
+der kilchen gebott vns nitt witer bindend / denn sy
+in göttlichem wort gegründett vnd gebotten sind /
+Ja sölich satzungen sonder oder an das wort gottes
+sind vns von Christo verbotten Matt: 15. vnd
+ouch von gott Esaie: 29. Sprach der herr
+also Darumb das sich das volk zuͦ mir
+nahett / mich mitt sinem mund vnd leffgtzen
+zloben vnd doch sin hertz wit von mir keret /
+mich nur mitt mentschen gebotten vnd lere
+fürchtett / Sich darumb wird ich noch me
+wunder mitt disem volk began / wunder//
+barlich vnd seltzam / das die wißheit siner
+kluͦgen zuͦ grund faren / vnd der verstand siner
+verständigen zuͦ boden gan wirt / Diß sind die
+wort deß herren / die sych in gegenwirtiger zit
+vor ougen ertzougen / wie sich die so mentschen
+satzungen gern enthielten so vnuerstanden am wort
+gottes abrennen / Diewil nuͦ gott der herr
+nüt wil / das wir imm iener mitt dienen
+nach vnserm

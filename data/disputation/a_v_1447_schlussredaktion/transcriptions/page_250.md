@@ -1,47 +1,29 @@
 # Seite 250
 
-wen
-werd
-prsen
-v
-ver
-wisen
-end
-ens
-ech
-sten
-gde
-wend
-gert
-hert
-d
-hat
-vo //
-Die erst schlus ard
-gotes ver der zubunfft Christ nit alls llendi //
-gemacht si wit hernacher vnd das Jre geden
-Im zorn gotes gewesen siend / vnd In die vorhel
-gefaen / Der gerecht lebt Im glouben / den
-haben alle heillgen von anfang / der wellt gehept
-vid das Durch den ver dienst Christi vnnd
-haben nach disem liben In der stasß Abra //
-lie geruͤwet / nit Im kercker der erdichten vorheln
+Die erst schlusred /
+gottes / vor der zuͦkunfft Christi / nit allso lebendig
+gemacht sie / wie hernacher / vnd das Ire glider
+Im zorn gottes gewesen / siennd / vnd In die vorhell
+gefarn / Der gerecht / lebt Im glouben / den
+haben alle heilligen von anfang / der wellt gehept
+vnd das durch den verdienst Christi, vnnd
+haben nach disem laͤben In der schosß Abra //
+he geruͦwet / nit Im kercker der erdichten vorhell
 gelegen / Allein wie gesagt / die offenbarung
-goͤttlicher gute / ist nach Christo hiller vffgnnten
-gerums er zuͦ sinen Juͤngern gesagt Saͤlig sind
-Die glichnus vom
-Ir die da sechend
-werzen koruly Johanus am vij ͦcap: Hat
-anztigt das nach dem tod Christi / das Euange //
-limm des richs erst recht angan selt / wie
-ouch beschechen / allsßo fundt es sich das vnser
-her Jesus Christus In allweg vor der kilchen
-gewefen ist vnd sy nitgst end er nit ist durch
-Das Jeichen des vaters ingelibet
-Aeuger
-Diemit lieben framen Cchristen / will ich
-mins Dispenerene diser schlusred ouch andten
-nachuolgeiden abstan vnd andern so gschickter
-sind den ich / stat geben / Dan so man In diser
-Disputatien Dhein gschrifft Der heiligen leier
-darff Infuͤren Dan allen Bablische gschrifft
+goͤttlicher guͤte / ist nach Christo haͤller vffgangen
+dorumb er zuͦ sinen Jungern gesagt / Saͤlig sind
+Ir die da sechend etc / Die glichnus vom
+weitzen koͤrnly Johannis am xij cap: Hat
+anzoͤigt / das nach dem tod Christi / das Euange //
+lium / des richs erst recht angan solt / wie
+ouch beschechen / allso findt es sich das vnser
+her Jesus Christus / In allweg vor der kilchen
+gewesen ist / vnd sy nit ist vnd er nit ist durch
+das zeichen / des vatters ingelibet
+Senger /
+Hiemit lieben fromen Christen / will ich
+mins disputierens diser schlußred ouch andern
+nachuolgenden abstan / vnd andern so gschickter
+sind / denn ich / stat geben / Dan so man In diser
+Disputation dhein gschrifft der heilligen lerer
+darff Infuͤren / Dann allein Biblische gschrifft

@@ -1,59 +1,33 @@
 # Seite 118
 
-117
-nun unmerckh her, das der gruntal der
-genanten kirch habett alle getrüssen, wie ir mir
-ein concilium gehalten worden, er offenheit
-gar unß gehall und bevelg, och gwalt, wie er
-dann selb antwurt, so rüst wil, aller gewünschen
-gehalten worden, was halhal ir in die gehebt
-auch gwalt der concilio zuͦ Costentz gegeben,
-da frilich, ita vil sind, der da wüsend
-ob costen ein statt, och ain thier, sag, davon
-1
-und Christi, ir gruͤser, zergstrifft, der
-Laten, was spirts zuͦ zuͦ schicken.
-und bracht alles gen und tröwige, das
-vnd verstand aber der großnifft im hand
-alles korn gottes kles und muͦtwillig dem
-vatter botten, der herrn gen Grist, niemand der
-an darumb bittet, versagen, etc. Damitt ist
-pontiorum deß pittetags frag, woder ewer
-raten verstanden, sol ich sol, so doch die geleren ain
-vel domino
-mißhellig sind aber dorby
-wir gsagt, welle k dar, gott es sind miner
-mer im hoptstuck eß gäben, nit
-lassen, das ont nachts is beneffend, da
-herren befält, der kirch zuͦsagen der wissband
-lung, diß bruders, der noch beyiger war,
-münge sich mitt besseren hatt über lieb
-gester, kärlich gehört, usß dem, wonn deß
-herren halbs, das uns der krieg des orn
-vorweg, bedüten muͦß, ein christleigen
-sohn ledig, hie ich anders teils, der ober am
-bracht, wertz möge, der so si le guldin
-es sege joch, mitt valseer, ber och gunst, botten.
-den
-kro
-kirchen
-ist
-statt
-Julij
-von
-alij
-und
-der
-Den
-wesen
-ſich
-könne
-Herren
-rechnung
-1522
-durch
-S.
-Das
-8
-kirchen
-oder
+Nun vermercken hie / das der provincial die
+gemein kirch haltett / alle getoufften / wo ist nun ie
+ein concilium gehalten worden Ex assensu et autori //
+tate uß gehell und bevelh / oder gwalt / wie er
+dann selb autoritas vertütschen wil / aller getoufften
+gehalten worden / was haben die in India gehell
+oder gwalt dem concilio zuͦ Costentz gegäben /
+da frilich nitt vil sind der da wüssend
+ob Costentz ein statt oder ein thier sig / darumb
+frommen Christen zuͦr gschrifft / zur gschrifft / die
+macht wiß spricht Paulus zuͦr selikeit /
+und lerett alleß guͦtz / 2 Timot: 3. umb
+den verstand aber der geschrifft müsend
+alle kinder gottes klug und einvaltig den
+vatter bitten / der sinen guͦten geist / niemand der
+in darumb bittet versagen kan / damitt ist
+verantwurt deß provincials frag wo der einvaltig
+rechten verstand suͦchen sol / so doch die gelerten in
+vilen dingen mißhellig sind aber doch
+wie gsagt / welle kinder gottes sind nimmer
+mer im hoptstuck deß gloubens / nun zum
+lettsten das ort Math: 18. betreffend da
+Christus befilt / der kirchen zuͦ sagen die mißhand //
+lung deß bruͦders der noch bezügter war //
+nung sich nitt bessern hatt üwer lieb
+gester klärlich gehört uß den worten deß
+herren selbs das uns die kirch deß ortz von
+not wegen / bedüten muͦß ein iede christenliche
+versamlung / hie oder anderstwo / dar denn an
+bracht werden möge / der so sine brüder
+es sige ioch mitt valscher ler oder sust bösen /

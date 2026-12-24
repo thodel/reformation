@@ -1,31 +1,29 @@
 # Seite 668
 
-46
-2o
-vi Schusnd/
-hoffir erludn mig, dann int verdmmlichs Ist¬
-an denen dir In Christo Jefu gund, Jst Sauin mit
-verdamlich an Inen, So wirdt ouch it pinlichs,
-oder Streffwirdigsan Jnon ein, Ad amanas vnij
-Es erfundt sich ouch mitt deheiner Schritt, Das
-vordersmontschwerdung Christi, Ein figfur syr
-gsin, Noch iil mindir / n he mitt einem Storlen,
-vns erlost het, Es Jst Cchristmlichreliell nidee tenh
-waͤrtig, Dann all tddten dinnst Es Dien diemaͤs
-son gilien knzen nalin / eisthichen vn¬
-glch, init nnnuung dir eesa nen vlrichlicher
-vnd vberfluissger den sichen nader den vnmann,
-Ee voest ouch die dr duemon Ein hundirm
-artin Jndie lich Jntis zubone dunch eilcher
-dern dieist vme er annt men, Dau macht
-das Jittur verdechtlichi die der aml Si Es leschen
-eollen, Allr mit gelt erkouft mussen wirdann
-vnd namlch von dunf fiffen, Damitt mongem
-ami , Da eit vndiun n nnd a gu stene rndt /
-ween en hn it gislligren halenn,
-dis So amn Christen vmn diser zitt leruft wirdt
-christrulich nd nhestuit vd wir ouch
-Derchen, si hrisfrawen daru, tosich ein
-vatter Jacab, vnd derglichen, Doch vermitten allen
-pracht vnd vnkosten, Als haben wir by diser
-Schluͤsred geloet, das din gloͤubcgen / nich Jrem
+Die .vij. Schlußred /
+faͤgfuͤr erliden mag / dann nuͤt verdamlichs Ist /
+an denen / die In Christo Jesu sind / Ist Dann nuͤt
+verdamlich an Inen / So wirdt ouch nuͤt pinlichs /
+oder Straffwirdigs an Inen sin / Ad Romanos .viij.
+Es erfindt sich ouch mitt deheiner Schrift / Das
+vor der mentschwerdung Christi / Ein faͤgfuͤr sye
+gesin / Noch vil minder / So Er mitt sinem Sterben /
+vns erloͤst hat / Es Ist ouch Christenlicher liebe wider //
+waͤrtig / Dann all todten dienst / Es Syen Selmaͤs //
+sen / vigilien / kertzen / ampalen / beschaͤchen vn //
+glich / mitt annaͤmmung der personen / vil richlicher
+vnd vͤberfluͤssiger den Richen / weder den Armenn /
+Es volgte ouch / das die Armen / Ein hindernus
+haͤtten / In das Rich gottes zuͦkommen / durch solche
+todten dienst / vmb Ir armuͦt willen / Darzuͦ macht
+das faͤgfuͤr verdachtlich / das die werck / So Es loͤschen
+soͤllen / Alle mitt gelt erkouft muͤssen werdenn /
+vnd namlich von den Pfaffen / Damitt mengem
+armen / das brot vor dem mund abgeschnitten wirdt /
+wir wellen aber hiemitt / nitt abgeschlagen habenn /
+das So ein Christen von diser zitt beruͤft wirdt /
+christenlich vnd zimlich bestattot werde / wie ouch
+Abraham / sin Hußfrowen Saram / Joseph sin
+vatter Jacob / vnd derglichen / Doch vermitten allen
+pracht vnd vnkosten / Also haben wir by diser
+Schlußred gelert / Das den gloͤubigen / nach Irem

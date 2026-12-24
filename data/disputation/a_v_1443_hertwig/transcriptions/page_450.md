@@ -1,36 +1,33 @@
 # Seite 450
 
-Dabe Ist nin bliett nitt das bluͤtt Cristi
-gewaͤsen sye / ddas deheiner an glouben
-disers Sarrament alls Si esbnamsen /
-Ane zwyfell / der so in Criseum / durch den
-glouͤben nitt Iugepflantzet Jst / der würdt
-weder des glouͦbens / noch der wercte /
-osdem gleuben Crist flissend / oüch
-des tuͤffs / vnd des nachtmals Cristi
-nitt annaͤmen, dan so min Herr
-odtor wytter redet / wurdt es / das der
-Herr geheissen hatt sin bluͤtt ein suͤnder/
-sheeree licher trast sunser gewusßnes zuͦglycher
-mittsampt wysß / lutt den wortt neergossen Ist
-uverzuchng aus Sind, Hieriff nim
-herr dortor entscheiden uns nitt scher
-das die wortt nitt mittrag oder
-dargereicht sye / dasisi lutten /
-Drolampadins /
-lech
-e
-n
-/
-er
-ere
-so es
-I sin frag / wytter Zuantwuiletet/
-und nin ant wurt zuͦbestaͤtt / da
-s gesagt hab / der Herr Hab
-inen der kelch geben / find Ich es
-allso clar by dden bungelist / dan
+das Ist min bluͦtt nitt das bluͦtt Cristi
+gewaͤsen sye / das deheiner an glouben /
+disers Sacraments (Alls Si es bnammsen /)
+Ane zwyfell / der so In Cristum / durch den
+glouben nitt Ingepflantzet Ist / der wuͤrdt
+sich / weder des gloubens / noch der wercken
+usß dem glouben Cristi fluͤssend / ouch
+des touffs / vnd des nachtmals Cristi
+nitt annaͤmen / dann so min Herr
+doctor wytter redet / wurdt es / das der
+Herr geheissen hatt sin bluͦtt ein suͤnder //
+licher trost unser gewusßne zuͦglycher
+sin
+getrencke
+mittsampt
+So es
+wyß / lutt der wortten vergossen Ist
+zuͦuerzuchung unnser Sund / Hieruff min
+Herr doctor entscheiden uns nitt schrifft
+das die wortt nitt mittragen oder
+dargereicht sye / das so si luͤtten /
+Ecolampadius /
+Uff sin frag / wytter zuͦantwurtten
+vnd min antwurt zuͦbestaͤtten / da
+Ich gesagt hab / der Herr hab
+Inen den kelch geben / fuͤnd Ich es
+allso clar by den Euangelisten / dann
 es statt allso / Er nam den kelch / Es
-statt nitt / Er nam sin bluͤtt / vnnd danckt
-unnd gab Inn / unnd sprach / Crinckend
-All daruß / das daruß Jo kan Je nitt
+statt nitt / Er nam sin bluͦtt / vnnd danckt
+vnnd gab Inn / vnnd sprach / Trinckend
+All daruß / das daruß Je kan Je nitt

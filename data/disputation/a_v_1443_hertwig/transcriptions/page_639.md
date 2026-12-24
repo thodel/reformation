@@ -1,24 +1,23 @@
 # Seite 639
 
-watter mob / o derglychn Dach ver
-nitten allen bracht / vnd unkesten / Allso
-Hab en wir by diser Shlussred gaert
-das den glouligd / nach from arstele/
-wol werde sin/ den ungloubig/
-Aber ubell / Hierum wir vns frysser
-solle dises gegewïrttigs leben, In
-schuͤll zuvollferen und vn den
-otilen nitt weytter sobguaͤletig
-nsool us das wortt gettett
-leret / desshalb all unser fliy
-das fagfur zuͦlöͤschen / vergelens ist
-onstag nach imakes/
-aehai Bueetth
-Dochgelertten biwuͤrdigen Hern
-iewyl die Conlusien vorhah Ist
-das faͤgfür antreffende / Bedunkt mich /
-s sye mer / Ein anzuͤchng des fraͤffes
-wan der vernuͤfft / angesaͤchen / das da
-statt goschriben / Aitern iͦ Cappite / da ha/
-ben di
-de gppostell gsprochn
+vatter Jacob / und derglychen / doch ver//
+mitten allen bracht / und unkosten / allso
+haben wir by diser Schlussred gelert
+das den gloubigen / nach irem absterben
+wol werde sin / den ungloubigen
+Aber ubell / Hierumm wir uns flyssen
+sollen / dises gegenwuͤrttigs leben / in
+unschulld zuvollfuͤren / und umm den
+kunfftigen nitt wytter sorguaͤlttig
+dann souil uns / das wortt gottes
+leret / desshalb all unnser flyss /
+das faͤgfuͤr zuloͤschen / vergebens ist /
+Donstag nach Immbes /
+Meister Hanns Mannberger
+Hochgelertten Erwuͤrdigen Herren
+diewyl die Conclusion vorhand ist
+das faͤgfuͤr antreffende / Bedunkt mich /
+Es sye mer / Ein anzuͤchung des fraͤffes
+wann der vernunfft / angesaͤchen / das da
+statt geschriben / Actorum jo Cappite / da ha
+ben die junger / oder Appostell gsprochen

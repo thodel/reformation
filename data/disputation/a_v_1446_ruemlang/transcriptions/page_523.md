@@ -1,25 +1,24 @@
 # Seite 523
 
-wysen das wir bild geert habend /
-Den Conhappel blasi hatt man erst gmachet
-do man Erasmum (daruͤff er hatt vffgeruͤfft) dahen
-den vertrag
-daß Jnnen ers hinnaͤme wollend
-also bruͤgig sin soͤlicher geschwuͤrmen die nitt vß
-der gschrifft bestatend /
+worffen denen wir bild gemacht habend /
+Den darmhaspel Erasmi hatt man erst gmachet
+do man Erasmum (darfür hatt vffgworffen das er
+die wetagen deß inneren libs hinnäme) wellend
+also benügig sin sölicher gegenwürffen die nitt vß
+der schrifft beschechend /
 Pfarrer von App
-Jch min gethane spruͤch belyben
-vnd vnderwuͤrff / mich mitt gmeiner Christelich
-mich
-kilchen wo Jch gerrirt hett Jch wißen zlaßen vnd
-volgen
-Zwingli / wer sich gmeiner Christlich / kilchen vnder
-Silogismus /
-wuͤrfft der vnderwuͤrfft sich gottes wort /
-So nun der pfarrer von Appenzell die
-bilder schirmt one gottes wort / So volgt das
-nitt
-sich der pfarrer von appenzell / den
-kilchen vnderwerffe die sich gottes wort hallte /
-Pfarrer Jch laß es beliben wie wir komend darzůn
-DEr nůnd Artickel /
+Min dartane spruch beuilch
+vnd vnderwirff / mich mitt gemeiner Christenlicher
+kilchen / wo ich gerirt hett / mich mich wisen zlasen vnd
+volgen /
+Zwingli /
+Wer sich gemeiner Christenlichen / kilchen vnder //
+wirfft der vnderwirfft sich gottes wort /
+Silogissmus /
+So nu der pfarrer von Appentzell die
+bilder schirmt one gottes wort / so volgt das
+sich der pfarer von Appentzell / nitt nitt der
+kilchen vnderwerfft die sich gottes wort hallt /
+Pfarrer
+Jch laß es beliben wie vor tan dargetan
+DER nund Artickel /

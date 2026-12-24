@@ -1,41 +1,26 @@
 # Seite 516
 
-lebens ( reverl aber wie fröwend des herren )
-von tod erstanch ist, und wir inn ehr werden.
-uffristan und also bedenn herrn, allten
-underm andern, söllend wir uns nit diser wortstroͤssz, wer
-purgstab
-dann Christophurgo Eras von wort, deren das
-wir nitt in ungluͦck varend und ist
-doub mitt wider die exe præs durch den
-Schulrichiste anzog .
-Der kopfige von dero Paulus hierseit ist denen
-so im hoffner sind nitt abgeschlagen und ist
-her Bertold, in gefuerte red gantz mer widerwertig
-habe ,
-dann wir hoffung abend darob wir einfüeg .
-bitten, si seind der uszewelt, das er es nögen
-Beller.
-Bubling, es ist gester, erclert ime, anfang diser
-Eßchlußred das wellicher glauben in ihren vestea
-werde nitt kommen in das gerirte , sonder
-von tod zum lebden, gantz minen, der si
-S.
-be den Claren worten paule lasend weren.
-bliben.
-Buchstab , wie ich das vor veramett herren , derbi
-Ich bleeben und bemelts der gschrifft
-Berntolden. So referierend, weißt aber Acta
-der gestrafft
-flatus .
-und
-land
-vor
-werde .
-zu ver-
-zu
-sol
-die
-egu
-und
-S.
+lebens / Diewil aber wir gloubend das Christus
+vom tod erstanden ist / vnd wir inn Christo werden
+vfferstan / vnd also bi dem herren sin / allzit / so
+söllend wir vns mitt disen worten / vnder einandern / trösten / wie
+dann Christenliche liebi vordert / souerr das
+wir nitt in vnglouben vallend / vnd ist
+darumb nitt wider die exempel / durch den
+Schuͦlmeister anzogen /
+Buͦchstab . / Die hoffnung von dero paulus hie seit ist denen
+so im fegfür sind nitt abgeschlagen vnd ist vnd ist /
+her Bertolds / ingefürte red / gantz nüt wider mich mich /
+dann wir hoffnung hend habend / darumb wir si / für si
+bitten / si siend die vßerwelten / darbi lan ichs
+beliben /
+Bertoldus / es ist gnuͦgsam erclärt in im anfang diser
+schlüßred das welicher gloubt in Christum Jesum
+werde nitt kommen in das gericht / sonder
+vom tod zum leben hindurch tringen Jo 5 .
+bi den claren worten pauli lasend wirs
+bliben /
+Buͦchstab / Wie ich das vor verantwürt han / darbi
+lan ich beliben vnd beuilchs der gschrifft . /
+Bertoldus / So referierend wirs vns ad acta vnd befälends
+der gschrifft . /

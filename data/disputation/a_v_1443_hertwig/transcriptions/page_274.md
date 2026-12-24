@@ -1,50 +1,36 @@
 # Seite 274
 
-P
-di
-wi
-E
-Er
-3
-cutf
-o
-n
-alt
-3
-nitt anders bund / dan alls vilsi in
-gottowortt gigrüͤndet sind oder gebotten /
-denselben gib Ich ouch zuͦ / Jn rechttem
-gesundem verstand / denselbe verstand/
-lecht zesuͤchen / Söllenr wir gan In die Schr
-ft
-Nun statt Jofannis An xxj Cappittell /
-Ich hab uͤch noch bil zesacen / ir mogens
-aber Jetz nitt tragen, Ben aber den
-geist der wancheyt Enen würdt, So würdt
-eruch lerren alle warheyt / denn er würdt
-nit red von im selbs / Aber er ved wuͤrdt
-neden / alles das er würdt hoͤren / vnnd
-wurdt uch verkunden / die ding / die kuͤnfftig
-sind disen geist un lerer / hatt Crists
-user herr / siner kilchen / nitt zechen
-oder zwentzig Jar , Sunders erewakeyt
-geben / iochd arr gim
-wiͤrd min
-vatter bitten / vn er windt uch gebo den
-Ardrer tröster / das er byuch blib in
-ewikeyt / vjsden Spruch un dergly-
-chen wie si da J
-unn gu, g
-unn gej Cappittell Johans /hoͤgt
-nd Sichert der Heilig Pauluns,/ all
-tran Cristen / das inen die Cristenlich
-kilch / nitt werde faͤlen / un das in den
-ersten Eppistell zu Himaetar zten
-Cappittell / da er sericht / dise dung schrib
-dir / min Sin himother / in den
-hoffnug / bald zu dir zekomen / ob Ichs aber
-verlaͤngrote / das du wüͤssest / wie du solt
-oder muͤst wandlen in dem Jus gottes/
-des laͤbendigen / das da ist / die gemein kilch /
-des laͤbendagen gotter / Ein sul vnd beuesti //
-gung der warheyt / usß disem / verstatt ein jeder
+nitt anders binden / dann alls vil si Im
+gottswortt gegruͤndet sind / oder gebotten /
+denselben gib Ich ouch zuͦ / In rechttem
+gesundem verstand / denselben verstand /
+recht zesuͦchen / Soͤllen wir gan In die Schrifft /
+Nun statt Johannis im xvj Cappittell /
+Ich hab uch noch vil zesagen / Ir mogens
+aber Jetz nitt tragen / Wenn aber der
+geist der warheyt kommen wuͤrdt / So wuͤrdt
+er uch leren alle warheyt / dann er wuͤrdt
+nit reden / von Im selbs / Aber er red wuͤrdt
+reden / Alles das er wuͤrdt hoͤren / vnnd
+wuͤrdt uch verkunden / die ding / die kuͤnfftig
+sind / disen geist unnd lerer / hatt Cristus
+unnser herr / siner kilchen / nitt zechen
+oder zwentzig Jar / Sunders In ewikeyt
+geben / Joh am xiiij Ich wuͤrd min
+vatter bitten / unnd er wurdt uch geben den
+andren troͤster / das er by uch belib In
+ewikeyt / usss den Spruchen unnd dergly //
+chen / wie si dann / In dem xiiij / xv
+unnd xvj Cappittell Johannis / anzoͤgt
+sind / Sichert der heilig Paulus / all
+fromm Cristen / das Inen die Cristenlich
+kilch / nitt werde faͤlen / unnd das In der
+ersten Eppistell zuͦ Thimote am 3ten
+Cappittell / da er spricht / dise ding / schrib
+Ich dir / min Sun Thimothee / In der
+hoffnung / bald zuͦ dir zekomen / ob Ichs aber
+verlaͤngrote / das du wuͤssest / wie du solt
+oder muͦst wandlen / In dem huß gottes /
+des laͤbendigen / das da Ist / die gemein kilch /
+des laͤbendigen gottes / Ein sul / vnd bevesti //
+gung der warheyt / ussz disem / verstatt ein Jeder

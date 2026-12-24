@@ -1,37 +1,32 @@
 # Seite 566
 
-herfr gezogn würdt nitt erweru
-Sytter / mag nach miner vorgebnen Cistinctin /
-Ei aldre schrifft / harfür bracht werden / Nalich
-damelis / ain 12 ͦ vnnd die bosen / werd boͤst //
-lich handler / vnd all boson we d
-it verstan / Aber die gelitte werd es
-vusten / und vor der zytt hinr / So da
-+
-iwaͤg würdt geme werrd das
-Ndt apfer / vd wuͤrdt gesettht si
-er Buͦwell doreronddg LCiso d
-tag / 2eo vnd so / das Ist alls vil / alls
-vierthalb ar hie hatt gerodt der
-desrophet / dawiel/ von don letsten
-wein des Eutkrists / Wolcher Spruch
-euch anzogen Ist / durch Cristum Matthei
-25 / und sytten al / das er spricht /
-8
-ye ein staͤdt opfer / vn ddas word
-yc
-Ceffghapt werden i der let sen Jka
-a / un nag uitt / koc liche / aach
-rechtmerste den Schrifft ein an ds/
-opfer anzoͤlgen / alls ch hoff / danalein
-das pfer der maͤss/
-ugle
-6 gerugssen gehert Jst / ls boin
-ader epfer sin nag weder Cristus
-ouch neder Cristus / nch die Appostell
-Des vortts ader dungs Mas / / oder
-das das nachtr al e ephar sye je ge //
-dacht habe,
-Eo Ist gewusß / das alll
-kutschafft / die uss dem alttn Restamet
-us
+Wytter / mag nach miner vorgebnen distinction /
+Ein andre schrifft / harfuͤr bracht werden / Namlich
+danielis / am 12 / und die boͤsen / werden boͤß //
+lich handlen / und all bosen werden es
+nit verstan / aber die gelertten werden es
+verstan / und von der zytt hin / So da
+hiewaͤg wurdt genommen werden / das
+staͤdt opfer / und wurdt gesettzt sin
+der Gruͤwell der eroͤdung Tuͤsend
+tag / 200 und 90 / das Ist alls vil / alls
+vierthalb Jar / hie hatt geredt der
+Prophet / daniel / von den letsten
+zytten des Entkrists / Wolcher Spruͤch /
+ouch anzogen Ist / duͤrch Cristuͤm Matthei
+24 / und syttenmal / das er spricht /
+Es sye ein staͤdt opfer / und das werd
+uffghapt werden In der letsten zytt kan
+man / unn mag nitt / komlichen / nach
+rechtuͤerstandner Schrifft ein ander /
+opfer anzoͤigen / alls Ich hoff / dann allein
+das opfer der maͤsß /
+Zwingli
+So genuͦgsam gehoͤrt Ist / das kein
+ander opfer sin mag weder Cristus
+ouch weder Cristus / noch die Appostell
+des wortts oder dings Maͤsß / oder
+das das nachtmal ein opfer sye Je ge //
+dacht haben / So Ist gewuͤsß / das alle
+kuntschafft / die usß dem altten Testament
+herfuͤr gezogen wuͤrdt / mitt bewaͤrung

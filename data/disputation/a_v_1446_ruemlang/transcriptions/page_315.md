@@ -1,34 +1,32 @@
 # Seite 315
 
-του̑ς πολλου̑ς /
-Meτxοςey
-Das er die menge begryf / der er
-von uns gnomen / vor hatt dacht / vnd vrsachet es
-dadurh das sy ein brot vnd ein lichnam)
-nitt das si einen lichnam Christi gessn habend
-Sonder wie hernahvolgt / Das si von einem
-brot ( vnd nitt lichnam ) mitteinander teilhafft
+Das er die hie die menge nempt τοὺς πολλοὺς / die er
+vor hatt gemein gemein / genempt / vnd spricht das
+die menge die sie ein brot vnd ein lichnam
+nitt das si einen lichnam Christi gessen habind
+sonder / wie hernach volgt / Das si von einem
+brot / (vnd nitt lichnam) mitt einander teilhafft
 sind / hie hand wir ein besunder wort der
-teilhabung oder / oder vsßleidug / vnd
-habend nimmer das wort κοινωνία, vssß
-welicher erklerung vch ouch Christen soͤllt
-offenbar sin / Das paulus nitt sagen well
+teilsami och oder vßteilung / metechomen μετέχομεν / vnd
+habend nimmer das wort κοινωνία / vß
+welicher erklärung ich eim ieden Christen christen hoff
+offenbar sin / das Paulus nitt sagen well
 Das wir mitt essen / eines lichnams
-liplich ein lib Christi werdind / Dan
-soͤlichs dem glouben vnd der warheit wider ist
-vrsach wir werdend allein durch einen geist
+liplich / ein lib Christi werdind / Dann
+sölichs dem glouben vnd der warheit wider ist
+vrsach / wir werdind allein in einem geist
 einig / vnd in einem glouben der von
-dem geist kumpt / Aber das liplich
-essen deß lichnams Christi die einikeit
-der kilchen mache das mag mit keiner
-gschrifft bebracht werden / Darusß gruntlich
-ermessen wir Das der heilig paulus
-vsß sinen eygnen worten ouch vss der krafft der
-woͤrtern deß spruchs / bewaͤrt / vnd mit siner hand
-das / die / die einerlei spiß mitteinandern
-bruchend / ein kilch siend vnd sacramentgnossen /
-vnd deßhalb / soͤllend si sich zuͦ der gmeind
-vnd kilchen der goͤtzen dienern niemer fuͤgen
-noch gesellenn / vnd wirt hie das nachtmal
-deß liplichen libs Christi von der kilchen nitt
-von benamsett .
+dem geist kompt / Aber das liplich
+essen deß lichnams Christi / die einikeit
+der kilchen mache machen / das mag mitt keiner
+schrifft bibracht werden / Daruß gruntlich
+ermessen wirt / Das der heilig Paulus
+vß sinen eignen worten ouch vß der krafft der
+warheit deß geists / bewärt / wirt / hie zuͦ reden
+das die / die einerlei zeichen mitt einander
+bruchind / ein kilchen siend etc. / wie obstat /
+vnd deßhalb / söllend si sich zuͦ der gemeind
+vnd kilchen der götzen dienern / nienen fügen
+noch gesellen / vnd / wirt hie das vßteilen
+deß liplichen libs Christi vnder die kilchen nie //
+nan benamsett.

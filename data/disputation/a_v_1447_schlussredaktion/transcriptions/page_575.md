@@ -1,27 +1,27 @@
 # Seite 575
 
-Die fuͤnser Schlussred,
-das E. brit nndrem berfin hab getrigen/ vnd der
-rich dis Cerstu in risten ub en ihu Jt
-deg nicz In der gestiet erite vnd mung bisthar
-vfgepfzet Jschrnivilgen dae urgetrigen
-brot vnd win ouch vfgeopfret werd, dann sunsß
-mindert kiin ander opfer pon ben eefunden vidt
-Memitt wil lIch diß Schrift der fgur /elchisedil
-dem liser beuelchenn
-Warchtolduz haller
-o Ist nach natt hlricht, die achsedich hie gr //
-opfrot win vnd brit, dann die hallen klaren wort
-des teyes, Solichs nitt vernngen Gringend ein
-andrr Schrift,
-zchanns buchstab,
-haben mit ouch noch nitt bbracht, das Melchi/
-Bedich, etwas anders gropfiet lier
-Cgdunig muͤter,
-en disem tept wirdt hritter anzeigt, Dis Milchise/
-Dch nuu vnd Eret gropfret hal, Dum eo Stat
-geschriben, Er hab win vnd hrit harfur bracht
-daruͦmb das Er Jst ein priester gesin des haͤchsten
-Diß woͤrtli, Er Jst ein priester gesin des hoͤchsten,
-Stat nitt vorgaͤben da, dann So Er dastelbig nitt
-getollen opfren, haͤtt as / Magsie ma vsß gelastin
+Die fünfte Schlußred /
+das Er brot vnd win / harfür hab getragen / vnd dar//
+nach / das Christus / Ein priester nach Imm gesin Ist /
+der ouch In der gestalt brots vnd wins / bisßhar
+vfgeopfrot Ist / muͦß volgen / das harfürgetragen
+brot vnd win / ouch vfgeopfrot werd / dann sunst
+niendert / kein ander opfer von Imm erfunden wirdt /
+Hiemitt wil Ich diß Schrift der figür Melchisedech /
+dem laͤser beuelchenn /
+Berchtoldus haller /
+Es Ist noch nitt bybracht / das Melchisedech hab ge//
+opfrot win vnd brot / dann die haͤllen klaren wort
+des texts / Solichs nitt vermogen / Bringend ein
+andre Schrift /
+Johannes buͦchstab /
+Ir haben mir ouch noch nitt bybracht / das Melchi//
+sedech / etwas anders geopfrot habe /
+Egidius murer /
+In disem text wirdt heitter anzoͤigt / Das Melchise//
+dech win vnd brot geopfrot habe / Dann es Stat
+geschriben / Er hab win vnd brot harfür bracht /
+darumb das Er Ist ein priester gesin des hoͤchsten /
+Diß woͤrtli / Er Ist ein priester gesin des hoͤchsten /
+Stat nitt vergaͤben da / dann So Er dasselbig nitt
+hat soͤllen opfren / haͤtt es Moyses wol vsßgelassen /

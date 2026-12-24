@@ -1,45 +1,40 @@
 # Seite 706
 
-I
-I
-Die haben gestern genuͦg anzoigt / das
-dieglabden dos altte destamets / Eo si
-den meren teyl / usserliche gabe sind
-gewaͤsen / und desßchalb nit aindre opfern
-verschinen / alih hebreos / 4 erfuͤnden wurdt
-Nazareeiah/ Ist ouch gehort / das si ein
-vorbilld Cristi gewaͤsen sind / dan Matthei
-zuͦ statt / von
-Csto / Er würdt ein Naza //
-werden
-tur Nazorens reer genampt desshalb dasselb geluͦbd ouch
-alinikate uff gehoͤrt hatt in Cristo / Wr sind noch
-des Sinns / das wir under dem gesat / t
-nitt mer sind / Sunders underdergnad
-dan das gesatzt Ist nun ein sch flfuͤrer
-gewaͤsen zu Cristo So nun Cristus
-komen Ist / So bedörffe wir des Sihil /
-furers umen / Sunders wir benuͤgen
-uns / der einig gnad gotts / dero Cerr
-urrsichrett werde dirr /den glouben / vnd
-oder gleub / allein von gottes geist kompt
-Johanis st
-vnnd wo der geist gotts
-Ist / da Ist ffryheyt, i ad losichios
-" volgt / das dero gest vrd constiemt
-try Ist / die da sind in Criso Jesu/
-Wir wollen hie / allwaͤg verstonden werd
-das wir nittreden von der geluͤbd vnnd
-truͤw / die der möntsch sin raͤchsten schlldig
-Ist / wir re allein von de geluͤrden
-iema Jrlich ussarthalb do glouen
-der constient zuͦhelffen / oder selikeigt
-zuenlangeethan hatt /
-as ad Salathas
-ehar dieut,
-geschribe Ist
-Eulesiaste 5 / Jst mer fur und danfür urki oede
-dan er schillt daselbs die thoreipthe
-vecheissngn / dan sind Je unser
-Ktiam dir/
+Wir haben gestern genuͦg anzoͤigt / das
+die glubden des altten Testaments / So si
+den meren teyl / usserliche gaben sind
+gewaͤsen / und desßhalb mit andren opfern
+verschinen / alls ad hebreos / 9 erfunden wurdt
+der Nazareer sachen halb / Ist ouch gehort / das si ein
+vorbilld Cristi gewaͤsen sind / dann Matthei
+2o statt / von Cristo / Er wuͤrdt ein Naza //
+reer genampt werden desßhalb dasselb gelubd ouch
+Etiam dici //
+tur Nazareus
+a Civitate
 Nazareth
+uff gehoͤrt hatt In Cristo / Wir sind noch
+des Sinns / das wir under dem gesatzt
+nitt mer sind / Sunders under der gnad
+dann das gesatzt ist nun ein Schulfuͤrer
+gewaͤsen zuͦ Cristo So nun Cristus
+kommen ist / So bedoͤrffen wir des Schul //
+fuͤrers nummen / Sunders wir benuͤgen
+uns / der einigen gnad gotts / dero wir
+versichrott werden / durch den glouben / und
+so der gloub / allein von gottes geist kompt /
+Johannis 6to / unnd wo der geist gotts
+Ist / da ist fryheyt / 2a ad Corinthios 3o
+So volgt / das dero geist und conscientz
+fry ist / die da sind In Cristo Jesu /
+Wir wollen hie / allwaͤg verstanden werden
+das wir nitt reden / von der geluͤbd / unnd
+truͤw / die der moͤntsch sinen naͤchsten schulldig
+Ist / Wir reden allein von den gelubden
+die man Innerlichen usserthalb den glouben
+der conscientz zuͦhelffen / oder selikeyt
+zuͦerlangen gethan hatt / Hiehar dient /
+das ad Galathas 3o / geschriben ist /
+Ecclesiaste 5to / Ist mer fur uns dann weder fur uns Inn
+dann er schillt daselbs die thorechtten
+verheissungen / Nun sind Je unser

@@ -1,34 +1,34 @@
 # Seite 465
 
-ane art der Schuifft har in
-n wölchen elten man eelere /die
-vrtt der reg des goͤttlichen worts /
+glychsame ort der Schrifft har zu /
+in woͤlchen orten man erlerne / die
+artt der red des goͤttlichen worts /
 Pfarrer
-Dir lassen Es beliben by unnsen vor
-getragn Antwirt /
-wingli
-s lassern wir es / by vnnser erkläbus
-hliben / das aber / des Osterlauch
-halb ist angezaͤigt / Sye das Ostelen
-gegenwirttig gewaͤsen / oind hab nitt
-destermder die Egiptisch erloͤsing
-beduͤttett / ouch das aaneli bedüttett / Sa /
-ger wir das das o Abi sich selbs
-rit bedutten kond / As was ouch das
-aͤrlich fest nitt Igesetzt zͦ gebaͤcht/
-nsß eins lains / Su ders zuͦ gedacs//
-Godi nuss des Eiptisch aloseg / daran
-wir nitt wol /aliercken / das alls nos
-wenig das lain sin selbs beduͤttnis
-was / Sieders der ffeiptischen er //
-lisug / Allso wenig ist der ychren
-aristi E gedachtuuss des aych /
-uaes Cristi Suddus wie das han
-ein usser zaͤchnn in der gedachtuss und
-dancksagg der Egrptischn orlose
-beu be oltte eichen weas in wolche
-sich vie kilch / das Jst volk Jshrahelgeen
-eandren offo lich uffthätt / Allso auch
-der kilchen Cristi / So die dark
-agung der helleschn elosug / be-
-at
+Wir lassen Es beliben / by unnser vor
+getragnen Antwirt /
+Zwingli
+So lassen wir es / by unnser erklaͤrung
+beliben / das aber / des Osterlamms
+halb ist angezoͤigt / Sye das Osterlamm
+gegenwirttig gewaͤsen / und hab nitt
+desterminder die Egiptischen erloͤsung
+beduͤttett / ouch das Laͤmmli beduͤttett / Sa //
+gen wir das das Lammli sich selbs
+nit beduͤtten kond / Es was ouch das
+Jaͤrlich fest nitt ingesetzt zuͦ gedaͤcht //
+nusß eins lamms / Sunders zuͦ gedaͤcht //
+nuͤsß der Egiptischen erloͤsung / Exodi 12 daran
+wir nitt wol mogen mercken / das alls
+wenig das lamm / sin selbs beduͤttnuͤss
+was / Suͤnders der Egiptischen er //
+loͤsung / Allso wenig ist der Lychnam
+Cristi Ein gedaͤchtnuͤsß des Lych //
+nams Cristi / Suͤnders wie das Lamm
+ein usser zeichen In der gedachtnuss und
+dancksagung der Egiptischen Erlosung
+Ein beduttend zeichen was / In wolcher
+sich die kilch / das ist volk Istrahel / gegen
+einandren offenlich uffthaͤtt / Allso ouch
+In der kilchen Cristi / So die dank //
+sagung der hellischen erlosung / be //
+[...]

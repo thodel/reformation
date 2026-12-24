@@ -1,39 +1,31 @@
 # Seite 538
 
-pndd
-velet
-e
-mer
-g
-rit
-Die t. owred
-sechn am xxj Patse Die pistende vnnd
-vffartt / Christi endtlichen zeverstan ein bekrefftgug ati
+Die 4. Slußred
+Mathei am xxvj Ist allso Die vrstende vnnd
+vffartt / Christi / endtlichen ze verstan ein bekrefftigung
 aller worten / vnd wercken Christi / so Moyses vnd
-Die propheten / vnnd alle gschrifft von Im bezuͤget
-prt
-han / Darus ich endtlich beschlus allweg zuͦ einem
-christenlichen brscheid so er die wort geredt hatt //
-des nachnmalle / vor siner himebfartt Sy die huntz
-fart den worten / nit entgegen /
-Bucerus /
-iin bei pfuwen den erman der diest, an //
-zogen artigkell / von dannen er kuriffng isten
-rngtn nn ndn en e de ontagen
-Das der her lelich von vns zuͦm vntter gngen /
-ist vnnd ert zu gericht drder kunffnig / bruͤgen
-nit mer Dann Das cher nit mer sochbarlich der
-lybliuh by vns sit / vnd schlachen nit ah das er
-ng vns sin bach ver Doch vnfgowlich
-Domff sogen wir wir bliben / by der einfalligen
-haͤlen / vnd durren gschrifft / die vns anzoͤigett/
-er sie von vns zum vatter / leblich gangen / vnd
+die propheten / vnnd alle gschrifft von Im bezuget
+hatt / Daruß ich endtlich beschluß / allweg zuͦ einem
+christenlichen bescheid / so er / die wort geredt hatt /
+des nachtmalls / vor siner himelfartt / Sy die himel //
+fart / Den worten / nit entgegen /
+Butzerus
+Min her pfarrer der vermeint der dryt , an //
+zogenn artigkell / von dannen er kunfftig ist zuͦ
+richten / etc mit andern gschrifften die da anzoͤigen
+Das der her lyblich / von vns zum vatter gangen
+ist / vnnd erst zum gericht wider kunfftig , bringend
+nit mer Dann das der her nit mer sichbarlich
+lyblich by vns sie / vnd schlachen nit ab / das er
+moge by vns sin lyblich / aber doch / vnsichbarlich
+Daruff sagen wir / Wir bliben / by der einfalltigen
+haͤlen / vnd durren gschrifft / Die vns anzoͤigett /
+er sie von vns zum vatter / lyblich gangen / vnd
 hab die wellt verlassen / Die schrifft lertt vns
-nitt von der mutten wyß das er lyblich
-vnnd Doch vnsichbarlich ly vns sye / paulushet
-sunst ouch woll ertwas vff sine wortt / lutten /
-lassenn / Nambich da er redt von dem Brot
-Des nachnmals Inn dem dann vnser gegenthell
-Die
-Chhristum lyblich ze haben / vermeinenet /
-Christen wellent acht nemen / der wortten
+nitt von der mittlen wyß Das er lyblich
+vnnd doch vnsichbarlich by vns sie / paulus / het
+sunst ouch woll ettwas vff sine wortt / lutten /
+lassenn. Namlich da er redt von dem Brot
+des nachtmals / Inn dem dann vnser gegentheil
+Christum lyblich ze haben / vermeinentt / Die
+Christen wellent acht nemen / Der wortten

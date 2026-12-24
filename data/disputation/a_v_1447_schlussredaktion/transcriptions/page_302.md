@@ -1,41 +1,32 @@
 # Seite 302
 
-w
-d
-Dad
-an
-w
-acte
-Dd
-chri
-erwege
-1124
-De andie Scheussred,
-Ir ll die nit de maitstzen,/ Aer ae ze nichg
-Ist, das wort gottes, werden die Thessalonicenser
-glebt von Paulo, das Si Siie wort die Er Inen
-gesigt het vss gott, angenomen band, nitt als das
-wort der mentschen / Sunder als das Jetewort
-vnd Er Ist ouch nun ein glid der christenheit, So
-Soͤllen ouch all ander christen, billich dis wort der ge¬/
-moinen cheistenheit, dir man naͤmpt die christen¬
-lichen kilchen,/ nnmen, nitt abl dis nenschen nott
-Onnder als die wort das heiligen grists
-Barchtoldut hallor
-riman Christin / Se man liscft den kungelisten
-Eihnma nm xij vnd vj i och amn ij
-So Eefindt Ee Sich, die nie nir ein gott hand
-rein ecloser, also ouch ein einigen lermeister vnd ler¬/
-der maͤssen das der heilig geist, nitt ein andrer ler,
-Dum Christus gebert het, der kilchen gottes furtraͤcgt /
-die Ich mich lissan vff die Spruch die fungliseen
-balbs,/ werden golich Spruch gelesen, vnd witter
-aachri am eistin, and si hrten die dung, die tch
-grlitten hab Vff den andern Spruch der kugefuͤrt
-Est ad Rhiinothenm / vordas der kilch gottee / d
-ain Sul vnd frundfiste die warhait / kan niemund
-verneien, dann Si vff dar warheit gettlichs
-witt eistit, gugrundt vnd oefisti et tsr nnd
-met vff de Sazungen der menschon / vnd wal
-vns ein andrr ler bringt dann christi, den gollen
-wii nitt hoͤren iij fohamms, zum listen haben
+Die ander Schlußred /
+.124.
+gen als das wort der mentschen / Aber als Es warlich
+Ist / das wort gottes / werden die Thessalonicenser
+gelobt von Paulo / das Si Sine wort / die Er Inen
+gesagt hat vsß gott / angenommen hand / nitt als das
+wort der mentschen / Sunder als das gotswort /
+vnd Er Ist ouch nun ein glid der christenheit / So
+Soͤllen ouch all ander christen / billich das wort der ge //
+meinen christenheit / die man naͤmpt die christen //
+lichen kilchen / annaͤmmen / nitt als das menschen wort /
+Sunder als das wort des heiligen geists /
+Berchtoldus haller
+Frommen Christen / So man besicht den Euangelisten
+Johannem / am .xiiij. vnd .xvj. cap. ouch am .xij.
+So Erfindt Es Sich / das wie wir ein gott hand /
+ein erloͤser / also ouch ein einigen lermeister vnd ler /
+der massen das der heilig geist / nitt ein andre ler /
+dann Christus gelert hat / der kilchen gottes fuͤrtraͤgt /
+des Ich mich lassen vff die Spruͤch des Euangelisten
+Saͤlbs / werden solich Spruͤch gelaͤsen / vnd witter
+Mathei am lesten / Lerend Si halten die ding / die Ich
+gebotten hab / Vff den andern Spruch der Ingefuͤrt
+Ist / ad Thimotheum / wie das die kilch gottes / Sye
+ein Sul vnd grundfeste der warheit / kan niemand
+verneinen / dann Si vff der warheit goͤttlichs
+worts bestat / gegruͤndt / vnd befestiget Ist / vnd
+nitt vff die Satzungen der menschen / vnd waͤr
+vns ein andre ler bringt dann christi / den soͤllen
+wir nitt hoͤren .ij. Johannis / Zum lesten haben

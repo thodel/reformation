@@ -1,33 +1,30 @@
 # Seite 49
 
-(er viß)
-szemen uff Chrin 1 Petr: 2.
-Die
-Kinder Spruch voss Mattheo de 17 von Di¬
-drachma, gitt Petro nitt zu das er ein hopt Sy,
-sonder mitt diser dat, hatt Chrns sich unnd alles
-kilchn) in Petro anzeigen, in usserlichen dingen so
-lib und guot antrifft der weltlichen oberkeit
-underwürffig Da Machend Ir Petrum zu
-einem höpt da Chrns zim und uns zu den
-usserlichen dingen der oberkeit underworffen
-das sein                 Ruca uff im 5 capettel an zuett für
-das schütz in bistüfft, weißt er selbs wol das
-es am wunderzeiten ist, und so ersten uff Ge-
-allegorig tringt, so ist das allein, ein bedürnuß
-das er emmisch in sinem apt were dahin dient
-das vischen sin netz usszwerffen, sinn schiff intreffe
-füren, wie er nur am Hieror: 16 anzoügt, dem
-Demnach bringt er wer uss luce am 22. Petre
-Ich hab für dich gebetten, das nitt uffhöre den
-glouben, das bekenne wir mitt üch, das aber
-volgett sterck düns brüder, wer ist doch so beind,
-der nitt gsicht das das zu der dienstbarkeit Cien
-nu ist gnuogsam anzangt, das die dienstbarkeit, nitt
-ein hopt der kilchen machett, also er also ouch so
-er dafüre ussz jois .21 Petrus Weid mine schäffli, Ist
-heiter und clar das es zu dienstbarkeit, deß wort gehört
-weliches ist die weid der schäfflin, dann so weiden
-ein hopt machte, mögend, all diener dess wortes
-gottes hoüpter sin,
-das er bringt ussz
+steinen vff Christum 1 Petr : 2 . Der
+ander spruch vsß Mattheo de 17 von Di //
+drachma / gitt Petro nitt zuͦ das er ein hopt sie /
+sonder mitt diser dat / hatt Christus sich vnnd die
+kilchen in Petro anzeigt / in vsserlichen dingen so
+lib vnd guͦt antrifft der weltlichen oberkeit
+vnderwürffig Da machend ir Petrum zuͦ
+einem hopt / da Christus inn vnd vns in den
+vsserlichen dingen der oberkeit vnderworffen /
+Das er vsß Luca vsß im 5 capittel anzucht / für
+das schiff in die tüffe / weißt er selbs wol das
+es ein wunderzeichen ist / vnd so er schon vff die
+allegorig tringt / so ist das allein / ein bedütnüß
+das er emmsig in sinem apt were dahin dient
+das vischen sin netz vsßwerffen / sin schiff in tieffe
+füren / wie er [...] am Hierem : 16 anzöugt / dem
+Demnach bringt er aber vsß Luca am 22 Petre
+ich hab für dich gebetten das nitt vffhöre din
+glouben / das bekennen wir mitt üch / das aber
+volgett sterck dine brüder / wer ist doch so blind /
+der nitt gsicht das das zuͦ der dienstbarkeit dient
+Nu ist gnuͦgsam anzöugt / das die dienstbarkeit / nitt
+ein höpt der kilchen machett / also er also ouch so
+er infurt vsß Jois . 21 Petre weid mine schäffli / ist
+heiter vnd clar das es zuͦ dienstbarkeit / deß wortz gehört /
+weliches ist die weid der schäfflin / dann so weiden
+ein hopt machte / mögend all diener deß wortz
+gottes höupter sin / Das er bringt vsß

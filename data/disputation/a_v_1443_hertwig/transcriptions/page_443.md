@@ -1,24 +1,24 @@
 # Seite 443
 
-Cristenlich red ghaltth
-wingli
-So Petrus syorach,/ In deren wortt
-väl Ich das netz usspreittn Bieger
-von unsertn Brider was usser /
+Cristenlich red gehaltten
+Zwingli
+So Petrus sprach / In dinen wortt
+wil Ich das netz ußspreitten / Beger
+Ich von vnserm Bruͦder was usser //
 lichen worts Petrus geredt habe /
-zu desnetzesIlassug /
-farrer
-es Jm tept verfasset nit
-Allen Jnhallt wil Ich darzuͦ mit
-thun / noch darveon naͤmen / vnd
-die wortt des Cappittels zuͦ
-artwurt lassen /
-wingli/
-trag die Person des ei falttige
-und bus auch / Saghe mir Heer
-pfarrer / was heisßt hie wortt
-de er sspricht in dine wort
-wil Ich das net ußspreitten
-farrer
-at datt ist ds bevels des Herrn
-wingli
+zuͦ des netzes Inlassung /
+Pfarrer
+As Wie es Im text verfasset mit
+Allen Innhallt / wil Ich darzuͦ nut
+thuͦn / noch daruon naͤmen / vnd
+Im die wortt des Cappittels zuͦ
+antwurt lassen /
+Zwingli
+Ich trag die Person des einfalttigen
+vnd bins ouch / Sagen mir Herr
+Pfarrer / was heisst hie wortt
+Do er spricht In dinen wort
+wil Ich das netz ußspreitten
+Pfarrer
+Das Wortt Ist das bevelch des Herrn /
+Zwingli

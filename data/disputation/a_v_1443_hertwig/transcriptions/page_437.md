@@ -1,37 +1,32 @@
 # Seite 437
 
-s dem wortt gottes ubell / das bezun
-die /wortt des herre Matthei d
-Der hanllitt mitt / die da auch sagten / art
-Heir wir habenin dine namer wy
-P
-gesagt / vnd in dine mine / tufell usger
-triben / Se
-aberi rehtten gloden
-sinen
-nitt gethann sind si geheissen worde / best
-hafftig diner / dan die Ige Crist
-sells / oden Crfell uss de besaͤssien
-ttt uschrybe / von waͤgen des ni
-glouben / wie ddie weortt Mathaͤr
-Daoclarlhanotgen der gestalt ouch / Johach
-cs/ 1e ͦ warlich warlich sag Ich uͤch der
-da geloubt in mich / die werck so Jr
-thuͤn / wurdt er ouch thun / unnd groͤssere /
-durch den glouben alles samen / n die
-dess wir aach bezuͤgnps haben ie
-die uss dem gloͤuben Eristi die
-tufell usstriben / von Abrahan bevelche /
-wus der Schrifft / dan das gott, sich
-Irlasse / in unnsers Hertzunn durch der
-glouben / haben wir zi den Ephosenan/
-unnd uclassend vnns / wie vnnser
-Herr unnd bruͤder uff die Acta /
-wingli
-nnsere bruͤder / zuchen deher andre
-thuͤfft har/ dan die vser mei //
-ng bewaͤren / Manlich das die wur //
-igen vnd frucht / nittdes usserlichn
-vorttes sy / Si ans des glouͤbens/
-si selbs ekemen / das die din Seve
-Darun die tifell nitt haben usgetabe
+Der handlott mitt dem wortt gottes ubell / das bezugen die wortt des herren Matthe 7. / die da ouch sagten / Herr
+Herr Wir haben In dinen namen wyß
+gesagt / vnnd In dinen namen / die tufell ußge //
+triben / So si es aber In rechtten glouben
+nitt gethan hatten / sind si geheissen worden / boß //
+hafftig diener / dann die Junge Criste
+selbs / den Tufell uss den besaͤssnen
+nitt ußtryben / von waͤgen des miss //
+gloubens / wie die wortt Mathei 17
+De clarlich anzoͤigen / der gestalt ouch / Johannis
+16 14 / warlich warlich sag Ich uch / der
+da geloubt In mich / die werck so Ich
+thuͦn / wurdt er ouch thuͦn / vnnd groͤssere /
+durch den glouben alles samen / wie
+dess wir ouch bezugnuß haben Luce
+9. die uss dem glouben Cristi die
+tufell usstriben / von Abraham bevelchen
+wirs der Schrifft / dann das gott / sich
+Inlasse / In vnnsere hertzen durch den
+glouben / haben wir zuͦ den Ephesen am
+3. / vnnd verlassend vnns / wie vnnser
+herren vnnd bruͤder uff die Acta /
+Zwingli
+Vnnsere bruͤder / Zuchen dehein andre
+schrifft harin / dann die vnser mei //
+nung bewaͤren / Namlich das die wur //
+kungen / vnnd frucht / nitt des usserlichen
+worttes syen / Sunders des gloubens.
+So si selbs erkennen / das die Sun Sceue
+Darumm die tufell nitt haben ußgetriben

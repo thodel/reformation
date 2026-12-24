@@ -1,33 +1,17 @@
 # Seite 206
 
-schlafft flüss, erhalten werdend. Sonnder allain ist
-ir fürnemmen, die warheit vom göttlichen wort
-erforschen, ob der artickel in göttlicher schrifft
-bestandend, oder ir widersprechung, ir sichend
-ouch wie sich des, so der artickel hie guͦt
-komend , so trülich zesamen halten , darumb bitt
-und erman, ich üch abermals umb gepiettenn
-2
-Die widersprechen wellend üch ouch zesamen tuͦn
-ein andernn trostlich sin, mitt helffen thän, schriben
-und reden, das wendend unser gnädig herrn
-zum hochsten wol vergut unnd also ein gnädig
-Wolgethert mitt groser danckbarkeit annämen.
-Doch das allweg bescheche , vor der ordnung
-innhalt und anweisung deß geschristenlichenn
-darumb angesorchnen mandat .
-R.
-S.
-deren
-erben ,
-das
-jeder
-einem
-ſich
-im morgen
-1526 .
-ihm
-ichte
-und
-allen
-S.
+schlüßt / flüßt / erhalten werdend / sonnder allein ist
+ir fürnemmen die warheit vom göttlichen wort
+zuͦ erforschen / ob die artickel in göttlicher schrifft
+bestandend / oder ir widersprechung / ir sechend
+ouch wie sich die / so die artickel für guͦt
+kennend / so trülich zesamen halten / darumb bitt
+vnd erman ich üch abermals / vmb gotz willen
+ir die widersprechen wellend üch ouch zuͦsamen tuͦn /
+ein anderen trostlich sin / mitt hilff rhat / schriben
+vnd reden / das werdend vnser gnädig herren
+zum höchsten / wol verguͦt / vnnd alß ein gnädig
+wollgefallen / mitt groser danckbarkeit annämen //
+Doch das das allweg bescheche / nach ordnung
+innhalt vnd anwisung deß geschristenlichenn
+darumb angesechnen Mandatz . /

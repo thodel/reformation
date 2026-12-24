@@ -1,41 +1,29 @@
 # Seite 446
 
-Infuͦret
-wacheyt Cristi verstande wie / sellichs / Lütt der
-worts wäͤsenlich sin/
-colampadins
-Ass der antwürtt , So gegeben Jst / uber
-die wortt / das ist min lyb / So ouch in /
+warheyt Cristi verstanden wie / sollichs / Lutt des
+worts waͤsenlich sin /
+Ecolampadius
+Usß der antwurtt / So gegeben ist / uber
+die wortt / das ist min lyb / So ouch In//
 gezogen sind worden / figur des altten
-gesatzes / möcht man Hie ouch antwurt
-enpfanen haben / vnd waͤresbillich
-man Hievor nit gegruͤndt Ist /
-dem
-inuwen gesatz eitt einen Satten Spruch /
-das man sich nitt unerwunde mitt
-figme zubewaͤren , de doch diewyl
-er dise figur / uss den r yodi
-Wie das bluͤtt gespraͤngt sye worden
-uff das vols suutt wolthe darby
-gesagt,/ das Jst das blit der Puͤndtnisß
-m̈tt uͤch getroffen / dient sollche figne
+gesatzes / moͤcht man hie ouch antwuͤrt
+enpfangen haben / vnd waͤre be billich
+So man hievor nit gegruͤndt ist /
+In dem nuwen gesatz mitt einen Satten Spruch /
+das man sich nitt underwuͤnde mitt
+figuren Zuͦbewaͤren / Jedoch diewyl
+er dise figur / usß den 24 Exodi
+Infuͤret
+Wie das bluͦtt gespraͤngt sye worden
+uff das volk / mitt wortten darby
+gesagt / das ist das bluͦt der puͤndtnisß
+mitt uch getroffen / dient sollche figur
 nitt uff das nachtmal / Es haben
-oüch die Jun dehen bluͤtt darvon
-git rcken das nan allso rechnug
-fassen moͤcht / solche figur dachaͤr
-deren Aber unser puͤndtnusß / ist
-Allein im neutz versichret wold nach
-dem ewign ratt gottes / der sin einge/
-bornen / sim vnb siner unnschnaͤchelich
-gehorsame willen biss in den tod hab
-e
-le
-Dt
-I
-us
-d
-h
-hith
-vrt
-rtlt
-3
+ouch die Juden dehein bluͦtt darvon
+getrunken das man Allso rechnung
+fassen moͤcht / solche figur dahaͤr
+dienen / Aber unser pundtnisß / ist
+Allein Im cruͤtz versichret worden / nach
+dem ewigen ratt gottes / der sin einge//
+bornen / Sun / umb siner unußspraͤchenlich
+gehorsame willen bisß In den tod hingab

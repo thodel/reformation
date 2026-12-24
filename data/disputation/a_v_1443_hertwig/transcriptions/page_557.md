@@ -1,40 +1,32 @@
 # Seite 557
 
-lich
-At bzt
-ritt apfeten/ darn greir haben wir/ eilertt
-das heist nitt alls si opsertenWir he/
-ben d hebreas
-Sied si nitti all
-Dienstbarliche geist / da haben wir grech
-Wiorsstirs griovalas /da würdt sich gar ubell
-rymen wölt man es verdollmetschen /o
-e
-liche geiste / derglychen haben wir zi
-mern / von dem weeltlichen gewallt/
-das er en dienerin so
-Sower 1
-Liturgtos
-Ee
-e /des Herrn zuͦ
-haor wir oüch
-gidins /
-as er spricht, der Sillogisius / sye
-nitt uffgeluͤszt / Sorich Ich / das er
-gengsend uffgeloszt werd / So mar
-die rer Sach recht wstind / Aberz
-worer erkadtusß Sorachen wir / das //
-der Schrifft gerodt wurdt vor
-zweerley epfer Cristef
-Frsten / von de bpfer / das da verbracht
-Ist dauich eCristium am holt, des hei //
-ligen nutzes, desellig uffopfzg
-it Saacramentlich wie wir saghen
-dist alleir ein mal beschechen
-volkomen gemacht Jin ewikat Send
-Allso Is ess war / das Cristus
-nitt men nag lydlich uffgeopfett
-verre / alls wenig Als widersterben
-ie ardre uffopfrung /
-Ist geistlich /
-de gott den vattr die eisee uffepfn
+nitt opferten / dann grece haben wir λειτουργουν
+των das heißt nitt alls si opferten / Wir ha //
+ben ad Hebreos 1o / Sind si nitt all
+dienstbarliche geist / da haben wir grece
+λειτουργικὰ πνεύματα da wuͤrdt sich gar ubell
+rymen / woͤlt man es verdollmetschen / opfer //
+liche geiste / derglychen haben wir zun
+Roͤmern / von dem weltlichen gewallt /
+das er ein dienerin sye / des Herren / zuͦ /
+den Roͤmern 15 / da haben wir ouch /
+λειτουργὸς Liturgios
+Egidius /
+das er spricht / der Sillogismus / sye
+nitt uffgeloͤsßt / Sprich Ich / das er
+genuͦgsam uffgeloßt werd / So man
+die rer Sach recht verstuͤnd / Aber zuͦ
+merer erkandtnisß Sprachen wir / das
+In der Schrifft geredt wurdt von
+zweyerley opfer Cristeß / Zuͤm
+Ersten / von dem opfer / das da verbracht
+Ist durch Cristum am holtz des hei //
+ligen cruͤtzes / dieselbig uffopfrung
+Ist nit Sacramentlich wie wir sagen
+unnd Ist allein ein mal beschechen
+volkomen gemacht In ewikeyt / und
+Allso Ist es war / das Cristus
+nitt mer mag lydlich uffgeopfert
+werden / alls wenig alls widersterben
+Die andre uffopfrung / Ist geistlich /
+da gott dem vattr die erste uffopfrung

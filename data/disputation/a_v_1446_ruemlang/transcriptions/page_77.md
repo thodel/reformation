@@ -1,54 +1,19 @@
 # Seite 77
 
-sein .
-habe
-habe
-kro
-habe
-habe
-5
-kirchen
-kro
-3
-ich
-octobris
-8
-H .
-11 .
-herren
-ihm
-3 .
-den
-habe
-Hans
-gedult .
-6
-8 .
-S.
-kirchen
-12 .
-6 .
-10 .
-15 .
-das
-wider vogt
-15 .
-1 .
-15 .
-8 .
-8 .
-NB .
-das
-8 .
-E .
-aber
-1 .
-das
-etc .
-16 .
-1695 .
-P
-1 .
-zu
-16 .
-11 .
+Vff donnstag früe anfangs vß ordnung miner
+gn herren von Bern ist durch der presides eroffnet von
+wegen der disputation die dann ettwas partyig
+geacht / vß dem das bi dem tisch der predicanten vil
+gelerter lüten sitzen bi dem andern gar niemant /
+vnd also trostloß / deßhalb gesagt / das die so wider
+den ersten artickel disputieren wellen / sich in das
+chor fügen / vnd ein geschickten wolberetten vß inen
+zeerwellen / der inen die red thüe / vnd die besten
+zuͦ im sitzen im helffen vnd raten / damitt die
+sachen gefürdert werden / dasselb ist auch den predicanten
+zuͦgelasen / vnd welich disputieren wellend beidersiten
+söllend das notwendig summarie in die fädern reden /
+vnd das ander vßlasen / vnd das in andern artickeln
+auch also gebrucht werde / darzuͦ einandern stüren
+vnd zedel überschicken mögen / vnd ob iemantt
+selbs witer darzuͦ reden / ist niemanten abgeschlagen /

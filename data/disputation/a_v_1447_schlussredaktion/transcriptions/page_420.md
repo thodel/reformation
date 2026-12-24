@@ -1,32 +1,32 @@
 # Seite 420
 
 Die vierd schlußred
-Cag Der atan ist der hells geist / Daruns
-ouch die ortt niat glich sind / vnd wirt sing wagn
-Daruß nit mogen / erzwingen/
-Pfarrer von sang:
-Ich antwurt Bul Cchrisis Cet iermals die
-goͤttlichen geistlichen ding mit vsserlichem anzaiget
-Alos do er hatt das euangelunn / lur siner goͤttlicher
-verheissung erofffnet / Ist Sshistus ein nitell
-sins goͤttlichen vatters / darzuͦ gewesen / derglichonn
-ouch die Apostell vom spruch Johannis am bxxp
-willsich damit In glicher wurde / zuͦ den worten /
-des nachenmales des hern / Disere woert nit glich
-nagensanden en ut den Rnign dn aroren da
-nchal Dester bass Iu glichnus griffenlichmachen
-vnnd erklaͤren / vnd dimit die wort Johannus nit
-gliches wesens / nebend / die wort des nachtmals
-Inseczen / werlen wir allso / Das In den /
-rarten nenend vnd essend / das ist nmn eyo vid
-trinkend all daruß das ist min bluͦt werde vns
+Cap. Der atam ist der heillig geist / Darumb
+ouch die ortt nitt glich sind / vnd wirt sin tropum
+Daruß nit mogen / erzwingen.
+Pfarrer von sant g:
+Ich antwurt kurtz Christus hat mermalls die
+goͤttlichen geistlichen ding mit vsserlichem anzoͤiget
+Allß do er hatt das Euangelium / lut siner goͤttlicher
+verheissung eroffnet / Ist Christus ein mittell
+sins goͤttlichen vatters / darzuͦ gewesen / derglichenn
+ouch die Apostell / vom spruch Johannis am xx cap.
+will ich damit In glicher wurde / zuͦ den worten /
+des nachtmalls des hern / disere wort nit glich
+machen / sonnder damit den verstand der worten / des
+nachtmalls dester basß In glichnuß vergriffenlich machen
+vnnd erklaͤren / vnd damit die wort Johannis nit
+gliches wesens / nebend / die wort des nachtmals /
+Insetzen / wellen / wir allso / Das In den /
+worten nemend vnd essend / Das ist min lyb / vnd
+trinckend all daruß / das ist min bluͦt werde vns
 mittheillt
 Zwingli
-o Dnnser brader orkent / Das die wort Jehennie
-am xxcap: Jesus hatt sy ankuchet /etc nit glich /
-denen worten / Das ist min lichnam vnd will :
-aber Damit bewert haben / Das die wort soͤllen ver //
-standen werden / vnder dem brot ist nimn lichnam/
-so wurde Im basß dienen / Das das wosser Inn die
-krug gefasset ist vnd zuͦ win gemacht weder dis
-ort / wellen hieby von dem anblasen / vnd
+So Vnnser bruͦder bekent / Das die wort Johannis
+am xx cap. Jesus hatt sy ankuchet etc nit glich sin
+denen worten / Das ist min lichnam, vnd will
+aber damit bewert haben / Das die wort soͤllen ver //
+standen werden / vnder dem brot ist min lichnam /
+so wurde Im basß dienen / Das / das wasser Inn die
+kruͤg gefasset ist vnd zuͦ win gemacht / weder diß
+ort / wellen hieby von dem anblasen / vnd /

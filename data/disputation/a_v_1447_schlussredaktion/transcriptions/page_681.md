@@ -1,32 +1,30 @@
 # Seite 681
 
-4
-24
-Die vij Schlusbred¬
-dem minenestimant, Dagt dant Saulie prum lo v
-rinthirim Das mocl eins fichlchen wirdt offen
-bar, dann der tag des herren, wirdt das erklaͤrenn
-wann es In dem fuͤr erklaͤrt wirdt ,/ vnd das werch
-eins Jecllichen, wie es sye, wirdt das fur bewaͤrenn /
-De ettlichs werck llaben wirdt, das Erdaruf hat ge¬/
-buwen, Er empfacht die belomug, Ob ettlichs werck
-erimmet, Eo lidet ein Schiden oder wiͤstigung, Er
-wirdt aber saͤlig, doch also,/ Ale durch dis fuͤr, Jaulus
-zigt hie nett, von dem für diser welt, dannes Jst nitt
-heilfam, noch von dem fuͤr der hellen,/ dann das sellig
-stoitz
-Crarchteldut hallir//
-Der halit tvalis ridt her vnde lomaruucg de/
-lie / nd itt vnn Jegfun, Dae Ist matvisugliß,
-Sunder die machit der worten fuuli silbe, Er
-verwist den Coruthern die Setten,/ Das kiner Sich
-Cephe, der ander tauli, derdeitt Apoll berumbt,
-wor Jst Paulus, Spricht Er nir Jst Apollo,
-Diener snid Si, Surch welich Jr sind glaulch wor¬
-den, vnd dassilb wie der herr Einem Jeden gaben
-het, Ich hab gepflantzyt, olli hats ligissen,
-Der gut het die vfiricthen haben/ Si ist nm
-vdir der de pflanzet, nach dee d bguist atnas
-Sunder gott/ dar die vfrichsan gibt, Dar alr ptlum //
-ot vnd der da brgust, Jst ouer wie der ander / Zu
-Jollicher aber wirdt ein lon empfichen, nach iner
+Die .vij. Schlußred /
+dem nüwen testament / Sagt Sant Paulus / prima Co //
+rinthiorum iijo. Das werck eins Jecklichen wirdt offen //
+bar / dann der tag des herren / wirdt das erklaͤrenn /
+wann es In dem für erklaͤrt wirdt / vnd das werck
+eins Jecklichen / wie es sye / wirdt das für bewaͤrenn /
+Ob ettlichs werck bliben wirdt / das Er daruf hat ge //
+buwen / Er empfacht die belonung / Ob ettlichs werck
+brünnet / Es lidet ein Schaden oder wuͤstigung / Er
+wirdt aber saͤlig / doch also / Als durch das für / Paulus
+sagt hie nitt / von dem für diser welt / dann es Ist nitt
+heilsam / noch von dem für der hellen / dann dasselbig
+Ist ewig /
+Berchtoldus haller /
+Der heilig Paulus redt hie / von der bewaͤrung der
+ler / vnd nitt vom faͤgfür / Das Ist nitt vnser gloß /
+Sunder die warheit der worten Pauli saͤlbs / Er
+verwist den Corinthern die Secten / Das Einer Sich
+Cephe / der ander Pauli / der dritt Apollo beruͤmbt /
+wer Ist Paulus / Spricht Er / wer Ist Apollo /
+Diener sind Si / durch welich Ir sind gloͤubig wor //
+den / vnd dasselb wie der herr Einem Jeden gaͤben
+hat / Ich hab gepflanczot / Apollo hats begossen /
+Aber gott hat das vfwachsen gaͤben / So Ist nun
+weder der da pflanczot / noch der da begüst / etwas /
+Sunder gott / der das vfwachsen gibt / Der aber pflancz //
+ot / vnd der da begüst / Ist einer wie der ander / Ein
+Jecklicher aber wirdt sin lon empfachen / nach siner

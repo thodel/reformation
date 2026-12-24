@@ -1,16 +1,15 @@
 # Seite 505
 
-ällen Jrs nitt glouͤben / dise wortt wollen
-nitt verstanch werd von unnserm Sacrament /
-wir sagen Cristus Ist Jm Sacrament
-under der gestallt wyns / unnd brotts / alle
-wir ungezwoyfflott glouben ffleisch unnd
-bluͤtt ziesin / Sunder gatt uff die letsten
-n wollicher der Herr si warnett / Es wend
-t
-schwaͤre kumbernusß vnd trubsal ufferstan
-e noch nie syen gesin / don anfang der willt
-wie dan den Rept / vor unnd nach alarlich
-anzöigt / das diser Spruch / nitt verstanden
-ol werde / geredt von distem Sarrament
-lybs vnnd bluͤtts Cristi /
+soͤllen Irs nitt glouben / dise wortt woͤllen
+nitt verstanden werden von unnserm Sacrament /
+So wir sagen / Cristus Ist Im Sacrament
+under der gestallt wyns / vnnd brotts / alls
+wir ungezwyfflott glouben fleisch unnd
+bluͦtt zuͦsin / Sunder gatt uff die letsten zytt /
+In wollicher der Herr si warnett / Es werden
+schwaͤre kumbernusß unnd truͤbsal ufferstan /
+die noch nie syen gesin / Von anfang der wellt /
+wie dann der Text / vor unnd nach clarlich
+anzoͤigt / das diser Spruch / nitt verstanden
+sol werden / geredt von diserm Sacrament
+lybs unnd bluͦtts Cristi /

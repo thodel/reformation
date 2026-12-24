@@ -1,29 +1,27 @@
 # Seite 47
 
-zwey mal
-Johis list an iij bysch Capitel
-yewelt dz ein cristenlicher
-byschof dry mal yewelt syge
-birt vff lyss sin yewelt
-Bercht steffly / Dise gschrifft hallt jch nitt
-vnder schniden sin / Das pet vnd ander
-nachkomen statth / Dan si hand en
-pfangen / den gwallt vff erden /
-zů binden vnd entbinden Si heyssen
-hirten denen zů gehoͤrt die herdt zů
-weydnen vnd regieren / Darum han
-jch vorgseyt gont die gschrifft vber
-vssers regieren ouch / die gschrifft
-vom namen dess houpts Io
-von dem hirtenampt Ist clar
-1 . re . 15 / sprach Samuel vss dem
-wort gottes zů Saul / So
-du kleyn warest in dinen ougen
+Johis hast du mich lyeb / ward zweymal
+Jm geantwurt Ja. du weist dz Jch
+hab dich lyeb / z sprach 3 mal vnd 3 mal ward Jm gseyt
+beweid scheffly / dise gschrifft hallt ich vest
+vnd gnuͦgsam sin das pe. vnd ander
+nachkomend statth. Chri habind en//
+pfangen / den gwallt uff erden /
+zuͦ binden vnd entbinden zuͦ wysen
+vnd leren dz gehoͤrt den wirden zuͦ
+zuͦ pietten vnd verpietten / dene han
+Jch vorgseyt goͤnt die gschrifft andern
+vndern regierenden goͤnt die gschrifft
+den namen des houpts so
+andern ze regieren / Jst clar
+1. Re. 15 / sprach Samuel vß dem oder
+Jn dem wort gottes zuͦ Saul / do
+du klein warest in dinen ougen
 da bist du worden ein houpt in
-den gschlechten Isra / am 6 . c . die
-fuͤrnemsten hoͤupter der voͤlckeren
-buce d / vff die anzogne gschrifft
-damit das h . gotz wort ernstlich
-gehandlet werd / wirt durch
-m . buͦchstab od h . geyst bewert
-werden / Sy sol uͤch bewaͤren der
+den gslechten Jsra / Amos. 6. die
+fuͤrnemesten houpter der voͤlckern
+buce. ant / uff die anzogne schrifft
+damitt das h. gwort gotts ernstlich
+gehandlet werd / wird durch
+m. bruͤder nach ordnung geantwurt
+werden / dz solt sich bewaͤren der

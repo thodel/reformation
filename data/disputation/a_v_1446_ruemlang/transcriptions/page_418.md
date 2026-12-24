@@ -1,30 +1,29 @@
 # Seite 418
 
-In keinem andern opffer gschicht die vermischlung
-des wins / dan allein In der mesß darus /
-so muͦß die mesß ein opffer sin /
-Zwinglj / Wir hend keinen andern verstand In prouerb:
-9 antzeigt / nach wie der Buͦchstab selbs lutt vnd
-der sinn vsß tregt / vnd ob glich dasselb ort also
-miste verstandn werdn / wie sis dargend das doch
-brott
-nit ist So stat also / die wißheitt hatt Ire opffer
-vffgeopffert / es sige dan die wißheitt hatt win
-vnd brott vffgeopffert / lassends bi rechtem /
-verstand der gschrifft blibn
-G Ich bliben bi minem vordrign verstand wie geant/
-wuͤrtt ist / der ist ouch bestättgett Durch den
+In keinem anderen opfer gschicht die vermischung
+deß wins / dann allein in der meß darumb /
+so muͦß die meß ein opfer sin /
+Zwingli / Wir habend keinen anderen verstand in proverb.
+9 anzeigt weder wie der buͦchstab selbs lütet und
+der sinn vermag / und ob glich dasselb ort also
+müste verstanden werden / wie sis dargeben das doch
+nit ist so stat also / die wißheit hatt ire opfer
+uffgeopfert es stat nitt die wißheit hatt win
+und brot uffgeopfert / lasends bi rechtem /
+verstand der gschrifft beliben
+G Ich bliben bi minem vordrigen verstand wie geant//
+würt ist / der ist ouch bestätiget durch den
 helgen Ciprianum darbi lasend wirs beliben /
-Zwinglinus De uino In cipriano videatur /
-Bucerus vff den anfang her Berchtolds gester anzug
-wil ich vff das kuͤrtzst ane alles wideräffren
-spruͤch
-antwuͤrten / Sag also / die [...] daselbs Im anfang
-gzelt / sind ettwil In der dritten vnd vierdn
-den schluͤssredn begriffen Dabi ichs ouch
-vfflasß fuͤr antwuͤrtt / Das aber die Mesß fuͤr ‖ ein guͦtt werck / geachtet werd / gschicht glich
-wie ouch mitt andern sacramenten / Die boͤsen
-priester wol vshoͤnd mitt verantwuͤrten / Ob
-aber die priester mitthelffer sigend ist der
-gschrifft nitt zuͦ wider / so ouch / alle menschn
-schuldig sind fuͤr ein andern zebittn
+Zwinglius / Ir tuͦnd dem Cipriano unrecht /
+Buͦchstab / Uff den anfang herr Berchtolds gester anzogen
+wil ich uff das kürtzst ane alleß wideräfferen
+antwürten / sag also / die gschrifft sprüch daselbs am anfang
+gemelt / sind ein teil in der dritten / und ein teil
+in der 5ten schlußred begriffen Darumb ich si ietz
+ußlaß zeverantwürten / Das aber die meß für
+ein guͦt werck / geachtet wirt / gschicht glich
+wie ouch mitt anderen sacramenten Die bösen
+priester wil ich ouch nitt verantwürten / das
+aber die priester mitthelffer siend ist der
+gschrifft nitt zuͦ wider / so ouch alle menschen
+schuldig sind für einanderen zebitten

@@ -1,38 +1,34 @@
 # Seite 142
 
-von
-ein vordern hopt vszglasen versumpt
-goͤttlich wort / werd wider nitt er nieman
-bewaͤrt vnd enpfil mich also den
-goͤttlichen worten so ich zogen hab von der
-kilchen / gschrifft / einem ieclichen cristelichen
-laͤser / fuͤr truw gsyn /
+ein verordett hopt nachgelasen vom von sinen
+göttlichen wort / werd wider mich da niemant
+bewären vnd empfil mich also den
+göttlichen worten So ich zogen hab / von der
+helgen geschrifft / einem ietlichen christenlichen
+läser / für min person /
 Zwingli / Ich hab das bispil nitt anzogen das
-gnug
-ich daruff das goͤttlich wort wellen
-gruͤnden / dan ein glichnisz dinet witer nit dan
-zuͦ erclaͤrung / wie ouch der heilg paulus
-ghalten ro: 1. zuͦ lichter geben das goͤttlich
-wort dester haͤller ze vassen demnach
-so erkent der pfarrer gott vnd den hern Jesum Christum
+ich daruff das göttlich wort gründen gründen welle
+Sonder / den einualtigen durch wol erkante
+dingen ding / wie ouch der helig paulus
+ghalt Ro. 1. inleitung geben das göttlich
+wort dester häller zuͦ verstan demnach
+do erkent der pfarrer gott den herrn Jesum Christum
 sinen behalter vnd aller welt / ouch ein
-hopt sin / disz sind alles wort desz pfarrers
-an
-lob
-als sy da vorstand / hab ich den gott
-der da verheisen hatt / was man in bitte
-so well er erhoͤren / das er vff den huͤttigen
-tag erhoͤrt hatt die frommen christen zuͦ Bern
-die den tag der tag / so offt aͤngstlich
-gebetten habend die finstren herzen zeerluͤchten
-das der vnser lieber pfarrer vnd bruͦder
+hopt sin / diß sind alleß wort deß pfarrers
+alß si hie vorstand / hiebi gloub lob ich den gott
+der do verheisen hatt / wenn man in bitte
+So well er erhören / das er vff den hüttigen
+tag erhört hatt die frommen christen zuͦ Bern
+die inn ietz der tagen So offt ängstlich
+gebetten habend / die finsteren hertzen zeerlüchten
+das der / vnser lieber pfarrer vnd bruͦder /
 von Appenzell / erkent das Christus der
-herr vnd gott sye / sin bhalter
-sye ouch aller welt behalter sye / dan
-so verr vnd soͤlichs vsz rechtem warem
-globen gerett / so wirt der pfarrer
-keins hopts keins behalters suͤst nienert
-vber vnd vsser andern warten noch verhoffen
-wirt im nachgon der samariter
-zuͦ Samarien burger vnd inwoner so
-er Jo: 4 / nach kumen vnd lerlichen
+herr Sin gott Sige Sie / Sin behalter
+Sie / ouch aller welt behalter Sie / dann
+Souern vnd Sölichs vß rechten waren
+glouben gerett / So wirt der pfarrer
+keinen hopt keinen behalter keinen liecht
+keinen vertröster andern behalter tröster / vatter noch vertröster
+nimer mer nachfragen dann welicher
+zuͦ dem brunnen kompt den dürst nimer
+mer Jo. 4 noch keinen andern heil /

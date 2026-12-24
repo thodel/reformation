@@ -1,36 +1,30 @@
 # Seite 445
 
-Davolt hatt sein evangelium das ist alle sin gmacht
-Durch die Offenbarung Jesu Christi amptgnon halb.
-uß der volg darus nitt, was der wessz rum
-opfer sich volgt auch nitt das die trifft
-Pauli zwiefelhafteig sye.
-der hertz apostel ret Hainrichen, das
-Der hoch und meist prieger werde bittet für
-die sind der mentschen, das hat auch seyn,
-gott das hlt Testament von anzeigen trun . 16 .
-wann darten was ein priester dessz altz
-verfangen, was guͦt ist, wüssen vertrösten.
-deß und den tag und satt glegen etc.
-.
-Bevolchen, was meister Hans anzücht von dem lot
-Aaron ist alles in Christo erfüllt, wenn
-disem fünfft . Capittel hyt folgen und er
-hatt ain tagsturn Christo etc.
-Munberger, doch bero sin trost.
-Bullinger und uß auch
-Buchstab, den anfang diser stellung, red und herrn Bertolden
-ungfarn hab ich tag mitt gar paüwirt und
-sag also, der gegen wirff, das der oppfert
-besser sin muͤß, im das groppen were, ist
-on geschrifft , wann niematt stammitt ußge-
-truch, wirth des leel besser begegn, dann
-das er geopfen hatt , wann
-gestalt wider
-sunderder
-nit somlicher
-der tuffen, so doch der loͤuff esser ist,
-dann der touffer, so hatt man
-Mannberge.
-heudt dato 1608
-Benolden .
+Bertoldus / Paulus hatt sin Euangelium das ist alle sin gschrifft
+durch die offenbarung Jesu Christi empfangen Gal 1.
+vsß dem volgt darus nitt das die mesß ein
+opfer sig / volgt ouch nitt das die gschrifft
+pauli zwifelhafftig sig. /
+Mannberger Paulus der helig Apostel / rett nammlichen / Das
+der hoch und oberist priester werde bitten für
+die sünd der mentschen / das hatt ouch bezü //
+gett das alt Testament / von vor anzeigt Num: 16
+wann Aaron was ein priester deß alten
+Testament / welicher gstanden ist zwüschen den leben //
+digen und den toten und hatt gebetten etc. etc.
+Bertoldus / Was meister Hans anzücht / von dem bett
+Aaron / ist alleß in Christo erfüllt / wie in
+disem fünfften capittel glich volget und er
+hatt am tag sines fleischs etc. /
+Mannberger Ich belib bim Text
+Bertoldus / Und ich ouch /
+Buͦchstab / Den anfang diser schlüßred von herr Bertolden
+ingefürt hab ich noch nitt gar verantwürt und
+sag also / der gegen würff / das der opferer
+besser sin müß dann das geopfert wirt / ist
+on geschrifft / wann nienart stat mitt ußge //
+truckten worten das Abel besser sig gsin / Dann
+das er geopfert hatt / wann in sömlicher
+gestalt / würde kein sundender sündender / priester dörffen
+tuon touffen / So doch der touff besser ist
+dann der töuffer / so hatt Maria der

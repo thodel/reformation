@@ -1,45 +1,33 @@
 # Seite 248
 
-3
-chullmeister /
-er anzug das wirselben / unnsen
-maͤchsten liebnn / alls vnns selbs
-Dient hiewider mitt / das man nett
-sthulldig sye / ouch ander dung
-zehaltten / wie vor gesagt ist / vnnd
-das man schuilldig sye / ouch nden
-durg zehaltte das nitt usgedruck ///
-ten worttin nit geschriben stand /
-heger Ich / das
-Er
-ir azo
-iy sprüch / des heiligen Cistan/
-lichen gloubeins / mitt ußgetruckte wortte
-wie wir si betten / Namlich / Er ist
-abgestigen den hellen, it
-gloub Jn die Heiligen Cristanlichen
-kilchen/ vnd ich gloub gemeinsame //
-der heiligen
-8 denselben
-Mtuz Sutzer
-er Schulmeiser fragt Diewyl
-Fir
-wir vermeinen / Allein der Biblise
-hrifft zoglouben sin , wo
-wir grid wolon / un mitt
-ußgehruͤckter
-zche va
-dry ArtickelltAs Heiligen Cistanlichn
-louͤbens / den erst / der Herr
-bewaͤren Jst abgestihn zu den Helle
-wir
-ndem us Sant Peteranige /
-hatt
-3
-3
-3
-In
-3
-as
-2
-sn
+Schuͦllmeister /
+Der anzug das wir soͤllen / unnsern
+naͤchsten lieben / alls unns selbs etc
+Dient hiewider nuͤtt / Das man nitt
+schulldig sye / ouch ander ding
+zehaltten / wie vor gesagt Ist / vnnd
+das man schulldig sye / ouch ander
+ding zehaltten / das mitt ußgedruck //
+ten wortten nit geschriben stand /
+Beger Ich / das Butzer mir anzoͤgen
+dry spruͤch / Des heiligen Cristan //
+lichen gloubens / mitt ußgetruͤckten wortten
+wie wir si betten / Namlich / Er Ist
+abgestigen zuͦ den Hellen / Item Ich
+gloub Inn die Heiligen Cristanlichen
+kilchen / vnnd Ich glouͤb gemeinsame
+der Heiligen /
+Martinus Butzer
+Der Schuͦlmeister fragt Diewyl
+wir vermeinen / Allein der Biblischen
+Schrifft zeglouben sin / Wo
+wir gruͤnden woͤllen / vnnd mitt
+ußgetruckter Spruchen Schrifft bewaͤren
+dry Artickell des Heiligen Cristanlichen
+gloubens / den ersten / der Herr
+Ist abgestigen zuͦ den Hellen /
+denselben
+bewaͤren
+wir /
+mit dem das Sant peter anzogen
+/ hatt

@@ -1,31 +1,27 @@
 # Seite 152
 
-Die erst Schlißrend
-59
-et aluin zues geben / wrdcn n dan le //
-hharren / welle / Das man die geistlichen wort
-hrist flaschecen onder da enigtlen des lalas
-verstan soll vnnd leret trost ly denn Sacramenten
-Item vernnschet die ware moͤn //
-zesuhen
-char Jesu gisti nit d ghen / Darn
-harnaub gehandes wint / so zangt mich de
-der gotes / vnd andre flben christen mit mil //
-Das wir des waes ols den luter abstan
-wie wen auch hot vnd mitt
-mussen
-Luter gloͤubig sin soͤllend / Darnebend aber so
-lang er prediget / Das Christus Jesus vnser/
-eng i
-bruͤder hallten / vnnd Im Disen Irthumb ver //
-tregen / Dan gat allein vnd nit wir In
-des entledgen nagen / wll er aber / vnnd
-sin huͦf vns goͤr verwerffen / Do frempen wir
-deas e versen ne
-vnnd nit dem luter / wie ouch nit dem /
-Bapst / Das endtlich vrtheill zuͦgestellet hatt //
-vnsere lieben brider genigt wol / wo man
-der Sun des glodens / nit vns eins ist //
-In
-Nenlich das vor alle nichs suͤd . vnd
-vis get diuch Christun allsi fran vnd
+Die erst Schlußred
+so got allein zuͦstat geben / wurde / er In Dem be //
+harren / welle / Das man Die geistlichen wort
+Christi fleischlichen wider Die einigkeit des gloubens
+verstan soͤlle / vnnd leret trost by denn Sacramenten /
+zesuͦchen . Item vermuͤschet die ware moͤn //
+scheit Jesu Christi mit Der gotheit / Daruon
+harnach gehandelt / wirt / so zwingt mich die
+eer gotes / vnd andre fromm christen mit mir /
+Das wir des worts / orts / Dem luter abstan
+muͤssen . wie wir ouch got vnnd nitt
+Luter gloͤubig sin soͤllend / Darnebend aber / so
+lang er prediget / Das Christus Jesus vnser
+einiger heilland sig / wellend wir In / fuͤr vnsern
+bruͦder hallten / vnnd Im disen Irthumb ver //
+tregen / Dann got allein / vnd nit wir / In
+des entledigen moͤgen . will er aber / vnnd
+sin huff vns gar verwerffen / So freuwen wir
+vnns des . Das der vatter sinem Sun Christo /
+vnnd nit dem luter / . wie ouch nit Dem /
+Bapst / Das endtlich vrtheill zuͦgestellet hatt /
+vnsere lieben bruͤder genuͤgt woll / wo man
+In der Sum des gloubens / mit vns eins ist /
+Nemlich Das wir alle nichts sind . vnd
+vns got Durch Christum allein fromm vnnd

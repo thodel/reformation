@@ -1,32 +1,32 @@
 # Seite 410
 
 Die vierd schlußred
-wrbrechen vnd woit Im gaich so nat sin / sin vs //
-legung hie bezebringen wie vorhin vnd wirt hie von
-vns aber / eins artlicher geredt wie es gepurt von
-Jaramemen zereden / Des wir vsß den nach //
+wir brechen / vnd wirt Im glich so not sin / sin vß //
+legung hie byzebringen / wie vorhin / vnd wirt hie von
+vns aber / eins artlicher geredt / wie es gepurt von
+Sacramenten zereden / Des wir vß den nach //
 komenden worten / ouch woll versten mogen so da
-volgt Denn wir vill sind ein brot vnd ein leb //
-Diewyl wir all eins brots theilhafftig sud / Dtem
-vair verlengnen nit In keinen / weg / Das wir
-essend den lyb Christ vnd trukeig sin oruͦtt /
-on die tend ld grstenn durch den geiden
-soloir geaiben / Das wir durch das liden Cheisei
-vot den zunerschen vater versunt sid / mi dadinch
-Das wir glouben / Das vnder dem brot wesenlich fis
-Der lyb Christi oder lyblich /n Das aber
-ger varedan ugter zuͦf n Den serich Johani
-am gercagt dis der her hatt angellesen vnnd ge //
-erochen / zuͦ Inen / nemend hin den heilligen gaist //
-standen wir aber eins nit Das der vsserlichatanet
-sagewesnlih der heilg geist / So hatt es ouchenit
-die mrnug Das Jn den aten westnlich vnd
-aiblih zugut wd der lls gest denapostlen
-Dann so der geist gotes un allen orten ist so /
-darff soͤllicher heillger geist keins Infuens /E
-hatt aber der her Christus / mit dem vsser //
-lichen zeichen zeversten geben wie er Inen vsß
-siner goͤtlicher krafft den geist geb In Ire heigen
-Hierung Die glychnus dienen vͤch In dhein
-Craitiif e sige derusen angeblasen denapaslen das
+volgt / Denn wir vill sind ein brot vnd ein lyb /
+Diewyl wir all eins brots theilhafftig sind / Item
+wir verleugnen nit / In keinen / weg / Das wir
+essend den lyb Christi / vnd trinckent sin bluͦtt /
+Aber das thuͤnd wir geistlich / durch den glouben /
+so wir glouben / Das wir durch das liden Christi
+got dem himelschen vatter versuͤnt sind / nit dadurch
+Das wir glouben / Das vnder dem brot wesenlich sig
+Der lyb Christi oder lyblich etc Das aber
+her Benedicht / wyter Infuͤrt / Den spruch Johannis
+am xx cap: Das der her hatt angeblasen vnnd ge //
+sprochen / zuͦ Inen / nemend / hin den heilligen geist /
+standen wir aber eins nitt Das der vsserlich atam
+Christi der sige dermassen angeblasen den apostlen das
 der atam
+sige wesenlich der heillig geist . So hatt es ouch nit
+die meynung / Das In dem atem wesenlich vnd
+liblich zuͦgefuͤrt werd / Der heillig geist den apostlen /
+Dann so der geist gotes ann allen orten ist so
+Darff soͤllicher heilliger geist keins Infuͤrens / Es
+hatt aber der her Christus mit dem vsser //
+lichen zeichen zeversten geben wie er Inen vsß
+siner goͤttlicher krafft den geist geb / In Ire hertzen
+Hierumb die glychnus dienen / vͤch In dhein

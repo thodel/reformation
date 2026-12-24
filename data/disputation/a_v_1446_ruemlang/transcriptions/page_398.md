@@ -1,57 +1,37 @@
 # Seite 398
 
-Walthi.
-Es leit nit an über gschrifft, ir hand
-jetzum, das wer den gediiten, das gekrüntzgetten lechman
-essend nu hatt etc . amplich gelitten , so müssen
-wir inn ouch empfängen, essem.
-U. L. Meyerum, sag ich, du ob doch ligen, ein andren des tags
-er wol
-dann in den er gelegen gsparen und genhemel
-gefaar werden, och ob er nie sye, etc., die gehept hab.
-Waltzers, ir dörffend, mey nitt fragen, gebond antwurt
-Pfarrer.
-eins kilch
-uff min selbsysenn, ob der lechman Christi liep,
-lich und empfflich gesessen werden.
-So er mich das fragt, obberlichem herren Lepelch und
-gassen werden , sprich ich , wie sonder der gehalten , under welliches
-in wäserlich mitt fleisch und mitt bluͦt
-ist , und das hab ich guogen davon , referat mich
-widerum uff minem dargeleitt gesträfft und ordnett,
-wie ich vor bißschlossen hab also ouch schir
-Walther. Wär er mit empfinden gessen. So ist er nit
-den sacrament, und er verspuren sich ouch
-Ich uffgeredt mich und acta, wie ich vor geschrifft hab, also auch het,
-frater.
-ehrm hanag der die pfarrer promstario
-vorbeus. Ich dich, so si in gestrafft in gaden und zuͦ hinder
-transsubstantiation, und disem buͦch gschriben,
-Iwengli von der Träffschenen das ist üwaltig
-deß bey liden kynnd, etc. Item ist gryfft ansetzten
-das die liebenn gottes, wie er bestan mag
-Ogurum, hat vorhanns Gesslerus an sig genommen.
-red
-das brot
-wort
-worden
-so. das das nit üch gern werd etc. ist auch gnugsam
-gehandlet, wie davor anzeigt ist.
-de
-der
-2
-haben
-1687
-eil
-Den
-So
-abend
-das
-und
-3
-litten
-ein
-ſieren
-deren
-hafft
-haben
+Walth. Es lit nit an üwer gschrifft Ir hand ver /
+iechen das wir den gedöten oder gekrützgetten lichnam
+essend / Nu hatt er empfintlich gelitten / So müsen
+wir inn ouch empfintlich essenn /
+Pfarrer von
+Appenzell /
+frag ich in / ob doch Christus ein andern lib hab
+dann in / dem er geliten gstorben vnd gen himel
+gfaren was sie / oder ob er me dann ein lib gehept hab /
+Waltherus Ir dörffend mich nitt fragen gebend antwurt /
+vff min Sillogißmum / ob der lichnam Christi lip //
+lich vnd entpfintlich geessen werde /
+Pfarer
+/ So er mich das fragt ob der lichnam Christi liplich vnd / entpfintlich
+geessen werde . /
+sprich ich nein sonder die gestalt / vnder welicher
+er wesenlich / mitt fleisch vnd mitt bluͦt
+ist / vnd das hab ich gnuͦgsam dartan / referier mich
+widerumb vff min dargeleite gschrifft vnd ad Acta /
+wie ich vor beschlossen hab also ouch hie /
+Waltherus / Wirt er nit empfintlich geessen / So ist er nit
+im sacrament / vnd er referiert sich ouch
+vff die Acta
+Pfarer / Ich referier mich ad Acta / wie ich vor beschlossen hab / also ouch hie /
+Waltherus . Ich Ouch /
+gehört harnach der drien pfareren protestation
+so si in geschrifft ingeleit vnd zuͦ hinderst
+in disem buͦch gschriben stat /
+Zwingli von der Transsubstantiation Transsubstantiation . das ist verwandlung
+deß brotz in den lichnam Christi ist gnuͦgsam anzeigt /
+das die nëbent gottes wort nitt bestan mag
+Christus hat abrahams geschlechts an sich genommen
+vnd nit das gschlecht deß brotz / Das brot wort /
+Jo. 6 / das brot / das ich üch geben werd etc. / Ist ouch gnuͦgsam
+gehandlet wie davor anzeigt ist /

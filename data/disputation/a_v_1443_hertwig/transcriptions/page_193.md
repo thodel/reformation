@@ -1,45 +1,32 @@
 # Seite 193
 
-Das hatt er inen gelerstott / Jo
-anis am apte / Namr
-o er sprach / Naͤnen hin den
-heilig
-ngeist
-Derr Berchtold /
-eiste sutos,/ sioche
-die ursach / warnn
-rstus
-Petro die Schlissil verhrissen
-hatt / So winrde er verstan / das dieselb
-venfeissung / all Appostell antrifft /
-dain eben / das gtrus
-bekendt hatt / das
-glaubt und
-istuns sye ein
-des laͤbendig gottes /
-das hand erch dindren
-bekunt und gloubt / Jo hans an
-iter / dar haben
-die lerstung der
-fan
-u ein
-chlisseln
-unach was er
-Htirebrigt
-st alles
-verntwurrt wilfaͤlttig / das er
-aber ver meirdt
-denheyt die
-Pettro syen in
-Schlusselg leistet
-nitt dere wortter weyd wne
-schaͤfflin / nag nit bestn /
-da
-schafflin weyde ein
-Hirtt sin sgebut Rle vre//
-digern /
-rstus Hatt
-Hirtten / unn nitt allen ei hiitten
-Sdens vil / iIngesatzt / ad Ephe
-vos
-Actor
+das hatt er inen geleistott / Jo //
+hannis am xxten / Naͤmen
+do er sprach / Naͤmen hin den
+heiligen geist / etc
+Herr Berchtold /
+Wenn Meister Jacob / saͤche
+die ursach / warum Cristus
+Petro die Schlussell verheissen
+hatt / So wurde er verstan / das dieselb
+verheissung / all appostell antrifft /
+dann eben / das Petrus gloubt und
+bekendt hatt / das Cristus sye ein
+Sun des laͤbendigen gottes /
+das hand ouch die andren
+bekent und gloubt / Johannis am
+vjten / darum haben Si ouch
+die leistung der Schluͤsseln
+empfangen / demnach was er
+harzu bringt / Ist alles
+verantwurt vilfaͤlttig / das er
+aber vermeindt / Petro syen in //
+sunderheyt die Schlussell / gleistet
+mitt denen wortten weyd mine
+Schaͤfflin / mag nit bestan /
+dan Schaͤfflin weyden / ein
+Hirtt sin / gebuͤrt allen pre //
+digern / dann Cristus hatt
+Hirtten / und nitt allein ein Hirtten
+Sunders vil / Ingesatzt / ad Ephe
+sios 4to / Actorum xxmo

@@ -1,44 +1,39 @@
 # Seite 195
 
-alls einem
-fürnaͤmen
-aller geben / das er aber spricht
-min gegeurff / haben so lan //
-gest verantwürtt mitt Schrifft
-g
-nenn / Sunders dre Schrifft
+allen geben / das er aber spricht
+min gegenwurff / haben si lan //
+gest verantwuͤrtt mitt Schrifft
+sag Ich nein / Sunders die Schrifft
 hab ich heitter vnd clarlich
-anzo gen, Nag himmmell /
+anzogen / Mag himmell /
 und ertrich nitt darwider / das
-r abes spraͤcchen/
-so er die Schlussell
-allein Haͤtte / so wurd er eie
-mïsse ein hirt sin / vrrung
-chrifft nitt / das wil
-anzoͤigen Hie an guj wyl
-vnnd
-e hatt
-Cristus, Petr
-die Schlussell Jnsi derheyt verheist
-Bedut uns ein si derbap
-oberkeyt / / vnnder den hirte Nuen
-ann xvij datt ers inen allen
-verheissen nitt die Schlüssell /
-ders zuͦbind / vnnd zuertbucd
-damenhaͤr, musß nitt darr
-ein hirt allein sin / darnn das
-er ein fürnamer ist / Alls in
-ren krieg / Ein oberster houptina Jst
-Int nitt das annder hayptlit
-auch syen / Alls in Ei augelo
-eito En hanptn
-gesan vnder eie anndren
-ou ptman / st ttdest nider
-ein hompfiangesim / danshaͤs
-gethan
-ngsam dargagen st / usß der
-hrifftt das innd Petro
-verheissen sird / de Sehlussell /
-und den an Semtdesterminder
-"vnnd
+Ir aber spraͤchen / So er die Schluͤssell
+allein haͤtte / So wuͤrd er einig
+muͤssen ein hirt sin / vermag
+die Schrifft nitt / das wil
+Ich anzoͤigen Hie am xvj / wyl
+von vnnd hatt Cristus / Petro
+die Schluͤssell / insuͤnderheyt verheis //
+sen / Beduͤt unns ein suͤnderbare
+oberkeyt / vnnd
 gewallt
+vnnder den hirten / Nun
+am xviij hatt ers inen allen
+verheissen / nitt die Schluͤssell /
+Sunders zuͦbinden / vnnd zuͦentbinden
+dannenhaͤr / muͦsß nitt darum
+ein hirt allein sin / darum das
+er ein furnaͤmer ist / Alls In
+einen krieg / das Ein oberster houptman Ist /
+Irt nitt das ander Houptluͤt
+ouch syen / Alls im Euangelio
+Centurio Ein houptman
+ist gesin under einem andren
+houptman / ist nittdestminder
+ein houptman gesin / dannenhaͤr
+genuͦgsam dar gegen gethan ist / usß der
+Schrifft / das dem Petro
+alls einem
+fuͤrnaͤmen
+verheissen sind / die Schluͤssell /
+und den andren / nuͤtdesterminder

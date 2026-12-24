@@ -1,36 +1,29 @@
 # Seite 76
 
-nitt anr / das der errig gott Cristus Jesus
-unns clarlochteroffmett hatt / den gewallt
-So er dem
-Gaulo geben der Apt
-Ist clar / vnnd die wortt / Hall / unnd luter /
-Der Berchtold
-Der Herr hatt bevolchen, sin got //
-lich wort zu verkunden den Ape //
-stelln alls sinen dienern / waͤr densch//
-aben geloubt, den haben si zuͦgesprach
-vergebung der Sund, unnd nitt die ver /-
-gebung der Suͤnd selbs geben, da
-uff a
-prrch
-hundteum
-zeigt an / das beuelch Cristi ge //
-ben einer Jeden kilchhöre / das der 1
-vnordenlich wandlott / in unver--
-schampter ergernuss sol verbannett / unnd
-ußgeschlossen werden Mattheiam
-Pun
-Wollichs euch Paulus zuͦ
-herint gethar hatt / alls wir ha //
-ben in der Ersten Eppistell an
-uten, Ich zewar spricht alls der
-alls
-mitt dem lyb nitt da bin, dochmitt
-dem geist geienwurttighab schen schen
-sollichs
-Im geist beschlossen, uber den si
-sollichs gethan hatt / in dem namnen
-unsers Jesu Cristi, Im uwer versam//
-Heren
-lung in munem geist / vnnd
+nitt ane / das der ewig gott Cristus Jesus /
+vnns clarlich eroffnott hatt / den gewallt
+So er dem Paulo geben hatt / der Text
+Ist clar / vnnd die wortt / haͤll / vnnd luter /
+Herr Berchtold
+Der Herr hatt bevolchen / sin goͤtt //
+lich wort zuͦverkunden / den Appo //
+stelln alls Sinen dienern / waͤr demsel //
+ben geloubt / den haben si zuͦgesprochen
+vergebung der Sund / vnnd nitt die ver //
+gebung der Sund selbs geben / der
+Spruch uff ad Thimoteum
+Zoͤigt an / das bevelch Cristi / ge //
+ben einer Jeden kilchhoͤre / das der / so
+vnordenlich wandlott / In vnver //
+schaͤmpter ergernuͤsß / Sol verbannott / vnnd
+vßgeschlossen werden / Matthei am
+xviij Wollichs euch Paulus zuͦ
+Chorinto gethan hatt / Alls wir ha //
+ben In der Ersten Eppistell am
+vten / Ich zewar spricht er / Alls der
+mitt dem lyb nitt da bin / doch alls mitt
+dem geist gegenwuͤrttig hab schon schon
+sollichs Im geist beschlossen / uber den so
+sollichs gethan hatt / In dem namen
+vnsers herrnn Jesu Cristi / In vwer versam //
+lung In minem geist / vnnd

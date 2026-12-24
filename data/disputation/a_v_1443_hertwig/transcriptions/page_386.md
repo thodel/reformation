@@ -1,32 +1,32 @@
 # Seite 386
 
-finma
-tiema würdt wideruͤm / Crucren fuͤrdmn ufsteileng
-was vieratte Heist / Nanlich ein gemenischafft //
-ein ußteilung / alls zun Roͤmern am gerr
-Paulus in glycher forn das wort
-kricht , So er spricht, Es hatt die vonNa //
-donia / vnd Achenia / für guͦtt an gesachen/
-Ein gemeirschafft zethun in die adien
-Beiligen / die da sind zu Jherisalem, Mas
-ist gemeinschafft da andas dan ein ust //
-teiluͤng / das si den armen / Hilfflich wolt /
-ten sie / vnnd e orinthiean, 8
-würdt wideruͤm / Crucren fuͤrdmn ufsteileng
-genomen / Allso ouch hie / der kelch der
-dancksagung oder benedinng / Jst ein ge //
-meinschaͤfft / das ist ein ußtvilngdes Eluͤtts
-Cristi vn das brott das wir lraͤchen , Ist
-ein ußtelung des lybs Cristi / kan min Herr
-oetor / mtr mitt schrifften erzwingen
-ein andren verstaͤnd / So wöͤllen wir Jun
-hören /
-Oecolampadius
-amntt nan uff der bn belib / So wil
-Ich / ettlich Jnred / sparen uisß uff sir
-tt , wöltt gern / das der widerteyl / der
-glychen ouchthatt / Es wil Harr Benedict
-noch lougin / das dehein ropuͤs vond
-gebrucht werd / frag Ich im / os
-vnecdochr / ouch einnenlopus sye / oder nitt /
-Pfarrer von Sant Gallin /
+kinonia /
+was κοινωνίαν Heißt / Naͤmmlich ein gemeinschafft /
+ein ußteilung / Alls zun Roͤmern am ga
+15 Paulus Jn glycher form / das wort
+bruͤcht / So er spricht / Es Hatt die von Ma//
+cedonia / unnd Achaia / fuͤr guͦtt angesaͤchen /
+Ein gemeinschafft zethuͦn Jn die armen
+Heiligen / die da sind zuͦ Jherusalem / Was
+Jst gemeinschafft da anders dann ein uß//
+teilung / das si den armen / Hilfflich wolt//
+ten sin / vnnd 2a Chorinthiorum / 8uo
+kinonia
+wurdt widerumm / κοινωνίαν / fuͤr Ein ußteilung
+genommen / Allso ouch Hie / der kelch der
+Dancksagung oder benediung / Jst ein ge//
+meinschafft / das Jst ein ußteilung des bluͦtts
+Cristi / unnd das brott das wir braͤchen / Jst
+ein ußteilung / des lybs Cristi / kan min Herr
+Doctor / mir mitt schrifften erzwingen /
+ein andren verstand / So woͤllen wir Jnn
+Hoͤren /
+Ecolampadius /
+Damitt man uff der bann belib / So wil
+Jch / ettlich Jnred / sparen bisß uff sin
+Zytt / woͤltt gern / das der widerteyl / der//
+glychen ouch thaͤtt / Es wil Herr Benedict
+noch lougnen / das dehein Tropus von
+Jnn gebruͤcht werd / frag Jch Jnn / ob
+Synechdoche / ouch ein Tropus sye / oder nitt /
+Pfarrer von Sant Gallen /

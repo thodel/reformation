@@ -1,30 +1,30 @@
 # Seite 483
 
-sind . Daruff min her Doctor vnß entscheiden
-vns mitt der gschrifft / das die wort nit mitt /
-tragen / oder nitt dar gereichet sye / so sy lutend /
+sund . Hieruff nun her Doctor vnß entscheiden
+vns mitt der gschrifft / Das die wort nit mitt //
+tragen / oder nitt dar gereichet sye / so sy lutend . /
 Ecolampadius /
-Vff sin frag wyter zuͦ antwurten vnd min ant /
-wurtt zebestaͤtigen / da ich gesagt hab / der her hat
+Vff sin frag wyter zuͦ antwurten vnd min antt //
+wurt zebestaͤtigen / Da ich gesagt hab / Der her hab
 Inen den kelch gebenn / find ich es allso Clar /
-by den Euangelisten / dan es stett allso Er nam
+by den Euangelisten / Dan es stett allso Er nam
 den kelch / es stett / nit er nam sin bluͦtt / vnnd
-dancket vnnd gab Inen vnnd sprach / trinckennd all
-daruß das daruß kan Je nitt anderschwo hin
-gerefferiert vnnd gelent werdenn / dann vff
-das vorhend wortt das der her den kelch geno /
-men hatt . Ich gloub ouch gentzlich her
+danckt vnnd gab Inen vnnd sprach / trinckennd all
+daruß / Das daruß kan Je nitt anderschwo hin
+gerefferiert vnnd gelent werdenn / . Dann vff
+das vorgend wortt / Das der her den kelch geno //
+men hatt / . Ich gloub ouch gentzlich her
 Benedicht setz nit die transsubstantiation
-Pfarrer v. s g .
-Ich blad mich der nitt
+Pfarrer v. s. g.
+Ich belad mich der nudtt
 Ecolampadius /
-Mitt den Baͤpffler die da sprechen der /
-her hab nit die substantz des wins darge /
-reicht / Aber die nachvolgende wortt
-des herren / die erklaͤren das dem gehoͤr der
-Apostell verstentlich / das Inen vorthin etwas
-dunckler beduͤtet wurd / von vßtheillung wegen /
-des verdiensts des liden vnnsers herren Jesu
-Christi Ist Im vorthin gesagt / das wir soͤliche
+Mitt den Baͤpstler / Die da sprechen / Der /
+her hab nit die substantz des wins darge //
+reicht / Aber die nachuolgende wortt
+des herren / Die erklaͤren / Das / Dem gehoͤr der
+Apostell / verstentlich / Das Inen vorthin etwas
+dunckler bedutet wurd , von vßtheillung wegen /
+des verdiensts des liden / vnnsers herren / Jesu
+Christi Ist Im vorthin gesagt / Das wir soͤllichs
 empfachen / nit allein In empfachung der
 sacramenten / sonnders ouch wie das Johannes /

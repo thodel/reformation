@@ -1,40 +1,32 @@
 # Seite 102
 
-357
-ob er von gott syr / Haru billrch mur
-eer Dotter verneinen nitt kamn / den
-das Die Schrifft geuteilot wie gehorz
-nog werden, u dem anndren v
-F
-den Spuch Matthei / der die kilch
-nitt hörtt hatt mi herr derter
-geantwuͤrtt / das sollicher Spruch
-verstand soͤlle werden von Suͤnden mialich
-ein bruͤder n de anndren suder /
-un nit vom gloubin dann dar Jnn
-soll richtter sin die Schrufft,/ unnd
-wiewol das alle die blossen wort
-sind mins Herrn dostors unnd mitt
-heiner Shrifft anzoͤigt / dar
-dan genug/ anckloch war / nein dar
-ler litt / vnnnd nütt usnimpt / darun
-er ouch In deheme anndren Sine zuͦ
-ziochen ungeitringn Ist dochso ninn
-an den verstand des dortorz
-fur den ersten teyl / Namnlich das das
-vverstand soͤlle werd / So Piner in sin
-rndderr suͤndet / unnd von der suͤnd /
-ch frag aber nin Herru Dopter
-wolcher höcher sund in sin naͤchsten
-möntsche in ein Cristliche gemeind
-den der / der do zwytracht uneiikeyt
-stifft / in unnsern unbeflerkten gelruben
-unnd der da ficht / wider den rechten
-vverstand / des wortt gottes / unnd miw
-er
-r
-en
-e
-3
-aer
-ech
+ob er von gott sye / Harum billich min
+herr Doctor / verneinen nitt kann / Dann
+Das Die Schrifft geurteilot (wie gehoͤrt)
+mog werden / Zu dem anndren . uff
+den Spruch Matthei / Der die kilch
+nitt hoͤrtt ec / Hatt min herr Doctor
+geantwuͤrtt / Das sollicher Spruch
+verstanden soͤlle werden von Suͤnden / namlich
+So ein bruͦder In den anndren suͤndet /
+vnnd nitt vom glouben Dann dar Inn
+soll richtter sin die Schrifft / vnnd
+wiewol das allein die blossen wort
+sind mins herrn Doctors vnnd mitt
+deheiner Schrifft anzoͤigt / Dann
+Dann genuͦgsamcklich waͤr / nein dar //
+zuͦ zesagen / Sunder so der Text
+clar luͤtt / vnnd nuͤtt vßnimpt / Darum
+er ouch In deheinen anndren Sinn zuͦ //
+ziechen vnnd zuͦtringen Ist / Doch so nimm
+Ich an den verstand des Doctors
+fuͤr den ersten teyl / Naͤmlich das das
+verstanden soͤlle werden / So Einer In sin
+Bruͦder suͤndet / vnnd von der suͤnd /
+Ich frag aber min herrn Doctor
+woͤlcher hoͤchen sund In sin naͤchsten
+moͤntschen In ein Cristliche gemeind /
+Den der / Der Do zwytracht vneinikeyt
+stifft / In vnnserm vnbefleckten gelouben
+vnnd der da ficht / wider den rechtten
+verstand / des wortt gottes / vnnd nuw

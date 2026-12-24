@@ -1,27 +1,26 @@
 # Seite 44
 
-buchstabiger / antwurt herr m . kuͦnrat hab
-verantwurt herr hecht in lange
-ane gschrifft vnd [...]
-anfan hab ein eigen folck vnnd
-ein rich der macht hab in sinem
-kuͤngrich gwaltiklich zuͦ regieren / Er hatt
-ouch gampter der gesetzt stath vnnd ordnung
-wie ein kuͤng gmacht hatt dasselbig
-ampter oder ordnung der statten vnnd
-gsatz haben ouch sin underthon oder
-Raͤt muͤgend aber nit darumb kuͤng
-gnempt werden /
-Nun sye es hiebi onfallsch das
-man belybe by s . pet / noch witer
-predigen old leren des s pet hatt ge/
-lert / moͤg aber darumb nit ein houpt
-gnempt werden vnd suls halb dz
-er nit hab den gwallt zuͦ regieren
-wan ich gschrifft darthuͤge dz s . pet
-den gwallt / von xpo empfangen hab
-houpt zeden uͤber ein christenl kh vnd
-dz nit allein fuͤr sich sunder in ewige //
-keit fuͤr sich vnd sin nachkomen /
-wen ich dz thuͦn so hoff ich darnach sy
-neben klein zuͦ thuͦn /
+bichtiger / antwert her m . bucer hab
+ein antwurg herin zogen ein lange
+red ane gschrifft gefuͤrt vnd vnd / gaͤben ein exempel von
+einem kunig der macht hab in sinem
+kungrich gwaltigklich ze regieren / Er hatt
+ouch dz wussen der gesatzten / statuten vnd ordnung
+wie ers dan genempt hatt / dasselbig
+wussen oder erkennen der statuten vnd
+gsatz haben In ouch sine Ire doctoren oder
+Raͤt / muͤgend aber nitt darumb kung
+genempt werden /
+Nun sye es hierin ouch allso das
+man belybe by sa. pet / mog meniger
+predigen oder leren des S pet hatt ge//
+lert / moͤg aber darumb nitt ein houpt
+genempt werden mangels halb dz
+Er nitt hab den gwallt ze regieren
+wen ich geschrifft darthethe dz S. pet /
+den gwallt von chro empfangen hab
+hie vff Erden uͤber die christel kh / vnd
+dz nitt allein fuͤr sich sonder in ewig//
+keitt fuͤr sich vnd sine nachkommen /
+wen ich dz thuͦ so hoff ich darnach sy
+vmb ein klein zuͦ thuͦn /

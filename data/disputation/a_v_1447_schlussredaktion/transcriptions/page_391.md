@@ -1,30 +1,30 @@
 # Seite 391
 
-pfarrer von Appen¬
-nnd nhnu e ar
+Pfarren von Appen:
+Vnnd ich mich vff die translation Jheronimi
 Pfarrer von Santg:
-vtt verlich vnns abermals / erkantuns de
-warheitt amen Allß fuͤrgeigen orden
-efunderau ne einen gesinden vertnnd nais
-ru e Jogn
-vnsers verstande Dienentszuͦ den worten den Infatiig
-des nachtmals des hern wie in den altri verfasset
-So nun die schenßred miner hern vnnd brlder
-Der predicanten In ordnung die iii verfacht den
-bo vnnd das blut Christi / nit westulich vnnd
-lyblich Inn dem brott der dancksagung moge
-empfangen werden // Dargegen Ich wie vor //
-malls / soͤllichs mitt Bilischer gschrifft bender thesa //
-ment woll bibracht moge werden vermeim vnd
-soͤllichs erstlich zuͦ einer bewaͤrung / min ich suͤr
-mch die wortt agachei am vlcj cap: Allso
-lintent Allß sy haben die abendmal geramnen
-samptlich / hatt Jesus genemen das brot / vnnd gebe //
-nediet / ouch brochen vnnd geben sinen Jungern vnd
-gesigt / nement vnnd essennd das ist min lyb der
+Gott verlich vnns abermals / erkantnus der
+warheitt Amen / Allß furgetragen worden,
+ist / furderlich zuͦ einem gesunden verstand / ettlich
+spruch vnnd erklaͤrungen vsß dem vj cap: Johannis /
+vnsers verstands dienent zuͦ den worten der Insatzung
+des nachtmals des hern / wie in den acten / verfassen
+So nun die scheußred miner hern vnnd bruͤder
+Der predicanten In ordnung die iiij verfacht / den
+lyb vnnd das bluͦt Christi / nit wesentlich vnnd
+lyblich / Inn dem brott der dancksagung moge
+empfangen werden / Dargegen Ich wie vor //
+malls / soͤllichs mitt Biblischer gschrifft / beider thesta //
+ment woll bibraͤcht moge werden / vermein vnd
+soͤllichs erstlich zuͦ einer bewaͤrung / nimm ich fur
+mich die wortt Mathei am xxvj cap: Allso
+luttent Allß sy haben das abendmall genomen /
+samptlich / hatt Jesus genomen / das brot / vnnd gebe //
+nediet / ouch brochen vnnd geben sinen Jungern vnnd
+gesagt / nement vnnd essennd / Das ist min lyb / Der
 glichen ouch / den kelch genomen / vnnd danck ge //
-sagt vnnd dnen geben sprecheide / trinckend all da //
-ruͤsß / Das ist min bluͦt des nuwen testamens
-welches fuͤr vill vergossen wirt zuͦ verzichung
-der suͤnd /  Der
-heilig peulie , e j cig Corith Das der
+sagt / vnnd Inen geben sprechende, trinckend all da //
+rusß / Das ist min bluͦt / des nuwen testaments /
+welches fur vill vergossen wirtt / zuͦ verzichung
+der sund / Derglichen zuͦstimmet / Der
+heillig paulus j Epistel / Corinth: am xj cap. Das der

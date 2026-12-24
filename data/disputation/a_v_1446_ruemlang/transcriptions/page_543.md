@@ -1,7 +1,5 @@
 # Seite 543
 
-dann ich mines gebubens und darus allweg
-und einen iede rechnung zegebnn bereit vnd
-willig bin.
-S.
-Heinrich
+Dann ich mines gloubens vnd lerens allweg
+vnd einem ieden rechnung zegeben bereit vnd
+willig bin. /

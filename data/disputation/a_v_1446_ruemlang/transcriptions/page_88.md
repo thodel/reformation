@@ -1,43 +1,39 @@
 # Seite 88
 
-Amman
-Prouincial ‖ nach dem gester [...] zuͦ Vesper Zyt
-vff min pitrag so ich huͤtt deßhalb erlanget
-ij primo Corint. / Das
-lexte
-wort sprichtt danne
-wol das der geistlich mentsch alle ding zuͦ
-vrteilen hatt / vnnd hab haruß bschlossen hab Das er
-ouch hab zuͦurteilen die gschrifft / Ist min herr D
-mir begegnett mitt antwurtt / Das soͤlicher
-text also zuͦverstan sige / Das waser ghandlet sol
-werden / das moͤge vrteilen der geistlich mentsch /
-gschrifft aber soͤlle nitt geurteilt werden dann Si
-sige von dem geist getriben darumb moͤge er Si nitt
-vrteilen / Aber mich bedunckend / so hatt die der
-widerparthy mir nottwendig nachgelassen / Das duch
-den geistlichen die gschrifft moͤg vnd soͤl geurtteilet
-werden / Da ie die gschrifft vrteilen heisset nitt die
-gschrifft verwerffen die vnß anzoͤigen durch die
-christenlichen kilchen ist worden als heilig vnd vom
-geist gottes dahar kommen Sunder es ist erkennen
-den geist der gschrifft vnnd ob Si vom geist gottes
-gschriben sig worden / Weliches die widerparthy mit
-allem nitt abschlahen kan noch mag / der heiligen
-soͤlichs
-Christenlichen kilchen / so Si doch inen selbs zuͦglassen
-vnnd fuͤrgnomen haben / dann Si ie ettliche buͤcher
-der heilgen gschrifft hoch loben eren vnd brisen
-alß die / die da voll sind deß geistes
-vnd vast gantz aplice alß die Epistel zuͦ
-den Roͤmeren das s Ewangeli Johis etc. / vnnd
-ander gschrifften vs glicherwyß in her von
-der kilchen alß heilig anzoͤigt ist worden ver/
-kleinen vnd verurteilen / alß die epistel sant
-Jacobs / das buͦch der heimlichen offenbarung
+Prouincial
+In namen deß herren Amen Ersam für: L christen
+vff min pitrag so ich hütt tan hab / belanget
+ij pünctli / das erst erst wie min herr doctor
+wie das der geistlich mentsch alle ding zuͦ /
+vrteilen hett / vnd ich haruß beschlossen hab / das er
+ouch hab zuurteilen die gschrifft / ist min herr D
+mir begegnett mitt antwurt . das sölicher
+text also zuverstan sig / das was do geurteilt sol
+werden / das mög vrteilen der geistlich mentsch
+schrifft aber sölle nitt geurteilt werden / dann si
+sig von dem geist gottes / darumb mög er si nitt
+vrteilen / aber minß bedunckens / so habe si die
+widerparthig notwendig nachzelasen / das durch
+den geistlichen die schrifft mög vnd söl geurteilt
+werden / dann ie die schrifft vrteilen heisse nitt die
+schrifft verwerffen / die vns anzöigen durch die
+christenlichen kirchen ist worden alß alß helig vnd von
+geist gottes dahär komen sunder es ist erkennen
+den geist der gschrifft / vnd ob si von geist gottes
+gschriben sig worden / weliches die widerparthig nitt
+allein / nitt abschlachen kan oder mag / der heiligen
+Christenlichen kirchen / so si doch inen selbs sölichs zuͦgeleit
+vnd fürgenomen haben / dann si ie ettliche bücher
+der heligen gschrifft hoch loben eren vnd brisen
+alß die / die da gantz gantz voll siend deß geistes
+vnd deß euangeliums / alß die Epistel zuͦ
+den Römeren das Euangelium Jois etc. vnd
+andere gschrifften ob si glich in har von
+der kirchen alß helig eracht ist worden ver //
+kleinen vnd vrteilen / alß die epistel sant
+Jacobs das buͦch der heimlichen offenbarung
 vnd derglichen ander // Warumb solte
-dann nitt fuͦg
-vnd macht haben die gantz
-gmeind heilig Chri: kilch den geist
-der gschrifft zuͦ vrteilen / vnnd anzoͤigen
-wa har Si gschriben sige worden /
+dann nitt fuͦg vnd macht haben die gantz
+gemeind heilig Chr: kirchen den geist
+der schrifft zuͦ vrteilen / vnd anzuͦzeigen
+von wem si gschriben sig worden /

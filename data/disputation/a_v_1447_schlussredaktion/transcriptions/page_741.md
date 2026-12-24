@@ -1,30 +1,31 @@
 # Seite 741
 
-Cristenloche Jeligion, zucht, glouben vnd laben / vil
-andert, naͤch dem wort gottes gestaltet, danm bischar
-von Jömischer filchen, Capstlichem gwalt vnd Je¬
-giment von allein vorwantem gristlichem Stand
-t v nd nd gemnd Der mis
-sen, das wir nitt allein, von Christenlicher warer
-fremkiit vnd gattselibrit, Agrfallen In alle listes
-sunder mitt anentschen botten Satzuͤngen vnd zut/
-dunclen, ouch vorwanten gotodinsten , Coremomen
-nusten mt ziet Cenflich fu libndig nd
-dt Sdern rusnastr aen lrdn, vnd
-en ein ellrnde varaltote hewonheit gebricht, das
-das lebendig ewig warhaftig vort gotteb, vnder
-vus Christen / Ale frimld vnd vnleknnt ti trrig
-vnd vorfuirischcin anfang by monchem grichtet
-est worden, Drach harmtk allr grfircht vnnd
-mmen vnsczld d ldeins, ich din ltrn vnd vor
-kntin ge vn tig nd en g nit grich
-r iche atrl ntes grissen
-erschrockenlicher Straf mil virdeg, Diewelaber gott /
-das Circht, En aller vnser blintheit, dier warhait/
-en ten ensir shwren fichnb, die gnnd, tn
-mitten vnser boschrit vnd alfal, Als ein getruͤr /
-er lingniutiger barmherziger gott vnd vitter/
-ndi
-sriche nt vndumlbickte Sundi mit guist
-d v wunten gtedanste, vnlicho dum oc
-zunst en vsen Eernin gelitt / Nach dem Eremce
+Cristenliche Religion / zucht / glouben vnd laͤben / vil
+anders / nach dem wort gottes gestaltot / dann bißhar
+von Roͤmischer kilchen / Baͤpstlichem gwalt vnd Re //
+giment / von allem verwaͤntem geistlichem Stand /
+gelert vnd gepredyot Ist / In der gemeind / Der mas //
+sen / das wir nitt allein / von Christenlicher warer
+fromkeit / vnd gottsaͤlikeit / Abgefallen In alle laster /
+sunder mitt mentschen botten Satzungen vnd guͦt //
+duncken / ouch verwaͤnten gotsdiensten / Ceremonien /
+verdiensten mitt gelt koͤuflich / fuͤr laͤbendig vnd
+todt / Solicher maß verstrickt / verwirt / beladen / vnd
+In ein ellende veraltote gewonheit gebracht / das
+das laͤbendig / ewig warhaftig wort gottes / vnder
+vns Christen / Als / froͤmbd vnd vnbekant / Ja Irrig
+vnd verfuͤrisch / In anfang by manchem geachtot
+Ist worden / Ouch hiemitt alle gotsforcht / vnnd
+ware vnschuld des laͤbens / nach den botten vnd ver //
+botten gottes / von Jungen vnd alten / gar nuͤt geach //
+tot / Hierumb wir / billicher vrteil gottes / grosser
+erschrockenlicher Straf wol wirdig / Diewil aber gott /
+das liecht / In aller vnser blintheit / die warheit /
+In mitten vnser Schwaͤren Irthumb / die gnad / In
+mitten vnser boßheit vnd abfal / Als ein getruͤw //
+er langmuͤtiger barmherziger gott vnd vatter /
+gesendt hat / gebuͤrt vns / Soliche gnad nitt vßzuͦ //
+schlachen / mitt vndanckbarkeit / Sunder mitt gros //
+sem ernst anzunaͤmmen / nitt allein mitt reformation
+der verwaͤnten gotsdiensten / welichs dann vͤch
+guͤnstigen wysen herren gebuͤrt / Nach dem Exempel

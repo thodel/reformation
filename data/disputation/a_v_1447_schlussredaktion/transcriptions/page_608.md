@@ -1,43 +1,32 @@
 # Seite 608
 
-vn
-wnd
-aden
-e
-he
-tnie e
-r
-1
-rm
-27
-Die finffr Schluisend //
-iltr endchristlichen vrvm gutegnedende hae //
-an vilen orten, gnad hat gethan, Erleb von hin noch
-wol vnangetast, wir saͤchen noch nitt, am go vollom¬
-non geist der offenbirnng zuem/ Damitt aler
-Hab di diruch vsß wottlipsi nitt vericht werden,/ So
-rrichen Si nitt allein vff vrerdhalb har Sunder von
-dar zitt har der altraltnng bisseff zubunft dis
-herren, Durch den Endchrist verstan wir nitt
-ein Zunderliche porsen,/ Es Est zu guͤfter maß wol er¬
-# hot
-llart, wereich min ein zett lang, gesetzt an die Statt
-gottrs / vnd vff wilchen der Apostel Naulus Iu den
-hessalern, beduͤtgt hat/ Man morclt min allein,
-was ettlich lit anfacher, die da willen ei ander hopt
-der christlichen kilchen geen, dann Christum
-s undt
-fer asthe gebruct ennd de, vnd nch werden /
-Diet Bacrunant ebin vnd andeer Sticken, Erfundt/
-sich mol, wir man altretten Jst vom glouben,
-Dnfer ler richt zu dem gliuben, vnd wist nit vm
-lulin vn d e ruster
-ong oie hintnig dis libins
-vnstie et acllr hnt Ben
-vno zn i ilce mt n de Dechen ein/
-mon he n Cistil zigt a
-di dehn u ndchristen nd guusin
-ch das En dier wiste gellichen
-Est, bedut gu gemeind christliche kilch da ille,
-dier Ss gottsallig mllen laben, dr lidende durch¬
-achtnuh umb Christi willen, Sacuudi ad Muuo¬
+Die fuͤnfte Schlußred /
+soͤlte endchristlich sin / wie von gots gnaden der herr /
+an vilen orten / gnad hat gethan / belib von Imm noch
+wol vnangetast / wir saͤchen noch nitt / ein so volkom//
+nen geist der offenbarung In Imm / Damitt aber
+die Spruͤch vsß Apocalipsi / nitt veracht werden / So
+reichen Si nitt allein vff vierdhalb Jar / Sunder von
+der zitt har der abtraͤttung / bisß vff zuͦkunft des
+herren / Durch den Endchrist / verstan wir nitt
+ein sunderliche person / Es Ist zuͦ guͦtter maß wol er//
+klaͤrt / wer sich nun ein zitt lang / gesetzt hat an die Statt
+gottes / vnd vff welchen der Apostel Paulus / zuͦ den
+Thessalern / beduͤtot hat / Man mercke nun allein /
+was ettlich luͤt anfaͤchte / die da wellen ein ander hopt
+der christlichen kilchen setzen / dann Christum /
+Man saͤche an / was gotslestrige ler / ettliche hundert
+Jar bisßhar gebrucht sind worden / vnd noch werden /
+der Sacramenthalben / vnd andrer Stucken / Erfindt
+sich wol / wie man abtraͤtten Ist vom glouben /
+Vnser ler richt zuͦ dem glouben / vnd wist nitt vom
+glouben / wie da Stat by dem Apostel / da Er tuͤtscht
+abtraͤnnung / das Ist abtraͤttung des gleubens /
+Der Apostel hat saͤlbs erkendt Actorum .xxͦ.
+wie gar bald / Schaͤdlich woͤlff / In die kilchen kom//
+men soͤlten / Item Johannes In siner Epistel zoͤigt an /
+das Schon by siner zit / Endchristen sind gewaͤsen /
+Hierumb ouch das wib / So In die wuͤste geflochen
+Ist / beduͤt ein gemeine christliche kilch / dann alle /
+die da gottsaͤllig wellen laͤben / die liden die durch//
+aͤchtung / vmb Christi willen / Secunda ad Thimo//

@@ -1,34 +1,30 @@
 # Seite 80
 
-43
-wollichs Ich doch gern von dem per //
-dicanten von Gern gehört hab / das
-er der Cristenlichne kilchen zuͦgibt /
-das Si ein bevelch hab zuverbanen
-Dann bißhär, der arnn guͦott frrm
-Cristen / ein grosse beschward gehapt
-hatt / alls Si gemeindt haben, von
-dem Ban der kilchen / Syttenmal /
-So nun / Jetz clarlich gehörtt ist von dem
-an muͤssen ussnott vollgen / ein
-gewallt darun Ich vestencklichen ustand
-unnd nitt Abwych / von dem gewallt der
-Christenlichen kilchen
-Herr Berchtold
-mrommen Cristen / zu guͦtten /
-allen zu hörenden / unnd zu küͤr //
-terung der Sach sol der pfarer
-vermercken uss den Euuangeli
-latthen amm epem
-wie
-es ein gestallt umb den van habe /
-Er ist
-von Cristo brüwolchen der
-kilchn / nitt dert Palle gemeinen
-Cristenlichen kilchen / dan die uff
-disen zytt nitt zesamen kompt / ouch
-nitt der kilchen, so Bapftt unnd
-Bischoff zesamen kommen dann
-das mitt grossem kosten besche//
-usst den uffmen sinder
-ch
+Wollichs Ich doch geren von dem pre //
+dicanten von Beren gehoͤrt hab / das
+er / der Cristanlichen kilchen zuͦ gibt /
+das Si ein bevelch hab zuͦverbannen /
+Dann bisßhaͤr / der armen guͦtt frumm
+Cristen / ein grosse beschwaͤrd gehept
+hatt / alls Si gemeindt haben / von
+dem Bann der kilchen / Syttenmal /
+So nun / Jetz claͤrlich gehoͤrtt Ist / von dem
+Bann / muͦsß vsß nott vollgen / ein
+gewallt / darumm Ich / vestencklichen bstannd
+vnnd nitt abwych / von dem gewallt der
+Cristanlichen kilchen /
+Herr Berchtold /
+Frommen Cristen / zuͦ guͦttem /
+allen zuͦhoͤrenden / vnnd zuͦ kur //
+tzerung der Sach / sol der pfarrer
+vermercken vsß den Evangelio
+Matthei am xviij den / wie
+es ein gestallt vmb den Bann habe /
+Er Ist von Cristo bevolchen / der
+kilchen / nitt der alle gemeinen
+Cristanlichen kilchen / Dann die vff
+disem zytt nitt zesamen kompt / ouch
+nitt der kilchen / So Baͤpst / vnnd
+Bischoff zesamen kommen / dann
+das mitt grossem kosten besche //
+chen muͤsßt / den offnnen Sunder

@@ -1,32 +1,26 @@
 # Seite 177
 
-Doctor Wolff Capito vnnd Martinus bucer pr //
-Dicanten / zu Strastburg / gegen einandern / nu ein
+Doctor wolff Capito vnnd Martinus bucer pre //
+Dicanten / zuͦ Straßburg / gegen einandern / nu ein
 zyt lang gehept / hie anzogen / vnd geantwurtet
-nit wyter wellen gestatten vor der gemeind
-zuͦ Bernn / Inn angesechner Disputaton ze //
-vollennden vnnd volstrecken / Dan wir von
-vnseren hern von Bernn / zu presidenten ver //
-ordnet sind / uber Ir antigkell / vnnd Dheins
-wegs uͤber einicherlei froͤmbder handlung
-vnd spen / so jemands wider den anndern
-mochte haben /
-ern aarumb wir
-vns begeben / Dem felbigen ampt / allein zuͦ Dienen /
-aber minem hern Vrovinciat erloubenn
-wir fry zereden / vnnd ze Disputieren / mit den
-preicanten von Bernn wider Ir fuͤrgenomen
-artigkell vsß goͤtlichem wort / nach ordnung
-vnnd ansechen / min ner gnedigen herren von
-Bernn /
-Damit kein kilch oder gemeind /
-nit
-Dhein person hie zugegen / oder anderschws werd
+nit wyter wellen gestatten / vor Der gemeind
+zuͦ Bernn / Inn angesechner Disputation / ze //
+vollennden / vnnd volstrecken / Dan wir von
+vnsern hern von Bernn / zuͦ presidenten ver //
+ordnot sind / vber Ir artigkell / vnnd Dheins
+wegs vber einicherley froͤmbder handlung
+vnd spen / so Jemands / wider Den anndern
+moͤchte haben / Darumb wir
+vns begeben / Demselbigen ampt / allein zuͦ Dienen /
+Aber minem hern prouincial erloubenn
+wir / fry zereden / vnnd ze Disputieren / mit Den
+predicanten von Bernn / wider Ir fuͤrgenomen
+artigkell / vsß goͤtlichem wort / nach ordnung
+vnnd ansechen / minner gnedigen herren von
+Bernn / Damit kein kilch oder gemeind /
+Dhein person hie zuͦgegen / oder anderschwo nit werd
 angedadlet / was Jeder gloubt oder nit gloubt /
-Daby wir Inn ouch pitten / flisslich / Das
-er sich des wyter vndernem / zuͦ erluͤtrung
-Des handel / vnd Den span so er mit des
-predicrnten von Sersthurig hatt/ zuͦ antern
-ept
-wacten ten
-seter
+Daby wir Inn ouch pitten / flissßlich / Das
+er sich Des wyter vndernem / zuͦ erluͤtrung
+Des handels / vnd Den span so er mit Den /
+predicanten von Straßburg hatt / zuͦ andern

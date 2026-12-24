@@ -1,246 +1,268 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15 http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15/pagecontent.xsd">
     <Metadata>
         <Creator>agentic_historian ruemlang</Creator>
         <Created>2026-10-16T10:52:53Z</Created>
-        <LastChange>2026-12-11T15:16:40.078+01:00</LastChange>
+        <LastChange>2026-12-23T20:04:23.020+01:00</LastChange>
         <Comments>{"arbiter": "gpt-oss-120b", "geometry_from": "A", "models": {"A": "qwen3vl-medieval-german-v3", "B": "trocr-kurrent-xvi-xvii", "C": "qwen3.5-4b-german-kurrent-xvi-xix-page-v1"}, "models_present": ["A", "B", "C"], "pipeline": "agentic_historian ruemlang", "print_passage_score": 0.51, "summary": {"llm": 41}}</Comments>
     </Metadata>
     <Page imageFilename="Get" imageWidth="2479" imageHeight="3508">
+        <ReadingOrder>
+            <OrderedGroup id="ro_1798052663020" caption="Regions reading order">
+                <RegionRefIndexed index="0" regionRef="r_1"/>
+            </OrderedGroup>
+        </ReadingOrder>
         <TextRegion id="r_1" custom="readingOrder {index:0;}">
-            <Coords points="728,258 2320,253 2320,3009 757,2988"/>
-            <TextLine id="r_1_tl_1" custom="readingOrder {index:0;} atr {basis:llm-A;conf:0.70;}">
+            <Coords points="512,253 2320,253 2320,3009 512,3009"/>
+            <TextLine id="r_1_tl_1" custom="readingOrder {index:0;}">
                 <Coords points="776,259 2254,259 2254,358 776,358"/>
                 <Baseline points="776,331 988,316 1456,308 1899,314 2254,333"/>
                 <TextEquiv>
-                    <Unicode>gar nützit nutz ist. Siner mans ist</Unicode>
+                    <Unicode>gar nützit nütz ist / So verr mans essen</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_2" custom="readingOrder {index:1;} atr {basis:llm-C;conf:0.80;}">
+            <TextLine id="r_1_tl_2" custom="readingOrder {index:1;}">
                 <Coords points="772,343 2262,343 2262,438 772,438"/>
                 <Baseline points="774,391 1846,399 2262,417"/>
                 <TextEquiv>
-                    <Unicode>wolte (dann wie die ir red und</Unicode>
+                    <Unicode>woltz ( Dann wir hie nitt reden von der</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_3" custom="readingOrder {index:2;} atr {basis:llm-A;conf:0.40;}">
+            <TextLine id="r_1_tl_3" custom="readingOrder {index:2;}">
                 <Coords points="749,422 2234,422 2234,520 749,520"/>
                 <Baseline points="751,485 1733,475 2234,491"/>
                 <TextEquiv>
-                    <Unicode>fuͦgben ket, fers och, der er in plausß</Unicode>
+                    <Unicode>fruchtbarkeit sines tods / den er im fleisch</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_4" custom="readingOrder {index:3;} atr {basis:llm-A;conf:0.45;}">
+            <TextLine id="r_1_tl_4" custom="readingOrder {index:3;}">
                 <Coords points="770,494 2285,494 2285,623 770,623"/>
                 <Baseline points="772,555 1772,564 2285,580"/>
                 <TextEquiv>
-                    <Unicode>brettschatt etc. Der selb Cilidig ir ayd drey</Unicode>
+                    <Unicode>erlitten hatt ) die sele läbendig ze machen / darzuͦ</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_5" custom="readingOrder {index:4;} atr {basis:llm-A;conf:0.75;}">
+            <TextLine id="r_1_tl_5" custom="readingOrder {index:4;}">
                 <Coords points="780,599 2262,599 2262,700 780,700"/>
                 <Baseline points="782,661 1729,652 2262,668"/>
                 <TextEquiv>
-                    <Unicode>bedorffen, es gschrifft, das der liegen Christi</Unicode>
+                    <Unicode>bedarff es gschrifft / das der lichnam Christi</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_6" custom="readingOrder {index:5;} atr {basis:llm-A;conf:0.70;}">
+            <TextLine id="r_1_tl_6" custom="readingOrder {index:5;}">
                 <Coords points="784,680 2244,680 2244,797 784,797"/>
                 <Baseline points="786,758 1477,740 2244,748"/>
                 <TextEquiv>
-                    <Unicode>replitt grossen die sal tröste. Dann alle</Unicode>
+                    <Unicode>liplich geessen die sel tröste / Dann aller</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_8" custom="readingOrder {index:6;} atr {basis:llm-A;conf:0.65;} add {offset:30;length:3;}">
+            <TextLine id="r_1_tl_7" custom="readingOrder {index:6;}">
                 <Coords points="788,783 2314,783 2314,898 788,898"/>
                 <Baseline points="790,849 1240,834 1616,832 2314,855"/>
                 <TextEquiv>
-                    <Unicode>nott, und der schrifft allein dem gottlichen</Unicode>
+                    <Unicode>trost / in der schrifft / allein den dem göttlichen</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_9" custom="readingOrder {index:7;} atr {basis:llm-A;conf:0.50;}">
+            <TextLine id="r_1_tl_8" custom="readingOrder {index:7;}">
                 <Coords points="793,859 2190,859 2190,987 793,987"/>
                 <Baseline points="795,948 976,929 1143,925 2190,941"/>
                 <TextEquiv>
-                    <Unicode>glaß zygen, wen, alsß von deis der</Unicode>
+                    <Unicode>geist zuͦgeben wirt / Alß von Jois dem</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_10" custom="readingOrder {index:8;} atr {basis:llm-B;conf:0.20;}">
+            <TextLine id="r_1_tl_9" custom="readingOrder {index:8;}">
                 <Coords points="805,956 2285,956 2285,1081 805,1081"/>
                 <Baseline points="807,1024 1048,1013 1403,1011 2285,1030"/>
                 <TextEquiv>
-                    <Unicode>Xiij axittel siss uff des xviij belatri</Unicode>
+                    <Unicode>xiiij capittel biß vff das xviij vilfälti//</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_11" custom="readingOrder {index:9;} atr {basis:llm-A;conf:0.60;}">
+            <TextLine id="r_1_tl_10" custom="readingOrder {index:9;}">
                 <Coords points="786,1050 2258,1050 2258,1150 786,1150"/>
                 <Baseline points="786,1111 1526,1101 2258,1115"/>
                 <TextEquiv>
-                    <Unicode>kletz anzaigt wirt. Das aber erych ist</Unicode>
+                    <Unicode>klich anzeigt wirt. Das aber anzogen ist</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_12" custom="readingOrder {index:10;} atr {basis:llm-A;conf:0.65;}">
+            <TextLine id="r_1_tl_11" custom="readingOrder {index:10;}">
                 <Coords points="784,1124 2293,1124 2293,1228 784,1228"/>
                 <Baseline points="786,1200 1497,1181 1760,1181 2293,1198"/>
                 <TextEquiv>
-                    <Unicode>der Conkloster selb nun allen seisen, denen</Unicode>
+                    <Unicode>der danckbarkeit halb / in allen spisen / dienet</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_13" custom="readingOrder {index:11;} atr {basis:llm-C;conf:0.78;}">
+            <TextLine id="r_1_tl_12" custom="readingOrder {index:11;}">
                 <Coords points="770,1210 2244,1210 2244,1321 770,1321"/>
                 <Baseline points="772,1268 2244,1278"/>
                 <TextEquiv>
-                    <Unicode>nitt hie sach, wir sagend on zwiffel, das</Unicode>
+                    <Unicode>nitt zur sach / wir sagend on zwifel das</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_14" custom="readingOrder {index:12;} atr {basis:llm-A;conf:0.55;}">
+            <TextLine id="r_1_tl_13" custom="readingOrder {index:12;}">
                 <Coords points="760,1299 2230,1299 2230,1389 760,1389"/>
                 <Baseline points="762,1358 2230,1350"/>
                 <TextEquiv>
-                    <Unicode>mitt allem danckbapstum umb</Unicode>
+                    <Unicode>man nitt allein / danckbar sol sin / vmb</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_15" custom="readingOrder {index:13;} atr {basis:llm-B;conf:0.60;}">
+            <TextLine id="r_1_tl_14" custom="readingOrder {index:13;}">
                 <Coords points="766,1377 2232,1377 2232,1486 766,1486"/>
                 <Baseline points="766,1432 2232,1445"/>
                 <TextEquiv>
-                    <Unicode>wergen und alle gutät , die wagtt bewisse</Unicode>
+                    <Unicode>narung vnd alle guͦtät / die vns gott bewißt</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_16" custom="readingOrder {index:14;} atr {basis:llm-C;conf:0.70;}">
+            <TextLine id="r_1_tl_15" custom="readingOrder {index:14;}">
                 <Coords points="762,1471 2281,1471 2281,1571 762,1571"/>
                 <Baseline points="764,1531 1609,1519 1987,1540 2281,1540"/>
                 <TextEquiv>
-                    <Unicode>und das zuͦ aller zit, so von ouch das wir und</Unicode>
+                    <Unicode>vnd das zuͦ aller zit / sonder ouch / das wir im</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_17" custom="readingOrder {index:15;} atr {basis:llm-A;conf:0.55;}">
+            <TextLine id="r_1_tl_16" custom="readingOrder {index:15;}">
                 <Coords points="768,1553 2262,1553 2262,1662 768,1662"/>
                 <Baseline points="770,1612 1518,1610 1881,1631 2262,1641"/>
                 <TextEquiv>
-                    <Unicode>darüber söllend sin, so er uns wellen</Unicode>
+                    <Unicode>danckbar söllend sin / so er vns widerwer//</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_18" custom="readingOrder {index:16;} atr {basis:llm-A;conf:0.60;}">
+            <TextLine id="r_1_tl_17" custom="readingOrder {index:16;}">
                 <Coords points="774,1623 2269,1623 2269,1769 774,1769"/>
                 <Baseline points="776,1687 1172,1685 2269,1734"/>
                 <TextEquiv>
-                    <Unicode>helffen und uns in selben hochstryben</Unicode>
+                    <Unicode>tikeit zuͦfügt / vnd vns im selben hochschetzen / das</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_19" custom="readingOrder {index:17;} atr {basis:llm-C;conf:0.55;}">
+            <TextLine id="r_1_tl_18" custom="readingOrder {index:17;}">
                 <Coords points="819,1709 2285,1709 2285,1853 819,1853"/>
                 <Baseline points="821,1765 1129,1769 1275,1783 1685,1789 2285,1814"/>
                 <TextEquiv>
-                    <Unicode>ist erklaren, das wir den aller gedingen</Unicode>
+                    <Unicode>ist erkennen / Das wir der edlen kinderen gottes</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_21" custom="readingOrder {index:18;} atr {basis:llm-C;conf:0.60;}">
+            <TextLine id="r_1_tl_19" custom="readingOrder {index:18;}">
                 <Coords points="1261,1822 2271,1822 2271,1930 1261,1930"/>
                 <Baseline points="782,1880 1263,1878 2271,1894"/>
                 <TextEquiv>
-                    <Unicode>stand, so vil. Die dantzhag haben, under</Unicode>
+                    <Unicode>siend / Ro. 5. Die dancksagung aber / von dero</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_22" custom="readingOrder {index:19;} atr {basis:llm-A;conf:0.60;} add {offset:26;length:5;}">
+            <TextLine id="r_1_tl_20" custom="readingOrder {index:19;}">
                 <Coords points="780,1901 2238,1901 2238,2000 780,2000"/>
                 <Baseline points="782,1946 1298,1950 1799,1967 2238,1962"/>
                 <TextEquiv>
-                    <Unicode>nit hat er rett, ist nitt alles, da eum</Unicode>
+                    <Unicode>man hie rett / ist nitt allein die / da ein</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_23" custom="readingOrder {index:20;} atr {basis:llm-A;conf:0.65;}">
+            <TextLine id="r_1_tl_21" custom="readingOrder {index:20;}">
                 <Coords points="793,1971 1599,1971 1599,2066 793,2066"/>
                 <Baseline points="795,2033 1205,2021 1599,2033 2192,2059"/>
                 <TextEquiv>
-                    <Unicode>erliefen Christ zo allen bi im selben gott lob und</Unicode>
+                    <Unicode>ieclicher christ zuͦ aller zit / bi im selbs gott lob vnd</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_26" custom="readingOrder {index:21;} atr {basis:llm-A;conf:0.55;}">
+            <TextLine id="r_1_tl_22" custom="readingOrder {index:21;}">
                 <Coords points="795,2054 2213,2054 2213,2169 795,2169"/>
                 <Baseline points="797,2114 1396,2114 2213,2140"/>
                 <TextEquiv>
-                    <Unicode>danck seer. So wiewol aber der, das er und alt</Unicode>
+                    <Unicode>danck seit / ist nitt allein die / da ein ieder</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_27" custom="readingOrder {index:22;} atr {basis:llm-A;conf:0.50;}">
+            <TextLine id="r_1_tl_23" custom="readingOrder {index:22;}">
                 <Coords points="799,2132 2188,2132 2188,2250 799,2250"/>
                 <Baseline points="801,2188 1298,2188 1768,2215 2188,2221"/>
                 <TextEquiv>
-                    <Unicode>ist si si zuͦsichs gott. Der kloster, vil</Unicode>
+                    <Unicode>Christ bi im selbs gott danck seit vmb</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_28" custom="readingOrder {index:23;} atr {basis:llm-A;conf:0.50;}">
+            <TextLine id="r_1_tl_24" custom="readingOrder {index:23;}">
                 <Coords points="825,2202 2250,2202 2250,2346 825,2346"/>
                 <Baseline points="825,2262 1679,2285 2250,2313"/>
                 <TextEquiv>
-                    <Unicode>oder vad er seind, sonder da die bleyssig</Unicode>
+                    <Unicode>den tod / sines suns / sonder da die christen</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_29" custom="readingOrder {index:24;} atr {basis:llm-C;conf:0.60;}">
+            <TextLine id="r_1_tl_25" custom="readingOrder {index:24;}">
                 <Coords points="809,2293 2172,2293 2172,2424 809,2424"/>
                 <Baseline points="811,2344 1291,2353 1587,2373 2172,2386"/>
                 <TextEquiv>
-                    <Unicode>im den gmeind irn erden und</Unicode>
+                    <Unicode>in der gemeind zemen kommen / vnd</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_30" custom="readingOrder {index:25;} atr {basis:llm-A;conf:0.70;}">
+            <TextLine id="r_1_tl_26" custom="readingOrder {index:25;}">
                 <Coords points="791,2385 2295,2385 2295,2518 791,2518"/>
                 <Baseline points="793,2446 1314,2440 1801,2471 2295,2487"/>
                 <TextEquiv>
-                    <Unicode>das si heimleich in hauß tragend, uffrecht</Unicode>
+                    <Unicode>das si heimlich im hertzen tragend / offenlich</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_32" custom="readingOrder {index:26;} atr {basis:llm-mixed;conf:0.70;} add {offset:18;length:7;}">
+            <TextLine id="r_1_tl_27" custom="readingOrder {index:26;}">
                 <Coords points="803,2457 1552,2457 1552,2576 803,2576"/>
                 <Baseline points="807,2504 1552,2539 2263,2584"/>
                 <TextEquiv>
-                    <Unicode>gegen den anderen glidern geben und nacht</Unicode>
+                    <Unicode>gegen den andern glideren glidern in dem nachtmal</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_33" custom="readingOrder {index:27;} atr {basis:llm-B;conf:0.60;}">
+            <TextLine id="r_1_tl_28" custom="readingOrder {index:27;}">
                 <Coords points="766,2545 1104,2545 1104,2646 766,2646"/>
                 <Baseline points="768,2594 1104,2597"/>
                 <TextEquiv>
-                    <Unicode>befinden .</Unicode>
+                    <Unicode>bezügend /</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="l" custom="readingOrder {index:28;} atr {basis:llm-A;conf:0.85;}">
-                <Coords points="742,2646 1537,2646 1537,2790 742,2790"/>
-                <Baseline points="742,2722 825,2734 1537,2739 2149,2750"/>
+            <TextLine id="r_1_tl_29" custom="readingOrder {index:28;}">
+                <Coords points="518,2646 518,2790 742,2790 1537,2790 1537,2646 742,2646"/>
+                <Baseline points="518,2718 718,2718 742,2722 825,2734 1537,2739 2149,2750"/>
                 <TextEquiv>
-                    <Unicode>Uff der verantwurtung U. Ulm.</Unicode>
+                    <Unicode>Pfarer / vff Die verantwirtung M Uͦlrichs /</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_38" custom="readingOrder {index:29;} atr {basis:llm-A;conf:0.65;}">
+            <TextLine id="r_1_tl_30" custom="readingOrder {index:29;}">
                 <Coords points="797,2767 2254,2767 2254,2875 797,2875"/>
                 <Baseline points="799,2827 1312,2823 2254,2837"/>
                 <TextEquiv>
-                    <Unicode>Desz lamb undervogt und so beden</Unicode>
+                    <Unicode>Deß Lambs vnderwise / vnd so bedüt</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_39" custom="readingOrder {index:30;} atr {basis:llm-A;conf:0.60;}">
+            <TextLine id="r_1_tl_31" custom="readingOrder {index:30;}">
                 <Coords points="795,2855 2238,2855 2238,3003 795,3003"/>
                 <Baseline points="795,2896 2238,2919"/>
                 <TextEquiv>
-                    <Unicode>wirt mitt uns in filion besacceren.</Unicode>
+                    <Unicode>wirt mitt vns im nüwen testament</Unicode>
                 </TextEquiv>
             </TextLine>
             <TextEquiv>
-                <Unicode>gar nützit nutz ist. Siner mans istwolte (dann wie die ir red undfuͦgben ket, fers och, der er in plausßbrettschatt etc. Der selb Cilidig ir ayd dreybedorffen, es gschrifft, das der liegen Christireplitt grossen die sal tröste. Dann alledemnott, und der schrifft allein gottlichenglaß zygen, wen, alsß von deis derXiij axittel siss uff des xviij belatrikletz anzaigt wirt. Das aber erych istder Conkloster selb nun allen seisen, denennitt hie sach, wir sagend on zwiffel, dasmitt allem danckbapstum umbwergen und alle gutät , die wagtt bewisseund das zuͦ aller zit, so von ouch das wir unddarüber söllend sin, so er uns wellenhelffen und uns in selben hochstrybenist erklaren, das wir den aller gedingens.stand, so vil. Die dantzhag haben, undernit hat er rett, ist nitt alles, da eumerliefen Christ zo allen.bi im selbengott lob unddanck seer. So wiewol aber der, das er und altist si si zuͦsichs gott. Der kloster, viloder vad er seind, sonder da die bleyssigim den gmeind irn erden unddas si heimleich in hauß tragend, uffrechtglidern.gegen den anderen geben.befinden .Uff der verantwurtungS.und nachtU. Ulm.Desz lamb undervogt und so bedenwirt mitt uns in filion besacceren.</Unicode>
-            </TextEquiv>
-        </TextRegion>
-        <TextRegion id="r" custom="readingOrder {index:1;}">
-            <Coords points="372,2563 723,2563 723,2809 372,2809"/>
-            <TextLine id="l_1" custom="readingOrder {index:0;} atr {basis:llm-A;conf:0.85;}">
-                <Coords points="742,2790 518,2790 518,2646 742,2646"/>
-                <Baseline points="518,2718 718,2718 742,2722"/>
-                <TextEquiv>
-                    <Unicode>Pfarrer</Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextEquiv>
-                <Unicode></Unicode>
+                <Unicode>gar nützit nütz ist / So verr mans essen
+woltz ( Dann wir hie nitt reden von der
+fruchtbarkeit sines tods / den er im fleisch
+erlitten hatt ) die sele läbendig ze machen / darzuͦ
+bedarff es gschrifft / das der lichnam Christi
+liplich geessen die sel tröste / Dann aller
+trost / in der schrifft / allein den dem göttlichen
+geist zuͦgeben wirt / Alß von Jois dem
+xiiij capittel biß vff das xviij vilfälti//
+klich anzeigt wirt. Das aber anzogen ist
+der danckbarkeit halb / in allen spisen / dienet
+nitt zur sach / wir sagend on zwifel das
+man nitt allein / danckbar sol sin / vmb
+narung vnd alle guͦtät / die vns gott bewißt
+vnd das zuͦ aller zit / sonder ouch / das wir im
+danckbar söllend sin / so er vns widerwer//
+tikeit zuͦfügt / vnd vns im selben hochschetzen / das
+ist erkennen / Das wir der edlen kinderen gottes
+siend / Ro. 5. Die dancksagung aber / von dero
+man hie rett / ist nitt allein die / da ein
+ieclicher christ zuͦ aller zit / bi im selbs gott lob vnd
+danck seit / ist nitt allein die / da ein ieder
+Christ bi im selbs gott danck seit vmb
+den tod / sines suns / sonder da die christen
+in der gemeind zemen kommen / vnd
+das si heimlich im hertzen tragend / offenlich
+gegen den andern glideren glidern in dem nachtmal
+bezügend /
+Pfarer / vff Die verantwirtung M Uͦlrichs /
+Deß Lambs vnderwise / vnd so bedüt
+wirt mitt vns im nüwen testament</Unicode>
             </TextEquiv>
         </TextRegion>
     </Page>

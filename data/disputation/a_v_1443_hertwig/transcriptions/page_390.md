@@ -1,27 +1,27 @@
 # Seite 390
 
-c de fiach zoig ein Synechdocham an /
-verlasß Ich mich, gantz vnnd gar / uff die
-fürgebrachten erllida und mi
-virstand / wil ich uss dem Paulo
-m klärt haben uf halb
-welleil Ccrußt / wir ochmaln// erwartten
-Oecolampadius
-Is solt das dunckll / Durch ei klart
+Uff die frag / Ich zoͤig ein Synechdocham an /
+verlass Ich mich / gantz und gar / uff die
+fuͤrgebrachten erklaͤrung / und mine
+verstande / wil Ich uss dem Paulo
+erklaͤrt haben / Siner ussleggung halb
+woͤllen muͤssen / wir nochmaln / erwartten
+Ecolampadius
+Es solt das duͤnckell / durch ein klaͤrers
 gelert werden / das beschicht hie nitt /
-wen wir wartte wie er doch das v
-den wortten Pauli / erklären woͤlle /
+und wir wartten wie er doch das uss
+den wortten Pauli / erklaͤren woͤlle /
 Pfarrer
-aruͤff ich atwürtt , datt vnd
-aller zank abgeweiet / uber die wert
-des nachtwals das ist wir lyb/ hab
-chiit genuͤgs a klich geantwuͤrtt
-dineunich nicch uff diertn vnlasse /
-as der versta dir wortte sin solle /
-Es waͤr enslaͤgeliche wider osseg
-egeren / von ame etn daten
-zu firdna der Sach, wytter Schrifften
-dane da wort das ist lych
-das ist in blott / nitt sollen allso
-verstach werd / wie si clar /lütten
-Zwingli
+Daruff Ich antwuͤrtt / damitt und
+aller zank abgeleinot / uber die wort
+des nachtmals das Ist min lyb / hab
+Ich huͤt genuͦgsamklich geantwuͤrtt
+darum Ich mich uff die Acta verlassen /
+was der verstand der wortten sin soͤlle /
+Es waͤr ein verlaͤngeliche wideraͤfferung
+Begeren / allso / von minen Herren daten
+zuͦ fuͤrdrung der Sach / wytter Schrifften
+Warum die wort das Ist min lyb
+das Ist min bluͦtt / nitt sollen allso
+verstanden werden / wie si clar / luͤtten
+Zwingli /

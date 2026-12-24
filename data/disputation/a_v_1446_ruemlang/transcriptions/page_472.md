@@ -1,58 +1,36 @@
 # Seite 472
 
-Zurich.
-1547.
-Zuͦspital.
-mit andern sovil als die tag, doch an die
-hertzog zu betth hand, wer kayscher Daniel.
-also vor namen wider verzin und der etlichen
-schier daruff, herren
-jacob gstoß vom Knel volg schier druff Heinrich
-deß
-es ist gesetzt , ob bestelt in der warenden wohnen .
-under der red den hertz und das bitt, hieruß
-heiter anzeigt, das die heiligen gmeinl bettend.
-uff das ersten volget nitt zu etc. , seligen bittend nitt
-Ursach, Christum ist ein
-et
-einiger mittlen .
-S.
-das solle wir nit fürandern bitten.
-schafft zeigen an des herren, ist ein einiger mittler,
-und len uns für ain ander, dawol nit mitt
-ein andern 10 bitt, aber der selbß angriffen, claisse
-noch den spinsten fürbracht, das er uß dem
-Danieli anzucht, oder gar nitt züschach,
-von
-dann es zu den liebendigen geret ist, die von
-den wunden geönger wurden, nun muͦß
-warum, wie es wölte, doch hertz in
-der schrifft allen Christi zuͦ gleit wer, desz gnuͦg
-erfindt si den epistolam deß herczogen Pauli.
-202. 1. 29.
-Das Christus unser eünger meittler ist, und uns
-läbendig leut für einander, irtten, ist gemelichs
-todern .
-dem todten. Ita Augustae, Bernę, 15. octobris
-gscrifft verhund, der spruch, diewil ir an
-das er sich von himel herabgieng, kan nitt wol
-uff ein libendig, doch so peug hatt ouch
-geprochen 2 pen, 1. 19. wird aber fleiß ankern, das
-Ouͦch enselbig bis nach mynen tod, das ir aller
-disen und gedencknüs tuenden, hier hat ouch
-sich, Petrus Begger mitt zuͦ ettwas vorhanden.
-nach siner 40 lb.
-hett
-p rach.
-S.
-deren
-en
-lieben .
-hr .
-fürbracht
-S.
-est
-in
-S.
-8 .
-etc .
+nitt möchten bitten alß die todten / das aber die
+heiligen ze betten / hand wir kontschafft Daniel .4. Do
+also stat nimm war / der wechter und der heilig ist
+herab gstigen vom himel volgt schier druff hernach schier daruff / hernach
+es ist gesetzt oder bestelt in das vrteil der wechtern
+vnd die red der heilgen vnd das bitt / hie ist
+heiter anzeigt das die heilgen im himel bettend /
+Bertoldus
+Vff das erst volget nitt Die seligen bittend nitt
+für vns oder Christus ist ein einiger mittler
+darumb söllend wir nitt nitt für einander bitten / die
+schrifft zeigt an das Christus ist ein einiger mittler /
+vnd lert vns für ein ander ja vil me mitt /
+ein ander ze bitten / aber die seligen anzerüffen / Da ist
+noch kein gschrifft fürbracht Das er vß dem
+Daniele anzücht / Dienet gar nüt zur sach /
+dann es zuͦ von den läbendigen gerett ist / die von
+den tyrannen genötiget wurden / Man müß
+warnämen / wie das wörtli sanctus heilig / in
+der schrifft allen Christen zuͦ gleit wirt / alß sich
+erfindt bi den epistlen deß heiligen pauli / 1 Cor. 1.
+2 Cor. 1. etc.
+Buͦchstab
+Das Christus vnser einiger mittler ist / vnd vns
+läbendigen lert für ein ander ze bitten / ist sömlichs
+den todten todten / nitt abgeschlagen diewil ir ouch kein heitere
+gschrifft darumb hand / Der spruch daniel. zeigt an
+das er sig von himel herabgstigen kan nitt wol
+vff ein ein läbendigen dienen sanctus petrus hatt ouch
+gsprochen 2 Petr. 1 Ich werd aber fliß ankeren das
+ich üch emsiklich hab nach minem tod das ir aller
+diser dingen gedechtnüß tüend / hie hatt sich
+sanctus / petrus begeben / mitt inen ettwas ze handlen
+nach sim tod /

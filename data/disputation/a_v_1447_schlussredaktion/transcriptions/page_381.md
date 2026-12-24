@@ -1,27 +1,28 @@
 # Seite 381
 
-gotes / wasser alls welt / Das liements Eemnit
-sind So aber sy gabenn goͤttlich wort / vnnd /
-versprehung / bo sud sy vnns trostlich nitt von tr/
-worts / vnnd der verheissing gottes / v erdem
-oich meldert Die aposterl Imn sutrameitlichen esten
-wurden das ewrig lyebenn schon ergollt gaben //
-Verstan ich allso // wann das der her
-anzeiger znn der darreicung / so er sinen he
-hiit geheisstem hatt er darzuͦ thin welcher fur
-uͤch geben wirtt / derglichen ouch wie
-min lieler gger vnnd bruͤder Den upruch
-anzucht Der da Isser nn fleisch i gell
-erzeverstan vff Inn vertruwt werden ver //
-stan ich allso / die niessung dises fleischsbe //
-zigert ein sounderlich begird / Das wir In Chisto
-vnnd Christus Inn vns sie / nnd Das
-so die naturlich Spyß vnnd tranck / ist vsserm
-freisth geuh Daslas sie sin is vnnd brilt du /
-Den glouben vnnd geist vnnser Seer / Das aber
-Der einig geist mache In Inn sin / soll keineswer
-verlengit weiden / Dann alles das der vsen
-lich mansch / thut Ist vergebenlich / erthi / dan
-venhs mit zust vnnd wilenn / dergeists Je /
-Im wurckend d e s der
-so Je atwlis Jnn der schrifft geuit is der /
+gottes / weisßt alle wellt / Das Elementa Element
+sind / So aber sy habenn goͤttlich wortt / vnnd /
+versprechung / So sind sy vnns troͤstlich / nitt von Ir
+selbs natur oder eigenschafft / sonnders / von wegen des /
+worts / vnnd der verheissung gottes / Allß er denn
+ouch melldett die apostell Im sacramentlichen essen /
+wurden das ewig lebenn schon erhollt haben /
+Verstan ich allso / wann das der her
+anzoͤigett / Inn der darreichung / so er sinen lyb
+hatt geheissenn / hatt er darzuͦ than / welcher fur
+vch geben / wirtt / Derglichen ouch wie
+min lieber her vnnd bruͦder / den Spruch
+anzucht Der / da Isset min fleisch etc gebe
+er zeverstan / vff Inn vertruwt werden / ver //
+stan ich allso / die niessung dises fleischs be //
+zigett / ein sonnderlich begird / Das wir In Christo
+vnnd Christus Inn vns sie / Vnnd das /
+so die naturlich Spyß vnnd tranck / ist / vsserm
+fleisch / glich / Dassellbig sie sin lyb vnnd bluͦtt / durch
+Den glouben vnnd geist vnnser Seel / Das aber
+Der einig geist mache In Inn sin / soll keines wegs
+verlougnot werden / Dann alles das der vsser //
+lich moͤnsch / thuͦt / Ist vergebenlich / er thuͤ / dan
+soͤllichs mitt lust vnnd willenn / des geists Inn
+Im wuͤrckend Dann niemand Ist der
+so Je ettwas Inn der schrifft / geuͤbt ist / der da /

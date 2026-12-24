@@ -1,27 +1,25 @@
 # Seite 217
 
-Daruß mun erlernet wirt lieber Meister
-nilus Das hie Petrus nun widerpracht
-wirt zuͦ den eeren vnnd run/ des aposto//
-t vnd nit zuͦ ein
-lats/ oder weiden/ aller Juͤngern ist Als
-houpt gein acht
-welches apostalatt gnuͦg gehoͤrt/
-Seweger
-Allß Meser vlnch zewigli meit dien
-telt Johannis / bly/ spyß mine schaͤffly nach
-der meynung angustim diene dahin/ als
-Petrus Drymall verlengnet hat/ habe
-In da Drymall wider verjechen/ vnd nit
-dahin / Das christus Im da die schluͤssell
-so Christus Im verheissen hat/ petro geben
-siend / Ich sprich aber/ das die text der
-heilligen gschrifft menigen/ grund vnd verstand
-haben/ vnd sunne/. Darumb ich angustin
-ouch hie nit widersprich/ Diewyll
-aber Christus Petrum hie erkent/ offenlich
-fur einen hirten/ Ist woll ze verstan/ Das
-er Im ouch hie den/ gwallt/ des hirtenn
-geben hat / zuͦ weiden zuͦ straffen/ zuͦ bindenn
-vnd entbinden / Dan ein hirten gehoͤrt zuͦ
-ein hirten stecken/ Das ist gewalt uber die scha
+Daruß nun erlernet wirt lieber Meister
+niclus Das hie petrus nun widerpracht
+wirt zuͦ den eeren vnnd ruͦm / Des Aposto//
+lats / vnd nit zuͦ einn houpt gemacht welches apostalats oder weiden / aller Jungern ist Als
+gnuͦg gehoͤrt /
+Zenger
+Allß Meister vͦlrich zwingli meint diser
+text Johannis / xxj / spyß mine schaͤffly nach
+der meynung augustini Diene dahin / als
+petrus Drymall verleugnet hat / Habe
+In da Drymall wider verjechen / vnd nit
+dahin / Das christus Im da die schlussell
+so Christus Im verheissen hat / petro geben
+siend / Ich sprich aber / Das die text der
+heilligen gschrifft meningen / grund vnd verstand
+haben / vnd sinne / Darumb ich Augustino
+ouch hie nit widersprich / Diewyll
+aber Christus petrum hie erkent / offenlich
+fur einen hirten / Ist woll ze verstan / Das
+er Im ouch hie den / gwallt / des hirtenn
+geben hat / zuͦ weiden / zuͦ straffen / zuͦ bindenn
+vnd entbinden / Dan einn hirten gehoͤrt zuͦ
+ein hirten stecken / Das ist gewalt vber die schaff

@@ -1,51 +1,35 @@
 # Seite 111
 
-Schribett 1. cor. 13. Das der keyser
-lang si hie libe, sich vil mangel und
-denno hab ir lebe gewil, der gaisn, gottes
-zuͦ grist.
-gott, das
-Kurtz
-Iterum
-gotten dienend, dahar si got also gott vatter
-Jortenwer, etc. 8. So habt si oder ewig leben,
-6. decembris, nach üch, nit schaden, ob si
-1
-dicit
-nit alle on der stifft Lutzern
-ouch in irumb in hand.
-verstanden, etc.
-1546.
-welche doch das kumlich pfinde uff
-grot, mitt und stost, wie bekant etzgenant,
-Liebfrowen,
-gott der ewig
-reclärett .
-gehabt hatt, ettwas hab
-ich uss
-S.
-unsern gond uff 16. an 14. an 17.
-guͦt. Aber aber gott diß in wort
-erben gäben hatt, das er von gott als fortt
-hab ich
-der gesagt, der Luter
-Es ist doch
-geboren und biß in acht
-tag hüt bi sach Thä vil, er gott etc.
-herrenn ime j jàrer umb vonmarcht
-uff gott gewisen hatt , das er aber in sein
-dug vorgezinsz gott, damit
-nüt verlicher jörg, der er so Gott allein
-zu stau haben würde er in dem beharren
-qui
-welle, das man die geistlich wirt schirm
-fleischlicher wirdre den ein brogten
-geben wisse sylls, und luter trost bi
-dum sacra visu.
-hertzog vonnistatt.
-die warer menschheit ze
-nitt aber gottsheren, darvon gmein
-handlett, wirt so zwain gen nütz der
-er gotts und ander mann, grist, nitt
-das wir deß gelegen , herr
-S.
+schribett / 1 Cor: 13. das die christen so
+lang si hie leben / noch vil mangel vnd
+irtumb haben / aber diewil der geist gottes
+irem geist zügnüß gitt das si kinder
+gottes siend / dahar si gott alß irem vatter
+vertruwen. Ro: 8. so haben si das ewig leben /
+Jo: 6. darumb mag [...] ie nitt schaden ob si
+schon nitt alle ort der schrifft eigent
+lich verstanden / och sunst doch in irtumb sind ouch in irtumb siend
+weliche doch das kintlich vertruwen vff
+gott / nitt vmmstosend / Nun beken ich gern /
+Lieb: fro: christen das mich gott der allmechtig
+von tag ze tag witer gelerett erclärett hatt / ettwa hab
+ich vß vnuerstand vff ouch Thoman aquinatz ge
+brisen / do mir aber gott durch sin wort zuͦ
+erkennen gäben hatt das er von gott abfürett
+hab ich im Ade gesagt / den Luter
+hab ich hoch gebrisen / vnd briß in ouch
+noch hüt bi tag Ja vil mer gott den
+herren in ime / das er vns von mentschen
+vff gott gewisen hatt / das er aber ietz
+mal durch verhengnüß gottes / damitt
+nitt villicht ime imme / die er so gott allein
+zuͦstatt / geben würde / er in dem beharren
+welle / das man die geistlichen wort christi
+fleischlich wider die einikeit deß
+gloubens verstan sölle / vnd leret trost bi
+den sacramenten zuͦ suͦchen / Itz vermischett
+die mentsch ware mentschheit Jhesu christi
+mitt der gottheit / daruon hernach ge //
+handlett wirt so zwingt mich die
+er gottes vnd andere fromm / christen mitt
+mir das wir deß ortz dem / Luter

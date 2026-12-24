@@ -1,32 +1,28 @@
 # Seite 362
 
-und k geseiten och trunckt neust und nit wun
-mit ir kraft dann solichs ußrichten.
-wen, mit dem usgericht, von got, dann
-equipollentia, das ist soͤlichs geltende red, erhebt
-an andern und geloben verstand, empfaͤlend
-solichs ouch allen herrenn bey meister, uff
-an
-der gnad angesetzter gestreffe vermesßen.
-Dor das und wil ouch
-Nach mittag.
-von glich komen Christen ut Schenten
-Zwingler, uff anfertung unsern unnd herfürnemmen
-pia
-gebend wir im nemen gotz disz antwurt inn vorab bittende
-das er vns gottlichen gnad nur verdicht , wider sin heiligs wortt ,
-nieman ze gedencken, damitt weder lachendy noch geredt, wyrt uss erschinen.
-Rat fürnämen.
-Erstlich das comms Jesus Unser heiland
-Jo, g selbs also gerett hatt, des brot gottes ist, das von kynck kompt,
-und er welt das laͤgen gott an welichen worten wir merckend, das
-sich Christus den lybendig macher nach der göttlichen krafft und natur
-nemett, so nu der allem libendig macht, volgt, das sin fleisch liplich
-grossenn mitt lëbendig marben sonnder allenn durch die würckung
-dess göttlichen gaistens in uns geheuwt für uns den tod
-etlich haben, welichs aber alles nùzze anders ist, weder durch sinen tod uss
-diss erbern̄ unsers gotes verschernn sit, dann begert sinen erben, sin fùr
-S.
-uns gryeben hatt.
-das er uns mitt im selbs versuͦnt, was
-nëcht umb von im abgeschlagen werden kom . Es zum anderen
+trinck geschier oder tranck nempt / red nit win
+mag nützit helffen / Dann sölichs gnuͦg gnuͦg vßgricht
+wirt / mitt dem vßgetruckten wort brot / dann
+equipollentia das ist glichgeltende red / erhaltet
+einandern im glichen verstand / empfälend
+sölichs ouch allen christglöubigen menschen / nach
+dem grund angezeigter angezeigter gschrifft ze ermessen /
+Pfarer Das tuͦnd wir ouch /
+Nach Mittag
+Zwinglius fromme Christen vt sequitur
+Zwinglius / Vff anfordrung vnsere grund harfürzetragen
+gebend wir im namen gotz diß antwurt / inn vorab bittende /
+das er vns göttlicher gnad vns verliche / wider sin heiligs wort /
+nienan ze gedencken / damitt weder lerende / noch horende / ützit vß eignem
+Rat fürnämend / Erstlich das Christus Jesus vnser heiland
+Jo. 6 selbs also gerett hatt / das brot gottes ist das von himel kompt
+vnd der welt das läben gitt / an welichen worten wir merckend / das
+Rq. pria
+sich Christus den läbendig macher / nach der göttlichen krafft vnd natur
+nennett / So nu die allein läbendig machett / volgt das sin fleisch liplich
+geessenn nitt läbendig macht sonnder allein durch die würckung
+deß göttlichen geistes / in vns gegloubt / für vns den tod erlitten
+erlitten haben / welichs aber alleß nützit anders ist / weder durch sinen tod vff
+die erbermde gottes versichert sin / dann so gott sinen eignen sun für
+vns gegeben hatt / das er vns mitt im selbs versünte / was
+möcht vns von im abgeschlagen werden Rom: 8. Zum anderen

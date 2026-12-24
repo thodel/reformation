@@ -1,252 +1,230 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15 http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15/pagecontent.xsd">
     <Metadata>
         <Creator>agentic_historian ruemlang</Creator>
         <Created>2026-10-16T10:52:53Z</Created>
-        <LastChange>2026-12-15T07:42:45.161+01:00</LastChange>
+        <LastChange>2026-12-23T20:04:24.060+01:00</LastChange>
         <Comments>{"arbiter": "gpt-oss-120b", "geometry_from": "A", "models": {"A": "qwen3vl-medieval-german-v3", "B": "trocr-kurrent-xvi-xvii", "C": "qwen3.5-4b-german-kurrent-xvi-xix-page-v1"}, "models_present": ["A", "B", "C"], "pipeline": "agentic_historian ruemlang", "print_passage_score": 0.67, "summary": {"agree_norm": 1, "fallback": 1, "llm": 44}}</Comments>
     </Metadata>
     <Page imageFilename="Get" imageWidth="2479" imageHeight="3508">
-        <TextRegion id="r" custom="readingOrder {index:0;}">
-            <Coords points="124,404 521,404 521,1733 124,1733"/>
-            <TextLine id="l_1" custom="readingOrder {index:0;} atr {basis:llm-mixed;conf:0.45;}">
-                <Coords points="536,504 250,504 250,378 536,378"/>
-                <Baseline points="251,479 355,457 452,454 536,453"/>
-                <TextEquiv>
-                    <Unicode>Zwinglj</Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextLine id="l_3" custom="readingOrder {index:1;} atr {basis:llm-A;conf:0.70;}">
-                <Coords points="582,1243 222,1243 222,1109 582,1109"/>
-                <Baseline points="226,1206 512,1187 582,1187"/>
-                <TextEquiv>
-                    <Unicode>Pfarrer</Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextLine id="r_1_tl_13" custom="readingOrder {index:2;} atr {basis:llm-A;conf:0.90;}">
-                <Coords points="222,1276 547,1276 547,1403 222,1403"/>
-                <Baseline points="228,1354 547,1336"/>
-                <TextEquiv>
-                    <Unicode>Zwingli </Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextLine id="r_1_tl_14" custom="readingOrder {index:3;} atr {basis:llm-A;conf:0.50;}">
-                <Coords points="145,1549 431,1549 431,1711 145,1711"/>
-                <Baseline points="159,1654 431,1617"/>
-                <TextEquiv>
-                    <Unicode>N. 9aia. </Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextEquiv>
-                <Unicode></Unicode>
-            </TextEquiv>
-        </TextRegion>
-        <TextRegion id="r_1" custom="readingOrder {index:1;}">
-            <Coords points="539,232 2283,204 2283,2896 560,2892"/>
-            <TextLine id="r_1_tl_1" custom="readingOrder {index:0;} atr {basis:llm-A;conf:0.55;}">
+        <ReadingOrder>
+            <OrderedGroup id="ro_1798052664060" caption="Regions reading order">
+                <RegionRefIndexed index="0" regionRef="r_1"/>
+            </OrderedGroup>
+        </ReadingOrder>
+        <TextRegion id="r_1" custom="readingOrder {index:0;}">
+            <Coords points="216,204 2283,204 2283,2896 216,2896"/>
+            <TextLine id="r_1_tl_1" custom="readingOrder {index:0;}">
                 <Coords points="526,210 2275,210 2275,317 526,317"/>
                 <Baseline points="528,294 1259,279 2275,282"/>
                 <TextEquiv>
-                    <Unicode>Der gantzen kilchen vnd soͤlichs da den mind bekant /</Unicode>
+                    <Unicode>der gerechtikeit keit / vnd sölichs mitt dem mund bekennen /</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_2" custom="readingOrder {index:1;} atr {basis:llm-A;conf:0.35;}">
+            <TextLine id="r_1_tl_2" custom="readingOrder {index:1;}">
                 <Coords points="536,300 2053,300 2053,391 536,391"/>
                 <Baseline points="538,366 1401,351 2053,351"/>
                 <TextEquiv>
-                    <Unicode>vnd achte es ab nit kriegs wertt sin. /</Unicode>
+                    <Unicode>vnd bevelhend es vmb kürtz willen den actis. /</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="l" custom="readingOrder {index:2;} atr {basis:llm-mixed;conf:0.45;}">
-                <Coords points="536,378 2213,378 2213,504 536,504"/>
-                <Baseline points="536,453 1320,440 2213,436"/>
+            <TextLine id="r_1_tl_3" custom="readingOrder {index:2;}">
+                <Coords points="250,378 250,504 536,504 2213,504 2213,378 536,378"/>
+                <Baseline points="251,479 355,457 452,454 536,453 1320,440 2213,436"/>
                 <TextEquiv>
-                    <Unicode>Zwinglj vff dise antwurtt sagen wir also das solicher</Unicode>
+                    <Unicode>Zwingli Vff dise antwürt sagen wir also das solcher</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_4" custom="readingOrder {index:3;} atr {basis:llm-A;conf:0.60;}">
+            <TextLine id="r_1_tl_4" custom="readingOrder {index:3;}">
                 <Coords points="551,465 2230,465 2230,570 551,570"/>
                 <Baseline points="553,543 1170,527 2230,524"/>
                 <TextEquiv>
-                    <Unicode>wiß / nieman moͤchte wuͤssen ob er den lichten</Unicode>
+                    <Unicode>wiß / niemann möchte wüssen ob er den lichnam</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_5" custom="readingOrder {index:4;} atr {basis:llm-B;conf:0.55;}">
+            <TextLine id="r_1_tl_5" custom="readingOrder {index:4;}">
                 <Coords points="547,555 2277,555 2277,667 547,667"/>
                 <Baseline points="549,650 1076,615 2277,611"/>
                 <TextEquiv>
-                    <Unicode>schoen saͤche oder nitt / Dann wir aͤnliubigen / nitt</Unicode>
+                    <Unicode>Christi nieße oder nitt / Dann wir einvaltigen / nitt</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_6" custom="readingOrder {index:5;} atr {basis:llm-A;conf:0.60;}">
+            <TextLine id="r_1_tl_6" custom="readingOrder {index:5;}">
                 <Coords points="539,638 2267,638 2267,760 539,760"/>
                 <Baseline points="541,727 1537,700 2267,709"/>
                 <TextEquiv>
-                    <Unicode>moͤgend wuͤssen / ob der / der soͤlche vom gantzen hertzen</Unicode>
+                    <Unicode>mögend wüßen / ob der / der sölche wort spricht waren</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_7" custom="readingOrder {index:6;} atr {basis:llm-A;conf:0.55;}">
+            <TextLine id="r_1_tl_7" custom="readingOrder {index:6;}">
                 <Coords points="543,721 2166,721 2166,851 543,851"/>
                 <Baseline points="545,824 1129,793 2166,773"/>
                 <TextEquiv>
-                    <Unicode>gloubt von herzen / vff Christum Jesum sez oder nitt /</Unicode>
+                    <Unicode>glouben von hertzen / vff Christum Jesum hab oder nitt /</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_8" custom="readingOrder {index:7;} atr {basis:llm-A;conf:0.50;}">
+            <TextLine id="r_1_tl_8" custom="readingOrder {index:7;}">
                 <Coords points="534,799 2203,799 2203,927 534,927"/>
                 <Baseline points="536,904 1115,871 1912,859 2203,863"/>
                 <TextEquiv>
-                    <Unicode>Darum ich wil min lieben christen hrn also fragen</Unicode>
+                    <Unicode>Dann ich wil min lieben bruͦder fr also fragen</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_9" custom="readingOrder {index:8;} atr {basis:llm-A;conf:0.35;}">
+            <TextLine id="r_1_tl_9" custom="readingOrder {index:8;}">
                 <Coords points="541,886 2201,886 2201,1020 541,1020"/>
                 <Baseline points="543,985 1168,956 2201,941"/>
                 <TextEquiv>
-                    <Unicode>habind ir ein vngezwiffloten glouben vff den lebendigen</Unicode>
+                    <Unicode>hastu rechten vngezwiffletten glouben vff den läbendigen</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_10" custom="readingOrder {index:9;} atr {basis:llm-C;conf:0.65;}">
+            <TextLine id="r_1_tl_10" custom="readingOrder {index:9;}">
                 <Coords points="538,995 1390,995 1390,1111 538,1111"/>
                 <Baseline points="539,1071 1390,1057"/>
                 <TextEquiv>
-                    <Unicode>suͦn gottes Christum Jesum /</Unicode>
+                    <Unicode>sun gottes Christum Jesum /</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="l_2" custom="readingOrder {index:10;} atr {basis:llm-A;conf:0.70;}">
-                <Coords points="582,1109 1326,1109 1326,1243 582,1243"/>
-                <Baseline points="582,1187 844,1185 1326,1161"/>
+            <TextLine id="r_1_tl_11" custom="readingOrder {index:10;}">
+                <Coords points="222,1109 222,1243 582,1243 1326,1243 1326,1109 582,1109"/>
+                <Baseline points="226,1206 512,1187 582,1187 844,1185 1326,1161"/>
                 <TextEquiv>
-                    <Unicode>Ja ob gott wil Ja .</Unicode>
+                    <Unicode>Pfarrer. Ja Ob gott wil Ja.</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_15" custom="readingOrder {index:11;} atr {basis:llm-A;conf:0.45;}">
-                <Coords points="613,1198 2090,1198 2090,1354 613,1354"/>
-                <Baseline points="617,1325 1724,1266 2090,1270"/>
+            <TextLine id="r_1_tl_12" custom="readingOrder {index:11;}">
+                <Coords points="613,1198 222,1276 222,1403 547,1403 2090,1354 2090,1198"/>
+                <Baseline points="228,1354 547,1336 617,1325 1724,1266 2090,1270"/>
                 <TextEquiv>
-                    <Unicode>fuͤrend vns ein blinden oder ein lamen her</Unicode>
+                    <Unicode>Zwingli fürend vns ein blinden oder ein lamen har</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_16" custom="readingOrder {index:12;} atr {basis:llm-A;conf:0.55;}">
+            <TextLine id="r_1_tl_13" custom="readingOrder {index:12;}">
                 <Coords points="574,1288 2256,1288 2256,1449 574,1449"/>
                 <Baseline points="578,1414 776,1408 1106,1373 1722,1350 2084,1348 2256,1364"/>
                 <TextEquiv>
-                    <Unicode>vnd sage mir zuͦ den selben blinden / im bi es ietz</Unicode>
+                    <Unicode>vnd sage mir zuͦ dem selben blinden / nu si ersich</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_17" custom="readingOrder {index:13;} atr {basis:llm-B;conf:0.60;}">
+            <TextLine id="r_1_tl_14" custom="readingOrder {index:13;}">
                 <Coords points="547,1379 2149,1379 2149,1527 547,1527"/>
                 <Baseline points="549,1494 982,1476 1222,1451 2149,1434"/>
                 <TextEquiv>
-                    <Unicode>Respice / diß ist ein wortt chri vnd ist dabi</Unicode>
+                    <Unicode>Respice / diß ist ein wort Christi vnd ist dabi</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_18" custom="readingOrder {index:14;} atr {basis:llm-C;conf:0.80;}">
+            <TextLine id="r_1_tl_15" custom="atr {geometry:estimated;} readingOrder {index:14;}">
+                <Coords points="549,1479 926,1479 926,1518 549,1518"/>
+                <Baseline points="549,1507 926,1507"/>
+                <TextEquiv>
+                    <Unicode>N. n. pria.</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="r_1_tl_16" custom="readingOrder {index:15;}">
                 <Coords points="539,1465 2195,1465 2195,1614 539,1614"/>
                 <Baseline points="541,1580 721,1569 982,1567 1189,1547 1685,1523 2195,1519"/>
                 <TextEquiv>
-                    <Unicode>verheisen / was die Appostel vnd prediger / die vnd</Unicode>
+                    <Unicode>verheisen / das die Apostel vnd prediger / Die vnd</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_19" custom="readingOrder {index:15;} atr {basis:llm-A;conf:0.60;}">
+            <TextLine id="r_1_tl_17" custom="readingOrder {index:16;}">
                 <Coords points="555,1571 1390,1571 1390,1680 555,1680"/>
                 <Baseline points="557,1652 1390,1617 2214,1626"/>
                 <TextEquiv>
-                    <Unicode>andere wunder zeichen thuͦn werdind / So hatt er</Unicode>
+                    <Unicode>andere wunder zeichen tuͦn werdind / So hatt er</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_21" custom="readingOrder {index:16;} atr {basis:llm-A;conf:0.60;}">
+            <TextLine id="r_1_tl_18" custom="readingOrder {index:17;}">
                 <Coords points="549,1623 2256,1623 2256,1757 549,1757"/>
                 <Baseline points="551,1730 1622,1687 2256,1689"/>
                 <TextEquiv>
                     <Unicode>nu / den glouben vnd das vsser wort bi einanderen</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_22" custom="readingOrder {index:17;} atr {basis:llm-B;conf:0.40;}">
+            <TextLine id="r_1_tl_19" custom="readingOrder {index:18;}">
                 <Coords points="555,1705 2110,1705 2110,1831 555,1831"/>
                 <Baseline points="559,1806 945,1781 1328,1779 1774,1763 2110,1767"/>
                 <TextEquiv>
-                    <Unicode>vollstrecke mir / das das vsser wort bschech nach</Unicode>
+                    <Unicode>vollstrecke mir / das das vsser wort heißt oder</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_23" custom="readingOrder {index:18;} atr {basis:llm-C;conf:0.50;}">
+            <TextLine id="r_1_tl_20" custom="readingOrder {index:19;}">
                 <Coords points="567,1783 2238,1783 2238,1911 567,1911"/>
                 <Baseline points="569,1872 1597,1843 2238,1845"/>
                 <TextEquiv>
-                    <Unicode>verheissen So ich nu doch nitt zuͦ versuͤchig red vnd</Unicode>
+                    <Unicode>verheißt So ich nu das nitt zuͦ versuͦchung red vnd</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_24" custom="readingOrder {index:19;} atr {basis:llm-A;conf:0.45;}">
+            <TextLine id="r_1_tl_21" custom="readingOrder {index:20;}">
                 <Coords points="567,1868 2240,1868 2240,1978 567,1978"/>
                 <Baseline points="569,1942 1267,1925 2240,1925"/>
                 <TextEquiv>
-                    <Unicode>nitt zwifel er werde sich deß nitt vnderston /</Unicode>
+                    <Unicode>nitt zwifel er werde sich deß nitt vnderstan /</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_25" custom="readingOrder {index:20;} atr {basis:llm-C;conf:0.60;}">
+            <TextLine id="r_1_tl_22" custom="readingOrder {index:21;}">
                 <Coords points="555,1938 2086,1938 2086,2050 555,2050"/>
                 <Baseline points="557,2031 852,2011 2086,1996"/>
                 <TextEquiv>
-                    <Unicode>Dann er wol wuͤssen mag das er mitt dem</Unicode>
+                    <Unicode>Dann er wol wüßen mag das er mitt dem</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_26" custom="readingOrder {index:21;} atr {basis:llm-A;conf:0.45;}">
+            <TextLine id="r_1_tl_23" custom="readingOrder {index:22;}">
                 <Coords points="563,2017 2193,2017 2193,2124 563,2124"/>
                 <Baseline points="565,2093 1601,2073 2193,2083"/>
                 <TextEquiv>
-                    <Unicode>vssern wort ouch disem glouben also nuͤtz vermag</Unicode>
+                    <Unicode>vsseren wort ouch bi sim glouben / also nütz vermag</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_27" custom="readingOrder {index:22;} atr {basis:llm-A;conf:0.50;}">
+            <TextLine id="r_1_tl_24" custom="readingOrder {index:23;}">
                 <Coords points="889,2093 2149,2093 2149,2196 889,2196"/>
                 <Baseline points="559,2181 891,2175 1170,2159 2149,2163"/>
                 <TextEquiv>
-                    <Unicode>es sig den / das gott geuͤlle soͤlichs ze wuͤrcken</Unicode>
+                    <Unicode>eß sig dann / das gott gevalle sölichs zewürcken</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_28" custom="readingOrder {index:23;} atr {basis:llm-B;conf:0.40;}">
+            <TextLine id="r_1_tl_25" custom="readingOrder {index:24;}">
                 <Coords points="571,2186 2129,2186 2129,2307 571,2307"/>
                 <Baseline points="573,2262 1283,2241 2129,2246"/>
                 <TextEquiv>
-                    <Unicode>So hoff ich es sig vnserthalb kein span me</Unicode>
+                    <Unicode>So hoff ich es sig nieman so kleins verstands</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_29" custom="readingOrder {index:24;} atr {basis:llm-A;conf:0.50;}">
+            <TextLine id="r_1_tl_26" custom="readingOrder {index:25;}">
                 <Coords points="561,2264 2129,2264 2129,2379 561,2379"/>
                 <Baseline points="563,2357 1219,2324 2129,2328"/>
                 <TextEquiv>
-                    <Unicode>da disen punckten / das die vsseren wortt</Unicode>
+                    <Unicode>Den das er vermercke / das die vsseren wort</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_30" custom="readingOrder {index:25;} atr {basis:llm-C;conf:0.45;}">
+            <TextLine id="r_1_tl_27" custom="readingOrder {index:26;}">
                 <Coords points="553,2353 2137,2353 2137,2471 553,2471"/>
                 <Baseline points="555,2436 1180,2408 2137,2421"/>
                 <TextEquiv>
-                    <Unicode>nuͤtzit wurckind / sige ouch darinn nitt so glich</Unicode>
+                    <Unicode>nützit vermögind für oder harzebringen ob glich</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_31" custom="readingOrder {index:26;} atr {basis:llm-A;conf:0.60;}">
+            <TextLine id="r_1_tl_28" custom="readingOrder {index:27;}">
                 <Coords points="563,2438 2232,2438 2232,2561 563,2561"/>
                 <Baseline points="565,2529 1104,2504 2232,2498"/>
                 <TextEquiv>
-                    <Unicode>der gloub da sig / vnd habe damitt gnugsam</Unicode>
+                    <Unicode>der gloub da sig / vnd falt damitt ir grund</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_32" custom="readingOrder {index:27;} atr {basis:fallback;conf:0.40;}">
+            <TextLine id="r_1_tl_29" custom="readingOrder {index:28;}">
                 <Coords points="663,2529 2088,2529 2088,2631 663,2631"/>
                 <Baseline points="663,2603 914,2586 1320,2578 2088,2594"/>
                 <TextEquiv>
-                    <Unicode>fur das wort bracht nitt in der krafft</Unicode>
+                    <Unicode>hin das wort bringt mitt im das es</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_33" custom="readingOrder {index:28;} atr {basis:llm-C;conf:0.80;}">
+            <TextLine id="r_1_tl_30" custom="readingOrder {index:29;}">
                 <Coords points="635,2607 1605,2607 1605,2722 635,2722"/>
                 <Baseline points="637,2683 990,2660 1605,2660"/>
                 <TextEquiv>
-                    <Unicode>wuͤrcke vnd verheisen /</Unicode>
+                    <Unicode>dütet vnd verheiset. /</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_34" custom="readingOrder {index:29;} atr {basis:agree_norm;conf:0.85;}">
+            <TextLine id="r_1_tl_31" custom="readingOrder {index:30;}">
                 <Coords points="953,2788 1117,2788 1117,2890 953,2890"/>
                 <Baseline points="957,2835 1117,2825 1459,2806"/>
                 <TextEquiv>
@@ -254,7 +232,37 @@
                 </TextEquiv>
             </TextLine>
             <TextEquiv>
-                <Unicode>Der gantzen kilchen vnd soͤlichs da den mind bekant /vnd achte es ab nit kriegs wertt sin. /Zwinglj vff dise antwurtt sagen wir also das solicherwiß / nieman moͤchte wuͤssen ob er den lichtenschoen saͤche oder nitt / Dann wir aͤnliubigen / nittmoͤgend wuͤssen / ob der / der soͤlche vom gantzen hertzengloubt von herzen / vff Christum Jesum sez oder nitt /Darum ich wil min lieben christen hrn also fragenhabind ir ein vngezwiffloten glouben vff den lebendigensuͦn gottes Christum Jesum /Pfarrer . Ja ob gott wil Ja .Zwingli .N. 9aia. /fuͤrend vns ein blinden oder ein lamen hervnd sage mir zuͦ den selben blinden / im bi es ietzRespice / diß ist ein wortt chri vnd ist dabiverheisen / was die Appostel vnd prediger / die vndandere wunder zeichen thuͦnwerdind / So hatt ernu / den glouben vnd das vsser wort bi einanderenvollstrecke mir / das das vsser wort bschech nachverheissen So ich nu doch nitt zuͦ versuͤchig red vndnitt zwifel er werde sich deß nitt vnderston /Dann er wol wuͤssen mag das er mitt demvssern wort ouch disem glouben also nuͤtz vermages sig den / das gott geuͤlle soͤlichs ze wuͤrckenSo hoff ich es sig vnserthalb kein span meda disen punckten / das die vsseren worttnuͤtzit wurckind / sige ouch darinn nitt so glichder gloub da sig / vnd habe damitt gnugsamfur das wort bracht nitt in der krafftwuͤrcke vnd verheisen /Pfarrer /</Unicode>
+                <Unicode>der gerechtikeit keit / vnd sölichs mitt dem mund bekennen /
+vnd bevelhend es vmb kürtz willen den actis. /
+Zwingli Vff dise antwürt sagen wir also das solcher
+wiß / niemann möchte wüssen ob er den lichnam
+Christi nieße oder nitt / Dann wir einvaltigen / nitt
+mögend wüßen / ob der / der sölche wort spricht waren
+glouben von hertzen / vff Christum Jesum hab oder nitt /
+Dann ich wil min lieben bruͦder fr also fragen
+hastu rechten vngezwiffletten glouben vff den läbendigen
+sun gottes Christum Jesum /
+Pfarrer. Ja Ob gott wil Ja.
+Zwingli fürend vns ein blinden oder ein lamen har
+vnd sage mir zuͦ dem selben blinden / nu si ersich
+Respice / diß ist ein wort Christi vnd ist dabi
+N. n. pria.
+verheisen / das die Apostel vnd prediger / Die vnd
+andere wunder zeichen tuͦn werdind / So hatt er
+nu / den glouben vnd das vsser wort bi einanderen
+vollstrecke mir / das das vsser wort heißt oder
+verheißt So ich nu das nitt zuͦ versuͦchung red vnd
+nitt zwifel er werde sich deß nitt vnderstan /
+Dann er wol wüßen mag das er mitt dem
+vsseren wort ouch bi sim glouben / also nütz vermag
+eß sig dann / das gott gevalle sölichs zewürcken
+So hoff ich es sig nieman so kleins verstands
+Den das er vermercke / das die vsseren wort
+nützit vermögind für oder harzebringen ob glich
+der gloub da sig / vnd falt damitt ir grund
+hin das wort bringt mitt im das es
+dütet vnd verheiset. /
+Pfarrer /</Unicode>
             </TextEquiv>
         </TextRegion>
     </Page>

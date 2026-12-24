@@ -1,34 +1,32 @@
 # Seite 235
 
-vor
-tagen verantwirtt as
-nich an die Acta/
-Bidee Nmrer
-tir Jst noch nitt genuͤg beschechen / ond
-wils darby lassen belilen / vnnd bevlch
+vor 3en tagen verantwurtt / Lasß
+mich an die Acta /
+Egidius Murer
+Mir Ist noch nitt genuͦg beschechen / vnnd
+wils darby lassen beliben / vnnd beuilch
 min teyl der Schrifft /
-Jaol Edbelach hatt Schrifft ingelig
-Alls Herr Beichtolld Jn der antwuͤrt
-Meister Niclans von zoffingen geredt
-Hatt , Cristum nämmen ein In gelybt
-houpt der kilchen / sye ein irrthaͤn wollichs
-min ouch geredt hab / darum es mir zuͦ //
-verantwurtte statt / zerich Ich Cristum, ein
-gelybt houpt sin /ist dehein Irrthum, So
-es nitt usß hass usgelegt wurdt / Sunders
-ristenlich / darum naͤm I
-In unnser
-Ingelybt houpt / das er undch selber die kil //
-chnn ingelybt hatt / vnnd nitt die kilch / ir
-Inn / Rommenhar ch Inn noch erken / ein
-Ingelybt houpt sin der kilchen / von wol //
-lichem houpt der kilchen / fliessen / gnad / wist //
-Heyt erlösung / vnnd alli volkommenheyt /
-unnd guͦtt / Allso naͤmmen Ich / den Bapst
-nitt ein houpt / Suͤnders ein furgesetzt houpt
-der kilchen / dem enpfolchen Jst das Ampt
-furnaͤmlich ehandlen / wie Petro furvalich E
-sind enpfolen die schlussell / ouch iJm die
-schaͤfflin sin sunderheyt enpfelchen hatt sur
-An d zeweyden / wolches noch dehene niitt
-der Schrifft entledigett hatt / darun
+M. Jacob Edlebach hatt Schrifft Ingelegt /
+Alls Herr Berchtolld In der antwurt
+Meister Niclaus von Zoffingen geredt
+hatt / Cristum naͤmmen ein Ingelybt
+houpt der kilchen / sye ein Irrthumm / wollichs
+Ich nun ouch geredt hab / darumm es mir zuͦ//
+uerantwurtten statt / Sprich Ich Cristum / ein
+Ingelybt houpt sin / Ist dehein Irrthumm / So
+es nitt vsß hasß vßgelegt wurdt / Sunders
+Cristenlich / darumm naͤmm Ich Inn / vnnser
+Ingelybt houpt / das er vnns Im selber die kil//
+chen Ingelybt hatt / vnnd nitt die kilch / Ir
+Inn / Dannenhar Ich Inn noch erkenn / ein
+Ingelybt houpt sin der kilchenn / von wol//
+lichem houpt der kilchen / fliessen / gnad / wyß//
+heyt erloͤsung / vnnd alle volkommenheyt /
+vnnd guͦtt / Allso naͤmmen Ich / den Bapst
+nitt ein houpt / Sunders ein furgesetzt houpt
+der kilchen / dem enpfolchen Ist das Ampt
+furnaͤmlich zehandlen / wie Petro furnamlich
+sind enpfolen die schlussell / ouch Im die
+Schaͤfflin Insunderheyt enpfolchen hatt fur
+andre zeweyden / wolches noch deheiner nitt
+der Schrifft entledigott hatt / Darumm

@@ -1,47 +1,48 @@
 # Seite 22
 
-/ hargewigett
-und
-625
-.
-Stat 8
-# vier komps
-zeho re
-2o friburg
-ob
-Die Ori punct, malter Zillman hatt sin
-Im Erettigow, protestation gschrifftlich in gewin
-das gepradet, vnd ettlich priestor hand zum dr.
-Doruckel fürghalten, und da hatt er der an in mann
-und zum hantzen geprit, so es sie erhalten sich
-deß Erichts beführen wer vnd wil es verarwry vd er belib
-darin vnd well es verantworten, da das sey bericht
-da ettlich sich berüwt hochgekommen und werde zu sp.
-Coßenn disputieren,
-Flarer das Si sig daß erst anickels bringen und
-den geprediett, und er und zu bütt bruder
-wer darwida wed gutwrn ge, do er
-Cristen biz und der wort gottes gemäß.
-Augspurg Wolfgang bickinger
-Sind mitt von der aberkeit hargertigett
-oder von Sande personen, und halt der vorschl. Schlißner
-approbien, doch zu Abd anvergriffen
-snassung,
-Caperos gnädig herr Cristi L. F. und Bien
-wie der grickel erklärt, habe ein kilch und
-gemeind zu straß und wy * alß der haben
-der gepredirt und Hl. Gn. diße Küster ließe.
-dispirariae & langet, sind sie perschir
-Ob wir und in hier erstatt das
-Sis Anspraeg der E. wier, zu xxiiij
-in syl sich recht hatt lassen ussgan, das er menick
-licht wo er sicher g habt mögen uff der schein, etc.
-Zeartung, weilig er auch primorial und
-ze straffburg zum gemachten zu übrig da wan
-keit gebräßen hat, haben zu gebetten und Edel
-ist bitten laßen, so der Disputation zwar
-Alß er uss flüttig hab Sie zu herzog
-do habe er ein ja verkün.
-diewol er sich beambt de geringkel gehabt.
-do se j si ein
-disphine
+Die Dri pünd / Melcher Dillman hatt sin
+protestation gschrifftlich ingeleit
+Das geprediett / im Brettigöw / vnd ettlich priester hand im den
+artickel fürghalten / vnd da hatt er antwurt gen
+vnd sin herren
+hargeuertigett
+vnd
+im geseit so es hie erhalten sig hin im namen
+bass waren deß fridens vnd wil es verantwurten vnd er belib
+dabi vnd well es verantwurten da vnd sig bereit
+dann ettlich sich berümt har zekon vnd wider in ze//
+disputieren /
+Costentz
+Plarer das si sich deß ersten artickels benügen vnd
+den geprediett / vnd er vnd sin mitt bruͦder
+wer darwider werd antwurt gen / dann er
+Cristenlich vnd dem wort gottes gemäss /
+Augspurg Wolffgang Bickinger /
+Sind nitt von der oberkeit hargeuertigett vn
+sonder von sondren personen / vnd haben den ersten schlußred
+den approbiert // doch iren obern onvergriffen /
+Strassburg /
+W. Capito / gnädigen herren Cristi liebi vnd brüder
+wie der artickel erklärt habe ein kilch vnd
+gemeind zuͦ Strass / vnd si wir alls diener haben /
+den geprediet vnd alls si dise cristenliche
+disputation anlangett / sind hie zeerschinen
+Stat an so
+Treier kompt
+zehören /
+Ob Treier vnd Murner hie erschinen das
+Sis ansprach den D. Treier / im xxiiij
+jar schlußreden hatt lassen vßgan / das er menigk//
+lich
+zuͦ Friburg
+och
+wo er sicherung haben mög vff die schlußred
+zeantwurten welichs er alls prouincial vnd
+ze Strassburg in gemein zuͦ abruch der war
+heit gebrucht hatt / haben in gebetten vnd edel
+ouch in bitten lassen zuͦ der disputation zekomen
+vnd alls er vßflüchtig / haben si in ferrer ersucht
+do haben ir herren im verkünt
+diewil er sich berümbt den artickel zehalten
+do seyten si im sicherung zuͦ / vnd begerten zuͦ
+disputieren /

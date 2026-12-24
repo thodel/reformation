@@ -1,36 +1,27 @@
 # Seite 229
 
-iwochen Sto / Dist has
-gezogen da Cristus allrin
-der he
-der f
-" ͦall ein dder gewalttig
-ust / woͤllichs wir Hie / das fur
-wortt houpt bechen gaant wuͤrdt
-chatt
-lim alle durg vnderwaͤge
-lan/
-verstund
-so bednckt mich / Ich had
-Ceister
-zet
-nwoortk
-oinglis si
-sie fuͦrsten, werden geolteses
-für Hoͤuͦpter / sen / unnd damitt ab //
-gestanden,
-dins nrurer
-Ailchsseer zu Zuppfherns
-ie gnad unsers Herrn jesus rif/
-miͤtt vnns allen omens
-tas Crristus sye un ser einig
-upt / der unns laͤbendig macht /
-gnad und bannherhikeyt
-uns itteilt / Ist war / das aber /
+ad Thimotheum 6to / Erst hab
+angezogen da Cristus allein
+der heilig / allein der gewalttig
+oder fuͤrst / fuͤr woͤllichs wir hie / das
+wortt houpt bruchen genant wuͤrdt /
+Schatt
+Nun alle ding vnnderwaͤgen ge //
+lan / So bedunckt mich / Ich hab
+verstanden / usß Jetzigen wortten
+Meister Uͦlrich Zwinglis
+das die fuͤrsten / werden gehaltten
+fuͤr hoͤupter / etc vnnd damitt ab //
+gestanden / etc
+Egidius murer
+Kilchherr zuͦ Rappscherwyl /
+Die gnad vnnsers herrn Jesu / Cristi
+sye mitt vnns allen Amen /
+das Cristus sye vnnser einig
+houpt / der vnns laͤbendig macht /
+Sin gnad vnd barmhertzikeyt
+vnns mitteilt / ist war / das aber /
 darby / nitt soͤlle sin / ein geistlicher
-gewallt oder zegiment / mag
-nitt der
-werden/
-sr fft nitt er
-Panilis
-e
+gewallt oder Regiment / mag
+mitt der Schrifft nitt erzoͤugt
+werden / dann Paulus zuͦ den

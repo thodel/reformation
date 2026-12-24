@@ -1,36 +1,36 @@
 # Seite 411
 
-Koinonia
-Cristi gee hatt / vnd sßricht
-allso daen ein Burptt / Ha //
-bem wir disß woͤrtli den eineffen
+Cristi genent hatt / und spricht
+Allso dann ein Brott / ( hie ha //
+ben wir diss woͤrtli dann ein offen
 zeichen das er erzellen wil ursach
-warumer die Cristen / die ge //
-meind des ych aas alics
-Cristi guont hatt / a spricht
-er / Ein brett / vnn ein aychnan
-snd wir die maige / Merck
-han hie Eistlich das er mie die
-maͤnge / joidupt die er vor / maks hatt
-die i eid gonampt / unde
-richt / das die ganaenge Sye
-ein brot vnein lych dan / nitt das
-eren aychna Cristi gessen
-haben / s der wir harnf
-lgt / dis si von eirin brott /
-un mit lichlamit einandren
-trylfafft sinn / hie haben wir
-ein besinder weirt / der teyhe//
-ine oder ustilung soet/
-und haben nume dars wortzt
-wolcher erklaͤrung Ich eie
-Drstan hoff laffe bar
-das Pailis nikt sagn wöll//
-Das wir / fnigt essen eins lychnans
-lyblich / ein lyb Cristi werder / dan
-sellichs dem gleuͤben / vond der
-warfeyt wider Ist / ursach wir
-werdn Allri in eire geristenig
-bnn in ninen glouben der von den
-geist kupt , Aber das lyblichessen
-des Pochwan daristi die eini
+warumm er die Cristen / die ge //
+meind des Lychnams unnd bluͦts
+Cristi genent hatt / ) Ja spricht
+er / Ein brott / unn ein Lychnam
+sind wir die maͤnge / Merck
+man hie Erstlich das er hie die
+maͤnge / naͤmpt die er vor enabs / hatt
+die gmeind genampt / unnd
+spricht / das / die gm maͤnge Sye
+ein brot unn ein Lychnam / nitt das
+si einen Lychnam Cristi gessen
+haben / Sunder wie harnach
+volgt / das si von einem brott /
+( unn mit lichnam ) mit einandern
+teylhafft sind / hie haben wir
+ein besunder wort / der teyl //
+same oder ußteilung / μετέχομεν /
+und haben nuͤmmen das wort /
+koenonia
+uß wolcher erklaͤrung Ich einen
+Jeden Cristan hoff offenbar
+sin / das Paulus nitt sagen woͤll /
+das wir / mitt essen eines Lychnams
+lyblich / ein lyb Cristi werden / dann
+sollichs dem glouͤben / und der
+warheyt wider ist / ursach wir
+werden Allein In einem geist einig
+unn In einem glouben der von dem
+geist kompt / Aber das lyblich essen
+des Lychnams Cristi der eini //

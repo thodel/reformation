@@ -1,28 +1,28 @@
 # Seite 465
 
-sun gigen / So min Im demutgklich
-gloubt / Das uͤbrig das bevilch ich dem
-Christenlichen / haͤser /
+sinen guͤtern / So man Im demuͤtegklich
+gloubt / Das vbrig Das beuilch ich dem
+Christenlichen / laͤser etc /
 Zwingli
-Alle wort / vnser wider secher / Dienend Dac
+Alle wort / vnser widersecher / Dienend dahar
 Das alles so beschicht vsß gotes wurckung be //
-stheche / vnd nit vsß krafft / oder geselschafft des
-vsserlichen worts / Dorumb so die v wort sern
-mitell oder Instrument genempt / werden / des
-so gott will verstin wir das nitt das sy vol //
-bringende / znstrument siend / Sonnder das die
-wortt / sy siend von stim / oder buͦchstaben / allein
-Den goͤttlichen willen anzeigen / ir habenn
-Inn den geschichten / der apo: am xixcap: allso
-Es warend estlich Sun Slene eins zudens / eins
+scheche / vnd nit vsß krafft / oder geselschafft des
+vsserlichen worts / Dorumb so die vssern wort
+mittell oder Instrument genempt / werden / dessen
+so gott will / verstan wir das nitt Das sy vol /
+bringende / Instrument siend / Sonnder das die
+wortt / sy siend vom stim / oder buͦchstaben / allein
+den goͤttlichen willen anzoͤigen / Wir habenn
+Inn den geschichten / der apo: am xix cap: allso
+Es warend ettlich Sun Sceue eins Judens / eins
 obristen priesters / Dero waren / Siben die vnder
-stundent sich / by dem namen / des hern jesn
-zebeschwaͤren / die von den boͤsen glisten bese / son
-Waren / vnd sprachend wir beschwerend vͤchby
-esu den der paulus prediget / Alls gab
-Im der boͤßt geist vsß einem besessnen ant wurt
-Iich kenn Jesum Ichkein Ponln wer sind aber
-Ir vnd viell der moͤnschi In sy / In dem
-der loͤß geist w vnnd hehwalluget vnndrgard
-sterrweder s das sy nacken vid
-verwundt vsß den huß entrinnen / Hie sich
+stundent sich / by dem namen / des hern Jesu
+zebeschwaͤren / Die von den boͤsen geisten besessen
+waren / vnnd sprachend wir beschwerend uͤch by
+Jesu den der paulus predigot / Allso gab
+Inen der boͤß geist vsß einem besessnen antwurt
+Ich kenn Jesum / Ich kenn paulum / wer sind aber
+Ir / vnnd vyell der moͤnsch / In sy / In dem
+der boͤß geist was / vnnd begwalltigot sy vnnd ward
+stercker weder sy Allso das sy nackend vnd
+verwundt vsß dem huß enttrunnen / Hie sicht
