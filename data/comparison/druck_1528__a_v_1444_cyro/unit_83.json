@@ -1,0 +1,446 @@
+{
+  "unit": 83,
+  "pages": {
+    "druck_1528": [
+      102
+    ],
+    "a_v_1444_cyro": [
+      165
+    ]
+  },
+  "alignment_score": 0.1862,
+  "coarse": {
+    "paragraphs": {
+      "a": 2,
+      "b": 1
+    },
+    "counts": {
+      "equal": 0,
+      "replace": 2,
+      "delete": 0,
+      "insert": 0
+    },
+    "similarity": 0.0
+  },
+  "sentences": {
+    "units": 6,
+    "matched": 2,
+    "only_a": 2,
+    "only_b": 2,
+    "similarity": 0.4118,
+    "pairs": [
+      {
+        "op": "match",
+        "a": "Die erſt \n\nnen ouch wir uͤch aber vff ein recht verſtand/durch den\nHerren/vnnd uͤwer eygne wolfart alleyn vermercket.",
+        "b": "aber durch uff ein rechten verstand durch\nden hern und uͤwer Eigne wollfart\nallein vermerckend dz das die h.",
+        "similarity": 0.381
+      },
+      {
+        "op": "only_a",
+        "a": "Das diß die heylig Chriſtenlich Kilch iſt/dero eynig\nhoupt Chriſtus/nit der Bapſt/die vß dem wort got\ntes geboren/nit vß beſchluß der Concilien/die im ſelbi=\ngen blypt/darnach laͤbt/vnangeſehen was alle welt ſuͤſt\nthuͤt/Jr werdend vor dem richterſtuͤl Chriſti Jeſu fuͤr\nuͤch/vnd nit fuͤr andre Kilchen rechenſchafft geben muͤſ=\nſen/vnnd nit vor den Concilien/oder Baͤpſtlichen Kil=\nchen.",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "Christlich. kirch ist dero einig houpt chrs\nnit der bapst ist die uß dem wort\ngotts geborn nitt uß besluß der\nconcilien die in selbigen blybt dar//",
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "nach lebt unangsechen was alle\nwellt sust thuͤe / ir werd vor\nden richter stuͦl chri Jesu fuͤr uͤch\nund nitt fur ander kirchen Rechensch\ngeben muͤssen und nitt von den\nconcilien oder bapstl.",
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "Darumb wellend jr zuͤ goͤtlicher vnnd allein Be=\nſtendiger einigkeyt kommen/ſo laſſend uͤch lieben Chri=\nſten ja kein ſcharpff liſtig geſchwaͤtz der menſchen vff die\nuͤberuß haͤßlich vnd Beſudlete gmeynd der Baͤpſtlichen\nabzien/ſonders gebt rum vnnd ſtatt dem wort/deß der\nſich geſchaffen/vnnd durch das bluͤt ſines ſuns thuͤr er=\nkoufft hat.",
+        "b": "kirchen dar// umb wollend ir zuͦ gottlicher\nund allein bestaͤndiger einigkeitt\nkomen / so lassend uͤch lieb. christen\nJa kein scharpf listig gschwetz\nder mentschen uff die uber uß\nheßlich und besudlote gmeind der\nbaͤpstler abzien sonders gebt\nruͤm und statt dem wort des der\nuͤch geschaffen und durch das\nbluͦtt sins suns thuͤr erkouffett\nhatt hoͤrend nitt die stim der",
+        "similarity": 0.4427
+      },
+      {
+        "op": "only_a",
+        "a": "Hoͤrend nit die ſtim der froͤmbdenn/die ſich\nſ",
+        "b": null,
+        "similarity": 0.0
+      }
+    ]
+  },
+  "fine": {
+    "similarity": 0.4568,
+    "words": {
+      "a": 171,
+      "b": 153
+    },
+    "segments": [
+      {
+        "op": "delete",
+        "a": "Die erſt nen ouch wir u ch",
+        "b": ""
+      },
+      {
+        "op": "equal",
+        "a": "aber",
+        "b": "aber"
+      },
+      {
+        "op": "insert",
+        "a": "",
+        "b": "durch"
+      },
+      {
+        "op": "equal",
+        "a": "vff ein",
+        "b": "uff ein"
+      },
+      {
+        "op": "replace",
+        "a": "recht",
+        "b": "rechten"
+      },
+      {
+        "op": "equal",
+        "a": "verſtand durch den",
+        "b": "verstand durch den"
+      },
+      {
+        "op": "replace",
+        "a": "Herren vnnd",
+        "b": "hern und"
+      },
+      {
+        "op": "equal",
+        "a": "u wer",
+        "b": "u wer"
+      },
+      {
+        "op": "replace",
+        "a": "eygne wolfart alleyn vermercket",
+        "b": "Eigne wollfart allein vermerckend dz"
+      },
+      {
+        "op": "equal",
+        "a": "Das",
+        "b": "das"
+      },
+      {
+        "op": "delete",
+        "a": "diß",
+        "b": ""
+      },
+      {
+        "op": "equal",
+        "a": "die",
+        "b": "die"
+      },
+      {
+        "op": "replace",
+        "a": "heylig Chriſtenlich Kilch",
+        "b": "h Christlich kirch"
+      },
+      {
+        "op": "equal",
+        "a": "iſt dero",
+        "b": "ist dero"
+      },
+      {
+        "op": "replace",
+        "a": "eynig",
+        "b": "einig"
+      },
+      {
+        "op": "equal",
+        "a": "houpt",
+        "b": "houpt"
+      },
+      {
+        "op": "replace",
+        "a": "Chriſtus",
+        "b": "chrs"
+      },
+      {
+        "op": "equal",
+        "a": "nit der Bapſt",
+        "b": "nit der bapst"
+      },
+      {
+        "op": "insert",
+        "a": "",
+        "b": "ist"
+      },
+      {
+        "op": "equal",
+        "a": "die vß dem wort",
+        "b": "die uß dem wort"
+      },
+      {
+        "op": "replace",
+        "a": "got tes geboren nit",
+        "b": "gotts geborn nitt"
+      },
+      {
+        "op": "equal",
+        "a": "vß",
+        "b": "uß"
+      },
+      {
+        "op": "replace",
+        "a": "beſchluß",
+        "b": "besluß"
+      },
+      {
+        "op": "equal",
+        "a": "der Concilien die",
+        "b": "der concilien die"
+      },
+      {
+        "op": "replace",
+        "a": "im ſelbi gen blypt darnach la bt vnangeſehen",
+        "b": "in selbigen blybt dar nach lebt unangsechen"
+      },
+      {
+        "op": "equal",
+        "a": "was alle",
+        "b": "was alle"
+      },
+      {
+        "op": "replace",
+        "a": "welt ſu ſt",
+        "b": "wellt sust"
+      },
+      {
+        "op": "equal",
+        "a": "thu",
+        "b": "thu"
+      },
+      {
+        "op": "replace",
+        "a": "t Jr werdend",
+        "b": "e ir werd"
+      },
+      {
+        "op": "equal",
+        "a": "vor",
+        "b": "vor"
+      },
+      {
+        "op": "replace",
+        "a": "dem richterſtu",
+        "b": "den richter stu"
+      },
+      {
+        "op": "equal",
+        "a": "l",
+        "b": "l"
+      },
+      {
+        "op": "replace",
+        "a": "Chriſti",
+        "b": "chri"
+      },
+      {
+        "op": "equal",
+        "a": "Jeſu fu r u ch vnd",
+        "b": "Jesu fu r u ch und"
+      },
+      {
+        "op": "replace",
+        "a": "nit fu r andre Kilchen rechenſchafft",
+        "b": "nitt fur ander kirchen Rechensch"
+      },
+      {
+        "op": "equal",
+        "a": "geben mu",
+        "b": "geben mu"
+      },
+      {
+        "op": "replace",
+        "a": "ſ ſen vnnd nit vor",
+        "b": "ssen und nitt von"
+      },
+      {
+        "op": "equal",
+        "a": "den Concilien oder",
+        "b": "den concilien oder"
+      },
+      {
+        "op": "replace",
+        "a": "Ba pſtlichen Kil chen Darumb wellend",
+        "b": "bapstl kirchen dar umb wollend"
+      },
+      {
+        "op": "equal",
+        "a": "jr zu",
+        "b": "ir zu"
+      },
+      {
+        "op": "replace",
+        "a": "go tlicher vnnd",
+        "b": "gottlicher und"
+      },
+      {
+        "op": "equal",
+        "a": "allein",
+        "b": "allein"
+      },
+      {
+        "op": "replace",
+        "a": "Be ſtendiger einigkeyt kommen",
+        "b": "besta ndiger einigkeitt komen"
+      },
+      {
+        "op": "equal",
+        "a": "ſo laſſend u ch",
+        "b": "so lassend u ch"
+      },
+      {
+        "op": "replace",
+        "a": "lieben Chri ſten ja",
+        "b": "lieb christen Ja"
+      },
+      {
+        "op": "equal",
+        "a": "kein",
+        "b": "kein"
+      },
+      {
+        "op": "replace",
+        "a": "ſcharpff",
+        "b": "scharpf"
+      },
+      {
+        "op": "equal",
+        "a": "liſtig",
+        "b": "listig"
+      },
+      {
+        "op": "replace",
+        "a": "geſchwa tz",
+        "b": "gschwetz"
+      },
+      {
+        "op": "equal",
+        "a": "der",
+        "b": "der"
+      },
+      {
+        "op": "replace",
+        "a": "menſchen",
+        "b": "mentschen"
+      },
+      {
+        "op": "equal",
+        "a": "vff die",
+        "b": "uff die"
+      },
+      {
+        "op": "replace",
+        "a": "u beruß ha ßlich",
+        "b": "uber uß heßlich"
+      },
+      {
+        "op": "equal",
+        "a": "vnd",
+        "b": "und"
+      },
+      {
+        "op": "replace",
+        "a": "Beſudlete gmeynd",
+        "b": "besudlote gmeind"
+      },
+      {
+        "op": "equal",
+        "a": "der Ba",
+        "b": "der ba"
+      },
+      {
+        "op": "replace",
+        "a": "pſtlichen",
+        "b": "pstler"
+      },
+      {
+        "op": "equal",
+        "a": "abzien ſonders gebt",
+        "b": "abzien sonders gebt"
+      },
+      {
+        "op": "replace",
+        "a": "rum vnnd",
+        "b": "ru m und"
+      },
+      {
+        "op": "equal",
+        "a": "ſtatt dem wort",
+        "b": "statt dem wort"
+      },
+      {
+        "op": "replace",
+        "a": "deß",
+        "b": "des"
+      },
+      {
+        "op": "equal",
+        "a": "der",
+        "b": "der"
+      },
+      {
+        "op": "replace",
+        "a": "ſich",
+        "b": "u ch"
+      },
+      {
+        "op": "equal",
+        "a": "geſchaffen",
+        "b": "geschaffen"
+      },
+      {
+        "op": "replace",
+        "a": "vnnd",
+        "b": "und"
+      },
+      {
+        "op": "equal",
+        "a": "durch das blu",
+        "b": "durch das blu"
+      },
+      {
+        "op": "replace",
+        "a": "t ſines",
+        "b": "tt sins"
+      },
+      {
+        "op": "equal",
+        "a": "ſuns thu r",
+        "b": "suns thu r"
+      },
+      {
+        "op": "replace",
+        "a": "er koufft hat",
+        "b": "erkouffett hatt"
+      },
+      {
+        "op": "equal",
+        "a": "Ho rend",
+        "b": "ho rend"
+      },
+      {
+        "op": "replace",
+        "a": "nit",
+        "b": "nitt"
+      },
+      {
+        "op": "equal",
+        "a": "die ſtim der",
+        "b": "die stim der"
+      },
+      {
+        "op": "delete",
+        "a": "fro mbdenn die ſich ſ",
+        "b": ""
+      }
+    ],
+    "ops": 37,
+    "truncated": false
+  }
+}

@@ -8,7 +8,7 @@
       17
     ]
   },
-  "alignment_score": 0.1244,
+  "alignment_score": 0.1921,
   "coarse": {
     "paragraphs": {
       "a": 4,
@@ -23,11 +23,11 @@
     "similarity": 0.0
   },
   "sentences": {
-    "units": 8,
-    "matched": 1,
-    "only_a": 4,
-    "only_b": 3,
-    "similarity": 0.4496,
+    "units": 6,
+    "matched": 3,
+    "only_a": 2,
+    "only_b": 1,
+    "similarity": 0.3932,
     "pairs": [
       {
         "op": "only_a",
@@ -42,48 +42,36 @@
         "similarity": 0.0
       },
       {
-        "op": "only_a",
+        "op": "match",
         "a": "Doctor Johans Huischyn/ vß nachlaß der Presidenten. Jdtmals vil sind/die uns anziend als abtrün=\nnigen/von der heyligen Christenlichen gemeyn=\nsame/des wir achren für das aller grülich oft la=\nster/das einem Chriften mag offgehept werden.",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_a",
-        "a": "Hier=\num mit kurzem/begårichs zeuerantwurten. Es stade\neim yeden Christen zu/sin låben dermas anzerichtenn/ wie ers am jüngsten tag vetrüwt zeuerantwurten/vnd\ngrössers vffsecken zehan off das vitheylgottes/dan der\nmentschen:",
-        "b": null,
-        "similarity": 0.0
+        "b": "Doctor Johannsen hußschyn vß\nnachlaß der presidenten / Sidmal vyl sind die vns anzien\nalls abtrungen von der heil. Christen\ngemeinsame /",
+        "similarity": 0.3448
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "Doctor Johannsen husschin vß\nnachlaß der predicanten\nSidmal wyl vnd die uͤbertrettung\naller alten vnd nuͤwen der heil.",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "gschrifft\nverjahen / Das wir achtend Fuͤr\ndas aller gruͤlichst laster dz eim\nChristen mag vffgelegt werden\nHieumb mit kurtzen worten\nsolchs verantworten /",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "So stat\njedoch Christen zuͦ Ir leben\ndermassen anzerichten wie es am\nJuͤngsten tag verteilet zuͦ werden mag\nwil Paulus vffsächen zuͦ han vff\nghorsame gottes dan der\nmentsch dan wo wir den\nmentschen gefallen wellen\nwerdend wir nitt sin knecht\nChristi /",
+        "b": "des wir achten fur\ndas aller grulichst laster dz eim\nChristen mag vffgehept werden\nhierumb / mitt kurtzem beger\nJch ze verantwurten /",
         "similarity": 0.0
       },
       {
         "op": "match",
+        "a": "Hier=\num mit kurzem/begårichs zeuerantwurten. Es stade\neim yeden Christen zu/sin låben dermas anzerichtenn/ wie ers am jüngsten tag vetrüwt zeuerantwurten/vnd\ngrössers vffsecken zehan off das vitheylgottes/dan der\nmentschen:",
+        "b": "Es stat\nein Jeden Christen zuͤ sin laͤben\ndermassen anzerichten wie Ers am\nJungsten tag vertruwet ze verantwurten\nvnd grosser vffsaͤchen ze han vff\ndas vrteyll gottes dan der\nmenschen dan wo wir den\nmenschen geuallen wellen\nwerden wir nitt sin knecht\nkristi /",
+        "similarity": 0.3077
+      },
+      {
+        "op": "match",
         "a": "dan wo wir den mentschen geuallen wellen/ werden wir nit ſin Enecht Chriſti. Nun ist ein ander vr=\ntheyl gottes/vnd ein ander vrtheyl der menschen/Bie=\nrumb gepürt vns allen/ein offsechézehan/dz wir syend\nin der Kilchen die von Christo erwellt/vnd nit schliche\noff die vermischten Kilchen/wie wir durch alle prophe=\nten/vn geschrifft finden/das diestart gottes Bierusale\nein heilige start genempt wirt/von wege der ynwonern/ 23",
-        "b": "ist ein ander vrteyl\ngottes vnd ein ander vrteyll\nder mentschen / Hieumb gebuͤrt\nvns allen ein vffsächen ze han\ndas wir sind jn dz kilchen\ndie von Christo erwellt vnd\nnit schlecht vff die pruͤstschen kilchen\nwie wir durch alle propheten\nvnd gschlecht sind dz die statt . gottes Jerusalem ein h. statt genempt wirt",
-        "similarity": 0.4496
+        "b": "nun ist ein ander vrteyl\ngottes vnd ein ander vrteyll\nder menschen / hierumb geburt\nvns allen ein vffsaͤchen ze han\ndas wir sind in der kilchen\ndie von Christo erwellt vnd\nnitt slecht vff die vermischten kilchen\nwie wir durch alle propheten\nvnd gschrifft finden dz die statt\ngottes Jhrm ein h. statt genempt wirt",
+        "similarity": 0.5271
       }
     ]
   },
   "fine": {
-    "similarity": 0.3211,
+    "similarity": 0.4068,
     "words": {
       "a": 212,
-      "b": 143
+      "b": 142
     },
     "segments": [
       {
@@ -99,57 +87,57 @@
       {
         "op": "replace",
         "a": "Johans Huischyn",
-        "b": "Johannsen husschin"
+        "b": "Johannsen hußschyn"
       },
       {
         "op": "equal",
-        "a": "vß nachlaß der",
-        "b": "vß nachlaß der"
+        "a": "vß nachlaß der Presidenten",
+        "b": "vß nachlaß der presidenten"
       },
       {
         "op": "replace",
-        "a": "Presidenten Jdtmals vil sind",
-        "b": "predicanten Sidmal wyl vnd"
+        "a": "Jdtmals vil",
+        "b": "Sidmal vyl"
       },
       {
         "op": "equal",
-        "a": "die",
-        "b": "die"
+        "a": "sind die uns",
+        "b": "sind die vns"
       },
       {
         "op": "replace",
-        "a": "uns anziend als abtrün nigen von",
-        "b": "u bertrettung aller alten vnd nu wen"
+        "a": "anziend als abtrün nigen",
+        "b": "anzien alls abtrungen"
       },
       {
         "op": "equal",
-        "a": "der",
-        "b": "der"
+        "a": "von der",
+        "b": "von der"
       },
       {
         "op": "replace",
-        "a": "heyligen Christenlichen gemeyn same des",
-        "b": "heil gschrifft verjahen Das"
+        "a": "heyligen Christenlichen gemeyn same",
+        "b": "heil Christen gemeinsame"
       },
       {
         "op": "equal",
-        "a": "wir",
-        "b": "wir"
+        "a": "des wir",
+        "b": "des wir"
       },
       {
         "op": "replace",
-        "a": "achren für",
-        "b": "achtend Fu r"
+        "a": "achren",
+        "b": "achten"
       },
       {
         "op": "equal",
-        "a": "das aller",
-        "b": "das aller"
+        "a": "für das aller",
+        "b": "fur das aller"
       },
       {
         "op": "replace",
         "a": "grülich oft la ster das einem Chriften",
-        "b": "gru lichst laster dz eim Christen"
+        "b": "grulichst laster dz eim Christen"
       },
       {
         "op": "equal",
@@ -159,7 +147,7 @@
       {
         "op": "replace",
         "a": "offgehept",
-        "b": "vffgelegt"
+        "b": "vffgehept"
       },
       {
         "op": "equal",
@@ -168,48 +156,38 @@
       },
       {
         "op": "replace",
-        "a": "Hier um",
-        "b": "Hieumb"
+        "a": "Hier um mit kurzem begårichs zeuerantwurten",
+        "b": "hierumb mitt kurtzem beger Jch ze verantwurten"
       },
       {
         "op": "equal",
-        "a": "mit",
-        "b": "mit"
+        "a": "Es",
+        "b": "Es"
       },
       {
         "op": "replace",
-        "a": "kurzem begårichs zeuerantwurten Es stade eim yeden",
-        "b": "kurtzen worten solchs verantworten So stat jedoch"
+        "a": "stade eim yeden",
+        "b": "stat ein Jeden"
       },
       {
         "op": "equal",
-        "a": "Christen zu",
-        "b": "Christen zu"
+        "a": "Christen zu sin",
+        "b": "Christen zu sin"
       },
       {
         "op": "replace",
-        "a": "sin låben dermas anzerichtenn",
-        "b": "Ir leben dermassen anzerichten"
+        "a": "låben dermas anzerichtenn",
+        "b": "la ben dermassen anzerichten"
       },
       {
         "op": "equal",
-        "a": "wie",
-        "b": "wie"
-      },
-      {
-        "op": "replace",
-        "a": "ers",
-        "b": "es"
-      },
-      {
-        "op": "equal",
-        "a": "am",
-        "b": "am"
+        "a": "wie ers am",
+        "b": "wie Ers am"
       },
       {
         "op": "replace",
         "a": "jüngsten",
-        "b": "Ju ngsten"
+        "b": "Jungsten"
       },
       {
         "op": "equal",
@@ -218,8 +196,28 @@
       },
       {
         "op": "replace",
-        "a": "vetrüwt zeuerantwurten vnd grössers vffsecken zehan off das vitheylgottes",
-        "b": "verteilet zu werden mag wil Paulus vffsächen zu han vff ghorsame gottes"
+        "a": "vetrüwt zeuerantwurten",
+        "b": "vertruwet ze verantwurten"
+      },
+      {
+        "op": "equal",
+        "a": "vnd",
+        "b": "vnd"
+      },
+      {
+        "op": "replace",
+        "a": "grössers vffsecken zehan off",
+        "b": "grosser vffsa chen ze han vff"
+      },
+      {
+        "op": "equal",
+        "a": "das",
+        "b": "das"
+      },
+      {
+        "op": "replace",
+        "a": "vitheylgottes",
+        "b": "vrteyll gottes"
       },
       {
         "op": "equal",
@@ -229,32 +227,22 @@
       {
         "op": "replace",
         "a": "mentschen",
-        "b": "mentsch"
+        "b": "menschen"
       },
       {
         "op": "equal",
-        "a": "dan wo wir den mentschen",
-        "b": "dan wo wir den mentschen"
+        "a": "dan wo wir den",
+        "b": "dan wo wir den"
       },
       {
         "op": "replace",
-        "a": "geuallen",
-        "b": "gefallen"
+        "a": "mentschen",
+        "b": "menschen"
       },
       {
         "op": "equal",
-        "a": "wellen",
-        "b": "wellen"
-      },
-      {
-        "op": "replace",
-        "a": "werden",
-        "b": "werdend"
-      },
-      {
-        "op": "equal",
-        "a": "wir",
-        "b": "wir"
+        "a": "geuallen wellen werden wir",
+        "b": "geuallen wellen werden wir"
       },
       {
         "op": "replace",
@@ -268,23 +256,13 @@
       },
       {
         "op": "replace",
-        "a": "Enecht",
-        "b": "knecht"
+        "a": "Enecht Chriſti",
+        "b": "knecht kristi"
       },
       {
         "op": "equal",
-        "a": "Chriſti",
-        "b": "Christi"
-      },
-      {
-        "op": "delete",
-        "a": "Nun",
-        "b": ""
-      },
-      {
-        "op": "equal",
-        "a": "ist ein ander",
-        "b": "ist ein ander"
+        "a": "Nun ist ein ander",
+        "b": "nun ist ein ander"
       },
       {
         "op": "replace",
@@ -303,13 +281,13 @@
       },
       {
         "op": "equal",
-        "a": "der",
-        "b": "der"
+        "a": "der menschen",
+        "b": "der menschen"
       },
       {
         "op": "replace",
-        "a": "menschen Bie rumb gepürt",
-        "b": "mentschen Hieumb gebu rt"
+        "a": "Bie rumb gepürt",
+        "b": "hierumb geburt"
       },
       {
         "op": "equal",
@@ -318,48 +296,48 @@
       },
       {
         "op": "replace",
-        "a": "offsechézehan",
-        "b": "vffsächen ze han das wir sind jn"
+        "a": "offsechézehan dz",
+        "b": "vffsa chen ze han das"
       },
       {
         "op": "equal",
-        "a": "dz",
-        "b": "dz"
-      },
-      {
-        "op": "delete",
-        "a": "wir syend in der",
-        "b": ""
-      },
-      {
-        "op": "equal",
-        "a": "Kilchen die von Christo erwellt vnd nit",
-        "b": "kilchen die von Christo erwellt vnd nit"
+        "a": "wir",
+        "b": "wir"
       },
       {
         "op": "replace",
-        "a": "schliche off",
-        "b": "schlecht vff"
+        "a": "syend",
+        "b": "sind"
       },
       {
         "op": "equal",
-        "a": "die",
-        "b": "die"
+        "a": "in der Kilchen die von Christo erwellt vnd",
+        "b": "in der kilchen die von Christo erwellt vnd"
       },
       {
         "op": "replace",
-        "a": "vermischten",
-        "b": "pru stschen"
+        "a": "nit schliche off",
+        "b": "nitt slecht vff"
       },
       {
         "op": "equal",
-        "a": "Kilchen wie wir durch alle",
-        "b": "kilchen wie wir durch alle"
+        "a": "die vermischten Kilchen wie wir durch alle",
+        "b": "die vermischten kilchen wie wir durch alle"
       },
       {
         "op": "replace",
-        "a": "prophe ten vn geschrifft finden das diestart",
-        "b": "propheten vnd gschlecht sind dz die statt"
+        "a": "prophe ten vn geschrifft",
+        "b": "propheten vnd gschrifft"
+      },
+      {
+        "op": "equal",
+        "a": "finden",
+        "b": "finden"
+      },
+      {
+        "op": "replace",
+        "a": "das diestart",
+        "b": "dz die statt"
       },
       {
         "op": "equal",
@@ -369,7 +347,7 @@
       {
         "op": "replace",
         "a": "Bierusale",
-        "b": "Jerusalem"
+        "b": "Jhrm"
       },
       {
         "op": "equal",
@@ -392,7 +370,7 @@
         "b": ""
       }
     ],
-    "ops": 31,
+    "ops": 30,
     "truncated": false
   }
 }

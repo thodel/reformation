@@ -2,112 +2,118 @@
   "unit": 163,
   "pages": {
     "druck_1528": [
-      184
+      172
     ],
     "a_v_1447_schlussredaktion": [
-      305
+      291
     ]
   },
-  "alignment_score": 0.3278,
+  "alignment_score": 0.4414,
   "coarse": {
     "paragraphs": {
-      "a": 6,
+      "a": 1,
       "b": 1
     },
     "counts": {
       "equal": 0,
-      "replace": 6,
+      "replace": 1,
       "delete": 0,
       "insert": 0
     },
     "similarity": 0.0
   },
   "sentences": {
-    "units": 12,
-    "matched": 4,
+    "units": 13,
+    "matched": 7,
     "only_a": 2,
-    "only_b": 6,
-    "similarity": 0.4347,
+    "only_b": 4,
+    "similarity": 0.5198,
     "pairs": [
       {
+        "op": "match",
+        "a": "Die ander\nMartinus Butzer. WIr laſſen es bliben / by dem vrteyl der glöubigen\nwañdz oꝛt zun Galathern/antrifft alle Chriſte\nder glichen habē wir ouch zü den Colloß.",
+        "b": "Die ander Schlußred / Martinus butzer . Wir lassen es bliben / by dem vrteil der gloͤubigen / wann das Ort zun Galathern /",
+        "similarity": 0.5306
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "antrift alle christen / Derglichen haben wir ouch zuͦ den Colossern / am .ij. So land nun uͤch niemand gewuͤssen machen etc /",
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "am ij. So land nun üch niemand gewüſſen machen/zc. Diewil\ndann die Chriſtenlich leer verbütet an ſondre tag/die ge\nwüſſen der glöubigen zübinden/ſo ligts am tag/das nun\nder widerchriſtlich gewalt ſolichs vnderſtanden hat/",
+        "b": "Diewil dann die christenlich ler verbuͤtet / an sun // dre tag / die gewuͤssen der gloͤubigen zuͦbinden / So\nligts am tag /",
+        "similarity": 0.4
+      },
+      {
         "op": "only_a",
-        "a": "**Die ander**\n**Bichuatter.**\n\nDEr Berchtold/ vff innred miner antwurt/oder\nvnser antwurt/sagt vñ gibt nach/dz der heylig\ngeyst als ein regierer der Kilchẽ etwas habe ver\nkündt/",
+        "a": "vñ\nheyßt vnns der widerchriſt / wår ye ſolichs fürgenom=\nmen hatt. Johannes Büchſtab. DEwil ir geſtern haben zügebẽ/den Sontag vñ\nzwölffbotten tag /",
         "b": null,
         "similarity": 0.0
       },
       {
+        "op": "only_b",
+        "a": null,
+        "b": "das nun der widerchristlich gewalt / Solichs vnderstanden hat / Vnd heist vns der wi // derchrist / waͤr Ir Solichs fuͤrgenommen hat /",
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "Johannes buͦchstab / Diewil Ir gestern haben zuͦgaͤben / den Suntag\nvnd zwoͤlfbotten tag / von der kilchen mogen vf sin\ngesetzt worden /",
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "von der Kilchen mögen vff\nſyn geſetzt worden/mögen ouch diſe ſtück beſton\ndas aber ich gefragt/ob der Bapſt wåre der widerchriſt/",
+        "b": "mogen ouch dise Stuck bestan / Das\naber Ich gefragt / Ob der Bapst waͤre der widerchrist\nwolt Ich mitt Biblischer Schrift /",
+        "similarity": 0.5909
+      },
+      {
+        "op": "match",
+        "a": "wolt ich mit Bibliſcher gſchrifft/darwider geredt haben/ aber witter an die ſach zügriffen / das wir ouch andre ge\nſchrifften in der Bibli mit begriffen zü Chriſtenlicher oꝛd=\nnung vnd leere dienend /",
+        "b": "darwider geredt ha // ben / Aber witter an die Sach zuͦgriffen / Das\nwir ouch andre Schriften / In der Bibli nitt be //",
+        "similarity": 0.5283
+      },
+      {
+        "op": "match",
+        "a": "ouch halten mögen/ find ich by\ndem heyligen Paulo/zü den Coꝛinthern/Epiſtola j. Ca=\npite. xv. Das er anzücht den Poeten Therentium/das\ner ſpricht.",
+        "b": "griffen / zuͦ christenlicher ordnung vnd lere dienend / ouch halten mogen / find Ich by dem heiligen Paulo / zuͦ den Corinthern / Epistola .ja.",
+        "similarity": 0.4681
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "Capite .xvo. Das Er\nanzuͤcht den Poeten Therentium / Das Er Spricht / Boͤse geschwaͤtz verderben guͦt Sitten /",
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "Böſe geſchwåtz verderbe güt ſytten/deßglich\nen zü den Epheſern am v. zücht er harin/ als ob es an=\ndersch wo warhafftigklich geſchriben ſtånd/ſtond vff der\ndu ſchlaffeſt.",
+        "b": "Deßglichen\nzuͦ den Ephesiern am .v. zuͤcht Er harin / Als ob\nEs anderschwo warhaftiklich geschriben Stand / Stand\nvf der du Schlaffest /",
+        "similarity": 0.549
+      },
+      {
+        "op": "match",
+        "a": "Item am iij. zun Thimoth. am iij. zücht er\nwie Jannes vnd Jambres/ Moyſi ſyen widerſtanden. Item zü Tito am erſten/",
+        "b": "Item .ija. ad Thimotheum .iijo. zuͤcht Er / wie Jannes vnd Mambres / Moisi Syen\nwiderstanden / Item zuͦ Tito am ersten / Creten //",
+        "similarity": 0.5714
+      },
+      {
         "op": "only_a",
-        "a": "oder geredt/ durch die heyligen Christenlichen\nKilchen/sagt aber/das er nüt habe gesagt oder geleert/ dann das in der Biblischen geschrifft gegründet sye/das\ngib ich gern nach/das aber das von der heyligen Christen\nlichen Kilchen/den Christen menschen gesetzt oder geord\nnet ist/das das nit komen vß dem heiligen geyst/",
+        "a": "Cretenſes ſyen allwegē lügner\ngeſin/deßglichen Actuum am xvij. vnnd am xx. werden\nouch geſchrifften ingefürt / als ob ſy anderſch wo in Bib=\nliſchen gſchrifften gefunden wurden.",
         "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "match",
-        "a": "oder in\nder geschrifft nit sye gegründet/das stat jm noch zůbewä=\nren/hoff ouch das die auctoritet oder der spruch am ij.",
-        "b": "Die ander Schlußred / kome vss dem heiligen geist / der In der Schrifft\nnitt sye gegruͤndt / das stat Im noch zuͦbewaͤren /",
-        "similarity": 0.3478
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "verhoff ouch / das die auctoritet oder der Spruch . ij° . ad\nThimotheum . iij° . cap . durch Inn Ingelegt / Im\ndas nitt werde helffen bewaͤren /",
-        "similarity": 0.0
-      },
-      {
-        "op": "match",
-        "a": "zů Timotheum am iij. Capi. durch jn ingelegt. Jm das\nnit werde helffen bewären. **Berchtoldus.**\n\nDIe Kilch Christi/ hat nie nüt angenomen/dañ\ndas im wort gottes gegründet ist/nach lut vnd\nsag der ersten bekanten schlußred/aber die kilch\ndienit Christi ist die hat vsserthalb dem wort gottes vil\nangenomen/der spruch Pauli am ij.",
-        "b": "Berchtoldus haller . Die kilch Christi / hat nie nuͤt angenomen / dann das\nIm wort gottes gegruͤndt Ist / nach lut vnd Sag\nder ersten bekanten Schlußred /",
-        "similarity": 0.5122
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "Aber die kilch / die nitt Christi Ist / die hat vsserthalb dem wort\ngottes vil angenomen / Der Spruch Pauli . ij° . ad\nThimotheum .",
-        "similarity": 0.0
-      },
-      {
-        "op": "match",
-        "a": "zů Thimoth. am iij\nder zeigt an/das die geschrifft gnůgsam ist wyß zemachẽ\nzur säligkeit. **Bichuatter.**\n\nNIder antwurt herr Berchtolds/so er spricht/",
-        "b": "iij° . der zoͤigt an / das die Schrift gnuͦg/ sam Ist wißzemachen zur Saͤlikeit / Alexius grad / In der andtwurt herrn Berchtolds /",
-        "similarity": 0.3404
-      },
-      {
-        "op": "match",
-        "a": "das die Kilch Christi nüt hab angenomen/dañ\ndas in dem gots wort gegründet ist/vnd wil da=\nmit geantwurt haben/vff das so ich sprich/das die Chri\nstenlich",
-        "b": "So Er Spricht / das die kilch Christi / nuͤt hab angenomen / dann\ndas In dem gotswort gegruͤndt Ist / vnd wil da/",
-        "similarity": 0.5385
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "mitt geandtwurt haben / vff das / So Ich Sprich / das die christenlich kilch / etwas hab gesatzt / das In\ndem gotswort nitt gegruͤndt sye /",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "das Sye durch\nInn noch nitt bewaͤrt mitt der Schrift / Sag Ich / Ich\nhab nitt gesprochen / das die kristenlich kilch /",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "aͤut\nangenomen habe / das nitt In dem gotswort ge/ gruͤndt Sye / Sunder Ich hab gesprochen / Er soͤll\nbewaͤren /",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "das Si Etwas hab gesatzt oder geord/ not / das nitt Im gotswort gegruͤndt sye /",
         "similarity": 0.0
       }
     ]
   },
   "fine": {
-    "similarity": 0.4414,
+    "similarity": 0.5797,
     "words": {
-      "a": 216,
-      "b": 219
+      "a": 247,
+      "b": 236
     },
     "segments": [
       {
@@ -116,272 +122,432 @@
         "b": "Die ander"
       },
       {
-        "op": "replace",
-        "a": "Bichuatter",
-        "b": "Schlußred kome vss dem heiligen geist"
+        "op": "insert",
+        "a": "",
+        "b": "Schlußred"
       },
       {
         "op": "equal",
-        "a": "DEr",
+        "a": "Martinus Butzer WIr laſſen es bliben by dem",
+        "b": "Martinus butzer Wir lassen es bliben by dem"
+      },
+      {
+        "op": "replace",
+        "a": "vrteyl",
+        "b": "vrteil"
+      },
+      {
+        "op": "equal",
+        "a": "der",
         "b": "der"
       },
       {
-        "op": "delete",
-        "a": "Berchtold vff innred miner antwurt oder vnser antwurt sagt vñ gibt nach dz der heylig geyst als ein regierer der Kilchẽ etwas habe ver kündt oder geredt durch die heyligen Christenlichen Kilchen sagt aber das er nüt habe gesagt oder geleert dann das",
-        "b": ""
+        "op": "replace",
+        "a": "glöubigen wan dz oꝛt",
+        "b": "glo ubigen wann das Ort"
       },
       {
         "op": "equal",
-        "a": "in der",
-        "b": "In der"
+        "a": "zun Galathern",
+        "b": "zun Galathern"
       },
       {
         "op": "replace",
-        "a": "Biblischen geschrifft gegründet",
-        "b": "Schrifft nitt"
+        "a": "antrifft",
+        "b": "antrift"
       },
       {
         "op": "equal",
-        "a": "sye",
-        "b": "sye"
+        "a": "alle",
+        "b": "alle"
       },
       {
         "op": "replace",
-        "a": "das gib ich gern nach das aber das von der heyligen Christen lichen Kilchen den Christen menschen gesetzt oder geord net ist das das nit komen vß dem heiligen geyst oder in der geschrifft nit sye gegründet",
-        "b": "gegru ndt"
+        "a": "Chriſte der glichen",
+        "b": "christen Derglichen"
       },
       {
         "op": "equal",
-        "a": "das stat jm noch",
-        "b": "das stat Im noch"
+        "a": "habē wir ouch zü den",
+        "b": "haben wir ouch zu den"
       },
       {
         "op": "replace",
-        "a": "zůbewä",
-        "b": "zu bewa"
+        "a": "Colloß",
+        "b": "Colossern"
       },
       {
         "op": "equal",
-        "a": "ren",
-        "b": "ren"
+        "a": "am ij So land nun",
+        "b": "am ij So land nun"
       },
       {
         "op": "replace",
-        "a": "hoff",
-        "b": "verhoff"
+        "a": "üch",
+        "b": "u ch"
       },
       {
         "op": "equal",
-        "a": "ouch das die auctoritet oder der spruch",
-        "b": "ouch das die auctoritet oder der Spruch"
-      },
-      {
-        "op": "delete",
-        "a": "am",
-        "b": ""
-      },
-      {
-        "op": "equal",
-        "a": "ij",
-        "b": "ij"
+        "a": "niemand",
+        "b": "niemand"
       },
       {
         "op": "replace",
-        "a": "zů Timotheum am",
-        "b": "ad Thimotheum"
+        "a": "gewüſſen",
+        "b": "gewu ssen"
       },
       {
         "op": "equal",
-        "a": "iij",
-        "b": "iij"
+        "a": "machen",
+        "b": "machen"
       },
       {
         "op": "replace",
-        "a": "Capi",
-        "b": "cap"
+        "a": "zc",
+        "b": "etc"
       },
       {
         "op": "equal",
-        "a": "durch",
-        "b": "durch"
+        "a": "Diewil dann die Chriſtenlich",
+        "b": "Diewil dann die christenlich"
       },
       {
         "op": "replace",
-        "a": "jn",
-        "b": "Inn"
+        "a": "leer verbütet",
+        "b": "ler verbu tet"
       },
       {
         "op": "equal",
-        "a": "ingelegt",
-        "b": "Ingelegt"
+        "a": "an",
+        "b": "an"
       },
       {
         "op": "replace",
-        "a": "Jm",
-        "b": "Im"
+        "a": "ſondre",
+        "b": "sun dre"
       },
       {
         "op": "equal",
-        "a": "das",
-        "b": "das"
+        "a": "tag die",
+        "b": "tag die"
       },
       {
         "op": "replace",
-        "a": "nit",
-        "b": "nitt"
+        "a": "ge wüſſen",
+        "b": "gewu ssen"
       },
       {
         "op": "equal",
-        "a": "werde helffen",
-        "b": "werde helffen"
+        "a": "der",
+        "b": "der"
       },
       {
         "op": "replace",
-        "a": "bewären",
-        "b": "bewa ren"
+        "a": "glöubigen zübinden",
+        "b": "glo ubigen zu binden"
       },
       {
         "op": "equal",
-        "a": "Berchtoldus",
-        "b": "Berchtoldus"
-      },
-      {
-        "op": "insert",
-        "a": "",
-        "b": "haller"
-      },
-      {
-        "op": "equal",
-        "a": "DIe Kilch Christi hat nie",
-        "b": "Die kilch Christi hat nie"
+        "a": "ſo ligts am tag das nun der widerchriſtlich gewalt ſolichs vnderſtanden hat",
+        "b": "So ligts am tag das nun der widerchristlich gewalt Solichs vnderstanden hat"
       },
       {
         "op": "replace",
-        "a": "nüt",
-        "b": "nu t"
+        "a": "vñ heyßt vnns",
+        "b": "Vnd heist vns"
       },
       {
         "op": "equal",
-        "a": "angenomen dañ das im wort gottes",
-        "b": "angenomen dann das Im wort gottes"
+        "a": "der",
+        "b": "der"
       },
       {
         "op": "replace",
-        "a": "gegründet",
-        "b": "gegru ndt"
+        "a": "widerchriſt wår ye",
+        "b": "wi derchrist wa r Ir"
       },
       {
         "op": "equal",
-        "a": "ist nach lut vnd sag der ersten bekanten schlußred aber die kilch",
-        "b": "Ist nach lut vnd Sag der ersten bekanten Schlußred Aber die kilch"
+        "a": "ſolichs",
+        "b": "Solichs"
       },
       {
         "op": "replace",
-        "a": "dienit",
-        "b": "die nitt"
+        "a": "fürgenom men hatt",
+        "b": "fu rgenommen hat"
       },
       {
         "op": "equal",
-        "a": "Christi ist die hat vsserthalb dem wort gottes vil angenomen der spruch Pauli",
-        "b": "Christi Ist die hat vsserthalb dem wort gottes vil angenomen Der Spruch Pauli"
-      },
-      {
-        "op": "delete",
-        "a": "am",
-        "b": ""
-      },
-      {
-        "op": "equal",
-        "a": "ij",
-        "b": "ij"
+        "a": "Johannes",
+        "b": "Johannes"
       },
       {
         "op": "replace",
-        "a": "zů Thimoth am",
-        "b": "ad Thimotheum"
+        "a": "Büchſtab DEwil",
+        "b": "bu chstab Diewil"
       },
       {
         "op": "equal",
-        "a": "iij der",
-        "b": "iij der"
+        "a": "ir geſtern haben",
+        "b": "Ir gestern haben"
       },
       {
         "op": "replace",
-        "a": "zeigt",
-        "b": "zo igt"
+        "a": "zügebe",
+        "b": "zu ga ben"
       },
       {
         "op": "equal",
-        "a": "an das die",
-        "b": "an das die"
+        "a": "den",
+        "b": "den"
       },
       {
         "op": "replace",
-        "a": "geschrifft gnůgsam",
-        "b": "Schrift gnu g sam"
+        "a": "Sontag",
+        "b": "Suntag"
       },
       {
         "op": "equal",
-        "a": "ist",
-        "b": "Ist"
+        "a": "vñ",
+        "b": "vnd"
       },
       {
         "op": "replace",
-        "a": "wyß zemachẽ",
-        "b": "wißzemachen"
+        "a": "zwölffbotten",
+        "b": "zwo lfbotten"
       },
       {
         "op": "equal",
-        "a": "zur",
-        "b": "zur"
+        "a": "tag von der Kilchen mögen",
+        "b": "tag von der kilchen mogen"
       },
       {
         "op": "replace",
-        "a": "säligkeit Bichuatter NIder antwurt herr",
-        "b": "Sa likeit Alexius grad In der andtwurt herrn"
+        "a": "vff ſyn",
+        "b": "vf sin"
       },
       {
         "op": "equal",
-        "a": "Berchtolds so er spricht das die Kilch Christi",
-        "b": "Berchtolds So Er Spricht das die kilch Christi"
+        "a": "geſetzt worden mögen ouch diſe ſtück",
+        "b": "gesetzt worden mogen ouch dise Stuck"
       },
       {
         "op": "replace",
-        "a": "nüt",
-        "b": "nu t"
+        "a": "beſton",
+        "b": "bestan"
       },
       {
         "op": "equal",
-        "a": "hab angenomen dañ das in dem",
-        "b": "hab angenomen dann das In dem"
+        "a": "das aber ich gefragt ob der Bapſt",
+        "b": "Das aber Ich gefragt Ob der Bapst"
       },
       {
         "op": "replace",
-        "a": "gots wort gegründet",
-        "b": "gotswort gegru ndt"
+        "a": "wåre",
+        "b": "wa re"
       },
       {
         "op": "equal",
-        "a": "ist vnd wil da",
-        "b": "Ist vnd wil da"
+        "a": "der widerchriſt wolt ich",
+        "b": "der widerchrist wolt Ich"
       },
       {
         "op": "replace",
-        "a": "mit geantwurt",
-        "b": "mitt geandtwurt"
+        "a": "mit",
+        "b": "mitt"
       },
       {
         "op": "equal",
-        "a": "haben vff das so ich sprich das die",
-        "b": "haben vff das So Ich Sprich das die"
+        "a": "Bibliſcher",
+        "b": "Biblischer"
       },
       {
         "op": "replace",
-        "a": "Chri stenlich",
-        "b": "christenlich kilch etwas hab gesatzt das In dem gotswort nitt gegru ndt sye das Sye durch Inn noch nitt bewa rt mitt der Schrift Sag Ich Ich hab nitt gesprochen das die kristenlich kilch a ut angenomen habe das nitt In dem gotswort ge gru ndt Sye Sunder Ich hab gesprochen Er so ll bewa ren das Si Etwas hab gesatzt oder geord not das nitt Im gotswort gegru ndt sye"
+        "a": "gſchrifft",
+        "b": "Schrift"
+      },
+      {
+        "op": "equal",
+        "a": "darwider geredt",
+        "b": "darwider geredt"
+      },
+      {
+        "op": "replace",
+        "a": "haben",
+        "b": "ha ben"
+      },
+      {
+        "op": "equal",
+        "a": "aber witter an die ſach",
+        "b": "Aber witter an die Sach"
+      },
+      {
+        "op": "replace",
+        "a": "zügriffen",
+        "b": "zu griffen"
+      },
+      {
+        "op": "equal",
+        "a": "das wir ouch andre",
+        "b": "Das wir ouch andre"
+      },
+      {
+        "op": "replace",
+        "a": "ge ſchrifften",
+        "b": "Schriften"
+      },
+      {
+        "op": "equal",
+        "a": "in der Bibli",
+        "b": "In der Bibli"
+      },
+      {
+        "op": "replace",
+        "a": "mit begriffen",
+        "b": "nitt be griffen"
+      },
+      {
+        "op": "equal",
+        "a": "zü Chriſtenlicher",
+        "b": "zu christenlicher"
+      },
+      {
+        "op": "replace",
+        "a": "oꝛd nung",
+        "b": "ordnung"
+      },
+      {
+        "op": "equal",
+        "a": "vnd",
+        "b": "vnd"
+      },
+      {
+        "op": "replace",
+        "a": "leere",
+        "b": "lere"
+      },
+      {
+        "op": "equal",
+        "a": "dienend ouch halten mögen find ich by dem",
+        "b": "dienend ouch halten mogen find Ich by dem"
+      },
+      {
+        "op": "replace",
+        "a": "heyligen",
+        "b": "heiligen"
+      },
+      {
+        "op": "equal",
+        "a": "Paulo zü den",
+        "b": "Paulo zu den"
+      },
+      {
+        "op": "replace",
+        "a": "Coꝛinthern",
+        "b": "Corinthern"
+      },
+      {
+        "op": "equal",
+        "a": "Epiſtola",
+        "b": "Epistola"
+      },
+      {
+        "op": "replace",
+        "a": "j Ca pite xv",
+        "b": "ja Capite xvo"
+      },
+      {
+        "op": "equal",
+        "a": "Das er",
+        "b": "Das Er"
+      },
+      {
+        "op": "replace",
+        "a": "anzücht",
+        "b": "anzu cht"
+      },
+      {
+        "op": "equal",
+        "a": "den Poeten Therentium das er ſpricht",
+        "b": "den Poeten Therentium Das Er Spricht"
+      },
+      {
+        "op": "replace",
+        "a": "Böſe geſchwåtz verderbe güt ſytten deßglich en",
+        "b": "Bo se geschwa tz verderben gu t Sitten Deßglichen"
+      },
+      {
+        "op": "equal",
+        "a": "zü den",
+        "b": "zu den"
+      },
+      {
+        "op": "replace",
+        "a": "Epheſern",
+        "b": "Ephesiern"
+      },
+      {
+        "op": "equal",
+        "a": "am v",
+        "b": "am v"
+      },
+      {
+        "op": "replace",
+        "a": "zücht",
+        "b": "zu cht"
+      },
+      {
+        "op": "equal",
+        "a": "er harin als ob es",
+        "b": "Er harin Als ob Es"
+      },
+      {
+        "op": "replace",
+        "a": "an dersch wo warhafftigklich",
+        "b": "anderschwo warhaftiklich"
+      },
+      {
+        "op": "equal",
+        "a": "geſchriben ſtånd",
+        "b": "geschriben Stand"
+      },
+      {
+        "op": "replace",
+        "a": "ſtond vff",
+        "b": "Stand vf"
+      },
+      {
+        "op": "equal",
+        "a": "der du ſchlaffeſt Item",
+        "b": "der du Schlaffest Item"
+      },
+      {
+        "op": "replace",
+        "a": "am iij zun Thimoth am iij zücht",
+        "b": "ija ad Thimotheum iijo zu cht"
+      },
+      {
+        "op": "equal",
+        "a": "er wie Jannes vnd",
+        "b": "Er wie Jannes vnd"
+      },
+      {
+        "op": "replace",
+        "a": "Jambres Moyſi",
+        "b": "Mambres Moisi"
+      },
+      {
+        "op": "equal",
+        "a": "ſyen widerſtanden Item zü Tito am erſten",
+        "b": "Syen widerstanden Item zu Tito am ersten"
+      },
+      {
+        "op": "replace",
+        "a": "Cretenſes ſyen allwegē lügner geſin deßglichen Actuum am xvij vnnd am xx werden ouch geſchrifften ingefürt als ob ſy anderſch wo in Bib liſchen gſchrifften gefunden wurden",
+        "b": "Creten"
       }
     ],
-    "ops": 27,
+    "ops": 43,
     "truncated": false
   }
 }

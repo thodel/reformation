@@ -8,7 +8,7 @@
       198
     ]
   },
-  "alignment_score": 0.1781,
+  "alignment_score": 0.23,
   "coarse": {
     "paragraphs": {
       "a": 3,
@@ -23,17 +23,23 @@
     "similarity": 0.0
   },
   "sentences": {
-    "units": 16,
-    "matched": 2,
-    "only_a": 9,
-    "only_b": 5,
-    "similarity": 0.5574,
+    "units": 14,
+    "matched": 4,
+    "only_a": 7,
+    "only_b": 3,
+    "similarity": 0.3806,
     "pairs": [
       {
-        "op": "only_a",
-        "a": "Die erſt\nſo ich zogen hab von der heiligen gſchrifft/ an einem yeg=\nlichen Chriſtenlichen läſer für min perſon. Zwingli.",
-        "b": null,
+        "op": "only_b",
+        "a": null,
+        "b": "Die erst Schlußred / lichem wort / werd niemand so ich zogen wider mich\nbewaͤren vnnd empfilch mich allso Den // goͤtlichen worten So ich zogen hab /",
         "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "Die erſt\nſo ich zogen hab von der heiligen gſchrifft/ an einem yeg=\nlichen Chriſtenlichen läſer für min perſon. Zwingli.",
+        "b": "von Der\nheilligen gschrifft / an einenn Jegklichen christen // lichen laͤser fur min person. / Zwingly\nICh hab Das Bispell / nit anzogen\nDas ich Daruff /",
+        "similarity": 0.3636
       },
       {
         "op": "only_a",
@@ -48,46 +54,34 @@
         "similarity": 0.0
       },
       {
-        "op": "only_a",
+        "op": "only_b",
+        "a": null,
+        "b": "Das goͤtlich wortt\ngrunden wellt, / sonnders Dem einfaltigen\nDurch woll erkandte / Ding / wie ouch dem\nheilligen paulo gevallt / zun Rhoͤmern am\nj Cap:",
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "Inleitung geben / Das goͤtlich wortt / Dester haͤler zeverstan / Demnach so erkent\nDer pfarrer got Den herren / Jesum Christum\nsinen behallter /",
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
         "a": "Demnach ſo erkennet der Pfarrer/ Gott den\nHerrenn Jeſum Chriſtum/ ſinen behalter/ vnnd aller\nwellt/ ouch ein houpt ſin. Diß ſind alle wort des Pfar=\nrers/",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "1\n11\n16\nDie eit Schasid\newocd meinand\nlichem wort asy ich zogen wider miht\nowiten vnnd empfrlich mich als de\negegen d agen e vn der\nheillgen gschrifft /",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "einenn Jogklichen chrisen / lichen laͤser fuͤr min person // winly\nAIh hab Die vitel / i angegen\nDas ich daruff Das gotlich wott\ngruͤnden welet.",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "soders dem einfaltgen\nDurch woll erkandte / ding / wie ouch den\nheilligen paulo gevallt / zun Roͤmern am\nCap: Inleitung geben /",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "Das gotlich wortt / Deser hun gennei Dennach si en\nde pfa ge den herren umn Phistn\ninen behallter vnnd aller wellt /",
-        "similarity": 0.0
+        "b": "vnnd aller wellt / ouch ein\nhoupt sin / Dis sind alle wort / Des pfarrers / Als sy hie vorstand. Hieby lob ich Den\ngot /",
+        "similarity": 0.4583
       },
       {
         "op": "match",
         "a": "als ſy hie vorſtond. Hieby lob ich den Gott/ der da\nverheyſſenn hat/ Wenn man jnn bitte/ ſo welle er erhö=\nren/",
-        "b": "ouch ein\nhoupt sin / Dis sind alle wort des pfarrer / Als / sy hie vorstand / Hieby lob ich / den\ngot / Der da verheissen hat Wenn\nman In pute /",
-        "similarity": 0.4898
+        "b": "Der Da verheissen hat / wenn\nman In pitte / So well er erhoͤren / Das\ner vff Den huttigen tag erhoͤrt hat, Die\nfrommen Christen zuͦ Bernn /",
+        "similarity": 0.3673
       },
       {
         "op": "match",
         "a": "das er vff den hüttigen tag erhört hat/ die fromen\nChriſten zuͦ Bernn/ die jnn yez der tagen/ ſo offt ängſt=\nlich gebätten haben/",
-        "b": "so wel er erhoͤren / Das\ner vff den huttigen tag erhoͤrt hat / die\nfromnen Christen zuͦ Bernn / Die Inn Jenz der\ntagen /",
-        "similarity": 0.625
+        "b": "Die Inn Jetz der\ntagen / so offt / engstlich gepaͤten haben Die\nvinstern hertzen zeerluͤchten / Das der",
+        "similarity": 0.3333
       },
       {
         "op": "only_a",
@@ -118,66 +112,45 @@
         "a": "das by jm aller creaturen\ntroſt ſchnöd ſind/ Ja in ſum̄a/ darū sag ich Gott lob\nvnd danck.",
         "b": null,
         "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "so offt / engstlich gepaten haben die\nvnstern gertzen zeerluchten / Das der",
-        "similarity": 0.0
       }
     ]
   },
   "fine": {
-    "similarity": 0.3568,
+    "similarity": 0.4455,
     "words": {
       "a": 240,
-      "b": 158
+      "b": 164
     },
     "segments": [
       {
+        "op": "equal",
+        "a": "Die erſt",
+        "b": "Die erst"
+      },
+      {
         "op": "insert",
         "a": "",
-        "b": "1 11 16"
+        "b": "Schlußred lichem wort werd niemand so ich zogen wider mich bewa ren vnnd empfilch mich allso Den go tlichen worten"
       },
       {
         "op": "equal",
-        "a": "Die",
-        "b": "Die"
-      },
-      {
-        "op": "replace",
-        "a": "erſt ſo",
-        "b": "eit Schasid ewocd meinand lichem wort asy"
-      },
-      {
-        "op": "equal",
-        "a": "ich zogen",
-        "b": "ich zogen"
-      },
-      {
-        "op": "replace",
-        "a": "hab von",
-        "b": "wider miht owiten vnnd empfrlich mich als de egegen d agen e vn"
-      },
-      {
-        "op": "equal",
-        "a": "der",
-        "b": "der"
+        "a": "ſo ich zogen hab von der",
+        "b": "So ich zogen hab von Der"
       },
       {
         "op": "replace",
         "a": "heiligen",
-        "b": "heillgen"
+        "b": "heilligen"
       },
       {
         "op": "equal",
-        "a": "gſchrifft",
-        "b": "gschrifft"
+        "a": "gſchrifft an",
+        "b": "gschrifft an"
       },
       {
         "op": "replace",
-        "a": "an einem yeg",
-        "b": "einenn Jogklichen chrisen"
+        "a": "einem yeg",
+        "b": "einenn Jegklichen christen"
       },
       {
         "op": "equal",
@@ -186,48 +159,58 @@
       },
       {
         "op": "replace",
-        "a": "Chriſtenlichen läſer für",
-        "b": "la ser fu r"
+        "a": "Chriſtenlichen läſer",
+        "b": "la ser"
       },
       {
         "op": "equal",
-        "a": "min perſon",
-        "b": "min person"
+        "a": "für min perſon",
+        "b": "fur min person"
       },
       {
         "op": "replace",
-        "a": "Zwingli",
-        "b": "winly AIh hab Die vitel"
+        "a": "Zwingli I Ch",
+        "b": "Zwingly ICh"
       },
       {
         "op": "equal",
-        "a": "I",
-        "b": "i"
+        "a": "hab das",
+        "b": "hab Das"
       },
       {
         "op": "replace",
-        "a": "Ch hab das Byſpil nitt anzogen",
-        "b": "angegen"
+        "a": "Byſpil nitt",
+        "b": "Bispell nit"
       },
       {
         "op": "equal",
-        "a": "das ich daruff das",
-        "b": "Das ich daruff Das"
+        "a": "anzogen das ich daruff das",
+        "b": "anzogen Das ich Daruff Das"
       },
       {
         "op": "replace",
-        "a": "Göttlich wort gründen wölt ſonders",
-        "b": "gotlich wott gru nden welet soders"
+        "a": "Göttlich wort",
+        "b": "go tlich wortt"
+      },
+      {
+        "op": "equal",
+        "a": "gründen",
+        "b": "grunden"
+      },
+      {
+        "op": "replace",
+        "a": "wölt ſonders",
+        "b": "wellt sonnders"
       },
       {
         "op": "equal",
         "a": "dem",
-        "b": "dem"
+        "b": "Dem"
       },
       {
         "op": "replace",
         "a": "einſaltigen",
-        "b": "einfaltgen"
+        "b": "einfaltigen"
       },
       {
         "op": "equal",
@@ -237,17 +220,17 @@
       {
         "op": "replace",
         "a": "wol erkandreding",
-        "b": "woll erkandte ding"
+        "b": "woll erkandte Ding"
       },
       {
         "op": "equal",
-        "a": "wie ouch",
-        "b": "wie ouch"
+        "a": "wie ouch dem",
+        "b": "wie ouch dem"
       },
       {
         "op": "replace",
-        "a": "dem heyligen",
-        "b": "den heilligen"
+        "a": "heyligen",
+        "b": "heilligen"
       },
       {
         "op": "equal",
@@ -257,7 +240,7 @@
       {
         "op": "replace",
         "a": "geſalt zu n Römeren",
-        "b": "gevallt zun Ro mern"
+        "b": "gevallt zun Rho mern"
       },
       {
         "op": "equal",
@@ -267,7 +250,7 @@
       {
         "op": "replace",
         "a": "erſten ca pitel ynleytung",
-        "b": "Cap Inleitung"
+        "b": "j Cap Inleitung"
       },
       {
         "op": "equal",
@@ -276,18 +259,58 @@
       },
       {
         "op": "replace",
-        "a": "Göttlich wort deſter häller zeuerſtan Demnach ſo erkennet der Pfarrer Gott",
-        "b": "gotlich wortt Deser hun gennei Dennach si en de pfa ge"
+        "a": "Göttlich wort",
+        "b": "go tlich wortt"
+      },
+      {
+        "op": "equal",
+        "a": "deſter",
+        "b": "Dester"
+      },
+      {
+        "op": "replace",
+        "a": "häller",
+        "b": "ha ler"
+      },
+      {
+        "op": "equal",
+        "a": "zeuerſtan Demnach ſo",
+        "b": "zeverstan Demnach so"
+      },
+      {
+        "op": "replace",
+        "a": "erkennet",
+        "b": "erkent"
+      },
+      {
+        "op": "equal",
+        "a": "der Pfarrer",
+        "b": "Der pfarrer"
+      },
+      {
+        "op": "replace",
+        "a": "Gott",
+        "b": "got"
       },
       {
         "op": "equal",
         "a": "den",
-        "b": "den"
+        "b": "Den"
       },
       {
         "op": "replace",
-        "a": "Herrenn Jeſum Chriſtum ſinen behalter",
-        "b": "herren umn Phistn inen behallter"
+        "a": "Herrenn",
+        "b": "herren"
+      },
+      {
+        "op": "equal",
+        "a": "Jeſum Chriſtum ſinen",
+        "b": "Jesum Christum sinen"
+      },
+      {
+        "op": "replace",
+        "a": "behalter",
+        "b": "behallter"
       },
       {
         "op": "equal",
@@ -302,12 +325,12 @@
       {
         "op": "equal",
         "a": "ſind alle wort des",
-        "b": "sind alle wort des"
+        "b": "sind alle wort Des"
       },
       {
         "op": "replace",
         "a": "Pfar rers",
-        "b": "pfarrer"
+        "b": "pfarrers"
       },
       {
         "op": "equal",
@@ -322,7 +345,7 @@
       {
         "op": "equal",
         "a": "Hieby lob ich den",
-        "b": "Hieby lob ich den"
+        "b": "Hieby lob ich Den"
       },
       {
         "op": "replace",
@@ -332,7 +355,7 @@
       {
         "op": "equal",
         "a": "der da",
-        "b": "Der da"
+        "b": "Der Da"
       },
       {
         "op": "replace",
@@ -342,27 +365,27 @@
       {
         "op": "equal",
         "a": "hat Wenn man",
-        "b": "hat Wenn man"
+        "b": "hat wenn man"
       },
       {
         "op": "replace",
         "a": "jnn bitte",
-        "b": "In pute"
+        "b": "In pitte"
       },
       {
         "op": "equal",
         "a": "ſo",
-        "b": "so"
+        "b": "So"
       },
       {
         "op": "replace",
         "a": "welle",
-        "b": "wel"
+        "b": "well"
       },
       {
         "op": "equal",
         "a": "er erhö ren das er vff den hüttigen tag",
-        "b": "er erho ren Das er vff den huttigen tag"
+        "b": "er erho ren Das er vff Den huttigen tag"
       },
       {
         "op": "replace",
@@ -372,12 +395,12 @@
       {
         "op": "equal",
         "a": "hat die",
-        "b": "hat die"
+        "b": "hat Die"
       },
       {
         "op": "replace",
         "a": "fromen",
-        "b": "fromnen"
+        "b": "frommen"
       },
       {
         "op": "equal",
@@ -387,7 +410,7 @@
       {
         "op": "replace",
         "a": "yez",
-        "b": "Jenz"
+        "b": "Jetz"
       },
       {
         "op": "equal",
@@ -397,22 +420,32 @@
       {
         "op": "replace",
         "a": "ängſt lich gebätten",
-        "b": "engstlich gepaten"
+        "b": "engstlich gepa ten"
       },
       {
         "op": "equal",
         "a": "haben die",
-        "b": "haben die"
+        "b": "haben Die"
       },
       {
         "op": "replace",
-        "a": "ſinſtere hertzen",
-        "b": "vnstern gertzen"
+        "a": "ſinſtere",
+        "b": "vinstern"
       },
       {
         "op": "equal",
-        "a": "zeerlüchten das der",
-        "b": "zeerluchten Das der"
+        "a": "hertzen",
+        "b": "hertzen"
+      },
+      {
+        "op": "replace",
+        "a": "zeerlüchten",
+        "b": "zeerlu chten"
+      },
+      {
+        "op": "equal",
+        "a": "das der",
+        "b": "Das der"
       },
       {
         "op": "delete",
@@ -420,7 +453,7 @@
         "b": ""
       }
     ],
-    "ops": 29,
+    "ops": 33,
     "truncated": false
   }
 }

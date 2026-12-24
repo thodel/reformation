@@ -2,21 +2,21 @@
   "unit": 248,
   "pages": {
     "druck_1528": [
-      288
+      257
     ],
     "a_v_1447_schlussredaktion": [
-      458
+      411
     ]
   },
-  "alignment_score": 0.1148,
+  "alignment_score": 0.2426,
   "coarse": {
     "paragraphs": {
-      "a": 8,
+      "a": 2,
       "b": 1
     },
     "counts": {
       "equal": 0,
-      "replace": 8,
+      "replace": 2,
       "delete": 0,
       "insert": 0
     },
@@ -24,431 +24,116 @@
   },
   "sentences": {
     "units": 12,
-    "matched": 3,
-    "only_a": 6,
-    "only_b": 3,
-    "similarity": 0.4697,
+    "matched": 5,
+    "only_a": 3,
+    "only_b": 4,
+    "similarity": 0.5363,
     "pairs": [
       {
+        "op": "only_b",
+        "a": null,
+        "b": "Dhein weg / vͤwere artt zuͦreden / zuͦbeschirmen / wir sind noch von vͤch warten / soͤlliche\nbewaͤrung /",
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "Schlußred\nPfarrer von Sant gallen. Vnd die antwurt/Sy ſůchind die eer Gottes/vnd\nden natůrlichen verſtand/iſt vnſer antwurt.",
+        "b": "Pfarrer von S. gallen\nVff die anntwurt sy suͦchind die eer gottes\nvnnd den naturlichen / verstand / Ist vnnser\nantwurt /",
+        "similarity": 0.65
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "Das kein besserer verstand furbracht\nwerden mag / dann gschrifft mitt gschrifft\nzuͦ erklaͤren / In wellchem die heilligen Euange // listen einmuͤtengklich /",
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "Das kein beſſerer verſtand fůrbracht werdenn\nmag/dann gſchrifft mit gſchrifft zů erkläre/in welchem\ndie heiligen Euangeliſten einmůtigklich/mit ſampt de\nPaulo/die wort des Nachtmals beſchriben/vnd keiner\nbedůtlicher red niendert gedencken.",
+        "b": "mit sampt dem paulo\ndie wort des nachtmals beschriben / vnd keiner\nbedutlicher red niendert anemen gedencken / Die oberst eer\ngotes ist /",
+        "similarity": 0.5091
+      },
+      {
+        "op": "match",
+        "a": "Die oberſt eer Got=\ntes iſt/ſo er ſich lut ſines worts/vns mitteylt: vnd iſt im\nnit (vnſers verſtands) vnerlich/ſo ſin lyb im brot geno\nmen/vnd ſin blůt im wyn getruncken/ſo er doch ſine ge=\nbott vns tåglich vß gůtigkeit übertretten laſſet.",
+        "b": "so er sich lutt sines worts / vns mit / theilt / vnnd ist Im nit (vnsers verstands)\nvnerlich / so sin lyb Im brot /",
+        "similarity": 0.5075
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "genomen / vnnd\nsin bluͦt Im win getruncken / So er doch\nsine gepot / vns taͤglich vnnd vß guͤtigkeit vͤbertreten\nlasset /",
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "Von\nder art zereden/hat min herr Doctor nochmals kein ſo=\nlich glychnus der red/vß der gſchrifft fůrbracht/als wie\nvon dem blaaſt vñ von der vereynten Gottheyt zů der\nmenſcheyt.",
+        "b": "von der art zereden / hatt min her doctor\nnochmalls / kein soͤllich glichnus vsß der red\nvsß der schrifft furbracht Als wir von\ndem blaßt vnd von der vereinten gotheitt\nzuͦ der moͤnscheit /",
+        "similarity": 0.5758
+      },
+      {
+        "op": "match",
+        "a": "Im můgend ouch dargegen zů wyterer erklå\nrung/ fůrgeworffen werden/die fůrenen zungen/in den\nGeſchichten den .vij. Botten/am .ij.",
+        "b": "Im mogen ouch dar / gegen / zuͦ wyterer erklerung fur geworffenn\nwerdenn / die furen zungen / In den geschichten\nDer xij b:",
+        "similarity": 0.439
+      },
+      {
         "op": "only_a",
-        "a": "**Die vierdt**\n**Meister Vlrich zwingli.**\n\nWir lassend vns ouch vff die erklärung/ vß offne\ngottes wort / von vns har fürbracht /",
+        "a": "capi. Ouch die Tub/ Matthei am .iij. ca. Vom Båcher ſagt niemant anderſt\nnach gemeinem bruch/Das iſt Ryſſwin oder Wålſch=\nwyn/gibt aller verſtand/das darum holtz oder ſilber nit\niſt.",
         "b": null,
         "similarity": 0.0
       },
       {
         "op": "only_a",
-        "a": "wie ouch\ndie Acta inhaltend. Die andre red/ dz im Nacht\nmal/ mit dem mund der lychnam Christi geessen werde/",
+        "a": "Das wir aber vnſers verſtands/nochmals keinen\nTropum/das iſt figurlich red/in den worten/des Nacht=\nmals/annemend/vrſacher vns die hålle vnd klåre der\nworten/vnd einmůtigkeit der beſchrybung Pauli vnd\nder Euangeliſten.",
         "b": null,
         "similarity": 0.0
       },
       {
         "op": "only_a",
-        "a": "erkennē wir gar ein vngefüg red sin: dan so vnser münd\nlyblich sind/ vnnd nütz dann lyplichs essen mögen/ vnnd\nempfindtlich/",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_a",
-        "a": "wurde volgen/ das wir den lychnam Chri\nsti empfindtlich essen müsten. Der geyst ist der da läben\ndig macht/ zc.",
+        "a": "Das aber min herr Doctor wil/das\nder lyb vnd das blůt Chriſti genoſſen werde/durch den\nglouben/bekennend wir einmůtigklich/das allenieſſung\nvnd ſo wir vſſerlicher wyß thůnd/ſleyſchlich gar vnutz=\nbar/ſo ſolichs nit im geyſt vnnd glouben beſchicht. Seß\nHh",
         "b": null,
         "similarity": 0.0
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "die vierd schlußtred\nvssheilt / wie meister klrich soll erzougt habenn // verlassenn wir vnns vff die acha / Zwingli\nir lassennd vnns oufs vff die erklarune vsse\nDffna zenre beuntn von vnd hur fin a itn wie\nouch die acha Inhalltend /",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "Die andro red / Das imn\nnachtmall mit dem nuͤnd der lichnam Christ\ngsen wend erkeen gie en vngkg nd\nnn Dan so vns nd sund vd\nDann leelichs estn mogen vnndempfindtlich wpild\nvoeen Das w Den lichnm Chesst empfundtlch\nessen mußten /",
-        "similarity": 0.0
-      },
-      {
-        "op": "match",
-        "a": "Empfelhend das ouch eim yeden der da\ngloubmässigen verstand hatt. **Pfarrer von sant Gallen**\n\nSo wir nun hand die handlūg ō figur den Actis\nbeuolhen /",
-        "b": "der geist ist der da lebenndig\nmichn emmpfelend Das ouch ein Jeder der da\ngloubmessigen verstand hatt / pfarrer von Santgallen\nIo wir nuin hand die hendaung der Jigur /",
-        "similarity": 0.4151
-      },
-      {
-        "op": "match",
-        "a": "vnd sy an der erklärung ingetragen/ vñ namlich yetz in der letsten red / Bewelchē wir\nallen so von gott geleert söllen werden/",
-        "b": "den ackis bevolen / vnnd sy annder erklaͤrung znge / tragen / vnnd nomlich Jen Inn der lesten red // bevelchen wir allen so von got gelert sollen werden /",
-        "similarity": 0.375
-      },
-      {
-        "op": "match",
-        "a": "was das offenlich\nwort/ der gschrifft vermög/ vnd sin verstand. **Meyster Vlrich zwingly.**\n\nWir empfelchends ouch denen/ die von Gott geleert\nsind.",
-        "b": "was das offenlich wort / der schrifft vermog / vnnd sin verstand / In\nZwingli\nVsr ampfelchends ouch Denen / die von gott ge //",
-        "similarity": 0.619
-      },
-      {
-        "op": "only_a",
-        "a": "**Ecolampadius.**\n\nVnder andern ist gester/ ouch hüt geredt worden\nwie das die vfferliche wort/ tragend mit jn/ nit\nallein/ das so sy bedüten/",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_a",
-        "a": "sonders ouch das sy ver\nheyssen: das gepürrt sich ouch zeuerantwurten/ vnd sag\nalsouil darzů / man söll ansehen die natur vnnd art der\nwort",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "lert sind¬\nOecolampadius\nVunder anndern ist geser ouch hit geredt woden\nWie dis die vsserliche wor / traged nit In / mat",
+        "b": "am ij cap: ouch die thub Mathei\nam iij Cap: vom Becher sagt niemand nach",
         "similarity": 0.0
       }
     ]
   },
   "fine": {
-    "similarity": 0.3387,
+    "similarity": 0.4619,
     "words": {
-      "a": 197,
-      "b": 175
+      "a": 263,
+      "b": 196
     },
     "segments": [
       {
-        "op": "equal",
-        "a": "Die",
-        "b": "die"
-      },
-      {
         "op": "replace",
-        "a": "vierdt",
-        "b": "vierd schlußtred vssheilt wie"
+        "a": "Schlußred",
+        "b": "Dhein weg v were artt zu reden zu beschirmen wir sind noch von v ch warten so lliche bewa rung"
       },
       {
         "op": "equal",
-        "a": "Meister",
-        "b": "meister"
+        "a": "Pfarrer von",
+        "b": "Pfarrer von"
       },
       {
         "op": "replace",
-        "a": "Vlrich zwingli",
-        "b": "klrich soll erzougt habenn verlassenn"
+        "a": "Sant",
+        "b": "S"
       },
       {
         "op": "equal",
-        "a": "Wir",
-        "b": "wir"
+        "a": "gallen",
+        "b": "gallen"
       },
       {
         "op": "replace",
-        "a": "lassend vns ouch",
-        "b": "vnns"
-      },
-      {
-        "op": "equal",
-        "a": "vff die",
-        "b": "vff die"
-      },
-      {
-        "op": "replace",
-        "a": "erklärung vß offne gottes wort",
-        "b": "acha Zwingli ir lassennd vnns oufs vff die erklarune vsse Dffna zenre beuntn"
-      },
-      {
-        "op": "equal",
-        "a": "von",
-        "b": "von"
-      },
-      {
-        "op": "replace",
-        "a": "vns har fürbracht",
-        "b": "vnd hur fin a itn"
-      },
-      {
-        "op": "equal",
-        "a": "wie ouch die",
-        "b": "wie ouch die"
-      },
-      {
-        "op": "replace",
-        "a": "Acta inhaltend",
-        "b": "acha Inhalltend"
-      },
-      {
-        "op": "equal",
-        "a": "Die",
-        "b": "Die"
-      },
-      {
-        "op": "replace",
-        "a": "andre",
-        "b": "andro"
-      },
-      {
-        "op": "equal",
-        "a": "red",
-        "b": "red"
-      },
-      {
-        "op": "replace",
-        "a": "dz im Nacht mal",
-        "b": "Das imn nachtmall"
-      },
-      {
-        "op": "equal",
-        "a": "mit dem",
-        "b": "mit dem"
-      },
-      {
-        "op": "replace",
-        "a": "mund",
-        "b": "nu nd"
-      },
-      {
-        "op": "equal",
-        "a": "der",
-        "b": "der"
-      },
-      {
-        "op": "replace",
-        "a": "lychnam Christi geessen werde erkennē wir gar ein vngefüg red sin",
-        "b": "lichnam Christ gsen wend erkeen gie en vngkg nd nn"
-      },
-      {
-        "op": "equal",
-        "a": "dan so",
-        "b": "Dan so"
-      },
-      {
-        "op": "replace",
-        "a": "vnser münd lyblich sind vnnd nütz",
-        "b": "vns nd sund vd"
-      },
-      {
-        "op": "equal",
-        "a": "dann",
-        "b": "Dann"
-      },
-      {
-        "op": "replace",
-        "a": "lyplichs",
-        "b": "leelichs estn mogen vnndempfindtlich wpild voeen Das w Den lichnm Chesst empfundtlch"
-      },
-      {
-        "op": "equal",
-        "a": "essen",
-        "b": "essen"
-      },
-      {
-        "op": "replace",
-        "a": "mögen vnnd empfindtlich wurde volgen das wir den lychnam Chri sti empfindtlich essen müsten",
-        "b": "mußten"
-      },
-      {
-        "op": "equal",
-        "a": "Der",
-        "b": "der"
-      },
-      {
-        "op": "replace",
-        "a": "geyst",
-        "b": "geist"
-      },
-      {
-        "op": "equal",
-        "a": "ist der da",
-        "b": "ist der da"
-      },
-      {
-        "op": "replace",
-        "a": "läben dig macht zc Empfelhend",
-        "b": "lebenndig michn emmpfelend"
-      },
-      {
-        "op": "equal",
-        "a": "das ouch",
-        "b": "Das ouch"
-      },
-      {
-        "op": "replace",
-        "a": "eim yeden",
-        "b": "ein Jeder"
-      },
-      {
-        "op": "equal",
-        "a": "der da",
-        "b": "der da"
-      },
-      {
-        "op": "replace",
-        "a": "gloubmässigen",
-        "b": "gloubmessigen"
-      },
-      {
-        "op": "equal",
-        "a": "verstand hatt Pfarrer von",
-        "b": "verstand hatt pfarrer von"
-      },
-      {
-        "op": "replace",
-        "a": "sant Gallen So",
-        "b": "Santgallen Io"
-      },
-      {
-        "op": "equal",
-        "a": "wir",
-        "b": "wir"
-      },
-      {
-        "op": "replace",
-        "a": "nun",
-        "b": "nuin"
-      },
-      {
-        "op": "equal",
-        "a": "hand die",
-        "b": "hand die"
-      },
-      {
-        "op": "replace",
-        "a": "handlūg ō figur",
-        "b": "hendaung der Jigur"
-      },
-      {
-        "op": "equal",
-        "a": "den",
-        "b": "den"
-      },
-      {
-        "op": "replace",
-        "a": "Actis beuolhen vnd",
-        "b": "ackis bevolen vnnd"
-      },
-      {
-        "op": "equal",
-        "a": "sy",
-        "b": "sy"
-      },
-      {
-        "op": "replace",
-        "a": "an",
-        "b": "annder erkla rung znge tragen vnnd nomlich Jen Inn"
-      },
-      {
-        "op": "equal",
-        "a": "der",
-        "b": "der"
-      },
-      {
-        "op": "replace",
-        "a": "erklärung ingetragen vñ namlich yetz in der letsten",
-        "b": "lesten"
-      },
-      {
-        "op": "equal",
-        "a": "red",
-        "b": "red"
-      },
-      {
-        "op": "replace",
-        "a": "Bewelchē",
-        "b": "bevelchen"
-      },
-      {
-        "op": "equal",
-        "a": "wir allen so von",
-        "b": "wir allen so von"
-      },
-      {
-        "op": "replace",
-        "a": "gott geleert",
-        "b": "got gelert"
-      },
-      {
-        "op": "equal",
-        "a": "söllen werden was das offenlich wort der",
-        "b": "sollen werden was das offenlich wort der"
-      },
-      {
-        "op": "replace",
-        "a": "gschrifft",
-        "b": "schrifft"
-      },
-      {
-        "op": "equal",
-        "a": "vermög",
-        "b": "vermog"
-      },
-      {
-        "op": "replace",
-        "a": "vnd",
-        "b": "vnnd"
-      },
-      {
-        "op": "equal",
-        "a": "sin verstand",
-        "b": "sin verstand"
-      },
-      {
-        "op": "replace",
-        "a": "Meyster Vlrich zwingly Wir empfelchends",
-        "b": "In Zwingli Vsr ampfelchends"
-      },
-      {
-        "op": "equal",
-        "a": "ouch denen die von Gott",
-        "b": "ouch Denen die von gott"
-      },
-      {
-        "op": "replace",
-        "a": "geleert",
-        "b": "ge lert"
-      },
-      {
-        "op": "equal",
-        "a": "sind",
-        "b": "sind"
-      },
-      {
-        "op": "replace",
-        "a": "Ecolampadius Vnder andern",
-        "b": "Oecolampadius Vunder anndern"
-      },
-      {
-        "op": "equal",
-        "a": "ist",
-        "b": "ist"
-      },
-      {
-        "op": "replace",
-        "a": "gester",
-        "b": "geser"
-      },
-      {
-        "op": "equal",
-        "a": "ouch",
-        "b": "ouch"
-      },
-      {
-        "op": "replace",
-        "a": "hüt",
-        "b": "hit"
-      },
-      {
-        "op": "equal",
-        "a": "geredt",
-        "b": "geredt"
-      },
-      {
-        "op": "replace",
-        "a": "worden",
-        "b": "woden"
-      },
-      {
-        "op": "equal",
-        "a": "wie",
-        "b": "Wie"
-      },
-      {
-        "op": "replace",
-        "a": "das",
-        "b": "dis"
+        "a": "Vnd",
+        "b": "Vff"
       },
       {
         "op": "equal",
@@ -457,21 +142,411 @@
       },
       {
         "op": "replace",
-        "a": "vfferliche wort tragend mit",
-        "b": "vsserliche wor traged nit"
+        "a": "antwurt",
+        "b": "anntwurt"
       },
       {
         "op": "equal",
-        "a": "jn",
+        "a": "Sy",
+        "b": "sy"
+      },
+      {
+        "op": "replace",
+        "a": "ſůchind",
+        "b": "su chind"
+      },
+      {
+        "op": "equal",
+        "a": "die eer Gottes",
+        "b": "die eer gottes"
+      },
+      {
+        "op": "replace",
+        "a": "vnd",
+        "b": "vnnd"
+      },
+      {
+        "op": "equal",
+        "a": "den natůrlichen verſtand iſt",
+        "b": "den naturlichen verstand Ist"
+      },
+      {
+        "op": "replace",
+        "a": "vnſer",
+        "b": "vnnser"
+      },
+      {
+        "op": "equal",
+        "a": "antwurt Das kein beſſerer verſtand fůrbracht",
+        "b": "antwurt Das kein besserer verstand furbracht"
+      },
+      {
+        "op": "replace",
+        "a": "werdenn",
+        "b": "werden"
+      },
+      {
+        "op": "equal",
+        "a": "mag dann gſchrifft",
+        "b": "mag dann gschrifft"
+      },
+      {
+        "op": "replace",
+        "a": "mit",
+        "b": "mitt"
+      },
+      {
+        "op": "equal",
+        "a": "gſchrifft zů",
+        "b": "gschrifft zu"
+      },
+      {
+        "op": "replace",
+        "a": "erkläre",
+        "b": "erkla ren"
+      },
+      {
+        "op": "equal",
+        "a": "in",
         "b": "In"
       },
       {
         "op": "replace",
-        "a": "nit allein das so sy bedüten sonders ouch das sy ver heyssen das gepürrt sich ouch zeuerantwurten vnd sag alsouil darzů man söll ansehen die natur vnnd art der wort",
-        "b": "mat"
+        "a": "welchem",
+        "b": "wellchem"
+      },
+      {
+        "op": "equal",
+        "a": "die",
+        "b": "die"
+      },
+      {
+        "op": "replace",
+        "a": "heiligen Euangeliſten einmůtigklich",
+        "b": "heilligen Euange listen einmu tengklich"
+      },
+      {
+        "op": "equal",
+        "a": "mit ſampt",
+        "b": "mit sampt"
+      },
+      {
+        "op": "replace",
+        "a": "de",
+        "b": "dem"
+      },
+      {
+        "op": "equal",
+        "a": "Paulo die wort des Nachtmals beſchriben vnd keiner bedůtlicher red niendert",
+        "b": "paulo die wort des nachtmals beschriben vnd keiner bedutlicher red niendert"
+      },
+      {
+        "op": "insert",
+        "a": "",
+        "b": "anemen"
+      },
+      {
+        "op": "equal",
+        "a": "gedencken Die oberſt eer",
+        "b": "gedencken Die oberst eer"
+      },
+      {
+        "op": "replace",
+        "a": "Got tes",
+        "b": "gotes"
+      },
+      {
+        "op": "equal",
+        "a": "iſt ſo er ſich",
+        "b": "ist so er sich"
+      },
+      {
+        "op": "replace",
+        "a": "lut",
+        "b": "lutt"
+      },
+      {
+        "op": "equal",
+        "a": "ſines worts vns",
+        "b": "sines worts vns"
+      },
+      {
+        "op": "replace",
+        "a": "mitteylt vnd",
+        "b": "mit theilt vnnd"
+      },
+      {
+        "op": "equal",
+        "a": "iſt im nit vnſers verſtands vnerlich ſo ſin lyb im brot",
+        "b": "ist Im nit vnsers verstands vnerlich so sin lyb Im brot"
+      },
+      {
+        "op": "replace",
+        "a": "geno men vnd",
+        "b": "genomen vnnd"
+      },
+      {
+        "op": "equal",
+        "a": "ſin",
+        "b": "sin"
+      },
+      {
+        "op": "replace",
+        "a": "blůt",
+        "b": "blu t"
+      },
+      {
+        "op": "equal",
+        "a": "im",
+        "b": "Im"
+      },
+      {
+        "op": "replace",
+        "a": "wyn",
+        "b": "win"
+      },
+      {
+        "op": "equal",
+        "a": "getruncken ſo er doch ſine",
+        "b": "getruncken So er doch sine"
+      },
+      {
+        "op": "replace",
+        "a": "ge bott",
+        "b": "gepot"
+      },
+      {
+        "op": "equal",
+        "a": "vns",
+        "b": "vns"
+      },
+      {
+        "op": "replace",
+        "a": "tåglich",
+        "b": "ta glich vnnd"
+      },
+      {
+        "op": "equal",
+        "a": "vß",
+        "b": "vß"
+      },
+      {
+        "op": "replace",
+        "a": "gůtigkeit übertretten",
+        "b": "gu tigkeit v bertreten"
+      },
+      {
+        "op": "equal",
+        "a": "laſſet",
+        "b": "lasset"
+      },
+      {
+        "op": "replace",
+        "a": "Von",
+        "b": "von"
+      },
+      {
+        "op": "equal",
+        "a": "der art zereden",
+        "b": "der art zereden"
+      },
+      {
+        "op": "replace",
+        "a": "hat",
+        "b": "hatt"
+      },
+      {
+        "op": "equal",
+        "a": "min",
+        "b": "min"
+      },
+      {
+        "op": "replace",
+        "a": "herr",
+        "b": "her"
+      },
+      {
+        "op": "equal",
+        "a": "Doctor",
+        "b": "doctor"
+      },
+      {
+        "op": "replace",
+        "a": "nochmals",
+        "b": "nochmalls"
+      },
+      {
+        "op": "equal",
+        "a": "kein ſo",
+        "b": "kein so"
+      },
+      {
+        "op": "replace",
+        "a": "lich glychnus",
+        "b": "llich glichnus vsß"
+      },
+      {
+        "op": "equal",
+        "a": "der red",
+        "b": "der red"
+      },
+      {
+        "op": "replace",
+        "a": "vß",
+        "b": "vsß"
+      },
+      {
+        "op": "equal",
+        "a": "der",
+        "b": "der"
+      },
+      {
+        "op": "replace",
+        "a": "gſchrifft",
+        "b": "schrifft"
+      },
+      {
+        "op": "equal",
+        "a": "fůrbracht als",
+        "b": "furbracht Als"
+      },
+      {
+        "op": "replace",
+        "a": "wie",
+        "b": "wir"
+      },
+      {
+        "op": "equal",
+        "a": "von dem",
+        "b": "von dem"
+      },
+      {
+        "op": "replace",
+        "a": "blaaſt",
+        "b": "blaßt"
+      },
+      {
+        "op": "equal",
+        "a": "vñ von der",
+        "b": "vnd von der"
+      },
+      {
+        "op": "replace",
+        "a": "vereynten Gottheyt",
+        "b": "vereinten gotheitt"
+      },
+      {
+        "op": "equal",
+        "a": "zů der",
+        "b": "zu der"
+      },
+      {
+        "op": "replace",
+        "a": "menſcheyt",
+        "b": "mo nscheit"
+      },
+      {
+        "op": "equal",
+        "a": "Im",
+        "b": "Im"
+      },
+      {
+        "op": "replace",
+        "a": "můgend",
+        "b": "mogen"
+      },
+      {
+        "op": "equal",
+        "a": "ouch",
+        "b": "ouch"
+      },
+      {
+        "op": "replace",
+        "a": "dargegen",
+        "b": "dar gegen"
+      },
+      {
+        "op": "equal",
+        "a": "zů wyterer",
+        "b": "zu wyterer"
+      },
+      {
+        "op": "replace",
+        "a": "erklå rung fůrgeworffen werden",
+        "b": "erklerung fur geworffenn werdenn"
+      },
+      {
+        "op": "equal",
+        "a": "die",
+        "b": "die"
+      },
+      {
+        "op": "replace",
+        "a": "fůrenen",
+        "b": "furen"
+      },
+      {
+        "op": "equal",
+        "a": "zungen in den Geſchichten",
+        "b": "zungen In den geschichten"
+      },
+      {
+        "op": "replace",
+        "a": "den vij Botten",
+        "b": "Der xij b"
+      },
+      {
+        "op": "equal",
+        "a": "am ij",
+        "b": "am ij"
+      },
+      {
+        "op": "replace",
+        "a": "capi",
+        "b": "cap"
+      },
+      {
+        "op": "equal",
+        "a": "Ouch die",
+        "b": "ouch die"
+      },
+      {
+        "op": "replace",
+        "a": "Tub Matthei",
+        "b": "thub Mathei"
+      },
+      {
+        "op": "equal",
+        "a": "am iij",
+        "b": "am iij"
+      },
+      {
+        "op": "replace",
+        "a": "ca Vom Båcher",
+        "b": "Cap vom Becher"
+      },
+      {
+        "op": "equal",
+        "a": "ſagt",
+        "b": "sagt"
+      },
+      {
+        "op": "replace",
+        "a": "niemant anderſt",
+        "b": "niemand"
+      },
+      {
+        "op": "equal",
+        "a": "nach",
+        "b": "nach"
+      },
+      {
+        "op": "delete",
+        "a": "gemeinem bruch Das iſt Ryſſwin oder Wålſch wyn gibt aller verſtand das darum holtz oder ſilber nit iſt Das wir aber vnſers verſtands nochmals keinen Tropum das iſt figurlich red in den worten des Nacht mals annemend vrſacher vns die hålle vnd klåre der worten vnd einmůtigkeit der beſchrybung Pauli vnd der Euangeliſten Das aber min herr Doctor wil das der lyb vnd das blůt Chriſti genoſſen werde durch den glouben bekennend wir einmůtigklich das allenieſſung vnd ſo wir vſſerlicher wyß thůnd ſleyſchlich gar vnutz bar ſo ſolichs nit im geyſt vnnd glouben beſchicht Seß Hh",
+        "b": ""
       }
     ],
-    "ops": 36,
+    "ops": 44,
     "truncated": false
   }
 }

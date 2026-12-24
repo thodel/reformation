@@ -1,0 +1,530 @@
+{
+  "unit": 241,
+  "pages": {
+    "druck_1528": [
+      282
+    ],
+    "a_v_1445_schoeni": [
+      453
+    ]
+  },
+  "alignment_score": 0.16,
+  "coarse": {
+    "paragraphs": {
+      "a": 5,
+      "b": 1
+    },
+    "counts": {
+      "equal": 0,
+      "replace": 5,
+      "delete": 0,
+      "insert": 0
+    },
+    "similarity": 0.0
+  },
+  "sentences": {
+    "units": 10,
+    "matched": 4,
+    "only_a": 4,
+    "only_b": 2,
+    "similarity": 0.3982,
+    "pairs": [
+      {
+        "op": "match",
+        "a": "Die vierde\nPfarrer von Sant Gallen. Vantwurt Doctor Ecolampadij allen yntrag\nzů verantworten/mit erklärung der danckſa=\ngung/ſo by dem Nachtmal des herrē gebrucht\nſöll werden/weiß ich nit vilzewider:",
+        "b": "Pfarrer von S Gall\nUff Antwurt Doctor Oecolompadij allen\nIntrag zuͦ verantwurten mit erclerung der\ndanksagung / So by dem Nachtmal des\nHerrn gebrucht sol werden was Ich nit vil\nzewider /",
+        "similarity": 0.5246
+      },
+      {
+        "op": "match",
+        "a": "allein dz begär ich/ zů verſicherung vnſers gloubens/das mit gſchrifft erklä\nret zewerden/das Glouben/ſye/Eſſen. So nun (als ers\nnempt) dz Sacramentlich brot/vns des lyden vñ tods\nChriſti/erinnert/wie vil me ſölte vns erinneren dz wä=\nſen ſelber/damit vñ alle liebe ſinen/deſter volkomlicher\nin vns erklert:",
+        "b": "allein dz begär Ich zuͦ versicherung\nvnsers globens / das mit schrifften erclärt\nzewerden / Dz globen sige essen / So nun als fer\nnempt .",
+        "similarity": 0.4
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "Das Sacramentlich Brott / vns\ndes liden vnd thods Cri erInnern / wie\nvilme / Solt vns erInnern das wesen\nselber . Damit vnd alle Liebe /",
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "dann die Alten vnder dem Moyſe/habe\nzeichen gehept der verheyſſung/welche vnns mit wäſen\nvnd that warlich ſind mitgereycht:",
+        "b": "sinen dester vol\nkomlicher Der sinen In vns erclert / Dann die alten vnnder dem Moise / habend\nzeichen gehept der verheissung /",
+        "similarity": 0.35
+      },
+      {
+        "op": "match",
+        "a": "vnd wie das bedü=\nret wirt/übertrifft ſin figur/Alſo ouch der Lyb Chriſti\ndurch das lamb vns prefiguriert vnd anzeygt.",
+        "b": "welche vns\nmit wesen vnd thatt warlich sind mit\ngereicht / Vnnd wie dz bedüttet würd / übertriffet sin figur / Also ouch der Lib\nCri /",
+        "similarity": 0.3182
+      },
+      {
+        "op": "only_a",
+        "a": "Ecolampadius. Süch am. 107. 108. vnnd 109. blatt. DAs gloubē ſye geiſtlich Eſſe/ iſt gnůgſamlich\nbewärt worden/vß dem vj.",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_a",
+        "a": "cap. Johannis/ yezt vnnot mer bewärung ynzefüren. Das\naber herr Benedict ſpricht: Diewyl das Sa=\ncramentlich brot vnns ynfürt zů der gedächtnuß/ſo ſol\nvns die gegenwürtigkeit des lybs Chriſti ſelbs/vilmer\nerinneren:",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_a",
+        "a": "ſo ſol man da vermerckē/was das wort/Er=\ninneren/vff jm hab/vnnd wie der menſch mag erinnert\nwerden/ſo erfindt ſich/das vſſerliche ding zů der erinne=\nrung dienend/müſſen mit den ſinnē begriffen werdē/als\ndurch das gehör oder geſicht.",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_a",
+        "a": "So nun aber der lyb Chri=\nſti/hat vns nit mer ſichtbarlich gegen gehept ſöllen wer\nden/",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "durch dz Lamp vns prefiguriert\nvnnd anzöigt\nOecolampadius\nDas Glouben sig geistlich essen / Ist gnugsamlich bewert\nworden vss dem 6 cap Johan : / Hierumb yetz\nvnnot mer bewerung Inzefüren / Das aber",
+        "similarity": 0.0
+      }
+    ]
+  },
+  "fine": {
+    "similarity": 0.4104,
+    "words": {
+      "a": 238,
+      "b": 147
+    },
+    "segments": [
+      {
+        "op": "delete",
+        "a": "Die vierde",
+        "b": ""
+      },
+      {
+        "op": "equal",
+        "a": "Pfarrer von",
+        "b": "Pfarrer von"
+      },
+      {
+        "op": "replace",
+        "a": "Sant Gallen Vantwurt",
+        "b": "S Gall Uff Antwurt"
+      },
+      {
+        "op": "equal",
+        "a": "Doctor",
+        "b": "Doctor"
+      },
+      {
+        "op": "replace",
+        "a": "Ecolampadij",
+        "b": "Oecolompadij"
+      },
+      {
+        "op": "equal",
+        "a": "allen",
+        "b": "allen"
+      },
+      {
+        "op": "replace",
+        "a": "yntrag",
+        "b": "Intrag"
+      },
+      {
+        "op": "equal",
+        "a": "zů",
+        "b": "zu"
+      },
+      {
+        "op": "replace",
+        "a": "verantworten",
+        "b": "verantwurten"
+      },
+      {
+        "op": "equal",
+        "a": "mit",
+        "b": "mit"
+      },
+      {
+        "op": "replace",
+        "a": "erklärung",
+        "b": "erclerung"
+      },
+      {
+        "op": "equal",
+        "a": "der",
+        "b": "der"
+      },
+      {
+        "op": "replace",
+        "a": "danckſa gung",
+        "b": "danksagung"
+      },
+      {
+        "op": "equal",
+        "a": "ſo by dem Nachtmal des",
+        "b": "So by dem Nachtmal des"
+      },
+      {
+        "op": "replace",
+        "a": "herre",
+        "b": "Herrn"
+      },
+      {
+        "op": "equal",
+        "a": "gebrucht",
+        "b": "gebrucht"
+      },
+      {
+        "op": "replace",
+        "a": "ſöll",
+        "b": "sol"
+      },
+      {
+        "op": "equal",
+        "a": "werden",
+        "b": "werden"
+      },
+      {
+        "op": "replace",
+        "a": "weiß",
+        "b": "was"
+      },
+      {
+        "op": "equal",
+        "a": "ich nit",
+        "b": "Ich nit"
+      },
+      {
+        "op": "replace",
+        "a": "vilzewider",
+        "b": "vil zewider"
+      },
+      {
+        "op": "equal",
+        "a": "allein dz begär ich zů verſicherung vnſers",
+        "b": "allein dz begär Ich zu versicherung vnsers"
+      },
+      {
+        "op": "replace",
+        "a": "gloubens",
+        "b": "globens"
+      },
+      {
+        "op": "equal",
+        "a": "das mit",
+        "b": "das mit"
+      },
+      {
+        "op": "replace",
+        "a": "gſchrifft erklä ret",
+        "b": "schrifften erclärt"
+      },
+      {
+        "op": "equal",
+        "a": "zewerden",
+        "b": "zewerden"
+      },
+      {
+        "op": "replace",
+        "a": "das Glouben ſye",
+        "b": "Dz globen sige"
+      },
+      {
+        "op": "equal",
+        "a": "Eſſen So nun als",
+        "b": "essen So nun als"
+      },
+      {
+        "op": "replace",
+        "a": "ers",
+        "b": "fer"
+      },
+      {
+        "op": "equal",
+        "a": "nempt",
+        "b": "nempt"
+      },
+      {
+        "op": "replace",
+        "a": "dz",
+        "b": "Das"
+      },
+      {
+        "op": "equal",
+        "a": "Sacramentlich",
+        "b": "Sacramentlich"
+      },
+      {
+        "op": "replace",
+        "a": "brot",
+        "b": "Brott"
+      },
+      {
+        "op": "equal",
+        "a": "vns des",
+        "b": "vns des"
+      },
+      {
+        "op": "replace",
+        "a": "lyden",
+        "b": "liden"
+      },
+      {
+        "op": "equal",
+        "a": "vñ",
+        "b": "vnd"
+      },
+      {
+        "op": "replace",
+        "a": "tods Chriſti erinnert",
+        "b": "thods Cri erInnern"
+      },
+      {
+        "op": "equal",
+        "a": "wie",
+        "b": "wie"
+      },
+      {
+        "op": "replace",
+        "a": "vil me ſölte",
+        "b": "vilme Solt"
+      },
+      {
+        "op": "equal",
+        "a": "vns",
+        "b": "vns"
+      },
+      {
+        "op": "replace",
+        "a": "erinneren dz wä ſen",
+        "b": "erInnern das wesen"
+      },
+      {
+        "op": "equal",
+        "a": "ſelber damit vñ alle liebe ſinen deſter",
+        "b": "selber Damit vnd alle Liebe sinen dester"
+      },
+      {
+        "op": "replace",
+        "a": "volkomlicher",
+        "b": "vol komlicher Der sinen"
+      },
+      {
+        "op": "equal",
+        "a": "in vns",
+        "b": "In vns"
+      },
+      {
+        "op": "replace",
+        "a": "erklert",
+        "b": "erclert"
+      },
+      {
+        "op": "equal",
+        "a": "dann die Alten",
+        "b": "Dann die alten"
+      },
+      {
+        "op": "replace",
+        "a": "vnder",
+        "b": "vnnder"
+      },
+      {
+        "op": "equal",
+        "a": "dem",
+        "b": "dem"
+      },
+      {
+        "op": "replace",
+        "a": "Moyſe habe",
+        "b": "Moise habend"
+      },
+      {
+        "op": "equal",
+        "a": "zeichen gehept der",
+        "b": "zeichen gehept der"
+      },
+      {
+        "op": "replace",
+        "a": "verheyſſung",
+        "b": "verheissung"
+      },
+      {
+        "op": "equal",
+        "a": "welche",
+        "b": "welche"
+      },
+      {
+        "op": "replace",
+        "a": "vnns",
+        "b": "vns"
+      },
+      {
+        "op": "equal",
+        "a": "mit",
+        "b": "mit"
+      },
+      {
+        "op": "replace",
+        "a": "wäſen",
+        "b": "wesen"
+      },
+      {
+        "op": "equal",
+        "a": "vnd",
+        "b": "vnd"
+      },
+      {
+        "op": "replace",
+        "a": "that",
+        "b": "thatt"
+      },
+      {
+        "op": "equal",
+        "a": "warlich ſind",
+        "b": "warlich sind"
+      },
+      {
+        "op": "replace",
+        "a": "mitgereycht vnd",
+        "b": "mit gereicht Vnnd"
+      },
+      {
+        "op": "equal",
+        "a": "wie",
+        "b": "wie"
+      },
+      {
+        "op": "replace",
+        "a": "das bedü ret wirt übertrifft",
+        "b": "dz bedüttet würd übertriffet"
+      },
+      {
+        "op": "equal",
+        "a": "ſin figur Alſo ouch der",
+        "b": "sin figur Also ouch der"
+      },
+      {
+        "op": "replace",
+        "a": "Lyb Chriſti",
+        "b": "Lib Cri"
+      },
+      {
+        "op": "equal",
+        "a": "durch",
+        "b": "durch"
+      },
+      {
+        "op": "replace",
+        "a": "das lamb",
+        "b": "dz Lamp"
+      },
+      {
+        "op": "equal",
+        "a": "vns prefiguriert",
+        "b": "vns prefiguriert"
+      },
+      {
+        "op": "delete",
+        "a": "vnd anzeygt Ecolampadius Süch am 107 108",
+        "b": ""
+      },
+      {
+        "op": "equal",
+        "a": "vnnd",
+        "b": "vnnd"
+      },
+      {
+        "op": "replace",
+        "a": "109 blatt",
+        "b": "anzöigt Oecolampadius"
+      },
+      {
+        "op": "equal",
+        "a": "DAs",
+        "b": "Das"
+      },
+      {
+        "op": "replace",
+        "a": "gloube ſye",
+        "b": "Glouben sig"
+      },
+      {
+        "op": "equal",
+        "a": "geiſtlich",
+        "b": "geistlich"
+      },
+      {
+        "op": "replace",
+        "a": "Eſſe",
+        "b": "essen"
+      },
+      {
+        "op": "equal",
+        "a": "iſt gnůgſamlich",
+        "b": "Ist gnugsamlich"
+      },
+      {
+        "op": "replace",
+        "a": "bewärt",
+        "b": "bewert"
+      },
+      {
+        "op": "equal",
+        "a": "worden",
+        "b": "worden"
+      },
+      {
+        "op": "replace",
+        "a": "vß",
+        "b": "vss"
+      },
+      {
+        "op": "equal",
+        "a": "dem",
+        "b": "dem"
+      },
+      {
+        "op": "replace",
+        "a": "vj",
+        "b": "6"
+      },
+      {
+        "op": "equal",
+        "a": "cap",
+        "b": "cap"
+      },
+      {
+        "op": "replace",
+        "a": "Johannis yezt",
+        "b": "Johan Hierumb yetz"
+      },
+      {
+        "op": "equal",
+        "a": "vnnot mer",
+        "b": "vnnot mer"
+      },
+      {
+        "op": "replace",
+        "a": "bewärung ynzefüren",
+        "b": "bewerung Inzefüren"
+      },
+      {
+        "op": "equal",
+        "a": "Das aber",
+        "b": "Das aber"
+      },
+      {
+        "op": "delete",
+        "a": "herr Benedict ſpricht Diewyl das Sa cramentlich brot vnns ynfürt zů der gedächtnuß ſo ſol vns die gegenwürtigkeit des lybs Chriſti ſelbs vilmer erinneren ſo ſol man da vermerckē was das wort Er inneren vff jm hab vnnd wie der menſch mag erinnert werden ſo erfindt ſich das vſſerliche ding zů der erinne rung dienend müſſen mit den ſinne begriffen werdē als durch das gehör oder geſicht So nun aber der lyb Chri ſti hat vns nit mer ſichtbarlich gegen gehept ſöllen wer den",
+        "b": ""
+      }
+    ],
+    "ops": 43,
+    "truncated": false
+  }
+}

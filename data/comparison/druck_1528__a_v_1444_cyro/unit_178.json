@@ -1,0 +1,382 @@
+{
+  "unit": 178,
+  "pages": {
+    "druck_1528": [
+      200
+    ],
+    "a_v_1444_cyro": [
+      311
+    ]
+  },
+  "alignment_score": 0.1752,
+  "coarse": {
+    "paragraphs": {
+      "a": 4,
+      "b": 1
+    },
+    "counts": {
+      "equal": 0,
+      "replace": 4,
+      "delete": 0,
+      "insert": 0
+    },
+    "similarity": 0.0
+  },
+  "sentences": {
+    "units": 7,
+    "matched": 4,
+    "only_a": 2,
+    "only_b": 1,
+    "similarity": 0.3566,
+    "pairs": [
+      {
+        "op": "match",
+        "a": "Die dritt\nBerchtoldus Haller. DEr Allmechtig ewig Gott / der ünß durch\nſin gnad eroffnet hat / die warheit der erſtenn\nzweyen Schlußreden /",
+        "b": "iij conclusio / Berchtol. die iij slußred eroffnett / der al\nmechtig ewig gott der vns durch sin\ngnad eroffnet hatt die warheitt der ij ersten\nslußreden welle vns fuͤren durch sinen\ngeist in waren verstand vnd liecht\nder dritten /",
+        "similarity": 0.3667
+      },
+      {
+        "op": "only_a",
+        "a": "der welle vnns füren/ durch ſinen geyſt / zů warem verſtand vnnd\nliecht der dritten / weliche alſo lutet: Chriſtus iſt vnſer einige wyßheit /",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_a",
+        "a": "gerech\ntigkeit / erlöſung / vnnd bezalung für aller\nwelt ſuñd / Deßhalb ein andern verdienſt\nder ſeligkeit / vnd gnůg thůn für die ſuñd\nbekennen iſt Chriſtum verleügnen.",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "WEwol diſe ſchlußred\nſo klar / vnd in göttlicher ge=\nſchrifft gegründet / dz ſich wol\nzů verwunderen / wie ſy doch\nvon mengem gezwÿflet mö=\nge werde.",
+        "b": "welche allso lutet / Chrs\nist vnser einige wyßheitt zc jngleitt\nWie woll dise slußred so clar vnnd in gott// licher geschrifft gegrundt das sich woll ze\nverwundern wie sy doch von mengem gezwy//",
+        "similarity": 0.3103
+      },
+      {
+        "op": "match",
+        "a": "Diewyl aber ſo vil\neigner gerechtigkeyt / vnd eig=\nnen wercken vertrůwen / oder\nvertrůwe leren / oder jren ver\ndienſt ſo hoch achtenn /",
+        "b": "fellt moge werden / die wyl aber so vyl\neigner gerechtigkeitt vnd eignen werckenn\nvertruwen / oder vertruwen leerend / oder\njrenn verdienst so hoch achten /",
+        "similarity": 0.4091
+      },
+      {
+        "op": "match",
+        "a": "das er\newiger ſaligkeyt gemåß ſyge / ſind wir verurſachet / diſe\nSchlußred zeſtellen / weliche Paulus j. Corinth. j. alſo\nbeueſtnet: Chriſtus Jeſus iſt vnns worden die wyßheit\nvon",
+        "b": "das Er\newiger saͤligkeitt gemaͤß sye / sind wir\nverursachett dise Slußred ze stellenn\nwelliche pau. j cor. j.",
+        "similarity": 0.3404
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "allso vestigett\nChrs Jesus ist vnns worden die wyß// heitt von gott die gerechtigkeitt / heil// machung vnnd erloͤsung / uff das wer\nsich ruͤmpt, im herren sich ruͤme / hie//",
+        "similarity": 0.0
+      }
+    ]
+  },
+  "fine": {
+    "similarity": 0.3693,
+    "words": {
+      "a": 141,
+      "b": 146
+    },
+    "segments": [
+      {
+        "op": "insert",
+        "a": "",
+        "b": "iij conclusio Berchtol"
+      },
+      {
+        "op": "equal",
+        "a": "Die",
+        "b": "die"
+      },
+      {
+        "op": "replace",
+        "a": "dritt Berchtoldus Haller",
+        "b": "iij slußred eroffnett"
+      },
+      {
+        "op": "equal",
+        "a": "DEr",
+        "b": "der"
+      },
+      {
+        "op": "replace",
+        "a": "Allmechtig",
+        "b": "al mechtig"
+      },
+      {
+        "op": "equal",
+        "a": "ewig Gott der",
+        "b": "ewig gott der"
+      },
+      {
+        "op": "replace",
+        "a": "ünß",
+        "b": "vns"
+      },
+      {
+        "op": "equal",
+        "a": "durch ſin gnad eroffnet",
+        "b": "durch sin gnad eroffnet"
+      },
+      {
+        "op": "replace",
+        "a": "hat",
+        "b": "hatt"
+      },
+      {
+        "op": "equal",
+        "a": "die",
+        "b": "die"
+      },
+      {
+        "op": "replace",
+        "a": "warheit",
+        "b": "warheitt"
+      },
+      {
+        "op": "equal",
+        "a": "der",
+        "b": "der"
+      },
+      {
+        "op": "replace",
+        "a": "erſtenn zweyen Schlußreden der",
+        "b": "ij ersten slußreden"
+      },
+      {
+        "op": "equal",
+        "a": "welle",
+        "b": "welle"
+      },
+      {
+        "op": "replace",
+        "a": "vnns füren",
+        "b": "vns fu ren"
+      },
+      {
+        "op": "equal",
+        "a": "durch ſinen",
+        "b": "durch sinen"
+      },
+      {
+        "op": "replace",
+        "a": "geyſt zů warem",
+        "b": "geist in waren"
+      },
+      {
+        "op": "equal",
+        "a": "verſtand",
+        "b": "verstand"
+      },
+      {
+        "op": "replace",
+        "a": "vnnd",
+        "b": "vnd"
+      },
+      {
+        "op": "equal",
+        "a": "liecht der dritten",
+        "b": "liecht der dritten"
+      },
+      {
+        "op": "replace",
+        "a": "weliche alſo",
+        "b": "welche allso"
+      },
+      {
+        "op": "equal",
+        "a": "lutet",
+        "b": "lutet"
+      },
+      {
+        "op": "replace",
+        "a": "Chriſtus",
+        "b": "Chrs"
+      },
+      {
+        "op": "equal",
+        "a": "iſt vnſer einige",
+        "b": "ist vnser einige"
+      },
+      {
+        "op": "replace",
+        "a": "wyßheit gerech tigkeit erlöſung",
+        "b": "wyßheitt zc jngleitt Wie woll dise slußred so clar"
+      },
+      {
+        "op": "equal",
+        "a": "vnnd",
+        "b": "vnnd"
+      },
+      {
+        "op": "delete",
+        "a": "bezalung für aller welt ſuñd Deßhalb ein andern verdienſt der ſeligkeit vnd gnůg thůn für die ſuñd bekennen iſt Chriſtum verleügnen WEwol diſe ſchlußred ſo klar vnd",
+        "b": ""
+      },
+      {
+        "op": "equal",
+        "a": "in",
+        "b": "in"
+      },
+      {
+        "op": "replace",
+        "a": "göttlicher ge ſchrifft gegründet dz",
+        "b": "gott licher geschrifft gegrundt das"
+      },
+      {
+        "op": "equal",
+        "a": "ſich",
+        "b": "sich"
+      },
+      {
+        "op": "replace",
+        "a": "wol zů verwunderen",
+        "b": "woll ze verwundern"
+      },
+      {
+        "op": "equal",
+        "a": "wie ſy doch von mengem",
+        "b": "wie sy doch von mengem"
+      },
+      {
+        "op": "replace",
+        "a": "gezwÿflet mö ge werde Diewyl",
+        "b": "gezwy fellt moge werden die wyl"
+      },
+      {
+        "op": "equal",
+        "a": "aber ſo",
+        "b": "aber so"
+      },
+      {
+        "op": "replace",
+        "a": "vil",
+        "b": "vyl"
+      },
+      {
+        "op": "equal",
+        "a": "eigner",
+        "b": "eigner"
+      },
+      {
+        "op": "replace",
+        "a": "gerechtigkeyt",
+        "b": "gerechtigkeitt"
+      },
+      {
+        "op": "equal",
+        "a": "vnd",
+        "b": "vnd"
+      },
+      {
+        "op": "replace",
+        "a": "eig nen wercken",
+        "b": "eignen werckenn"
+      },
+      {
+        "op": "equal",
+        "a": "vertrůwen oder",
+        "b": "vertruwen oder"
+      },
+      {
+        "op": "replace",
+        "a": "vertrůwe leren",
+        "b": "vertruwen leerend"
+      },
+      {
+        "op": "equal",
+        "a": "oder",
+        "b": "oder"
+      },
+      {
+        "op": "replace",
+        "a": "jren ver dienſt",
+        "b": "jrenn verdienst"
+      },
+      {
+        "op": "equal",
+        "a": "ſo hoch",
+        "b": "so hoch"
+      },
+      {
+        "op": "replace",
+        "a": "achtenn",
+        "b": "achten"
+      },
+      {
+        "op": "equal",
+        "a": "das er ewiger",
+        "b": "das Er ewiger"
+      },
+      {
+        "op": "replace",
+        "a": "ſaligkeyt gemåß ſyge",
+        "b": "sa ligkeitt gema ß sye"
+      },
+      {
+        "op": "equal",
+        "a": "ſind wir",
+        "b": "sind wir"
+      },
+      {
+        "op": "replace",
+        "a": "verurſachet",
+        "b": "verursachett"
+      },
+      {
+        "op": "equal",
+        "a": "diſe",
+        "b": "dise"
+      },
+      {
+        "op": "replace",
+        "a": "Schlußred zeſtellen weliche Paulus",
+        "b": "Slußred ze stellenn welliche pau"
+      },
+      {
+        "op": "equal",
+        "a": "j",
+        "b": "j"
+      },
+      {
+        "op": "replace",
+        "a": "Corinth",
+        "b": "cor"
+      },
+      {
+        "op": "equal",
+        "a": "j",
+        "b": "j"
+      },
+      {
+        "op": "replace",
+        "a": "alſo beueſtnet Chriſtus",
+        "b": "allso vestigett Chrs"
+      },
+      {
+        "op": "equal",
+        "a": "Jeſus iſt vnns worden die",
+        "b": "Jesus ist vnns worden die"
+      },
+      {
+        "op": "replace",
+        "a": "wyßheit",
+        "b": "wyß heitt"
+      },
+      {
+        "op": "equal",
+        "a": "von",
+        "b": "von"
+      },
+      {
+        "op": "insert",
+        "a": "",
+        "b": "gott die gerechtigkeitt heil machung vnnd erlo sung uff das wer sich ru mpt im herren sich ru me hie"
+      }
+    ],
+    "ops": 30,
+    "truncated": false
+  }
+}

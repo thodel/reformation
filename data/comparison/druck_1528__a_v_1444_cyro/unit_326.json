@@ -1,0 +1,424 @@
+{
+  "unit": 326,
+  "pages": {
+    "druck_1528": [
+      348
+    ],
+    "a_v_1444_cyro": [
+      559
+    ]
+  },
+  "alignment_score": 0.2366,
+  "coarse": {
+    "paragraphs": {
+      "a": 2,
+      "b": 1
+    },
+    "counts": {
+      "equal": 0,
+      "replace": 2,
+      "delete": 0,
+      "insert": 0
+    },
+    "similarity": 0.0
+  },
+  "sentences": {
+    "units": 9,
+    "matched": 4,
+    "only_a": 3,
+    "only_b": 2,
+    "similarity": 0.4881,
+    "pairs": [
+      {
+        "op": "only_a",
+        "a": "Die vierdt\ngebietenden herren von Bernn/vnd die andren all’vor/ hab ich mich nach ordnung vnnd satzung/der gemeynen\nChristenlichen Kilchen/biß har lang zyt gehaltenn:",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_a",
+        "a": "bin\ndes sinns/so wyt ich mit dem wott gottes nit wyters be-\nricht wirt/von bemelter Christenlicher Kilchen nit ze-\nstaan.",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_a",
+        "a": "So er aber mir die Kilchen vßleyt/nempt sy die\nBäpstlich Kilchen.zc. Frag ich jnn/wo die sye gesin/vor\nviertzig/fünfftzig/oder hundertt jaren/so doch sin leer vñ\nmeinũg/wie er sy yetz ein lange zyt im bruch hat gehan/",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "so by der gemeinen Christenlichen Kilchen nit ist gehal-\nten. Waltherus Clarer\n[D]Jewyl der pfarrer vonn Appenzell sich vor=\nmals allweg/vnd yetz ouch/des verstands der\nwortt Christi/Das ist min lyb/berümpt hat/",
+        "b": "Walth. diewyl der pfarrer von apezel\nsich vormals allweg und Jetz auch\ndes verstands der worten chri das ist\nmin lyb /",
+        "similarity": 0.4211
+      },
+      {
+        "op": "match",
+        "a": "namlich/das vßtz krafft derselbigen/das brot/ in den lyb/vnnd der wyn in das blůt Christi verwandlet\nwerde/So ist klar/das er solichs vß dem grund zůcht/",
+        "b": "berumpt hatt / namlich dz\nuß krafft derselbigen das brot in\nden lyb und der win in das\nblutt chri verwandlet werdet /",
+        "similarity": 0.48
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "so\nIst clar das Er sollichs uß den\ngrund zucht / das chrus solche wort\ngred und denen die krafft verlassen\nhab /",
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "das Christus soliche wort geredt/vnnd denen die krafft\nverlassen hab. Also welcher der nachkomen/die über dz\nBrot spricht/müsse die zal der wortenn/vnnd den ver=\nstand Christi/by der hand behalten/sunst möchte er der\npfarrer/dhein grund anzeygenn solcher krafft/die er den\nwortenn zůgeben wil.",
+        "b": "Allso welcher der nachkomen\ndie uber / das brot spricht musse\ndie zal der worten und den ver// stand chri by der hand behallten /",
+        "similarity": 0.4658
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "sunst moͤchte Er der pfarrer kein\ngrund anzoͤugen solcher krafft die\nEr den worten zuͦgeben will / uff dz\nso Er des sins ist /",
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "Vff das/so er des sinns ist/so frag\nich jnn/ob er in obbemelten worten/Das ist min lyb/so er\nsy über die offleten oder über das brot spricht/den tödt=\nlichen oder sterblichen lyb: oder den vntödtlichen clarifi=\ncierten lyb Christi/verstande. Pfarrer",
+        "b": "so frag Ich In\nob Er in obbemeldten worten das ist\nmin lyb / so Er sy uber die offleten\noch uber dz brott spricht den todlichen\noch sterblychen lyb / oder den untoͤdt// lichen clarificierten, verstande /",
+        "similarity": 0.5854
+      }
+    ]
+  },
+  "fine": {
+    "similarity": 0.4688,
+    "words": {
+      "a": 253,
+      "b": 148
+    },
+    "segments": [
+      {
+        "op": "replace",
+        "a": "Die vierdt gebietenden herren von Bernn vnd die andren all vor hab ich mich nach ordnung vnnd satzung der gemeynen Christenlichen Kilchen biß har lang zyt gehaltenn bin des sinns so wyt ich mit dem wott gottes nit wyters be richt wirt von bemelter Christenlicher Kilchen nit ze staan So er aber mir die Kilchen vßleyt nempt sy die Bäpstlich Kilchen zc Frag ich jnn wo die sye gesin vor viertzig fünfftzig oder hundertt jaren so doch sin leer vñ meinũg wie er sy yetz ein lange zyt im bruch hat gehan so by der gemeinen Christenlichen Kilchen nit ist gehal ten Waltherus Clarer D Jewyl",
+        "b": "Walth diewyl"
+      },
+      {
+        "op": "equal",
+        "a": "der pfarrer",
+        "b": "der pfarrer"
+      },
+      {
+        "op": "replace",
+        "a": "vonn Appenzell",
+        "b": "von apezel"
+      },
+      {
+        "op": "equal",
+        "a": "sich",
+        "b": "sich"
+      },
+      {
+        "op": "replace",
+        "a": "vor mals",
+        "b": "vormals"
+      },
+      {
+        "op": "equal",
+        "a": "allweg vnd",
+        "b": "allweg und"
+      },
+      {
+        "op": "replace",
+        "a": "yetz ouch",
+        "b": "Jetz auch"
+      },
+      {
+        "op": "equal",
+        "a": "des verstands der",
+        "b": "des verstands der"
+      },
+      {
+        "op": "replace",
+        "a": "wortt Christi",
+        "b": "worten chri"
+      },
+      {
+        "op": "equal",
+        "a": "Das ist min lyb berümpt",
+        "b": "das ist min lyb berumpt"
+      },
+      {
+        "op": "replace",
+        "a": "hat",
+        "b": "hatt"
+      },
+      {
+        "op": "equal",
+        "a": "namlich",
+        "b": "namlich"
+      },
+      {
+        "op": "replace",
+        "a": "das vßtz",
+        "b": "dz uß"
+      },
+      {
+        "op": "equal",
+        "a": "krafft derselbigen das brot in den lyb",
+        "b": "krafft derselbigen das brot in den lyb"
+      },
+      {
+        "op": "replace",
+        "a": "vnnd",
+        "b": "und"
+      },
+      {
+        "op": "equal",
+        "a": "der",
+        "b": "der"
+      },
+      {
+        "op": "replace",
+        "a": "wyn",
+        "b": "win"
+      },
+      {
+        "op": "equal",
+        "a": "in das",
+        "b": "in das"
+      },
+      {
+        "op": "replace",
+        "a": "blůt Christi",
+        "b": "blutt chri"
+      },
+      {
+        "op": "equal",
+        "a": "verwandlet",
+        "b": "verwandlet"
+      },
+      {
+        "op": "replace",
+        "a": "werde",
+        "b": "werdet"
+      },
+      {
+        "op": "equal",
+        "a": "So ist",
+        "b": "so Ist"
+      },
+      {
+        "op": "replace",
+        "a": "klar",
+        "b": "clar"
+      },
+      {
+        "op": "equal",
+        "a": "das er",
+        "b": "das Er"
+      },
+      {
+        "op": "replace",
+        "a": "solichs",
+        "b": "sollichs"
+      },
+      {
+        "op": "equal",
+        "a": "vß",
+        "b": "uß"
+      },
+      {
+        "op": "replace",
+        "a": "dem",
+        "b": "den"
+      },
+      {
+        "op": "equal",
+        "a": "grund zůcht das",
+        "b": "grund zucht das"
+      },
+      {
+        "op": "replace",
+        "a": "Christus soliche",
+        "b": "chrus solche"
+      },
+      {
+        "op": "equal",
+        "a": "wort",
+        "b": "wort"
+      },
+      {
+        "op": "replace",
+        "a": "geredt vnnd",
+        "b": "gred und"
+      },
+      {
+        "op": "equal",
+        "a": "denen die krafft verlassen hab",
+        "b": "denen die krafft verlassen hab"
+      },
+      {
+        "op": "replace",
+        "a": "Also",
+        "b": "Allso"
+      },
+      {
+        "op": "equal",
+        "a": "welcher der nachkomen die über",
+        "b": "welcher der nachkomen die uber"
+      },
+      {
+        "op": "replace",
+        "a": "dz",
+        "b": "das"
+      },
+      {
+        "op": "equal",
+        "a": "Brot spricht müsse die zal der",
+        "b": "brot spricht musse die zal der"
+      },
+      {
+        "op": "replace",
+        "a": "wortenn vnnd",
+        "b": "worten und"
+      },
+      {
+        "op": "equal",
+        "a": "den ver stand",
+        "b": "den ver stand"
+      },
+      {
+        "op": "replace",
+        "a": "Christi",
+        "b": "chri"
+      },
+      {
+        "op": "equal",
+        "a": "by der hand",
+        "b": "by der hand"
+      },
+      {
+        "op": "replace",
+        "a": "behalten",
+        "b": "behallten"
+      },
+      {
+        "op": "equal",
+        "a": "sunst",
+        "b": "sunst"
+      },
+      {
+        "op": "replace",
+        "a": "möchte",
+        "b": "mo chte"
+      },
+      {
+        "op": "equal",
+        "a": "er der pfarrer",
+        "b": "Er der pfarrer"
+      },
+      {
+        "op": "replace",
+        "a": "dhein",
+        "b": "kein"
+      },
+      {
+        "op": "equal",
+        "a": "grund",
+        "b": "grund"
+      },
+      {
+        "op": "replace",
+        "a": "anzeygenn",
+        "b": "anzo ugen"
+      },
+      {
+        "op": "equal",
+        "a": "solcher krafft die er den",
+        "b": "solcher krafft die Er den"
+      },
+      {
+        "op": "replace",
+        "a": "wortenn zůgeben wil Vff das",
+        "b": "worten zu geben will uff dz"
+      },
+      {
+        "op": "equal",
+        "a": "so er des",
+        "b": "so Er des"
+      },
+      {
+        "op": "replace",
+        "a": "sinns",
+        "b": "sins"
+      },
+      {
+        "op": "equal",
+        "a": "ist so frag ich",
+        "b": "ist so frag Ich"
+      },
+      {
+        "op": "replace",
+        "a": "jnn",
+        "b": "In"
+      },
+      {
+        "op": "equal",
+        "a": "ob er in",
+        "b": "ob Er in"
+      },
+      {
+        "op": "replace",
+        "a": "obbemelten",
+        "b": "obbemeldten"
+      },
+      {
+        "op": "equal",
+        "a": "worten Das ist min lyb so er sy über die offleten",
+        "b": "worten das ist min lyb so Er sy uber die offleten"
+      },
+      {
+        "op": "replace",
+        "a": "oder",
+        "b": "och"
+      },
+      {
+        "op": "equal",
+        "a": "über",
+        "b": "uber"
+      },
+      {
+        "op": "replace",
+        "a": "das brot",
+        "b": "dz brott"
+      },
+      {
+        "op": "equal",
+        "a": "spricht den",
+        "b": "spricht den"
+      },
+      {
+        "op": "replace",
+        "a": "tödt lichen oder sterblichen",
+        "b": "todlichen och sterblychen"
+      },
+      {
+        "op": "equal",
+        "a": "lyb oder den",
+        "b": "lyb oder den"
+      },
+      {
+        "op": "replace",
+        "a": "vntödtlichen clarifi cierten lyb Christi",
+        "b": "unto dt lichen clarificierten"
+      },
+      {
+        "op": "equal",
+        "a": "verstande",
+        "b": "verstande"
+      },
+      {
+        "op": "delete",
+        "a": "Pfarrer",
+        "b": ""
+      }
+    ],
+    "ops": 33,
+    "truncated": false
+  }
+}

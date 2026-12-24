@@ -1,0 +1,434 @@
+{
+  "unit": 357,
+  "pages": {
+    "druck_1528": [
+      380
+    ],
+    "a_v_1444_cyro": [
+      610
+    ]
+  },
+  "alignment_score": 0.1773,
+  "coarse": {
+    "paragraphs": {
+      "a": 4,
+      "b": 1
+    },
+    "counts": {
+      "equal": 0,
+      "replace": 4,
+      "delete": 0,
+      "insert": 0
+    },
+    "similarity": 0.0
+  },
+  "sentences": {
+    "units": 9,
+    "matched": 4,
+    "only_a": 4,
+    "only_b": 1,
+    "similarity": 0.4688,
+    "pairs": [
+      {
+        "op": "only_a",
+        "a": "Die fünfft\nherren/ob ſy mit jrem Måßopfer vermeinen den erwel\nten ützit zů helffen/oder nit. Gilg Murer\nWJr gebend antwurt/Das wir nit der meinung\nſind/das wir wellen erfüllen/noch behülflich ſin\ndem lyden Chriſti/ſunders wir vermeine/vns\na lleyn teylhafftig zů machen ſines lydens.",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "der meynung sind dz wir nitt wellen\nerfuͤllen noch helfflich sin den\nliden chri / sonders wir meinen vns\nallein teilhafftig ze machen sins lidens /",
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "Als\nmöcht ich ein Exempel gebenn: Gott der Herr hat ge=\nſchaffen die edle creatur der Sunnen/das ſy erlüchte die\ngantz welt.",
+        "b": "alls moͤcht ich ein exempell geben gott der\nherr hett geschaffen die edle creatur dz\n[...] Sunne dz sy erluchte die gantze welt\nwen aber einer were inbeslossen in ein\nvinster huß wer die Sun nitt schuldig\nsonders hette volbracht volkomenlich ir ampt dar//",
+        "similarity": 0.3582
+      },
+      {
+        "op": "only_a",
+        "a": "Wenn aber einer wåre ynbeschloſſenn in ein\nfinſter huß/wår die Sun̄ nit ſchuldig/ſunders hette vol\nbracht volkomenlich jr ampt/darzů ſy geſchaffen iſt:",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "der\nmenſch wåre aber ſchuldig/das er nit vffthåte/damit er\nbelüchter möchte werden. Alſo vermeinen wir hie ouch/ Chriſtus habe gnůg gethan/gantz vnd gar.",
+        "b": "zuͦ sy geschaffen ist / der mentsch were\naber schuldig das Er nitt vffthaͤte\ndamit Er beluchtet mocht werden / allso\nvermeinen wir hie auch chrus hab\ngnug than gantz vnd gar /",
+        "similarity": 0.5263
+      },
+      {
+        "op": "match",
+        "a": "Wir ſöllen\nvns aber teylhafftig machen/mit dem betrachtlichen opf\nfer der Måß. Butzer\nCHriſtus ſagt: Nieman kumpt zů mir/der vatter\nzüch jnn dann/Johannis vj.",
+        "b": "wir sollen\naber vns teilhafftig machen mitt dem\nbetrachtlichen opfer der meß\nbucer\nChrus sagt / niemand kumpt zuͦ mir\nder vatter zuͤch in dan Joh .",
+        "similarity": 0.4906
+      },
+      {
+        "op": "match",
+        "a": "Darumb werden die\nMåßmacher niemand teylhafftig machen des lydenns\nChriſti/vnd alſo an das gnaden liecht füren. Noch ſtat\nvnſer Silogiſmus:",
+        "b": "6 / darumb werden die meßmacher niemand\nteilhafftig machen des lidens chri vnnd\nallso an das gnaden liecht fuͤren",
+        "similarity": 0.5
+      },
+      {
+        "op": "only_a",
+        "a": "Hats Chriſtus alles gethan vnnd\nvolendet/ſo tůnd jr nůts. Gilg Durer. DAls er ſpricht/Es kome niemand zum ſun̄/es ſyge\ndann/das jn der vatter züche/Darwider ſind wir\nnit/ſund wir bitten Gott den herren/im ampt der\nheilige Måß/vnd halten jm für das lyden ſines Suns/",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_a",
+        "a": "das vns der vatter gütigklich zů jm zůchen welle/vnd\nwellen",
+        "b": null,
+        "similarity": 0.0
+      }
+    ]
+  },
+  "fine": {
+    "similarity": 0.3651,
+    "words": {
+      "a": 233,
+      "b": 145
+    },
+    "segments": [
+      {
+        "op": "replace",
+        "a": "Die fünfft herren ob ſy mit jrem Måßopfer vermeinen",
+        "b": "der meynung sind dz wir nitt wellen erfu llen noch helfflich sin"
+      },
+      {
+        "op": "equal",
+        "a": "den",
+        "b": "den"
+      },
+      {
+        "op": "replace",
+        "a": "erwel ten ützit zů helffen oder nit Gilg Murer WJr gebend antwurt Das",
+        "b": "liden chri sonders"
+      },
+      {
+        "op": "equal",
+        "a": "wir",
+        "b": "wir"
+      },
+      {
+        "op": "replace",
+        "a": "nit der meinung ſind das wir wellen erfüllen noch behülflich ſin dem lyden Chriſti ſunders wir vermeine",
+        "b": "meinen"
+      },
+      {
+        "op": "equal",
+        "a": "vns",
+        "b": "vns"
+      },
+      {
+        "op": "replace",
+        "a": "a lleyn teylhafftig zů",
+        "b": "allein teilhafftig ze"
+      },
+      {
+        "op": "equal",
+        "a": "machen",
+        "b": "machen"
+      },
+      {
+        "op": "replace",
+        "a": "ſines lydens Als möcht",
+        "b": "sins lidens alls mo cht"
+      },
+      {
+        "op": "equal",
+        "a": "ich ein",
+        "b": "ich ein"
+      },
+      {
+        "op": "replace",
+        "a": "Exempel gebenn",
+        "b": "exempell geben"
+      },
+      {
+        "op": "equal",
+        "a": "Gott der Herr",
+        "b": "gott der herr"
+      },
+      {
+        "op": "replace",
+        "a": "hat ge ſchaffen",
+        "b": "hett geschaffen"
+      },
+      {
+        "op": "equal",
+        "a": "die edle creatur",
+        "b": "die edle creatur"
+      },
+      {
+        "op": "replace",
+        "a": "der Sunnen das",
+        "b": "dz Sunne dz"
+      },
+      {
+        "op": "equal",
+        "a": "ſy erlüchte die",
+        "b": "sy erluchte die"
+      },
+      {
+        "op": "replace",
+        "a": "gantz",
+        "b": "gantze"
+      },
+      {
+        "op": "equal",
+        "a": "welt",
+        "b": "welt"
+      },
+      {
+        "op": "replace",
+        "a": "Wenn",
+        "b": "wen"
+      },
+      {
+        "op": "equal",
+        "a": "aber einer",
+        "b": "aber einer"
+      },
+      {
+        "op": "replace",
+        "a": "wåre ynbeschloſſenn",
+        "b": "were inbeslossen"
+      },
+      {
+        "op": "equal",
+        "a": "in ein",
+        "b": "in ein"
+      },
+      {
+        "op": "replace",
+        "a": "finſter",
+        "b": "vinster"
+      },
+      {
+        "op": "equal",
+        "a": "huß",
+        "b": "huß"
+      },
+      {
+        "op": "replace",
+        "a": "wår",
+        "b": "wer"
+      },
+      {
+        "op": "equal",
+        "a": "die Sun",
+        "b": "die Sun"
+      },
+      {
+        "op": "replace",
+        "a": "nit",
+        "b": "nitt"
+      },
+      {
+        "op": "equal",
+        "a": "ſchuldig",
+        "b": "schuldig"
+      },
+      {
+        "op": "replace",
+        "a": "ſunders",
+        "b": "sonders"
+      },
+      {
+        "op": "equal",
+        "a": "hette",
+        "b": "hette"
+      },
+      {
+        "op": "replace",
+        "a": "vol bracht",
+        "b": "volbracht"
+      },
+      {
+        "op": "equal",
+        "a": "volkomenlich jr ampt",
+        "b": "volkomenlich ir ampt"
+      },
+      {
+        "op": "replace",
+        "a": "darzů",
+        "b": "dar zu"
+      },
+      {
+        "op": "equal",
+        "a": "ſy geſchaffen iſt der",
+        "b": "sy geschaffen ist der"
+      },
+      {
+        "op": "replace",
+        "a": "menſch wåre",
+        "b": "mentsch were"
+      },
+      {
+        "op": "equal",
+        "a": "aber ſchuldig das er",
+        "b": "aber schuldig das Er"
+      },
+      {
+        "op": "replace",
+        "a": "nit vffthåte",
+        "b": "nitt vfftha te"
+      },
+      {
+        "op": "equal",
+        "a": "damit er",
+        "b": "damit Er"
+      },
+      {
+        "op": "replace",
+        "a": "belüchter möchte",
+        "b": "beluchtet mocht"
+      },
+      {
+        "op": "equal",
+        "a": "werden",
+        "b": "werden"
+      },
+      {
+        "op": "replace",
+        "a": "Alſo",
+        "b": "allso"
+      },
+      {
+        "op": "equal",
+        "a": "vermeinen wir hie",
+        "b": "vermeinen wir hie"
+      },
+      {
+        "op": "replace",
+        "a": "ouch Chriſtus habe",
+        "b": "auch chrus hab"
+      },
+      {
+        "op": "equal",
+        "a": "gnůg",
+        "b": "gnug"
+      },
+      {
+        "op": "replace",
+        "a": "gethan",
+        "b": "than"
+      },
+      {
+        "op": "equal",
+        "a": "gantz vnd gar Wir ſöllen",
+        "b": "gantz vnd gar wir sollen"
+      },
+      {
+        "op": "insert",
+        "a": "",
+        "b": "aber"
+      },
+      {
+        "op": "equal",
+        "a": "vns",
+        "b": "vns"
+      },
+      {
+        "op": "replace",
+        "a": "aber teylhafftig",
+        "b": "teilhafftig"
+      },
+      {
+        "op": "equal",
+        "a": "machen",
+        "b": "machen"
+      },
+      {
+        "op": "replace",
+        "a": "mit",
+        "b": "mitt"
+      },
+      {
+        "op": "equal",
+        "a": "dem betrachtlichen",
+        "b": "dem betrachtlichen"
+      },
+      {
+        "op": "replace",
+        "a": "opf fer",
+        "b": "opfer"
+      },
+      {
+        "op": "equal",
+        "a": "der",
+        "b": "der"
+      },
+      {
+        "op": "replace",
+        "a": "Måß Butzer CHriſtus",
+        "b": "meß bucer Chrus"
+      },
+      {
+        "op": "equal",
+        "a": "ſagt",
+        "b": "sagt"
+      },
+      {
+        "op": "replace",
+        "a": "Nieman",
+        "b": "niemand"
+      },
+      {
+        "op": "equal",
+        "a": "kumpt zů mir der vatter",
+        "b": "kumpt zu mir der vatter"
+      },
+      {
+        "op": "replace",
+        "a": "züch jnn dann Johannis vj",
+        "b": "zu ch in dan Joh 6"
+      },
+      {
+        "op": "equal",
+        "a": "Darumb werden die",
+        "b": "darumb werden die"
+      },
+      {
+        "op": "replace",
+        "a": "Måßmacher",
+        "b": "meßmacher"
+      },
+      {
+        "op": "equal",
+        "a": "niemand",
+        "b": "niemand"
+      },
+      {
+        "op": "replace",
+        "a": "teylhafftig",
+        "b": "teilhafftig"
+      },
+      {
+        "op": "equal",
+        "a": "machen des",
+        "b": "machen des"
+      },
+      {
+        "op": "replace",
+        "a": "lydenns Chriſti vnd alſo",
+        "b": "lidens chri vnnd allso"
+      },
+      {
+        "op": "equal",
+        "a": "an das gnaden liecht",
+        "b": "an das gnaden liecht"
+      },
+      {
+        "op": "replace",
+        "a": "füren Noch ſtat vnſer Silogiſmus Hats Chriſtus alles gethan vnnd volendet ſo tůnd jr nůts Gilg Durer DAls er ſpricht Es kome niemand zum ſun es ſyge dann das jn der vatter züche Darwider ſind wir nit ſund wir bitten Gott den herren im ampt der heilige Måß vnd halten jm für das lyden ſines Suns das vns der vatter gütigklich zů jm zůchen welle vnd wellen",
+        "b": "fu ren"
+      }
+    ],
+    "ops": 34,
+    "truncated": false
+  }
+}

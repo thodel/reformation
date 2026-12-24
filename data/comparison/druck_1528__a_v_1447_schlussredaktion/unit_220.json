@@ -2,13 +2,13 @@
   "unit": 220,
   "pages": {
     "druck_1528": [
-      260
+      229
     ],
     "a_v_1447_schlussredaktion": [
-      415
+      366
     ]
   },
-  "alignment_score": 0.1836,
+  "alignment_score": 0.351,
   "coarse": {
     "paragraphs": {
       "a": 3,
@@ -23,173 +23,389 @@
     "similarity": 0.0
   },
   "sentences": {
-    "units": 13,
-    "matched": 5,
-    "only_a": 5,
-    "only_b": 3,
-    "similarity": 0.4355,
+    "units": 14,
+    "matched": 7,
+    "only_a": 3,
+    "only_b": 4,
+    "similarity": 0.5607,
     "pairs": [
       {
         "op": "only_a",
-        "a": "Die vierdt\npfarrer von Sant Gallen. Vff die frag Doctor Ecolampadij/ weyß ich yetz\nmal mins verſtåds/ ſynechdochen, nit abzeſchlahē/",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_a",
-        "a": "lut vnſer voranzeygter erklärung: ſölichs aber\nvns den lyb vnd das blůt Chriſti nit nemen (lut der con\ncluſion) lyblich vnd wäſenlich/",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_a",
-        "a": "ſöllen. Ecolampadius. ALſo erfindt ſich nun/ das Herr Benedicht/ yetz\nverjachtzet/ vnd zůlaßt hie ein Tropum ze ſin in de\nnen worten/",
+        "a": "**Schlußred. Zwinglij**\n\n**A**ls min lieber brůder meynt/es ſyge hie das\nfleyſch im brot/zeeſſen/im Nachtmal verheis\nſen/vnd erklärts mit den worten/oder mur=\nren der Juden/dienet vnns mer/weder ſiner\nmeynung:",
         "b": null,
         "similarity": 0.0
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "Bandcer noch eugnen / Die kein tropue vmn In\ngebrucht werd / frag ich Ine ob seterorbe ouch\nein fogus sig\nPfarrer von Santgal:",
+        "b": "Die vierd schlußred\nfleisch Im brott / zeessen Im nachtmall verheissen / vnnd erklaͤrts mitt den wortten / oder murren\nder Juden /",
         "similarity": 0.0
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "Iff die frag Dacler Eelampadn was ichJen // mall minse verstands sturlyaoazen nit abzeschlafen\nlutt vnnser voranzeipter erklerimns / soͤllichs aber\nvns den lyb vnnd das bluͦt Christi nit neͤmen\nEit der comlustn) liblich vnnd westulich\nsollen /",
+        "b": "dient vns mer / weder siner meynung\nDann vor denselben worten / Da die Juden mur // retenn / Hatt Christus sich mitt vill worten dar //",
         "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "dañ vor den ſelben worten/da die Juden mur=\nreten/hat Christus ſich mit vil worten dargeben/das er\ndas låbendig brot wåre/das vom himmel herab komen\nwåre/welches vil ein ander brot/weder das/das Mo=\nſes geben hette.",
+        "b": "gebenn Das er das laͤbenndig brot waͤre / Das\nvom himell herab komen waͤre / welches vyll\nein annder brott /",
+        "similarity": 0.3226
+      },
+      {
+        "op": "match",
+        "a": "So nun die Juden nit verſtůndend/wie\ner das meynte/das iſt/wie er ein brot oder ſpyß wåre/ſo\nthůt er ſich mit den worten vff/",
+        "b": "weder / Das / Das Moyses geben\nhette / Da nun die Juden nit verstuͦnden / wie\ner das meinte / Das ist / wie er ein brot oder\nSpyß waͤr /",
+        "similarity": 0.5556
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "Oecolampadius\nAllß erfidt sich nin Das herzemedicht Jet\nverzatzet vnnd zuͦlasst hie ein lio pn zesin In\ndenen worten /",
+        "b": "So thuͦt er sich mitt den worten\nvff / vnnd spricht / Das ist aber der will des\nvatters / Der mich gesandt hatt /",
         "similarity": 0.0
       },
       {
         "op": "match",
-        "a": "das er geſtern/ vnnd zum teyl ouch\nhütt/ klarlick verneint hat: vñ alſo iſt ſin red nit beſtån\ndig/ vnd hat doch ouch daſſelbig nit bewärt/",
-        "b": "Das er gester vnnd zuͦm theill / ouch hunt klaͤrlich vermeint hatt vnnd also\nist sin red nitt bestaͤnndig vnnd hatt /",
-        "similarity": 0.3265
+        "a": "vñ ſpricht: Das iſt aber\nder will des vatters/der mich geſandt hat/das/alles das\ner mir gibt/ich daruon nůgid verliere/ſonders das by dẽ\nlåben behalte/in der letſten zyt.",
+        "b": "Das / alles das\ner mir gibt / ich daruon / nutzit verlierere / sonders\nDas by dem leben behallte / Inn der lesten zyt.",
+        "similarity": 0.4906
       },
       {
         "op": "match",
-        "a": "vnnd bitt\njn/ das er noch das bybring/ dz es ein ſynechdoche ſye: nam=\nlich ſo vil/ das vnder dem brot/",
-        "b": "doch ouch\ndassellig nit bewirt vnd piet In das er noch\nDas bibrins Das es ein sunan dote so. Nemlich\nso vill das vnnder dem brot /",
-        "similarity": 0.4681
+        "a": "Jetz thůt ſich Christus\naber klårer vff/was er meine mit dem gebe/was jm der\nvatter gebe.zc. Vnnd ſpricht alſo:",
+        "b": "Jetz\nthuͦt sich Christus aber klaͤrer vff / was er meine\nmitt dem gebenn / was Im der vatter gebe /",
+        "similarity": 0.6667
       },
       {
         "op": "match",
-        "a": "oder in dem brot/ der lyb\nſye/ mit glychförmiger red oder geſchrifft. pfarrer von Sant Gallen: DAruff antwurt ich wie vormals/",
-        "b": "oder In dem Crot\nDer lyb sie / mit glichfoͤrunger reden / oder schruft\npfarrer von santg: Daruff antwurt ich bie vorule /",
-        "similarity": 0.5714
+        "a": "Das iſt der will des\nder mich geſandt hat/das ein yeder der den ſun erkennt/ vnd vff jnn trůwet/ewigs låben habe/vnnd das ich den\nbym låben behalte zur letſten zyt.",
+        "b": "etc\nvnnd spricht allso das ist der will des\nder mich gesandt hatt / Das ein Jeder Der\nden sun erkennt /",
+        "similarity": 0.5283
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "vnnd vff In truwt / ewigs leben\nhabe / vnnd Das ich dem bim leben / behallte / zur\nlesten zyt / Allß nun Christus Inn ver //",
+        "similarity": 0.0
       },
       {
         "op": "match",
-        "a": "vß den wortē\nPauli/ in der j. Epi. zun Corinthern am x. cap. Vnd das brot/ welches wir brechend oder vß=\nteylend/",
-        "b": "vß dan\nworten panti In / Ep: zum Chorichern / am x rig\nvnnd Das brot welches woir brechen / oder vssuiie\nIst es nit die vsttheillung des lybs Christ .",
-        "similarity": 0.3673
+        "a": "Als nun Christus in\nvorgenden worten jm ſelbs ſo vil zůgeben hat/das er ſich\nein thůrer brot macht/weder Moyses geben hette:",
+        "b": "genden worten / Im selbs so vill zuͦgeben hatt / Das er\nsich ein thurer brot macht weder moses geben hette //",
+        "similarity": 0.6512
       },
       {
         "op": "match",
-        "a": "iſt es nit die vßteylung des lybs Chriſti: Alſo\nvermein ich/ ich hab den wortē des Nachtmals/ kein ver\nſchmälerung nachgeben/",
-        "b": "Allso vermein ich / Ich hab den worten des nacgt\no male kein verschnelering nochgeben / Sonnders",
-        "similarity": 0.4444
+        "a": "ouch\nſo thůr macht/das wār ſich an jnn lieſſe/der hette ewigs\nlåben/habend die Juden gemurret/nit allein das er ſich\nein brot macht/ſonders ouch das er ſich ein troſt macht.",
+        "b": "ouch so thur / macht / Das wer sich an Im liesse / Der hette ewigs leben / Habennd die Juden gemurret\nnitt allein das er sich ein brot macht / sonnders ouch",
+        "similarity": 0.7097
       },
       {
         "op": "only_a",
-        "a": "ſonders zů einem gſunden ver=\nſtand der ſelbigen/ damit man nit vff Sophiſten art/ in\nworte kempffe/ ſöliche wort des nachtmals/",
+        "a": "Das erfindt ſich an den nachgenden worten/da alſo ſtat: Da murmelten die Juden vmb ſinetwillẽ/das er geredt\nhatt/Jch bin das brot/das vom himmel komen iſt/vnd\nſprachend:",
         "b": null,
         "similarity": 0.0
       },
       {
         "op": "only_a",
-        "a": "mit dē Pau\nlo erkläret. Des Tropi halb aber/ das da iſt wie geſter an=\ngezogē/ ſölle der vßlegēd Tropus ſin/ die wort figurlich im\nNachtmal",
+        "a": "Iſt nit das Jeſus der ſun Joſephs/des vat=\nter vnd můter wir erkennens in welchen worten wir er=\n\n**So iij**",
         "b": null,
         "similarity": 0.0
       }
     ]
   },
   "fine": {
-    "similarity": 0.3768,
+    "similarity": 0.5746,
     "words": {
-      "a": 222,
-      "b": 192
+      "a": 301,
+      "b": 242
     },
     "segments": [
       {
         "op": "insert",
         "a": "",
-        "b": "Bandcer noch eugnen"
+        "b": "Die vierd"
       },
       {
         "op": "equal",
-        "a": "Die",
-        "b": "Die"
+        "a": "Schlußred",
+        "b": "schlußred"
       },
       {
         "op": "replace",
-        "a": "vierdt",
-        "b": "kein tropue vmn In gebrucht werd frag ich Ine ob seterorbe ouch ein fogus sig"
+        "a": "Zwinglij A ls min lieber brůder meynt es ſyge hie das fleyſch",
+        "b": "fleisch"
       },
       {
         "op": "equal",
-        "a": "pfarrer von",
-        "b": "Pfarrer von"
+        "a": "im",
+        "b": "Im"
       },
       {
         "op": "replace",
-        "a": "Sant Gallen Vff",
-        "b": "Santgal Iff"
+        "a": "brot",
+        "b": "brott"
       },
       {
         "op": "equal",
-        "a": "die frag",
-        "b": "die frag"
+        "a": "zeeſſen im",
+        "b": "zeessen Im"
       },
       {
         "op": "replace",
-        "a": "Doctor Ecolampadij weyß ich yetz mal mins verſtåds ſynechdochen",
-        "b": "Dacler Eelampadn was ichJen mall minse verstands sturlyaoazen"
+        "a": "Nachtmal verheis ſen vnd erklärts mit",
+        "b": "nachtmall verheissen vnnd erkla rts mitt"
       },
       {
         "op": "equal",
-        "a": "nit",
-        "b": "nit"
+        "a": "den",
+        "b": "den"
       },
       {
         "op": "replace",
-        "a": "abzeſchlahē lut vnſer voranzeygter erklärung ſölichs",
-        "b": "abzeschlafen lutt vnnser voranzeipter erklerimns so llichs"
+        "a": "worten",
+        "b": "wortten"
       },
       {
         "op": "equal",
-        "a": "aber vns den lyb",
-        "b": "aber vns den lyb"
+        "a": "oder",
+        "b": "oder"
       },
       {
         "op": "replace",
-        "a": "vnd",
+        "a": "mur ren",
+        "b": "murren"
+      },
+      {
+        "op": "equal",
+        "a": "der Juden",
+        "b": "der Juden"
+      },
+      {
+        "op": "replace",
+        "a": "dienet vnns",
+        "b": "dient vns"
+      },
+      {
+        "op": "equal",
+        "a": "mer weder ſiner meynung",
+        "b": "mer weder siner meynung"
+      },
+      {
+        "op": "replace",
+        "a": "dan",
+        "b": "Dann"
+      },
+      {
+        "op": "equal",
+        "a": "vor",
+        "b": "vor"
+      },
+      {
+        "op": "replace",
+        "a": "den ſelben",
+        "b": "denselben"
+      },
+      {
+        "op": "equal",
+        "a": "worten da die Juden mur",
+        "b": "worten Da die Juden mur"
+      },
+      {
+        "op": "replace",
+        "a": "reten hat",
+        "b": "retenn Hatt"
+      },
+      {
+        "op": "equal",
+        "a": "Christus ſich",
+        "b": "Christus sich"
+      },
+      {
+        "op": "replace",
+        "a": "mit vil",
+        "b": "mitt vill"
+      },
+      {
+        "op": "equal",
+        "a": "worten",
+        "b": "worten"
+      },
+      {
+        "op": "replace",
+        "a": "dargeben",
+        "b": "dar gebenn"
+      },
+      {
+        "op": "equal",
+        "a": "das er das",
+        "b": "Das er das"
+      },
+      {
+        "op": "replace",
+        "a": "låbendig",
+        "b": "la benndig"
+      },
+      {
+        "op": "equal",
+        "a": "brot",
+        "b": "brot"
+      },
+      {
+        "op": "replace",
+        "a": "wåre",
+        "b": "wa re"
+      },
+      {
+        "op": "equal",
+        "a": "das vom",
+        "b": "Das vom"
+      },
+      {
+        "op": "replace",
+        "a": "himmel",
+        "b": "himell"
+      },
+      {
+        "op": "equal",
+        "a": "herab komen",
+        "b": "herab komen"
+      },
+      {
+        "op": "replace",
+        "a": "wåre",
+        "b": "wa re"
+      },
+      {
+        "op": "equal",
+        "a": "welches",
+        "b": "welches"
+      },
+      {
+        "op": "replace",
+        "a": "vil",
+        "b": "vyll"
+      },
+      {
+        "op": "equal",
+        "a": "ein",
+        "b": "ein"
+      },
+      {
+        "op": "replace",
+        "a": "ander brot",
+        "b": "annder brott"
+      },
+      {
+        "op": "equal",
+        "a": "weder das das",
+        "b": "weder Das Das"
+      },
+      {
+        "op": "replace",
+        "a": "Mo ſes",
+        "b": "Moyses"
+      },
+      {
+        "op": "equal",
+        "a": "geben hette",
+        "b": "geben hette"
+      },
+      {
+        "op": "replace",
+        "a": "So",
+        "b": "Da"
+      },
+      {
+        "op": "equal",
+        "a": "nun die Juden nit",
+        "b": "nun die Juden nit"
+      },
+      {
+        "op": "replace",
+        "a": "verſtůndend",
+        "b": "verstu nden"
+      },
+      {
+        "op": "equal",
+        "a": "wie er das",
+        "b": "wie er das"
+      },
+      {
+        "op": "replace",
+        "a": "meynte",
+        "b": "meinte"
+      },
+      {
+        "op": "equal",
+        "a": "das iſt wie er ein brot oder ſpyß",
+        "b": "Das ist wie er ein brot oder Spyß"
+      },
+      {
+        "op": "replace",
+        "a": "wåre",
+        "b": "wa r"
+      },
+      {
+        "op": "equal",
+        "a": "ſo",
+        "b": "So"
+      },
+      {
+        "op": "replace",
+        "a": "thůt",
+        "b": "thu t"
+      },
+      {
+        "op": "equal",
+        "a": "er ſich",
+        "b": "er sich"
+      },
+      {
+        "op": "replace",
+        "a": "mit",
+        "b": "mitt"
+      },
+      {
+        "op": "equal",
+        "a": "den worten vff",
+        "b": "den worten vff"
+      },
+      {
+        "op": "replace",
+        "a": "vn",
         "b": "vnnd"
       },
       {
         "op": "equal",
-        "a": "das",
-        "b": "das"
+        "a": "ſpricht Das iſt aber der will des vatters der mich geſandt",
+        "b": "spricht Das ist aber der will des vatters Der mich gesandt"
       },
       {
         "op": "replace",
-        "a": "blůt",
-        "b": "blu t"
+        "a": "hat",
+        "b": "hatt"
       },
       {
         "op": "equal",
-        "a": "Chriſti nit",
-        "b": "Christi nit"
+        "a": "das alles das er mir gibt ich daruon",
+        "b": "Das alles das er mir gibt ich daruon"
       },
       {
         "op": "replace",
-        "a": "nemen lut",
-        "b": "ne men Eit"
+        "a": "nůgid verliere",
+        "b": "nutzit verlierere"
+      },
+      {
+        "op": "equal",
+        "a": "ſonders das by",
+        "b": "sonders Das by"
+      },
+      {
+        "op": "replace",
+        "a": "de låben behalte in",
+        "b": "dem leben behallte Inn"
       },
       {
         "op": "equal",
@@ -198,78 +414,228 @@
       },
       {
         "op": "replace",
-        "a": "con cluſion lyblich vnd wäſenlich",
-        "b": "comlustn liblich vnnd westulich"
+        "a": "letſten",
+        "b": "lesten"
       },
       {
         "op": "equal",
-        "a": "ſöllen",
-        "b": "sollen"
+        "a": "zyt Jetz",
+        "b": "zyt Jetz"
       },
       {
         "op": "replace",
-        "a": "Ecolampadius ALſo erfindt",
-        "b": "Oecolampadius Allß erfidt"
+        "a": "thůt",
+        "b": "thu t"
       },
       {
         "op": "equal",
-        "a": "ſich",
-        "b": "sich"
+        "a": "ſich Christus aber",
+        "b": "sich Christus aber"
       },
       {
         "op": "replace",
-        "a": "nun",
-        "b": "nin"
+        "a": "klårer",
+        "b": "kla rer"
       },
       {
         "op": "equal",
-        "a": "das",
-        "b": "Das"
+        "a": "vff was er meine",
+        "b": "vff was er meine"
       },
       {
         "op": "replace",
-        "a": "Herr Benedicht yetz verjachtzet vnd zůlaßt",
-        "b": "herzemedicht Jet verzatzet vnnd zu lasst"
+        "a": "mit",
+        "b": "mitt"
       },
       {
         "op": "equal",
-        "a": "hie ein",
-        "b": "hie ein"
+        "a": "dem",
+        "b": "dem"
       },
       {
         "op": "replace",
-        "a": "Tropum ze ſin",
-        "b": "lio pn zesin"
+        "a": "gebe",
+        "b": "gebenn"
       },
       {
         "op": "equal",
-        "a": "in",
-        "b": "In"
+        "a": "was jm der vatter gebe",
+        "b": "was Im der vatter gebe"
       },
       {
         "op": "replace",
-        "a": "de nen",
-        "b": "denen"
+        "a": "zc Vnnd",
+        "b": "etc vnnd"
       },
       {
         "op": "equal",
-        "a": "worten das er",
-        "b": "worten Das er"
+        "a": "ſpricht",
+        "b": "spricht"
       },
       {
         "op": "replace",
-        "a": "geſtern",
-        "b": "gester"
+        "a": "alſo",
+        "b": "allso"
       },
       {
         "op": "equal",
-        "a": "vnnd",
+        "a": "Das iſt der will des der mich geſandt",
+        "b": "das ist der will des der mich gesandt"
+      },
+      {
+        "op": "replace",
+        "a": "hat",
+        "b": "hatt"
+      },
+      {
+        "op": "equal",
+        "a": "das ein",
+        "b": "Das ein"
+      },
+      {
+        "op": "replace",
+        "a": "yeder",
+        "b": "Jeder"
+      },
+      {
+        "op": "equal",
+        "a": "der den ſun erkennt",
+        "b": "Der den sun erkennt"
+      },
+      {
+        "op": "replace",
+        "a": "vnd",
         "b": "vnnd"
       },
       {
+        "op": "equal",
+        "a": "vff",
+        "b": "vff"
+      },
+      {
         "op": "replace",
-        "a": "zum teyl",
-        "b": "zu m theill"
+        "a": "jnn trůwet",
+        "b": "In truwt"
+      },
+      {
+        "op": "equal",
+        "a": "ewigs",
+        "b": "ewigs"
+      },
+      {
+        "op": "replace",
+        "a": "låben",
+        "b": "leben"
+      },
+      {
+        "op": "equal",
+        "a": "habe vnnd das ich",
+        "b": "habe vnnd Das ich"
+      },
+      {
+        "op": "replace",
+        "a": "den bym låben behalte",
+        "b": "dem bim leben behallte"
+      },
+      {
+        "op": "equal",
+        "a": "zur",
+        "b": "zur"
+      },
+      {
+        "op": "replace",
+        "a": "letſten",
+        "b": "lesten"
+      },
+      {
+        "op": "equal",
+        "a": "zyt",
+        "b": "zyt"
+      },
+      {
+        "op": "replace",
+        "a": "Als",
+        "b": "Allß"
+      },
+      {
+        "op": "equal",
+        "a": "nun Christus",
+        "b": "nun Christus"
+      },
+      {
+        "op": "replace",
+        "a": "in vorgenden",
+        "b": "Inn ver genden"
+      },
+      {
+        "op": "equal",
+        "a": "worten jm ſelbs ſo",
+        "b": "worten Im selbs so"
+      },
+      {
+        "op": "replace",
+        "a": "vil zůgeben hat",
+        "b": "vill zu geben hatt"
+      },
+      {
+        "op": "equal",
+        "a": "das er ſich ein thůrer brot macht weder",
+        "b": "Das er sich ein thurer brot macht weder"
+      },
+      {
+        "op": "replace",
+        "a": "Moyses",
+        "b": "moses"
+      },
+      {
+        "op": "equal",
+        "a": "geben hette ouch ſo thůr macht das",
+        "b": "geben hette ouch so thur macht Das"
+      },
+      {
+        "op": "replace",
+        "a": "wār",
+        "b": "wer"
+      },
+      {
+        "op": "equal",
+        "a": "ſich an",
+        "b": "sich an"
+      },
+      {
+        "op": "replace",
+        "a": "jnn",
+        "b": "Im"
+      },
+      {
+        "op": "equal",
+        "a": "lieſſe der hette ewigs",
+        "b": "liesse Der hette ewigs"
+      },
+      {
+        "op": "replace",
+        "a": "låben habend",
+        "b": "leben Habennd"
+      },
+      {
+        "op": "equal",
+        "a": "die Juden gemurret",
+        "b": "die Juden gemurret"
+      },
+      {
+        "op": "replace",
+        "a": "nit",
+        "b": "nitt"
+      },
+      {
+        "op": "equal",
+        "a": "allein das er ſich ein brot macht",
+        "b": "allein das er sich ein brot macht"
+      },
+      {
+        "op": "replace",
+        "a": "ſonders",
+        "b": "sonnders"
       },
       {
         "op": "equal",
@@ -277,242 +643,12 @@
         "b": "ouch"
       },
       {
-        "op": "replace",
-        "a": "hütt klarlick verneint hat vñ",
-        "b": "hunt kla rlich vermeint hatt vnnd"
-      },
-      {
-        "op": "equal",
-        "a": "alſo iſt ſin red",
-        "b": "also ist sin red"
-      },
-      {
-        "op": "replace",
-        "a": "nit beſtån dig vnd hat",
-        "b": "nitt besta nndig vnnd hatt"
-      },
-      {
-        "op": "equal",
-        "a": "doch ouch",
-        "b": "doch ouch"
-      },
-      {
-        "op": "replace",
-        "a": "daſſelbig",
-        "b": "dassellig"
-      },
-      {
-        "op": "equal",
-        "a": "nit",
-        "b": "nit"
-      },
-      {
-        "op": "replace",
-        "a": "bewärt vnnd bitt",
-        "b": "bewirt vnd piet"
-      },
-      {
-        "op": "equal",
-        "a": "jn das er noch das",
-        "b": "In das er noch Das"
-      },
-      {
-        "op": "replace",
-        "a": "bybring dz",
-        "b": "bibrins Das"
-      },
-      {
-        "op": "equal",
-        "a": "es ein",
-        "b": "es ein"
-      },
-      {
-        "op": "replace",
-        "a": "ſynechdoche ſye nam lich",
-        "b": "sunan dote"
-      },
-      {
-        "op": "equal",
-        "a": "ſo",
-        "b": "so"
-      },
-      {
-        "op": "replace",
-        "a": "vil",
-        "b": "Nemlich so vill"
-      },
-      {
-        "op": "equal",
-        "a": "das",
-        "b": "das"
-      },
-      {
-        "op": "replace",
-        "a": "vnder",
-        "b": "vnnder"
-      },
-      {
-        "op": "equal",
-        "a": "dem brot oder in dem",
-        "b": "dem brot oder In dem"
-      },
-      {
-        "op": "replace",
-        "a": "brot",
-        "b": "Crot"
-      },
-      {
-        "op": "equal",
-        "a": "der lyb",
-        "b": "Der lyb"
-      },
-      {
-        "op": "replace",
-        "a": "ſye",
-        "b": "sie"
-      },
-      {
-        "op": "equal",
-        "a": "mit",
-        "b": "mit"
-      },
-      {
-        "op": "replace",
-        "a": "glychförmiger red",
-        "b": "glichfo runger reden"
-      },
-      {
-        "op": "equal",
-        "a": "oder",
-        "b": "oder"
-      },
-      {
-        "op": "replace",
-        "a": "geſchrifft",
-        "b": "schruft"
-      },
-      {
-        "op": "equal",
-        "a": "pfarrer von",
-        "b": "pfarrer von"
-      },
-      {
-        "op": "replace",
-        "a": "Sant Gallen",
-        "b": "santg"
-      },
-      {
-        "op": "equal",
-        "a": "DAruff antwurt ich",
-        "b": "Daruff antwurt ich"
-      },
-      {
-        "op": "replace",
-        "a": "wie vormals",
-        "b": "bie vorule"
-      },
-      {
-        "op": "equal",
-        "a": "vß",
-        "b": "vß"
-      },
-      {
-        "op": "replace",
-        "a": "den",
-        "b": "dan"
-      },
-      {
-        "op": "equal",
-        "a": "wortē",
-        "b": "worten"
-      },
-      {
-        "op": "replace",
-        "a": "Pauli",
-        "b": "panti"
-      },
-      {
-        "op": "equal",
-        "a": "in",
-        "b": "In"
-      },
-      {
-        "op": "replace",
-        "a": "der j Epi zun Corinthern",
-        "b": "Ep zum Chorichern"
-      },
-      {
-        "op": "equal",
-        "a": "am x",
-        "b": "am x"
-      },
-      {
-        "op": "replace",
-        "a": "cap Vnd",
-        "b": "rig vnnd"
-      },
-      {
-        "op": "equal",
-        "a": "das brot welches",
-        "b": "Das brot welches"
-      },
-      {
-        "op": "replace",
-        "a": "wir brechend",
-        "b": "woir brechen"
-      },
-      {
-        "op": "equal",
-        "a": "oder",
-        "b": "oder"
-      },
-      {
-        "op": "replace",
-        "a": "vß teylend",
-        "b": "vssuiie"
-      },
-      {
-        "op": "equal",
-        "a": "iſt es nit die",
-        "b": "Ist es nit die"
-      },
-      {
-        "op": "replace",
-        "a": "vßteylung",
-        "b": "vsttheillung"
-      },
-      {
-        "op": "equal",
-        "a": "des lybs",
-        "b": "des lybs"
-      },
-      {
-        "op": "replace",
-        "a": "Chriſti Alſo",
-        "b": "Christ Allso"
-      },
-      {
-        "op": "equal",
-        "a": "vermein ich ich hab den wortē des",
-        "b": "vermein ich Ich hab den worten des"
-      },
-      {
-        "op": "replace",
-        "a": "Nachtmals",
-        "b": "nacgt o male"
-      },
-      {
-        "op": "equal",
-        "a": "kein",
-        "b": "kein"
-      },
-      {
-        "op": "replace",
-        "a": "ver ſchmälerung nachgeben ſonders zů einem gſunden ver ſtand der ſelbigen damit man nit vff Sophiſten art in worte kempffe ſöliche wort des nachtmals mit dē Pau lo erkläret Des Tropi halb aber das da iſt wie geſter an gezogē ſölle der vßlegēd Tropus ſin die wort figurlich im Nachtmal",
-        "b": "verschnelering nochgeben Sonnders"
+        "op": "delete",
+        "a": "das er ſich ein troſt macht Das erfindt ſich an den nachgenden worten da alſo ſtat Da murmelten die Juden vmb ſinetwille das er geredt hatt Jch bin das brot das vom himmel komen iſt vnd ſprachend Iſt nit das Jeſus der ſun Joſephs des vat ter vnd můter wir erkennens in welchen worten wir er So iij",
+        "b": ""
       }
     ],
-    "ops": 40,
+    "ops": 53,
     "truncated": false
   }
 }

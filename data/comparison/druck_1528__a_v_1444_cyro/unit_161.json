@@ -1,0 +1,576 @@
+{
+  "unit": 161,
+  "pages": {
+    "druck_1528": [
+      182
+    ],
+    "a_v_1444_cyro": [
+      284
+    ]
+  },
+  "alignment_score": 0.2068,
+  "coarse": {
+    "paragraphs": {
+      "a": 4,
+      "b": 1
+    },
+    "counts": {
+      "equal": 0,
+      "replace": 4,
+      "delete": 0,
+      "insert": 0
+    },
+    "similarity": 0.0
+  },
+  "sentences": {
+    "units": 11,
+    "matched": 5,
+    "only_a": 6,
+    "only_b": 0,
+    "similarity": 0.39,
+    "pairs": [
+      {
+        "op": "match",
+        "a": "Die ander\nBerchtoldus\n\n[I]Romem Christen/ so man besicht den Euange-\nlisten. Johanne am xiiij. vnd xvj. cap. ouch am\nvij.",
+        "b": "Bercht / fromen christen so man besicht den\neuange. Joh. am 14. vnd 16 ca / ouch am\n12. so erfind es sich dass dz wie wir ein\ngott hend /",
+        "similarity": 0.4082
+      },
+      {
+        "op": "only_a",
+        "a": "So erfindt es sich/ das wie wir ein gott ein\nerlöser hand/ also ouch ein einigen leermeyſter vñ ler/ der\nmaſſen das der heylig geyſt/",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "mit ein andere leer/ dan Chri\nſtus gelert hat/ der Kilche gottes fürtrågt/ des ich mich\nlaſſen vff die ſprüch des Euangeliſten ſelbs/",
+        "b": "ein Erloͤser / allso ouch ein\neinigen leermeyster vnd leer / der// massen das der h. geist nitt ein andre\nleer dan chrus glert hatt der kilchen\ngottes fuͤrtreit dz laß Ich mich vff die\nspruch des euang.",
+        "similarity": 0.3607
+      },
+      {
+        "op": "only_a",
+        "a": "vnnd wurdend\nſölich ſprüch geleſen. Vñ wyter Matth. am letſten. Leerend\nſy halten die ding/ die ich gebotten hab. Vff den andern\nſpruch der ingefürt iſt zů Thimoth.",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "Wie das die Kilch\nGottes ſye ein ſul vnnd grundfeſte der warheit/ kan nie-\nmand verneine/ dan ſy vff der warheyt göttlichs worts\nBeſtåt/",
+        "b": "selbs / Joh. legit vnd wyter\nmath. vlti. lerend sy hallten die ding die\nIch botten hab / vff den dritten ij spruch der Ingefuͤrt ist\nex thimotheo wie das die kirch gottes\nsy ein sul vnd grundueste der warheitt\nkan niemand verneinen das sy vff der\nwarheitt gottlichs worts bestaͤt /",
+        "similarity": 0.3467
+      },
+      {
+        "op": "match",
+        "a": "begründt/ vnd befeſtiget iſt/ vnd nit vff die ſag-\nungen der menſchen/ vnd wår vns ein andre leer bringt\ndann Chriſti/",
+        "b": "grund\nvnd geuestigett ist / vnd nitt vff die den\nsatzungen der mentschen / vnd wer\nvns ein andre leer bringt dan\nchri den sollen wir nitt hoͤren Joh.",
+        "similarity": 0.4898
+      },
+      {
+        "op": "only_a",
+        "a": "den ſöllen wir nit hören am ij. Johannis. Zum letſten haben die Theſſalonicenſer angenomen die\npredig Pauli/ nit als ein leer eins menſchẽ/",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "ſonder als dz\ngotts wort ſelbs/ das was es ouch/ vnnd der heylig geyſt\nhatt das bezüget/ vnnd verſiglet die Theſſalonicenſer/",
+        "b": "ep. 2a Joh. 1 Joh 2a / zum letsten haben die\nthessa / angenomen die predig paul. nitt\nalls ein leer eins mentschen sonders\nalls dz wort gottes selbs das was\nes ouch / vnd der h. geist hatt das",
+        "similarity": 0.3448
+      },
+      {
+        "op": "only_a",
+        "a": "wo nun ein ander glid kåme/ oder yoch ſchon ein Kilchen/ die vns daſſelb wort gots bringt/ wellen wir ſy gern hö-\nren.",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_a",
+        "a": "Bichwatter. [H]Err Berchtold/ zů antwurten vff min red/ gitt\nzü/ als dañ war iſt/ das der heylig geyſt nüt an-\nders leere/",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_a",
+        "a": "weder das Chriſtus leert/ hatt aber\ndamit noch nit gnůgſamklich bewårt/ dz der heylig geiſt\nden nachkomenden in der heyligen Chriſtenlichen Kilchẽ\nnit",
+        "b": null,
+        "similarity": 0.0
+      }
+    ]
+  },
+  "fine": {
+    "similarity": 0.4485,
+    "words": {
+      "a": 255,
+      "b": 182
+    },
+    "segments": [
+      {
+        "op": "replace",
+        "a": "Die ander Berchtoldus I Romem",
+        "b": "Bercht fromen"
+      },
+      {
+        "op": "equal",
+        "a": "Christen so man besicht den Euange",
+        "b": "christen so man besicht den euange"
+      },
+      {
+        "op": "replace",
+        "a": "listen Johanne",
+        "b": "Joh"
+      },
+      {
+        "op": "equal",
+        "a": "am",
+        "b": "am"
+      },
+      {
+        "op": "replace",
+        "a": "xiiij",
+        "b": "14"
+      },
+      {
+        "op": "equal",
+        "a": "vnd",
+        "b": "vnd"
+      },
+      {
+        "op": "replace",
+        "a": "xvj cap",
+        "b": "16 ca"
+      },
+      {
+        "op": "equal",
+        "a": "ouch am",
+        "b": "ouch am"
+      },
+      {
+        "op": "replace",
+        "a": "vij",
+        "b": "12"
+      },
+      {
+        "op": "equal",
+        "a": "So",
+        "b": "so"
+      },
+      {
+        "op": "replace",
+        "a": "erfindt",
+        "b": "erfind"
+      },
+      {
+        "op": "equal",
+        "a": "es sich",
+        "b": "es sich"
+      },
+      {
+        "op": "replace",
+        "a": "das",
+        "b": "dass dz"
+      },
+      {
+        "op": "equal",
+        "a": "wie wir ein gott",
+        "b": "wie wir ein gott"
+      },
+      {
+        "op": "insert",
+        "a": "",
+        "b": "hend"
+      },
+      {
+        "op": "equal",
+        "a": "ein",
+        "b": "ein"
+      },
+      {
+        "op": "replace",
+        "a": "erlöser hand also",
+        "b": "Erlo ser allso"
+      },
+      {
+        "op": "equal",
+        "a": "ouch ein einigen leermeyſter vñ",
+        "b": "ouch ein einigen leermeyster vnd"
+      },
+      {
+        "op": "replace",
+        "a": "ler",
+        "b": "leer"
+      },
+      {
+        "op": "equal",
+        "a": "der maſſen das der",
+        "b": "der massen das der"
+      },
+      {
+        "op": "replace",
+        "a": "heylig geyſt mit",
+        "b": "h geist nitt"
+      },
+      {
+        "op": "equal",
+        "a": "ein",
+        "b": "ein"
+      },
+      {
+        "op": "replace",
+        "a": "andere",
+        "b": "andre"
+      },
+      {
+        "op": "equal",
+        "a": "leer dan",
+        "b": "leer dan"
+      },
+      {
+        "op": "replace",
+        "a": "Chri ſtus gelert hat",
+        "b": "chrus glert hatt"
+      },
+      {
+        "op": "equal",
+        "a": "der",
+        "b": "der"
+      },
+      {
+        "op": "replace",
+        "a": "Kilche",
+        "b": "kilchen"
+      },
+      {
+        "op": "equal",
+        "a": "gottes",
+        "b": "gottes"
+      },
+      {
+        "op": "replace",
+        "a": "fürtrågt des",
+        "b": "fu rtreit dz laß"
+      },
+      {
+        "op": "equal",
+        "a": "ich mich",
+        "b": "Ich mich"
+      },
+      {
+        "op": "delete",
+        "a": "laſſen",
+        "b": ""
+      },
+      {
+        "op": "equal",
+        "a": "vff die ſprüch des",
+        "b": "vff die spruch des"
+      },
+      {
+        "op": "replace",
+        "a": "Euangeliſten",
+        "b": "euang"
+      },
+      {
+        "op": "equal",
+        "a": "ſelbs",
+        "b": "selbs"
+      },
+      {
+        "op": "replace",
+        "a": "vnnd wurdend ſölich ſprüch geleſen Vñ",
+        "b": "Joh legit vnd"
+      },
+      {
+        "op": "equal",
+        "a": "wyter",
+        "b": "wyter"
+      },
+      {
+        "op": "replace",
+        "a": "Matth am letſten Leerend",
+        "b": "math vlti lerend"
+      },
+      {
+        "op": "equal",
+        "a": "ſy",
+        "b": "sy"
+      },
+      {
+        "op": "replace",
+        "a": "halten",
+        "b": "hallten"
+      },
+      {
+        "op": "equal",
+        "a": "die ding die ich",
+        "b": "die ding die Ich"
+      },
+      {
+        "op": "replace",
+        "a": "gebotten",
+        "b": "botten"
+      },
+      {
+        "op": "equal",
+        "a": "hab",
+        "b": "hab"
+      },
+      {
+        "op": "replace",
+        "a": "Vff",
+        "b": "vff"
+      },
+      {
+        "op": "equal",
+        "a": "den",
+        "b": "den"
+      },
+      {
+        "op": "replace",
+        "a": "andern",
+        "b": "dritten ij"
+      },
+      {
+        "op": "equal",
+        "a": "ſpruch der",
+        "b": "spruch der"
+      },
+      {
+        "op": "replace",
+        "a": "ingefürt",
+        "b": "Ingefu rt"
+      },
+      {
+        "op": "equal",
+        "a": "iſt",
+        "b": "ist"
+      },
+      {
+        "op": "replace",
+        "a": "zů Thimoth",
+        "b": "ex thimotheo"
+      },
+      {
+        "op": "equal",
+        "a": "Wie das die",
+        "b": "wie das die"
+      },
+      {
+        "op": "replace",
+        "a": "Kilch",
+        "b": "kirch"
+      },
+      {
+        "op": "equal",
+        "a": "Gottes",
+        "b": "gottes"
+      },
+      {
+        "op": "replace",
+        "a": "ſye",
+        "b": "sy"
+      },
+      {
+        "op": "equal",
+        "a": "ein ſul",
+        "b": "ein sul"
+      },
+      {
+        "op": "replace",
+        "a": "vnnd grundfeſte",
+        "b": "vnd grundueste"
+      },
+      {
+        "op": "equal",
+        "a": "der",
+        "b": "der"
+      },
+      {
+        "op": "replace",
+        "a": "warheit",
+        "b": "warheitt"
+      },
+      {
+        "op": "equal",
+        "a": "kan",
+        "b": "kan"
+      },
+      {
+        "op": "replace",
+        "a": "nie mand verneine dan",
+        "b": "niemand verneinen das"
+      },
+      {
+        "op": "equal",
+        "a": "ſy vff der",
+        "b": "sy vff der"
+      },
+      {
+        "op": "replace",
+        "a": "warheyt",
+        "b": "warheitt"
+      },
+      {
+        "op": "equal",
+        "a": "göttlichs worts",
+        "b": "gottlichs worts"
+      },
+      {
+        "op": "replace",
+        "a": "Beſtåt begründt",
+        "b": "besta t grund"
+      },
+      {
+        "op": "equal",
+        "a": "vnd",
+        "b": "vnd"
+      },
+      {
+        "op": "replace",
+        "a": "befeſtiget",
+        "b": "geuestigett"
+      },
+      {
+        "op": "equal",
+        "a": "iſt vnd",
+        "b": "ist vnd"
+      },
+      {
+        "op": "replace",
+        "a": "nit",
+        "b": "nitt"
+      },
+      {
+        "op": "equal",
+        "a": "vff die",
+        "b": "vff die"
+      },
+      {
+        "op": "replace",
+        "a": "ſag ungen",
+        "b": "den satzungen"
+      },
+      {
+        "op": "equal",
+        "a": "der",
+        "b": "der"
+      },
+      {
+        "op": "replace",
+        "a": "menſchen",
+        "b": "mentschen"
+      },
+      {
+        "op": "equal",
+        "a": "vnd",
+        "b": "vnd"
+      },
+      {
+        "op": "replace",
+        "a": "wår",
+        "b": "wer"
+      },
+      {
+        "op": "equal",
+        "a": "vns ein andre leer bringt",
+        "b": "vns ein andre leer bringt"
+      },
+      {
+        "op": "replace",
+        "a": "dann Chriſti",
+        "b": "dan chri"
+      },
+      {
+        "op": "equal",
+        "a": "den ſöllen wir",
+        "b": "den sollen wir"
+      },
+      {
+        "op": "replace",
+        "a": "nit hören am ij Johannis",
+        "b": "nitt ho ren Joh ep 2a Joh 1 Joh 2a"
+      },
+      {
+        "op": "equal",
+        "a": "Zum letſten haben die",
+        "b": "zum letsten haben die"
+      },
+      {
+        "op": "replace",
+        "a": "Theſſalonicenſer",
+        "b": "thessa"
+      },
+      {
+        "op": "equal",
+        "a": "angenomen die predig",
+        "b": "angenomen die predig"
+      },
+      {
+        "op": "replace",
+        "a": "Pauli nit als",
+        "b": "paul nitt alls"
+      },
+      {
+        "op": "equal",
+        "a": "ein leer eins",
+        "b": "ein leer eins"
+      },
+      {
+        "op": "replace",
+        "a": "menſche ſonder als",
+        "b": "mentschen sonders alls"
+      },
+      {
+        "op": "equal",
+        "a": "dz",
+        "b": "dz"
+      },
+      {
+        "op": "delete",
+        "a": "gotts",
+        "b": ""
+      },
+      {
+        "op": "equal",
+        "a": "wort",
+        "b": "wort"
+      },
+      {
+        "op": "insert",
+        "a": "",
+        "b": "gottes"
+      },
+      {
+        "op": "equal",
+        "a": "ſelbs das was es ouch",
+        "b": "selbs das was es ouch"
+      },
+      {
+        "op": "replace",
+        "a": "vnnd",
+        "b": "vnd"
+      },
+      {
+        "op": "equal",
+        "a": "der",
+        "b": "der"
+      },
+      {
+        "op": "replace",
+        "a": "heylig geyſt",
+        "b": "h geist"
+      },
+      {
+        "op": "equal",
+        "a": "hatt das",
+        "b": "hatt das"
+      },
+      {
+        "op": "delete",
+        "a": "bezüget vnnd verſiglet die Theſſalonicenſer wo nun ein ander glid kåme oder yoch ſchon ein Kilchen die vns daſſelb wort gots bringt wellen wir ſy gern hö ren Bichwatter H Err Berchtold zů antwurten vff min red gitt zü als dan war iſt das der heylig geyſt nüt an ders leere weder das Chriſtus leert hatt aber damit noch nit gnůgſamklich bewårt dz der heylig geiſt den nachkomenden in der heyligen Chriſtenlichen Kilche nit",
+        "b": ""
+      }
+    ],
+    "ops": 47,
+    "truncated": false
+  }
+}

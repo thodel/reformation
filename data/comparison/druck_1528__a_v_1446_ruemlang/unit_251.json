@@ -1,0 +1,510 @@
+{
+  "unit": 251,
+  "pages": {
+    "druck_1528": [
+      271
+    ],
+    "a_v_1446_ruemlang": [
+      307
+    ]
+  },
+  "alignment_score": 0.2923,
+  "coarse": {
+    "paragraphs": {
+      "a": 5,
+      "b": 1
+    },
+    "counts": {
+      "equal": 0,
+      "replace": 5,
+      "delete": 0,
+      "insert": 0
+    },
+    "similarity": 0.0
+  },
+  "sentences": {
+    "units": 10,
+    "matched": 5,
+    "only_a": 1,
+    "only_b": 4,
+    "similarity": 0.4181,
+    "pairs": [
+      {
+        "op": "match",
+        "a": "Schlußred. CXXVIII\nvolget wyter. Ich wil nit das jr gemeiner fiend der tüffle\ndas iſt/das jr mit gemeinſchafft haben in der abgöttery\nIſt aber klar das es nit heyßt vßteylen der tüffel vnnd\nſtat da κοινωνοὺς/vn̄ volget wyter:",
+        "b": "vnnd teilend nitt vndereinander den altare darumb\ndann aber eins dastat das wörtli / κοινωνοὶ\nκοινωνοὶ vnd harnach volgett witer ich wil nitt\ndas ir gemeiner siend der tüfel das ist das ir nitt\ngemeinschafft in der abgöttery /",
+        "similarity": 0.3636
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "ist aber clar das es\nnitt heißt vßteiler der tüfel vnd stat da κοινωνοὺς\nκοινωνοὺς / vnd volgett witer ir magend nitt trin //",
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "Jr mögend nit trinck-\nen den Kelch des Herrn/vnnd den Kelch des tüffels/ wie nun an dem ort der Kelch der tüffel/nitt bedütet/",
+        "b": "cken den kelch deß herrn / vnd den kelch deß / Tüfels / wie nu an dem ort der kelch der tüfel / nitt bedütet das in dem kelch oder tranck /",
+        "similarity": 0.5385
+      },
+      {
+        "op": "match",
+        "a": "das in dem Kelch oder tranck die tüffel wäſenlich ſyend/ alſo iſt es ouch mitt dem Kelch des Herren/das er dar=\numb nit wäſenlich vnd Lyplich das blůt Chriſti inhelt/",
+        "b": "die tüfel\nwesenlich siend / also ist es ouch mitt dem kelch\ndeß herrn / das er darumb nitt wesentlich vnnd\nliplich das bluͦt Christi innhelt /",
+        "similarity": 0.4286
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "vnnd aber\neins sagt er ir mögend nitt gemein haben an dem\ntisch deß herrn vnd an dem tisch der tüfflenn /",
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "Vnd aber eyns ſagt er: Jr mögent nitt gemeyn haben/ an dem Tiſch des Herrn/vnd an dem Tiſch der tüfflen\nda ſicht man vß den worten/das die nit ein teyl åben ha\nben genommen von den Tüfflen/aber das ſy ein gemein=\nſchafft haben gehabt in dem dienſt der abgöttern/das\niſt der Tüfflen.",
+        "b": "da sicht man vsß den worten / das die nitt ein teil\neben habend genommen / von den tüfflen / aber das\nsie ein gemeinschafft habend gehapt /",
+        "similarity": 0.375
+      },
+      {
+        "op": "match",
+        "a": "Alſo ouch wir Chriſten/ſo von des herrn\nTiſch geſpyſet werden/bezügen vnns die waren diener\nChriſti ſin/der vnns vortzhin durch ſich ſelbs geſpyſet\nhatt/vnnd alſo iſt offenbarlich das das wort κοινωνία hie\nnite vßteylung heyßt/vnd diſes ort Pauli vnſeren wi=\nderſacheren gang nüt züſtat vnnd bewert.",
+        "b": "in dem dienst\nder abgöttern das ist der tüfflen / also ouch wir\ndiener Christen so von deß herrn tisch gespiset werden\nbezügen vns die waren diener Christi sin /",
+        "similarity": 0.3846
+      },
+      {
+        "op": "only_a",
+        "a": "Alchamer\n\nIch vnderwürff myne vnnd ſine vßlegung dem Chri=\nſtenlichen läſer. Zwingly. ALß myner Herren Mandat luter / das nie=\nmands die warheyt ſoll laſſen vnderligen / wil\nich vß krafft der ſelbigenn Punctenn / ouch",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "der vns forthin durch sich selbs gespisett\nhatt / vnd also ist offenbarlich das das wort\nκοινωνία / hie nitt vßteilung heißt /",
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "vnnd dises\nort Pauli vnsern widersechern / gantz nüt\nzuͦ stat vnd bewert.",
+        "similarity": 0.0
+      }
+    ]
+  },
+  "fine": {
+    "similarity": 0.5543,
+    "words": {
+      "a": 235,
+      "b": 216
+    },
+    "segments": [
+      {
+        "op": "replace",
+        "a": "Schlußred CXXVIII volget wyter",
+        "b": "vnnd teilend nitt vndereinander den altare darumb dann aber eins dastat das wörtli κοινωνοὶ κοινωνοὶ vnd harnach volgett witer"
+      },
+      {
+        "op": "equal",
+        "a": "Ich wil",
+        "b": "ich wil"
+      },
+      {
+        "op": "replace",
+        "a": "nit",
+        "b": "nitt"
+      },
+      {
+        "op": "equal",
+        "a": "das jr gemeiner",
+        "b": "das ir gemeiner"
+      },
+      {
+        "op": "replace",
+        "a": "fiend",
+        "b": "siend"
+      },
+      {
+        "op": "equal",
+        "a": "der",
+        "b": "der"
+      },
+      {
+        "op": "replace",
+        "a": "tüffle",
+        "b": "tüfel"
+      },
+      {
+        "op": "equal",
+        "a": "das iſt das jr",
+        "b": "das ist das ir"
+      },
+      {
+        "op": "replace",
+        "a": "mit",
+        "b": "nitt"
+      },
+      {
+        "op": "equal",
+        "a": "gemeinſchafft",
+        "b": "gemeinschafft"
+      },
+      {
+        "op": "delete",
+        "a": "haben",
+        "b": ""
+      },
+      {
+        "op": "equal",
+        "a": "in der abgöttery Iſt aber",
+        "b": "in der abgöttery ist aber"
+      },
+      {
+        "op": "replace",
+        "a": "klar",
+        "b": "clar"
+      },
+      {
+        "op": "equal",
+        "a": "das es",
+        "b": "das es"
+      },
+      {
+        "op": "replace",
+        "a": "nit heyßt vßteylen",
+        "b": "nitt heißt vßteiler"
+      },
+      {
+        "op": "equal",
+        "a": "der",
+        "b": "der"
+      },
+      {
+        "op": "replace",
+        "a": "tüffel vnnd",
+        "b": "tüfel vnd"
+      },
+      {
+        "op": "equal",
+        "a": "ſtat da κοινωνοὺς",
+        "b": "stat da κοινωνοὺς"
+      },
+      {
+        "op": "replace",
+        "a": "vn volget wyter Jr mögend nit trinck en",
+        "b": "κοινωνοὺς vnd volgett witer ir magend nitt trin cken"
+      },
+      {
+        "op": "equal",
+        "a": "den Kelch",
+        "b": "den kelch"
+      },
+      {
+        "op": "replace",
+        "a": "des",
+        "b": "deß"
+      },
+      {
+        "op": "equal",
+        "a": "Herrn",
+        "b": "herrn"
+      },
+      {
+        "op": "replace",
+        "a": "vnnd",
+        "b": "vnd"
+      },
+      {
+        "op": "equal",
+        "a": "den Kelch",
+        "b": "den kelch"
+      },
+      {
+        "op": "replace",
+        "a": "des tüffels",
+        "b": "deß Tüfels"
+      },
+      {
+        "op": "equal",
+        "a": "wie",
+        "b": "wie"
+      },
+      {
+        "op": "replace",
+        "a": "nun",
+        "b": "nu"
+      },
+      {
+        "op": "equal",
+        "a": "an dem ort der Kelch der",
+        "b": "an dem ort der kelch der"
+      },
+      {
+        "op": "replace",
+        "a": "tüffel",
+        "b": "tüfel"
+      },
+      {
+        "op": "equal",
+        "a": "nitt bedütet das in dem Kelch oder tranck die",
+        "b": "nitt bedütet das in dem kelch oder tranck die"
+      },
+      {
+        "op": "replace",
+        "a": "tüffel wäſenlich ſyend",
+        "b": "tüfel wesenlich siend"
+      },
+      {
+        "op": "equal",
+        "a": "alſo iſt es ouch mitt dem Kelch",
+        "b": "also ist es ouch mitt dem kelch"
+      },
+      {
+        "op": "replace",
+        "a": "des Herren",
+        "b": "deß herrn"
+      },
+      {
+        "op": "equal",
+        "a": "das er",
+        "b": "das er"
+      },
+      {
+        "op": "replace",
+        "a": "dar umb nit wäſenlich vnd Lyplich",
+        "b": "darumb nitt wesentlich vnnd liplich"
+      },
+      {
+        "op": "equal",
+        "a": "das",
+        "b": "das"
+      },
+      {
+        "op": "replace",
+        "a": "blůt",
+        "b": "blu t"
+      },
+      {
+        "op": "equal",
+        "a": "Chriſti",
+        "b": "Christi"
+      },
+      {
+        "op": "replace",
+        "a": "inhelt Vnd",
+        "b": "innhelt vnnd"
+      },
+      {
+        "op": "equal",
+        "a": "aber",
+        "b": "aber"
+      },
+      {
+        "op": "replace",
+        "a": "eyns",
+        "b": "eins"
+      },
+      {
+        "op": "equal",
+        "a": "ſagt er",
+        "b": "sagt er"
+      },
+      {
+        "op": "replace",
+        "a": "Jr mögent",
+        "b": "ir mögend"
+      },
+      {
+        "op": "equal",
+        "a": "nitt",
+        "b": "nitt"
+      },
+      {
+        "op": "replace",
+        "a": "gemeyn",
+        "b": "gemein"
+      },
+      {
+        "op": "equal",
+        "a": "haben an dem Tiſch",
+        "b": "haben an dem tisch"
+      },
+      {
+        "op": "replace",
+        "a": "des",
+        "b": "deß"
+      },
+      {
+        "op": "equal",
+        "a": "Herrn vnd an dem Tiſch der",
+        "b": "herrn vnd an dem tisch der"
+      },
+      {
+        "op": "replace",
+        "a": "tüfflen",
+        "b": "tüfflenn"
+      },
+      {
+        "op": "equal",
+        "a": "da ſicht man",
+        "b": "da sicht man"
+      },
+      {
+        "op": "replace",
+        "a": "vß",
+        "b": "vsß"
+      },
+      {
+        "op": "equal",
+        "a": "den worten das die",
+        "b": "den worten das die"
+      },
+      {
+        "op": "replace",
+        "a": "nit",
+        "b": "nitt"
+      },
+      {
+        "op": "equal",
+        "a": "ein",
+        "b": "ein"
+      },
+      {
+        "op": "replace",
+        "a": "teyl åben ha ben",
+        "b": "teil eben habend"
+      },
+      {
+        "op": "equal",
+        "a": "genommen von den Tüfflen aber das",
+        "b": "genommen von den tüfflen aber das"
+      },
+      {
+        "op": "replace",
+        "a": "ſy",
+        "b": "sie"
+      },
+      {
+        "op": "equal",
+        "a": "ein",
+        "b": "ein"
+      },
+      {
+        "op": "replace",
+        "a": "gemein ſchafft haben gehabt",
+        "b": "gemeinschafft habend gehapt"
+      },
+      {
+        "op": "equal",
+        "a": "in dem dienſt der abgöttern das iſt der Tüfflen Alſo ouch wir",
+        "b": "in dem dienst der abgöttern das ist der tüfflen also ouch wir"
+      },
+      {
+        "op": "insert",
+        "a": "",
+        "b": "diener"
+      },
+      {
+        "op": "equal",
+        "a": "Chriſten ſo von",
+        "b": "Christen so von"
+      },
+      {
+        "op": "replace",
+        "a": "des",
+        "b": "deß"
+      },
+      {
+        "op": "equal",
+        "a": "herrn Tiſch",
+        "b": "herrn tisch"
+      },
+      {
+        "op": "replace",
+        "a": "geſpyſet",
+        "b": "gespiset"
+      },
+      {
+        "op": "equal",
+        "a": "werden bezügen",
+        "b": "werden bezügen"
+      },
+      {
+        "op": "replace",
+        "a": "vnns",
+        "b": "vns"
+      },
+      {
+        "op": "equal",
+        "a": "die waren diener Chriſti ſin der",
+        "b": "die waren diener Christi sin der"
+      },
+      {
+        "op": "replace",
+        "a": "vnns vortzhin",
+        "b": "vns forthin"
+      },
+      {
+        "op": "equal",
+        "a": "durch ſich ſelbs",
+        "b": "durch sich selbs"
+      },
+      {
+        "op": "replace",
+        "a": "geſpyſet",
+        "b": "gespisett"
+      },
+      {
+        "op": "equal",
+        "a": "hatt",
+        "b": "hatt"
+      },
+      {
+        "op": "replace",
+        "a": "vnnd",
+        "b": "vnd"
+      },
+      {
+        "op": "equal",
+        "a": "alſo iſt offenbarlich das das wort κοινωνία hie",
+        "b": "also ist offenbarlich das das wort κοινωνία hie"
+      },
+      {
+        "op": "replace",
+        "a": "nite vßteylung heyßt vnd",
+        "b": "nitt vßteilung heißt vnnd"
+      },
+      {
+        "op": "equal",
+        "a": "diſes ort Pauli",
+        "b": "dises ort Pauli"
+      },
+      {
+        "op": "replace",
+        "a": "vnſeren wi derſacheren gang",
+        "b": "vnsern widersechern gantz"
+      },
+      {
+        "op": "equal",
+        "a": "nüt",
+        "b": "nüt"
+      },
+      {
+        "op": "replace",
+        "a": "züſtat vnnd",
+        "b": "zu stat vnd"
+      },
+      {
+        "op": "equal",
+        "a": "bewert",
+        "b": "bewert"
+      },
+      {
+        "op": "delete",
+        "a": "Alchamer Ich vnderwürff myne vnnd ſine vßlegung dem Chri ſtenlichen läſer Zwingly ALß myner Herren Mandat luter das nie mands die warheyt ſoll laſſen vnderligen wil ich vß krafft der ſelbigenn Punctenn ouch",
+        "b": ""
+      }
+    ],
+    "ops": 41,
+    "truncated": false
+  }
+}

@@ -1,0 +1,522 @@
+{
+  "unit": 264,
+  "pages": {
+    "druck_1528": [
+      306
+    ],
+    "a_v_1443_hertwig": [
+      453
+    ]
+  },
+  "alignment_score": 0.204,
+  "coarse": {
+    "paragraphs": {
+      "a": 3,
+      "b": 1
+    },
+    "counts": {
+      "equal": 0,
+      "replace": 3,
+      "delete": 0,
+      "insert": 0
+    },
+    "similarity": 0.0
+  },
+  "sentences": {
+    "units": 12,
+    "matched": 4,
+    "only_a": 4,
+    "only_b": 4,
+    "similarity": 0.4473,
+    "pairs": [
+      {
+        "op": "match",
+        "a": "**Die vierdt**\nzwüschend mir. zc. Da ist Testament oder Pũndt/ges\nnempt/ein zeychen des pundes. **Pfarrer von Sant Gallen.**\nVff die erklārung mins herr Doctors/",
+        "b": "Min pund zwuͤschen dir mir / etc da Ist\nTestament oder puͤnd ein zeichen des\npuͤndes genampt / Pfarrer /",
+        "similarity": 0.375
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "von Sant Gallen\nUff die erklaͤrung mins Herrn doctors\nuber die wort des kelchs / Antwuͤrtt Ich\ndes ersten /",
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "über die\nwort des Kelchs/antwurt ich des ersten/das\ndas wort/Daruß/ſölle referiert werden/vff dz\nvorgend wort/geſtaan ich nit/dann die wort alſo ſtond:",
+        "b": "das das wort (daruß) soͤlle re// feriert werden / uff das vorgand wortt / gestan Ich nitt / dann die wortt allso\nstand /",
+        "similarity": 0.3673
+      },
+      {
+        "op": "match",
+        "a": "Trinckend all daruß/das ist min Blüt. So hat er ſy nit\ngeheyſſen den leyminen oder hültzinen Båcher trincken/ ſonder das/ſo er geredt hat/vnd jnen dargeborten:",
+        "b": "Trincken all daruß / das\nIst min bluͦtt / So hatt er si nitt ge// heissen / den leyminen / oder huͤltzinen baͤcher\ntrincken /",
+        "similarity": 0.4314
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "Suͤnders das / so er [...] Inen\ngeredt hatt / vnd Inen dargebotten / drincken\nall daruß / was haben si anderst\ntrincken soͤllen /",
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "Trin\nckend all daruß. Was habend ſy anders trincken ſöllen/ dann er jnen gebotten: Was hat er jnen anders darge=\nreicht/dann ſo die wort verſachen/Das ist min Blüt:",
+        "b": "dann was er Inen\ngebotten / was hatt er Inen darge// reicht / dann so die wort verfachen\ndas Ist min bluͦtt\nEcolampadius /",
+        "similarity": 0.6154
+      },
+      {
+        "op": "only_a",
+        "a": "**Œcolampadius.**\nS ist wüſſend/das man die Relatiua, das ist die wi\nderåfferig wörtzlin/vff das vorgend richten ſol/ darumb das wörtzlin (Darus) wår ein vnuers\nſtentlich wort/wo es nit gieng vff dz vordrig wort/nam=\nlich/Den Kelch/dann es ſtådt nit:",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_a",
+        "a": "Er hat genommen\ndas Blüt/Jst wol wüſſend/das wyn im Kelch gewåſen/ vnd ist nit daran gelågen/das der Euangelist schon den\nKelch genempt:",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_a",
+        "a": "man redt nit/Trinck den Kelch/oder/ Trinck den Båcher/ſonder: Trincken vß dem Kelch/ Jst güt zeuerſtan per ſynecdochen, wañ mā ouch vom Kelch\nschon redt/das man darmit mag verſtan/das dardurch\nverstanden wirt.",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_a",
+        "a": "Wie Paulus ſagt: Der Kelch ist das\nnüw Testament.zc. darumb ſĩn wort nüt trĩngend. Vß\n                                                                                             das",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "Es Ist wuͤssend / das man die Rella// tiua / die anziechenden widerafferende woͤrtli / uff\ndas vorgenden richtten sol / darum das\nwoͤrtli daruß /",
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "waͤr ein vnuerstaͤntlich\nwort / wo es nitt gieng / uff das vorig wort / namlich den kelch / wann das er sagt den leimin oder\ndann es statt\nnitt / Er hatt genommen das bluͦtt",
+        "similarity": 0.0
+      }
+    ]
+  },
+  "fine": {
+    "similarity": 0.4444,
+    "words": {
+      "a": 238,
+      "b": 185
+    },
+    "segments": [
+      {
+        "op": "replace",
+        "a": "Die vierdt zwüschend",
+        "b": "Min pund zwu schen dir"
+      },
+      {
+        "op": "equal",
+        "a": "mir",
+        "b": "mir"
+      },
+      {
+        "op": "replace",
+        "a": "zc",
+        "b": "etc"
+      },
+      {
+        "op": "equal",
+        "a": "Da ist Testament oder Pu",
+        "b": "da Ist Testament oder pu"
+      },
+      {
+        "op": "replace",
+        "a": "ndt ges nempt",
+        "b": "nd"
+      },
+      {
+        "op": "equal",
+        "a": "ein",
+        "b": "ein"
+      },
+      {
+        "op": "replace",
+        "a": "zeychen",
+        "b": "zeichen"
+      },
+      {
+        "op": "equal",
+        "a": "des",
+        "b": "des"
+      },
+      {
+        "op": "replace",
+        "a": "pundes",
+        "b": "pu ndes genampt"
+      },
+      {
+        "op": "equal",
+        "a": "Pfarrer von Sant Gallen",
+        "b": "Pfarrer von Sant Gallen"
+      },
+      {
+        "op": "replace",
+        "a": "Vff",
+        "b": "Uff"
+      },
+      {
+        "op": "equal",
+        "a": "die erkla rung mins",
+        "b": "die erkla rung mins"
+      },
+      {
+        "op": "replace",
+        "a": "herr",
+        "b": "Herrn"
+      },
+      {
+        "op": "equal",
+        "a": "Doctors über die wort des Kelchs",
+        "b": "doctors uber die wort des kelchs"
+      },
+      {
+        "op": "replace",
+        "a": "antwurt",
+        "b": "Antwu rtt"
+      },
+      {
+        "op": "equal",
+        "a": "ich des ersten das das wort Daruß",
+        "b": "Ich des ersten das das wort daruß"
+      },
+      {
+        "op": "replace",
+        "a": "ſölle referiert",
+        "b": "so lle re feriert"
+      },
+      {
+        "op": "equal",
+        "a": "werden vff",
+        "b": "werden uff"
+      },
+      {
+        "op": "replace",
+        "a": "dz vorgend wort geſtaan",
+        "b": "das vorgand wortt gestan"
+      },
+      {
+        "op": "equal",
+        "a": "ich",
+        "b": "Ich"
+      },
+      {
+        "op": "replace",
+        "a": "nit",
+        "b": "nitt"
+      },
+      {
+        "op": "equal",
+        "a": "dann die",
+        "b": "dann die"
+      },
+      {
+        "op": "replace",
+        "a": "wort alſo ſtond Trinckend",
+        "b": "wortt allso stand Trincken"
+      },
+      {
+        "op": "equal",
+        "a": "all daruß das ist min",
+        "b": "all daruß das Ist min"
+      },
+      {
+        "op": "replace",
+        "a": "Blüt",
+        "b": "blu tt"
+      },
+      {
+        "op": "equal",
+        "a": "So",
+        "b": "So"
+      },
+      {
+        "op": "replace",
+        "a": "hat",
+        "b": "hatt"
+      },
+      {
+        "op": "equal",
+        "a": "er",
+        "b": "er"
+      },
+      {
+        "op": "replace",
+        "a": "ſy nit geheyſſen",
+        "b": "si nitt ge heissen"
+      },
+      {
+        "op": "equal",
+        "a": "den leyminen oder",
+        "b": "den leyminen oder"
+      },
+      {
+        "op": "replace",
+        "a": "hültzinen Båcher",
+        "b": "hu ltzinen ba cher"
+      },
+      {
+        "op": "equal",
+        "a": "trincken",
+        "b": "trincken"
+      },
+      {
+        "op": "replace",
+        "a": "ſonder",
+        "b": "Su nders"
+      },
+      {
+        "op": "equal",
+        "a": "das ſo er",
+        "b": "das so er"
+      },
+      {
+        "op": "insert",
+        "a": "",
+        "b": "Inen"
+      },
+      {
+        "op": "equal",
+        "a": "geredt",
+        "b": "geredt"
+      },
+      {
+        "op": "replace",
+        "a": "hat",
+        "b": "hatt"
+      },
+      {
+        "op": "equal",
+        "a": "vnd jnen",
+        "b": "vnd Inen"
+      },
+      {
+        "op": "replace",
+        "a": "dargeborten Trin ckend",
+        "b": "dargebotten drincken"
+      },
+      {
+        "op": "equal",
+        "a": "all daruß Was",
+        "b": "all daruß was"
+      },
+      {
+        "op": "replace",
+        "a": "habend ſy anders",
+        "b": "haben si anderst"
+      },
+      {
+        "op": "equal",
+        "a": "trincken",
+        "b": "trincken"
+      },
+      {
+        "op": "replace",
+        "a": "ſöllen",
+        "b": "so llen"
+      },
+      {
+        "op": "equal",
+        "a": "dann",
+        "b": "dann"
+      },
+      {
+        "op": "insert",
+        "a": "",
+        "b": "was"
+      },
+      {
+        "op": "equal",
+        "a": "er jnen gebotten Was",
+        "b": "er Inen gebotten was"
+      },
+      {
+        "op": "replace",
+        "a": "hat",
+        "b": "hatt"
+      },
+      {
+        "op": "equal",
+        "a": "er jnen",
+        "b": "er Inen"
+      },
+      {
+        "op": "delete",
+        "a": "anders",
+        "b": ""
+      },
+      {
+        "op": "equal",
+        "a": "darge reicht dann ſo die wort",
+        "b": "darge reicht dann so die wort"
+      },
+      {
+        "op": "replace",
+        "a": "verſachen",
+        "b": "verfachen"
+      },
+      {
+        "op": "equal",
+        "a": "Das ist min",
+        "b": "das Ist min"
+      },
+      {
+        "op": "replace",
+        "a": "Blüt Œcolampadius S",
+        "b": "blu tt Ecolampadius Es"
+      },
+      {
+        "op": "equal",
+        "a": "ist",
+        "b": "Ist"
+      },
+      {
+        "op": "replace",
+        "a": "wüſſend",
+        "b": "wu ssend"
+      },
+      {
+        "op": "equal",
+        "a": "das man die",
+        "b": "das man die"
+      },
+      {
+        "op": "replace",
+        "a": "Relatiua das ist",
+        "b": "Rella tiua"
+      },
+      {
+        "op": "equal",
+        "a": "die",
+        "b": "die"
+      },
+      {
+        "op": "replace",
+        "a": "wi deråfferig wörtzlin",
+        "b": "anziechenden widerafferende wo rtli"
+      },
+      {
+        "op": "equal",
+        "a": "vff das",
+        "b": "uff das"
+      },
+      {
+        "op": "replace",
+        "a": "vorgend richten",
+        "b": "vorgenden richtten"
+      },
+      {
+        "op": "equal",
+        "a": "ſol",
+        "b": "sol"
+      },
+      {
+        "op": "replace",
+        "a": "darumb",
+        "b": "darum"
+      },
+      {
+        "op": "equal",
+        "a": "das",
+        "b": "das"
+      },
+      {
+        "op": "replace",
+        "a": "wörtzlin Darus wår",
+        "b": "wo rtli daruß wa r"
+      },
+      {
+        "op": "equal",
+        "a": "ein",
+        "b": "ein"
+      },
+      {
+        "op": "replace",
+        "a": "vnuers ſtentlich",
+        "b": "vnuersta ntlich"
+      },
+      {
+        "op": "equal",
+        "a": "wort wo es",
+        "b": "wort wo es"
+      },
+      {
+        "op": "replace",
+        "a": "nit",
+        "b": "nitt"
+      },
+      {
+        "op": "equal",
+        "a": "gieng vff",
+        "b": "gieng uff"
+      },
+      {
+        "op": "replace",
+        "a": "dz vordrig",
+        "b": "das vorig"
+      },
+      {
+        "op": "equal",
+        "a": "wort",
+        "b": "wort"
+      },
+      {
+        "op": "replace",
+        "a": "nam lich",
+        "b": "namlich"
+      },
+      {
+        "op": "equal",
+        "a": "Den Kelch",
+        "b": "den kelch"
+      },
+      {
+        "op": "insert",
+        "a": "",
+        "b": "wann das er sagt den leimin oder"
+      },
+      {
+        "op": "equal",
+        "a": "dann es",
+        "b": "dann es"
+      },
+      {
+        "op": "replace",
+        "a": "ſtådt nit",
+        "b": "statt nitt"
+      },
+      {
+        "op": "equal",
+        "a": "Er",
+        "b": "Er"
+      },
+      {
+        "op": "replace",
+        "a": "hat",
+        "b": "hatt"
+      },
+      {
+        "op": "equal",
+        "a": "genommen das",
+        "b": "genommen das"
+      },
+      {
+        "op": "replace",
+        "a": "Blüt Jst wol wüſſend das wyn im Kelch gewåſen vnd ist nit daran gelågen das der Euangelist schon den Kelch genempt man redt nit Trinck den Kelch oder Trinck den Båcher ſonder Trincken vß dem Kelch Jst güt zeuerſtan per ſynecdochen wan ma ouch vom Kelch schon redt das man darmit mag verſtan das dardurch verstanden wirt Wie Paulus ſagt Der Kelch ist das nüw Testament zc darumb ſi n wort nüt tri ngend Vß das",
+        "b": "blu tt"
+      }
+    ],
+    "ops": 41,
+    "truncated": false
+  }
+}

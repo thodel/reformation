@@ -2,21 +2,21 @@
   "unit": 276,
   "pages": {
     "druck_1528": [
-      319
+      285
     ],
     "a_v_1447_schlussredaktion": [
-      506
+      454
     ]
   },
-  "alignment_score": 0.1538,
+  "alignment_score": 0.245,
   "coarse": {
     "paragraphs": {
-      "a": 4,
+      "a": 1,
       "b": 1
     },
     "counts": {
       "equal": 0,
-      "replace": 4,
+      "replace": 1,
       "delete": 0,
       "insert": 0
     },
@@ -24,195 +24,385 @@
   },
   "sentences": {
     "units": 16,
-    "matched": 5,
-    "only_a": 7,
+    "matched": 6,
+    "only_a": 6,
     "only_b": 4,
-    "similarity": 0.3535,
+    "similarity": 0.5153,
     "pairs": [
       {
+        "op": "only_b",
+        "a": null,
+        "b": "Die vierd schlußred\nvsß dem das von stund an harnach volgt / so er spricht\nwelcher / In mich vertruwt / den wirt niemermer\ndursten /",
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "ist hie κοινωσις .i. comixtio In den\nworten vermercken / wir / Das alle die so zuͦ Christo\nJesu komen / Das ist Inn Ine vertruwen allß die wort\nselbs offenlich luttend /",
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "keinenn hunger mer haben / noch\nDurst noch annder troͤstungen oder spysungen / Deshalb\nhinfallt / das troͤsten des lyblichen essens /",
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "Schlußred. hinfalt/ das trõſten des lyblichē eſſens/ des lybs Chriſti. Der glichen ſpricht er am ſelben cap. Der geyſt iſt der da\nlåbendig macht/",
+        "b": "des lybs Chri // sti / Derglichen spricht er am selben Cap: Der\ngeist ist der der da lebendig macht / Das fleisch\nist gar nutzit nutz hie hoͤrent wir offentlichen /",
+        "similarity": 0.4528
+      },
+      {
         "op": "only_a",
-        "a": "Schlußred. CLII\n\nzuͤ erinneren. So nun ynder uͤch ſind/ die das Nacht=\nmal Chriſti mit etwas vngeſchickte beladen/ ſo ſicht ma͂\nwol das er aͤben on conſcienʒ/",
+        "a": "Sz fleyſch iſt gar nüt nütz. Hie hõrend\nwir offentlichē/ dz es allein geyſt ſin müß der da låbendig\nmacht /",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "vnd ſin fleiſch (dañ er da ſelbs von ſynem fleiſch\nredt) gar nüt nutz iſt / ſo veer mans eſſen wõllte.",
+        "b": "Das es allein geist sin muͦß / Der da lebendig macht\n( dan er daselbs von sinem fleisch redt / ) gar nutzit\nnutz ist /",
+        "similarity": 0.4286
+      },
+      {
+        "op": "match",
+        "a": "Sann\nwir hie reden von der fruchtbarkeyt ſyns tods/ den er im\nfleyſch erlitten hatt/ die ſeel låbendig zemachē. Darzů be\ndarff es gſchrifft/",
+        "b": "so verr mans essen wellte ( Dan wir hie\nreden / von der fruchtbarkeit / sins tods / Den er Im\nfleisch erlitten hatt /",
+        "similarity": 0.5
+      },
+      {
+        "op": "match",
+        "a": "das der lychnam Chriſti lyblich geſſen/ die ſeel trõſte/ dann aller troſt in der geſchrifft allein dem\ngõttlichen geyſt zůgeben wirt/",
+        "b": ") die seel lebendig zemachenn / Darzuͦ bedarff es schrifft Das der lichnam\nChristi / lyblich gessen / die seell troͤste / Dan aller\ntrost Inn der gschrifft allein /",
+        "similarity": 0.4348
+      },
+      {
+        "op": "only_a",
+        "a": "als von Joanne des viij. Capitel biß vff das v vñ ij. Cap. vilfaltigklichen anzeygt\nwirt. Das aber anzogen iſt der danckbarkeyt halb in al=\nlen ſpyſen/",
         "b": null,
         "similarity": 0.0
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "genn\nDir\nhnat\nn\n6\n47\nvlusred\nDie 4\n2\nvnnd welle Inen alse sigen / welcher Iim ein\ngoͤtzenmall erscheint /",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "Der darff sich der con // stientz halb nutzit zeerInmern / So nuum vnder\nuͤch sund / Die das nachtumell Christi / mitt attwas\nVngeslaicbte beliden /",
+        "b": "Dem goͤttlichen geist\nzuͦgeben wirtt / alls von Johanne / Des xiiij cap: bisß vff Das xviij cap: / villfaltigklichen anzoͤigt\nwirtt /",
         "similarity": 0.0
       },
       {
         "op": "match",
-        "a": "vnnd on erinnerung/ zuͤ\ndem Mal kommen/ wie er ouch in den Goͤtzenn Malen\nerſchinen/ vnd verachten den tod vnd die gmeind Chri=\nſti/",
-        "b": "So sicht man woll das er/ aom an ane vd ung zu dem\nmall komen / wie er ouch Inn den goͤtzen malen //",
-        "similarity": 0.3333
+        "a": "dient nit zů der ſach: wir ſagen onzwyffel das\nman nit allein danckbar ſoll ſin / vmb narung vnnd alle\ngůtthåt/",
+        "b": "Das aber anzogen ist\nDer danckbarkeit halb Inn allen spysen dient\nnit zuͦ der sach / wir sagen on zwyffell Das man\nnit allein danckbar soll sin /",
+        "similarity": 0.6087
+      },
+      {
+        "op": "match",
+        "a": "die vns Gott bewyßt/ vnnd das zů aller zyt/ ſonder ouch das wir jm danckbar ſõllen ſin/ ſo er vns vß\nderwertigkeyt zůfügt/",
+        "b": "vmb narung vnnd alle\nguͦtthaͤt / Die vns got bewyßt / vnnd das zuͦ aller zyt\nsonnder ouch das wir Im danckbar soͤllen sin so er vns",
+        "similarity": 0.6667
       },
       {
         "op": "only_a",
-        "a": "vnd habend ſy alſo mit den worten nuͤtzit bewaͤrt. Pfarrer von Sant Gallen. IN lange erklaͤrung/ ſo Meiſter Vlrich hat yn=\ngefuͤrt/",
+        "a": "vnd vns im ſelben hochſchezen/ das iſt erkennen/ das wir die Edlen kinder Gottes ſyend\nzun Rõmern am v. Capitel.",
         "b": null,
         "similarity": 0.0
       },
       {
         "op": "only_a",
-        "a": "uͤber vnſere yngefuͤrten ſpruͤch/ wie voz\nangezeygt/ laſſen wir den bſtand/ lut ſiner woz=\nren/ den laͤſenden erkennen/",
+        "a": "Die danckſagung aber von\ndero mā hie redt/ iſt nit allein die da ein yegklicher Chriſt\nzů aller zyt by im ſelbs Gott lobt/",
         "b": null,
         "similarity": 0.0
       },
       {
         "op": "only_a",
-        "a": "vff das ein yegklicher ſines\nſinns gewuͤß ſye/ Roma. am xiiij. Das er aber vermei=\nnet/ Paulus neme es Brot/",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "erschinen vnnd verachten den tod vnnd die gemeind\nChristi vnnd habennd sy allß mit den worten\nnutzit bewertt/ pfarrer vn sich\ni Cange er klarnns soeister vlrich hatt\nIngefunt uͤber vnsere Iugefuͤrten spruch wie //",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "vorange zeigt lassen wir den verstand / but jmer\nworten / dem lasenden erkeinen vff das ein\negklicher sins suns gewuͤst, sy /",
-        "similarity": 0.0
-      },
-      {
-        "op": "match",
-        "a": "darum ſye es Brot: iſt gewuͤß\ndas ein bruch der gſchrifft iſt/ das mermals ein ding den\nnamen behalt/",
-        "b": "Roma: xiiij\nDas er ader vermeun vansus neme as brott / Da /// runs sye es bagt / Is gewuß Das ein beuh\nder gschrifft ist/",
-        "similarity": 0.3256
-      },
-      {
-        "op": "match",
-        "a": "daruß es gemacht wirt/ Als der menſch/ wirt geheyſſen erdtrich/ diewyl er vffʒ erdtrich geſtaltet\niſt/ Geneſis ij. cap. Auch der ſchlang Moyſi/",
-        "b": "Das mermals ein ding den\nnamen behallt / Daruß es gemacht wirt / Als\nder Mionsch wirtt geheissen ertrich / Diewyl\ner vsß ertrich gestolliet ist gensis ijͦcap:",
-        "similarity": 0.449
-      },
-      {
-        "op": "match",
-        "a": "hat behal=\ntenn den namen/ der Ruͤten/ So der Text alſo ſpricht: Die Ruͤt Aaronis hat verſchluckt die Ruͤten der Zou=\nberer.",
-        "b": "ouch\nDer schlang Soys hatt begallten den namen / der text allso spricht\nDer ruͦten/ Laraons hatt verschluckt / die\nDie rutt\nRuten Der zouberer /",
-        "similarity": 0.3265
-      },
-      {
-        "op": "match",
-        "a": "Darumb die namſung durch Meiſter Vlrich yn=\ngefuͤrt/ nit ſonders probiert. Derglychen ouch wir ha=\nbend/ Jheremie am xj.",
-        "b": "Darzunb / die nampsing\ndurch Meister vlrich Ingefurt / nit sondens pro// biertt/ Derglichen ouch wir habem\n2",
-        "similarity": 0.3333
-      },
-      {
-        "op": "only_a",
-        "a": "capitel: Wir wellend ynlaſſenn\ndas holtz in ſin brot.zc. Sadurch dʒ wort/ Brot/ lyb ver\nſtandenn wirdt. Jch hette woldarfuͤr/",
+        "a": "vnnd danck ſeyt vmb\nden tod ſynes ſuns / ſonders das die Chriſten in der ge=\nmeind zůſamen komend/ vnd das ſy heymlich im herzen\ntragen/",
         "b": null,
         "similarity": 0.0
       },
       {
         "op": "only_a",
-        "a": "waͤre es an diſem\nort der verſtand Pauli/ alſo wie ers namſet/ Brot/ het=\nte er ouch melduͤg than/",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_a",
-        "a": "des worts/ Wyn. Von dem zey\nchen yngefuͤrt/ laſſen wir als argumenten Rationis, den hoͤ\nrenden vnd laͤſenden darumb erkennen.",
+        "a": "offenlich gegen den andern glidern in dē Nacht=\nmal bezůgen. Pfarrer von ſant Gallen\nIſt die verantwurtung/ Meyſter Vlrichs/ des\nlambs vnder Goſſe vnnd ſo bedut wirt mit\nvns im nůwen Teſtamēt in Chriſto/ verlenge=\nZl iij",
         "b": null,
         "similarity": 0.0
       }
     ]
   },
   "fine": {
-    "similarity": 0.3476,
+    "similarity": 0.428,
     "words": {
-      "a": 276,
-      "b": 213
+      "a": 285,
+      "b": 243
     },
     "segments": [
       {
-        "op": "replace",
-        "a": "Schlußred CLII zu erinneren",
-        "b": "genn Dir hnat n 6 47 vlusred Die 4 2 vnnd welle Inen alse sigen welcher Iim ein go tzenmall erscheint Der darff sich der con stientz halb nutzit zeerInmern"
+        "op": "insert",
+        "a": "",
+        "b": "Die vierd"
       },
       {
         "op": "equal",
-        "a": "So",
-        "b": "So"
+        "a": "Schlußred",
+        "b": "schlußred"
       },
       {
         "op": "replace",
-        "a": "nun ynder",
-        "b": "nuum vnder"
+        "a": "hinfalt",
+        "b": "vsß dem"
       },
       {
         "op": "equal",
-        "a": "u ch",
-        "b": "u ch"
+        "a": "das",
+        "b": "das"
       },
       {
         "op": "replace",
-        "a": "ſind",
-        "b": "sund"
+        "a": "trõſten",
+        "b": "von stund an harnach volgt so er spricht welcher In mich vertruwt den wirt niemermer dursten ist hie κοινωσις i comixtio In den worten vermercken wir Das alle die so zu Christo Jesu komen Das ist Inn Ine vertruwen allß die wort selbs offenlich luttend keinenn hunger mer haben noch Durst noch annder tro stungen oder spysungen Deshalb hinfallt das tro sten"
       },
       {
         "op": "equal",
-        "a": "die das",
-        "b": "Die das"
+        "a": "des lyblichē eſſens des lybs",
+        "b": "des lyblichen essens des lybs"
       },
       {
         "op": "replace",
-        "a": "Nacht mal",
-        "b": "nachtumell"
+        "a": "Chriſti Der glichen",
+        "b": "Chri sti Derglichen"
       },
       {
         "op": "equal",
-        "a": "Chriſti",
-        "b": "Christi"
+        "a": "ſpricht er am ſelben cap Der",
+        "b": "spricht er am selben Cap Der"
       },
       {
         "op": "replace",
-        "a": "mit etwas vngeſchickte beladen",
-        "b": "mitt attwas Vngeslaicbte beliden"
+        "a": "geyſt",
+        "b": "geist"
       },
       {
         "op": "equal",
-        "a": "ſo ſicht",
-        "b": "So sicht"
+        "a": "iſt der",
+        "b": "ist der"
+      },
+      {
+        "op": "insert",
+        "a": "",
+        "b": "der"
+      },
+      {
+        "op": "equal",
+        "a": "da",
+        "b": "da"
       },
       {
         "op": "replace",
-        "a": "ma wol",
-        "b": "man woll"
+        "a": "låbendig",
+        "b": "lebendig"
       },
       {
         "op": "equal",
-        "a": "das er",
-        "b": "das er"
+        "a": "macht",
+        "b": "macht"
       },
       {
         "op": "replace",
-        "a": "a ben on conſcienʒ vnnd on erinnerung",
-        "b": "aom an ane vd ung"
+        "a": "Sz fleyſch",
+        "b": "Das fleisch"
       },
       {
         "op": "equal",
-        "a": "zu dem",
-        "b": "zu dem"
+        "a": "iſt gar",
+        "b": "ist gar"
       },
       {
         "op": "replace",
-        "a": "Mal kommen",
-        "b": "mall komen"
+        "a": "nüt",
+        "b": "nutzit"
       },
       {
         "op": "equal",
-        "a": "wie er ouch",
-        "b": "wie er ouch"
+        "a": "nütz Hie",
+        "b": "nutz hie"
+      },
+      {
+        "op": "replace",
+        "a": "hõrend",
+        "b": "ho rent"
+      },
+      {
+        "op": "equal",
+        "a": "wir offentlichē",
+        "b": "wir offentlichen"
+      },
+      {
+        "op": "replace",
+        "a": "dz",
+        "b": "Das"
+      },
+      {
+        "op": "equal",
+        "a": "es allein",
+        "b": "es allein"
+      },
+      {
+        "op": "replace",
+        "a": "geyſt",
+        "b": "geist"
+      },
+      {
+        "op": "equal",
+        "a": "ſin",
+        "b": "sin"
+      },
+      {
+        "op": "replace",
+        "a": "müß",
+        "b": "mu ß"
+      },
+      {
+        "op": "equal",
+        "a": "der da",
+        "b": "Der da"
+      },
+      {
+        "op": "replace",
+        "a": "låbendig",
+        "b": "lebendig"
+      },
+      {
+        "op": "equal",
+        "a": "macht",
+        "b": "macht"
+      },
+      {
+        "op": "delete",
+        "a": "vnd ſin fleiſch",
+        "b": ""
+      },
+      {
+        "op": "equal",
+        "a": "dan er",
+        "b": "dan er"
+      },
+      {
+        "op": "replace",
+        "a": "da ſelbs",
+        "b": "daselbs"
+      },
+      {
+        "op": "equal",
+        "a": "von",
+        "b": "von"
+      },
+      {
+        "op": "replace",
+        "a": "ſynem",
+        "b": "sinem"
+      },
+      {
+        "op": "equal",
+        "a": "fleiſch redt gar",
+        "b": "fleisch redt gar"
+      },
+      {
+        "op": "replace",
+        "a": "nüt",
+        "b": "nutzit"
+      },
+      {
+        "op": "equal",
+        "a": "nutz iſt ſo",
+        "b": "nutz ist so"
+      },
+      {
+        "op": "replace",
+        "a": "veer",
+        "b": "verr"
+      },
+      {
+        "op": "equal",
+        "a": "mans eſſen",
+        "b": "mans essen"
+      },
+      {
+        "op": "replace",
+        "a": "wõllte Sann",
+        "b": "wellte Dan"
+      },
+      {
+        "op": "equal",
+        "a": "wir hie reden von der",
+        "b": "wir hie reden von der"
+      },
+      {
+        "op": "replace",
+        "a": "fruchtbarkeyt ſyns",
+        "b": "fruchtbarkeit sins"
+      },
+      {
+        "op": "equal",
+        "a": "tods den er im",
+        "b": "tods Den er Im"
+      },
+      {
+        "op": "replace",
+        "a": "fleyſch",
+        "b": "fleisch"
+      },
+      {
+        "op": "equal",
+        "a": "erlitten hatt die ſeel",
+        "b": "erlitten hatt die seel"
+      },
+      {
+        "op": "replace",
+        "a": "låbendig zemachē",
+        "b": "lebendig zemachenn"
+      },
+      {
+        "op": "equal",
+        "a": "Darzů",
+        "b": "Darzu"
+      },
+      {
+        "op": "replace",
+        "a": "be darff",
+        "b": "bedarff"
+      },
+      {
+        "op": "equal",
+        "a": "es",
+        "b": "es"
+      },
+      {
+        "op": "replace",
+        "a": "gſchrifft",
+        "b": "schrifft"
+      },
+      {
+        "op": "equal",
+        "a": "das der",
+        "b": "Das der"
+      },
+      {
+        "op": "replace",
+        "a": "lychnam",
+        "b": "lichnam"
+      },
+      {
+        "op": "equal",
+        "a": "Chriſti lyblich geſſen die",
+        "b": "Christi lyblich gessen die"
+      },
+      {
+        "op": "replace",
+        "a": "ſeel trõſte dann",
+        "b": "seell tro ste Dan"
+      },
+      {
+        "op": "equal",
+        "a": "aller troſt",
+        "b": "aller trost"
       },
       {
         "op": "replace",
@@ -221,326 +411,146 @@
       },
       {
         "op": "equal",
-        "a": "den Go",
-        "b": "den go"
+        "a": "der",
+        "b": "der"
       },
       {
         "op": "replace",
-        "a": "tzenn",
-        "b": "tzen"
+        "a": "geſchrifft",
+        "b": "gschrifft"
       },
       {
         "op": "equal",
-        "a": "Malen erſchinen",
-        "b": "malen erschinen"
+        "a": "allein dem",
+        "b": "allein Dem"
       },
       {
         "op": "replace",
-        "a": "vnd",
-        "b": "vnnd"
+        "a": "gõttlichen geyſt zůgeben wirt als",
+        "b": "go ttlichen geist zu geben wirtt alls"
       },
       {
         "op": "equal",
-        "a": "verachten den tod",
-        "b": "verachten den tod"
+        "a": "von",
+        "b": "von"
       },
       {
         "op": "replace",
-        "a": "vnd",
-        "b": "vnnd"
+        "a": "Joanne",
+        "b": "Johanne"
       },
       {
         "op": "equal",
-        "a": "die",
-        "b": "die"
+        "a": "des",
+        "b": "Des"
       },
       {
         "op": "replace",
-        "a": "gmeind Chri ſti vnd habend",
-        "b": "gemeind Christi vnnd habennd"
+        "a": "viij Capitel biß",
+        "b": "xiiij cap bisß"
       },
       {
         "op": "equal",
-        "a": "ſy",
-        "b": "sy"
+        "a": "vff das",
+        "b": "vff Das"
       },
       {
         "op": "replace",
-        "a": "alſo",
-        "b": "allß"
+        "a": "v vñ ij",
+        "b": "xviij"
       },
       {
         "op": "equal",
-        "a": "mit den worten",
-        "b": "mit den worten"
+        "a": "Cap",
+        "b": "cap"
       },
       {
         "op": "replace",
-        "a": "nu tzit bewa rt",
-        "b": "nutzit bewertt"
+        "a": "vilfaltigklichen anzeygt wirt",
+        "b": "villfaltigklichen anzo igt wirtt"
       },
       {
         "op": "equal",
-        "a": "Pfarrer",
-        "b": "pfarrer"
+        "a": "Das aber anzogen iſt der",
+        "b": "Das aber anzogen ist Der"
       },
       {
         "op": "replace",
-        "a": "von Sant Gallen IN lange erkla rung ſo Meiſter Vlrich hat yn gefu rt",
-        "b": "vn sich i Cange er klarnns soeister vlrich hatt Ingefunt"
+        "a": "danckbarkeyt",
+        "b": "danckbarkeit"
       },
       {
         "op": "equal",
-        "a": "u ber vnſere",
-        "b": "u ber vnsere"
+        "a": "halb",
+        "b": "halb"
       },
       {
         "op": "replace",
-        "a": "yngefu",
-        "b": "Iugefu"
+        "a": "in al len",
+        "b": "Inn allen"
       },
       {
         "op": "equal",
-        "a": "rten",
-        "b": "rten"
+        "a": "ſpyſen dient nit zů der ſach wir ſagen",
+        "b": "spysen dient nit zu der sach wir sagen"
       },
       {
         "op": "replace",
-        "a": "ſpru ch",
-        "b": "spruch"
+        "a": "onzwyffel",
+        "b": "on zwyffell"
       },
       {
         "op": "equal",
-        "a": "wie",
-        "b": "wie"
+        "a": "das man nit allein danckbar ſoll ſin vmb narung vnnd alle",
+        "b": "Das man nit allein danckbar soll sin vmb narung vnnd alle"
       },
       {
         "op": "replace",
-        "a": "voz angezeygt",
-        "b": "vorange zeigt"
+        "a": "gůtthåt",
+        "b": "gu ttha t"
       },
       {
         "op": "equal",
-        "a": "laſſen wir den",
-        "b": "lassen wir den"
+        "a": "die vns",
+        "b": "Die vns"
       },
       {
         "op": "replace",
-        "a": "bſtand lut ſiner woz ren den la ſenden erkennen",
-        "b": "verstand but jmer worten dem lasenden erkeinen"
+        "a": "Gott",
+        "b": "got"
       },
       {
         "op": "equal",
-        "a": "vff das ein",
-        "b": "vff das ein"
+        "a": "bewyßt vnnd das zů aller zyt",
+        "b": "bewyßt vnnd das zu aller zyt"
       },
       {
         "op": "replace",
-        "a": "yegklicher ſines ſinns",
-        "b": "egklicher sins suns"
+        "a": "ſonder",
+        "b": "sonnder"
       },
       {
         "op": "equal",
-        "a": "gewu",
-        "b": "gewu"
+        "a": "ouch das wir jm danckbar",
+        "b": "ouch das wir Im danckbar"
       },
       {
         "op": "replace",
-        "a": "ß ſye",
-        "b": "st sy"
+        "a": "ſõllen",
+        "b": "so llen"
       },
       {
         "op": "equal",
-        "a": "Roma",
-        "b": "Roma"
+        "a": "ſin ſo er vns",
+        "b": "sin so er vns"
       },
       {
         "op": "delete",
-        "a": "am",
+        "a": "vß derwertigkeyt zůfügt vnd vns im ſelben hochſchezen das iſt erkennen das wir die Edlen kinder Gottes ſyend zun Rõmern am v Capitel Die danckſagung aber von dero mā hie redt iſt nit allein die da ein yegklicher Chriſt zů aller zyt by im ſelbs Gott lobt vnnd danck ſeyt vmb den tod ſynes ſuns ſonders das die Chriſten in der ge meind zůſamen komend vnd das ſy heymlich im herzen tragen offenlich gegen den andern glidern in dē Nacht mal bezůgen Pfarrer von ſant Gallen Iſt die verantwurtung Meyſter Vlrichs des lambs vnder Goſſe vnnd ſo bedut wirt mit vns im nůwen Teſtamēt in Chriſto verlenge Zl iij",
         "b": ""
-      },
-      {
-        "op": "equal",
-        "a": "xiiij Das er",
-        "b": "xiiij Das er"
-      },
-      {
-        "op": "replace",
-        "a": "aber vermei net Paulus",
-        "b": "ader vermeun vansus"
-      },
-      {
-        "op": "equal",
-        "a": "neme",
-        "b": "neme"
-      },
-      {
-        "op": "replace",
-        "a": "es Brot darum",
-        "b": "as brott Da runs"
-      },
-      {
-        "op": "equal",
-        "a": "ſye es",
-        "b": "sye es"
-      },
-      {
-        "op": "replace",
-        "a": "Brot iſt gewu ß",
-        "b": "bagt Is gewuß"
-      },
-      {
-        "op": "equal",
-        "a": "das ein",
-        "b": "Das ein"
-      },
-      {
-        "op": "replace",
-        "a": "bruch",
-        "b": "beuh"
-      },
-      {
-        "op": "equal",
-        "a": "der gſchrifft iſt das mermals ein ding den namen",
-        "b": "der gschrifft ist Das mermals ein ding den namen"
-      },
-      {
-        "op": "replace",
-        "a": "behalt",
-        "b": "behallt"
-      },
-      {
-        "op": "equal",
-        "a": "daruß es gemacht wirt Als der",
-        "b": "Daruß es gemacht wirt Als der"
-      },
-      {
-        "op": "replace",
-        "a": "menſch wirt geheyſſen erdtrich",
-        "b": "Mionsch wirtt geheissen ertrich"
-      },
-      {
-        "op": "equal",
-        "a": "diewyl er",
-        "b": "Diewyl er"
-      },
-      {
-        "op": "replace",
-        "a": "vffʒ erdtrich geſtaltet",
-        "b": "vsß ertrich gestolliet"
-      },
-      {
-        "op": "equal",
-        "a": "iſt",
-        "b": "ist"
-      },
-      {
-        "op": "replace",
-        "a": "Geneſis",
-        "b": "gensis"
-      },
-      {
-        "op": "equal",
-        "a": "ij cap",
-        "b": "ij cap"
-      },
-      {
-        "op": "replace",
-        "a": "Auch",
-        "b": "ouch"
-      },
-      {
-        "op": "equal",
-        "a": "der ſchlang",
-        "b": "Der schlang"
-      },
-      {
-        "op": "replace",
-        "a": "Moyſi hat behal tenn",
-        "b": "Soys hatt begallten"
-      },
-      {
-        "op": "equal",
-        "a": "den namen der",
-        "b": "den namen der"
-      },
-      {
-        "op": "insert",
-        "a": "",
-        "b": "text allso spricht Der"
-      },
-      {
-        "op": "equal",
-        "a": "Ru ten",
-        "b": "ru ten"
-      },
-      {
-        "op": "replace",
-        "a": "So der Text alſo ſpricht Die Ru t Aaronis hat",
-        "b": "Laraons hatt"
-      },
-      {
-        "op": "equal",
-        "a": "verſchluckt die",
-        "b": "verschluckt die"
-      },
-      {
-        "op": "replace",
-        "a": "Ru ten",
-        "b": "Die rutt Ruten"
-      },
-      {
-        "op": "equal",
-        "a": "der",
-        "b": "Der"
-      },
-      {
-        "op": "replace",
-        "a": "Zou berer Darumb",
-        "b": "zouberer Darzunb"
-      },
-      {
-        "op": "equal",
-        "a": "die",
-        "b": "die"
-      },
-      {
-        "op": "replace",
-        "a": "namſung",
-        "b": "nampsing"
-      },
-      {
-        "op": "equal",
-        "a": "durch Meiſter",
-        "b": "durch Meister"
-      },
-      {
-        "op": "replace",
-        "a": "Vlrich yn gefu rt",
-        "b": "vlrich Ingefurt"
-      },
-      {
-        "op": "equal",
-        "a": "nit",
-        "b": "nit"
-      },
-      {
-        "op": "replace",
-        "a": "ſonders probiert Derglychen",
-        "b": "sondens pro biertt Derglichen"
-      },
-      {
-        "op": "equal",
-        "a": "ouch wir",
-        "b": "ouch wir"
-      },
-      {
-        "op": "replace",
-        "a": "ha bend Jheremie am xj capitel Wir wellend ynlaſſenn das holtz in ſin brot zc Sadurch dʒ wort Brot lyb ver ſtandenn wirdt Jch hette woldarfu r wa re es an diſem ort der verſtand Pauli alſo wie ers namſet Brot het te er ouch meldu g than des worts Wyn Von dem zey chen yngefu rt laſſen wir als argumenten Rationis den ho renden vnd la ſenden darumb erkennen",
-        "b": "habem 2"
       }
     ],
-    "ops": 41,
+    "ops": 42,
     "truncated": false
   }
 }

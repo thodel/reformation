@@ -1,0 +1,418 @@
+{
+  "unit": 295,
+  "pages": {
+    "druck_1528": [
+      317
+    ],
+    "a_v_1444_cyro": [
+      497
+    ]
+  },
+  "alignment_score": 0.2147,
+  "coarse": {
+    "paragraphs": {
+      "a": 1,
+      "b": 1
+    },
+    "counts": {
+      "equal": 0,
+      "replace": 1,
+      "delete": 0,
+      "insert": 0
+    },
+    "similarity": 0.0
+  },
+  "sentences": {
+    "units": 8,
+    "matched": 3,
+    "only_a": 3,
+    "only_b": 2,
+    "similarity": 0.401,
+    "pairs": [
+      {
+        "op": "only_a",
+        "a": "Schlußred. CLI\nvnwirdig iſſet/vñ nit gar/Welcher das brot vnwirdig\niſſet. Volgt wyter/Duch trincken wirt/das tranck deß\nHerren vnwirdig :",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "volgtt wyter och trincken wurdt dz tranck\ndes hrn vnwurdig nempts aber tranck\nvnnd nitt bluͦt / Aber diß wortly vnwur\ndig heist allso vyl by pau .",
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "nempt es aber tranck/vñ nit blůt. Aber diß wörtly/Wirdig/heißt als vil by Paulo vnnd\nLuca.iij.als/geschickt/komlich/oder zügehörig/vß de\nerkennt wirt/das hie vnwirdigklich/nit verstanden sol\nwerde/das der mensch newan möchte gnůg wirdig sin/",
+        "b": "vnd luc . 3 alls\ngeschickt / komlich oder zuͦgehoͤrig / vß\ndem erkendt wirt das hie vnwurdigklich\nnitt verstanden soll werden das der mentsch\nniewan mochte gnuͦg wurdig sin zuͦ den\naller kleisten gnade gaben gottes /",
+        "similarity": 0.325
+      },
+      {
+        "op": "match",
+        "a": "zů den aller kleynsten gaaben Gottes. Darzů ouch die\naber den lychnam Christi geystlichē niessen/welches doch\nvil einander essen ist/weder das lyblich wåre/daruon sy\nsagend/den hat Gott wirdig gemacht.",
+        "b": "darzuͦ ouch\ndie aber den lychnam chri geistlichen\nniessen welchs doch vyl ein ander essen\nist weder das lyblich waͤre /",
+        "similarity": 0.4815
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "davon sy\nsagen / den hatt gott wurdig gmacht / daruß nun volgt das wurdig essen\nnutzit alles anders ist weder mitt den rechten\nglouben harzuͦ komen /",
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "Daruß nun vol\nget/dʒ (wirdig essen) nützit anders ist/wed mit dem rech\nten glouben harzů komen. Onwirdig essen/aber nützit\nanders/weder one glouben harzů kommen/da aber der\ngloub eynig eruorderet wirt/nit zegloubenn/das fleysch\nvnd blůt lyblich da geessen werde/dañ das gnůgsam er=\nfochten ist/das wir darumb keins verheyssens gots wort\nhabend/sonder glouben/dʒ der låbendig sun Gottes mit\nsinem tod vns erlöst hab.",
+        "b": "Vnwurdig\nessen aber nutzit anders weder ane\nglouben herzuͦ komen / da aber der\ngloub einig eruordert wirt / nitt ze\nglouben das fleisch vnd bluͦt da\nlyblich da geessen werde / dann das\ngnuͦgsam erfochten ist / das wir dar",
+        "similarity": 0.3964
+      },
+      {
+        "op": "only_a",
+        "a": "Es volgt wyter/in den wor=\nten Pauli: Der wirt schuldig am lychnam vnd blůt des\nHerren/nit die er vnwirdigklich geessenn habe/sonder/",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_a",
+        "a": "deren er sich ein vertzösten valschlich dargeben hab: das\nist/er wil nit sagē",
+        "b": null,
+        "similarity": 0.0
+      }
+    ]
+  },
+  "fine": {
+    "similarity": 0.4034,
+    "words": {
+      "a": 208,
+      "b": 149
+    },
+    "segments": [
+      {
+        "op": "replace",
+        "a": "Schlußred CLI vnwirdig iſſet vñ nit gar Welcher das brot vnwirdig iſſet Volgt",
+        "b": "volgtt"
+      },
+      {
+        "op": "equal",
+        "a": "wyter",
+        "b": "wyter"
+      },
+      {
+        "op": "replace",
+        "a": "Duch",
+        "b": "och"
+      },
+      {
+        "op": "equal",
+        "a": "trincken",
+        "b": "trincken"
+      },
+      {
+        "op": "replace",
+        "a": "wirt das",
+        "b": "wurdt dz"
+      },
+      {
+        "op": "equal",
+        "a": "tranck",
+        "b": "tranck"
+      },
+      {
+        "op": "replace",
+        "a": "deß Herren vnwirdig nempt es",
+        "b": "des hrn vnwurdig nempts"
+      },
+      {
+        "op": "equal",
+        "a": "aber tranck",
+        "b": "aber tranck"
+      },
+      {
+        "op": "replace",
+        "a": "vñ nit blůt",
+        "b": "vnnd nitt blu t"
+      },
+      {
+        "op": "equal",
+        "a": "Aber diß wörtly",
+        "b": "Aber diß wortly"
+      },
+      {
+        "op": "replace",
+        "a": "Wirdig heißt als vil",
+        "b": "vnwur dig heist allso vyl"
+      },
+      {
+        "op": "equal",
+        "a": "by",
+        "b": "by"
+      },
+      {
+        "op": "replace",
+        "a": "Paulo vnnd Luca iij als",
+        "b": "pau vnd luc 3 alls"
+      },
+      {
+        "op": "equal",
+        "a": "geschickt komlich oder",
+        "b": "geschickt komlich oder"
+      },
+      {
+        "op": "replace",
+        "a": "zügehörig",
+        "b": "zu geho rig"
+      },
+      {
+        "op": "equal",
+        "a": "vß",
+        "b": "vß"
+      },
+      {
+        "op": "replace",
+        "a": "de erkennt",
+        "b": "dem erkendt"
+      },
+      {
+        "op": "equal",
+        "a": "wirt das hie",
+        "b": "wirt das hie"
+      },
+      {
+        "op": "replace",
+        "a": "vnwirdigklich nit",
+        "b": "vnwurdigklich nitt"
+      },
+      {
+        "op": "equal",
+        "a": "verstanden",
+        "b": "verstanden"
+      },
+      {
+        "op": "replace",
+        "a": "sol werde",
+        "b": "soll werden"
+      },
+      {
+        "op": "equal",
+        "a": "das der",
+        "b": "das der"
+      },
+      {
+        "op": "replace",
+        "a": "mensch newan",
+        "b": "mentsch niewan"
+      },
+      {
+        "op": "equal",
+        "a": "möchte",
+        "b": "mochte"
+      },
+      {
+        "op": "replace",
+        "a": "gnůg wirdig",
+        "b": "gnu g wurdig"
+      },
+      {
+        "op": "equal",
+        "a": "sin zů den aller",
+        "b": "sin zu den aller"
+      },
+      {
+        "op": "replace",
+        "a": "kleynsten gaaben",
+        "b": "kleisten gnade gaben"
+      },
+      {
+        "op": "equal",
+        "a": "Gottes Darzů ouch die aber den lychnam",
+        "b": "gottes darzu ouch die aber den lychnam"
+      },
+      {
+        "op": "replace",
+        "a": "Christi geystlichē",
+        "b": "chri geistlichen"
+      },
+      {
+        "op": "equal",
+        "a": "niessen",
+        "b": "niessen"
+      },
+      {
+        "op": "replace",
+        "a": "welches",
+        "b": "welchs"
+      },
+      {
+        "op": "equal",
+        "a": "doch",
+        "b": "doch"
+      },
+      {
+        "op": "replace",
+        "a": "vil einander",
+        "b": "vyl ein ander"
+      },
+      {
+        "op": "equal",
+        "a": "essen ist weder das lyblich",
+        "b": "essen ist weder das lyblich"
+      },
+      {
+        "op": "replace",
+        "a": "wåre daruon",
+        "b": "wa re davon"
+      },
+      {
+        "op": "equal",
+        "a": "sy",
+        "b": "sy"
+      },
+      {
+        "op": "replace",
+        "a": "sagend",
+        "b": "sagen"
+      },
+      {
+        "op": "equal",
+        "a": "den",
+        "b": "den"
+      },
+      {
+        "op": "replace",
+        "a": "hat",
+        "b": "hatt"
+      },
+      {
+        "op": "equal",
+        "a": "Gott",
+        "b": "gott"
+      },
+      {
+        "op": "replace",
+        "a": "wirdig gemacht",
+        "b": "wurdig gmacht"
+      },
+      {
+        "op": "equal",
+        "a": "Daruß nun",
+        "b": "daruß nun"
+      },
+      {
+        "op": "replace",
+        "a": "vol get dʒ wirdig",
+        "b": "volgt das wurdig"
+      },
+      {
+        "op": "equal",
+        "a": "essen nützit",
+        "b": "essen nutzit"
+      },
+      {
+        "op": "insert",
+        "a": "",
+        "b": "alles"
+      },
+      {
+        "op": "equal",
+        "a": "anders ist",
+        "b": "anders ist"
+      },
+      {
+        "op": "replace",
+        "a": "wed mit dem rech ten",
+        "b": "weder mitt den rechten"
+      },
+      {
+        "op": "equal",
+        "a": "glouben harzů komen",
+        "b": "glouben harzu komen"
+      },
+      {
+        "op": "replace",
+        "a": "Onwirdig",
+        "b": "Vnwurdig"
+      },
+      {
+        "op": "equal",
+        "a": "essen aber nützit anders weder",
+        "b": "essen aber nutzit anders weder"
+      },
+      {
+        "op": "replace",
+        "a": "one",
+        "b": "ane"
+      },
+      {
+        "op": "equal",
+        "a": "glouben",
+        "b": "glouben"
+      },
+      {
+        "op": "replace",
+        "a": "harzů kommen",
+        "b": "herzu komen"
+      },
+      {
+        "op": "equal",
+        "a": "da aber der gloub",
+        "b": "da aber der gloub"
+      },
+      {
+        "op": "replace",
+        "a": "eynig eruorderet",
+        "b": "einig eruordert"
+      },
+      {
+        "op": "equal",
+        "a": "wirt",
+        "b": "wirt"
+      },
+      {
+        "op": "replace",
+        "a": "nit zegloubenn",
+        "b": "nitt ze glouben"
+      },
+      {
+        "op": "equal",
+        "a": "das",
+        "b": "das"
+      },
+      {
+        "op": "replace",
+        "a": "fleysch",
+        "b": "fleisch"
+      },
+      {
+        "op": "equal",
+        "a": "vnd",
+        "b": "vnd"
+      },
+      {
+        "op": "replace",
+        "a": "blůt",
+        "b": "blu t da"
+      },
+      {
+        "op": "equal",
+        "a": "lyblich da geessen werde dañ das",
+        "b": "lyblich da geessen werde dann das"
+      },
+      {
+        "op": "replace",
+        "a": "gnůgsam er fochten",
+        "b": "gnu gsam erfochten"
+      },
+      {
+        "op": "equal",
+        "a": "ist das wir",
+        "b": "ist das wir"
+      },
+      {
+        "op": "replace",
+        "a": "darumb keins verheyssens gots wort habend sonder glouben dʒ der låbendig sun Gottes mit sinem tod vns erlöst hab Es volgt wyter in den wor ten Pauli Der wirt schuldig am lychnam vnd blůt des Herren nit die er vnwirdigklich geessenn habe sonder deren er sich ein vertzösten valschlich dargeben hab das ist er wil nit sagē",
+        "b": "dar"
+      }
+    ],
+    "ops": 33,
+    "truncated": false
+  }
+}

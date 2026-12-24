@@ -8,7 +8,7 @@
       140
     ]
   },
-  "alignment_score": 0.1784,
+  "alignment_score": 0.1818,
   "coarse": {
     "paragraphs": {
       "a": 1,
@@ -27,7 +27,7 @@
     "matched": 6,
     "only_a": 8,
     "only_b": 2,
-    "similarity": 0.4064,
+    "similarity": 0.3803,
     "pairs": [
       {
         "op": "only_a",
@@ -50,26 +50,26 @@
       {
         "op": "match",
         "a": "ſo etwan uͤber hun\ndert Jar moͤchte werdenn. Ich ſag aber / das ſoͤlicher\nſpruch / von einer Kilchen vnd von gemeinem Concilio\nverſtanden ſol werden.",
-        "b": "53\ndie erst Schlußred\naber Das sollicher Spruch / von einer kilchen  vnd\nvon gemeinen / Concilio verstanden soll werden / Esß ist aber mit harumb von noͤten Das Da\nallwegen /",
-        "similarity": 0.3929
+        "b": "Die erst Schlußred\naber Das soͤllicher Spruch / von einer kilchen vnd\nvon gemeinem Concilio verstanden soll werden / Esß ist aber nit harumb von noͤdten /",
+        "similarity": 0.4906
       },
       {
-        "op": "only_a",
+        "op": "match",
         "a": "Es iſt aber nit harumb von noͤ=\nten / das da allwaͤge / wo einer ſinen naͤchſten erzuͤrnet vñ\nbeleydiget /",
-        "b": null,
-        "similarity": 0.0
+        "b": "Das da\nallwegen / wo einer sinen nechsten erzuͤrnt vnd\nbeleidiget / vnnd ob schon glich der selb / weder\nInn noch einen /",
+        "similarity": 0.3333
       },
       {
         "op": "match",
         "a": "vnd ob ſchon glych der ſelb / weder jn noch ei=\nnen mit jme hoͤren woͤlt / das darumb ein gemein Conci=\nlium beſamlet vnd gehalten werd.",
-        "b": "wo einer sinen  nechsten erzuͤrnet vnd\nbeleidiget / vnnd ob schon glich der selb / weder\nInn noch einen mitt Ime foren welt /",
-        "similarity": 0.3265
+        "b": "mitt Ime hoͤren welt / Das da // rumb ein gemein concilium besamlet vnnd\ngehallten werd / Harumb Inn kleinen hendlen / Den glouben nit hefftig beruͤrend /",
+        "similarity": 0.3077
       },
       {
         "op": "match",
         "a": "Harumb in kleinen\nhendlen / den Gloubenn nit haͤfftig beruͤrend / oder ſunſt\ndheiner anderen Kilchen / iſt man wyter noͤtig.",
-        "b": "Das Da // rumb ein gemein concilium besamlet vnnd\ngehaltten werd / Harumb Inn kleinen hendlen / den glouben nit hefftig beruͤrend /",
-        "similarity": 0.3415
+        "b": "Oder sust\nDheiner anndern kilchen / Ist man wyter noͤtig . Aber In hochen stucken des gloubens / vnnd wo\nsich halßstarck zertrenner /",
+        "similarity": 0.381
       },
       {
         "op": "only_a",
@@ -78,28 +78,34 @@
         "similarity": 0.0
       },
       {
+        "op": "match",
+        "a": "iſt von noͤten der gemeine Chri\nſtenlichen Kilchen / in ſoͤlichen haͤndlen / vñ ſchwaͤre loͤuf\nfen zehandlen /",
+        "b": "Christenlicher einigkeit\nzweyent / vnnd kein einige kilchen hoͤren wellen / Ist von noͤdten Der gemeinen Christenlicher\nkilchen / In soͤllichen haͤndlen /",
+        "similarity": 0.4091
+      },
+      {
+        "op": "only_a",
+        "a": "damit die eynigkeit der Chriſtenliche\nKilchen in vil ſecten / vnd in vil Rhoͤtten / zerteylt vnd\nzertrennt werden / als wir yetz leyder vor handen ſehen.",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
         "op": "only_b",
         "a": null,
-        "b": "oder sust\nDheiner anndern kilchen / Ist man wyter nötig / Aber In hochen stucken des gloubens vnnd wo\nsich halß starck zertrennert /",
+        "b": "vnnd schwaͤren loͤuffen\nzehanndlen / Damit nit die einigkeit Der\nChristenlichen kilchen Inn vill sekten / vnd Inn\nvill Rhoten /",
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "zertheillt / vnnd zertrent werden Als\nwir Jetz leider vor handen sechen / Es hat Jetz\nMartin luter / sin wittenbergesche kilchen beredt /",
         "similarity": 0.0
       },
       {
         "op": "match",
-        "a": "iſt von noͤten der gemeine Chri\nſtenlichen Kilchen / in ſoͤlichen haͤndlen / vñ ſchwaͤre loͤuf\nfen zehandlen /",
-        "b": "Christen licher einigkeit\nzweyent / vnnd kein einige kilchen hoͤren wellen / Ist von noͤdten der gemeinen Christenlichen\nKilchen In soͤllichen handlen vnnd schwaͤren louffen\nZehanndlen /",
-        "similarity": 0.3265
-      },
-      {
-        "op": "match",
-        "a": "damit die eynigkeit der Chriſtenliche\nKilchen in vil ſecten / vnd in vil Rhoͤtten / zerteylt vnd\nzertrennt werden / als wir yetz leyder vor handen ſehen.",
-        "b": "Damit nit die einigkeit der\nChristenlichen kilchen Inn vill sekten vnd Inn\nviel Rhoten / Zertheillt vnnd Zertrent  werden als\nwir jetz leider vor handen sechen /",
-        "similarity": 0.4
-      },
-      {
-        "op": "match",
         "a": "Es hat yetz Marti Luter ſin Wittenbergeſche Kilch\nBeredt / er habe den rechten waren gloube vnd verſtand\nder gſchrifft. Deßglych alle ſine anhenger /",
-        "b": "Es hat yetz\nMartin luter / sin wittenbergesche kilchen beredt / Er habe den rechten waren glouben vnnd ver // stand der gschrifft /",
-        "similarity": 0.6512
+        "b": "Er habe Den rechten waren glouben vnnd ver // stand Der gschriffte / Deßglichen alle sine\nanhenger / Im krefftengklich stat vnnd gloubenn\ngeben / Es hat meister Vͦlrich Zwingkly",
+        "similarity": 0.36
       },
       {
         "op": "only_a",
@@ -118,26 +124,20 @@
         "a": "alſo zertrennt / vñ\nzerteylt ſind im glouben / vnd zů beyden teyle fuͤrwens\nJ iij",
         "b": null,
         "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "Deß gleichen alle sine\nanhenger / Im krefftengklich stat vnnd glouben\ngeben / Es hat meister vlrich Zwingkly",
-        "similarity": 0.0
       }
     ]
   },
   "fine": {
-    "similarity": 0.3862,
+    "similarity": 0.4089,
     "words": {
       "a": 311,
-      "b": 181
+      "b": 183
     },
     "segments": [
       {
         "op": "insert",
         "a": "",
-        "b": "53 die erst"
+        "b": "Die erst"
       },
       {
         "op": "equal",
@@ -151,28 +151,18 @@
       },
       {
         "op": "equal",
-        "a": "aber das",
-        "b": "aber Das"
+        "a": "aber das ſo",
+        "b": "aber Das so"
       },
       {
         "op": "replace",
-        "a": "ſo licher",
-        "b": "sollicher"
+        "a": "licher",
+        "b": "llicher"
       },
       {
         "op": "equal",
-        "a": "ſpruch von einer Kilchen vnd von",
-        "b": "Spruch von einer kilchen vnd von"
-      },
-      {
-        "op": "replace",
-        "a": "gemeinem",
-        "b": "gemeinen"
-      },
-      {
-        "op": "equal",
-        "a": "Concilio verſtanden",
-        "b": "Concilio verstanden"
+        "a": "ſpruch von einer Kilchen vnd von gemeinem Concilio verſtanden",
+        "b": "Spruch von einer kilchen vnd von gemeinem Concilio verstanden"
       },
       {
         "op": "replace",
@@ -191,18 +181,18 @@
       },
       {
         "op": "equal",
-        "a": "iſt aber",
-        "b": "ist aber"
+        "a": "iſt aber nit harumb von no",
+        "b": "ist aber nit harumb von no"
       },
       {
         "op": "replace",
-        "a": "nit",
-        "b": "mit"
+        "a": "ten",
+        "b": "dten"
       },
       {
         "op": "equal",
-        "a": "harumb von no ten das da",
-        "b": "harumb von no ten Das Da"
+        "a": "das da",
+        "b": "Das da"
       },
       {
         "op": "replace",
@@ -221,8 +211,18 @@
       },
       {
         "op": "equal",
-        "a": "erzu rnet vñ",
-        "b": "erzu rnet vnd"
+        "a": "erzu",
+        "b": "erzu"
+      },
+      {
+        "op": "replace",
+        "a": "rnet",
+        "b": "rnt"
+      },
+      {
+        "op": "equal",
+        "a": "vñ",
+        "b": "vnd"
       },
       {
         "op": "replace",
@@ -261,13 +261,13 @@
       },
       {
         "op": "equal",
-        "a": "jme",
-        "b": "Ime"
+        "a": "jme ho ren",
+        "b": "Ime ho ren"
       },
       {
         "op": "replace",
-        "a": "ho ren wo lt",
-        "b": "foren welt"
+        "a": "wo lt",
+        "b": "welt"
       },
       {
         "op": "equal",
@@ -277,7 +277,7 @@
       {
         "op": "replace",
         "a": "darumb",
-        "b": "Da rumb"
+        "b": "da rumb"
       },
       {
         "op": "equal",
@@ -297,7 +297,7 @@
       {
         "op": "replace",
         "a": "vnd gehalten",
-        "b": "vnnd gehaltten"
+        "b": "vnnd gehallten"
       },
       {
         "op": "equal",
@@ -312,7 +312,7 @@
       {
         "op": "equal",
         "a": "kleinen hendlen den",
-        "b": "kleinen hendlen den"
+        "b": "kleinen hendlen Den"
       },
       {
         "op": "replace",
@@ -332,7 +332,7 @@
       {
         "op": "equal",
         "a": "beru rend oder",
-        "b": "beru rend oder"
+        "b": "beru rend Oder"
       },
       {
         "op": "replace",
@@ -351,18 +351,8 @@
       },
       {
         "op": "equal",
-        "a": "Kilchen iſt man wyter",
-        "b": "kilchen Ist man wyter"
-      },
-      {
-        "op": "replace",
-        "a": "no tig",
-        "b": "nötig"
-      },
-      {
-        "op": "equal",
-        "a": "Aber",
-        "b": "Aber"
+        "a": "Kilchen iſt man wyter no tig Aber",
+        "b": "kilchen Ist man wyter no tig Aber"
       },
       {
         "op": "replace",
@@ -386,8 +376,18 @@
       },
       {
         "op": "replace",
-        "a": "halbſtarck zer trennet Chriſtenlicher eynigkeit",
-        "b": "halß starck zertrennert Christen licher einigkeit"
+        "a": "halbſtarck zer trennet",
+        "b": "halßstarck zertrenner"
+      },
+      {
+        "op": "equal",
+        "a": "Chriſtenlicher",
+        "b": "Christenlicher"
+      },
+      {
+        "op": "replace",
+        "a": "eynigkeit",
+        "b": "einigkeit"
       },
       {
         "op": "equal",
@@ -432,22 +432,32 @@
       {
         "op": "equal",
         "a": "der",
-        "b": "der"
+        "b": "Der"
       },
       {
         "op": "replace",
         "a": "gemeine Chri ſtenlichen",
-        "b": "gemeinen Christenlichen"
+        "b": "gemeinen Christenlicher"
       },
       {
         "op": "equal",
         "a": "Kilchen in ſo",
-        "b": "Kilchen In so"
+        "b": "kilchen In so"
       },
       {
         "op": "replace",
-        "a": "lichen ha ndlen",
-        "b": "llichen handlen vnnd schwa ren louffen Zehanndlen Damit nit die einigkeit der Christenlichen kilchen Inn vill sekten"
+        "a": "lichen",
+        "b": "llichen"
+      },
+      {
+        "op": "equal",
+        "a": "ha ndlen",
+        "b": "ha ndlen"
+      },
+      {
+        "op": "insert",
+        "a": "",
+        "b": "vnnd schwa ren lo uffen zehanndlen Damit nit die einigkeit Der Christenlichen kilchen Inn vill sekten"
       },
       {
         "op": "equal",
@@ -457,17 +467,17 @@
       {
         "op": "replace",
         "a": "ſchwa re lo uf fen zehandlen damit die eynigkeit der Chriſtenliche Kilchen in vil ſecten vnd in vil Rho tten zerteylt vnd zertrennt",
-        "b": "Inn viel Rhoten Zertheillt vnnd Zertrent"
+        "b": "Inn vill Rhoten zertheillt vnnd zertrent"
       },
       {
         "op": "equal",
         "a": "werden als wir",
-        "b": "werden als wir"
+        "b": "werden Als wir"
       },
       {
         "op": "replace",
         "a": "yetz leyder",
-        "b": "jetz leider"
+        "b": "Jetz leider"
       },
       {
         "op": "equal",
@@ -481,13 +491,13 @@
       },
       {
         "op": "equal",
-        "a": "Es hat yetz",
-        "b": "Es hat yetz"
+        "a": "Es hat",
+        "b": "Es hat"
       },
       {
         "op": "replace",
-        "a": "Marti",
-        "b": "Martin"
+        "a": "yetz Marti",
+        "b": "Jetz Martin"
       },
       {
         "op": "equal",
@@ -502,7 +512,7 @@
       {
         "op": "equal",
         "a": "Beredt er habe den rechten waren",
-        "b": "beredt Er habe den rechten waren"
+        "b": "beredt Er habe Den rechten waren"
       },
       {
         "op": "replace",
@@ -511,13 +521,13 @@
       },
       {
         "op": "equal",
-        "a": "der gſchrifft",
-        "b": "der gschrifft"
+        "a": "der",
+        "b": "Der"
       },
       {
         "op": "replace",
-        "a": "Deßglych",
-        "b": "Deß gleichen"
+        "a": "gſchrifft Deßglych",
+        "b": "gschriffte Deßglichen"
       },
       {
         "op": "equal",
@@ -527,7 +537,7 @@
       {
         "op": "replace",
         "a": "freffrig klich ſtatt vnd gloubengebend",
-        "b": "krefftengklich stat vnnd glouben geben"
+        "b": "krefftengklich stat vnnd gloubenn geben"
       },
       {
         "op": "equal",
@@ -537,10 +547,10 @@
       {
         "op": "replace",
         "a": "Vlrich Zwyngli vnſer getru we liebe Eydgnoſſen von Zu rich Beredt by jm ſye der recht verſtand der gſchrifft vñ ha ben doch gardheins wegs dhein verſtand der gſchrifft Vnd diewyl die beid einigen Kilchen alſo zertrennt vñ zerteylt ſind im glouben vnd zů beyden teyle fu rwens J iij",
-        "b": "vlrich Zwingkly"
+        "b": "V lrich Zwingkly"
       }
     ],
-    "ops": 41,
+    "ops": 42,
     "truncated": false
   }
 }

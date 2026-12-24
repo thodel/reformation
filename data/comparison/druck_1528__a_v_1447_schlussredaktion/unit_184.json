@@ -2,21 +2,21 @@
   "unit": 184,
   "pages": {
     "druck_1528": [
-      221
+      193
     ],
     "a_v_1447_schlussredaktion": [
-      355
+      315
     ]
   },
-  "alignment_score": 0.1325,
+  "alignment_score": 0.2818,
   "coarse": {
     "paragraphs": {
-      "a": 4,
+      "a": 6,
       "b": 1
     },
     "counts": {
       "equal": 0,
-      "replace": 4,
+      "replace": 6,
       "delete": 0,
       "insert": 0
     },
@@ -24,388 +24,508 @@
   },
   "sentences": {
     "units": 14,
-    "matched": 4,
-    "only_a": 7,
-    "only_b": 3,
-    "similarity": 0.4333,
+    "matched": 7,
+    "only_a": 3,
+    "only_b": 4,
+    "similarity": 0.4063,
     "pairs": [
       {
         "op": "only_a",
-        "a": "**Schlußred.**\n\ncrament fleysch vñd blůt/ wåsenlich niessend. Wyter in\nvor angezeygtem Capitel/ Joannis am. vj. Es syedañ\ndas jr essend min fleysch/",
+        "a": "**Schlußred**\n\nten/vnd üch ein exempel verlassen/das ir nachuolgen ſi-\nnen fůßstapffen. Item in der j. Johannis am ij.",
         "b": null,
         "similarity": 0.0
       },
       {
         "op": "only_a",
-        "a": "vñd trinckend min blůt/ mögé\njr nit yngen in das rych der himlen. Jtem/ Wår da isset\nmin fleysch/ vñd trincket min blůt/",
+        "a": "ca. da er\nſpricht: Der ſol/wie Chriſtus gewandlet/ouch wandle. Wie ſpadt werden wir Chriſten vm̄b Chriſtus willen/",
         "b": null,
         "similarity": 0.0
       },
       {
         "op": "only_a",
-        "a": "der blypt in mir/ vñd\nich in jm. Jtem/ Wår da mich isset/ der låbt ouch vonn\nminentwegen. Hie wirt anzeygt ein notwendigs essen/",
+        "a": "etwas lyden/oder ſinen kamp̄ff annemen/ſo wir vm̄b iſt\nnent willen/nit viertzig tag one fleyſch eſſen mögend ſin/",
         "b": null,
         "similarity": 0.0
       },
       {
-        "op": "only_a",
-        "a": "das da niemarmer schådlich/ sonder allwegen nůtz vñnd\ngůt ist. Vnd aber das essen im Nachtmal des Herren/ fry ist/",
-        "b": null,
+        "op": "match",
+        "a": "vnd faſten. **Martinus Bucerus**\n\nVS allem das anzogen/bewårt ſich nit/das die\nKilch gebott mache/die im gots wort kein grůd\nhaben/vñ doch die gewüſſen binden ſöllend/daß\numb iſt nüt wid vns.",
+        "b": "Die ander Schlußred / Vsß allem das anzogen / bewaͤrt sich nitt / das die\nkilch gebott mache / die Imm gotswort dehein grund\nhaben /",
+        "similarity": 0.386
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "vnd doch die gewuͤssen binden soͤllen / darumb\nIst nuͤt wider vns / Das aber Ingezogen / von der vierc//",
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "Das aber yngezogẽ/von der vier-\ntzig tågigen faſten/Moſe/Helie/vñ Chriſti/dienet hie\nhar nit: ſy ſind nit bin lüten gewäſen/darůb hat ſy gott\nder Herr/one menſchliche ſpyß erhalten müſſenn.",
+        "b": "zig taͤgigen fasten / Mose / Helie / vnd Christi / dient\nhiehar nichts / Si sind nitt bin luͤten gewaͤsenn / darumb hat si gott der herr /",
+        "similarity": 0.3729
+      },
+      {
+        "op": "match",
+        "a": "Das\nvom lyden ynher gezogen/wir ſöllind vm̄b Chriſtus wil\nlen etwas lyden/das iſt zů verſtan/von dem lyden/das\nvns Gott zůſchickt/vñ nit dz wir ſelbs erwellen.",
+        "b": "ane menschliche spiß\nerhalten muͤssen / Das vom liden Inher gezogenn / wir soͤllen vmb Christus willen etwas liden / das Ist\nzuͦ verstan /",
+        "similarity": 0.3333
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "von dem liden / das vns gott zuͦschickt / vnd nitt das wir saͤlbs erwellen / wandlen sol man\nwie Christus /",
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "Wand\nlen ſol man wie Chriſtus/in aller zucht vnd liebe/aber nit\ndas man darumb viertzig tag vnd nacht/one ſpyß můſ-\nſe ſin.",
+        "b": "In aller zucht vnd liebe / Aber nitt\ndas man darumb / vierczig tag vnd nacht / ane spiß\nmuͤsse sin / Es wirdts ouch der Schuͦlmeister wol\nbliben lassen /",
+        "similarity": 0.4906
+      },
+      {
+        "op": "match",
+        "a": "Es wirdts ouch der Schůlmeiſter wol blyben laſ-\nſen/ſunſt můßten wir ouch todten vfferwecken/vñ an-\ndre wunder thůn/die der Herr gewürcket hat.",
+        "b": "Sunst muͤßten wir ouch todten vfer// wecken / vnd andre wunder tuͦn / die der herr\ngewaͤrckot hat / Alexius grad /",
+        "similarity": 0.4348
+      },
+      {
+        "op": "match",
+        "a": "**Bichuatter.**\n\nMArtin Burger hat angefangen zů antwurten/dz\ndie Kilch nit verbiete fleyſch zů eſſenn/oder an-\nders/ſunders Gott/vonn der ergernuß wågen.",
+        "b": "Martin buczer hat angefangen zuͦ andtwurten / das\ndie kilch nitt verbiete / fleisch zuͦ essen / oder anders / Sunders gott / von der Ergernus waͤgen /",
+        "similarity": 0.5106
+      },
+      {
+        "op": "match",
+        "a": "Sagt nun das S. Paulus/den angezognen ſpruch zun\nJ",
+        "b": "Sagt nun / Das Sant Paulus / den anzognen spruch zuͦn Roͤmern\nam . xiiij . beduͤte vff die schwachen / vnd naͤmme die\nfuͤr starck Imm glouben /",
+        "similarity": 0.3158
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "die da alles essen / das gott\nerschaffen hat / Hat aber mitt dem / noch nitt be// waͤrt / das Ich angezoͤigt hab /",
         "similarity": 0.0
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "em nrdtwendigs essem das dr memermer scede // sonnder allwegen nitz vnnd gut ist // vnnd\ne de asen gn nn m Der hern feyist mi\nzwungen /",
-        "similarity": 0.0
-      },
-      {
-        "op": "match",
-        "a": "nit zwungenn/ nit allwegen nůtz/ sunders etwan\nschådlich ist. Es ist ouch wider vnseren vralten/ erlerne=\nten glouben/ der da spricht:",
-        "b": "mitt allwegen / mtz sonnder ottwran schuad / lich ist / Es ist ouch wider vnsern vralltenn / erlernotten / glouben / der da spricht er ist vffel //",
-        "similarity": 0.4651
-      },
-      {
-        "op": "match",
-        "a": "Erist vffgefaren zů den him\nmeln: Sitzt zů der gerechten des vatters: Jst kůnfftig\nzů richten/ låbendig vñnd todten. Wie wir das klarlich\nhand in den Geschichten der Apostlen/",
-        "b": "farn / zuͦ den himeln siczt zuͦ der gerechten/ Des vanters / ist kunfftigi zurichten ver de / lebenndige vnnd todten / Wie wir Das\nkrarlich hend In den gestanben /",
-        "similarity": 0.4364
-      },
-      {
-        "op": "match",
-        "a": "am ersten capitel: viri Galilei ꝛc. Vnd Matthei am xxiiij. vñd xxv. capit. Vß dem allem volgt/ das dise wort:",
-        "b": "d apostlen\nam erstenn cap: Smi baluilei vnd Mather\nam xxiij vnd xxv ͦ cap: // sß dem allein\nvolgt / Das dise wortt nemend vnnd essennd\nDas ist min lab Deßglichen ouch vom trinck /",
-        "similarity": 0.3077
-      },
-      {
-        "op": "only_a",
-        "a": "Nemend hin/ vñd\nessend/ das ist min lyb. Deßglychen ouch vom trinck ge=\nschier/ ein anderen verstand můssen han/ dann wir jnen\nbißhar geben hand/",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "schir / ein anndern verstannd muͤssen han / Dan wir\nInen bisß har gebenn hannd / sonnders das saͤliche/ nitt annders /",
-        "similarity": 0.0
-      },
-      {
-        "op": "match",
-        "a": "sonders das solichs nůt anders/ dañ\nein lob vñd dancksagung des tods/ vñd erlösung Christi\nsye/ wie dann heyter durch Paulum/",
-        "b": "Dann ein lob vnnd dancksagung\ndes tods / vnnd erloͤsung Christi sye / Wie dann\nheitter durch paulum /n der ersten Epistell /",
-        "similarity": 0.5238
-      },
-      {
-        "op": "only_a",
-        "a": "in der ersten Epi=\nstel zun Corinthieren am x. vnnd xj. Capitel/ erhalten\nwirt. **Benedictus Burgouwer/ pfarrer**\n**zů Sant Gallen.**\n\n[G]ott erbarme sich vnser/",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_a",
-        "a": "vñd gesågne vns/ zůn=\nde ouch an in vnns sin Göttlich liecht/ vff das\nwir erkennind sinen wåg/ Amen. So nun die\nCc iij",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "zum\nChorinthern an x vnd vj ͦ cap: erhaͤllten wiltn\nBenedichiit burhonwer pfarrll\nzuͦ Santhallen // olt erbarme sich vnnser vnnd gesteneris\nzunde ouch ann In vnns sin goͤttlichliecht ff",
+        "b": "Er solt haben bewaͤrt / das dise ding nitt guͦt waͤren / wann Ich hab Je nitt\nmer angezogen In Infuͤrungen diser spruͤch / dann",
         "similarity": 0.0
       }
     ]
   },
   "fine": {
-    "similarity": 0.3163,
+    "similarity": 0.404,
     "words": {
-      "a": 254,
-      "b": 176
+      "a": 246,
+      "b": 259
     },
     "segments": [
       {
-        "op": "replace",
-        "a": "Schlußred crament fleysch vñd blůt wåsenlich niessend Wyter in vor angezeygtem Capitel Joannis am vj Es syedan",
-        "b": "em nrdtwendigs essem"
+        "op": "insert",
+        "a": "",
+        "b": "Die ander"
       },
       {
         "op": "equal",
-        "a": "das",
-        "b": "das"
+        "a": "Schlußred",
+        "b": "Schlußred"
       },
       {
         "op": "replace",
-        "a": "jr essend min fleysch vñd trinckend min blůt mögé jr nit yngen in das rych der himlen Jtem Wår da isset min fleysch vñd trincket min blůt der blypt in mir vñd ich in jm Jtem Wår da mich isset der låbt ouch vonn minentwegen Hie wirt anzeygt ein notwendigs essen das da niemarmer schådlich sonder",
-        "b": "dr memermer scede sonnder"
+        "a": "ten vnd üch ein exempel verlassen das ir nachuolgen ſi nen fůßstapffen Item in der j Johannis am ij ca da er ſpricht Der ſol wie Chriſtus gewandlet ouch wandle Wie ſpadt werden wir Chriſten vm b Chriſtus willen etwas lyden oder ſinen kamp ff annemen ſo wir vm b iſt nent willen nit viertzig tag one fleyſch eſſen mögend ſin vnd faſten Martinus Bucerus VS",
+        "b": "Vsß"
       },
       {
         "op": "equal",
-        "a": "allwegen",
-        "b": "allwegen"
+        "a": "allem das anzogen",
+        "b": "allem das anzogen"
       },
       {
         "op": "replace",
-        "a": "nůtz vñnd",
-        "b": "nitz vnnd"
+        "a": "bewårt",
+        "b": "bewa rt"
       },
       {
         "op": "equal",
-        "a": "gůt ist",
-        "b": "gut ist"
+        "a": "ſich",
+        "b": "sich"
       },
       {
         "op": "replace",
-        "a": "Vnd aber das essen im Nachtmal des Herren fry ist nit zwungenn nit",
-        "b": "vnnd e de asen gn nn m Der hern feyist mi zwungen mitt"
+        "a": "nit",
+        "b": "nitt"
       },
       {
         "op": "equal",
-        "a": "allwegen",
-        "b": "allwegen"
+        "a": "das die Kilch gebott mache die",
+        "b": "das die kilch gebott mache die"
       },
       {
         "op": "replace",
-        "a": "nůtz sunders etwan schådlich",
-        "b": "mtz sonnder ottwran schuad lich"
+        "a": "im gots wort kein grůd",
+        "b": "Imm gotswort dehein grund"
       },
       {
         "op": "equal",
-        "a": "ist Es ist ouch wider",
-        "b": "ist Es ist ouch wider"
+        "a": "haben vñ doch die",
+        "b": "haben vnd doch die"
       },
       {
         "op": "replace",
-        "a": "vnseren vralten erlerne ten",
-        "b": "vnsern vralltenn erlernotten"
+        "a": "gewüſſen",
+        "b": "gewu ssen"
       },
       {
         "op": "equal",
-        "a": "glouben der da spricht",
-        "b": "glouben der da spricht"
+        "a": "binden",
+        "b": "binden"
       },
       {
         "op": "replace",
-        "a": "Erist vffgefaren",
-        "b": "er ist vffel farn"
+        "a": "ſöllend daß umb",
+        "b": "so llen darumb"
       },
       {
         "op": "equal",
-        "a": "zů den",
-        "b": "zu den"
+        "a": "iſt",
+        "b": "Ist"
       },
       {
         "op": "replace",
-        "a": "him meln Sitzt",
-        "b": "himeln siczt"
+        "a": "nüt wid",
+        "b": "nu t wider"
       },
       {
         "op": "equal",
-        "a": "zů der gerechten des",
-        "b": "zu der gerechten Des"
+        "a": "vns Das aber",
+        "b": "vns Das aber"
       },
       {
         "op": "replace",
-        "a": "vatters Jst kůnfftig zů richten låbendig vñnd",
-        "b": "vanters ist kunfftigi zurichten ver de lebenndige vnnd"
+        "a": "yngezogẽ",
+        "b": "Ingezogen"
       },
       {
         "op": "equal",
-        "a": "todten Wie wir das",
-        "b": "todten Wie wir Das"
+        "a": "von der",
+        "b": "von der"
       },
       {
         "op": "replace",
-        "a": "klarlich hand",
-        "b": "krarlich hend"
+        "a": "vier tzig tågigen",
+        "b": "vierc zig ta gigen"
       },
       {
         "op": "equal",
-        "a": "in den",
-        "b": "In den"
+        "a": "faſten Moſe Helie vñ Chriſti",
+        "b": "fasten Mose Helie vnd Christi"
       },
       {
         "op": "replace",
-        "a": "Geschichten der",
-        "b": "gestanben d"
+        "a": "dienet hie har nit ſy",
+        "b": "dient hiehar nichts Si"
       },
       {
         "op": "equal",
-        "a": "Apostlen am",
-        "b": "apostlen am"
+        "a": "ſind",
+        "b": "sind"
       },
       {
         "op": "replace",
-        "a": "ersten capitel viri Galilei ꝛc Vnd Matthei",
-        "b": "erstenn cap Smi baluilei vnd Mather"
+        "a": "nit",
+        "b": "nitt"
       },
       {
         "op": "equal",
-        "a": "am",
-        "b": "am"
+        "a": "bin",
+        "b": "bin"
       },
       {
         "op": "replace",
-        "a": "xxiiij",
-        "b": "xxiij"
+        "a": "lüten gewäſen darůb",
+        "b": "lu ten gewa senn darumb"
       },
       {
         "op": "equal",
-        "a": "vñd xxv",
-        "b": "vnd xxv"
+        "a": "hat",
+        "b": "hat"
       },
       {
         "op": "replace",
-        "a": "capit Vß",
-        "b": "cap sß"
+        "a": "ſy",
+        "b": "si"
       },
       {
         "op": "equal",
-        "a": "dem",
-        "b": "dem"
+        "a": "gott der Herr",
+        "b": "gott der herr"
       },
       {
         "op": "replace",
-        "a": "allem",
-        "b": "allein"
+        "a": "one",
+        "b": "ane"
       },
       {
         "op": "equal",
-        "a": "volgt das dise",
-        "b": "volgt Das dise"
+        "a": "menſchliche",
+        "b": "menschliche"
       },
       {
         "op": "replace",
-        "a": "wort",
-        "b": "wortt"
+        "a": "ſpyß",
+        "b": "spiß"
       },
       {
         "op": "equal",
-        "a": "Nemend",
-        "b": "nemend"
+        "a": "erhalten",
+        "b": "erhalten"
       },
       {
         "op": "replace",
-        "a": "hin vñd essend",
-        "b": "vnnd essennd"
+        "a": "müſſenn",
+        "b": "mu ssen"
       },
       {
         "op": "equal",
-        "a": "das ist min",
-        "b": "Das ist min"
+        "a": "Das vom",
+        "b": "Das vom"
       },
       {
         "op": "replace",
-        "a": "lyb Deßglychen",
-        "b": "lab Deßglichen"
+        "a": "lyden ynher gezogen",
+        "b": "liden Inher gezogenn"
       },
       {
         "op": "equal",
-        "a": "ouch vom trinck",
-        "b": "ouch vom trinck"
+        "a": "wir",
+        "b": "wir"
       },
       {
         "op": "replace",
-        "a": "ge schier",
-        "b": "schir"
+        "a": "ſöllind vm b",
+        "b": "so llen vmb"
       },
       {
         "op": "equal",
-        "a": "ein",
-        "b": "ein"
+        "a": "Chriſtus",
+        "b": "Christus"
       },
       {
         "op": "replace",
-        "a": "anderen verstand můssen",
-        "b": "anndern verstannd mu ssen"
+        "a": "wil len",
+        "b": "willen"
       },
       {
         "op": "equal",
-        "a": "han",
-        "b": "han"
+        "a": "etwas",
+        "b": "etwas"
       },
       {
         "op": "replace",
-        "a": "dann",
-        "b": "Dan"
+        "a": "lyden",
+        "b": "liden"
       },
       {
         "op": "equal",
-        "a": "wir jnen",
-        "b": "wir Inen"
+        "a": "das iſt zů verſtan von dem",
+        "b": "das Ist zu verstan von dem"
       },
       {
         "op": "replace",
-        "a": "bißhar geben hand sonders",
-        "b": "bisß har gebenn hannd sonnders"
+        "a": "lyden",
+        "b": "liden"
       },
       {
         "op": "equal",
-        "a": "das",
-        "b": "das"
+        "a": "das vns Gott",
+        "b": "das vns gott"
       },
       {
         "op": "replace",
-        "a": "solichs nůt anders dan",
-        "b": "sa liche nitt annders Dann"
+        "a": "zůſchickt",
+        "b": "zu schickt"
       },
       {
         "op": "equal",
-        "a": "ein lob",
-        "b": "ein lob"
+        "a": "vñ",
+        "b": "vnd"
       },
       {
         "op": "replace",
-        "a": "vñd",
-        "b": "vnnd"
+        "a": "nit dz",
+        "b": "nitt das"
       },
       {
         "op": "equal",
-        "a": "dancksagung des tods",
-        "b": "dancksagung des tods"
+        "a": "wir",
+        "b": "wir"
       },
       {
         "op": "replace",
-        "a": "vñd erlösung",
-        "b": "vnnd erlo sung"
+        "a": "ſelbs",
+        "b": "sa lbs"
       },
       {
         "op": "equal",
-        "a": "Christi sye wie dann",
-        "b": "Christi sye Wie dann"
+        "a": "erwellen",
+        "b": "erwellen"
       },
       {
         "op": "replace",
-        "a": "heyter",
-        "b": "heitter"
+        "a": "Wand len",
+        "b": "wandlen"
       },
       {
         "op": "equal",
-        "a": "durch Paulum",
-        "b": "durch paulum"
+        "a": "ſol man wie Chriſtus in aller zucht vnd liebe aber",
+        "b": "sol man wie Christus In aller zucht vnd liebe Aber"
       },
       {
         "op": "replace",
-        "a": "in",
-        "b": "n"
+        "a": "nit",
+        "b": "nitt"
       },
       {
         "op": "equal",
-        "a": "der ersten",
-        "b": "der ersten"
+        "a": "das man darumb",
+        "b": "das man darumb"
       },
       {
         "op": "replace",
-        "a": "Epi stel zun Corinthieren am",
-        "b": "Epistell zum Chorinthern an"
+        "a": "viertzig",
+        "b": "vierczig"
       },
       {
         "op": "equal",
-        "a": "x",
-        "b": "x"
+        "a": "tag vnd nacht",
+        "b": "tag vnd nacht"
       },
       {
         "op": "replace",
-        "a": "vnnd xj Capitel erhalten wirt Benedictus Burgouwer pfarrer",
-        "b": "vnd vj cap erha llten wiltn Benedichiit burhonwer pfarrll"
+        "a": "one ſpyß můſ ſe",
+        "b": "ane spiß mu sse"
+      },
+      {
+        "op": "equal",
+        "a": "ſin Es wirdts ouch der",
+        "b": "sin Es wirdts ouch der"
+      },
+      {
+        "op": "replace",
+        "a": "Schůlmeiſter",
+        "b": "Schu lmeister"
+      },
+      {
+        "op": "equal",
+        "a": "wol",
+        "b": "wol"
+      },
+      {
+        "op": "replace",
+        "a": "blyben laſ ſen",
+        "b": "bliben lassen"
+      },
+      {
+        "op": "equal",
+        "a": "ſunſt",
+        "b": "Sunst"
+      },
+      {
+        "op": "replace",
+        "a": "můßten",
+        "b": "mu ßten"
+      },
+      {
+        "op": "equal",
+        "a": "wir ouch todten",
+        "b": "wir ouch todten"
+      },
+      {
+        "op": "replace",
+        "a": "vfferwecken",
+        "b": "vfer wecken"
+      },
+      {
+        "op": "equal",
+        "a": "vñ",
+        "b": "vnd"
+      },
+      {
+        "op": "replace",
+        "a": "an dre",
+        "b": "andre"
+      },
+      {
+        "op": "equal",
+        "a": "wunder",
+        "b": "wunder"
+      },
+      {
+        "op": "replace",
+        "a": "thůn",
+        "b": "tu n"
+      },
+      {
+        "op": "equal",
+        "a": "die der Herr",
+        "b": "die der herr"
+      },
+      {
+        "op": "replace",
+        "a": "gewürcket",
+        "b": "gewa rckot"
+      },
+      {
+        "op": "equal",
+        "a": "hat",
+        "b": "hat"
+      },
+      {
+        "op": "replace",
+        "a": "Bichuatter",
+        "b": "Alexius grad"
+      },
+      {
+        "op": "equal",
+        "a": "MArtin",
+        "b": "Martin"
+      },
+      {
+        "op": "replace",
+        "a": "Burger",
+        "b": "buczer"
+      },
+      {
+        "op": "equal",
+        "a": "hat angefangen zů",
+        "b": "hat angefangen zu"
+      },
+      {
+        "op": "replace",
+        "a": "antwurten dz",
+        "b": "andtwurten das"
+      },
+      {
+        "op": "equal",
+        "a": "die Kilch",
+        "b": "die kilch"
+      },
+      {
+        "op": "replace",
+        "a": "nit",
+        "b": "nitt"
+      },
+      {
+        "op": "equal",
+        "a": "verbiete",
+        "b": "verbiete"
+      },
+      {
+        "op": "replace",
+        "a": "fleyſch",
+        "b": "fleisch"
       },
       {
         "op": "equal",
@@ -414,41 +534,71 @@
       },
       {
         "op": "replace",
-        "a": "Sant Gallen G ott",
-        "b": "Santhallen olt"
+        "a": "eſſenn",
+        "b": "essen"
       },
       {
         "op": "equal",
-        "a": "erbarme sich",
-        "b": "erbarme sich"
+        "a": "oder",
+        "b": "oder"
       },
       {
         "op": "replace",
-        "a": "vnser vñd gesågne vns zůn de",
-        "b": "vnnser vnnd gesteneris zunde"
+        "a": "an ders",
+        "b": "anders"
       },
       {
         "op": "equal",
-        "a": "ouch",
-        "b": "ouch"
+        "a": "ſunders Gott",
+        "b": "Sunders gott"
       },
       {
         "op": "replace",
-        "a": "an",
-        "b": "ann"
+        "a": "vonn",
+        "b": "von"
       },
       {
         "op": "equal",
-        "a": "in vnns sin",
-        "b": "In vnns sin"
+        "a": "der",
+        "b": "der"
       },
       {
         "op": "replace",
-        "a": "Göttlich liecht vff das wir erkennind sinen wåg Amen So nun die Cc iij",
-        "b": "go ttlichliecht ff"
+        "a": "ergernuß wågen",
+        "b": "Ergernus wa gen"
+      },
+      {
+        "op": "equal",
+        "a": "Sagt nun das",
+        "b": "Sagt nun Das"
+      },
+      {
+        "op": "replace",
+        "a": "S",
+        "b": "Sant"
+      },
+      {
+        "op": "equal",
+        "a": "Paulus den",
+        "b": "Paulus den"
+      },
+      {
+        "op": "replace",
+        "a": "angezognen",
+        "b": "anzognen"
+      },
+      {
+        "op": "equal",
+        "a": "ſpruch",
+        "b": "spruch"
+      },
+      {
+        "op": "replace",
+        "a": "zun J",
+        "b": "zu n Ro mern am xiiij bedu te vff die schwachen vnd na mme die fu r starck Imm glouben die da alles essen das gott erschaffen hat Hat aber mitt dem noch nitt be wa rt das Ich angezo igt hab Er solt haben bewa rt das dise ding nitt gu t wa ren wann Ich hab Je nitt mer angezogen In Infu rungen diser spru ch dann"
       }
     ],
-    "ops": 33,
+    "ops": 48,
     "truncated": false
   }
 }

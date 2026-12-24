@@ -1,0 +1,554 @@
+{
+  "unit": 192,
+  "pages": {
+    "druck_1528": [
+      214
+    ],
+    "a_v_1444_cyro": [
+      336
+    ]
+  },
+  "alignment_score": 0.2134,
+  "coarse": {
+    "paragraphs": {
+      "a": 2,
+      "b": 1
+    },
+    "counts": {
+      "equal": 0,
+      "replace": 2,
+      "delete": 0,
+      "insert": 0
+    },
+    "similarity": 0.0
+  },
+  "sentences": {
+    "units": 9,
+    "matched": 7,
+    "only_a": 1,
+    "only_b": 1,
+    "similarity": 0.3519,
+    "pairs": [
+      {
+        "op": "only_a",
+        "a": "Die dritt\nDie prieſter von Appenzell\nvnd in jrem namen herr Poley. Die antwurt / Chriſtus für die Erbſünd vnnd\nwürcklich ſünd gelitten /",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "vns selb nitt zuͦschribind / pelagius\npred. apen / die antwurt Chrs fir die Erbsind vnd\nwurcklich sind gelitten / gehoͤrt ist worden\nvon min hern pfarrer /",
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "gehört iſt worden võ\nminem herrn Pfarrer / des bin ich wol in friden\ngott ſye lob / hab das ſelb in vnſerm land nit gehört noch\nvermerckt.",
+        "b": "her des bin ich woll ze\nfriden / got sy globt / hand dzselb nitt\ngehoͤrt [...] noch vermerckt in vnserm land /",
+        "similarity": 0.3043
+      },
+      {
+        "op": "match",
+        "a": "Darnach zů lang zirckel gebrucht in der red / den Botten gehorſam zůſin / bůß zů wircke͂ / iſt hübſchlich\nvormals abgeredt. Verdienſt ſchlaben wir ab /",
+        "b": "darnach\nder lang cirkel brucht in der red den\ngebotten gehorsam ze sin / vnd buͤß wurckend ist\nhuͤpschlich abgred vormals /",
+        "similarity": 0.4
+      },
+      {
+        "op": "match",
+        "a": "aber nitt\ngůte werck / was vß dem bůchſtaben oder geiſt ſye geredt\nleert Paulus in angezognem ſpruch vonn minem herrn\nPfarrer /",
+        "b": "verdienst\nslan wir ab / aber nitt guͤtte werck / was vß den buͦchstaben oder vß den geist\nsy gredt lert paul.",
+        "similarity": 0.3256
+      },
+      {
+        "op": "match",
+        "a": "ſchlacht damit ab / vns dz vermöge͂ / vñ (wie bil\nlich) gibts Chriſto vnſerm heyland zů / vñ wie Petrus in\nder erſten vom glouben /",
+        "b": "in azognen spruch\nvon hern pfarrer / slacht damit ab vns\ndas vermogen / vnd wie billich gibts\nChro vnserm heiland zuͦ /",
+        "similarity": 0.3721
+      },
+      {
+        "op": "match",
+        "a": "darnach in der andern Epiſtel / vonn wercken vß dem glouben geſagt / ſind gůte werck\nhüpſchlich anzeygt / verdienſtlich aber ſyn / iſt nit bewert\nvnd nit geſchriben.",
+        "b": "vnd wie\npe. in der ersten von glouben demnach\nir ep / von wercken vß dem glouben seitt / sind gutte werck hubschlich anzoͤigt /",
+        "similarity": 0.3333
+      },
+      {
+        "op": "match",
+        "a": "Das er den Pſalmen anzogen hatt / ſagt die gantze geſchrifft / liebe / forcht / vnd der glichen / als ſtalt ers in vnſer krefften /",
+        "b": "verdienstlich aber sin ist nitt bewaͤrt\nvnd nitt geschriben / das Er den psal. anzogen hatt seytt die gantz schrifft liebe\nforcht /",
+        "similarity": 0.3721
+      },
+      {
+        "op": "match",
+        "a": "ſo es nit in vns were (wie\nverantwurtiſt) würcken / ſonder der in vnns läbt Chri: ſtus Jeſus",
+        "b": "vnd derglichen / alls stallt ers in vnsern\nwercken so es nitt in vns wer / wie ver// antwurt ist wurcken / sonders der in\nvns lebt chrs Jes. / die werck",
+        "similarity": 0.3556
+      }
+    ]
+  },
+  "fine": {
+    "similarity": 0.4488,
+    "words": {
+      "a": 178,
+      "b": 183
+    },
+    "segments": [
+      {
+        "op": "replace",
+        "a": "Die dritt Die prieſter von Appenzell vnd in jrem namen herr Poley",
+        "b": "vns selb nitt zu schribind pelagius pred apen"
+      },
+      {
+        "op": "equal",
+        "a": "Die antwurt",
+        "b": "die antwurt"
+      },
+      {
+        "op": "replace",
+        "a": "Chriſtus für",
+        "b": "Chrs fir"
+      },
+      {
+        "op": "equal",
+        "a": "die",
+        "b": "die"
+      },
+      {
+        "op": "replace",
+        "a": "Erbſünd vnnd",
+        "b": "Erbsind vnd"
+      },
+      {
+        "op": "equal",
+        "a": "würcklich",
+        "b": "wurcklich"
+      },
+      {
+        "op": "replace",
+        "a": "ſünd",
+        "b": "sind"
+      },
+      {
+        "op": "equal",
+        "a": "gelitten",
+        "b": "gelitten"
+      },
+      {
+        "op": "replace",
+        "a": "gehört",
+        "b": "geho rt"
+      },
+      {
+        "op": "equal",
+        "a": "iſt worden võ",
+        "b": "ist worden von"
+      },
+      {
+        "op": "replace",
+        "a": "minem herrn",
+        "b": "min hern"
+      },
+      {
+        "op": "equal",
+        "a": "Pfarrer",
+        "b": "pfarrer"
+      },
+      {
+        "op": "insert",
+        "a": "",
+        "b": "her"
+      },
+      {
+        "op": "equal",
+        "a": "des bin ich",
+        "b": "des bin ich"
+      },
+      {
+        "op": "replace",
+        "a": "wol in",
+        "b": "woll ze"
+      },
+      {
+        "op": "equal",
+        "a": "friden",
+        "b": "friden"
+      },
+      {
+        "op": "replace",
+        "a": "gott ſye lob hab das ſelb",
+        "b": "got sy globt hand dzselb nitt geho rt noch vermerckt"
+      },
+      {
+        "op": "equal",
+        "a": "in vnſerm land",
+        "b": "in vnserm land"
+      },
+      {
+        "op": "delete",
+        "a": "nit gehört noch vermerckt",
+        "b": ""
+      },
+      {
+        "op": "equal",
+        "a": "Darnach",
+        "b": "darnach"
+      },
+      {
+        "op": "replace",
+        "a": "zů",
+        "b": "der"
+      },
+      {
+        "op": "equal",
+        "a": "lang",
+        "b": "lang"
+      },
+      {
+        "op": "replace",
+        "a": "zirckel gebrucht",
+        "b": "cirkel brucht"
+      },
+      {
+        "op": "equal",
+        "a": "in der red den",
+        "b": "in der red den"
+      },
+      {
+        "op": "replace",
+        "a": "Botten",
+        "b": "gebotten"
+      },
+      {
+        "op": "equal",
+        "a": "gehorſam",
+        "b": "gehorsam"
+      },
+      {
+        "op": "replace",
+        "a": "zůſin bůß zů wircke",
+        "b": "ze sin vnd bu ß wurckend"
+      },
+      {
+        "op": "equal",
+        "a": "iſt",
+        "b": "ist"
+      },
+      {
+        "op": "replace",
+        "a": "hübſchlich",
+        "b": "hu pschlich abgred"
+      },
+      {
+        "op": "equal",
+        "a": "vormals",
+        "b": "vormals"
+      },
+      {
+        "op": "replace",
+        "a": "abgeredt Verdienſt ſchlaben",
+        "b": "verdienst slan"
+      },
+      {
+        "op": "equal",
+        "a": "wir ab aber nitt",
+        "b": "wir ab aber nitt"
+      },
+      {
+        "op": "replace",
+        "a": "gůte",
+        "b": "gu tte"
+      },
+      {
+        "op": "equal",
+        "a": "werck was vß",
+        "b": "werck was vß"
+      },
+      {
+        "op": "replace",
+        "a": "dem bůchſtaben",
+        "b": "den bu chstaben"
+      },
+      {
+        "op": "equal",
+        "a": "oder",
+        "b": "oder"
+      },
+      {
+        "op": "insert",
+        "a": "",
+        "b": "vß den"
+      },
+      {
+        "op": "equal",
+        "a": "geiſt",
+        "b": "geist"
+      },
+      {
+        "op": "replace",
+        "a": "ſye geredt leert Paulus",
+        "b": "sy gredt lert paul"
+      },
+      {
+        "op": "equal",
+        "a": "in",
+        "b": "in"
+      },
+      {
+        "op": "replace",
+        "a": "angezognem",
+        "b": "azognen"
+      },
+      {
+        "op": "equal",
+        "a": "ſpruch",
+        "b": "spruch"
+      },
+      {
+        "op": "replace",
+        "a": "vonn minem herrn",
+        "b": "von hern"
+      },
+      {
+        "op": "equal",
+        "a": "Pfarrer",
+        "b": "pfarrer"
+      },
+      {
+        "op": "replace",
+        "a": "ſchlacht",
+        "b": "slacht"
+      },
+      {
+        "op": "equal",
+        "a": "damit ab vns",
+        "b": "damit ab vns"
+      },
+      {
+        "op": "replace",
+        "a": "dz vermöge",
+        "b": "das vermogen"
+      },
+      {
+        "op": "equal",
+        "a": "vñ wie",
+        "b": "vnd wie"
+      },
+      {
+        "op": "replace",
+        "a": "bil lich",
+        "b": "billich"
+      },
+      {
+        "op": "equal",
+        "a": "gibts",
+        "b": "gibts"
+      },
+      {
+        "op": "replace",
+        "a": "Chriſto",
+        "b": "Chro"
+      },
+      {
+        "op": "equal",
+        "a": "vnſerm",
+        "b": "vnserm"
+      },
+      {
+        "op": "replace",
+        "a": "heyland",
+        "b": "heiland"
+      },
+      {
+        "op": "equal",
+        "a": "zů vñ wie",
+        "b": "zu vnd wie"
+      },
+      {
+        "op": "replace",
+        "a": "Petrus",
+        "b": "pe"
+      },
+      {
+        "op": "equal",
+        "a": "in der erſten",
+        "b": "in der ersten"
+      },
+      {
+        "op": "replace",
+        "a": "vom",
+        "b": "von"
+      },
+      {
+        "op": "equal",
+        "a": "glouben",
+        "b": "glouben"
+      },
+      {
+        "op": "replace",
+        "a": "darnach in der andern Epiſtel vonn",
+        "b": "demnach ir ep von"
+      },
+      {
+        "op": "equal",
+        "a": "wercken vß dem glouben",
+        "b": "wercken vß dem glouben"
+      },
+      {
+        "op": "replace",
+        "a": "geſagt",
+        "b": "seitt"
+      },
+      {
+        "op": "equal",
+        "a": "ſind",
+        "b": "sind"
+      },
+      {
+        "op": "replace",
+        "a": "gůte",
+        "b": "gutte"
+      },
+      {
+        "op": "equal",
+        "a": "werck",
+        "b": "werck"
+      },
+      {
+        "op": "replace",
+        "a": "hüpſchlich anzeygt",
+        "b": "hubschlich anzo igt"
+      },
+      {
+        "op": "equal",
+        "a": "verdienſtlich aber",
+        "b": "verdienstlich aber"
+      },
+      {
+        "op": "replace",
+        "a": "ſyn",
+        "b": "sin"
+      },
+      {
+        "op": "equal",
+        "a": "iſt",
+        "b": "ist"
+      },
+      {
+        "op": "replace",
+        "a": "nit bewert",
+        "b": "nitt bewa rt"
+      },
+      {
+        "op": "equal",
+        "a": "vnd",
+        "b": "vnd"
+      },
+      {
+        "op": "replace",
+        "a": "nit",
+        "b": "nitt"
+      },
+      {
+        "op": "equal",
+        "a": "geſchriben Das er den",
+        "b": "geschriben das Er den"
+      },
+      {
+        "op": "replace",
+        "a": "Pſalmen",
+        "b": "psal"
+      },
+      {
+        "op": "equal",
+        "a": "anzogen hatt",
+        "b": "anzogen hatt"
+      },
+      {
+        "op": "replace",
+        "a": "ſagt",
+        "b": "seytt"
+      },
+      {
+        "op": "equal",
+        "a": "die",
+        "b": "die"
+      },
+      {
+        "op": "replace",
+        "a": "gantze geſchrifft",
+        "b": "gantz schrifft"
+      },
+      {
+        "op": "equal",
+        "a": "liebe forcht vnd",
+        "b": "liebe forcht vnd"
+      },
+      {
+        "op": "replace",
+        "a": "der glichen als ſtalt",
+        "b": "derglichen alls stallt"
+      },
+      {
+        "op": "equal",
+        "a": "ers in",
+        "b": "ers in"
+      },
+      {
+        "op": "replace",
+        "a": "vnſer krefften",
+        "b": "vnsern wercken"
+      },
+      {
+        "op": "equal",
+        "a": "ſo es",
+        "b": "so es"
+      },
+      {
+        "op": "replace",
+        "a": "nit",
+        "b": "nitt"
+      },
+      {
+        "op": "equal",
+        "a": "in vns",
+        "b": "in vns"
+      },
+      {
+        "op": "replace",
+        "a": "were",
+        "b": "wer"
+      },
+      {
+        "op": "equal",
+        "a": "wie",
+        "b": "wie"
+      },
+      {
+        "op": "replace",
+        "a": "verantwurtiſt",
+        "b": "ver antwurt ist"
+      },
+      {
+        "op": "equal",
+        "a": "würcken",
+        "b": "wurcken"
+      },
+      {
+        "op": "replace",
+        "a": "ſonder",
+        "b": "sonders"
+      },
+      {
+        "op": "equal",
+        "a": "der in",
+        "b": "der in"
+      },
+      {
+        "op": "replace",
+        "a": "vnns läbt Chri ſtus Jeſus",
+        "b": "vns lebt chrs Jes die werck"
+      }
+    ],
+    "ops": 46,
+    "truncated": false
+  }
+}

@@ -2,118 +2,130 @@
   "unit": 171,
   "pages": {
     "druck_1528": [
-      352
+      190
     ],
     "a_v_1446_ruemlang": [
-      399
+      217
     ]
   },
-  "alignment_score": 0.1442,
+  "alignment_score": 0.2922,
   "coarse": {
     "paragraphs": {
-      "a": 8,
+      "a": 4,
       "b": 1
     },
     "counts": {
       "equal": 0,
-      "replace": 8,
+      "replace": 4,
       "delete": 0,
       "insert": 0
     },
     "similarity": 0.0
   },
   "sentences": {
-    "units": 12,
-    "matched": 3,
-    "only_a": 5,
-    "only_b": 4,
-    "similarity": 0.3909,
+    "units": 14,
+    "matched": 7,
+    "only_a": 4,
+    "only_b": 3,
+    "similarity": 0.3959,
     "pairs": [
       {
+        "op": "only_a",
+        "a": "Die ander\nButzer+\n\nDarum ſo volget/ dz\nnit ſin mag/ die ſoͤlichs gebotten hat/ vñ wil ich\nein klaren silogiſmum vß den worten Pauli ſezenn.",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_a",
+        "a": "Welich die Le vnnd ſpyß verbieten/ ſind vom glouben\nabgetretten/ vnd bringend tuͤfels ler. Die Concilia vnd\nPrelaten/ ſo jr fuͤr Chriſtlich Kilch zellen/",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_a",
+        "a": "habend ſpyß\nvnd Le verbotten/ darum ſy vom glouben abgetretten/ vnd dhein Chriſtlich Kilch gewaͤſen. Bichtuatter+\n\nSo man ie der kuͤrze der red begaͤrt/",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "Butzer / Darumb So volgett Sagend wir Das dises\ndie Christenlich kilch nitt sin mag die Sölichs\ngebotten hatt und wil ouch üch ein claren Silogiß //",
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "mum uß den worten pauli setzen / Weliche\nee und Spiß verbieten sind vom glouben ab // Silogißmus / getretten und bringend tüfels ler /",
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "die Concilien\nund prelaten So ir für Christenliche kilchen zellen\nhaben Spisen und Ee verbotten / Darumb sind\nSi vom glouben abgetretten und kein\nChristenliche kilch gewesen /",
+        "similarity": 0.0
+      },
+      {
         "op": "match",
-        "a": "Die vierde\n\nwird iſt min fleyſch/zc. Wann nach minem verſtand/ſo\nmoͤcht das nach vßlegung der Luteriſchen art/biß har\ngediſputiert nit zuͦdienen:",
-        "b": "Buchstab. Der tranß Lopationensis, dienend\nund wol uff die wort, das si das brot\ndas ich üch geben wirt, ist min flaisch\nwann nach minem pffand, so moͤcht\ndas nach ußlegung der luterischen art\nbescher, vererpietiert, mit zuͦ denen verglichen.",
-        "similarity": 0.4776
+        "a": "in 8 ſo ſchwaͤ\nren ſach/ ſo wil ich kuͤrzlich vff die red Martini\nBuzers/ alſo anwurt geben/ Das die ſazunge\nder heilige Chriſtenlichen Kilchen/",
+        "b": "Bichinger / So man ie der kürtze / der red / sovil begerett\nSo wil ich kurtzlich uff die red Martini\nbutzers also antwurt gen Das die satzungen der\nhelgen Christenlichen kilchen /",
+        "similarity": 0.5091
       },
       {
         "op": "match",
-        "a": "dergliche die wort des Nacht\nmals/ſo man die ſelbigen on alle gloß ſoll halten/wirt dz\nbrot nit me/ſonder die geſtalt geſehen/zc.",
-        "b": "diß ware deß nacht als so man dieselbigē\nan alle glosz, so (halten) wirt, das byr nitt\nmir sonder die gestalten geſecbnn .",
-        "similarity": 0.3404
+        "a": "die da ſind von abbruch\nder ſpyß/ der Le/ der Feſt/ vnd ander derglychen/ voͤ der\nheiligen Chriſtliche Kilche geſetzt/",
+        "b": "die da Sind von\nabpruch der Spiß / der Ee / der vest / unnd\nander derglichen / von der helgen Christenlichen\nkilchen gesetzt /",
+        "similarity": 0.5
+      },
+      {
+        "op": "match",
+        "a": "nit ſind ſazunge der\nvngloͤubigen/ noch der tuͤfel/ ſunders in der ſchrifft inge\nmein/ fuͤr guͦt gehaltẽ/",
+        "b": "nitt sind / Satzungen der unglöubigen\nnoch der Tüfel / Sonder in der schrifft im\ngemein / für guͦt gehalten und durch die Christen\nlichen uff ziten /",
+        "similarity": 0.3913
+      },
+      {
+        "op": "match",
+        "a": "vnd durch die Chriſtliche Kilche/ vff zyten/ perſonen/ vernuͤnfftigklich vñ rechtenklich ge\nordnet. Das aber diſe ſtuͦck/ vnd was derglichen moͤchte\nſin/",
+        "b": "personen / vernüfftencklichen\nkilchen / und rechtencklich geordnett / das aber / dise stück\nund was der glichen möchten sin / in der\nschrifft gegründt sind /",
+        "similarity": 0.3043
+      },
+      {
+        "op": "match",
+        "a": "in der ſchrifft gegruͤndet ſind/ das haben wir an vil or\nten. Des in ſunderheit zuͦ bewaͤren von allen ſtuͦcken/",
+        "b": "Das haben wir an vil\norten / daß insunderheit zuͦ bewärung bewären / von\nAllen stucken / das wurd zuͦ lang / Jtz wil aber\nettlichs /",
+        "similarity": 0.3556
+      },
+      {
+        "op": "match",
+        "a": "dz\nwurde zelang. Ich wil aber danocht etliche beſtimen/ vñ\ndie ort anzeigẽ/ da die ſelben fuͤr guͦt geachtet ſind/",
+        "b": "bestimen bestimmen / und die ort anzöugen / da die\nselben für guͦt geachtet sind / In der hoffnung / ein ietlicher frommer guter gehorsamer christen\nwerde sich Sölcher ordnung der Christenheit\nnitt beschweren /",
+        "similarity": 0.3774
       },
       {
         "op": "only_a",
-        "a": "Zwingli\n\nHieuoꝛ am\n107.108. vñ 109\nblatt. DAs ort Johannis am vj. Cap. Jſt daoben gnuͦg\nerklärt/das Chriſtus die wort da er geredt hat\nJch bin das läbendig brott/hatt wöllen vßle=\ngen wie ſy zeuerſton wären/vñ hat alſo geredt.",
+        "a": "in hoff\nnung/ ein yetlicher fromer gehorſamer Chriſt/ werde ſich\nſoͤlicher ordnuͤg der Chriſtenheit nit beſchwaͤren/ in dem\nh̊ truͤwẽ/",
         "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "Zwitschly das in xi s. ist da ùber zuͦ gendn̄\ndes thurn der wort, da er gerett hatt\ndas bin das lebendig botten.",
         "similarity": 0.0
       },
       {
         "op": "match",
-        "a": "Vnd dz\nbrot aber/das ich uͤch geben wird/iſt min fleyſch/das ich\nvmb das läben der welt geben wird.",
-        "b": "Hat wellen\nwern\nußlegen, wie si zuͦ vorstan und\nuffe gerett, und des brot aber, das ich\nüch yeben werd, ist min fleisch das ich\numb leben den welt geben werd, nun\nhatt er sinem lechman nitt zuͦ essen geben.",
-        "similarity": 0.3548
-      },
-      {
-        "op": "only_a",
-        "a": "Nun hatt er ſinen\nlychnam nit zuͦ eſſen geben vmb das läben der welt/ſon=\nder in tod. Daruß volgt dz er da ſelben nit redt/von ze=\neſſendem fleiſch/ſonders von deßſterbendẽ oder gecruͤtzige\nten/daruon gnuͦg geleſen iſt/wir geben ouch den worten\nkein gloß/ſonder wir leeren die wort Gottes vß Gottes\nworten verſton.",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_a",
-        "a": "Buͦchſtab\n\nDEwyl wir das vj. Capitel Johannis vff Son=\nſtag verſchine͂/vff beyd Parthyen gegen einan\nderen erluͤtert.",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_a",
-        "a": "Laß ichs by miner antwurt da=\nſelbs gegebe͂ beliben. Sag wyter zuͦ beſchluß dißer ſchluß=\nred. Siewyl das Mandat dißer Diſputation luter/das\nman ſoll die dunckle wort mit hällen gſchrifften vßlegen\nvnd erkläre͂.",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_a",
-        "a": "Siewyl nun die vier Euangeliſte͂ vñ Pau\nlus ſo eintrechtengklich ſchriben/wil ich mich den ſelbige͂\nvnderwirffig machen. Zwingli",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "umb das läben der welt senden in reden\ndains volgs, doch daselber nitt rett von\nbeschenden fleisch , sonder von dem sterbenden\noch gekrüntzgeten, dann guͦg gesert ist.",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "wir gebend ouch den worten kein gheß, sonder\nwir kommen, da wern gottes usswegn̄, gottes\nwusten. Burgstab. Hiervil wer, das si capittel, jörg uff\nDonstag usst etc.",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "Uff beid partien gegen\naudere reludat. Lasß gots bi meyer antwurt\ndaselbs geben beliben , sagen wen zu eim\nbeschluß diesen Schluss und diewol des\nMandat dieser Disputation luter",
-        "similarity": 0.0
+        "a": "dz der regierer der heilig geiſt/ die heilige Chriſtli\nchen Kilche/ zuͦ ſeiner beſchwaͤrlichẽ oð vnbillichẽ ſazung\nleyte oder wyſe. Des fleiſchaͤſſens halb/ hat die heilige ge-\nſchrifft",
+        "b": "in dem vertrüwen das der\nregierer der heilig geist / die helgen Christenlichen\nkilchen zuͦ keiner beschwerlichen oder unbillichen",
+        "similarity": 0.3333
       }
     ]
   },
   "fine": {
-    "similarity": 0.3493,
+    "similarity": 0.4764,
     "words": {
-      "a": 249,
-      "b": 209
+      "a": 270,
+      "b": 238
     },
     "segments": [
       {
         "op": "insert",
         "a": "",
-        "b": "Buchstab Der tranß Lopationensis dienend und wol uff"
+        "b": "Butzer Darumb So volgett Sagend wir Das dises"
       },
       {
         "op": "equal",
@@ -122,318 +134,348 @@
       },
       {
         "op": "replace",
-        "a": "vierde wird",
-        "b": "wort das si das brot das ich üch geben wirt"
+        "a": "ander Butzer Darum ſo volget dz nit",
+        "b": "Christenlich kilch nitt"
       },
       {
         "op": "equal",
-        "a": "iſt min",
-        "b": "ist min"
+        "a": "ſin mag die",
+        "b": "sin mag die"
       },
       {
         "op": "replace",
-        "a": "fleyſch zc",
-        "b": "flaisch"
+        "a": "ſo lichs",
+        "b": "Sölichs"
       },
       {
         "op": "equal",
-        "a": "Wann nach minem",
-        "b": "wann nach minem"
+        "a": "gebotten",
+        "b": "gebotten"
       },
       {
         "op": "replace",
-        "a": "verſtand",
-        "b": "pffand"
+        "a": "hat vn",
+        "b": "hatt und"
       },
       {
         "op": "equal",
-        "a": "ſo mo cht das nach vßlegung der Luteriſchen art",
-        "b": "so mo cht das nach ußlegung der luterischen art"
+        "a": "wil",
+        "b": "wil"
       },
       {
         "op": "replace",
-        "a": "biß har gediſputiert nit",
-        "b": "bescher vererpietiert mit"
+        "a": "ich",
+        "b": "ouch üch"
       },
       {
         "op": "equal",
-        "a": "zu",
-        "b": "zu"
+        "a": "ein",
+        "b": "ein"
       },
       {
         "op": "replace",
-        "a": "dienen dergliche die wort des",
-        "b": "denen verglichen diß ware deß"
+        "a": "klaren silogiſmum",
+        "b": "claren Silogiß mum"
       },
       {
         "op": "equal",
-        "a": "Nacht",
-        "b": "nacht"
+        "a": "vß den worten Pauli",
+        "b": "uß den worten pauli"
       },
       {
         "op": "replace",
-        "a": "mals",
-        "b": "als"
+        "a": "ſezenn Welich die Le vnnd ſpyß",
+        "b": "setzen Weliche ee und Spiß"
       },
       {
         "op": "equal",
-        "a": "ſo man",
-        "b": "so man"
+        "a": "verbieten ſind vom glouben",
+        "b": "verbieten sind vom glouben"
       },
       {
         "op": "replace",
-        "a": "die ſelbigen on",
-        "b": "dieselbige an"
+        "a": "abgetretten",
+        "b": "ab Silogißmus getretten"
       },
       {
         "op": "equal",
-        "a": "alle",
-        "b": "alle"
+        "a": "vnd bringend",
+        "b": "und bringend"
       },
       {
         "op": "replace",
-        "a": "gloß ſoll",
-        "b": "glosz so"
+        "a": "tu fels",
+        "b": "tüfels"
       },
       {
         "op": "equal",
-        "a": "halten wirt",
-        "b": "halten wirt"
+        "a": "ler Die",
+        "b": "ler die"
       },
       {
         "op": "replace",
-        "a": "dz brot nit me",
-        "b": "das byr nitt mir"
+        "a": "Concilia",
+        "b": "Concilien"
       },
       {
         "op": "equal",
-        "a": "ſonder die",
-        "b": "sonder die"
+        "a": "vnd Prelaten ſo jr",
+        "b": "und prelaten So ir"
       },
       {
         "op": "replace",
-        "a": "geſtalt geſehen zc Zwingli Hieuoꝛ am 107 108 vñ 109 blatt",
-        "b": "gestalten geſecbnn Zwitschly"
+        "a": "fu r Chriſtlich Kilch",
+        "b": "für Christenliche kilchen"
       },
       {
         "op": "equal",
-        "a": "DAs",
-        "b": "das"
+        "a": "zellen",
+        "b": "zellen"
       },
       {
         "op": "replace",
-        "a": "ort Johannis am vj Cap Jſt daoben gnu g erklärt das Chriſtus die",
-        "b": "in xi s ist da ùber zu gendn des thurn der"
+        "a": "habend ſpyß",
+        "b": "haben Spisen"
       },
       {
         "op": "equal",
-        "a": "wort da er",
-        "b": "wort da er"
-      },
-      {
-        "op": "replace",
-        "a": "geredt hat Jch",
-        "b": "gerett hatt das"
-      },
-      {
-        "op": "equal",
-        "a": "bin das",
-        "b": "bin das"
-      },
-      {
-        "op": "replace",
-        "a": "läbendig brott hatt wöllen vßle gen",
-        "b": "lebendig botten Hat wellen wern ußlegen"
-      },
-      {
-        "op": "equal",
-        "a": "wie",
-        "b": "wie"
-      },
-      {
-        "op": "replace",
-        "a": "ſy zeuerſton wären",
-        "b": "si zu vorstan"
-      },
-      {
-        "op": "equal",
-        "a": "vñ",
+        "a": "vnd",
         "b": "und"
       },
       {
         "op": "replace",
-        "a": "hat alſo geredt Vnd dz",
-        "b": "uffe gerett und des"
+        "a": "Le",
+        "b": "Ee"
       },
       {
         "op": "equal",
-        "a": "brot aber das ich",
-        "b": "brot aber das ich"
+        "a": "verbotten",
+        "b": "verbotten"
       },
       {
         "op": "replace",
-        "a": "u ch geben wird",
-        "b": "üch yeben werd"
+        "a": "darum ſy",
+        "b": "Darumb sind Si"
       },
       {
         "op": "equal",
-        "a": "iſt min",
-        "b": "ist min"
+        "a": "vom glouben abgetretten vnd",
+        "b": "vom glouben abgetretten und"
       },
       {
         "op": "replace",
-        "a": "fleyſch",
-        "b": "fleisch"
+        "a": "dhein Chriſtlich",
+        "b": "kein Christenliche"
       },
       {
         "op": "equal",
-        "a": "das ich vmb",
-        "b": "das ich umb"
+        "a": "Kilch",
+        "b": "kilch"
       },
       {
         "op": "replace",
-        "a": "das läben der",
-        "b": "leben den"
+        "a": "gewa ſen Bichtuatter",
+        "b": "gewesen Bichinger"
       },
       {
         "op": "equal",
-        "a": "welt geben",
-        "b": "welt geben"
+        "a": "So man ie der",
+        "b": "So man ie der"
       },
       {
         "op": "replace",
-        "a": "wird",
-        "b": "werd"
+        "a": "ku rze",
+        "b": "kürtze"
       },
       {
         "op": "equal",
-        "a": "Nun hatt er",
-        "b": "nun hatt er"
+        "a": "der red",
+        "b": "der red"
       },
       {
         "op": "replace",
-        "a": "ſinen lychnam nit",
-        "b": "sinem lechman nitt"
+        "a": "bega rt in 8 ſo ſchwa ren ſach",
+        "b": "sovil begerett"
       },
       {
         "op": "equal",
-        "a": "zu eſſen geben vmb das läben der welt",
-        "b": "zu essen geben umb das läben der welt"
+        "a": "ſo wil ich",
+        "b": "So wil ich"
       },
       {
         "op": "replace",
-        "a": "ſon der",
-        "b": "senden"
+        "a": "ku rzlich",
+        "b": "kurtzlich"
       },
       {
         "op": "equal",
-        "a": "in",
-        "b": "in"
+        "a": "vff die red Martini",
+        "b": "uff die red Martini"
       },
       {
         "op": "replace",
-        "a": "tod Daruß volgt dz er da ſelben nit redt",
-        "b": "reden dains volgs doch daselber nitt rett"
+        "a": "Buzers",
+        "b": "butzers"
       },
       {
         "op": "equal",
-        "a": "von",
-        "b": "von"
+        "a": "alſo",
+        "b": "also"
       },
       {
         "op": "replace",
-        "a": "ze eſſendem",
-        "b": "beschenden"
+        "a": "anwurt geben",
+        "b": "antwurt gen"
       },
       {
         "op": "equal",
-        "a": "fleiſch",
-        "b": "fleisch"
+        "a": "Das die",
+        "b": "Das die"
       },
       {
         "op": "replace",
-        "a": "ſonders",
-        "b": "sonder"
+        "a": "ſazunge",
+        "b": "satzungen"
       },
       {
         "op": "equal",
-        "a": "von",
-        "b": "von"
+        "a": "der",
+        "b": "der"
       },
       {
         "op": "replace",
-        "a": "deßſterbendẽ oder gecru tzige ten daruon gnu",
-        "b": "dem sterbenden och gekrüntzgeten dann gu"
+        "a": "heilige",
+        "b": "helgen"
       },
       {
         "op": "equal",
-        "a": "g",
-        "b": "g"
+        "a": "Chriſtenlichen Kilchen die da ſind von",
+        "b": "Christenlichen kilchen die da Sind von"
       },
       {
         "op": "replace",
-        "a": "geleſen",
-        "b": "gesert"
+        "a": "abbruch",
+        "b": "abpruch"
       },
       {
         "op": "equal",
-        "a": "iſt wir",
-        "b": "ist wir"
+        "a": "der",
+        "b": "der"
       },
       {
         "op": "replace",
-        "a": "geben",
-        "b": "gebend"
+        "a": "ſpyß",
+        "b": "Spiß"
       },
       {
         "op": "equal",
-        "a": "ouch den worten kein",
-        "b": "ouch den worten kein"
+        "a": "der",
+        "b": "der"
       },
       {
         "op": "replace",
-        "a": "gloß",
-        "b": "gheß"
+        "a": "Le",
+        "b": "Ee"
       },
       {
         "op": "equal",
-        "a": "ſonder wir",
-        "b": "sonder wir"
+        "a": "der",
+        "b": "der"
       },
       {
         "op": "replace",
-        "a": "leeren die wort",
-        "b": "kommen da wern"
+        "a": "Feſt vnd",
+        "b": "vest unnd"
       },
       {
         "op": "equal",
-        "a": "Gottes",
-        "b": "gottes"
+        "a": "ander",
+        "b": "ander"
       },
       {
         "op": "replace",
-        "a": "vß",
-        "b": "usswegn"
+        "a": "derglychen vo",
+        "b": "derglichen von"
       },
       {
         "op": "equal",
-        "a": "Gottes",
-        "b": "gottes"
+        "a": "der",
+        "b": "der"
       },
       {
         "op": "replace",
-        "a": "worten verſton Bu chſtab DEwyl wir",
-        "b": "wusten Burgstab Hiervil wer"
+        "a": "heiligen Chriſtliche Kilche",
+        "b": "helgen Christenlichen kilchen"
       },
       {
         "op": "equal",
-        "a": "das",
-        "b": "das"
+        "a": "geſetzt",
+        "b": "gesetzt"
       },
       {
         "op": "replace",
-        "a": "vj Capitel Johannis",
-        "b": "si capittel jörg"
+        "a": "nit",
+        "b": "nitt"
+      },
+      {
+        "op": "equal",
+        "a": "ſind",
+        "b": "sind"
+      },
+      {
+        "op": "replace",
+        "a": "ſazunge",
+        "b": "Satzungen"
+      },
+      {
+        "op": "equal",
+        "a": "der",
+        "b": "der"
+      },
+      {
+        "op": "replace",
+        "a": "vnglo ubigen",
+        "b": "unglöubigen"
+      },
+      {
+        "op": "equal",
+        "a": "noch der",
+        "b": "noch der"
+      },
+      {
+        "op": "replace",
+        "a": "tu fel ſunders",
+        "b": "Tüfel Sonder"
+      },
+      {
+        "op": "equal",
+        "a": "in der ſchrifft",
+        "b": "in der schrifft"
+      },
+      {
+        "op": "replace",
+        "a": "inge mein fu r",
+        "b": "im gemein für"
+      },
+      {
+        "op": "equal",
+        "a": "gu t",
+        "b": "gu t"
+      },
+      {
+        "op": "replace",
+        "a": "gehalte",
+        "b": "gehalten"
+      },
+      {
+        "op": "equal",
+        "a": "vnd durch die",
+        "b": "und durch die"
+      },
+      {
+        "op": "replace",
+        "a": "Chriſtliche Kilche",
+        "b": "Christen lichen"
       },
       {
         "op": "equal",
@@ -442,48 +484,58 @@
       },
       {
         "op": "replace",
-        "a": "Son ſtag verſchine",
-        "b": "Donstag usst etc"
+        "a": "zyten",
+        "b": "ziten"
       },
       {
         "op": "equal",
-        "a": "vff",
-        "b": "Uff"
+        "a": "perſonen",
+        "b": "personen"
       },
       {
         "op": "replace",
-        "a": "beyd Parthyen",
-        "b": "beid partien"
+        "a": "vernu nfftigklich vn rechtenklich ge ordnet",
+        "b": "vernüfftencklichen kilchen und rechtencklich geordnett"
       },
       {
         "op": "equal",
-        "a": "gegen",
-        "b": "gegen"
+        "a": "Das aber diſe",
+        "b": "das aber dise"
       },
       {
         "op": "replace",
-        "a": "einan deren erlu tert Laß ichs by miner",
-        "b": "audere reludat Lasß gots bi meyer"
+        "a": "ſtu ck",
+        "b": "stück"
       },
       {
         "op": "equal",
-        "a": "antwurt",
-        "b": "antwurt"
+        "a": "vnd was",
+        "b": "und was"
       },
       {
         "op": "replace",
-        "a": "da ſelbs gegebe",
-        "b": "daselbs geben"
+        "a": "derglichen mo chte",
+        "b": "der glichen möchten"
       },
       {
         "op": "equal",
-        "a": "beliben",
-        "b": "beliben"
+        "a": "ſin in der ſchrifft",
+        "b": "sin in der schrifft"
       },
       {
         "op": "replace",
-        "a": "Sag wyter",
-        "b": "sagen wen"
+        "a": "gegru ndet",
+        "b": "gegründt"
+      },
+      {
+        "op": "equal",
+        "a": "ſind das haben wir an vil",
+        "b": "sind Das haben wir an vil"
+      },
+      {
+        "op": "replace",
+        "a": "or ten Des in ſunderheit",
+        "b": "orten daß insunderheit"
       },
       {
         "op": "equal",
@@ -491,42 +543,152 @@
         "b": "zu"
       },
       {
-        "op": "insert",
-        "a": "",
-        "b": "eim"
+        "op": "replace",
+        "a": "bewa ren",
+        "b": "bewärung bewären"
       },
       {
         "op": "equal",
-        "a": "beſchluß",
-        "b": "beschluß"
+        "a": "von allen",
+        "b": "von Allen"
       },
       {
         "op": "replace",
-        "a": "dißer ſchluß red Siewyl das",
-        "b": "diesen Schluss und diewol des"
+        "a": "ſtu cken dz wurde zelang Ich",
+        "b": "stucken das wurd zu lang Jtz"
       },
       {
         "op": "equal",
-        "a": "Mandat",
-        "b": "Mandat"
+        "a": "wil aber",
+        "b": "wil aber"
       },
       {
         "op": "replace",
-        "a": "dißer",
-        "b": "dieser"
+        "a": "danocht etliche",
+        "b": "ettlichs"
       },
       {
         "op": "equal",
-        "a": "Diſputation luter",
-        "b": "Disputation luter"
+        "a": "beſtimen",
+        "b": "bestimen"
       },
       {
-        "op": "delete",
-        "a": "das man ſoll die dunckle wort mit hällen gſchrifften vßlegen vnd erkläre Siewyl nun die vier Euangeliſte vñ Pau lus ſo eintrechtengklich ſchriben wil ich mich den ſelbige vnderwirffig machen Zwingli",
-        "b": ""
+        "op": "replace",
+        "a": "vn",
+        "b": "bestimmen und"
+      },
+      {
+        "op": "equal",
+        "a": "die ort",
+        "b": "die ort"
+      },
+      {
+        "op": "replace",
+        "a": "anzeige",
+        "b": "anzöugen"
+      },
+      {
+        "op": "equal",
+        "a": "da die ſelben",
+        "b": "da die selben"
+      },
+      {
+        "op": "replace",
+        "a": "fu r",
+        "b": "für"
+      },
+      {
+        "op": "equal",
+        "a": "gu t geachtet ſind in",
+        "b": "gu t geachtet sind In"
+      },
+      {
+        "op": "replace",
+        "a": "hoff nung",
+        "b": "der hoffnung"
+      },
+      {
+        "op": "equal",
+        "a": "ein",
+        "b": "ein"
+      },
+      {
+        "op": "replace",
+        "a": "yetlicher fromer",
+        "b": "ietlicher frommer guter"
+      },
+      {
+        "op": "equal",
+        "a": "gehorſamer",
+        "b": "gehorsamer"
+      },
+      {
+        "op": "replace",
+        "a": "Chriſt",
+        "b": "christen"
+      },
+      {
+        "op": "equal",
+        "a": "werde ſich",
+        "b": "werde sich"
+      },
+      {
+        "op": "replace",
+        "a": "ſo licher ordnu g",
+        "b": "Sölcher ordnung"
+      },
+      {
+        "op": "equal",
+        "a": "der Chriſtenheit",
+        "b": "der Christenheit"
+      },
+      {
+        "op": "replace",
+        "a": "nit beſchwa ren",
+        "b": "nitt beschweren"
+      },
+      {
+        "op": "equal",
+        "a": "in dem",
+        "b": "in dem"
+      },
+      {
+        "op": "replace",
+        "a": "h tru we dz",
+        "b": "vertrüwen das"
+      },
+      {
+        "op": "equal",
+        "a": "der regierer der heilig geiſt die",
+        "b": "der regierer der heilig geist die"
+      },
+      {
+        "op": "replace",
+        "a": "heilige Chriſtli chen Kilche",
+        "b": "helgen Christenlichen kilchen"
+      },
+      {
+        "op": "equal",
+        "a": "zu",
+        "b": "zu"
+      },
+      {
+        "op": "replace",
+        "a": "ſeiner beſchwa rliche oð vnbilliche ſazung leyte",
+        "b": "keiner beschwerlichen"
+      },
+      {
+        "op": "equal",
+        "a": "oder",
+        "b": "oder"
+      },
+      {
+        "op": "replace",
+        "a": "wyſe Des fleiſcha ſſens halb hat die heilige ge ſchrifft",
+        "b": "unbillichen"
       }
     ],
-    "ops": 42,
+    "ops": 57,
     "truncated": false
   }
 }

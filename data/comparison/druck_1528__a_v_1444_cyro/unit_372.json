@@ -1,0 +1,400 @@
+{
+  "unit": 372,
+  "pages": {
+    "druck_1528": [
+      395
+    ],
+    "a_v_1444_cyro": [
+      633
+    ]
+  },
+  "alignment_score": 0.1414,
+  "coarse": {
+    "paragraphs": {
+      "a": 1,
+      "b": 1
+    },
+    "counts": {
+      "equal": 0,
+      "replace": 1,
+      "delete": 0,
+      "insert": 0
+    },
+    "similarity": 0.0
+  },
+  "sentences": {
+    "units": 10,
+    "matched": 2,
+    "only_a": 5,
+    "only_b": 3,
+    "similarity": 0.387,
+    "pairs": [
+      {
+        "op": "match",
+        "a": "Schlußred. CXC\nDannberger\nPaulus der heylig Apostel redt/namlichenn/das der\nhoch vnd obrest Priester/werde bitten für die sünd\nder menschen.",
+        "b": "Styffel\nPaulus der h. apo. redt namlichen das\nder hoch vnd oberst priester werde bitten\nfuͤr die suͤnd d mentschen d hatt ouch veranzougt\nbezuget d allt testa.",
+        "similarity": 0.4231
+      },
+      {
+        "op": "only_a",
+        "a": "Das hat ouch bezüget das alt Testa\nment/Numeri.xvj.Sañ Aaron was ein Priester des al\nten Testaments/welcher gestanden ist zwüschen den lä\nbenden vnd todten/vnd hat gebätten.zc.",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_a",
+        "a": "Berchtoldus Haller. DAs W. Hans anzücht/von dem gebätt Aarons/ ist alles in Christo erfüllt/wie in disem fünfften ca\npitel glych volgt:",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "num. 16 / wan\naaron was ein pster des allten testamt\nwelcher gestanden ist etc. vnd hatt gebett\nBecht. Was meyster hanns anzuͤcht von\ndem bett aarons ist alles in chro er//",
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "fuͤllt wie in disem 5. cap. glich vol// gett vnnd er hatt am tag sins fleischs\nStyffell / Jch blyb bym text /",
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "Vnd er hat am tag sins fleischs.zc. Text verlesen. Dannberger. Jch blyb by dem Text. Berchtoldus. Jch ouch. Büchstab\nJn anfang diser Schlußred/võ hern Berchtolde\nyngefürt/hab ich noch nit gar bantwurt, Sag al=\nso:",
+        "b": "becht / vnd Jch ouch\nbuchst. Den anfang diser slußred von\nhern bechtol. ingefuͤrt hab ich noch nitt gar vergriffen [...] /",
+        "similarity": 0.3509
+      },
+      {
+        "op": "only_a",
+        "a": "Der gegenwurff/dz der Opffrer besser sin müß/ dann das geopffret wirt/Jst one schrifft/dann niendert\nstade mit vßgetruckten worten/das Abel besser syeg sin\ndann das er geopffret hat:",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_a",
+        "a": "dann in solicher gestalt/wurde\nkein sündender priester dözffe töuffen: so doch der Touff\nbesser ist/dann der Touffer. So hat Maria die müter/",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_a",
+        "a": "Christum in tempel vffgeopffret/ist doch nit besser gsin/ dann Christus. Berchtoldus. SEr Schülmeister herr fälicher ynred wol geradte/ dañ sy nüt wid die schlußred vermag. Jch frag in/ wz Abel geopffret hab. Bbb ij",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "sag allso\nd gegen wurff d der opferer besser\nsin muͤss dan d geopfert wirt\nJst an gschrifft wan nienan stat\nmitt ußgedruckten worten d abell",
+        "similarity": 0.0
+      }
+    ]
+  },
+  "fine": {
+    "similarity": 0.3343,
+    "words": {
+      "a": 204,
+      "b": 131
+    },
+    "segments": [
+      {
+        "op": "replace",
+        "a": "Schlußred CXC Dannberger",
+        "b": "Styffel"
+      },
+      {
+        "op": "equal",
+        "a": "Paulus der",
+        "b": "Paulus der"
+      },
+      {
+        "op": "replace",
+        "a": "heylig Apostel",
+        "b": "h apo"
+      },
+      {
+        "op": "equal",
+        "a": "redt",
+        "b": "redt"
+      },
+      {
+        "op": "replace",
+        "a": "namlichenn",
+        "b": "namlichen"
+      },
+      {
+        "op": "equal",
+        "a": "das der hoch vnd",
+        "b": "das der hoch vnd"
+      },
+      {
+        "op": "replace",
+        "a": "obrest",
+        "b": "oberst"
+      },
+      {
+        "op": "equal",
+        "a": "Priester werde bitten",
+        "b": "priester werde bitten"
+      },
+      {
+        "op": "replace",
+        "a": "für",
+        "b": "fu r"
+      },
+      {
+        "op": "equal",
+        "a": "die",
+        "b": "die"
+      },
+      {
+        "op": "replace",
+        "a": "sünd der menschen Das hat",
+        "b": "su nd d mentschen d hatt"
+      },
+      {
+        "op": "equal",
+        "a": "ouch",
+        "b": "ouch"
+      },
+      {
+        "op": "insert",
+        "a": "",
+        "b": "veranzougt"
+      },
+      {
+        "op": "equal",
+        "a": "bezüget",
+        "b": "bezuget"
+      },
+      {
+        "op": "replace",
+        "a": "das alt",
+        "b": "d allt"
+      },
+      {
+        "op": "equal",
+        "a": "Testa",
+        "b": "testa"
+      },
+      {
+        "op": "replace",
+        "a": "ment Numeri xvj San",
+        "b": "num 16 wan"
+      },
+      {
+        "op": "equal",
+        "a": "Aaron was ein",
+        "b": "aaron was ein"
+      },
+      {
+        "op": "replace",
+        "a": "Priester",
+        "b": "pster"
+      },
+      {
+        "op": "equal",
+        "a": "des",
+        "b": "des"
+      },
+      {
+        "op": "replace",
+        "a": "al ten Testaments",
+        "b": "allten testamt"
+      },
+      {
+        "op": "equal",
+        "a": "welcher gestanden ist",
+        "b": "welcher gestanden ist"
+      },
+      {
+        "op": "replace",
+        "a": "zwüschen den lä benden",
+        "b": "etc"
+      },
+      {
+        "op": "equal",
+        "a": "vnd",
+        "b": "vnd"
+      },
+      {
+        "op": "replace",
+        "a": "todten vnd hat gebätten zc Berchtoldus Haller DAs W Hans anzücht",
+        "b": "hatt gebett Becht Was meyster hanns anzu cht"
+      },
+      {
+        "op": "equal",
+        "a": "von dem",
+        "b": "von dem"
+      },
+      {
+        "op": "replace",
+        "a": "gebätt",
+        "b": "bett"
+      },
+      {
+        "op": "equal",
+        "a": "Aarons ist alles in",
+        "b": "aarons ist alles in"
+      },
+      {
+        "op": "replace",
+        "a": "Christo erfüllt",
+        "b": "chro er fu llt"
+      },
+      {
+        "op": "equal",
+        "a": "wie in disem",
+        "b": "wie in disem"
+      },
+      {
+        "op": "replace",
+        "a": "fünfften ca pitel glych volgt Vnd",
+        "b": "5 cap glich vol gett vnnd"
+      },
+      {
+        "op": "equal",
+        "a": "er",
+        "b": "er"
+      },
+      {
+        "op": "replace",
+        "a": "hat",
+        "b": "hatt"
+      },
+      {
+        "op": "equal",
+        "a": "am tag sins fleischs",
+        "b": "am tag sins fleischs"
+      },
+      {
+        "op": "replace",
+        "a": "zc Text verlesen Dannberger",
+        "b": "Styffell"
+      },
+      {
+        "op": "equal",
+        "a": "Jch blyb",
+        "b": "Jch blyb"
+      },
+      {
+        "op": "replace",
+        "a": "by dem",
+        "b": "bym"
+      },
+      {
+        "op": "equal",
+        "a": "Text",
+        "b": "text"
+      },
+      {
+        "op": "replace",
+        "a": "Berchtoldus",
+        "b": "becht vnd"
+      },
+      {
+        "op": "equal",
+        "a": "Jch ouch",
+        "b": "Jch ouch"
+      },
+      {
+        "op": "replace",
+        "a": "Büchstab Jn",
+        "b": "buchst Den"
+      },
+      {
+        "op": "equal",
+        "a": "anfang diser",
+        "b": "anfang diser"
+      },
+      {
+        "op": "replace",
+        "a": "Schlußred",
+        "b": "slußred"
+      },
+      {
+        "op": "equal",
+        "a": "võ hern",
+        "b": "von hern"
+      },
+      {
+        "op": "replace",
+        "a": "Berchtolde yngefürt",
+        "b": "bechtol ingefu rt"
+      },
+      {
+        "op": "equal",
+        "a": "hab ich noch",
+        "b": "hab ich noch"
+      },
+      {
+        "op": "replace",
+        "a": "nit",
+        "b": "nitt"
+      },
+      {
+        "op": "equal",
+        "a": "gar",
+        "b": "gar"
+      },
+      {
+        "op": "replace",
+        "a": "bantwurt",
+        "b": "vergriffen"
+      },
+      {
+        "op": "equal",
+        "a": "Sag",
+        "b": "sag"
+      },
+      {
+        "op": "replace",
+        "a": "al so",
+        "b": "allso d gegen wurff d"
+      },
+      {
+        "op": "equal",
+        "a": "Der",
+        "b": "der"
+      },
+      {
+        "op": "replace",
+        "a": "gegenwurff dz der Opffrer",
+        "b": "opferer"
+      },
+      {
+        "op": "equal",
+        "a": "besser sin",
+        "b": "besser sin"
+      },
+      {
+        "op": "replace",
+        "a": "müß dann das geopffret",
+        "b": "mu ss dan d geopfert"
+      },
+      {
+        "op": "equal",
+        "a": "wirt Jst",
+        "b": "wirt Jst"
+      },
+      {
+        "op": "replace",
+        "a": "one schrifft dann niendert stade mit vßgetruckten",
+        "b": "an gschrifft wan nienan stat mitt ußgedruckten"
+      },
+      {
+        "op": "equal",
+        "a": "worten",
+        "b": "worten"
+      },
+      {
+        "op": "replace",
+        "a": "das Abel besser syeg sin dann das er geopffret hat dann in solicher gestalt wurde kein sündender priester dözffe töuffen so doch der Touff besser ist dann der Touffer So hat Maria die müter Christum in tempel vffgeopffret ist doch nit besser gsin dann Christus Berchtoldus SEr Schülmeister herr fälicher ynred wol geradte dan sy nüt wid die schlußred vermag Jch frag in wz Abel geopffret hab Bbb ij",
+        "b": "d abell"
+      }
+    ],
+    "ops": 30,
+    "truncated": false
+  }
+}

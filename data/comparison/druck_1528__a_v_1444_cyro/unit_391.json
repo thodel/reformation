@@ -1,0 +1,488 @@
+{
+  "unit": 391,
+  "pages": {
+    "druck_1528": [
+      414
+    ],
+    "a_v_1444_cyro": [
+      668
+    ]
+  },
+  "alignment_score": 0.2634,
+  "coarse": {
+    "paragraphs": {
+      "a": 1,
+      "b": 1
+    },
+    "counts": {
+      "equal": 0,
+      "replace": 1,
+      "delete": 0,
+      "insert": 0
+    },
+    "similarity": 0.0
+  },
+  "sentences": {
+    "units": 8,
+    "matched": 5,
+    "only_a": 2,
+    "only_b": 1,
+    "similarity": 0.4747,
+    "pairs": [
+      {
+        "op": "match",
+        "a": "Die ſechſte\nGilg Durer\nSprich ich neyn. Zwingli. So iſt üwer argument nüt. Gilg Durer\nGott hatt anzeygt in dißem ſpruch/das die abges\nſtorbnen/wol für vns bitten mögen/dann was\nwolt er ſprächen/wann Moyſes vnd Samuel\nvor mir ſtünden/wañ es jnen nit hätte mögen zügelegt\nwerden zů bitten:",
+        "b": "murer. gott hett anzoͤugt in disem spruch das die\nabgestorbnen woll fur vns bitten mogen den\nwas wollt er sprechen wen moyses vnd\nSamuel vor mir stunden wen es Jnen\nnitt hett mogen zuͦgleitt /",
+        "similarity": 0.4545
+      },
+      {
+        "op": "match",
+        "a": "als dz wåre ein vngeſchickte red/wañ\nman ſpråche/ob Sonn vnd Mon/båtten den herrn für\ndas volck/wurden ſy nit erhört:",
+        "b": "werden zuͦ bitten alls\ndas wer ein vngeschickte red / wen man\nsprech ob sunn vnd man bittend den herrn fur\ndz volck wurden sy nitt erhoͤrt /",
+        "similarity": 0.48
+      },
+      {
+        "op": "match",
+        "a": "dann diſe zwo Creatu=\nren/die mögen ſömlichs niemer mer begriſflich ſyn. Wåchter. Ieder herr/wz wend jr vß deßem ſpruch ſchlieſ=\nſen.",
+        "b": "dan dise\nzwo creaturen / die mogend semlichs nimmer\nme begrifflich sin / Hanns wechter lieber herr was wend Jr vß disem spruch\nsliessen Esa.",
+        "similarity": 0.3043
+      },
+      {
+        "op": "match",
+        "a": "Eſaias am lxiij. zů Gott ſpricht. So ſchow\nnun vom himmel herab/vnd lůg von diner hey\nligen wonung/vñ herrlikeyt.",
+        "b": "am 63 zuͦ gott spricht so schoͤuwe\nnun von himel herab vnd luͦg von\ndiner heiligen wonung / vnd herligkeitt\nwo ist din yfer vnd macht /",
+        "similarity": 0.5
+      },
+      {
+        "op": "match",
+        "a": "Wo iſt din yfer vñ macht\ndie menge diner herlikeyt/vnnd din erbarmung/die ſich\nruch gegen mir erzeygt hatt/du biſt doch vnnſer vatter\nvnd Abraham weyßt nüt von vns/vnnd Iſrahel hatt\nvns nit erkent.",
+        "b": "die menge\ndiner herligkeitt vnd din erbarmung die\nsich ruch gegen mir erzoͤugt hatt / du bist\ndoch vnser vatter vnd abraham weiß\nnut von vns /",
+        "similarity": 0.6349
+      },
+      {
+        "op": "only_a",
+        "a": "Gilg Durer. Als wellé jr daruß ſchlieſſen/das vns vnſer vat=\nter Abraham nit bekent hat/vnd Iſrahel. Das\niſt zůuerſton/von der Perſon:",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_a",
+        "a": "vnd obs glich al=\nſo wåre/das wir ouch mögen zůgeben dz die alten våt=\nter nit",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "vnnd Jßrael hett vns\nnitt erkendt etc. murer was wellend Jr daruß sliessen das\nvns vnser vatter abraham / nitt kend hatt\nvnd Jßrael / dz ist geschehen oder ze verston",
+        "similarity": 0.0
+      }
+    ]
+  },
+  "fine": {
+    "similarity": 0.4822,
+    "words": {
+      "a": 197,
+      "b": 168
+    },
+    "segments": [
+      {
+        "op": "replace",
+        "a": "Die ſechſte Gilg Durer Sprich ich neyn Zwingli So iſt üwer argument nüt Gilg Durer",
+        "b": "murer"
+      },
+      {
+        "op": "equal",
+        "a": "Gott",
+        "b": "gott"
+      },
+      {
+        "op": "replace",
+        "a": "hatt anzeygt",
+        "b": "hett anzo ugt"
+      },
+      {
+        "op": "equal",
+        "a": "in",
+        "b": "in"
+      },
+      {
+        "op": "replace",
+        "a": "dißem",
+        "b": "disem"
+      },
+      {
+        "op": "equal",
+        "a": "ſpruch das die",
+        "b": "spruch das die"
+      },
+      {
+        "op": "replace",
+        "a": "abges ſtorbnen wol",
+        "b": "abgestorbnen woll"
+      },
+      {
+        "op": "equal",
+        "a": "für vns bitten mögen",
+        "b": "fur vns bitten mogen"
+      },
+      {
+        "op": "replace",
+        "a": "dann",
+        "b": "den"
+      },
+      {
+        "op": "equal",
+        "a": "was",
+        "b": "was"
+      },
+      {
+        "op": "replace",
+        "a": "wolt",
+        "b": "wollt"
+      },
+      {
+        "op": "equal",
+        "a": "er",
+        "b": "er"
+      },
+      {
+        "op": "replace",
+        "a": "ſprächen wann",
+        "b": "sprechen wen"
+      },
+      {
+        "op": "equal",
+        "a": "Moyſes vnd Samuel vor mir ſtünden",
+        "b": "moyses vnd Samuel vor mir stunden"
+      },
+      {
+        "op": "replace",
+        "a": "wan",
+        "b": "wen"
+      },
+      {
+        "op": "equal",
+        "a": "es",
+        "b": "es"
+      },
+      {
+        "op": "replace",
+        "a": "jnen nit hätte",
+        "b": "Jnen nitt hett"
+      },
+      {
+        "op": "equal",
+        "a": "mögen",
+        "b": "mogen"
+      },
+      {
+        "op": "replace",
+        "a": "zügelegt",
+        "b": "zu gleitt"
+      },
+      {
+        "op": "equal",
+        "a": "werden zů bitten",
+        "b": "werden zu bitten"
+      },
+      {
+        "op": "replace",
+        "a": "als dz wåre",
+        "b": "alls das wer"
+      },
+      {
+        "op": "equal",
+        "a": "ein vngeſchickte red",
+        "b": "ein vngeschickte red"
+      },
+      {
+        "op": "replace",
+        "a": "wan",
+        "b": "wen"
+      },
+      {
+        "op": "equal",
+        "a": "man",
+        "b": "man"
+      },
+      {
+        "op": "replace",
+        "a": "ſpråche",
+        "b": "sprech"
+      },
+      {
+        "op": "equal",
+        "a": "ob",
+        "b": "ob"
+      },
+      {
+        "op": "replace",
+        "a": "Sonn",
+        "b": "sunn"
+      },
+      {
+        "op": "equal",
+        "a": "vnd",
+        "b": "vnd"
+      },
+      {
+        "op": "replace",
+        "a": "Mon båtten",
+        "b": "man bittend"
+      },
+      {
+        "op": "equal",
+        "a": "den herrn für",
+        "b": "den herrn fur"
+      },
+      {
+        "op": "replace",
+        "a": "das",
+        "b": "dz"
+      },
+      {
+        "op": "equal",
+        "a": "volck wurden ſy",
+        "b": "volck wurden sy"
+      },
+      {
+        "op": "replace",
+        "a": "nit erhört dann",
+        "b": "nitt erho rt dan"
+      },
+      {
+        "op": "equal",
+        "a": "diſe zwo",
+        "b": "dise zwo"
+      },
+      {
+        "op": "replace",
+        "a": "Creatu ren",
+        "b": "creaturen"
+      },
+      {
+        "op": "equal",
+        "a": "die",
+        "b": "die"
+      },
+      {
+        "op": "replace",
+        "a": "mögen ſömlichs niemer mer begriſflich ſyn Wåchter Ieder",
+        "b": "mogend semlichs nimmer me begrifflich sin Hanns wechter lieber"
+      },
+      {
+        "op": "equal",
+        "a": "herr",
+        "b": "herr"
+      },
+      {
+        "op": "replace",
+        "a": "wz",
+        "b": "was"
+      },
+      {
+        "op": "equal",
+        "a": "wend",
+        "b": "wend"
+      },
+      {
+        "op": "replace",
+        "a": "jr",
+        "b": "Jr"
+      },
+      {
+        "op": "equal",
+        "a": "vß",
+        "b": "vß"
+      },
+      {
+        "op": "replace",
+        "a": "deßem",
+        "b": "disem"
+      },
+      {
+        "op": "equal",
+        "a": "ſpruch",
+        "b": "spruch"
+      },
+      {
+        "op": "replace",
+        "a": "ſchlieſ ſen Eſaias",
+        "b": "sliessen Esa"
+      },
+      {
+        "op": "equal",
+        "a": "am",
+        "b": "am"
+      },
+      {
+        "op": "replace",
+        "a": "lxiij",
+        "b": "63"
+      },
+      {
+        "op": "equal",
+        "a": "zů Gott ſpricht So",
+        "b": "zu gott spricht so"
+      },
+      {
+        "op": "replace",
+        "a": "ſchow",
+        "b": "scho uwe"
+      },
+      {
+        "op": "equal",
+        "a": "nun",
+        "b": "nun"
+      },
+      {
+        "op": "replace",
+        "a": "vom himmel",
+        "b": "von himel"
+      },
+      {
+        "op": "equal",
+        "a": "herab vnd",
+        "b": "herab vnd"
+      },
+      {
+        "op": "replace",
+        "a": "lůg",
+        "b": "lu g"
+      },
+      {
+        "op": "equal",
+        "a": "von diner",
+        "b": "von diner"
+      },
+      {
+        "op": "replace",
+        "a": "hey ligen",
+        "b": "heiligen"
+      },
+      {
+        "op": "equal",
+        "a": "wonung vñ",
+        "b": "wonung vnd"
+      },
+      {
+        "op": "replace",
+        "a": "herrlikeyt",
+        "b": "herligkeitt"
+      },
+      {
+        "op": "equal",
+        "a": "Wo iſt din yfer vñ macht die menge diner",
+        "b": "wo ist din yfer vnd macht die menge diner"
+      },
+      {
+        "op": "replace",
+        "a": "herlikeyt vnnd",
+        "b": "herligkeitt vnd"
+      },
+      {
+        "op": "equal",
+        "a": "din erbarmung die ſich ruch gegen mir",
+        "b": "din erbarmung die sich ruch gegen mir"
+      },
+      {
+        "op": "replace",
+        "a": "erzeygt",
+        "b": "erzo ugt"
+      },
+      {
+        "op": "equal",
+        "a": "hatt du biſt doch",
+        "b": "hatt du bist doch"
+      },
+      {
+        "op": "replace",
+        "a": "vnnſer",
+        "b": "vnser"
+      },
+      {
+        "op": "equal",
+        "a": "vatter vnd Abraham",
+        "b": "vatter vnd abraham"
+      },
+      {
+        "op": "replace",
+        "a": "weyßt",
+        "b": "weiß"
+      },
+      {
+        "op": "equal",
+        "a": "nüt von vns vnnd",
+        "b": "nut von vns vnnd"
+      },
+      {
+        "op": "replace",
+        "a": "Iſrahel hatt",
+        "b": "Jßrael hett"
+      },
+      {
+        "op": "equal",
+        "a": "vns",
+        "b": "vns"
+      },
+      {
+        "op": "replace",
+        "a": "nit erkent Gilg Durer Als wellé jr",
+        "b": "nitt erkendt etc murer was wellend Jr"
+      },
+      {
+        "op": "equal",
+        "a": "daruß",
+        "b": "daruß"
+      },
+      {
+        "op": "replace",
+        "a": "ſchlieſſen",
+        "b": "sliessen"
+      },
+      {
+        "op": "equal",
+        "a": "das vns vnſer",
+        "b": "das vns vnser"
+      },
+      {
+        "op": "replace",
+        "a": "vat ter",
+        "b": "vatter"
+      },
+      {
+        "op": "equal",
+        "a": "Abraham",
+        "b": "abraham"
+      },
+      {
+        "op": "replace",
+        "a": "nit bekent hat",
+        "b": "nitt kend hatt"
+      },
+      {
+        "op": "equal",
+        "a": "vnd",
+        "b": "vnd"
+      },
+      {
+        "op": "replace",
+        "a": "Iſrahel Das",
+        "b": "Jßrael dz"
+      },
+      {
+        "op": "equal",
+        "a": "iſt",
+        "b": "ist"
+      },
+      {
+        "op": "replace",
+        "a": "zůuerſton von der Perſon vnd obs glich al ſo wåre das wir ouch mögen zůgeben dz die alten våt ter nit",
+        "b": "geschehen oder ze verston"
+      }
+    ],
+    "ops": 40,
+    "truncated": false
+  }
+}

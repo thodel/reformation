@@ -2,21 +2,21 @@
   "unit": 350,
   "pages": {
     "druck_1528": [
-      443
+      359
     ],
     "a_v_1447_schlussredaktion": [
-      682
+      570
     ]
   },
-  "alignment_score": 0.1183,
+  "alignment_score": 0.2937,
   "coarse": {
     "paragraphs": {
-      "a": 2,
+      "a": 1,
       "b": 1
     },
     "counts": {
       "equal": 0,
-      "replace": 2,
+      "replace": 1,
       "delete": 0,
       "insert": 0
     },
@@ -24,352 +24,222 @@
   },
   "sentences": {
     "units": 13,
-    "matched": 0,
-    "only_a": 6,
-    "only_b": 7,
-    "similarity": 0.0,
+    "matched": 5,
+    "only_a": 5,
+    "only_b": 3,
+    "similarity": 0.5074,
     "pairs": [
       {
+        "op": "only_b",
+        "a": null,
+        "b": "Die fuͤnfte Schlusßred,\nwidummen vnd Innhalt Ir Pfruͤnden, Zum drittenn,\nDas an glouben vnd liebe, Souil an vsßwendigen fruͤch //",
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "ten erkendt mag werden, von Priestern, die Eins\nErgerlichen laͤbens Sind, die Maͤsß all tag gehalten\nwirdt, Heist das nitt, die Sacrament von gott Inge //",
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "setzt, verlestren, Zum vierden, Das Jaͤrlich den\nLeyen die Sacrament verbotten werden, So Si In er // gernus laͤben, vnd die Pfaffen, Ob Si Schon die boͤ //",
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "Schlußred. CLXXII\nall tag die Sacrament handlen. Zum fünfften. Das\ndie Mäß / Gott geb wie der Pfaff/allwäg gůt sye/",
+        "b": "sten sind, all tag die Sacrament handlen, Zum\nfuͤnften, Das die Maͤsß, gott gaͤb wie der pfaff, all //",
+        "similarity": 0.5854
+      },
+      {
+        "op": "match",
+        "a": "den\nläbendigen vnd den todten heylsam / so doch das gericht\nGottes/ nitt über die insatzung Christi kompt/ sonders\nüber den/",
+        "b": "waͤg guͤt Sye, den laͤbendigen vnd den todten heilsam,\nSo doch das gericht gottes, nitt vͤber die Insatzung Chri //",
+        "similarity": 0.5581
+      },
+      {
+        "op": "match",
+        "a": "der es vnwirdig brucht. Zum sechßten. Der\nbracht vnd kostender Mäß kleydung/in gold sylber/sy=\nden samat/ welches dem glouben widrig/darum/das der\ndienst darin gesücht wirdt/vnd der liebe/das den armen\nsollichs abgezogen wirdt.",
+        "b": "sti kumpt, Sunders vͤber den, der es vnwirdig brucht,\nZum Saͤchßten, Der bracht vnd vnkosten der maͤsß\nkleidung, In gold Silber Siden Sammat, welches\ndem glouben widrig, darumb das verdienst darinn\ngesuͤcht wirdt, vnd der liebe, das den armen So //",
+        "similarity": 0.5366
+      },
+      {
+        "op": "match",
+        "a": "Zum sibenden. Das die pfaf=\nfen mit der Mäß gemeinlich/ weder Gott noch der welt\nvergebens dienen/sonders vil mer/vmb der presenz vñ\npfründen willen/ouch vß git.",
+        "b": "lichs abgezogen wirdt, Zum Sibenden, das die\nPfaffen mitt der Maͤsß, gemeinlich, weder gott\nnoch der welt, vergaͤbens dienen, Sunders vil mer,\nvmb der Presentz vnd Pfruͤnden willen, Ouch vsß\ngit, Ich geschwig die vile der Pfruͤnden, damitt\ndie wittwenhuͤser gefretzt sind, Nun Ist der\ngit Ein ware abgoͤttery, Es mag ouch hierin, de //",
+        "similarity": 0.4494
+      },
+      {
         "op": "only_a",
-        "a": "**Schlußred.**\n\netwas/ſonder Gott/der das vff wachſen gibt/der aber\npflantzet/vnd der da begüßt/iſt einer wie der ander/ein\nyegklicher aber wirdt ſin lon empfahen/nach ſiner arbeit\nDann wir ſind gottes gehilffen/jr ſind gottes ackerwerck\nvnd gebüw:ich von Gottes gnaden die mir gebē iſt/hab\nden grund gelegt/als ein wiſer buwmeiſter/ein anderer\nbuwt daruff/ein yegklicher aber ſehe zů/wie er daruff\nbuwe/dan ſouil das fundament antrifft/mag niemand\ndhein anders ſetzen/weder das geſetzt iſt/Chriſtus Je=\nſus.",
+        "a": "Ich geschwig die vile der\npfründen/ damit die wittwenhüser gefretzt sind. Nun\nist der gytt ein ware abgöttery / es mag ouch hierin kein\nExempel vß der gschrifft bracht werden.",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "Zum achten=\nden. Das dz wort Gottes verhindert wirdt / so die Epi\nstlen vnnd Euangelien / inn frömbder sprach gesungen\nvnnd geläsen werden /",
+        "b": "hein Exempel vsß der Schrift, bracht werdenn,\nZum achtenden, Das das wort gottes verhindrot\nwirdt, So die Epistlen vnd Euangelien, In froͤmb // der Sprach gesungen vnd gelaͤsen werden, darus die",
+        "similarity": 0.4074
+      },
+      {
+        "op": "only_a",
+        "a": "daruß die gemeynd Gottes nitt\nerbuwen wirdt. Welches richtig wider den spruch Pau=\nli ist / zun Römern am xv. vnd Corintheren in d er ersten\nEpist.",
         "b": null,
         "similarity": 0.0
       },
       {
         "op": "only_a",
-        "a": "So nun yemand der leerende/die zůhörer alſo grün=\ndet vff Chriſtum/da ſo ſchon das fhür der verfolgung\nkompt/ſo wenig wider ſy vermag/als das Elementiſch\nfhür/in gold/ſilber/vnd Edelgeſteyn/ſo ligt es am tag/",
+        "a": "am xiiij. Cap. Zum nünden. Es wirdt ouch die\ndancksagung/das bätt verkünden vnd hören des wort\nGottes/mit viler der Cermonien verhindert /",
         "b": null,
         "similarity": 0.0
       },
       {
         "op": "only_a",
-        "a": "wie trüwlich der leerer/das volck mitt dem wort Got=\ntes erbuwen hatt/diewil es ee das läben/dann das wort\ngottes verlieſſe.",
+        "a": "vnnd das\ngemüt zerströuwt. Zum zächenden. Das dz volck vn=\nder einer gestalt/als sy sagen/die Sacrament empfacht/ vnnd der Kelch wider die insatzung Christi abgeschla=\ngen wirrt.",
         "b": null,
         "similarity": 0.0
       },
       {
         "op": "only_a",
-        "a": "So aber yemand dz wort gottes ſo hin=\nläſſig leerte/das vß zůfälliger verfolgung/die zůhören=\nden abfielen/nit anders/dann wie das holtz/höuw/vnd\nſtufflen/vom fhür verzert wirt/ſo ligt am tag/die vn=\ntrüw des leerers/oder des vffbuwenden:aber der tag des\nherrn/das iſt/ſo es dem herrn geualt/wirt ſollichs offen=\nbarē:ſo aber yemands leer blibt/vñ die ſy angenomen ha\nben/die nit verlaſſen/ſo wirt man abermal ſehe/wie er/",
+        "a": "Zum einlifften. Das das brot vñ der Kelch\nvffgehebt/vnnd angebättet wirdt / als wären sy warer\nGott. Zum zwölfften. Das Christus zů gedecht=\nnus vnnd danckbarkeyt synes todshatt ingesetzt/da=\nmit wellen sy das glück meysterenn. Es sye sterbend",
         "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_a",
-        "a": "gold/ſilber/vnd Edelgeſtein vffgebuwen hat/vnd wirt\nnach ſinem buwen/den lon empfahen:ſo aber yemands\nwerck verbrent wirt/ſo ſind ſy holtz höw vnnd ſtufflen\ngeſin/vnnd wiewol der Prediger/ein ſchaden lydet/de=\nren ſo er gelert hatt/ſo wirdt doch er ſälig werden/ſo er\ndurch das fhür aller anfechtung/vnuerruckt inn glo=\nben tringt.",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_a",
-        "a": "Sarumb heyßt hie Buwen/leeren vnd pre=\ndigenn:das fundament iſt Jeſus Chriſtus/das werck\nBbb ij",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "lid\nhc\ntuile\nn\n2o\nDie vij Schlusend¬\narbrit, Dann arit sind Jottr gehlffen / Jr eind\ngettes acherwerct, vnd gebir, Ich von gottes Ina/",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "den die mir gaͤken sist, hab den grund geligt, all\nein wiser bimeister, Ein andrer buwt daruf, Ein\nfecllicher aber sache zu, wer Er daruf buwe, Dunn\ngouil dis fundnnent antrift, mig momand de¬\nhein anders getzen, weder das gesetzt Jst, Christus Jr¬\nfus, Do mn Jemand der lirenden, dar zichoͤrer also\ngrundet vff Christum, Da S.",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "Schen die fuͤr dar\nvorfolgnug, lumpt, So wonig widerdi vormag,\nAls das klementisch fuͤr, En gold Silber vnd odel\ngestim, So ligt es am tag, waͤtrtinlich der lorer\nDae valck niitt dem wort gittie arkuien het, di\nwil Eo ee das laben, danndas wort gottas, verlies tr,\nSo adir Jrnand die mortgittis d hrilissig lute /",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "das ist zufilliger verfalgnut de ziuhitenden al : kuben, nitt anders dum wie das h hen, vnd\nAufflin vnn fue virert wiadt, Soligt gitag¬\ndie vntruͤo des lerors /",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "oder des vfluwenden / AAber\nder tag das herren, das Jst So es dem harren ge¬/ ailt, wirdt Celichs offenbiren / So aler Jemands\nlos llebt, vnd die Si angenomen haben, die niat vor¬\nbisson, Se wirdt man abemaln sachen, wie Ir,\ngold Soller vnd Ebelgestem ofgebuwenhat/",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "vnd\nwirdt nich sinem biunen, den lon eapfachen / So aber Jemands wortl, verbrent wirdt, So sind\nS. holtz harr vnd Stuͤfflen gesin /",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "vnd wnrarol der\nprediger, Ein Schaden lidot, deren so ghr gelort hat,/ S wrdt dach Er Salit woeden, So Erdurch das",
         "similarity": 0.0
       }
     ]
   },
   "fine": {
-    "similarity": 0.266,
+    "similarity": 0.3835,
     "words": {
-      "a": 306,
-      "b": 258
+      "a": 275,
+      "b": 257
     },
     "segments": [
       {
         "op": "replace",
-        "a": "Schlußred etwas ſonder Gott der das vff wachſen gibt der aber pflantzet",
-        "b": "lid hc tuile n 2o Die vij Schlusend arbrit Dann arit sind Jottr gehlffen Jr eind gettes acherwerct"
+        "a": "Schlußred CLXXII",
+        "b": "Die fu nfte Schlusßred widummen vnd Innhalt Ir Pfru nden Zum drittenn Das an glouben vnd liebe Souil an vsßwendigen fru ch ten erkendt mag werden von Priestern die Eins Ergerlichen la bens Sind die Ma sß all tag gehalten wirdt Heist das nitt die Sacrament von gott Inge setzt verlestren Zum vierden Das Ja rlich den Leyen die Sacrament verbotten werden So Si In er gernus la ben vnd die Pfaffen Ob Si Schon die bo sten sind"
       },
       {
         "op": "equal",
-        "a": "vnd",
-        "b": "vnd"
+        "a": "all tag die Sacrament handlen Zum",
+        "b": "all tag die Sacrament handlen Zum"
       },
       {
         "op": "replace",
-        "a": "der da begüßt iſt einer wie der ander ein yegklicher aber wirdt ſin lon empfahen nach ſiner arbeit Dann wir ſind gottes gehilffen jr ſind gottes ackerwerck vnd gebüw",
-        "b": "gebir"
+        "a": "fünfften",
+        "b": "fu nften"
       },
       {
         "op": "equal",
-        "a": "ich von Gottes",
-        "b": "Ich von gottes"
+        "a": "Das die",
+        "b": "Das die"
       },
       {
         "op": "replace",
-        "a": "gnaden",
-        "b": "Ina den"
+        "a": "Mäß",
+        "b": "Ma sß"
       },
       {
         "op": "equal",
-        "a": "die mir",
-        "b": "die mir"
+        "a": "Gott",
+        "b": "gott"
       },
       {
         "op": "replace",
-        "a": "gebē iſt",
-        "b": "ga ken sist"
+        "a": "geb",
+        "b": "ga b"
       },
       {
         "op": "equal",
-        "a": "hab den grund",
-        "b": "hab den grund"
+        "a": "wie der Pfaff",
+        "b": "wie der pfaff"
       },
       {
         "op": "replace",
-        "a": "gelegt als",
-        "b": "geligt all"
+        "a": "allwäg gůt",
+        "b": "all wa g gu t"
       },
       {
         "op": "equal",
-        "a": "ein wiſer",
-        "b": "ein wiser"
+        "a": "sye den",
+        "b": "Sye den"
       },
       {
         "op": "replace",
-        "a": "buwmeiſter",
-        "b": "bimeister"
+        "a": "läbendigen",
+        "b": "la bendigen"
       },
       {
         "op": "equal",
-        "a": "ein",
-        "b": "Ein"
+        "a": "vnd den todten",
+        "b": "vnd den todten"
       },
       {
         "op": "replace",
-        "a": "anderer",
-        "b": "andrer"
+        "a": "heylsam",
+        "b": "heilsam"
       },
       {
         "op": "equal",
-        "a": "buwt",
-        "b": "buwt"
+        "a": "so doch das gericht Gottes nitt",
+        "b": "So doch das gericht gottes nitt"
       },
       {
         "op": "replace",
-        "a": "daruff",
-        "b": "daruf"
+        "a": "über",
+        "b": "v ber"
       },
       {
         "op": "equal",
-        "a": "ein",
-        "b": "Ein"
+        "a": "die insatzung",
+        "b": "die Insatzung"
       },
       {
         "op": "replace",
-        "a": "yegklicher",
-        "b": "fecllicher"
+        "a": "Christi kompt sonders über",
+        "b": "Chri sti kumpt Sunders v ber"
       },
       {
         "op": "equal",
-        "a": "aber",
-        "b": "aber"
+        "a": "den der es vnwirdig brucht Zum",
+        "b": "den der es vnwirdig brucht Zum"
       },
       {
         "op": "replace",
-        "a": "ſehe",
-        "b": "sache"
+        "a": "sechßten",
+        "b": "Sa chßten"
       },
       {
         "op": "equal",
-        "a": "zů",
-        "b": "zu"
+        "a": "Der bracht vnd",
+        "b": "Der bracht vnd"
       },
       {
         "op": "replace",
-        "a": "wie",
-        "b": "wer"
+        "a": "kostender Mäß kleydung",
+        "b": "vnkosten der ma sß kleidung"
       },
       {
         "op": "equal",
-        "a": "er",
-        "b": "Er"
+        "a": "in gold",
+        "b": "In gold"
       },
       {
         "op": "replace",
-        "a": "daruff",
-        "b": "daruf"
+        "a": "sylber sy den samat",
+        "b": "Silber Siden Sammat"
       },
       {
         "op": "equal",
-        "a": "buwe",
-        "b": "buwe"
+        "a": "welches dem glouben widrig",
+        "b": "welches dem glouben widrig"
       },
       {
         "op": "replace",
-        "a": "dan ſouil das fundament antrifft mag niemand dhein",
-        "b": "Dunn gouil dis fundnnent antrift mig momand de hein"
-      },
-      {
-        "op": "equal",
-        "a": "anders",
-        "b": "anders"
-      },
-      {
-        "op": "replace",
-        "a": "ſetzen",
-        "b": "getzen"
-      },
-      {
-        "op": "equal",
-        "a": "weder das geſetzt",
-        "b": "weder das gesetzt"
-      },
-      {
-        "op": "replace",
-        "a": "iſt",
-        "b": "Jst"
-      },
-      {
-        "op": "equal",
-        "a": "Chriſtus",
-        "b": "Christus"
-      },
-      {
-        "op": "replace",
-        "a": "Je ſus So nun yemand",
-        "b": "Jr fus Do mn Jemand"
-      },
-      {
-        "op": "equal",
-        "a": "der",
-        "b": "der"
-      },
-      {
-        "op": "replace",
-        "a": "leerende die zůhörer",
-        "b": "lirenden dar zicho rer"
-      },
-      {
-        "op": "equal",
-        "a": "alſo",
-        "b": "also"
-      },
-      {
-        "op": "replace",
-        "a": "grün det",
-        "b": "grundet"
-      },
-      {
-        "op": "equal",
-        "a": "vff Chriſtum da",
-        "b": "vff Christum Da"
-      },
-      {
-        "op": "insert",
-        "a": "",
-        "b": "S Schen die fu r dar vorfolgnug lumpt"
-      },
-      {
-        "op": "equal",
-        "a": "ſo",
-        "b": "So"
-      },
-      {
-        "op": "replace",
-        "a": "ſchon das fhür der verfolgung kompt ſo wenig wider ſy vermag",
-        "b": "wonig widerdi vormag"
-      },
-      {
-        "op": "equal",
-        "a": "als das",
-        "b": "Als das"
-      },
-      {
-        "op": "replace",
-        "a": "Elementiſch fhür in",
-        "b": "klementisch fu r En"
-      },
-      {
-        "op": "equal",
-        "a": "gold ſilber vnd",
-        "b": "gold Silber vnd"
-      },
-      {
-        "op": "replace",
-        "a": "Edelgeſteyn",
-        "b": "odel gestim"
-      },
-      {
-        "op": "equal",
-        "a": "ſo ligt es am tag",
-        "b": "So ligt es am tag"
-      },
-      {
-        "op": "replace",
-        "a": "wie trüwlich",
-        "b": "wa trtinlich"
-      },
-      {
-        "op": "equal",
-        "a": "der",
-        "b": "der"
-      },
-      {
-        "op": "replace",
-        "a": "leerer das volck mitt",
-        "b": "lorer Dae valck niitt"
-      },
-      {
-        "op": "equal",
-        "a": "dem wort",
-        "b": "dem wort"
-      },
-      {
-        "op": "replace",
-        "a": "Got tes erbuwen hatt diewil es",
-        "b": "gittie arkuien het di wil Eo"
-      },
-      {
-        "op": "equal",
-        "a": "ee das läben",
-        "b": "ee das laben"
-      },
-      {
-        "op": "replace",
-        "a": "dann",
-        "b": "danndas wort gottas verlies tr So adir Jrnand die mortgittis d hrilissig lute"
+        "a": "darum",
+        "b": "darumb"
       },
       {
         "op": "equal",
@@ -378,38 +248,98 @@
       },
       {
         "op": "replace",
-        "a": "wort gottes verlieſſe So aber yemand dz wort gottes ſo hin läſſig leerte das vß zůfälliger verfolgung die zůhören den abfielen nit",
-        "b": "ist zufilliger verfalgnut de ziuhitenden al kuben nitt"
+        "a": "der dienst darin gesücht",
+        "b": "verdienst darinn gesu cht"
       },
       {
         "op": "equal",
-        "a": "anders",
-        "b": "anders"
+        "a": "wirdt vnd der liebe das den armen",
+        "b": "wirdt vnd der liebe das den armen"
       },
       {
         "op": "replace",
-        "a": "dann",
-        "b": "dum"
+        "a": "sollichs",
+        "b": "So lichs"
       },
       {
         "op": "equal",
-        "a": "wie das",
-        "b": "wie das"
+        "a": "abgezogen wirdt Zum sibenden Das die",
+        "b": "abgezogen wirdt Zum Sibenden das die"
       },
       {
         "op": "replace",
-        "a": "holtz höuw",
-        "b": "h hen"
+        "a": "pfaf fen mit",
+        "b": "Pfaffen mitt"
       },
       {
         "op": "equal",
-        "a": "vnd",
+        "a": "der",
+        "b": "der"
+      },
+      {
+        "op": "replace",
+        "a": "Mäß",
+        "b": "Ma sß"
+      },
+      {
+        "op": "equal",
+        "a": "gemeinlich weder Gott noch der welt",
+        "b": "gemeinlich weder gott noch der welt"
+      },
+      {
+        "op": "replace",
+        "a": "vergebens",
+        "b": "verga bens"
+      },
+      {
+        "op": "equal",
+        "a": "dienen",
+        "b": "dienen"
+      },
+      {
+        "op": "replace",
+        "a": "sonders",
+        "b": "Sunders"
+      },
+      {
+        "op": "equal",
+        "a": "vil mer vmb der",
+        "b": "vil mer vmb der"
+      },
+      {
+        "op": "replace",
+        "a": "presenz",
+        "b": "Presentz"
+      },
+      {
+        "op": "equal",
+        "a": "vñ",
         "b": "vnd"
       },
       {
         "op": "replace",
-        "a": "ſtufflen vom fhür verzert wirt ſo ligt am tag",
-        "b": "Aufflin vnn fue virert wiadt Soligt gitag"
+        "a": "pfründen",
+        "b": "Pfru nden"
+      },
+      {
+        "op": "equal",
+        "a": "willen ouch",
+        "b": "willen Ouch"
+      },
+      {
+        "op": "replace",
+        "a": "vß",
+        "b": "vsß"
+      },
+      {
+        "op": "equal",
+        "a": "git Ich geschwig die vile der",
+        "b": "git Ich geschwig die vile der"
+      },
+      {
+        "op": "replace",
+        "a": "pfründen damit",
+        "b": "Pfru nden damitt"
       },
       {
         "op": "equal",
@@ -418,161 +348,151 @@
       },
       {
         "op": "replace",
-        "a": "vn trüw",
-        "b": "vntru o"
+        "a": "wittwenhüser",
+        "b": "wittwenhu ser"
       },
       {
         "op": "equal",
-        "a": "des",
-        "b": "des"
+        "a": "gefretzt sind Nun ist der",
+        "b": "gefretzt sind Nun Ist der"
       },
       {
         "op": "replace",
-        "a": "leerers",
-        "b": "lerors"
+        "a": "gytt",
+        "b": "git"
       },
       {
         "op": "equal",
-        "a": "oder des",
-        "b": "oder des"
+        "a": "ein ware",
+        "b": "Ein ware"
       },
       {
         "op": "replace",
-        "a": "vffbuwenden aber",
-        "b": "vfluwenden AAber"
+        "a": "abgöttery",
+        "b": "abgo ttery"
       },
       {
         "op": "equal",
-        "a": "der tag",
-        "b": "der tag"
+        "a": "es mag ouch hierin",
+        "b": "Es mag ouch hierin"
       },
       {
-        "op": "delete",
-        "a": "des herrn",
-        "b": ""
+        "op": "replace",
+        "a": "kein",
+        "b": "de hein"
       },
       {
         "op": "equal",
-        "a": "das",
+        "a": "Exempel",
+        "b": "Exempel"
+      },
+      {
+        "op": "replace",
+        "a": "vß",
+        "b": "vsß"
+      },
+      {
+        "op": "equal",
+        "a": "der",
+        "b": "der"
+      },
+      {
+        "op": "replace",
+        "a": "gschrifft",
+        "b": "Schrift"
+      },
+      {
+        "op": "equal",
+        "a": "bracht",
+        "b": "bracht"
+      },
+      {
+        "op": "replace",
+        "a": "werden",
+        "b": "werdenn"
+      },
+      {
+        "op": "equal",
+        "a": "Zum",
+        "b": "Zum"
+      },
+      {
+        "op": "replace",
+        "a": "achten den",
+        "b": "achtenden"
+      },
+      {
+        "op": "equal",
+        "a": "Das",
+        "b": "Das"
+      },
+      {
+        "op": "replace",
+        "a": "dz",
         "b": "das"
       },
       {
-        "op": "replace",
-        "a": "iſt",
-        "b": "herren das Jst"
-      },
-      {
         "op": "equal",
-        "a": "ſo es dem",
-        "b": "So es dem"
+        "a": "wort Gottes",
+        "b": "wort gottes"
       },
       {
         "op": "replace",
-        "a": "herrn geualt wirt ſollichs offen barē",
-        "b": "harren ge ailt wirdt Celichs offenbiren So aler Jemands los llebt vnd die Si angenomen haben die niat vor bisson Se wirdt man abemaln sachen wie Ir gold Soller vnd Ebelgestem ofgebuwenhat vnd wirdt nich sinem biunen den lon eapfachen"
+        "a": "verhindert",
+        "b": "verhindrot"
       },
       {
         "op": "equal",
-        "a": "ſo aber",
-        "b": "So aber"
+        "a": "wirdt so die",
+        "b": "wirdt So die"
       },
       {
         "op": "replace",
-        "a": "yemands leer blibt vñ die ſy angenomen ha ben die nit verlaſſen ſo wirt man abermal ſehe wie er gold ſilber vnd Edelgeſtein vffgebuwen hat vnd wirt nach ſinem buwen den lon empfahen ſo aber yemands werck",
-        "b": "Jemands wortl"
+        "a": "Epi stlen vnnd",
+        "b": "Epistlen vnd"
       },
       {
         "op": "equal",
-        "a": "verbrent",
-        "b": "verbrent"
+        "a": "Euangelien",
+        "b": "Euangelien"
       },
       {
         "op": "replace",
-        "a": "wirt",
-        "b": "wirdt"
+        "a": "inn frömbder",
+        "b": "In fro mb der"
       },
       {
         "op": "equal",
-        "a": "ſo ſind",
-        "b": "So sind"
+        "a": "sprach gesungen",
+        "b": "Sprach gesungen"
       },
       {
         "op": "replace",
-        "a": "ſy",
-        "b": "S"
+        "a": "vnnd geläsen",
+        "b": "vnd gela sen"
       },
       {
         "op": "equal",
-        "a": "holtz",
-        "b": "holtz"
+        "a": "werden",
+        "b": "werden"
       },
       {
         "op": "replace",
-        "a": "höw vnnd ſtufflen",
-        "b": "harr vnd Stu fflen"
+        "a": "daruß",
+        "b": "darus"
       },
       {
         "op": "equal",
-        "a": "geſin",
-        "b": "gesin"
-      },
-      {
-        "op": "replace",
-        "a": "vnnd wiewol",
-        "b": "vnd wnrarol"
-      },
-      {
-        "op": "equal",
-        "a": "der Prediger ein ſchaden",
-        "b": "der prediger Ein Schaden"
-      },
-      {
-        "op": "replace",
-        "a": "lydet de ren",
-        "b": "lidot deren"
-      },
-      {
-        "op": "equal",
-        "a": "ſo",
-        "b": "so"
-      },
-      {
-        "op": "insert",
-        "a": "",
-        "b": "ghr gelort hat S wrdt dach"
-      },
-      {
-        "op": "equal",
-        "a": "er",
-        "b": "Er"
-      },
-      {
-        "op": "replace",
-        "a": "gelert hatt",
-        "b": "Salit woeden"
-      },
-      {
-        "op": "equal",
-        "a": "ſo",
-        "b": "So"
-      },
-      {
-        "op": "replace",
-        "a": "wirdt doch er ſälig werden ſo er durch",
-        "b": "Erdurch"
-      },
-      {
-        "op": "equal",
-        "a": "das",
-        "b": "das"
+        "a": "die",
+        "b": "die"
       },
       {
         "op": "delete",
-        "a": "fhür aller anfechtung vnuerruckt inn glo ben tringt Sarumb heyßt hie Buwen leeren vnd pre digenn das fundament iſt Jeſus Chriſtus das werck Bbb ij",
+        "a": "gemeynd Gottes nitt erbuwen wirdt Welches richtig wider den spruch Pau li ist zun Römern am xv vnd Corintheren in d er ersten Epist am xiiij Cap Zum nünden Es wirdt ouch die dancksagung das bätt verkünden vnd hören des wort Gottes mit viler der Cermonien verhindert vnnd das gemüt zerströuwt Zum zächenden Das dz volck vn der einer gestalt als sy sagen die Sacrament empfacht vnnd der Kelch wider die insatzung Christi abgeschla gen wirrt Zum einlifften Das das brot vñ der Kelch vffgehebt vnnd angebättet wirdt als wären sy warer Gott Zum zwölfften Das Christus zů gedecht nus vnnd danckbarkeyt synes todshatt ingesetzt da mit wellen sy das glück meysterenn Es sye sterbend",
         "b": ""
       }
     ],
-    "ops": 46,
+    "ops": 38,
     "truncated": false
   }
 }

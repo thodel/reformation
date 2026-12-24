@@ -8,7 +8,7 @@
       177
     ]
   },
-  "alignment_score": 0.215,
+  "alignment_score": 0.2484,
   "coarse": {
     "paragraphs": {
       "a": 5,
@@ -23,11 +23,11 @@
     "similarity": 0.0
   },
   "sentences": {
-    "units": 16,
-    "matched": 5,
-    "only_a": 9,
-    "only_b": 2,
-    "similarity": 0.3934,
+    "units": 14,
+    "matched": 7,
+    "only_a": 7,
+    "only_b": 0,
+    "similarity": 0.5306,
     "pairs": [
       {
         "op": "only_a",
@@ -66,58 +66,46 @@
         "similarity": 0.0
       },
       {
-        "op": "only_a",
+        "op": "match",
         "a": "den han=**\ndel/ so min herr Prouincial/ vnd Doctor Wolff Capito/ vnd Martinus\nBuzer/ predicanten zů Straßburg/ gegen einander/ nun ein zyt lang ge=\nhept/",
-        "b": null,
-        "similarity": 0.0
+        "b": "Doctor wolff Capito vnnd Martinus bucer pre // Dicanten / zuͦ Straßburg / gegen einandern / nu ein\nzyt lang gehept / hie anzogen / vnd geantwurtet\nnit wyter wellen gestatten /",
+        "similarity": 0.4
       },
       {
         "op": "match",
         "a": "hie anzogen/ vnd geantwurtet/ nit wyter wellen gestatten vor der\ngemeind zů Bernn/ in angesechner disputation/ zů vollenden vnnd vol=\nstrecken:",
-        "b": "Doctor Wolff Capito vnnd Martinus bucer pr // Dicanten / zu Strastburg / gegen einandern / nu ein\nzyt lang gehept / hie anzogen / vnd geantwurtet\nnit wyter wellen gestatten vor der gemeind\nzuͦ Bernn /",
-        "similarity": 0.5098
+        "b": "vor Der gemeind\nzuͦ Bernn / Inn angesechner Disputation / ze // vollennden / vnnd volstrecken / Dan wir von\nvnsern hern von Bernn / zuͦ presidenten ver //",
+        "similarity": 0.3721
       },
       {
         "op": "match",
         "a": "dann wir von vnsern herren von Bernn/ zů Presidenten ver=\nordnet sind/ vber jr artickel/ vnd dheins wegs vber einicherley frömbde\nhandlung vnd spån/",
-        "b": "Inn angesechner Disputaton ze // vollennden vnnd volstrecken / Dan wir von\nvnseren hern von Bernn / zu presidenten ver // ordnet sind / uber Ir antigkell /",
-        "similarity": 0.4783
+        "b": "ordnot sind / vber Ir artigkell / vnnd Dheins\nwegs vber einicherley froͤmbder handlung\nvnd spen / so Jemands / wider Den anndern\nmoͤchte haben /",
+        "similarity": 0.383
       },
       {
-        "op": "only_a",
+        "op": "match",
         "a": "so yemands wider den anderen moͤchte haben. Dar\numb wir vns begebend/ dem selbigen ampt allein zedienen/ Aber minem\nherrn Prouincial erlouben wir fry zereden vñ zedisputieren/",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "vnnd Dheins\nwegs uͤber einicherlei froͤmbder handlung\nvnd spen / so jemands wider den anndern\nmochte haben / ern aarumb wir\nvns begeben /",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "Dem felbigen ampt / allein zuͦ Dienen / aber minem hern Vrovinciat erloubenn\nwir fry zereden / vnnd ze Disputieren / mit den\npreicanten von Bernn wider Ir fuͤrgenomen\nartigkell vsß goͤtlichem wort /",
-        "similarity": 0.0
+        "b": "Darumb wir\nvns begeben / Demselbigen ampt / allein zuͦ Dienen / Aber minem hern prouincial erloubenn\nwir / fry zereden / vnnd ze Disputieren /",
+        "similarity": 0.4167
       },
       {
         "op": "match",
         "a": "mit den pre\ndicanten von Bernn/ wider jr fůrgenomen artickel/ vß goͤttlichem wort/ nach ordnung vnnd ansehen miner gnedigen herren von Bernn/",
-        "b": "nach ordnung\nvnnd ansechen / min ner gnedigen herren von\nBernn / Damit kein kilch oder gemeind / nit\nDhein person hie zugegen /",
-        "similarity": 0.3256
+        "b": "mit Den\npredicanten von Bernn / wider Ir fuͤrgenomen\nartigkell / vsß goͤtlichem wort / nach ordnung\nvnnd ansechen / minner gnedigen herren von\nBernn /",
+        "similarity": 0.6522
       },
       {
         "op": "match",
         "a": "damit\nkein Kilch oder gmeynd/ dhein person hie zůgegen/ oder andersschwo/ nit\nwerd angetastet/ was yeder gloubt oder nit gloubt/",
-        "b": "oder anderschws werd\nangedadlet / was Jeder gloubt oder nit gloubt / Daby wir Inn ouch pitten / flisslich / Das\ner sich des wyter vndernem /",
-        "similarity": 0.3333
+        "b": "Damit kein kilch oder gemeind / Dhein person hie zuͦgegen / oder anderschwo nit werd\nangedadlet / was Jeder gloubt oder nit gloubt /",
+        "similarity": 0.7317
       },
       {
         "op": "match",
         "a": "daby wir jn ouch bi=\ntend flyßlich/ das er sich des wyter vndernem/ zů erlůterůg des handels/ vnd den span so er mit den Predicanten von Straßburg hat/",
-        "b": "zuͦ erluͤtrung\nDes handel / vnd Den span so er mit des\npredicrnten von Sersthurig hatt/ zuͦ antern\nept\nwacten ten\nseter",
-        "similarity": 0.32
+        "b": "Daby wir Inn ouch pitten / flissßlich / Das\ner sich Des wyter vndernem / zuͦ erluͤtrung\nDes handels / vnd Den span so er mit Den / predicanten von Straßburg hatt / zuͦ andern",
+        "similarity": 0.7586
       },
       {
         "op": "only_a",
@@ -128,10 +116,10 @@
     ]
   },
   "fine": {
-    "similarity": 0.4088,
+    "similarity": 0.4544,
     "words": {
       "a": 329,
-      "b": 170
+      "b": 164
     },
     "segments": [
       {
@@ -142,7 +130,7 @@
       {
         "op": "equal",
         "a": "Doctor Wolff Capito",
-        "b": "Doctor Wolff Capito"
+        "b": "Doctor wolff Capito"
       },
       {
         "op": "replace",
@@ -157,22 +145,12 @@
       {
         "op": "replace",
         "a": "Buzer predicanten",
-        "b": "bucer pr Dicanten"
+        "b": "bucer pre Dicanten"
       },
       {
         "op": "equal",
-        "a": "zů",
-        "b": "zu"
-      },
-      {
-        "op": "replace",
-        "a": "Straßburg",
-        "b": "Strastburg"
-      },
-      {
-        "op": "equal",
-        "a": "gegen",
-        "b": "gegen"
+        "a": "zů Straßburg gegen",
+        "b": "zu Straßburg gegen"
       },
       {
         "op": "replace",
@@ -192,7 +170,7 @@
       {
         "op": "equal",
         "a": "hie anzogen vnd geantwurtet nit wyter wellen gestatten vor der gemeind zů Bernn",
-        "b": "hie anzogen vnd geantwurtet nit wyter wellen gestatten vor der gemeind zu Bernn"
+        "b": "hie anzogen vnd geantwurtet nit wyter wellen gestatten vor Der gemeind zu Bernn"
       },
       {
         "op": "replace",
@@ -201,13 +179,13 @@
       },
       {
         "op": "equal",
-        "a": "angesechner",
-        "b": "angesechner"
+        "a": "angesechner disputation",
+        "b": "angesechner Disputation"
       },
       {
         "op": "replace",
-        "a": "disputation zů vollenden",
-        "b": "Disputaton ze vollennden"
+        "a": "zů vollenden",
+        "b": "ze vollennden"
       },
       {
         "op": "equal",
@@ -221,33 +199,43 @@
       },
       {
         "op": "equal",
-        "a": "wir von",
-        "b": "wir von"
+        "a": "wir von vnsern",
+        "b": "wir von vnsern"
       },
       {
         "op": "replace",
-        "a": "vnsern herren",
-        "b": "vnseren hern"
+        "a": "herren",
+        "b": "hern"
       },
       {
         "op": "equal",
-        "a": "von Bernn zů Presidenten ver ordnet sind vber jr",
-        "b": "von Bernn zu presidenten ver ordnet sind uber Ir"
+        "a": "von Bernn zů Presidenten ver",
+        "b": "von Bernn zu presidenten ver"
+      },
+      {
+        "op": "replace",
+        "a": "ordnet",
+        "b": "ordnot"
+      },
+      {
+        "op": "equal",
+        "a": "sind vber jr",
+        "b": "sind vber Ir"
       },
       {
         "op": "replace",
         "a": "artickel vnd",
-        "b": "antigkell vnnd"
+        "b": "artigkell vnnd"
       },
       {
         "op": "equal",
-        "a": "dheins wegs",
-        "b": "Dheins wegs"
+        "a": "dheins wegs vber einicherley",
+        "b": "Dheins wegs vber einicherley"
       },
       {
         "op": "replace",
-        "a": "vber einicherley frömbde",
-        "b": "u ber einicherlei fro mbder"
+        "a": "frömbde",
+        "b": "fro mbder"
       },
       {
         "op": "equal",
@@ -267,27 +255,27 @@
       {
         "op": "replace",
         "a": "yemands",
-        "b": "jemands"
+        "b": "Jemands"
       },
       {
         "op": "equal",
         "a": "wider den",
-        "b": "wider den"
+        "b": "wider Den"
       },
       {
         "op": "replace",
-        "a": "anderen mo chte",
-        "b": "anndern mochte"
+        "a": "anderen",
+        "b": "anndern"
       },
       {
         "op": "equal",
-        "a": "haben",
-        "b": "haben"
+        "a": "mo chte haben",
+        "b": "mo chte haben"
       },
       {
         "op": "replace",
         "a": "Dar umb",
-        "b": "ern aarumb"
+        "b": "Darumb"
       },
       {
         "op": "equal",
@@ -296,18 +284,8 @@
       },
       {
         "op": "replace",
-        "a": "begebend",
-        "b": "begeben"
-      },
-      {
-        "op": "equal",
-        "a": "dem",
-        "b": "Dem"
-      },
-      {
-        "op": "replace",
-        "a": "selbigen",
-        "b": "felbigen"
+        "a": "begebend dem selbigen",
+        "b": "begeben Demselbigen"
       },
       {
         "op": "equal",
@@ -322,12 +300,22 @@
       {
         "op": "equal",
         "a": "Aber minem",
-        "b": "aber minem"
+        "b": "Aber minem"
       },
       {
         "op": "replace",
-        "a": "herrn Prouincial erlouben",
-        "b": "hern Vrovinciat erloubenn"
+        "a": "herrn",
+        "b": "hern"
+      },
+      {
+        "op": "equal",
+        "a": "Prouincial",
+        "b": "prouincial"
+      },
+      {
+        "op": "replace",
+        "a": "erlouben",
+        "b": "erloubenn"
       },
       {
         "op": "equal",
@@ -342,12 +330,12 @@
       {
         "op": "equal",
         "a": "mit den",
-        "b": "mit den"
+        "b": "mit Den"
       },
       {
         "op": "replace",
         "a": "pre dicanten",
-        "b": "preicanten"
+        "b": "predicanten"
       },
       {
         "op": "equal",
@@ -377,7 +365,7 @@
       {
         "op": "replace",
         "a": "ansehen miner",
-        "b": "ansechen min ner"
+        "b": "ansechen minner"
       },
       {
         "op": "equal",
@@ -387,22 +375,32 @@
       {
         "op": "replace",
         "a": "gmeynd",
-        "b": "gemeind nit"
+        "b": "gemeind"
       },
       {
         "op": "equal",
-        "a": "dhein person hie zůgegen oder",
-        "b": "Dhein person hie zugegen oder"
+        "a": "dhein person hie",
+        "b": "Dhein person hie"
       },
       {
         "op": "replace",
-        "a": "andersschwo nit",
-        "b": "anderschws"
+        "a": "zůgegen",
+        "b": "zu gegen"
       },
       {
         "op": "equal",
-        "a": "werd",
-        "b": "werd"
+        "a": "oder",
+        "b": "oder"
+      },
+      {
+        "op": "replace",
+        "a": "andersschwo",
+        "b": "anderschwo"
+      },
+      {
+        "op": "equal",
+        "a": "nit werd",
+        "b": "nit werd"
       },
       {
         "op": "replace",
@@ -437,12 +435,12 @@
       {
         "op": "replace",
         "a": "bi tend flyßlich",
-        "b": "pitten flisslich"
+        "b": "pitten flissßlich"
       },
       {
         "op": "equal",
         "a": "das er sich des wyter vndernem zů",
-        "b": "Das er sich des wyter vndernem zu"
+        "b": "Das er sich Des wyter vndernem zu"
       },
       {
         "op": "replace",
@@ -451,33 +449,13 @@
       },
       {
         "op": "equal",
-        "a": "des",
-        "b": "Des"
+        "a": "des handels vnd den span so er mit den Predicanten von Straßburg",
+        "b": "Des handels vnd Den span so er mit Den predicanten von Straßburg"
       },
       {
         "op": "replace",
-        "a": "handels",
-        "b": "handel"
-      },
-      {
-        "op": "equal",
-        "a": "vnd den span so er mit",
-        "b": "vnd Den span so er mit"
-      },
-      {
-        "op": "replace",
-        "a": "den Predicanten",
-        "b": "des predicrnten"
-      },
-      {
-        "op": "equal",
-        "a": "von",
-        "b": "von"
-      },
-      {
-        "op": "replace",
-        "a": "Straßburg hat",
-        "b": "Sersthurig hatt"
+        "a": "hat",
+        "b": "hatt"
       },
       {
         "op": "equal",
@@ -487,10 +465,10 @@
       {
         "op": "replace",
         "a": "anderen zyten wol möge verthådingen durch schrifft oder mundtlich ℭ",
-        "b": "antern ept wacten ten seter"
+        "b": "andern"
       }
     ],
-    "ops": 36,
+    "ops": 35,
     "truncated": false
   }
 }

@@ -2,354 +2,187 @@
   "unit": 173,
   "pages": {
     "druck_1528": [
-      198
+      182
     ],
     "a_v_1447_schlussredaktion": [
-      320
+      302
     ]
   },
-  "alignment_score": 0.1445,
+  "alignment_score": 0.3248,
   "coarse": {
     "paragraphs": {
-      "a": 1,
+      "a": 4,
       "b": 1
     },
     "counts": {
       "equal": 0,
-      "replace": 1,
+      "replace": 4,
       "delete": 0,
       "insert": 0
     },
     "similarity": 0.0
   },
   "sentences": {
-    "units": 13,
-    "matched": 1,
-    "only_a": 7,
+    "units": 16,
+    "matched": 6,
+    "only_a": 5,
     "only_b": 5,
-    "similarity": 0.4048,
+    "similarity": 0.5042,
     "pairs": [
       {
-        "op": "only_a",
-        "a": "Die ander\nChristglöubigē zübehalten/by den alten harkommen anē\ngenommen gůten übungen/ist des ein gůte anzeygung/ das sy solich spysen nitt verbüt allweg/sonder vff etlich\nzyt.",
-        "b": null,
+        "op": "only_b",
+        "a": null,
+        "b": "Die ander Schlußred / .124. gen als das wort der mentschen / Aber als Es warlich\nIst / das wort gottes / werden die Thessalonicenser\ngelobt von Paulo /",
         "similarity": 0.0
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "nd\nmrd\nefen\nveiden\nnsch / das\nIi Jo\nnch\neun\nwndid\neif\ni\nnhe\nde\nne\nbem an\nrled\n2\n13\nDie ander Schluͤssnd/",
+        "b": "das Si Sine wort / die Er Inen\ngesagt hat vsß gott / angenommen hand / nitt als das\nwort der mentschen / Sunder als das gotswort /",
         "similarity": 0.0
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "ein Siliche litt lort nitt rcht, witter wum man\nOpricht uͤwer kilch , dardurch anzeigend die christen/ lichen gemeind, Sampt Jren borstandern, Die\nmin So ang har/",
+        "b": "vnd Er Ist ouch nun ein glid der christenheit / So\nSoͤllen ouch all ander christen / billich das wort der ge //",
         "similarity": 0.0
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "fuͤr die christlichen kilchen ge¬/ halten Jst, So Jstes nitt war eb gotwil, wann diesel¬\nbeg christlich kilch / ob Si Schon vff ettlich tag oder\nzitt der busuertikeit oder hochrittlicher fist, Solich\nSpißverbit, geschicht ouch das, Jn einer goͤttlichen\nnieinung, die chrischloͤubigen zubehalten, by den\nalten harkomnen angenomnen guͦten uͤbungen,\nIst des ein guͦte anzoͤigung, das Si Solich Opisen\nnitt verbit allwaͤg /",
+        "b": "meinen christenheit / die man naͤmpt die christen // lichen kilchen / annaͤmmen / nitt als das menschen wort / Sunder als das wort des heiligen geists /",
         "similarity": 0.0
       },
       {
         "op": "match",
-        "a": "Der Eehalb sag ich das darzů/das die Christlich\nKilch gestracklich die selb nüt verbüt/es möchte aber\netwas darfür gehalten werden/so sy/die da gewicht wer\nden sollen/nit annimpt/wann sy willen haben Eelich zü\nwerden/vnd die so das gelobet hand/darzů tringt/das sy\ndas halten/zc.",
-        "b": "Sunder vff ettlich zitt, Der\nEehalb Sag Ich das darzu, das die christlich kilch,\ngestracllich dieselb nitt verbit, Eymoͤchte aber\netwas dar fuͤr gehalten werden, So Si, die da g¬/",
-        "similarity": 0.4048
+        "a": "Die ander\nBerchtoldus\n\n[I]Romem Christen/ so man besicht den Euange-\nlisten. Johanne am xiiij. vnd xvj. cap. ouch am\nvij.",
+        "b": "Berchtoldus haller\nFrommen Christen / So man besicht den Euangelisten\nJohannem / am .xiiij. vnd .xvj. cap. ouch am .xij. So Erfindt Es Sich /",
+        "similarity": 0.6047
+      },
+      {
+        "op": "match",
+        "a": "So erfindt es sich/ das wie wir ein gott ein\nerlöser hand/ also ouch ein einigen leermeyſter vñ ler/ der\nmaſſen das der heylig geyſt/",
+        "b": "das wie wir ein gott hand / ein erloͤser / also ouch ein einigen lermeister vnd ler / der massen das der heilig geist /",
+        "similarity": 0.6809
+      },
+      {
+        "op": "match",
+        "a": "mit ein andere leer/ dan Chri\nſtus gelert hat/ der Kilche gottes fürtrågt/ des ich mich\nlaſſen vff die ſprüch des Euangeliſten ſelbs/",
+        "b": "nitt ein andre ler / dann Christus gelert hat / der kilchen gottes fuͤrtraͤgt / des Ich mich lassen vff die Spruͤch des Euangelisten\nSaͤlbs /",
+        "similarity": 0.5306
+      },
+      {
+        "op": "match",
+        "a": "vnnd wurdend\nſölich ſprüch geleſen. Vñ wyter Matth. am letſten. Leerend\nſy halten die ding/ die ich gebotten hab. Vff den andern\nſpruch der ingefürt iſt zů Thimoth.",
+        "b": "werden solich Spruͤch gelaͤsen / vnd witter\nMathei am lesten / Lerend Si halten die ding / die Ich\ngebotten hab /",
+        "similarity": 0.375
+      },
+      {
+        "op": "match",
+        "a": "Wie das die Kilch\nGottes ſye ein ſul vnnd grundfeſte der warheit/ kan nie-\nmand verneine/ dan ſy vff der warheyt göttlichs worts\nBeſtåt/",
+        "b": "Vff den andern Spruch der Ingefuͤrt\nIst / ad Thimotheum / wie das die kilch gottes / Sye\nein Sul vnd grundfeste der warheit /",
+        "similarity": 0.4783
+      },
+      {
+        "op": "match",
+        "a": "begründt/ vnd befeſtiget iſt/ vnd nit vff die ſag-\nungen der menſchen/ vnd wår vns ein andre leer bringt\ndann Chriſti/",
+        "b": "kan niemand\nverneinen / dann Si vff der warheit goͤttlichs\nworts bestat / gegruͤndt / vnd befestiget Ist / vnd\nnitt vff die Satzungen der menschen /",
+        "similarity": 0.3556
       },
       {
         "op": "only_a",
-        "a": "Martinus Bützer. Hieuor am\n90. blatt. [D]Er sprüch halb.v.Luce/ouch Matth. v. Jrem\nMatth.xviij. vom Bichtuatter angezogen/re=\nferier ich mich vff gegebne antwurt/vnd die sel=\nbigen ozt selbs/das er aber des spruchs halb zü Thimo=\ntheum ein nüwe gloß ingefürt hatt/ane grund der ge=\nschrifft/das er züuerstan sye von denen/so spyß vnd Ee\nverbiete/der meinung jrthum inzesüren/wellē wir ouch\ngern annemen/allein er lasse vnns by den worten Pauli/",
+        "a": "den ſöllen wir nit hören am ij. Johannis. Zum letſten haben die Theſſalonicenſer angenomen die\npredig Pauli/ nit als ein leer eins menſchẽ/",
         "b": null,
         "similarity": 0.0
       },
       {
         "op": "only_a",
-        "a": "der Ee vnd spyß verbieten/ein tüffelsche leer erkent hat\nblibē/die ouch von Christo gentzlich abzücht zun Coloss. am ij.",
+        "a": "ſonder als dz\ngotts wort ſelbs/ das was es ouch/ vnnd der heylig geyſt\nhatt das bezüget/ vnnd verſiglet die Theſſalonicenſer/",
         "b": null,
         "similarity": 0.0
       },
       {
         "op": "only_a",
-        "a": "cap. Diewil dan syn vermeinte kilch/wie er selbs\nbekent/die spyß verbüt/es sye nun glych zü etlicher zyt/",
+        "a": "wo nun ein ander glid kåme/ oder yoch ſchon ein Kilchen/ die vns daſſelb wort gots bringt/ wellen wir ſy gern hö-\nren.",
         "b": null,
         "similarity": 0.0
       },
       {
         "op": "only_a",
-        "a": "so ligt ye am tag/das sy tüffelsche leer fůrgibt: wie kan\ndas nun gůter meynung beschehens wer wil einem gifft\nzetrincken geben/der meynung jm zehelffen.",
+        "a": "Bichwatter. [H]Err Berchtold/ zů antwurten vff min red/ gitt\nzü/ als dañ war iſt/ das der heylig geyſt nüt an-\nders leere/",
         "b": null,
         "similarity": 0.0
       },
       {
         "op": "only_a",
-        "a": "Damit die\nsach geendet werde/so referieren wir vns/vff die angezo\ngnen sprüch. Er wirt syn Kilch ouch nitt entschuldigen\nvon sollichem/der Eehalb/darumb das sy die selb nitt\nstracks verbüt/sonders vordert das sy verlobt werde/",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_a",
-        "a": "dan sant Paulus heyst tüffelsche leer/den bruch etlicher\ncreaturen/",
+        "a": "weder das Chriſtus leert/ hatt aber\ndamit noch nit gnůgſamklich bewårt/ dz der heylig geiſt\nden nachkomenden in der heyligen Chriſtenlichen Kilchẽ\nnit",
         "b": null,
         "similarity": 0.0
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "wicht werden soͤllen, nitt annimpt, wann Si\nmillen liaben Eelich zuwerden, vnd die So das ge¬\nlobt hand, darzu tringt, das Si das halten ie,\nMartinig bucer,\ner Spruchhalb xͦ nier, ouch athri x.ͦ ftin\nMathoi xvijͦ vom Bichtvatter ngezogen,\nReferir Ich mich vff gegaͤbne nnidtwurt,/",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "vnd\ndieselbigen rt belbr, Das Er aber das Spruchs halb\nad Chinotheum ein zuire glic Jngefurt hat,\nau geuͤnd die Schrift, das Er zu vrstan dy von\ndenen, So Spiss vnd Ee verbieten, der meindung,\nJrthum Enzufuͤren, wellen wir ouch gern mun¬\nmnan, allnnu ar last vns by din warten Enuli",
+        "b": "vnd waͤr\nvns ein andre ler bringt dann christi / den soͤllen\nwir nitt hoͤren .ij. Johannis / Zum lesten haben",
         "similarity": 0.0
       }
     ]
   },
   "fine": {
-    "similarity": 0.2627,
+    "similarity": 0.396,
     "words": {
-      "a": 278,
-      "b": 255
+      "a": 255,
+      "b": 250
     },
     "segments": [
-      {
-        "op": "insert",
-        "a": "",
-        "b": "nd mrd efen veiden nsch das Ii Jo nch eun wndid eif i nhe de ne bem an rled 2 13"
-      },
       {
         "op": "equal",
         "a": "Die ander",
         "b": "Die ander"
       },
       {
-        "op": "replace",
-        "a": "Christglöubigē",
-        "b": "Schlu ssnd ein Siliche litt lort nitt rcht witter wum man Opricht u wer kilch dardurch anzeigend die christen lichen gemeind Sampt Jren borstandern Die min So ang har fu r die christlichen kilchen ge halten Jst So Jstes nitt war eb gotwil wann diesel beg christlich kilch ob Si Schon vff ettlich tag oder zitt der busuertikeit oder hochrittlicher fist Solich Spißverbit geschicht ouch das Jn einer go ttlichen nieinung die chrischlo ubigen"
+        "op": "insert",
+        "a": "",
+        "b": "Schlußred 124 gen als das wort der mentschen Aber als Es warlich Ist das wort gottes werden die Thessalonicenser gelobt von Paulo das Si Sine wort die Er Inen gesagt hat vsß gott angenommen hand nitt als das wort der mentschen Sunder als das gotswort vnd Er Ist ouch nun ein glid der christenheit So So llen ouch all ander christen billich das wort der ge meinen christenheit die man na mpt die christen lichen kilchen anna mmen nitt als das menschen wort Sunder als das wort des heiligen geists"
       },
       {
         "op": "equal",
-        "a": "zübehalten by den alten",
-        "b": "zubehalten by den alten"
+        "a": "Berchtoldus",
+        "b": "Berchtoldus"
       },
       {
         "op": "replace",
-        "a": "harkommen anē genommen gůten übungen",
-        "b": "harkomnen angenomnen gu ten u bungen"
+        "a": "I Romem",
+        "b": "haller Frommen"
       },
       {
         "op": "equal",
-        "a": "ist des ein",
-        "b": "Ist des ein"
+        "a": "Christen so man besicht den",
+        "b": "Christen So man besicht den"
       },
       {
         "op": "replace",
-        "a": "gůte anzeygung",
-        "b": "gu te anzo igung"
+        "a": "Euange listen Johanne",
+        "b": "Euangelisten Johannem"
       },
       {
         "op": "equal",
-        "a": "das",
-        "b": "das"
+        "a": "am xiiij vnd xvj cap ouch am",
+        "b": "am xiiij vnd xvj cap ouch am"
       },
       {
         "op": "replace",
-        "a": "sy",
-        "b": "Si"
+        "a": "vij",
+        "b": "xij"
       },
       {
         "op": "equal",
-        "a": "solich",
-        "b": "Solich"
+        "a": "So erfindt es sich das wie wir ein gott",
+        "b": "So Erfindt Es Sich das wie wir ein gott"
       },
       {
-        "op": "replace",
-        "a": "spysen",
-        "b": "Opisen"
-      },
-      {
-        "op": "equal",
-        "a": "nitt",
-        "b": "nitt"
-      },
-      {
-        "op": "replace",
-        "a": "verbüt allweg sonder",
-        "b": "verbit allwa g Sunder"
-      },
-      {
-        "op": "equal",
-        "a": "vff",
-        "b": "vff"
-      },
-      {
-        "op": "replace",
-        "a": "etlich zyt",
-        "b": "ettlich zitt"
-      },
-      {
-        "op": "equal",
-        "a": "Der Eehalb sag ich das darzů das die Christlich Kilch",
-        "b": "Der Eehalb Sag Ich das darzu das die christlich kilch"
-      },
-      {
-        "op": "replace",
-        "a": "gestracklich die selb nüt verbüt es möchte",
-        "b": "gestracllich dieselb nitt verbit Eymo chte"
-      },
-      {
-        "op": "equal",
-        "a": "aber etwas",
-        "b": "aber etwas"
-      },
-      {
-        "op": "replace",
-        "a": "darfür",
-        "b": "dar fu r"
-      },
-      {
-        "op": "equal",
-        "a": "gehalten werden so",
-        "b": "gehalten werden So"
-      },
-      {
-        "op": "replace",
-        "a": "sy",
-        "b": "Si"
-      },
-      {
-        "op": "equal",
-        "a": "die da",
-        "b": "die da"
-      },
-      {
-        "op": "replace",
-        "a": "gewicht wer den sollen nit",
-        "b": "g wicht werden so llen nitt"
-      },
-      {
-        "op": "equal",
-        "a": "annimpt wann",
-        "b": "annimpt wann"
-      },
-      {
-        "op": "replace",
-        "a": "sy willen haben",
-        "b": "Si millen liaben"
-      },
-      {
-        "op": "equal",
-        "a": "Eelich",
-        "b": "Eelich"
-      },
-      {
-        "op": "replace",
-        "a": "zü werden",
-        "b": "zuwerden"
-      },
-      {
-        "op": "equal",
-        "a": "vnd die so das",
-        "b": "vnd die So das"
-      },
-      {
-        "op": "replace",
-        "a": "gelobet",
-        "b": "ge lobt"
-      },
-      {
-        "op": "equal",
-        "a": "hand darzů tringt das",
-        "b": "hand darzu tringt das"
-      },
-      {
-        "op": "replace",
-        "a": "sy",
-        "b": "Si"
-      },
-      {
-        "op": "equal",
-        "a": "das halten",
-        "b": "das halten"
-      },
-      {
-        "op": "replace",
-        "a": "zc Martinus Bützer Hieuor am 90 blatt D",
-        "b": "ie Martinig bucer"
-      },
-      {
-        "op": "equal",
-        "a": "Er",
-        "b": "er"
-      },
-      {
-        "op": "replace",
-        "a": "sprüch halb v Luce",
-        "b": "Spruchhalb x nier"
-      },
-      {
-        "op": "equal",
-        "a": "ouch",
-        "b": "ouch"
-      },
-      {
-        "op": "replace",
-        "a": "Matth v Jrem Matth xviij",
-        "b": "athri x ftin Mathoi xvij"
-      },
-      {
-        "op": "equal",
-        "a": "vom Bichtuatter",
-        "b": "vom Bichtvatter"
-      },
-      {
-        "op": "replace",
-        "a": "angezogen re ferier",
-        "b": "ngezogen Referir"
-      },
-      {
-        "op": "equal",
-        "a": "ich mich vff",
-        "b": "Ich mich vff"
-      },
-      {
-        "op": "replace",
-        "a": "gegebne antwurt",
-        "b": "gega bne nnidtwurt"
-      },
-      {
-        "op": "equal",
-        "a": "vnd",
-        "b": "vnd"
-      },
-      {
-        "op": "replace",
-        "a": "die sel bigen ozt selbs",
-        "b": "dieselbigen rt belbr"
-      },
-      {
-        "op": "equal",
-        "a": "das er aber",
-        "b": "Das Er aber"
-      },
-      {
-        "op": "replace",
-        "a": "des",
-        "b": "das"
-      },
-      {
-        "op": "equal",
-        "a": "spruchs halb",
-        "b": "Spruchs halb"
-      },
-      {
-        "op": "replace",
-        "a": "zü Thimo theum",
-        "b": "ad Chinotheum"
+        "op": "insert",
+        "a": "",
+        "b": "hand"
       },
       {
         "op": "equal",
@@ -358,71 +191,241 @@
       },
       {
         "op": "replace",
-        "a": "nüwe gloß ingefürt hatt ane grund der ge schrifft",
-        "b": "zuire glic Jngefurt hat au geu nd die Schrift"
+        "a": "erlöser hand",
+        "b": "erlo ser"
       },
       {
         "op": "equal",
-        "a": "das er",
-        "b": "das Er"
+        "a": "also ouch ein einigen",
+        "b": "also ouch ein einigen"
       },
       {
         "op": "replace",
-        "a": "züuerstan sye",
-        "b": "zu vrstan dy"
+        "a": "leermeyſter",
+        "b": "lermeister"
       },
       {
         "op": "equal",
-        "a": "von denen so",
-        "b": "von denen So"
+        "a": "vñ ler der maſſen das der",
+        "b": "vnd ler der massen das der"
       },
       {
         "op": "replace",
-        "a": "spyß",
-        "b": "Spiss"
+        "a": "heylig geyſt mit",
+        "b": "heilig geist nitt"
       },
       {
         "op": "equal",
-        "a": "vnd Ee",
-        "b": "vnd Ee"
+        "a": "ein",
+        "b": "ein"
       },
       {
         "op": "replace",
-        "a": "verbiete",
-        "b": "verbieten"
+        "a": "andere leer dan Chri ſtus",
+        "b": "andre ler dann Christus"
       },
       {
         "op": "equal",
-        "a": "der",
-        "b": "der"
+        "a": "gelert hat der",
+        "b": "gelert hat der"
       },
       {
         "op": "replace",
-        "a": "meinung jrthum inzesüren",
-        "b": "meindung Jrthum Enzufu ren"
+        "a": "Kilche",
+        "b": "kilchen"
       },
       {
         "op": "equal",
-        "a": "wellē wir ouch gern",
-        "b": "wellen wir ouch gern"
+        "a": "gottes",
+        "b": "gottes"
       },
       {
         "op": "replace",
-        "a": "annemen allein er lasse vnns",
-        "b": "mun mnan allnnu ar last vns"
+        "a": "fürtrågt",
+        "b": "fu rtra gt"
       },
       {
         "op": "equal",
-        "a": "by",
-        "b": "by"
+        "a": "des ich mich laſſen vff die",
+        "b": "des Ich mich lassen vff die"
       },
       {
         "op": "replace",
-        "a": "den worten Pauli der Ee vnd spyß verbieten ein tüffelsche leer erkent hat blibē die ouch von Christo gentzlich abzücht zun Coloss am ij cap Diewil dan syn vermeinte kilch wie er selbs bekent die spyß verbüt es sye nun glych zü etlicher zyt so ligt ye am tag das sy tüffelsche leer fůrgibt wie kan das nun gůter meynung beschehens wer wil einem gifft zetrincken geben der meynung jm zehelffen Damit die sach geendet werde so referieren wir vns vff die angezo gnen sprüch Er wirt syn Kilch ouch nitt entschuldigen von sollichem der Eehalb darumb das sy die selb nitt stracks verbüt sonders vordert das sy verlobt werde dan sant Paulus heyst tüffelsche leer den bruch etlicher creaturen",
-        "b": "din warten Enuli"
+        "a": "ſprüch",
+        "b": "Spru ch"
+      },
+      {
+        "op": "equal",
+        "a": "des Euangeliſten",
+        "b": "des Euangelisten"
+      },
+      {
+        "op": "replace",
+        "a": "ſelbs vnnd wurdend",
+        "b": "Sa lbs werden"
+      },
+      {
+        "op": "equal",
+        "a": "ſölich",
+        "b": "solich"
+      },
+      {
+        "op": "replace",
+        "a": "ſprüch geleſen Vñ wyter Matth",
+        "b": "Spru ch gela sen vnd witter Mathei"
+      },
+      {
+        "op": "equal",
+        "a": "am",
+        "b": "am"
+      },
+      {
+        "op": "replace",
+        "a": "letſten Leerend ſy",
+        "b": "lesten Lerend Si"
+      },
+      {
+        "op": "equal",
+        "a": "halten die ding die ich gebotten hab Vff den andern ſpruch der",
+        "b": "halten die ding die Ich gebotten hab Vff den andern Spruch der"
+      },
+      {
+        "op": "replace",
+        "a": "ingefürt",
+        "b": "Ingefu rt"
+      },
+      {
+        "op": "equal",
+        "a": "iſt",
+        "b": "Ist"
+      },
+      {
+        "op": "replace",
+        "a": "zů Thimoth",
+        "b": "ad Thimotheum"
+      },
+      {
+        "op": "equal",
+        "a": "Wie das die Kilch Gottes ſye ein ſul",
+        "b": "wie das die kilch gottes Sye ein Sul"
+      },
+      {
+        "op": "replace",
+        "a": "vnnd",
+        "b": "vnd"
+      },
+      {
+        "op": "equal",
+        "a": "grundfeſte der warheit kan",
+        "b": "grundfeste der warheit kan"
+      },
+      {
+        "op": "replace",
+        "a": "nie mand verneine dan ſy",
+        "b": "niemand verneinen dann Si"
+      },
+      {
+        "op": "equal",
+        "a": "vff der",
+        "b": "vff der"
+      },
+      {
+        "op": "replace",
+        "a": "warheyt göttlichs",
+        "b": "warheit go ttlichs"
+      },
+      {
+        "op": "equal",
+        "a": "worts Beſtåt",
+        "b": "worts bestat"
+      },
+      {
+        "op": "replace",
+        "a": "begründt",
+        "b": "gegru ndt"
+      },
+      {
+        "op": "equal",
+        "a": "vnd befeſtiget iſt vnd",
+        "b": "vnd befestiget Ist vnd"
+      },
+      {
+        "op": "replace",
+        "a": "nit",
+        "b": "nitt"
+      },
+      {
+        "op": "equal",
+        "a": "vff die",
+        "b": "vff die"
+      },
+      {
+        "op": "replace",
+        "a": "ſag ungen",
+        "b": "Satzungen"
+      },
+      {
+        "op": "equal",
+        "a": "der menſchen vnd",
+        "b": "der menschen vnd"
+      },
+      {
+        "op": "replace",
+        "a": "wår",
+        "b": "wa r"
+      },
+      {
+        "op": "equal",
+        "a": "vns ein andre",
+        "b": "vns ein andre"
+      },
+      {
+        "op": "replace",
+        "a": "leer",
+        "b": "ler"
+      },
+      {
+        "op": "equal",
+        "a": "bringt dann Chriſti den",
+        "b": "bringt dann christi den"
+      },
+      {
+        "op": "replace",
+        "a": "ſöllen",
+        "b": "so llen"
+      },
+      {
+        "op": "equal",
+        "a": "wir",
+        "b": "wir"
+      },
+      {
+        "op": "replace",
+        "a": "nit hören am",
+        "b": "nitt ho ren"
+      },
+      {
+        "op": "equal",
+        "a": "ij Johannis Zum",
+        "b": "ij Johannis Zum"
+      },
+      {
+        "op": "replace",
+        "a": "letſten",
+        "b": "lesten"
+      },
+      {
+        "op": "equal",
+        "a": "haben",
+        "b": "haben"
+      },
+      {
+        "op": "delete",
+        "a": "die Theſſalonicenſer angenomen die predig Pauli nit als ein leer eins menſche ſonder als dz gotts wort ſelbs das was es ouch vnnd der heylig geyſt hatt das bezüget vnnd verſiglet die Theſſalonicenſer wo nun ein ander glid kåme oder yoch ſchon ein Kilchen die vns daſſelb wort gots bringt wellen wir ſy gern hö ren Bichwatter H Err Berchtold zů antwurten vff min red gitt zü als dan war iſt das der heylig geyſt nüt an ders leere weder das Chriſtus leert hatt aber damit noch nit gnůgſamklich bewårt dz der heylig geiſt den nachkomenden in der heyligen Chriſtenlichen Kilche nit",
+        "b": ""
       }
     ],
-    "ops": 31,
+    "ops": 29,
     "truncated": false
   }
 }

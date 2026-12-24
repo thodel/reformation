@@ -2,106 +2,112 @@
   "unit": 16,
   "pages": {
     "druck_1528": [
-      40
+      33
     ],
     "a_v_1444_cyro": [
-      53
+      41
     ]
   },
-  "alignment_score": 0.123,
+  "alignment_score": 0.2308,
   "coarse": {
     "paragraphs": {
-      "a": 1,
+      "a": 2,
       "b": 1
     },
     "counts": {
       "equal": 0,
-      "replace": 1,
+      "replace": 2,
       "delete": 0,
       "insert": 0
     },
     "similarity": 0.0
   },
   "sentences": {
-    "units": 10,
+    "units": 11,
     "matched": 4,
-    "only_a": 5,
-    "only_b": 1,
-    "similarity": 0.3875,
+    "only_a": 4,
+    "only_b": 3,
+    "similarity": 0.3143,
     "pairs": [
       {
+        "op": "match",
+        "a": "Schlussred\nIX\nsine nach komen/mogen oud) hsupter der Kirchenn ge=\nnempt werden/als da ist wysen vnnd leeren. Siß ist\naber eben ein ynred/als so einer bewaren wellt/wår et=\nwan ein eygenschafft des Künigs hozte/das er darumb\nKünig wäre/",
+        "b": "houpter sin der kirchen genant werden\nalls do ist wysen vnnd leeren / diß ist\naber aͤben ein Inred / alls so einer bewaͤren\nwoͤllt /",
+        "similarity": 0.3188
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "wer ettwan ein Eygenschafft des\nkunigs horte das Er darumb kunig waͤre\nAlls ein kung soll der rechten vnnd\nsatzungen /",
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "als ein Künig/sol der Rechten vnnd sa-\nHungen/kündig fin/das sind ouch sine Rhådten vnnd\nSoctozes: sy mogen aber darumb nit Künig geheyssen\nwerden/sonder allein der/der vollen gewallt zeregieren\nhat.",
+        "b": "kuͤndig sin / das sind ouch sine\nRaͤth vnnd doctores / sy mogen aber dar// umb nitt kuͤnig geheissen werden /",
+        "similarity": 0.3273
+      },
+      {
+        "op": "match",
+        "a": "Also leren vii wysen ist ein eygenschafft des houpts/ aber nit ein sõliche/das war sy habe/darumb das houpt\ngenempt werde moge.",
+        "b": "sonder\nallein der der vollen gwallt ze\nregieren hatt / allso leeren vnnd wysen\nist ein eigenschafft des houpts / aber nitt ein\nsolche /",
+        "similarity": 0.3111
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "das wer sy habe darumb das houpt\ngenant werden moͤge / paul. nennet chrm\ndaher das houpt der kirchen / das Er\nsy durch sin geist laͤbendig macht vnnd\nsaͤlig machet /",
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "Paulus nennet Christum dahår\ndas houpt der Kirchen/das er sy durch sin geyst låben=\ndig vnnd sålig machet/wie min brüder Berchtold an=\n30gen hat/Solichs vermag nun niemant/dann alleyn\nChristus/vnd alles das sant Peter/oder eyniger Apo-\nstel/ye vermocht hat/ist nichts mer dann vsserlich pre=\ndigen des Euangelions.",
+        "b": "wie min bruͤder bechtold\nanzogen hatt / solchs vermag nun\nniemand dann allein christus vnd alles das\nSannt peter oder einiger apostel Je vermoͤcht\nhat /",
+        "similarity": 0.3
+      },
+      {
         "op": "only_a",
-        "a": "IIX\nDie erst\nBichematter. M Arti Butzer/hat mich mit langer red gebetten/ wer wolmitt minder gnüg geſyn. Wer vmb-\nschweyff macht/das vrteyllend die vernünffti\ngen.",
+        "a": "Weliches doch vnkreffrig ist/ wo es nit der eynig meyster/Christus/ im hertzen låben=\ndig vnd krefftig machet. Sarumb müßt jrherr Bycht=\nuatrer/",
         "b": null,
         "similarity": 0.0
       },
       {
         "op": "only_a",
-        "a": "Ich han von dem regiment vnnd Petro (wer mich\nrecht verstanden hatt) von der vsserlichen regierung der\nKirchen anfangs geredt /",
+        "a": "schriffehar bringen/das sant Peters ampr/be=\nuelch/vnd werck/ so wyt sich strecke/das er darumbder\nKirchen houpt genennet werde/nach der gschrifft zerea\nden.",
         "b": null,
         "similarity": 0.0
       },
       {
         "op": "only_a",
-        "a": "so kompt Marti Butzer hår\nvon dem ynnerlich en regiment. Seshalb ich vor am an\nfang zügeben hab/vnnd will ouch zügeben haben/das\nChristus deshalb syedas eynig houpt der Kirchen.",
+        "a": "Sie schrifft last ein dienst fin/j. Corinth.iiij. vnd\nerkennen/daher Perrum ein diener der Kirchen/machet\njnn deßhalb zu keinem houpt:",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_a",
+        "a": "dan nach Paulo/der Kir\nchen houpt sin/ist jr heylland sin/wie vs paulo anzoge\nzun Ephesern am fünfften capitel. Bychematter. C",
         "b": null,
         "similarity": 0.0
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "vor der weltlichen regieret\nDeshalb ich vor am anfang zuͤgeben\nhab / wil ouch zuͤgeben haben\nDas xpus deßhalb sye das\neinig houpt d kilchen /",
-        "similarity": 0.0
-      },
-      {
-        "op": "match",
-        "a": "Ich\nhan aber der vsserlichen regierung halb/dz ich hoff/gnüg\ngeschrifft in disen z weyen sprüche/oder dryen. Sir wird\nich geben die schlüssel der himmlen/zc.",
-        "b": "Jch sag\naber der vsserlichen regierung\nhalb dz ich hoff gnug gschrifft\nin disen ij spruͤchen anz vnd darzu\ndie d [...] Jolen die geyssell ver\nlo [...] vnd d [...] mit\nschäffly /",
-        "similarity": 0.4068
-      },
-      {
-        "op": "match",
-        "a": "Vnd weyd my-\nne schaffli/auch den/den Christus vnser heiland zu allen\nfinen jüngern gſagt batt/nach finer vfferstende/Joann;",
-        "b": "ouch den / den xpus\nvnser heyland zuͤ allen sinen\nJüngern gsagt hatt nach\nsiner vfferstende / Jo. vlt. Näm / mend hin den h.",
-        "similarity": 0.3721
-      },
-      {
-        "op": "match",
-        "a": "am letſten Capitel. Nemmend hin den heyligen geyst/ denen jr die sünd vergeben/denen sind sy vergeben/dené\nirs Behalten/denen sind sy behalten/mit denen ſprüchen\nhoff ich beschlossen habe.",
-        "b": "geyst denen Ir die\nsünd verjäbend denen sind sy ver / gäben / denen Irs behalltend dene\nsind sy behallten / mit dene\nspruͤchen /",
-        "similarity": 0.4528
-      },
-      {
-        "op": "match",
-        "a": "Sz ein solcher Stathalter Chri\nsti mit so vil gewalts begabt/der da nit alleyn Begrifft/ oder in sich Beschlüßt/die vſſeren regierung die dann nütt\nanderst/wen über die vsseren werck/sonders ouch über\ndie innern/wenn die selbigen durch bekantnus oder vsser\nveriechung/denselbige Statthaltern oder regierern er=\noffnet wirt.",
-        "b": "hoff ich zuͤbeschlossen haben\nAppostolischen stand. Sye mit\nsouyl gwallts / begäbt / der\nda nit allein betrifft ouch\nouch in sich beslüst die vssern\nregierung die dan nit anderst\nwan vber die vssern werck so eins",
-        "similarity": 0.3182
-      },
-      {
-        "op": "only_a",
-        "a": "Will ouch daby ein mal/08 zwey gemeldet\nmißbrüch/weder gerechuertiget noch verantwurt habe. Es ist aber klar/das sünd vergeben/oder nit vergeben/",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_a",
-        "a": "die Conscients oder feel antrifft. Darum hoffenich/ich be\ndd:ffe sin nüt/dz S. Peters innere regierung über keine\nmensche oder oberkeit wyter Bewaredseff/blypt by dene\nsprüchen/zc. Off",
-        "b": null,
+        "b": "ist nichts mer dann vsserlich predigenn\n1 Cor. 3\ndes euangelions / welches doch vnkrefftig\nist wo es nitt der einig meyster Chrs",
         "similarity": 0.0
       }
     ]
   },
   "fine": {
-    "similarity": 0.2985,
+    "similarity": 0.4153,
     "words": {
-      "a": 265,
-      "b": 137
+      "a": 249,
+      "b": 170
     },
     "segments": [
       {
         "op": "replace",
-        "a": "IIX Die erst Bichematter M Arti Butzer hat mich mit langer red gebetten wer wolmitt minder gnüg geſyn Wer vmb schweyff macht das vrteyllend die vernünffti gen Ich han von dem regiment vnnd Petro wer mich recht verstanden hatt von",
-        "b": "vor"
+        "a": "Schlussred IX sine nach komen mogen oud hsupter",
+        "b": "houpter sin"
       },
       {
         "op": "equal",
@@ -110,311 +116,331 @@
       },
       {
         "op": "replace",
-        "a": "vsserlichen regierung der Kirchen anfangs geredt so kompt Marti Butzer hår von dem ynnerlich en regiment Seshalb",
-        "b": "weltlichen regieret Deshalb"
+        "a": "Kirchenn ge nempt",
+        "b": "kirchen genant"
       },
       {
         "op": "equal",
-        "a": "ich vor am",
-        "b": "ich vor am"
+        "a": "werden",
+        "b": "werden"
       },
       {
         "op": "replace",
-        "a": "an fang zügeben",
-        "b": "anfang zu geben"
+        "a": "als da",
+        "b": "alls do"
       },
       {
         "op": "equal",
-        "a": "hab",
-        "b": "hab"
+        "a": "ist wysen vnnd leeren",
+        "b": "ist wysen vnnd leeren"
       },
       {
         "op": "replace",
-        "a": "vnnd will",
-        "b": "wil"
+        "a": "Siß",
+        "b": "diß"
       },
       {
         "op": "equal",
-        "a": "ouch",
-        "b": "ouch"
+        "a": "ist aber",
+        "b": "ist aber"
       },
       {
         "op": "replace",
-        "a": "zügeben",
-        "b": "zu geben"
+        "a": "eben",
+        "b": "a ben"
       },
       {
         "op": "equal",
-        "a": "haben das",
-        "b": "haben Das"
+        "a": "ein",
+        "b": "ein"
       },
       {
         "op": "replace",
-        "a": "Christus deshalb syedas eynig",
-        "b": "xpus deßhalb sye das einig"
+        "a": "ynred als",
+        "b": "Inred alls"
       },
       {
         "op": "equal",
-        "a": "houpt",
-        "b": "houpt"
+        "a": "so einer",
+        "b": "so einer"
       },
       {
         "op": "replace",
-        "a": "der Kirchen Ich han",
-        "b": "d kilchen Jch sag"
+        "a": "bewaren wellt wår et wan",
+        "b": "bewa ren wo llt wer ettwan"
       },
       {
         "op": "equal",
-        "a": "aber der vsserlichen regierung halb dz ich hoff gnüg",
-        "b": "aber der vsserlichen regierung halb dz ich hoff gnug"
+        "a": "ein eygenschafft des Künigs",
+        "b": "ein Eygenschafft des kunigs"
       },
       {
         "op": "replace",
-        "a": "geschrifft",
-        "b": "gschrifft"
+        "a": "hozte",
+        "b": "horte"
       },
       {
         "op": "equal",
-        "a": "in disen",
-        "b": "in disen"
+        "a": "das er darumb Künig",
+        "b": "das Er darumb kunig"
       },
       {
         "op": "replace",
-        "a": "z weyen sprüche oder dryen Sir wird ich geben",
-        "b": "ij spru chen anz vnd darzu"
+        "a": "wäre als",
+        "b": "wa re Alls"
       },
       {
         "op": "equal",
-        "a": "die",
-        "b": "die"
+        "a": "ein",
+        "b": "ein"
       },
       {
         "op": "replace",
-        "a": "schlüssel der himmlen zc Vnd weyd my ne schaffli auch",
-        "b": "d Jolen die geyssell ver lo vnd d mit schäffly ouch"
+        "a": "Künig sol",
+        "b": "kung soll"
       },
       {
         "op": "equal",
-        "a": "den den",
-        "b": "den den"
+        "a": "der Rechten vnnd",
+        "b": "der rechten vnnd"
       },
       {
         "op": "replace",
-        "a": "Christus",
-        "b": "xpus"
+        "a": "sa Hungen kündig fin",
+        "b": "satzungen ku ndig sin"
       },
       {
         "op": "equal",
-        "a": "vnser",
-        "b": "vnser"
+        "a": "das sind ouch sine",
+        "b": "das sind ouch sine"
       },
       {
         "op": "replace",
-        "a": "heiland",
-        "b": "heyland"
+        "a": "Rhådten",
+        "b": "Ra th"
       },
       {
         "op": "equal",
-        "a": "zu allen",
-        "b": "zu allen"
+        "a": "vnnd",
+        "b": "vnnd"
       },
       {
         "op": "replace",
-        "a": "finen jüngern",
-        "b": "sinen Jüngern"
+        "a": "Soctozes",
+        "b": "doctores"
       },
       {
         "op": "equal",
-        "a": "gſagt",
-        "b": "gsagt"
+        "a": "sy mogen aber",
+        "b": "sy mogen aber"
       },
       {
         "op": "replace",
-        "a": "batt",
-        "b": "hatt"
+        "a": "darumb nit Künig geheyssen",
+        "b": "dar umb nitt ku nig geheissen"
       },
       {
         "op": "equal",
-        "a": "nach",
-        "b": "nach"
+        "a": "werden sonder allein der der vollen",
+        "b": "werden sonder allein der der vollen"
       },
       {
         "op": "replace",
-        "a": "finer",
-        "b": "siner"
+        "a": "gewallt zeregieren hat Also leren vii",
+        "b": "gwallt ze regieren hatt allso leeren vnnd"
       },
       {
         "op": "equal",
-        "a": "vfferstende",
-        "b": "vfferstende"
+        "a": "wysen ist ein",
+        "b": "wysen ist ein"
       },
       {
         "op": "replace",
-        "a": "Joann am letſten Capitel Nemmend",
-        "b": "Jo vlt Näm mend"
+        "a": "eygenschafft",
+        "b": "eigenschafft"
       },
       {
         "op": "equal",
-        "a": "hin den",
-        "b": "hin den"
+        "a": "des houpts aber",
+        "b": "des houpts aber"
       },
       {
         "op": "replace",
-        "a": "heyligen",
-        "b": "h"
+        "a": "nit",
+        "b": "nitt"
       },
       {
         "op": "equal",
-        "a": "geyst denen jr die sünd",
-        "b": "geyst denen Ir die sünd"
+        "a": "ein",
+        "b": "ein"
       },
       {
         "op": "replace",
-        "a": "vergeben",
-        "b": "verjäbend"
+        "a": "sõliche",
+        "b": "solche"
       },
       {
         "op": "equal",
-        "a": "denen sind sy",
-        "b": "denen sind sy"
+        "a": "das",
+        "b": "das"
       },
       {
         "op": "replace",
-        "a": "vergeben",
-        "b": "ver gäben denen Irs behalltend"
+        "a": "war",
+        "b": "wer"
       },
       {
         "op": "equal",
-        "a": "dené",
-        "b": "dene"
-      },
-      {
-        "op": "delete",
-        "a": "irs Behalten denen",
-        "b": ""
-      },
-      {
-        "op": "equal",
-        "a": "sind sy",
-        "b": "sind sy"
+        "a": "sy habe darumb das houpt",
+        "b": "sy habe darumb das houpt"
       },
       {
         "op": "replace",
-        "a": "behalten",
-        "b": "behallten"
+        "a": "genempt werde moge Paulus",
+        "b": "genant werden mo ge paul"
       },
       {
         "op": "equal",
-        "a": "mit",
-        "b": "mit"
+        "a": "nennet",
+        "b": "nennet"
       },
       {
         "op": "replace",
-        "a": "denen ſprüchen",
-        "b": "dene spru chen"
+        "a": "Christum dahår",
+        "b": "chrm daher"
       },
       {
         "op": "equal",
-        "a": "hoff ich",
-        "b": "hoff ich"
-      },
-      {
-        "op": "insert",
-        "a": "",
-        "b": "zu"
-      },
-      {
-        "op": "equal",
-        "a": "beschlossen",
-        "b": "beschlossen"
+        "a": "das houpt der Kirchen das er sy durch sin",
+        "b": "das houpt der kirchen das Er sy durch sin"
       },
       {
         "op": "replace",
-        "a": "habe Sz ein solcher Stathalter Chri sti",
-        "b": "haben Appostolischen stand Sye"
+        "a": "geyst låben dig",
+        "b": "geist la bendig macht"
       },
       {
         "op": "equal",
-        "a": "mit",
-        "b": "mit"
+        "a": "vnnd",
+        "b": "vnnd"
       },
       {
         "op": "replace",
-        "a": "so vil gewalts",
-        "b": "souyl gwallts"
+        "a": "sålig",
+        "b": "sa lig"
       },
       {
         "op": "equal",
-        "a": "begabt der da nit",
-        "b": "begäbt der da nit"
+        "a": "machet wie min",
+        "b": "machet wie min"
       },
       {
         "op": "replace",
-        "a": "alleyn Begrifft oder",
-        "b": "allein betrifft ouch ouch"
+        "a": "brüder Berchtold an 30gen hat Solichs",
+        "b": "bru der bechtold anzogen hatt solchs"
       },
       {
         "op": "equal",
-        "a": "in sich",
-        "b": "in sich"
+        "a": "vermag nun",
+        "b": "vermag nun"
       },
       {
         "op": "replace",
-        "a": "Beschlüßt",
-        "b": "beslüst"
+        "a": "niemant",
+        "b": "niemand"
       },
       {
         "op": "equal",
-        "a": "die",
-        "b": "die"
+        "a": "dann",
+        "b": "dann"
       },
       {
         "op": "replace",
-        "a": "vſſeren",
-        "b": "vssern"
+        "a": "alleyn",
+        "b": "allein"
       },
       {
         "op": "equal",
-        "a": "regierung die",
-        "b": "regierung die"
+        "a": "Christus vnd alles das",
+        "b": "christus vnd alles das"
       },
       {
         "op": "replace",
-        "a": "dann nütt",
-        "b": "dan nit"
+        "a": "sant",
+        "b": "Sannt"
       },
       {
         "op": "equal",
-        "a": "anderst",
-        "b": "anderst"
+        "a": "Peter oder",
+        "b": "peter oder"
       },
       {
         "op": "replace",
-        "a": "wen",
-        "b": "wan"
+        "a": "eyniger Apo stel ye vermocht",
+        "b": "einiger apostel Je vermo cht"
       },
       {
         "op": "equal",
-        "a": "über die",
-        "b": "vber die"
+        "a": "hat ist nichts mer dann vsserlich",
+        "b": "hat ist nichts mer dann vsserlich"
       },
       {
         "op": "replace",
-        "a": "vsseren",
-        "b": "vssern"
+        "a": "pre digen",
+        "b": "predigenn 1 Cor 3"
       },
       {
         "op": "equal",
-        "a": "werck",
-        "b": "werck"
+        "a": "des Euangelions",
+        "b": "des euangelions"
       },
       {
         "op": "replace",
-        "a": "sonders ouch über die innern wenn die selbigen durch bekantnus oder vsser veriechung denselbige Statthaltern oder regierern er offnet wirt Will ouch daby ein mal 08 zwey gemeldet mißbrüch weder gerechuertiget noch verantwurt habe Es ist aber klar das sünd vergeben oder nit vergeben die Conscients oder feel antrifft Darum hoffenich ich be dd ffe sin nüt dz S Peters innere regierung über keine mensche oder oberkeit wyter Bewaredseff blypt by dene sprüchen zc Off",
-        "b": "so eins"
+        "a": "Weliches",
+        "b": "welches"
+      },
+      {
+        "op": "equal",
+        "a": "doch",
+        "b": "doch"
+      },
+      {
+        "op": "replace",
+        "a": "vnkreffrig",
+        "b": "vnkrefftig"
+      },
+      {
+        "op": "equal",
+        "a": "ist wo es",
+        "b": "ist wo es"
+      },
+      {
+        "op": "replace",
+        "a": "nit",
+        "b": "nitt"
+      },
+      {
+        "op": "equal",
+        "a": "der",
+        "b": "der"
+      },
+      {
+        "op": "replace",
+        "a": "eynig",
+        "b": "einig"
+      },
+      {
+        "op": "equal",
+        "a": "meyster",
+        "b": "meyster"
+      },
+      {
+        "op": "replace",
+        "a": "Christus im hertzen låben dig vnd krefftig machet Sarumb müßt jrherr Bycht uatrer schriffehar bringen das sant Peters ampr be uelch vnd werck so wyt sich strecke das er darumbder Kirchen houpt genennet werde nach der gschrifft zerea den Sie schrifft last ein dienst fin j Corinth iiij vnd erkennen daher Perrum ein diener der Kirchen machet jnn deßhalb zu keinem houpt dan nach Paulo der Kir chen houpt sin ist jr heylland sin wie vs paulo anzoge zun Ephesern am fünfften capitel Bychematter C",
+        "b": "Chrs"
       }
     ],
-    "ops": 32,
+    "ops": 34,
     "truncated": false
   }
 }

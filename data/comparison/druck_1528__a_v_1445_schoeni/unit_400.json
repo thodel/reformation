@@ -1,0 +1,460 @@
+{
+  "unit": 400,
+  "pages": {
+    "druck_1528": [
+      443
+    ],
+    "a_v_1445_schoeni": [
+      697
+    ]
+  },
+  "alignment_score": 0.2171,
+  "coarse": {
+    "paragraphs": {
+      "a": 2,
+      "b": 1
+    },
+    "counts": {
+      "equal": 0,
+      "replace": 2,
+      "delete": 0,
+      "insert": 0
+    },
+    "similarity": 0.0
+  },
+  "sentences": {
+    "units": 10,
+    "matched": 3,
+    "only_a": 3,
+    "only_b": 4,
+    "similarity": 0.3601,
+    "pairs": [
+      {
+        "op": "match",
+        "a": "**Schlußred.**\n\netwas/ſonder Gott/der das vff wachſen gibt/der aber\npflantzet/vnd der da begüßt/iſt einer wie der ander/ein\nyegklicher aber wirdt ſin lon empfahen/nach ſiner arbeit\nDann wir ſind gottes gehilffen/jr ſind gottes ackerwerck\nvnd gebüw:ich von Gottes gnaden die mir gebē iſt/hab\nden grund gelegt/als ein wiſer buwmeiſter/ein anderer\nbuwt daruff/ein yegklicher aber ſehe zů/wie er daruff\nbuwe/dan ſouil das fundament antrifft/mag niemand\ndhein anders ſetzen/weder das geſetzt iſt/Chriſtus Je=\nſus.",
+        "b": "ettwas / Sunder gott der dz uffwachsen gitt / der aber pflantzet / vnd der da güst Ist einer\nwie der Ander / Ein yetlicher aber wir würd\nsin Lon empfahen nach Siner arbeit /",
+        "similarity": 0.3559
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "Dan wir sind gottes gehülffen / Ir Sind\ngottes akerwerk. vnd gebüw / Ich von\ngottes gnad die mir geben Ist / hab den\ngrund gleit /",
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "Als Ein wiser Buwmeister / Ein anderer buwt druff / ein Ietlicher\naber sehe zuͦ. wie er druff buwe / Dan So vil dz fundament antrifft /",
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "mag niemand kein anders setzen weder dz\ngsetzt Ist Chs Ihesus / So nun Iemand der\nLereren die zuͦhoͤrer also gründet uff\nChs /",
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "So nun yemand der leerende/die zůhörer alſo grün=\ndet vff Chriſtum/da ſo ſchon das fhür der verfolgung\nkompt/ſo wenig wider ſy vermag/als das Elementiſch\nfhür/in gold/ſilber/vnd Edelgeſteyn/ſo ligt es am tag/",
+        "b": "das da so Schon dz für der ver// folgung kumpt / So wenig wider Si ver// mag / Als dz Elementisch für In gold Silber\nvnd Edelgstein /",
+        "similarity": 0.4062
+      },
+      {
+        "op": "match",
+        "a": "wie trüwlich der leerer/das volck mitt dem wort Got=\ntes erbuwen hatt/diewil es ee das läben/dann das wort\ngottes verlieſſe.",
+        "b": "So lüt es am tag / wie\nnützlich der Lerer dz volk in dem\nwort gottes erbuwen hab / Diewil es\nEhe dan //",
+        "similarity": 0.3182
+      },
+      {
+        "op": "only_a",
+        "a": "So aber yemand dz wort gottes ſo hin=\nläſſig leerte/das vß zůfälliger verfolgung/die zůhören=\nden abfielen/nit anders/dann wie das holtz/höuw/vnd\nſtufflen/vom fhür verzert wirt/ſo ligt am tag/die vn=\ntrüw des leerers/oder des vffbuwenden:aber der tag des\nherrn/das iſt/ſo es dem herrn geualt/wirt ſollichs offen=\nbarē:ſo aber yemands leer blibt/vñ die ſy angenomen ha\nben/die nit verlaſſen/ſo wirt man abermal ſehe/wie er/",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_a",
+        "a": "gold/ſilber/vnd Edelgeſtein vffgebuwen hat/vnd wirt\nnach ſinem buwen/den lon empfahen:ſo aber yemands\nwerck verbrent wirt/ſo ſind ſy holtz höw vnnd ſtufflen\ngeſin/vnnd wiewol der Prediger/ein ſchaden lydet/de=\nren ſo er gelert hatt/ſo wirdt doch er ſälig werden/ſo er\ndurch das fhür aller anfechtung/vnuerruckt inn glo=\nben tringt.",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_a",
+        "a": "Sarumb heyßt hie Buwen/leeren vnd pre=\ndigenn:das fundament iſt Jeſus Chriſtus/das werck\nBbb ij",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "dz wort Leben, dan dz Leben wort gots. verliesse / So aber",
+        "similarity": 0.0
+      }
+    ]
+  },
+  "fine": {
+    "similarity": 0.4147,
+    "words": {
+      "a": 306,
+      "b": 157
+    },
+    "segments": [
+      {
+        "op": "replace",
+        "a": "Schlußred etwas ſonder",
+        "b": "ettwas Sunder"
+      },
+      {
+        "op": "equal",
+        "a": "Gott der",
+        "b": "gott der"
+      },
+      {
+        "op": "replace",
+        "a": "das vff wachſen gibt",
+        "b": "dz uffwachsen gitt"
+      },
+      {
+        "op": "equal",
+        "a": "der aber pflantzet vnd der da",
+        "b": "der aber pflantzet vnd der da"
+      },
+      {
+        "op": "replace",
+        "a": "begüßt",
+        "b": "güst"
+      },
+      {
+        "op": "equal",
+        "a": "iſt einer wie der ander ein",
+        "b": "Ist einer wie der Ander Ein"
+      },
+      {
+        "op": "replace",
+        "a": "yegklicher",
+        "b": "yetlicher"
+      },
+      {
+        "op": "equal",
+        "a": "aber",
+        "b": "aber"
+      },
+      {
+        "op": "replace",
+        "a": "wirdt",
+        "b": "wir würd"
+      },
+      {
+        "op": "equal",
+        "a": "ſin lon empfahen nach ſiner arbeit",
+        "b": "sin Lon empfahen nach Siner arbeit"
+      },
+      {
+        "op": "replace",
+        "a": "Dann",
+        "b": "Dan"
+      },
+      {
+        "op": "equal",
+        "a": "wir ſind gottes",
+        "b": "wir sind gottes"
+      },
+      {
+        "op": "replace",
+        "a": "gehilffen",
+        "b": "gehülffen"
+      },
+      {
+        "op": "equal",
+        "a": "jr ſind gottes",
+        "b": "Ir Sind gottes"
+      },
+      {
+        "op": "replace",
+        "a": "ackerwerck",
+        "b": "akerwerk"
+      },
+      {
+        "op": "equal",
+        "a": "vnd gebüw ich von Gottes",
+        "b": "vnd gebüw Ich von gottes"
+      },
+      {
+        "op": "replace",
+        "a": "gnaden",
+        "b": "gnad"
+      },
+      {
+        "op": "equal",
+        "a": "die mir gebē iſt hab den grund",
+        "b": "die mir geben Ist hab den grund"
+      },
+      {
+        "op": "replace",
+        "a": "gelegt",
+        "b": "gleit"
+      },
+      {
+        "op": "equal",
+        "a": "als ein wiſer buwmeiſter ein anderer buwt",
+        "b": "Als Ein wiser Buwmeister Ein anderer buwt"
+      },
+      {
+        "op": "replace",
+        "a": "daruff",
+        "b": "druff"
+      },
+      {
+        "op": "equal",
+        "a": "ein",
+        "b": "ein"
+      },
+      {
+        "op": "replace",
+        "a": "yegklicher",
+        "b": "Ietlicher"
+      },
+      {
+        "op": "equal",
+        "a": "aber ſehe zů wie er",
+        "b": "aber sehe zu wie er"
+      },
+      {
+        "op": "replace",
+        "a": "daruff",
+        "b": "druff"
+      },
+      {
+        "op": "equal",
+        "a": "buwe dan",
+        "b": "buwe Dan"
+      },
+      {
+        "op": "replace",
+        "a": "ſouil das",
+        "b": "So vil dz"
+      },
+      {
+        "op": "equal",
+        "a": "fundament antrifft mag niemand",
+        "b": "fundament antrifft mag niemand"
+      },
+      {
+        "op": "replace",
+        "a": "dhein",
+        "b": "kein"
+      },
+      {
+        "op": "equal",
+        "a": "anders ſetzen weder",
+        "b": "anders setzen weder"
+      },
+      {
+        "op": "replace",
+        "a": "das geſetzt",
+        "b": "dz gsetzt"
+      },
+      {
+        "op": "equal",
+        "a": "iſt",
+        "b": "Ist"
+      },
+      {
+        "op": "replace",
+        "a": "Chriſtus Je ſus",
+        "b": "Chs Ihesus"
+      },
+      {
+        "op": "equal",
+        "a": "So nun",
+        "b": "So nun"
+      },
+      {
+        "op": "replace",
+        "a": "yemand",
+        "b": "Iemand"
+      },
+      {
+        "op": "equal",
+        "a": "der",
+        "b": "der"
+      },
+      {
+        "op": "replace",
+        "a": "leerende",
+        "b": "Lereren"
+      },
+      {
+        "op": "equal",
+        "a": "die",
+        "b": "die"
+      },
+      {
+        "op": "replace",
+        "a": "zůhörer",
+        "b": "zu ho rer"
+      },
+      {
+        "op": "equal",
+        "a": "alſo",
+        "b": "also"
+      },
+      {
+        "op": "replace",
+        "a": "grün det",
+        "b": "gründet"
+      },
+      {
+        "op": "equal",
+        "a": "vff",
+        "b": "uff"
+      },
+      {
+        "op": "replace",
+        "a": "Chriſtum",
+        "b": "Chs das"
+      },
+      {
+        "op": "equal",
+        "a": "da ſo ſchon",
+        "b": "da so Schon"
+      },
+      {
+        "op": "replace",
+        "a": "das fhür",
+        "b": "dz für"
+      },
+      {
+        "op": "equal",
+        "a": "der",
+        "b": "der"
+      },
+      {
+        "op": "replace",
+        "a": "verfolgung kompt",
+        "b": "ver folgung kumpt"
+      },
+      {
+        "op": "equal",
+        "a": "ſo wenig wider",
+        "b": "So wenig wider"
+      },
+      {
+        "op": "replace",
+        "a": "ſy vermag",
+        "b": "Si ver mag"
+      },
+      {
+        "op": "equal",
+        "a": "als",
+        "b": "Als"
+      },
+      {
+        "op": "replace",
+        "a": "das",
+        "b": "dz"
+      },
+      {
+        "op": "equal",
+        "a": "Elementiſch",
+        "b": "Elementisch"
+      },
+      {
+        "op": "replace",
+        "a": "fhür",
+        "b": "für"
+      },
+      {
+        "op": "equal",
+        "a": "in gold ſilber vnd",
+        "b": "In gold Silber vnd"
+      },
+      {
+        "op": "replace",
+        "a": "Edelgeſteyn",
+        "b": "Edelgstein"
+      },
+      {
+        "op": "equal",
+        "a": "ſo",
+        "b": "So"
+      },
+      {
+        "op": "replace",
+        "a": "ligt",
+        "b": "lüt"
+      },
+      {
+        "op": "equal",
+        "a": "es am tag wie",
+        "b": "es am tag wie"
+      },
+      {
+        "op": "replace",
+        "a": "trüwlich",
+        "b": "nützlich"
+      },
+      {
+        "op": "equal",
+        "a": "der",
+        "b": "der"
+      },
+      {
+        "op": "replace",
+        "a": "leerer das volck mitt",
+        "b": "Lerer dz volk in"
+      },
+      {
+        "op": "equal",
+        "a": "dem wort",
+        "b": "dem wort"
+      },
+      {
+        "op": "replace",
+        "a": "Got tes",
+        "b": "gottes"
+      },
+      {
+        "op": "equal",
+        "a": "erbuwen",
+        "b": "erbuwen"
+      },
+      {
+        "op": "replace",
+        "a": "hatt",
+        "b": "hab"
+      },
+      {
+        "op": "equal",
+        "a": "diewil es",
+        "b": "Diewil es"
+      },
+      {
+        "op": "replace",
+        "a": "ee das läben dann das",
+        "b": "Ehe dan dz"
+      },
+      {
+        "op": "equal",
+        "a": "wort",
+        "b": "wort"
+      },
+      {
+        "op": "replace",
+        "a": "gottes",
+        "b": "Leben dan dz Leben wort gots"
+      },
+      {
+        "op": "equal",
+        "a": "verlieſſe So aber",
+        "b": "verliesse So aber"
+      },
+      {
+        "op": "delete",
+        "a": "yemand dz wort gottes ſo hin läſſig leerte das vß zůfälliger verfolgung die zůhören den abfielen nit anders dann wie das holtz höuw vnd ſtufflen vom fhür verzert wirt ſo ligt am tag die vn trüw des leerers oder des vffbuwenden aber der tag des herrn das iſt ſo es dem herrn geualt wirt ſollichs offen barē ſo aber yemands leer blibt vñ die ſy angenomen ha ben die nit verlaſſen ſo wirt man abermal ſehe wie er gold ſilber vnd Edelgeſtein vffgebuwen hat vnd wirt nach ſinem buwen den lon empfahen ſo aber yemands werck verbrent wirt ſo ſind ſy holtz höw vnnd ſtufflen geſin vnnd wiewol der Prediger ein ſchaden lydet de ren ſo er gelert hatt ſo wirdt doch er ſälig werden ſo er durch das fhür aller anfechtung vnuerruckt inn glo ben tringt Sarumb heyßt hie Buwen leeren vnd pre digenn das fundament iſt Jeſus Chriſtus das werck Bbb ij",
+        "b": ""
+      }
+    ],
+    "ops": 36,
+    "truncated": false
+  }
+}

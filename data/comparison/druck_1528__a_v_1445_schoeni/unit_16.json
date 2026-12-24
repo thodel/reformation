@@ -1,0 +1,444 @@
+{
+  "unit": 16,
+  "pages": {
+    "druck_1528": [
+      50
+    ],
+    "a_v_1445_schoeni": [
+      79
+    ]
+  },
+  "alignment_score": 0.1415,
+  "coarse": {
+    "paragraphs": {
+      "a": 3,
+      "b": 1
+    },
+    "counts": {
+      "equal": 0,
+      "replace": 3,
+      "delete": 0,
+      "insert": 0
+    },
+    "similarity": 0.0
+  },
+  "sentences": {
+    "units": 9,
+    "matched": 4,
+    "only_a": 4,
+    "only_b": 1,
+    "similarity": 0.3363,
+    "pairs": [
+      {
+        "op": "only_a",
+        "a": "Die erst\nWir begårend aber geschrifft/die Petzo zügeb/das inn\nein houpt der Kirchen mache/namlich ein beylland sin\nder Kirchen.",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_a",
+        "a": "Wir gebend aber jm geschrifft/ouch des\nwortlin balben/Eynig/darumb das wir am iiij. capia\ntel zun Ephesern haben/ein Herren.",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_a",
+        "a": "Vnnd in der ersten\nEpistel zu Thimotheo/am ij. capitel/Ein mitler zwi-\nschen Gott vnnd dem menschen. Christus hat allein die\nvnsterblicheyt/vnd das laben/darumb wirt er ouch al-\nlein deren/so zum låben vnd vnsterblicheyt beriffe sind/",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "ein eynig houpt sin. Bichtuatter. Ch han begårt ein Text/ der da anzeygte das\nwort/Einzig/sind nur text bracht/die da få-\ngen/Ein/ein yerlicher Tütscher weyßt das ein\ngrosser vnderscheyd ist vnder Ein vn Einzig/",
+        "b": "Bichtvatt\nIch hab begt ein text d da ern// zoͤigette das wortt einig / sind\nmir text brocht . die da sagen\nEin .",
+        "similarity": 0.3
+      },
+      {
+        "op": "match",
+        "a": "Einzig\nschlüßt all ander vf/in/laßt ein anderen by jm bely-\nben/vnd wirt warlich gseyt/wenn zwen sind/Einer ist/",
+        "b": "/ Ein Jetlich tuͤtscher weist\ndas Ein gross vndscheid Ist zwuschen\nEin vnd Einig / Einig schlusst\nAll and vß . Ein lat ein andern\nby Im bliben vnd wirt warlich geseit\nwo zwen sind /",
+        "similarity": 0.3273
+      },
+      {
+        "op": "match",
+        "a": "es wirt aber nit war gseyt/ein eynzigerist. Buccrus. Jewyl niemand überal ist/der das hab/das zu\neinem houptder Kirchengehört/namlich sy få-\nlig macht/dan allein Christus/",
+        "b": "vnd wie wo\nEiner Ist / Es wirt ab nitt war warlich\ngseit Ein Einig Ist / Buccer\ndiewil niemant vberal Ist d das hab\ndas zuͦ Eim houpt d kilchen ghoͤrt\nNamlich sy selig machen dan allein\nxps So volget klerlich das man sagen\nmuͦß das Einzig houpt /",
+        "similarity": 0.359
+      },
+      {
+        "op": "only_a",
+        "a": "so volgt ye klar\nlich/das man sagé můß/das einzig houpt. Sarzu/die-\nwylniemand mitlen kan zwischen Gott und demen=\nschen/dann allein Christus/so gillt aber dz wortli/Ein\nmitler/als vil als einzig/Also/Jch gloub in eine Gorr.",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "dar zuͦ diewil\nniemant mittlen khan zwuschen gott\nvnd den menschen dan allein\nxps So gilt ab das wort Ein\nmittler als vil als Einzig /",
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "Sa ist aber Ein/vnd nit einzig/vnd gillt aber dennest\nDas",
+        "b": "also\nIch glob In einen gott da Ist ab\nEin vnd nit Einzig / vnd gilt\nAb dennocht das woͤrtlj Ein\nAls vil als Einzig den niemant",
+        "similarity": 0.359
+      }
+    ]
+  },
+  "fine": {
+    "similarity": 0.329,
+    "words": {
+      "a": 227,
+      "b": 156
+    },
+    "segments": [
+      {
+        "op": "replace",
+        "a": "Die erst Wir begårend aber geschrifft die Petzo zügeb das inn ein houpt der Kirchen mache namlich ein beylland sin der Kirchen Wir gebend aber jm geschrifft ouch des wortlin balben Eynig darumb das wir am iiij capia tel zun Ephesern haben ein Herren Vnnd in der ersten Epistel zu Thimotheo am ij capitel Ein mitler zwi schen Gott vnnd dem menschen Christus hat allein die vnsterblicheyt vnd das laben darumb wirt er ouch al lein deren so zum låben vnd vnsterblicheyt beriffe sind ein eynig houpt sin Bichtuatter Ch han begårt",
+        "b": "Bichtvatt Ich hab begt"
+      },
+      {
+        "op": "equal",
+        "a": "ein Text",
+        "b": "ein text"
+      },
+      {
+        "op": "replace",
+        "a": "der",
+        "b": "d"
+      },
+      {
+        "op": "equal",
+        "a": "da",
+        "b": "da"
+      },
+      {
+        "op": "replace",
+        "a": "anzeygte",
+        "b": "ern zo igette"
+      },
+      {
+        "op": "equal",
+        "a": "das",
+        "b": "das"
+      },
+      {
+        "op": "replace",
+        "a": "wort Einzig",
+        "b": "wortt einig"
+      },
+      {
+        "op": "equal",
+        "a": "sind",
+        "b": "sind"
+      },
+      {
+        "op": "replace",
+        "a": "nur",
+        "b": "mir"
+      },
+      {
+        "op": "equal",
+        "a": "text",
+        "b": "text"
+      },
+      {
+        "op": "replace",
+        "a": "bracht",
+        "b": "brocht"
+      },
+      {
+        "op": "equal",
+        "a": "die da",
+        "b": "die da"
+      },
+      {
+        "op": "replace",
+        "a": "få gen",
+        "b": "sagen"
+      },
+      {
+        "op": "equal",
+        "a": "Ein ein",
+        "b": "Ein Ein"
+      },
+      {
+        "op": "replace",
+        "a": "yerlicher Tütscher weyßt",
+        "b": "Jetlich tu tscher weist"
+      },
+      {
+        "op": "equal",
+        "a": "das ein",
+        "b": "das Ein"
+      },
+      {
+        "op": "replace",
+        "a": "grosser vnderscheyd",
+        "b": "gross vndscheid"
+      },
+      {
+        "op": "equal",
+        "a": "ist",
+        "b": "Ist"
+      },
+      {
+        "op": "replace",
+        "a": "vnder",
+        "b": "zwuschen"
+      },
+      {
+        "op": "equal",
+        "a": "Ein",
+        "b": "Ein"
+      },
+      {
+        "op": "replace",
+        "a": "vn Einzig Einzig schlüßt",
+        "b": "vnd Einig Einig schlusst"
+      },
+      {
+        "op": "equal",
+        "a": "all",
+        "b": "All"
+      },
+      {
+        "op": "replace",
+        "a": "ander vf in laßt",
+        "b": "and vß"
+      },
+      {
+        "op": "equal",
+        "a": "ein",
+        "b": "Ein"
+      },
+      {
+        "op": "replace",
+        "a": "anderen",
+        "b": "lat ein andern"
+      },
+      {
+        "op": "equal",
+        "a": "by jm",
+        "b": "by Im"
+      },
+      {
+        "op": "replace",
+        "a": "bely ben",
+        "b": "bliben"
+      },
+      {
+        "op": "equal",
+        "a": "vnd wirt warlich",
+        "b": "vnd wirt warlich"
+      },
+      {
+        "op": "replace",
+        "a": "gseyt wenn",
+        "b": "geseit wo"
+      },
+      {
+        "op": "equal",
+        "a": "zwen sind",
+        "b": "zwen sind"
+      },
+      {
+        "op": "insert",
+        "a": "",
+        "b": "vnd wie wo"
+      },
+      {
+        "op": "equal",
+        "a": "Einer ist es wirt",
+        "b": "Einer Ist Es wirt"
+      },
+      {
+        "op": "replace",
+        "a": "aber nit",
+        "b": "ab nitt"
+      },
+      {
+        "op": "equal",
+        "a": "war",
+        "b": "war"
+      },
+      {
+        "op": "replace",
+        "a": "gseyt",
+        "b": "warlich gseit"
+      },
+      {
+        "op": "equal",
+        "a": "ein",
+        "b": "Ein"
+      },
+      {
+        "op": "replace",
+        "a": "eynzigerist Buccrus Jewyl niemand",
+        "b": "Einig Ist Buccer diewil niemant"
+      },
+      {
+        "op": "equal",
+        "a": "überal ist",
+        "b": "vberal Ist"
+      },
+      {
+        "op": "replace",
+        "a": "der",
+        "b": "d"
+      },
+      {
+        "op": "equal",
+        "a": "das hab das zu",
+        "b": "das hab das zu"
+      },
+      {
+        "op": "replace",
+        "a": "einem houptder Kirchengehört",
+        "b": "Eim houpt d kilchen gho rt"
+      },
+      {
+        "op": "equal",
+        "a": "namlich sy",
+        "b": "Namlich sy"
+      },
+      {
+        "op": "replace",
+        "a": "få lig macht",
+        "b": "selig machen"
+      },
+      {
+        "op": "equal",
+        "a": "dan allein",
+        "b": "dan allein"
+      },
+      {
+        "op": "replace",
+        "a": "Christus",
+        "b": "xps"
+      },
+      {
+        "op": "equal",
+        "a": "so",
+        "b": "So"
+      },
+      {
+        "op": "replace",
+        "a": "volgt ye klar lich",
+        "b": "volget klerlich"
+      },
+      {
+        "op": "equal",
+        "a": "das man",
+        "b": "das man"
+      },
+      {
+        "op": "replace",
+        "a": "sagé můß",
+        "b": "sagen mu ß"
+      },
+      {
+        "op": "equal",
+        "a": "das einzig houpt",
+        "b": "das Einzig houpt"
+      },
+      {
+        "op": "replace",
+        "a": "Sarzu die wylniemand mitlen kan zwischen",
+        "b": "dar zu diewil niemant mittlen khan zwuschen"
+      },
+      {
+        "op": "equal",
+        "a": "Gott und",
+        "b": "gott vnd"
+      },
+      {
+        "op": "replace",
+        "a": "demen schen dann",
+        "b": "den menschen dan"
+      },
+      {
+        "op": "equal",
+        "a": "allein",
+        "b": "allein"
+      },
+      {
+        "op": "replace",
+        "a": "Christus",
+        "b": "xps"
+      },
+      {
+        "op": "equal",
+        "a": "so",
+        "b": "So"
+      },
+      {
+        "op": "replace",
+        "a": "gillt aber dz wortli",
+        "b": "gilt ab das wort"
+      },
+      {
+        "op": "equal",
+        "a": "Ein",
+        "b": "Ein"
+      },
+      {
+        "op": "replace",
+        "a": "mitler",
+        "b": "mittler"
+      },
+      {
+        "op": "equal",
+        "a": "als vil als einzig Also",
+        "b": "als vil als Einzig also"
+      },
+      {
+        "op": "replace",
+        "a": "Jch gloub",
+        "b": "Ich glob"
+      },
+      {
+        "op": "equal",
+        "a": "in",
+        "b": "In"
+      },
+      {
+        "op": "replace",
+        "a": "eine Gorr Sa",
+        "b": "einen gott da"
+      },
+      {
+        "op": "equal",
+        "a": "ist",
+        "b": "Ist"
+      },
+      {
+        "op": "replace",
+        "a": "aber",
+        "b": "ab"
+      },
+      {
+        "op": "equal",
+        "a": "Ein vnd nit einzig vnd",
+        "b": "Ein vnd nit Einzig vnd"
+      },
+      {
+        "op": "replace",
+        "a": "gillt aber dennest",
+        "b": "gilt Ab dennocht"
+      },
+      {
+        "op": "equal",
+        "a": "Das",
+        "b": "das"
+      },
+      {
+        "op": "insert",
+        "a": "",
+        "b": "wo rtlj Ein Als vil als Einzig den niemant"
+      }
+    ],
+    "ops": 35,
+    "truncated": false
+  }
+}
