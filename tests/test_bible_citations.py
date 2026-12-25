@@ -110,6 +110,25 @@ def test_sankey_keeps_every_citation():
     assert groups == ["Joh 6,63–64", "Joh 6,63–64", "Joh 6,51", "Joh 6,51"]
 
 
+@pytest.mark.skipif(NODE is None, reason="node is not installed")
+def test_lists_follow_the_order_of_the_bible():
+    script = """
+      const fs = require("fs"); require(process.argv[1]);
+      const B = globalThis.Bibelstellen, data = JSON.parse(fs.readFileSync(process.argv[2]));
+      const refs = fs.readFileSync(process.argv[3], "utf8").trim().split("\\n").slice(1).map((l) => l.split("\\t")[0].replace(/ \\d+$/, ""));
+      console.log(JSON.stringify({
+        books: JSON.parse(process.argv[4]).map(B.canon), refs: refs.map(B.canon),
+        list: [...data.stellen].sort(B.byBible).map((e) => [B.canon(e.b), e.k || 0, e.von || 0]) }));"""
+    books = [b[0] for b in bc.BOOKS]
+    result = subprocess.run([NODE, "-e", script, str(ROOT / "js/bibelstellen.js"), str(bc.OUT),
+                             str(ROOT / "data/register/bible_refs.tsv"), json.dumps(books)],
+                            capture_output=True, text=True, check=True)
+    out = json.loads(result.stdout)
+    assert out["books"] == list(range(len(books)))      # same order as the builder
+    assert max(out["refs"]) < len(books)                # every book of the other list is known
+    assert out["list"] == sorted(out["list"]) and len(out["list"]) == len(DATA["stellen"])
+
+
 def test_page_loads_the_view():
     html = (ROOT / "index.html").read_text(encoding="utf-8")
     assert re.search(r'src="js/bibelstellen\.js"', html) and 'id="bs-root"' in html
