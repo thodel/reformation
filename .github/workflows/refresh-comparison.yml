@@ -114,6 +114,11 @@ jobs:
       - name: Refresh redactions
         run: python3 scripts/build_redaktionen.py
 
+      # Finds the hand-kept biblical citations in the current texts and compares
+      # their chapter numbers across the witnesses. Never writes the table.
+      - name: Refresh biblical citations
+        run: python3 scripts/build_bible_citations.py
+
       # Semantic annotation is added on top of the comparison output, so
       # regenerating a pair removes it. Re-embedding needs sentence-transformers,
       # which is too heavy to install on a daily job, so this reports the gap
@@ -163,7 +168,7 @@ jobs:
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/comparison/ docs/tei/ data/disputation/*/print_anchors.json data/segments/concordance.json
+          git add data/comparison/ data/register/bible_citations.json docs/tei/ data/disputation/*/print_anchors.json data/segments/concordance.json
           if git diff --staged --quiet; then
             echo "No changes to commit."
             echo "changed=false" >> "$GITHUB_OUTPUT"
