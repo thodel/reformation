@@ -1079,6 +1079,28 @@
     .rd-finding { border-top: 1px solid rgba(0,0,0,0.12); padding: 0.8rem 0 0.2rem; }
     .rd-root .rd-check { font-size: 0.8rem; color: var(--ink-soft); margin: 0 0 0.4rem; }
     .rd-steps a { margin-right: 1rem; }
+
+    /* Bibelstellen: Sankey und Nachweise */
+    #bs-root { --bs-a: #257de0; --bs-n: #f47230; }
+    #bs-root h3, #bs-all-title { color: #1a3a6b; margin: 1.2rem 0 0.4rem; }
+    .bs-svg { display: block; width: 100%; min-width: 760px; max-width: 1100px; height: auto; font-family: var(--font-body); }
+    .bs-svg.narrow { min-width: 0; }
+    .bs-svg text { font-size: 12.5px; fill: var(--ink); }
+    .bs-svg .bs-head { font-size: 11.5px; font-weight: 600; fill: var(--ink-soft); }
+    .bs-svg .bs-n, #bs-root .bs-n { fill: var(--ink-soft); color: var(--ink-soft); font-weight: 400; font-variant-numeric: tabular-nums; }
+    .bs-link { opacity: 0.38; transition: opacity 0.12s; }
+    .bs-link.A, .bs-sw.A { fill: var(--bs-a); background: var(--bs-a); }
+    .bs-link.N, .bs-sw.N { fill: var(--bs-n); background: var(--bs-n); }
+    .bs-link:hover { opacity: 0.7; }
+    .bs-svg.dim .bs-link { opacity: 0.1; } .bs-svg.dim .bs-link.on { opacity: 0.65; }
+    .bs-node { cursor: pointer; } .bs-hit { fill: transparent; } .bs-bar { fill: #55606c; }
+    .bs-node:hover text, .bs-node.on text { font-weight: 700; }
+    .bs-node:focus-visible { outline: 2px solid var(--accent); }
+    .bs-node text { paint-order: stroke; stroke: var(--paper); stroke-width: 3px; stroke-linejoin: round; }
+    .bs-legend { font-size: 0.85rem; margin: 0.3rem 0 0.6rem; }
+    .bs-sw { display: inline-block; width: 0.8rem; height: 0.8rem; border-radius: 2px; margin: 0 0.3rem 0 0.8rem; vertical-align: -0.08rem; }
+    .bs-sw:first-child { margin-left: 0; }
+    .bs-table { min-width: 860px; } .bs-ref { white-space: nowrap; font-weight: 600; } .bs-ev { font-size: 0.8rem; color: var(--ink-soft); }
     .rd-synopsis { display: grid; gap: 1.2rem; max-height: 75vh; overflow-y: auto; }
     .rd-text { font-size: 0.86rem; line-height: 1.6; overflow-wrap: anywhere; }
     .rd-root .rd-page { font-size: 0.78rem; margin: 0.5rem 0 0.2rem; }
@@ -1275,8 +1297,8 @@
 
   <div id="ressourcen" class="section-page">
     <h2 class="section-title">Register</h2>
-    <p class="section-subtitle">Personen der Disputation, aus den erkannten Texten
-      erschlossen und mit dem <a href="https://hls-dhs-dss.ch/" target="_blank"
+    <p class="section-subtitle">Die zitierten Bibelstellen und die Personen der Disputation, aus den
+      erkannten Texten erschlossen; die Personen sind mit dem <a href="https://hls-dhs-dss.ch/" target="_blank"
       rel="noopener">Historischen Lexikon der Schweiz</a> verknüpft.</p>
 
     <p class="src-note">Die gesamte Edition steht auch als
@@ -1298,6 +1320,9 @@
       <span class="ub-count" id="reg-count"></span>
     </div>
     <p class="reg-note" id="reg-note"></p>
+    <div id="bs-root"></div>
+    <h3 id="bs-all-title" style="display:none">Alle Fassungen und Drucke</h3>
+    <p class="reg-note" id="bs-all-note" style="display:none"></p>
     <div id="reg-legend"></div>
     <div id="reg-body"><p class="vg-empty">Lade Register…</p></div>
   </div>
@@ -1388,6 +1413,7 @@
 
 <script src="js/fuzzy_search.js"></script>
 <script src="js/redaktionen.js"></script>
+<script src="js/bibelstellen.js"></script>
 <script>
 const OSD_PREFIX_URL = "https://cdnjs.cloudflare.com/ajax/libs/openseadragon/4.1.0/images/";
 
@@ -2311,8 +2337,7 @@ function showSection(event, id) {
     renderGlobalSearchFilters();
     updateSectionUrl('suche');
   } else if (id === 'ressourcen') {
-    initRegister();
-    updateSectionUrl(id);
+    if (registerTab === "bible") setRegisterTab("bible"); else { initRegister(); updateSectionUrl(id); }
   } else if (id === 'home') {
     updateSectionUrl(id);
   } else if (id === 'uebersicht') {
@@ -5153,7 +5178,8 @@ function applySectionUrl(params) {
   if (!params) return false;
   showSectionById(params.id);
   if (params.id === "ressourcen") {
-    initRegister();
+    const view = Bibelstellen.parseUrl(params.extra);
+    if (view) setRegisterTab("bible", view); else if (registerTab === "bible") setRegisterTab("persons"); else initRegister();
   } else if (params.id === "uebersicht") {
     let extra = params.extra || "";
     let mode = "thesis";
@@ -5321,7 +5347,7 @@ const BIBLE_TABLE = "data/register/bible_refs.tsv";
 let bibleRows = null;
 let registerTab = "persons";
 
-function setRegisterTab(tab) {
+function setRegisterTab(tab, view) {
   registerTab = tab;
   document.getElementById("reg-tab-persons").classList.toggle("active", tab === "persons");
   document.getElementById("reg-tab-bible").classList.toggle("active", tab === "bible");
@@ -5332,7 +5358,17 @@ function setRegisterTab(tab) {
   }
   const onlyBox = document.querySelector(".reg-only");
   if (onlyBox) onlyBox.style.display = tab === "persons" ? "" : "none";
-  if (tab === "bible") initBible(); else renderRegister();
+  ["bs-root", "bs-all-title", "bs-all-note"].forEach((id) => {
+    document.getElementById(id).style.display = tab === "bible" ? "" : "none";
+  });
+  if (tab === "bible") {
+    Bibelstellen.filter("");
+    Bibelstellen.show(view);
+    initBible();
+  } else {
+    updateSectionUrl("ressourcen");
+    initRegister();
+  }
 }
 
 async function initBible() {
@@ -5353,6 +5389,7 @@ function renderBible() {
   const host = document.getElementById("reg-body");
   if (!host || !bibleRows) return;
   const query = (document.getElementById("reg-filter")?.value || "").trim().toLowerCase();
+  Bibelstellen.filter(query);
   const pattern = query ? FuzzySearch.compile(query, "0") : null;
   const rows = pattern
     ? bibleRows.filter((r) => FuzzySearch.matchText(`${r.reference} ${r.book} ${r.surfaces}`, pattern))
@@ -5360,16 +5397,15 @@ function renderBible() {
 
   const total = bibleRows.reduce((n, r) => n + (parseInt(r.count, 10) || 0), 0);
   const uncertain = bibleRows.filter((r) => parseFloat(r.min_confidence) < 0.9).length;
-  const note = document.getElementById("reg-note");
+  const note = document.getElementById("bs-all-note");
   if (note) {
-    note.innerHTML = `${total} Nachweise auf ${bibleRows.length} Stellen. `
-      + `Buch und Kapitel werden erkannt, <strong>keine Verse</strong>: der Druck nennt sie `
-      + `selten, und eine Genauigkeit vorzutäuschen, die die Vorlage nicht hat, wäre `
-      + `schlechter als sie wegzulassen. ${uncertain} Stellen beruhen auf einer unsicheren `
-      + `Lesung des Buchnamens und sind gekennzeichnet.`;
+    note.innerHTML = `${total} Nachweise auf ${bibleRows.length} Stellen, über alle Handschriften `
+      + `und Drucke der Disputation. Diese Liste entsteht allein aus Regeln: Buch und Kapitel, `
+      + `keine Verse, und sie übersieht mehr als die Lesung der Schlussredaktion oben. `
+      + `${uncertain} Stellen beruhen auf einer unsicheren Lesung des Buchnamens und sind gekennzeichnet.`;
   }
-  const count = document.getElementById("reg-count");
-  if (count) count.textContent = `${rows.length} von ${bibleRows.length}`;
+  document.getElementById("reg-count").textContent = "";
+  document.getElementById("bs-all-title").textContent = `Alle Fassungen und Drucke: ${rows.length === bibleRows.length ? "" : `${rows.length} von `}${bibleRows.length} Stellen`;
   if (!rows.length) { host.innerHTML = '<p class="ub-empty">Keine Stellen gefunden.</p>'; return; }
 
   host.innerHTML = rows.map((r) => {

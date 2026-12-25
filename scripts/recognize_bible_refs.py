@@ -37,6 +37,7 @@ import difflib
 import json
 import re
 import sys
+import unicodedata
 from pathlib import Path
 from typing import Any
 
@@ -63,9 +64,19 @@ BOOKS: list[tuple[str, str, list[str]]] = [
     ("Numeri", "Num", ["numeri", "num", "4 mose"]),
     ("Deuteronomium", "Dtn", ["deuteronomii", "deutero", "deut", "5 mose"]),
     ("Josua", "Jos", ["josue", "josua", "jos"]),
-    ("1 Samuel", "1 Sam", ["samuel", "samuelis", "1 reg", "kunig i"]),
+    ("Richter", "Ri", ["judicum", "iudicum"]),
+    ("1 Samuel", "1 Sam", ["samuel", "samuelis", "regum", "1 reg", "kunig i"]),
+    ("2 Samuel", "2 Sam", []),
+    ("1 Könige", "1 Kön", []),
+    ("2 Könige", "2 Kön", []),
+    ("1 Chronik", "1 Chr", ["paralipomenon", "paralip"]),
+    ("2 Chronik", "2 Chr", []),
+    ("Hiob", "Ijob", ["hiob"]),
     ("Psalmen", "Ps", ["psalmo", "psalm", "psalmen", "psal", "ps"]),
     ("Sprüche", "Spr", ["prouerb", "prouerbiorum", "spruch"]),
+    ("Prediger", "Koh", ["ecclesiastes"]),
+    ("Weisheit", "Weish", ["sapientie"]),
+    ("Jesus Sirach", "Sir", ["ecclesiasticus", "ecclesiastici"]),
     ("Jesaja", "Jes", ["esaie", "esaia", "esaias", "esa", "jesaia", "isaie"]),
     ("Jeremia", "Jer", ["jeremie", "jeremia", "hieremie", "hierem", "jere"]),
     ("Ezechiel", "Ez", ["ezechiel", "ezech", "hesekiel"]),
@@ -74,7 +85,12 @@ BOOKS: list[tuple[str, str, list[str]]] = [
     ("Joel", "Joel", ["joel", "johel"]),
     ("Amos", "Am", ["amos"]),
     ("Micha", "Mi", ["michee", "micha"]),
+    ("Sacharja", "Sach", ["zacharie", "zachar", "sacharie"]),
     ("Maleachi", "Mal", ["malachie", "malach"]),
+    ("Tobit", "Tob", ["thobie", "tobie"]),
+    ("Baruch", "Bar", ["baruch"]),
+    ("1 Makkabäer", "1 Makk", ["machabeorum", "machab"]),
+    ("2 Makkabäer", "2 Makk", []),
     ("Matthäus", "Mt", ["mathei", "matthei", "matth", "mathe", "matthaeus", "matheus"]),
     ("Markus", "Mk", ["marci", "marcus", "marc"]),
     ("Lukas", "Lk", ["luce", "lucas", "luc"]),
@@ -82,20 +98,54 @@ BOOKS: list[tuple[str, str, list[str]]] = [
     ("Apostelgeschichte", "Apg", ["actorum", "acta", "actuum", "geschicht der apostel"]),
     ("Römer", "Röm", ["romanos", "romer", "rom", "zun romern"]),
     ("1 Korinther", "1 Kor", ["corinth", "corinthios", "corint", "chorin", "korinth"]),
+    ("2 Korinther", "2 Kor", []),
     ("Galater", "Gal", ["galatas", "galatern", "galat", "gala"]),
     ("Epheser", "Eph", ["ephesios", "ephesern", "ephes", "ephe"]),
     ("Philipper", "Phil", ["philippenses", "philipper", "philip"]),
     ("Kolosser", "Kol", ["colossenses", "colossern", "coloss"]),
     ("1 Thessalonicher", "1 Thess", ["thessalonicenses", "thessal"]),
+    ("2 Thessalonicher", "2 Thess", []),
     ("1 Timotheus", "1 Tim", ["timotheum", "timotheo", "timoth", "thimotheo", "chimotheum"]),
+    ("2 Timotheus", "2 Tim", []),
     ("Titus", "Tit", ["titum", "tito", "titus"]),
     ("Hebräer", "Hebr", ["hebreos", "hebreern", "hebre", "ebreern"]),
     ("Jakobus", "Jak", ["jacobi", "jacobus", "jacob"]),
     ("1 Petrus", "1 Petr", ["petri", "pite", "petrus i", "1 petri"]),
+    ("2 Petrus", "2 Petr", []),
+    ("1 Johannes", "1 Joh", []),
+    ("2 Johannes", "2 Joh", []),
+    ("3 Johannes", "3 Joh", []),
     ("Offenbarung", "Offb", ["apocalipsis", "apocal", "offenbarung"]),
 ]
 
-ROMAN = re.compile(r"^[ivxlcIVXLC]{1,8}$")
+# A number before the name decides between the books that share it: "j. Corinth.",
+# "secunda Petri", "3 Regum". The books of Kings are counted as in the Vulgate.
+NUMBERED: dict[str, dict[int, str]] = {
+    "1 Korinther": {2: "2 Korinther"},
+    "1 Thessalonicher": {2: "2 Thessalonicher"},
+    "1 Timotheus": {2: "2 Timotheus"},
+    "1 Petrus": {2: "2 Petrus"},
+    "1 Chronik": {2: "2 Chronik"},
+    "1 Makkabäer": {2: "2 Makkabäer"},
+    "1 Samuel": {2: "2 Samuel", 3: "1 Könige", 4: "2 Könige"},
+    "Johannes": {1: "1 Johannes", 2: "2 Johannes", 3: "3 Johannes"},
+}
+# Chapters each book has. A higher number is a misreading, or the name is not
+# a book here. Psalms and Esther aside, the Vulgate and Luther agree closely.
+CHAPTERS = {
+    "Gen": 50, "Ex": 40, "Lev": 27, "Num": 36, "Dtn": 34, "Jos": 24, "Ri": 21, "1 Sam": 31,
+    "2 Sam": 24, "1 Kön": 22, "2 Kön": 25, "1 Chr": 29, "2 Chr": 36, "Ijob": 42, "Ps": 150,
+    "Spr": 31, "Koh": 12, "Weish": 19, "Sir": 51, "Jes": 66, "Jer": 52, "Ez": 48, "Dan": 14,
+    "Hos": 14, "Joel": 4, "Am": 9, "Mi": 7, "Sach": 14, "Mal": 4, "Tob": 14, "Bar": 6,
+    "1 Makk": 16, "2 Makk": 15, "Mt": 28, "Mk": 16, "Lk": 24, "Joh": 21, "Apg": 28, "Röm": 16,
+    "1 Kor": 16, "2 Kor": 13, "Gal": 6, "Eph": 6, "Phil": 4, "Kol": 4, "1 Thess": 5,
+    "2 Thess": 3, "1 Tim": 6, "2 Tim": 4, "Tit": 3, "Hebr": 13, "Jak": 5, "1 Petr": 5,
+    "2 Petr": 3, "1 Joh": 5, "2 Joh": 1, "3 Joh": 1, "Offb": 22,
+}
+# Everyday words that sit within a letter of a book name.
+NOT_A_BOOK = {"dann", "dan", "den", "dem", "deni", "spruch", "spruchs", "sprüch", "capitel", "romisch"}
+
+ROMAN = re.compile(r"^[ivxlcjIVXLCJ]{1,8}$")
 SIMILARITY = 0.84
 # A book name shorter than this matches too much noise to be trusted.
 MIN_TOKEN = 3
@@ -105,7 +155,7 @@ def roman_to_int(value: str) -> int | None:
     numerals = {"i": 1, "v": 5, "x": 10, "l": 50, "c": 100}
     total = 0
     previous = 0
-    for char in reversed(value.lower()):
+    for char in reversed(value.lower().replace("j", "i")):
         current = numerals.get(char)
         if current is None:
             return None
@@ -181,21 +231,37 @@ def match_book(
     return None
 
 
+ORDINAL = {"prima": 1, "primo": 1, "erst": 1, "secunda": 2, "ander": 2, "tertia": 3, "tertio": 3,
+           "dritt": 3, "quarto": 4, "vierd": 4}
+
 # The book and the chapter must be separated by a period or whitespace. Without
 # that requirement the pattern splits a single word: "Matthei" became Matthe +
 # i = Mt 1 forty-eight times, "pitel" (the tail of "capitel") became 1 Petr 50,
 # and "ſeel" became Hosea 50. A trailing Roman numeral glued to a word is part
 # of the word, not a chapter.
+NUMBER = r"(?:[ivxlcj]{1,3}\s[ivxlcj]{1,5}o?(?=[\s.,/:;)]|$)|[ivxlcj]{1,8}|\d{1,3})"
 CITATION = re.compile(
     r"(?ix)"
-    r"(?:\b(?:zun?|zum|im|in|am)\s+)?"          # "zun Galatern", "am 5."
-    r"\b([A-Za-zſäöüͤ]{3,16})"                   # book, abbreviated or inflected
-    r"(?:\.\s*|\s+)"                            # a real boundary, not nothing
-    r"(?:cap(?:itel|it)?\.?\s*)?"
-    r"(?:am\s+)?"
-    r"([ivxlcIVXLC]{1,8}|\d{1,3})\b\.?"         # chapter, Roman or Arabic
-    r"\s*(?:cap(?:itel|it)?\.?)?"
+    r"(?:\b(prima|primo|secunda|tertia|tertio|quarto|erst\w*|ander\w*|dritt\w*|vierd\w*|j{1,2}|ij|iij|iiij|[1-4])"
+    r"[\s./]+(?:epist\w*[\s./]+|epi?[\s.:/]+|b[uů]ch\w*[\s./]+|zu[nm]?\s+|der\s+|ad\s+)*)?"
+    r"\b([^\W\d_]{3,16})"                      # book, abbreviated or inflected
+    r"[\s.,:/]+"                               # a real boundary, not nothing
+    r"(?:in\s+der\s+(erst\w*|ander\w*|j{1,2}|ij|[12])a?\.?\s+(?:epi?s?t?\w*[\s.:/]+)?)?"
+    r"(?:(?:am|an|im|dem|das|den|ca?p?|cap[ip]t\w*|psalm\w*|vnd)[\s.:/]+){0,3}"
+    r"(" + NUMBER + r")(?:o|ten|t|en)?\b\.?"   # chapter, Roman or Arabic
+    r"\s*(?:ca(?:p\w*)?\b[.:]?)?"
 )
+
+
+def readable(text: str) -> str:
+    """Undo what stands between a name and its number on the page: words divided
+    at the line end, rings and strokes above numerals, stray points around them."""
+    text = re.sub(r"\s*[¬=⸗]\s*(?:\n|$)\s*|\s*//\s*(?=\n)\n?", lambda m: "" if "/" not in m.group(0) else " ", text)
+    text = "".join(c for c in unicodedata.normalize("NFD", text)
+                   if not unicodedata.combining(c) or c == "\u0308")
+    text = unicodedata.normalize("NFC", text)
+    text = re.sub(r"[ºª°]", "", text)
+    return re.sub(r"(?<=\s)\.\s?(?=[ivxlcj]+o?\b)", "", text, flags=re.I)
 
 
 def find_citations(
@@ -204,22 +270,36 @@ def find_citations(
     witness: str | None = None,
 ) -> list[dict[str, Any]]:
     found: list[dict[str, Any]] = []
-    for m in CITATION.finditer(text or ""):
-        token, chapter_raw = m.group(1), m.group(2)
+    text = readable(text or "")
+    at = 0
+    while m := CITATION.search(text, at):
+        ordinal, token, chapter_raw = m.group(1) or m.group(3), m.group(2), re.sub(r"\so?|o$", "", m.group(4))
+        # Without a book the search goes on behind the next word, not behind
+        # the number: the word before the real name must not swallow it.
+        at = m.end(2)
+        decided = table is not None and table.lookup("bible", token, witness=witness) is not None
+        if token.lower() in NOT_A_BOOK and not decided:
+            continue
         book = match_book(token, table, witness=witness)
         if not book:
             continue
         canonical, short, score = book
+        if ordinal and canonical in NUMBERED:
+            low = ordinal.lower()
+            number = (int(low) if low.isdigit() else roman_to_int(low) if ROMAN.match(low)
+                      else next((n for stem, n in ORDINAL.items() if low.startswith(stem)), 1))
+            canonical, short = book_by_name(NUMBERED[canonical].get(number, canonical))
         chapter = (roman_to_int(chapter_raw) if ROMAN.match(chapter_raw)
                    else int(chapter_raw))
-        if not chapter or chapter > 150:
+        if not chapter or chapter > CHAPTERS.get(short, 150):
             continue
+        at = m.end()
         found.append({
             "book": canonical,
             "short": short,
             "chapter": chapter,
             "reference": f"{short} {chapter}",
-            "surface": m.group(0).strip(),
+            "surface": re.sub(r"\s+", " ", m.group(0)).strip(),
             "token": token,
             "confidence": score,
         })
