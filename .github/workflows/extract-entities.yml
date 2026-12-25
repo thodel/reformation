@@ -125,7 +125,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          git add data/entities/named_entities.json data/register/
+          git add data/entities/named_entities.json data/register/ data/normalization/open.tsv
           if git diff --staged --quiet; then
             echo "Nothing derived changed."
             exit 0
@@ -141,7 +141,7 @@ jobs:
             python3 scripts/extract_entities.py --merge-only
             python3 scripts/build_person_register.py
             python3 scripts/recognize_bible_refs.py
-            git add data/entities/named_entities.json data/register/
+            git add data/entities/named_entities.json data/register/ data/normalization/open.tsv
             git diff --staged --quiet || git commit -m "chore: rebuild entity register"
           done
           git push
