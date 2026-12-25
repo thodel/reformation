@@ -175,6 +175,33 @@ def manual_anchors(witness: str) -> list[dict]:
     return out
 
 
+# So weit dürfen Handangabe und Alignment auf derselben Seite auseinanderliegen,
+# damit sie als Anfang und Ende desselben Seitenbereichs gelten.
+SAME_PAGE_SPAN = 2
+
+
+def join_manual(anchors: list[dict], manual: list[dict]) -> list[dict]:
+    """Handangaben haben auf ihrer Seite Vorrang vor den gerechneten Ankern.
+
+    Eine Handangabe nennt die Druckseite, auf der eine Schlussrede oder Sitzung
+    beginnt; das Alignment nennt die Druckseite, mit der die Handschriftenseite
+    beginnt. Beides kann stimmen: Schöni 359 endet mit der Überschrift der
+    4. Schlussrede (Druck 220), der Text davor steht auf Druck 219. Liegen sie
+    nahe beieinander, bilden sie zusammen den Bereich, sonst gilt die Hand.
+    """
+    by_hand = {m["ms"]: dict(m) for m in manual}
+    rest = []
+    for a in anchors:
+        hand = by_hand.get(a["ms"])
+        if hand is None:
+            rest.append(a)
+        elif a["quelle"] == "alignment":
+            pages = [hand["druck"], a["druck"], a.get("druck_bis_anker", a["druck"])]
+            if max(pages) - min(pages) <= SAME_PAGE_SPAN:
+                hand["druck"], hand["druck_bis_anker"] = min(pages), max(pages)
+    return rest + list(by_hand.values())
+
+
 def load_ink(ink_path: Path | None) -> dict[str, dict[int, float]]:
     if ink_path and ink_path.exists():
         raw = json.loads(ink_path.read_text(encoding="utf-8"))
@@ -289,8 +316,8 @@ def interpolate(witness: str, anchors: list[dict], writable: list[int]) -> list[
 
 
 def build(witness: str, thesis_starts: dict, ink: dict) -> dict:
-    anchors = (alignment_anchors(witness) + landmark_anchors(witness, thesis_starts)
-               + manual_anchors(witness))
+    anchors = join_manual(alignment_anchors(witness) + landmark_anchors(witness, thesis_starts),
+                          manual_anchors(witness))
     writable = written_pages(witness, ink)
     if writable:
         anchors.append({"ms": writable[-1], "druck": BASE_LAST_PAGE,

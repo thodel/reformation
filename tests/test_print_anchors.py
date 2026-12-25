@@ -107,5 +107,27 @@ def test_handangaben_sind_belegt_und_landen_in_der_karte():
     data = json.loads((ROOT / "data" / "disputation" / "a_v_1445_schoeni" / "print_anchors.json")
                       .read_text(encoding="utf-8"))
     assert data["by_source"].get("hand", 0) >= 3
+    # Jede Handangabe mit Druckseite liegt im Bereich, den die Karte nennt.
+    for r in rows:
+        if r["witness"].startswith("druck_") or not r["druck"].strip():
+            continue
+        card = json.loads((ROOT / "data" / "disputation" / r["witness"] / "print_anchors.json")
+                          .read_text(encoding="utf-8"))
+        entry = next(e for e in card["pages"] if e["page"] == int(r["page"]))
+        assert entry["quelle"] == "hand", (r["witness"], r["page"], entry)
+        assert entry["druck_von"] <= int(r["druck"]) <= entry["druck_bis"], (r["witness"], r["page"], entry)
     schlussredaktion = {r["page"]: r for r in rows if r["witness"] == "a_v_1447_schlussredaktion"}
     assert schlussredaktion["354"]["these"] == "4", "die 4. Schlussrede beginnt auf S. 354, nicht 355"
+
+
+def test_handangabe_und_alignment_auf_derselben_seite():
+    from scripts.build_print_anchors import join_manual
+    hand = [{"ms": 359, "druck": 220, "quelle": "hand", "landmarke": "4. Schlussrede"}]
+    near = [{"ms": 359, "druck": 219, "druck_bis_anker": 219, "quelle": "alignment"},
+            {"ms": 360, "druck": 220, "druck_bis_anker": 220, "quelle": "alignment"}]
+    joined = {a["ms"]: a for a in join_manual(near, hand)}
+    assert (joined[359]["druck"], joined[359]["druck_bis_anker"], joined[359]["quelle"]) == (219, 220, "hand")
+    assert joined[360]["quelle"] == "alignment"
+    # Weit auseinander: das Alignment hat eine ähnliche Passage verwechselt.
+    far = [{"ms": 359, "druck": 300, "druck_bis_anker": 301, "quelle": "alignment"}]
+    assert join_manual(far, hand) == hand
