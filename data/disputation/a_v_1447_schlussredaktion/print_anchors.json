@@ -3,24 +3,12 @@
  "base": "druck_1528",
  "method": "build_print_anchors.py: Alignment + Thesen-Landmarken + Handangaben + Terminalanker, linear interpoliert über beschriebene Seiten",
  "anchors_kept": 480,
- "anchors_dropped": 2,
- "dropped": [
-  {
-   "ms": 354,
-   "druck": 220,
-   "quelle": "hand",
-   "landmarke": "4. Schlussrede"
-  },
-  {
-   "ms": 566,
-   "druck": 355,
-   "quelle": "hand",
-   "landmarke": "5. Schlussrede"
-  }
- ],
+ "anchors_dropped": 0,
+ "dropped": [],
  "by_source": {
   "interpolation": 192,
-  "alignment": 479,
+  "alignment": 477,
+  "hand": 2,
   "terminal": 1
  },
  "pages": [
@@ -1930,7 +1918,8 @@
    "page": 354,
    "druck_von": 220,
    "druck_bis": 220,
-   "quelle": "alignment"
+   "quelle": "hand",
+   "landmarke": "4. Schlussrede"
   },
   {
    "page": 355,
@@ -3028,7 +3017,8 @@
    "page": 566,
    "druck_von": 355,
    "druck_bis": 355,
-   "quelle": "alignment"
+   "quelle": "hand",
+   "landmarke": "5. Schlussrede"
   },
   {
    "page": 567,

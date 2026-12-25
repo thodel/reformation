@@ -3,42 +3,12 @@
  "base": "druck_1528",
  "method": "build_print_anchors.py: Alignment + Thesen-Landmarken + Handangaben + Terminalanker, linear interpoliert über beschriebene Seiten",
  "anchors_kept": 435,
- "anchors_dropped": 5,
- "dropped": [
-  {
-   "ms": 12,
-   "druck": 20,
-   "quelle": "hand",
-   "landmarke": "1. Schlussrede"
-  },
-  {
-   "ms": 248,
-   "druck": 220,
-   "quelle": "hand",
-   "landmarke": "4. Schlussrede"
-  },
-  {
-   "ms": 255,
-   "druck": 226,
-   "quelle": "hand",
-   "landmarke": "Sitzung 1528-01-15 vormittag"
-  },
-  {
-   "ms": 291,
-   "druck": 254,
-   "quelle": "hand",
-   "landmarke": "Sitzung 1528-01-16 vormittag"
-  },
-  {
-   "ms": 403,
-   "druck": 355,
-   "quelle": "hand",
-   "landmarke": "5. Schlussrede"
-  }
- ],
+ "anchors_dropped": 0,
+ "dropped": [],
  "by_source": {
   "interpolation": 112,
-  "alignment": 434,
+  "alignment": 429,
+  "hand": 5,
   "terminal": 1
  },
  "pages": [
@@ -94,7 +64,8 @@
    "page": 12,
    "druck_von": 20,
    "druck_bis": 20,
-   "quelle": "alignment"
+   "quelle": "hand",
+   "landmarke": "1. Schlussrede"
   },
   {
    "page": 13,
@@ -1474,7 +1445,8 @@
    "page": 248,
    "druck_von": 220,
    "druck_bis": 220,
-   "quelle": "alignment"
+   "quelle": "hand",
+   "landmarke": "4. Schlussrede"
   },
   {
    "page": 249,
@@ -1516,7 +1488,8 @@
    "page": 255,
    "druck_von": 226,
    "druck_bis": 226,
-   "quelle": "alignment"
+   "quelle": "hand",
+   "landmarke": "Sitzung 1528-01-15 vormittag"
   },
   {
    "page": 256,
@@ -1732,7 +1705,8 @@
    "page": 291,
    "druck_von": 254,
    "druck_bis": 254,
-   "quelle": "alignment"
+   "quelle": "hand",
+   "landmarke": "Sitzung 1528-01-16 vormittag"
   },
   {
    "page": 292,
@@ -2398,7 +2372,8 @@
    "page": 403,
    "druck_von": 355,
    "druck_bis": 356,
-   "quelle": "alignment"
+   "quelle": "hand",
+   "landmarke": "5. Schlussrede"
   },
   {
    "page": 404,
