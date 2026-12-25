@@ -1,40 +1,36 @@
 # Seite 421
 
-leblich zuessen / der figer ader bebattuisss
-halb zoig ichar das Paulus schibt
-zu den Helbeer 10 Das gesatzt hatt den shatte
-gehapt / der fufftigen guͤttrer / vn nitt
-ein eygntlichebilttnuͤssder dug / in
-den wocchen Pauli uernlerken wwr //
-das die dig / die in alte estame
-beduettet haben / nitt sollchn diog be /
-wtt haden / alls si gewaͤsen sind /
-dren pus sind nn schatten gewaͤsen /
-sshalb was dart lyblich gewäsen
-uss hie geistlich sin / So doch Cristis
-das liecht / das leben / un die warheyt
-das nin das ain / getoͤdt / und
-lyblich geessen Jst / zugt unns an / das
-der3ͦ Cristim Jesus getödt / von uns
-geistlich muͤsß geessen werden / das Ist
-f in vereren / dan somerr
-den lyblichen muͤsste lyblich geantt//
-würrt werd / Wurden gar vil unge //
-schickter ding mussen nachgrlasst
-word in Cllisto Josu
-e nit zuͤsagen
-danvon
-Jer worttn
-risti halb , zoig Ich erstlichtam
-wie er sagt Jehanics
-Ich bin das
-brett des laͤbens / Wolcher zu nir koupt
-dem wirdt niner mar Hurgren
-zie Ist offerbar / das
-ristus uurch
-as wort zu nir komne / verstatt In nich
-vertriwen und glouben / uss dem das
-von stuͤdan hounach vollgt / So er
-buͤcht / welchr i nich vertruwt
-en wirrdt mimer mer dursten / ds
-Ist hie nottrolis Connuͤptio / In den
+lyblich zuͦessen / der figur oder beduͤttnuͦsß
+halb zoͤig Ich an / das Paulus schribt
+zuͦ den Hebreer 10 / Das gesatzt / hatt den schatten
+gehapt / der kuͤnfftigen guͤttren / unnd nitt
+ein eygentliche bilttnuͦsß der dingen / in
+den wortten Pauli vermerken wir /
+das die ding / die in altten Testament
+beduͤttet habenn / nitt sollchen ding be //
+duͤtt haben / alls si gewaͤsen sind /
+dann si sind nun schatten gewaͤsen /
+desßhalb was doͤrt lyblich gewaͤsen
+Ist / muͦsß hie geistlich sin / So doch Cristus
+das liecht / das leben / unnd die warheyt
+Ist / das nun das Lamm / getoͤdt / vnd
+lyblich geessen Ist / zoͤigt unns an / das
+der herr Cristus Jesus getoͤdt / von uns
+geistlich muͦsß geessen werden / das Ist
+uff in vertruwenn / dann soverr
+den lyblichen / muͤsßte lyblich geantt //
+wuͤrt werden / Wuͤrden gar vil unge //
+schickter dingen muͤssen nachgelassen
+werden in Cristo Jesu / darum
+hie nit zuͦsagen Ist / der wortten
+Cristi halb / zoͤig Ich erstlich / an
+wie er sagt Johannis 6to / Ich bin das
+brott des laͤbens / Welcher zuͦ mir kompt
+den wuͤrdt nimmer mer huͤngren
+hie Ist offenbar / das Cristus durch
+das wort zuͦ mir kommen / verstatt in mich
+vertruwen vnnd glouben / usß dem das
+von stund an harnach vollgt / So er
+spricht / Welcher in mich vertruͤwt
+den wuͤrdt niemer mer duͤrsten / das
+Ist hie noivcolis .1. Commixtio / in den

@@ -1,49 +1,30 @@
 # Seite 408
 
-tidend
-rs
-d
-wride
-ag nite
-Derd
-umbe
-weid
-eige
-Mag
-l
-bede
-gice
-ahhn
-r
-120
-Die vierd schlusßred
-nen wort / das Im Srilt vis der lye Clenstu / ma //
-getheilt werde / vnd das mitt soͤllichem verstand allo
-sin zuger vnnd gesigt / nemend hin den hellgenn/
-gest nit das der beist der heillig geist ware
-nder das er nitt solchenn / mitell Inen gesebenn /
-ran f usen vnd
-ward //
-Denacht Die substanz des ysen leliber / omchgott
-Inn Dansnlstichz monschen vnnd bedemtiren
-Ires wesene / vnverlechet / ouch so man sagt mitt
+Die vierd schlußred
+nen wort / Das Im Brot vns der lyb Christi / mit //
+getheilt werde / vnd das mitt soͤllichem verstand alls
+Da ist / Johannis xx cap: Hatt der her angeblosen /
+sin Junger vnnd gesagt / nemend hin den heilligenn
+geist / etc nitt das der blast der heillig geist waͤre
+sonnder das er mitt soͤlchem mittell / Inen gegebenn
+ward / wie ouch Ist / Das fur Im ysen vnnd
+Dennacht die substantz des ysen belibet ouch gott
+Inn dien substantz moͤnschen vnnd beide naturen
+Ires wesens / vnuerletzet / ouch so man sagt mitt
 einem becher / Das ist ryffwin / Ist doch der
-becher miet die natu des reffweins Darumb wir
-uoch stanes wider die iii combnston beliben vff
-den worten / Das ist nin lyb / uͤber den worten /
-wellenwe nit zanken allein das der sum da/
+becher nitt die natur des ryffwins. Darumb wir
+noch staͤtigs wider die iiij conclusion beliben vff
+Den worten / Das ist min lyb / vber den worten /
+wellen wir nitt zancken / allein das der sinn da
 belib / Das es nit ein figurlich oder bedutlich brot
-endas wir Im werdiae essent sonder der babend
-hrist / so vill Jetzmall /
-Das lriss
-Crolampdine
-Vir suchen ouch kein wvort zanck / begerend aber
-Den nourlichen verstand / der worten / Damit sach
-kein Irsall zuͦtrag / vnnd Christo sin ber blibe /
-Hierumb die artt zereden wie her Bendichtit
-Pflegt / Das Inn den worten / Das ist min lyb
-sig so vill allß Inn dem brot ist / man / lyb / haben /
-wir begert der glichen / artt / der sprach vsß got //
-licher gschrifft / hatt sy aber noch nit angetgler
-en
-i
+sy, Das wir Im abendtmall essent / sonder der lyb vnd
+das bluͦt Christi / so vill Jetzmall /
+Ecolampadius
+Wir suͦchen ouch kein wort zanck / begerend aber
+Den naturlichen verstand / Der worten / Damit sich
+kein Irsall zuͦtrag / vnnd Christo sin eer belibe /
+Hierumb die artt zereden / wie her Benndichtt
+pflegt / Das Inn den worten / Das ist min lyb /
+sig so vill allß Inn dem brot ist / min / lyb / haben /
+wir begert der glichen / artt / der sprach vsß goͤt //
+licher gschrifft / hatt sy aber noch nit anzoͤigtt

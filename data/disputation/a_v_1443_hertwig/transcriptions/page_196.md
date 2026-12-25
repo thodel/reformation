@@ -1,37 +1,29 @@
 # Seite 196
 
-3
-geweadtzuͤbind vnd zu entbinden /
-das dan
+gewallt zuͦbinden / und zuͦentbinden /
+Herr Berchtoldus /
+Meister Jacob / uwer red / ist
+so vnusßtragen / das Si dheiner
+Antwuͤrt bedarff / Schrifft
+statt uffrecht / unser Schlussred
+statt uffrecht / vnnd ist das alles
+verantwuͤrtt / desß lasß mich uff
+die Acta /
+Meister Jacob Edlebach /
+Herr Bechtold / Ich bin grad geli //
+cher meinung / das Ich mich haltten
+unnd lassen an die Acta /
+Namlich genuͦgsam / dargethan
+haben / alls Ich hoff usß der Schrifft /
+das ein oberster Hirtt der kilchen / nottwaͤndig
+werde sin / und sye / alls es Jetz
+gewaͤrt hatt / uff die xv C Jar / oder
+umb dasselb / von Petro / vnd
+einen uff den andren /
+das dann
 mine red
 bestaͤtt
-Hen Bechtellie /
-Jste srib voeint
-o untrage das Sy dekeiner
-twurt beda eff, Schrifft
-tatt usfrecht / vnser Schlrisst red
-tatt uffrecht / vnnd ist das aller
-veran twurtt desß lass nach
-drs
-Atta /
-Mristahanob Eolelauch
-Deri Phobhch bie grad gele/
-chermendng / das Ich mich haltten
-unnd lassen an die wa /
-Nanlich
-gengsan / dargetfan
-haben, alls ich h
-uger kb
-das en oberster hirtt, nettwandi
-werde s
-hatt
-nd sye / alls es Jet
-gewart / vff die od Jar / oder
-unb dasselb / von etro und
-rrie uffden an drer/
-hie
-eie i
-unnd wie Ain Heer
-onngerbezuget hatt / alsowil J
-i
-uch/ byuͤgot haben /
+wie mi
+H vnnd wie sich / min Herr
+Saͤnnger bezuget hatt / allso wil Ich
+mich ouch / bezuget haben /

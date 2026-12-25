@@ -1,33 +1,30 @@
 # Seite 706
 
-1
-Cerina adcorin
-thies vj ͦ
-2
-zoo
-irachtendr Schluͤsßred /
-eder machen zuͦ vererngt, Ist wider gortes wort/
-nuͤws vnd alts Jrstaments, Daschalb vro Si Jn
-Houar der verernng fuͤrgestelt, hutund sind /
-traneistus loll¬
-dii: Du get de hir dhe nicgen / nas to
-Diet am glichnit, nrider das das aben Ii hul¬
-noch des, das vndden vff Eeden,/ noch dess das ein
-wasser, vnder der erden Jst, Ob elte Si niet an,
-vnddinn Inen nntt in. Dantionoui iii :. Er
-waren vier Scben, Jr haben dehein / glichnnit gesach¬
-en, Endem tag e e der herr mitt uͤch grredt hat da gobt
-Efdem bart drabf Die den abgaͤttin drenen / wer¬
-den den dich gemt besn pnnd nn
-4liechend von deumndrnst der egitter / Crr
-star Jefur hat vns ouch gelornet was wil m
-gite chun willen,/ das ni die hichen vnsorm
-naceston, Mathei xx: Datt kan vnd ng man,
-dahen ei dn machen, de mnschat Christn /
-Soe en vnderen nachsten angeschoͤwat vnd vrearet
-unden, tr n d er uestangugen vnd
-adut wanndt vnsolch, d Jnnnat pij dan
-wir aer den anderm, mit Er ebidst nich fuͤrtam:
-mon, Diewil min wider das haͤll wort gettes,
-vnd widerdir vae Christi vnd dar Apostel /
-mitt gristem kostin, allinthilb oftgrricht ind
+Die achtende Schlusßred /
+Bilder machen zuͦ vererung / Ist wider gottes wort /
+nuͤws vnd alts testaments / Deßhalb wo Si In
+geuar der vererung fuͤrgestelt / abzuͦtuͦnd sind /
+Franciscus kolb .
+Exodi .ijͦ. Du solt dir kein bilder machen / noch Jen //
+dert ein glichnus / weder des das oben Im himmel /
+noch des / das vnden vff Erden / noch desß das Im
+wasser / vnder der erden Ist / Baͤtte Si nitt an /
+vnd dien Inen nitt etc / Deutronomij .iiijͦ. Be //
+waren vͤwer Selen / Ir haben dehein glichnus gesaͤch //
+en / In dem tag als da gott der herr mitt vͤch geredt hat /
+vff dem berg Oreb / Die den abgoͤtten dienen / wer //
+prima ad corin //
+thios .vjͦ.
+den das Rich gottes nitt besitzen / prima ad Corinthios .xͦ.
+.vjͦ. .xͦ. fliechend von dem dienst der abgoͤtter / Chri //
+stus Jesus hat vns ouch gelernot / was wir Im
+guͦts thuͦn wellen / das wir das thuͤgen vnserm
+naͤchsten / Mathei .xxvͦ. Gott kan vnd mag man /
+dehein bildung machen / Die menscheit Christi /
+Sol In vnserm naͤchsten angeschoͤwot vnd vererot
+werden / Mathei .xxvͦ. hie naͤchst angezogen / vnd
+Paulus ermandt vns ouch / ad Romanos .xij. das
+wir / einer den andren / mitt Er erbiettung fuͤrkom //
+men / Diewil nun wider das haͤll wort gottes /
+vnd wider die ler Christi vnd der Apostel / So
+mitt grossem kosten / allenthalb vffgericht sind /

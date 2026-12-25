@@ -1,29 +1,28 @@
 # Seite 409
 
-vnnd efede sih / Das eer eifeinede wogg
-reden ist sprechend das ein schrvinn / sy das
-weiser soman verstan wib daduich Im stchrlicd
-Allso ouch soy sindte
-sye Das wasser s
-froͤmbd wyß zuͦreden / so man spricht der geden
-ist ryffwin / So erfundt sich soi elaͤrlich / Das
-Der becher In sinen wesen / silbrin / oder vsß
-einer anndern Matheri ist vnd nitwein / Hon
-woll er den win hellt / Aber wo mans //
-lich red brucht da muͦß man ein twon annenen
-von welchem doch her Bendicht vnd sin anseuch
-so gres abstenchen tragen / Das elempell doer
-brucht / Das ysen ist fur Ist ouch ein vnbench
-liche red / man micht woll sprechen Das
-ysen ist fuͤrin / Darumb es schlechten behibt
-ist vnd vsserthalb der schrifft / So er aber kin
-Inn die gschrifft vnnd zucht an den spruch
-vsß der Epistell puli / zun Chorn: am on/
-ovnd sagt pen: sprech / Das orott das wn
-brechen / Das ist ein vsscheilung des lybe seicg
-(also hatt ers gethusched / Da brugt er vns
-die wort pauli anders herfur / dan sy Im telt
-stand Inhallt des Jexts Ist soͤlicher / Dasbi
+vnnd erfindt sich / Das gar ein froͤmbde wyß ze //
+reden ist / sprechend das ein schwumm / so das
+wasser so man verstan will / dadurch Im schwum
+sye das wasser / Allso ouch so sind es
+froͤmbd wyß zuͦreden / so man spricht der becher
+ist ryffwin / So erfindt sich ie so klaͤrlich / Das
+der becher Inn sinem wesen / silbrin / oder vsß
+einer anndern Mathery ist vnd nit win / wie //
+woll er den win hellt / Aber wo man soͤl //
+lich red brucht / Da muͦß man ein tropum annemen
+von welchem doch her Bendicht vnd sin anhang
+so gros abschuchen tragen / Das exempell das er
+brucht / Das ysen ist fur / Ist ouch ein vnbruch //
+liche red / Man moͤcht woll sprechen Das
+ysen ist furin / Darumb es schlechter behillff
+ist / vnd vsserthalb der schrifft / So er aber kumpt
+Inn die gschrifft / vnnd zucht an den spruch
+vsß der Epistell pauli / 1a / zun Chorin: am xten /
+vnd sagt pau: sprech / Das brott das wir
+brechen / Das ist ein vßtheillung des lybs Christi
+(also hatt ers gethuscht) / Da bringt er vns
+die wort pauli anders herfur / Dan sy Im text
+stand . Inhallt des texts Ist soͤllicher / Das brot
 Das wir brechen / Ist das nitt die gemein //
-schafft / des lyes Christ / da stet nit vssthelln
-Es stet ouch nitt da Inn dem brot / das/
+schafft / des lybs Christi / Da stet nit vßtheillung
+Es stett ouch nitt da Inn dem brott / Das

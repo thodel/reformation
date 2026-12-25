@@ -1,34 +1,28 @@
 # Seite 185
 
-waͤsß zuͦerbalten / vnnd wie goͤtlig das visten
-Das er mit goͤtlicher gschrifft nit hat widern //
-fechten mogen /. Ir Christen bedenckeus vnnd
-Wir erpieten vns aber das //
-eichtens
-Er bringe harfuͤr was Im geliept / warhait
-wir wellen
-2
-ist Ir selbs nuͤmer vnglicb /
-Im gnuͦgsam itwrt geben / So aber vff die
-ortt da alben sol mit gschrifft gehendelet
-werden / ander tandt / nit gehoͤrt / schribe Ersol
-wir
-uberflussg geanwurt werden /
-feren ans die erwirdigen gern presdenen/
-obsse gepoten / se soben Im vergoͤmen vff
-Disß mage antwurt zethund / sins gevallens /
-wellend wir miendert vff antwuͤrten / Dan
-alein so vsß der schrifft von Im wider die
-n visten schlensreden fuͤrgel acht wurdern
-ab ander red firgen laissen / So aber soch
-nit hasewen wegen vnser gnedigen heiren /
-So welen
-von Bernn Mandat / sin moͤgen /
-wir Ine geptten haben / Er thue mit gschrifft/
-harfur was er moge / soͤlle Im verantwurten
-werden / Das alle Christen sochent / Das wr
-die eir gats suͤchend /
-46
-Zwnells praestten mig daln
-ude atnd
+weisß zuͦerhallten / vnnd wie goͤtlich Das vnser
+Das er mit goͤtlicher gschrifft nit hat wider /
+fechten mogen /. Ir Christen bedenckens vnnd
+richtens /. Wir erpieten vns aber daby /
+Er bringe harfur was Im geliept / Warheit
+ist Ir selbs nummer vnglich / Wir wellen
+Im gnuͦgsam antwurt geben / So aber vff dis
+ortt / Da allein soll mit gschrifft gehandelltt
+werden / ander tandt / nit gehoͤrt / schribe Er / sol
+Im vͤberflussig geantwurt werden /. Wir
+haben ouch die erwurdigen hern presidentenn /
+vlyssig gepaͤten / Si soͤllen Im vergoͤnnen / vff
+Disß mall antwurt zethuͦnd / sins gevallens /
+wellend wir niendert vff antwurten / Dan
+allein so vsß der schrifft / von Im wider die
+zwo ersten schlußreden furgebracht wurde / vnd
+all annder red furgan lassen /. So aber soͤllichs
+nit hatt sin von wegen vnser gnedigen herren /
+von Bernn Mandat / sin mogen / So wellen
+wir Ine gepaͤten haben / Er thuͤe mit gschrifft
+harfur was er moge / soͤlle Im verantwurtet
+werden / Das alle Christen sechent / Das wir
+Die eer gotes suͦchend .
+Zwingklis protestation nach Doctor
+Cuͦnraden treyers protestation be //
 schechen /

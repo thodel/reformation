@@ -1,55 +1,34 @@
 # Seite 694
 
-D
-als
-f
-se
-u
-8
-6
-trit
-att
-gde
-Mte
-es
-A s
-sb
-6
-li
-6
-nitt
-do
-3
-bucht allso / war hatt uch ziouͤgen
-dem halgugeist zuliegeni / Am
-woͤlche wortt wir vorstand / das
-i und des betrugs wille gaͤch getodt
-io /wd vnb dhlis gelibds willen /
-denach So reinteyt haltte aller
-ugab gettes ist / dann die niemand
-Hatt dan wolche es gett gibt / do
-Ist reinkeyt loͤb / glych alls do
-einer / uff eins andrn Sekell zert/
-esßhalb sollich gelubd der reimkeyt mer
-vernasserhe/t weder ein gett
-dienst gewaͤsen ist / woll eu Hie die
-ruͤwigen heiligen Jumkfrowschaff /
-nuͤtztt er tzgenhaben / Aber Paulus
-licht / den sich aber / Jemand / nitt
-rein haltten mag / So vererliche er sich
-tnn es Ist bessser / vereelichet
-vorder gebrönt werden / diss st ein
-gemein ut loub aller dere die sich
-glych Eweinikeyt vnderstand haben
-und aber darby ungemaͤsse brenst
-eipfinden / für wolliche komliche de //
-err geluͤbd vernag /
-Hatt niemand geredt / das ein Eu //
-hoff musß ein wyb habe / Soverr
-Aber derdkischoff nitt reinklich
-lebt / So sol er ein wyl haden oer
-nitt ein bischoff sin / das die altti
-von zuchttigs lebbs wecen erwollt
-wuͤnd die wyber haͤtten / tas
-sen wir
-das Alttar genig beloben / Soverr
+spricht allso / Waͤr hatt uch zwungen
+dem heilgen geist zuͦliegen / An
+woͤlchen wortten wir verstand / das
+si umb des betrugs willen gaͤch getodt
+sind / und umb deheins gelubds willen /
+demnach So reinikeyt haltten allein
+Ein gab gottes Ist / dann die niemand
+hatt / dann wolchem es gott gibt / So
+Ist reinikeyt loben / glych Alls do
+einer / uff eins andren Sekell zert /
+desßhalb sollich gelubd der reinikeyt mer
+Ein vermaͤssenheyt weder ein gottz//
+dienst gewaͤsen Ist / wollen hie die
+ruͤwigen heiligen Junckfrowschafft
+nuͤtzit entzogen haben / Aber Paulus
+spricht / Wenn sich aber / Jemand / nitt
+rein haltten mag / So vereeliche er sich /
+dann es Ist besser / vereelichet sin /
+weder gebroͤnt werden / disß Ist ein
+gemein urloub aller deren / die sich
+glych Reinikeyt understanden haben /
+und aber darby ungemaͤsse brunnst
+empfinden / fuͤr wolliche kommliche de//
+hein gelubd vermag / Zum 2ͦ
+hatt niemand geredt / das ein Bi//
+schoff muͤsß ein wyb haben / Soverr
+Aber der Bischoff nitt reinklich
+lebt / So sol er ein wyb haben oder
+nitt ein bischoff sin / das die altten
+von zuͤchttigs lebens wegen erwoͤllt
+wuͤrden / die wyber haͤtten / lassen wir
+das Alttar genuͦg beliben / Soverr

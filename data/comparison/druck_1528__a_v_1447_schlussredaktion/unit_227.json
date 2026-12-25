@@ -2,162 +2,435 @@
   "unit": 227,
   "pages": {
     "druck_1528": [
-      270
+      236
     ],
     "a_v_1447_schlussredaktion": [
-      430
+      380
     ]
   },
-  "alignment_score": 0.2157,
+  "alignment_score": 0.3015,
   "coarse": {
     "paragraphs": {
-      "a": 1,
+      "a": 2,
       "b": 1
     },
     "counts": {
       "equal": 0,
-      "replace": 1,
+      "replace": 2,
       "delete": 0,
       "insert": 0
     },
     "similarity": 0.0
   },
   "sentences": {
-    "units": 11,
-    "matched": 2,
+    "units": 14,
+    "matched": 9,
     "only_a": 3,
-    "only_b": 6,
-    "similarity": 0.3956,
+    "only_b": 2,
+    "similarity": 0.4586,
     "pairs": [
       {
-        "op": "only_b",
-        "a": null,
-        "b": "es\nEin\nVen\nDd\nen\nen\nDed\ned\nuit die vet\nthallung / 1\nDie vierd schlußred\n2 29\nSarchun / ssan lisß nit mer dan da taht alls\nfuͤr vnnd fuͤr /",
-        "similarity": 0.0
+        "op": "match",
+        "a": "Die vierdt \n\nwelcher that / glouben in Chriſtum verſacht gloubē dem\nEuangelio / glouben aber dem Euangelio / beſchlüſt in\njm Beuelchnus des gloubens.",
+        "b": "Die vierd schlußred\nben / Dem Euangelio / glouben aber Dem euangelio be // schluͤßt Inn Im beuelchnus / des gloubens / Zum\nanndern /",
+        "similarity": 0.5366
+      },
+      {
+        "op": "match",
+        "a": "Zum andern / frucht / oder\nwerck des gloubens. Auch zum dritten / mit anhangen=\nden zeychen. Diſer dingen zů einer beſterigūg / habē wir\nin den geſchichtē der zwölffbotten am xvj.",
+        "b": "frucht / oder werck des gloubens ouch\nzum dritten / mitt anhangenden zeichen diser din // gen zuͦ einer bestaͤttigung / habenn wir Inn /",
+        "similarity": 0.449
+      },
+      {
+        "op": "match",
+        "a": "Cap. Dader\nhüter Paulum vñ Barnabam fraget. Ir herrn was iſt\nnot das ich thů / vff das ich ſälig werde haben ſy jm ge=\nantwurt:",
+        "b": "der\ngeschichten / der xijb: am xvj cap: da der huͤter\nPaulum vnnd Barnabam / fraget / Ir hern was\nist not das ich thuͤ /",
+        "similarity": 0.4583
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "vnnd wirt nit volgen daruff / an\neinem anndern ort / oderzwezen Diecmitt / die ge // meinschofft oder geserschafft zun vsscheillung ergo\nes muͦß hie ouch allso verstanden werden /",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "die ort\ndie wir haben anzogen vnnd nisenderheit vsß dem\nJohonne zeigen vns klarlich vnnser gemeinschafft\nan sin gemeinschafft aber dient hieher ge undt\nvnd noch wengt der beschluß der andern epistell\nzun Chorithern /",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "Da es strt de gemeinschafft\ndes heilligen geisto sig mit uͤch allen Ift die v\nAber wir haben ein ge //",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "theillung nitt vnnser // ellschafft In empfachung soͤlches geistes des\nhaitnan auts zud vhirdenstru is cage ist ziend en\nein gemeinschaifft oder geselchafft ds geits .",
+        "b": "vff das ich saͤlig werd / haben\nsy Im geantwurt / gloub Inn dem hern / Jesum\nso wirst du saͤlig /",
         "similarity": 0.0
       },
       {
         "op": "match",
-        "a": "Die vierde\ndes geyſts/ꝛc. Zů erklårung diſers texts/ iſt zů mercken\ndas Paulus in der ganzen Epiſtel die Corinthiern vß vi\nlen vrſachen zwyſpaltig/",
-        "b": "zu erklirung distes texts Ist zu mecken Das\npaulus In der ganzen Epistell / die Chorinthern // e e vrsech e ll ege\nvnd diewyl Ir ettlich ouch noch\nzebringen /",
-        "similarity": 0.3774
+        "a": "Gloub in den Herrn Jeſum / ſo wirſt du ſälig: vnd din hußgeſind / über ſöllichs iſt er getoufft worden / derglichen Marci am letſten cap.",
+        "b": "vnnd din hußgesind , vber soͤl // lichs ist er gethoͤuffett / worden / Derglichen Marci // am lesten cap: Der da gloubt vnnd toufft wirtt /",
+        "similarity": 0.4348
+      },
+      {
+        "op": "match",
+        "a": "Der da gloubt vnnd\ntoufft wirt / der wirt ſälig. Vß welchen ich ſchlüſſen will\ndas glouben in jnn. Johannis am vj.",
+        "b": "wirt saͤlig / vsß woͤlchem Ich schluͤssen will\nDas glouben Inn In / Johannus am vj cap: verfacht\n( wie ob angezoͤigt /",
+        "similarity": 0.3636
+      },
+      {
+        "op": "match",
+        "a": "Capitel verſacht\nwie ob anzeygt inn der erſteylung der leer des Euange=\nlij. Demnach wundert minh herr vnd brüder / das ich die\nwort verſtand vom lyblichen eſſen.",
+        "b": ") Inn der ertheillung der\nleer / des euangelij Demnach wundertt\nmin her vnnd bruͦder / Das ich die wortt ver // stand vom lyblichen essen /",
+        "similarity": 0.48
+      },
+      {
+        "op": "match",
+        "a": "vrſachet mich zů ſöl=\nlichem die angezeygten / vßgetruckten wort / mitt ver=\nſtand vnd erklärung der geleerten / in der gab der wyßa\ngung /",
+        "b": "vrsachet mich zuͦ // soͤllichem die angezoͤigten / vßgetruckten wortt / mit\nverstand vnnd erklaͤrung / der gelerten / In der gab /",
+        "similarity": 0.4286
       },
       {
         "op": "only_a",
-        "a": "begert in einigkeit zebringē/ vñ\ndiewyl jr etlich ouch noch gemeinſchafft hatten/ mitt den\nabgötiſchen/ das dañ ouch zů vneinigkeit diener/",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_a",
-        "a": "ſo fürt\ner ſy zů Chriſtenlicher einigkeit/ zeygt jnen an/ wie ſy ge=\nmeinſchafft haben an dem lyb vnd blůt Chriſti/",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_a",
-        "a": "darumb\nſy billich vngetrennt ſöllen ſin: vnd wender jnen für wie\nſy ſich doch ſelbs bezůgē/ ſöllicher gmeinſchafft i den Sa=\ncramenten/",
+        "a": "der Orientſchen / vnd Occidentiſchen Kilchē / mit\nwelchen ich nit ſonders / lut miner herrn Mandat zepro\nbierē / fürnīm Der glichen / lyblich Chriſtum geeſſen /",
         "b": null,
         "similarity": 0.0
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "gemeinsifft hiten / mitt den abgoͤthischen Das den\nanae dnen denet so i ersozu Christen\nacher eimng en zeigt nen an w gemensife\nhaben an dem ho vnnd bet peristi arums /",
+        "b": "der wyßsagung / der orientischen / vnnd occidentischen / kilchen mitt wellchen / ich nitt suͦnders / lutt miner\nherren Mandat ze probieren / furnim /",
         "similarity": 0.0
       },
       {
         "op": "match",
-        "a": "vñ ſagt Jch red mit üch als mit den verſten\ndigen: das iſt als mitt denen die da",
-        "b": "allich vngetrentt soͤllen sin vnd wendet Inen fuͤr rutz\nwn sy sich Dchsel besngen srher gemn\nIn den satramenten vnd sagt ich red mit uͤch als mit\nden verstendigen / Das ist unit denen die da als\n2",
-        "similarity": 0.4138
+        "a": "gebe\nnit das ewig läbē / mit gſundem verſtand / weyß ich iecz=\nmal nit darwider zefechtē. Das aber meyſter Vlrich in=\ngefürt hatt /",
+        "b": "Der glichenn / liblich Christum geessen / gebe nit das ewig lebenn / mitt gsundem verstand / weyß ich Jetzmall nit dar // wider zefechten /",
+        "similarity": 0.4762
+      },
+      {
+        "op": "match",
+        "a": "ein Argument / dz heil wurde an vſſerlichen\ndingen ſtan / vñ nit an der gnad gottes / weyßt alle welt / dz Elementa Element ſind /",
+        "b": "Das aber meister Vͦlrich\nIngefuͤrt hatt / ein argument / Das heill wurde an\nvsserlichen dingen stan / vnd nitt an der gnad",
+        "similarity": 0.5
+      },
+      {
+        "op": "only_a",
+        "a": "ſo aber ſy habēd göttliche wort\nvnd verſprechung / ſo ſind ſy vnns tröſtlich / nitt vonn jr\nſelbs natur oder eygenſchafft /",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_a",
+        "a": "ſonders vonn wegen des\nworts vnnd der verheyſſung Gottes / als er denn ouch\nmeldet / die Apoſtelin Sacramentlichen eſſen / wurden\ndas ewig läben ſchon erholt habē / verſtan ich alſo. Waň\nDas",
+        "b": null,
+        "similarity": 0.0
       }
     ]
   },
   "fine": {
-    "similarity": 0.2493,
+    "similarity": 0.4981,
     "words": {
-      "a": 107,
-      "b": 238
+      "a": 283,
+      "b": 235
     },
     "segments": [
       {
-        "op": "insert",
-        "a": "",
-        "b": "es Ein Ven Dd en en Ded ed uit"
-      },
-      {
         "op": "equal",
         "a": "Die",
-        "b": "die"
+        "b": "Die"
       },
       {
         "op": "replace",
-        "a": "vierde",
-        "b": "vet thallung 1 Die vierd schlußred 2 29 Sarchun ssan lisß nit mer dan da taht alls fu r vnnd fu r vnnd wirt nit volgen daruff an einem anndern ort oderzwezen Diecmitt die ge meinschofft oder geserschafft zun vsscheillung ergo es mu ß hie ouch allso verstanden werden die ort die wir haben anzogen vnnd nisenderheit vsß dem Johonne zeigen vns klarlich vnnser gemeinschafft an sin gemeinschafft aber dient hieher ge undt vnd noch wengt der beschluß der andern epistell zun Chorithern Da es strt de gemeinschafft"
+        "a": "vierdt welcher that glouben in Chriſtum verſacht gloubē",
+        "b": "vierd schlußred ben"
       },
       {
         "op": "equal",
-        "a": "des",
-        "b": "des"
+        "a": "dem Euangelio glouben aber dem Euangelio",
+        "b": "Dem Euangelio glouben aber Dem euangelio"
       },
       {
         "op": "replace",
-        "a": "geyſts ꝛc",
-        "b": "heilligen geisto sig mit u ch allen Ift die v Aber wir haben ein ge theillung nitt vnnser ellschafft In empfachung so lches geistes des haitnan auts zud vhirdenstru is cage ist ziend en ein gemeinschaifft oder geselchafft ds geits"
+        "a": "beſchlüſt in",
+        "b": "be schlu ßt Inn"
       },
       {
         "op": "equal",
-        "a": "Zů",
-        "b": "zu"
+        "a": "jm Beuelchnus des gloubens Zum",
+        "b": "Im beuelchnus des gloubens Zum"
       },
       {
         "op": "replace",
-        "a": "erklårung diſers",
-        "b": "erklirung distes"
+        "a": "andern",
+        "b": "anndern"
       },
       {
         "op": "equal",
-        "a": "texts iſt zů",
-        "b": "texts Ist zu"
+        "a": "frucht oder werck des gloubens",
+        "b": "frucht oder werck des gloubens"
       },
       {
         "op": "replace",
-        "a": "mercken",
-        "b": "mecken"
+        "a": "Auch",
+        "b": "ouch"
       },
       {
         "op": "equal",
-        "a": "das Paulus in der ganzen",
-        "b": "Das paulus In der ganzen"
+        "a": "zum dritten",
+        "b": "zum dritten"
       },
       {
         "op": "replace",
-        "a": "Epiſtel",
-        "b": "Epistell"
+        "a": "mit anhangen den zeychen",
+        "b": "mitt anhangenden zeichen"
+      },
+      {
+        "op": "equal",
+        "a": "Diſer",
+        "b": "diser"
+      },
+      {
+        "op": "replace",
+        "a": "dingen",
+        "b": "din gen"
+      },
+      {
+        "op": "equal",
+        "a": "zů einer",
+        "b": "zu einer"
+      },
+      {
+        "op": "replace",
+        "a": "beſterigūg habē",
+        "b": "besta ttigung habenn"
+      },
+      {
+        "op": "equal",
+        "a": "wir",
+        "b": "wir"
+      },
+      {
+        "op": "replace",
+        "a": "in den",
+        "b": "Inn der"
+      },
+      {
+        "op": "equal",
+        "a": "geſchichtē der",
+        "b": "geschichten der"
+      },
+      {
+        "op": "replace",
+        "a": "zwölffbotten",
+        "b": "xijb"
+      },
+      {
+        "op": "equal",
+        "a": "am xvj Cap",
+        "b": "am xvj cap"
+      },
+      {
+        "op": "replace",
+        "a": "Dader hüter",
+        "b": "da der hu ter"
+      },
+      {
+        "op": "equal",
+        "a": "Paulum",
+        "b": "Paulum"
+      },
+      {
+        "op": "replace",
+        "a": "vñ",
+        "b": "vnnd"
+      },
+      {
+        "op": "equal",
+        "a": "Barnabam fraget Ir",
+        "b": "Barnabam fraget Ir"
+      },
+      {
+        "op": "replace",
+        "a": "herrn",
+        "b": "hern"
+      },
+      {
+        "op": "equal",
+        "a": "was iſt not das ich thů vff das ich",
+        "b": "was ist not das ich thu vff das ich"
+      },
+      {
+        "op": "replace",
+        "a": "ſälig werde",
+        "b": "sa lig werd"
+      },
+      {
+        "op": "equal",
+        "a": "haben ſy jm",
+        "b": "haben sy Im"
+      },
+      {
+        "op": "replace",
+        "a": "ge antwurt",
+        "b": "geantwurt"
+      },
+      {
+        "op": "equal",
+        "a": "Gloub",
+        "b": "gloub"
+      },
+      {
+        "op": "replace",
+        "a": "in den Herrn",
+        "b": "Inn dem hern"
+      },
+      {
+        "op": "equal",
+        "a": "Jeſum ſo wirſt du",
+        "b": "Jesum so wirst du"
+      },
+      {
+        "op": "replace",
+        "a": "ſälig vnd",
+        "b": "sa lig vnnd"
+      },
+      {
+        "op": "equal",
+        "a": "din hußgeſind über",
+        "b": "din hußgesind vber"
+      },
+      {
+        "op": "replace",
+        "a": "ſöllichs",
+        "b": "so l lichs"
+      },
+      {
+        "op": "equal",
+        "a": "iſt er",
+        "b": "ist er"
+      },
+      {
+        "op": "replace",
+        "a": "getoufft",
+        "b": "getho uffett"
+      },
+      {
+        "op": "equal",
+        "a": "worden derglichen Marci am",
+        "b": "worden Derglichen Marci am"
+      },
+      {
+        "op": "replace",
+        "a": "letſten",
+        "b": "lesten"
+      },
+      {
+        "op": "equal",
+        "a": "cap Der da gloubt vnnd toufft",
+        "b": "cap Der da gloubt vnnd toufft"
+      },
+      {
+        "op": "insert",
+        "a": "",
+        "b": "wirtt"
+      },
+      {
+        "op": "equal",
+        "a": "wirt",
+        "b": "wirt"
+      },
+      {
+        "op": "replace",
+        "a": "der wirt ſälig Vß welchen",
+        "b": "sa lig vsß wo lchem"
+      },
+      {
+        "op": "equal",
+        "a": "ich",
+        "b": "Ich"
+      },
+      {
+        "op": "replace",
+        "a": "ſchlüſſen",
+        "b": "schlu ssen"
+      },
+      {
+        "op": "equal",
+        "a": "will das glouben",
+        "b": "will Das glouben"
+      },
+      {
+        "op": "insert",
+        "a": "",
+        "b": "Inn"
+      },
+      {
+        "op": "equal",
+        "a": "in",
+        "b": "In"
+      },
+      {
+        "op": "replace",
+        "a": "jnn Johannis",
+        "b": "Johannus"
+      },
+      {
+        "op": "equal",
+        "a": "am vj",
+        "b": "am vj"
+      },
+      {
+        "op": "replace",
+        "a": "Capitel verſacht",
+        "b": "cap verfacht"
+      },
+      {
+        "op": "equal",
+        "a": "wie ob",
+        "b": "wie ob"
+      },
+      {
+        "op": "replace",
+        "a": "anzeygt",
+        "b": "angezo igt"
+      },
+      {
+        "op": "equal",
+        "a": "inn der",
+        "b": "Inn der"
+      },
+      {
+        "op": "replace",
+        "a": "erſteylung",
+        "b": "ertheillung"
+      },
+      {
+        "op": "equal",
+        "a": "der leer des",
+        "b": "der leer des"
+      },
+      {
+        "op": "replace",
+        "a": "Euange lij",
+        "b": "euangelij"
+      },
+      {
+        "op": "equal",
+        "a": "Demnach",
+        "b": "Demnach"
+      },
+      {
+        "op": "replace",
+        "a": "wundert minh herr vnd brüder",
+        "b": "wundertt min her vnnd bru der"
+      },
+      {
+        "op": "equal",
+        "a": "das ich die",
+        "b": "Das ich die"
+      },
+      {
+        "op": "replace",
+        "a": "wort verſtand",
+        "b": "wortt ver stand"
+      },
+      {
+        "op": "equal",
+        "a": "vom lyblichen eſſen vrſachet mich zů",
+        "b": "vom lyblichen essen vrsachet mich zu"
+      },
+      {
+        "op": "replace",
+        "a": "ſöl lichem",
+        "b": "so llichem"
       },
       {
         "op": "equal",
@@ -166,171 +439,171 @@
       },
       {
         "op": "replace",
-        "a": "Corinthiern vß vi len vrſachen zwyſpaltig begert in einigkeit zebringē",
-        "b": "Chorinthern e e vrsech e ll ege"
+        "a": "angezeygten",
+        "b": "angezo igten"
       },
       {
         "op": "equal",
-        "a": "vñ diewyl jr",
-        "b": "vnd diewyl Ir"
+        "a": "vßgetruckten",
+        "b": "vßgetruckten"
       },
       {
         "op": "replace",
-        "a": "etlich",
-        "b": "ettlich"
+        "a": "wort mitt ver ſtand vnd erklärung",
+        "b": "wortt mit verstand vnnd erkla rung"
       },
       {
         "op": "equal",
-        "a": "ouch noch",
-        "b": "ouch noch"
+        "a": "der",
+        "b": "der"
       },
       {
         "op": "replace",
-        "a": "gemeinſchafft hatten",
-        "b": "zebringen gemeinsifft hiten"
+        "a": "geleerten",
+        "b": "gelerten"
       },
       {
         "op": "equal",
-        "a": "mitt den",
-        "b": "mitt den"
+        "a": "in der gab der",
+        "b": "In der gab der"
       },
       {
         "op": "replace",
-        "a": "abgötiſchen",
-        "b": "abgo thischen"
+        "a": "wyßa gung",
+        "b": "wyßsagung"
       },
       {
         "op": "equal",
-        "a": "das",
-        "b": "Das"
+        "a": "der",
+        "b": "der"
       },
       {
         "op": "replace",
-        "a": "dañ ouch zů vneinigkeit diener",
-        "b": "den anae dnen denet"
+        "a": "Orientſchen vnd",
+        "b": "orientischen vnnd"
       },
       {
         "op": "equal",
-        "a": "ſo",
-        "b": "so"
+        "a": "Occidentiſchen Kilchē",
+        "b": "occidentischen kilchen"
       },
       {
         "op": "replace",
-        "a": "fürt er ſy zů Chriſtenlicher einigkeit zeygt jnen",
-        "b": "i ersozu Christen acher eimng en zeigt nen"
+        "a": "mit welchen",
+        "b": "mitt wellchen"
       },
       {
         "op": "equal",
-        "a": "an",
-        "b": "an"
-      },
-      {
-        "op": "replace",
-        "a": "wie ſy ge meinſchafft",
-        "b": "w gemensife"
-      },
-      {
-        "op": "equal",
-        "a": "haben an dem",
-        "b": "haben an dem"
-      },
-      {
-        "op": "replace",
-        "a": "lyb vnd blůt Chriſti darumb ſy billich vngetrennt ſöllen",
-        "b": "ho vnnd bet peristi arums allich vngetrentt so llen"
-      },
-      {
-        "op": "equal",
-        "a": "ſin vnd",
-        "b": "sin vnd"
-      },
-      {
-        "op": "replace",
-        "a": "wender",
-        "b": "wendet"
-      },
-      {
-        "op": "equal",
-        "a": "jnen",
-        "b": "Inen"
-      },
-      {
-        "op": "replace",
-        "a": "für wie",
-        "b": "fu r rutz wn"
-      },
-      {
-        "op": "equal",
-        "a": "ſy ſich",
-        "b": "sy sich"
-      },
-      {
-        "op": "replace",
-        "a": "doch ſelbs bezůgē ſöllicher gmeinſchafft i",
-        "b": "Dchsel besngen srher gemn In"
-      },
-      {
-        "op": "equal",
-        "a": "den",
-        "b": "den"
-      },
-      {
-        "op": "replace",
-        "a": "Sa cramenten",
-        "b": "satramenten"
-      },
-      {
-        "op": "equal",
-        "a": "vñ ſagt",
-        "b": "vnd sagt"
-      },
-      {
-        "op": "replace",
-        "a": "Jch",
+        "a": "ich",
         "b": "ich"
       },
       {
+        "op": "replace",
+        "a": "nit ſonders lut",
+        "b": "nitt su nders lutt"
+      },
+      {
         "op": "equal",
-        "a": "red mit",
-        "b": "red mit"
+        "a": "miner",
+        "b": "miner"
       },
       {
         "op": "replace",
-        "a": "üch",
-        "b": "u ch"
+        "a": "herrn",
+        "b": "herren"
       },
       {
         "op": "equal",
-        "a": "als mit den",
-        "b": "als mit den"
+        "a": "Mandat",
+        "b": "Mandat"
       },
       {
         "op": "replace",
-        "a": "verſten digen",
-        "b": "verstendigen"
+        "a": "zepro bierē fürnīm",
+        "b": "ze probieren furnim"
       },
       {
         "op": "equal",
-        "a": "das iſt",
-        "b": "Das ist"
+        "a": "Der",
+        "b": "Der"
       },
       {
         "op": "replace",
-        "a": "als mitt",
-        "b": "unit"
+        "a": "glichen lyblich",
+        "b": "glichenn liblich"
       },
       {
         "op": "equal",
-        "a": "denen die da",
-        "b": "denen die da"
+        "a": "Chriſtum geeſſen gebe nit das ewig",
+        "b": "Christum geessen gebe nit das ewig"
       },
       {
-        "op": "insert",
-        "a": "",
-        "b": "als 2"
+        "op": "replace",
+        "a": "läbē mit",
+        "b": "lebenn mitt"
+      },
+      {
+        "op": "equal",
+        "a": "gſundem verſtand weyß ich",
+        "b": "gsundem verstand weyß ich"
+      },
+      {
+        "op": "replace",
+        "a": "iecz mal",
+        "b": "Jetzmall"
+      },
+      {
+        "op": "equal",
+        "a": "nit",
+        "b": "nit"
+      },
+      {
+        "op": "replace",
+        "a": "darwider",
+        "b": "dar wider"
+      },
+      {
+        "op": "equal",
+        "a": "zefechtē Das aber",
+        "b": "zefechten Das aber"
+      },
+      {
+        "op": "replace",
+        "a": "meyſter Vlrich in gefürt",
+        "b": "meister V lrich Ingefu rt"
+      },
+      {
+        "op": "equal",
+        "a": "hatt ein Argument",
+        "b": "hatt ein argument"
+      },
+      {
+        "op": "replace",
+        "a": "dz heil",
+        "b": "Das heill"
+      },
+      {
+        "op": "equal",
+        "a": "wurde an vſſerlichen dingen ſtan vñ",
+        "b": "wurde an vsserlichen dingen stan vnd"
+      },
+      {
+        "op": "replace",
+        "a": "nit",
+        "b": "nitt"
+      },
+      {
+        "op": "equal",
+        "a": "an der gnad",
+        "b": "an der gnad"
+      },
+      {
+        "op": "delete",
+        "a": "gottes weyßt alle welt dz Elementa Element ſind ſo aber ſy habēd göttliche wort vnd verſprechung ſo ſind ſy vnns tröſtlich nitt vonn jr ſelbs natur oder eygenſchafft ſonders vonn wegen des worts vnnd der verheyſſung Gottes als er denn ouch meldet die Apoſtelin Sacramentlichen eſſen wurden das ewig läben ſchon erholt habē verſtan ich alſo Waň Das",
+        "b": ""
       }
     ],
-    "ops": 23,
+    "ops": 48,
     "truncated": false
   }
 }

@@ -1,44 +1,35 @@
 # Seite 546
 
-ied
-rser
-votn
-vd
-derle
-22d
-die vnrd Cussred
-vnnd der glichen ortt / derschrifft / trutert nitt wider
-vns
-Das ermaint / es sie zebesorgen / Das
-verdem geouden zevill zugeben / Dan paulus ver //
-nnte den glouben / an die lieby verstat er noch nit
-Das paubus glouben nimmpt / glich pie der heillig
-us Insiner Epistel fuu si vn d meyumbe Der
-eill mitt dem nund verzechen die sy aber
+Die vierd Slußred
+vnnd der glichen ortt / der schrifft / strittett nitt wider
+vns / Das er meint / es sie zebesorgen / Das
+wir dem glouben zevill zuͦgeben / Dan paulus ver//
+nute den glouben / an die lieby, verstat er noch nit
+Das paulus glouben nimpt / glich wie der heillig
+Jacobus / In siner Epistel / fur den sinn oder vnd meynung
 des da
-glougtweit
-Im hertzen / mitt vertruwen nit habend / Da
-welchen sum
-wus Das son nter nt i
+gloubt wirt
+welchen sinn
 vnd meynung
-Daned ist nit der geous von dem man redt /
-Dan der slis macht dan derseb gl ist ein/
-vngezwoffellte verichtung vnd bruͤnß / des/
+vill mitt dem mund veriechen / die sy aber
+Im hertzen / mitt vertruwen nit habend / Da
+Ist gwusß / Das soͤlcher gloub / nutzit nutz ist
+Dann es ist nit der gloub / von dem man redt /
+Das der saͤlig macht / Dan derselb gloub / Ist ein
+vngezwyffellte verrichtung vnd brunst / des /
 moͤnschlichen hertzen / gen gott / So wirt er
-standis ds los vnnd brus Christ / nc Ist one
-vtrantwuͤrt wir reden ouch nit abso / Das
-Im sarament gan nutzit sye / sonder wir erkennen
-Das n das mben den brott vnnd
-win Die meldnng des tobs Christ geschech
-nit albein mitt worten / sonder In vnserm herten
-Das gehoͤrt zum satrament / des / nachtmals / das
-vnser her Jesus paulo erstgemnen / sie actorn ix
-vnnd nudt destgeniger / zuͦ der gerechten gotes /
-sie gewesen / gestan wir nitt / Dan so er Im
-hinell gewesen / so ist die erschnung patlo gelt
-schechen / durch kugelsche zuͦ diemnng verordnot
-Das
-Als wir haben actoru am vij cai //
+schuldig des lybs / vnnd bluͦts Christi / etc Ist ouch
+verantwurt / wir reden ouch nit also / Das
+Im sacrament gan nutzit sie / sonder wir erkennen
+Das Im sacrament / Das nebent dem brott / vnnd
+win / Die meldung des tods / Christi beschech
+nit allein mitt worten / sonder In vnserm hertzen /
+Das gehoͤrt zum sacrament / des / nachtmals / Das
+vnser her Jesus paulo erschinen / sie actorum ix
+vnnd nudt destweniger / zuͦ der gerechten gotes /
+sie / gewesen / gestan wir nitt / Dan so er Im
+himell gewesen / so ist die erschinung paulo ge
+schechen / Durch Engelsche zuͦ dienung verordnot
+Als wir haben actorum am vij ca: Das
 gott das gesatz geben habe / mitt verordnung
-vnd haben aber In den /
-der eigln /
+Der engeln / vnd haben aber In den /

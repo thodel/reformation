@@ -1,33 +1,27 @@
 # Seite 581
 
-darse touppen, So doch des to/
-besser ist / dan der touͤffer / So hatt
-Naria / ie mitter Cristun Cristn
-tepell iffgevpfert , Ist doch nitt
-besser gesi Ceen Cristus
-Beichtoldas /
-Dir Schülnister hatt soliche Iich geratten
-wol gebartets
-si nittt wider
-die Schlussres vrrnag / Ich frag
-was abell geopfert hab
-uchstab
-Abell hatt geopfert / von der ast/
+darffen touffen / So doch der touff
+besser Ist / dann der touͤffer / So hatt
+Maria / die muͦtter Cristum Cristum
+In tempell uffgeopfert / Ist doch nitt
+besser gesin wann Cristus /
+Berchtoldus /
+Der Schuͦlmeister hatt soliche Inred
+wol geratten / dann si nuͤtt wider
+die Schluͤssred vermag / Ich frag
+In / was Abell geopfert hab
+Buͦchstab
+Abell hatt geopfert / von der erst //
 gebornen / siner scharen /
-Derchtolldus /
-aitt ge//
-t Schuleister / Antwurt / Abelt
-habe gerpfut / e Bedickt nich
-dabell se besser dsin schasf/
-as er dan azust von trff sye
-bosse dan der tffer wurdt aber
-mitt / 8k
-sthrifft ers / iery
-der Roͤff ei usserlic Eelment de
-nach hatt Mari
-ristum nitt ge/
-ach de geste
-opfert / Sades,
-dells Ee pell über
-atwint / u haben wol enn Par thi
-ben geopfert / abernit Cristum / wir
+Berchtolldus /
+Der Schuͦlmeister hatt geantwurt / Abell
+habe geopfert / etc Bedunkt mich
+Ie Abell sye besser dann sin schaff /
+das er dann anzucht vom touff sye
+boͤsser dann der touͤffer / wuͤrdt aber
+nitt / uss der schrifft erfunden / diewyl
+der Toff ein usserlich Eelement / dem //
+nach hatt Maria Cristum nitt ge //
+opfert / Sunders nach dem gesatzt In dem Tempell uber //
+antwurt / und haben wol ein par thu //
+ben geopfert / aber nit Cristum / wie

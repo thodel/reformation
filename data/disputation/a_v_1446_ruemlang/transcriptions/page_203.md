@@ -1,45 +1,41 @@
 # Seite 203
 
-Zurich.
-Pfarrer.
-von der sprache geben, wie er ir selb
-gebuͤgen. Ich rat, ist vorgn überflüssig.
-ding an Ul. Zwingli und Lutz
-zeigt, derglichen ouch von den ordnungen
-den rechttigung gmeind, ouch dem rechten
-Das doch wertz heiser, attorn 20. Dero beschopf
-eß allß refinen ich mich uff die acta.
-nach dem Gisler.
-und in witer nitt angespist. Datum
-vertragen. Spitt er also und uß Appellaten
-Ich uß gott und etc. Wohr, mir glad.
-der
-do mechtig ist zu rebuwen und zu geben , die
-nothafft und der gehalten, uß werchem
-König vogtt, der klostert zuͦ Bern,
-in allen sinen usswegen, früntlich gmacht
-weren gott summa, spons und grachel, da
-Christi eis eren.
-Gryneus. Schreiber mich uff die Acta und
-das ich
-augspurger spruch, als
-Pfarr und lege
-Iſt mir wolgeachtet und
-das zuͦ dem milten laster, ob das der
-Satzhusen den kilchen̄ nitt ussz dem griste , gesin ſind
-damitt wol ich beschließ vom küry und bitt
-wah, mir herr der predernn von Gsper
-de lange ayg, eum exemplum von den
-fornachtt und uffers waien, also ob
-man ir hette, miner zuo schriben, magend
-und ich uffenn, so das ich darumb in, das ich
-Manu propriae
-heudt dato 1627 den 8. octobris
-verlangen .
-Suter gros vnd einen
-und verlassen, das sy sich ein junckher
-und ubelhaft
-fry von der pürn und wz der pürn, etc.
-böchſt * * und 8 gulden .
-Zwinglius.
-S.
+Butzerus /
+Von der offenbarung gottes wie er zuͦ allen
+glöubigen in hertz rett / ist vorhin überflüssig
+durch M Vl: Zwinglj vnd mich
+anzeigett / derglichen ouch von den ordnungen
+der rechtglöubigen gemeind / ouch dem regieren
+Das doch weiden heist Actorum : 20 . dero bischoff /
+deß alleß referier ich mich vff die Acta .
+Pfarrer
+Vnd nü nach dem bißher / weiter nitt anzogen ist / Actorum . xx in dem
+vorigen capitel der Spricht er also vnd ietz empfilch
+ich üch gott vnd dem wort siner gnaden der
+do mechtig ist zuͦ erbuwen vnd zuͦ geben / die
+erbschafft / in allen geheiligetten / vß welichem
+text klarlich volgett die Erbschafft zuͦ leren /
+in allen Sinen vsserwelten / klärlich gmerckt /
+Was gott sinem Spons vnd gmahel der
+Christenlichen kilchen empfolen etc. Ephis
+Butzerus .
+Ich Referier mich vff die Acta vmb disen
+angezognen Spruch selbs . /
+Pfarrer von App
+Ist mir wolgmacht vnd
+gib das zuͦ Aim eim milten leser / ob das die
+Satzungen der kilchen nitt vß dem geist / gsin siend /
+Damitt wil ich beschliesen von kürtz vnd bitt
+wägen miner herren der presidenten Aber gester in
+der lenge anzogen ein exempel von der vn //
+fermaßgetten Junckfrowen Marien / Alß ob
+man ir hette vner zuͦ zuͦgeleit / nach dem
+vnd ich verstan So Sag ich also darzuͦ / das ich
+das ich /
+Sampt minen dis //
+putanten /
+erken Mariam die muͦter gotz / vnd ouch
+wir all wie wir da sitzen / Das Si sig ein rein vnd vnbefleckt Junck //
+frow rein vnd vnbefleckt / vor der purt / vnd nach der purt . / der
+höchsten er vnd in der purt . /
+Zw Zwinglius . /

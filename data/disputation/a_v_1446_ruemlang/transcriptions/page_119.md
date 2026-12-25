@@ -1,42 +1,34 @@
 # Seite 119
 
-verkomen, plapret, deß wöllend der wort
-daß herr Pelbs noch nit wol hören sy, es
-vonn deß ewigen läbens , von vorsichnn
-in
-überwerttig und plisig der bider, hat
-den herr gerett, und rett, witer hernach
-doch bedenckend, nun mitt
-et
-sovil
-jetz verleßen wil, aber den
-bruͦder an der schen, er muͦß unnd
-S.
-vor gestrafft sein etc.
-item der get an der urkund
-Uß diser tagen ist sonderbar. Das der herr
-rus redt von einem rocklichen panden
-der gebüben und wenn zu schon nur
-auch
-wurd, wer lett der worten
-etwas
-wir wiser, wie er andreste, dann der her
-wil der muͤsin, wo mir yawn.
-in sinem namen verstandert, sins worten
-dorff man sich neist ungschlagen
-concilium, dum bene scripsit
-vorhanden ist , das so am hinfft Gröser seg
-daß an herr oder xxx bei sein zu
-welle, es muͤß ouch ein erden gelaͤgen
-empfinden und nitt wär, das der
-kirchen
-soe, das er mit paüb spryg
-mögen ich leben, nitt ich rechen, nitt ich reden
-nitt saider eben Jesus dar duͦt im
-alles , wobe söliche
-Der verantwurt
-on gstrigen jare, deß permanentes hab ich
-guͦt an eßtag oder graft, das er wer, die hälle
-wort unsern herren, als er heißt den
-bruder, so ich über beydiger worten nitt
-interpellatio.
+wercken / vers verletzett / deß wellend die wort
+deß herren selbs noch ein mal hören si sind
+wort deß ewigen läbens / von verzichung der
+übertrettung und verletzung der brüder / hatt
+der herr gerett / und rett witer hernach darnach /
+Doch bedenckend nun mitt fliß / so vil ich
+ietz verlesen wil Sündigett aber din
+bruͦder an dir etc. / Er muͦß von dem
+einigen zuͦ vor gestrafft sin / etc. / So nun
+ij iben etc. / sott er mir vil übel [...]
+uß disen texten ist sonnenklar / das der herr
+Jesus redet von einer iecklichen versamlung
+der glöubigen und wenn iro iro schon nur
+ij oder 3 werind / wer lert die warheit
+wer wiset und fürt füret anderst dann der herr
+wil der in sin / wo nur zwen / oder 3.
+in sinem namen versamlett sind was
+dorff man sich ererst umbsechen umb ein
+gemein concilium dann kein schrifft
+vorhanden ist / das so der huff gröser sig
+darumb der herr dester mer bi im sin
+welle / so muͦß ouch ein ieder glöubiger
+empfinden und nitt wänen das der herr
+bi im sie / das er mitt Paulo sprechen
+möge / ich leben nitt ich richten nitt ich reden
+nitt sonder Christus Jesus der duͦtz in mir
+alleß / wider söliche Jn der verantwurtung
+Interpellatio.
+der gesterigen inred / deß provincials hab ich
+hüt an dem ort gelesen / do er wider die hälle
+wort unsers herren Jesu / alß er heiset den
+bruͦder so sich über bezügte warnung nitt

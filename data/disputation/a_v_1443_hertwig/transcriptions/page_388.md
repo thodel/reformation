@@ -1,41 +1,33 @@
 # Seite 388
 
-3
-eber /
-die ußtebung der lybs Crstu /
-Allso vermein Ich / Ich habe den wortten
-des nachtwals / dchein verschraͤle //
-eg nachgeben / Sr dens zu eiem
-ho
-gesud verstand / dusselbien / Simitt
-Inan anikt mach ih
-episten artt in
-slli
-wortten kapffe / de wortir des nacht,
-vals mitt dem pulg e
-faet
-es Propuͤchalb, / das da / wie gester
-anzhgen / solli der ußlegenel ropus
-in, die wort fig
-lych in nacht /
-nal anzewenla / alls darvon geredt
-undgeschliben / basß ich gehens waͤg/
-nach busß zu wyttre bericht
-Deolampadins
-s Jst dehin Sophisterg / genaw/ ud
-geflissenuch / uff die wortt merken
-Es wäre aber en Sophistry, wo
-nan ein an der wortt er a dres dar
-chuht
-oder euchem dren verstanS
-ussh/schrifftt unbewaͤrlich/ Wolan
-die wort von Herrn (Be dietrn
-agernhn wie offt gesag/ Jst hattten
-nt i Anen / daswi under de brott
-sollenin gemensame Crrsti verstan /
-s statt hie das wärtlist / unnd
-statt nittun der den brott Jst / / ist
-Inselbsy lehs Jst ouch einen Jeh verstaͤntlich
-genuͤgsan / das win die Crists sind /
-under dem Sarmuetlcbrott 2ett begriffe/
-nd/
+die ußteilung des lybs Cristi /
+allso vermein Ich / Ich habe den wortten
+des nachtmals / dehein verschmaͤle //
+ung nachgeben / Sunders zuͦ einem
+gesunden verstand desselbigen / damitt
+man nitt nach Sophisten artt In
+wortten kampffe / mit den Soͤlliche wortte des nacht //
+mals mitt dem paulo erkhaͤret /
+des Tropushalb aber / das da wie gestern
+anzogen / solle der ußlegend Tropus
+sin / die wort figurlich Im nacht //
+mal anzenaͤmen / alls daruon geredt
+vnnd geschriben / Lass Ich deheinswaͤgs
+nach biss zuͦ wyttren bericht
+Ecolampadius
+Es Ist dehein Sophistery / genaw / und
+geflissenlich / uff die wortt merken
+Es waͤre aber ein Sophistry / wo
+man ein ander wortt fur andres dar //
+schuͤbt oder ouch ein andren verstand
+uss der schrifften unbewaͤrlich / Wolan
+die wort von Herrn Benedicten
+angezogen / wie offt gesagt Ist / hattten
+nit In Inen / das wir / under dem brott
+soͤllen ein gemeinsame Cristi verstan /
+Es statt hie das woͤrtli Ist / unnd
+statt nitt under dem brott Ist / ouch Ist ouch an
+Im selbs / Es Ist ouch einen Jeden verstaͤntlich
+genuͦgsam / das wier die Cristen sind /
+under dem Sacramentlichen brott nitt begriffen
+sind /

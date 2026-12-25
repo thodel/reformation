@@ -1,58 +1,34 @@
 # Seite 120
 
-besserer wil. Der kirchen anzeig
-Peyrle gatt.
-der kirch nitt allein, sonder deselbigen sonder
-gange gemeine kirchen im concilio ysamlett
-geben unnd hatt sy geben, das in gemeinen sind. Wellnitt
-ut sit, eius genere concilium Ioannem, quod et
-Möge ein jeder gern gottag, solichs straffen, aber
-so och der gebende belangt, so sig der sach mit ouch
-ein edler, gemerter juncker, ein gemeinen concilium
-Zürich, damitt das mitt der kirch eine mein
-annäme, und der ander des wechsel und
-Zurich.
-Werde also zu gerichtett , darinnen vnd Spaltung , wie er
-deß eren pfeis wiss der kirch zuͦ Wittenberg und
-Zürich, so daß sacrament halben, ußhellig und
-angenommen. Eeruff ist nun antwurt zum ersten
-och der red in schrifft ist und deßhalb
-diß ouch nitt vor zuͦ verantwurt, der er er ist
-Eben , das er rett von der gemein , welicher
-Vor sündig bruder , müge von ein jedem an-
-gegeben werden sowil der provincial selber under
-und waren sind, das ouch keyser und falscher
-der ussachen haben, darß der volgett, das er soliche
-urteilen, ouch ainem von Christi muͦß zuͦgessen.
-denn auf er gebott tho , so sol auch jeder sin hendig
-bruder, straffen. Des kan er nun nitt belich tuͦn.
-er hab.
-dann vor recht und billich alß
-ein sunnder und irig geistlicher
-ander. Der wellen nun verschlache inred
-bi den rumältigen, in syn wäger haben, alsß
-es mer minen bruder schuldig, hoffent wir
-wa die sachen deß gebenkens durch ein gemein
-concilium entschluͦch wurd, so armar ich üch
-lieben Christus, ir wellen in der
-C .
-das
-wie
-der
-ihm
-kirchen
-deren
-ihren
-len
-10 .
-pars .
-und
-4 .
-jeder
-etc .
-beige-
-worden .
-einem
-4
-alle
-— .
+besseren wil der kirchen anzeigen fürgeben hatt das
+die kirch nitt allein ein sondere versamlung sonder die
+gantze gemeine kirch im Concilio versamlett heisen
+sölle und hatt fürgeben / das in gemeinen sünden wol nitt
+not sie / eins gemeinen conciliums zeerwarten / sunder es
+möge ein iede gemein gottes / soliche straffen / aber
+so es den glouben belange / so sig die sach nitt durch
+ein iede gemein sunder ein gemein concilium uß
+zuͦrichten / damitt das nitt dise kirch / eine meinung
+annäme / und die ander das widerspil / und
+werde also zuͦgerichtett zertrennung zweyung und spaltung wie er
+deß exempels wiß die kirch zuͦ Wittenberg und
+Zürich so deß sacramentz halben mißhellig sind
+angezogen / hieruff ist min antwurt / zum ersten
+das sine inred on schrifft ist / und deßhalb
+diß ortz / nitt not zuͦ verantwurten / der text ist
+klar / das er rett von der gemein / welicher
+der sündig bruder / müge von eim ieden an //
+gegeben werden so wil der provincial selber / under
+dem namen sünd / dises ortz ouch ketzeri und falsche
+ler verstanden haben / daruß dann volgett / das er soliche
+zuͦ urteilen / ouch einem ieden christen / muͦß zuͦgeben
+dann nach dem gebott Christi / so sol ein ieder sin sündigen
+bruder / straffen / Das kan er nun nitt billich tuͦn /
+er hab in dann vor recht und billich alß
+ein sünder und irrigen geurteilet /
+Zum andern / diewil sin menschliche inred
+bi den einvältigen ein schin möchte haben alß
+ob mer einikeit im glouben zuͦ hoffen were /
+wo die sachen deß gloubens / durch ein gemein
+Concilium entscheiden würden so ermane ich üch
+lieben Christen / ir wellend indenck sin /

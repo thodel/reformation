@@ -1,35 +1,33 @@
 # Seite 575
 
-Wu gar bald schadlich wöllt
-die kilh wine soͤltte / Johannes
-spzistell A Sinerszoigt a das schou by
-finer zyt tkristen / gud gewaͤsen
-erren aich , ly E die wesie
-flochen Jst, be det ein gwieinte wisa/
-ch
-dan alle die da gott selig
-wole lebe die lyd die durgh
-achttg un Crristi wille/ 2a
-himeten
-0ͦ Man möcht
-ach z gͦtrer nasß wol suͤchen /
-wothe uff hutt den tag / die anden
-liger zuͦverhalben us zuͦ tödren / vun //
-i dangeliuhert gebullt / Carenn Jn
-das nitt dienett / Giewol Jhanies
-siner offanbareung / i dene aitt
-wie adre ner / Sinosfe larung
-Zucht uff die vorganre history / Ve/
-hatt aber der Schuͦlmesegelaͤsen / ir
-der offoubarng ohe is / das das
-mässtopfer uffhoren saͤlle das Ceöltt
-wir geen von in hören / wir sörch
-tn us vor den Profhete / noch tutt
-Nitt solchenkeschaffte / bewatt
-f Ir nit weingers dan das die
-nuss en opher sye
-Güchstab/
-6 fröwt naͤch / gecse ninnd Herredetin
-Das er ner Ilget verschoren wi
-ag ides hochen dal / der un /
-nitz lerchalb / Ettlich hi dect dar er /
+Wie gar bald schaͤdlich woͤllf
+In die kilchen kommen soͤltten / Johannes
+In Siner Eppistell / zoͤigt an / das schon by
+siner zyt Entkristen / sind gewaͤsen
+Hier um ouch / das wyb So In die wuͤste
+geflochen Ist / beduͤt ein gemeine Cristanliche
+kilch / dann alle die da gottselig
+woͤllen leben / die lyden die durch //
+achtung umb Cristi willen / 2a
+ad Thimoteum 3o / Man moͤcht
+ouch zuͦ guͦtter mass wol saͤchen /
+wolche uff huͤtt den tag / die andren
+begern zuͦuertryben / und zuͦ toͤdten / vn //
+ser Euangelium lert gedullt / darum Inen
+das nitt dienott / Wiewol Johannes
+In siner offenbarung / In denen ortten
+wie andren mer / Sin offenbarung
+Zucht uff die vorgangnen history / Wo
+hatt aber der Schuͦlmeister gelaͤsen / In
+der offenbarung Johannis / das das
+maͤssopfer uffhoͤren soͤlle / das woͤltten
+wir gern von Im hoͤren / Wir foͤrch //
+ten uns vor den Prophetten noch nitt
+Mitt solchen kuntschafften / bewaͤrtt
+Ir nuͤt wenigers dann das die
+maͤss ein opfer sye
+Buchstab /
+Es froͤwt mich / gegen minem Herren Doctor
+das er miner Jugent verschonen wil
+Sag Im des hochen dank / der un //
+nutzen lerenhalb / Ettlich hundert Jar er //

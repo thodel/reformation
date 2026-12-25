@@ -1,53 +1,36 @@
 # Seite 99
 
-traspulere,
-S.
-und
-Der schrifft
-er den schutz und
-bannen, also zewer.
-zwifel
-de
-diso
-S.
-erleisten, stost wol die herrn uß des
-den
-Müsters und darzuͦ mit
-gewißung der zuͦbalck beinicken.
-die der holtz troͤst liegen kurtz, das er
-der grist gottes ist, nitt ein geist
-der zebring och gewertet, er ist der
-griß der amm kein. Vxeror Gartel
-von der widerpachig in das vorinschafft
-ist werden, das cae schriber sol geurttet
-werd₎, es sagen, min bryer es habhett
-mir her diewo capito, nitt an
-Ist schrifft geben , das der text Mathy . vom 18 .
-und von den stund , ich hatt aber nit
-gesagt das er doctor darvon am schrifftag
-S.
-der clag, er seye bitt von der sund
-domino
-Das
-das eß aber gesagt, der
-an schrifft, das er ussgeschlossen hat
-und hab und sagen diser urteilsch
-wiewol ich ussach, woh von gaben werd
-wiewol sy in der reychstag
-Hans Diderich
-rohn verwachen vnd wegelbstatt .
-erit.
-der oben vilgeltt, ir nitt, er yetz und
-darumb
-Es rett er, ut ver geben, ouch
-Lusßgott, etc. Sob und der missigels
-e in der hie¬
-allen sind
-wirt, das er aber 10 bützer
-S.
-und trussenlich erar. Hatt die
-thuͦstlicher ußgangen uffsetzen
-aber, wor er die seind, wie es rottuͦtz
-S.
-zwüschent Christo und
-ertröstet hatt und herrn zuͦsprechen.
+treffenlich geuͤbt in der schrifft
+vnd der der schrifft vnd deß sich beruͤmend vnd deß geists
+beruͤmen / also zuͦ zweiend / darob on zwifel zwifel ein
+ietlicher christ wol ermessen mag / das
+da nüt nützers / vnd darzuͦ nüt
+gewissers dann zuͦ beliben bi einikeit
+bi der helgen christenlichen kirchen / dann ie
+der geist gottes ist nitt ein geist
+der zweiung oder zwitracht / er ist der
+geist der einikeit / verrer diewil
+von der widerpartigen ie das veriachset
+ist worden / das die schrifft sol geurteilt
+werden also sagt M Butzer es hab hütt
+min herr D. W Capito / nitt on
+schrifft gerett das der text Math. am 18.
+red von der sünd / ich hatt aber nitt
+gsagt das der doctor darumb on schrifft
+rette das der text sagt rett von der sünd
+darumb aber hatt ich aber gesagt das der D
+retten on schrifft / das er vßgeschlossen hatt
+hatt den glouben / vnd sagt diser text sölt
+nitt verstanden werden von glouben wiewol
+wiewol wiewol g min bruder ietz M. Butz. vnd das
+recht veriachset vnd nachgelassen hatt
+dann es volgett ie nitt nitt er rett von
+sünden / darumb darumb rett er nitt von glouben oder
+mißglouben / denn ie der mißgloub /
+bi inen die höchst oder allein sünd gnent
+wirt / das do aber M Bützer so
+hoch vnd treffenlich ermant hatt dise
+christenliche versamlung ein vffsechen
+haben / wer ie die siend die do rottung
+zertrennung vnd oder secten machend / in der
+christenheit vnd herfür züchen /

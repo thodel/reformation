@@ -1,51 +1,30 @@
 # Seite 324
 
-ten
-Pharrer,
-ls gelagis / fürbracht hatt / den Sprin
-den Romern E 1 So
-wed
-syen es usß
-gnad Es wuͤssen wir wol / das all unn/
-ser wertt syen usß den gnad gottes / Er
-sspricht aber wytter adou anos /
-de befte Cappittell / nitt die
-da hören das gesatzt / sind gerecht vor
-gott / Sunder die thuͤger / werdn gerecht
-gemacht / in wollichn wortten er / wol
-Ppuͤren mag / das wirzu der gnad
-zottes / vnns sollen schicken /nut / derr
-wercken / dan alls Jacobi statt / das
-der gloub / an die werck / todi
-der da ouch ein gnad / vn ein in/
-gosßne gab ist / C
-Pelagins
-d
-8 /
-ni
-er
-t
-g
-den
-un
-rich
-es
-ei j
-d
-vttes
-f
-Wtett
-/
-Sto
-Alles So Herr Sphanrer geredt hatt/
-Ist alles uffgeloͤsst und ecklärt
-Dürch der Predichten vn anndrer
-antwirt / darnun reherieren wirs ad
-Asta /
+Pfarrer /
+Alls Pelagius / fuͤrbracht hatt / den Spruͤch zuͦ
+den Roͤmern etc 11 ten So die gnad werck syen es usß
+gnaden etc wuͤssen wir wol / das all unn //
+ser werck syen usß den gnaden gottes / Er
+spricht aber wytter ad Romanos /
+In den ersten 2n Cappittell / nitt die
+da hoͤren das gesatzt / Sind gerecht vor
+gott / Sunder die thuͤger / werden gerecht
+gemacht / In wollichen wortten er / wol
+spuͤren mag / das wir zuͦ der gnad
+gottes / unns sollen schicken / mit zuͦ den
+wercken / dann alls Jacobi statt / das
+der gloub / an die werck / tod Ist /
+der da ouch ein gnad / unnd ein In //
+gosßne gab Ist / etc /
+Pelagius
+Alles So Herr Pfarrer geredt hatt /
+Ist alles uffgeloͤsßt unnd erklaͤrt /
+durch der Predicannten / unnd anndrer
+antwuͤrt / darum referieren wirs ad
+Acta /
 Pfarrer
-liff / Herr Poley / So er nich anzuht /
-das min angezognen Spruch / nitt genuͤg /
-Da klärt
-sa gegen Siner inred / verlan hoff
-Ich genͤgcklich widerstand thuͤge der /
-selben in led / unnd referier mich ad hta /
+Ich hoff / Herr Poley / So er mich anzuͤcht /
+das min angezognen Spruͤch / nitt genuͤg //
+sam [...] erklaͤrt gegen Siner Inred / verlan hoff
+Ich genuͤgsamcklich widerstand thuͤgen der //
+selben Inred / vnnd referier mich ad Acta /

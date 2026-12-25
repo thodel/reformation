@@ -1,31 +1,29 @@
 # Seite 509
 
-vel die erbermhd gones / ver ichert sin / dam
-so gott sinen eignen Sun fuͤr vns gegeben hatt /
-Das er vns mit Im selbe versunte was moͤcht
-vns von Im abgeschlagen werden / zun Roͤner
-am viij cap: Zum andern / Das er daselbe
-spricht Ich bin das bret / des laͤbens welli
-Je nir kompt (Das ist mich erkent vnd vsf
-mich vertrunet / allß hernach volget Daselbs
-Den wirtt memnermer huͤngern / vnnd welcher
-In nuch truwet / den wirt niemer mer der
-en n en r
-Das Das vertruwen der bryß / Das hogst
-vnnd das recht ist, vnnd welcher das
-ent pfindt der fragt nitt wyter nach //
-anndern mitlen / Die Ine troͤsten oder ver //
-sachen hae
-Wercher eins dings selbs / nitt sechen / hoͤren
-vnnd erfaren / bericht / ist der bedarff niet /
-Der bedarff nit das Im ein anderer von
-Dem sig / Das er selbs gewuͤß wast Alses
-ist ouch der gloub ein gewus vnnd vnge //
-zwiffellt / ding Das sich der moͤmsch
-vff gott hinlasst vnnd weißt wem er
-gloubt
-vnd bedarff nit Das man In
-zuͦ versicheung weder vff essen / noch vff trincke
-wyse
-Dan wo der geist ist der de sich
-macht welche versichrund der lebendig gln
+vff die erbermbd gottes / versichert sin / Dann
+so gott sinen eignen Sun fur vns gegeben hatt /
+Das er vns mit Im selbs / versuͤnte . was moͤcht
+vns von Im abgeschlagen werden / zun Roͤmer
+am viij cap: Zum andern / Das er daselbs
+spricht . Ich bin das brot / des laͤbens . welli
+zuͦ mir kompt ( Das ist mich erkent / vnd vff
+mich vertruwt / allß hernach volgett daselbs /
+Den wirtt niemermer hungern / vnnd welcher
+In much truwet / Den wirt niemermer duͤr
+sten / In welchen worten wir offentlich sechen /
+Das Das vertruwen der bryß / Das hoͤchst
+vnnd das recht ist . vnnd welcher das
+entpfindt der fragt nitt wyter nach /
+anndern mittlen / Die Ine troͤsten oder ver //
+sichern / glich allß ouch In moͤnschlichen hendel
+welcher eins dings selbs / mitt sechen / hoͤren
+vnnd erfaren / bericht / ist / der bedarff nitt /
+Der bedarff nit das / Im ein anderer von
+Dem sag / Das er selbs gewuͤß weist Also
+ist ouch der gloub ein gewuß vnnd vnge //
+zwiffellt / ding Das sich der moͤnnsch
+vff gott hinlasßt / vnnd weißt wem er
+gloubt / vnd bedarff nit das man In
+zuͦ versichrung weder vff essen / noch vff trincke
+wyse / Dann wo der geist ist der da siche
+macht / ( welche versichrung der lebendig glou

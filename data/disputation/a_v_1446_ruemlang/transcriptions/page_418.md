@@ -1,43 +1,29 @@
 # Seite 418
 
-S.
-Im kummen andern opfer gschickt, die pünstigen
-des wuns. Dem allenn in der meyß darus
-So muͤß der messz bim opfer sin.
-wann ich, wirt bald kainen andermaͤchtend, in gericht
-9. anzeigen, wohin wer der rächtselbs ritt und
-der sein ymag und obglichen dasselb on also
-Mister, verstanden, wert, wie ses wägeren das der
-S.
-et ist so gar also , der weszgait hatt Sie uffer
-uffgepffert, es seit, der wischen hatt und
-und den verschlossen, lassend die rechtten
-verstand der gschrifft, lieber
-Ich bliben, so minem vordigen pfaand, wie gratt
-wärt ist , der ist ouch bestätigen annirch da
-balgen Ciprim darbi lesend wirs belibend ,
-Bürglingen. De tuit etiam copiam universam.
-Bucerus uff den anfang her bischofs gester anragen
-Wil ich uff des kertzst ane alles wideroffnen
-Schmid
-antwurten, sag also, die ist daselbs ain anfrag
-gelt, sind etwyl er in der driten und vier
-1
-Dem schmestred begriffen, dadleich gewonlich
-er werck, grachten wer, gschicht, glegen
-wer noch nit andern sacramenten. Die soͤl
-priester wol erhoͤrt, mitt Pannoniern,
-aber die priesten mitthelffer sind von der
-schrifft nitt zu Wider , so ouch alle menschen
-schuldig sind für und erbett.
-seinem bruder
-S.
-nichts
-gen .
-Pom .
-impeditus .
-der
-14
-gut vor
-15.
-Gerhardt
+In keinem anderen opfer gschicht die vermischung
+deß wins / dann allein in der meß darumb /
+so muͦß die meß ein opfer sin /
+Zwingli / Wir habend keinen anderen verstand in proverb.
+9 anzeigt weder wie der buͦchstab selbs lütet und
+der sinn vermag / und ob glich dasselb ort also
+müste verstanden werden / wie sis dargeben das doch
+nit ist so stat also / die wißheit hatt ire opfer
+uffgeopfert es stat nitt die wißheit hatt win
+und brot uffgeopfert / lasends bi rechtem /
+verstand der gschrifft beliben
+G Ich bliben bi minem vordrigen verstand wie geant//
+würt ist / der ist ouch bestätiget durch den
+helgen Ciprianum darbi lasend wirs beliben /
+Zwinglius / Ir tuͦnd dem Cipriano unrecht /
+Buͦchstab / Uff den anfang herr Berchtolds gester anzogen
+wil ich uff das kürtzst ane alleß wideräfferen
+antwürten / sag also / die gschrifft sprüch daselbs am anfang
+gemelt / sind ein teil in der dritten / und ein teil
+in der 5ten schlußred begriffen Darumb ich si ietz
+ußlaß zeverantwürten / Das aber die meß für
+ein guͦt werck / geachtet wirt / gschicht glich
+wie ouch mitt anderen sacramenten Die bösen
+priester wil ich ouch nitt verantwürten / das
+aber die priester mitthelffer siend ist der
+gschrifft nitt zuͦ wider / so ouch alle menschen
+schuldig sind für einanderen zebitten

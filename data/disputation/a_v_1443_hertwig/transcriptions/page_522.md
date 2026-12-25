@@ -1,39 +1,36 @@
 # Seite 522
 
-8
-onradus Som / von Rotenacker
-Predicant zu ulin /
-Id
-Irommen Cristanlichen / Lieben herten / vnnd
-bruͤder Ich bin nitt der meitang hie / das Ich die
-scllussreden widerhaͤchtten wolle / Sunders hallt
-ch si fur Cristenlich / vnnd in gottlicher Schriff
-Sso wol gegnuindt,/ das weder tnffell noch mineschen
-ettwas darwider vermogen / darzu hab Ich die //
-selbigen einer Cristenlichen gemeind zu ulin//
-gepredigett / vnnd Insuͤnderheyt / wie die vierd
-Achlussred Innhalttt / vom nachtmal des
-Herrn gelert / Namlich das der lyb / vnnd das
-blütt Cristi / Inbrott vnnd wyn / nitt waͤ //
-senlich enpfangen werde / uff sillich min lere //
-Hatt nich doctor hanns egk zuͦ Ingollstatt /
-der wyttberumpt fyand aller deren, die das
-Euangelue Clisti truͤwlich verkunden / uff
-das schmaͤchlichost Antasten / vnnd ein lasterbüch
-lin / wider mich Intruck lassen ußgan / dar/
-uinn er mich diser lerhalb / Ein gottslestrer vnnd
+Conradus Som / von Rotenacker
+Predicant zuͦ Ulm /
+Die funffte Schlusßred / Ist
+Frommen Cristanlichen / Lieben herren / unnd
+bruͤder / Ich bin nitt der meinung hie / das Ich die
+schlusßreden widerfaͤchtten woͤlle / Sunders hallt
+Ich si fur Cristanlich / vnnd In gottlicher Schrifft
+So wol gegruͤndt / das weder tuffell noch moͤnschen
+ettwas darwider vermogen / darzuͦ hab Ich die//
+selbigen einer Cristanlichen gemeind zuͦ Ulm
+gepredigott / vnnd Insunderheyt / wie die vierd
+Schlusßred Innhaltet / vom nachtmal des
+Herren gelert / Namlich das der lyb / vnnd das
+bluͦtt Cristi / Im brott vnnd wyn / nitt waͤ//
+senlich enpfangen werde / uff sollich min lere /
+hatt mich / doctor Hanns egk zuͦ Ingollstatt /
+der wyttberuͤmpt fyend aller deren / die das
+Euangelium Cristi truwlich verkunden / uff
+das schmaͤchlichost antasten / vnnd ein lasterbuͤch//
+lin / wider mich In truck lassen ußgan / dar//
+umm er mich diser lerhalb / Ein gottslestrer unnd
 kaͤtzer schillt / Ja er uberschutt mich vor aller
-wellt / mitt souitunwarhafftigen schmach-
-wortten / das Ichacht sin schriben / haͤtte uff zwey
-Blaͤttli niogen begriffen werden / wo er die
-laͤsterwortt / haruss gelaͤssen haͤtte / deren halb
-8 Jm zugeschriben / Inn uff das höchst / vnnd by
-Cristnlicher pflicht ervordrott hab / das er sich hie //
-her verfuͤge / da woͤlle Ich im miner ler / rechenng
-vnnd antlant geben / Bin ouch der hoffung gewuͤ-//
-sen / er wuͤrde erschinen / So doch der platz sicher und
-gemein Ist / vnnd dehein biderman annders sigen
-kan / dan das die Disputation Clutt miner herrn
-von bern vßschribend gans unparthigeg gholtten
-e
-It
+wellt / mitt souil unwarhafftigen schmach//
+wortten / das Ich acht sin schriben / haͤtte uff zwey
+Blaͤttli mogen begriffen werden / wo er die
+laͤster wortt / harusß gelassen haͤtte / derenhalb
+Ich Im zuͦgeschriben / Inn uff das hoͤchst / unnd by
+Cristanlicher pflicht eruordrott hab / das er sich hie//
+har verfuͤge / da woͤlle Ich Im / miner ler / rechnung
+vnnd antwurt geben / Bin ouch der hoffnung gewaͤ//
+sen / er wuͤrde erschinen / So doch der platz / sicher und
+gemein Ist / vnnd dehein biderman / annders sagen
+kan / dann das die Disputation ( lutt miner herren
+von Bern ußschribens) gantz unparthigig gehaltten

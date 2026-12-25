@@ -1,71 +1,32 @@
 # Seite 240
 
-259
-Können wir er uch unser eigen willen nitt
-handlen. Elß 2 sind die eweren appigen
-von Paulo verworfen
-Buchstab tua schrifft durch mich bißhan im
-dum
-gefert, de derselbigen laß ichs von
-verlingnen ehrn nitt, ein volkomen gnuͦg
-Thüring für aller wort sind, doch mitt dem
-der selben.
-geding, das wir uns der
-S.
-S.
-S.
-thuͦndg sin, ouch verhafftig, ewiger, wie der
-wol angeh.
-das
-Bysens. Gott sey lieber. Der schirmptiger uff
-gruͤssung.
-S.
-bekannte vnsere volkomen möchten , uff den
-ist er eim volkome guͦgtung gewerden.
-wir muͦt mitt unserm worten
-gelung.
-wenn heigs zuͦ Bern , das er aber das
-gmuttiget, wer minend und frig
-gnügnem teilhafttig nach, ouch wir des werigsten
-gottus und mitter unsern landen stär, gebuͤtter
-Wie ain unser eyn, so ist er unser gantz
-S.
-S.
-S.
-eß und aber, teil und gemein an siner
-tung. Dem glouben aber muͤß sag
-geben. Der uns zum sum züchen, so es
-unserer werk verneigen, gie muͤtter.
-Bùrgstag, diewil thung uns so gantz und gar sölte
-gesetzt haben , wurde vergebens hinfftin , das er
-umb gott gehorsam ligen und uns Christi spiritum
-matt. 7. gen. Jogs von Rüter stied.
-Brisenz, eß ist vartorn in der religion, gar
-bereders, rath und ptisch ist nitt guͦg, ruͦ
-und laß nütz uff die ora.
-S.
-a
-S.
-aus
-taria
-rven
-der
-und
-nach
-pir .
-und
-aus
-kommen .
-16
-200
-latus
-und
-und
-durch
-zum
-4 hlr .
-derselbige
-Königs
-also
-zu
-geben
+können wir ie nach vnserm eignen willen nitt
+handlen ./ Coloss: 2 Sind die erwelten castigerungen
+vom paulo verworffen etc.
+Buͦchstab / Die schrifft durch mich bißhar in //
+gefürt / bi derselbigen laß ichs ietz wider beb beliben
+verlöugnen Christum nitt / ein volkomne gnuͦg //
+thüung für aller welt sünd / doch mitt dem
+geding / das wir vns, durch sömlich der selben / gnuͦg
+thüung Christi / ouch teilhafftig machen wie ich
+zum teil anzöigt han / Dabi lan ichs beliben /
+Bützerus gott Sig lob das der Schuͦlmeister Christum Jesum
+bekennett vnsere volkomen gnuͦgtuͦn gnuͦgtüung / Dann
+ist er ein volkomne gnuͦgtuͦung so werden
+wir nüt mitt vnsern wercken mögen
+weiter hinzuͦ tuͦn / das er aber das geding geding
+hinzuͦsetzett / wir müsend vns sins
+gnuͦgtuͦens teilhafftig machen sagen wir das sölichs ist in
+gottes vnd nitt vnsern handen stat / glouben
+wir an vnsern herren so ist er vnser gantz
+eigen vnd haben / teil vnd gemein an siner
+gnuͦg tuͦung / Den glouben aber / müß gott
+geben Der vns zum Sun züchtt / Jo: 6 .
+vnsere werck vermögen hie nützit /:
+Buͦchstab / Diewil Christus vns so gantz vnd gar Sölte fri
+gesetzt han / würde vergebens sin gsin / Das er
+vns hett geheisen betten vnd vns heisen Sprechen
+Matt: 7 herr vergib vns vnser schuld /:
+Bützerus / es ist verantwurt in der declaration herr
+Berchtolds / bitten vmb verzihung ist nitt gnuͦg tuͦn
+vnd laß mich vff die acta ./

@@ -1,58 +1,35 @@
 # Seite 472
 
-3
-dir irkenen wol / das offt ein ding /
-den name des bchapt / lartis es genracht
-st / das dient aiber hie har nitt /dann
-wo der lychdan Cristi
-usß dem brutt
-genacht waͤre / so ware Hie die ver-/
-wandlig den Substtz dis brtts
-in die fubstantz dis wifudrs Crist
-bollchr vosubstantzug / Si mitt uns
-niit erkeime / vnd thuͤnd das recht
-und Cistanlich
-van wolian-
-das / so ware nit allein / das ge //
-schecht eirn SeeAbrahan
-argenomen / Su dres auch das ge //
-thlecht oder Sanen ka des kert
-Wie vor genigsen eklart Ist
-2
-prih Jerenie ij Der
-ettwas eandren sim hatt / weder
-geneilich wurdt anzoͤigt / edarff
-deheis verantwürttes / dan nach
-inenn sin strytt er nitt ẅder vn
-das Aber zumhelst
-watt
-Alleanstatt / das abe
-et frutschu diet du ewb des
-Jedre
-Das Phlasfur und für tinkgeschir
-un eraak nämpt / vn d nitt won /
-ng nittzit helffen / dann sollichs
-genug ußgericht wirrt mit dem
-ußgenik wort bratt / dan Eain -/
-pollentia / das ist glychgeltiede red,
-Ezhalttet eii andre glyche vestand/
-hapfelchen sollichs ouch / llen Cristglou
-wir
-urtsceen nach dem gend are/
-gezoͤgte den Schrifft zuendassen /
-re
-de
-ei
-ris
-sin
-Criss
-iEt
-de
-ere
-des
-ah
-an
-nle
-hct
-tts
-t
+Wir erkenen wol / das offt ein ding /
+den namen des behapt / daruß es gemacht
+Ist / das dient aber hie har nitt / dann
+wo der lychnam Cristi usß dem brott
+gemacht waͤre / So waͤre hie die ver //
+wandlung der Substantz des brotts
+In die Substantz des Lychnams Cristi
+wollche versubstantzung / Si mitt uns
+nit erkennen / und thuͦnd das recht
+und Cristenlich dann wo In an //
+ders / so waͤre nit allein / das ge //
+schecht oder Samen Abraham /
+angenommen / Sunders ouch das ge //
+schlecht oder Samen ko des korns
+wie vor genuͦgsam erklart Ist /
+der Spruch Jeremie ij der
+ettwas ein andren sinn hatt / weder
+gemeinlich wurdt anzoͤigt / Bedarff
+deheins verantwuͤrttens / dann nach
+sinem sinn strytt er nitt wider uns
+das aber zum letsten In den wortten
+P Allen statt / das er
+nit entscheidet den Lyb des Herren
+das Paulus fur und fur trinkgeschir
+unnd trank naͤmpt / und nitt wyn /
+mag nittzit helffen / dann sollichs
+genuͦg ußgericht wurdt mit dem
+ußgetruͤkten wort brott / dann Equi //
+pollentia / das Ist glychgelttende red /
+Erhalttet ein andren In glychen verstand /
+Empfelchen sollichs ouch / allen Cristglou //
+bigen moͤntschen / nach dem grund an //
+gezoͤigter der Schrifft zuͦermaͤssen /

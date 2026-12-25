@@ -1,42 +1,34 @@
 # Seite 350
 
-Das die wan der west min lieb, habend also vil
-dardurch, als under den och in dem ist nun des
-dorumb er noch am anfangt hange , es belfft .
-den
-dem ouch richten, das wörpel ein, sonder ist viel
-me wider inn zdann es in siner erhält zu
-ursach der vorruigen red , oder handlung anjez eigen ,
-und derett gar wol zuͦ ußlegung deß, das
-und yemylgs uß der 10. jar. Da paulyg
-gesprogen hatt, das tuͦnd, so offt er truckend, an mit
-gedohtniß, so er das haruß weisen rucklärt, und
-Zwingen
-ursach sagen spricht wie an einem h. neüw , so dan
-enden .
-verkünden.
-offr erlssend dess und truksend klag, verknach
-oder, so das gern und ist das ungnadenn, so capitel
-der gelyen opstel, ouch angezeigt worden, zuͦ dem
-des er vermeint, das die angezogen on usß dem 17.
-capitel, Capito mit zuͦ der sach, so ein lütt appostoli
-das ist min bruder, dan ir warhaiten zwüschent
-Scriberen
-nit und üch und die und sinen sachen,
-ist wol war, das sich der lüt selbs usssetzt, so es
-stai, damit sie sich zuͦ ein leiten, quidamuss
-zwüschet mir und uͦtz, es sölt aber ein vertruwung
-gerunt.
-verstendiget, dar er guͦten ange des genügen hat,
-uss einem on den straffen, wortlichen faden, und
-ander leman verstan und darumb, so man hies
-Cerimonien gegen Cerimonien verglichen und Lucas
-und Paulus, welche doch klären reden, usszenck
-einlich sprechend, der Klang, sie, das neue Testament
-und darbi ouch sagend, das tuͦnd in min gedechtnusß
-gebend si mitt anders worten die ußlegung vns
-so auch
-dichend, och man her pfarrer sag her, vögsen
-nempe des multo testantur, denuo censeamus
-verjechen werden. Dann so er den claren sprach
-so er das
+Das die wort das ist min min lib / söllend alß vil
+bedüten / alß vnder dem oder in dem / ist min lib /
+Darumb er noch am anfang hangt / es hilfft
+im ouch nicht / das wörtli / enim enim / sonder ist vil
+me wider inn Dann es in siner art art hatt
+vrsach der vordrigen red / oder handlung anzezeigen /
+vnd dienett gar wol wol zuͦ vßlegung Deß ich im
+ein exempel gib / vß der 1 Cor: 11. Da paulus
+gesprochen hatt das tuͦnd / so offt ir trinckend in miner
+gedechtniß / so er das harnach witer erckklärt / vnd
+vrsach sagt spricht er / Quotiescunque enim Quotiescunque enim etc. / Dann so
+offt ir essend diß brot / vnd trinckend den kelch / verkünden verkünden
+den tod deß herren / vnd ist das ouch in dem 10 capittel
+der gemelten epistel / ouch angezeigt worden / Zuͦ dem
+das er vermeint / das das angezogen ort vß dem 17
+capittel / Genesis / diene in nitt zuͦ der sach / do stat zum ersten also /
+das ist min bundt / den ir werden halten zwüschent
+mir vnd üch / vnd dir vnd dinem dinem samen nach dir /
+ist wol war / das sich der text selbs vßlegt / so es
+stat / damitt es sig zuͦ ein zeichen der pündtniß
+zwüschet mir vnd üch / es sölt aber ein ieder
+verstandiger / der da geübt ougen deß gemütz gemütz hatt /
+vß einem ort der schrifft / in glichen fälen / die
+ander lernen verstan / vnd darumb / so man hie
+cerimonie gegen cerimonien verglichet vnd Lucas
+vnd paulus / weliche doch klärer reden / vßtruck //
+enlich sprechend / der kelch sig das nüw testament
+vnd darbi ouch sagend / das tuͦnd in min gedechtniß
+gebend si mitt andern worten die vßlegung vns in
+die hand / oder min herr pfarer sag her / was was er
+nempt / das nüw testament damitt die consientz
+versichert werden Dann so er den claren spruch

@@ -1,41 +1,35 @@
 # Seite 191
 
-So ist in vorgedem antwur gegse
-das die christen keist der
-domino
-Grisß, ma, es ist giliger. Wir den
-abdisals Christi und weiliger her komen
-die habe im geringm strafft an einem
-anima Christi, eum giest etc. Wie nun
-bruder, kriechbold in hag der
-von übrigen, anzeigett gott.
-Tuus
-den
-Die y anickel parr ich nitt erhatt mit
-aber tag nitt anzeigt, wo si uns gebe,
-zestonden, witer so die heligen christenlichen
-heilig und des hochwirdig sacramenten
-das und bluͦtz thä, das opfer der mess
-wir
-das gebett für sodn und lëbenden verdienen
-gigar, eynss bewesen, so püntz daran
-geworn hatt, und des sölte umbege sin.
-wirdt volijs das responden den billig uzeigt
-puncten
-lig kly. Wider aber anspysß arickel deß
-gloubens mitt heding wer gsin, wann
-als Christus spieger 10000, der lügern und
-wegen sind von dem teüfel , den wo iſt abig ,
-anhaftig und imm vater, der selben von
-Der warheit ist von Christo Jo. 14. Da do
-ist den wacht der warheit und das läben ,
-und das an herrn H. M. Beyer gatt gesp
-von
-ross, es syg die worten sein, ist wird die ütz
-bliben, biß zu end der walt ist für mich
-in welicher warheit wir bißhar gelåbt
-hand, so er auch an eine andern ort
-gspriss, ist wird üch schick, dann grist der
-warheit, der wirt üch lehrte alle warheit
-erit.
-So nun Christus sin volk
+So ist in vorgender antwurt gnügsam anzeigt
+das die Christenlich kirch die gemeinen
+christen sind / das ist heiligen / wie den paulus
+allenthalb Christen vnd heiligen für eins nimpt
+die haben nun nun gemeinschafft an einem eim gott
+einem Christo / einem geist / etc. / wie nun
+Bruͦder berchtold im anfang der der disputa //
+tion überflüßig anzeigett hatt / zuͦ
+Buͦchstab /
+Die ij artickel vernein ich nitt er hatt mir
+aber noch nitt anzeigt wo si vns gebotten
+zeglouben / Witer so die helig Christenlich kilch
+ist heilig vnd das hochwirdig Sacrament deß
+libs vnd bluͦtz Christi / das opfer der meß
+das gebett für todten vnd läbendigen wie durch
+gnügsame kuntschafft bewisen bi xiiij C jaren
+gewert hatt / vnd das sölte vnrecht sin /
+würde volgen das ietzund die helig Christen //
+lich kilch // wider den anzeigten punckten vnd [...] artickel deß
+gloubens / nitt helig were gsin / wann
+alß Christus spricht Jo: 8. Die lüginen vnd
+irrungen sind von dem tüfel / der do ist lug //
+enhafftig vnd ein vatter derselben aber
+die warheit ist von Christo Jo: 14. der do
+ist der weg die warheit vnd das läben /
+vnd das er hatt her nun Butzer hatt gesp //
+rochen vnd anzogen die wort Christi / ich wird bi üch
+beliben biß zuͦ end der welt ist für mich
+in welicher warheit wir bißhar geläpt
+hand so er ouch an eim andern end ort hatt
+gsprochen / ich wird üch schicken den geist der
+warheit / der wirt üch leren alle war //
+heit . Jo. 16. So nun Christus sin volk

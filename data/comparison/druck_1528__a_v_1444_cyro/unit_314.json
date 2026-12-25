@@ -1,0 +1,388 @@
+{
+  "unit": 314,
+  "pages": {
+    "druck_1528": [
+      336
+    ],
+    "a_v_1444_cyro": [
+      537
+    ]
+  },
+  "alignment_score": 0.1696,
+  "coarse": {
+    "paragraphs": {
+      "a": 6,
+      "b": 1
+    },
+    "counts": {
+      "equal": 0,
+      "replace": 6,
+      "delete": 0,
+      "insert": 0
+    },
+    "similarity": 0.0
+  },
+  "sentences": {
+    "units": 13,
+    "matched": 3,
+    "only_a": 7,
+    "only_b": 3,
+    "similarity": 0.4077,
+    "pairs": [
+      {
+        "op": "only_a",
+        "a": "**Die vierde**\n\nBeuilch ich min red vnd antwurt dargegen/zuͦ fürderuͦg\ndes handels/deßglychen min mithafften/abermals dem\nChristenlichen läser.",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_a",
+        "a": "**Butzer.✚**\n\nDas thůnd wir ouch. **Pfarrer von Sant Gallen.✚**\n\nVff den dritten artickel des Gloubens/Von dan\nnen er künfftig ist zů richten/über die läbenden\nvnd todten/zc.",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_a",
+        "a": "Als dann vormals angezogen\nist/der spruch Pauli. j. Corinth. am xj. capit. Das wir die gedächtnuß des Herren halten sollen/biß\ner kumpt/vn̄ also sin tod verkünden.",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "Daruß zeuerstan\nist/dz wir sollen sölich sin wolthat des lydens/mit Chri\nstenlicher haltung des Nachtmals/biß zů end der welt/",
+        "b": "sollen / biß Er kumpt vnd allso\nsin tod verkunden / daruß ze verstan\nist dz wir sollenn sollich sin\nwolthat des lydens mitt christen//",
+        "similarity": 0.3556
+      },
+      {
+        "op": "only_a",
+        "a": "zů halten mit vnderlassenn: dann Christus im selbs das\nerdtrich vnsichtbarlicher wyß/nit abgeschlage͂ hat/son=\nders/söllend die wort an disem ort/wie ouch Acto.",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "licher halltung des nachtmals\nbiß zu end dz wellt zu hall/ ten nit vnderlassen / dan chrus\nIn selb das Ertrich vnsichbar//",
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "licher weyß nit abgeslagen hatt\nsunders / sollen die wort an\ndisen ort wie ouch acth 1o / von\neiner herlichen gwalltigen zu//",
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "j. cap. von einer herlichen gwaltigen zůkunfft/vnd sichtbarli=\ncher eroffnung verstanden werden/als ein richter/der lä\nbendigen vnd todten.",
+        "b": "kunfft / vnd sichbarlicher eroffnung\nverstanden werden / alls es richter\nden laͤbendigen vnd der todten\nso Er doch sagt math .",
+        "similarity": 0.439
+      },
+      {
+        "op": "match",
+        "a": "So er doch sagt/Matthei am let=\nsten cap. Jch bin by üch biß an das end der welt. Sarge\ngen aber die gschrifft meldet:",
+        "b": "vlt . Ich\nbin by vch biß an das end der\nwelld / dargegen aber die gschrifft\nmeldet die armen haben Ir al\nweg by vch mich werden Ir aber nitt allweg haben /",
+        "similarity": 0.4286
+      },
+      {
+        "op": "only_a",
+        "a": "Sie armen habend jr all=\nweg by üch/mich werdend jr aber nit allweg haben. Jst\nalso zeuerstan/wie solichs entscheydet/Paulus.",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_a",
+        "a": "ij. Cor. v\ncapitel: Vnnd so wir Jesum erkennen/thůnd wir doch\nsölichs nit nach dem fleisch. Welches allein vff die vsser=\nlichen sichtbarlichen Bywonung zeuerstan ist:",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_a",
+        "a": "dan̄ wir ye\nChristum suster nach gemeinem gloube/vnsern mitbrů\nder im fleysch gelitten haben/vnd vns erlöst/Bekennen. Also",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "Ist allso ze verstan wie sollichs\nentscheidet pau . 2 . ad the . ij / vnd so",
+        "similarity": 0.0
+      }
+    ]
+  },
+  "fine": {
+    "similarity": 0.3763,
+    "words": {
+      "a": 242,
+      "b": 130
+    },
+    "segments": [
+      {
+        "op": "delete",
+        "a": "Die vierde Beuilch ich min red vnd antwurt dargegen zu fürderu g des handels deßglychen min mithafften abermals dem Christenlichen läser Butzer Das thůnd wir ouch Pfarrer von Sant Gallen Vff den dritten artickel des Gloubens Von dan nen er künfftig ist zů richten über die läbenden vnd todten zc Als dann vormals angezogen ist der spruch Pauli j Corinth am xj capit Das wir die gedächtnuß des Herren halten",
+        "b": ""
+      },
+      {
+        "op": "equal",
+        "a": "sollen biß er kumpt",
+        "b": "sollen biß Er kumpt"
+      },
+      {
+        "op": "replace",
+        "a": "vn also",
+        "b": "vnd allso"
+      },
+      {
+        "op": "equal",
+        "a": "sin tod verkünden Daruß",
+        "b": "sin tod verkunden daruß"
+      },
+      {
+        "op": "replace",
+        "a": "zeuerstan",
+        "b": "ze verstan"
+      },
+      {
+        "op": "equal",
+        "a": "ist dz wir",
+        "b": "ist dz wir"
+      },
+      {
+        "op": "replace",
+        "a": "sollen sölich",
+        "b": "sollenn sollich"
+      },
+      {
+        "op": "equal",
+        "a": "sin wolthat des lydens",
+        "b": "sin wolthat des lydens"
+      },
+      {
+        "op": "replace",
+        "a": "mit Chri stenlicher haltung",
+        "b": "mitt christen licher halltung"
+      },
+      {
+        "op": "equal",
+        "a": "des Nachtmals biß zů end",
+        "b": "des nachtmals biß zu end"
+      },
+      {
+        "op": "replace",
+        "a": "der welt",
+        "b": "dz wellt"
+      },
+      {
+        "op": "equal",
+        "a": "zů",
+        "b": "zu"
+      },
+      {
+        "op": "replace",
+        "a": "halten mit vnderlassenn dann Christus im selbs",
+        "b": "hall ten nit vnderlassen dan chrus In selb"
+      },
+      {
+        "op": "equal",
+        "a": "das",
+        "b": "das"
+      },
+      {
+        "op": "replace",
+        "a": "erdtrich vnsichtbarlicher wyß",
+        "b": "Ertrich vnsichbar licher weyß"
+      },
+      {
+        "op": "equal",
+        "a": "nit",
+        "b": "nit"
+      },
+      {
+        "op": "replace",
+        "a": "abgeschlage hat son ders söllend",
+        "b": "abgeslagen hatt sunders sollen"
+      },
+      {
+        "op": "equal",
+        "a": "die wort an",
+        "b": "die wort an"
+      },
+      {
+        "op": "replace",
+        "a": "disem",
+        "b": "disen"
+      },
+      {
+        "op": "equal",
+        "a": "ort wie ouch",
+        "b": "ort wie ouch"
+      },
+      {
+        "op": "replace",
+        "a": "Acto j cap",
+        "b": "acth 1o"
+      },
+      {
+        "op": "equal",
+        "a": "von einer herlichen",
+        "b": "von einer herlichen"
+      },
+      {
+        "op": "replace",
+        "a": "gwaltigen zůkunfft",
+        "b": "gwalltigen zu kunfft"
+      },
+      {
+        "op": "equal",
+        "a": "vnd",
+        "b": "vnd"
+      },
+      {
+        "op": "replace",
+        "a": "sichtbarli cher",
+        "b": "sichbarlicher"
+      },
+      {
+        "op": "equal",
+        "a": "eroffnung verstanden werden",
+        "b": "eroffnung verstanden werden"
+      },
+      {
+        "op": "replace",
+        "a": "als ein",
+        "b": "alls es"
+      },
+      {
+        "op": "equal",
+        "a": "richter",
+        "b": "richter"
+      },
+      {
+        "op": "replace",
+        "a": "der",
+        "b": "den"
+      },
+      {
+        "op": "equal",
+        "a": "lä bendigen vnd",
+        "b": "la bendigen vnd"
+      },
+      {
+        "op": "insert",
+        "a": "",
+        "b": "der"
+      },
+      {
+        "op": "equal",
+        "a": "todten So er doch sagt",
+        "b": "todten so Er doch sagt"
+      },
+      {
+        "op": "replace",
+        "a": "Matthei am let sten cap Jch",
+        "b": "math vlt Ich"
+      },
+      {
+        "op": "equal",
+        "a": "bin by üch biß an das end der",
+        "b": "bin by vch biß an das end der"
+      },
+      {
+        "op": "replace",
+        "a": "welt Sarge gen",
+        "b": "welld dargegen"
+      },
+      {
+        "op": "equal",
+        "a": "aber die gschrifft meldet",
+        "b": "aber die gschrifft meldet"
+      },
+      {
+        "op": "replace",
+        "a": "Sie",
+        "b": "die"
+      },
+      {
+        "op": "equal",
+        "a": "armen",
+        "b": "armen"
+      },
+      {
+        "op": "replace",
+        "a": "habend",
+        "b": "haben"
+      },
+      {
+        "op": "equal",
+        "a": "jr",
+        "b": "Ir"
+      },
+      {
+        "op": "replace",
+        "a": "all",
+        "b": "al"
+      },
+      {
+        "op": "equal",
+        "a": "weg by üch mich",
+        "b": "weg by vch mich"
+      },
+      {
+        "op": "replace",
+        "a": "werdend",
+        "b": "werden"
+      },
+      {
+        "op": "equal",
+        "a": "jr aber",
+        "b": "Ir aber"
+      },
+      {
+        "op": "replace",
+        "a": "nit",
+        "b": "nitt"
+      },
+      {
+        "op": "equal",
+        "a": "allweg haben",
+        "b": "allweg haben"
+      },
+      {
+        "op": "replace",
+        "a": "Jst also zeuerstan",
+        "b": "Ist allso ze verstan"
+      },
+      {
+        "op": "equal",
+        "a": "wie",
+        "b": "wie"
+      },
+      {
+        "op": "replace",
+        "a": "solichs entscheydet Paulus",
+        "b": "sollichs entscheidet pau 2 ad the"
+      },
+      {
+        "op": "equal",
+        "a": "ij",
+        "b": "ij"
+      },
+      {
+        "op": "replace",
+        "a": "Cor v capitel Vnnd",
+        "b": "vnd"
+      },
+      {
+        "op": "equal",
+        "a": "so",
+        "b": "so"
+      },
+      {
+        "op": "delete",
+        "a": "wir Jesum erkennen thůnd wir doch sölichs nit nach dem fleisch Welches allein vff die vsser lichen sichtbarlichen Bywonung zeuerstan ist dan wir ye Christum suster nach gemeinem gloube vnsern mitbrů der im fleysch gelitten haben vnd vns erlöst Bekennen Also",
+        "b": ""
+      }
+    ],
+    "ops": 27,
+    "truncated": false
+  }
+}

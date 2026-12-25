@@ -1,29 +1,24 @@
 # Seite 261
 
-er nit allein / gemennt hab / Den wellta
-Bezug ich vsß dem vorgenden
-gwallt /
+er nit allein / gemeint hab / Den welltlichen
+gwallt / Bezug ich vsß dem vorgenden
 worten pauli / so er spricht / ein Jegkliche
-Hell / soll gehorstun sin den hochen gewalen
-wenn nun ein gwallt sollt sin / Der //
-wel ch he palie der rad nuidt
-Doͤrffen
-Berchtoldes
-eeben frnen Christen / Da analien
-halb / referier ich mich ad acle vnnd vff
-den klaren texten paml am xiij Jen arden //
-Darzuͦ so thuͤnd Ir der
-lich verlesen /
-gschrifft gwallt / Dan paulus hie von
-der welltlichen oberkeig redt /
-krellg Murer
-Das panlis zun Roiilen amn vij cas/
-nit allein geredt hab von dem welt //
-Ist offenbar gnug
-lichen gwallt /
-Da so eng ichs wter vs dern heit
-Der
-zun Chorithern / am x Cap:
-wenn so ich etlwas mer
-spricht /
-eer soͤllr fuchen von vnnserm goallt / hie
+Seel / soll gehorsam sin / Den hochen gewalten
+wenn nun ein gwallt sollt sin / Der /
+welltlich so hette paulus der red nudt
+doͤrffen /
+Berchtoldus
+Lieben fromen Christen: Der antwurt
+halb / referier ich mich ad acta / vnnd vff
+den klaren texten / pauly am xiij Jetz orden //
+lich verloͤsen / Darzuͦ so thuͤnd Ir der
+gschrifft gwallt / Dann paulus hie von
+der welltlichen oberkeit redt /
+Gillg Murer
+Das paulus zun Roͤmern am xiij cap:
+nit allein geredt hab / von dem welt //
+lichen gwallt / Ist offenbar gnuͦg /
+Doch / so bezug ichs wyter vsß der ij Epist:
+zun Chorinthern / am x Cap: So er
+spricht / wenn so ich ettwas / mer
+eer soͤlle suͦchen / von vnnserm gwallt / hie

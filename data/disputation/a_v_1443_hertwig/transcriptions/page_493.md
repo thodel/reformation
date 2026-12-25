@@ -1,39 +1,37 @@
 # Seite 493
 
-lcken das Cristis dermontscheyt
-chho nach zu der gereistt es
-attes erhoͤcht Ist / ddas so aben
-wytter Jf e lie sind gott si
-siye allethalb / Cann
-nide
-E
-ie mörtscheyt Cristi/ ouch allent /
-halbs odergelych ar vil orttn zuͦ
-al si / darzu sagen wir /das
-sollichs gar nit vollgett unser
-Serrzesus / dier hötscheit nich
-erhöcht zuungereft gettes, das
-st dergrösch gewalt
-goben , und ist erlocht uberalle
-treatulre / das li berailles wir
-er selbs bekit der möntscheyt
-nach / das er nitt diswung er
-Ein warar Cïtsch bebyenIst
-darnn werwoll Si e helileyt
-un der gwallt gottes alllen //
-thalben ist / So nosß doch
-dann / der ntsch Cristisnitt
-auch alluͤfhalbn sen / dan die
-untscheyttt Sr gottheyt wardn
-ir wareeourch / zu
-solcher herrlikeyt zitoe / Nach
-orser mass daren werdn wir
-alber nitt destweniger damlyb//
-nach ein eine enttsir / ddas aber
-wytter J zogen Ist / wo der
-lyb Cristi misste an eine ort sin /
-wirde volleen das er billich
-heopherus, das ist ei gett,
-hraͤger genapt werer söll / dells der
-rittsell gatt waͤre / dda sagen wir
-wizu / er ist ei wrer gett
+beken das Cristus der moͤntscheyt
+scheyt nach zuͦ der gerechten des
+vatters erhoͤcht Ist / das so aber
+wytter Jnfuͤren / die gerechte gottes
+sye allenthalb / dann muͤss moge
+die moͤntscheyt Cristi / ouch allent //
+halben oder gelych an vil ortten zuͦ
+mal sin / darzuͦ sagen wir / das
+sollichs gar nit vollgett Vnnser
+Herr Jesus / der moͤntscheit nach
+Ist erhoͤcht zur gerechten gottes / das
+Ist / Jm Ist der groͤst gewalt
+geben / vnnd Ist erhoͤcht vber alle
+creaturen / das aber alles wie
+er selbs bekent der moͤntscheyt
+nach / das er nitt destweniger
+Ein warer moͤntsch beliben Ist /
+darum wiewoll die helikeyt
+vnn der gewallt gottes allen //
+thalben Ist / So muͦsß doch
+dann / der montsch Cristus / nitt
+ouch allenthalben sin / dann die
+moͤntscheyt / nit zur gottheyt worden
+Ist Wir warten ouch / zuͦ
+solcher herrlikeyt zuͦkommen / Nach
+vnser masß darum werden wir
+aber nitt destweniger dem lyb //
+nach an einen ortt sin / das aber
+wytter Jnzogen Ist / wo der
+lyb Cristi muͤsßte an einen ort sin /
+So wuͤrde vollgen / das er billich
+Theophorus / das Ist ein gott //
+traͤger / genampt werden soͤll / Ells der
+nitt selb gott waͤre / da sagen wir
+nein zuͦ / Er Ist ein warer gott

@@ -1,0 +1,470 @@
+{
+  "unit": 312,
+  "pages": {
+    "druck_1528": [
+      334
+    ],
+    "a_v_1444_cyro": [
+      533
+    ]
+  },
+  "alignment_score": 0.1895,
+  "coarse": {
+    "paragraphs": {
+      "a": 4,
+      "b": 1
+    },
+    "counts": {
+      "equal": 0,
+      "replace": 4,
+      "delete": 0,
+      "insert": 0
+    },
+    "similarity": 0.0
+  },
+  "sentences": {
+    "units": 10,
+    "matched": 5,
+    "only_a": 4,
+    "only_b": 1,
+    "similarity": 0.5101,
+    "pairs": [
+      {
+        "op": "only_a",
+        "a": "**Die vierde**\n\nde/das ist/Gott allein durch die gnad in jm̄ habed/ist al\nso endtlich vnser verstand/doch vorzbehalten allweg/wo\nwir nit recht gloubend/oder hieltend Christenlicher Be-\nricht:",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_a",
+        "a": "daruß nun Christum lyblich im brot der dancksag\ngung genossen werden/wider den anderen artickel ze sin/ nit verstanden werden sol.",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "**Butzer.**\n\n[V]f das erst sagen wir: Vnser herr ist ja wunder=\nbarlich/vnnd übernatürlich gebozen: aber doch\nein warer mensch/der einen menschlichen lyb ge\nhept hat/vnd noch:",
+        "b": "bucer / uff dz erst sagen wir unser her\nIst Ja wunderbarlich und uber// naturlich geboren / Aber doch ein\nwarer mentsch /",
+        "similarity": 0.32
+      },
+      {
+        "op": "match",
+        "a": "der nach art menschlicher natur/nun\nan einem ort zemal sin mag/damit brechen wir der All=\nmechtigkeit Gottes nüt ab.",
+        "b": "der einen mentschlichen\nlyb gehebt hatt und noch / der nach\nart mentschlicher natur / nur an eim\nort zumal sin mag /",
+        "similarity": 0.3902
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "damit brechen\nwir der Allmechtigkeitt gottes\nnit ab / gott mag alle ding / han\ndlet aber nach den ers durch sin\neigen wort anzoͤuget /",
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "Gott mag alle ding/hand=\nlet aber nach dem ers durch sin eygen wort anzeygt. Dar\numb so er sagt/das vnser herr ein warer mensch sye/so be\nwyst er sinen gwalt an jm̄/das er ein sölicher blybe.",
+        "b": "darumb so Er\nsagt das unser her ein warer\nmentsch sye so beweist Er sinen gwalt\nan im das Er ein solcher blybe /",
+        "similarity": 0.5714
+      },
+      {
+        "op": "match",
+        "a": "Des\nanderen artickels halb/sind wir so vil eins/das wir mit\njnen bekennen/das Christus der menscheyt nach/zü der\ngerechten des vatters/erhöchet ist.",
+        "b": "Des andern artickels halb sind\nwir so vyl eins dz wir mitt Inen\nbekennen dz chrs der mentscheit\nnach zu der grechten des vatters\nerhoͤchet ist /",
+        "similarity": 0.6415
+      },
+      {
+        "op": "match",
+        "a": "Das sy aber wyter\nynfürend/die gerechte Gottes sye allenthalbe/Darumb\nmöge die menscheyt Christi ouch allenthalbe/oder glych\nan vil ortē zümal sin.",
+        "b": "das sy aber wyter\nInfuͤren die grechte gottes sye\nallenthalb / darumb musse moͤge die\nmentscheitt christi ouch allenthalb\noder glich an vyl orten zumal sin",
+        "similarity": 0.6275
+      },
+      {
+        "op": "only_a",
+        "a": "Darzü sagen wir/das sölichs gar\nnüt volget: vnser herr Jesus der menscheyt nach/ist er=\nhöcht zür gerechten gottes/dz ist/jm̄ ist der gröst gwalt\ngeben/vnnd ist erhöchet über alle creaturen.",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_a",
+        "a": "Das aber\nalles/wie er selbs bekennet/der menscheyt nach/dz er nit\ndestweniger ein warer mensch beliben ist. Darum/wie=\nwol die herligkeit vnd der gewalt Gottes/allenthalben\nist/so müß doch darumb der mensch Christus/nitt ouch\nallenthalben sin/dan die menscheyt nit zur gottheit wor\nden",
+        "b": null,
+        "similarity": 0.0
+      }
+    ]
+  },
+  "fine": {
+    "similarity": 0.4211,
+    "words": {
+      "a": 277,
+      "b": 141
+    },
+    "segments": [
+      {
+        "op": "replace",
+        "a": "Die vierde de das ist Gott allein durch die gnad in jm habed ist al so endtlich vnser verstand doch vorzbehalten allweg wo wir nit recht gloubend oder hieltend Christenlicher Be richt daruß nun Christum lyblich im brot der dancksag gung genossen werden wider den anderen artickel ze sin nit verstanden werden sol Butzer V f das",
+        "b": "bucer uff dz"
+      },
+      {
+        "op": "equal",
+        "a": "erst sagen wir",
+        "b": "erst sagen wir"
+      },
+      {
+        "op": "replace",
+        "a": "Vnser herr",
+        "b": "unser her"
+      },
+      {
+        "op": "equal",
+        "a": "ist",
+        "b": "Ist"
+      },
+      {
+        "op": "replace",
+        "a": "ja wunder barlich vnnd übernatürlich gebozen",
+        "b": "Ja wunderbarlich und uber naturlich geboren"
+      },
+      {
+        "op": "equal",
+        "a": "aber doch ein warer",
+        "b": "Aber doch ein warer"
+      },
+      {
+        "op": "replace",
+        "a": "mensch",
+        "b": "mentsch"
+      },
+      {
+        "op": "equal",
+        "a": "der einen",
+        "b": "der einen"
+      },
+      {
+        "op": "replace",
+        "a": "menschlichen",
+        "b": "mentschlichen"
+      },
+      {
+        "op": "equal",
+        "a": "lyb",
+        "b": "lyb"
+      },
+      {
+        "op": "replace",
+        "a": "ge hept hat",
+        "b": "gehebt hatt"
+      },
+      {
+        "op": "equal",
+        "a": "vnd noch der nach art",
+        "b": "und noch der nach art"
+      },
+      {
+        "op": "replace",
+        "a": "menschlicher",
+        "b": "mentschlicher"
+      },
+      {
+        "op": "equal",
+        "a": "natur",
+        "b": "natur"
+      },
+      {
+        "op": "replace",
+        "a": "nun",
+        "b": "nur"
+      },
+      {
+        "op": "equal",
+        "a": "an",
+        "b": "an"
+      },
+      {
+        "op": "replace",
+        "a": "einem",
+        "b": "eim"
+      },
+      {
+        "op": "equal",
+        "a": "ort",
+        "b": "ort"
+      },
+      {
+        "op": "replace",
+        "a": "zemal",
+        "b": "zumal"
+      },
+      {
+        "op": "equal",
+        "a": "sin mag damit brechen wir der",
+        "b": "sin mag damit brechen wir der"
+      },
+      {
+        "op": "replace",
+        "a": "All mechtigkeit",
+        "b": "Allmechtigkeitt"
+      },
+      {
+        "op": "equal",
+        "a": "Gottes",
+        "b": "gottes"
+      },
+      {
+        "op": "replace",
+        "a": "nüt",
+        "b": "nit"
+      },
+      {
+        "op": "equal",
+        "a": "ab Gott mag alle ding",
+        "b": "ab gott mag alle ding"
+      },
+      {
+        "op": "replace",
+        "a": "hand let",
+        "b": "han dlet"
+      },
+      {
+        "op": "equal",
+        "a": "aber nach",
+        "b": "aber nach"
+      },
+      {
+        "op": "replace",
+        "a": "dem",
+        "b": "den"
+      },
+      {
+        "op": "equal",
+        "a": "ers durch sin",
+        "b": "ers durch sin"
+      },
+      {
+        "op": "replace",
+        "a": "eygen",
+        "b": "eigen"
+      },
+      {
+        "op": "equal",
+        "a": "wort",
+        "b": "wort"
+      },
+      {
+        "op": "replace",
+        "a": "anzeygt Dar umb",
+        "b": "anzo uget darumb"
+      },
+      {
+        "op": "equal",
+        "a": "so er sagt das vnser",
+        "b": "so Er sagt das unser"
+      },
+      {
+        "op": "replace",
+        "a": "herr",
+        "b": "her"
+      },
+      {
+        "op": "equal",
+        "a": "ein warer",
+        "b": "ein warer"
+      },
+      {
+        "op": "replace",
+        "a": "mensch",
+        "b": "mentsch"
+      },
+      {
+        "op": "equal",
+        "a": "sye so",
+        "b": "sye so"
+      },
+      {
+        "op": "replace",
+        "a": "be wyst",
+        "b": "beweist"
+      },
+      {
+        "op": "equal",
+        "a": "er sinen gwalt an jm das er ein",
+        "b": "Er sinen gwalt an im das Er ein"
+      },
+      {
+        "op": "replace",
+        "a": "sölicher",
+        "b": "solcher"
+      },
+      {
+        "op": "equal",
+        "a": "blybe Des",
+        "b": "blybe Des"
+      },
+      {
+        "op": "replace",
+        "a": "anderen",
+        "b": "andern"
+      },
+      {
+        "op": "equal",
+        "a": "artickels halb sind wir so",
+        "b": "artickels halb sind wir so"
+      },
+      {
+        "op": "replace",
+        "a": "vil",
+        "b": "vyl"
+      },
+      {
+        "op": "equal",
+        "a": "eins",
+        "b": "eins"
+      },
+      {
+        "op": "replace",
+        "a": "das",
+        "b": "dz"
+      },
+      {
+        "op": "equal",
+        "a": "wir",
+        "b": "wir"
+      },
+      {
+        "op": "replace",
+        "a": "mit",
+        "b": "mitt"
+      },
+      {
+        "op": "equal",
+        "a": "jnen bekennen",
+        "b": "Inen bekennen"
+      },
+      {
+        "op": "replace",
+        "a": "das Christus",
+        "b": "dz chrs"
+      },
+      {
+        "op": "equal",
+        "a": "der",
+        "b": "der"
+      },
+      {
+        "op": "replace",
+        "a": "menscheyt",
+        "b": "mentscheit"
+      },
+      {
+        "op": "equal",
+        "a": "nach zü der",
+        "b": "nach zu der"
+      },
+      {
+        "op": "replace",
+        "a": "gerechten",
+        "b": "grechten"
+      },
+      {
+        "op": "equal",
+        "a": "des vatters",
+        "b": "des vatters"
+      },
+      {
+        "op": "replace",
+        "a": "erhöchet",
+        "b": "erho chet"
+      },
+      {
+        "op": "equal",
+        "a": "ist Das sy aber wyter",
+        "b": "ist das sy aber wyter"
+      },
+      {
+        "op": "replace",
+        "a": "ynfürend",
+        "b": "Infu ren"
+      },
+      {
+        "op": "equal",
+        "a": "die",
+        "b": "die"
+      },
+      {
+        "op": "replace",
+        "a": "gerechte",
+        "b": "grechte"
+      },
+      {
+        "op": "equal",
+        "a": "Gottes sye",
+        "b": "gottes sye"
+      },
+      {
+        "op": "replace",
+        "a": "allenthalbe",
+        "b": "allenthalb"
+      },
+      {
+        "op": "equal",
+        "a": "Darumb",
+        "b": "darumb"
+      },
+      {
+        "op": "replace",
+        "a": "möge",
+        "b": "musse mo ge"
+      },
+      {
+        "op": "equal",
+        "a": "die",
+        "b": "die"
+      },
+      {
+        "op": "replace",
+        "a": "menscheyt",
+        "b": "mentscheitt"
+      },
+      {
+        "op": "equal",
+        "a": "Christi ouch",
+        "b": "christi ouch"
+      },
+      {
+        "op": "replace",
+        "a": "allenthalbe",
+        "b": "allenthalb"
+      },
+      {
+        "op": "equal",
+        "a": "oder",
+        "b": "oder"
+      },
+      {
+        "op": "replace",
+        "a": "glych",
+        "b": "glich"
+      },
+      {
+        "op": "equal",
+        "a": "an",
+        "b": "an"
+      },
+      {
+        "op": "replace",
+        "a": "vil",
+        "b": "vyl"
+      },
+      {
+        "op": "equal",
+        "a": "ortē zümal sin",
+        "b": "orten zumal sin"
+      },
+      {
+        "op": "delete",
+        "a": "Darzü sagen wir das sölichs gar nüt volget vnser herr Jesus der menscheyt nach ist er höcht zür gerechten gottes dz ist jm ist der gröst gwalt geben vnnd ist erhöchet über alle creaturen Das aber alles wie er selbs bekennet der menscheyt nach dz er nit destweniger ein warer mensch beliben ist Darum wie wol die herligkeit vnd der gewalt Gottes allenthalben ist so müß doch darumb der mensch Christus nitt ouch allenthalben sin dan die menscheyt nit zur gottheit wor den",
+        "b": ""
+      }
+    ],
+    "ops": 37,
+    "truncated": false
+  }
+}

@@ -2,228 +2,147 @@
   "unit": 187,
   "pages": {
     "druck_1528": [
-      227
+      196
     ],
     "a_v_1447_schlussredaktion": [
-      363
+      318
     ]
   },
-  "alignment_score": 0.1583,
+  "alignment_score": 0.3123,
   "coarse": {
     "paragraphs": {
-      "a": 2,
+      "a": 3,
       "b": 1
     },
     "counts": {
       "equal": 0,
-      "replace": 2,
+      "replace": 3,
       "delete": 0,
       "insert": 0
     },
     "similarity": 0.0
   },
   "sentences": {
-    "units": 12,
-    "matched": 3,
-    "only_a": 5,
-    "only_b": 4,
-    "similarity": 0.4158,
+    "units": 16,
+    "matched": 9,
+    "only_a": 4,
+    "only_b": 3,
+    "similarity": 0.4174,
     "pairs": [
       {
+        "op": "only_b",
+        "a": null,
+        "b": "Die ander Schlußred / Als da sind verbott der spiß / der Ee / Sundrung der\ntag etc / Souerr damitt die gewuͤssen soͤllen gebunden\nwerden /",
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "Die ander\ndie ſchrifftgelerten vff dem ſtůl Moyſi / hoͤren das er nit\ngemeint hatt / das ſy alles annemen ſolten /",
+        "b": "Also Ist Es offenbar / Als Christus hieß\ndie Schriftgelerten vff dem stuͦl Moysi / hoͤren / das\nEr nitt gemeint hat /",
+        "similarity": 0.439
+      },
+      {
+        "op": "match",
+        "a": "das ſy lerten / er haͤtte ſy ſunſt vor jr leer. Matth. xvj. nit gewarnet / ſonder hatt von dem geredt /",
+        "b": "das si alles annaͤmmen solten / das si lerten / Er haͤtte si sunst vor Ir ler / Mathei\n. xvjͦ . nitt gewarnot /",
+        "similarity": 0.439
+      },
+      {
+        "op": "match",
+        "a": "das ſy vß de͂ geſatz Moyſi\nleerten / das waren ſoliche burdinen / das S. Peter ſelbs\nſagt / weder ſy / noch jre vaͤtter hetten ſy tragen moͤgen\nActoꝛu͂ am xv.",
+        "b": "Sunder hat von dem geredt / das si vsß dem gesaczt Mosi lerten / das waren soliche\nburdinen / das Sant Peter selbs sagt /",
+        "similarity": 0.3529
+      },
+      {
+        "op": "match",
+        "a": "Zu letſt das der Bichtuatter mir ſo offt\nfuͤrwirfft / der herr laſſe ſyn Kilchen nit / der heylig geyſt\nleere ſy ouch /",
+        "b": "weder si / noch\nIre vaͤtter / haͤtten si tragen mogen / Actorum . xvͦ . Zuͦ lest / Das der Bichtvatter / mir so offt fuͤr//",
+        "similarity": 0.3556
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "wirft / der herr lasse sin kilchen nitt / der heilig\ngeist lere si ouch / Gaͤben wir alles zuͦ / mitt dem\nzuͦsacz /",
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "geben wir alles zů / mit dem zůſatz / das die\nKilch vns die gloͤubige heyst / nit die vo͂ gloube͂ abtret=\nten ſind /",
+        "b": "das die kilch / vns die gloͤubigen heist / nitt die\nvom glouben abtraͤtten sind / Irrigen gewuͤssen / vnd\nleren der tuͤfel /",
+        "similarity": 0.3556
+      },
+      {
+        "op": "match",
+        "a": "jrrige͂ gewuͤſſen / vn͂ leeren & tuͤffel anhangē / wie\ndie ſind / die ſpyß vnd Ee verbieten / das ſagt ſant Pau=\nlus nit mit wir /",
+        "b": "anhangen / wie die sind / die spiß\nvnd Ee verbieten / Das sagt Sant Paulus / nitt wir / Doch wie fast die christlich kilch Irren moge /",
+        "similarity": 0.5106
+      },
+      {
         "op": "only_a",
-        "a": "**Schlußred.**\nam yvij. Das iſt min lyb welcher für üch gebē wirt/vñ\nnitt wie der ander punct in dißem ſpruch luter/von dem\nertödten lyb/so für das läben der welt geben werden sol/",
+        "a": "doch wie faſt die Chriſtlich Kilch jrrenmoͤge / Sich hieuo͂ iſt vorhin geſagt. Hieruff ſage der Bichtuatter neyn / ſo\nam 38.",
         "b": null,
         "similarity": 0.0
       },
       {
         "op": "match",
-        "a": "dañ min verſtand iſt/das das wort Brot(welches ich ge\nben wird) luter züuerſton/das er vns züessen beuolhen/",
-        "b": "Dis fur das belenn / der wellt / gegelen weidem\nsoll / Dann min verstand ist / Das Das lerd\nerg /(welchel ich geben winrd) luter zuͦ //",
-        "similarity": 0.3721
+        "a": "39. 42. 43 offt er welle / die geſchrifft ligt am tag / dero werden die\nblatt. ſchaͤffly Chriſti volge͂ / wʒ yoch er vn͂ ſyn partyg thůgen.",
+        "b": "Ist\nvorhin gesagt / Hieruf sage der Bichtvatter nein / So offt Er welle / die Schrift ligt am tag / dero\nwerden die Schaͤfli Christi volgen /",
+        "similarity": 0.48
+      },
+      {
+        "op": "match",
+        "a": "Anrüij. tag Jenners. Bichuatter.+\n\n[I]N dem namen Jeſu / Amen. Erſamen erwirdi=\ngen / wyſen / vnd jr all verſamnot froͤmen Chri=\nſten /",
+        "b": "was Joch Er\nvnd sin parth / thuͤgenn / Am xiiij tag Jenners\nAlexius grad / In dem namen Jesu / Amen / Ersamen /",
+        "similarity": 0.3333
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "verstan / Das er vnns zuͦessen / bevolchen vnd / Inscen werde sie sinfleisel / Dan er Je\nsuster nienen brat hat/ geben /",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "vsß welchem\nDann In dem\nEr sinen lyb gemacht / nachnlle er Das brot Inn die hennd / nam vnnd sagt nemennd vnnd essennd /",
+        "b": "erwuͤrdigen / wysen / vnd Ir all versamnot frommen christenn / Gestern hatt Ich fuͤrgehalten / Ettlich spruͤch zuͦ be// waͤren /",
         "similarity": 0.0
       },
       {
         "op": "match",
-        "a": "vnd inſeren werde/ſye sin fleysch/dann er ye sunſt nienen\nbrot hatt geben/vß welchem er sinen lyb gemacht/dann\nin dem Nachtmal/da er das brot in die hend nam vnnd\nsagt:Nemend vnd eſſend/das iſt min lyb/dañ er nit sagt\ndas brot/welches ich geben wird/iſt ein bedüttung mines\nfleyschs/sonders das brot so ich gebē wird/iſt min fleisch/",
-        "b": "das\nist min lyb / Dann ernitt sagt das brett / welches ich geben wird / ist ein beduttung\nmines fleischs / sonnders / Das brot so ich geben /",
-        "similarity": 0.4444
-      },
-      {
-        "op": "match",
-        "a": "Vnd hernach dz ander/so er verheißt für vns gebē wer=\nden/verfacht den troſt/so er sin leben für vns durch den\ntod geben wurd/als die gſchrifft richlich bezüget zun Rö\nmern am v.",
-        "b": "wird / Ist min fleisch vnnd hernach das\nannder / so erverhaset fuͤr vns geteben werden\nverfachn den trost / So er sin leben fir vis\ndurch den tod geben wurd /",
-        "similarity": 0.4308
+        "a": "geſtern hatt ich fuͤr gehalten etlich ſpruͤch\nzůbewaͤren / das die Chriſten menſchen ſchuldig waͤren\nzů hoͤren die gebott der heyligen gemeynen Chriſtlichen\nKilche͂ /",
+        "b": "das die christen menschen / schuldig waͤ// ren / zuͦ hoͤren die gebott der heiligen gemeinen christ// lichen kilchen / Namlich Luce am . x . Der vͤch",
+        "similarity": 0.4906
       },
       {
         "op": "only_a",
-        "a": "cap. zun Corinthern in der erſten Epiſt. am\nxv. Capitel. Dann er ye vß dem brot sinen lyb gemacht\nvnd den sinen jüngern am letſten Nachtmal gebotten/",
+        "a": "namlich Luce am x. cap. Der uͤch hoͤrt / der hoͤrt\nmich / zc. Ward mir verantwurt / mit einer inziehenden\nred /",
         "b": null,
         "similarity": 0.0
       },
       {
         "op": "only_a",
-        "a": "welcher darnach für vns geben solt werden. **Zwingli.**\n[D]Amit dß wortz kampff vermittēt werde/sol er al=\nso mercken/dz glich vor den wortē also ſtat.",
+        "a": "als waͤre das allein den predigern geſagt / die ſelbig\nvßlegung nam ich nit an / wañ mich bedunckt / ſoͤlle man\ndie prediger hoͤren /",
         "b": null,
         "similarity": 0.0
       },
       {
         "op": "only_a",
-        "a": "Ich\nbin das brot/dz läbendig/das da von himel her=\nab komen iſt/welcher von dem Brot eſſen wirt/der wirt\newenklich läben/das nun hie verſtandē werde/wz Chri\nſtus mit dem wort Brott/gewelt habe/so erklärt er sich\nſelbs/mit den nachgendē wortē/καὶ ὁ ἄρτος δὲ ὃν ἐγὼ δώσω vñ\ndas brot aber dz ich üch geben wird/zc.",
+        "a": "ſo ſoͤlle man noch als billich / vnd bil=\nlicher",
         "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_a",
-        "a": "In welche wörtli\nnen man häll vñ merckt/dz er per Epanaphoram/das iſt ein wi\nderholen/hat wellen zeuerſton geben/wz er meinen welle\nSo ij",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "Allß die\ngschrifft richlich bezugett zun Romern / am vͦ cap: zun Chornnthern / In der ersten\nDann er Je vsß\nEpist, am gecap:",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "Dem brott / sinsen lyb gemacht vnnd den\nsinen Jungern / gepotten / wellcher / Darnach\nam lestenn / nacht mall / fuͤr vnns gegeben / sollt werden / igli\nDann der eeenn beupff deruiten",
         "similarity": 0.0
       }
     ]
   },
   "fine": {
-    "similarity": 0.366,
+    "similarity": 0.5286,
     "words": {
-      "a": 302,
-      "b": 168
+      "a": 292,
+      "b": 268
     },
     "segments": [
       {
-        "op": "replace",
-        "a": "Schlußred am yvij Das iſt min lyb welcher für üch gebē wirt vñ nitt wie der ander punct in dißem ſpruch luter von dem ertödten lyb so",
-        "b": "Dis"
-      },
-      {
         "op": "equal",
-        "a": "für das",
-        "b": "fur das"
+        "a": "Die ander",
+        "b": "Die ander"
       },
       {
-        "op": "replace",
-        "a": "läben",
-        "b": "belenn"
-      },
-      {
-        "op": "equal",
-        "a": "der",
-        "b": "der"
-      },
-      {
-        "op": "replace",
-        "a": "welt geben werden sol",
-        "b": "wellt gegelen weidem soll"
-      },
-      {
-        "op": "equal",
-        "a": "dañ min verſtand iſt das das",
-        "b": "Dann min verstand ist Das Das"
-      },
-      {
-        "op": "replace",
-        "a": "wort Brot welches",
-        "b": "lerd erg welchel"
-      },
-      {
-        "op": "equal",
-        "a": "ich",
-        "b": "ich"
-      },
-      {
-        "op": "replace",
-        "a": "ge ben wird",
-        "b": "geben winrd"
-      },
-      {
-        "op": "equal",
-        "a": "luter",
-        "b": "luter"
-      },
-      {
-        "op": "replace",
-        "a": "züuerſton",
-        "b": "zu verstan"
-      },
-      {
-        "op": "equal",
-        "a": "das er",
-        "b": "Das er"
-      },
-      {
-        "op": "replace",
-        "a": "vns züessen beuolhen",
-        "b": "vnns zu essen bevolchen"
-      },
-      {
-        "op": "equal",
-        "a": "vnd",
-        "b": "vnd"
-      },
-      {
-        "op": "replace",
-        "a": "inſeren",
-        "b": "Inscen"
-      },
-      {
-        "op": "equal",
-        "a": "werde",
-        "b": "werde"
-      },
-      {
-        "op": "replace",
-        "a": "ſye sin fleysch",
-        "b": "sie sinfleisel Dan er Je suster nienen brat hat geben vsß welchem"
-      },
-      {
-        "op": "equal",
-        "a": "dann",
-        "b": "Dann"
-      },
-      {
-        "op": "replace",
-        "a": "er ye sunſt nienen brot hatt geben vß welchem",
-        "b": "In dem"
-      },
-      {
-        "op": "equal",
-        "a": "er sinen lyb gemacht",
-        "b": "Er sinen lyb gemacht"
-      },
-      {
-        "op": "replace",
-        "a": "dann in dem Nachtmal da",
-        "b": "nachnlle"
-      },
-      {
-        "op": "equal",
-        "a": "er das brot",
-        "b": "er Das brot"
-      },
-      {
-        "op": "replace",
-        "a": "in",
-        "b": "Inn"
+        "op": "insert",
+        "a": "",
+        "b": "Schlußred Als da sind verbott der spiß der Ee Sundrung der tag etc Souerr damitt"
       },
       {
         "op": "equal",
@@ -232,208 +151,188 @@
       },
       {
         "op": "replace",
-        "a": "hend",
-        "b": "hennd"
+        "a": "ſchrifftgelerten",
+        "b": "gewu ssen so llen gebunden werden Also Ist Es offenbar Als Christus hieß die Schriftgelerten"
       },
       {
         "op": "equal",
-        "a": "nam vnnd sagt",
-        "b": "nam vnnd sagt"
+        "a": "vff dem",
+        "b": "vff dem"
       },
       {
         "op": "replace",
-        "a": "Nemend vnd eſſend",
-        "b": "nemennd vnnd essennd"
+        "a": "ſtůl",
+        "b": "stu l"
       },
       {
         "op": "equal",
-        "a": "das iſt min lyb dañ",
-        "b": "das ist min lyb Dann"
+        "a": "Moyſi ho ren das er",
+        "b": "Moysi ho ren das Er"
       },
       {
         "op": "replace",
-        "a": "er nit",
-        "b": "ernitt"
+        "a": "nit",
+        "b": "nitt"
       },
       {
         "op": "equal",
-        "a": "sagt das",
-        "b": "sagt das"
+        "a": "gemeint",
+        "b": "gemeint"
       },
       {
         "op": "replace",
-        "a": "brot",
-        "b": "brett"
+        "a": "hatt",
+        "b": "hat"
       },
       {
         "op": "equal",
-        "a": "welches ich geben wird iſt ein bedüttung mines",
-        "b": "welches ich geben wird ist ein beduttung mines"
+        "a": "das",
+        "b": "das"
       },
       {
         "op": "replace",
-        "a": "fleyschs sonders",
-        "b": "fleischs sonnders"
+        "a": "ſy",
+        "b": "si"
       },
       {
         "op": "equal",
-        "a": "das brot so ich gebē wird iſt min fleisch",
-        "b": "Das brot so ich geben wird Ist min fleisch"
+        "a": "alles",
+        "b": "alles"
       },
       {
         "op": "replace",
-        "a": "Vnd",
-        "b": "vnnd"
+        "a": "annemen",
+        "b": "anna mmen"
       },
       {
         "op": "equal",
-        "a": "hernach",
-        "b": "hernach"
+        "a": "ſolten das",
+        "b": "solten das"
       },
       {
         "op": "replace",
-        "a": "dz ander",
-        "b": "das annder"
+        "a": "ſy",
+        "b": "si"
       },
       {
         "op": "equal",
-        "a": "so",
-        "b": "so"
+        "a": "lerten er ha tte",
+        "b": "lerten Er ha tte"
       },
       {
         "op": "replace",
-        "a": "er verheißt für",
-        "b": "erverhaset fu r"
+        "a": "ſy",
+        "b": "si"
       },
       {
         "op": "equal",
-        "a": "vns",
-        "b": "vns"
+        "a": "ſunſt vor jr",
+        "b": "sunst vor Ir"
       },
       {
         "op": "replace",
-        "a": "gebē wer den verfacht",
-        "b": "geteben werden verfachn"
+        "a": "leer Matth",
+        "b": "ler Mathei"
       },
       {
         "op": "equal",
-        "a": "den troſt so er sin leben",
-        "b": "den trost So er sin leben"
+        "a": "xvj",
+        "b": "xvj"
       },
       {
         "op": "replace",
-        "a": "für vns",
-        "b": "fir vis"
+        "a": "nit gewarnet ſonder hatt",
+        "b": "nitt gewarnot Sunder hat"
       },
       {
         "op": "equal",
-        "a": "durch den tod geben wurd",
-        "b": "durch den tod geben wurd"
+        "a": "von dem geredt das",
+        "b": "von dem geredt das"
       },
       {
         "op": "replace",
-        "a": "als",
-        "b": "Allß"
+        "a": "ſy vß de geſatz Moyſi leerten",
+        "b": "si vsß dem gesaczt Mosi lerten"
       },
       {
         "op": "equal",
-        "a": "die gſchrifft richlich",
-        "b": "die gschrifft richlich"
+        "a": "das waren ſoliche burdinen das",
+        "b": "das waren soliche burdinen das"
       },
       {
         "op": "replace",
-        "a": "bezüget",
-        "b": "bezugett"
+        "a": "S",
+        "b": "Sant"
       },
       {
         "op": "equal",
-        "a": "zun",
-        "b": "zun"
+        "a": "Peter ſelbs ſagt weder",
+        "b": "Peter selbs sagt weder"
       },
       {
         "op": "replace",
-        "a": "Rö mern",
-        "b": "Romern"
+        "a": "ſy",
+        "b": "si"
       },
       {
         "op": "equal",
-        "a": "am v cap zun",
-        "b": "am v cap zun"
+        "a": "noch jre va tter",
+        "b": "noch Ire va tter"
       },
       {
         "op": "replace",
-        "a": "Corinthern",
-        "b": "Chornnthern"
+        "a": "hetten ſy",
+        "b": "ha tten si"
       },
       {
         "op": "equal",
-        "a": "in der erſten",
-        "b": "In der ersten"
-      },
-      {
-        "op": "insert",
-        "a": "",
-        "b": "Dann er Je vsß"
-      },
-      {
-        "op": "equal",
-        "a": "Epiſt am",
-        "b": "Epist am"
+        "a": "tragen",
+        "b": "tragen"
       },
       {
         "op": "replace",
-        "a": "xv Capitel Dann er ye vß",
-        "b": "gecap"
+        "a": "mo gen Actoꝛu am",
+        "b": "mogen Actorum"
       },
       {
         "op": "equal",
-        "a": "dem",
-        "b": "Dem"
+        "a": "xv Zu",
+        "b": "xv Zu"
       },
       {
         "op": "replace",
-        "a": "brot sinen",
-        "b": "brott sinsen"
+        "a": "letſt",
+        "b": "lest"
       },
       {
         "op": "equal",
-        "a": "lyb gemacht",
-        "b": "lyb gemacht"
+        "a": "das der Bichtuatter mir ſo offt fu",
+        "b": "Das der Bichtvatter mir so offt fu"
       },
       {
         "op": "replace",
-        "a": "vnd",
-        "b": "vnnd"
+        "a": "rwirfft",
+        "b": "r wirft"
       },
       {
         "op": "equal",
-        "a": "den sinen",
-        "b": "den sinen"
+        "a": "der herr laſſe",
+        "b": "der herr lasse"
       },
       {
         "op": "replace",
-        "a": "jüngern",
-        "b": "Jungern gepotten wellcher Darnach"
+        "a": "ſyn",
+        "b": "sin"
       },
       {
         "op": "equal",
-        "a": "am",
-        "b": "am"
+        "a": "Kilchen",
+        "b": "kilchen"
       },
       {
         "op": "replace",
-        "a": "letſten Nachtmal gebotten welcher darnach für vns geben solt",
-        "b": "lestenn nacht mall fu r vnns gegeben sollt"
-      },
-      {
-        "op": "equal",
-        "a": "werden",
-        "b": "werden"
-      },
-      {
-        "op": "replace",
-        "a": "Zwingli D Amit dß wortz kampff vermittēt werde sol er al so mercken dz glich vor den wortē also ſtat Ich bin das brot dz läbendig das da von himel her ab komen iſt welcher von dem Brot eſſen wirt",
-        "b": "igli Dann"
+        "a": "nit",
+        "b": "nitt"
       },
       {
         "op": "equal",
@@ -442,11 +341,281 @@
       },
       {
         "op": "replace",
-        "a": "wirt ewenklich läben das nun hie verſtandē werde wz Chri ſtus mit dem wort Brott gewelt habe so erklärt er sich ſelbs mit den nachgendē wortē καὶ ὁ ἄρτος δὲ ὃν ἐγὼ δώσω vñ das brot aber dz ich üch geben wird zc In welche wörtli nen man häll vñ merckt dz er per Epanaphoram das iſt ein wi derholen hat wellen zeuerſton geben wz er meinen welle So ij",
-        "b": "eeenn beupff deruiten"
+        "a": "heylig geyſt leere ſy",
+        "b": "heilig geist lere si"
+      },
+      {
+        "op": "equal",
+        "a": "ouch",
+        "b": "ouch"
+      },
+      {
+        "op": "replace",
+        "a": "geben",
+        "b": "Ga ben"
+      },
+      {
+        "op": "equal",
+        "a": "wir alles zů",
+        "b": "wir alles zu"
+      },
+      {
+        "op": "replace",
+        "a": "mit",
+        "b": "mitt"
+      },
+      {
+        "op": "equal",
+        "a": "dem",
+        "b": "dem"
+      },
+      {
+        "op": "replace",
+        "a": "zůſatz",
+        "b": "zu sacz"
+      },
+      {
+        "op": "equal",
+        "a": "das die Kilch vns die glo",
+        "b": "das die kilch vns die glo"
+      },
+      {
+        "op": "replace",
+        "a": "ubige heyst nit",
+        "b": "ubigen heist nitt"
+      },
+      {
+        "op": "equal",
+        "a": "die",
+        "b": "die"
+      },
+      {
+        "op": "replace",
+        "a": "vo gloube abtret ten",
+        "b": "vom glouben abtra tten"
+      },
+      {
+        "op": "equal",
+        "a": "ſind",
+        "b": "sind"
+      },
+      {
+        "op": "replace",
+        "a": "jrrige",
+        "b": "Irrigen"
+      },
+      {
+        "op": "equal",
+        "a": "gewu ſſen",
+        "b": "gewu ssen"
+      },
+      {
+        "op": "replace",
+        "a": "vn leeren",
+        "b": "vnd leren der"
+      },
+      {
+        "op": "equal",
+        "a": "tu",
+        "b": "tu"
+      },
+      {
+        "op": "replace",
+        "a": "ffel",
+        "b": "fel"
+      },
+      {
+        "op": "equal",
+        "a": "anhangē wie die ſind die",
+        "b": "anhangen wie die sind die"
+      },
+      {
+        "op": "replace",
+        "a": "ſpyß",
+        "b": "spiß"
+      },
+      {
+        "op": "equal",
+        "a": "vnd Ee verbieten das ſagt ſant",
+        "b": "vnd Ee verbieten Das sagt Sant"
+      },
+      {
+        "op": "replace",
+        "a": "Pau lus nit mit",
+        "b": "Paulus nitt"
+      },
+      {
+        "op": "equal",
+        "a": "wir doch wie faſt die Chriſtlich Kilch",
+        "b": "wir Doch wie fast die christlich kilch"
+      },
+      {
+        "op": "replace",
+        "a": "jrrenmo ge Sich hieuo",
+        "b": "Irren moge"
+      },
+      {
+        "op": "equal",
+        "a": "iſt vorhin geſagt",
+        "b": "Ist vorhin gesagt"
+      },
+      {
+        "op": "replace",
+        "a": "Hieruff",
+        "b": "Hieruf"
+      },
+      {
+        "op": "equal",
+        "a": "ſage der Bichtuatter",
+        "b": "sage der Bichtvatter"
+      },
+      {
+        "op": "replace",
+        "a": "neyn",
+        "b": "nein"
+      },
+      {
+        "op": "equal",
+        "a": "ſo",
+        "b": "So"
+      },
+      {
+        "op": "delete",
+        "a": "am 38 39 42 43",
+        "b": ""
+      },
+      {
+        "op": "equal",
+        "a": "offt er welle die",
+        "b": "offt Er welle die"
+      },
+      {
+        "op": "replace",
+        "a": "geſchrifft",
+        "b": "Schrift"
+      },
+      {
+        "op": "equal",
+        "a": "ligt am tag dero werden die",
+        "b": "ligt am tag dero werden die"
+      },
+      {
+        "op": "delete",
+        "a": "blatt",
+        "b": ""
+      },
+      {
+        "op": "equal",
+        "a": "ſcha",
+        "b": "Scha"
+      },
+      {
+        "op": "replace",
+        "a": "ffly",
+        "b": "fli"
+      },
+      {
+        "op": "equal",
+        "a": "Chriſti",
+        "b": "Christi"
+      },
+      {
+        "op": "replace",
+        "a": "volge wʒ yoch",
+        "b": "volgen was Joch"
+      },
+      {
+        "op": "equal",
+        "a": "er",
+        "b": "Er"
+      },
+      {
+        "op": "replace",
+        "a": "vn ſyn partyg thůgen Anrüij",
+        "b": "vnd sin parth thu genn Am xiiij"
+      },
+      {
+        "op": "equal",
+        "a": "tag Jenners",
+        "b": "tag Jenners"
+      },
+      {
+        "op": "replace",
+        "a": "Bichuatter I N",
+        "b": "Alexius grad In"
+      },
+      {
+        "op": "equal",
+        "a": "dem namen Jeſu Amen Erſamen",
+        "b": "dem namen Jesu Amen Ersamen"
+      },
+      {
+        "op": "replace",
+        "a": "erwirdi gen",
+        "b": "erwu rdigen"
+      },
+      {
+        "op": "equal",
+        "a": "wyſen vnd jr all verſamnot",
+        "b": "wysen vnd Ir all versamnot"
+      },
+      {
+        "op": "replace",
+        "a": "fro men Chri ſten",
+        "b": "frommen christenn"
+      },
+      {
+        "op": "equal",
+        "a": "geſtern hatt ich fu",
+        "b": "Gestern hatt Ich fu"
+      },
+      {
+        "op": "replace",
+        "a": "r gehalten etlich",
+        "b": "rgehalten Ettlich"
+      },
+      {
+        "op": "equal",
+        "a": "ſpru ch",
+        "b": "spru ch"
+      },
+      {
+        "op": "replace",
+        "a": "zůbewa",
+        "b": "zu be wa"
+      },
+      {
+        "op": "equal",
+        "a": "ren das die Chriſten menſchen ſchuldig wa ren zů ho ren die gebott der",
+        "b": "ren das die christen menschen schuldig wa ren zu ho ren die gebott der"
+      },
+      {
+        "op": "replace",
+        "a": "heyligen gemeynen Chriſtlichen Kilche",
+        "b": "heiligen gemeinen christ lichen kilchen"
+      },
+      {
+        "op": "equal",
+        "a": "namlich Luce am x",
+        "b": "Namlich Luce am x"
+      },
+      {
+        "op": "delete",
+        "a": "cap",
+        "b": ""
+      },
+      {
+        "op": "equal",
+        "a": "Der u ch",
+        "b": "Der v ch"
+      },
+      {
+        "op": "delete",
+        "a": "ho rt der ho rt mich zc Ward mir verantwurt mit einer inziehenden red als wa re das allein den predigern geſagt die ſelbig vßlegung nam ich nit an wañ mich bedunckt ſo lle man die prediger ho ren ſo ſo lle man noch als billich vnd bil licher",
+        "b": ""
       }
     ],
-    "ops": 34,
+    "ops": 48,
     "truncated": false
   }
 }

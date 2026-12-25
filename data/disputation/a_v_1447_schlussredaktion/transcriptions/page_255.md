@@ -1,27 +1,25 @@
 # Seite 255
 
-alein vnd die monschit alem vnnd d
-gahat vnnd moͤnschat / mit einanderen verent
-in Christo / nun ies frag ich ob Christus
-nach der gothet allein angenomen / sy / ein honpl
-der Christenlichen kilch / oder nach Der
-monscheit allein oder allß die gotheit vnnd
-moͤnscheit verent in einfr Peisen /
-wingly
-Cristus Jefir brugr get vndnaith
-dorung erouch Christus Jefus heaist Ist
+allein / vnnd die moͤnscheit allein / vnnd die
+gotheit vnnd moͤnscheit / mit einandern vereint
+in Christo / nun ietz frag ich / ob Christus
+nach der gotheit allein / angenomen / sy / ein houpt
+Der Christenlichen kilch / oder nach Der
+moͤnscheit allein / oder allß die gotheit vnnd
+moͤnscheit vereint in einer person / etc
+Zwingly
+Christus Jesus warer got vnnd moͤnsch
+Dorumb er ouch Christus Jesus heißt / Ist
 nach beiden naturen / ein houpt der christen //
-lichen krchen / mit der erlicrung Das
-er nach der goͤttheit fuͤrnemlich vnnd eigent //
-lich / Das wesen aller dingen ist / vnnd
-nach der moͤnscheit / Das bezalet / getodt
-Iffer Das die goͤttlich gerechtigkit / mit
-gerechtig vns versunt hat / bedarff nit gschiff
-Das
-beruff daruber zuͦ kundt schafft
-2
-ganz Emangelion Johannis vnnd die Epister
-zun Hebregern / fuͤrnemlich fur adre gschaigt
-Damell schatt
-Das Cchrists ein lone get vnd mnstch
-sy ein houpt der Cchristenlichen kichen Is
+lichen kilchen / mit der erlutrung Das
+er nach der goͤttheit furnemlich vnnd eigent //
+lich Das wesen aller dingen ist / vnnd
+nach der moͤnscheit / Das bezalet / getoͤdt
+opffer Das die goͤttlich gerechtigkeit / mit
+gerechtig vns versuͤnt hat / bedarff nit gschrifft
+beruͤff daruber zuͦ kundtschafft Das
+gantz Euangelion Johannis vnnd Die Epistell
+zun Hebreern / furnemlich fur anndre gschrifft
+Daniell schatt
+Das Christus ein warer got vnnd moͤnsch
+sy / ein houpt der Christenlichen kilchen . Ist

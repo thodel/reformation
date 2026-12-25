@@ -1,35 +1,31 @@
 # Seite 369
 
-grief ist, der uß Löttingen nater, usß
-welchen aller wer verstand, selig, etc.
-verſachenn
-mit
-weder sin, der episcopum
-lichen mensch deß libs, ehrs, handen, erlichs
-von Flischlichen urtel och stand dann
-fleisslich, was zuͦ treffen, innem ein sin
-ein
-gesessen, wie er in sin fleisch nitt
-zu essen , darum ander vil stahn vel
-ander überantwurffte, dotten, eroffnet in
-durchgang deß roten luters. In spesung deß
-Heinrichen und ander wunderwörter.
-durch den Moser pmässer, sol au der
-oder bedů tung des lybs Chriſti nutzlich
-sin, wiewil mer das wesen, das
-das dadurch bedůtet werde ſoll an jm ſelber/
-Iam Christo mitt allm glosse, liplich,
-geist und glouben gauders ouch gekreyget.
-vnſer ſůnd Bezalin̄d/ vnfrůchtbar iſt. Der
-ouch über diſen ſpruch/ es ein erklärung
-iſt/ die der geſchrifft alſo zůgegen ſin
-ſin moͤchte/ durch welches lyplichs anrůrē/
-unndt betragend geist, die usserß gerungen
-werdē. Solt nun des lyb oder fleyſch on nůtz ſin/
-dem
-der usß der helg geist erpfangen, in dem
-alle volkhmecht der gottesrat, hat gewonlich
-tregt vff im diſen verſtand: thůt es
-da mansch, geistlich, das ist, so es im
-beywardet, so ist es guͦt und muͦß
-Den wol der künst mäget uffgeren.
+geist ist der vns läbendig macht / vsß
+welichem allem wir verstand Soliches
+nitt verfachen verfachen / oder zuͦ wider sin / der lip //
+lichen niesung deß libs Christi Christi sonder sölichs
+von fleischlichem vrteil oder verstand dann
+fleischlich was zuͦ zwifflen / Inn ein sun sin
+Josephs / wie er Im Inen / sin fleisch möcht gen
+zuͦ essen / der in anderen vil sachen vil
+andere v̈bernatürliche daten / eroffnet / In
+durchgang deß roten mers In spisung deß
+himelbrots vnd ander wunderwerckung
+durch den Moisen vermässen / Sol nun / die
+figur oder bedütung deß libs Christi nutzlich oder
+guͦt sin / wievil mer das wesen / das
+dardurch bedüten werden sol / an im selber /
+Dann Christus nitt allein genossen / liplich one
+geist vnd glouben sonders ouch gekrützgett
+vnser sünd betzalend / vnfruchtbar ist / Der /
+glichen ouch v̈ber diser spruch es ein erclärung
+ist / Die der gschrifft also zuͦgegen sin
+möchte Durch weliches liplichs anrüren
+mitt biwesenden geist / die vssetzigen gereinget
+worden / Solt nun deß lib oder fleisch vnnütz sin
+der vsß dem helgen geist empfangen In der dem /
+alle vollkomenheit der gottheit hatt gewonet / Coloss. 2. /
+tregt vff im Disen verstand / duͦt es
+der mentsch geistlich / Das ist so ers Im
+heryn duͦt / so ist es guͦt / vnd / nutzlich
+Dan wie die kunst machett vffgeblasen

@@ -1,33 +1,30 @@
 # Seite 372
 
-3
-tod geben, Coch wilIhhieren
-zuff wellichem wortt Matther
-der atrte
-Min herr pharrer
-Hafften wölle / vnnd sich daruff lassen /
+In tod geben / doch wil Ich hoͤren
+uff wellichem wortt Matthei
+oder Luce / Min Herr Pfarrer
+hafften woͤlle / vnnd sich daruff lassen /
 woͤlle /
-farrer von Sant Ballen
-As den erftn sürtrag / mins hirn
-octors warndn ich schrchtrag /
-von wort San aient / Orkennen
-alle Cristanliche geberttn / das
-wrort Sanamentiin / die wort des
-nacht mals / weden sterckern nochschwoͤchen
-icleen/
-flarer oderluͤtter / machen / den rechtt
-namen aber / wie es ouch der Pauleh
-eist / Sol es heissen ommmib / das
-gemeinschafft wie es ouchtettren
-die altte geheisse haben, Ab er ob
-den wortten, wie es gehrisse werde /
-wil Ich nigh dehein wortstryt
-begaben, Alloi uff das / die wertt
-en verstand / unnd sen / alls si
-litt mittbringen / dan wol er //
-ken Ich min Herr doctor, vnnd
+Pfarrer von Sant Gallen /
+Uff den ersten fuͤrtrag / mins Herrn
+doctors warum Ich schuͤchen trag /
+vom wort Sacrament / Erkennen
+alle Cristanliche gelertten / das
+wort Sacramentum / die wort des
+nachtmals / weder sterckern noch schwoͤchern
+klarer oder lutterer dunckler machen / den rechten
+namen aber / wie es ouch der Paulus
+heißt / Sol es heissen communio / das
+Ist gemeinschafft / wie es ouch ettwen
+die altten geheissen haben / Aber ob
+den wortten / wie es geheissen werde /
+wil Ich mich In dehein wortstryt
+begeben / Allein uff das / die wortt
+den verstand / unnd sinn / alls si
+lutten mittbringen / dann wol er //
+kenn Ich min Herr doctor / vnnd
 alle sine glychverstaͤndig / die Sa //
-rament nit wöllen zuͦmeren / wölche
-aberste er / vn verer sg Ich nermals
-In finen ußge sd bchern sonhne
-gibt gelaͤsen hab / das schber / nin
+crament nit woͤllen zuͦuneren / woͤlche
+oberste er / und vererung / Ich mermals
+In sinen ußgangen buͤchern / so er Inen
+gibt gelaͤsen hab / das sich aber / min

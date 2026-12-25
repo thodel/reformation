@@ -1,42 +1,29 @@
 # Seite 169
 
-das goͤttlich wortt mag niomer
-mer faͤlen /h
-glyche wys Saltt
-ouch einer en hirt genant wurdt
-die anin dren ossch allse
-rrt nitt / dandas /
-so genampt werden / v
-Erutl
-Ichden
-o doch ei einiger hirt der Herr
-esus Cristus Jne ewikeyt
-erchtoldus
-Hören Frommen Cr essten / dar
-bevelch gottes / der Amptennhalb siner
-kiͤlchn usß der ersten Eppistell / zu
-n
-honntern an
-sen /
-s sind mancherley gabe, Es
-Ist aber ein geis / von den
-die gaben fliessen /
-m
-nancher ley simpter / Es
-Aber ei Her
-kilch
-ifften
-s sand mancherley
-s Ist aber ein gutt /
-ser da wurckt alle durg
-In Je derman / da verstat
-merg
-Bich / das alle Aörupter
-werdn / schon gew alt gerh ampt/
-niit dan denstbar keotin susd /
-vn nitt herschugn / dan der
-eilig patrus spilcht / in der
-ersten Eppistell / Am
-uten Cappittell /
-weyden die Herd Cristi die
-„
+das goͤttlich wortt / mag niemer
+mer faͤlen / Zuͦglycher wyß So alls
+ouch einer ein hirt genant wuͤrdt /
+Irrt nitt / dann das ob schon die anndren ouch allso noch mer hirtten
+So genampt werden / vnnd Ich der
+So doch ein einiger hirt der Herr
+Jesus Cristus In ewikeyt Ist /
+Berchtoldus
+Hoͤren frommen Cristen / den
+beuelch gottes / der aͤmpternhalb siner
+kilchen usß der ersten Eppistell / zuͦ
+den Chorintern am xijten /
+Es sind mancherley gaben / Es
+sin Ist aber ein geist / von den
+die gaben fliessen / Es sind
+mancherley aͤmpter / Es Ist
+aber ein her / Es sind mancherley
+kilchen kraͤfften / Es Ist aber ein gott /
+der da wuͤrckt alle ding
+In Jedermann / da verstat
+mencklich / das alle Aͤmpter
+werden / Joch schon gewalt genampt /
+nut dann dienstbarkeiten sind /
+unnd nitt herschungen / dann der
+heilig Petrus spricht / In der
+ersten Eppistell / am vten Cappittell /
+weyden die herd Cristi die

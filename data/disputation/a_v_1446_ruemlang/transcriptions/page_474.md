@@ -1,42 +1,36 @@
 # Seite 474
 
-pudico spem, 1 Cor. 6. Wüßend ir nit
-das, wie der Engel urteilen wurdend, hand imm
-Der engel sänliser gvater , wie ich nachand
-gwalt der so über si urteilen werden.
-buß. Der spruch angesechen
-ussen haben züche sitz nitt .
-darinn des den engel zegeben werd.
-Aber vil und des der engel, einem och ettwas
-verkündt und so kreffigklich widermaiß und lan
-was der menssz handt gott so hat gott dawil
-er von dem engel bewegt worden ist und also :
-erlang die barntschützcker gottes. Der erst
-also, darus so der vyt der spruch gar nitt.
-dann witer ouch hinab, vilgt, das gott den
-neisß wol, abslos und bemelt der Engel, das
-besser im paterium in omnibus erit. Mit sinem dienst und stat
-änglyung werde , darin das sezt hab gseinen im pf ich sind gnädig
-Uli, verletzt, so ist der studer gehept, doch
-Das der spruch gab nach einer liegē
-bstands wol ich derglichen einander hausfüren
-Gros, 1. jar also gschriben, das der engel son
-anfocht und spiessen, hör der scharen, wie
-lang erbánest die ditz mitt , über denijalem
-und der stett huͦwa. Weid, weliche die ersuͦmen
-biss und das ist ian das zo jar und der
-gen antwürtet oder engel, der in mir redt,
-guͦte und trostliche worten. Her hand wir aber
-koufsch, das die Engel mögend, für uns
-S.
-Diser spruch Bahrer ist von
-Schuleristen, ouch mitt pfauch, es sampt
-mitt dan das den engel gebeten , hab
-So stat
-habe
-et
-im
-1549.
-2
-vist
-Girchſtab
+S. paulus spricht. 1 Cor. 6. Wüssend ir nitt
+das wir die engel vrteilen werdend / hand nun
+die engel sömlichen gwalt / wie vil mer hand
+gwalt die so über si vrteilen werden /
+Huschin /
+Der spruch angezogen vß Job / zücht sich nitt
+dahin das dem engel zuͦgeben werd / bitt oder fürbitt /
+aber vil me das der engel erman oder ettwas
+verkünde / vnd so krefftigklich vnderwiß vnd ler
+das der mentsch harnach gott den herren bitt diewil
+er von dem engel bewegt worden ist vnd also
+erlang die barmhertzikeit gottes / Der text heist
+also / Darumb so dient üch der spruch gar nitt /
+dann witer ouch hernach volgt das gott dem
+mentschen wil nachlasen vnd bevilt dem engel / das
+er inn erlöß mitt sinem dienst / alß wir im psalmen Angelis suis mandavit de te / vnd stat
+darbi / dann ich hab gfunden / in dem ich im im gnädig
+bin / Nemlich so sich der sünder bekert / das
+Buͦchstab /
+Das der spruch Job nach minem fürgeben
+bstande wil ich derglichen ein andern herinfüren
+Zach. 1. stat also gschriben / das der engel gotz
+anfacht / vnd spricht / herr der scharen / wie
+lang erbarmest du dich / nitt / über Jerusalem
+vnd die stett Juda / wider weliche du erzürnt
+bist / vnd das ist ietz das 70. jar vnd der
+herr antwürtet dem engel / der in mir redet
+guͦte vnd trostliche wort / hie hand wir aber
+kontschafft das die engel mögend / für vns
+bitten /
+Huschin /
+Diser spruch Zacharie / ist vom
+Schulmeister ouch nitt verstanden / es stat
+nitt da das der engel gebetet / hab so stat

@@ -1,49 +1,40 @@
 # Seite 62
 
-4
-Marttius Batzer /
-Herr lere unns suchen dae
-De
-denherget
-sin willen und warheyt / I mitt luttren
+Martinus / Butzer /
+Der Herr lere vnns suͦchen / den
+Sin willen vnnd vnnd warheyt / luttrem herzen mitt luttrem
 herzen /
-sßallen angezognen Spruchen / da hatt
-der Bychtwatter / nitt wytters bewartt /
-den das Sant Petter / ein fur //
-träffenlicher diener / des Euangeli /
-unnd gar dehem houpt gewäsen ist /
-darnd begenen wies noch hutt by tag
-Schnifft, die Petrum zum Houpt
-mache, / die kilch leren / mer hatt dehe
-appostell iir kondt, ist der kilchen
-diener sin / unnd nitt houpt /
-Bychtvatter
-t Martti Burer / hatt zum
-aller ersten anzogen / Ich hab dem
-Spruch, des ersten buche der künig
-en gestern verantwurtt /
-m x
-huͤtt wider anzogen / darzu sag Ich
-nitt anhogen hab
-denselben Spruch gestric
-Das Ich
-ber das geste zuhlassen, durch inn
-hgemelldett
-beschechen hab abes ein antwurtt
-zubergiren, / durch
-Nün Jch
-uff zuͦgeben
+Vsß allen angezognen Spruchen / da hatt
+der Bychtuatter / nitt wytters bewaͤrtt /
+denn das Sant Petter / ein fur //
+traͤffenlicher diener / des Euuangely /
+vnnd gar dehein houpt gewaͤsen Ist /
+darumm begeren wir noch hutt by tag
+Schrifft / die Petrum zum houpt
+mache / die kilch leren / mer hatt dehein
+Appostell nie koͤndt / Ist der kilchen
+diener sin / vnnd nitt houpt /
+Bychtuatter /
+Her Martti Buzer / hatt zum
+aller ersten anzogen / Ich hab den
+Spruch / des ersten buͦchs der kuͤnig
+Am xv ten gestern verantwurtt /
+hutt wider anzogen / darzuͦ sag Ich /
+das Ich denselben Spruch nitt anzogen / hab /
+aber gemelldott / das gesterig gestrig zuͦlassen / durch Inn
+beschechen hab aber ein antwurtt
+uff zuͦgeben / zuͦbewaͤren / durch
+Nun Jetz
 zum
-das shat
-heitteren
 anndren
 das er
-Petrus, den houpt der kilchen sye
-begertt
-da vermein Ich im sye gemug beschechen
+begertt /
 vnnd
 mich
-So Ich bewart hab, Das Sant Pebe
 tringt
 darbringen
-unnd zubewaͤren
+vnnd zuͦbewaͤren
+ein heitteren Spruch Text / das houpt
+Petrus / Ein houpt der kilchen sye /
+da vermein Ich Imm sye genuͦg beschechen
+So Ich bewaͤrt hab / das Sant Pette

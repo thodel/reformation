@@ -1,51 +1,36 @@
 # Seite 538
 
-wider oder gstan minem astund sonder under der gnad
-Dem dogmatischen ist nun ein schrifften gwesen zuͦ Christo
-so in Egre komen ist, so dorffen wir deß
-Schulfürers , nimme sonder werbtmüſend umb der
-einigen gnad gottes Dero werff verſichert worden
-gütz, so glouben und so der gloub allem von
-gottes guͦst, dz sy do bi und wyder geist gottes ist,
-Da ist fürheitt 2 dormühez so volgt , das der geist
-und Constenz, für ist, die do sind in Christo dest mer
-wellend her Allwegen verstanden werden, das wir nitt redend,
-von den glust und inen. Die der mentsch summen
-nachtschuldig ist, wer red, allem von den glerten, der
-man Seerlichn , vatterhalb der glouber , der convieurs
-zeheffen, och seligkheit verlangen, gen hatt, hiefür
-Seren, das Galeum 3. gstriben ist, ecclesiastus ist vor
-für uns, was für min, dann der ersteller daselbs der
-dorath verheissen, sunder er unsern schryben
-Versprechenheit
-so glouben von hand, do rehter dann
-die gelypt von dann Salomon rett, das uff den palmen
-han, wie ich hatt, die den ab uff zerli gelypt
-dienen , ✳ bi vns aber er wir nun ander glühr habend weder
-den ein g glouben, dann wir fry sind, wie es erist,
-so vernamen uns der pfer, mit anderster wider siend
-wir warlich Egre ꝫ glouben, so soͤllend wir ouch
-christlich leben, dann ouch unser eltern, elich, deßins
-Utz nüsse anders zuͦ andern so er spreche, das
-wie mich min vatter gert hatt und ich nach dem
-willen deß vatters lib. Also ouch welicher nutz
-das ist uff mich vermuͦter, belang mir, wz leben
-Des glust Paulus swert, nitt weder uns, dann Paulus
-hatt umb der schwager wellen sech glichvett ein glauprosch
-wolfart Irßab, von Jenyßen (damitt der schwertzen
-mitt ain, so gross, acht tusen, es im hett, lii in aͤch
-an 21 eigentlich gemerckt, wen der spurg
-haben .
-sie e
-S.
-S.
-ein
-ein
-kommen .
-worden .
-gliches
-laugnen .
-von seinem
-18.
-seines
-das
+under dem gsatz nimma sind sonder under der gnad
+dann das gsatz ist nun ein schuͦlfürer gwesen zuͦ Christo
+so nun Christus kommen ist so dörffen wir deß
+schuͦlfürers nimma sonder wir benügend uns der
+einigen gnad gottes dero wir versichert werden
+durch den glouben / und so der gloub / allein von
+gottes geist kumpt Jo. 6. und wo der geist gottes ist /
+da ist friheit 2 Corinth. 3. so volgt / das dero geist
+und conscientz fri ist / die do sind in Christo Jesu / wir
+wellend hie allweg verstanden werden das wir nitt redend /
+von der glüpt und trüw / die der mentsch sinem
+nechsten schuldig ist / wir reden allein von den glüpten die
+man irrlichen / usserthalb dem glouben / der concientz
+zehelffen oder seligkeit zeerlangen / getan hatt / hiehär
+dient das Gal. 3 gschriben ist / Ecclesiaste 5. ist me
+für uns weder für inn inn / dann er schilt daselbst die
+dorechten verheisung / nun sind ie unsere glüpt oder verheisungen
+die wir ussert usserthalb dem glouben tan hand dorechter dann
+die glüpt von denen Salomon rett / das uß dem psalmen
+harin wirt zogen hatt bi den alten uff irerlei glüpte
+dient / bi uns aber so wir kein ander glüpt habend / weder
+den einigen glouben / dann wir frig sind / wie ghört ist /
+so vermanet uns der prophet. nützit anderst / weder siend
+wir warlich Christen im glouben so söllend wir ouch
+christenlich leben / dann ouch unser herr Christus Jesus
+uns nützit anders zuͦ muͦtet so er spricht Jo. 6.
+wie mich min vatter gsent hatt und ich nach dem
+willen deß vatters leb / also ouch welicher mich isset
+das ist uff mich vertrüwt / sol ouch mir nach leben /
+das glüpt Pauli stritet nitt wider uns dann Paulus
+hatt umb der schwachen willen sich glichnett ein glüpt oder
+walfart zehaben gegen gen Jerusalem / damitt die schwachen
+nitt ein so groß abschüchen ab im hetten alß in Actis
+am 21 eigentlich gemerckt wirt / der spruch /

@@ -1,29 +1,29 @@
 # Seite 668
 
-belib Ich,
-as die usswaͤdig histennsstouch ein
-kaͤrker genampt mog werden / schlach Ich aitt
-ab / das worttli kaͤrker / aber statt nitt
+belib Ich /
+Das die usßwaͤndig Fisternusß ouch ein
+kaͤrker genampt mog werden / schlach Ich nitt
+ab / das worttli kaͤrker / aber / statt nitt
 darby
-Hrolampadinns
-er vorstend der Schrifft Ist dar/
-gethan / darby wir es lassen biliben
-harrer von Appazell /
-Di haben / aͦ Hiegun / an er / wir der
-küng danid / gesundett hatt / alls Jm der
-prophet Nathan anzigt / hatt er ruͤw / vnnd
-lyd / unb sine Suͤnd / vnnd wuͤrden im von gott
-nachgelassen / dmn er sprach Ich hab gesun //
-dott dem Herrn / vnnd erkandt sie sund /
-Autzdesternuͤnder / mußst sin sund bezalt
-unnd gestrafft werden / dann sin dun / muͤsst
-darub staben / umb die sund des vatters
-Alls der prophet sprach / der herr hatt/
-din Sund / uff/ einandrten gelegt / da saͤchen
-Ir / das gott by wyl / de schulld nachlatt / vnnd
-denocht ein straff / nachin vollgett /4
-Wiewol Cristus / 8 genuͦg fur unns than
+Ecolampadius
+Der verstand der Schrifft Ist dar //
+gethan / darby wir es lassen beliben
+Pfarrer von Appazell /
+Wir haben 2o Regum / am 12 / wie der
+kuͤng dauid / gesundott hatt / Alls Im der
+prophet Nathan anzoͤigt / hatt er ruͤw / vnnd
+leyd / vmb sine Suͤnd / vnnd wuͤrden Im von gott
+nachgelassen / dann er sprach Ich hab gesun //
+dott dem herren / vnnd erkandt sine sund /
+Nutzdesterminder / muͦsßt sin sund bezalt
+vnnd gestrafft werden / dann sin Sun / muͦsßt
+darumb sterben / vmb die sund des vatters /
+Alls der prophet sprach / der herr hatt /
+din Sund / uff einandren gelegt / da saͤchen
+Ir / das gott by wyl / die schulld nachlatt / vnnd
+dennocht ein straff / nachhin vollgott / etc.
+Wiewol Cristus / genuͦg fur vnns than
 hatt / fur die Sund der gantzen wellt /
-Noch werdent ettlich verdampt s Er hatt
+Noch werdent ettlich verdampt etc. Er hatt
 ouch die Erbsund hingenommen / Noch
-muͤß man die kind thouffen / oder si
+muͦß man die kind thouffen / oder si

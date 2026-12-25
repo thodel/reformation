@@ -1,36 +1,36 @@
 # Seite 226
 
-bedarff nitt schrifft / Beruff daruben zuͦ
-kuntschafft / das gantz Enangelum
-Johanis / vnnd die Eppistell zu den
-ebrerrn / fürnämlich für aunder
-schrifften/
-chatt /
-Es hatt an en antwi dDas Cristu
-warer gott / unnd montsch syeein houpt
-der Cristenlichen kilchen / ist recht / aber
-das wörttli einig mag die red nitt erlyden
-wen nach der gottheyt / So Jst er einig / mitt
-gott dem vatter / vnnd vem heiligen geist / das
-sind mn dry personen / das ist gett der vatter /
+bedarff nitt schrifft / Beruͦff daruber zuͦ
+kuntschafft / das gantz Euangelium
+Johannis / vnnd die Eppistell zuͦ den
+Hebreern / furnaͤmlich fur annder
+Schrifften /
+Schatt /
+Es hatt min antwu das Cristus
+warer gott / vnnd moͤntsch / sye ein houpt
+der Cristanlichen kilchen / ist recht / aber
+das woͤrttli einig mag die red nitt erlyden /
+wenn nach der gottheyt / So ist er einig / mitt
+gott dem vatter / vnnd dem heiligen geist / das
+sind nun dry personen / das ist gott der vatter /
 Gott der Sun / gott der heilig geist / die dry
-sind das recht waͤserlich heupt / der Cristenloch
-kilch / die dasselbig regieren / dabendig machen
-in leber behalttenn / vnnd das heilged
-darun mag nitt gesagt werden / das Cristus
-sye das einig houpt / aber wol das houͦpt
-der Cist luch kolchn / mitt gett dem
-vatter unnd get den heiligen geust /
-wingli /
-er guͦtt herr erkendt noch nitt das
-ob glych dry personn in der gottheyt
-sind / die dry persomenuittdestmder Ein
-einiger gott sye/ vnnd das / so von dem
-watter geredt wuͤrdt / oder von Sur / oder
-vom heiligen geist / mitz destminder vnnden
-ettlichs person / der einig gott verstandwuͤrdt
-da nitt nott Jst lan ger darvon zusagen /
-dann es gar spoͤttlich waͤre / das man Ine
-der loblichen disputation / liesse solche arg //
-waͤnige arguͤment machen / die da / unn //
-derstunden die einigen einikeyt / des ehfn
+sind das recht waͤsenlich houpt / der Cristanlichen
+kilch / die dasselbig regieren / laͤbendig machen /
+in leben behaltten / vnnd das heilgend /
+darumm mag nitt gesagt werden / das Cristus
+sye das einig houpt / aber wol das houpt
+der Cristanlichen kilchen / mitt gott dem
+vatter vnnd got dem heiligen geist /
+Zwingli /
+Der guͦtt herr erkendt noch nitt / das
+ob glych dry personen in der gottheyt
+sind / die dry personen nitt destminder / Ein
+einiger gott sye / vnnd das / so von dem
+vatter geredt wuͤrdt / oder vom Sun / oder
+vom heiligen geist / nitz destminder vnnder
+Jettlichs person / der einig gott verstanden wuͤrdt /
+da nitt nott ist laͤnger daruon zuͦsagen /
+dann es gar spoͤttlich waͤre / das man in
+der loblichen disputation / liesse solche arg//
+waͤnige Argument machen / die da / vnn//
+derstunden die einigen einikeyt / des

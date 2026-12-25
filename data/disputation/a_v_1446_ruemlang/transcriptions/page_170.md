@@ -1,57 +1,32 @@
 # Seite 170
 
-Der im billich werden soll, unser ja mer gottliche warheit
-zu widerfechten , war ists Christus nach der mentschafft
-Ist erst erhoͤhett, werd nachdem er sich in den tod gedruntigett.
-hatt phäliß 2. Gott sind aber alle künfftige dings gegenwirtig
-und wie er die sinen alle erwelt hatt, er der welt grund
-gelegt ward Ephas : 1. Also Ist im der tod sind sum̄s ancken
-allweg gegenwirtig gewesen, deshalb er Adam, aber
-ſin gůten
-und alle heiligen so von anfangs er gewesen . ✳ für
-S.
-und sin gůten geist verlichen hatt und durch den glouben
-glich wie uns lëbendig gemachen , aber inen schon nitt
-ſo wyt die geheimnuſſen ſiner gůte geoffenbart hat
-Darum der Senger an gſchrifft redt/ das die Kilch gottes/
-vor der zukunfft Christi nit also liblendig gemacht sey.
-wie hienacher ✳ und das ire glicher in zorn gottes gewesen
-ſiend/ vnd in die vor hell gefarē/ der gerecht läbt im
-glauben , den haben alle heiligen von anfang der welt
-gehept und das durch den verdiensten ehrn und habend
-nach Cristan loben mitt bester layber in der stosß
-erwache gerüwert, nitt im rädler der endichtz wegen
-vorhell gelegen/ allein (wie geſagt) die offenbarūg gőttlicher
-gőttlicher gůte/ iſt nach Chriſto häller vffgangen/ darumb
-erzuͦ sinem inen gen satzt, selbig sind ir der da sechend etc.
-Die glychnuß vom weytzen köznly/ Johannis
-anzeigt/ das nach dem tod Christi das Euangelium
-deß richs erst recht angean solt, wie ouch geschriben, also
-findet es sich/ das vnser Herr Jhesus Christus in allweg
-vor der kilchen gewesen ist , und si nitt , und er nitt
-ist durch des ziechen deß vatters ingelieber.
-vanger. Hiemitt lieben frommen Christen, wil ich
-muß disputirens auch andern nachvolgend abstan-
-S.
-19.
-S.
-ein
-Fach
-ließen .
-bawen
-des
-worden .
-S.
-tten
-tibi
-worden
-closter
-Zurich.
-willen
-unkommen .
-ein
-gemeind .
-dar .
-willen .
-Ewr .
-Das
+der im billich weren sölt / vnser ja mer gottliche warheit
+zuͦ widerfechten / War ists Christus nach der mentschheit
+ist erst erhöhett worden nach dem er sich in den tod gedemütigett
+hatt Philip: 2. Gott sind aber alle künfftige ding gegenwirtig
+vnd wie er die sinen alle erwellt hatt / Ee der welt grund
+gelegt ward / Ephes: 1. Also ist im der tod sins suns ouch
+allweg gegenwirtig gewesenn / deshalb er Adam / Eua / Abel
+vnd alle heiligen so von anfang ie gewesen / ire sünd sünd verzigen
+vnd sin guͦten geist verlichen hatt vnd durch den glouben
+glich wie vns läbendig gemacht / ob er inen schon nitt
+so wit die geheimnussen siner güte geoffenbarett hatt Eph: 3.
+Darumb der Senger on schrifft rett / das die kilch gottes
+vor der zuͦkunfft Christi nitt also läbendig gemacht sie /
+wie hiernacher / vnd das ire glider im zorn gottes gewesen
+siend vnd in die vorhell geuaren / der gerecht lebt im
+glouben / den haben alle heiligen von anfang der welt
+gehept vnd das durch den verdienst Christi / vnd habend
+nach disem leben mitt lasaro Lazaro in der schoß
+Abrahe geruͦwett / nitt im cärcker der erdichten vorgel
+vorhell gelegenn / allein wie gesagt die offenbarung
+gottlicher güte ist nach Christo häller vßgangen / darumb
+er zuͦ sinen jüngern sagt Selig sind ir die da sechend / etc.
+Die glichnuß vom weitzen körnli Jo: 12. hatt
+anzougt das nach dem tod Christi / das Euangelium
+deß richs erst recht angan solt wie ouch geschechen also
+findt es sich das vnser herr Jesus Christus in allweg
+vor der kilchen gewesen ist / vnd si nitt / vnd er nitt
+ist durch das ziechen deß vatters ingelibet /
+Senger / Hiemitt lieben frommen Christen wil ich
+minß disputierens ouch andern nachvolgend abstan

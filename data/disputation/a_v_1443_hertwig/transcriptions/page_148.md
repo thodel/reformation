@@ -1,47 +1,37 @@
 # Seite 148
 
-Iss disem zept / Ist sanenclar / das der
-eer Jesas Sedt von einer jede verr
-anug der glooͤbigen , vnd wenn iro
-schon / hn zwen eder dry wären
-Wär lert die lor warheyt/ waͤr
-unnders
-wystt unn fërt / / dan der Herr /
-wil der den sin sin / wo ari
-2 oder / in sind nanen
-versanet sind / was bedarffman
-ch unbsaͤchen vn en grmei vneilin
-han dehein
-Schrifft vorhainden das
-össer
-sotil der hulff
-im,/ der Herr dester ner by e der
-woler
-mussz auch en
-Jede glouͤbiger /bef//
-da / un nist
-wänen das derr Herr by
-in sye / das en nust
-alo
-prache n moge / Ich lebe nitt
-richttn mit , ich reden niet ,
-uders
-+
-ristus jesus der thuͦts
-in mir alles / widen solliche
-in der verantvereng der gestrign
-nred des Proumalz hab ich
-Hutt / an deti ort gela
-Haille
-e /da er
-wider / die Heiligen, wort vnsers
-s Jesi, alls er heisset / dan
-vrder / so sich uber bezuͤgte warnn
-nitt besse wil / der kilchn anzuige
-fürgeber hatt / das die kolch / mitt
-allein ein sundre versamnug / Sirden
-die gantze geneine kilch Il Cowoilio
-Jerter /
-polaty /
-nach mit /
-tad
+Usß disem Text / Jst sunnenclar / Das der
+Herr Jesus Redt von einer Jeden ver//
+sammung der gloͤubigen / vnnd wenn Jro
+schon / nun zwen oder dry waͤren /
+Waͤr lert die ler warheyt / waͤr
+wyset und fuͤrt / annders Dann der Herr /
+wil der dann sin sin / wo nun
+2 oder 3 / Jm sinen namen
+versamet sind / was bedarff man
+sich umbsaͤchen umm ein gemein Concilium
+Dann dehein Schrifft vorhanden / das
+sovil der huff / groͤsser sye / Dar//
+umm / Der Herr dester mer by Jmm
+sin woͤlle / So muͦsß ouch ein
+Jede gloubiger befinden / und nitt
+waͤnen das der Herr by
+Jmm sye / Das er mitt Paulo
+spraͤchen moge / Jch leben nitt
+Jch richtenn nit / Jch reden nitt /
+Sunders Cristus Jesus Der thuͦts
+Jn mir alles / wider solliche
+Jnter//
+polatio /
+nach mit//
+tag
+Jn der verantwurtung der gestrigen
+Jnred des Provincials hab Jch
+Hutt / an den ort gelassen / Da er
+wider / die heiligen haͤlle wort unnsers
+Herrn Jesu / alls er heisset / den
+Bruͦder / So sich uber bezuͤgte warnung
+nitt bessern wil / der kilchen anzoͤigen /
+furgeben hatt / Das die kilch / nitt
+allein ein sundre versamnung / Sunder
+die gantze gemeine kilch / Jm Concilio

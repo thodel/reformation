@@ -1,38 +1,34 @@
 # Seite 286
 
-6
-sacen wir / das solche des nuffells sith/
-nd /antt des haͤllen Sprücs / dersbisten
-Ad hinoten / an ten / das err
-Nin aber das er wytter anzogen hatt / den
-oruch / am uten ad z hinothenn, der
-val
-ersten / die da Sunden / straffe / Jederman /
-sollchs Ist ouch in vorgand anewuͤrtten
-uberfluͤssig erklaͤrt,/ Mannlich nei das
-nach der Orouunng Cristi Matthei
-Ain gein Die straff de Cristenlich
+sagen wir / das solche des Tuͤffells satzung
+sind / Luͤtt des haͤllen Spruͤchs / der Ersten
+ad Thimoteum / am 4ten / das er
+Nun aber das er wytter anzogen hatt / den
+Spruch / am vten ad Thimotheum / der
+ersten / die da Sunden / straffe vor Jederman /
+sollchs ist ouch in vorganden antwuͤrtten
+vberfluͤssig erklaͤrt / Namlich nen das
+nach der Ordnung Cristi Matthei
+am xviij die straff der Cristanlichen
 gemeind ernstlich sol gehaltten werden /
-zuß dem allein aber/st noch nuͤtt be-
-waͤrt / das die wort Cristlich / gemeind
-din einigs geboͤttlin machen mog / das
-die gewuͤssen binen solle / unnd doch in
-göttlichin wort / nitt klaren gruͤnd habe /
-ollchs ist huͤtt unnd gestern zum
-meren aalen ver antwurtt luͤtt der
+Usß dem allem aber / Ist noch nuͤtt be //
+waͤrt / das die wort Cristanlich gemeind
+Ein einigs geboͤttlin machen mog / das
+die gewuͤssen binden soͤlle / vnnd doch in
+goͤttlichem wort / nitt klaren gruͤnd habe /
+Sollchs ist huͤtt vnnd gestern zuͦm
+meren malen verantwuͤrtt luͤtt der
 Acta /
-Dychttvater
-as de Spruch Johanis and 16
-hab uch noich vil zesagen sgenuͤg amellich
-ver ant wuͤrt fye dar gestan ch nitt /
-unnd so man sagt / das die unnder
-stheid der tagen vnnd spysen / syen des
-tuffels Satz
-n
-ggesin vnd bruͤrgt har
-ni den Sprirch Pauli / ad
-aunoteum an viend Cappittell
-darzut nwurtt Ich das Perstlbig Spruch den
-nt sagt von der Crifalichckilchen
-Alls da clar der Rept / enzoͤigt / der
-da spricht,/ der gerst sagt aber offenlich /
+Bychttvater
+Das der Spruch Johannis am 16ten Ich
+hab uch noch vil zesagen etc genuͦgsamcklich
+verantwuͤrt sye das gestan Ich nitt /
+Vnnd so man sagt / das die vnnder //
+scheid der tagen / vnnd spysen / syen des
+tuffels Satzuͤng gesin / vnnd bringt har //
+fuͤr zuͦ den Spruch Pauli / ad
+Thimoteum am vierden Cappittell
+darzuͦ uff den antwurtt Ich / das derselbig Spruch
+nit sagt von der Cristanlichen kilchen
+Alls da clar der Text / anzoͤigt / der
+da spricht / der geist sagt aber offenlich / etc

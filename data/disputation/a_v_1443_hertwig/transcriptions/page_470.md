@@ -1,40 +1,35 @@
 # Seite 470
 
-loff
-id die Pprophete Euage, uhn Appostill
-Pirvon surch dar wörtli aychman /
-Es erfi dt sich acht desilbs worttn
-nisti ddas ist nir sychla / thuͤnd
-das zu gedachtuss min werden win/
-nitt gehussn daksane denlychsa / Su /
-ders den tod an aychrnn erlitten / Allso
-entschidet / der So Hie in Nachtal
-itt nit rechte gluüben erschit / den
-aychan das ist ted Cristi nitt
-das ist er scheteIun nienderthin / Ehs
-icht euch mich fürder tuͤrlichen
-sim an / das er die Corinther Hie an //
-rüre / darimn das si / wie vormabr
-gehört, auch Jndengetn malen
-uschie / vnd wille allso saign /
-Wolcher nitt / nitt reihte flouben
-zu dennachtval kompt / dr vorschatzt
-wdverstet die kilhe Cristi
-dan die kilch dir lichran Cristi ouch
-geat wer d un wollt imenn
-allso sagen wölche Jene götzen
-nal erschnt / der bedarff sich der
-Canstlirtzhalb ntiit zerz dren
-o iu onden uͤch sd d die das nacht
-al Cristi ntt ettwas ungeschik /
-te belad / So sicht nan wol / das urs
-eben a consuent / Eran eesds
-Er
-zu dem meil koide / wie inah
-den gothen nale erschinn vd
-verachtte den tod / un die gemeid
-Cristu
-vnd haben si allso nit den wortte
-nützit bewaͤtt Pharrer
-M
-3
+reden die Propheten Euangelisten unnd Appostell
+daruon durch das woͤrtli Lychnam /
+Es erfindt sich ouch In denselbs wortten
+Cristi das Ist min Lychnam / thuͦnd
+das zuͦ gedaͤchtnusß min / werden wir
+nitt geheissen danksagen dem lychnam / Sun //
+ders den tod am Lychnam erlitten / Allso
+entscheidet / der So hie Im Nachtmal
+nitt mit rechten glouben erschint / den
+Lychnam das Ist tod Cristi nitt /
+das Ist er schetzt In an niendert hin / Es
+sicht ouch mich fuͤr den natuͤrlichen
+sinn an / das er die Corinther Hie an //
+ruͤre / darum das si / wie vormaln
+gehoͤrt / ouch In den gotzen malen
+erschinen / unnd woͤlle allso sagen /
+Welcher nitt / mitt rechten glouben
+zuͦ dem nachtmal kompt / der verschetzt
+Je / unnd verachtet die kilchen Cristi
+dann die kilch der lichnam Cristi ouch
+genampt wurdt / unnd woͤlle Imen
+allso sagen woͤlche In einen goͤtzen
+mal erschint / der bedarff sich der
+Conscientzhalb nuͤtzit zuerIndren
+So nun under uch sind die das nacht //
+mal Cristi mitt ettwas ungeschik //
+te beladen / So sicht man wol / das er
+eben an conscientz unnd an erInnderung
+zuͦ dem mal kommen / wie Er ouch In
+den goͤtzen malen erschinen / unnd
+verachtten den tod / unnd die gemeind
+Cristi / und haben si allso mit den wortten
+nuͤtzit bewaͤrt Pfarrer

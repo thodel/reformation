@@ -1,32 +1,31 @@
 # Seite 609
 
-Ha
-Die fuͤnfte Schluͤsred,
-chrun n: Nan aocgt ich zu Jutee noß mil Sicb
-en wrelche vff heitt den tag / de andron begaͤten In
-vertriben, vnd zutoden / vnser Eurngelunn lert
-gedult, darmul Inen das nitt dienot, wiewol Ichan¬
-ars In piuer offenbarnng, Jn denen orten wid indren In
-mor, sin offenbarung zucht vff die vorgangnen
-historyen wo hat aber der Schulineister gelaͤsen, Jn
-der offenbarung Johnnnug, das das aͤssopfer vfho¬
-ren soͤlle, das walten wir gern vonsem hoͤren/ wir
-forchten vns vor den Propheten nich mit, itt Soli
-chen kundtschaften hewaͤlt Er nit wenigers, dann
-dis die, Maͤsß einopfer eye,//
-Johannas bichstab¬
-freut mich gigen minem hern Dictz un, dis Er
-mner Jugend virschenen rl, Dact Jinj das hochen
-Damcl, Dir vnmsen leren halb, Eelich hundert kar
-erwichsen, min Ich mich nit an, het ouch deheier
-von n iie geheit, daß Ich dchenaclig nisskrutzen /
-gelet hi/ Jch hib ouich ngt zesigt / die Jchannes
-fu rlii vndun Scfe din iss gsczaln ge
-Ich hil aber allein die zwifaltit Jnziechung der
-vedhacl Jnrnhll ugefet daet knndthie vn ¬
-de Jhannem Ju poclics, zum teie dem Daar
-Sich virglichen / da githall de vnndlill tnenn
-Ech eie uch irch nat gmgsim veistenden das m
-bee Doctor hat geredt, das man wol Siͤche welche
-vff huͤtt begaͤren die andron zu vertriben, ond sy to/
-dun die wullins Ih gam vnd geaitt li / D
+Die fuͤnfte Schlußred /
+theum .iijͦ. Man moͤcht ouch zuͦ guͦter maß wol Saͤch//
+en / welche vff huͤtt den tag / die andren begaͤren zuͦ
+vertriben / vnd zuͦtoͤden / vnser Euangelium lert
+gedult / darumb Inen das nitt dienot / wiewol Johan//
+nes In siner offenbarung / In denen orten / wie In andren
+mer / sin offenbarung zuͤcht / vff die vorgangnen
+historyen / wo hat aber der Schuͦlmeister gelaͤsen / In
+der offenbarung Johannis / das das Maͤsßopfer vfhoͤ//
+ren soͤlle / das welten wir gern von Imm hoͤren / wir
+foͤrchten vns vor den Propheten noch nitt / Mitt Soli//
+chen kundtschaften / bewaͤrt Er nuͤt wenigers / dann
+das die Maͤsß ein opfer sye /
+Johannes buͦchstab /
+Es froͤwt mich gegen minem hern Doctorn / das Er
+miner Jugend verschonen wil / Sag Imm des hochen
+danck / Der vnnuͤtzen leren halb / Ettlich hundert Jar
+erwachsen / nim Ich mich nuͤt an / Hat ouch deheiner
+von mir nie gehoͤrt / daß Ich deheinerley misßbruͤchen /
+Je gelobt hab / Ich hab ouch nitt gesagt / das Johannes
+In Apocalipsi / von dem Opfer der Maͤsß geschriben hab /
+Ich hab aber allein die zwifaltig Inziechung der
+vierdhalb Jaren halb / Ingefuͤrt / damitt kundtbar wur//
+de / Johannem In Apocalipsi / zum teil dem Daniele
+Sich verglichen / der zitthalb der vierdhalb Jarenn /
+Ich hab ouch noch nitt gnuͦgsam verstanden / das min
+her Doctor hat geredt / das man wol Saͤche / welche
+vff huͤtt / begaͤren die andren zuͦ vertriben / vnd zuͦ toͤ//
+den / des willens Ich gantz vnd gar nitt bin / Die

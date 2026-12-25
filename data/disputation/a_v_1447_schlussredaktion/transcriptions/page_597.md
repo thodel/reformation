@@ -1,27 +1,26 @@
 # Seite 597
 
-Da fuͤrffti Scheissned //
-e
-Alzn dy ist druir guatee / Sufrer haistan
-widt ein Jeder Schulchis vnd rigt, auchein epfrir
-Egedius murer,
-as fr grandtnit het, dir dienst dir dis latt ge //
-fin, niag nat zu, dann von Somlichen dienston geb
-nemand gesuͤndrot worden, Er Spricht aler her Im
-Cept, Sundren mir von dem vordeigen dienst, Bar
-nabem vnd Daulum, damitt wil Ichs beuoͤlchen ha/
-ben der Schrift,
-Mutinug lingr¬
-Daulie vnd Coumilae, vnd zu dem predeg / mapt ge/
-suͤndret worden, Darzu hit fast wol gedtenot, das
-man gebett zu gott dem herren gethan hab,
-gndius muͦrer,
-e en netn aig geragt nnden dietipich
-Err der Misß, Nn ich fut mich lichenn den/
-Propheten, am ijjͦ cap: So Er Spricht, Die Jst der
-will nitt In uͤch, Opricht der Horr der heren, Opfer
-der gaben wil Ich nitt nmen, von üwern haͤnden,
-dann von vfgang der Sunnen, biß zu nidergang,
-Ist gross min namen In den volckeen / vnd Jn aller
-Statt wirdt geocfret minem namen ein reing opfer
-Wan warumb min namon Jst griss enden vilt¬
+Die fuͤnffte Schlußred /
+Λειτουργους das Ist diener gottes / Solt es opfrer heissen /
+wirdt ein Jeder Schulthes vnd vogt / ouch ein opfrer sin
+Egidius murer /
+Das Er geandtwurt hat / der dienst / Sye das baͤtt ge //
+sin / mag nitt sin / dann von Soͤmlichen diensten sol
+niemand gesuͤndrot werden / Er Spricht aber hie Im
+Text / Sundren mir von dem vordrigen dienst / Bar //
+nabam vnd Saulum / damitt wil Ichs beuolchen ha //
+ben der Schrift /
+Martinus buczer /
+Paulus vnd Barnabas / sind zuͦ dem predig ampt ge //
+suͤndrot worden / Darzuͦ hat fast wol gedienot / das
+man gebaͤtt / zuͦ gott dem herren gethan hab /
+Egidius murer /
+Das aber witter moge bybracht werden / das taͤglich op //
+fer der Maͤsß / Nim Ich fuͤr mich / Malachiam den
+Propheten / am .j. cap. So Er Spricht / Mir Ist der
+will nitt In uͤch / Spricht der Herr der heren / Opfer
+oder gaben wil Ich nitt naͤmmen / von uͤwern haͤnden /
+dann von vfgang der Sunnen / bisß zuͦ nidergang /
+Ist grosß min namen In den voͤlckern / vnd In aller
+Statt wirdt geopfrot minem namen / ein reins opfer /
+wann warumb / min namen Ist grosß In den voͤlc //

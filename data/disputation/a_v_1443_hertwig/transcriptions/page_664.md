@@ -1,32 +1,28 @@
 # Seite 664
 
-bi
-nolampadins
-Alein von dentt aibend ie el ar
-ermaͤssen würdt lir er / So du aber
-ntt dinem widersaͤcher / fur den fürsten
-gast / i er hüchler
-Büchstab /
-Cise wort Cristi Sind ein gelychnuss/
-darum Si nitt aller uff die laͤbend
-dine / Sders ouch uff die abgestorb/
-ne / dan wie er Hie sagt von derStraff
-Allso wurdt Si dört ouch sin / unnd
+Allein von den / laͤbenden wie clar
+ermaͤssen wuͤrdt / Luce 12 / So du aber
+mitt dinem widersaͤcher / fur den fuͤrsten
+gast / d Ir huͤchler etc
+Buͦchstab /
+Dise wort Cristi / Sind ein gelychnuss /
+Darumm Si nitt allein vff die laͤbenden
+dienen / Sunders ouch vff die abgestorb//
+nen / Dann wie er hie sagt von der Straff
+Allso wurdt Si doͤrt ouch sin / vnnd
 Ist die Straff des kaͤrkers / nitt ewig /
-alls die haͤll / Alls wir haben Esaie
-Si werd Inbeschloschen In den
-karker / vnnd wecd nach vil trigen Hen //
-gesuͤcht, vnd wurdt niendert fuͤnden
-das das wortli karker en ewige
-uffe thalttung beditte /
-ub
-die
-3
-iser Spruch / by dem Prophetn Esaya /
-dienott dem Schuͦlinester buch nitt / dan
-an disen ort Heinsuͤchen / Jst nitt ein
-trostliche heunsuͤchng / Sunder ein
-naͤffliche / vnnd gatt diser Spruch / vil
-mer uff die verzwyffloten vnnd die
-b ewige uendanuiss verdiert haben
-dan uff die gloubigen, wo man die
+Alls die haͤll / Alls wir haben Esaie
+24 / Si werden Inbeschlossen In den
+kaͤrker / vnnd werden nach vil tagen heim//
+gesuͦcht / vnd wuͤrdt niendert fuͤnden
+Das das wortli kaͤrker ein ewige
+vffenthalttung bedutte /
+Berch Ocolampadius
+Diser Spruch / by dem Propheten Esaya /
+dienott dem Schuͦlmeister ouch nitt / Dann
+an disem ort heimsuͦchen / Ist nitt ein
+trostliche heimsuͦchung / Sunder ein
+straͤffliche / vnnd gatt diser Spruch / vil
+mer vff die verzwyffloten / vnnd die
+so ewige verdamnuss verdient haben
+Dann vff die gloubigen / Wo man die

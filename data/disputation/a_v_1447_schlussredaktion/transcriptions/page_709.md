@@ -1,31 +1,30 @@
 # Seite 709
 
-2
-Die viij Schluschrd,
-alen vil gemacht, vnd man si sunst miendert zu
-weisst zubruchen, dann also fuͤr zrichen zihaben,
-vnd man der maͤssen Jetz allenthalben vnderricht,
-das man wol weist, das man die bilder nitt anbahen /
-noch mitt goͤttlicher Er sol hiltrn,/ Dunder fuͤr zrich
-en zehaben, Saͤt Ich vonwaͤgen Ergernus zugaben,
-aell zu veennden, Si laͤssen zu kliben, hiemitt wil
-ch dison articlle erschlisten hiben,
-Mrister Sarch zwingli/
-ir mͤssen wol, dae der vnderstand, die die bilder
-Schirmen, bals muͤssen vfheiren, Souerr man vs
-gottes wort reden zot, Aber der Bilder, darumb di
-In bruch komen sind, vnd man wuͤsse, das Si nitt
-zu voreren eyen, moge mn Siwl behilten, Er¬
-Brnne z e nndn Erheon i on did mt
-engen guͦtdnuclens nj, Sum dir get der alli dung
-weist, Er vnd Si brschachen, hat wol gewuͤst, wann
-man kilder vfrichte, antriffilichen eitem, das Si
-nich dit ytt vereret wurden, darumb hbt Ers ouch
-verbotten, wann min wir vss fuͤrwicz, sagen wel¬
-len, wir mogens wel behalten, So man Si nitt
-verere, vnd wellens damitt, in genanten deten
-Echilten, thund wie glich / als der ein tochtrr list
-zu ailler vppikeit, vnd dpricht diren e weist me
-Das Se recht thun eil wolcher guenby gefat Jst ,/
-dar kunet umb en der gefar, Bclesinstin iij
-Dischals wir al wussen, wardir bilder gehoren
+Die .viij. Schlusßred /
+aͤben vil gemacht / vnd man Si sunst niendert zuͦ
+weist zuͦbruchen / dann also fuͤr zeichen zuͦhaben /
+vnd man der massen Jetz allenthalben vnderricht /
+das man wol weist / das man die bilder nitt anbaͤtten /
+noch mitt goͤttlicher Er sol halten / Sunder fuͤr zeich //
+en zehaben / Rat Ich / von waͤgen Ergernus zuͦgaͤben /
+vnd zuͦ vermiden / Si lassen zuͦ bliben / hiemitt wil
+Ich disen Artickel / beschlossen haben /
+Meister Vͦlrich Zwingli /
+Wir wuͤssen wol / das die widerstaͤnd / die die bilder
+Schirmen / bald muͤssen vfhoͤren / Souerr man vsß
+gottes wort reden sol / Aber die Bilder / darumb Si
+In bruch kommen sind / vnd man wuͤsse / das Si nitt
+zuͦ vereren syen / moge man Si wol behalten / Er //
+gernus zuͦ vermiden / Erkennen wir ein Red mentsch //
+lichen guͦtdunckens sin / dann der gott / der alle ding
+weist / Er vnd Si beschaͤchen / hat wol gewuͤst / wann
+man bilder vfrichte / an traͤffenlichen orten / das Si
+nach der zitt vererot wurden / darumb hat Ers ouch
+verbotten / Wann nun wir vsß fuͤrwitz / sagen wel //
+len / wir mogens wol behalten / So man Si nitt
+verere / vnd wellens damitt / an genanten Orten
+behalten / thuͦnd wir glich / als der sin tochter last
+zuͦ aller vppikeit / vnd Spricht darzuͦ / Si weist wol /
+das Si recht thuͦn sol / Welcher gern by gefar Ist /
+der kumpt vmb In der gefar / Ecclesiastici .iijͦ.
+Deßhalb wir wol wuͤssen / war die bilder gehoͤren /

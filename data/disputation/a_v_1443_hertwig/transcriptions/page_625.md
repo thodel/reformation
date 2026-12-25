@@ -1,41 +1,34 @@
 # Seite 625
 
-ub, sölle sin / alls einrichtter schytt in
-achen des glourens,/ vnnd dero lücher dcheur
-mlie bieher werd geluse / darn
-algeschla das si eintweder gutt E empell eder eich
-ernanung haben / Aber doch ntt
-sollichs ansaͤchens sind /
-Pe nan
-vom geben hode wil / dar
-usß soͤlchen Auchern kIschafft aͤnen
-sull / die naͤmpt man
-apha
-vnd Aponeypha unnd dard hatt
-sich der Schulmeister mit zuͦbeblagen
-Duchstas
-iwyl wir Cristen siid / Sallin
-r uns desß behelffen / So die Cri//
-talich kilch bruͤcht vnd so win vo
-derselbign wurdh traͤtten wuͤsßten
-weir nitt wöllich Euangelia / wir
-soͤltren haltten /
-so doch erfuunch windt
-das wol ihen Haben
-eschuiben, ud
-die
-agelia
-so da sagen
-das Appealipsis nitt seye Joha
-os
-Faglsten, die sagen auch / das
-sie Eppistell / z den Hebreem,/ nitt
-Pauli sye usß wöͤllicher Jppistell
-hser gege parthy / nach r ein verstand
-Allen grne hatt / wid er die mas
-nitt ein opfer sye
-wingli
-das
+uns / soͤllen sin / alls ein richttin schytt In
+sachen des gloubens / unnd dero buͤcher deheins
 wurdt
-Ine
-gen
+Inen
+abgeschla //
+gen /
+Andre buͤcher werden gelaͤsen / darumm
+das si eintweder guͦtt Exempell oder ouch
+ermanung haben / Aber doch nitt
+sollichs ansaͤchens sind / Wo man
+vom glouben handlen wil / das
+usß solchen Buͤchern kuntschafft naͤmen
+soͤll / die naͤmpt man Agiographa
+und Apocrypha / unnd darumm hatt
+sich der Schuͦlmeister nuͤtt zuͦbeklagen /
+Buͦchstab
+Diewyl wir Cristen sind / Sollen
+wir uns desß behelffen / So die Cri //
+stanlich kilch brucht / und so wir von
+derselbigen wurden traͤtten / wuͤsßten
+wir nitt woͤllich Euangelia / wir
+soͤltten haltten / So doch erfunden wurdt
+das wol zehen haben Euangelia
+geschriben / und die so da sagen
+das Appocalipsis nitt sye Johannis
+des Euangelisten / die sagen ouch / das
+die Eppistell / zu den Hebreern / nitt
+Pauli sye / usß woͤllicher Eppistell
+unser gegen parthy / nach Irem verstand
+Allen grund hatt / wider die maͤsß / das
+si nitt ein opfer sye
+Zwingli

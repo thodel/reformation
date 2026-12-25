@@ -1,38 +1,30 @@
 # Seite 579
 
-unnd opfer
-opferten / gaben / für die Sd / Allso Hatt Cristus
-esus dder ebrist priester / sich selbs / frer
-unser sonb uffgegpfert / vnd nitt dem
-tingen opfer vollendett / vnd volbdmen
-gemacht alle geheiligeten / vnnd dess
-beuͤg Jch mich uff / den Ropt /
-Nanberger /
-Cise antwürt hab Ich verstand / wie he/
-neht
-Perchtolb / das der dept gezoger welh
-uff Cristun den Herrn / ud sind
-aber die wort Panli / ab Hebreos
-bag Lach Cristo gesprchen dn
-notschlicher gesust / hatt Palus
-nistun nie angesaͤchen vorsinem tod /
-Dar
-aller
-Das Ist /sis
-dag
-Galathas
-ützer
-aluatt sin Euangelir
-Schrifft durch die effenba//
-esn
-risti eupfanen ad
-ss de vollgt, daru
-utt / das die naͤsßer opfer sye / vollgt
-ouch nitt das die Schrifft Pauli zwe
-sehhafftig sye /
-ruber ger
-Pailus der heilig Appostell / Rert
-namlichen / das de hoch / vnd obrist
-Criester werde bikte / fur die Snnd der
-mnöntschn / das hatt ouch bezugett das
-altt Carstant Aumer
+opferten / gaben vnnd opfer fuͤr die Sund / Allso hatt Cristus
+Jesus der obrist priester / sich selbs / fur
+unser Sund uffgeopfert / und mitt dem
+einigen opfer vollendott / und volkommen
+gemacht / alle geheiligoten / unnd dess
+bezug Ich mich uff den Text /
+Mannberger /
+Dise antwurt hab Ich verstanden / wie Herr
+Berchtoll spraͤche / das der Text gezogen werd
+uff Cristum den Herren / Und sind
+aber die wort Pauli / ad Hebreos
+5to lang nach Cristo gesprochen / dann
+In moͤntschlicher gesicht / hatt Paulus
+Cristum nie angesaͤchen vor sinem tod /
+Butzer
+Ja Paulus hatt sin Euangelium
+das Ist alle sin Schrifft durch die offenba //
+rung Jesu Cristi empfangen ad
+Galathas j Uss dem vollgt / darum
+nitt / das die maͤss ein opfer sye / vollgt
+ouch nitt das die Schrifft Pauli zwy //
+felhafftig sye /
+Mannberger
+Paulus der Heilig appostell / Redt
+namlichen / das der hoch / und obrist
+Priester / werde bitten / fur die Sund der
+moͤntschen / das hatt ouch bezugott das
+alte Testament Numeri 16

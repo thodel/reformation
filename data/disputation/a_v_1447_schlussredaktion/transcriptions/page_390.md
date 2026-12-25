@@ -1,39 +1,28 @@
 # Seite 390
 
-e
-wein
-di
-ar
-wm
-wedor
-ie
-Di vierd schaisndd
-3
-Her
-Dactor die wil ich Jetuͤnt sparenn ze //
-verantwurten / bisßzuͦbeschlus disers artigb ells /
-von dem sacrament was ich Inn minem buchlin
-hab lassen vsgan will ich mit warheitt dar //
-bringen/
-ey err
-farr von appengell
-romen Christen / Ehatt min her pfarrer
-von sant gallen de klaren vnnd hilen gschrifft
-Dohne ann v c a en lnnnd ss d
-brott welches ich uͤch geben wirtt /. Hargegen
-mit vill vmbschweiffenden reden / hatt meister/
-ulrich zuͦ sallichem telt / eatwas harzuͦthan noch
-Dem vnnd wir in haben traveffriet vom the
-ram er a as ane vei
-Als ich verstand enzunt In latin
-aber /
-by vns vom Jheromimo / nit nterpretiert sig nin
-Dasselb nit an sonndens empfilchs denen / die
-geupt sind In grieischer sproch vnd aber vnder
-den anndern ouch geredt wart / so von dem bluͤt/
-vnnd fleich Christ Welches ich dan wesen //
-lich bekenn / vnnder der getallt wins vnnd brots /
-Nach lutt des texts vorgenempt
-wingli
-Ich lisß min anton vff ale epenBana gelo
-Des Evangelisen Johanns v. /2
+Die vierd schlußred
+Her Doctor / Dis will ich Jetzunt sparenn ze //
+verantwurten / bisß zuͦ beschlus disers artigkells /
+von dem sacrament / was ich Inn minem buͤchlin
+hab lassen vßgan will ich mit warheitt Dar //
+bringen /
+Pfarrer von appentzell /
+Fromen Christen / Es hatt nun her pfarrer
+von sant gallen / Die klaren vnnd haͤlen gschrifft
+Johannis / am vj cap: anzogen / luͤttend allso / Das
+brott welches ich uͤch geben wirtt / etc Hargegen
+mit vill vmbschweiffenden reden / hatt meister
+vͦlrich zuͦ soͤllichem text / ettwas harzuͦthan / nach
+Dem vnnd wir in haben transferiet / vom Jhe //
+ronimo her, Namlich das woͤrtly / autem verthuͤtscht
+aber /. Alls ich verstand / Jetzunt In latin
+by vns / vom Jheronimo / nit interpretiert sig / nimm
+Dasselb nit an / sonnders empfilchs denen / Die
+geuͤpt sind In grieischer sprach / vnd aber vnder
+Den anndern ouch geredt wart / So von dem bluͦt
+vnnd fleisch Christi, Welches ich dann wesen //
+lich bekenn / vnnder der gestallt / wins vnnd brots /
+Nach lutt des texts / vorgenempt
+Zwingli
+Ich lasß nun autem vff alle exemplaria greca
+Des Euangelisten Johannis etc. /

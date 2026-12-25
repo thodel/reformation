@@ -1,38 +1,28 @@
 # Seite 100
 
-wan din bred er sümecht wider dich
+wann din bruͦder suͤndet wider dich etc
 In vaͤllen aber / den glouben belangend /
-hatt so wytt zuucteylen / Sunders der
-chrifft nach / anzouzogen / was Prurg
-ssye oder nitt / unnd das nach der gel
-masse des gelouͦbens /
-Cass
-Mittag /
-ortter
-ouradt Peonimial
-In dem namen des Hernn
-Ani
-Ersanund feromen lieben Cristen
-uf
-min futragen / So
-ii tt
-gethan hab / belungens / 2 Pu an
-s erst / wie das der geeistlichnunt
-alle dung zuurteylen hatt / vnnd
-+
-haris beschlossen hab / das er ouch hab
-zuurteylen die Shrifft/ Ist min
-herr
-dobor mir bege gmot mitt antwurt/
-das sollicher aept allsi zuverstar
-ye / dar was de geurteilit sol weiden
-das mog urteilen der geistlich möntst
-rifft aber soͤlle mitt gertelet
-werden dan si sye von geist gottes
-mn mag er sso nitt urteib
-Aher miner bedinckens / habe si
-die widerarthy nottwaͤndenklich
-nachzulassen / das duurch den geistlieh
-t
-8
-re
+hatt si nitt zuͦurteylen / Sunders der
+Schrifft nach / anzouͦ zoͤigen / was Irrig
+sye oder nitt / unnd das nach der gelych //
+masse des geloubens /
+Nach Mittag /
+Doctor Conradt Provincial /
+In dem namen des Herrn Amen
+Ersammen frommen lieben Cristen /
+Uff min furtragen / So Ich hutt
+gethan hab / belangend / 2 puͤnctli
+das erst / wie das der geistlich moͤntsch
+alle ding zuͦurteylen hatt / unnd Ich
+haruß beschlossen hab / das er ouch hab
+zuͦurteylen die Schrifft / Ist min Herr
+Doctor mir begegnet mitt antwurt /
+das sollicher Text Allso zuͦverstan
+sye / das was da geurteilet sol werden /
+das mog urteilen der geistlich moͤntsch
+Schrifft aber soͤlle nitt geuͤrteilet
+werden / dann si sye vom geist gottes
+darum mog er si nitt urteilen /
+Aber mines bedunckens / haben si
+die widerparthy nottwaͤndecklich
+nachzuͦlassen / das durch den geistlichen

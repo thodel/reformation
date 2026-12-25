@@ -1,49 +1,34 @@
 # Seite 142
 
-von
-ein vordem hoppe uszglassen versüen
-ettlich wort, weder in der nienack
-d.
-1
-und
-seinem
-hat
-S.
-bewärt und empfel mich also den
-göttlichen worten, so ich jos hab von den
-gstrifft, ainem erlich cristliche
-leyter für trum gsin.
-würgli. Ich hab das bispiel nitt anzoͤgen, das
-tu
-den daruff das göttlichen wort vom g wölle angelegt
-gäder, der 2. gleyß, dritzig wilenker
-dung, wie ouch der holtz predig
-galt, von 1. iulii geben des göttlich
-worn deßen hällen zu pflan demnach
-do erken, der pfarren gott den hern Jesu Christum
-sine behalten und allen welt, ✳ ouch ein
-hopt sum, diß sind abuß, wurdiß pfarrers
-S.
-lob
-als sy vorstand, hab ich den gott
-der da verheisen hatt , was man im bittag
-so well er erhoͤren, doch er uff den hüttet
-tag erhoͤrn, hatt die frommē Christi zuͦ Bern
-die den reus der Faȳ , so offt ängstlich
-gebetten habend, der furst etc. herrn Zürichern
-das den unser lieben pfarrer und binder ✳
-von apprell , erkennt das thuns den
-gen etc. Gott seye, sin bhalter
-Sed gantz aller welt behalten sye, dann
-Sover und sölichs usß rech warum
-geben gegenwertigen, so wirt dem pfarren
-kert,
-und befehre, etc.
-et leit cesser au droit
-Hans
-einen schrifftlichen
-etwas
-magistratus
-vollrechter
-& den brieff , und dißerseits nach
-er 4 tag kummen, andern heren
+ein verordett hopt nachgelasen vom von sinen
+göttlichen wort / werd wider mich da niemant
+bewären vnd empfil mich also den
+göttlichen worten So ich zogen hab / von der
+helgen geschrifft / einem ietlichen christenlichen
+läser / für min person /
+Zwingli / Ich hab das bispil nitt anzogen das
+ich daruff das göttlich wort gründen gründen welle
+Sonder / den einualtigen durch wol erkante
+dingen ding / wie ouch der helig paulus
+ghalt Ro. 1. inleitung geben das göttlich
+wort dester häller zuͦ verstan demnach
+do erkent der pfarrer gott den herrn Jesum Christum
+sinen behalter vnd aller welt / ouch ein
+hopt sin / diß sind alleß wort deß pfarrers
+alß si hie vorstand / hiebi gloub lob ich den gott
+der do verheisen hatt / wenn man in bitte
+So well er erhören / das er vff den hüttigen
+tag erhört hatt die frommen christen zuͦ Bern
+die inn ietz der tagen So offt ängstlich
+gebetten habend / die finsteren hertzen zeerlüchten
+das der / vnser lieber pfarrer vnd bruͦder /
+von Appenzell / erkent das Christus der
+herr Sin gott Sige Sie / Sin behalter
+Sie / ouch aller welt behalter Sie / dann
+Souern vnd Sölichs vß rechten waren
+glouben gerett / So wirt der pfarrer
+keinen hopt keinen behalter keinen liecht
+keinen vertröster andern behalter tröster / vatter noch vertröster
+nimer mer nachfragen dann welicher
+zuͦ dem brunnen kompt den dürst nimer
+mer Jo. 4 noch keinen andern heil /

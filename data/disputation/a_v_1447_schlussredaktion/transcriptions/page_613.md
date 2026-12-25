@@ -1,28 +1,27 @@
 # Seite 613
 
-Die funftr Schlusßned,
-vund der mnentschen, Das hetouch bezuͤget das itt
-Ristament Numeri/ ejͦ Dann Aron wa en
-Perstie des alten testummente mnlicher gistunden Jst
-zmuͤschen den laͤbenden vnd tidten, vnd hat gobeten is
-Errochgteldue hallar,
-Dre miseie nane matgt vn den gaclhyt wan/
-Ist allle zn Christo erfult / wie In disem kuͤnften
-cartti gent apget vnd J het imntag ein hlrischr
-Mristn Jchannas malirger¬
-ch ele ldin tiet
-Prectoldug haller,
-ch auch
-Ir hanuae luchstab //
-3
-n arfnng disi Sclisend in ein bucgeiden
-tifn n e vndit dig
-as Dir gamsft der dier affrnn bisen ern
-ruris dinm den gripfriet nuͦndt ist aur Schritt,
-Da mandert Stat mitt vß getruͤchten worten/
-das Alel lesser bir gesin, dann das Er geopfrot hat
-wann Jn goͤlicher gestalt, mude dehem zundender
-s en u s
-dann die tonfter, So het daren die miter, Cri //
-stum Jntampel vfgroffrit, Jst doch nitt bister gi
-wann Christus,
+Die fuͤnfte Schlußred /
+Suͤnd der mentschen / Das hat ouch bezuͤgot das alt
+Testament / Numeri .xvj.ͦ Dann Aaron waz ein
+Priester des alten testaments / welicher gestanden Ist /
+zwuͤschen den laͤbenden vnd todten / vnd hat gebaͤtten etc /
+Berchtoldus haller /
+Was meister Hans anzuͤcht / von dem gebaͤtt Aarons /
+Ist alles In Christo erfuͤlt / wie In disem fuͤnften
+capittel / glich volgot / vnd Er hat am tag sins fleischs etc /
+Meister Johannes mannberger /
+Ich blib by dem text /
+Berchtoldus haller /
+Ich ouch
+Johannes buͦchstab /
+Den anfang diser Schlußred / von hern Berchtolden
+Ingefuͤrt / hab Ich noch nitt gar verandtwurt / Sag
+also / Der gegenwurff / das der opfrer besser sin
+muͦß / dann das geopfrot wirdt / Ist ane Schrift /
+Dann niendert Stat mitt vßgetruckten worten /
+das Abel besser sye gesin / dann das Er geopfrot hat /
+wann In soͤlicher gestalt / wurde dehein suͤnden der
+Priester / doͤrffen touffen / So doch der touff besser Ist
+dann der toͤuffer / So hat Maria die muͦter / Chri//
+stum In tempel vfgeopfrot / Ist doch nitt besser gsin /
+wann Christus /

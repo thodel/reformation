@@ -1,38 +1,32 @@
 # Seite 492
 
-3
-bIst die geecht gottes ocheinstder
-er
-us disien alli woderlyo
-Cristiaills san ele bes dwract
-n missste / nöchte er lcheopharns
-grlat wenn / das ist got allre / drch
-dis gnad i i habend/ Ist allso
-entlich vnser versta d / doch vorbe //
-Haltte / allwaͤg voo wir nitt roch
-gloubtn oder hreltn Cüsta licher
-Brucht Curss
-s rstlyblich
-in brott der da bsugng gauoh/
-on ech / wider den
-dre Arr
-tikill zosin nitt verstan werd
-artinus
-Dutzer /
-söll /
-u das ast / sanen wir / on ser
-Herr Jst Ja / wnderbaulich vd uber //
-nt rlich gebore / Aber drch ein uirer
-wöntsch / der eide nontschlichn lyd
-gehapt hatt / v d nch / wer nachart
-nütschlicher natur / min an einen
-aact zu nal sin nag / danit braͤchn
-wir / der allnaͤchttiket gott es
-niit ab / Gott magg alle dir
-Hatndlett abernachde / or es durch
-ioigen wors ahaͤgt / danen
-so er sagt / das urser har / din wa//
-rer nntsch sye / So bewysßt er si
-gewallt guetn das er en sullchen
-klibs / des 2 Antikellshalb
-dwir sowil ein / das wir motzn
+so Ist die gerecht gottes dehein sunder
+ort / Usß disem allen wo der lyb
+Cristi alls In einen besundren ort
+sin muͤsßte / moͤchte er Theophorus
+gnant werden / das Ist got allen / durch
+die gnad In Im habend / Ist allso
+entlich unser verstand / doch vorbe//
+haltten allwaͤg wo wir nitt recht
+gloubten / oder hielten Cristenlicher
+bericht daruß nun Cristum lyblich
+Im brott der danksagung genos//
+sen werden / wider den andre art//
+tikell zuͦsin nitt verstanden werden soͤll /
+Martinus Butzer /
+Uff das erst / sagen wir / unser
+Herr Ist Ja / wunderbarlich und uber//
+natuͤrlich geboren / Aber doch ein warer
+moͤntsch / der einen moͤntschlichen lyb
+gehapt hatt / und noch / der nach art
+moͤntschlicher natur / nun an einem
+ort zuͦmal sin mag / damit braͤchen
+wir / der allmaͤchttikeyt gottes
+nuͤt ab / Gott mag alle ding /
+handlott aber nachdem / Er es durch
+sin eigen wort anzoͤigt / darum
+so er sagt / das unser Herr / Ein wa//
+rer moͤntsch sye / So bewysßt er sinen
+gewallt an Im / das er ein sollcher
+belibe / des 2 Artickells halb
+Sind wir souil eins / das wir mitz

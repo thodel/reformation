@@ -1,67 +1,54 @@
 # Seite 66
 
-att
-Christes uaser Heiland / sys ein Hapt
-htut Cistanheyt / hatt aber / der
-der gantzer
-regierung / Einen Statthaltter gesazt / mitt
-weyd mine schafft
-daen krafftigen wortten
-ich hahnät e sa
-bydenen er wolle beschlossen haben das
-sattlaltter unndn
-ein
-unnd bewaͤren dahdewer nictt
-ntt allen Spruchen
-houtisye er
-sin
-die Herbracht, der Dienstbarkeyt halb +
-nd
-Ist e Christi
-unndder Sp
-ouchitt
-Pwürdt
-unnd Petr der dien sarkeythall nütt
-Petroder
-gewallt / de abbrechen, wen machtte die Dienstbarkeyt
-Im von
-das Einer nitt mochtte / ein obrer
-Cristo Ist
-werden / so wurde
-geben über
-genart
+Cristus / vnnser Heiland / Sye ein houpt
+der gantzen Cristanheyt / hatt aber / der
+regierung / halb einen Statthaltter gesatzt / mitt
+den krefftigen wortten / weyd mine schaff /
+by den er Ich hab naͤchttig gesagt Ich woͤlle beschlossen haben / das
+vnnd bewaͤren / das ein Statthaltter / vnnd
+houpt sye / wenn / vnnd wenn mitt mitt allen Spruchen
+die herbracht sind der dienstbarkeyt halb /
+vnnd
+ouch mitt
+wurdt
+petro der
+gewallt / der
+im / von
+Cristo ist
+geben vber
 die schaff
-zu den Rönem
-Spruch,
-der
-mitt abbr
-Paulus /
-den
-Da
-chen
-in g
+nitt abbro /
+chenn /
+vnnd der Spruch ist an Cristo /
+vnnd Petro der dienstbarkeythalb / nitzit
+abbrechen / wenn machtte die dienstbarkeyt
+das einer nitt moͤchtte / Ein obrer
 regierer
-spricht, dch sag das Jesus
-oder haupt
-Cristus, ist gewesen ein diener
-der beschyden g umb der warheyt
-Ich mine willen gottes, zu bestattigung die
+oder houpt
+genant worden / So wuͤrde
+der Spruch / zuͦ den Roͤmern
+Am xvden da Paulus /
+Spricht / Ich sag das / Jesus
+Cristus / ist gewaͤsen / ein diener
+der beschnydung vmb der warheyt
+willen gottes / zu bestaͤttigung die
+verheissung der vaͤtter / Nit vnnd
+Ich nim /
 men die
-verheissung der vätter edunnd
 glosen / vnnd
-damtt asfbissen habe / das dieseunlach
-ußlegnus
-nitten
-dehein schrifft, harfürbracht haben
-Damitt das Ampt des Bapstums halben
-abgestellt, ncht abe, das annder, wytter
-gcht aber das annder
-wotte derzuͤraber widis hatter Bhzer
-wieter darzu reden beyden
-ieben frund / Der Bychtvatter / Brugt
-wider hanfur, den Spruch, weyd
-schäfflin, der ist vor
-win
-genug werantwurtt das er ein
-Dienstbarkeyt Pertro zugibt / unnd
-dehem Herschmag
+vßlegung
+nitt an /
+damitt beschlossen haben / das die fuͤrbracht
+dehein Schrifft / harfuͤrbracht haben /
+damitt das Ampt des Bapstumshalb
+abgestellt / acht aber / das annder / wytter
+Acht aber das annder
+wytter darzuͦ reden werd
+wytter darzuͦ reden werden
+Martti Buͤzer /
+Lieben fruͤnd / der Bychtvatter / Bringt
+wider harfur / den Spruch / weyd
+min Schaͤfflin / der ist vor
+genuͦg verantwurtt das er / ein
+dienstbarkeyt Pertro zuͦgibt / vnnd
+dehein herschung /

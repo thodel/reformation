@@ -1,33 +1,30 @@
 # Seite 487
 
-Die 20. elten Jesu, sines, so in mir
-underlichs er, das, so wir ouch mit
-gunnlichem, och straff wurdigs an im, in raub
-es erfinden sich ouch mit kumer, schrifft
-bas vor der menschwerdigen thain etc. Feßner
-S.
-gsin noch vil minder, so er mit sinem
-sterben, uns erloͤser hatt. Es ist ouch christlicher
-liebe verantwung dann all todtz dienst es
-diener fließe, vigerter, reichsampt, beschachend
-ungleich mit Anmang der Personen u. f. r. rechtlicher
-weder
-und überflüssiger dem rechten dem demnach
-es volgte ouch das die ander hüetern ist ,
-bittend im, das jetz gottes bekomen, euch selig
-derß, umb ir armut wellen. Darzuͦ
-macht das Keyser verdachtlich das die
-werck, so es loͤss, er soͤllend alle mit gelt
-erkauffe, muͤßend werden und namlich von
-den pfaffen, damit mengen, dann das
-vor vor dem mind abgschriben wir , war
-wollend aber hiemitt nicht abſchlagen des so in
-elissen uss disen lüt beruͤffen wir, Christpelling
-und zimlich, geparet werd, wie ouch der man
-zuͦ Paris
-deselb si vatter Jacob
-und derglichen doch vermittag alles brachten und
-an koͤssen, also habend wir bi disen flüßern
-glaubend, das es gomag, mag irer absterben wol
-werde sin, dann unglückig, aber übel hiene
-vor uns plösten söllend, disers gegenwirtig leben.
+Die in Christo Jesu sind ist nun nüt
+verdamlichs an inen / So wirt ouch nüt
+pünlichs oder straffwirdigs an inen sin Ro: 8.
+es erfindt sich ouch mitt keiner gschrifft
+das vor der menschwerdung Christi ein fegfür sie
+gsin / noch vil minder so er mitt sinem
+sterben vns erlößt hatt. Es ist ouch Christenlicher
+liebi widerwertig Dann all todten dienst / es
+siend selmessen / vigilien / kertzen / amplen / beschechend
+vnglich mitt annämung der personen vil richlicher
+vnd überflüssiger den richen dann weder / den armen /
+Es volgte ouch / das die armen ein hindernüß
+hettind in das rich gottes zekomen durch sölich
+todten dienst / vmb ir armuͦt willen. Darzuͦ
+macht das fegfür verdachtlich das die
+werck so es löschen [...] söllend / alle mitt gelt /
+erköufft müsend werden / vnd namlich von
+den pfaffen / damitt mengem armen / das
+brot vor dem mund abgeschnitten wirt / wir
+wellend aber hiemitt nitt abschlachen das so ein
+Christen vß diser zit berüfft wirt / Christenlich
+vnd zimmlich bestattet werdi wie ouch Abraam
+sin hußfröwen Saram . Joseph sin vatter Jacob /
+vnd derglichen / doch vermitten allen bracht vnd
+vnkosten / Also habend wir bi diser schlußred
+gelert / das den glöubigen nach irem absterben wol
+werde sin / den vnglöubigen aber übel / hierumb
+wir vns flissen söllend / disers gegenwirtig leben /

@@ -1,34 +1,28 @@
 # Seite 210
 
-uch koim Nan sindt aber menderr
-geschriben / wo er das geordnett habe//
-hatt inen aber anzeyfell gehaltten
-das er Inen verhe
-sag Jen
-hatt /
-Spricht
-denselben Cappzetell das
-Ich uch vnd nitt der Herr 6
-aigt er daselbs von Eesachen en von
-allhen bruͤchn findt man ouch gehribe
-by Palo /30
-ad Ahessa llomcests
+Ich zuͦ uch komm / Man findt aber niendert
+geschriben / Wo er das geordnett habe /
+Hatt inen aber an zwyfell gehaltten
+das er Inen verheissen hatt / Spricht
+ouch in demselben Cappittell / das
+sag
+heisß das Ich uch uch vnnd nitt der Herr /
+Sagt er daselbs von Eesachen ꝛc von
+soͤllichen bruͤchen findt man ouch geschriben
+by Paulo / 2a ad Thessallonicenses
 2o / zehaltten / die nitt all geschriben
 stan / alls Ich mein /
-lich zwingli
-eister Niclaus was weller
-Ir / itt denen ortten llen Infuren
-Maclane
-der an zuͦgnhalb /
-ai Jst nin meing / das nott
-vorrren Diewyl uwer Schluͦs
-red / truigt ufft das gotts wort/
-geschriben / unnd iugesprochen / vnnd
-Aber anin gnaͤd / Herrn ir drsputation /
-halb / beschlossen habe / mitt hie inze
-furen
-doser ispiet ation / dan
-In Biblischerschrifft begriffen ist
-Menit Ich, man moͤchtte ouch probie //
-en / unnd bezuͤgen / ettwas uss
-den
+M. Uͦlrich Zwingli
+Meister Niclaus was woͤllen
+Ir / mitt denen ortten allen infuͤren /
+M Niclaus
+Das ist min meinung / der anzuͤgen halb / das nott
+waͤre / diewyl uwer Schluͤsß//
+red / tringt uff das gotts wortt /
+geschriben / vnnd in gesprochen / vnnd
+Aber min gnaͤdigen Herrn ir disputation//
+halb / beschlossen haben / nuͤtt hie inze//
+fuͤren In diser Disputation / dann
+so in Biblischer schrifft begriffen ist /
+Meint Ich / man moͤchtte ouch probie//
+ren / vnnd bezuͤgen / ettwas usß den

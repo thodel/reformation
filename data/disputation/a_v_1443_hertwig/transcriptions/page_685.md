@@ -1,43 +1,38 @@
 # Seite 685
 
-anrytde der Cristalichn kilchen
-Pzethin die billder / Ist offt vor
-hand gesin J verhagner zytt / dach
-allwaͤg nach geweeiner Cristnlichikälchen
-beliben / dir Spruch hzutt, Me
-atz iin gefürt wider die billt //
-dir
-muss / nitt tend die solt / niet machen
-werrn / Ein gegraͤbe / geschnitztbilld
-edi auch nitt allle glych /
-So an
-besccht den beschliss diser red / Sa
-Jm huvet resclinerter sich sells nitt zuͦga / uff
-uner billd / So er spticht die wistt
-Su nitt anbetten / nusst ein narracht
-der
-tiger nsch sie gesin / das moltz
-der Siean fur sin gott hatt gehaͤpt
-und inn allso goͤttlich ere bewisen
-dan alhetbe gehört al/
-i
-lein gott zuͦ / deg ding sind zuͦ
-merlen / Jden bildend / So bran ein bill
-anbettet alls die heyn haben gethen /
-die das für ir goͤtten habe gehaͤpt
-in ine
-datt und hilff einordrtt/ alls
-ob das haltz oder Stei i Helffen nöchtte/
-oder Creature die dardnch beduͤtt
-werd / alls arppiter und Jerales
-Allso dol an deheinewzuben / dam
-es warr abgoͤtbery / s hatt eich
-dehrin Crist / alls Ich hoff, die
-billder nie also gehapt /
-Den Spruch
-Hutt in gefürt / dentronom 4t
-ir
-ollen filyssig huttt vwer gele /
-Nin habt ir nitt gesachen, Ettliche
-niss die
-d
+Das anrytten der Cristenlichen kilchen
+Abzethuͦn die billder / ist offt vor//
+handen gesin / in vergangner zytt / doch
+allwaͤg nach gemeiner Cristenlichen kilchen
+beliben / Der Spruch so huͤtt / M
+Frantz ingefuͤrt wider die billt//
+nuͤsß / luͤttend / du solt dir nitt machen
+werden / Ein gegraben / geschnitzt billd
+oder ouch nitt alle glych//
+nuͤsß die
+da ist
+Im Himell
+&c So man
+besicht den beschluͤsß diser red / So
+resoluierter sich selber / nitt zuͦgan / uff
+unser billd / So er spricht du wulstt
+Si nitt anbetten / muͤsszt ein narracht//
+tiger moͤntsch sin gesin / der das holtz
+oder Stein fuͤr sinen gott hatt gehaͤpt
+und inen allso goͤttlich ere bewisen
+In der Dann anbetten / gehoͤrt al//
+lein gott zuͦ / Ein ding zwey ding sind zuͦ
+merken / In ist by den billderen / So man ein billd
+anbettet alls die heyden haben gethan /
+die das fuͤr ir goͤtter haben gehaͤpt
+Ratt und hilff von inen eruordrott / alls
+ob das holtz oder Stein inen helffen moͤchtten /
+oder Creaturen die dardurch beduͤtt
+werden / alls Juppiter und hercules
+Allso Sol man deheine haben / dann
+es ware abgoͤttery / Es hatt ouch
+dehein Crist / alls Ich hoff / die
+billder nie allso gehapt / &c / den Spruch
+huͤtt ingefuͤrt / Deuͤtronomii 4to ir
+sollen flyssig huͤtten uwer Selen /
+Nun habt ir nitt gesaͤchen / Ettliche

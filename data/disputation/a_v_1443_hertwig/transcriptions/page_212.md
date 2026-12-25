@@ -1,34 +1,34 @@
 # Seite 212
 
-referi debet ad calcem folis
-6Enka
-mir Eie zu kurtz / Ich beger die er Cristi / In de/
-heinen waͤg zuͦ mindren / Sunders zuͦvoren
-Dann Ich mtt Paulo zu den Colossern
-ristum erken fur das ohrist houpt der bi//
-ligen kilchen / wan er / den allen den obristen
-Stand hatt / vnnd ob Jstelich schon ein under
-houpt vnnder Jm beken oder anndre houp //
-ter / usß Jngefürter Schrifft / dan vwer Partht
-Alls zwoingli uff gestern offenlich bekandt
-unnd verfaͤchen hatt / das Mist fratt
-und Bkerchtoldus haller / wol vnogen
-Hie zu Bernn für zwen Bischoff gevat/
-werden / diewyl min Cristus ouch ein Cischoff
-genampt / wurdt darum sin er nitt gemin
-drett / ob schen Meisturfrant vnnd Berch /
-tolldus Bischoff heissen / Allso mein
-Ich auch der houptemhalb / nach minem ver //
-stand / sye es ouch allso /
-Berhtolldus
-I Jst nun So offt gesagt / das ein houpt der
-kilchen / sye sin laͤbendig / vnnd heylmachen /
-o dan nun Cristus allein berinag / vnnd
-dehein creatur / vnnd doch unnser gegeutey alles
+referri debet / ad calcem folij
+9ti / primi lateris /
+mir hie zuͦ kuͤrtz / Ich beger die er Cristi / In de //
+heinen waͤg zuͦ mindren / Sunders zuͦ meren
+dann Ich mitt Paulo zu den Colossern jͦ /
+Cristum erkenn fur das obrist houpt der hei //
+ligen kilchen / wann er / den allen den obristen
+Stand hatt / vnnd ob Ist Ich schon ein annder
+houpt unnder Im bekenn oder anndre houͤp //
+ter / uss Ingefuͤrter Schrifft / dann uwer parthy
+alls zwingli uff gestern offenlich bekandt
+unnd veriaͤchen hatt / das Meister frantz
+und Berchtoldus haller / wol mogen
+hie zuͦ Bernn / fur zwen Bischoff genant
+werden / diewyl nun Cristus ouch ein Bischoff
+genampt / wurdt darumm sin er nitt gemin //
+drott / ob schon Meister frantz unnd Berch //
+tolldus Bischoff heissen / allso mein
+Ich ouch der houͤpternhalb / nach minem ver //
+stand / Sye es ouch allso /
+Berchtolldus
+Es Ist nun So offt gesagt / das ein houpt der
+kilchen / sye sin laͤbendig / vnnd heyl machen /
+So dann nun Cristus allein vermag / vnnd
+dehein creatur / vnnd doch unnser gegenteyl alles
 versuͤcht / das Si neben Cristo / ein annder
-houpt der kilchen geben vnd wollen doch
-achen sin / alls die / so die er gottes ouch
-suͤchen / habet Ich hieruber nitt dem Saͤnger
-zeschmach / Sunders der warheyt zuͦ gattenn//
-das urteil der Cristen angeruͤfft
-Singer
+houpt der kilchen geben / und wollen doch
+gesaͤchen sin / alls die / So die er gottes ouch
+suͤchen / haben Ich hieruͤber nitt dem Saͤnger
+ze schmach / Sunders der warheyt zuͦ guͤttem
+das urteil der Cristen angeruͤfft /
+Saͤnger

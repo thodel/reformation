@@ -1,38 +1,33 @@
 # Seite 393
 
-So statt In den volle des Herrn /
-mhtmals ritt Mane hin / das
-min lyb / ar
-und so da statt Jn des
-Herrinachtal das ist mi
-lyb, so stat at ohanis /e2 Der
-Athr Jst der Heirig
-ist/
-darnn euch de ort litt glych sind
-und wirdt si Rrpindariss
-nitt nogen erzwungen / /
-Pierer von Gelle /
-Ich antwürt kuͤrtz / Cristus Hatt mer
-mals / die gottlichen geustlichn
-nitt usserliche anzoigett / alls do
-er / hatt das iangelden ,/ luͤtt siner
-göttlichen veheisseng eroffnett / Jst
-Cristus, ein mittler sines gottlichn
-vatters darz gewaͤstn / darglichen
-ouch die appostell / vonn spruͤch
-Johunnis / 20 twil ich darnitt i
-glycher wierde / zu den wirtten des
-nichtmals des hern / dise wortt
-nitt glych nachen / Suders dant
-de vnrsta
-gstgebas/
-er wortt des
-nichtals in verglychn
-etlichmach
-vergriffe/ vnd yeklaren / vn dart
-die wort gohans / nitt glyches waͤ-
-Jus weben dise urtt des
-nachtmals insenn waͤllen wir
-allso / de
-den wortte / Näm
-mnd van essen das ist winlye
+So statt In den wortten des Herren /
+nachtmals nitt Naͤmen hin / das
+min lyb /
+und so da statt In des
+Herren nachtmal das Ist min
+lyb / do statt nit Johannis / 20 der
+Athen Ist der Heilig geist /
+darum ouch die ort nitt glych sind /
+und wirdt sin Tropum daruß
+nitt mogen erzwingen /
+Pfarrer von Sant Gallen /
+Ich antwuͤrt kuͤrtz / Cristus hatt mer//
+mals / die goͤttlichen geistlichen ding /
+mitt usserlichen anzoͤigott / Alls do
+er / hatt das Euangelium / luͤtt siner
+goͤttlichen verheissung eroffnott / Ist
+Cristus / ein mittler sines gottlichen
+vatters darzuͦ gewaͤsen / derglichen
+ouch die Appostell / vom spruͤch
+Johannis / 20 wil Ich darmitt / In
+glycher wuͤrde / zuͦ den wortten des
+nachtmals des Herren / dise wortt
+nitt glych machen / Suͤnders damit
+den verstand der wortten des
+nachtmals / dester bas / In verglychniss
+vergriffenlich machen / und erklaͤren / und damit
+die wort Johannis / mitt glyches waͤ//
+sens neben dise wortt des
+nachtmals Insetzen / woͤllen wir
+allso / das In den wortten / Naͤm
+mend und essen das Ist min lyb

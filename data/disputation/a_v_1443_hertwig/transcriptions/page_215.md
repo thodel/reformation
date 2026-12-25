@@ -1,32 +1,32 @@
 # Seite 215
 
-Das Crit Borule Ist Cristus / unnd wan
-Aber das kornli tod ist / So wurdt es vil fruht
-brugen das ist das leben / aller eristglouͦbtgen
-pbezug Ich das ouch /Actorum 2o / Er hatt
-die kilchen uberkommen niitt sinem bluͤtt /
-p 2 ad Colossensts / Gott der da
-uffenekt hatt / Jesum von dem tode / der
-hatt ouch uch / mitt Im laͤbendig gemacht
-ad Ephesios / ͦWir halt umsi
-erloͤhung Jt Cristo durch sin bluͤtt / Ith
-anderlersten Sant Petters Am eisten / Cristus
-hatt uns elosst mitt sine bluͤtt / Hiemitt
-mein Ich gnuͤg angezoigt sin / das unnse
+Das Crit kornli Ist Cristus / vnnd wann
+aber das kornli tod Ist / So wurdt es vil frucht
+bringen / das Ist das leben / aller cristgloubgen /
+Item bezug Ich das ouch / Actorum 20 / Er hatt
+die kilchen uberkommen mitt sinem bluͤtt /
+Item 2ͦ ad Colossenses / Gott der da
+ufferwekt hatt / Jesum von dem tode / der
+hatt ouch uch / mitt Im laͤbendig gemacht /
+Item ad Ephesios jͦ / Wir haben unnser
+erloͤsung In Cristo durch sin bluͤtt / Item
+an der ersten Sant Petters am ersten / Cristus
+hatt uns erlosst mitt sinem bluͤtt / hiemitt
+mein Ich gnuͦg angezoͤugt sin / das unnser
 laͤbendige Cristanliche kilch / nitt allein
 nach der gottheyt / Sunders ouch nach der
-montscheyt / vnnd durch sin bitterlyden
-und bluͤttvergiesen unnd ste aben / See
-ser miert / vnnd uffgericht / dan die kilch
-o vor der zuͦkunfft Cristi gewäsen Ist
+mentscheyt / vnnd durch sin bitter lyden
+und bluͤttuergiessen unnd sterben / Sye
+formiert / vnnd uffgericht / dann die kilch
+So vor der zuͦkuͤnfft Cristi gewaͤsen Ist /
 Was nitt sollicher gestallt laͤbendig /
-dan alle glider derselligen kilchen / waren
-noch In dem zern gottes / unnd noch nitt be //
-gnadett zu der sstlikzeyt / Sim das die
-da abstuͤrben fuͤren all / In den kärker
-der verhell /
-Derchtoldus/
-Ceister d ulrich Hatt den andren Sernch
-zu den Hebreern / ij allein der welltlichen
+dann alle glider derselbigen kilchen / waren
+noch In dem zorn gottes / unnd noch nitt be //
+gnadott zuͦ der selikeyt / Suͤnders die
+da abstuͤrben fuͤren all / In den kaͤrker
+der vorhell /
+Berchtoldus /
+Meister Uͦlrich / hatt den andren Spruch /
+zuͦ den hebreern / 13 allein der welltlichen
 oberkeyt zuͦgeben / den Cristen aber / den dienst
-gottliche wortts / Allso findt es sich / an
+gottlichs wortts / allso findt es sich / an

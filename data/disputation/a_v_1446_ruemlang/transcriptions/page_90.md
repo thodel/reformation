@@ -1,74 +1,38 @@
 # Seite 90
 
-Davon zweifel von Geßleß gleitend, deß
-gantz zustammen ist, so er reitsch an
-Henrich
-ouch angenommen, ge Rösten gand ergruͤss, gitt
-der k gröser, ergernuß nitt ist, etc.
-Zurich, ein unserm umbglacken gedenken.
-darumb hanz volgett das dieje
-wist und voran in diser nachgeschriben
-ist.
-und guͦtten hatt nun gott.
-geben, wie das diser ere verstanden söll werden.
-nitt von der gemeind hußlich kirchen
-sonder von auͦten erzehelkery für
-sich selbs , also das am ettliche einige
-kirch zuͦ Schick, ge und so hab der und
-169
-wegen
-weißen .
-lisen .
-prem
-und nitt von üch zuͦ erwarten.
-ein spruchs , von gmeine bheiße ,
-kirchen , wider disen sind verstanden
-Frigier ist also, om reitliche
-S.
-kertz mag, man sinck, daß globen
-der man , darumb er eine
-deß gloubens urteilen mag. Dem
-und
-den richter, den wir hab göbend.
-handlen dessz glaube s. austräfflich sol
-sin und mitt mögen.
-haben.
-geſchribene .
-Beyer, frater, Christus. Wir haben ein handel, das
-wirt gottes pferd gry. Min her doctor
-zuͦgen, darumb wil ich 7. tag des
-und wortt gaͤben und damitt der sach
-kunyett werd, wil ich des werbringen
-d
-das doctorislasen anstan.
-und gib. Minem erstlich diß spruchs
-halben der geistlich ke rüst allß, diewil
-wir wussen des unser wuͦlgeren
-do.
-S.
-urteillen, doch jetz wirt, das er
-comis
-bietet .
-alles
-und
-Kriese
-Zehender
-Nicol .
-und
-wir
-den 5 .
-haben
-hr .
-Verena
-decembris
-haben .
-die
-den
-iſt .
-Den
-ihm
-Lob
-etwas
-Vitatis
-Von
-und
+Das on zwifel von geistlichen glideren deß
+herren zverstan ist so ein mentsch ein andren
+oder einer einer gantzen ge Christen gemeind ergernüß gitt /
+dann ie kein gröser ergernüß nitt ist dann
+zertrenung in vnserem vnbeflecktem glouben
+darumb harnach volgett das diser text
+voruß vnd voran / in disem val zuͦ verstan
+ist /
+Zuͦ dem dritten / hatt min herr D. antwurt
+geben / wie das diser text verstanden söll werden
+nitt von der gemeinen christenlichen kirchen
+sonder von einer ietlichen kirchen für
+sich selbs / also das ein ietliche einige
+kirch in stücken deß gloubens handlen vnd sprechen
+mög vnd nitt von nöten zuͦ erwarten
+einß deß gemeinen spruchs / von gemeiner Christen //
+lichen kirchen / wider disen sinen verstand
+arguier ich also / ein ietliche einige
+kirch mag inn stücken deß gloubens
+irr gan / darumb dann keine in stücken
+deß gloubens vrteilen mag / dann ie
+der richter den wir haben söllend in
+handlen deß gloubens / vnsträfflich sol
+sin vnd nitt mögen irren etc.
+Butzer
+Lieben fründ Christen / wir haben ein handel das
+wort gottes belangend / gegen min herr doctor
+zuͦgegen / darumb wil ich im ietzund
+antwurt gäben vnd damitt die sach
+kürtzett werd wil ich das widerbringen
+der die red / deß Doctors / lassen anstan
+vnd gib antwurt erstlich deß spruchs
+halben / der geistlich richt alleß / dewil
+wir wüssend das vnser widerpart
+das vrteilen dahin ziechen wil das ein
+gemein concilium

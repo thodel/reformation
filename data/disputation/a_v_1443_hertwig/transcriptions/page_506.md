@@ -1,62 +1,36 @@
 # Seite 506
 
-6
-Hen
-Cnch
-terct
-E
-d
-eil
-eh
-lich
-den
-t
-nitt
-Neiste Blirch zwangbe
-Allrs das hie argezogen / Jst genuͤgsem/
-vorals veralwïrt / gan wenig uss
-genrn / Alls er erstlich spricht / wie
-Ich darglen hab / dan sülle / Ist
-n
-bekyre / fuir / be duttzell
-wer Ist / wurdt
-lso geredt geden fir be Sättett / heich ett
-wider
-n
-spruch
-oder wurdt gobricht fii/ igeduͦcht /
-nuͤss / Es nuss auch hier nitt / an
-lllen ertbe ist fr bedtnn ge ///
-mo de werdn / ers das vn
-de
-ir fft un etliche desglouͦbens
-datzgt / das die Appistch
-ud angelistn ab niendert
-bebittett gescheiben haben / Ist dchein
-ven der wir hartn / uss der art
-rer Spracch genre nklich anchdigt
-das su in sollch
-ditte bruche
-st
-r bey
-desßhalb der kibhn
-dehein Jrrthen darss ertstan nag
-das er Izon das fleisch ist mitt
-ha
-st Ist ecklört unnd
-weratwürt / ddas er Inhogen / dah
-Nleisch ue deebluͤtt, halane digs ritt
-geoffe bart / vnd dergliche ort der Schri
-Strittett itt wider us / das er
-ie venendt / Es sye zobesergen
-dars wir den glouͤben z oih
-zohede/ dien Pauilus veritte
-den gleolbe an die liebe / vor //
-statt er noch nitt / das Pamn lus /den
-Flouben
-p/glich geie gih den
-Harol
-Zeilig3
-der Epistl fuer
-Soder
-de Sin und / meleng des / dda
+Meister Uͦlrich Zwingli
+Alles das hie angezogen / ist genugsam
+vormals verantwuͤrt / gar wenig uß
+genommen / Alls er erstlich spricht / wie
+Ich dargeben hab / man soͤlle / ist
+bekennen / fur im beduͤttett / ist nitt Allso geredt / Sunder ist / wurdt
+genommen fuͤr beduttott / zeichnott
+oder wuͤrdt gebrucht fur zuͦ in gedaͤcht //
+nusß / Es muͦsß ouch hierumm nitt / an
+allen ortten ist fuͤr beduͤtten ge //
+nommen werden / Sunders das uns
+die Schrifft unn ennliche des gloubens
+darzuͦ zwingt / das die Appostell
+unnd Euangelisten niendert
+beduͤttott geschriben haben / ist dehein
+wunder / wir haben / usß der art
+irer Sprach genuͦgsamklich anzoͤigt
+das su in sollchen reden / ist fuͤr be //
+duͤtten bruchen / desßhalb der kilchen
+dehein Jrrthum daruß entstan mag /
+Das er inzogen wider den Spruch das fleisch ist nuͤtt
+dehein nuͤtz / ist erklaͤrt unnd
+verantwuͤrt / das er ingezogen / das
+fleisch unnd das bluͦtt / haben es dirs nitt
+geoffenbarot / unnd derglichen ort der Schrifft
+Strittott nitt wider uns / das er
+Er vermeindt / Es sye zuͦbesorgen
+das wir den glouben zuͦuil
+zuͦgeben / dann Paulus vernuͤtte
+den glouben an die liebe / ver //
+statt er noch nitt / das Paulus / den
+glouben nimpt / glych wie ouch der
+heilig Jacob in siner Epistell fuͤr
+den Sinn unnd oder meinung des da

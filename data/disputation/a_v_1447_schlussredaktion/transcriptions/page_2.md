@@ -1,24 +1,28 @@
 # Seite 2
 
-heiss Rhät vnnd burger der Statt Bern in
 Vorred
 Allenn vnnd jedenn frommen Christen
-sei  kundt und offenbar dass uns Schult //
+dass uns Schult //
+sei  kundt und offenbar
+heiss Rhät vnnd burger der Statt Bern in
 Uechtland vill vnnd mancherley ursachen bewegt
 habenn / diss gegenwürtig gesprech ze halten / Die
 mehrteils / vorgenden mandat der Uss //
-schribung vergriffen sind / Den Christenlichen
+Den Christenlichen
+schribung vergriffen sind /
 läser und zuhörer bittende / disen handell nit zeverar //
 gen / noch argwenig achten / Weisst gott das
 unser / vnnd der unserenhalb die unvermidenlich
 notturfft / das erhöuschen hatt / wir geschwigen der
-anderen / Und darum so haben wir /
+Und darum so haben wir /
+anderen
 sollchen handell uss den vier original Büchern der
 Notaryen / so die  acten in die fäder empfangen / gezogen /
 in truck ussgan lassen / damit nit verstande / jemands
 zezwingen / noch zehindergan / diss unser anssechen anze //
 nemmen / dann allein alls vil die gnad gottes ein jeden
-zücht und und ermant / Wir haben ouch /
+/ Wir haben ouch /
+zücht und und ermant
 uff söllichs ein Reformatz gemacht / dero wir vnnd die
 unseren hinfür geläben werden / Mengklich bittende
 vnnd vermandende / dise acten mit christenlichem gmüht
@@ -28,6 +32,6 @@ wellen ouch / umb kein sach nachlassen noch ver //
 gönnen / das die in anndern sprachen / dann in Tütscher /
 ohn unser gunst / wüssen vnnd willen ussgespreit
 werden / Das wölle mengklich Christenlicher my //
-nung (als ouch beschechen) von uns uffnemmen //
+nung (als ouch beschechen) von uns uffnemmen /
 hiemit sye der frid vnnd die gnad Gottes mit uns
 Allen.

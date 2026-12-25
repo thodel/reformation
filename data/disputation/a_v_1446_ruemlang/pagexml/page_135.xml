@@ -1,300 +1,292 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15 http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15/pagecontent.xsd">
     <Metadata>
         <Creator>agentic_historian ruemlang</Creator>
         <Created>2026-10-16T10:52:53Z</Created>
-        <LastChange>2026-10-16T12:53:06.128+02:00</LastChange>
+        <LastChange>2026-12-23T20:04:11.237+01:00</LastChange>
         <Comments>{"arbiter": "gpt-oss-120b", "geometry_from": "A", "models": {"A": "qwen3vl-medieval-german-v3", "B": "trocr-kurrent-xvi-xvii", "C": "qwen3.5-4b-german-kurrent-xvi-xix-page-v1"}, "models_present": ["A", "B", "C"], "pipeline": "agentic_historian ruemlang", "print_passage_score": 0.719, "summary": {"fallback": 1, "llm": 34}}</Comments>
     </Metadata>
     <Page imageFilename="Get" imageWidth="2479" imageHeight="3508">
+        <ReadingOrder>
+            <OrderedGroup id="ro_1798052651237" caption="Regions reading order">
+                <RegionRefIndexed index="0" regionRef="r_1"/>
+            </OrderedGroup>
+        </ReadingOrder>
         <TextRegion id="r_1" custom="readingOrder {index:0;}">
-            <Coords points="625,228 2388,228 2388,2947 625,2947"/>
-            <TextLine id="r_1_tl_1" custom="readingOrder {index:0;} atr {basis:llm-A; conf:0.85;}">
+            <Coords points="267,228 2388,228 2388,2947 267,2947"/>
+            <TextLine id="r_1_tl_1" custom="readingOrder {index:0;}">
                 <Coords points="875,234 2265,234 2265,329 875,329"/>
                 <Baseline points="877,298 1528,286 1995,292 2265,310"/>
                 <TextEquiv>
-                    <Unicode>und so er den gwalt vormal</Unicode>
+                    <Unicode>vnnd so er den gwalt / gester vormal</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_2" custom="readingOrder {index:1;} atr {basis:llm-B; conf:0.70;}">
+            <TextLine id="r_1_tl_2" custom="readingOrder {index:1;}">
                 <Coords points="879,308 2347,308 2347,434 879,434"/>
                 <Baseline points="881,380 1133,360 1289,358 2195,384 2347,409"/>
                 <TextEquiv>
-                    <Unicode>gnuͦgsamlich anzoügen , beßer hatt , wil er</Unicode>
+                    <Unicode>gnuͦgsamlich anzöügt / bestät hatt / wil er</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_3" custom="readingOrder {index:2;} atr {basis:llm-B; conf:0.85;}">
+            <TextLine id="r_1_tl_3" custom="readingOrder {index:2;}">
                 <Coords points="875,393 2236,393 2236,494 875,494"/>
                 <Baseline points="877,450 1423,442 1951,456 2236,473"/>
                 <TextEquiv>
-                    <Unicode>mir ein bevelch darüß machen , da</Unicode>
+                    <Unicode>mir ein beuelch daruß machen das si</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_4" custom="readingOrder {index:3;} atr {basis:llm-A; conf:0.75;}">
+            <TextLine id="r_1_tl_4" custom="readingOrder {index:3;}">
                 <Coords points="895,461 2353,461 2353,580 895,580"/>
                 <Baseline points="897,531 1302,518 1611,518 1981,529 2353,562"/>
                 <TextEquiv>
-                    <Unicode>aber haben ein gwalt gehan, und ain</Unicode>
+                    <Unicode>aber haben ein gwalt gehan / vnnd ein</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_5" custom="readingOrder {index:4;} atr {basis:llm-B; conf:0.60;}">
+            <TextLine id="r_1_tl_5" custom="readingOrder {index:4;}">
                 <Coords points="863,539 2330,539 2330,654 863,654"/>
                 <Baseline points="865,619 1403,601 1825,599 2330,631"/>
                 <TextEquiv>
-                    <Unicode>und erstehend haben , so vermercke der belechten</Unicode>
+                    <Unicode>vnderscheid hab hatt / so vermerckend den helgen</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_6" custom="readingOrder {index:5;} atr {basis:llm-A; conf:0.65;}">
+            <TextLine id="r_1_tl_6" custom="readingOrder {index:5;}">
                 <Coords points="891,627 2353,627 2353,744 891,744"/>
                 <Baseline points="893,702 1971,684 2139,702 2353,707"/>
                 <TextEquiv>
-                    <Unicode>kranheiß, alsß mich gesunt latt nun</Unicode>
+                    <Unicode>Euangelisten / alß mich gesannt hatt min</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_7" custom="readingOrder {index:6;} atr {basis:llm-A; conf:0.60;}">
+            <TextLine id="r_1_tl_7" custom="readingOrder {index:6;}">
                 <Coords points="848,721 2330,721 2330,834 848,834"/>
                 <Baseline points="850,785 1862,773 2330,787"/>
                 <TextEquiv>
-                    <Unicode>Heinrichen Töger vatter, also sonders üch</Unicode>
+                    <Unicode>himelschlicher vatter also send ich üch</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_8" custom="readingOrder {index:7;} atr {basis:llm-A; conf:0.70;}">
+            <TextLine id="r_1_tl_8" custom="readingOrder {index:7;}">
                 <Coords points="891,805 2306,805 2306,915 891,915"/>
                 <Baseline points="891,861 1464,867 1995,859 2306,877"/>
                 <TextEquiv>
-                    <Unicode>ouch. Ich uß der declaration, so y vor</Unicode>
+                    <Unicode>ouch / ich vß der declaration so ich vor</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_9" custom="readingOrder {index:8;} atr {basis:llm-C; conf:0.75;}">
+            <TextLine id="r_1_tl_9" custom="readingOrder {index:8;}">
                 <Coords points="873,886 2361,886 2361,1001 873,1001"/>
                 <Baseline points="875,962 1725,948 2133,952 2361,964"/>
                 <TextEquiv>
-                    <Unicode>vatter hab, wie er gesetzt hab, zuͦ regieren,</Unicode>
+                    <Unicode>dartan hab / wie er gesetzt hab / zuͦ regieren</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_10" custom="readingOrder {index:9;} atr {basis:llm-A; conf:0.70;}">
+            <TextLine id="r_1_tl_10" custom="readingOrder {index:9;}">
                 <Coords points="850,978 2370,978 2370,1083 850,1083"/>
                 <Baseline points="852,1034 2135,1034 2370,1050"/>
                 <TextEquiv>
-                    <Unicode>sin göttliche kilchen, wer es dann anfang</Unicode>
+                    <Unicode>sin göttliche kilchen / wie es dann anzeigt</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_11" custom="readingOrder {index:10;} atr {basis:llm-C; conf:0.65;}">
+            <TextLine id="r_1_tl_11" custom="readingOrder {index:10;}">
                 <Coords points="877,1067 2351,1067 2351,1167 877,1167"/>
                 <Baseline points="879,1123 2100,1123 2351,1142"/>
                 <TextEquiv>
-                    <Unicode>hett, der vorich sprung ettlich hie ettlich</Unicode>
+                    <Unicode>hett / der vorig spruch / ettlich hirt ettlich</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_12" custom="readingOrder {index:11;} atr {basis:llm-A; conf:0.60;}">
+            <TextLine id="r_1_tl_12" custom="readingOrder {index:11;}">
                 <Coords points="883,1152 2361,1152 2361,1264 883,1264"/>
                 <Baseline points="885,1222 1677,1202 1974,1202 2361,1222"/>
                 <TextEquiv>
-                    <Unicode>lewer etc. in welichen klerlig anzegott</Unicode>
+                    <Unicode>lerer / etc. / in welichem klarlich anzeigett</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_13" custom="readingOrder {index:12;} atr {basis:llm-A; conf:0.80;}">
+            <TextLine id="r_1_tl_13" custom="readingOrder {index:12;}">
                 <Coords points="879,1241 2351,1241 2351,1334 879,1334"/>
                 <Baseline points="881,1299 1949,1286 2351,1301"/>
                 <TextEquiv>
-                    <Unicode>wirt, ein empfolner gwalt und das</Unicode>
+                    <Unicode>wirt / ein empfolner gwalt / vnnd das</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_14" custom="readingOrder {index:13;} atr {basis:llm-A; conf:0.85;}">
+            <TextLine id="r_1_tl_14" custom="readingOrder {index:13;}">
                 <Coords points="877,1325 2335,1325 2335,1438 877,1438"/>
                 <Baseline points="879,1375 1904,1373 2335,1383"/>
                 <TextEquiv>
-                    <Unicode>ein ander ding ist, herren und</Unicode>
+                    <Unicode>ein ander ding ist / ler hirten vnnd</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_15" custom="readingOrder {index:14;} atr {basis:llm-A; conf:0.40;}">
+            <TextLine id="r_1_tl_15" custom="readingOrder {index:14;}">
                 <Coords points="875,1399 1240,1399 1240,1508 875,1508"/>
                 <Baseline points="877,1461 1240,1455"/>
                 <TextEquiv>
-                    <Unicode>erat etc.</Unicode>
+                    <Unicode>leren / etc.</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_16" custom="readingOrder {index:15;} atr {basis:llm-A; conf:0.75;}">
+            <TextLine id="r_1_tl_16" custom="readingOrder {index:15;}">
                 <Coords points="631,1525 2376,1525 2376,1647 631,1647"/>
                 <Baseline points="633,1621 970,1596 2028,1594 2376,1612"/>
                 <TextEquiv>
-                    <Unicode>Berchtoldus, ich frag, den pfarer ein stuck, obler</Unicode>
+                    <Unicode>Berchtoldus / ich frag den pfarrer ein stück ob er</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_17" custom="readingOrder {index:16;} atr {basis:llm-A; conf:0.60;}">
+            <TextLine id="r_1_tl_17" custom="readingOrder {index:16;}">
                 <Coords points="1011,1614 2363,1614 2363,1711 1011,1711"/>
                 <Baseline points="1011,1676 2069,1670 2363,1682"/>
                 <TextEquiv>
-                    <Unicode>gen 2 sprüchen, der dann wöllend</Unicode>
+                    <Unicode>vß den ij sprüchen / die dann meldend</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_18" custom="readingOrder {index:17;} atr {basis:llm-B; conf:0.70;}">
+            <TextLine id="r_1_tl_18" custom="readingOrder {index:17;}">
                 <Coords points="875,1695 2382,1695 2382,1794 875,1794"/>
                 <Baseline points="877,1775 1114,1752 1331,1748 2032,1746 2382,1757"/>
                 <TextEquiv>
-                    <Unicode>das ampt und dienstbarkeit so thun</Unicode>
+                    <Unicode>das ampt vnnd dienstbarkeit so Christus</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_19" custom="readingOrder {index:18;} atr {basis:llm-B; conf:0.65;}">
+            <TextLine id="r_1_tl_19" custom="readingOrder {index:18;}">
                 <Coords points="877,1769 2378,1769 2378,1878 877,1878"/>
                 <Baseline points="879,1843 1677,1827 2378,1831"/>
                 <TextEquiv>
-                    <Unicode>seiner kilchen solchen hatt , ob er darüß in</Unicode>
+                    <Unicode>siner kilchen verlaßen hatt / ob er daruß in</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_20" custom="readingOrder {index:19;} atr {basis:llm-A; conf:0.75;}">
+            <TextLine id="r_1_tl_20" custom="readingOrder {index:19;}">
                 <Coords points="970,1851 2351,1851 2351,1946 970,1946"/>
                 <Baseline points="972,1915 2073,1907 2351,1917"/>
                 <TextEquiv>
-                    <Unicode>woll, das wellicher ein sölich ampt</Unicode>
+                    <Unicode>füren well / das welicher ein sölich ampt</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_21" custom="readingOrder {index:20;} atr {basis:llm-A; conf:0.60;}">
+            <TextLine id="r_1_tl_21" custom="readingOrder {index:20;}">
                 <Coords points="873,1923 2372,1923 2372,2040 873,2040"/>
                 <Baseline points="875,2007 1528,1984 2014,1980 2372,1988"/>
                 <TextEquiv>
-                    <Unicode>hab, in der kylchensagen, Lorentz</Unicode>
+                    <Unicode>hatt / in der kilchen er sig ein lerer ein</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_22" custom="readingOrder {index:21;} atr {basis:llm-A; conf:0.70;}">
+            <TextLine id="r_1_tl_22" custom="readingOrder {index:21;}">
                 <Coords points="875,2001 2369,2001 2369,2108 875,2108"/>
                 <Baseline points="877,2085 1405,2060 2369,2062"/>
                 <TextEquiv>
-                    <Unicode>evangelist, e herr und wachter, das</Unicode>
+                    <Unicode>euangelist / ein hirt vnd wechter / das</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_23" custom="readingOrder {index:22;} atr {basis:llm-A; conf:0.60;}">
+            <TextLine id="r_1_tl_23" custom="readingOrder {index:22;}">
                 <Coords points="879,2081 2363,2081 2363,2204 879,2204"/>
                 <Baseline points="881,2167 1355,2145 2363,2151"/>
                 <TextEquiv>
-                    <Unicode>er den 8. hopt der kilchen sig drauff</Unicode>
+                    <Unicode>er darumb ein hopt der kilchen sig daruff</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_24" custom="readingOrder {index:23;} atr {basis:llm-A; conf:0.50;}">
+            <TextLine id="r_1_tl_24" custom="readingOrder {index:23;}">
                 <Coords points="891,2175 1495,2175 1495,2278 891,2278"/>
                 <Baseline points="895,2248 1191,2229 1495,2227"/>
                 <TextEquiv>
-                    <Unicode>geben. Erwirt</Unicode>
+                    <Unicode>geben antwurt /</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_25" custom="readingOrder {index:24;} atr {basis:llm-A; conf:0.55;}">
+            <TextLine id="r_1_tl_25" custom="readingOrder {index:24;}">
                 <Coords points="648,2260 2359,2260 2359,2408 648,2408"/>
                 <Baseline points="648,2344 1135,2326 2057,2338 2359,2332"/>
                 <TextEquiv>
-                    <Unicode>farer von Lippangell, fromm 2. chryß, ich hab</Unicode>
+                    <Unicode>Pfarrer / von Appenzell / from: L: christen / ich hab</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_26" custom="readingOrder {index:25;} atr {basis:llm-A; conf:0.60;}">
+            <TextLine id="r_1_tl_26" custom="readingOrder {index:25;}">
                 <Coords points="937,2350 2380,2350 2380,2452 937,2452"/>
                 <Baseline points="939,2396 2380,2408"/>
                 <TextEquiv>
-                    <Unicode>geleret wider herr Barthold, unß anlaß</Unicode>
+                    <Unicode>ingeleit wider herr Berchtold / minß anlig</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_27" custom="readingOrder {index:26;} atr {basis:llm-A; conf:0.75;}">
+            <TextLine id="r_1_tl_27" custom="readingOrder {index:26;}">
                 <Coords points="889,2422 2380,2422 2380,2526 889,2526"/>
                 <Baseline points="889,2479 1570,2471 2380,2496"/>
                 <TextEquiv>
-                    <Unicode>und nent er gott, mir antwurt</Unicode>
+                    <Unicode>gens / vnnd meint er sött mir antwurt</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_28" custom="readingOrder {index:27;} atr {basis:llm-A; conf:0.70;}">
+            <TextLine id="r_1_tl_28" custom="readingOrder {index:27;}">
                 <Coords points="879,2500 2353,2500 2353,2613 879,2613"/>
                 <Baseline points="881,2557 1733,2553 2353,2582"/>
                 <TextEquiv>
-                    <Unicode>genn, so facht er und fragett mitt</Unicode>
+                    <Unicode>gen / so facht er an vnnd fragett mich ich</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_29" custom="readingOrder {index:28;} atr {basis:llm-A; conf:0.50;}">
+            <TextLine id="r_1_tl_29" custom="readingOrder {index:28;}">
                 <Coords points="875,2576 2382,2576 2382,2687 875,2687"/>
                 <Baseline points="877,2640 1158,2625 1438,2621 1926,2646 2382,2652"/>
                 <TextEquiv>
-                    <Unicode>soll im antwurt gantz. Ita beschaidlere</Unicode>
+                    <Unicode>söll im antwurt gen / ich han bißhar allweg</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_30" custom="readingOrder {index:29;} atr {basis:llm-A; conf:0.45;}">
+            <TextLine id="r_1_tl_30" custom="readingOrder {index:29;}">
                 <Coords points="879,2642 2367,2642 2367,2759 879,2759"/>
                 <Baseline points="881,2714 1468,2693 1949,2728 2367,2736"/>
                 <TextEquiv>
-                    <Unicode>gesaat, das man versetzt ufflos, etc.</Unicode>
+                    <Unicode>ghört das man vor sött vfflösen ee eb man</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_31" custom="readingOrder {index:30;} atr {basis:llm-mixed; conf:0.85;}">
-                <Coords points="887,2724 2353,2724 2353,2855 887,2855"/>
-                <Baseline points="887,2790 1507,2780 1965,2809 2353,2815"/>
-                <TextEquiv>
-                    <Unicode>solt fragen, so mich fragt herr Bernold</Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextLine id="r_1_tl_32" custom="readingOrder {index:31;} atr {basis:llm-print; conf:0.78;}">
-                <Coords points="883,2811 1595,2811 1595,2900 883,2900"/>
-                <Baseline points="885,2861 1595,2859"/>
-                <TextEquiv>
-                    <Unicode>vnd meynt er</Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextLine id="r_1_tl_33" custom="readingOrder {index:32;} atr {basis:llm-A; conf:0.70;}">
-                <Coords points="1655,2835 2365,2835 2365,2941 1655,2941"/>
-                <Baseline points="1655,2880 2365,2898"/>
-                <TextEquiv>
-                    <Unicode>frag nit geantwurt.</Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextEquiv>
-                <Unicode>und so er den gwalt vormal
-gnuͦgsamlich anzoügen , beßer hatt , wil er
-mir ein bevelch darüß machen , da
-aber haben ein gwalt gehan, und ain
-und erstehend haben , so vermercke der belechten
-kranheiß, alsß mich gesunt latt nun
-Heinrichen Töger vatter, also sonders üch
-ouch. Ich uß der declaration, so y vor
-vatter hab, wie er gesetzt hab, zuͦ regieren,
-sin göttliche kilchen, wer es dann anfang
-hett, der vorich sprung ettlich hie ettlich
-lewer etc. in welichen klerlig anzegott
-wirt, ein empfolner gwalt und das
-ein ander ding ist, herren und
-erat etc.
-Berchtoldus, ich frag, den pfarer ein stuck, obler
-gen 2 sprüchen, der dann wöllend
-das ampt und dienstbarkeit so thun
-seiner kilchen solchen hatt , ob er darüß in
-woll, das wellicher ein sölich ampt
-hab, in der kylchensagen, Lorentz
-evangelist, e herr und wachter, das
-er den 8. hopt der kilchen sig drauff
-geben. Erwirt
-farer von Lippangell, fromm 2. chryß, ich hab
-geleret wider herr Barthold, unß anlaß
-und nent er gott, mir antwurt
-genn, so facht er und fragett mitt
-soll im antwurt gantz. Ita beschaidlere
-gesaat, das man versetzt ufflos, etc.
-solt fragen, so mich fragt herr Bernold
-vnd meynt er
-frag nit geantwurt.</Unicode>
-            </TextEquiv>
-        </TextRegion>
-        <TextRegion id="r_2" custom="readingOrder {index:1;}">
-            <Coords points="267,2698 782,2698 782,2881 267,2881"/>
-            <TextLine id="r_2_tl_1" custom="readingOrder {index:0;} atr {basis:llm-A; conf:0.75;}">
+            <TextLine id="r_1_tl_31" custom="readingOrder {index:30;}">
                 <Coords points="273,2704 776,2704 776,2809 273,2809"/>
                 <Baseline points="273,2782 489,2759 776,2759"/>
                 <TextEquiv>
-                    <Unicode>Si autem d. Leia cęsar</Unicode>
+                    <Unicode>Si autem [...] tria capita</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_2_tl_2" custom="readingOrder {index:1;} atr {basis:fallback; conf:0.40;}">
-                <Coords points="294,2774 565,2774 565,2875 294,2875"/>
-                <Baseline points="296,2829 565,2823"/>
+            <TextLine id="r_1_tl_32" custom="atr {geometry:estimated;} readingOrder {index:31;}">
+                <Coords points="273,2767 450,2767 450,2789 273,2789"/>
+                <Baseline points="273,2783 450,2783"/>
                 <TextEquiv>
-                    <Unicode>Tigurin.</Unicode>
+                    <Unicode>[...]</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="r_1_tl_33" custom="readingOrder {index:32;}">
+                <Coords points="887,2724 2353,2724 2353,2855 887,2855"/>
+                <Baseline points="887,2790 1507,2780 1965,2809 2353,2815"/>
+                <TextEquiv>
+                    <Unicode>sölt fragen / so mich fragt herr Berchtold</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="r_1_tl_34" custom="readingOrder {index:33;}">
+                <Coords points="883,2811 883,2900 1655,2941 2365,2941 2365,2835 1595,2811"/>
+                <Baseline points="885,2861 1595,2859 1655,2880 2365,2898"/>
+                <TextEquiv>
+                    <Unicode>vnd mir über min frag nitt geantwurt /</Unicode>
                 </TextEquiv>
             </TextLine>
             <TextEquiv>
-                <Unicode>Si autem d. Leia cęsar
-Tigurin.</Unicode>
+                <Unicode>vnnd so er den gwalt / gester vormal
+gnuͦgsamlich anzöügt / bestät hatt / wil er
+mir ein beuelch daruß machen das si
+aber haben ein gwalt gehan / vnnd ein
+vnderscheid hab hatt / so vermerckend den helgen
+Euangelisten / alß mich gesannt hatt min
+himelschlicher vatter also send ich üch
+ouch / ich vß der declaration so ich vor
+dartan hab / wie er gesetzt hab / zuͦ regieren
+sin göttliche kilchen / wie es dann anzeigt
+hett / der vorig spruch / ettlich hirt ettlich
+lerer / etc. / in welichem klarlich anzeigett
+wirt / ein empfolner gwalt / vnnd das
+ein ander ding ist / ler hirten vnnd
+leren / etc.
+Berchtoldus / ich frag den pfarrer ein stück ob er
+vß den ij sprüchen / die dann meldend
+das ampt vnnd dienstbarkeit so Christus
+siner kilchen verlaßen hatt / ob er daruß in
+füren well / das welicher ein sölich ampt
+hatt / in der kilchen er sig ein lerer ein
+euangelist / ein hirt vnd wechter / das
+er darumb ein hopt der kilchen sig daruff
+geben antwurt /
+Pfarrer / von Appenzell / from: L: christen / ich hab
+ingeleit wider herr Berchtold / minß anlig
+gens / vnnd meint er sött mir antwurt
+gen / so facht er an vnnd fragett mich ich
+söll im antwurt gen / ich han bißhar allweg
+ghört das man vor sött vfflösen ee eb man
+Si autem [...] tria capita
+[...]
+sölt fragen / so mich fragt herr Berchtold
+vnd mir über min frag nitt geantwurt /</Unicode>
             </TextEquiv>
         </TextRegion>
     </Page>

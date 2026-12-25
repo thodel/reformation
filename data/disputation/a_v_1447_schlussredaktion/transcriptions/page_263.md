@@ -1,39 +1,27 @@
 # Seite 263
 
-dusler
-26
-1
-Ecer gwal Der do von ger gen ist
-zuͦ einer erbunung /
-Da durch wir
+licher gwallt / Der da von gott geben ist
+zuͦ einer erbuwung Da durch wir
 soͤllen verkunden Das wort gots / nim
-ichan
-So nun ein geistlicher gwollt
-So muͦs ouch ein oberkeit san
-ist
-Die das kieinent fuͤre Das wllichbe/
-waͤren vsß dem allten thestament / Also
-ein Jegkliche figur soll erfugt werden Im
-Allß die Sinagag
-nuwen hestament /
-der Jnden / hett bedit / Die Christenliche
-kilch / hett ouch ghan oberer / Soll nun die
-figur erfullt wlrden / So ist notwendig
-Das wir ouch haben / ein oberkeit /
-D
-geistligkeit halb In der kristenlichen kil//
-chen / Das aber nit allein het die Siagt
-ghan ein oblister ister Jnn allwegen / iprrie
-sonnder zobenn / Namlich weysen vnnd
-uron / die muͤssen Je tttwas han Im naten
-thestament /
-Das der figur glich
-werde geochtett /
-as ist namlich Chist
+ich an / So nun ein geistlicher gwallt
+ist / So muͦß ouch ein oberkeit sin
+Die das Regiment fuͤre / Das will ich be //
+waͤren vsß dem allten thestament Also
+ein Jegkliche figur soll erfult werden Im
+nuwen thestament / Allß die Synagog /
+Der Juden / hett bedut / Die Christenliche
+kilch / dieselbige hett ouch ghan oberer / Soll nun die
+figur erfullt werden / So ist notwendig
+Das wir ouch haben / ein oberkeit Der
+geistligkeitt halb / In der kristenlichen kil //
+chen / Das aber nit allein hett die Sinagog
+ghan ein oberster priester Inn / allwegenn /
+sonnder zwenn / Namlich Moysen vnnd
+Aaron / die muͤssen Je ettwas han Im nuwen
+thestament / Das der fygur glich
+werde geachtett / Das ist Namlich Christus
 vnd petrus / Das bewer ich durch den
-da got //
-telt / Erado am iiij cap:
-spuchr / zu Moyten / der Aaron
-Der wirt Ju dich reden zuͦ dem volck/
-du ablr
-vnnd wird sin din nuͤnd/
+text / Exodo / am iiij cap: Da got
+spricht zuͦ Moysen / Der Aaron /
+Der wirt fur dich reden / zuͦ dem volck
+vnnd wurd sin din mund Du aber

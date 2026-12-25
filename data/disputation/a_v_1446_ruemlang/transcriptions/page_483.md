@@ -1,33 +1,33 @@
 # Seite 483
 
-Paulus Beck, predicant zuͦ Gisslingen,
-Hochgelert, wyß fürsichtig herrn unnd fromen Christen
-min meinung ist nitt wider diß schlußreden zuͦsatzten
-dann ich sy selbs der merrie geordnet hab ✳ bis wir
-von einem ersamen, wysen rhat der statt Ulm, ver¬
-ordnet unnd gesetzt in die statt Gisslingen, der herr
-schafft und mit ernstlich von inen bevolhen, daselbs
-das heilig göttlich wort. Unnach unvermischt mitt
-menschlicher ler) rein und luter dem volk fursechen
-tragen unnd zu verkünden, solichs hab ich nach minem
-vermogen mitt ganzem hochstem flis getan, und ist
-aber ein pfarrer in der gemeldten statt Gißlingen
-mitt namen doctor Jörg Oswald , der zum dickern
-mal, mich den geringsten mitt andern frommen
-christenlichen predicanten, thmeichen, keyseren
-unfruchtig berer vor dem ainmaͤltigen volck uss
-ruffen und mitt vil anderer lesterung, angriffen,
-Durch dise x. artikel zum offermal amassett
-hatt. Darzuͦ sich zum dickern mal offenlich erbotten
-vor den hochenschulen unnd allen gelert₎ siner
-rechnung zegeben, in eigner person oder
-schrifftlich, wol mir erzund, ein verstaubung.
-traͤffenlich viler geleiten meiner. Hiezuͦ esamlett ist
-das ich uff sölich sin dochterbieten schrifftlich uff
-das aller hoͤchste erordern, das er sich behaͤr uff
-disen frienplaz verfüge , welches weil ich im
-vor den geleerten und vor diser christenlichen
-gemuͦnd rechung und antwurt, miner ler gebn
-harruͤderumb inn ouch siner irumb mitt holtzer
-geschrifft, wisen und leeren bin gemylich, der
-hoffnung gewesen, er wurde sinem herren erbieten nach.
+Paulus Beck predicant zu Gißlingen
+Hochgelertt wiß fürsichtig herren vnnd fromen Christen
+min meinung ist nitt wider dise schlußreden / zuͦ fechten /
+dann ich sy selbs der merteil gebrediett hab / bin aber
+von einem Ersamen wysen Rhat der Statt Vlm ver //
+ordnett / vnd gesetzt in die Statt Gißlingen irer herr //
+schafft / vnd mir ernstlich von inen / beuolhen daselbs
+das heilig göttlich wort / ( vnuerst vnuermischt mitt
+mentschlicher ler ) rein vnd luter dem volk fürze //
+tragen / vnnd zuͦuerkhünden / Sölichs hab ich nach minem
+vermogen / mitt gantzem höchstem flis getan / Nu ist
+aber ein pfarrer in der gemelten Statt gißlingen
+mitt namen Doctor Jörg Oswald / der zum dickern
+mal / mich den geringsten / mitt andern fromenn /
+Christenlichen predicanten / schmecht / ketzarett
+verfürisch lerer vor dem einualtigen volk / vß //
+rüfft vnd mitt vil anderer lesterung / angrifft
+ouch dise .x. artickel zum offtermal antastett
+hett / dartzuͦ sich zum dickern mal / offenlich enbotten
+vor den hochenschuͦlen vnnd allen gelerten siner
+ler rechnung zegeben / in eigner person oder /
+schrifftlich / wil nu ietzund / ein versamlung /
+träffenlich viler gelerten menner / hie uersamlett ist
+hab ich vff sölich sin hocherbieten / schrifftlich vff
+das aller höchst eruordert / das er sich hiehär vff /
+disen frien platz verfüge / welich well ich imm
+vor den gelerten / vnd vor diser Christenlichen
+gemeind / rechnung vnd antwurt / miner ler geben /
+harwiderumb / inn ouch siner irrumb / mitt helger
+geschrifft / wisen vnd leerenn / bin gentzlich der
+hoffnung / gewesen / er wurd sinem hochen erbieten nach /

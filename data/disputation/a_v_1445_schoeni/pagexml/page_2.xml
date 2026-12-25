@@ -1,8 +1,44 @@
-<?xml version="1.0" encoding="UTF-8"?><PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15 http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15/pagecontent.xsd">
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15 http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15/pagecontent.xsd">
     <Metadata>
         <Creator>Transkribus</Creator>
         <Created>2026-01-27T10:29:34.810+01:00</Created>
-        <LastChange>2026-01-27T10:29:34.810+01:00</LastChange>
+        <LastChange>2026-12-24T06:43:50.770+01:00</LastChange>
     </Metadata>
-    <Page imageFilename="p002.jpg" imageHeight="3508" imageWidth="2479"/>
+    <Page imageFilename="p002.jpg" imageWidth="2479" imageHeight="3508">
+        <ReadingOrder>
+            <OrderedGroup id="ro_1798091030770" caption="Regions reading order">
+                <RegionRefIndexed index="0" regionRef="r_1"/>
+            </OrderedGroup>
+        </ReadingOrder>
+        <TextRegion id="r_1" custom="readingOrder {index:0;}">
+            <Coords points="734,718 2366,718 2366,1089 734,1089"/>
+            <TextLine id="r_1_tl_1" custom="atr {geometry:estimated;} readingOrder {index:0;}">
+                <Coords points="947,724 1517,724 1517,800 947,800"/>
+                <Baseline points="947,779 1517,779"/>
+                <TextEquiv>
+                    <Unicode>Georg Schönj</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="r_1_tl_2" custom="readingOrder {index:1;}">
+                <Coords points="947,902 949,945 1105,937 1106,937 1108,937 1161,896 1186,896 1233,929 1235,929 1237,929 1239,929 1241,929 1346,896 1397,904 1399,904 1401,904 1403,904 1438,882 1504,880 1537,896 1539,896 1541,896 1543,896 1619,875 1654,886 1656,886 1658,886 1660,886 1662,886 1678,873 1711,894 1713,894 1715,894 1716,894 1718,894 1781,869 1820,886 1822,886 1824,886 1826,886 1839,880 1857,892 1859,892 1861,892 1863,892 1865,892 1867,892 1878,882 1919,896 1921,896 1923,896 1925,896 1927,896 1962,865 2003,859 2056,863 2071,877 2071,878 2073,878 2075,878 2077,878 2079,878 2081,878 2081,877 2100,861 2126,878 2128,878 2130,878 2132,878 2134,878 2135,878 2157,861 2165,867 2165,869 2167,869 2169,869 2171,869 2173,869 2215,849 2215,841 2204,765 2182,783 2167,779 2165,779 2163,779 2161,779 2132,795 2091,795 2046,771 2044,771 2042,771 2040,771 1991,797 1927,793 1925,793 1923,793 1896,804 1830,799 1828,799 1826,799 1824,799 1824,800 1816,808 1779,789 1777,789 1775,789 1773,789 1722,812 1664,789 1662,789 1660,789 1475,799 1473,799 1442,814 1424,806 1422,806 1420,806 1418,806 1416,806 1379,832 1350,832 1319,810 1317,810 1315,810 1313,810 1311,810 1223,838 1132,830 1130,830 1128,830 1079,843 1036,820 1034,820 1032,820 1030,820 972,838 943,834 947,902"/>
+                <Baseline points="947,902 1613,865 1892,863 2011,849 2215,841"/>
+                <TextEquiv>
+                    <Unicode>Exemplar des 3t. Secretärs</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextLine id="r_1_tl_3" custom="readingOrder {index:2;}">
+                <Coords points="2338,925 2334,923 2239,923 2200,904 2198,904 2196,904 2194,904 2165,915 2137,904 2135,904 2134,904 2132,904 2077,925 2040,915 2038,915 2036,915 2034,915 1999,933 1939,910 1937,910 1935,910 1933,910 1859,937 1763,912 1761,912 1759,912 1757,912 1701,929 1642,917 1640,917 1639,917 1594,931 1563,919 1561,919 1559,919 1467,923 1465,923 1383,958 1262,960 1220,933 1218,933 1216,933 1173,933 1171,933 1110,937 1108,937 1106,937 1058,968 925,960 923,960 921,960 894,972 836,954 818,956 799,960 779,964 765,966 740,978 744,1032 746,1083 869,1079 871,1079 873,1079 888,1067 993,1075 995,1075 997,1075 999,1075 1023,1058 1034,1067 1036,1067 1038,1067 1040,1067 1097,1056 1204,1067 1206,1067 1208,1067 1210,1067 1251,1038 1366,1056 1368,1056 1430,1054 1432,1054 1518,1029 1543,1040 1545,1040 1547,1040 1623,1034 1650,1048 1652,1048 1654,1048 1656,1048 1658,1048 1687,1030 1796,1038 1798,1038 1800,1038 1868,1013 2083,1007 2130,1032 2132,1032 2134,1034 2188,1034 2188,1032 2239,1030 2241,1030 2243,1030 2262,1017 2293,1029 2295,1029 2297,1029 2299,1029 2360,1009 2360,978 2348,939 2338,925"/>
+                <Baseline points="744,1032 1416,997 1849,988 2011,974 2360,978"/>
+                <TextEquiv>
+                    <Unicode>Georg Schöni, Gerichtschr. von Bern</Unicode>
+                </TextEquiv>
+            </TextLine>
+            <TextEquiv>
+                <Unicode>Georg Schönj
+Exemplar des 3t. Secretärs
+Georg Schöni, Gerichtschr. von Bern</Unicode>
+            </TextEquiv>
+        </TextRegion>
+    </Page>
 </PcGts>

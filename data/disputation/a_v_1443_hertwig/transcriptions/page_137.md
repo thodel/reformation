@@ -1,40 +1,40 @@
 # Seite 137
 
-In niemand anzuche / das er utzet ungeschicke//
-igehandlott, aber uff den / ersten artickell
-Frifftlich
-habe er / uff ein vergriffe gethan / begert
-zuͦ besserer luttruͤn des Artickella / unnd
-begert / sollichs zuerlasen / daffelb Jn inn
-bewilligett / uͦ dispputieren , Acht er
-venierurg nitt genuͤg /amn / dan es
-vmb den gelouben / nitt ein kleinfuͤg dine
-sye / wo es aber den presidenten genaͤllig
-wölle er / die Schroffte verlaͤsen lassen
-und die predicanten anvordren zuerklaͤ //
-ruͤng des Artickells /
-Nach ubes, ist Herr Erant dargestanden/
-feinpater hatt gebetten, nitt ein gelaͤchtter daruss zema //
+Inn niemand anzuͤche / das er utzit ungeschickts
+gehandlott / Aber uff den ersten Artickell /
+habe er / uff ein vergriffe schrifftlich gethan / begert
+zuͦ besserer luttrung des Artickells / vnnd
+begert / inn sollichs zuͦerlaͤsen / dasselb im
+bewilligott / zuͦ disputieren / Acht er sich
+unuermog nitt genuͦgsam / dan es
+umb den gelouben / nitt ein kleinfuͤg ding
+sye / wo es aber den presidenten geuaͤllig
+woͤlle er / die Schriffte verlaͤsen lassen /
+unnd die predicanten anuordren zuͦerklaͤ//
+rung des Artickells /
+Nach Imbes / Ist Herr Frantz dargestanden
+hatt gebetten / nitt ein gelaͤchtter daruß zema//
+chen / diewyl es / unnser Seel antrifft /
+ein pater
 noster
-gebettet/ chenn / diewyl es / unnser Seel antrifft / s
-In drIasell dennach Ist der Bichtnaͤtter 8 dargestanden
-Brder
-Alehid
-gea
-hatt sin antwürtt, Schrifftlich gostellt
-sd begrifft
-mines bedinchtns vier artickell /
-wtickelt /
+gebettet /
+Dennach / ist der Bichtuatter dargestanden
+In der Jnsell
+Bruͦder /
+Alexius
+grad /
+hatt sin antwurtt / Schrifftlich gestellt
+Dise Schlussred begrifft vier artickell /
+mines bedunkens vier artickell /
 Die heilig gemein Cristanlich kilch / dero
-einig houpt / Cristus ist / die Ist geboren uss
-den wort gottes / In dem si belibt / vnnd
-Hort deheins frömden stin /
-Cise Schlusspred begrifft vier Artickell /
-der erst ist /
-Cristus / Ist der heilige gema //
-nen kilchen / einigs houpt / ien diser ab //
-tikell verstanden wurdt von dem indren
-In fluss/ der gnaͤden / vnnd dess gnadrychen
-lebens / So bedarff er / dcheines difpntierens /
-wenn glych / wie das houͤpt Influsst / In
-gantzen zyb / das leben / vnnd die bewaͤgens
+einig houpt / Cristus ist / die Ist geboren usß
+dem wort gottes / in dem si belibt / vnnd
+hoͤrt deheins froͤmden stim /
+Dise Schlussßred begrifft vier Artickell /
+der erst ist / Cristus / ist der heiligen gemei//
+nen kilchen / einigs houpt / wen diser ar//
+tikell verstanden wurdt / von dem indren
+Influsß / der gnaden / unnd desß gnadrychen
+lebens / So bedarff er / deheines disputierens /
+Wen glych / wie das houpt influsßt / in
+gantzen lyb / das leben / vnnd die bewaͤgnuß

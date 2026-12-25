@@ -8,7 +8,7 @@
       262
     ]
   },
-  "alignment_score": 0.1059,
+  "alignment_score": 0.2052,
   "coarse": {
     "paragraphs": {
       "a": 4,
@@ -23,11 +23,11 @@
     "similarity": 0.0
   },
   "sentences": {
-    "units": 13,
-    "matched": 0,
-    "only_a": 7,
-    "only_b": 6,
-    "similarity": 0.0,
+    "units": 11,
+    "matched": 3,
+    "only_a": 4,
+    "only_b": 4,
+    "similarity": 0.369,
     "pairs": [
       {
         "op": "only_a",
@@ -36,16 +36,22 @@
         "similarity": 0.0
       },
       {
-        "op": "only_a",
+        "op": "match",
         "a": "Dann so ich etwas\nmer eer solte sůchen/von vnserem gwallt. Hie berůmpt\nsich Paulus von jrem gwalle/das ist ye geredt von dem\ngeystlichen gewallt/darumb so sol es nit widersprochenn\nwerdenn/man hette dann heyrere geschrifft/die das selb\nvßtruckte.",
-        "b": null,
+        "b": "Die erst schlußred\nberuͤmpt sich paulus von Irem gwallt / Das\nist ie geredt / von dem geistlichen gwallt / Dorumb so soll es /",
+        "similarity": 0.3438
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "nit widersprochen werdenn\nman hette dann heittere gschrifft Die das\nselb vßtrucke / Berchtoldus\nDas ein gwallt sye Inn der kilchen /",
         "similarity": 0.0
       },
       {
-        "op": "only_a",
+        "op": "match",
         "a": "Berchtoldus. Als ein gewallt sye in der Kilchen/habe wir noch\nnie verneynt/nach verstand der geschrifft/wel-\ncher gwalt darumb dhein ander houpt machet/",
-        "b": null,
-        "similarity": 0.0
+        "b": "Haben / wir noch nie verneint / nach verstand der\ngschrifft / welcher gewallt Dorumb\nDhein annder houpt machet / Sonnders\nvill mer ist ein Denstbarkeit vnnd\nDer spruch Den her gillg furher bringt /",
+        "similarity": 0.3273
       },
       {
         "op": "only_a",
@@ -54,10 +60,22 @@
         "similarity": 0.0
       },
       {
-        "op": "only_a",
-        "a": "Vnnd so ich mich wyter etwas berům von dem\ngewallt/welchen Gott der Herr vns geben hat zů besse\nrung/vnd nit zů verderben/welches Paulus/als ein trů\nwer Apostel gottes/mit predigen/vnnd verkůnden des\nworts/vßgericht hat/vnd ist gantz vnd gar nůt wider\nvnser Schlußredenn/des referier ich mich allwegen zun\nActa.",
-        "b": null,
+        "op": "only_b",
+        "a": null,
+        "b": "erluͤtert Dasselb / So paulus spricht / vnd\nso ich mich / etwas wyter ettwas beruͤmpt von\ndem gewallt / welchen gott /",
         "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "der her\nvns geben hatt / zuͦ besserung / vnd nit zuͦ ver // derben / welches paulus / allß ein truwer\nApostell gotes / mit predigen /",
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "Vnnd so ich mich wyter etwas berům von dem\ngewallt/welchen Gott der Herr vns geben hat zů besse\nrung/vnd nit zů verderben/welches Paulus/als ein trů\nwer Apostel gottes/mit predigen/vnnd verkůnden des\nworts/vßgericht hat/vnd ist gantz vnd gar nůt wider\nvnser Schlußredenn/des referier ich mich allwegen zun\nActa.",
+        "b": "vnnd verkunden des\nworts / vßgericht hatt / vnnd ist gantz vnd gar / nudt wider vnser schlußreden / Des referier ich\nmich allwegen ad acta /",
+        "similarity": 0.4359
       },
       {
         "op": "only_a",
@@ -74,62 +92,42 @@
       {
         "op": "only_b",
         "a": null,
-        "b": "w\noch\nwal/ aid\nene\n1ob\nDie erst schlißred\nlerungt sich pateie von Iren gwalt / Das\nist Ie geredt / en dem geistlichen gwollt /",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "Dorure si stel es nit oderspraen weidenn\nDie das\nman hete dan heittere gschrifft\nselb vßtrucke\nBerchtoldus\nDas en gevalt sa Im Dekrcen Cren //",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "wir noch nie vermenit / nach verstand der\nwelcher gewallt Dorumb\ngschrifft\nDdhem annder honpt machet Sondens\nvnnd\nder spruch / Den her gillg fuͤrher brugt\nerlicert Dastls /",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "Do paulus spricht / vnd\nso ich mich / etwyter ert vas berumpt von\nwelchen gott / der her\ndem gewallt / vns geben hatt /",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "zuͦ besserug / vnd nit zuͦ ver // derben / Welches paulus / allß ein fruer\npostel gors mit preigen vnd eerlinden ds\nworte vßgericht hatt /",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "vnnd ist gantz vnd gar / nudt wider vnser schlißrden / des referier ich\ni ei nucg latgen d acln zeij\na wviij vnd\nam ex blalt\nGillg Alurer\nDas her denurs seenet / Eysi en eist ,",
+        "b": "Suͦch hieuor am xj\nam xiij vnd\nam xviij vnd\nam xx blatt. Gillg Murer\nDas her Berchtold spricht Es sie ein geist //",
         "similarity": 0.0
       }
     ]
   },
   "fine": {
-    "similarity": 0.2607,
+    "similarity": 0.4423,
     "words": {
       "a": 248,
-      "b": 151
+      "b": 159
     },
     "segments": [
       {
-        "op": "replace",
-        "a": "Schlußred LXIX gnůg doch so bezůg ichs wyter vß der ij Epistel zu Corinthern am v capit so er spricht Dann so ich etwas mer eer solte sůchen",
-        "b": "w och wal aid ene 1ob Die erst schlißred lerungt sich pateie"
+        "op": "insert",
+        "a": "",
+        "b": "Die erst"
       },
       {
         "op": "equal",
-        "a": "von",
-        "b": "von"
+        "a": "Schlußred",
+        "b": "schlußred"
       },
       {
         "op": "replace",
-        "a": "vnserem gwallt Hie berůmpt sich Paulus von jrem gwalle",
-        "b": "Iren gwalt"
+        "a": "LXIX gnůg doch so bezůg ichs wyter vß der ij Epistel zu Corinthern am v capit so er spricht Dann so ich etwas mer eer solte sůchen von vnserem gwallt Hie berůmpt",
+        "b": "beru mpt"
+      },
+      {
+        "op": "equal",
+        "a": "sich Paulus von jrem",
+        "b": "sich paulus von Irem"
+      },
+      {
+        "op": "replace",
+        "a": "gwalle",
+        "b": "gwallt"
       },
       {
         "op": "equal",
@@ -139,27 +137,27 @@
       {
         "op": "replace",
         "a": "ye",
-        "b": "Ie"
+        "b": "ie"
       },
       {
         "op": "equal",
-        "a": "geredt",
-        "b": "geredt"
+        "a": "geredt von dem",
+        "b": "geredt von dem"
       },
       {
         "op": "replace",
-        "a": "von",
-        "b": "en"
+        "a": "geystlichen gewallt darumb",
+        "b": "geistlichen gwallt Dorumb"
       },
       {
         "op": "equal",
-        "a": "dem",
-        "b": "dem"
+        "a": "so",
+        "b": "so"
       },
       {
         "op": "replace",
-        "a": "geystlichen gewallt darumb so sol",
-        "b": "geistlichen gwollt Dorure si stel"
+        "a": "sol",
+        "b": "soll"
       },
       {
         "op": "equal",
@@ -168,23 +166,23 @@
       },
       {
         "op": "replace",
-        "a": "widersprochenn werdenn man hette dann heyrere geschrifft",
-        "b": "oderspraen weidenn"
+        "a": "widersprochenn",
+        "b": "widersprochen"
       },
       {
         "op": "equal",
-        "a": "die das",
-        "b": "Die das"
+        "a": "werdenn man hette dann",
+        "b": "werdenn man hette dann"
       },
       {
-        "op": "insert",
-        "a": "",
-        "b": "man hete dan heittere gschrifft"
+        "op": "replace",
+        "a": "heyrere geschrifft",
+        "b": "heittere gschrifft"
       },
       {
         "op": "equal",
-        "a": "selb",
-        "b": "selb"
+        "a": "die das selb",
+        "b": "Die das selb"
       },
       {
         "op": "replace",
@@ -198,8 +196,38 @@
       },
       {
         "op": "replace",
-        "a": "Als ein gewallt sye in der Kilchen habe",
-        "b": "Das en gevalt sa Im Dekrcen Cren"
+        "a": "Als",
+        "b": "Das"
+      },
+      {
+        "op": "equal",
+        "a": "ein",
+        "b": "ein"
+      },
+      {
+        "op": "replace",
+        "a": "gewallt",
+        "b": "gwallt"
+      },
+      {
+        "op": "equal",
+        "a": "sye",
+        "b": "sye"
+      },
+      {
+        "op": "replace",
+        "a": "in",
+        "b": "Inn"
+      },
+      {
+        "op": "equal",
+        "a": "der Kilchen",
+        "b": "der kilchen"
+      },
+      {
+        "op": "replace",
+        "a": "habe",
+        "b": "Haben"
       },
       {
         "op": "equal",
@@ -209,7 +237,7 @@
       {
         "op": "replace",
         "a": "verneynt",
-        "b": "vermenit"
+        "b": "verneint"
       },
       {
         "op": "equal",
@@ -218,33 +246,63 @@
       },
       {
         "op": "replace",
-        "a": "geschrifft wel cher gwalt darumb dhein ander houpt",
-        "b": "welcher gewallt Dorumb gschrifft Ddhem annder honpt"
+        "a": "geschrifft wel cher gwalt darumb",
+        "b": "gschrifft welcher gewallt Dorumb"
       },
       {
         "op": "equal",
-        "a": "machet",
-        "b": "machet"
+        "a": "dhein",
+        "b": "Dhein"
       },
       {
         "op": "replace",
-        "a": "sonders vil mer ist ein dienstbarkeit Vnnd",
-        "b": "Sondens vnnd"
+        "a": "ander",
+        "b": "annder"
+      },
+      {
+        "op": "equal",
+        "a": "houpt machet",
+        "b": "houpt machet"
+      },
+      {
+        "op": "replace",
+        "a": "sonders vil",
+        "b": "Sonnders vill"
+      },
+      {
+        "op": "equal",
+        "a": "mer ist ein",
+        "b": "mer ist ein"
+      },
+      {
+        "op": "replace",
+        "a": "dienstbarkeit Vnnd",
+        "b": "Denstbarkeit vnnd"
       },
       {
         "op": "equal",
         "a": "der spruch den",
-        "b": "der spruch Den"
+        "b": "Der spruch Den"
       },
       {
         "op": "replace",
-        "a": "herr Gilg fůrhar bringt erlůtert dz selb so",
-        "b": "her gillg fu rher brugt erlicert Dastls Do"
+        "a": "herr Gilg fůrhar",
+        "b": "her gillg furher"
       },
       {
         "op": "equal",
-        "a": "Paulus spricht",
-        "b": "paulus spricht"
+        "a": "bringt",
+        "b": "bringt"
+      },
+      {
+        "op": "replace",
+        "a": "erlůtert dz selb",
+        "b": "erlu tert Dasselb"
+      },
+      {
+        "op": "equal",
+        "a": "so Paulus spricht",
+        "b": "So paulus spricht"
       },
       {
         "op": "replace",
@@ -257,29 +315,29 @@
         "b": "so ich mich"
       },
       {
+        "op": "insert",
+        "a": "",
+        "b": "etwas"
+      },
+      {
+        "op": "equal",
+        "a": "wyter",
+        "b": "wyter"
+      },
+      {
         "op": "replace",
-        "a": "wyter etwas berům",
-        "b": "etwyter ert vas berumpt"
+        "a": "etwas berům",
+        "b": "ettwas beru mpt"
       },
       {
         "op": "equal",
-        "a": "von",
-        "b": "von"
-      },
-      {
-        "op": "delete",
-        "a": "dem gewallt",
-        "b": ""
-      },
-      {
-        "op": "equal",
-        "a": "welchen Gott der",
-        "b": "welchen gott der"
+        "a": "von dem gewallt welchen Gott der",
+        "b": "von dem gewallt welchen gott der"
       },
       {
         "op": "replace",
         "a": "Herr",
-        "b": "her dem gewallt"
+        "b": "her"
       },
       {
         "op": "equal",
@@ -299,7 +357,7 @@
       {
         "op": "replace",
         "a": "besse rung",
-        "b": "besserug"
+        "b": "besserung"
       },
       {
         "op": "equal",
@@ -314,7 +372,7 @@
       {
         "op": "equal",
         "a": "welches Paulus",
-        "b": "Welches paulus"
+        "b": "welches paulus"
       },
       {
         "op": "replace",
@@ -329,27 +387,17 @@
       {
         "op": "replace",
         "a": "trů wer Apostel gottes",
-        "b": "fruer postel gors"
+        "b": "truwer Apostell gotes"
       },
       {
         "op": "equal",
-        "a": "mit",
-        "b": "mit"
+        "a": "mit predigen vnnd verkůnden des worts vßgericht",
+        "b": "mit predigen vnnd verkunden des worts vßgericht"
       },
       {
         "op": "replace",
-        "a": "predigen",
-        "b": "preigen vnd eerlinden ds worte vßgericht hatt"
-      },
-      {
-        "op": "equal",
-        "a": "vnnd",
-        "b": "vnnd"
-      },
-      {
-        "op": "delete",
-        "a": "verkůnden des worts vßgericht hat vnd",
-        "b": ""
+        "a": "hat vnd",
+        "b": "hatt vnnd"
       },
       {
         "op": "equal",
@@ -369,17 +417,37 @@
       {
         "op": "replace",
         "a": "Schlußredenn",
-        "b": "schlißrden"
+        "b": "schlußreden"
       },
       {
         "op": "equal",
-        "a": "des referier ich",
-        "b": "des referier ich"
+        "a": "des referier ich mich allwegen",
+        "b": "Des referier ich mich allwegen"
       },
       {
         "op": "replace",
-        "a": "mich allwegen zun Acta Sůch hieno am 11 12 18",
-        "b": "i ei nucg latgen d acln zeij a wviij"
+        "a": "zun",
+        "b": "ad"
+      },
+      {
+        "op": "equal",
+        "a": "Acta",
+        "b": "acta"
+      },
+      {
+        "op": "replace",
+        "a": "Sůch hieno",
+        "b": "Su ch hieuor"
+      },
+      {
+        "op": "equal",
+        "a": "am",
+        "b": "am"
+      },
+      {
+        "op": "replace",
+        "a": "11 12 18",
+        "b": "xj am xiij"
       },
       {
         "op": "equal",
@@ -388,11 +456,41 @@
       },
       {
         "op": "replace",
-        "a": "20 blatt Gilg Adurer Ls herr Berchtold spricht Es syge ein geystli cher gewalt der da von Gott geben ist zů einer erbuwung dadurch wir sollend verkůnden dz wort gottes nim ich an So nun ein geystlicher gewalt ist So můß ouch ein oberkeit sin die dz Regiment fůr dz wil ich bewåren vß dem alten Testament Also ein yeg liche figur sol erfůllt werden im nůwen Testament Als die Synagog der Judenn hat bedůtet die Christenliche",
-        "b": "ex blalt Gillg Alurer Das her denurs seenet Eysi en eist"
+        "a": "20",
+        "b": "xviij vnd am xx"
+      },
+      {
+        "op": "equal",
+        "a": "blatt",
+        "b": "blatt"
+      },
+      {
+        "op": "replace",
+        "a": "Gilg Adurer Ls herr",
+        "b": "Gillg Murer Das her"
+      },
+      {
+        "op": "equal",
+        "a": "Berchtold spricht Es",
+        "b": "Berchtold spricht Es"
+      },
+      {
+        "op": "replace",
+        "a": "syge",
+        "b": "sie"
+      },
+      {
+        "op": "equal",
+        "a": "ein",
+        "b": "ein"
+      },
+      {
+        "op": "replace",
+        "a": "geystli cher gewalt der da von Gott geben ist zů einer erbuwung dadurch wir sollend verkůnden dz wort gottes nim ich an So nun ein geystlicher gewalt ist So můß ouch ein oberkeit sin die dz Regiment fůr dz wil ich bewåren vß dem alten Testament Also ein yeg liche figur sol erfůllt werden im nůwen Testament Als die Synagog der Judenn hat bedůtet die Christenliche",
+        "b": "geist"
       }
     ],
-    "ops": 28,
+    "ops": 39,
     "truncated": false
   }
 }

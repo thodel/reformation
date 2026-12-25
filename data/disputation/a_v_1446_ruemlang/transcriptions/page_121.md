@@ -1,41 +1,35 @@
 # Seite 121
 
-nach
-Uß üch hätt uß götlichen schrifft hallend
-Eber, hab dorpetten, welich das rechtschytend des
-wort gottes und ein kiet, dessglebs sy durch
-hinfùr der meist, der und in selb
-länger sind gfriden worden, uß sunder
-wir nit anders dingen oder grist gottung in herren
-und jeder hier sorg, als sy verzichent, werd
-uß begegnet und entlech allen der gott zum
-ewig lieb, sonderet haben, dann er beruͤfft
-mach
-söllichs machtt si from und selig ro, an
-darüber aber welhätt gesagt, mag ein kirch
-ettliche ort er sträffe, anders ist jnstan wann
-der anderen, wie dan gschlagen von
-spruch, das ist min lieb nitt aber
-zwüschett der kirchen zu Wittenberg und
-domino
-dera zuͦ Zùrich, sonder ouch vil andern,
-wo aber, das verloren uff oder einß herland.
-Johann gesayett, wern Catharina, des ewigen
-bette, so sy und wyter so laͤtter irrung
-entleig nitt schaden, daß jnriener uff gott
-wollichs den frowen über ist, wir fürfaren
-und diß gottshus gest, atz vollen werd₎.
-und kund nümer vor nemen. Weyn
-sölichs, das die schrifftlich worgen ist, lüdeß
-worn, wor an mich geburtt, der hatt doch
-weg liben. Hatt der punctel aber an alle
-uffen ein gnad gwon , es seige nitt gnug
-domini meri glouben, das inn lhumb erdopt
-Habe, er muͤse
-darby ouch glouben alles
-das, das der gmeinen christelich kert des
-er das pstor alle gmeinen under
-vil verwolffner seind, des kein gebuͦb wil
-erst acker, aber
-S.
-gegloulett hab und an
+Deß so ich üch hütt uß göttlicher schrifft / häll und
+klar / hab dargetan / nemlich das rechter verstand deß
+wort gottes und einikeit deß gloubens durch
+kein huffen der mentschen / die von in selb
+lügner sind gefürdert werden mag / sunder
+wir müsend durch den geist gottes in hertzen
+ein ieder für sich selbs / versichert werden /
+Diß begegett nun / entlich allen die gott zum
+ewigen leben verordnett haben Dann er berüfft
+sölche machtt machtt si fromm und selig Ro: octavo /
+darnebent aber wie hütt gesagt mag ein kirch
+ettliche ort der schrifft / anderst verstan wann
+die andere / wie dann geschicht von disem
+spruch / Das ist min lib / nitt allein
+zwüschett der kirchen zuͦ Wittenberg unnd
+dera zuͦ Zürich / sonder ouch vil andern mer
+wo aber / das vertrüwen uff den einigen heiland /
+Jesum gesetzett wirt da hatt man das ewig
+läben Jo: 6. und mögend söliche zweiung
+entlich nitt schaden daß vertrüwen uff gott
+weliches der erwelten läben ist / wirt fürfaren /
+und durch gottes geist nach volkomen werden /
+und kein end nimmer mer nämmen / wider
+sölichs Das die schrifftlich warheit ist lut deß
+wortz wer an mich gloubett der hatt das
+ewig läben / hatt der provincial aber on alle
+schrifft / ein inred getan / es sige nitt gnuͦg
+das einer gloube das in Christus erlöst
+habe / er müse dabi ouch glouben alleß
+das / das die gemein christenlich kirch die
+er doch verstat alle getoufften / under denen
+vil verworffner sind / die kein glouben nie
+erschmackett haben / gegloubett hab hatt und an //

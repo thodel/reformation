@@ -1,32 +1,30 @@
 # Seite 541
 
-zereum / Bich min ere Pe viser / lesimnen ver
-samlung von vnserer gemeind wegen / zuͦ Sigallen / das
-wir Jet ein lange zet nuͤdt gespart haben / wnd
-allen vlos ankertt /
-Das wir einmutg diu
-warheit Christi vnnd sin wort predigten / haben /
+zebeharren / Bezug mich hie vor diser Ersamen ver //
+samlung von vnserer gemeind wegen / zuͦ S. gallen / Das
+wir Ietz ein lange zyt nudt gespart haben / vnd
+allen vlyß ankertt / Das wir einmuͤtig Die
+warheit Christi vnnd sin wort / predigten / Haben /
 ouch vill gesprech / nach beuelch vnserer herren ge //
-gen einandern gehallten / Inn welchem der phar
-rer / ouch ettwan nit antwuͤrten hatt konnen / Cas
-ich alles gott dem herren beilch / Der da Ie
-erluchten mag In disem artigkell vnd mich ver //
-bleiden / nach sinen wunderbarlichen wercken / ein
-schrecken licher gott / Dem sy ouch krafft vnnd
-kych vnnd danck / zuͦ Ewigen zyten amen.
-psarrer v sig
-Ica lasß oloben wi es vir gerncwomnlt//
-heobaldus huͤtter pfarrer
+gen einandern gehallten / Inn welichem Der pfar //
+rer / ouch ettwan nit antwurten hatt koͤnnen. Das
+ich alles gott dem herren beuilch / Der da Ine
+erluchten mag / In disem artigkell vnd mich ver //
+blenden / nach sinen wunderbarlichen wercken / ein
+schreckenlicher gott / Dem sy ouch krafft vnnd
+rych vnnd Danck / zuͦ Ewigen zyten amen. /
+Pfarrer v. s. g.
+Ich lasß blybenn / wie es vor geantwurtt /
+Theobaldus Huͦtter pfarrer
 von Appentzell
-Dened hen vnd essend Das aist miun hr fafft
-vnnd mengs mall disß tags gehandellt / vile gschrifft
-da angezeigt / mitt red vnd antwurt dargechan. So
-aber deister vlrich zwingli das woͤrtly ist vnnd ander
-mitt Im wellen alleegen / vff thuten zelchen Alls oe //
-man sprechen soͤlbte / Das ducet min lye v am selben /
-etwas ngeleit mit siner Declaration / zuͦ bewaͤrenn
-Das waͤrtly st vff dinen welche Declaraien ich nit
-Vnd das alls ich hoff mit gutter vrsach
-annim/
-Namlich so die drg ewanzelisten / Machens Marcis lid/
-lucas die mellung thind / vnd vider Inen allen
+Nemendt hin vnd essend / Das / ist min lyb / ist offt
+vnnd mengsmall disß tags gehandellt / vill gschrifft
+Da angezoͤgt / mitt red vnd antwurt dargethan. So
+aber Meister vͦlrich zwingli Das woͤrtly ist vnnd ander
+mitt Im wellen allwegen / vff thuten zyechen / Alls ob //
+man sprechen soͤlle / Das dutet min lyb etc am selben /
+ettwas ingeleitt mit siner Declaration / zuͦ bewaͤrenn
+Das woͤrtly ist / vff duten / welche Declaration / ich nit
+annim / vnd das alls ich hoff mit guͦtter vrsach
+Namlich so die dry ewangelisten / Matheus / Marcus vnd
+lucas / Die meldung thuͦnd / vnnd vnder Inen allen

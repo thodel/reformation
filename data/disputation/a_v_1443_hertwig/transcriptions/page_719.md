@@ -1,34 +1,34 @@
 # Seite 719
 
-getruͤwer langmuͤttiger baruhertziger gott / vnnd
-vatter gesaͤndt hatt / Beburttt vnns solliche gnad
-nitt ußzeschlachen / mitt vndankbarkeyt / Sunder mitt
-grossem ernst anzuͦnammen / nitt allein / mitt
-reformation der verwaͤndten gotts diensten / wolche
-dan uͤch , gunstigen wysen herrn geburott / Nach
-dem Egempell Ezechie / jef jehu / unnd Josie /
-unnd dehein gehriss gottes / ad Romanos 1
-Sunder mitt bessorug unnd ernuͤwrug unnsers
-lebens / damitt dasselbig recht geschaffen vnnd
+getruͤwer langmuͤttiger barmhertziger gott / unnd
+vatter gesaͤndt hatt / Gebuͤrott unns soͤlliche gnad
+nitt ußzeschlachen / mitt undankbarkeyt / Sunder mitt
+grossem ernst anzuͦnaͤmmen / nitt allein / mitt
+reformation der verwaͤndten gottsdiensten / woͤlchs
+dann uch / gunstigen wysen herrn geburott / Nach
+dem Exempell Ezechie / Jos Jehu / unnd Josie /
+unnd dehein geheisß gottes / ad Romanos 12
+Sunder mitt besßrung unnd ernüwrung unnsers
+lebens / Damitt dasselbig recht geschaffen / unnd
 mitt gott / von unns volbracht werde / Alls dem
-volk gottes / und waren Cristen gebuͤrott / dan
-das wurdt vor gott niemand entschulldigen /
-Vo man nitt nach erkandther wacheyt / laͤbt
-unnd handlott / dann so wir das thur wort
-gottes / vnnd bnangeltn Josen Cristihorten /
-unnd nitt darnach vnnser leben Ehun / unnd
-lassen richtteten winrde rs unns allein verkundt
-zuͦ einer zuͦgnuisß unser billichen verdammuss
-demnach furgeliebten Bbruͦder, Pharrer / seel /
-sorger und predicanten / vnnd alle die sich / des
-wort gottes zuͦpredigen / in unnser gnaͤdigen
+volk gottes / und waren Cristen geburott / Dann
+Das wurdt vor gott niemand entschulldigen /
+Wo man nitt nach erkandther warheyt / laͤbt
+unnd handlott / Dann so wir das thür wort
+gottes / unnd Euangelium Jesu Cristi horten /
+unnd nitt darnach unnser leben thun / unnd
+lassen richttoten / Wurde es unns allein verkundt
+zuͦ einer Zügnüsß unnser billichen verdammnusß /
+demnach furgeliebten Bruͤder / Pfarrer / seel//
+sorger und predicanten / unnd alle die sich / des
+wort gottes zuͦpredigen / In unnser gnaͤdigen
 Herrn Land und gebiett unnderzuͤchen / Ich bitt
-uͤch / vnnd erman uch umb aes namen willen
-unnsers herrn Jesu Cristi / ir wollend be //
-dencken uwer ampt / vd beruͤff / vnnd acht
-haben / uff uch selbs / unnd uff die gantze haͤrd
-vbe under wolche uch gesatzthatt der Heilig geist
-zuͦ Bischoffen das Ist zu getruͤwen wächttten
-vnnd dienern JJm wortt gottes zuͤweyden die ge //
-meind gottes / wolliche er durch sin eygen bluͤtt
-erworben hatt / unnd si trurlich / leren / unnd füben
+uch / unnd erman uch / umb des namen willen
+unnsers herren Jesu Cristi / Ir wollend be//
+dencken uwer ampt / unnd beruͦff / unnd acht
+haben / uff uch selbs / unnd uff die gantze haͤrd /
+ob under wolche uch gesatzt hatt der heilig geist
+zuͦ Bischoffen / Das Ist zuͦ getruͤwen waͤchttern
+unnd dienern Im wortt gottes / zuͦweyden die ge//
+meind gottes / Wolliche er durch sin eygen bluͦtt
+erworben hatt / unnd si truwelich / leren / unnd fuͤren

@@ -1,82 +1,41 @@
 # Seite 176
 
-175
-sch .
-domino
-tuus
-von gottlich anvertrwen so schryb, das ich an
-zuͦ handen. Das er mir unerzeugen selben tag
-Was ist hie so lang und glegen bett?
-so er aber nun hie, dann und vorgstert hatt,
-das der sin gottes sig, gotsheyt, an
-christlichen kilchen, ver den, die wolten in
-gehors uss hett dem himelischen vatter,
-Das gib ich ouch nach, das aber darumb
-Christus, sig das etc.
-Johannes, des globich.
-noch nitt nach und das ursach, das
-das won, ehrn̄ ist ein zollichs wort.
-und ist Christi aber worden in der sit
-und mitterem
-geweßen worden und von mir verhoffen ,
-erweilen, lütten, wie das zig ist und
-beſchon
-und kaiter vorgentzlich
-und von der ſalben ,
-habe ,
-das ehrung
-ſind .
-tag der wirtschwer, nitt mag gantz werden
-inquam Christum, das er eum et
-der christlichen kilchen.
-gefoyt syg.
-Zwingli, biss arginen, daruff er antwurt ist
-in vordrigen und cleidig verantwurt
-Christus und her gnomen. Witer fernen
-der warer gott und ewecker her ist und
-ouch in der jetz wüsch worden.
-Achatt, meister Ulrich Zwingli, die gar und
-par . Da sy fund ich ,
-mir, das ich anzaig in anders fegen, so
-Thoman, des furschaffend ist, abschreib, über
-beschikt ) . Cor . 11. rychmal . Do er sait also das
-sopt der frowen ist der man, aber das
-hopt Christi, das ist gott. Da herrn ir
-anderen hopten über Christum. Darumb ist Christus
-mitt eim einckhopt der kilchen.
-zwüngli. Man weis, uß dem ewer Christi
-großverren.
-vatter ist, größer weder, ich wol
-was gott
-er sagt: „Thuͦ ist, den were der vatter
-zu
-der gmeind keinen
-Meyer, Johansen allen den
-Metschier, Jacob, Oten, etc.
-15 .
-3
-etc .
-einen
-6 hl .
-Ihrer
-les
-habe
-das
-Den 24
-No 4
-und
-wie
-2 lb
-und
-worden
-etc
-15. julii
-Hl
-all
-von
-sein
-K
-des
-genaturet
-und
-haben
+der götlichen drivaltikeit so sag ich das ich dar //
+für hon / das er mir unrecht an selben tüe
+wen ich hon so lang den glouben bettet /
+das ichs wol
+wüsse
+So er aber nun seit / das und vorgseit hatt
+das der sun gottes sig / das hopt / der
+christenlichen kilchen / der da in ewikeit ist
+geboren uß gott sim himelischen vatter /
+das gib ich ouch nach / das aber darumb
+Christus sig das einig hopt / das gib ich /
+noch nitt nach und das ursach / das
+das wort / Christus / ist ein zitlichs wort /
+und ist Christus geboren worden in der zit
+und nitt von ewikeit / und nitt von
+ewikeit / Luce alß wir das zügnüß hand
+Luce .. und Esa: Ecce virgo concipiet etc.
+und von dem selbigen sag ich das Christus
+nach der mentschheit / nitt mag gnent werden
+inquantum Christus das er ein einig hopt sig /
+der christenlichen kilchen /
+Zwingli / diß argument bedarff keiner antwurt ist
+in unser vordrigen red clarlich verantwurt /
+das Christus uns hie genomen wirt für den
+der warer gott von ewikeit har ist und
+ouch in der zit mentsch worden /
+Schatt / Er Meister Uͦlrich : Zwingli der gert von
+mir das ich anzeig ein anders hopt denn
+Christum das find das find ich dasselbig ander /
+hopt das find ich / 1 Cor: 11 capittel / do er seit also das
+hopt / der frowen ist der man / aber das
+höpt Christi das ist gott / da hand ir ein
+ander höpt über Christum // Darumb ist Christus
+nitt ein einig hopt der kilchen /
+Zwingli / Man weist uß dem wort Christi der der /
+vatter ist / ein größerer oder / größer weder / ich / wol wie gott
+ein höpt Christi ist dann wie der vatter meer
+dem Christus ein ein merer Christi / allein der
+mentschheit halb Christi gnent wirt / also wirt /

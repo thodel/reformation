@@ -1,35 +1,29 @@
 # Seite 555
 
-Des artre gesatzt / vnd in gesatzt das
-Ssterlan, der kilihen ddan es war
-nott syucht, der Cect / das das
-Ssterlenn getoͤdt wurd / haltt
-lie Schriffen Ppodisir / des dr
-sterlam das
-sto geopfert /
-Eb derach gessen warr
-6
-ein Cristus / der das rocht osteclen
-Sprocht Paulus nach dem althen
-hatt Jgesaz das mo udsagt
-as t
-mer ge daͤcht
-was hatt er ire adles belchen / da
-das dealts getson harlen das
-st aptin / vdriesse d vere
-ouch nachseed
-zwyfelh
-A elchos dechsane / hristis
-uire achtal erfillt hatt /
-Dartins+
-utzir
-es todt/ Cristi gedenken unr
-daksagen heösst z nitt wider vs
-opfren / und uff unsein Sillogsin hia //
-bteu wir noch deher artwurt
-MMentah nach J aiss/
-iͤtzer,
-die nrn des ledes Crristi / durh
-den globen , und nitt die naͤss teil-/
-hafftig wecd uͤsß / ist by denz artikil
-gengbn eklarott /
+des alten gesatzt / unnd Ingesatzt das
+Osterlam der kilchen dann es war
+nott spricht der Text / das das
+Osterlam getoͤdt wurd / Nun haltt
+die Schrifft Im Exodi / 12 / das das
+Osterlam das das Oster geopfert /
+unnd demnach gessen ward / So
+nun Cristus / der das recht osterlam
+Ist / Spricht Paulus nach dem alten
+hatt Ingesatzt das nuͤw / unnd sagt
+das thuͦnd In miner gedaͤchtnisß
+was hatt er Inen anders beuelchen / dann
+das die alten gethan haben / das
+Ist opfern / unnd niessen / wie dann
+ouch nach der ordnung Melchisedech / ane zwyfell Cristus
+In sinem nachtmal erfuͤllt hatt /
+Martinus Buͤtzer
+des todts Cristi gedenken / unnd Im
+danksagen / heisst Inn nitt wider uff //
+opfren / und uff unsern Sillogismum ha //
+ben wir noch dehein antwuͤrt
+Mentag nach Imbiss /
+Buͤtzer /
+Wie men des Lipes Cristi / durch
+den glouben / und nitt die maͤsß teil //
+hafftig werden muͤsß / Ist by dem 3 artikell
+genuͤgsam erklaͤrott /

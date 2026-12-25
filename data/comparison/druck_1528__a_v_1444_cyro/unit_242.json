@@ -1,0 +1,436 @@
+{
+  "unit": 242,
+  "pages": {
+    "druck_1528": [
+      264
+    ],
+    "a_v_1444_cyro": [
+      411
+    ]
+  },
+  "alignment_score": 0.2431,
+  "coarse": {
+    "paragraphs": {
+      "a": 1,
+      "b": 1
+    },
+    "counts": {
+      "equal": 0,
+      "replace": 1,
+      "delete": 0,
+      "insert": 0
+    },
+    "similarity": 0.0
+  },
+  "sentences": {
+    "units": 11,
+    "matched": 5,
+    "only_a": 4,
+    "only_b": 2,
+    "similarity": 0.4284,
+    "pairs": [
+      {
+        "op": "only_a",
+        "a": "Die vierde\nPfarrer von Sant gallen\nIch laß beliben wie vormals / geantwurt vnd erwart\nIwyter geschrifft. Ecolampadius\nEſzund kom ich vff etlich ſprüch /",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_a",
+        "a": "vozhin durch\nherrn Benedict ingefürt / die ouch nitt dienlich\nſind / vnd zum erſten den ſpruch Johannis am\nxx. Cap. Den er vermeint ouch etwas gewaltiger zůſin/",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_a",
+        "a": "da ſagt der text. Er hatt in ſy geblaſen vnd geſprochen\nzů jnen. Nemend/den heylig̃ geyſt/aber der glichen wirt\nnit geredt in den worten des Herrn Nachtmals /",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "da es\nſtatt. Er hatt genommen das Brot / vnd ſtat nit er hat\ngenommen ſin Lyb / das ſich gebürt zeſetzen gegen dem\ndas da ſtat.",
+        "b": "derglichen wirt nitt gered in den worten\ndes hern nachtmals / da es stet er hatt\ngenommen das brot / und stet nitt er hatt\ngenommen sin lyb /",
+        "similarity": 0.4706
+      },
+      {
+        "op": "only_a",
+        "a": "Johannis am xx. Capitel. Er hatt inn ſy\ngeblaſen. Vn̄ aber eins ſo Johan. am xx. cap. ſtat: Nem\nmend /",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "das sich gebuͤrt ze\nsetzen gegen dem das da stet Joh. 20 / er hatt in sy geblosen / und aber\neins so Joh.",
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "hin den heyligen geyſt / ſo ſtat in den worten / des\nHerrn Nachtmal nit: Nemend hin min Lyb: vnd ſo da\nſtat in des herrn Nachtmal /",
+        "b": "am 20. stet nemend hin\nden h. geist / so stet in den worten\ndes hern nachtmal nitt / nemend hin\nmin lyb /",
+        "similarity": 0.5217
+      },
+      {
+        "op": "match",
+        "a": "das iſt min Lyb / ſo ſtat nit\nJohannis am xx. Cap. Der athem iſt der heylig geyſt/ Darumb ouch die wort nitt glych ſind /",
+        "b": "und so da stet in des hern\nnachtmal das ist min lyb / so stett nitt by\nJoh. 20. der atem ist der h.",
+        "similarity": 0.3404
+      },
+      {
+        "op": "match",
+        "a": "vñ wirt ſin Tropum\ndaruß nit mögen erzwingen. Pfarrer von Sant gallen\nIch antwurt kurtz / Chriſtus hat mermals die\ngöttlichen geyſtlichen ding /",
+        "b": "geist / dar\numb ouch die ort nit glich sind und\nwirt sin tropum daruß nit moͤgen\nerzwingen\npfar / Jch antwurt kurtz /",
+        "similarity": 0.4091
+      },
+      {
+        "op": "match",
+        "a": "mit vſſerlichem an=\nzeyger / als do er hatt das Euangelium / lut ſy=\nner göttlichen vheyſſung eroffnet. Iſt Chriſtus ein mit=\ntel ſins Göttlichen vatters / darzů gewäſen: derglichen\nouch",
+        "b": "chrs hatt mermals\ndie gottlichen geistlichen ding mitt usser// lichen anzoͤiget / alls do er hatt das\neuang. lut siner gottlicher verheissung eroffnett\nho jst chrs ein mittell sins gottlichen\nvatters darzuͦ gewesen derglichen ouch\ndie apost.",
+        "similarity": 0.4
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "vom spruch Joh. 20 / will jch\ndamit in glicher wirde zuͦ den worten\ndes nachtmals des hern disere wort\nnit glich machen sonder damit den",
+        "similarity": 0.0
+      }
+    ]
+  },
+  "fine": {
+    "similarity": 0.4311,
+    "words": {
+      "a": 222,
+      "b": 177
+    },
+    "segments": [
+      {
+        "op": "replace",
+        "a": "Die vierde Pfarrer von Sant gallen Ich laß beliben wie vormals geantwurt vnd erwart Iwyter geschrifft Ecolampadius Eſzund kom ich vff etlich ſprüch vozhin durch herrn Benedict ingefürt die ouch",
+        "b": "derglichen wirt"
+      },
+      {
+        "op": "equal",
+        "a": "nitt",
+        "b": "nitt"
+      },
+      {
+        "op": "replace",
+        "a": "dienlich ſind vnd zum erſten den ſpruch Johannis am xx Cap Den er vermeint ouch etwas gewaltiger zůſin da ſagt der text Er hatt in ſy geblaſen vnd geſprochen zů jnen Nemend den heylig geyſt aber der glichen wirt nit geredt",
+        "b": "gered"
+      },
+      {
+        "op": "equal",
+        "a": "in den worten des",
+        "b": "in den worten des"
+      },
+      {
+        "op": "replace",
+        "a": "Herrn",
+        "b": "hern"
+      },
+      {
+        "op": "equal",
+        "a": "Nachtmals da es",
+        "b": "nachtmals da es"
+      },
+      {
+        "op": "replace",
+        "a": "ſtatt",
+        "b": "stet"
+      },
+      {
+        "op": "equal",
+        "a": "Er hatt genommen das Brot vnd",
+        "b": "er hatt genommen das brot und"
+      },
+      {
+        "op": "replace",
+        "a": "ſtat nit",
+        "b": "stet nitt"
+      },
+      {
+        "op": "equal",
+        "a": "er",
+        "b": "er"
+      },
+      {
+        "op": "replace",
+        "a": "hat",
+        "b": "hatt"
+      },
+      {
+        "op": "equal",
+        "a": "genommen ſin Lyb das ſich",
+        "b": "genommen sin lyb das sich"
+      },
+      {
+        "op": "replace",
+        "a": "gebürt zeſetzen",
+        "b": "gebu rt ze setzen"
+      },
+      {
+        "op": "equal",
+        "a": "gegen dem das da",
+        "b": "gegen dem das da"
+      },
+      {
+        "op": "replace",
+        "a": "ſtat Johannis am xx Capitel",
+        "b": "stet Joh 20"
+      },
+      {
+        "op": "equal",
+        "a": "Er hatt",
+        "b": "er hatt"
+      },
+      {
+        "op": "replace",
+        "a": "inn",
+        "b": "in"
+      },
+      {
+        "op": "equal",
+        "a": "ſy",
+        "b": "sy"
+      },
+      {
+        "op": "replace",
+        "a": "geblaſen Vn",
+        "b": "geblosen und"
+      },
+      {
+        "op": "equal",
+        "a": "aber eins ſo",
+        "b": "aber eins so"
+      },
+      {
+        "op": "replace",
+        "a": "Johan",
+        "b": "Joh"
+      },
+      {
+        "op": "equal",
+        "a": "am",
+        "b": "am"
+      },
+      {
+        "op": "replace",
+        "a": "xx cap ſtat Nem mend",
+        "b": "20 stet nemend"
+      },
+      {
+        "op": "equal",
+        "a": "hin den",
+        "b": "hin den"
+      },
+      {
+        "op": "replace",
+        "a": "heyligen geyſt",
+        "b": "h geist"
+      },
+      {
+        "op": "equal",
+        "a": "ſo",
+        "b": "so"
+      },
+      {
+        "op": "replace",
+        "a": "ſtat",
+        "b": "stet"
+      },
+      {
+        "op": "equal",
+        "a": "in den worten des",
+        "b": "in den worten des"
+      },
+      {
+        "op": "replace",
+        "a": "Herrn",
+        "b": "hern"
+      },
+      {
+        "op": "equal",
+        "a": "Nachtmal",
+        "b": "nachtmal"
+      },
+      {
+        "op": "replace",
+        "a": "nit",
+        "b": "nitt"
+      },
+      {
+        "op": "equal",
+        "a": "Nemend hin min Lyb vnd ſo da",
+        "b": "nemend hin min lyb und so da"
+      },
+      {
+        "op": "replace",
+        "a": "ſtat",
+        "b": "stet"
+      },
+      {
+        "op": "equal",
+        "a": "in des",
+        "b": "in des"
+      },
+      {
+        "op": "replace",
+        "a": "herrn",
+        "b": "hern"
+      },
+      {
+        "op": "equal",
+        "a": "Nachtmal das iſt min Lyb ſo",
+        "b": "nachtmal das ist min lyb so"
+      },
+      {
+        "op": "replace",
+        "a": "ſtat nit Johannis am xx Cap",
+        "b": "stett nitt by Joh 20"
+      },
+      {
+        "op": "equal",
+        "a": "Der",
+        "b": "der"
+      },
+      {
+        "op": "replace",
+        "a": "athem",
+        "b": "atem"
+      },
+      {
+        "op": "equal",
+        "a": "iſt der",
+        "b": "ist der"
+      },
+      {
+        "op": "replace",
+        "a": "heylig geyſt Darumb",
+        "b": "h geist dar umb"
+      },
+      {
+        "op": "equal",
+        "a": "ouch die",
+        "b": "ouch die"
+      },
+      {
+        "op": "replace",
+        "a": "wort nitt glych",
+        "b": "ort nit glich"
+      },
+      {
+        "op": "equal",
+        "a": "ſind vñ wirt ſin Tropum daruß nit",
+        "b": "sind und wirt sin tropum daruß nit"
+      },
+      {
+        "op": "replace",
+        "a": "mögen",
+        "b": "mo gen"
+      },
+      {
+        "op": "equal",
+        "a": "erzwingen",
+        "b": "erzwingen"
+      },
+      {
+        "op": "replace",
+        "a": "Pfarrer von Sant gallen Ich",
+        "b": "pfar Jch"
+      },
+      {
+        "op": "equal",
+        "a": "antwurt kurtz",
+        "b": "antwurt kurtz"
+      },
+      {
+        "op": "replace",
+        "a": "Chriſtus hat",
+        "b": "chrs hatt"
+      },
+      {
+        "op": "equal",
+        "a": "mermals die göttlichen",
+        "b": "mermals die gottlichen"
+      },
+      {
+        "op": "replace",
+        "a": "geyſtlichen",
+        "b": "geistlichen"
+      },
+      {
+        "op": "equal",
+        "a": "ding",
+        "b": "ding"
+      },
+      {
+        "op": "replace",
+        "a": "mit vſſerlichem an zeyger als",
+        "b": "mitt usser lichen anzo iget alls"
+      },
+      {
+        "op": "equal",
+        "a": "do er hatt das",
+        "b": "do er hatt das"
+      },
+      {
+        "op": "replace",
+        "a": "Euangelium",
+        "b": "euang"
+      },
+      {
+        "op": "equal",
+        "a": "lut",
+        "b": "lut"
+      },
+      {
+        "op": "replace",
+        "a": "ſy ner göttlichen vheyſſung eroffnet",
+        "b": "siner gottlicher verheissung eroffnett ho"
+      },
+      {
+        "op": "equal",
+        "a": "Iſt",
+        "b": "jst"
+      },
+      {
+        "op": "replace",
+        "a": "Chriſtus",
+        "b": "chrs"
+      },
+      {
+        "op": "equal",
+        "a": "ein",
+        "b": "ein"
+      },
+      {
+        "op": "replace",
+        "a": "mit tel",
+        "b": "mittell"
+      },
+      {
+        "op": "equal",
+        "a": "ſins Göttlichen vatters darzů",
+        "b": "sins gottlichen vatters darzu"
+      },
+      {
+        "op": "replace",
+        "a": "gewäſen",
+        "b": "gewesen"
+      },
+      {
+        "op": "equal",
+        "a": "derglichen ouch",
+        "b": "derglichen ouch"
+      },
+      {
+        "op": "insert",
+        "a": "",
+        "b": "die apost vom spruch Joh 20 will jch damit in glicher wirde zu den worten des nachtmals des hern disere wort nit glich machen sonder damit den"
+      }
+    ],
+    "ops": 33,
+    "truncated": false
+  }
+}

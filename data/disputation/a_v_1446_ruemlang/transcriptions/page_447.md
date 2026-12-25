@@ -1,42 +1,31 @@
 # Seite 447
 
-Zurich, 7. Also mag auch ein edlicher Christi
-nach sinem willen gott mitt uszwanden durch
-uber, trüwens, herr, wiewol hertzen zuͦ
-zeiten auch groß mißbrüch geübt werden. Der
-sündend halb und mißbrüchen, so von inn wegen
-Inge fürt, beger ich nit zu beschirmen, sonder
-S.
-ich doch wär, und unsyns eitwen habend
-sind
-Wann herr H. gschriben, par unser
-hand verhindern die gernnung von den
-Desgleich ist her in christen, wacher, korn
-komen, so ouch articklet 26. ist kumme, wie ich gottes
-Den einigen wer flög die lugnē , der tadschlagen
-der despal ✳ der ebuch ✳ sind heim geflossen
-erich
-und hat ein Blut des anderen erreicht
-weg
-Wir , weis das einigen und wir
-bekrenckt, etc., edler der in imm wirt.
-daruß heier volget, das wir von
-gspricht wegen und sich wegen unrulden hand ,
-Paulus Gal. 5. ermant uns. Das wir
-beständig belibend in der friden, damit
-unnd bey sat gefuͤrt. Diertel im der
-ceremonien ussenhalb, die von gottes unser
-pfangen.
-bruder
-Constan und auch hand, so söllend
-wir uns billiche der selbigen ernstlicher zu reden .
-vndie
-nimme mer gfang sind under dem
-kircchtischen
-schribsen, daz deß sagen Magdalena, far
-die gnaden gesuͦchen mitt dem weck der lieben
-Christo Jesu. Das söllend wir nun
-weisen mæppen .
-der vnd
-und erspärger.
-verbrenken.
+Luc: 7. Also mag ouch ein ietlicher Christ
+nach sinem willen gott mitt vßwendigen dingen
+gaben vnd cerimonien dienen / wiewol hierinn zun //
+ziten ouch groß mißbrüch geübt werden / Der
+sünden halb vnd mißbruchen so von im witer
+ingefürt / beger ich nitt zuͦbeschirmen sonder
+sag ich das wir vil vnfuͦgs daruon habend
+wann Hiere : 5 gschriben stat vnsere sünd sünd
+hand verhindert die guͦten ding von vns /
+Deßglichen Osee 4 . es ist kein warheit / es ist
+kein barmhertzikeit es ist kein wüssen gottes in
+dem ertrich / der fluͦch / die luginen / der todschlag
+der diebstal / der Ebruch / sind herin geflossen /
+vnd hatt ein bluͦt das ander erreicht erreicht / von
+deß wegen wirt weinen das ertrich vnd wirt
+bekrenckt ein ieder der in imm wonet /
+Daruß heiter volget das nitt wir von
+mißbrüchen wegen vnd / sünden wegen vnruͦwen hand /
+Bertoldus / Paulus Gal : 5 ermant vns das wir
+beständig belibend in der friheit damitt
+vnns Christus hatt gefriet diewil nu die
+Cerimonien vssenthalb dem wort gottes vnser
+Conscientz gfangen gfangen / vnd bunden bunden hend / So söllend
+wir vns billichen derselbigen entschlachen dann wir
+nimme mer mer gfangen sind vnder vnder dem /
+knechtischen knechtischen joch deß gsatzes / Magdalena hatt
+iren glouben bezüget / mitt dem werck der liebi /
+gegen Christo Jesu Das söllend wir tuͦn gegen
+vnserem nechsten / in in der übrigen red bestätiget

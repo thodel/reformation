@@ -1,33 +1,32 @@
 # Seite 497
 
-mache , wie ouch der glaub pein ist das wen
-gottes gnaden widerer inn mich brüder
-Der hatt ewigs leg. 26. ist aber guͦtz gsagt,
-Wer die gloubigen sunder seind, redt er
-der ungloubigen sündt seind. Der glouben mit
-scham.
-und straß. Der nitt ungegriffletter
-hatt zuͦ gott. Der vngloubig on stat und
-oder mitt verzwifldig angoͤtt etc. Das
-b lut Christi remptt vns von aller sind . Ja
-sprüche, 1. primo, gott wer, noch eum
-jeden nach sinen werken geben , aber nit
-dann die in glouben och unglouben bestettind
-und wort gott sin eygen gab bliben. Datum
-Sagt ist , und bewärend dise or
-aber ke fegner.
-Bürgers des sonders halb, das Johans Bader, wie vonn alls ouch
-in der dig schloßend, darus gesagt ist. Der
-vorbigen spruch von mir gefurt ) ze bestätten finden
-quod septuaginta, eis bene et propterque Eberam, quam Sveviae,
-guot mitt füchten, wann ich kan, dich erlisst ich
-hab dich bemüfft mit denem nammen , du biss
-und so die dingen des wasserwerdts gan.
-so bin ich bi der und der wasser werdend
-dich mitt bederben und so er ouch das für
-verdast gen. So wirdst du nitt verantwurten.
-Der bely wirt dig nitt verbrunnen, wanne
-och der herr, din helgen gott, Israel, sin
-Heilmacher etc. Desglichen, Erasmos, 47. aprilis
-von den Talbern also, die glut deß fürs.
-in scriptis spirituales.
+mache / wie ouch der gloub Petri / ist das wort
+gottes Jo: 6. welicher inn mich vertrüwt
+der hatt ewigs leben / es ist aber gnuͦg gsagt
+wie die gloubigen sünder siend und wie
+die ungloubigen sünder siend Die gloubigen mitt
+scham scham und schmertzen aber mitt ungezwiffletter
+hoffnung zuͦ gott / Die ungloubigen on scham und we /
+aber mitt verzwifflung an gott etc. / Das
+bluͦt Christi reinigett uns von aller sünd: Jo
+spricht Joannes 1.a primo . gott wirt ouch eim
+ieden nach sinen wercken geben / aber nach
+dem si im glouben oder unglouben beschehen sind /
+und wirt gott sin eigen gab belonen / Daruon
+gnug gsagt ist / und bewärend dise ort
+aber kein fegfür /
+Buͦchstab / Deß gloubes halb laß ichs beliben wie vormals ouch
+inn der dritt schlußred daruon gesagt ist / Die
+vordigen sprüch von mir ingefürt ze bestäten find
+ich bi dem propheten Esaia: 43. Secundum Septuaginta
+interpretes / spricht er / also / du solt
+dir dir nitt fürchten / wann ich han dich erlößt ich
+hab dich berüfft mitt dinem nammen / du bist
+min und so du durch das wasser wirdest gan /
+so bin ich bi dir und die wasser werdend
+dich nitt bedecken / und so du durch das für
+wirdest gan / so wirdest du nitt verbrennt
+die hitz wirt dich nitt verbrennen / wann
+ich der herr / din helger gott Israel din
+heilmacher. etc. Deßglichen Esaias 47 spricht er
+von den Caldeern also / die gluͦt deß fürs

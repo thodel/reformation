@@ -1,34 +1,31 @@
 # Seite 585
 
-4
-Die fuͤnfte Schluͤsseed,
-Ich acht ouch nitt, das Sehein christonlich mantsib
-Christo oin Er zuschwochern Sundere vll mar zu
-vfnen genigt oit / wann allie zu dem Insacz dis
-nachtmals, gechaͤn, nitt loß, Sunders gut vnd loblich
-Ist vnd allae Se gott zu lie vnd Er Jschicht, siem
-wirt gestrage nat zuͤwider, sol manlisson klibenn //
-Is kraft dar Spruch Sancte Sauli dhlipenses
-inj vndain Jnder andien Schluissed, gniͤgsam am
-zugt vndeclutret,
-Martinus baiczer¬
-2
-nir ein andern sollen wir bitten, das bewabt aber nitt/
-daedie / ass, Jn dieo durch das vormenndt widerofer/
-gott gelißtrot wirdt, Ein gut wercl lie, Es sind ouch
-die zuserz zuin nachtial, durch die lußstlichen gethim
-boff, vnd der hron gottes zu wider, wie Inder erklaͤrung
-Diser Schlussred, vnser bruder brrchtild gnigsam
-ameigt het, Das andir Est In bindlung der an¬
-don Schlussrnd, auch gnuͤgsim erklaͤtt /
-Johannes buchstab¬
-Don den zuͤsazen, hal Jcb vorhen gesigt, diwl bi
-mitt offner Schrift miit werden vmgestessen, las
-Ichs lliben, Andtwurten witteg vff horn Gerch¬
-tolle Jmug, Das Christus gesprochen hib, hund
-das In Nrner gedaͤchtnng, die nitt opfien, Jind
-ch dis ottlich dir Jrabrnschen Sprich bericht, das
-ficer ouch otirm epfern huist, Doch oez ich glliche
-denftebruischen epfarue g zi, dann nuͦr diselb
-Sprach vnwuͤssend Jst,
-16
+Die fuͤnfte Schlußred /
+Ich acht ouch nitt / das dehein christenlich mentsch /
+Christo sin Er zuͦschwechern / Sunders vil mer zuͦ
+vfnen geneigt sye / wann alles / So zuͦ dem Insatz des
+nachtmals / gethan / nitt boͤß / Sunders guͦt vnd loblich
+Ist / vnd alles / So gott zuͦ lob vnd Er beschicht / sinem
+wort gestrags nitt zuͦwider / sol man lassen blibenn /
+vsß kraft der Spruͤch Sancti Pauli ad Philippenses
+.iii.o vnd .iiii.o In der andern Schlußred / gnuͦgsam an //
+zoͤigt vnd erluͤtrot /
+Martinus butzer /
+Fuͤr ein andern soͤllen wir bitten / das bewaͤrt aber nitt /
+das die Maͤsß / In dero durch das vermeindt wideropfer /
+gott gelestrot wirdt / Ein guͦt werck Sye / Es sind ouch
+die zuͦsaͤtz zum nachtmal / durch die baͤpstlichen gethan /
+boͤß / vnd der Eren gottes zuͦwider / wie In der erklaͤrung
+diser Schlußred / vnser bruͦder Berchtold / gnuͦgsam
+anzoͤigt hat / Das ander / Ist In handlung der an //
+dern Schlußred / ouch gnuͦgsam erklaͤrt /
+Johannes buͦchstab /
+Von den zuͦsaͤtzen / hab Ich vorhin gesagt / diewil Si
+mitt offner Schrift / nitt werden vmbgestossen / lasß
+Ichs bliben / Andtwurten witter / vff hern Berch //
+tolds Inzug / Das Christus gesprochen hab / Tuͦnd
+das In miner gedaͤchtnis / Sye nitt opfern / find
+Ich / das ettlich der Hebraischen Sprach bericht / das
+facere ouch etwan opfern heist / Doch setz Ich solichs
+den Hebraischen erfarnen zuͦ / dann mir dieselb
+Sprach vnwuͤssend Ist /

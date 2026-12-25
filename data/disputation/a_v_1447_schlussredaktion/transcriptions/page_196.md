@@ -1,33 +1,27 @@
 # Seite 196
 
-1
-Die erst Schlis nad
-1
-end der kilchen / Brigent kere gschrifft
-Das ein annder houpt Der kilchen sye wellachs
-sy lebendig macht / vnnd Ir heilland sie //
-3
-einbe
-Ih beger ein wenng zuͦ erllaͤrung wi/
-Christus Das liecht sie/ vnnd wie die //
-Apostell das biecht sigend zereden / Christis
-is Das war westulich liecht / Johunis
-vnnd alles liecht Das die
-cap:
-Neinend
-Apostell haben gipt er Inen /
-lieber her pfarter ein Bispill / Die Sonn
-gitt den tag durch das fenster harInn //
-vnd ist aber der tag oder liecht / ntzit
-fuͤr soch selbs / sonders so bald die Sonn nit
-luchtet / So ist der tag nimen / Also ouch
-die wostell / habend / so vill liechtes / so vill
-Inen die Sonn der gerechtigkeit Christus/
-gibt / vnd do die Sonn nit lichtet, da/
-ist kein liecht / vnd ist Christus / also / allein das
-liecht Das laͤben vnnd die krafft / die
-alls moͤnschen erluchtet / laͤbendig macht /
-vnd behalltet //
-vnd sind die apostell
-erluchte laͤbendig gemacht glider der kilchen
-vnd nit hoͤupter / sag ich lieber Herpsarren
+Die erst Schlusred
+siend Der kilchen / Bringent klare gschrifft.
+Das ein annder houpt Der kilchen sie / wellichs
+sy lebendig macht / vnnd Ir heilland sie, /
+Zwingly
+Ich beger ein wenig / zuͦ erklaͤrung wie
+Christus Das liecht sie, vnnd wie Die
+Apostell Das liecht sigend zereden / Christus
+ist / Das war wesenlich liecht / Johannis
+j cap: vnnd alles liecht Das Die
+Apostell haben gipt er Inen / Neͤmend
+lieber her pfarrer ein Bispill / Die Sonn
+gitt Den tag Durch Das fenster har Inn /
+vnd ist aber Der tag oder liecht / nutzit
+fur sich selbs / sonders so bald Die Sonn nit
+luͤchtet / So ist Der tag nummen / Also ouch
+Die Apostell / habend / so vill liechtes / so vill
+Inen Die Sonn Der gerechtigkeit Christus
+gibt / vnd Do wo Die Sonn nit luͤchtet, Da
+ist kein liecht / vnd ist Christus / also / allein Das
+liecht / Das laͤben vnnd Die krafft / Die
+alle moͤnschen erluchtet / laͤbendig macht /
+vnd behalltet / vnd sind Die apostell
+erluchte laͤbendig gemacht glider Der kilchen
+vnd nit hoͤupter / sag ich lieber Her pfarrer

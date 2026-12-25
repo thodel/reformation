@@ -1,31 +1,31 @@
 # Seite 289
 
-Die ander Schlissred
-tet, Istmet gu virwirfen / Dann Sant Juidn
-zu den Chilippien aniiij also Schribt, So Jr
-was andris ersumaf das wirdt ouch uͤch gott ost
-baren verstan Ichalso, So die kristenlich kolch
-gott dem allinachtigem etwas zu Ervnd zuͦ ke //
-Beut vnd ordnet,/ das Colichs: In traft disol wit
-ton Christenlich bistan moͤge, Such uss dem
-das Er Jm iij cap derklligen Eristl auchet/
-Schacpt, Lielen brnde s wachatt Est, was
-Schungiseig ist wie gwratht ist wie halig ad
-2ei Jst, wis bellich Jst was oiie guten lune //
-dan Jst otiem ein tugendi Jn krift disn
-naen Spruchen mli bistand il guͦtrn cgn
-stulichen dunugen Ale vfeiczug den Jistn
-gen firtigen, gesang, aich aillich kringuͤtt /
-nlichen gestluchen unstlich guleb lihi
-rungen, vnd dancksigungen, fuͤr alle monschzen
-Rimotheum ij
-Mattinug kumzer
-as Sich hibtet lit dar Znazan angregron derd
-Namlich daz von gott goffenbartt sst, das vm
-hiftig vnd ersam Jst i, Das Er aber Erae
-wiß Jncher zuͤcht von fast tigen fyrtogen / vnd
-frugangen, Sigen wir das Shlich wie bi lschi
-grhaucht, ein sitt/ Ey einer todsund gebotten warden
-bind, Das Sieed nstt von gott dem herren, Sunden
-von dem widerchrist vflbinen sind / Vrsach dar
-wilcl diduich vm gott dem erren vff diar nichti
+Die ander Schlußred /
+tet / Ist nitt zuͦ verwaͤrfen / Dann Sant Paulus
+zuͦ den Philippern am .iij. also Schribt / So Ir et
+was anders ersinnend / das wirdt ouch uͤch gott offen //
+baren / verstan Ich also / So die kristenlich kilch /
+gott dem allmaͤchtigen / etwas zuͦ Er vnd zuͦ lob /
+Setzt vnd ordnot / das Solichs / In kraft diser wor //
+ten / Christenlich bestan moͤge / Ouch vsß dem /
+das Er Im .iiij. cap. derselbigen Epistel / ouch also
+Schribt / Lieben bruͤder / was warhaft Ist / was
+Schamhaftig Ist / was geraͤcht Ist / was heilig oder
+Rein Ist / was billich Ist / was eins guͦten luͤmb //
+dens / Ist etwan ein tugend etc / In kraft diser
+zwoͤyen Spruͤchen Pauli / bestand alle guͦten chri //
+stenlichen ordnungen / Als vfsatzung der fast ta //
+gen / fyrtagen / gesang / ouch loblich kruͤtzgaͤng /
+In welichen geschaͤchen ernstliche gebaͤtt / begaͤ //
+rungen / vnd dancksagungen / fuͤr alle menschen
+.ja. ad Timotheum .ijo.
+Martinus butzer
+Was Sich haltet / lut der zwoͤyen angezognen Spruͤch
+Namlich / das von gott geoffenbarot Ist / das war
+haftig vnd ersam Ist etc / Das Er aber Exempels //
+wiß Inhar zuͤcht von fast tagen / fyrtagen / vnd
+kruͤtzgaͤngen / Sagen wir / das Solich / wie Si bißhar
+gebrucht / ein zitt / by einer todsuͤnd gebotten worden
+Sind / Das Sind nitt von gott dem herren / Sunder
+von dem widerchrist / vfkommen sind / vrsach das
+volck dadurch / von gott dem herren / vff die nichti //

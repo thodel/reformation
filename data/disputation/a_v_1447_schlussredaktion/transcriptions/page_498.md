@@ -1,34 +1,32 @@
 # Seite 498
 
-2o7
-ee zun Slußred
-bm
-mien Sfanie armb ae diatil is ctctn
-ne hie vn in da n ry nu sr thestamach
-Wor schlachen nit ab / Das
-uͤberomen / sie //
-ns die mchlissing der sund nit den wigessfien
-baut Christ enenben sy / sonder solche wort / din
-beusinen vnnsern geund Das Das hrit Chrisasels
-snd w dnt
-Dns Damt das thestament welches da ist nathebessung
-er s worn e buchsts luten dis
-tranck / sy das thestimam sonst nachlossung der
-sind das thestanentn so mug das wort thesta //
-ment / hie nitt eigentlichen genomen werdenm /
-Pfarrer vis.
-ustenig der wappen so hei master erich
-fuͤrgetr igen / erklaͤret achey vnnd Nl art. Das
-Du s er Die gruneu geuͤen denzungen
-hatt dargereicht / welches er darnach am Crucz
-nit vergiessung sins kaud hat vellenden //
-zoingli
-Die ist nit ein antwult ff das / Das wir
-Derworschen / ir wussend woll Mathens
-wir begeren an sy
-vnnd Nartus / sigend /
-s kn e die vergeb listins
-Der sind das thestament fi //
-Pfarrer v. sig.
-ines verstands ist vor gnuͦg geantwurt das
-Das au thestomett gye verzichnng der sund/
+Die iiij Slußred
+207
+Zwingli.
+Vnnser Span ist darumb / ob das tranck das thesta//
+ment sie / vnnd nit darumb / wo mit Das thestament
+uͤberkomen / sie / wir schlachen nit ab / Das
+vns die nachlassung der sund mit Dem vergossenen
+bluͦtt Christi erworben sie / sonnder soͤlche wortt / Die
+bevestnen vnnsern grund / Das das bluͦt Christi / selbs
+selb / nit das thestament ist / sonnders das werd / Damit
+vns damit das thestament / welches da ist nachlassung
+der sund, erworben ist / Der buͦchstab luttet das
+tranck / sy das thestament / so ist nachlassung der
+sund das thestament, so muͦsß das wort thesta//
+ment / hie nitt eigentlichen genomen werdenn /
+Pfarrer v. s. g.
+Zuͦ vßlegung Der worten / so her meister Vͦlrich
+furgetragen / erklaͤret, Mathey vnnd Marcy. Das
+Das so der her das thestament geheissen den Jungern
+hatt dargereicht / welches er darnach am Crutz
+mit vergiessung sins bluͦts / hatt vollendet, /
+Zwingli
+Dis ist nit ein antwurt / vff das / Das wir
+ervorschen / wir wussend woll Matheus
+vnnd Marcus / sagend / wir begeren an sy
+ob sy erkennind / Das die vergeblich nachlassung
+Der sund das thestament sie. //
+Pfarrer v. S. g.
+Mines verstands ist vor gnuͦg geantwurt Das
+Das nuw thestament sye verzichung der sund.

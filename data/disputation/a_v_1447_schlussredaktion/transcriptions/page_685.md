@@ -1,30 +1,29 @@
 # Seite 685
 
-Die vij Sielusßrid,
-Brrchteldus haller,
-esglichen wir ouch /
-hohame buchstal ¬
-re Schacherehall Sprih Eih als, So wir vmb vnd
-ser Sund Coniteng tund, oder Straff darumb liden/
-wir Er umb die Sinen gelatten hat, mitt einem vol //
-konmen glauben, werden wir aue zwifel mitt Jmn,
-gliche belonnng empfachen, Such ein trtlicher, So
-vollemenlich gloubt, Das hangt aber daran / Als vor
-ouch Jemeldet woelicher an Christum Jefum wil
-glibin muß volkbrucgen alles das, So Er gelatt ert
-Deren zuͤbesorgen wenig Jst, Das aber die ichon
-tarzt begangen, vnd eimliche den drman, die
-Soͤmlichs niit vermagen, nitt zu nuͦtz kumpt,
-erstand Ich miit, dann dehein vegilg noch Silmͤs
-gelasin wirdt, da nitt fur all gloubig Saten, Jn
-dan Collicten ouch gabetten worde/
-Gaorchtolduz hallir
-10
-Die Schithzere kill / brdacft Schomer andtwouet/
-Ouch was vem gliuben harin Jst gezogen, dann es
-dahein fagfur peobort, vnd nacht nichder lauge /
-durch Maistern Dlrichen erluͤtret, Das aber wir
-Sprichen, Alltodten dirnst, Syen widech der lebe //
-Darumb das Si uͤberflussiger fuͤr dir Suchen beschaͤch/
-en, dann fur der Armen, die Si nitt Stoͤften, ligt
-am tag, dann So der Rich nitt vorhoffete, das Im
+Die .vij. Schlußred /
+Berchtoldus haller /
+Deßglichen wir ouch /
+Johannes buͦchstab /
+Des Schaͤchers halb / Sprich Ich also / So wir vmb vn //
+ser Sünd Penitentz tuͦnd / oder Straff darumb liden /
+wie Er vmb die Sinen gelitten hat / mitt einem vol //
+kommen glouben / werden wir ane zwifel mitt Im /
+gliche belonung empfachen / Ouch ein Jetlicher / So
+volkommenlich gloubt / Das hangt aber daran / Als vor
+ouch gemeldot / welicher an Christum Jesum wil
+glouben / muͦß vollbringen alles das / So Er gelert hat /
+Deren zuͦbesorgen wenig Ist / Das aber die Richen
+Jarzit begangen / vnd soͤmlichs den Armen / die
+Soͤmlichs nitt vermogen / nitt zuͦ nutz kumpt /
+gestand Ich nitt / dann dehein vigilg noch Selmaͤsß
+gelaͤsen wirdt / da nitt für all gloͤubig Selen / In
+den Collecten ouch gebaͤtten werde /
+Berchtoldus haller /
+Des Schaͤchers halb / bedarff deheiner andtwurt /
+Ouch was vom glouben harin Ist gezogen / dann es
+dehein faͤgfür probiert / vnd naͤcht nach der laͤnge /
+durch Meistern Vͦlrichen erlütrot / Das aber wir
+Spraͤchen / All todten dienst / Syen widrig der liebe /
+darumb das Si überflüssiger für die Richen beschaͤch //
+en / dann für die Armen / die Si nitt Stiften / ligt
+am tag / dann So der Rich nitt verhoffote / das Im

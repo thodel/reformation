@@ -1,48 +1,41 @@
 # Seite 207
 
-+einer pre //
-ch/
-Mictans der Sunger
-Her ander Aickell/ der ersten
-Donclusion / lütt allso / Die kilc
-de gottswort geborn / da frag
-Syttmal mancherley gestalt des
-gottwortts / In der Schrifft befuͤnden
-wuͤrdt / zum ersten das ewig wort/
-phannis
-wortt e
-Im anfang was das
-m anndern ,/ das
-geschriben wort / alls miner g / Herrn
-vron Bern nandat wysßt / das
-der nuibell statt / ourch Paulus
-den /umern py statt
-alles das da geschreben Ist / ist
-uns zu lere / un vnndeneysung ge//
-digett unnd schriben / It das geredt wortt Sot
-Sen annderen vnnderwyßt vnd
-lert, alls di e r
-reden / ved
-stell /
-zum dickern vn predigersmachs /leden von
+M. Niclaus der Saͤnger
+Der ander Artickell / der ersten
+Conclusion / luͤtt allso / Die kilch
+Ist usß dem gottswort geborn / da frag
+Ich / Syttmal mancherley gestalt des
+gottswortts / in der Schrifft befunden
+wuͤrdt / zum ersten das ewig wort
+Johannis io / Im anfang was das
+wortt ꝛc / Itt zum anndern / das
+geschriben wort / Alls miner g / Herrn
+von Bern mandat wysßt / das
+in der Bibell statt / ouch Paulus
+Zuͦ den Roͤmern am xv statt
+Alles das da geschriben ist / Ist
+vnns zuͦ lere / vnnd vnnderwysung ge//
+schriben / Itt das geredt wortt So
+einer pre//
+digott / vnnd
+mann ein annderen vnnderwysßt vnnd
+lert / Alls die appostell /
+vnnd prediger
+zum dickern//
 mal /
-g wog so a tt ge //
-schuben statt / wytter inndt man in
-der Schrifft en her sin verkundt
-gotts wortt / von gott ingesprochen
-unnd gelert, An lae
-Edin psalme
-c8 wil lostnn was gott zn miir
-rode
-Appocalipsi Amn dritten
-Ich stan zu diner thuͤr, vnnd klopffe
-spricht gott / asst / much in ma
-u kund
-ch
-/und ruffen
-nuiss das nachmal mit de selben
-Hierian sprcht ouch Pailus / Seruba
-horinthibn oltimo / wvend ir ein erfa //
-ug suͤchen / dess der in miin redt Cri //
-stus / nn frag
-ch herr die
+menchs reden / vnnd lerre von
+vnnderwysung wegen / so nitt ge//
+schriben statt / Wytter findt man in
+der Schrifft ein heimlich verkuͤndt
+gotts wortt / von gott Ingesprochen
+vnnd gelert / Am lxxxiiij psalmen
+Ich wil losten was gott in mir
+rede / Itt Appocalipsi am dritten
+Ich stan zuͦ diner thuͤr / vnnd klopffen
+an spricht gott / Lasßt man mich in /
+So komm Ich hinin / vnnd nuͤssen
+nuͤsß das nachmal mit demselben /
+Hieruonn spricht ouch Paulus / Secunda
+Chorinthiern vltimo / Wend ir ein erfa//
+rung suͦchen / desß der in mir redt Cri//
+stus / Nun frag Ich min herrn die

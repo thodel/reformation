@@ -1,55 +1,36 @@
 # Seite 134
 
-3
-anr 11
-ad Ro
-hrs/
-lics
-gebrisen hab dist fwaigt Ist vorhiir
-genuͦg / vnnd schifftlich / verantwuͤrtt
-das die unnser arkandtmress
-hes aller Cristen unnd geistlichen
-noch stuck worck Jst wie Vaulis
-thiribt / in der brsten zu den / Cho /
-das die
-Cristen / wie lan
-hie leben/ noch vil nangell erenn
-erthn haben Awber diewich
-er geist gottes / Jrei geist
-zugnusß gubt / das sii kiider
-gobtes syen / dasuritt Si / Gott alls ar
-Iren vatte wentrwen
-v Ha /
-be Si das ewugg leben
-hanisst / da inag ite /
-nit schaden ob so schol nit
-alloortden
-rifft eiger
-werstande o der suht Pos
-rthnn syen wöllich doch das
-kantlut verlnuwen uff gtt
-itt vrstossen
-beken Ichaieben Jromen kristen Jern
-das nich got den Allmächttig
-uon tag zotag wytter er /
-klaͤrt hatt, Etullam had
-usß
-lgebrisen ugnerstand t nich Cheinan/ /
-qninaten da mär aber gott
+gebrisen hab / dise frag / Jst vorhin
+genug / vnnd schrifftlich verantwuͤrtt
+das die vnnser erkandtnusß
+hie aller Cristen vnnd geistlichen
+noch stuck woͤrck Jst / wie paulus
+schribt / Jn der Ersten zuͦ den / Cho
+arin 13
+das die Cristen / wie lang Si
+hie leben / noch vil mangell / vnn
+Jrrthum haben / Aber diewyl
+der geist gottes / Jrem geist
+Zugnusß gibt / das Si kinder
+gottes syen / dahaͤr mitt Si / Gott alls
+Jrem vatter vertruwen / So ha//
+ad Ro /
+8uo /
+ben Si das ewig leben
+Johannis c 5 / dann mag Jnn Je
+s nit schaden ob si schon nit
+alle ort der Schrifft eygent//
+lich verstanden / oder sunst ouch Jnn
+Jrthum syen / woͤllich doch das
+kintlich vertruwen vff gott
+nitt vmstossen / Nun
+bekenn Jch gern Lieben fromen kristen
+das mich got der allmaͤchttig
+von tag zuͦ tag wytter er//
+klaͤrt hatt / Ettwann hab
+Jch vsß vnuerstandt ouch Thoman / A//
+quinaten gebrisen da mir aber gott
 durch sin wort zuerkennen
-geben hat / das en von gott
-abfaͤrt , hab Jih
-Haldey
-agt den Ctther
-hab
-0
-en
-ben
-e
-k
-anct
-er
-8
-zn
-ers
-er
+geben hat / das er von gott
+abfuͤrt / hab Jch Jnn haldey
+gesagt / dem Lutther hab

@@ -1,38 +1,36 @@
 # Seite 377
 
-werd don wiewoles unsern ver-
-tand / alls der unnufft gat/
-widrig / So man aber sicht, die
-verglhng des altin arstament
-ang Os damlis
-vorangezigt sen irt in so
-wortten soler / dills Jchacht
-den gloubighen / zuͦ andrer us //
-legdn nitt bikrne / dan der
-es redt / da gewalt geben In
-Dul vn uff erd Matthei
-n z8/ zie dan Ephesier
-anjten
-gie
-zofunoder bedrttlich usßl //
-g ameane Sol mitt
-Aarrer Häller schrifft / die ge //
-wusßne versichert werd den
-der montschilichn natuͤr / wurdt
-denselber nien and absir / das
-von dem Samen Hurachet be //
-thoch und wie er natvrlich wa //
-ker möntsch Jst gesin / derglyIn
-unn willen der vreingte gotthyt
-vnd der beyden maren verg
-uschg / hat er vil ubernatur
-lichs gtha / alls da Ist die
-Erklang uff dem beug Matthei
-Am oei /uch das er son en
-wygrnd enktgieng/ Eimtten us
-Iren har
-ure / ͦ ff
-den anzug muns Herrn, Soctors / vonr
-maͤ̈nug des brots Jn sin natuͤr
-Sag ich nitt / das das brott / zu gottli-
-chemn waͤsen veremigett werde /
+werden dann wiewol es unnserm ver //
+stand / Alls der vernunfft / gantz
+widrig / So man aber sicht / die
+verglychung des Altten Testaments
+In niessung des Laͤmlis
+vorangezoͤigt / vnn Jetz In sinen
+wortten sol es / (Alls Ich acht)
+den gloubigen / zuͦ andrer uß /
+legung nitt bekummren / dann der
+es redt / dem gewalt geben / In
+Himmell vnn uff erden Matthei
+am 28 / Zuͦ den Ephesiern
+am 1ten dann wie ein
+Tropum / oder beduttlich usßle //
+gung anzenaͤmen / Sol mitt
+durrer haͤller schrifft / die ge /
+wuͤsßne versichert werden / Von
+der montschlichen natur / wurdt
+demselben niemand absin / das
+es von dem Samen Abrahe be //
+schechen / und wie er naturlich wa /
+rer moͤntsch Ist gesin / derglychen
+vmm willen der vereingten / gottheyt
+und der beyden naturen ver //
+mischung / hat er vil ubernatur //
+lichs gethan / Alls da Ist die
+Erklaͤrung uff dem berg Matthei
+am xvij / Ouch das er sinen
+Vygenden entgieng Enmitten uss
+Iren haͤnden Luce / 4o / Uff
+den anzug mins Herrn / doctors / von
+annaͤmung des brots In sin natur
+Sag Ich nitt / das das brott / zuͦ goͤttli /
+chem waͤsen vereinigott werde /

@@ -1,43 +1,32 @@
 # Seite 514
 
-um den Fegfer, so hett uns Paulus, burger
-et
-verfolget
-zwiffen, für die dach türen und kürsenn
-sinn, er hatt sich aber bussen, das er hettin
-oder kurtz geth erkannt, es zwingend ouch die
-exemplar der gschrifft nitt, wo nitt vorgent
-und leeren sind, darumb werden die siben
-sag und der 20 tag, dient der Stuͦl,
-Meister anzogen, uns by gheyt machen, und
-habegand.
-Der verpurgieren spruch von mir, hab ich
-mitt uff das freyhen Peter ward im Jogli sonder allein
-von den sibenten und 3000. Wann sy mit
-verhoff, vormals in der vordrig rath, geistare
-gesagt .
-Miffe daran hrn . Das aber vnser tode₎ sieren
-beswerden der armen, wirt nitt sin. Weman
-rechter diener und gedechtnuß der obgenanten hatt
-wann wir findend, das in keysern, nach
-da zit der apostlen die begangnis der todt
-also sind gsin , das der geistlichen mitt den
-und brieff und der weg gelaiden.
-und worten der taten der dürfftig der
-weren, und der wettfrowen gespessst, sed were
-der Turc
-sein einen yedertn sohn der abgeſtorbnn haben , also
-und verglichen hatt man vor xij jaren
-darzit gehept. Alls nitt ain bsöin, lich darin
-wol
-sind nitt beschworen, der armer, mag wol erkennen.
-Was sich und für witt allain im disem artickel
-sonder ouch vil ander groß meßbruch
-verwessen sind. Das aber der apostel
-S.
-S.
-S.
-pri
-S.
-per
-Bùrgers
+nun ein fegfür so hett vns Paulus / vnge//
+zwifflet glert gelert für die doten trüren vnd sorgfeltig sorgfeltig
+sin / er hatt sich aber benügt das er Christum
+den krützgetten erkant / es zwingend ouch die
+exempel der gschriffte nitt / wo nitt vorgende
+gsatz vnd ler sind / Darumb werdend die siben
+tag vnd die xxx tag / durch den schuͦl//
+k k k prima
+meister anzogen / vns kein gsatzt machen 7 vnd
+xxxst zebegand
+Buͦchstab / Die nechst ingefürten sprüch von mir / hab ich
+nitt vff das fegfür zebewären inzogen sonder allein
+von dem sibenden vnd xxxst wann ich mich
+verhoff vormals in den vordrigen reden / gnugsame
+schrifft dartan han Das aber vnser todten dienst siend
+beschwerden der armen / wirt nitt sin / wo man
+rechte jartzit vnd gedechtniß der abgstorbnen hatt /
+wann wir findend das in kurtzem / nach
+der zit der apostlen die begangnis der todten
+also siend gsin / das die geistlichen mitt den
+priestern zuͦsamen brüfft vnd demnach geladen
+sind worden die armen die dürfftigen die
+weisen / vnd die wittfrowen / gespißt sind worden
+in einer gedechtniß der ruͦw der abgstorbnen selen / also
+vnd derglichen / hatt man vor xijc jaren
+jartzit gehept / das nitt ein ob sömlich jartzit
+sind nitt beschwerden der armen / mag wol erkennen
+das für vnd für nitt allein in disem artickel /
+sonder ouch in vil andren groß mißbrüch
+erwachsen sind / Das aber die apostel

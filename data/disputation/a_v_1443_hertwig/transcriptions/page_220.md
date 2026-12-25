@@ -1,33 +1,32 @@
 # Seite 220
 
-brerbhab ist ouch genug gesigt / dener vitt obrer
+obrershalb Ist ouch genug gesagt / diener nitt obrer
 sind alle heiligen /
 Gott sye lob / das er sin warheyt / So gewalttig
-unns arien sundren eroffnett hatt / das min herr
-saͤnger bekennen muͤss / er moge wider unns nichts
+unns armen sundren eroffnott hatt / das min herr
+saͤnger bekennen muͦss / Er moge wider unns nichts
 schaffen / So allein mitt goͤttlicher schrifft / solle
-gehandlett werden / Nuͤn Ist offenbar / wie Paut
-lus er 2 ad Corinthios zͦ schribt / das
-zur selikeyt wyse / unnd den montschen
-gotts / zu allen guͦtten werken geschikt machet /
-Daruͤmb das alles das / nitt guͤtt sin muͤß / das
-nitt uberflussig leret / vnnd allso so der
-daͤnger bekennott / wann die lerer vnnd ss Jr
-usslegnng nitt geltten sölle / So wuͦsß er nuitt
-Zeschaffen / Bekendt er fryg / das unnsere Schli
-/
-reden / In gottlicher schrifft gegruͤndett sind /
+gehandlott werden / Nun Ist offenbar / wie Pau//
+lus an 2ͣ ad Corinthios 3ͦ schribt / das
+si zur selikeyt wyse / vnnd den montschen
+gotts / zuͦ allen guͦtten werken geschikt machet /
+Darumb das alles das / nitt guͦtt sin muͦß / das
+si nitt uberflussig leret / vnnd allso so der
+Saͤnger bekennott / wann die lerer vnnd uff Ir
+usßlegung nitt geltten soͤlle / So wuͤsß er nuͤtt
+zeschaffen / Bekendt er fryg / das unnsere Schluss//
+reden / In goͤttlicher schrifft gegrundott sind /
 Darumb si ouch die gewuͤsse gottliche warheyt
-sind / dem herrn sye lob / das er inn zuͦ
+sind / dem Herrn sye lob / das er Inn zuͦ
 sollicher bekandtnuss gebracht hatt / das
-er aber disen handell / gott / unnd gemeiner Cri //
-stenlichen kilchen bevilchet / vnnd begibt sich
-zugeleben / dem das dieselbig harim geloube
-vnnd haltte / da woͤltte gott er verstuͤnde sine
-eygne wortt / dan die gemein heilig Cristenlif
-kilch / allein die rechtglouͤbigen gottes sind /
-dem wortt gottes wider geboren / by dem
-beliben si / darum solliche kilchen dan / ein
-sul / unnd gruͤndtveste der warheyt von Paulo/
-genampt wuͤrdt / das die gottlich warhert / staͤdt
-vnnd vest / sy Jro belibt / vnnd si byder wacheyt
+er aber disen handell / gott / vnnd gemeiner Cri//
+stanlichen kilchen beuilchet / vnnd begibt sich
+zuͦgeleben / dem das dieselbig harInn geloube
+vnnd haltte / da woͤltte gott er verstunde sine
+eygne wortt / dann die gemein heilig Cristanlich
+kilch / allein die rechtgloubigen gottes sind /
+uss dem wortt gottes wider geboren / by dem
+beliben si / darumm solliche kilchen dann / Ein
+sul / vnnd grundtueste der warheyt von Paulo
+genampt wurdt / das die gottlich warheyt / staͤdt
+vnnd vest / by Iro belibt / vnnd si by der warheyt

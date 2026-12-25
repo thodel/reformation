@@ -1,31 +1,29 @@
 # Seite 582
 
-Mted
-ad
-244
-Die fuͤnfer Sehlusßred,
-nider sinn ted / ameigen, das reden Si vnd eroedern
-wir Si, das Si darumb Schrift bringenn,
-Ezidius nnurar
-mnb est inuundicg an / wgfdal / maidin
-ted Christo nitt verglichet mag werden vnd Sittenmal
-Christus Jst ein Erister,/ nich der ledunig ulchse
-dac, vndie nigt nag gu deir tid / S laten nir mn
-hen den vdait, die d vienamen vsß der
-Schrift, wae opfen ilchifllich hhripfit hali , das
-ewencklich sol waͤrenn,
-Mristu Dlrich zwingli,
-stznig maͤgt dae de mlldin gde ailli /
-struner stn lchen n n n umn
-st zvriffiugenvnd edinisten / Sunderedir
-ker Echri rlicgs nu ni ae faug iugen / So Er
-on gnsen de gnn f isulit
-n
-icf st den edut di Crstin die
-aillei e hufet Di
-Christ en lsitrct
-geih nn d nusi tatn tunhrinen mirin
-en kin sin gutis in gehrugit eund Si um
-die man Si Sechru vrr ffenlich, die ein aresen,
-n vi vnrleld genssin Jst, Jn vssachichen din
-gen dr abr Chrstun mt en bites ifilt hat
+Die fuͤnfte Schlußred /
+weder sinen tod / anzoigen / das reden Si / vnd eruordren
+wir Si / das Si darumb Schrift bringenn /
+Egidius murer /
+Darumb Ist es notwaͤndig / das Melchisedech / mitt dem
+tod / Christo nitt verglichot mag werden / vnd Sittenmal
+Christus Ist ein Priester / nach der Ordnung Melchise //
+dech / vnd es nitt mag sin der tod / So bitten wir min
+herren der widerparthy / das Si vns naͤnnen vsß der
+Schrift / was opfer Melchisedech vfgeopfrot habe / das
+ewencklich sol waͤrenn /
+Meister Vͦlrich Zwingli /
+Es Ist gnuͦg anzoͤigt / das die vorbildung des alten Te //
+staments / nitt vsserlichen In alle maß / muͦß Im nuͤwen
+vsgetruckt werden / Oder aber es waͤren nitt vmbre / das
+Ist / Entwerffungen vnd beduͤtnussen / Sunders die
+that Saͤlbs / welichs wir an Melchisedech saͤchen / So Er
+ein priester des hoͤchsten gots Ist gewaͤsen / vnd vsserliche
+opfer vfgeopfrot hat / dann Er darumb ein Priester was /
+von opfern / Ist damitt beduͤtot / das Christus Sich
+saͤlbs hat vfgeopfrot / Hebreorum .vii.o Dann wo
+Melchisedech muͤste Christo In allwaͤg vßgetruckt
+glich sin / So muͤste Er / von einer Junckfrowen geboren
+sin / Ein Sun gottes sin / gekruͤtzgot sin / etc / So nun
+das nitt / So Saͤchen wir offenlich / das sin waͤsen /
+nun ein vorbild gewaͤsen Ist / In vsserlichen din //
+gen / die aber Christus mitt Imm Saͤlbs erfuͤlt hat /

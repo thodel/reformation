@@ -1,36 +1,29 @@
 # Seite 440
 
-vig
-retn
-kes blaits
-4
-Brur ciataen
-dige kierd schlußred
-rat da
-genend Cerist : he sal koipn Das ist gi //
-me Cn wthiste weden / vnnd
-nit Comani latio vsscheilluts die bewaͤrnch
-mit dem artigell Des gluiles / sonkotum
-Cosnumonei / Das ist gemeind der hellgen /
-Sa wirt kannns den latinen den grieifften
-Aber dis wirt hernach noͤch klaͤrer
-Pontroete
-Es volgt wyter Inn worten / Das brat das
-vir orechn It Dar un Die gemend
-des lichnaie Chst Hie sechen lur de/
-Paulus sprat vff die bedut mis der zeichen
-Das Die die enerlay sallament mit ein adern
-bruichend ein Kilch mt emandern siend vid vengt
-as Deso die soranent Das luchrans /
-vnd bluts Christi mit einandern nessend die
-gemed oder gentiysbin das lichnams vnd
-bluts Christi / Das dem allso
-se vegt erg r es Dasist
-Causs reailen Das ist ein vnsich/ worumb
-er die Christen die emeilei sarament /
-erichen Dis geend De lichnems vnd
-bluͦts Christ genempt hat vnnd spricht
-allso Dan ein brot (hi hand wr di
-wortl dannd en offen zeichten Das erer //
-den wi vesich die Chisen
-de
+Die vierd schlußred
+gemeind des bluͦts Christi ? Hie soll κοινωνία Das ist ge //
+meind / Communio / verthuscht werden / vnnd
+nit Communicatio vßtheillung Dis bewaͤr Ich
+mit dem artigkell des gloubens / sanctorum
+Communionem / Das ist gemeind der hellgen /
+Da wirt communio den latinen den grieischen
+κοινωνία Aber dis wirt hernach noͦch klaͤrer
+Es volgt wyter Inn worten / Das brot das
+wir brechen / Ist das nit die gemeind
+des lichnams Christi ? Hie sechen wir das
+paulus spillt / vff die bedutnus der zeichen
+Das die / die einerley sacrament / mit einandern
+bruchend / ein kilch mit einandern siend / vnd nempt
+allso die so das sacrament / Des lichnams
+vnd bluͦts Christi mit einandern niessend die
+gemeind oder gemeinsamme des lichnams vnd
+bluͦts Christi / Das dem allso
+sie / so volgt hernach ein prapodosis προσαποδωσις Das ist
+Causę redditio. Das ist ein vrsach / worumb
+er die Christen / Die einerlei sacrament /
+bruchen die gemeind des lichnams vnd
+bluͦts Christi genempt hatt / vnnd spricht
+allso / Dann ein brot / ( hie hand wir dis
+woͤrtly dann / ) ein offen zeichen / Das er er //
+zellen will / vrsach worumb er die Christen
+die gemeind des lybs Christi vnd bluͦts Christi

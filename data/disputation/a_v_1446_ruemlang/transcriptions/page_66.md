@@ -1,63 +1,39 @@
 # Seite 66
 
-S.
-von beschlaffen , er lassenſt und einander oder
-uff kynner, danne ist der gwalt eigentlich
-der sind zuͦ y gell allei gott. Aber yekund
-die verborygmi der sünd den glonbigen verkünden den
-verfolg der juden etc. Verhoubt
-derber schöntkeit und handel
-und deß worten.
-ist ab dem
-der episcopo et
-farer vō Appenzell, ✳ als im herren Barthold in
-der gwalt, dann 19. fevrier her zuͦerst mir zuͦselln.
-gott geb allenn ir und glon. Hab den arloppen
-empfolhen, das amptmarch götlichen wort und
-des absolvieres von der sünden allein bruchten
-allen sein
-Es ist nüg der suntz von kürs
-den 9ten Augusten
-1546.
-d. wie B. gerett, welle er also gretten etc.
-hatt nie man gefaͤr, das werden
-allerley
-Der apostel uß unsern eptigen vatter, der basso
-il præster, nie kein empfelch ghabt,
-Ilsolationum von der da nitt ein brieff etc .
-glouben hab, sonder ime pfelhen
-vnd
-ihm
-ordnen .
-an gwalt gotz und zu verbrüden
-die, die sich gschicken hand zu ghoßen und hoff
-und trüw der götlicher wirt Christi, das da er spelt
-hatt zebuch umb verbunden p das aber zu
-sein
-einer besseren Bestätigung des Gewaltes zu geben, ich
-das u. g. h. g. pauber, 1. tuncath. 1. cap.
-So er gerett hat von dem, so da Schiffernitzig
-sind gsin, an gheben usß welicher sytz gest
-Immanus.
-und Alexander, welche ich hab
-geben den tüfel uff das, das si lanndgott
-nitt dester, min so Paulus, desselb ussentwert
-was er, hat hier zu diesem Zeitpunkt den Gewalt
-knecht und gehe, sest nitt 6000 darus
-den ewig gott. Ehren, Jesu, so uns blibend
-eroffnet hab, der gwalt, so er den selb gen
-hatt, den trost ist, erber und der wort
-gell und lüten.
-S.
-1
-S.
-S.
-S.
-und
-Jan
-kirchen
-halt sich
-der
-alsß bauor.
-gatt ist.
-S.
+wirt beschlossen / er beschlüßt vnd niemant der
+vff Esai 22 / darumb ist der gwalt eigentlich
+die sünd zuͦ vergeben allein gottes aber verkünden
+die vergebung der sünd den gloubigen verkünden die
+vorbehaltung der sünden den vngloubigen ist das ampt
+der dienstbarkeit vnd bevelch der apostlen vnd
+verkünden deß worts /
+Pfarer von Appentzell / Alß min herr Berchtold in
+dem gwalt den ich erteilt han / zum ersten mir zuͦfellt
+gott geb allein er vnd glori / hab aber den apostlen
+empfolhen / das ampt sines götlichen worts vnd
+das absoluieren von den sünden / allein den so im
+glouben sind allein si den gloubigen ablaßung der sünden verkünden / verkünt man die sünd
+vnd wie B gerett welle er also grett han /
+nun hatt nie niemant gehört das weder
+die apostel noch vnser helger allerheiligester vatter der Bapst
+all priester / nie kein empfelch gehabt zuͦ
+absoluieren ein / der da nitt ein christ den
+glouben hab / sonder im empfolhen zuͦ
+entbinden in dem gwalt gotz vnd zuͦ entbinden
+die / die sich geschickt hand in glouben / vnd hoff
+vnd trüw dem götlichen wort Christi das da empfolhen
+hett zebinden vnd entbinden alß davor darvon
+gerett ist / das aber zuͦ
+einer besseren bestätigung deß gwaltz zügen ich
+das vß durch den helgen Paulum 1 Timoth: 1. cap:
+do er gerett hett von den so da schiffbruchig
+sind gsin am glouben vß welichen ist gesin
+Imeneus vnd Alexander weliche ich hab
+geben dem tüfel vff das / das si lernend gott
+nitt lestren / nun so Paulus alß / das vßerwelt
+vaß Christi hatt hie in disem zitt den gewalt
+hatt brucht vnd gehan / ist nitt on das
+der ewig gott Christus Jesus vns klarlich
+eroffnett hab / den gwalt so er dem Paulo geben
+hatt der / text ist klar vnd die wort
+hell vnd luter

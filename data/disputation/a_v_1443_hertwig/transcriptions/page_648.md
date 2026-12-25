@@ -1,48 +1,30 @@
 # Seite 648
 
-bchaltte / das wi neie enaͤsse /
-as den sy Psalle / So er spricht
-Sir sind ddurchgange das wasser
-das für v ddi hast uns g //
-siirt in die row / dessglychen
-hieriee /
-Si wed In den
-ere komen ud Ich wirrd si
-der barnheezikent wider
-Pinen vnd wurd Si harzu före
-durch die ungestuͤmikeyt derwasse
-den rechtes waͤg der da foret
-z dem ewigenlebe / Sind
-giendert das einr derch diein
-Es syye wasser oder fur I die ruͤw
-di das ewig Elle gefärt werde
-den durch das faͤgfur , des schar
-wingli/
-3
-Wrers
-Eert
-A
-E
-3
-keil
-langt /
-mil wie vrstan / die gant/o
-sines Arguments / dder fured
-dun
-dahin / das ettlicher gloub vnnolkomen
-e / desschalb ir vnnolkeintheyt be//
-dorffo durh das faͤgfür volbeet
-oder gebessrott werd
-dagen wir
-des glouddhalb allso / das dis
-derr
-Appestll Johan nis /
-5
-Matthei
-recht volkomen gloub ist / daman wie n
-Wie die Appostell gelaubt/
-Cristus / der Sn des läben da
-has
-16
-gatts
-sas
+behaltten / das wir mogen ermaͤssen /
+uss dem / 65 Psalmen / So er spricht
+Wir sind durchgangen das wasser
+unnd das fuͤr vnnd du hast uns ge//
+fuͤrt Jn die ruͦw / dessglychen
+Hieremie / 31 / Si werden Jn dem
+weinen komen / und Jch wurd Si
+Jn der barmhertzikeyt widerum
+fuͤren / und wuͤrd Si harzuͦ fuͤren /
+durch die ungestuͤmikeyt der wasser
+Jn den rechten waͤg der da fuͤret
+zuͦ dem ewigen leben / find Jch
+niendert das einer duͤrch die pin
+Es sye wasser oder fuͤr / Jn die ruͦw
+unnd Jn das ewig leben gefuͤrt werde
+dan duͤrch das faͤgfuͤr / des scha//
+Zwingli
+Dewil wir verstan / langt / die gantze Summ
+sines Arguments / oder Jnred /
+dahin / das ettlicher gloub unvolkomen
+sye / desshalb Jr unvolkommenheyt be//
+doͤrffe durch das faͤgfuͤr volkommet
+oder gebessrott werden / Sagen wir
+des gloubenshalb allso / das diss der
+recht volkomen gloub Jst / da man wie
+die Appostell Johannis / 6 Matthei 16
+Wie die Appostell geloubt / das Jesus
+Cristus / der Sun des laͤbendigen gotts

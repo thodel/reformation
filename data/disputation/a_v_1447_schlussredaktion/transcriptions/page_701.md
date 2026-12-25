@@ -1,16 +1,14 @@
 # Seite 701
 
-6
-2e
-Die vij Schersßred
-Berchtoldus haller
-y Ist gmigsam ertlirt, Jin anfang diser Schluss
-red, das welcher gloubt in Christum Jesum, wer¬
-de nett Einen Jndar gericht, Sunder von tod zum
-laͤben hindnich tringen, Johannis v by den
-Claren nanten daule, lissen wir es kribenn,
-Eohannes buchstab,
-Ere die vnle rndtrit eb dil / ll ta
-vnd louilch es der Schrift,
-Berchtildus halber /
-Dorfren miwdnt,
+Die .vij. Schlusßred /
+Berchtoldus haller /
+Es Ist gnuͦgsam erklaͤrt / Im anfang diser Schlusß //
+red / das welcher gloubt In Christum Jesum / wer //
+de nitt kommen In das gericht / Sunder vom tod zum
+laͤben hindurch tringen / Johannis .vͦ. By den
+klaren worten Pauli / lassen wir es blibenn /
+Johannes buͦchstab /
+Wie Ich das vormals verandtwurt hab / daby blib Ich /
+vnd beuilch es der Schrift /
+Berchtoldus haller /
+So referieren wir vns ad acta /

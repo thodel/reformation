@@ -1,52 +1,31 @@
 # Seite 422
 
-Ander wir in ein schryb, und ein
-erwegen priester, lest ußs ein ewigs priesterind.
-und ein reychs, pfer deß nüwen testament
-Item ist der priestor und das opfer, e mal
-16.
-hatt er jetzsters ketzt ußgeoffnet, der
-teglich
-uff witer die propfer in der gemelten
-perechtig
-mir glegenß sinem sterbens. Und wie
-sum, scortam et evangeliis isto ipso ipso et
-et
-ein ewigs opfer , mitt nach am bantz aber !
-nach der tribung Weltzeberg, under der
-gfalln, diß brot und wine in summa: Werdes
-durchgang
-darumb im der bevolgung der juden eben ein.
-mal im jar uffgepferen, kyrden 29. hatt.
-bedieter des uffgeffers, so an krum eyst
-bestaeten. Also hand ouch der lemmli gealltag
-uff und voger worten eren 12 mit 28
-auch bedürten des täglich uffopfen , so in der
-geschicht.
-messen, wo er ercklet,
-deß gotzhus ettwas in nüwen responsum
-ab dem hatt er pauly Spitta selb 10
-des gantz hatt der statt von dem zukunftig
-d
-Hebrener ,
-Das der spilmeister der herren, etwaß hat
-verhand inn glouben, noch ubel beruͤst
-gewesen , durch ein zu vertheilen der zugnüss
-paulus atque armam 10 gedauckt aber an der
-troͤstn tag in welich in erloubten, er
-biss zuͦ end deß capitelz, zum andern
-dum audam.
-verhör merck. Pultz hab ein die opfer
-S.
-den 16.tn Julius
-kome
-vor
-regu .
-ein
-der
-2
-stillstand
-kro
-seines
-willen .
-avon
+Darumb wie nun ein Christus ist / vnd ein
+ewiger priester also ists ein ewigs priestertuͦmb
+vnd ein ewigs opfer deß nüwen testamentz
+Christus ist der priester vnd das opfer / ein mal
+hatt er sich selbs sterblich vffgeopfert aber
+täglich teglich wirt er geopfert in den heimlikeiten
+zuͦ einer gedechtniß gedechtniß sines sterbens / vnd wie
+sin sterben ein ewige erlösung ist also ist es
+ein ewigs opfer / nitt noch mer am krütz aber
+nach der ordnung Melchisedech / vnder der
+gstalt deß brotz vnd wins in summa / wie das
+lamb im dem durchgang durchgang der juden eben ein
+mal im jar vffgeopfert Exod. 29 hatt
+bedütet das vffopfern Christi am krütz einist
+beschehen / also hand ouch die lemmli so alltag
+vff sind gopfert worden / Exod. 12. Num: 28.
+ouch bedütet das täglich vffopfern so in der
+meß beschicht geschicht / wan ein ieckliche figur
+deß gsatzes ettwas im nüwen testament
+bedüttet hatt so paulus spricht Heb. 10
+Das gsatz hatt den schatten von den zuͦkünfftigen
+dingen etc. /
+Bützerus / Das der schuͦlmeister die Ebreer Hebreer gezigen hatt
+si siend im glouben noch übel bericht
+gewesen / duͦt er im vnrecht der zügniß
+pauli nach am 10 gedenckt aber an die
+vorigen tag in welichen ir erlüchtet etc. /
+biß zuͦ end deß capittels Zum andern /
+das er meint / paulus hab nun die opfer

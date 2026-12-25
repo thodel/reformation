@@ -1,34 +1,34 @@
 # Seite 328
 
 Suͤnders die grosßen ungeschikten misßebruch / So In
-die Cristenlich gemeind gewachssen sind / wi //
+die Cristenlich gemeind gewachssen sind / wi /
 der den rechtten waren verstand / des gottlichen
-wortts / vnns zwingend / unnd tringend / dise Schlusß /
-red allso zuͤbekennen / wie siden luttet / Naͤm //
+wortts / vnns zwingend / vnnd tringend / dise Schlusß /
+red allso zuͤbekennen / wie si den luttet / Näm /
 lich das der lyb / vnnd das bluͤtt Cristi / waͤsen //
 lich / vnnd lyblich / In dem brott der dancksa//
 gung enpfangen werde / mag mitt Byblischer
 Schrifft nitt bybracht werden / das bewyß Ich
 mitt luttrer schrifft / furnaͤmlich Johannis
-6teͦ / das fleisch Ist gar nit nuͤtz / verstand
-geessen / desßhalb Cristus je nitt hatt"ge"wol//
-len / wie dan wir / bisßchaͤr gemeinklich
+6teͦ / das fleisch Ist gar nit nütz / verstand
+geessen / desßhalb Cristus je nitt hatt "ge"wol//
+len / wie das wir / bisßhaͤr gemeinklich
 verstanden / das wir In disem Sacrament  fleisch
-unnd bluͤtt / waͤsenlich niessen / wytter in
-voran gezaͤigtem Cappittell / Johanis 6 ͦ /
-Es seye dan das ir essend min fleisch / unnd
+vnnd bluͤtt / waͤsenlich niessen / wytter in
+voran gezaäigtem Cappittell / Johanis 6te/
+Es sye dan das ir essen min fleisch / vnnd
 trincken min bluͤtt / mogen Jr nitt Jngan / in
-das rych der himelln / Item   waͤr da ysset
-min fleisch / vnnd trinckt min bluͤt /
+das rych der himelln / Item waͤr da ysset
+min fleisch / vnnd trinckt min bluͤtt /
 der belibt in mir / vnnd Ich in Jm / item
 waͤr da mich isset / der lebt ouch von mi //
 nentwaͤgen / Hie wuͤrdt anzoͤigt / Ein nott /
 waͤndigs aͤssen / das da niemer mer schaͤdlich /
-vnnders allwaͤg nuͤtz / vnnd guͦtt Ist / vnnd
-Aber das essen Jm nachtmal / des herrn/
-fryg ist / nitt zwuͤngen / nitt allwaͤg nuͤtz/
+sunnders allwäg nütz / vnnd guͦtt Ist / vnnd
+Aber das essen Jm nachtmal / des herrn /
+fryg ist / nitt zwuͤngen / nitt allwaͤg nutz/
 Sunders ettwa schaͤdlich Ist / Es Ist ouch wi //
-der unnsern vraltten erlerneten glouͤben /
-der da spricht / Er ist uffgefaren zun Him //
+der vnnsern vraltten erlerneten glouͤben /
+der da spricht / Er ist vffgefaren zun Him //
 meln / sitzt zuͤ der gerechtten des vatters / ist
 kuͤnfftig zuͦrichtten / laͤbendig unnd todten /

@@ -8,7 +8,7 @@
       223
     ]
   },
-  "alignment_score": 0.1814,
+  "alignment_score": 0.1981,
   "coarse": {
     "paragraphs": {
       "a": 3,
@@ -23,11 +23,11 @@
     "similarity": 0.0
   },
   "sentences": {
-    "units": 10,
-    "matched": 4,
-    "only_a": 4,
-    "only_b": 2,
-    "similarity": 0.4195,
+    "units": 11,
+    "matched": 3,
+    "only_a": 5,
+    "only_b": 3,
+    "similarity": 0.4716,
     "pairs": [
       {
         "op": "only_a",
@@ -38,38 +38,44 @@
       {
         "op": "match",
         "a": "cap. hett ers jnen allen verheyſſen/ nit\ndie ſchluͤſſel/ ſonders binden vnd entbinden / Dennenhar\nmuß er nit darumb allein ein hirt ſin/darum̃ dz er ein fuͤr\nnemer iſt/als in eim krieg ein Oberſter houptman iſt/nit.",
-        "b": "den hirten / nun am xeiii hett ers\nInen / allen verheissen/ nit die schluͤssell\nsonders/ binden vnnd entbinden / Dennenhar\ntuß er nit dorumb allein ein hirt sin\nDarumb das er ein furnemer ist/",
-        "similarity": 0.5479
+        "b": "Den hirten / Nun am xviij hett ers\nInen / allen verheissen / nit die schluͤssell\nsonnders / binden vnnd entbinden / Dennenhar\nmuͦß er nit dorumb allein ein hirt sin\nDorumb das er ein furnemer ist /",
+        "similarity": 0.5135
       },
       {
         "op": "match",
         "a": "nit das ander houptluͤt ouch ſiend / als dann im Euan=\ngelio Centurio ein houptman iſt geſin/vnder eim ande=\nren houptman/iſt nuͤt deſterminder ein houptman gſin\ndannanhar gnuͤgſamlich darthon iſt /",
-        "b": "Allß In eim krieg/ ein obrester/ haupt/ man ist/ Irtt nit das ander houptlut\nouch siend / Allß dan Im Euangelio\nCenturio ein houptman ist gsin/",
+        "b": "Allß In eim krieg / ein obrester / houpt// man ist / Irtt nit das annder houptlut\nouch siend / Allß dann Im Euangelio\nCenturio ein houptman ist gsin /",
         "similarity": 0.3729
       },
       {
-        "op": "only_b",
-        "a": null,
-        "b": "vnnder\nein anderen houptman/ Ist nudr desser// minder ein houptman gsin/ Dannan // har gnuͦgsamlich darthan ist/ vsß der\ngschrifft/",
+        "op": "only_a",
+        "a": "vß d gſchrifft/dz\ndem Petro als eyn fuͤrnemer inſonders verheyſſen ſind\ndie ſchluͤſſel/ vnd den andern nuͤtdeſterminder gewalt ze\nbinden vnd entbinden.",
+        "b": null,
         "similarity": 0.0
       },
       {
-        "op": "match",
-        "a": "vß d gſchrifft/dz\ndem Petro als eyn fuͤrnemer inſonders verheyſſen ſind\ndie ſchluͤſſel/ vnd den andern nuͤtdeſterminder gewalt ze\nbinden vnd entbinden.",
-        "b": "Das dem petro allß ein\nfurnemer/ Insonders verheissen sind/ Die\nschluͤssell vnnd den anndern nit des\nfunnder/ gewallt/ zebinden /",
-        "similarity": 0.3043
+        "op": "only_b",
+        "a": null,
+        "b": "vnnder\neim andern houptman / Ist nudt dester// minder ein houptman gsin / Dannan// har gnuͦgsamlich darthan ist / vsß der\ngschrifft /",
+        "similarity": 0.0
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "vnnd ze entbinder\nBerchtoldus\nMeister Jacob vwer red ist So vn// ußtragen/ Das sy keiner antwurt be// darff/ gschrifft statt vffrecht vnnser\nschlußred/",
+        "b": "Das dem petro allß ein\nfurnemer / Insonders verheissen sind Die\nschlussell / vnnd den anndern nit / dest// minder gewallt / zebinden / vnnd zeentbinden\nBerchtoldus /",
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "Meister Jacob / uͤwer red ist So vn// vßtragen / Das sy keiner antwurt be// darff / gschrifft stat vffrecht vnnser\nschlußred /",
         "similarity": 0.0
       },
       {
         "op": "match",
         "a": "**Berchtoldus.**\n[Initial M] Eyster Jacob uͤwer red iſt ſo vnußtragen / das\nſy keiner anwurt bedarff/gſchrifft ſtat vffrecht\nvnſer ſchlußred ſtond vffrecht/vnd iſt das alls\nverantwurtet/des laß ich mich an die Acta hie ob.",
-        "b": "stand vffrecht/ vnd ist Das// alls verantwortet/ des lass ich mich an die\nactta hie ob/",
-        "similarity": 0.4528
+        "b": "stand vffrecht / vnd ist Das\nalls verantwurtet / Des lasß ich mich an die\nacta hie ob /",
+        "similarity": 0.5283
       },
       {
         "op": "only_a",
@@ -92,7 +98,7 @@
     ]
   },
   "fine": {
-    "similarity": 0.3979,
+    "similarity": 0.4186,
     "words": {
       "a": 250,
       "b": 137
@@ -106,12 +112,22 @@
       {
         "op": "equal",
         "a": "den hirten",
-        "b": "den hirten"
+        "b": "Den hirten"
       },
       {
         "op": "replace",
-        "a": "im xviij cap",
-        "b": "nun am xeiii"
+        "a": "im",
+        "b": "Nun am"
+      },
+      {
+        "op": "equal",
+        "a": "xviij",
+        "b": "xviij"
+      },
+      {
+        "op": "delete",
+        "a": "cap",
+        "b": ""
       },
       {
         "op": "equal",
@@ -130,13 +146,13 @@
       },
       {
         "op": "replace",
-        "a": "ſſel",
-        "b": "ssell"
+        "a": "ſſel ſonders",
+        "b": "ssell sonnders"
       },
       {
         "op": "equal",
-        "a": "ſonders binden",
-        "b": "sonders binden"
+        "a": "binden",
+        "b": "binden"
       },
       {
         "op": "replace",
@@ -151,7 +167,7 @@
       {
         "op": "replace",
         "a": "muß",
-        "b": "tuß"
+        "b": "mu ß"
       },
       {
         "op": "equal",
@@ -171,7 +187,7 @@
       {
         "op": "replace",
         "a": "darum dz",
-        "b": "Darumb das"
+        "b": "Dorumb das"
       },
       {
         "op": "equal",
@@ -201,7 +217,7 @@
       {
         "op": "replace",
         "a": "Oberſter houptman",
-        "b": "obrester haupt man"
+        "b": "obrester houpt man"
       },
       {
         "op": "equal",
@@ -215,13 +231,13 @@
       },
       {
         "op": "equal",
-        "a": "nit das ander",
-        "b": "nit das ander"
+        "a": "nit das",
+        "b": "nit das"
       },
       {
         "op": "replace",
-        "a": "houptlu t",
-        "b": "houptlut"
+        "a": "ander houptlu t",
+        "b": "annder houptlut"
       },
       {
         "op": "equal",
@@ -230,13 +246,13 @@
       },
       {
         "op": "replace",
-        "a": "als dann",
-        "b": "Allß dan"
+        "a": "als",
+        "b": "Allß"
       },
       {
         "op": "equal",
-        "a": "im",
-        "b": "Im"
+        "a": "dann im",
+        "b": "dann Im"
       },
       {
         "op": "replace",
@@ -250,8 +266,18 @@
       },
       {
         "op": "replace",
-        "a": "geſin vnder eim ande ren",
-        "b": "gsin vnnder ein anderen"
+        "a": "geſin vnder",
+        "b": "gsin vnnder"
+      },
+      {
+        "op": "equal",
+        "a": "eim",
+        "b": "eim"
+      },
+      {
+        "op": "replace",
+        "a": "ande ren",
+        "b": "andern"
       },
       {
         "op": "equal",
@@ -261,7 +287,7 @@
       {
         "op": "replace",
         "a": "nu t deſterminder",
-        "b": "nudr desser minder"
+        "b": "nudt dester minder"
       },
       {
         "op": "equal",
@@ -325,13 +351,13 @@
       },
       {
         "op": "equal",
-        "a": "ſind die ſchlu",
-        "b": "sind Die schlu"
+        "a": "ſind die",
+        "b": "sind Die"
       },
       {
         "op": "replace",
-        "a": "ſſel vnd",
-        "b": "ssell vnnd"
+        "a": "ſchlu ſſel vnd",
+        "b": "schlussell vnnd"
       },
       {
         "op": "equal",
@@ -340,18 +366,8 @@
       },
       {
         "op": "replace",
-        "a": "andern nu tdeſterminder gewalt",
-        "b": "anndern nit des funnder gewallt zebinden vnnd"
-      },
-      {
-        "op": "equal",
-        "a": "ze",
-        "b": "ze"
-      },
-      {
-        "op": "replace",
-        "a": "binden vnd entbinden",
-        "b": "entbinder"
+        "a": "andern nu tdeſterminder gewalt ze binden vnd entbinden",
+        "b": "anndern nit dest minder gewallt zebinden vnnd zeentbinden"
       },
       {
         "op": "equal",
@@ -365,23 +381,13 @@
       },
       {
         "op": "equal",
-        "a": "Jacob",
-        "b": "Jacob"
-      },
-      {
-        "op": "replace",
-        "a": "u wer",
-        "b": "vwer"
-      },
-      {
-        "op": "equal",
-        "a": "red iſt ſo",
-        "b": "red ist So"
+        "a": "Jacob u wer red iſt ſo",
+        "b": "Jacob u wer red ist So"
       },
       {
         "op": "replace",
         "a": "vnußtragen",
-        "b": "vn ußtragen"
+        "b": "vn vßtragen"
       },
       {
         "op": "equal",
@@ -395,18 +401,8 @@
       },
       {
         "op": "equal",
-        "a": "gſchrifft",
-        "b": "gschrifft"
-      },
-      {
-        "op": "replace",
-        "a": "ſtat",
-        "b": "statt"
-      },
-      {
-        "op": "equal",
-        "a": "vffrecht",
-        "b": "vffrecht"
+        "a": "gſchrifft ſtat vffrecht",
+        "b": "gschrifft stat vffrecht"
       },
       {
         "op": "replace",
@@ -425,38 +421,18 @@
       },
       {
         "op": "equal",
-        "a": "vffrecht vnd iſt das alls",
-        "b": "vffrecht vnd ist Das alls"
-      },
-      {
-        "op": "replace",
-        "a": "verantwurtet",
-        "b": "verantwortet"
-      },
-      {
-        "op": "equal",
-        "a": "des",
-        "b": "des"
+        "a": "vffrecht vnd iſt das alls verantwurtet des",
+        "b": "vffrecht vnd ist Das alls verantwurtet Des"
       },
       {
         "op": "replace",
         "a": "laß",
-        "b": "lass"
+        "b": "lasß"
       },
       {
         "op": "equal",
-        "a": "ich mich an die",
-        "b": "ich mich an die"
-      },
-      {
-        "op": "replace",
-        "a": "Acta",
-        "b": "actta"
-      },
-      {
-        "op": "equal",
-        "a": "hie ob",
-        "b": "hie ob"
+        "a": "ich mich an die Acta hie ob",
+        "b": "ich mich an die acta hie ob"
       },
       {
         "op": "delete",
@@ -464,7 +440,7 @@
         "b": ""
       }
     ],
-    "ops": 37,
+    "ops": 34,
     "truncated": false
   }
 }

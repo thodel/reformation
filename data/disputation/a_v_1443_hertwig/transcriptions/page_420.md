@@ -1,44 +1,28 @@
 # Seite 420
 
-i1
-ar
-oich
-ar
-if
-elt
-er
-So
-end
-igh
-es
-g
-ch
-rin Herr doror Jrhatt gepiert biy
-Dsem / Sacantlich brott wi eis naͤpt
-us der wolthat Cristi erhndreisellen
-verstan Ich aller Crist globig
-nitt allenn by disen biett / nach siner
-dasuͤg zehuindsir,
-ders oiunder /
-laͤssenlich wier wir taͤglich unnd en un
-denlaissanlich der wolhatt Cristi ge//
-nissen / dan by ddeller essrng / gott eil
-danbe gesagt werden / vddalle dinl
-iderEregettes / baschechen Chorutthion
-hoder rik sollen ir
-aalles zu der Er gottes zhi Oih
-Clossessenserm
-In ale ursornwotten vnd werkrn
-gott dirk gestigt werdl sich von
-den ren sichtbarlich vnnd eopfenklich en
-Wöllen wir verzuͤchen / eisß u
-witter eiklaͤrug /
-Ir
-wingli
-amitt wir kürt / ab derS
-Sach
-öchten köre wil ich usß
-auͦlo und ds ells wertleiCristi
-unsars hilands / von der figur
-anzoͤig / und von der Eie
-eder v̈tzbackeyt des flischs Criser
+min Herr doctor Inhatt gefuͤrt by
+disem Sacramentlichen brott (wie ers naͤmpt)
+vns der wolthat Cristi erIndren sollen /
+verstan Ich allen Cristgloͤubigen
+nitt allen by disem brott / nach siner
+nasung zehund sin / Sunders on vnder//
+laͤssenlich / wie wir taͤglich vnnd on vn//
+derlaͤssenlich der wothatt Cristi ge//
+nuͤssen / dann by aller essung / gott sol
+dank gesagt werden / vnnd alle ding
+zu der Ere gottes beschechen / 1a Chorinthern
+10 / Ir essen oder trinken / sollen Ir
+alles zu der Er gottes thun / ouch
+zu den Colossessensern 3o
+In allen vnsern wortten vnd werken
+gott dank gesagt werden sol / von
+den reden vnsichtbarlich vnnd vnempfentlich
+woͤllen wir verzuͤchen / biss uff Ir
+witter erklaͤrung /
+Zwingli
+Damitt wir kurtz ab der Sach
+moͤchtten komen / wil Ich usß
+Paulo vnnd desselbs wortten Cristi
+vnsers heilands / von der figur
+anzoͤigen / vnd von der ErIndrung
+oder nuͤtzbarkeyt des fleschs Cristi

@@ -1,40 +1,33 @@
 # Seite 103
 
-von
-rotten vnnd Serter Stifft, wyttir
-o zöigt der wept hie lutter / unnd
-clar an / das der herr redt / von
-ergeruuss darenn /
-sagt der Herr
-wann ein glid dir ergermusß gobt
-noten
-So
-nid das ab / vnnd würffe von die
-das an zwyfell von geistlychn
-lydern des Herin zuͦ verstan
-o ein montsch den anndern oder
-eier gantzen Cristenlichen gemeind or //
-gernuss gibt , dan ie dehe
-grösser ergemusßmitt ist / ddan
-trenng
-zer
-nͦ unnste unbeflerkten
-glouben danm harnach voll//
-gott das diser Hapt veriss
-unnd vorm / in disem val zuͦver/
-sta Ist, zuͦ den driten / hatt mi//
-Herr dottor / Antwuͤrt gebten / wie
-das diser wert verstund soͤlle
-werd / nitt von der genrinecristafkilchen
-nders von einer Jeden kilchen für
-ch selbs / allso das ein Hettlich einig
-kiilch I In Soucken des gelouberh /
-hardlin vnnd spraͤchem mog / vnnd
-nitt suewartte / eins geweinen Seru
-von geneiener
-Cristanlichikilchen
-wider if disen sinen verstand
-Argmer Ich allso / Ein ettliche
-einige kilch / mag in Stucklm des
-glolbens irr gan / dardn dann
-deheine in Stucken des gtouͦbens
+rotten vnnd Secten Stifft / Wyter
+so zoͤigt der Text hie luͤtter / vnnd
+clar an / Das der herr redt / von
+ergernisß Darum / Sagt der herr
+wann ein glid dir ergernisß gibt / So
+schnyd das ab / vnnd wuͤrffs von dir ec
+Das an zwyfell von geistlichen
+glydern des herren zuͦverstan Ist /
+So ein moͤntsch dem anndern oder
+einer gantzen Cristanlichen gemeind er //
+gernuͤsß gibt / Dann Je dehein
+groͤsser ergernisß nitt Ist / Dann zer //
+trennung In vnnserm vnbefleckten
+glouben Darum harnach voll //
+gott das diser Text voruß
+vnnd voran / In disem val zuͦver //
+stan Ist / Zuͦ den dritten / hatt min
+herr Doctor / Antwurt geben / wie
+das diser Text verstanden soͤlle
+werden / nitt von der gemeinen Cristanlichen kilchen
+Sunders von einer Jeden kilchen fur
+sich selbs / allso Das ein Jettlich einige
+kilch / In Stuͤcken des geloubens /
+handlen vnnd spraͤchen mog / vnnd
+nitt von noͤten zuͦerwartten / eins gemeinen Spru
+von gemeiner Cristanlichen kilchen
+wider In disen sinen verstand
+Arguier Ich allso / Ein Jettliche
+einige kilch / mag In Stucken des
+gloubens Irr gan / Darum dann
+deheine In Stucken des gloubens

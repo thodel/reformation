@@ -1,39 +1,33 @@
 # Seite 245
 
-S.
-Aber usß der geist Christi und sovil sprüch
-wie vorhin ouch also jetzt veramviert worden
-So ob ußg nach so ists jetz nitt uß den werck.
-Rom, 11. septembris, kein wunder, das man her
-Pfarren
-wüßend, der gerechtekeit gottes eigere stüch und
-nitt widerwürfflich, du geschickt
-von Rom, 10. und damitt reformation
-wer uns zuͦ an strafft, du warien
-Thomar, Elß Predigerin, fürbabet hatt, den spruch, Bantzen Rösten
-1
-von so sagend daß er was vns gnad
-wysend, wo wir wol, ob all unsere werck sond
-uß dem gvalz gottes, er spricht aber, wirt
-und Romana. Davon und syt er ouch gegen allen
-ach im ander capitel , mitt die so
-hörd des ghepten nitt hören, biß ghan, und
-dieselben
-grotz vr gott , sonder die gheir , werden
-geraten gemessen, im welchen wort er wol
-Spüre mag das wir zu der gottes
-vus sollend , schicken zu den werkend dan
-als Jacob stat, das der glob an der
-Wack tod ist. Der doch ouch ein grad
-und ein engessen hab ist etc.
-Prediger, alles so herr Pfarren gerett hatt, ist alles
-uffglöße vnd erklären , das neben der perdienerl .
-vnd anderer antwürten , Darumæ , referiret
-wirs ad acta.
-S.
-kamer. Ich bitt, eren preday, so er mich anzüche, das ir
-amgeſogen Spruch , nit gutſamklich ſind erklar .
-geben siner zurathoff roben zu gschanklich , wiederstand
-liebend, der selben in red und referens
-S.
-NB .
+Aber vß dem geist Christi / und sovil sprüch
+wie vorhin ouch alß ietz / verantwürt werden
+So es vß gnaden so ists ietz nitt vß den wercken
+Rom: 11. Ist kein wunder das min herr
+pfarrer die sach nitt merckt / wann die un //
+wüßenden der gerechtikeit gottes / eigne suͦchend
+sind nitt underwürfflich der grechtikeit
+gottes / Rom: 10: und damitt Referieren
+wir uns zuͦ der schrifft der Notarien
+Pfarrer Alß Pelagius fürbracht hatt / den spruch / Rom zum Röm xi
+xij So die gnad sig / die wo es vß gnaden etc. /
+wüßend wo wir wol / das all unsere werck siend
+vß den gnaden gottes / er spricht aber witer
+Ad Roma: davonen sött er ouch gehört haben
+im ersten im andren capittel / nitt die so
+hörend das gsatzt / nitt hörer deß gsatz sind
+grecht vor gott / sonder die thüer dieselben / werden
+gerecht gemacht / In welchen worten er wol
+spüren mag das wir zuͦ der gnad gottes
+uns söllend / schicken zuͦ den wercken dann
+alß Jacobi stät / das der gloub an die
+werck tod ist / Der doch ouch ein gnad
+und ein ingossens gnad gab ist etc. /
+Pelagius Alleß so herr pfarrer grett hatt ist alleß
+uffglößt und erklärt / durch der predicanten
+und anderer antwürt / darumb / referieren
+wirs ad Acta /
+Pfarrer / Ich hoff herr pelay so er mich anzücht das im min
+angezognen sprüch / nitt gnuͦgsamklich siend erklärt
+gegen siner inred / hoff ich gnuͦgsamklich / widerstand
+tüend / der selben inred / und referier mich ad Acta

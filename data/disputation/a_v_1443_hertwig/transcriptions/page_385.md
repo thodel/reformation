@@ -1,36 +1,35 @@
 # Seite 385
 
-von Csesn Mazuens / vn d Bunglorben
-I ist der Heilig geist / darab
-geallen / vber allr die / Sy da
-die wortt hortten / dan usß dem
-gehoͤrd der wortte des gloubes
-der heilig geist mittnekeilt wirdt
-er den dalathn an
-zun
-zruch Pauli / usß unverstand mi //
-nen gegen der Briegschn spach
-In wort usteil n / würdt ni
-mittbruͦder Hie verantwuͤrtten / So
+von Jesu Nazareno / vnnd dem glouben
+Jn Jnn / Jst der Heilig geist / harab
+geuallen / uber alle die / So da
+die wortt hortten / dann usß dem
+gehoͤrd der wortten des gloubens
+der Heilig geist mittgeteilt wuͤrdt /
+Zuͦ den Galathern am 3 / Zum
+spruch Pauli / usß unuerstand mi//
+nen gegen der Griegschen sprach
+Jm wort ußteilung / wuͤrdt min
+mittbruͦder hie verantwuͤrtten / So
 der Sprach bas berichttet /
-Andieas Allchenmer / von
-Nuren bercg,
-As wurdt uns unbillich zuͤtrochen /
-von mine hte dortern
-Eeolampadi / wir zuchn die wortt
-Pauli urine Chouthiesso / nitt
-trcklicch an / wie si litten / Sag
-Ich / ob wir sunst dehein Schrifft
-haͤtten dan disen eingen Spruch
-o waͤre er doch gewalttig genuͤg/
-huͦbewaͤren, die ußtrulng / des lybs
-und bluͤtts Cr̈sti Im abentmal /
-Bin ouch gewuss / das alle wellt / den
-uruch nitt faͤller wurdt / Er statt
-fit uns / vnnd luͤtt allso / der kelch
-den wir oder das tranck / der benediuͤng ist
-benedien / er nitt die gemeischafft des bluͤtts
-Cristi /ͦ Dos brott das wir braͤchen /
-Ist das nitt die gemeinschafft des lybs
-Crist / Es wuͤssen alle / So ein keinen
-vnstand haben des Griechischn
+Andreas Allthammer / von
+Nuͤrenberg /
+Es wurdt uns unbillich zuͦtrochen /
+von minem Herren doctern
+Ecolampadio / wir zuchen die wortt
+Pauli prime Chorinthien 10 / nitt
+strucklich an / wie si lutten / Sag
+Jch / ob wir sunst dehein Schrifft
+haͤtten dann disen einigen Spruch /
+So waͤre er doch gewalttig genuͦg /
+Zuͦbewaͤren / die ußteilung / des lybs
+vnd bluͦtts Cristi Jm abentmal /
+Bin ouch gewuͤsß / das alle wellt / den
+Spruch nitt faͤllen wurdt / Er statt
+fur uns / vnnd luͤtt allso / der kelch
+oder das tranck / der benediung den wir benedien / Jst
+er nitt die gemeinschafft des bluͤtts
+Cristi ? vnd das brott das wir braͤchen /
+Jst das nitt die gemeinschafft des lybs
+Cristi / Es wissen alle / So ein kleinen
+verstand haben des Griechischen

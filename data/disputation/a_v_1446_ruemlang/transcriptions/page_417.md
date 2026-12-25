@@ -1,41 +1,30 @@
 # Seite 417
 
-S.
-S.
-wer
-welches redt
-Anno 1608 .
-wie im Melchior, das sachend, so er ein
-alster priester ist, so ist hertz im ist gewert
-und usserliche kaiser ussgesprochenn, dann
-er baid ein priester, was dann ußes
-in damit brieven des copiengschlagen
-halb uffgangen, das ir dann in inen schickent
-sagtrugt
-müste, eben in der weg uffgericht, gehorsam
-se müste er von einer dückforen bekom-
-in ein guot, so ein krieg ist,
-so mir das nit verhand, wie offentlich
-das man wesen, mit im werd gewesen ist,
-d.
-in usserlich ding, die aber bey mir
-selbs erfar hat.
-den
-Wol apud mitt das colen.
-S.
-in allen das glechhönnig sollend sie
-wie man uns gern inschriben wett, under
-So der tod mitt Melchtiberg, mitt ugdiett,
-2
-waiß und werd ein ander opfer begert
-zu unßern uss der gschrifft, der in
-besser ist, damitt geredt, was der gsträfft
-Wir lassend uns an der erklärung vorgehen
-gmacht der
-und der gschrifft angezeigt
-Mori. Das meister Ulrich und gravenrath
-zu er spruch provociren, 9. geden sig mitt
-für uns und gibt ein ußlegung an gschrifft
-werden wir im nitt glouben , dann es parbaiter
-nach einandam begriffen , die wesigrich hatt vff
-gegonen, der offner und hett unns sagen, es wurd
+wir am Melchisedeck nun sechend so er ein
+obester priester ist deß höchsten gotz ist gewesen
+und usserliche opfer uffgeopfert Dann
+er darumb ein priester was / vom opferen
+ist damitt bedütet das Christus sich selbs
+hatt uffgeopfert Hebr. 7 Dann wo Melchisedeck
+müste Christo in alle weg uffgetruckt ußgetruckt glich sin
+so müste er von einer junckfrowen geborn /
+sin / ein sun gottes sin künig gesin etc. /
+so nun das nitt so sechend wir offencklich
+das sin wesen / nu ein vorbild gewesen ist /
+in usserlichen dingen / Die aber Christus mitt mitt im
+selbs erfüllt hatt
+Gilg Murer / Wir sagend nitt das Christus dem dem Melchi
+in allen dingen glichförmig söllend sin
+wie man uns gern zuͦschriben wett sonder
+so der tod mitt Melchisedech / nitt verglicht mag
+werden hend wir ein ein ander opfer begert
+zuͦ wüßen uß der gschrifft das nitt
+beschehen ist Damitt bevelend wirs der gschrifft
+Zwingli / Wir lasend uns an der erclärung vorgethon
+und grund der der gschrifft anzeigt /
+G Murer Das meister Ulrich uns geantwurt hatt
+zuͦ dem spruch proverbiorum .9. / Es Er sig nitt
+für uns und gibt ein ußlegung on gschrifft
+werden wir im nitt glouben / Dann es stat heiter
+nach einanderen begriffen / die wißheit hett uff//
+gopfert ire opfer und hett vermischt den win etc. /

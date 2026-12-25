@@ -1,30 +1,28 @@
 # Seite 593
 
-wnnd niemand anders fur vnns gestorbon ist /
-desßhalb er allein ein mittler / zwusche gott / vnnd
-dem montschen / Ist Cristus jesus / gott / unnd
-montsch /
-ad a fimoten2ͦ / durch wellichen
-wir allein / mogen kommen zuͦ dem vatter / Jo //
-hanis i4 / Ad Ephesios 2ͦ / darum wir /
-in
-allen unsern anfaͤchkugen / unnd byschwaͤrden
-zu im / allein sollen lonffen / Ruͤffen / vnnd
-scheyen / wie er unns dan ermandt Matthei
-dan erder einig lst / in dem gott derhimelst
-vatter hatt sin wolgenallen / Matthei 17
+unnd niemand anders fur unns gestorben Ist /
+desßhalb er allein ein mittler / Zwuschen gott / unnd
+dem montschen / Ist Cristus Jesus / gott / unnd
+moͤntsch / 1ª ad Thimoteum 2º / durch wollichen
+wir allein / mogen kommen Zuͦ dem vatter / Jo//
+hannis 14 / Ad Ephesios 2º / Darum wir / In
+allen unsern anfaͤchtungen / vnnd beschwaͤrden /
+Zuͦ Im / allein soͤllen louffen / Ruͤffen / vnnd
+schryen / wie er unns dann ermandt Matthei ij
+dann er der einig Ist / In dem gott der himelsch
+vatter hatt sin wolgeuallen / Matthei 17 /
 Darum dehein andrer angeruͤfft sol werden
-zuͦ einen fürspraͤchen von uns goubicgen / dan
-er allein / diewylnun wider soseilhalttige
-hälle schrifft / vnnser einiger sebig mitt ber
-und stligmacher jesus Cristus / Jetz lange
-hytt vebentsich gestellt Jst / vnd an alleu
+Zuͦ einem fursprächen von uns gloubigen / dann
+er allein / Diewyl nun wider so filfalttige
+haͤlle schrifft / unnser einiger selig mittler
+vnd seligmacher Jesus Cristus / Jetz lange
+Zytt nebentsich gestellt Ist / vnd an allen
 grund der schrifft nitt allein vierzechen
 notthelffer erdacht / Ja by einem Jettlichen
-ellenden billdstocklin / hatt man teost /
-vnnd hilff gesuͤcht / vnnd ist die gantze
-wellt voll aibgottery worden / des oren
-Bischoff vnnd Phaffen / wenig geacht haben
-amer uffgericht vnnd bestaͤttett / darum
-wir vernesachet sind / dise beschlusßred / wie
-Er sigehört haben / zuͦpredigen /
+ellenden billdstocklin / hatt man trost /
+vnnd hilff gesuͦcht / vnnd Ist die gantze
+wellt voll abgoͤttery worden / des dann
+Bischoff / vnnd Pfaffen / wenig geacht haben /
+Ja mer uffgericht / vnnd bestaͤttott / darum
+wir verursachet sind / dise beschlusßred / wie
+Ir si gehoͤrt haben / Zuͦpredigen /

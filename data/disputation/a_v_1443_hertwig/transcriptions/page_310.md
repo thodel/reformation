@@ -1,36 +1,31 @@
 # Seite 310
 
-nitt verglychn / zu den so sind alle
-guͦtte wert / nitt unnser / Sunders
-es grist gettes / in unfi / würcken / en
-Dar iu fuͤdtrsich wie/
-Sant Agustie
-iecht geschriben hatt das gett sin egne
-werck / in unns belonttt /
-Büchstal /
-ehein frömbde glos / nun Ich an /
-behiff mich / der Shrifft,/ durch mich
-vorhar angezogen / vnnd die Ich Jet /
-harin wird saren / Eodr
-8
-6
-statt
-geschribn,/ das gott hatt angesa c on
-de verdienst der hebreyschen Hebt
-amen , die die kinder / nach den gebet
-Pßharaonis / net woltten unndringen /
-pricht der wept daselbs / das gett
-den hebamen vn Sollicher gutthat
-willen / hatt Juser geburben
-Iimolis Ito / hatt er gesyroch zuͦ
-dem kuͤng t bntledig din Sindutt den All/
-muͤsen
-icht dir proffet danid
-hnnnder vnnd achtzechinden
+nitt verglychen / zuͦ dem So sind alle
+guͦtte werck / nitt vnnser / Sunders
+des geist gottes / In vnnser vnns wurckend /
+Darumm findt es sich / wie Sant Augustin
+recht geschriben hatt / das gott sin eigne
+werck / In vnns belonett /
+Buͦchstab /
+Dehein froͤmbde glosß / nim Ich an / Ich
+behilff mich / der Schrifft / durch mich
+vorhar angezogen / vnnd die Ich Jetz
+harIn wurd fuͤren / Exodi j° statt
+geschriben / das gott hatt angesaͤchen
+den verdienst der Hebreyschen Heb//
+amen / die die kinder / nach dem gebot
+Pharaonis / nitt woltten vmbringen /
+Spricht der Text daselbs / das gott
+den Hebamen / vmm Sollicher guͦtthaͤt
+willen / hatt Huser gebuwen /
+Danielis 4to / hatt er gesprochen zuͦ
+dem kung /
+Entledig din Sund / mitt dem all//
+muͦsen / Spricht der Prophet Dauid
+Im Hundert vnnd achtzechenden
 Psalmen / Ich hab geneigt min hertz
-Icthun din gerechtikeyt unn den
-widergeltnusß willen / durch disse
-drg Sp ech / vnnd voragrzognen
-st genuͤgs an bybracht / das die guͦtten
+zethuͦn din gerechtikeyt vmm der
+widergeltnusß willen / durch dise
+dry Spruch / vnnd vorangezognen
+Ist genuͦgsamm bybracht / das die guͦtten
 werck / verdienstlich syen /
-Ich

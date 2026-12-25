@@ -1,33 +1,32 @@
 # Seite 70
 
-Dochgebiettenden E. Ein vorred / e umb
-tougenlich verhöre gebetten /
-Jesu ein behaltter der wellt / durch dine göttlich
-gnad unnd barnhertzikeyt verlich unns
-ware erkandtnuss unnd klaren verstand
-dines göttlichen worttes / Amen
-als dan / unnser Hochgebiettenden una //
+Hochgebiettenden / etc Ein vorred / etc vmb
+tougenlich verhoͤre gebetten /
+Jesu ein behaltter der wellt / durch din goͤttlich
+gnad vnnd barmhertzikeyt / verlich vnns
+ware erkandtnusß / vnnd klaren verstand
+dines goͤttlichen worttes / Amen /
+Alls dann / vnnser hochgebiettenden gnaͤ //
 digen herrn / von Bern / angeschlagen
-von weegen einer disputation / In wöllichen
-begriffen ettlich artickell / Namlicheer erst
-die heilig Cristenlich kilch EDeren eini/
-houpt, Cristus ist / usß dem wortt gottes
-Uff den ersten puuten / das
-geboren /
-Christus sye / Ein einig houpt der Cri //
-stenheyt / Gib Ich zu das Cristus sye en
-einich houͦpt der Cristenlichen kilchen /
-Das aber er unns Cristgloubigen möntschen
-nitt hab verordnett / einen gewallt / hie
-In diser zytt / sprich Ich / das er unns in
-diser zytt hie / habe verordnett einen
-gewallt / zubinden vnnd zuentbinden /
-unnd das usß gnaden / siner gottlichen /
-barnchertzikeyt, das aber dem allso sye
-Beware Ich das durch das göttlich wortt
-Cristi / durch den heibigen Evangelisten /
-Mattheum am xeiten / in wollichen
-wortten vnns der Herr Iesus selbs
-durch sinen gottlichen mund anzeigt /
-unnd gesprochen, zuͦ sinem zwölffbetten
-Petro / Ich gib die die Schlussell des
+von wegen einer disputation / in woͤlliche
+begriffen / ettlich artickell / etc Namlich der erst
+die heilig Cristanlich kilch etc deren einig
+houpt / Cristus ist / vsß dem wortt gottes
+geboren / Uff den ersten puncten / das
+Cristus sye / Ein einig houpt der Cri //
+stenheyt / Gib Ich zuͦ / das Cristus sye ein
+einich houpt der Cristanlichen kilchen /
+das aber / er vnns / Cristgloͤubigen moͤntschen
+nitt hab verordnott / einen gewallt / hie
+In diser zytt / Sprich Ich / das er vnns in
+diser zytt hie / habe verordnott einen
+gewallt / zuͦbinden vnnd zuͦentbinden /
+Vnnd das vsß gnaden / siner goͤttlichen
+barmhertzikeyt / das aber den allso sye /
+Beware Ich das / durch das goͤttlich wortt /
+Cristi / durch den heiligen Euangelisten /
+Mattheum am xvjten / In wollichen
+wortten vnns der Herr Jesus selbs
+durch sinen goͤttlichen mund anzoͤigt /
+vnnd gesprochen / zuͦ sinem zwoͤlffbotten
+Petro / Ich gib dir die Schlussell des

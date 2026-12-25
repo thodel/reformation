@@ -1,37 +1,33 @@
 # Seite 431
 
-worden dießen knaben und
-sanctum etc.
-sondern
-damitt wil ichs die edel erb der gschrifft
-das aber im tagleich opfer solt
-Paulus und Barnabas und inn predig ampt
-funden werden, darzuo habt uff wol gedien
-das man gebett, yu gott, der herr getan hab.
-Jetz aber witer myr, Sibraht, werch des
-reglich offner der wass, nimm ich für mich
-malat und pflegen dem 1. capittel.
-spricht, mir ist der will nitt in üch
-spricht der herren der herren und offner abgeben
-wolig nitt nemen von üwern handen.
-denn von uffgang der summā , bis zu
-Nidergang ist groß, minem wunnen
-in den
-volckem, und in aller stat wirt gepfennig
-morgen namen ein winsopfer. Wann
-warumb nunmair daruß gossen, den
-wollen. Her mag nüt anders nach der
-ußlegig den göttlichen lern verstanden werden.
-dann das nun opfer darzarn frolitzen
-unsern herr Jesu Christi imm von ainer der
-gegen
-Durch habe gschrifft wiser und enpant und über
-wurtlich, ist bewon, das der messzkain
-opfer sein mag. Darum so wirt diß on
-macher, so von eim räten und angenommen
-und opfer gottes ratt, im kum, wo
-verstanden werden.
-Brispens
-sein
-sie ins
-Den 1 .
+vordigen dienst Barnaban vnd Saulum
+Damitt wil ichs beuolen haben der gschrifft
+das aber ein täglich opfer sölle sin
+Bucerus
+Paulus vnd Barnabas sind zum predig ampt
+gsündert worden / datzuͦ hatt vast wol gedient
+das man gebett zuͦ gott dem herren getan hab //
+G. Murer /
+Das aber witer möge bibracht werden das
+teglich opfer der meß nimm ich für mich
+Malach den propheten am .1. capittel. so er
+spricht / mir ist der will nitt in üch
+spricht der herr der hären / vnd opfer och gaben
+wil ich nitt nemmen von üweren henden
+Denn von vffgang der sunnen / biß zuͦ
+nidergang ist groß min namen in den
+volckern / vnd in aller stat wirt geopfert
+minem namen / ein reins opfer / Wenn
+warumb min namen der ist groß in den
+volckern / hie mag nüt anders nach der
+vßlegung der göttlichen lerer verstanden werden
+denn das rein opfer der zart frolicham
+vnsers herren Jesu Christi in dem ampt der
+helgen meß /
+Bucerus /
+Durch hälle gschrifft vnser widerpart vnüber //
+wintlich / ist bewert das die meß kein
+opfer sin mag Darumb so wirt diß ort
+Malachie so von einem reinen vnd angene //
+men opfer gates rett / inn kein weg
+verstanden werden

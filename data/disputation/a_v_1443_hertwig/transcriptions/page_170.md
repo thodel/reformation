@@ -1,37 +1,31 @@
 # Seite 170
 
-uf
-nder uch vnn versaͤchen sii /nitt
-jevoͤttiget / Sundens selbs willig
-t usß begird schantlichs gewins /
-Snders usß geeigtem gemotte /
-Nitt alls die da Herrschen uber das
-Eibuolick gotter / unn so si schon ge//
-bietten / So thuͤnd si doch das / durch
-wr das wort gottes / faͤ vil mer
-thutts gat In Inen / Siden dimes und
-Ir Sind nitt die d
-is hemelsch
-reden / Sunders der geist, uwerr
-vatters drare Ist abermalze
-utt wider nus gebracht / das Cistus
-selbs naͤmpt ein liecht der wellt /
-s ist der Geäselich / vnnd sunst
-min and anndensicke
-Apostell
-aber / Sind liachtten der wellt genant
-ber particpationem / das si erlichtet
-stind von den waͤren liecht
-wie mon Crstus ist ein ei
-Cristo,
-Houpt / en einig liecht / allso inag
-dehein uunder houpt / dehein ann/
-der liecht wäse lich sin/ dan er allein
-kirt darnon / Alles so der sfarrer
-sarin gezogen hatt / zoͤigt ufnns
-ehein annder houpt an dan Cr̈stn/
-esim
-ommen
-Pfarren,
-Crsten / Alls Hert
-als
+unnder uch Ist / unnd versaͤchen si / nitt
+genoͤttiget / Sundens selbs willig
+nit usß begird schantlichs gewins /
+Sunders usß geneigtem gemuͤtte /
+Nitt alls die da herrschen uber das
+Erbuolck gottes / unnd so si schon ge//
+bietten / So thuͦnd si doch das / durch
+von das wort gottes / Ja vil mer
+thuͦtts got In Inen / Sunders vnnd durch
+si / dann Ir Sind nitt die da
+reden / Sunders der geist mins himelschen uwers
+vatters / dann Ist abermals
+nuͤtt wider vnns gebracht / das Cristus
+sich selbs naͤmpt ein liecht der wellt /
+das Ist der waͤsenlich / unnd sunst
+niemand annders / die appostell
+aber / Sind liechtter der wellt genant /
+per participationem / das si erluchtet
+sind von dem waren liecht Cristo /
+wie nun Cristus Ist ein einig
+houpt / ein einig liecht / allso mag
+dehein annder houpt / dehein ann//
+der liecht waͤsenlich sin / dann er allein /
+kurtz daruon / Alles so der Pfarrer
+harIn gezogen hatt / zoͤigt unns
+dehein annder houpt an / dann Cristum
+Jesum
+Pfarrer /
+Frommen Cristen / Alls Herr

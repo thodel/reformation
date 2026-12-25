@@ -1,11 +1,9 @@
 # Seite 161
 
-Ein valttigen Cristanlichen volk / anzoigen / S
-verstrickt man ns / Bezuͤg Iich / das wir sollichs
-gern wollen horen / mitt gottes wortt beschechhen
-das ouch wol sin mag / ane alle lestruns
-unnd
-brucht
-sthmach / wie dan gestein / von im
-He
-dacat /
+Einualttigen Cristanlichen volk / anzoͤigen / So
+verstrickt man Ims / Bezug Ich / das wir sollichs
+gern woͤllen hoͤren / mitt gottes wortt beschechen /
+Das ouch wol sin mag / ane alle lestrung
+vnnd schmach / wie dann gestern / von Im ge//
+brucht Ist /
+Vacat /

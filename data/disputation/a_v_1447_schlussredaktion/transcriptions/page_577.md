@@ -1,31 +1,29 @@
 # Seite 577
 
-1
-1
-Di finfts Schrussred
-Cristi gittliche zebiit nitt zuͦ eemessan, Caigr
-sin darus masten wirdt die ewikett d priester /
-schaft christi, nach der Ordnung / elchisedech, vnd
-So ie lang vff demtert ligen, So werden Jr nitt
-finden, das Malchifedech win vnd brat geopfret
-hab, dem Abracham, darumb So worden Je ouch
-nitt hybrigen, dis die / Naͤsß ein Opfer ep a
-Ciding muzer
-ich dem vnd mie andtievtt het zeben her Krich
-told wie Melchifedich sio ein figuͦr Christi gesin
-In dem irsten / eir fr gesin ein kung der geraͤchti ¬
-Eit inͦ Dis oldnung, durch hemn Crrchtillen
-engefurt vergeuen wir nitt, Das Er aber gesproch /
-in het / wier funden Jey tept nittz die lchise
-dich Abrichr win vnd brot vfgropfret hilr, Dis
-haben wir nitt vormale vormeindt, Sunders ze
-hl s fgrocfet gt dem alli ichtigen zu lab
-vnd zu Er / von die woͤrtlie waͤgen das dacby Stat,/
-E Jst gesin ein ppiester das hoͤchsten, Cum
-gehoͤrt riemn prrasten zi dis Er opfere, riet
-E nn win vndd eret harfuͤr getrigen von dis //
-wiͤgen das Er peister Jst gͦsin, miß Ere tr
-ouch geopfiet haben, dann dis woͤrtli Enn, gitt
-vorlich , wornmb ero habe harfuͤr getrigenn,
-Rirchtoldus haller,
-All vwere hied,/ Schlust mit nider vns
+Die fuͤnfte Schlußred /
+Christi goͤttliche geburt / nitt zuͦ ermaͤssen / Esaye
+. liij . daruß ermaͤssen wirdt die ewikeit der priester //
+schaft christi / nach der Ordnung Melchisedech / vnd
+So Ir lang vff dem text ligen / So werden Ir nitt
+finden / das Melchisedech / win vnd brot geopfrot
+hab / dem Abraham / darumb So werden Ir ouch
+nitt bybringen / das die Maͤß ein Opfer sye /
+Egidius murer /
+Nach dem vnd mir andtwurt hat gaͤben her Berch //
+told / wie Melchisedech sye ein figur Christi gesin /
+Zuͦ dem ersten / sye Er gesin ein kuͤng der geraͤchti //
+keit etc / Dise Ordnung / durch hern Berchtolden
+Ingefuͤrt / verneinen wir nitt / Das Er aber gesproch //
+en hat / wir finden Im text nitt / das Melchise //
+dech / Abrahe win vnd brot vfgeopfrot habe / Das
+haben wir nitt vormals vermeindt / Sunders Er
+habe Es vfgeopfrot gott dem allmaͤchtigen zuͦ lob
+vnd zuͦ Er / von des woͤrtlis waͤgen das darby Stat /
+Er Ist gesin ein priester des hoͤchsten / Nun
+gehoͤrt einem priester zuͦ / das Er opfere / Hat
+Er nun win vnd brot harfuͤr getragen / von des
+waͤgen / das Er priester Ist gesin / muͦß Ers Je
+ouch geopfrot haben / dann diß woͤrtli Enim / gitt
+vrsach / worumb Ers habe harfuͤr getragenn /
+Berchtoldus haller /
+All vͤwere Red / Schluͤst nuͤt wider vns /

@@ -1,34 +1,31 @@
 # Seite 392
 
-Swuigli
-titt dene worttn ist ierdar Jt
-Synechdocha nitt bewaͤrt / des verlass
-nich ouch uff die Acta / vnd habe
-uns er eropun fürgebe den Si
-nitt Schrifften nt mrgen erhaltten
-so brugen dan ander Schriffe /
-Parrer,
-Ichlasß beliben wie vornalz gatwent
-und ewartten wytter geschrifftin /
-volampadnis
-Ich kum ich / uff ettlich Sonich,/ vor
-sin durc
-erru Beurdengefturt,
-Die Ine ouch nitt dienlich sind / und
-Iun asten / din Soruch shohan 1 20
-dem Er unmedt ouch ietwas ge//
-waͤtttigerzusin / do sagt der deo/
-wanee e
-den Er hatt in si
-geblasen vn hatt gesprochen
-uI
-Naͤmen den heiligen geist / Alir
-dirglychen/ wurdt nit geredt / in den
-wortten des harn nachtwals / da es
-statt / Er hatt genomen das brett /
-und statt nitt Er hatt gevonen sinen
-lyb / das sich gebuͤrt luͤseczen geegon
-dem / das da statt Jahanus 20/
-Er hatt in si geblasen / vn daber
-as / So Ihanns am statt
-Hanen hir den heiligugeist /
+Zwingli
+Mitt denen wortten Ist Imerdar Ir
+Synechdocha nitt bewaͤrt / des verlass Ich
+mich ouch uff die Acta / und haben
+uns ein Tropum furgeben / den Si
+mitt Schrifften nit mogen erhaltten
+Si bringen dann ander Schrifften /
+Pfarrer /
+Ich lass beliben wie vormals geantwurt
+und erwartten wytter geschrifften /
+Ecolampadius
+Jetz kumm Ich / uff ettlich Spruͤch / vor //
+hin durch Herrn / Benedicten Ingefuͤrt /
+die Inen ouch nitt dienlich sind / und
+zum ersten / den Spruch Johannis 20
+dem Er vermeindt / ouch ettwas ge //
+waͤlttiger zuͦsin / do sagt der Text
+naͤmen hin den Er hatt In si
+geblasen / unnd hatt gesprochen zuͦ Inen
+Naͤmen den heiligen geist / aber
+derglychen / wuͤrdt nit geredt / In den
+wortten / des Herrn nachtmals / da es
+statt / Er hatt genommen das brott /
+und statt nitt Er hatt genommen sinen
+lyb / das sich gebuͤrt zuͦsetzen gegen
+dem / das da statt Johannis 20
+Er hatt In si geblasen / unnd aber
+Eins / So Johannis am 2 statt
+Naͤmen hin den heiligen geist /

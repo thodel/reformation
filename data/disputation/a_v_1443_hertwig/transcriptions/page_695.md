@@ -1,36 +1,32 @@
 # Seite 695
 
-„truwe vnd /
-man das alter verstatt / den ernst sryffe
-der gottsforcht und Sitten /
-Crst
-st das Ruͤstun nit / Adas altter
-gebrden / wolle Hiebiy garnictzit
-furmuͤndet hab en frasfner Juͤgend /
-das zu denselbe zytze nist gelert
-uge gewaͤsen syen / zoigt vnns an
-Sam der Schuͦlister vermene //
-man müsse nun funge zu Bischoffe
-machen / wie lisshaͤr mittt dem pfaffen
-gebrucht , Es ist aber zuͦ derselben
-zytt alls nan In allen geschichten
-fudt groͤssers ler ud wisse
-gewaͤsen by Juen vnd altten bi //
-schoffe , weder syder Ear Je / das
-der bischoffen liecht luͤchtben solle / vor
-dden möntsche / das die tuͤnger / des
-liechts Aunger verfaͤlen / weder die
-drtte / dasse wir aber nach /das
-dient aber nitt das der Rischosf
-darun nitt soͤlle ein wyb haben /
-der er sye Bg der Allt /
-er die bischofflichen Sitte
-der gabe hatt / mag er darzu
-erawoltt werden / hierhn aber schirapt
-den Bischoff , er sye P oder
-allt / wör allein argwen Ein eigen
-wyb haben / So la ssen urs nitt wee //
-tziger sin weder gott / und so dea der
-die er den Cischoffe erloubet / Bide
-s Erkennen
-wir /
+man das alter verstatt / den ernst truwe und ryffe
+der gottsforcht und Sitten / Sunst
+Ist das Bistum nit / an das altter
+gebunden / wollen hieby gar nuͤtzit
+fuͤrmuͤndet haben fraͤffner Jugend /
+das zuͦ denselben zytten nitt gelert
+Junge gewaͤsen syen / zoͤigt unns an
+Sam der Schuͦlmeister vermeine /
+man muͤsse nun Junge zuͦ Bischoffen
+machen / wie bisßhaͤr mitt dem pfaffen
+gebrucht / Es Ist aber zuͦ derselben
+zytt / alls man in allen geschichten
+findt groͤssere ler und wuͤssen
+gewaͤsen by Jungen und altten bi //
+schoffen / weder syder har Je / das
+der bischoffen liecht luͤchtten soͤlle / vor
+den moͤntschen / Erkennen wir / das die Junger / des
+liechts Ringer verfaͤlen / weder die
+altten / Lassen wir aber nach / das
+dient aber nitt das der Bischoff
+darum nitt soͤlle ein wyb haben /
+Sunder Er sye Jung oder Allt /
+So er die bischofflichen Sitten
+oder gaben hatt / mag er darzuͦ
+erwoͤllt werden / hierin aber schirmpt
+den Bischoff / Er sye Jung oder
+allt / vor allem argwon / Ein eigen
+wyb haben / So lassen uns nitt wi //
+tziger sin weder gott / Und so der der
+die ee den Bischoffen erloubet / Binde

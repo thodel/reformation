@@ -1,59 +1,36 @@
 # Seite 712
 
-ueben frommen Cristen / Ee haben vnnser gne //
-dig Herrn von Bernn / einen Ersamen ratt
-bn Costantz / schrifftlich angelaͤngott / vnnd
-gebetten / ettwarn usß Jren Predicanten / allsoͤr
-uff diss ir loblich cristanlich disputaton / So
-dan diet/ in ubung / vnnd lynach zu glabten
-lichem end si gott hab lobs gelouffen st /
-uverordnen Wollichs nineheren von Co //
-stantz Inen zu fritlichem wolgevallen
-erh
-gethan / unnd allso/ ein erliche ratsbottschaff
-unnd mich nitt derselbigen Harzekommen
-Abgeverttigett haben /titt deheinem sundren
-bevelch / vtztt wider Jemand hie zuͦhandlen /
-Dan allein / wo ddoctor Johenn egk Sodan
-von M vlrichen zweiglin / vnnd Con //
-radtem Som / preditanten zu ulmn / minenlie //
-ben bruͤdern / der Georg nuwdorffer , Predi//
-gerordens zuͦ Rottwyl / der durch mine
-gnaͤdigen h errn von Bern / sich harzuͦ //
-puͤge einstlich / vnd tingenlich gevordreft/
-Ist kommen wäre Ich willens gewaͤsen /
-rbeyder schmachschrifften / darhun sizum/
-teyl mine herrn vou kostentz / zumtegt
+Lieben frommen Cristen / Es haben vnnser gnaͤ //
+dig herrn von Bern / einen Ersamen ratt
+Byn Costantz / schrifftlich angelangott / vnnd
+gebetten / ettwarn uss Iren predicanten / allhaͤr
+uff diss Ir loblich cristanlich disputation / So
+Dann Jetz In uͤbung / vnnd bynach zuͦ gluck //
+lichem end (. gott hab lob /.) gelouffen Ist /
+Zuͦverordnen / Wollichs minen herrn von Co //
+stantz Inen zuͦ fruͤntlichem wolgevallen
+gethan / vnnd allso ein erliche erbere ratsbottschafft
+vnnd mich mitt derselbigen harzekommen
+abgeverttigott haben / Mitt deheinem sundren
+bevelch / utzit wider Jemand hie zuͦhandlen /
+Dann allein / wo doctor Johann egk / So dann
+von M Uͦlrichen zwinglin / vnnd Con //
+radtem Som / predicanten zuͦ Ulm / minen lie //
+ben bruͤdern / oder Georg nuwdorffer / predi //
+ger ordens zuͦ Rottwyl / der durch mine
+gnaͤdigen herrn von Bern / sich harzuͦ //
+fuͤgen ernstlich / vnd trungenlich gevordrott
+Ist kommen / Waͤre Ich willens gewaͤsen /
+Ir beyder schmachschrifften / darInn Si zum
+teyl mine herrn von kostentz / zum teyl
 ouch min person suͤnderlich / mitt fraͤffell
-unnd der unwarheyt / angetaͤstet haben /
-muntlich vnnd uff das all er kurist abzuͦ
-leinen / die sunst warlich nitt wart sund /
-as si schrifftlich verantwürtet / unnd mine
-Her
-ufenitt schriben / vnnd mige
-Herren oder Ich mitt schriben / vnnd ander
-mitt leisen / desßhalb beiuͤgt werden /
-Muttdesterweinger / wo ouch sinnst Jemand/
-unnd insun derheyt ettwas von kostent/
-hie zuͦgegen wäre / der da vermenndte //
-1
-g
-s
-I
-D
-B
-Ie/
-8 ni//
-3
-en
-lchr
-n Serr
-feil
-Het
-hl
-sid
-ttis
-fede
-beber
-gott
-Lihe Ehyt
+vnnd der vnwarheyt / angetastet haben /
+muntlich vnnd uff das aller kurzist abzuͦ //
+leinen / die sunst warlich nitt waͤrt sind /
+das si schrifftlich verantwuͤrtet / vnnd mine
+herrn oder ich mitt schriben / vnnd mine
+herren oder Ich mitt schriben / vnnd annder
+mitt laͤsen / desshalb bemuͤgt werden /
+Nuttdester weniger / wo ouch sunst Jemand /
+vnnd Insunderheyt ettwas von kostentz
+hie zuͦgegen waͤre / der da vermeindte /

@@ -1,412 +1,276 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15 http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15/pagecontent.xsd">
     <Metadata>
         <Creator>agentic_historian ruemlang</Creator>
         <Created>2026-10-16T10:52:53Z</Created>
-        <LastChange>2026-10-16T12:54:06.892+02:00</LastChange>
+        <LastChange>2026-12-23T20:04:33.018+01:00</LastChange>
         <Comments>{"arbiter": "gpt-oss-120b", "geometry_from": "A", "models": {"A": "qwen3vl-medieval-german-v3", "B": "trocr-kurrent-xvi-xvii", "C": "qwen3.5-4b-german-kurrent-xvi-xix-page-v1"}, "models_present": ["A", "B", "C"], "pipeline": "agentic_historian ruemlang", "print_passage_score": 0.706, "summary": {"llm": 49}}</Comments>
     </Metadata>
     <Page imageFilename="Get" imageWidth="2479" imageHeight="3508">
+        <ReadingOrder>
+            <OrderedGroup id="ro_1798052673018" caption="Regions reading order">
+                <RegionRefIndexed index="0" regionRef="r_1"/>
+            </OrderedGroup>
+        </ReadingOrder>
         <TextRegion id="r_1" custom="readingOrder {index:0;}">
             <Coords points="565,186 2287,186 2287,3005 565,3005"/>
-            <TextLine id="r_1_tl_1" custom="readingOrder {index:0;} atr {basis:llm-A; conf:0.60;}">
+            <TextLine id="r_1_tl_1" custom="readingOrder {index:0;}">
                 <Coords points="688,192 2151,192 2151,300 688,300"/>
                 <Baseline points="688,255 1601,261 2151,273"/>
                 <TextEquiv>
-                    <Unicode>ainde. 2. Tals. 2. Decembris, wol heruff</Unicode>
+                    <Unicode>Pauli. 2 Tess. 2 Dienend wol hieruff</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_2" custom="readingOrder {index:1;} atr {basis:llm-A; conf:0.65;}">
+            <TextLine id="r_1_tl_2" custom="readingOrder {index:1;}">
                 <Coords points="598,288 2168,288 2168,407 598,407"/>
                 <Baseline points="598,341 2168,360"/>
                 <TextEquiv>
-                    <Unicode>und gebend diser wort ein verstand,</Unicode>
+                    <Unicode>und gebend diser worten ein verstand so er</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_3" custom="readingOrder {index:2;} atr {basis:llm-A; conf:0.70;}">
+            <TextLine id="r_1_tl_3" custom="readingOrder {index:2;}">
                 <Coords points="592,382 2135,382 2135,489 592,489"/>
                 <Baseline points="594,436 1135,436 2135,456"/>
                 <TextEquiv>
-                    <Unicode>also spricht: „Eß sol üch niemant ankomen.“</Unicode>
+                    <Unicode>also spricht / Es sol üch niemant in keinen</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_4" custom="readingOrder {index:3;} atr {basis:llm-A; conf:0.40;}">
-                <Coords points="2199,331 2225,331 2225,391 2199,391"/>
-                <Baseline points="2199,362 2225,362"/>
-                <TextEquiv>
-                    <Unicode>1</Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextLine id="r_1_tl_5" custom="readingOrder {index:4;} atr {basis:llm-B; conf:0.60;}">
+            <TextLine id="r_1_tl_4" custom="readingOrder {index:3;}">
                 <Coords points="592,467 2215,467 2215,574 592,574"/>
                 <Baseline points="594,518 2215,539"/>
                 <TextEquiv>
-                    <Unicode>weg verfüren , item es sig dem stat des den</Unicode>
+                    <Unicode>weg verfüren Dann es sig dann sach das die</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_6" custom="readingOrder {index:5;} atr {basis:llm-C; conf:0.55;}">
+            <TextLine id="r_1_tl_5" custom="readingOrder {index:4;}">
                 <Coords points="611,559 2256,559 2256,667 611,667"/>
                 <Baseline points="611,619 1232,609 2256,636"/>
                 <TextEquiv>
-                    <Unicode>ze wittern vorhin komen und geſtaltener werden</Unicode>
+                    <Unicode>zwitracht vorhin komme / und geoffenbaret werde</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_7" custom="readingOrder {index:6;} atr {basis:llm-B; conf:0.50;}">
+            <TextLine id="r_1_tl_6" custom="readingOrder {index:5;}">
                 <Coords points="584,644 2279,644 2279,752 584,752"/>
                 <Baseline points="586,713 1079,698 2279,709"/>
                 <TextEquiv>
-                    <Unicode>das menstz der sum̄d , der sum der verderbnuß</Unicode>
+                    <Unicode>der mensch der sünd / der sun der verderbnuß</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_8" custom="readingOrder {index:7;} atr {basis:llm-A; conf:0.55;}">
+            <TextLine id="r_1_tl_7" custom="readingOrder {index:6;}">
                 <Coords points="596,733 2199,733 2199,843 596,843"/>
                 <Baseline points="598,807 1275,789 2199,795"/>
                 <TextEquiv>
-                    <Unicode>den sitz widersezt und uffrichten wirt über</Unicode>
+                    <Unicode>der sich widersetzt und ufferheben wirt über</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_9" custom="readingOrder {index:8;} atr {basis:llm-A; conf:0.60;}">
+            <TextLine id="r_1_tl_8" custom="readingOrder {index:7;}">
                 <Coords points="594,830 2252,830 2252,931 594,931"/>
                 <Baseline points="594,888 2252,888"/>
                 <TextEquiv>
-                    <Unicode>das des got gesin wirt, oder gerat von</Unicode>
+                    <Unicode>alleß das gott gnempt wirt / oder das geeret wirt /</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_10" custom="readingOrder {index:9;} atr {basis:llm-C; conf:0.50;}">
+            <TextLine id="r_1_tl_9" custom="readingOrder {index:8;}">
                 <Coords points="576,917 2223,917 2223,1026 576,1026"/>
                 <Baseline points="578,985 1117,972 2223,974"/>
                 <TextEquiv>
-                    <Unicode>deß oder in der tempelgen ſigen und ſich</Unicode>
+                    <Unicode>also das er in dem tempel gotz sitze / und sich</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_11" custom="readingOrder {index:10;} atr {basis:llm-A; conf:0.55;}">
+            <TextLine id="r_1_tl_10" custom="readingOrder {index:9;}">
                 <Coords points="590,1007 2143,1007 2143,1105 590,1105"/>
                 <Baseline points="592,1067 1244,1059 1979,1061 2143,1069"/>
                 <TextEquiv>
-                    <Unicode>ersteygt, alß ab er gott seye. Es nu werden</Unicode>
+                    <Unicode>erzeigt alß ob er gott sige etc. / Nun werden</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_12" custom="readingOrder {index:11;} atr {basis:llm-C; conf:0.60;}">
+            <TextLine id="r_1_tl_11" custom="readingOrder {index:10;}">
                 <Coords points="571,1087 2227,1087 2227,1193 571,1193"/>
                 <Baseline points="573,1154 949,1142 2227,1152"/>
                 <TextEquiv>
-                    <Unicode>diſe vier Danielis und Pauli einander</Unicode>
+                    <Unicode>dise wort Danielis / und Pauli ein anderen</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_13" custom="readingOrder {index:12;} atr {basis:llm-B; conf:0.45;}">
+            <TextLine id="r_1_tl_12" custom="readingOrder {index:11;}">
                 <Coords points="580,1171 2242,1171 2242,1286 580,1286"/>
                 <Baseline points="582,1226 1314,1226 2242,1245"/>
                 <TextEquiv>
-                    <Unicode>nitt vortrig sonder vast gleichsamig erfunden</Unicode>
+                    <Unicode>nitt widrig / sonder vast glichförmig erfunden /</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_14" custom="readingOrder {index:13;} atr {basis:llm-A; conf:0.60;}">
+            <TextLine id="r_1_tl_13" custom="readingOrder {index:12;}">
                 <Coords points="582,1251 2199,1251 2199,1371 582,1371"/>
                 <Baseline points="584,1319 1277,1307 2199,1344"/>
                 <TextEquiv>
-                    <Unicode>volgt, witer heraft Daniel 12. Von einer</Unicode>
+                    <Unicode>volgt witer hernach Daniel 12. von einer</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_15" custom="readingOrder {index:14;} atr {basis:llm-A; conf:0.55;}">
+            <TextLine id="r_1_tl_14" custom="readingOrder {index:13;}">
                 <Coords points="586,1338 2123,1338 2123,1443 586,1443"/>
                 <Baseline points="586,1404 1285,1389 2123,1412"/>
                 <TextEquiv>
-                    <Unicode>zuͦ und 4 ziten und mensalben ziten, ouch</Unicode>
+                    <Unicode>zit und ij ziten und einer halben zit / ouch</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_16" custom="readingOrder {index:15;} atr {basis:llm-A; conf:0.50;}">
-                <Coords points="580,1420 2207,1420 2207,1527 580,1527"/>
+            <TextLine id="r_1_tl_15" custom="atr {geometry:placed;} readingOrder {index:14;}">
+                <Coords points="580,1420 580,1527 2207,1527 2207,1420"/>
                 <Baseline points="582,1482 1314,1471 1821,1494 2207,1488"/>
                 <TextEquiv>
-                    <Unicode>glay hortag von 10 und 15 tagen.</Unicode>
+                    <Unicode>glich hernach von xijc und lxxxx tagen /</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_17" custom="readingOrder {index:16;} atr {basis:llm-C; conf:0.45;}">
-                <Coords points="677,1494 2190,1494 2190,1627 677,1627"/>
+            <TextLine id="r_1_tl_16" custom="atr {geometry:placed;} readingOrder {index:15;}">
+                <Coords points="677,1494 677,1627 2190,1627 2190,1494"/>
                 <Baseline points="677,1561 1226,1551 2190,1584"/>
                 <TextEquiv>
-                    <Unicode>Danieliſ ver ouch hand geſtaltet geſin, wes wir</Unicode>
+                    <Unicode>Derglichen wir ouch hand / in Apocalipsi / das die</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_18" custom="readingOrder {index:17;} atr {basis:llm-B; conf:0.60;}">
+            <TextLine id="r_1_tl_17" custom="readingOrder {index:16;}">
                 <Coords points="584,1575 2225,1575 2225,1699 584,1699"/>
                 <Baseline points="586,1635 1339,1629 2225,1662"/>
                 <TextEquiv>
-                    <Unicode>kilch in der wüste ist gefloben ein zim lang .</Unicode>
+                    <Unicode>kilch in der wüsti ist geflohen ein zit lang</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_19" custom="readingOrder {index:18;} atr {basis:llm-C; conf:0.55;}">
+            <TextLine id="r_1_tl_18" custom="readingOrder {index:17;}">
                 <Coords points="584,1650 2213,1650 2213,1771 584,1771"/>
                 <Baseline points="586,1707 1409,1705 2213,1744"/>
                 <TextEquiv>
-                    <Unicode>sonder ein biſapelman frowen anzeige, ob ſi</Unicode>
+                    <Unicode>under eim bispel einer frowen / anzeigt do si</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_20" custom="readingOrder {index:19;} atr {basis:llm-A; conf:0.30;}">
-                <Coords points="606,1724 778,1724 778,1769 606,1769"/>
-                <Baseline points="606,1752 778,1752"/>
-                <TextEquiv>
-                    <Unicode>erigt</Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextLine id="r_1_tl_21" custom="readingOrder {index:20;} atr {basis:llm-C; conf:0.45;}">
+            <TextLine id="r_1_tl_19" custom="readingOrder {index:18;}">
                 <Coords points="573,1726 2182,1726 2182,1845 573,1845"/>
                 <Baseline points="574,1790 994,1781 1520,1783 2182,1820"/>
                 <TextEquiv>
-                    <Unicode>enentt wirt ein zit und iwo ir und ein</Unicode>
+                    <Unicode>ernert / ernert wirt ein zit und zwo zit / und ein</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_22" custom="readingOrder {index:21;} atr {basis:llm-C; conf:0.65;}">
-                <Coords points="576,1802 1903,1802 1903,1903 576,1903"/>
-                <Baseline points="578,1874 739,1860 1903,1870"/>
+            <TextLine id="r_1_tl_20" custom="readingOrder {index:19;}">
+                <Coords points="576,1802 576,1903 1951,1942 2203,1942 2203,1851 1903,1802"/>
+                <Baseline points="578,1874 739,1860 1903,1870 1953,1897 2203,1894"/>
                 <TextEquiv>
-                    <Unicode>halbe zit vor der angeſiſten der ſchlang, des iſt</Unicode>
+                    <Unicode>halbe zit / vor dem angesicht der schlangen das ist</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_23" custom="readingOrder {index:22;} atr {basis:llm-B; conf:0.40;}">
-                <Coords points="602,1884 1254,1884 1254,1976 602,1976"/>
-                <Baseline points="604,1946 795,1936 1254,1942"/>
+            <TextLine id="r_1_tl_21" custom="readingOrder {index:20;}">
+                <Coords points="602,1884 602,1976 1296,1992 1819,1992 1819,1894 1254,1884"/>
+                <Baseline points="604,1946 795,1936 1254,1942 1298,1944 1819,1954"/>
                 <TextEquiv>
-                    <Unicode>deß enttliches .</Unicode>
+                    <Unicode>deß entchrists / volgt darnach im</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_24" custom="readingOrder {index:23;} atr {basis:llm-A; conf:0.55;}">
-                <Coords points="1296,1894 1819,1894 1819,1992 1296,1992"/>
-                <Baseline points="1298,1944 1819,1954"/>
-                <TextEquiv>
-                    <Unicode>volgt, daran</Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextLine id="r_1_tl_25" custom="readingOrder {index:24;} atr {basis:llm-A; conf:0.60;}">
-                <Coords points="1951,1851 2203,1851 2203,1942 1951,1942"/>
-                <Baseline points="1953,1897 2203,1894"/>
-                <TextEquiv>
-                    <Unicode>des ist</Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextLine id="r_1_tl_26" custom="readingOrder {index:25;} atr {basis:llm-A; conf:0.45;}">
+            <TextLine id="r_1_tl_22" custom="readingOrder {index:21;}">
                 <Coords points="592,1962 2211,1962 2211,2099 592,2099"/>
                 <Baseline points="594,2023 817,2015 1351,2021 1727,2044 2211,2060"/>
                 <TextEquiv>
-                    <Unicode>xlii capittel paralepi. Dassein legis verpiet</Unicode>
+                    <Unicode>xiij capittel Apocalipsi Das sömlichs viertzig</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_27" custom="readingOrder {index:26;} atr {basis:llm-A; conf:0.40;}">
+            <TextLine id="r_1_tl_23" custom="readingOrder {index:22;}">
                 <Coords points="586,2040 2250,2040 2250,2175 586,2175"/>
                 <Baseline points="588,2103 1384,2101 2250,2151"/>
                 <TextEquiv>
-                    <Unicode>und ist, so er so l wärem, ain vergleichend</Unicode>
+                    <Unicode>und ij monat sol wären / nun verglichend</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_28" custom="readingOrder {index:27;} atr {basis:llm-C; conf:0.55;}">
+            <TextLine id="r_1_tl_24" custom="readingOrder {index:23;}">
                 <Coords points="596,2120 2281,2120 2281,2287 596,2287"/>
                 <Baseline points="598,2190 848,2178 1394,2178 2281,2246"/>
                 <TextEquiv>
-                    <Unicode>ſich eben als die i anzoͤgen, aſſo i vſſ Danieli</Unicode>
+                    <Unicode>sich abermals die ij anzognen ort uß Daniele /</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_29" custom="readingOrder {index:28;} atr {basis:llm-C; conf:0.50;}">
+            <TextLine id="r_1_tl_25" custom="readingOrder {index:24;}">
                 <Coords points="576,2208 2139,2208 2139,2355 576,2355"/>
                 <Baseline points="578,2276 1011,2266 1448,2270 2139,2313"/>
                 <TextEquiv>
-                    <Unicode>ouch die i anzoͤgen geſchriſſen vſſ geſtaltet ge</Unicode>
+                    <Unicode>ouch die ij anzognen gschrifften uß Apocalipsi</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_30" custom="readingOrder {index:29;} atr {basis:llm-A; conf:0.70;}">
-                <Coords points="627,2301 1283,2301 1283,2402 627,2402"/>
-                <Baseline points="629,2351 1283,2357"/>
+            <TextLine id="r_1_tl_26" custom="readingOrder {index:25;}">
+                <Coords points="627,2301 627,2402 1384,2442 2195,2442 2195,2315 1283,2301"/>
+                <Baseline points="629,2351 1283,2357 1386,2369 1897,2386 2195,2408"/>
                 <TextEquiv>
-                    <Unicode>vast wol zuͦsamen.</Unicode>
+                    <Unicode>vast wol zuͦ samen / Es spricht ouch Daniel</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_31" custom="readingOrder {index:30;} atr {basis:llm-A; conf:0.85;}">
-                <Coords points="1384,2315 2195,2315 2195,2442 1384,2442"/>
-                <Baseline points="1386,2369 1897,2386 2195,2408"/>
-                <TextEquiv>
-                    <Unicode>Es spricht ouch daniel</Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextLine id="r_1_tl_32" custom="readingOrder {index:31;} atr {basis:llm-B; conf:0.70;}">
+            <TextLine id="r_1_tl_27" custom="readingOrder {index:26;}">
                 <Coords points="580,2379 2230,2379 2230,2527 580,2527"/>
                 <Baseline points="582,2432 1505,2454 2230,2494"/>
                 <TextEquiv>
-                    <Unicode>witer , ein xij selig ist da dochmahl .</Unicode>
+                    <Unicode>witer / am xij selig ist der da erwartet etc. /</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_33" custom="readingOrder {index:32;} atr {basis:llm-B; conf:0.30;}">
-                <Coords points="817,2438 842,2438 842,2512 817,2512"/>
-                <Baseline points="817,2483 842,2483"/>
-                <TextEquiv>
-                    <Unicode>sein</Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextLine id="r_1_tl_34" custom="readingOrder {index:33;} atr {basis:llm-B; conf:0.55;}">
+            <TextLine id="r_1_tl_28" custom="readingOrder {index:27;}">
                 <Coords points="586,2471 2063,2471 2063,2596 586,2596"/>
                 <Baseline points="588,2529 1524,2535 1755,2545 2063,2578"/>
                 <TextEquiv>
-                    <Unicode>so das sy aus glichfoͤring erfilden matt₎</Unicode>
+                    <Unicode>das sich / sich ouch glichförmig erfindet Matth. 24.</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_35" custom="readingOrder {index:34;} atr {basis:llm-B; conf:0.30;}">
-                <Coords points="2108,2537 2252,2537 2252,2667 2108,2667"/>
-                <Baseline points="2112,2584 2252,2594"/>
-                <TextEquiv>
-                    <Unicode>29</Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextLine id="r_1_tl_36" custom="readingOrder {index:35;} atr {basis:llm-A; conf:0.80;}">
+            <TextLine id="r_1_tl_29" custom="readingOrder {index:28;}">
                 <Coords points="584,2555 2205,2555 2205,2695 584,2695"/>
                 <Baseline points="586,2611 1456,2621 1797,2638 2059,2667 2205,2669"/>
                 <TextEquiv>
-                    <Unicode>Der da verharet biß an das end der wern</Unicode>
+                    <Unicode>Der da verharret biß an das end der wirt</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_37" custom="readingOrder {index:36;} atr {basis:llm-A; conf:0.60;}">
+            <TextLine id="r_1_tl_30" custom="readingOrder {index:29;}">
                 <Coords points="598,2629 2205,2629 2205,2784 598,2784"/>
                 <Baseline points="600,2681 1033,2685 1593,2712 1858,2739 2205,2755"/>
                 <TextEquiv>
-                    <Unicode>solch dieweil nit dWhilstlam sagt van</Unicode>
+                    <Unicode>selig / Diewil nun Daniel sagt von jar</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_38" custom="readingOrder {index:37;} atr {basis:llm-B; conf:0.65;}">
-                <Coords points="590,2701 1939,2701 1939,2877 590,2877"/>
-                <Baseline points="594,2772 1195,2782 1939,2827"/>
+            <TextLine id="r_1_tl_31" custom="readingOrder {index:30;}">
+                <Coords points="590,2701 590,2877 1947,2888 2174,2888 2174,2802 1939,2701"/>
+                <Baseline points="594,2772 1195,2782 1939,2827 1949,2861 2174,2857"/>
                 <TextEquiv>
-                    <Unicode>im zinserung desz ewigenopfers ny</Unicode>
+                    <Unicode>jar zerstörung deß ewigen opfers iiij jar</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_39" custom="readingOrder {index:38;} atr {basis:llm-B; conf:0.40;}">
-                <Coords points="1947,2802 2174,2802 2174,2888 1947,2888"/>
-                <Baseline points="1949,2861 2174,2857"/>
-                <TextEquiv>
-                    <Unicode>in das</Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextLine id="r_1_tl_40" custom="readingOrder {index:39;} atr {basis:llm-A; conf:0.45;}">
+            <TextLine id="r_1_tl_32" custom="readingOrder {index:31;}">
                 <Coords points="573,2815 2100,2815 2100,2999 573,2999"/>
                 <Baseline points="574,2865 1398,2884 1516,2902 2100,2933"/>
                 <TextEquiv>
-                    <Unicode>und sig der wort, daß man erspannen</Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextLine id="r_1_tl_41" custom="readingOrder {index:40;} atr {basis:llm-B; conf:0.30;}">
-                <Coords points="2260,2559 2273,2559 2273,2619 2260,2619"/>
-                <Baseline points="2260,2594 2273,2594"/>
-                <TextEquiv>
-                    <Unicode>der</Unicode>
+                    <Unicode>und sich die wort deß nüwen Testamentz</Unicode>
                 </TextEquiv>
             </TextLine>
             <TextEquiv>
-                <Unicode>ainde. 2. Tals. 2. Decembris, wol heruff
-und gebend diser wort ein verstand,
-also spricht: „Eß sol üch niemant ankomen.“
-1
-weg verfüren , item es sig dem stat des den
-ze wittern vorhin komen und geſtaltener werden
-das menstz der sum̄d , der sum der verderbnuß
-den sitz widersezt und uffrichten wirt über
-das des got gesin wirt, oder gerat von
-deß oder in der tempelgen ſigen und ſich
-ersteygt, alß ab er gott seye. Es nu werden
-diſe vier Danielis und Pauli einander
-nitt vortrig sonder vast gleichsamig erfunden
-volgt, witer heraft Daniel 12. Von einer
-zuͦ und 4 ziten und mensalben ziten, ouch
-glay hortag von 10 und 15 tagen.
-Danieliſ ver ouch hand geſtaltet geſin, wes wir
-kilch in der wüste ist gefloben ein zim lang .
-sonder ein biſapelman frowen anzeige, ob ſi
-erigt
-enentt wirt ein zit und iwo ir und ein
-halbe zit vor der angeſiſten der ſchlang, des iſt
-deß enttliches .
-volgt, daran
-des ist
-xlii capittel paralepi. Dassein legis verpiet
-und ist, so er so l wärem, ain vergleichend
-ſich eben als die i anzoͤgen, aſſo i vſſ Danieli
-ouch die i anzoͤgen geſchriſſen vſſ geſtaltet ge
-vast wol zuͦsamen.
-Es spricht ouch daniel
-witer , ein xij selig ist da dochmahl .
-sein
-so das sy aus glichfoͤring erfilden matt₎
-29
-Der da verharet biß an das end der wern
-solch dieweil nit dWhilstlam sagt van
-im zinserung desz ewigenopfers ny
-in das
-und sig der wort, daß man erspannen
-der</Unicode>
-            </TextEquiv>
-        </TextRegion>
-        <TextRegion id="r_2" custom="readingOrder {index:1;}">
-            <Coords points="3,793 101,793 101,2982 3,2982"/>
-            <TextLine id="r_2_tl_1" custom="readingOrder {index:0;} atr {basis:llm-B; conf:0.30;}">
-                <Coords points="25,799 85,799 85,869 25,869"/>
-                <Baseline points="25,826 85,826"/>
-                <TextEquiv>
-                    <Unicode>ist im</Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextLine id="r_2_tl_2" custom="readingOrder {index:1;} atr {basis:llm-B; conf:0.30;}">
-                <Coords points="42,948 70,948 70,1036 42,1036"/>
-                <Baseline points="42,995 70,995"/>
-                <TextEquiv>
-                    <Unicode>sein</Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextLine id="r_2_tl_3" custom="readingOrder {index:2;} atr {basis:llm-B; conf:0.30;}">
-                <Coords points="17,1540 79,1540 79,1627 17,1627"/>
-                <Baseline points="21,1588 77,1592"/>
-                <TextEquiv>
-                    <Unicode>allen</Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextLine id="r_2_tl_4" custom="readingOrder {index:3;} atr {basis:llm-B; conf:0.30;}">
-                <Coords points="13,2326 85,2326 85,2494 13,2494"/>
-                <Baseline points="13,2454 85,2454"/>
-                <TextEquiv>
-                    <Unicode>an</Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextLine id="r_2_tl_5" custom="readingOrder {index:4;} atr {basis:llm-B; conf:0.30;}">
-                <Coords points="9,2487 85,2487 85,2603 9,2603"/>
-                <Baseline points="15,2557 85,2553"/>
-                <TextEquiv>
-                    <Unicode>Deß</Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextLine id="r_2_tl_6" custom="readingOrder {index:5;} atr {basis:llm-B; conf:0.30;}">
-                <Coords points="13,2601 89,2601 89,2704 13,2704"/>
-                <Baseline points="17,2644 89,2648"/>
-                <TextEquiv>
-                    <Unicode>solle</Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextLine id="r_2_tl_7" custom="readingOrder {index:6;} atr {basis:llm-B; conf:0.30;}">
-                <Coords points="50,2804 73,2804 73,2871 50,2871"/>
-                <Baseline points="50,2835 73,2835"/>
-                <TextEquiv>
-                    <Unicode>habe</Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextLine id="r_2_tl_8" custom="readingOrder {index:7;} atr {basis:llm-B; conf:0.30;}">
-                <Coords points="19,2882 95,2882 95,2976 19,2976"/>
-                <Baseline points="23,2929 95,2933"/>
-                <TextEquiv>
-                    <Unicode>seiner</Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextEquiv>
-                <Unicode>ist im
-sein
-allen
-an
-Deß
-solle
-habe
-seiner</Unicode>
+                <Unicode>Pauli. 2 Tess. 2 Dienend wol hieruff
+und gebend diser worten ein verstand so er
+also spricht / Es sol üch niemant in keinen
+weg verfüren Dann es sig dann sach das die
+zwitracht vorhin komme / und geoffenbaret werde
+der mensch der sünd / der sun der verderbnuß
+der sich widersetzt und ufferheben wirt über
+alleß das gott gnempt wirt / oder das geeret wirt /
+also das er in dem tempel gotz sitze / und sich
+erzeigt alß ob er gott sige etc. / Nun werden
+dise wort Danielis / und Pauli ein anderen
+nitt widrig / sonder vast glichförmig erfunden /
+volgt witer hernach Daniel 12. von einer
+zit und ij ziten und einer halben zit / ouch
+glich hernach von xijc und lxxxx tagen /
+Derglichen wir ouch hand / in Apocalipsi / das die
+kilch in der wüsti ist geflohen ein zit lang
+under eim bispel einer frowen / anzeigt do si
+ernert / ernert wirt ein zit und zwo zit / und ein
+halbe zit / vor dem angesicht der schlangen das ist
+deß entchrists / volgt darnach im
+xiij capittel Apocalipsi Das sömlichs viertzig
+und ij monat sol wären / nun verglichend
+sich abermals die ij anzognen ort uß Daniele /
+ouch die ij anzognen gschrifften uß Apocalipsi
+vast wol zuͦ samen / Es spricht ouch Daniel
+witer / am xij selig ist der da erwartet etc. /
+das sich / sich ouch glichförmig erfindet Matth. 24.
+Der da verharret biß an das end der wirt
+selig / Diewil nun Daniel sagt von jar
+jar zerstörung deß ewigen opfers iiij jar
+und sich die wort deß nüwen Testamentz</Unicode>
             </TextEquiv>
         </TextRegion>
     </Page>

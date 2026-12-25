@@ -1,42 +1,39 @@
 # Seite 489
 
-und darm/
-harn widt er nach art des
-mötschlich lybs / min an eile ertt
-oge / Sin lys ist wol alls
-ri sgn
-„aro verli / Em
-ssCeisch vom wortt ageden
-saochh ein war fleisch
-u
-Ebestatt wer hoff
-dars / erleisch in der
-nsterlilibeyt undselikeyt
-sit fleisch / gelych werde / Die
-wyl er usefleisch / unser ware
-mati angennund Iu
-olcher herl keyt gebracft hatz /
-sidil vbernakurlicher dir
-hatt erhie vff erl gewaelck /
-ber mitt das sin lyb / witt
-hatte gelassn / din war
-oscplich olys so / dermas
-Ift aber itt allekhallbe
-gegewurttig s , Es Ist ein
-egrschafft der gÿttlich atuͤr /
-die gelichrissei igefïrt Ay/
-e sich ouch ritt , Es ist gar
-witt vo sin dre/ das ein ous
-zuͤmale viler gestallt fasse
-men wort vd vile oren
-enpfunge werde / dan das
-ein warer nat rlicherlyb / der
-gne grösse unlidass
-Dabe sol
-yr Iwal adian
-vile oitte wti dom So win
-allsso beben /das unser Harr
-ward nat erlichn waͤtt schli/
-che zol habe / doch die jetzuid chri/
+darumm so wurdt er nach art des
+motschlichen lybs / nun an einen ortt
+sin mogen / Sin lyb ist wol alls
+si sagen / Caro verbi / Ein
+fleisch vom wortt angenommen /
+unnd dannocht ein war fleisch
 aber
 noch
+darumm bestatt unnser hoffnung
+und daruff
+das ouch unnser fleisch in der
+unsterblikeyt unnd selikeyt
+sinen fleisch / gelych werde / die//
+wyl er unser fleisch / unser ware
+natur angenommen / und zuͦ
+solcher herlikeyt gebracht hatt /
+vil ubernaturlicher ding /
+hatt er hie uff erden gewurckt /
+Aber nitt das sinen lyb / nitt
+haͤtte gelassen / Ein waren
+moͤtschlichen lyb sin / dermas//
+sen ist aber / nitt allenthalben
+gegenwurttig sin / Es ist ein
+eygenschafft der goͤttlichen natur /
+die gelichnussen Ingefuͤrt Ry//
+men sich ouch nitt / Es ist gar
+wytt von einandren / das ein oug
+zumalen viler gestallt fasse
+unnd ein wort von vilen oren
+empfangen werde / dann das
+ein warer natuͤrlicher lyb / der
+sin eygne groͤsse und lidmasß
+haben sol / Sye zumal nu an
+vilen ortten unnd in dem So wir
+allso bekennen / das unser herr
+Ein waren natuͤrlichen moͤnttschli//
+chen lyb habe / doch die Jetzund clari//

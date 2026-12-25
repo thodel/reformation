@@ -1,41 +1,36 @@
 # Seite 36
 
-35
-(um) ein halber, darumb das er die
-Petrus ein
-waren falschen bekann aber mitt ein hocht gnädiger
-darzu ist das wörtli caphas mitt griechiszch sonder
-Seryßch in der Sprech hus das gerett hatt
-es sich ein oder wörden das ein hocht berisst,
-Kεραλ+
-vnd grund dorger
-Irchand
-Buchriger, und herr Herr viel Sprechen harb nachtschreiben
-Not zeer pellt, die all bewarend wol das Thaus
-die helgen cristlichen kilchen selbs, Bern unnd
-gelt
-regiern, wann auch zu einem tugewichen leben und
-uff desselb von was er grett lass er das er herren aber wie
-wold fragett ob
-mitt bewent, das thus alß das Infließend
-er das nachlaßen
-hapt, nitt regtens des hebgen cristanckbissen kilchen dorff
-Seit er ja ist
-gesetzt Statthaler, diser spruch Euer bewert
-sye
-das, das Thuēs mitt / regter denn de Statthalm
-die kilchen
-ein eigenlichen löbten,
-Bescholden, das Ir Eglisz und Also lute, (die heiligen
-Et scribatur conclecio
-da habe sie nach der Langewiernt das
-ehns sig das einig hopt P
-Bittreger, er hab was mitt verhör gnugst
-Berg: muss is der papp erbger so stet es wir
-wol
-Dein zu kilchen kam eigen spüren, und bürger
-es eigentlich blick das einer renvir
-Lüglichen das aber er fürwend von
-einem gesetzten statthalter das sölichs vor ögg
-das probiere mitt der göstnisse doch es
-ist Ehr Oesterin
+Petrus ein stein / ein felser / darumb das er den
+waren felsen bekant aber nitt ein hopt gnent wirt
+darzuͦ ist das wörtli cephas nitt griechisch sonder
+Syrisch in der sprach Christus das gerett hatt
+es sig ist ein ander wörtli das ein hopt heisst /
+κεφαλη /
+Bichtiger / das herr h Ir hand / vil sprüch harbracht und grund dargeton / die nitt
+not zeerzellen / die all bewärend wol das Christus
+die helgen cristenlichen kilchen selbs / leert unnd
+regiert / würt fürt ouch zuͦ einem tugentlichen leben und
+was er gerett laß er ich nach /
+uff das herr Ber
+thold fragett ob
+er das nachlaß
+seit er ja /
+Er heig aber noch
+nitt bewert / das Christus alß das infließend
+hopt / nitt regiere die helgen cristenlichen kilchen durch
+sin gesetzten statthalter / diser spruch keiner bewert
+das / das Christus nitt die kilchen regier durch den sin statthalter
+in eim tugenlichen läben /
+Berchtoldus / das ir schlußred also lute / (die heilig
+Et scribatur conclusio.
+da haben si nach der lenge bewert das
+Christus sig das einig hopt
+Bichtiger / er hab noch nitt gseit gnuͦgsam /
+Berch: muͦß es der papst ersetzen so stat es nitt
+wol /
+Der sin kilchen leert regiert fürt / und bringt
+zuͦ eim tugentlichen läben das keiner creatur
+müglich das aber er fürwent von
+eim gesetzten statthalter der sölichs vermög
+das probier er mitt der geschrifft dann es
+ist Christum geschmecht /

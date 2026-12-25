@@ -1,75 +1,39 @@
 # Seite 190
 
-S.
-189
-Lad gott von gantz Christi etc. und der wachsy, alsß
-dich selbs des herrs gebenn und ußgot geben alle
-der von Anfang, du welt recht glert haben, ist
-darumb nitt von nöten, des waltß bescheiben, es
-überschissig, aber wir guͦgen an, so der bollister
-buchen in halm.
-Büchsstab, der anzung des wer söllend unsern metzy lieben
-als uns selbs etc. Der herren haweder min, des man
-nitt schuldig, sich ouch ander ding zehalten,
-vorgseit ist und das man schuldig sig ouch
-ander, das ich halten, das mitt uszgerückten worten
-nit gschriben stand , beger ich das ir mir anzeigen
-im schütz deß hailgen christendlichen gebens
-mitt ussgruͤcken wort, wie wir si bettend,
-namlich an eß abgestig zuͦ dem hallen. In
-sich gloubenn gelegen, christlicher kertz und
-des gheinsamptz der hertzog
-vertruwend.
-meister fragt diewil ver verstand
-Brieff der scholtheis
-gnaden
-allenn derselbster zu glouben, wo wir gendt
-welt, und nitt uszgerichtet, stufen, bawen
-ein artickel deß gloubens, aber eß der herr ist
-gespihen zuͦ oder fallt, den selben bewären wirt.
-mitt und das gant Peter Owyß hatt, davon er.
-kann ſie ſel Syße nitt im der hell gelaßen , & c )
-dz 1 Peter 1. im der selbig ist er ouch begangen
-gefencknuß
-und hatt gepredigt den geysten in der
-S.
-dannach er ein artickel des glouors und
-Iwem ist gloub, ein christenliche gnäd
-1583 .
-neum stafft der helge , ist sich aber zu ver-
-wurden, wanne er dest aickers strafft, beger
-so das die straft, geliepter aller, das er
-S.
-1345
-wird .
-Urs. 16. uff den lasten
-16
-Eptischenn und so man hatt, ubra dz wir
-Ung biß zuͦ end der welt.
-do des kertz, mit leb, alsß herrn ampt
-episcopo
-worden .
-S.
-ein
-der
-und
-sein
-und zum
-dann
-und
-15. tag
-b .
-der
-und
-annd
-bienen .
-und
-gangen .
-den
-wesen ,
-und
-ein
-reſsible
-ad
-vnd
-ihnen
+Lieb gott von gantzem hertzen etc. vnd den nechsten nechsten alß
+dich selb / das haben gelert vnd vß gott gelert / alle
+die von anfang der welt recht geleret haben / ist
+darumb nitt von nöten / das es alleß beschriben / ia /
+überflüßig haben wir gnuͦg an dem so die biblischen
+bücher inhalten
+Buͦchstab /
+Der anzug das wir söllend vnsern nechsten lieben /
+alß vns selbs etc. / dient hiewider nütt das man
+nitt schuldig sig ouch ander ding zehalten wie
+vorgeseit ist / vnd das man schuldig sig ouch
+ander ding zehalten / das mitt vßgetrückten worten
+nitt gschriben stand / beger ich das ir mir anzeigen
+iij sprüch deß helgen christenlichen gloubens /
+mitt vßgetrückten worten / wie wir si bettend /
+namlich er ist abgestigen zuͦ den hellen / Jtem
+Jch gloub ein helige christenliche kilchen vnd
+ich gloub gemeinschafft / der helgen /
+Butzer
+Der Schuͦlmeister fragtt diewil wir vermeinend vermeinend /
+allein der biblischen schrifft zuͦ glouben / sin / wo wir gründen gründen /
+wellend / vnd mitt vßgetrückter schrifft beweren
+iij artickel deß gloubens / den erst der herr ist
+abstigen / zuͦ den hellen / den selben bewären wir /
+mitt dem das Sant peter anzogen hatt Actorum . 2.
+dann sin sel ist nitt in der hell gelasen etc. /
+Jtem . 1 pet: 3. in dem selbigen ist er ouch hingangen
+vnd hatt gebrediett den geisten in der gefencknuß gefencknuß etc.
+demnach teilet er ein artickel deß gloubens in
+zwen ich gloub / ein christenliche gmeind ge //
+meinschafft der helgen / ist sich aber zuͦ ver //
+wundren warumb er diß artickels schrifft begert
+so doch die schrifft / sölichen allenthalben anzeigen
+alß Matth: 16. vff den felsen wil wird ich min
+kilchen buwen etc. Matt: vltima ich wil bi
+üch sin biß zuͦ end der welt / Ephe: 1. 4. 5.
+do die kirch / ein lib deß heren anzeigt wirt /

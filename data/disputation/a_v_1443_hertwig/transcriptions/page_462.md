@@ -1,49 +1,28 @@
 # Seite 462
 
-/
-eworben syyr
-Sündas solche woitt die be //
-vestne unsem gri
-das das bluͤtt Cristi
-selbs selbs / litt dasTostamet
-ist
-zuders das werd / damitt unnd / das
-Lestamert/
-Wolchs da Ist nachlussin
-dersind erworben st / der uͦchstab
-littet, das trank syye das Ciestal ef
-st nichlassing der Si d das le /
-stament / So muss das wort Testanent
-Hie / nitt eigenlich genomen werden /
-arrer
-suͦ usslegung der wortten /
-Plric
-Her Meistr
-thens / unnd MNarens / das das
-fürgetragen/ Eellaryn Mat //
-der
-Heir das Destanr geheissen den Jno //
-germ hatt darggereicht / wolchs er darnach
-om Cirtz / autt vergeiss suns
-bluͤtts hatt vollen dett /
-wingli//
-b
-iss ist nitt e antwürtt, uff das so
-wir erforschern / Wir wïssen wol
-was e
-hatthens vnnd MManns
-agn / wire bigere an si ob si erken
-das di vorheblich nachlissung eer
-Sud das westa et sye
+erworben sye Suͤnders solche wortt die be//
+uestnen unsern grund / das das bluͦtt Cristi
+selbs selbs / nitt das Testament ist /
+Suͤnders das werd / damitt uns / das
+Testament / wolchs da ist nachlassung
+der Suͤnd erworben ist / der Buͦchstab
+luͤttet / das trank sye das Testament /
+So ist nachlassung der Suͤnd das Te//
+stament / So muͦsß / das wort Testament
+hie / nitt eigenlich genommen werden /
 Pfarrer
-3
-un
-l
-des
-Bati
-rott
-ger
-he//
-es
-se
-ritt
+Zuͦ usßlegung der wortten / So Her Meister
+Uͦlrich / fuͤrgetragen / Erklaren Mat//
+theus / vnnd Marcus / das das / so der
+Herr das Testament geheissen / den Juͤn//
+gern hatt dargereicht / wolchs er darnach
+am Cruͤtz / mitt vergeissung sins
+bluͤtts hatt vollendott /
+Zwingli
+Disß ist nitt ein antwurtt / uff das So
+wir erforschen / Wir wuͤssen wol
+was Mattheus vnnd Marcus
+sagen / wir begeren an si ob si erkennen
+das die vergeblich nachlassung der
+Suͤnd das Testament sye
+Pfarrer

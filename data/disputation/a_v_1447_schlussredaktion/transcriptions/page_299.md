@@ -1,31 +1,29 @@
 # Seite 299
 
-Dir nider Schlussred
-Predaernten, In Stigt vndlind / Such die be undens
-ocf gutn dsutu schail sind / dahee
-All ander, So vff diser disputach zudiseutieten hied
-mons waͤren, dich Indas Cor verfugen / vnnd
-Duc alli/ furr der der andern parthy vndeishell
-listen Dnd ettuul vff der ditnntripach
-vl gelarter manner sind, mog der gegeutul deb
-bersten vnd Jnon des vae oder mar ekreson, die
-In Jr aler nmnen wider der Schlisseden disrutien
-Hienalen so mg aich ein Jidit vff briden zirtzen
-die Sinen Sturen, denen Schriftlich ald mintluͦb
-bereten vnd beholfen sin, vnd harfuͤr bringen, we
-zu erkundung goͤttlicher wihuit / dienstlich Jst
-Aallas nach vermog ve geschrilnen / nandits der difr:
-tation Eso oyllen ouch all prisster predicantin/ fn
-rer vnd Selsorger, von Statt vnd lind, bisß zu Ind
-diser disputaz, hie verharren / vnd nitt verruͤchen /
-2
-Dimuch het Nichzue Manucl vngt zn
-kilach naͤchvolgende red gethan
-1
-ewyrdigen gelerten, Es O niimand rrachtun, dis
-Vnserr gnadigen herren, illein vigirg Ceen, das
-dir fuͤrgetrignen artilch durch frd Serdianton
-Sampt des ler So dirug flist ochilten warden
-Suͤnder allein Jst Jr zuenamen de nachatt von
-gottlichem wort zietforschen, ze dir Atuclil en
-goͤttlichor Schrifft bistanden / oder Jr nidersprich
+Die ander Schlußred /
+Predicanten / In Statt vnd land / Ouch die So Sunderbar /
+vff gegenwuͤrtige disputatz beschriben Sind / Deßglichen
+All ander / So vff diser disputatz zuͦdisputieren fuͤrnaͤ //
+mens waͤren / Sich In das Chor verfuͤgen / vnnd
+Sich allda / Einer / oder der andern parthy / vnderschriben
+lassen / Vnd sittmal vff der Predicanten parthy /
+vil gelerter maͤnner sind / mog der gegenteil Sich
+beraten / vnd zwen dry vier oder mer / erkiesen / die
+In Ir aller namen / wider die Schlußreden disputieren /
+Hienaͤben so mag ouch ein Jeder vff beiden parthyen /
+die Sinen Stuͤren / denen Schriftlich ald muntlich /
+beraten vnd beholfen sin / vnd harfuͤr bringen / was
+zuͦ erkundung goͤttlicher warheit / dienstlich Ist /
+Alles nach vermog vsgeschribnen Mandats der dispu //
+tacion / Es soͤllen ouch all priester / predicanten / pfar //
+rer vnd Selsorger / von Statt vnd land / bisß zuͦ End
+diser disputatz / hie verharren / vnd nitt verrucken /
+Demnach hat Niclaus Manuel / vogt zuͦ
+Erlach / nachuolgende red gethan /
+Erwuͤrdigen gelerten / Es Sol niemand erachten / das
+vnsere gnaͤdigen herren / allein begirig Syen / das
+die fuͤrgetragnen Artickel durch Ire Predicanten /
+Sampt der ler So darus fluͤst / erhalten werdenn /
+Sunder allein Ist Ir fuͤrnaͤmen / die warheit von
+goͤttlichem wort zuͦerforschen / Ob die Artickel / In
+goͤttlicher Schrifft bestanden / oder Ir widerspraͤch //

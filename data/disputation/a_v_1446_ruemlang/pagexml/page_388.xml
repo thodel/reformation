@@ -1,177 +1,188 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15 http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15/pagecontent.xsd">
     <Metadata>
         <Creator>agentic_historian ruemlang</Creator>
         <Created>2026-10-16T10:52:53Z</Created>
-        <LastChange>2026-10-19T12:14:13.515+02:00</LastChange>
+        <LastChange>2026-12-23T20:04:28.765+01:00</LastChange>
         <Comments>{"arbiter": "gpt-oss-120b", "geometry_from": "A", "models": {"A": "qwen3vl-medieval-german-v3", "B": "trocr-kurrent-xvi-xvii", "C": "qwen3.5-4b-german-kurrent-xvi-xix-page-v1"}, "models_present": ["A", "B", "C"], "pipeline": "agentic_historian ruemlang", "print_passage_score": 0.744, "summary": {"llm": 44}}</Comments>
     </Metadata>
     <Page imageFilename="Get" imageWidth="2479" imageHeight="3508">
-        <TextRegion id="r_2" custom="readingOrder {index:0;}">
-            <Coords points="271,806 2172,806 2172,2681 271,2681"/>
-            <TextLine id="r_2_tl_1" custom="readingOrder {index:0;} atr {basis:llm-B;conf:0.40;}">
-                <Coords points="1893,812 1983,812 1983,882 1893,882"/>
-                <Baseline points="1895,847 1983,845"/>
-                <TextEquiv>
-                    <Unicode>Iv .</Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextLine id="r_2_tl_2" custom="readingOrder {index:1;} atr {basis:llm-A;conf:0.55;}">
+        <ReadingOrder>
+            <OrderedGroup id="ro_1798052668765" caption="Regions reading order">
+                <RegionRefIndexed index="0" regionRef="r_1"/>
+            </OrderedGroup>
+        </ReadingOrder>
+        <TextRegion id="r_1" custom="readingOrder {index:0;}">
+            <Coords points="271,853 2172,853 2172,2681 271,2681"/>
+            <TextLine id="r_1_tl_1" custom="readingOrder {index:0;}">
                 <Coords points="327,859 2145,859 2145,962 327,962"/>
                 <Baseline points="327,943 710,917 1100,908 1583,929 2145,937"/>
                 <TextEquiv>
-                    <Unicode>jetz bi uns nitt sin, mog leplich lassend wer nitt.</Unicode>
+                    <Unicode>ietz nitt bi vns nitt sin mög liplich lassend wir nitt</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_2_tl_3" custom="readingOrder {index:2;} atr {basis:llm-B;conf:0.65;}">
+            <TextLine id="r_1_tl_2" custom="readingOrder {index:1;}">
                 <Coords points="331,943 2116,943 2116,1055 331,1055"/>
                 <Baseline points="333,1020 719,997 1257,995 2116,1022"/>
                 <TextEquiv>
-                    <Unicode>das dann wir habend ussgerückte gschrifen . Actum 9</Unicode>
+                    <Unicode>nach dann wir habend vßgetruckte gschrifft Actuum 9.</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_2_tl_4" custom="readingOrder {index:3;} atr {basis:llm-B;conf:0.60;}">
+            <TextLine id="r_1_tl_3" custom="readingOrder {index:2;}">
                 <Coords points="277,1028 2071,1028 2071,1130 277,1130"/>
                 <Baseline points="277,1101 840,1077 1320,1079 2071,1099"/>
                 <TextEquiv>
-                    <Unicode>witt Paulus van Jerüsalen mitt bamaßen werden , und do er</Unicode>
+                    <Unicode>wie Paulus gan Jerusalem in Damascum wolt / vnd do er</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_2_tl_5" custom="readingOrder {index:4;} atr {basis:llm-B;conf:0.50;}">
+            <TextLine id="r_1_tl_4" custom="readingOrder {index:3;}">
                 <Coords points="306,1105 2139,1105 2139,1202 306,1202"/>
                 <Baseline points="306,1175 904,1159 2139,1173"/>
                 <TextEquiv>
-                    <Unicode>nehett dem ihro hatt inn vergēn und glost vorbemel und</Unicode>
+                    <Unicode>nahett Damasco hatt inn vmgeben ein glast von himel / vnd</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_2_tl_6" custom="readingOrder {index:5;} atr {basis:llm-B;conf:0.50;}">
+            <TextLine id="r_1_tl_5" custom="readingOrder {index:4;}">
                 <Coords points="314,1187 2145,1187 2145,1290 314,1290"/>
                 <Baseline points="314,1253 943,1235 1786,1247 2145,1264"/>
                 <TextEquiv>
-                    <Unicode>So er fiel uff des erlich hört erem stimm zu imprechenden ,</Unicode>
+                    <Unicode>So er fiel vff das ertrich hört er ein stimm zuͦ im sprechende /</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_2_tl_7" custom="readingOrder {index:6;} atr {basis:llm-A;conf:0.55;}">
+            <TextLine id="r_1_tl_6" custom="readingOrder {index:5;}">
                 <Coords points="290,1264 2090,1264 2090,1368 290,1368"/>
                 <Baseline points="292,1338 908,1317 2090,1333"/>
                 <TextEquiv>
-                    <Unicode>gavle, sonder was du recht mich wellicher spruch gar</Unicode>
+                    <Unicode>Saule Saule was durechtest mich / welicher Sprach herr</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_2_tl_8" custom="readingOrder {index:7;} atr {basis:llm-A;conf:0.55;}">
+            <TextLine id="r_1_tl_7" custom="readingOrder {index:6;}">
                 <Coords points="292,1342 2127,1342 2127,1445 292,1445"/>
                 <Baseline points="294,1408 969,1395 2127,1412"/>
                 <TextEquiv>
-                    <Unicode>vor buͦs, vor er antwurt, ich bin ists den du dieret,</Unicode>
+                    <Unicode>wer bistu Aber er antwurt Ich bin Jesus den du durech//</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_2_tl_9" custom="readingOrder {index:8;} atr {basis:llm-A;conf:0.60;}">
+            <TextLine id="r_1_tl_8" custom="readingOrder {index:7;}">
                 <Coords points="318,1420 2133,1420 2133,1515 318,1515"/>
                 <Baseline points="320,1490 1100,1473 2133,1488"/>
                 <TextEquiv>
-                    <Unicode>erst, ✳ desschend ehristen, wie der herr Jesus vor damitt</Unicode>
+                    <Unicode>test / Da sechend Christen wie der herr Jesus vor Damasco</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_2_tl_10" custom="readingOrder {index:9;} atr {basis:llm-B;conf:0.75;}">
+            <TextLine id="r_1_tl_9" custom="readingOrder {index:8;}">
                 <Coords points="316,1498 2059,1498 2059,1615 316,1615"/>
                 <Baseline points="318,1580 573,1563 1289,1551 2059,1559"/>
                 <TextEquiv>
-                    <Unicode>by Peinde was und mittdeßer minder gesessen ist , zu</Unicode>
+                    <Unicode>by Paulo was / vnd nütdester minder gesessen ist / zuͦ</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_2_tl_11" custom="readingOrder {index:10;} atr {basis:llm-A;conf:0.70;}">
+            <TextLine id="r_1_tl_10" custom="readingOrder {index:9;}">
                 <Coords points="308,1586 2055,1586 2055,1691 308,1691"/>
                 <Baseline points="310,1654 768,1650 1115,1637 2055,1643"/>
                 <TextEquiv>
-                    <Unicode>den gerichten gottes suns vatters in, Cornish Paulus auch</Unicode>
+                    <Unicode>der gerechten gottes sins vatters Item 1 Cor. 15 Paulus ouch</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_2_tl_12" custom="readingOrder {index:11;} atr {basis:llm-A;conf:0.65;}">
+            <TextLine id="r_1_tl_11" custom="readingOrder {index:10;}">
                 <Coords points="314,1672 2001,1672 2001,1769 314,1769"/>
                 <Baseline points="316,1738 1064,1719 2001,1724"/>
                 <TextEquiv>
-                    <Unicode>anzeigen. Item den spruch wort, das so dann ettwas üch</Unicode>
+                    <Unicode>anzeigt / Item den Spruch Marc. 13. So dann ettwas üch</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_2_tl_13" custom="readingOrder {index:12;} atr {basis:llm-C;conf:0.60;}">
+            <TextLine id="r_1_tl_12" custom="readingOrder {index:11;}">
                 <Coords points="300,1742 2151,1742 2151,1862 300,1862"/>
                 <Baseline points="302,1827 1400,1798 1981,1806 2151,1822"/>
                 <TextEquiv>
-                    <Unicode>wirr sagen, die ist es, soͤlt ist er soͤllend ich nitt glauben</Unicode>
+                    <Unicode>wirt sagen hie ist Christus dört ist er / söllend irs nitt glouben /</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_2_tl_14" custom="readingOrder {index:13;} atr {basis:llm-A;conf:0.75;}">
+            <TextLine id="r_1_tl_13" custom="readingOrder {index:12;}">
                 <Coords points="287,1833 1993,1833 1993,1940 287,1940"/>
                 <Baseline points="288,1915 1129,1886 1993,1890"/>
                 <TextEquiv>
-                    <Unicode>disse wort wellend nitt verstanden werden von unserm</Unicode>
+                    <Unicode>dise wort wellend nitt verstanden werden von vnserm</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_2_tl_15" custom="readingOrder {index:14;} atr {basis:llm-B;conf:0.65;}">
+            <TextLine id="r_1_tl_14" custom="readingOrder {index:13;}">
                 <Coords points="308,1919 2133,1919 2133,2021 308,2021"/>
                 <Baseline points="310,1992 1394,1967 1836,1969 2133,1982"/>
                 <TextEquiv>
-                    <Unicode>Sacrament so wir gegend ehr ist am sacrament , under der</Unicode>
+                    <Unicode>Sacrament So wir sagend Christus ist im Sacrament / vnder der</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_2_tl_16" custom="readingOrder {index:15;} atr {basis:llm-A;conf:0.70;}">
+            <TextLine id="r_1_tl_15" custom="readingOrder {index:14;}">
                 <Coords points="310,2005 2127,2005 2127,2103 310,2103"/>
                 <Baseline points="312,2071 1296,2050 2127,2068"/>
                 <TextEquiv>
-                    <Unicode>gstalt wins und broi alsz, wie ungeswesstatt gloubend sin</Unicode>
+                    <Unicode>gstalt wins vnd brots Alß wir vngezwifflett gloubend sin</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_2_tl_17" custom="readingOrder {index:16;} atr {basis:llm-B;conf:0.70;}">
+            <TextLine id="r_1_tl_16" custom="readingOrder {index:15;}">
                 <Coords points="316,2083 2073,2083 2073,2202 316,2202"/>
                 <Baseline points="318,2159 1205,2132 1762,2147 2073,2143"/>
                 <TextEquiv>
-                    <Unicode>fleisch und blutſchin sunderget uff der letsten zeit , im</Unicode>
+                    <Unicode>fleisch vnd bluͦt zesin / Sunder gat vff die lettsten zit / In</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_2_tl_18" custom="readingOrder {index:17;} atr {basis:llm-A;conf:0.65;}">
+            <TextLine id="r_1_tl_17" custom="readingOrder {index:16;}">
                 <Coords points="314,2169 2046,2169 2046,2268 314,2268"/>
                 <Baseline points="316,2241 1215,2217 2046,2237"/>
                 <TextEquiv>
-                    <Unicode>welicher der herrn swarnett es werdend swere kummenuß</Unicode>
+                    <Unicode>welicher derr herr si warnett / es werdend schwere kummernüß</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_2_tl_19" custom="readingOrder {index:18;} atr {basis:llm-A;conf:0.60;}">
+            <TextLine id="r_1_tl_18" custom="readingOrder {index:17;}">
                 <Coords points="314,2254 2133,2254 2133,2361 314,2361"/>
                 <Baseline points="314,2324 1074,2303 1386,2303 2133,2332"/>
                 <TextEquiv>
-                    <Unicode>und nübsal uff ersten, die noch nie stend gsin, von anfang</Unicode>
+                    <Unicode>vnd trübsal vff erstan / die noch nie siend gsin / von anfang</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_2_tl_20" custom="readingOrder {index:19;} atr {basis:llm-B;conf:0.60;}">
+            <TextLine id="r_1_tl_19" custom="readingOrder {index:18;}">
                 <Coords points="304,2336 1947,2336 1947,2442 304,2442"/>
                 <Baseline points="306,2419 475,2415 631,2398 1127,2386 1947,2404"/>
                 <TextEquiv>
-                    <Unicode>verwoben , wie dann der text vor und nach bleiben</Unicode>
+                    <Unicode>der welt / wie dann der texst vor vnd nach klarlich</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_2_tl_21" custom="readingOrder {index:20;} atr {basis:llm-A;conf:0.70;}">
+            <TextLine id="r_1_tl_20" custom="readingOrder {index:19;}">
                 <Coords points="304,2421 2166,2421 2166,2539 304,2539"/>
                 <Baseline points="306,2496 863,2477 1275,2473 2166,2500"/>
                 <TextEquiv>
-                    <Unicode>anzoͤigt, das diser spruch nitt verstanden sol worden, gerett von</Unicode>
+                    <Unicode>anzöugt / das diser Spruch nitt verstanden sol werden / gerett von</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_2_tl_22" custom="readingOrder {index:21;} atr {basis:llm-A;conf:0.70;}">
-                <Coords points="306,2506 1593,2506 1593,2654 306,2654"/>
-                <Baseline points="308,2578 719,2561 1593,2564"/>
+            <TextLine id="r_1_tl_21" custom="readingOrder {index:20;}">
+                <Coords points="306,2506 306,2654 1881,2675 2096,2675 2096,2547 1593,2506"/>
+                <Baseline points="308,2578 719,2561 1593,2564 1885,2596 2096,2605"/>
                 <TextEquiv>
-                    <Unicode>disem sacrament, lob und blyb Christi</Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextLine id="r_2_tl_23" custom="readingOrder {index:22;} atr {basis:llm-A;conf:0.50;}">
-                <Coords points="1881,2547 2096,2547 2096,2675 1881,2675"/>
-                <Baseline points="1885,2596 2096,2605"/>
-                <TextEquiv>
-                    <Unicode>S.</Unicode>
+                    <Unicode>disem Sacrament / libs vnd bluͦts Christi /</Unicode>
                 </TextEquiv>
             </TextLine>
             <TextEquiv>
-                <Unicode>Iv .jetz bi uns nitt sin, mog leplich lassend wer nitt.das dann wir habend ussgerückte gschrifen . Actum 9witt Paulus van Jerüsalen mitt bamaßen werden , und do ernehett dem ihro hatt inn vergēn und glost vorbemel undSo er fiel uff des erlich hört erem stimm zu imprechenden ,gavle, sonder was du recht mich wellicher spruch garvor buͦs, vor er antwurt, ich bin ists den du dieret,erst, ✳ desschend ehristen, wie der herr Jesus vor damittby Peinde was und mittdeßer minder gesessen ist , zuden gerichten gottes suns vatters in, Cornish Paulus auchanzeigen. Item den spruch wort, das so dann ettwas üchwirr sagen, die ist es, soͤlt ist er soͤllend ich nitt glaubendisse wort wellend nitt verstanden werden von unsermSacrament so wir gegend ehr ist am sacrament , under dergstalt wins und broi alsz, wie ungeswesstatt gloubend sinfleisch und blutſchin sunderget uff der letsten zeit , imwelicher der herrn swarnett es werdend swere kummenußund nübsal uff ersten, die noch nie stend gsin, von anfangverwoben , wie dann der text vor und nach bleibenanzoͤigt, das diser spruch nitt verstanden sol worden, gerett vondisem sacrament, lob und blyb ChristiS.</Unicode>
+                <Unicode>ietz nitt bi vns nitt sin mög liplich lassend wir nitt
+nach dann wir habend vßgetruckte gschrifft Actuum 9.
+wie Paulus gan Jerusalem in Damascum wolt / vnd do er
+nahett Damasco hatt inn vmgeben ein glast von himel / vnd
+So er fiel vff das ertrich hört er ein stimm zuͦ im sprechende /
+Saule Saule was durechtest mich / welicher Sprach herr
+wer bistu Aber er antwurt Ich bin Jesus den du durech//
+test / Da sechend Christen wie der herr Jesus vor Damasco
+by Paulo was / vnd nütdester minder gesessen ist / zuͦ
+der gerechten gottes sins vatters Item 1 Cor. 15 Paulus ouch
+anzeigt / Item den Spruch Marc. 13. So dann ettwas üch
+wirt sagen hie ist Christus dört ist er / söllend irs nitt glouben /
+dise wort wellend nitt verstanden werden von vnserm
+Sacrament So wir sagend Christus ist im Sacrament / vnder der
+gstalt wins vnd brots Alß wir vngezwifflett gloubend sin
+fleisch vnd bluͦt zesin / Sunder gat vff die lettsten zit / In
+welicher derr herr si warnett / es werdend schwere kummernüß
+vnd trübsal vff erstan / die noch nie siend gsin / von anfang
+der welt / wie dann der texst vor vnd nach klarlich
+anzöugt / das diser Spruch nitt verstanden sol werden / gerett von
+disem Sacrament / libs vnd bluͦts Christi /</Unicode>
             </TextEquiv>
         </TextRegion>
     </Page>

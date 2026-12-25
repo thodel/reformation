@@ -1,29 +1,26 @@
 # Seite 439
 
-ff dise ach sagen wir allso twurtt /
-das solcher wys / mimand möchtte
-wuͤssen / ab er den dchnan Cristi
-nisse oder nitt/ den wir eifalttige
-nitt mogen wrssen / ob der / der
+Uff dise antwurtt sagen wir allso
+das solcher wyß / niemand moͤchtte
+wuͤssen / ob er den Lychnam Cristi
+nuͤsse oder nitt / dann wir einfalttigen
+nitt mogen wuͤssen / ob der / der
 solche wort spricht / waren glouben
-oinhertzen
-uff Cristub Jesun habt
-oder nitt / dan ich wil nin lieben
-bruͦder allsso fraͤgen / Hast du rechtte
-ungezwyfflyten glouben / uff den lä //
-bardige sin gottes / Cristn Jesun
-Farrer von Sant Galler
-Eo gott wil Ja
-wingli/
-füren uns ein Clinden oder lamen
-har / vnnd sagen mir zuͦ denselben
-blinden, min ersich / Bespice / di
-tein wort Crsti / vnnd Jst darby
-verheissen / das die
-ppostell
-unnd
-Piediger , die vnd andre wunder /
-geeychn tuͦn werd / So hatt er min /
-den glouͦben / vnd das usser wert by //
-andrn / vollstrecke mir / das das
-usser wort heissst oder verheisst /
+vom hertzen / uff Cristum Jesum habe
+oder nitt / dann Ich wil min lieben
+bruͦder allso fragen / hast du rechtten
+ungezwyffloten glouben / uff den laͤ //
+bendigen Sun gottes / Cristum Jesum /
+Pfarrer von Sant Gallen
+Ob gott wil Ja
+Zwingli
+Fuͤren uns ein blinden / oder lamen
+har / vnnd sagen mir zuͦ demselben
+blinden / nun ersich / Respice / diss
+Ist ein wort Cristi / vnnd Ist darby
+verheissen / das die Appostell vnd
+Prediger / die vnd andre wunder //
+zeychen thuͦn werden / So hatt er nun /
+den glouben / vnd das usser wort by //
+einandren / vollstrecke mir / das das
+usser wort heisst oder verheisst /

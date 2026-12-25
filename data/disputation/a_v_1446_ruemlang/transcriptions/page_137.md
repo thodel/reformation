@@ -1,39 +1,35 @@
 # Seite 137
 
-und ob sind mancherlii treffen aber
-es ist ain gott, der er wücker alle
-die im erdenn, der usser weltlicher
-das alle lüpter, wordi noch schingwer
-nepn , mit dann denstbarkeiten ſind
-und
-und nitt hershschaffen, dann der heilgen
-prius spiritus (episcopi 5. worden die
-heid thun, die under üch ist und ufhend.
-mitt geöngett, gendt, als wellen wir
-uss begierd, samentlich gewunnen, sonnderuss
-seinigen gmeind , nitt alß die da ver-
-stand über das verlouwke , gottes
-S.
-und so seßten gebiet, so tuͦnd si doch daz
-eüch des von gottes, da vil in die
-gott im und und durch sy, dann ir seels
-nitt der darnach spiriteller herr, sonder
-der geist, und hier uff vatter, das
-ist aber nit weder uns uffgräffen
-das Christus sich selbs mit ein dienst der
-walt, ✳ das ist er wesenlich und sust
-niemant anders. Der apostel versin
-der welle gepräst, per praecipitatem
-das si erlüchtett sind von dem wort
-bericht, etc. Wa im Christus ein
-min g hopt, er einig lieber, also mag
-ander hopt, der letzt vor¬
-simlich sin, dann er allen. Künig darvor
-alles , so der pfarrer Hans Jogg hatt
-ist uns ander hoͤpt, etc.
-abend gesunden .
-farer, fromm Christi, desß herr Berchtold
-anstür der aͤptissel, zuͦ den torntz
-die erst 12 capittel, woytt der
-15
-S.
+vnd es sind mancherlei krefften Aber
+es ist ein gott / der da würckt aller
+lei in iederman / da verstat mencklicher
+das alle empter / werdi ioch schon gwalt
+genempt / nüt dann dienstbarkeiten sind
+vnd nitt herrschungen / dann der heilig
+petrus Spricht 1 Epist. 5. weiden die
+härd Christi / die vnder üch ist vnd versechend si
+nitt genötigett / sonder selbs willig nitt
+vß begird schantlichs gewinns Sonder vß
+geneigten gemüt / nitt alß die da herr//
+schend über das Erbuolck / gottes
+vnd So si schon gebieten / So tünd Si doch das
+durch das wort gottes / Ja vil me duͦtz
+gott in inen vnd durch sy / dann ir sind
+nitt die da reden spricht der herr Sonder
+der geist mins himelschen vatter darumb
+ist aber nüt wider vns vffbracht
+das Christus sich selbs nent ein liecht der
+welt / das ist er wesenlich / vnd Sust
+niemant anders / Die Apostel Aber sind
+liechter der wellt genempt / per participationem
+das si erlüchtett sind / von dem waren
+liecht Christo / Wie nun Christus ist ein
+einig hopt / ein einig / liecht Also mag
+kein ander hopt ke oder liecht we//
+senlicher sin dann er allein / kürtz daruon
+Alleß So der pfarrer harin zogen hatt /
+zeigt vns kein ander hopt an dann
+Christum Jesum /
+Pfarrer / frommen Christen / Alß herr Berchtold
+anzücht die epistel / zuͦ den Corinth.
+die erst im 12 capittel wie gott der

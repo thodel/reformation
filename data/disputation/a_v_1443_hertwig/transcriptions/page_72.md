@@ -1,51 +1,30 @@
 # Seite 72
 
-Sprich
-Ich mn
-darzuͦ
-Statt
-dabo
-menr
-do
-gewallhabe
-3
-Cristus Matthei auh vor
-Petro geben hab, Er hatt Im si ver //
-Heissen vnnd Johannis am xeten /
-allen Jungern geleistett / So er spricht /
-wenn ir verzuthn e darmm wurde nitt
-ein houpt sin / zubinden unnd zulosen
-Sunder sovil houpter alls Cristus
-bevolchen hatt Johanis am xet
-zuͦ
-binden unnd zulosen, darzu so bedöͤfft
-es der antwurt gar nutt dan der
-korrer selbs ein guͦtte lüttrung
-het
-geben, das
-Petro bevolche
-Cristich
-hatt, die Schlussell, der wort
-Inn
-gottes, vnnd gesatzt zu einem firvau
-es gottliche
-verkunden des
-worttes getles
-von Heren/
-Das lassen wir Jm geben zuͦ /
-Dan, mit dem wort gottes /
-werden die gloubigen versichert
-das inen gott die Suͤnd verigen
-hatt durch
-Cristum, Darum
-Ist gott der allein der die Sund
-verucht die Appostell verkunden
-de
-die verzuchung der Sümd unnd ver
-der Suno / alls diener
-Halttung daen dhein
-darum die sundrer gewallt der
-tthaltung Cristi Hibanlen /
-ust
-Ist, hie ürr"nott, / anndre schrifft /
-zubringen /
+Cristus Matthei am xvjͦ /
+Petro geben hab / Sprich Jch nun darzuͦ Statt dabo non do / Er hatt im si ver //
+heissen / unnd Johannis am xxten /
+Allen Jungern geleistott / So er spricht /
+wenn ir verzuͤchen etc darum wurde / nitt
+ein houpt sin / zuͦbinden unnd zuͦloͤsen
+Sunder sovil hoͤupter alls Cristus
+bevolchen hatt Johannis am xxten zuͦ
+binden unnd zuͦloͤsen / darzuͦ so bedoͤrfft
+es der antwurt gar nuͤtt / dann der
+pfarrer selbs ein guͦtte luttrung
+geben hatt / das Cristus Petro bevolchen
+hatt / dien Schlussell / gewalt des wort
+gottes / unnd Jnn gesatzt zu einem furnaͤmen
+gewallthaber verkunder des sines goͤttlichen worttes gottes /
+das lassen wir Jm von hertzen gern zuͦ /
+dann mit dem wort gottes /
+werden die glouͤbigen versichert
+das Jnen gott die Jr Suͤnd verzigen
+hatt / durch Cristum / darum
+Jst gott der allein der die Sund
+vezucht / die Appostell verkunden
+die verzuͤchung der Suͤnd unnd die ver
+halttung der Suͤnd / alls diener /
+darum hie der dehein sundrer gewallt der
+Statthalttung Cristi hie bevolchen /
+Jst / hie nun Jst nott / anndre schrifft /
+zuͦbringen /

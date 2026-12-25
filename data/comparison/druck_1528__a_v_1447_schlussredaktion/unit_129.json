@@ -8,7 +8,7 @@
       241
     ]
   },
-  "alignment_score": 0.2818,
+  "alignment_score": 0.4294,
   "coarse": {
     "paragraphs": {
       "a": 3,
@@ -24,10 +24,10 @@
   },
   "sentences": {
     "units": 12,
-    "matched": 4,
-    "only_a": 5,
+    "matched": 6,
+    "only_a": 3,
     "only_b": 3,
-    "similarity": 0.4068,
+    "similarity": 0.4755,
     "pairs": [
       {
         "op": "only_a",
@@ -44,14 +44,14 @@
       {
         "op": "only_b",
         "a": null,
-        "b": "peschrailen\nvertonschett / 2\nDas is nin mponug der anzugenhall\nDie wyel uͤwer schlußreden / tringe vff das\nwort gottes / vnnd Ingesprochenn /",
+        "b": "Das ist min meynung der anzugen halb / Die wyel uͤwer schlußreden / tringt vff das\nwort gottes geschriben / vnnd Ingesprochenn /",
         "similarity": 0.0
       },
       {
         "op": "match",
         "a": "verſchloſſen ha\nbend/ nüt hie ynzefüren in diſer Diſputation/ dann ſo in\nBibliſcher gſchrifft begriffen iſt/ meynt ich/ man möchte\nouch probieren vñ bezügẽ/",
-        "b": "vnd aber min\ngcherren Ir dispuotten / halb verschlossen hand\nwi ut hie Inzuͦfuͤren In diser dispucatien / Dan\nso Inn Biblischer gschrifft begriffen ist /",
-        "similarity": 0.3673
+        "b": "vnd aber min\ng. herren Ir Disputation / halb verschlossen hand\nnit nuͤt hie Inzuͦfuͤren In diser Disputation, Dan\nso Inn Biblischer gschrifft begriffen ist /",
+        "similarity": 0.3922
       },
       {
         "op": "only_a",
@@ -60,70 +60,80 @@
         "similarity": 0.0
       },
       {
-        "op": "only_a",
+        "op": "only_b",
+        "a": null,
+        "b": "meint\nich man moͤchte ouch probieren / vnnd bezugen\nEtwas vsß den bruͤchen, In der helgen Christen // lichen kilchen /",
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
         "a": "Zwingy. DIß wort in der ij. Epi. zum Thimotheo iij. cap. Ein yegklich gſchrifft/ wie es dann meyſter Ni=\nclaus gemelder hat/",
-        "b": null,
-        "similarity": 0.0
+        "b": "vnd uͤbungen / So nit geschriben / vnd an vns komen sind\nZwingli\nDisß wort / In der ij Epist: zum thimotheo iij cap:",
+        "similarity": 0.3636
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "meint\nich man moͤchte ouch probieren / vnnd bezuͤgen\nEteas vsß den bruchen In der helgen Chrise // lichen kilchen /",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "vnd vbungen / so nit geschriben / ond an vis kamnensind\nzwingli\nDiss went In. der ij Eyist ein tenohe /ij a\nEin Jegkliche gschrifft wie es dan meiser (i //",
+        "b": "Ein Jegkliche gschrifft wie es dan meister Ni // claus gemeldet hatt / Ist nit recht verthuschet vertuͤtschett / Er hats allso verthuͤschet /",
         "similarity": 0.0
       },
       {
         "op": "match",
         "a": "iſt nit recht vertütſchet. Er\nhats alſo vertütſchet: Ein yegkliche gſchrifft iſt nutzbar\nzü leren/ welches aber der ſinn Pauli genglich nit iſt:",
-        "b": "claus gemeldet hatt / Ist nit recht verthuchet\nEr hats alls verthuschet / ein Jegkliche gschrifft / ist nutzbar zuͦ leren / welches aber der sunme\npanly genzlich nit ist Danenit dem verstand\nmoͤcht man Infuͤren /",
-        "similarity": 0.5614
+        "b": "ein Jegkliche gschrifft / ist nutzbar zuͦ leren / welches aber der sinne\npauly gentzlich nit ist. Dan mit dem verstand\nmoͤcht man Infuͤren /",
+        "similarity": 0.4681
       },
       {
-        "op": "only_a",
+        "op": "match",
         "a": "dañ\nmit dem verſtand möcht man ynfüren/ das ein yede ge=\nſchrifft nutzbar wåre zü lerenn/ welches doch keinen wåg\nmag erlitten werden/",
-        "b": null,
-        "similarity": 0.0
+        "b": "Das ein Jede gschrifft\nnutzbar were zuͦleren / welchs doch keinen weg\nmag erlitten werden / Sonders der Sinne\npauli ist der der /",
+        "similarity": 0.4
       },
       {
         "op": "match",
         "a": "ſonders der ſinn Pauli iſt der/ Ein\nyede gſchrifft die von Gott yngeblaſen iſt. Alſo vermag\nouch der Text: Sie iſt ouch nutzbar zü der leer.",
-        "b": "das ein Jede gschrifft\nmitzbar were zuͦberen / welchs doch keinen wey\nmag erlitten werden / Sonders der Sine\npauli ist der Eun jede gschrifft die von der\ngott Ingeblissen ist /",
-        "similarity": 0.3571
+        "b": "ein Ein Jede gschrifft Die von\ngott Ingeblassen ist / Allso vermag ouch\nDer text /, Die ist ouch nutzbar zuͦ der leer, Hie //",
+        "similarity": 0.6667
       },
       {
         "op": "match",
         "a": "Hieby\nfrommen Chriſten/ merckt üwer lieb/ das der verſtand\nvnser brüder der Predicanten/ noch jmmerdar vffrecht\nſtade",
-        "b": "Allso vermag ouch\nder die ist ouch mlr ri ge / Ey fromen Christen / mlockt vwer hieb da\nder verstand vnser bruͤder der predicanten /",
-        "similarity": 0.3415
+        "b": "by fromen Christen / merckt uͤwer lieb das\nDer verstand / vnser bruͤder der predicanten /",
+        "similarity": 0.5625
       }
     ]
   },
   "fine": {
-    "similarity": 0.4762,
+    "similarity": 0.6103,
     "words": {
       "a": 196,
-      "b": 182
+      "b": 194
     },
     "segments": [
       {
-        "op": "insert",
-        "a": "",
-        "b": "peschrailen vertonschett 2 Das is nin mponug der anzugenhall"
+        "op": "replace",
+        "a": "Die erſt Zwingy Meyster Niclaus was wellend jr mit denen wortẽ allen ynfüren Senger Als",
+        "b": "Das"
       },
       {
         "op": "equal",
-        "a": "Die",
-        "b": "Die"
+        "a": "iſt min",
+        "b": "ist min"
       },
       {
         "op": "replace",
-        "a": "erſt Zwingy Meyster Niclaus was wellend jr mit denen wortẽ allen ynfüren Senger Als iſt min meinung der anzügen halb Diewyl üwer",
-        "b": "wyel u wer"
+        "a": "meinung",
+        "b": "meynung"
+      },
+      {
+        "op": "equal",
+        "a": "der anzügen halb",
+        "b": "der anzugen halb"
+      },
+      {
+        "op": "replace",
+        "a": "Diewyl üwer",
+        "b": "Die wyel u wer"
       },
       {
         "op": "equal",
@@ -133,7 +143,7 @@
       {
         "op": "replace",
         "a": "tringer",
-        "b": "tringe"
+        "b": "tringt"
       },
       {
         "op": "equal",
@@ -142,38 +152,28 @@
       },
       {
         "op": "replace",
-        "a": "Got tes geſchriben vnd vngeſprochen",
-        "b": "gottes vnnd Ingesprochenn"
+        "a": "Got tes",
+        "b": "gottes"
       },
       {
         "op": "equal",
-        "a": "vñ aber min",
-        "b": "vnd aber min"
+        "a": "geſchriben",
+        "b": "geschriben"
       },
       {
         "op": "replace",
-        "a": "G Herrẽ",
-        "b": "gcherren"
+        "a": "vnd vngeſprochen",
+        "b": "vnnd Ingesprochenn"
       },
       {
         "op": "equal",
-        "a": "jr",
-        "b": "Ir"
-      },
-      {
-        "op": "replace",
-        "a": "Diſputation",
-        "b": "dispuotten"
-      },
-      {
-        "op": "equal",
-        "a": "halb verſchloſſen",
-        "b": "halb verschlossen"
+        "a": "vñ aber min G Herrẽ jr Diſputation halb verſchloſſen",
+        "b": "vnd aber min g herren Ir Disputation halb verschlossen"
       },
       {
         "op": "replace",
         "a": "ha bend nüt",
-        "b": "hand wi ut"
+        "b": "hand nit nu t"
       },
       {
         "op": "equal",
@@ -187,13 +187,13 @@
       },
       {
         "op": "equal",
-        "a": "in diſer",
-        "b": "In diser"
+        "a": "in diſer Diſputation",
+        "b": "In diser Disputation"
       },
       {
         "op": "replace",
-        "a": "Diſputation dann",
-        "b": "dispucatien Dan"
+        "a": "dann",
+        "b": "Dan"
       },
       {
         "op": "equal",
@@ -232,58 +232,98 @@
       },
       {
         "op": "replace",
-        "a": "vñ bezügẽ etwas vß",
-        "b": "vnnd bezu gen Eteas vsß"
+        "a": "vñ",
+        "b": "vnnd"
       },
       {
         "op": "equal",
-        "a": "den brüchen in der",
-        "b": "den bruchen In der"
+        "a": "bezügẽ etwas",
+        "b": "bezugen Etwas"
+      },
+      {
+        "op": "replace",
+        "a": "vß",
+        "b": "vsß"
+      },
+      {
+        "op": "equal",
+        "a": "den",
+        "b": "den"
+      },
+      {
+        "op": "replace",
+        "a": "brüchen",
+        "b": "bru chen"
+      },
+      {
+        "op": "equal",
+        "a": "in der",
+        "b": "In der"
       },
       {
         "op": "replace",
         "a": "heiligen Chriſtẽlichen",
-        "b": "helgen Chrise lichen"
+        "b": "helgen Christen lichen"
       },
       {
         "op": "equal",
-        "a": "Kilchen vnd übungen ſo nit",
-        "b": "kilchen vnd vbungen so nit"
+        "a": "Kilchen vnd",
+        "b": "kilchen vnd"
       },
       {
         "op": "replace",
-        "a": "ge ſchriben vnd",
-        "b": "geschriben ond"
+        "a": "übungen",
+        "b": "u bungen"
       },
       {
         "op": "equal",
-        "a": "an",
-        "b": "an"
+        "a": "ſo nit",
+        "b": "So nit"
       },
       {
         "op": "replace",
-        "a": "vns kommen ſind Zwingy DIß wort",
-        "b": "vis kamnensind zwingli Diss went"
+        "a": "ge ſchriben",
+        "b": "geschriben"
       },
       {
         "op": "equal",
-        "a": "in der ij",
-        "b": "In der ij"
+        "a": "vnd an vns",
+        "b": "vnd an vns"
       },
       {
         "op": "replace",
-        "a": "Epi zum Thimotheo iij cap",
-        "b": "Eyist"
+        "a": "kommen",
+        "b": "komen"
       },
       {
         "op": "equal",
-        "a": "Ein",
-        "b": "ein"
+        "a": "ſind",
+        "b": "sind"
+      },
+      {
+        "op": "replace",
+        "a": "Zwingy DIß",
+        "b": "Zwingli Disß"
+      },
+      {
+        "op": "equal",
+        "a": "wort in der ij",
+        "b": "wort In der ij"
+      },
+      {
+        "op": "replace",
+        "a": "Epi",
+        "b": "Epist"
+      },
+      {
+        "op": "equal",
+        "a": "zum Thimotheo iij cap Ein",
+        "b": "zum thimotheo iij cap Ein"
       },
       {
         "op": "replace",
         "a": "yegklich",
-        "b": "tenohe ij a Ein Jegkliche"
+        "b": "Jegkliche"
       },
       {
         "op": "equal",
@@ -292,13 +332,13 @@
       },
       {
         "op": "replace",
-        "a": "dann meyſter Ni",
-        "b": "dan meiser i"
+        "a": "dann meyſter",
+        "b": "dan meister"
       },
       {
         "op": "equal",
-        "a": "claus",
-        "b": "claus"
+        "a": "Ni claus",
+        "b": "Ni claus"
       },
       {
         "op": "replace",
@@ -313,7 +353,7 @@
       {
         "op": "replace",
         "a": "vertütſchet",
-        "b": "verthuchet"
+        "b": "verthuschet vertu tschett"
       },
       {
         "op": "equal",
@@ -323,7 +363,7 @@
       {
         "op": "replace",
         "a": "alſo vertütſchet",
-        "b": "alls verthuschet"
+        "b": "allso verthu schet"
       },
       {
         "op": "equal",
@@ -343,22 +383,12 @@
       {
         "op": "replace",
         "a": "ſinn Pauli genglich",
-        "b": "sunme panly genzlich"
+        "b": "sinne pauly gentzlich"
       },
       {
         "op": "equal",
-        "a": "nit iſt",
-        "b": "nit ist"
-      },
-      {
-        "op": "replace",
-        "a": "dan mit",
-        "b": "Danenit"
-      },
-      {
-        "op": "equal",
-        "a": "dem verſtand",
-        "b": "dem verstand"
+        "a": "nit iſt dan mit dem verſtand",
+        "b": "nit ist Dan mit dem verstand"
       },
       {
         "op": "replace",
@@ -378,12 +408,22 @@
       {
         "op": "equal",
         "a": "das ein",
-        "b": "das ein"
+        "b": "Das ein"
       },
       {
         "op": "replace",
-        "a": "yede ge ſchrifft nutzbar wåre",
-        "b": "Jede gschrifft mitzbar were"
+        "a": "yede ge ſchrifft",
+        "b": "Jede gschrifft"
+      },
+      {
+        "op": "equal",
+        "a": "nutzbar",
+        "b": "nutzbar"
+      },
+      {
+        "op": "replace",
+        "a": "wåre",
+        "b": "were"
       },
       {
         "op": "equal",
@@ -393,7 +433,7 @@
       {
         "op": "replace",
         "a": "lerenn welches",
-        "b": "beren welchs"
+        "b": "leren welchs"
       },
       {
         "op": "equal",
@@ -403,7 +443,7 @@
       {
         "op": "replace",
         "a": "wåg",
-        "b": "wey"
+        "b": "weg"
       },
       {
         "op": "equal",
@@ -413,22 +453,12 @@
       {
         "op": "replace",
         "a": "ſinn",
-        "b": "Sine"
+        "b": "Sinne"
       },
       {
         "op": "equal",
         "a": "Pauli iſt der",
         "b": "pauli ist der"
-      },
-      {
-        "op": "replace",
-        "a": "Ein yede",
-        "b": "Eun jede"
-      },
-      {
-        "op": "equal",
-        "a": "gſchrifft die von",
-        "b": "gschrifft die von"
       },
       {
         "op": "insert",
@@ -437,13 +467,23 @@
       },
       {
         "op": "equal",
-        "a": "Gott",
-        "b": "gott"
+        "a": "Ein",
+        "b": "ein"
+      },
+      {
+        "op": "replace",
+        "a": "yede",
+        "b": "Ein Jede"
+      },
+      {
+        "op": "equal",
+        "a": "gſchrifft die von Gott",
+        "b": "gschrifft Die von gott"
       },
       {
         "op": "replace",
         "a": "yngeblaſen",
-        "b": "Ingeblissen"
+        "b": "Ingeblassen"
       },
       {
         "op": "equal",
@@ -457,48 +497,38 @@
       },
       {
         "op": "equal",
-        "a": "vermag ouch der",
-        "b": "vermag ouch der"
+        "a": "vermag ouch der Text",
+        "b": "vermag ouch Der text"
       },
       {
         "op": "replace",
-        "a": "Text Sie",
-        "b": "die"
+        "a": "Sie",
+        "b": "Die"
       },
       {
         "op": "equal",
-        "a": "iſt ouch",
-        "b": "ist ouch"
+        "a": "iſt ouch nutzbar zü der leer",
+        "b": "ist ouch nutzbar zu der leer"
       },
       {
         "op": "replace",
-        "a": "nutzbar zü der leer Hieby frommen",
-        "b": "mlr ri ge Ey fromen"
+        "a": "Hieby frommen",
+        "b": "Hie by fromen"
       },
       {
         "op": "equal",
-        "a": "Chriſten",
-        "b": "Christen"
+        "a": "Chriſten merckt",
+        "b": "Christen merckt"
       },
       {
         "op": "replace",
-        "a": "merckt",
-        "b": "mlockt"
-      },
-      {
-        "op": "equal",
         "a": "üwer",
-        "b": "vwer"
-      },
-      {
-        "op": "replace",
-        "a": "lieb das",
-        "b": "hieb da"
+        "b": "u wer"
       },
       {
         "op": "equal",
-        "a": "der verſtand vnser",
-        "b": "der verstand vnser"
+        "a": "lieb das der verſtand vnser",
+        "b": "lieb das Der verstand vnser"
       },
       {
         "op": "replace",
@@ -516,7 +546,7 @@
         "b": ""
       }
     ],
-    "ops": 41,
+    "ops": 44,
     "truncated": false
   }
 }

@@ -8,7 +8,7 @@
       189
     ]
   },
-  "alignment_score": 0.1195,
+  "alignment_score": 0.2927,
   "coarse": {
     "paragraphs": {
       "a": 3,
@@ -24,28 +24,28 @@
   },
   "sentences": {
     "units": 16,
-    "matched": 3,
-    "only_a": 9,
+    "matched": 5,
+    "only_a": 7,
     "only_b": 4,
-    "similarity": 0.3903,
+    "similarity": 0.5105,
     "pairs": [
       {
         "op": "match",
         "a": "Capi. selbs redt. Darumb schlüßt der pfarrer noch nit\nanders / weder das vorgnügßam im verantwurtet ist / andre geschrifft bring er harfür /",
-        "b": "Bir\nDiae ampt der Diegerkan wot penelis zm\nEpheseen iiii cap: selbs redt / Darumb schlis\nDer psorrer / noch ni anders weder das vor\ngnigsam Im veranwurtet /",
-        "similarity": 0.383
+        "b": "Das ampt der Dienstbarkeit wie paulus zum\nEphesern iiii cap: selbs redt / Darumb schlußt\nder pfarrer / noch nit anders / weder Das vor\ngnuͦgsam Im verantwurtet /",
+        "similarity": 0.5532
       },
       {
-        "op": "only_a",
+        "op": "match",
         "a": "die zum houpt diene / dann so sin verstand bestünde / so wurden so vil höupter\nals vil Bischoff / ja in einer Kilchen /",
-        "b": null,
-        "similarity": 0.0
+        "b": "ist, Andre gschrifft\nbring er harfur / Die zum houpt dienent / Dan\nso sin verstand / gestuͤnde / so wurden so vill hoͤupter\nso als vill Bischoff /",
+        "similarity": 0.4681
       },
       {
-        "op": "only_a",
+        "op": "match",
         "a": "dann Paulus in sine\nanzognen spruch / zů den hirten in Epheso deren vil wa=\nren / sollichs wort geredt hatt. Pfarrer von Appenzell.",
-        "b": null,
-        "similarity": 0.0
+        "b": "so In einer kilchen, Dan paulus\nIn sinem anzognen spruch / zuͦ dem hirten In Epheso\ndern vill waren / soͤllichs wort geredt hatt /",
+        "similarity": 0.4889
       },
       {
         "op": "only_a",
@@ -62,32 +62,32 @@
       {
         "op": "only_b",
         "a": null,
-        "b": "ist / ndes gshachn\nbrug er harfu / die zuͦm haupt dienet / den\nsin versend gestunde / so wuͤrden so vilheien\ndill is so n eier kilchen Dan pa\nIn sinem ancenen spruch zu dem heiren In lieh\ndern vil waren /",
+        "b": "Pfarrer von Appentzell // Fromen Christen / Alls her Berch // told anzoͤigt / Das kein annderer gewallt sy dan\nChristi / oder gotes /",
         "similarity": 0.0
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "sollichs wort geredt hatt // farer von Appenczer / Abls cher Berch\nwinren Christn\ntoed anseigt Das vem annderer geloalt sy dan\nChrst oder gas is ich im geser Jnn/",
+        "b": "Hab ich Im gester Inn\nder ersten beschlußred / gnuͦgsamlichen bescheid\ngeben / wan echt bescheid will hellffen / Ich wel // lichem Ich Ime /",
         "similarity": 0.0
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "der eisten beschlusnd gnugsamlichen beschan / geben / wan echt bescheid wier helffen / Jchi le // luhtem Ith Ine gnuͦssamlich / clareig anzaͤigt /",
+        "b": "gnuͦgsamlich / clarlich anzoͤigt\nhab / den gewallt des allmechtigen / gots / sin\ngewallt / sin barmhertzigkeit / sin glory vnd Eer / niemand vff ertrich geben /",
         "similarity": 0.0
       },
       {
         "op": "match",
         "a": "sin gewalt / sin barmherzi\nkeit sin glori vñ Eer niemand vff ertrich geben / noch im\nhimel / vnd soll ouch dhein mensch nit reden (ob gott wil)\ndas keyner vff diser parthy /",
-        "b": "hab / den gewallt Des allmechtigen / gote / sin\ngewallt / sin barnchertzigkeu / sin glony vnd eer / iemad ug ertris geden vo hin hinel d\nsoll ouch dhein moͤnsch nit reden /",
-        "similarity": 0.3333
+        "b": "noch Im himell / vnd\nsoll ouch dhein moͤnsch nit reden (ob gott will /)\nDas keiner vff diser parthy / vnnd ichs Darfur\nhab /",
+        "similarity": 0.5185
       },
       {
         "op": "match",
         "a": "vnd ichs darfür hab nie ge=\nredt / hab jme darnach anzeygt / einen verordnetē gwalt / den er geben hat sinen vsserwelten lieben jüüngeren /",
-        "b": "ob gott wel // a e\nhab / nie geredt has / Iune Darnach anzeͤigt einen\nverordneten gwallt / den er geben hat sinen vsser /",
-        "similarity": 0.4545
+        "b": "nie geredt hab / Ime darnach anzoͤigt / einen\nverordnoten gwallt / den er geben hat sinen vsser // wellten lieben / Jungern / vnd /",
+        "similarity": 0.5238
       },
       {
         "op": "only_a",
@@ -122,242 +122,202 @@
       {
         "op": "only_b",
         "a": null,
-        "b": "wellten lieben / Jungern / vnd / so er den gem\nvorhin / gnuͦgsamlich anzaygt / bestat hatt / wa",
+        "b": "so er den gwalt\nvorhin / gnuͦgsamlich anzoͤigt / bestaͤt hatt, will",
         "similarity": 0.0
       }
     ]
   },
   "fine": {
-    "similarity": 0.2993,
+    "similarity": 0.4737,
     "words": {
       "a": 260,
-      "b": 181
+      "b": 196
     },
     "segments": [
       {
         "op": "replace",
         "a": "Capi",
-        "b": "Bir Diae ampt der Diegerkan wot penelis zm Epheseen iiii cap"
+        "b": "Das ampt der Dienstbarkeit wie paulus zum Ephesern iiii cap"
       },
       {
         "op": "equal",
-        "a": "selbs redt Darumb",
-        "b": "selbs redt Darumb"
-      },
-      {
-        "op": "replace",
-        "a": "schlüßt",
-        "b": "schlis"
-      },
-      {
-        "op": "equal",
-        "a": "der",
-        "b": "Der"
-      },
-      {
-        "op": "replace",
-        "a": "pfarrer",
-        "b": "psorrer"
-      },
-      {
-        "op": "equal",
-        "a": "noch",
-        "b": "noch"
-      },
-      {
-        "op": "replace",
-        "a": "nit",
-        "b": "ni"
-      },
-      {
-        "op": "equal",
-        "a": "anders weder das",
-        "b": "anders weder das"
+        "a": "selbs redt Darumb schlüßt der pfarrer noch nit anders weder das",
+        "b": "selbs redt Darumb schlußt der pfarrer noch nit anders weder Das"
       },
       {
         "op": "replace",
         "a": "vorgnügßam",
-        "b": "vor gnigsam"
+        "b": "vor gnu gsam"
       },
       {
         "op": "equal",
-        "a": "im",
-        "b": "Im"
+        "a": "im verantwurtet ist andre",
+        "b": "Im verantwurtet ist Andre"
       },
       {
         "op": "replace",
-        "a": "verantwurtet",
-        "b": "veranwurtet"
+        "a": "geschrifft",
+        "b": "gschrifft"
       },
       {
         "op": "equal",
-        "a": "ist",
-        "b": "ist"
+        "a": "bring er harfür die zum houpt",
+        "b": "bring er harfur Die zum houpt"
       },
       {
         "op": "replace",
-        "a": "andre geschrifft bring",
-        "b": "ndes gshachn brug"
+        "a": "diene dann",
+        "b": "dienent Dan"
       },
       {
         "op": "equal",
-        "a": "er",
-        "b": "er"
+        "a": "so sin verstand",
+        "b": "so sin verstand"
       },
       {
         "op": "replace",
-        "a": "harfür",
-        "b": "harfu"
+        "a": "bestünde",
+        "b": "gestu nde"
       },
       {
         "op": "equal",
-        "a": "die",
-        "b": "die"
+        "a": "so wurden so",
+        "b": "so wurden so"
       },
       {
         "op": "replace",
-        "a": "zum houpt diene dann",
-        "b": "zu m haupt dienet den sin versend gestunde"
+        "a": "vil höupter",
+        "b": "vill ho upter so"
       },
       {
         "op": "equal",
-        "a": "so",
-        "b": "so"
+        "a": "als",
+        "b": "als"
       },
       {
         "op": "replace",
-        "a": "sin verstand bestünde",
-        "b": "wu rden"
-      },
-      {
-        "op": "equal",
-        "a": "so",
-        "b": "so"
-      },
-      {
-        "op": "replace",
-        "a": "wurden",
-        "b": "vilheien dill is"
-      },
-      {
-        "op": "equal",
-        "a": "so",
-        "b": "so"
-      },
-      {
-        "op": "replace",
-        "a": "vil höupter als vil Bischoff ja",
-        "b": "n eier kilchen Dan pa"
-      },
-      {
-        "op": "equal",
-        "a": "in",
-        "b": "In"
-      },
-      {
-        "op": "replace",
-        "a": "einer Kilchen dann Paulus in sine anzognen",
-        "b": "sinem ancenen"
-      },
-      {
-        "op": "equal",
-        "a": "spruch zů",
-        "b": "spruch zu"
-      },
-      {
-        "op": "replace",
-        "a": "den hirten",
-        "b": "dem heiren"
-      },
-      {
-        "op": "equal",
-        "a": "in",
-        "b": "In"
-      },
-      {
-        "op": "replace",
-        "a": "Epheso deren",
-        "b": "lieh dern"
-      },
-      {
-        "op": "equal",
         "a": "vil",
-        "b": "vil"
-      },
-      {
-        "op": "replace",
-        "a": "wa ren",
-        "b": "waren"
+        "b": "vill"
       },
       {
         "op": "equal",
-        "a": "sollichs wort geredt hatt",
-        "b": "sollichs wort geredt hatt"
+        "a": "Bischoff",
+        "b": "Bischoff"
       },
       {
         "op": "replace",
-        "a": "Pfarrer",
-        "b": "farer"
+        "a": "ja",
+        "b": "so"
       },
       {
         "op": "equal",
-        "a": "von",
-        "b": "von"
+        "a": "in einer Kilchen",
+        "b": "In einer kilchen"
       },
       {
         "op": "replace",
-        "a": "Appenzell K ommen Christen als herr Berchtold anzeygt dz kein anderer gewalt",
-        "b": "Appenczer Abls cher Berch winren Christn toed anseigt Das vem annderer geloalt"
+        "a": "dann",
+        "b": "Dan"
       },
       {
         "op": "equal",
-        "a": "sy dan",
-        "b": "sy dan"
+        "a": "Paulus in",
+        "b": "paulus In"
       },
       {
         "op": "replace",
-        "a": "Christi",
-        "b": "Chrst"
+        "a": "sine",
+        "b": "sinem"
       },
       {
         "op": "equal",
-        "a": "oder",
-        "b": "oder"
+        "a": "anzognen spruch zů",
+        "b": "anzognen spruch zu"
       },
       {
         "op": "replace",
-        "a": "got tes hab",
-        "b": "gas is"
+        "a": "den",
+        "b": "dem"
       },
       {
         "op": "equal",
-        "a": "ich im",
-        "b": "ich im"
+        "a": "hirten in Epheso",
+        "b": "hirten In Epheso"
       },
       {
         "op": "replace",
-        "a": "gester in",
-        "b": "geser Jnn"
+        "a": "deren vil wa ren sollichs",
+        "b": "dern vill waren so llichs"
       },
       {
         "op": "equal",
-        "a": "der",
-        "b": "der"
+        "a": "wort geredt hatt Pfarrer von",
+        "b": "wort geredt hatt Pfarrer von"
       },
       {
         "op": "replace",
-        "a": "ersten beschlußred",
-        "b": "eisten beschlusnd"
+        "a": "Appenzell K ommen",
+        "b": "Appentzell Fromen"
       },
       {
         "op": "equal",
+        "a": "Christen",
+        "b": "Christen"
+      },
+      {
+        "op": "replace",
+        "a": "als herr Berchtold anzeygt dz",
+        "b": "Alls her Berch told anzo igt Das"
+      },
+      {
+        "op": "equal",
+        "a": "kein",
+        "b": "kein"
+      },
+      {
+        "op": "replace",
+        "a": "anderer gewalt",
+        "b": "annderer gewallt"
+      },
+      {
+        "op": "equal",
+        "a": "sy dan Christi oder",
+        "b": "sy dan Christi oder"
+      },
+      {
+        "op": "replace",
+        "a": "got tes",
+        "b": "gotes"
+      },
+      {
+        "op": "equal",
+        "a": "hab ich im gester",
+        "b": "Hab ich Im gester"
+      },
+      {
+        "op": "replace",
+        "a": "in",
+        "b": "Inn"
+      },
+      {
+        "op": "equal",
+        "a": "der ersten beschlußred",
+        "b": "der ersten beschlußred"
+      },
+      {
+        "op": "replace",
         "a": "gnůgsamlichē",
-        "b": "gnugsamlichen"
+        "b": "gnu gsamlichen"
+      },
+      {
+        "op": "equal",
+        "a": "bescheid",
+        "b": "bescheid"
       },
       {
         "op": "replace",
-        "a": "bescheid gebe wen",
-        "b": "beschan geben wan"
+        "a": "gebe wen",
+        "b": "geben wan"
       },
       {
         "op": "equal",
@@ -366,8 +326,18 @@
       },
       {
         "op": "replace",
-        "a": "wilhelffen in welche ich im gnůgsamlich Elärlich anzeygt",
-        "b": "wier helffen Jchi le luhtem Ith Ine gnu ssamlich clareig anza igt"
+        "a": "wilhelffen in welche",
+        "b": "will hellffen"
+      },
+      {
+        "op": "equal",
+        "a": "ich",
+        "b": "Ich"
+      },
+      {
+        "op": "replace",
+        "a": "im gnůgsamlich Elärlich anzeygt",
+        "b": "wel lichem Ich Ime gnu gsamlich clarlich anzo igt"
       },
       {
         "op": "equal",
@@ -382,12 +352,12 @@
       {
         "op": "equal",
         "a": "des",
-        "b": "Des"
+        "b": "des"
       },
       {
         "op": "replace",
         "a": "almechtigē gotts",
-        "b": "allmechtigen gote"
+        "b": "allmechtigen gots"
       },
       {
         "op": "equal",
@@ -407,7 +377,7 @@
       {
         "op": "replace",
         "a": "barmherzi keit",
-        "b": "barnchertzigkeu"
+        "b": "barmhertzigkeit"
       },
       {
         "op": "equal",
@@ -417,22 +387,22 @@
       {
         "op": "replace",
         "a": "glori",
-        "b": "glony"
+        "b": "glory"
       },
       {
         "op": "equal",
-        "a": "vñ Eer",
-        "b": "vnd eer"
+        "a": "vñ Eer niemand vff ertrich geben noch im",
+        "b": "vnd Eer niemand vff ertrich geben noch Im"
       },
       {
         "op": "replace",
-        "a": "niemand vff ertrich geben noch im himel vnd",
-        "b": "iemad ug ertris geden vo hin hinel d"
+        "a": "himel",
+        "b": "himell"
       },
       {
         "op": "equal",
-        "a": "soll ouch dhein",
-        "b": "soll ouch dhein"
+        "a": "vnd soll ouch dhein",
+        "b": "vnd soll ouch dhein"
       },
       {
         "op": "replace",
@@ -446,38 +416,58 @@
       },
       {
         "op": "replace",
-        "a": "wil das keyner vff diser parthy vnd ichs darfür",
-        "b": "wel a e"
+        "a": "wil",
+        "b": "will"
       },
       {
         "op": "equal",
-        "a": "hab nie",
-        "b": "hab nie"
+        "a": "das",
+        "b": "Das"
       },
       {
         "op": "replace",
-        "a": "ge redt hab jme",
-        "b": "geredt has Iune"
+        "a": "keyner",
+        "b": "keiner"
       },
       {
         "op": "equal",
-        "a": "darnach",
-        "b": "Darnach"
+        "a": "vff diser parthy",
+        "b": "vff diser parthy"
+      },
+      {
+        "op": "replace",
+        "a": "vnd",
+        "b": "vnnd"
+      },
+      {
+        "op": "equal",
+        "a": "ichs darfür hab nie",
+        "b": "ichs Darfur hab nie"
+      },
+      {
+        "op": "replace",
+        "a": "ge redt",
+        "b": "geredt"
+      },
+      {
+        "op": "equal",
+        "a": "hab jme darnach",
+        "b": "hab Ime darnach"
       },
       {
         "op": "replace",
         "a": "anzeygt",
-        "b": "anze igt"
+        "b": "anzo igt"
       },
       {
         "op": "equal",
-        "a": "einen verordnetē",
-        "b": "einen verordneten"
+        "a": "einen",
+        "b": "einen"
       },
       {
         "op": "replace",
-        "a": "gwalt",
-        "b": "gwallt"
+        "a": "verordnetē gwalt",
+        "b": "verordnoten gwallt"
       },
       {
         "op": "equal",
@@ -507,7 +497,7 @@
       {
         "op": "replace",
         "a": "gewalt",
-        "b": "gem"
+        "b": "gwalt"
       },
       {
         "op": "equal",
@@ -517,7 +507,7 @@
       {
         "op": "replace",
         "a": "gnůgsamlich anzeigt beßtät hat wil er mit ein beuelch daruß machen das sy aber eyn ge walt gehan vnd ein vnderscheid",
-        "b": "gnu gsamlich anzaygt bestat"
+        "b": "gnu gsamlich anzo igt besta t"
       },
       {
         "op": "equal",
@@ -527,10 +517,10 @@
       {
         "op": "replace",
         "a": "so vermerckend den heyligen Euangelistē als mich gesendt hat min him melscher vatter also send ich üch ouch Jtem vß der de claration so ich vor dar thon hab wie er gesetzt hab zů regieren sin göttliche Kilchen wie es dan anzeygt hatt der vorderig spruch etlich hirrt etlich leerer ꝛc Jn wel lichem klärlich anzeyget wirt eyn empfolchner gewalt vnd das ein ander ding ist hirten vnd leeren Berchtoldus",
-        "b": "wa"
+        "b": "will"
       }
     ],
-    "ops": 40,
+    "ops": 39,
     "truncated": false
   }
 }

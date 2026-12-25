@@ -1,34 +1,32 @@
 # Seite 333
 
-wings di alle von unser werbsicher werend
-disai, das alles ze besteken uss gottes wuͦrden
-bestetts, und nitt usß kraft, och gelaßtatter
-1
-usserlebnn von darumb solle ihre mittels
-instument gegen werd, dehein si gott wol
-verstand , wie das nitt , das si vollüngende
-instument siend, sonder das lerwolt si siend von
-Sinnoch buchstaben , allein der göttlichen wetter anzigen ) ,
-Wir habend imm actum 19. also Es warind
-Sontag den
-ettlich summen. Es tuͦch eß, obyß priesters, die
-werend gebir. Der understuͦndhertz, bi dem
-man deß herrn Jesu Sebastian, der von
-der boͤsen geist besetzt werden, und sy werden, wie
-beschwerd , uff bis dahin des paulis predictt .
-also, das dann der boͤs geist uss und beschechen
-antwurt ich k. Jesu, ob k. Paulum.
-Wor sind aber 32 und fiel der mensch in se
-den, so den boͤs geist was und begwaltiget, die
-und ward sterck wort, so also des
-nackung und praemur usß der hieß anrömmen.
-beriset, etc. komen keyß, wiewol das yster
-von vermögen , dan das zwar nitt zu das
-So was ist gsetzen, wie gott zuͦ Bernn gott
-hab ist nun die gott , do hab und diewon
-verhoren, zuͦbrachen, mitt er gott mitt allen
-gätern. Sagend wir, das das angsächst
-das sich gott lechman, fründlich und zuͦ
-warter ergeb und getan hat, das ist siner
-gach guͦt und magenn gewesen, dz under
-kein usser von der mitt im rechte , samen
+Zwingli Alle wort vnser widersecher dienend
+dahär / das alleß so beschicht vß gottes würckung
+bescheche / vnd nitt vß krafft oder gsellschafft deß
+vsserlichen worts Darumb so die vsern wort mittel oder
+instrument gnempt werden / dessin so gott wil /
+verstand wir das nitt / das si volbringende
+instrument siend sonder das die wort si siend von
+stimm oder buͦchstaben / allein den göttlichen willen anzeigen /
+Wir habend in actis: 19 also Es warend
+ettlich sün Jephe Sceus / eins Juden / einß obristen priesters dero
+warend siben / die vnderstuͦnden sich / bi dem
+namen deß herren Jesu / ze beschweren die / von
+den bösen geisten beseßen warend vnd sprachend wir
+beschwerend üch bi Jesu den paulus prediett /
+Also gab inen der böß geist vß einem beseßnen
+antwürt ich kenn Jesum / ich kenn paulum
+Wer sind aber ir vnd fiel der mentsch in si
+in dem der böß geist was vnd begwaltigett si
+vnd ward stercker weder si also das si /
+nackend vnd verwunt vß dem huß entrunnen
+hie sicht man frommen / kristen / wie vil das vsser
+wort vermög / da das inner nitt ist / Das
+demnach ist anzeigen wie gott zuͦ Abraam gerett
+hab ich bin din gott / Do habind die wort /
+abrahamen / zuͦbracht / mitt a gott mitt allen sinen
+gütern / Sagend wir das das ein gsüch ist
+das sich gott Abrahamen / früntlich vnd zuͦ ein
+vatter ergeben vnd gmacht hatt / Das ist siner
+gnaden güte / vnd erwegnuß gewesen / ee vnd er
+kein vsser wort ie mitt im redte / Dann es

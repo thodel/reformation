@@ -1,0 +1,260 @@
+{
+  "unit": 40,
+  "pages": {
+    "druck_1528": [
+      76
+    ],
+    "a_v_1445_schoeni": [
+      125
+    ]
+  },
+  "alignment_score": 0.3617,
+  "coarse": {
+    "paragraphs": {
+      "a": 1,
+      "b": 1
+    },
+    "counts": {
+      "equal": 0,
+      "replace": 1,
+      "delete": 0,
+      "insert": 0
+    },
+    "similarity": 0.0
+  },
+  "sentences": {
+    "units": 5,
+    "matched": 3,
+    "only_a": 1,
+    "only_b": 1,
+    "similarity": 0.456,
+    "pairs": [
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "In handlen zgloubens vnsträfflich sol\nsin vnd nit mögen Irren / Bucer\nIr Cristen wir haben ein handell das\nwortt gots belangen /",
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "vnd gib antwurt erstlich des spruchs halbē/ der geystlich\nricht alles/zc. Diewyl wir wüssen das vnser widerpart/ das vrteilen dahin zühen wil/",
+        "b": "gegen min h Doctor\nze gegen darumb wil Ich Im yetzund ant\nwurt geben / vnd damit die sach\nkürtzer werd wil Ich dz widerbringen\nder Red des Doctors lassen anstan\nvnd gib antwurt erstlich des Spruchs halben\nder geistlich richt alles /",
+        "similarity": 0.3125
+      },
+      {
+        "op": "match",
+        "a": "das ein gmein Concilium\nmacht hab/ etwas nebend der geschrifft anzenemen/ hab\nouch erstlich der schrifft / Das ansehen geben / so ist Billich\ngeantwurt worden/",
+        "b": "diewil / wir\nwüssen dz vnsere widerparth das\nvrteil dahin ziehen wil / das Ein\ngmein Concilium macht hab ettwas\nneben der gschrifft anzenemen hab ouch\nerstlich der gschrifft das ansehen geben /",
+        "similarity": 0.5556
+      },
+      {
+        "op": "match",
+        "a": "das der geystlich die geschrifft nit ze=\nrichten hab/ das ist sins geuallens die geschrifft anzenem\nmen oder zeuerwerffen/ sonder er hats allein müssen an=\nnemen/",
+        "b": "so Ist billich geantwurt werden dz\ndz der geistlich die gschrifft nit zuͦ richten\nhab / dz Ist Sins geuallens / die\nSchrifft anzenemen oder zeuerwerffen\nsonder er hats allein müssen annemen das\nEr eben durch den geist Sin erkantnis",
+        "similarity": 0.5
+      },
+      {
+        "op": "only_a",
+        "a": "dann er åben durch den geyst sin erkantnus hatt/ durch welchen die Bibel vns geben ist / so aber min herr\nDoctor das vrteylen verston will / wie es ouch Paulus",
+        "b": null,
+        "similarity": 0.0
+      }
+    ]
+  },
+  "fine": {
+    "similarity": 0.4655,
+    "words": {
+      "a": 102,
+      "b": 130
+    },
+    "segments": [
+      {
+        "op": "insert",
+        "a": "",
+        "b": "In handlen zgloubens vnsträfflich sol sin vnd nit mögen Irren Bucer Ir Cristen wir haben ein handell das wortt gots belangen gegen min h Doctor ze gegen darumb wil Ich Im yetzund ant wurt geben vnd damit die sach kürtzer werd wil Ich dz widerbringen der Red des Doctors lassen anstan"
+      },
+      {
+        "op": "equal",
+        "a": "vnd gib antwurt erstlich des spruchs halbē der",
+        "b": "vnd gib antwurt erstlich des Spruchs halben der"
+      },
+      {
+        "op": "replace",
+        "a": "geystlich",
+        "b": "geistlich"
+      },
+      {
+        "op": "equal",
+        "a": "richt alles",
+        "b": "richt alles"
+      },
+      {
+        "op": "replace",
+        "a": "zc Diewyl",
+        "b": "diewil"
+      },
+      {
+        "op": "equal",
+        "a": "wir wüssen",
+        "b": "wir wüssen"
+      },
+      {
+        "op": "insert",
+        "a": "",
+        "b": "dz vnsere widerparth"
+      },
+      {
+        "op": "equal",
+        "a": "das",
+        "b": "das"
+      },
+      {
+        "op": "replace",
+        "a": "vnser widerpart das vrteilen",
+        "b": "vrteil"
+      },
+      {
+        "op": "equal",
+        "a": "dahin",
+        "b": "dahin"
+      },
+      {
+        "op": "replace",
+        "a": "zühen",
+        "b": "ziehen"
+      },
+      {
+        "op": "equal",
+        "a": "wil das ein gmein Concilium macht hab",
+        "b": "wil das Ein gmein Concilium macht hab"
+      },
+      {
+        "op": "replace",
+        "a": "etwas nebend",
+        "b": "ettwas neben"
+      },
+      {
+        "op": "equal",
+        "a": "der",
+        "b": "der"
+      },
+      {
+        "op": "replace",
+        "a": "geschrifft",
+        "b": "gschrifft"
+      },
+      {
+        "op": "equal",
+        "a": "anzenemen hab ouch erstlich der",
+        "b": "anzenemen hab ouch erstlich der"
+      },
+      {
+        "op": "replace",
+        "a": "schrifft",
+        "b": "gschrifft"
+      },
+      {
+        "op": "equal",
+        "a": "Das ansehen geben so ist Billich geantwurt",
+        "b": "das ansehen geben so Ist billich geantwurt"
+      },
+      {
+        "op": "replace",
+        "a": "worden das",
+        "b": "werden dz dz"
+      },
+      {
+        "op": "equal",
+        "a": "der",
+        "b": "der"
+      },
+      {
+        "op": "replace",
+        "a": "geystlich",
+        "b": "geistlich"
+      },
+      {
+        "op": "equal",
+        "a": "die",
+        "b": "die"
+      },
+      {
+        "op": "replace",
+        "a": "geschrifft",
+        "b": "gschrifft"
+      },
+      {
+        "op": "equal",
+        "a": "nit",
+        "b": "nit"
+      },
+      {
+        "op": "replace",
+        "a": "ze",
+        "b": "zu"
+      },
+      {
+        "op": "equal",
+        "a": "richten hab",
+        "b": "richten hab"
+      },
+      {
+        "op": "replace",
+        "a": "das",
+        "b": "dz"
+      },
+      {
+        "op": "equal",
+        "a": "ist sins geuallens die",
+        "b": "Ist Sins geuallens die"
+      },
+      {
+        "op": "replace",
+        "a": "geschrifft anzenem men",
+        "b": "Schrifft anzenemen"
+      },
+      {
+        "op": "equal",
+        "a": "oder zeuerwerffen sonder er hats allein müssen",
+        "b": "oder zeuerwerffen sonder er hats allein müssen"
+      },
+      {
+        "op": "replace",
+        "a": "an nemen dann",
+        "b": "annemen das"
+      },
+      {
+        "op": "equal",
+        "a": "er",
+        "b": "Er"
+      },
+      {
+        "op": "replace",
+        "a": "åben",
+        "b": "eben"
+      },
+      {
+        "op": "equal",
+        "a": "durch den",
+        "b": "durch den"
+      },
+      {
+        "op": "replace",
+        "a": "geyst",
+        "b": "geist"
+      },
+      {
+        "op": "equal",
+        "a": "sin",
+        "b": "Sin"
+      },
+      {
+        "op": "replace",
+        "a": "erkantnus hatt durch welchen die Bibel vns geben ist so aber min herr Doctor das vrteylen verston will wie es ouch Paulus",
+        "b": "erkantnis"
+      }
+    ],
+    "ops": 19,
+    "truncated": false
+  }
+}

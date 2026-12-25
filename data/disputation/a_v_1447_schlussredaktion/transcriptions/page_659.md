@@ -1,32 +1,31 @@
 # Seite 659
 
-20
-Die evj Schlussred,
-Ist arguieren exvon crucassis/ wir laͤssend niet
-nach, das die Eugel fuͤr vns litten, Solicher wiß, Sa
-xs meinen wir erkennen wol, das Sy dienstige trist
-sind d nobern. Aber dehein gruͤs /ir vngezuifli ¬
-ter fuͤrstaͤnder sin mag, weder Christus, Das ort
-Crursir am /xxviij:. vnd das Christus a einem ort
-mer wunderverck gewͤrcht hat, weder am andren /
-vnd das Calomen iijj Jegum viij j capite, gelatten
-hat welicher In don tempel kame nffst alles abfent,
-Do Christus Johannis imji Spricht, Je kumpt die
-zitt, das dire waren anbaͤtter weder vffdem berg¬
-nach zu Jwruͤsalem, werden anbaͤtten, vnd Nethei
-vxvj j wann man mch dagen wirdt, Christus Jst
-Im feld, gand nitt hinig / Dertidt richnun
-Mtelisei hett also nitt krift laͤbendig zemachenn,
-Das Er ouch laͤbendig, Solichs nitt gehapt, Sunderb/
-allr wunderwercl, sind gettlicher, nitt mentschlichen
-Erift, Dann ouch Christus Spricht, dir vetter dit
-En mit Jst tit die werch,
-Danlug bocl, Perdecant zu
-nn nthts
-Dißlingen,
-ietient miß finscgtighenm / end trenan
-Christen/ i maunug est niet nden dit n
-ohlusseeden zufalten / dem sch d. Dille da mar /
-nd de n
-sondeit dn sa dem ndit end asact u
-die Satt distengen, Jrer hersthift vnd ni erist
+Die . vj . Schlusßred /
+Ist arguieren ex non concessis / Wir lassend nitt
+nach / das die Engel fuͤr vns bitten / Solicher wiß / Si
+es meinen / wir erkennen wol / das Si dienstige geist
+Sind / etc / Lieber etc / Aber dehein gwuͤsser vngezwiflo //
+ter fuͤrstaͤnder sin mag / weder Christus / Das Ort
+Genesis am . xxviij.en vnd das Christus an einem ort
+mer wunderwerck gewuͤrckt hat / weder am andren /
+vnd das Salomon . iijͦ. Regum . viijͦ. capite / gebaͤtten
+hat / welicher In den tempel kaͤme etc Ist alles abkent /
+Da Christus Johannis . iiijͦ. Spricht / Es kumpt die
+zitt / das die waren anbaͤtter / weder vff dem berg /
+noch zuͦ Jerusalem / werden anbaͤtten / vnd Mathei
+. xxiiijͦ. wann man vͤch Sagen wirdt / Christus Ist
+Im feld / gand nitt hinus / etc / Der todt Lichnam
+Helisei / hatt also nitt kraft laͤbendig zemachenn /
+Das Er ouch laͤbendig / Solichs nitt gehapt / Sunders /
+alle wunderwerck / sind goͤttlicher / nitt mentschlicher
+kraft / Dann ouch Christus Spricht / der vatter der
+In mir Ist / tuͦt die werck /
+Paulus beck / Predicant zuͦ
+Gißlingenn /
+Cum cursiuo
+Hochgelert wiß fursichtig herren / vnd frommen
+Christen / Min meinung Ist nitt / wider dise
+Schlusßreden zuͦfaͤchten / dann Ich Si Saͤlbs der mer //
+teil gepredyot hab / Bin aber von einem ersamen wy //
+sen Rat der Statt Vlm / verordnot / vnd gesetzt In
+die Statt Gißlingen / Irer herschaft / vnd mir ernst //

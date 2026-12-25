@@ -1,44 +1,31 @@
 # Seite 447
 
-erwyltten/
-Huan des / vft, gebenlhatt / vnd aber tr
-der zyt Ist sollche ußteybig und ibe//
-eritem Inden
-zrantzg verlychen wordn ond wurdt
-verlichn So er uss gnod des heils
-bewegt wurdt / wie nan
-erstat
-uich ficht/ den gruͤss Ppetri / n sin
-Eppistestelh Aspeisios ade
-ui den /ebreeru Rychlich daruo /
-gesagt wirdt / darum ise kigur
-von Heerre Benedibten angezogen /
-ein
-Hie har sich nitt tragtt / Aber das
-st ware solche gnad gottis / vnd
-osteilug wurdt uns hie verkuͤndigett //
-dariu man oüch gott danck sagt / Jr
-uns vormeit ai
-er Hedit
-Soll
-arannt enpfachen soͤl
-Er haͤbe dan vorhins den gladben
-wolle mir das nitt Lonanen das sshe
-das im die Sur
-verzichen syen
-dan das gehört darzu / das sich der
-möͤntsch selbs bewaͤre /
-Chornitthiorn /
-min der möntsch erkedt / das
-das bluͤtt scho usgeteilt Ist
-o würdt sich sin ftud /nitt schicken
-alls solt es Jn erst ußgeteilt werd /
-wierdt sin bewaͤrnuss / das der
-wyn / oder i den wyn/ sye waͤsen /
-lich bluͤtt / aber eins nitt bestan /
-Purer/
-angninis
-Eppisel
-I durch
-das lyden
-Cristi
+hinan der uff erwoͤltten / geben hatt / Vnnd aber In
+der zyt Ist sollche ußteylung vnd be//
+spraͤntzung einem Jeden verlychen worden / vnd wuͤrdt
+verlichen / So er usß gnad des heilgen
+geists / bewegt wuͤrdt / wie man
+ouch sicht verstatt den gruͤsß Petri / In siner
+Eppistestell Aspersio sanguinis / vnnd In der Eppistell
+zuͦ den Hebreern / ouch Rychlich darum
+gesagt wuͤrdt / darum dise figur
+von herren Benedicten angezogen
+hie har sich nitt [...] rimpt aber das
+Ist war solche gnad gottes / vnd
+ußteilung wuͤrdt uns hie verkuͤndigott /
+darum man ouͤch gott danck sagt / Ich
+vnd vermein ouch herr Benedict
+soͤlle mir das nitt Lougnen / das soͤlli keiner
+cher [...] Solche Sacrament empfachen soͤl
+Er habe dann vorhin / den glouben
+das Im die Suͤnd durch das lyden Cristi verzichen syen
+dann das gehoͤrt darzuͦ / das sich der
+moͤntsch selbs bewaͤre / jo Chorinthiorum
+So nun der moͤntsch erkendt / das
+Im das bluͦtt schon ußgeteilt Ist
+So wuͤrdt sich sin [...] red / nitt schicken /
+Alls solt es Im erst ußgeteilt werden /
+So wurdt sin bewaͤrnisß / das der
+wyn / oder In dem wyn / sye waͤsen//
+lich bluͦtt / aber eins nitt bestan /
+Pfarrer /

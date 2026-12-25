@@ -1,31 +1,27 @@
 # Seite 640
 
-een
-his
-3o
-25
-Die ij Schussrd/
-Mrister Clrich zwingln
-cas nott Cristi Johnus xvij : litet nit vm dm
-Caͤlegen, die vsserthils diser zut sind, verlisß mich
-off die nott Christi
-Egndine murar¬
-a Christur geetrn, Die de tunigee iu uff
-octrich ein drig mitt en opon, giuergnaden/
-vnd geisto hall, vil mar bind dee vferwelten
-halihen sfu zmmil / rin duh mitt drgnd vnd
-grist en Cristi / vnd also mgen di uch vber¬
-fliseger fur vns bitten in zeni dann dir b.
-ufe rnd Dunde chit dund
-Sn si i ennesuden dand/
-vnd darnach, fir dir wndt bitten oin tolicher hra/
-li n di zt s eschlt den zuilich mt
-sin
-Criste Derich zugli//
-en die runnkret abir eadt aber hie Christus nitt,
-Sundere vndero, dier deg nrntschen zunpt, hir
-zu disamn pt e sfalin ist utt rider vns,
-dann Sanctus heist ein heiligen, das Ist / Ein
-gloͤubigen, oder gotsfoͤrchtigen, die worden gott
-zu Jrer zitt battenn
-Cidrug murar¬
+Die . vj . Schlußred /
+Meister Vͦlrich zwingli /
+Das wort Christi Johannis . xvij°. lutot nitt von den
+Saͤligen / die vsserthalb diser zitt sind / verlasß mich
+vff die wort Christi /
+Egidius murer /
+Hat Christus gebaͤtten / Das die Junger hie vff
+ertrich / ein ding mitt Im syen / siner gnaden
+vnd geists halb / vil mer sind die vßerwelten
+heiligen Im himmel / ein ding mitt der gnad vnd
+geist In Christo / vnd also mogen Si ouch / vͤber //
+fluͤssiger fuͤr vns bitten Im himmel / dann die So
+hie vff ertrich sind / Dann der Prophet Dauid
+Schribt Psalmo . xxxj°. von nachlassung der Suͤnd /
+vnd darnach / fuͤr die wirdt bitten ein Jetlicher hei //
+lig / In der zit / So es geschickt oder zimlich wirdt
+sin /
+Meister Vͦlrich zwingli /
+Von der einikeit aber / Redt aber hie Christus nitt /
+Sunders von dero / die den mentschen zimpt / hie
+In disem zitt / Der Psalm Ist nitt wider vns /
+dann Sanctus heist ein heiligen / das Ist / Ein
+gloͤubigen / oder gotsfoͤrchtigen / die werden gott
+zuͦ Irer zitt bittenn /
+Egidius murer /

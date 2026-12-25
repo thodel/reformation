@@ -1,55 +1,34 @@
 # Seite 180
 
-wie vormahls
-Allmaͤg
-Zuͦ rych, in also brett Christus auch empfachen.
-den letten gar uns, hieuß, des er sölte gnuͦg
-und verwaßer diß volcks, und pgrim, das
-mit gott deß herren, so er hett gryesen, baptize
-garten, die er burger.
-Bernolden, Moses und Aaron, beid sind gsin
-wienacht .
-ein Figur deß einigen obei Ëbere . z. 7 . 36
-daruff den spring ussz der luten spuren, die
-ich vernommen, lasz mich an der luten.
-Mir ist noch nit gis beschehen und
-mein
-Er wils darbi kan belibe und behilffen , einem teil
-der schrifft.
-Meister Jacob Eblebach, alsß herr Barthold in der antwurt
-Meister Niclaus von Zofinger gerett hett , chron
-nemen ain ingeliebte foy der kilchen, darin irumb verbitt,
-ich nu ouch grett kan, darumb es mir zuͦ verantwurten
-saz, spruch och thann ain ingeliebte foy im destem, darin
-so es nitt usß faß ußgellt, wern sonder christenlich darus
-nem ich inn unsern angeliebt kouft, dab er im selbs die
-kilchen ingelegt hatt, und nitt die kilchysenn, danne
-hoͤr, so ich dem nach erbenn ain ingeliebte foy im der kilchen
-von Welichem höpt der kilchen fließend gnad wiſſhem̄
-Erlösung und alle volkomenheim und guet , also nommen
-ich den bapst nitt ein houpt , sonder ein fürgesetzt haupt
-der kilchen dem empfolen ist, des ampt fürnemlich
-Jehandlen, wie Peter fürnemlich sins ampfeln der
-schlüssel auch im die schäffli in sunderheit empfolen
-hatt für ander ) zeweilen , welches noch keiner mitt
-der gesträfft anledige hett, darumb klar wirt, in was
-Christus, etc. ouch in was gstalt, pennis
-och nuß nach kommen, foppen der kilchen, ouch welich
-fallt inn die jentüms, da man spricht, ist Paris.
-einen
-den
-des
-200
-in
-habe
-habe .
-der
-NB
-fragen .
-und
-kirchen
-3 .
-lib
-Furer
-id
-15 .
+Allmechtigen zuͦ reden also hatt Christus ouch empfolen /
+dem helgen Sant petro / füruß / das er sölte sin
+ein verweser deß volcks / vnd verbringen das
+ampt gott deß herren / So er hett gsprochen bestätigen
+diner / dine brüder /
+Berchtoldus Moises vnd Aaron / beid sind gsin
+ein figur deß einigen Christi Ebre: 3. 7. 6. 75
+Danethin der spruch vß dem Luca ist vor drien
+tagen verantwurtett / laß mich an die Acta /
+Murer / mir ist wol nitt gnuͦg beschehen / vnd //
+Er wilß darbi lan beliben / vnd befilch / sin min teil
+der schrifft. /
+Meister Jacob Edlibach / Alß herr Berchtold in der antwurt
+Meister Niclaus von Zofingen gerett hett / Christum
+nemmen ein ingelibt hopt der kilchen sie ein irtumb / welichs
+ich nu ouch grett han / darumb es mir zuͦ verantwurten
+stat / sprich ich Christum ein ingelibt hopt sin / ist kein irrtumb /
+so es nitt vß haß vßgeleit wirt sonder christenlich darumb
+nemm ich inn vnser ingelibt houpt das er im selbs die
+kilchen ingelibt hatt / vnd nitt die kilch ir inn / dannen //
+har ich inn noch erkenn / ein ingelibt hopt sin / der kilchen
+von welichem hopt der kilchen fliesend gnad wißheit
+erlösung / vnd alle vollkomenheit vnd guͦt / also nemmen
+ich den Bapst nitt ein houpt / sonder ein fürgesetzt houpt
+der kilchen / dem empfolen ist das ampt fürnemlich
+zehandlen / wie petro fürnemlich sind empfolen die
+schlüssel / ouch im die schäffli insunderheit empfolen
+hatt für ander / zeweiden / welichs noch keiner mitt
+der geschrifft entledigt hett / darumb klar wirt in was
+gstalt Christus ouch in was gstalt petrus
+oder sine nachkommen höpter der kilchen gnempt werden /
+fallt hin die irtumb da man spricht ist petrus

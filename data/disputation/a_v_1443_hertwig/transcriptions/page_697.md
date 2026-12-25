@@ -1,36 +1,33 @@
 # Seite 697
 
-niendand abgeschlagen / So Santtus
-Paulus spricht ja
-ad Cörnhaos /
-Gott Ist getri / der uch net lass
-ver suͤcht wirn uber uwer vernan
-Wann er macht ouch fürkomnisß der
-versuͤchnng / das Jr si nogen erliyden
-5
-das aber Paulus
-pricht /
-sye besser sich zuvermaͤchlen
-in gebrönt werden / Sol ein Jeder
-vorirn sollichs erfaren Ee er die Pie/
-terschafft an sich naͤme / des Bi//
-hoffshalb Sag Ich allso / das
-osß den mireen estamet / niendent
-erhaltten nag werd / das ein Priester
-wyb nog naͤmen vnnd so
-wan den Paulun uff das hin/
-drost alin bukt / unndtringt
-so wirdt nttanderst erfun den
-das die /so Jetz scher wyber
-hand erlich und Cal leben / Hier
-zuͦ geordntt noͤgen weren / wollichen
-brlch die Breei nch hittt by
-tag halten / Es winrdt euch delyner
-harfur bringen nitt offebarer scheift
-das dehein sipostell / nach demer
-rsun erkendt aich kaü Priester
-mitt vewwillgng der kalchen Ein wyb
-genemen hab / das ist ouch nitt
-min meinung / das nanallein
-ge zuͦ wischffe muͤsse ordnen/
-lls in miner vor Jng efürte red /
+niemand abgeschlagen / So Sanctus
+Paulus spricht 1a ad Corinthios 10
+Gott Ist getruw / der vch nitt lasszt
+versuͦcht werden vber vwer vermogen
+Wann er macht ouch furkomnuss der
+versuͦchung / das Ir si mogen erlyden /
+& Das aber Paulus spricht /
+Es sye besser sich zuͦuermaͤchlen
+dann gebront werden / Sol ein Jeder
+vorhin sollichs erfaren Ee er die prie//
+sterschafft an sich naͤmen / Des Bi//
+schoffshalb Sag Ich allso / das
+uss dem nuwen Testament / niendert
+erhaltten mag werden / das ein priester
+Ein wyb mog naͤmen / vnnd so
+man den Paulum uff das hin//
+drest punctlin bukt / vnnd tringt
+So wurdt nitt anderst erfunden
+Dann das die / so Jetz schon wyber
+hand erlich vnd wol leben / hier//
+zuͦ geordnott mogen werden / wollichen
+bruch die Greci noch hutt by
+tag haltten / Es wurdt ouch deheiner
+harfuͤr bringen mitt offenbarer schrifft
+Das dehein appostell / nach dem er
+Cristum erkendt ouch kein priester
+mitt verwillgung der kilchen Ein wyb
+genommen hab / Das Ist ouch nitt
+min meinung / Das man allein
+Junge zuͦ Bischoffen muͤsse ordnen /
+Alls In miner vor Ingefuͤrten red /

@@ -1,34 +1,32 @@
 # Seite 310
 
-vorgestechen, das aber erhallt, strafft
-In welchem uns bevolhen werde, und
-von uns gegeben, das du des lehen wissendich
-und leiplich, grossen werde und so liebs gegebnus
-bung ich nun andere, dann die vilmals ange-
-Er hat das Brot in die Hand
-Gondel unser bruͦder, kum hall vonn Chasfert,
-bringen, das uns wesch zuͦgeben, das fleisch
-und bluͦt, chr̄, lep̄ig in geraten.
-geseit wend, es wir aber auch wol ussgerücket
-wort habend, das wir sin geistlich, das ist der
-glauben asse müsenden sey s. so hoff ich
-Wer siend der redt, entlich, da wer mitt dem
-glouben, man üch von gottes beschweren werd,
-gann wir disen worten nitt gloubend.
-dritter
-und griff, jetzund der ortt herrn̄ gstrifft an die
-und beschütz, und 2 ist angezaigt, der
-herberg gröst sage, nitt der fürnn zum gen
-gewest, sonder in den fürnem jungen oder
-mitt dem fürnemen zügen, welicher red
-mich der furtail in der füren Zungen hütten
-beschweren hatt, dann sölichs red sich den
-vergliber. Sam wer der geist gottes an
-diesbar ding inschlechend, darnach, so
-stat daselbs nieman. Der fürwer zügnen
-sind der gelligen geist, od. verlieren sein, man
-ann Basel nochts nämen. Die von
-das ist
-der järigkherren. Vnder
-dem brot ist nun lib.
-zusammen
+vngeschickten sin / Das aber ich sölle schrifft
+bringen / in welichem vns bevolhen werde / vnd
+von vns gegloubt / das der lib Christi wesenlich
+vnd liplich / geessen werde / vnd sölichs zeglouben
+bring ich kein andere / dann die vilmals ange /
+zognen / Er hatt das brot in die hend genomen etc. /
+Zwingli Sidmal vnser bruͦder kein häll wort harfür /
+bringt das vns wise / zuͦ glouben / das fleisch
+vnd bluͦt Christi liplich im sacrament müssind
+geessen werden / alß wir aber sunst / wol vßgeruckte
+wort habend / das wir si geistlich / das ist im
+glouben essen müsend Ioannis 6. So hoff ich
+wir siend der red entladen da wir mitt dem
+glouben / eim ieden wort gottes / beschwert werden
+sam wir disen worten nitt gloubend /
+vnd griff ietzend die andern dritten gschrifft an die
+in den gschichten am 2 ist angezogen / Der
+heilig geist sige / nitt die fürinen zungen
+gewesen sonder / in den fürinen zungen oder
+mitt den fürinen zungen / welicher red
+mich der ein teil / in den fürinen zungen hütt nie
+beschwert hatt / Dann sölche red sich dem
+verglicht / sam wir den geist gottes in
+sichtbare ding inschliesend / Darnach / so
+stat daselbs nienan / Die fürinen zungen
+sind der heilig geist ab welicher form man
+ein bispel möchte nämen / die wort Christi /
+Das ist min lib zeerglosieren / vnder
+dem brot ist min lib /.
+Pfarrer /

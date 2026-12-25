@@ -1,29 +1,26 @@
 # Seite 197
 
-zuͦ vͤwer vnderuichting vnd der enten
-gen/
-Danet
-Els dan Mer Berchtold In gefurt hert
-wie Die zwoͤlffpoten / nit siend liecgter weseml
-der wellt c heit es des uude dorffenn
-Im ist niemands darwider gsin Daser
-aber darneben Ingefurt hatt / wie dan
-her Berchtold sagt / Christus sy allein das
-o wesenlich hoͤupt / vnd die zwoͤlffpoten/
-nit / gloubt / jederman / Aber Das elenpe/
-vnd Bispill / so meister Vͦlrich zwingly geradt
-von dem liecht mur gegeͤben / von Der son
-durch das pfenster / erkenn ich eigentlich
-woll / as an alles mittell Das
-das war lischt ist / vnnd der anfangade //
-liehies
-Aber der schin der
-durch tringt das venster / Hoff ich er
-Vlss
-lasß mrs ouch ein liecht sin /
-ouch zuͦ Infuͤrung miner beschlußred / erden /
-ich ouch got den heiren / Jesum Christin
+zuͦ vͤwer vnderrichtung vnnd Der einfalti //
+genn /
+Pfarrer
+Alls Dan Her Berchtold In gefuͤrt hatt /
+wie Die zwoͤlffpoten / nit siend liechter
+Der wellt / wesenlich hett es Des nuds doͤrffenn /
+Im ist niemands Darwider gsin Das er
+aber Darneben / Ingefuͤrt hatt / wie Dan
+her Berchtold sagt / Christus sy allein Das
+wesenlich houpt liecht / vnd Die zwoͤlffpoten /
+nit / gloubt / Jederman / Aber Das exempel
+vnd Bispill / so meister Vͦlrich zwingly geredt /
+von Dem liecht mir gegeͤben / von Der Sonn
+Durch Das pfenster / erkenn ich eigentlich
+woll / Das an alles mittell Das /
+Das war liecht ist / vnnd Der anfang Des
+liechtes / Aber Der schin Der
+Durch tringt Das venster / Hoff ich er
+lasß mirs ouch ein liecht sin / Also
+ouch zuͦ Infuͤrung miner beschlußred / erken /
+ich ouch got Den herren / Jesum Christum
 min behallter vnnd aller wellt / ein houpt
-zesin /
-ber Das nit sy ein ve //
-ordit houpt nachellassen / von finen sit
+zesin / Aber Das nit sy ein ver //
+ordnet houpt / nachgelassen / von sinem got

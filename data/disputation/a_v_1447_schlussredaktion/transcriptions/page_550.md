@@ -1,31 +1,29 @@
 # Seite 550
 
-zr
-Die vierd hlugpfe
-oder her Mathei votica Da der her hatge //
-nomen das brott In sine hend r vnd darnag
-gesprochen / das ist min lyb / Er es zum ersten
-brott nempt vnd darnach spricht / das ist nun
-° Das derdnich die asmechtigeit vnd krafft
-sines worts / ein verwandlung des brots / ist ge //
+Die vierd Slußred
+so der her Mathei xxvj ca: Da der her hat ge //
+nomen das brott / In sine hend etc vnd darnach
+gesprochen / Das ist min lyb / Er es zum ersten
+brott nempt / vnd darnach spricht / Das ist min
+lyb / Das dardurch die almechtigkeit vnd krafft
+sines worts / ein verwandlung des brots / ist / ge //
 schechen / nit In der gestallt / sonders In der na //
-mr dinich die almechngkeit ist fresch worden
-o in lu iewol zu verstan ist / das
-di Christelich kilch die gschrifft recht verstat
-vnd zuͦ einem bessern verstand haben / wir Jous / v/
-ein klare vßlegung von Christo / So er sprihn
-das brot so ich uͤch geben wiet gipt der/
-het vis ein Berrid vd vseguns das es sie
-vnd spricht / das ist min fleisch / als ober spreche /
-das vor brot was ist Jetz min fleisch was
-kend der her Jesus Christus / vns hellens heitt
+tur durch die almechtigkeit / ist fleisch worden
+Also ouch sin bluͦt / Hiewoll zuͦ verstan ist / Das
+Die Christenlich kilch die gschrifft recht verstat
+vnd zuͦ einem bessern verstand haben / wir Jois vjͦ
+ein klare vßlegung von Christo / So er spricht
+Das brot so ich uͤch geben wirt / gipt der
+her vns ein verstand / vnd vßlegung was es sie
+vnd spricht / Das ist min fleisch / als ob er spreche /
+Das vor brot was / ist Jetz min fleisch was
+kond der her Jesus Christus / vns hellers heitte //
 rers vnd Clarers gesagt haben /
-Valtherus Clarer
-on Apentzell pfarrer
-zuͦ huͤndwyl
-Nachz den alß dar Lange zot by vis zuͦ/
-Eppenzell / glich ouch wie an andern orten / vilmer
+Waltherus Clarer
+Von Apentzell pfarrer
+zuͦ hundwyl
+Nach dem allß dann Lange zyt by vns zuͦ
+Appenzell / glich ouch wie an andern orten / vilmer
 ein grosser zwyspalt / gsin ist, vnd noch der
-imi conclusion halb / vnd ander vill artigkel nie //
-vellche conclnsion vonchatrament redt / So
-51
+iiij conclusion halb / vnd ander vill artigkel me /
+Welche conclusion vom Sacrament redt / So

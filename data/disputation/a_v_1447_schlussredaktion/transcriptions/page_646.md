@@ -1,27 +1,26 @@
 # Seite 646
 
-24
-Die vj . Schlushred,
-Johannas buchstab¬
-Er haben noch nitt bewaͤlt, das Si nitt fur vns eit
-Dten mogen,
-Brrchtoldus hiller,
-1 Jst anzigt gnugsim, dnnhiben ai aingen
-mittler, Seuna ad Rhzuino isͦ pruna Jrhannug i:
-vnd dae e diemli e den aulin listench¬
-on, vnd dir geffung, vnd aber die vferwelten heili¬
-n dimvn s. it die i nitt oetten,
-Johannus eicestb,
-Dun Jngefuten dcrich wuͤrdin vie hachals me
-orhalten, das wir laͤbendigen nitt moͤchten bitten,
-als die todten, Das aber di hailigen bitten, Ha //
-ben wir kuͤndtschaft,/ Damelis iii So also Statt//
-Nun war der waͤchter vnd der heilig, Jst algesti¬
-gen von himel / Dolgot Schier daruf harach, Eo
-Ist gesaezt oder gestelt, In das vrteil der waͤchteen,
-vnd die Jed der heiligen, vnd das bitt, Hie Jst hrit¬
-ter anzeigt, das die heiligen Jm himmel bettenn,
-Crrchteldint hebir //
-ff die eist vilget nitt, Ei dalcgen kitten nitt
-fin vns, oder Christur Ist ein oinger mittler¬
-dermml ollen wir nitt fur ein andern littenn¬
+Die .vj. Schlußred /
+Johannes buͦchstab /
+Ir haben noch nitt bewaͤrt / das Si nitt fuͤr vns bit //
+ten mogen /
+Berchtoldus haller /
+Es Ist anzoͤigt gnuͦgsam / das wir haben ein einigen
+mittler / Prima ad Thimo .ij°. prima Johannis .ij°.
+vnd das baͤtt / diewil es sol vsß dem glouben beschaͤch //
+en / vnd der hoffnung / vnd aber die vßerwelten heili //
+gen daruͤber sind / So volgot / das Si nitt baͤtten /
+Johannes buͦchstab /
+Vwer Ingefuͤrten Spruͤch / wurden vns glich als wol
+erhalten / das wir laͤbendigen nitt moͤchten bitten /
+als die todten / Das aber die heiligen baͤtten / ha //
+ben wir kundtschaft / Danielis .iiij°. So also Stat /
+Nim war der waͤchter / vnd der heilig / Ist abgesti //
+gen von himmel / Volgot Schier daruf harnach / Es
+Ist gesatzt oder gestelt / In das vrteil der waͤchtern /
+vnd die Red der heiligen / vnd das bitt / Hie Ist heit //
+ter anzoͤigt / das die heiligen Im himmel / baͤttenn /
+Berchtoldus haller /
+Vff das erst volgot nitt / Die Saͤligen bitten nitt
+fuͤr vns / oder Christus Ist ein einiger mittler /
+darumb soͤllen wir nitt fuͤr ein andren bittenn /

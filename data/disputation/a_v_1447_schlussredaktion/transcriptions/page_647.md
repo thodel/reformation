@@ -1,29 +1,29 @@
 # Seite 647
 
-De vj Schlussrid,
-Schrift zi gt an, Das Christus Jst ein einger
-mittter, vnd lert vns fuͤr ein andren, Ja vil mer mitt
-ein andren zubitten / Abor die Saligen anzuuffen,
-da Jst noch dehein Schrift fuͤrbracht, Das Er vsß dem
-Damiele atucht, die not gar mit zu der Sach, dann es
-von den laͤbendigen geredt Jst, die vn dem Etirannen
-genottzet wuͤrden, Man ns warnamen, wie das
-woͤrtli Sanctus, heileg, En der Schrift, allen chri/
-ston zugeligt wirdt As Sich orfindt, by der Cristil
-des hacligen fauli, In der j ad Corii/ amij. In
-der iij. ad Corin/ am/
-Erflarung Cottorn Jchannis
-2luundi die ote Saeling
-Doman alir der Schitt gruͤrtlich atfcht , So bet //
-es den verstand, Diss Jst In verscheffnug der wich¬
-ron geffrichen, vnd En gesprich der heiligen erfrigt
-Dis Jst offenlar, dis doch Sehein melding das gebats/
-Jschichen ist vnd diot disß achnrnt Jnon har
-har ti gruͤnd nicht, dann der Prophat nil allein
-oiten, das die vnteil Schon, oberden kung Mabu¬
-hoden osor ergangen eye,
-Jrgnmas luclstab /
-Cristis ussarmen ater ist nd ans
-libendigen lort fnr emiandeen zubitten, Jst Som¬
-lcs den todton nitt ilgischligen, Diemb erauch¬
-daznni hute Schrift deaums aiben,/ Da Son
+Die .vj. Schlußred /
+Schrift zoͤigt an / Das Christus Ist ein einiger
+mittler / vnd lert vns fuͤr ein andren / Ja vil mer mitt
+ein andren zuͦbitten / Aber die Saͤligen anzuͦruͤffen /
+da Ist noch dehein Schrift fuͤrbracht / Das Er vsß dem
+Daniele anzuͤcht / die not gar nuͤt zuͦ der Sach / Dann es
+von den laͤbendigen geredt Ist / die von dem Tirannen
+genoͤtigot wurden / Man muͦß war naͤmmen / wie das
+woͤrtli Sanctus / heilig / In der Schrift / allen chri //
+sten zuͦgelegt wirdt / Als Sich erfindt / by der Epistel
+des heiligen Pauli / In der .j. ad Corin. am .j. In
+der .ij. ad Corin. am .j.
+Erklarung Doctorn Johannis
+Oecolampadij / des orts Danielis .iiijo.
+Wo man aber die Schrift gruntlich ersuͦcht / So hat
+es den verstand / Diß Ist In verschaffung der waͤch //
+tern gesprochen / vnd Ein gespraͤch der heiligen erfragt /
+Hie Ist offenbar / das doch dehein meldung des gebaͤts /
+geschaͤchen Ist / vnd dienot diß argument Inen hie //
+har Ein grund nicht / dann der Prophet wil allein
+sagen / das das vrteil Schon / vͤber den kuͤng Nabu //
+chodonosor ergangen sye /
+Johannes buͦchstab /
+Das Christus vnser einiger mittler Ist / vnd vns
+laͤbendigen lert fuͤr einandren zuͦbitten / Ist Soͤm //
+lichs den todten nitt abgeschlagen / Diewil Ir ouch /
+dehein heittere Schrift darumb haben / Der Spruch

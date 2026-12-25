@@ -1,40 +1,30 @@
 # Seite 458
 
-d
-vnle
-vgf
-rise
-wort
-elen
-wil
-r fech
-en
-we
-die viern schlußtred or 2a2
-vssheilt / wie meister klrich soll erzougt habenn //
-verlassenn wir vnns vff die acha /
-winch
-ir lassennd vnns oufs vff die erklarune vsse
-Dffna zenre beuntn von vnd hur fin a itn wie
-ouch die acha Inhalltend / Die andro red / Das imn
-nachtmall mit dem nuͤnd der lichnam Christ
-gsen wend erkeen gie en vngkg nd
-nn Dan so vns nd sund vd
-Dann leelichs estn mogen vnndempfindtlich wpild
-voeen Das w Den lichnm Chesst empfundtlch
-essen mußten / der geist ist der da lebenndig
-michn emmpfelend Das ouch ein Jeder der da
-gloubmessigen verstand hatt /
-pfarrer von Santgaten /
-Io wir nuin hand die hendaung der Jigur /
-den ackis bevolen / vnnd sy annder erklaͤrung znge /
-tragen / vnnd nomlich Jen Inn der lesten red //
-bevelchen wir allen so von got gelert sollen werden /
-was das offenlich wort / der schrifft vermog /
-vnnd sin verstand / In
-wingli
-Vsr ampfelchends ouch Denen / die von gott ge //
-lert sind¬
-tolampadins
-Vunder anndern ist geser ouch hit geredt woden
-Wie dis die vsserliche wor / traged nit In / mat
+Die vierd schlußred
+vßgetheillt / wie meister vͦlrich soll erzoͤugt habenn /
+verlassenn wir vnns vff die acta /
+Zwingli
+Wir lassennd vnns ouch vff die erklaͤrung / vsß
+offnem gottes wort / von vns har fur bracht / wie
+ouch die acta Inhalltend / Die andre red / Das Im
+nachtmall / mit dem mund der lichnam Christi
+geessen werde / erkennen wir gar ein vngefuͤge red
+sin / Dann so vnsere mund lyblich sind, vnnd nutzit
+Dann lyblichs essen mogen / vnnd empfindtlich wurde
+volgen / Das wir den lichnam Christi entpfindtlich
+essen muͤßten / Der geist ist Der da lebenndig
+macht / etc empfelennd / Das ouch einn Jeder der da
+gloubmessigen verstand hatt. /
+Pfarrer von Santgallen /
+So wir nun hand die handlung der figur.
+den actis beuolen / vnnd sy annder erklaͤrung Inge
+tragen / vnnd namlich Jetz Inn der lesten red /
+beuelchen wir allen so von got gelert soͤllen werden /
+was das offenlich wortt / der schrifft vermog /
+vnnd sin verstand. / etc
+Zwingli
+Wir empfelchends ouch denen / die von gott ge//
+lert sind. /
+Ecolampadius
+Vnnder anndern ist gester ouch hutt geredt worden
+wie das die vsserliche wort / tragend mit In / nitt

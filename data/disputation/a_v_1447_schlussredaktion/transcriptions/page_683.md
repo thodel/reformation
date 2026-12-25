@@ -1,37 +1,31 @@
 # Seite 683
 
-2
-tt wiedt
-Die vij Schlussrid¬
-fur aller anfrchtung, vnurwucht Jn gloiben trindt
-Daruub heist her buwen leren vnd predigen, Das
-Ikundnnrn st Chustun, wnaf ed enuin
-wirdt, Sind die das wort hoͤren, vnd annamenn,
-prun Cornithtorum vnn Sind Er nitt min worck
-In get dem hexren, das fuͤr Jst anfatgtuig vorfel¬
-tut vnd durchichtung, mdche huilsun ist allin
-gflaubigen, zachrie xiii: Ich nind den datten tril
-furen durch das fuͤr, vnd nird Sibrannen, wio das
-Diber brant wirdt, Ich wind Si pribiren, wie das
-tad enbt Catgeld ler,/ Slber, vnd Cort
-gistom, eind dir die wort gotro amtonain hand
-vnd Er den tod litten, Eev. daruon Stuͤnden, Hale
-hoͤr vnd Sruͤfflen sind, die ein zitt bang gliubenn,
-Do abor die afachtnug eimpt, vnd Sich das fuͤr
-der trubsal vnd verfalgnug , erhert, So fallen di
-dehin, wie holt vnd Stuftel von dim fuͤr Also
-Ist osß dem toxt dauli baͤlle, hettter vnd clir,/
-das Er nitt vom fagfurredt, Sunder vondem fur
-der verfolgnigg, vmb der ler willenn,
-cag
-ennor
-Ri
-am
-Ichannes luchstab/
-2
-Die gloß vber dan Spruch Paulen gestorn tige/
-firt, min Ich nitt an nann fclus Er hrnittet
-Orngt din tng die enen, wirdt die allann
-ann Ist di eng die hriran / rit andine dum die
-rshud dsn zet venden is uhoigt
-di dii en
+Die .vij. Schlußred /
+für aller anfechtung / vnuerruckt In glouben tringt /
+Darumb heist hie buwen / leren vnd predigen / Das
+fundament Ist Christus / das werck das da buwen
+wirdt / Sind die das wort hoͤren / vnd annaͤmmenn /
+prima Corinthiorum .viiijo. Sind Ir nitt min werck
+In gott dem herren / Das für Ist anfaͤchtung / verfol //
+gung / vnd durchaͤchtung / welche heilsam Ist allen
+gloͤubigen / Zacharie .xiijo. Ich wird den dritten teil
+fuͤren durch das für / vnd wird Si brennen / wie das
+Silber brent wirdt / Ich wird Si probieren / wie das
+gold probiert wirdt / Ist / Das gold aber / Silber / vnd Edel
+gestein / sind / die das wort gottes angenommen hand /
+vnd Ee den tod litten / Ee si daruon Stuͤnden / Holtz
+hoͤw vnd Stufflen sind / die ein zitt lang gloubenn /
+So aber die anfaͤchtung kumpt / vnd Sich das für
+der truͤbsal vnd verfolgung / erhept / So fallen Si
+dahin / wie holtz vnd Stuffel von dem für / Also
+Ist vsß dem text Pauli saͤlbs / heitter vnd clar /
+das Er nitt vom faͤgfür redt / Sunder von dem für
+der verfolgung / vmb der ler willenn /
+Am xxiiij tag Jenners /
+Johannes buͦchstab /
+Die gloß über den Spruch Pauli gestern Inge //
+fuͤrt / nim Ich nitt an / wann Paulus hie heitter
+Spricht / der tag des herren / wirdt das erklaͤrenn /
+Nun Ist der tag des herren / nüt anders / dann der
+abscheid von diser zitt / von dem Paulus ouch Sagt /
+.j. ad Thessalo. vo. das der tag des herren werde

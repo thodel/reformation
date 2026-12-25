@@ -1,52 +1,35 @@
 # Seite 568
 
-b
+recht ußgerechnott wurdt / zoͤigt wol an /
+Wenn die gruwlich zerstorung kommen
+werd / dann heitterer prophety / der zytt /
+halb wenn Cristus kommen soll / oder die
+gruwelich zerstoͤrung / In deheinem propheten
+Ist / das aber anzoͤigt Ist / der verharrung
+halb des gruwells der zerstoͤrung Ist
+wider Si / dann der prophet sagt / die
+grusamlich zerstoͤrung werde Im
+Tempell sin / das Ist sovil gesagt / der Tempell
+wurdt so grusamlich zerstoͤrt beliben /
+Est enim vnnd wil sagen / das der
 proso //
-poptr /
-mnd
-recht ußzgerechnott wirdt zoigt wol an /
-Wen de grlich haestorg kinnd
-werd , d Heitterer d
-Pro photi / der zytt /
-halb wenn Cristus kotinei soll / oder die
-gruͤwelich zerstodg / desen Profhelen
-ist / das abor anzöst Ist / der vecharu
-Hald des gruwells der zoust da
-miden gi / dn dor Prophet sagt
-grusanlich hetstoS
-somilsch
-wordesJalt
-die
-e
-mpell das Istgesagt / dor dampell
-windt st gruͤse lich zerstört bellben/
-ei /bind wil sachn / das der
-Aenpell / So gr
-inlich herstärt
-werde, sim / biss zuͦ end der wellt / Was
-laber das lie helffe / bas die miss
-Emophor sye / der vernanag halb / so
-sich ane zwyfll waklirs zuͦt e
-las wir gott ig nitt so schwär lich er /
-uirne,/ alls das
-sts volck sich
-anCristo / beschülldet haet das
-wirde aber us begee / utt soman
-abbricht, d so widergott Is ussge//
-richt,
-ders so
-wirta dre tröst
-laro urd gottersuͤche / wederden
-laͤbe digen gott
-3
-Pos
-c giducs muͤrer
-iser opfer daruon Damel /
-ridt / ag nitt sin der Ird opfer
-dasselbig by Inen noch wärtt
-der es mas ein ander epfben sin
-Das werde uffferen zuͦ ed dervallt
-bett
-at
-rrts
-il
+popeia /
+Tempell / So grusamlich zerstoͤrt
+werde sin / bissz zuͦ end der wellt / Was
+sol aber das Inen helffen / das die maͤss
+kein opfer sye / der vermanung halb / sol
+sich ane zwyfell maͤncklich huͤtten
+das wir gott nitt so schwaͤrlich er //
+zurnen / alls das Judisch volck sich
+an Cristo / beschulldet hatt / das
+wurde aber uns begegnen / nitt so man
+abbricht / das so wider gott Ist uffge //
+richt / Sunders so wir andre troͤst
+Heiland vnnd goͤtter suͦchen / weder den
+laͤbendigen gott /
+Egidius murer
+Diser opfer darvon Daniel /
+schribt / mag nitt sin der Juden opfer
+dann dasselbig by Inen noch waͤrtt /
+Besunder es muͦß ein ander opfer sin /
+das werde uffhoͤren zuͦ end der wellt

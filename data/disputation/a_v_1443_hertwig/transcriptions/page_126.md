@@ -1,29 +1,24 @@
 # Seite 126
 
-zuͦverstar /
-vnnd
-136
-unnd pflichttig syen als stuck / unnd
-Artichell der
-hafft hzuͦgleubes
-strückenlich / Es Jist aber genog
-dein eenfalttighen das er geliub /
-muͤtt der gemtenel ristanlichickhelchenn /
-dero der Herr zuͦ gesagt hatt / si /
-nn geist / biss zuͦ end der wellt /
-Stag fru deor Jmbiss
-onnd nach mittag
-artimis bützer
-ir gnd des Htrn zenit enie aller
-nin, Diewyl Ich gester zu
-binem beschluss / gott den Hernn
-damket hab / das unnser widerpartt
-so schriffflosß ghërt ist / vnnd ermtinet
-vnfer antwürtt Jetz wider hekaren
-unnser antwuͤrt zuͦnernaͤmen vnnd
-Esich aber des der Dator /
-beschwaͤrt hatt / So wil Ich hie / die//
-selbig red n Schrifft verfasstt /
-den Notarien nach emineg / Herrn
-ordunng Iulegen / litt allso /
-3
+unnd pflichttig syen alle stuͤck / vnnd
+Artickell der Schrifft zuͦuerstan / vnnd zuͦglouben
+ußtruckenlich / Es ist aber genuͦg
+dem einfalttigen das er geloub
+mitt der gemeinen Cristanlichen kilchenn /
+Dero der Herr zuͦgesagt hatt / si //
+nen geist / biss zuͦ end der wellt /
+Frytag fruͤ / vor Jmbiss /
+vnnd nach mittag /
+Martinus butzer
+Die gnad des Herrn sye mit unns allen
+Amen / Diewyl Ich gester zuͦ
+Einem beschlusß / gott dem Hernn
+danket hab / Das unnser widerparth
+so schrifftlosß gehoͤrt ist / unnd ermanet
+unnser antwurtt Jetz wider zekomen
+unnser antwurt / zuͦuermaͤnen vnnd
+sich aber des der Doctor /
+beschwaͤrt hatt / So wil Ich hie / die //
+selbig red / in Schrifft verfasset /
+den Notarien nach miner g / herrn
+ordnung Inlegen / lutt allso /

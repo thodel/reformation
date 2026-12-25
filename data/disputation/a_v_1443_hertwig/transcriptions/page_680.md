@@ -1,36 +1,35 @@
 # Seite 680
 
-s nnt mpas
-ezacht Artikell / oder Schlusßret
-Praneisins kolb /
-Dollder machen zue vertheng / Ist wider gotte /
-wortt / nuiws / vnnd allts Restaments / desßhalb
-wo si In gefar der vererung furgestellt abze //
-chuͤnd sind / Epoͤdi 2ͦ ͦ Du sollt dir kein//
-billder machen / noch Jenert ein gelychnuss / we //
-er des das oben Jm Eimell / noch dess das
-unnden usf erden / noch dess das Jm wasser
-vnnder der erden Ist / Batte si nitt an / vnnd
-dien Jinen nitt 1e dentronom 4ͦ Bewaren
-uͤwer Selen / ir haben deheyn glichniss gesaͤchen
-In dem Nag alls der gerr nitt uch geredt
-hatt uff dem berg ob dreb / die den ab goͤtten
+[...] [...] von [...]
+Der acht Artikell / oder Schlusßred
+Franciscus kolb /
+Billder machen zuͦ vererung / Ist wider gotts//
+wortt / nuͤws / unnd allts Testaments / desßhalb
+wo si In gefar der vererung furgestellt abze//
+thuͦnd sind / Exodi 20 / du sollt dir kein
+billder machen / noch Jenert ein gelychnisß / we//
+der des das oben Im himell / noch desß das
+unnden uff erden / noch desß das Im wasser /
+unnder der erden Ist / Baͤtte si nitt an / unnd
+dien Inen nitt / etc deutronomij 4to / Bewaren
+uwer Selen / Ir haben deheyn glychnisß gesaͤchen
+In dem Tag alls der herr mitt uch geredt
+hatt uff dem berg ob Oreb / die den abgoͤtten
 dienen / werden das rych gotts nitt besitzen /
-ad Chorintos 1o / fliichend von dem dienst
-der abgötten / Cristus Jesus hatt uns ouͤch ge//
-leewott / was wir im guͦtts thin woͤllen / das
-wir das thuͤgen vnnsern nachsten / Matthei /
-a5ͦ Gott keen / unnd mag / man dehein billbun
-machen / die monscheyt Cristi / Sol in unnsern
-naͤchsten angeschowert vnnd vererott werden / Matthei
-25 hienaͤchst angezogen / uid Pau lus ermandt
-unns ouch /d RRomanes 12 / das wir einer den andren /
-mitt ererbietteng furkommen / diewylnun wider
-das haͤll wortt gottes vnnd wider die ler Cristi/
-und der Appostell / so mitt grossem kosten uff //
-sllenthalb gericht sind / Boͤtzen vorwollichen man / gott /
-vnnd die abgestorbnen heiligen hatt vereret /
-darum man der lebendigen heilghen hie uff
-ertrich mitt geachttott / Saben wir vorgsatzte Schluss /
-ted gepredigott/
-3
+1a ad Chorintios 10 / Fliechend von dem dienst
+der abgoͤtten / Cristus Jesus / hatt uns ouch ge//
+lernott / was wir Im guͦtts thuͦn woͤllen / das
+wir das thuͤgen unnserm naͤchsten / Matthei /
+25 / Gott kan / unnd mag / man dehein billdung
+machen / die menscheyt Cristi / Sol In unnsern
+naͤchsten angeschowert / unnd vererott werden / Matthei
+25 / hienaͤchst angezogen / und Paulus ermandt
+unns ouch / ad Romanos 12 / das wir einer / den andren /
+mitt ererbietung furkommen / diewyl nun wider
+das haͤll wortt gottes / unnd wider die ler Cristi
+und der Appostell / so mitt grossem kosten / allenthalben uff//
+gericht sind / Goͤtzen / vor wollichen man / gott /
+unnd die abgestorbnen heiligen hatt vereret /
+darum man der lebendigen heilgen hie uff
+ertrich mitt geachttott / haben wir vorgesatzte Schlusß//
+red gepredigott /

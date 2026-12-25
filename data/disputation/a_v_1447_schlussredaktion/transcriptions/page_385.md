@@ -1,31 +1,26 @@
 # Seite 385
 
-12
-vom huiel heras keutn / Das sis diesodeler
-Der wellt gele das selrchs wort sangt
-anndern / Christenlich vß geleit siennd / So das
-weir das brot dastls verstanden haben Christin
-Jesum Im geist vnnd glouben genossen / var
-habend ouch alles Capittell mitt allen besendern
-sencken anzaͤgt Dager Dienen das dis
-wort / nutzit verhessend vom leblichen oder
-Jonnder verheissen
-D
-satamentlichen essen
-die sicherheit vn /
-tons den tod Christi /
-sees lebens vnnd sollt vnser lieber bruͦder
-Dieselben gruͤnd vnnser bewernuß vngeren
-mit gruͤnd der gschrifft vieus an dem
-oren Dan ouce der ilfen bisch strs / onnd
-Aber das ich uͤch gebenn
-Das brott //
-wirt vns dient / dan ein jeder mercht an
-den beden woͤrtlin vnnd vnd aber / das
-es ein vßlegende red ist vnd nit ein verheissen //
-de des lyblichen essens / will aber vnserlittet /
-bruder disß wortt briben lassen / das es mt
-1 ein verheisfunh wort sye des lybrichen essen
+vom himell herab komen, Das sie das so das leben
+Der wellt / gebe / Das soͤlliche wort sampt
+anndern / Christenlich vß geleit siennd / So doch
+wir das brot daselbs verstanden haben Christum
+Jesum / Im geist vnnd glouben genossen / wir
+habend ouch alles Capittell mitt allen besondern
+stucken anzoͤigt / Daher dienent / das dise
+wortt / nutzit verheissend / vom lyblichen oder
+sacramentlichen essen Sonnder verheissen
+vns den tod Christi die sicherheit vn //
+sers lebens / vnnd sollt vnser lieber bruͦder
+Dieselben grund vnnser bewernuß vmkeren
+mit grund der gschrifft, voͤruß / an dem
+ortt / Dan ouch der offen buͦchstab / vnnd
+das brott / Aber das ich uͤch gebenn
+wirt / vns dient / Dann ein Jeder merckt an
+Den beiden woͤrtlin / vnnd / vnd aber / Das
+es ein vßlegende red ist / vnd nit ein verheissen //
+de / des lyblichen essens / will aber vnser lieber
+bruͦder disß wortt bliben lassen / Das es nitt
+ein verheissund wort sie / des lyblichen essens
 werden wir woll zuͦ friden sin / wo das nitt //
-wirt es Im nit nahgelassen / Das er reden
-welle / es sie des liplichen essens ein verzich
+wirt es Im nit nachgelassen / Das er reden
+welle / es sie des liplichen essens ein verheissen

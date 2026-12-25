@@ -1,49 +1,34 @@
 # Seite 702
 
-waͤsen sind / wie din die Substart Cich
-oder lyblich oph er uffgehaͤrt haben allso
-habe ouch die gelibd uffgehoͤrt
-d
-das Eud des gesat tes i st Cristus
-deach Ist das gelibd der
-laza/
-nertem gewaͤse / die sind ouch ein be duͤtt /
-e0
-gewasen Cristi / und Jst de ocht
-geluͤbd /nitt So ein ewig gelibd
-gewaͤsen alls bi uns der genepten
-gemendten geistlichen/ Suder, es Ist zyttlich
-gewaͤse, und hatt diner nach siner
-zytt / diegolibd ondung mogen ver /
-lassen / Numeri
-emnach /
-Ist gewuͤss / wie wir mmen vnd er
-dem gesaͤtzt sind / Suͤnder vnnd er der
-gnad / das der Cristen muͤntsch / dehein
-gnder geluͤbd / sol vnnd zn mag
-thin
-weder das gelibd des glolb
-das Jst da dermetsch diech den glour
-beugot vernaͤchloft
-ho der glanb
-t / da würdt der natsch / dehein
-uirder pofesßion ad oder erden ver/
-taͤchen wedr desß In den er gloubt
-tan er werßi well / er gloubt bein
-hatt / er wurdt ouͤch gott dehein
-gelold chin / die er vo i
-nit ervordrett / dan dieselbegelibd
-komen / nitt vo gott sin / So sind
-si von dr loͤsen / Matthei
-i
-eret nan gott vergebe / So nanfun
-nitt nötschen gesatzt und / oo botten
-verert Matthai
-daru
-3
-die
-Di
-aet
-st
-6
-te
+waͤsen sind / Wie nun die Substantzlich
+oder lyblich opfer uffgehoͤrt haben / allso
+haben ouch die gelubd uffgehoͤrt / dann
+das End des gesatztes ist Cristus /
+demnach Ist das gelubd der Naza //
+nereern gewaͤsen / die sind ouch ein beduͤtt //
+nuͤsß gewasen Cristi / und ist demnocht
+Ir geluͤbd / nitt So ein ewig gelubd
+gewaͤsen alls by uns der genampten
+gemeindten geistlichen / Sunders es ist zyttlich
+gewaͤsen / unnd hatt Einer nach siner
+zytt / die selb gelubd ordnung mogen ver //
+lassen / Numeri 6to / demnach /
+So ist gewuͤsß / wie wir nummen under
+dem gesatzt sind / Sunder unnder der
+gnad / das der Cristen moͤntsch / dehein
+ander gelubd / sol unnd mag thuͦn /
+weder das gelubd des gloubens /
+das ist / da der moͤntsch durch den glou //
+ben gott vermaͤchlott ist / wo der gloub
+ist / da wuͤrdt der moͤntsch / dehein
+ander profession ord oder orden ver //
+Jaͤchen weder desß In dem er gloubt /
+dann er weiß In well wemm er gloubt
+hatt / Er wuͤrdt ouch gott dehein
+geluͤbd thuͦn / die Er von Imm
+nit ervordrott / dann dieselben gelubd
+kommen / nitt von gott sin / So sind
+si von dem boͤsen / Matthei 5to und
+eret man gott vergeben / So man Imm
+mitt moͤntschen gesatzt und ordnung botten
+verert Matthei 15 / darumm

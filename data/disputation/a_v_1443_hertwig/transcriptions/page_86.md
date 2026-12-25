@@ -1,66 +1,45 @@
 # Seite 86
 
-♂
-saicht
-l
-an/
-d
--
-itt
-ideren
-antri/
-erde
-aben
-e
-ffat
-oder
-eo e/
-3
-edlen
-schnach diss "göttlichen bans  von
-gott von der Sunden, willen bevlchen
-Brruͤchen si / umb gelltschulld, / oder ir
-verban-/
-nott sye
-fryheyt unnd gewall Zubeschirmen / da
-einer kitchen unnd
-st der bevelch gottes, geben redenspfar
-Dan hatt derpfarer mich
-mat gebracht wider die ersten Sch
-usß
-red
-Marti Der
-vonstag fru / Ist man wider versamt
-nnd annfangs ift uss rrdr
-miner heren von Bern Jst durch
-die Presidenten / geoffnett / von wegen
-Disputation, die dann / ettwas par //
-den
-thigig gracht / uss den das by dem Bisch
-predicanten, vil gelerten lubten /
-den
-sttzen / vnnd by den Abndren gar niemand
-unnd allso trestlas / desshalb / die
-gesapt
-So dispen wider den ersten Atickilt
+schmach disß edlen goͤttlichen banns / g von
+gott vmm der Suͤnden willen beuelchen
+verban//
+nott sye /
+Beruchen Si / vmb gelltschuͤlld / oder Ir
+fryheyt vnnd gewallt zuͦbeschirmen / das
+Ist der beuelch gottes / geben einer Jeden kilchen vnnd pfarr
+Darumm hatt der pfarrer noch
+nuͤt gebracht wider die ersten Schlusß//
+red /
+Martinus Bucerus /
+Donstag fruͤ / Ist man wider versammet
+Vnnd anfangs Ist usß ordnung
+miner Herren von Bern Ist durch
+die presidenten / geoffnott / von wegen
+der disputation / die dann / ettwas par//
+thigig geacht / usß den das by dem Tisch
+der Predicanten / vil gelerten lutten
+sitzen / vnnd by den anndren gar niemand
+vnnd allso trostlos / desßhalb die
+gesagt
 das
 die
-disputieren wollen / Sich In das kor fugen
+So dispu wider den ersten Artickell
+disputieren woͤllen / Sich In das kor fuͤgen
 vnnd einen geschickten wolberedten usß
-Inen erwoͤllen / der Jnnen / die re thuͦge /
-darzu
-unnd die besten zu Inen sithen / Im
-enn m
+Inen erwoͤllen / der Inen / die red thuͤge /
+vnnd die besten zuͦ Inen sitzen / Im
+helffen vnnd raten damitt die sachen
+darzuͦ
+ein an//
 dren
-helffen unnd raten damitt die sachen
 sturen /
-ver gesundrett werden / dasselb ist ouch
-und zu
-den predicanten, zuͦgelassen / vnnd
-delli über
+vnnd ze//
+dell / vber//
 schicken
-wollich disputieren wöllen / beyder sydt
-sollen / das nottwandig Summane in die
-fadren reden / unnd das annder vchlassen
-und ob jemand selbs wytter darzu wöltte /
+ver gefuͤrdrett werden / dasselb Ist ouch
+den Predicanten / zuͦgelassen / vnnd
+woͤllich disputieren woͤllen / beyder sydt /
+soͤllen / das nottwaͤndig Summarie In die
+faͤdren reden / vnnd das annder usßlassen
+Vnnd ob Jemand selbs wytter darzuͦ woͤltte /
 Ist niemand abgeschlagen /

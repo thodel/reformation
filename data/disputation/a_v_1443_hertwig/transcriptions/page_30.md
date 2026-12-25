@@ -1,54 +1,49 @@
 # Seite 30
 
-Dazu, Herr Niclaus gesagt / der
-Christus Sye zuͦ Himmell gefaren / müssen
-+ er
-annder houpt / unnd Statthalter hie haben
-ein
-sölle diser
-red innge //
-uff sollichs, Herr Berchtold gesagt +,
-denck sin
+Darzuͦ / Herr Niclaus gesagt / der
+Cristus Sye zuͦ Himmell gefaren / muͤsß
+ein annder houpt / unnd Statthaltter Hie haben
+Uff sollichs / herr Berchtold gesagt /
+Er
+soͤlle diser
+red inge //
+denck Sin
 So man
 von dem
-Cristus Jesus ist zu Himmell gefaren /
 Sacrament
-(inem) oder
-ten, da im aller gewaltte, von
+reden
+werd
+Cristus Jesus ist zuͦ Himmell gfaren /
+ren / Da im aller gewaltte / von
+sinem
 vatter
-gebrüch
-im Himmell, vornd uff
-gebe
-werden. Dren gewallt fürt
-durch sinen geist in aller
-gleubigen,
-untschen hertzen, wie er
-Crist auch
-prochen mr wölle by unns
+geben /
+geben / im Himmell / unnd uffn
+erden den gewallt fuͤrt
+er / durch sinen geist in aller
+Cristanlich glouͤbigen mentschen Hertzen / wie er
+gesprochen / Er woͤlle by unns
 Matthei
-sin, biss zu end der wellt, wie
-Vltimo
-man bestatt dan̄ uwer argument
-das er nitt by vnns sye, Hatt Herr
-Niclaus nützit darzu konnen sagen, dan
-das er geredt, Ich sag es anhin, darinn das
-man sagt er sye im himmell, daruff fragt Herr
-Berchtold, Hab Ich aber war geredt, Antwirt er za
-Herr Hanns von Dießbach, Diessenhoffen
-hatt geredt, Er habe einen eyd gethan,
-Die Con-
-minen herrn den Er wölle, belibt
-cilia zu
+ultimo
+sin / bisß zuͦ end der wellt / wie
+ma bestatt dann uwer arguͤmentt
+Das er nitt by unns sye / Hatt Herr
+Niclaus nuͤtzit darzuͦ konnen sagen / dann
+das er geredt / Ich sag es anhin / darumm das
+man sagt er sye im Himmell / Daruff fragt Herr
+Berchtold / Hab Ich aber war geredt / antwurt er Ja /
+Herr Hanns von Dießbach / Diessenhoffen
+Hatt geredt / Er habe einen eyd gethan /
+minen herrn den Er woͤlle / beliben
 by dem meren teyle der Cristanlichen
-Basell,
-unnd Con-
-kilchen, wie bisshar geloubt Jst, vnnd
-stantz ge-
-haltten.
-wysen,
-Herrn Bercht
-Alls er, gefragt, durch
-grom-
-tolden, ob er, den Artickell, wölle, nammen
-weder
-Jatt er gesagt, Er sag- ia, noch
+kilchen / wie bisßhar geloubt ist / unnd
+die Con //
+cilia zuͦ
+Basell /
+unnd Con //
+stantz ge //
+haltten
+wysen /
+Alls er / gefragt / durch Herrn Berch //
+tolden / Ob er / den Artickell / woͤlle annaͤmmen
+Hatt er gesagt / Er sag weder er Ja / noch

@@ -8,7 +8,7 @@
       46
     ]
   },
-  "alignment_score": 0.127,
+  "alignment_score": 0.2152,
   "coarse": {
     "paragraphs": {
       "a": 2,
@@ -23,17 +23,29 @@
     "similarity": 0.0
   },
   "sentences": {
-    "units": 11,
-    "matched": 0,
-    "only_a": 7,
-    "only_b": 4,
-    "similarity": 0.0,
+    "units": 13,
+    "matched": 5,
+    "only_a": 2,
+    "only_b": 6,
+    "similarity": 0.4543,
     "pairs": [
       {
-        "op": "only_a",
-        "a": "Schlufzred. XI\nin sollichem vsserlichen regiment/hatt bewysen können/ so man aber redt nach Paulo von der Christenlichen ge=\nmeind/welches da find alle die im geyst nüw gepozenn/",
-        "b": null,
+        "op": "only_b",
+        "a": null,
+        "b": "wuͤrdt / das gott den Saul / zuͦ einem\nhoupt des volcks / gesatzt habe / da solt\ner aber mercken / das Saul ein usser //",
         "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "licher regent von gott s gesatzt gewaͤsen\nIst / unnd des houptes art In solli // chem usserlichen regiment hatt bewy //",
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "Schlufzred. XI\nin sollichem vsserlichen regiment/hatt bewysen können/ so man aber redt nach Paulo von der Christenlichen ge=\nmeind/welches da find alle die im geyst nüw gepozenn/",
+        "b": "sen konnen / So man aber redt\nnach Paulo von der Cristanlichen\nregiment gemeind / Woͤllichs alle die sind\nIm geist nuͤw geboren /",
+        "similarity": 0.4615
       },
       {
         "op": "only_a",
@@ -42,72 +54,72 @@
         "similarity": 0.0
       },
       {
-        "op": "only_a",
+        "op": "only_b",
+        "a": null,
+        "b": "w unnd die ein\nCristenlich goͤttlich leben fuͤrt / fuͤren / Woͤllichs niemand dan allein der\nHerr verlichen mag unnd alles\nthuͦn /",
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "Sant Petter / unnd aller\nApposteln / nur ein usserlicher dienst\ndurch Paulum genampt wurdt / Ist noch\nnitt bewartt / der Schrifft nach zuͦreden\ndas Petrus /",
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "oder einicher ann // drer Appostell gottes / mog ein\nhoupt / der kilchen genampt werden / Unnd solte der bychtuatter den Spruͤch\nPauli 3 Am vierden der ersten zuͦ den\nChorinthern unn verantwuͤrtten /",
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "da\nPaulus / von Im unnd sins\ngelichen schribt / man sol si haltten / fur\ndiener Cristi / unnd schaffner / das\nIst prediger /",
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
         "a": "Nemlich das heylig Euangelion\ndaran stat es noch/d3 er geschrifft bring/ was er gethon\ndas es inne zum houpt machen mog.",
-        "b": null,
-        "similarity": 0.0
+        "b": "der geheimnuͤssen gottes / Namlich des heiligen Euangely / daran statt es noch das er schrifft bringe\nwas er gethan / das es Im zuͦ Einem\nhoupt machen mog /",
+        "similarity": 0.449
       },
       {
-        "op": "only_a",
+        "op": "match",
         "a": "Christus ist allein\nder geystlich herr/er kan sy endere/das sy krofftig sind. Sant Paulus/Petrus leer/bringt nüt/Christus leyte\nsy dann.",
-        "b": null,
-        "similarity": 0.0
+        "b": "Cristus Ist allein der geistlich herr / Er kan si enndren / das si\nkrefftig sind / Sant paulus / petrus ler / bringt nuͤtt /",
+        "similarity": 0.5333
       },
       {
-        "op": "only_a",
+        "op": "match",
         "a": "Niemand kan die hergen enderndann er/vnnd\ngebend also Christo die eer/land sy binden/das ist/erken\nnen gebunden/die nit glouben.",
-        "b": null,
-        "similarity": 0.0
+        "b": "Cristus leytt si dan / Nie // mand kan die hertzen endren dan er / unnd geben allso / Cristo die eer / land si\nbinden /",
+        "similarity": 0.3636
       },
       {
-        "op": "only_a",
+        "op": "match",
         "a": "Sann das sind die kinder\nAbrahe/die die werck Abrahe thund/darumb so eruor=\ndern ich geschrifft. Sz Petrus von ſyne ampt ein houpt\nmog genempt werden.",
-        "b": null,
-        "similarity": 0.0
+        "b": "das Ist erkennen gebunden / die nitt gelouben / dan das sind die kinder\n[...] [...] macht kind / darum so erwarden Ich geschrifft / das Petrus von sinem\nampt ein houpt / genampt moge werden /",
+        "similarity": 0.4643
       },
       {
         "op": "only_a",
         "a": "Bichtuatter. Err Parti Bucer/langt mich an zubewaren/ das der nam eins houpts Sant Peter/vnd sy=\nnen nach komen mog geben werden/seyt zü dem\nſpruch am erste Büch & küngeim yv. Cap. Sen ich han\nC ij",
         "b": null,
         "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "45\nwürdt, das gott den Saul, zu einem\nHoupt des volcks, gesatzt habe, da solt\ner aber mercken, das Saul ein usser-\nlicher regent von gott f gesatzt gewäsen\nIst, unnd des Houptes art In solli-\n30\nhem usserlichen regiment hatt bewij-\n9.",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "P\nvn̄ konnen, So man aber redt\nnach\nPaulo von den Cristanlichen\ngemeind,\nT. +\nAuffmen\nWöllichs alle die sind\nb +\ndie-\nP\nIm geist nur geboren), w unnd ein\ngöttlich\nDe\nleben fürt, füren,\nEin\nWöllichs niemand dan allein der\nHerr verlichen mag, unnd alles\nthun, Sonnt Petter, unnd aller\nd\n3\napposteln, nür, ein usserlicher dienst\nvndt\n♂ 3\ndurch paulnn gemampt ist noch\n56\n30\nnitt bewartt, der Schrifft nachzuwden\n6\ndas Petrus, oder er niche- ann-\n66\n3.",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "3. 2. drei\nappostell Gottes, mög ein\nHaupt, der kilchen genampt werden,\n♀\nVnnd solte der bychtnatter den Sprüch\nder ersten\nPauli 3 Am vierden, zu den\nH.",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "59\nhorinthern von vorantwürtten, Da\nD)\npr\n♀\nvon Jm unnd sins\nPaulus,\ngelichen schribt, man sol si haltten, fur\ndiener Cristi, unnd schaffner, das\n2\n♀ d\nist prediger, der gehemmissen gottes,\nCl\nsamlich des Heilign Enangeln\n46\nDaran statt es noch das er schrifft bringe\n56.60\nwas er gethan, das es inn zu Einem\n30/3\n3+\nkompt machen mag, +\n80\n1733\n* ampt ein houpt, genampt moge werden,",
-        "similarity": 0.0
       }
     ]
   },
   "fine": {
-    "similarity": 0.2954,
+    "similarity": 0.4085,
     "words": {
       "a": 255,
-      "b": 219
+      "b": 264
     },
     "segments": [
       {
         "op": "replace",
         "a": "Schlufzred XI",
-        "b": "45 würdt das gott den Saul zu einem Houpt des volcks gesatzt habe da solt er aber mercken das Saul ein usser licher regent von gott f gesatzt gewäsen Ist unnd des Houptes art"
+        "b": "wu rdt das gott den Saul zu einem houpt des volcks gesatzt habe da solt er aber mercken das Saul ein usser licher regent von gott s gesatzt gewa sen Ist unnd des houptes art"
       },
       {
         "op": "equal",
@@ -117,7 +129,7 @@
       {
         "op": "replace",
         "a": "sollichem",
-        "b": "solli 30 hem"
+        "b": "solli chem"
       },
       {
         "op": "equal",
@@ -127,17 +139,17 @@
       {
         "op": "replace",
         "a": "bewysen",
-        "b": "bewij 9 P vn"
+        "b": "bewy sen"
       },
       {
         "op": "equal",
-        "a": "können so man aber redt nach Paulo von",
-        "b": "konnen So man aber redt nach Paulo von"
+        "a": "können so man aber redt nach Paulo von der",
+        "b": "konnen So man aber redt nach Paulo von der"
       },
       {
         "op": "replace",
-        "a": "der Christenlichen ge meind welches da find",
-        "b": "den Cristanlichen gemeind T Auffmen Wöllichs"
+        "a": "Christenlichen ge meind welches da find",
+        "b": "Cristanlichen regiment gemeind Wo llichs"
       },
       {
         "op": "equal",
@@ -147,7 +159,7 @@
       {
         "op": "insert",
         "a": "",
-        "b": "sind b die P"
+        "b": "sind"
       },
       {
         "op": "equal",
@@ -157,27 +169,17 @@
       {
         "op": "replace",
         "a": "geyst nüw gepozenn",
-        "b": "geist nur geboren w unnd"
+        "b": "geist nu w geboren w unnd die"
       },
       {
         "op": "equal",
-        "a": "ein göttlich",
-        "b": "ein göttlich"
+        "a": "ein",
+        "b": "ein"
       },
       {
         "op": "replace",
-        "a": "låben",
-        "b": "De leben fürt"
-      },
-      {
-        "op": "equal",
-        "a": "furen",
-        "b": "füren"
-      },
-      {
-        "op": "replace",
-        "a": "welches",
-        "b": "Ein Wöllichs"
+        "a": "göttlich låben furen welches",
+        "b": "Cristenlich go ttlich leben fu rt fu ren Wo llichs"
       },
       {
         "op": "equal",
@@ -191,13 +193,23 @@
       },
       {
         "op": "equal",
-        "a": "alles thun",
-        "b": "alles thun"
+        "a": "alles",
+        "b": "alles"
       },
       {
         "op": "replace",
-        "a": "Sant Peters vnd",
-        "b": "Sonnt Petter unnd"
+        "a": "thun",
+        "b": "thu n"
+      },
+      {
+        "op": "equal",
+        "a": "Sant",
+        "b": "Sant"
+      },
+      {
+        "op": "replace",
+        "a": "Peters vnd",
+        "b": "Petter unnd"
       },
       {
         "op": "equal",
@@ -207,37 +219,27 @@
       {
         "op": "replace",
         "a": "Apostlen",
-        "b": "d 3 apposteln"
+        "b": "Apposteln"
       },
       {
         "op": "equal",
-        "a": "nur ein vsserlicher dienst",
-        "b": "nür ein usserlicher dienst"
-      },
-      {
-        "op": "insert",
-        "a": "",
-        "b": "vndt 3"
-      },
-      {
-        "op": "equal",
-        "a": "durch",
-        "b": "durch"
+        "a": "nur ein vsserlicher dienst durch",
+        "b": "nur ein usserlicher dienst durch"
       },
       {
         "op": "replace",
         "a": "Paulus genempt wirt so",
-        "b": "paulnn gemampt"
+        "b": "Paulum genampt wurdt"
       },
       {
         "op": "equal",
         "a": "ist noch",
-        "b": "ist noch"
+        "b": "Ist noch"
       },
       {
         "op": "replace",
         "a": "nit bewert",
-        "b": "56 30 nitt bewartt der Schrifft nachzuwden 6"
+        "b": "nitt bewartt der Schrifft nach zu reden"
       },
       {
         "op": "equal",
@@ -257,22 +259,12 @@
       {
         "op": "replace",
         "a": "einiger anderer Apostel got res",
-        "b": "er niche ann 66 3 3 2 drei appostell Gottes"
+        "b": "einicher ann drer Appostell gottes"
       },
       {
         "op": "equal",
-        "a": "mog ein",
-        "b": "mög ein"
-      },
-      {
-        "op": "replace",
-        "a": "houpt",
-        "b": "Haupt"
-      },
-      {
-        "op": "equal",
-        "a": "der",
-        "b": "der"
+        "a": "mog ein houpt der",
+        "b": "mog ein houpt der"
       },
       {
         "op": "replace",
@@ -287,27 +279,17 @@
       {
         "op": "replace",
         "a": "vnd",
-        "b": "Vnnd"
+        "b": "Unnd"
       },
       {
         "op": "equal",
-        "a": "solte der",
-        "b": "solte der"
+        "a": "solte der Bychtuatter den",
+        "b": "solte der bychtuatter den"
       },
       {
         "op": "replace",
-        "a": "Bychtuatter",
-        "b": "bychtnatter"
-      },
-      {
-        "op": "equal",
-        "a": "den ſpruch",
-        "b": "den Sprüch"
-      },
-      {
-        "op": "insert",
-        "a": "",
-        "b": "der ersten"
+        "a": "ſpruch",
+        "b": "Spru ch"
       },
       {
         "op": "equal",
@@ -326,18 +308,28 @@
       },
       {
         "op": "replace",
-        "a": "Ca pitel 8 ersten Epistel zun Chozi verantwurte",
-        "b": "zu den H 59 horinthern von vorantwürtten"
+        "a": "Ca pitel 8",
+        "b": "der"
+      },
+      {
+        "op": "equal",
+        "a": "ersten",
+        "b": "ersten"
+      },
+      {
+        "op": "replace",
+        "a": "Epistel zun Chozi verantwurte",
+        "b": "zu den Chorinthern unn verantwu rtten"
       },
       {
         "op": "equal",
         "a": "da",
-        "b": "Da"
+        "b": "da"
       },
       {
         "op": "replace",
         "a": "pau lus",
-        "b": "D pr"
+        "b": "Paulus"
       },
       {
         "op": "equal",
@@ -347,7 +339,7 @@
       {
         "op": "replace",
         "a": "jim",
-        "b": "Jm"
+        "b": "Im"
       },
       {
         "op": "equal",
@@ -357,7 +349,7 @@
       {
         "op": "replace",
         "a": "syns glichen scheibt",
-        "b": "sins Paulus gelichen schribt"
+        "b": "sins gelichen schribt"
       },
       {
         "op": "equal",
@@ -371,23 +363,13 @@
       },
       {
         "op": "equal",
-        "a": "schaffner das",
-        "b": "schaffner das"
-      },
-      {
-        "op": "insert",
-        "a": "",
-        "b": "2 d"
-      },
-      {
-        "op": "equal",
-        "a": "ist prediger der",
-        "b": "ist prediger der"
+        "a": "schaffner das ist prediger der",
+        "b": "schaffner das Ist prediger der"
       },
       {
         "op": "replace",
         "a": "ge heymnussenn",
-        "b": "gehemmissen"
+        "b": "geheimnu ssen"
       },
       {
         "op": "equal",
@@ -397,12 +379,12 @@
       {
         "op": "replace",
         "a": "Nemlich das heylig Euangelion",
-        "b": "Cl samlich des Heilign Enangeln 46"
+        "b": "Namlich des heiligen Euangely"
       },
       {
         "op": "equal",
         "a": "daran",
-        "b": "Daran"
+        "b": "daran"
       },
       {
         "op": "replace",
@@ -427,7 +409,7 @@
       {
         "op": "replace",
         "a": "geschrifft bring",
-        "b": "schrifft bringe 56 60"
+        "b": "schrifft bringe"
       },
       {
         "op": "equal",
@@ -446,18 +428,158 @@
       },
       {
         "op": "replace",
-        "a": "inne zum houpt",
-        "b": "inn zu Einem 30 3 3 kompt"
+        "a": "inne zum",
+        "b": "Im zu Einem"
       },
       {
         "op": "equal",
-        "a": "machen",
-        "b": "machen"
+        "a": "houpt machen mog",
+        "b": "houpt machen mog"
       },
       {
         "op": "replace",
-        "a": "mog Christus ist allein der geystlich herr er kan sy endere das sy krofftig sind Sant Paulus Petrus leer bringt nüt Christus leyte sy dann Niemand kan die hergen enderndann er vnnd gebend also Christo die eer land sy binden das ist erken nen gebunden die nit glouben Sann das sind die kinder Abrahe die die werck Abrahe thund darumb so eruor dern ich geschrifft Sz Petrus von ſyne",
-        "b": "mag 80 1733"
+        "a": "Christus",
+        "b": "Cristus"
+      },
+      {
+        "op": "equal",
+        "a": "ist allein der",
+        "b": "Ist allein der"
+      },
+      {
+        "op": "replace",
+        "a": "geystlich",
+        "b": "geistlich"
+      },
+      {
+        "op": "equal",
+        "a": "herr er kan",
+        "b": "herr Er kan"
+      },
+      {
+        "op": "replace",
+        "a": "sy endere",
+        "b": "si enndren"
+      },
+      {
+        "op": "equal",
+        "a": "das",
+        "b": "das"
+      },
+      {
+        "op": "replace",
+        "a": "sy krofftig",
+        "b": "si krefftig"
+      },
+      {
+        "op": "equal",
+        "a": "sind Sant Paulus Petrus",
+        "b": "sind Sant paulus petrus"
+      },
+      {
+        "op": "replace",
+        "a": "leer",
+        "b": "ler"
+      },
+      {
+        "op": "equal",
+        "a": "bringt",
+        "b": "bringt"
+      },
+      {
+        "op": "replace",
+        "a": "nüt Christus leyte sy dann Niemand",
+        "b": "nu tt Cristus leytt si dan Nie mand"
+      },
+      {
+        "op": "equal",
+        "a": "kan die",
+        "b": "kan die"
+      },
+      {
+        "op": "replace",
+        "a": "hergen enderndann",
+        "b": "hertzen endren dan"
+      },
+      {
+        "op": "equal",
+        "a": "er vnnd",
+        "b": "er unnd"
+      },
+      {
+        "op": "replace",
+        "a": "gebend also Christo",
+        "b": "geben allso Cristo"
+      },
+      {
+        "op": "equal",
+        "a": "die eer land",
+        "b": "die eer land"
+      },
+      {
+        "op": "replace",
+        "a": "sy",
+        "b": "si"
+      },
+      {
+        "op": "equal",
+        "a": "binden das ist",
+        "b": "binden das Ist"
+      },
+      {
+        "op": "replace",
+        "a": "erken nen",
+        "b": "erkennen"
+      },
+      {
+        "op": "equal",
+        "a": "gebunden die",
+        "b": "gebunden die"
+      },
+      {
+        "op": "replace",
+        "a": "nit glouben Sann",
+        "b": "nitt gelouben dan"
+      },
+      {
+        "op": "equal",
+        "a": "das sind die kinder",
+        "b": "das sind die kinder"
+      },
+      {
+        "op": "replace",
+        "a": "Abrahe die die werck Abrahe thund darumb",
+        "b": "macht kind darum"
+      },
+      {
+        "op": "equal",
+        "a": "so",
+        "b": "so"
+      },
+      {
+        "op": "replace",
+        "a": "eruor dern",
+        "b": "erwarden"
+      },
+      {
+        "op": "equal",
+        "a": "ich geschrifft",
+        "b": "Ich geschrifft"
+      },
+      {
+        "op": "replace",
+        "a": "Sz",
+        "b": "das"
+      },
+      {
+        "op": "equal",
+        "a": "Petrus von",
+        "b": "Petrus von"
+      },
+      {
+        "op": "replace",
+        "a": "ſyne",
+        "b": "sinem"
       },
       {
         "op": "equal",
@@ -480,7 +602,7 @@
         "b": ""
       }
     ],
-    "ops": 38,
+    "ops": 49,
     "truncated": false
   }
 }

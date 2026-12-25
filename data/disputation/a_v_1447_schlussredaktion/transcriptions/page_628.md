@@ -1,33 +1,31 @@
 # Seite 628
 
-2o
-Dne Sicsete Scheussred /
-Machbrorum inid capite, watt din wortin, wir
-Das Jndas sachabens gesprichen hib zum volcl, las/
-sond vns ruffen Indie himmel So wirdt Sich gott
-vnser etlarmen, vnd hat zu verstan gaͤben, wie
-Judas nitt hab gesprochen, lissend vns zu gott vuffen,
-Sunders In die Simel, So wirdt Sich gott vnser er¬
-barmen, rct wol zugelaͤssen, das nitt vnricht epot
-zu gott ouch ruitfen / I. haibe aler dis vlll ermmot,
-Zuruffen In die himal was aer der gimil sxrn¬
-Bemart Er vs Psalinpu Sichnnal veckunden/
-din lib,/ vsß dn aarmeindt, das dien die Baͤligen oder Er
-heiligenstti himel, darumb begaͤr Ich zuͤwussen,
-De Er nich dir monnung syr/
-Der Erhannas lattstatter
-kilcher zu Crugg¬
-ieml vnd Ich ervoedrst bin,/ von de bidernan/
-Andtwurt zugaͤlen, miner Predzi halb, So an al¬
-lerhotligen tag zu Creigt zu dem Christlichen volel
-beschichen, antraͤffendr, der hochgelobten Jnuclfeswo¬
-en arie, vnd aller gottes heiligen fuͤrbitt, de Ich die
-rochmals vrache oder niet, Snder mtt Ich,: war
-dozemaln Ich gelert habe Also veruche Ichs noch
-maln, Ich hab mich de zemaln, vff der heeligen
-gemeinen Cristlichen kilchen ouch in miner
-zaͤdigen heween siadet, verlaͤssen vnd vermein/
-Ich hab kristlich vnd gehorsamllich gehandlot
-Wiemtt beuilch Ichs in disfutieren den mergeler¬
-ten dam Ich bin, denen Ich mich vnderscheilin hab,
-2
+Die Saͤchßte Schlußred /
+Machabeorum. iiij°. capite / mitt den worten / wie
+das Judas Machabeus / gesprochen hab Zum volck / las//
+send vns ruͤffen In die himmel / So wirdt Sich gott
+vnser erbarmen / vnd hat Zuͦ verstan gaͤben / wie
+Judas nitt hab gesprochen / lassend vns Zuͦ gott ruͤffen /
+Sunders In die himmel / So wirdt Sich gott vnser er//
+barmen / Hat wol Zuͦgelassen / das nitt vnrecht sye /
+Zuͦ gott ouch ruͤffen / Er habe aber das volck ermanot /
+Zuͦruͤffen In die himmel / was aber die himmel syen /
+bewaͤrt Er vsß Psalmo. xviij°. Die himmel verkuͤnden
+din lob / vsß dem Er vermeindt / das syen die Saͤligen oder
+heiligen Im himmel / darumb begaͤr Ich Zuͦwuͤssen /
+Ob Er noch der meinung sye /
+Her Johannes lottstetter /
+kilcher Zuͦ Brugg /
+Diewil vnd Ich eruordrot bin / von dem biderman /
+Andtwurt Zuͦgaͤben / miner Predgi halb / So an al//
+ler heiligen tag Zuͦ Brugg / Zuͦ dem Christlichen volck
+beschaͤchen / antraͤffende / der hochgelobten Junckfrow//
+en Marie / vnd aller gottes heiligen fuͤrbitt / Ob Ich die
+Nochmals veriaͤche oder nitt / Andtwurt Ich / wie
+dozemaln Ich gelert habe / Also veriaͤche Ichs noch//
+maln / Ich hab mich dozemaln / vff die heiligen
+gemeinen Christlichen kilchen / ouch an miner
+gnaͤdigen herren Mandat / verlassen / vnnd vermein /
+Ich hab kristlich vnd gehorsamklich gehandlot /
+Hiemitt beuilch Ichs Zuͦ disputieren den mer geler//
+ten / dann Ich bin / denen Ich mich vnderschriben hab /

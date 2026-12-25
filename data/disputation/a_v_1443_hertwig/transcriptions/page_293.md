@@ -1,35 +1,33 @@
 # Seite 293
 
-awerken vnnd anndre wuͤndert thuͦn
-die der herr gewerkott hatt /
-ychttiger
-MDartit Bnrtzer hatt angefangen
-(Zuͤantwnedten / das die kilch / nitt ver //
-biette / fleisch zuͤessen , oder annders
-nders gett / ddar Suͤnders gott/
-von der ergernuͤss wogen / Sagt min
-das Sant panlus,/ den anzognen
-ruch
-Römein and it
-bedutte / vff die schwachen / vnnd nam /
-le ne die / fun staͤrck im glouͤbe
+erwecken vnnd anndre wuͤnder thuͦn
+die der Herr gewerckott hatt /
+Bychttiger
+Martin Butzer hatt angefangen
+zuͦantwurtten / das die kilch / nitt ver //
+biette / fleisch zuͦessen / oder annders /
+Sunders gott / dar Suͤnders gott
+von der ergernusß wegen / Sagt nun
+das Sant paulus / den anzognen
+spruch / zun Roͤmern am 14
+bedutte / uff die schwachen / vnnd naͤm //
+be me die / fur starck Im glouben
 die da alls essen / das gott erschaffen
-hatt / hatt aber mitt dem / moch nitt
-bewaͤrt / ders Ich angezoͤrgt hab /
-Er solt haben lewart / das dise
-ding / nitt guͦtt wären / wenn ich hab
-nitt mer angezogen / In Infüri-
-gnn diser Spruch / uen das erthalt /
-tung oder abbruch / der ding dar/
-Inn bestimpt ,/ guͦtt sye / vnnd darum
-zu ordnng der kilchen / die den Heili -/
-gen geist hatt / vnnd uff das gottzwort
-wol mag zu zyttemn ordnen / das er
+hatt / hatt aber mitt dem / noch nitt
+bewaͤrt / dees Ich angezoͤigt hab /
+Er solt haben bewart / das dise
+ding / nitt guͦtt waͤren / wenn Ich hab
+Je / nitt mer angezogen / In Infuͤrun //
+gen diser Spruch / wenn das enthalt /
+tung oder abbruch / der ding dar //
+Inn bestimpt / guͦtt sye / vnnd darumm
+zuͦ ordnung der kilchen / die den Heili //
+gen geist hatt / vnnd uff das gottswort
+woll mag zuͦ zytten ordnen / das er
 aber sagt / Mir stand zuͦbewaͤren /
-das die Cristenlich kilch / Eie siil
-unnd gruͤnd der warheyt / sollichs
-zuverbietten hab / dag ich / das das
-langest bewaͤrt ist / So bewaͤrt ist/
-das ddie versamung der glouͤboͤgen
-den heiligen geist hatt allso krafste /
-err
+das die Cristanlich kilch / Ein sul
+vnnd gruͤnd der warheyt / sollichs
+zuͦuerbietten hab / Sag Ich / das das
+langest bewaͤrt Ist / So bewaͤrt Ist /
+das die versamnung der gloubigen
+den Heiligen geist hatt allso kraffte /

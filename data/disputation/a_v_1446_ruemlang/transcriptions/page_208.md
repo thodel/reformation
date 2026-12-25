@@ -1,37 +1,35 @@
 # Seite 208
 
-207
-Bietinger in der spal, Eytte, Wysen, Gß, Leo,
-Der ander schriß red, deyn ettlich pitt, geheptniert,
-selbig hat nach minem pstand 1 teil die kirch
-Erhren machett nitt gspan noch spann, an das gesynen.
-Disem teil hab ich für war, dann andern teil, da
-da lürt, das daruß reht und bescheht, das aber
-und Oßberg beyßg. Die von uns der kertcher pitt gern
-sind, unser conienn, andrest buͦch, wan
-alsß vil si den gotzvorn gegnundert sind, och gebotten.
-Dannselbs git ich ouch zu den rechten pffand,
-denselben verstand rechte verfüehn , söllen wir gan zu der
-schreiften. Amen. Gratias omnibus, amm is capittel. Ist hatt
-üch vil juger noch vil jünger, ir münigends aber
-jetz nitt tragen. Wer aber der gast der wargern
-kumen wirt, so wirt er üch und alle warheit,
-wann er wirt nit red von unselbs, aber er
-gewirn reden , alles das er win hören und were
-vrtz von kitz, der ding der küffig sind. Disem grist
-und lorer. Hatt Christus unser herr siner eichen
-mitt zechen oder 30 jar, sonder in ewekait geben.
-Den 14 och wirt min vatter, gotz und er wirtig
-geben er anderem tieſſe , das er bi ich blibe in weiterem
-uss der sprüchen und der gelichen, wie sy dann den
-den 14, 15 und 16 capitel teil angezogen und
-bichenn den helig paulus, all fromm schrifft, und den der
-christlich kirch nitt werd haben und doch in den
-austen erpiel, tempus est. Da er spricht, dise ding
-schuldig, die min sun, lüthig, in den hofsegen, bald
-so der ir komen, ob ichs aber verlangen, das du
-wir erst, wie du muͦst, wandeln in der hingettes
-deß liebendich, das da iſt die gnamm kirchen, daß
-läbendigen gon, ein stil und bewäsgung der worten
-usß dysem verstaan, eyn eid, etwaß nyt
-sol.
+Bichtiger in der Isel / Ersa . Wise : gst . Lieb : herren /
+Die ander schlußred ietzt ettlich zit / gedisputiert / die //
+selbig hatt nach minem verstand / ij teil der erst / die kirch
+Christi machett nitt gesatz / noch statutz / an das gotzwort /
+Disen teil / halt ich für war / den anderen teil der
+da lutet / das daruß volge vnd beschehe das alle
+menschlich satzungen / die von vns / der kirchen pott gnent
+sind / vnser conscientz nitt anderst binden / dan wenn
+alß vil si in gotzwort gegründett sind / oder gebotten /
+Denselben gib ich ouch zuͦ / in rechtem gesunden verstand /
+denselben verstand recht zesüchen / söllen wir gan in die
+schrifft / Nun stat Jois am 16 capittel Ich han
+üch vil zuͦ sagen noch vil zuͦ sagen / ir mügends aber
+ietz nitt tragen / Wenn aber der geist der warheit
+kommen wirt / so wirt er üch leren alle warheit /
+Wenn er wirt nitt reden von im selb aber er
+wirt reden / alles das er wirt hören / vnd wirt
+vch verkunden / die ding die künfftig sind . Disen geist
+vnd lerer / hatt Christus vnser herr siner kirchen
+nitt zechen oder xx iar sonder in ewikeit geben /
+Jo : 14 . Ich wird min vatter bitten vnd er wirt uch
+geben den anderen tröster / das er bi üch blipe in ewikeit /
+vß den sprüchen / vnd der gelichen / wie si dann in
+den . 14 . 15 . vnd . 16 capittel Jois angezöigt sind
+Sicherett der helig paulus . all fromm christen / das inen die
+Christenlich kirch / nitt werd fälen / vnd das in der
+erst epistel Timoth : 3 . da er spricht / dise ding
+schrib ich dir min sun Timothee in der hoffnung bald /
+zuͦ dir ze kommen / ob ichs aber verlengerte / das du
+wussest wie du solt oder muͦst wandlen in dem hus gottes /
+deß läbendigen das da ist / die gmein kirch / deß
+läbendigen gotz / ein sul vnd beuestigung / der war //
+heit / vß disem verstat ein ied Christen mensch /

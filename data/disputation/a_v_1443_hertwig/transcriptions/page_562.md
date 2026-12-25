@@ -1,40 +1,30 @@
 # Seite 562
 
-bt
-Der herenppser oder gaben / wilIch nitt naͤmen von
-owemn hande / den von uffgeg der
-uren biss Su nidergang Ist grost
-un namen i eanvöliker , vn
-i aller Statt / würdt geopert ni /
-ne ale ein reus opfer /Pem warnn
-nin nanen ist gras J de voͤlcken
-e mag mitt arder / nach der ussle //
-g dder gaͤttlichen lerer verstand
-wern, dadas rei epfer / der hart
-Eulychen asers Henn Jrsu Cristi
-den ampt der heilign ni
-iff
-dr
-It
-Hatzer /
-gidins murer
-uch hälle Schrifft usar wider
-parth unubewindtlich Jst bewärt
-das die maͤss dehein opfer sin mag
-arun so wurdr disß ort Malachie
-So von eiden reine, und ann
-waimen
-Opfer gettes Bedt i deheinen waͤgt
-vestanch werden
-salachiah der Propher / Bedt hie mitt
-on Iimerlichee ppfer / dann waru
-Er hatt vonnals getedt / von dem usseli //
-hopfer derId
-danathin / so
-ptgt
-in apfer / das an die statt sol Eomee
-der epfer der
-/ das
-alls lisßhun
-anders niitzit
-ersett
+der heren / opfer oder gaben / wil Ich nitt naͤmen / von
+uwern haͤnden / dann von uffgang der
+Sunen bisß zuͦ nidergang Ist grosß
+min namen In den voͤlckern / und
+In aller Statt / wurdt geopfert mi //
+nen namen ein reins opfer / Wann warumm
+min namen Ist grosß In den voͤlckern
+Hie mag nuͤtt anders / nach der usßle //
+gung der goͤttlichen lerer verstanden
+werden / dann das rein opfer / der zart
+fronlychnam vnsers Herrn Jesu Cristi
+In dem ampt der heiligen maͤsß /
+M Butzer /
+Durch haͤlle Schrifft vnser wider //
+parth vnuͤberwindtlich Ist bewaͤrt /
+das die maͤsß dehein opfer sin mag /
+Darumm so wurdt disß ort Malachie
+So von einen reinen / und angenaͤmen
+opfer gottes Redt In deheinen waͤg
+verstanden werden
+Egidius murer
+Malachias der Prophet / Redt hie nitt
+von Innerlichen opfer / dann warumm
+Er hatt vormals geredt / von dem usserli //
+chen opfer der Juͤden damathin / so setzt er /
+Ein opfer / das an die statt sol kommen
+der opfer der Juͤden / das Ist anders nuͤtzit
+gesin / alls bisßhaͤr diser prophet

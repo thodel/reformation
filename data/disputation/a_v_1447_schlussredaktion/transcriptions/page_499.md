@@ -1,32 +1,30 @@
 # Seite 499
 
 Zwingli
-Nin frag ich s / ob zwey nue taestiment hend
-oder n eins
-pfarrer vsig.
-Duwurt ich twbist alein ein mur taestiment
-wingli
-so voegt Das bein rane dae mur thesmmer
-sin mag¬
-cfarrer visig
-nitwurt ich kein tranck vernag das nuw thest //
-Aber das blut ohrist aie erge //
-ment / sin /
-ret hatt / Durch aathein Das ist min bluͦt
-des nuden thestaments vnnd Lucas ouch saigt
-In minem bruͦt n
-wingli
-Das sind Ir agne wert kein trambnng de
-nu thestament sin / Das bluͦt Christi ist ein
-ron dae non So mus Das writ llish
-ait das mine thestament sim /
-farrer vis¬
-sil goetent in infune a/ ax Creg geesat
-nlus beulch ich soͤllichs den losenden In den
-arsar zeerkennen /
+Nun frag ich sy / ob zwey nuwe thestament siend
+oder nun eins
+Pfarrer v. s. g.
+Anntwurt ich es ist allein ein nuw thestament
 Zwingli
-w mnewolt Dasron
-Das nun thestament / nit missend schlechtlich
-sonder /
-noch wesenlich verstanden werden Das pet/
-erhonomi it duch en nachnen /
+So volgt Das kein tranck Das nuw thestament
+sin mag. /
+Pfarrer v. s. g.
+Anntwurt ich kein tranck vermag das nuw thesta //
+ment / sin / Aber Das bluͦt Christi wie er ge //
+redt hatt / Durch Matheum . Das ist min bluͦt
+Des nuwen thestaments / vnnd Lucas ouch sagt
+In minem bluͦt etc
+Zwingli
+Das sind Ir eigne wort / kein tranck mag Das
+nuw thestament sin / Das bluͦt Christi ist ein /
+tranck / (allß sy reden) So muͦß Das bluͦt Christi
+nit Das nuw thestament sin. /
+Pfarrer v. s. g.
+Ne fiat processus in infinitum et ex theologo Aristote
+licus beuilch ich soͤllichs Den lesenden In Den
+actis zeerkennen. /
+Zwingli
+So volgt nun Das Die wort. Das tranck ist
+Das nuw thestament / nit muͤssend schlechtlich
+noch wesenlich verstanden werden / sonder Das per
+Methonomiam / Das ist Durch ein nachnemen /

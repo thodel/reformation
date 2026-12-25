@@ -1,37 +1,34 @@
 # Seite 589
 
-geedt, Ich wil uch geben,
-nan
-ien wöster / der by uͤchbelibt ir ewi //
-heyt / der uch alle warheyt wurdt lere
-ristus / by vns gisr / in de tröst
-geist/
-so hatt er uns / nit o
-lange zytt / lasso Irre /
-i
-H
-deren
-It durch/
-iewil weder gester noch nemer
-ner / dehe schifft mag harfie
-gzogn weden / dart Oo mrs
-pfer so bieweart / vnd von
-risto ntt für ni ppfor Jst Jng sat
-aich zu di zytt der Appostell
-nie darfür gehaltten / Ja ouch itt / vor
-naͤchsten / o eier haderthtaren / eb
-grych das Laftwal Cristi per
-etfononam Ein opfer / das J
-e
-gedaͤcht sß des anst volledeten opfer
+C geredt / Ich wil uch geben / Ein an//
+dren troͤster / der by uch belibt In ewi//
+keyt / der uch alle warheyt wuͤrdt leren
+Ist Cristus / by uns gesin / vnn di troͤst
+di H geist / So hatt er uns / nit so
+lange Zytt / lasse Irren /
+Z
+Diewyl weder gester noch Jemer
+mer / ma dehein schrifft mag harfuͤr
+gezogen werden / damit di maͤss
+Ein opfer sin bewart / vnd von
+Cristo nitt fuͤr ein opfer Ist Ingesatz
+ouch Zuͦ di Zytt der Appostell
+nie darfuͤr gehaltten / Ja ouch nitt / vor
+naͤchsten / vier hundert Jaren / ob
+glych das nachtmal Cristi per
+Methonomiam / Ein opfer / das Ist ein
+gedaͤchtnusß des einst vollendoten opfer
+genant Ist / hallt sich unser Span /
+nitt so geuaͤrlich des namens halb /
+Sunder des waͤsens halb / daruon
+gnuͦg gesagt / So ware es nit nott ge//
+waͤsen diser abred / die andre
+ort der Schrifft / Sind vor alle erklaͤrt
+Ist duͤrch//
 gethan / mitt
-beyder par-
-grlat ist / hallt sich giser Spat
-nitt so gewialich des nannen halb s
-3
-ses des waͤstis salb / daruon
-ig gesagt / So ware es nct nitt g //
-toen / und wästn ediser abird / die adrd
-der presi eit der Shrifft / Synd vor alle erklart
-ewilligeng
-Mamlerger /
+beyder par//
+thyen / vnd
+der presi//
+denten
+gheisß vnd bewilligung /
+Manberger /

@@ -1,61 +1,41 @@
 # Seite 138
 
-33+
-„
-/
-eij
-und
-sochatt
-5
-fröwen wir und d
-Das der vatter Sine
-und nit
-de
-zhie/
-Hutther alle anchn
-den Bapst
-Sun Cristo
-das ei tlich urteif
-zugestellt hatt / unnser Lieben Bruͤder
-bendget wol / wo mn in der
-des gloubens / mit unn dins Jst
-Manlich das wir alli nicht
-sind / vnnd vnne gott durch Cristines
-alli erbun vindclig nachei
-woil / die altten heilgelerer /
-undrer haben vonn frye willen
-Stucke
+So froͤwen wir uns desß
+Das der vatter Sinem Sun Cristo
+unnd nit den Lutther alls ouch nit
+dem Bapst das entlich urteil
+zuͦgestellt hatt / unnser Lieben Bruͤder
+benuͤgot wol / wo man in der Sum
+des gloubens / mit uns eins ist /
+Naͤmlich das wir alli nichts
+sind / vnnd unns gott durch Cristum
+allein from / unnd selig machen
+wil / die altten heiligen lerer /
+haben vom fryen willen
+unnd
+andren
+Stuͤcken
 mer
-ennd
-achhe
-E
-schware Jrirthin
-Schrifften
-versochtte / darm verwürfft
-aber niemand recstsaug iewyl
-eiitlich meill
-gewaͤsen /
-Die er gottes
-uͦchen Es is unnoirh
-ertzlich leid / das sich jienand
-wn uns trerntt/
-ochen
-vnn Parthyen machet, min
-Lieben Pruͤder Mister dllh wrich
-un Emolampadin aben frylich
-wiemand ga dank
-der
-sich nach inen genamt hatt /
-asc
-Ist eueen knllich vem auther
-anen die widerparth / ssollichen
-narr erdencket /
-frofnnen
-Auglisch
-gerlampadisch
-unnnnd dengel
-ch
-eir wysen uff den en
-risten /
-vnnd saͤchen
-E
+schwaͤre Jrrthum in Schrifften
+verfochtten / darum verwuͤrfft si
+aber niemand rechtsinnig / diewyl Jr
+entlich meinung gewaͤsen / die er gottes
+zesuͤchen / Es ist unns ouch
+hertzlich leid / das sich jemand
+von unns trennett / Secten
+unnd Parthyen machet / min
+Lieben Bruͤder Meister uͦlrich Zwingli
+unnd Ecolampadius haben frylich
+niemand gedankt / der
+sich nach inen genamt hatt / das
+Ist ouch kuͤntlich vom Luther
+dann die widerparth / sollichen
+namen erdencket / Ecolampadisch
+Zwinglisch vnnd dergelichen
+unnd
+saͤchen
+zuͦ / lie//
+ben
+frommen
+Wir wysen uff den einigen
+Cristum / unnd saͤchen

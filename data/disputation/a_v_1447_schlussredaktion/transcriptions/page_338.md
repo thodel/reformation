@@ -1,44 +1,29 @@
 # Seite 338
 
-alle
-flich
-zruden
-vn de
-vllenn
-vssred
-Schli
-ich
-us he
-wle
-Der
-Din
-Car, die
-66
-141
-Dier drtt Schluiß sid/
-me i: Erbr dunedas Jr warden Estan u/ Etem sn
-thei am pdij Ss Elicher mir wil nachvolgen /
-bol Sich Salbs woeleu gnen,/ sin Erucz vff sich namen,
-vnd mir also naͤchuclzen / Adhlomanoe am xij
-Di d nd e bs . ein dist,
-So treuck Jnn ic
-Nartineg buͤger,
-Der nndtmutziel rft de Sprich gistim Jn
-gnogen afoiuir hen ni d dtn die
-mun nndtnut ndust zein / Sun z Juhrefitt
-het / Die anden opouch alihimen / dianh di
-auet bewuͤrn, das ein anderr derist der zalitait
-vnd guug timn or demn Cistus Dldiften di
-dchrun ndenu vind zuigerllag Jnder pr /
-oaen dihee detiler, So hen dirchtild rachn ge //
-ead le a e
-rallen zilli / Sundert gedildtit unaen / nas
-n e n n n ae gmigs din den
-omsen dloe nngeggen chen un xvi. vm
-wi vnr Sales rnlgen, Jrz knnan
-nn n n f ng n t nde
-in Cstus aeisungen
-i tu wit wstsiei
-Johannes buchstab¬
-Die Jischrift durch mich lischar Jngefuͤrt,/ by
-dersellegen laßs Ich es Jezuͤnder bliben / verlouhtien
+Die dritt Schlußred /
+nis .vj°. Es sye dann / das Ir werden Essen etc / Item Ma //
+thei am .xvj. Ob Ettlicher mir wil nachuolgen /
+sol sich saͤlbs verleugnen / sin kruͤtz vff sich naͤmmen /
+vnd mir also nachuolgen / Ad Romanos am .xij.
+So din vyend hunger / so spiß Inn / So Im duͤrst /
+so trenck Inn etc /
+Martinus butzer /
+Der andtwurthalb / vff dry spruͤch gestern In //
+gezogen / Referier Ich mich vff die Acta / die
+min andtwurt anderst haben / dann Ers Jetz geaͤfrot
+hat / Die andren spruͤch allesamen / diewil si
+nitt bewaͤren / das ein andrer dienst der saͤlikeit
+vnd gnuͦg tuͦn sye / dann Christus / So bedoͤrfften si
+deheiner andtwurt / Sind gnuͦg erklaͤrt In der pro //
+bation disers Artickels / So her Berchtold vorhin gaͤ //
+ben hat / Das wir aber vns / nitt eygen liden er //
+wellen soͤllen / Sunders geduldtig annaͤmmen / was
+vns gott zuͦsendt / bewaͤrt ouch gnuͦgsam der spruch
+von Im selbs angezogen / Mathei am .xvj. Das
+wir vns saͤlbs soͤllen verleugnen / Jetz konnen
+wir Je / nach vnserm eignen willen nitt handlen /
+zum Colossensern / Sind die erwelten castyerungen
+von Paulo verworffen / Ad Colossenses .ij°.
+Johannes buͦchstab.
+Die geschrift durch mich bischar Ingefuͤrt / by
+derselbigen laß Ich es Jetzunder bliben / verleugnen

@@ -1,30 +1,28 @@
 # Seite 345
 
-o0
-Dan
-Da draet Schluissnd
-Rhrebaldue huͦtter/
-Jes kbigim fubracht eit,/ den Sprich zuy den Je
-mern am xj So Es vsß gnadend, wuͤssen mit
-wil das all nseer worcl zen vsh din gnaden getie
-Er Spricht aber witer, ad Jomanos an dem ij car¬
-Mit die da hoͤren das gesaczt, sind geraͤcht vor gott
-Sunder die thuger, werden geraͤcht gemacht, In der
-lichen worten Er wel spuͤren mag, das wir zu der
-gnad gottes, vus sollen Schicten, zu den werctenn/
-Dan als Jatb: Stat das der glaub ane die worct
-ted ist, die da oich oin gnd, vnd ann ngehenr gib
-Ist i
-tere Solei
-Allie do heir Rfarrer geridt het, Est allas vfgelist
-rnd erklart, durchder Perdicanten vnd andrrr
-ndtanet, darnunl referieren wirs nd acta /
-Rhubiddus zuͦttre
-Is hitt eir tillg di Ey micb amuͤcht dig min
-Dange egnen Opruch, nitt gnuͤgsan sind erklaͤrt
-Iigen smie Jnred / vf Jen ughentlich wider/
-stand thuigen dersillen Jnred vnd rrferter mich
-ad acta,
-ir Jchrchuit forrer, Pfar¬
-rer zuͦ Horisouw,
-Dagientin rissn ind liben, dir anzig v.
+Die dritt Schlußred
+Theobaldus huͦtter /
+Als Pelagius fuͤrbracht hat / den Spruch zuͦ den Roͤ //
+mern am .xj. So Es vsß gnaden etc / wuͤssen wir
+wol / das all vnsere werck / syen vsß den gnaden gottes /
+Er Spricht aber witer / ad Romanos am dem .ij. cap.
+Nitt die da hoͤren das gesaczt / Sind geraͤcht vor gott /
+Sunder die thuͤger / werden geraͤcht gemacht / In we //
+lichen worten Er wol spuͤren mag / das wir zuͦ der
+gnad gottes / vns soͤllen Schicken / zuͦ den werckenn /
+Dann als Jacobi Stat / das der gloub ane die werck
+tod Ist / der da ouch ein gnad / vnd ein Ingoßne gab
+Ist etc /
+Herr Poley /
+Alles So herr Pfarrer geredt hat / Ist alles vfgeloͤst
+vnd erklaͤrt / durch der Predicanten vnd andrer
+andtwurt / darumb referieren wirs ad acta /
+Theobaldus huͦtter /
+Ich hoff her Poley / So Er mich anzuͤcht / das min
+angezognen Spruͤch / nitt gnuͦgsam sind erklaͤrt /
+gegen siner Inred / Hoff Ich gnuͦgsamklich wider //
+stand thuͤgen derselben Inred / vnd referier mich
+ad acta /
+Her Josephus forrer / Pfar //
+rer zuͦ Herißouw /
+Wolgelerten wysen vnd lieben / der anzug / So

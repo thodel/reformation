@@ -1,43 +1,33 @@
 # Seite 528
 
-Do ist des alt abzu deren brott gewesen
-welicher, won wir nittend, das er den nyt
-ghapt hat, nutz, das der apostol nitt gleypt
-uff anem, sonder das geben der schuld
-on nit amaine das die Christi uss frien !
-wille ir gätze zu der prænd gabend , da
-wolt manuas gester sin, gan er ouch sine
-gäter hett in gern gen. Das aber nit was
-umb der gottlose vnd alßes wolle wie
-von gottstraff, ✳ dan prins Christ also
-War hatt nëz zwünschen das beilisten hoff ze bergen ,
-et welichs worten, nit verstand, das si, was diß
-ger
-berings wollen gott geirdet sind und unnd
-eins glisque wollen , demnach so rücken haben .
-aldenn ain gab gottes ist, dann der nieman stat,
-den weliches zuͦ G gott gibt so ist räncklein ,
-loben̄ glich , als da mer uff eins andern seckel
-zen. Bestals söltig, gloubt der rücker, lieber
-inn geschafften, was manigen gewest ist,
-wellend in den ruͤweg helgen) zuͦ ackhern.
-myster entzoͤgen haben. Aber Paulus spricht
-wann sich aber yeman nitt rum haben
-mag, so trachtet er sich, dann es ist besser
-verlechett sum, wohin geburt geworden, deß ist ein
-genem urkùnd, aller denen, die sich gleich
-rümkher understanden habend, und aber, ob si
-vorgnäse brüchst empfinden, für welliche
-kumbüst, keiner geist vermag, zum andern
-hatt niemand gewtt , das ein bißhoff müß ein
-Was aber der erstapff nitt truͤw
-klag, lebt, so sol er ein wechsel aben,
-S.
-statt
-und
-1544.
-mit
-zum
-ein
-für
-zum
+Do ist das gelt aber in dinem gwalt gewesen / in
+welichen worten wir merckend / das er dann nützit
+glopt hatt / Ouch das die Apostel nitt glüpt
+uffnamend / sonder / das gebar die schulden
+Ananie Ananie das die Christen uß friem
+willen ire güter in die gemeind gabend / Da
+wolt Ananias gesechen sin / sam er ouch sine
+güter hett in gemein geben / das aber nitt was
+umb der gottlose und falsches willen / wirt er
+von gott gstrafft / Dann petrus spricht also /
+Wer hatt üch zwungen dem heiligen geist zeliegen /
+An welichen worten wir verstand / das si umb deß
+betrugs willen gech gech getödt sind und umb
+keins glüptz willen / Demnach so reinikeit halten
+allein ein gab gottes ist / Dann die nieman hatt
+denn welichem im es gott gitt so ist reinikeit
+loben glich / alß da einer uff eins anderen seckel
+zert / Deßhalb sölich glüpt der reinikeit me
+ein vermessenheit weder ein gotzdienst gewesen ist
+wellend hie der rüwigen heligen junckfrow//
+schafft nützit entzogen haben / Aber paulus spricht
+Wenn sich aber iemant nitt rein halten
+mag so vereliche er sich / Dann es ist besser
+verelichet sin weder gebrent werden / diß ist ein
+gemein urloub / Aller deren die sich glich
+reinikeit understanden habend / und aber dabi
+ungemäse brunst empfinden / für weliche
+kommliche kein glüpt vermag Zum andern /
+hatt niemant gerett / das ein bischoff müß ein
+wib haben / so verr aber der bischoff nitt rein//
+klich lebt / so sol er ein wib haben oder aber nitt

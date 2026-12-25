@@ -1,60 +1,36 @@
 # Seite 86
 
-reden .
-Wir Bern , ich keins wegs , widersprichten sonder
-volgt, haniß, wie voral, erpiet ist worden,
-das sölichs gemeine versamlūg im geyst des
-hinselbott, er zuͦ rütsch hab er gessen, vil
-urteilen, das ir gschriben, par der geistlich
-Richt alle ding her nehmen, die geschefft
-nit usß, das der aber nun eyn
-Wer, myn lieber, uff der würcklich gnad
-Do er also sagen ( welicher der kirchen mitt hör-
-der St.
-den geschmeihren etc. Wir des
-söllichen von jerlich geistlichmänsch synnd
-söll werden , der dan alle ding rieten zu etc .
-geben und zuͦ den weg, sag ich euch
-darzuͦ, das uns her an loper hatt, welten anzeig
-und usserlichen sicherbarlicher richter damitt
-In spiem und zweifelikeit zuͦpreden
-und
-nit blit, unßerg reht volckley
-glouvē kommen möchten , dem der herr
-ie ſein xvc diez nit hört so nimand
-oder och zwen juden, so ir erteil
-ouch nitt hören wil. So sags der kertzner
-ie ein sichbarliche usserliche kayserung
-sein , dan er schimpfflet zu hören wäre .
-das umb den herrn rechter gesetzt bett verfiet
-barlich und verkarlich darumb wegen
-Gutt.
-herrn Georg volgett, dis derselb sichs ander
-ein
-ein waren glouben und
-namen deß heren psamlett in handlen, das
-glouben.
-apprx.
-unnd 40. aprilis.
-wer min herr. Diewendertt, das
-er disen spruch der geistlich richtett alle ding
-vertruwung. Wiewer vor gedürtt
-ist. Nämme witer an, das aber daruß
-soͤlte volgen, das er den geschrieff
-S.
-S.
-S.
-S.
-S.
-S.
-S.
-S.
-S.
-S.
-S.
-S.
-S.
-S.
-S.
-1425 .
-S.
+wirt dem / ich keins wegs widersprich / sonder
+volgt haruß wie vormal anzöugt ist worden
+das söliche gemeine versamlung im geist deß
+herren versamlott / da ouch zuͦ richten hab die gschr vnd
+zuͦ vrteilen dann ie gschriben stat der geistlich
+richt alle ding hie nimpt / die geschrifft
+nüt vß / das da aber min herr D
+witer inzücht vff die wort deß herren /
+do er also sagt welicher die kirchen nitt höri
+der sig dir alß ein heid etc. wie das
+sölichs vom innerlichen geistlichen mentschen verstanden
+söll werden / der da alle ding richt zuͦ dem
+glouben vnd zuͦ der liebi / sag ich das
+darzuͦ / das vns hie der herr hatt wellen anzeigen
+ein vsserlichen sichtbarlichen richter damitt
+wir / in spänen vnd zwispaltikeit zuͦ friden
+vnd zuͦ einikeit / vnsers rechten vnbefleckten
+gloubens kommen möchten / Dann der herr
+ie seit so er dich nitt hört so nimm
+einen oder zwen zuͦ dir / so er die selben
+ouch nitt hören wil / so sags der kirchen
+muͦß ie ein sichtbarliche vsserliche kirchen
+sin / dann ie schimpflich zuͦ hören wäre
+das vns der herr ein richter gesetzt hett vnsicht //
+barlich vnd vnerkantlich / darumb noch
+hütt hütt bitag volgett das die selb sichtbarlich
+kirch in eim waren glouben vnd im
+namen deß herren versamlett / in hendlen deß
+gloubens zuͦ vrteilen vnd zuͦ sprechen hab . /
+Capito . Wie min herr D fürwendett das
+er disen spruch / der geistlich richtett alle ding
+verstät vnd annimpt wie er vor gedütett
+ist / nämmen wir an / das aber daruß
+sölte volgen das er die die / geschrifft

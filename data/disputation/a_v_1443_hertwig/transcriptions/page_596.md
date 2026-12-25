@@ -1,41 +1,32 @@
 # Seite 596
 
-remomen / Sprich Ich nein darzu / das /
-letst man dat / nuner gnaͤdigen heirn /
-das dan Cristenlich ud gottlich Jst /
-hallt sollichs nitt inn / darmn Ich im
-dess nitt gestaͤndig bin / All ein das soll
-man predigen / vas mitt gottlicher
-wachafftige / unn Byblische Schrifft
-furbracht mag werd / darus bewyse er
-si pr
-tych
-Dar euch das büch Macha //
-beorum / biblische Schrifft , wil doch
-der Idas nitt aiders / da das man /
-solle ruͤffen zuͦ gott / der Jm Himell
-vons /
-+
-Uhitt
-Alls ouch der praphet dans
-22 sabnet / da er spricht
-zu dir herr hab ich mine ougen uff
-der du wonest i de himmelln / duch
-betteh
-As Cristas lert / Matthei /8
-atter unser der du bist Ius hemelln /
-o min er / Sins teyls bevolchen hatt den
-gelerttn siner gesellschafft,/ nag ich
-vn wil das ouch wol thuͤn / minen
-Cristarlichen bi den, un herrn hie
-Her Johaus Lortsttter
-De Ich nich begeben hab / wil
-Ichs ouch lassen beliben / dan Ichmich
-in nit versaͤchen hab / mitt im zuͦdispu //
-tieren noch vil, mittder hochgelirtt ii/
-zugegn ders allwaͤg / mine glouͤben
-ocfenlich zuͤvehachtn uff undewysg
-bisses /
-nir
-gd
-gest
+Ceremonien / Sprich Ich nein darzuͦ / das
+letst mandat / miner gnaͤdigen Herren /
+das dann Cristenlich und gottlich Ist /
+Hallt sollichs nitt Inn / Darumm Ich Im
+desß nitt gestaͤndig bin / Allein das soll
+man predigen / was mitt gottlicher
+warhafftiger / unnd Byblischer Schrifft
+furbracht mag werden / daruß bewyse er
+sin predig / Waͤr ouch das buͦch Macha //
+beorum / Joch Biblische Schrifft / wil doch
+der Judas nitt anders / dann das man /
+solle ruͤffen Zuͦ gott / der Im himmell
+wone / Alls ouch der prophet dauid
+thuͦtt Thuͦtt In 122 psalmen / da er spricht
+Zuͦ dir Herr hab Ich mine ougen uff /
+der du wonest In den himmelln / Ouch
+uns Cristus lert betten / Matthei / 6to
+Vatter unser der du bist Ins himmelln /
+So nun er / Sins teyls beuolchen hatt den
+gelertten siner gesellschafft / mag Ich
+und wil das ouch wol thuͦn / minen
+Cristanlichen bruͤdern / unnd Herren hie /
+Herr Johanns Lottstitter
+Wie Ich mich begeben hab / wil
+Ichs ouch lassen beliben / dann Ich mich
+sin nit versaͤchen hab / mitt Im Zuͦdispu //
+tieren noch vil / mitt den hochgelertten / da
+Zuͦgegen Sunders allwaͤg / minen glouben
+offenlich ZuͦuerJaͤchen / uff unnderwysung
+bessers /

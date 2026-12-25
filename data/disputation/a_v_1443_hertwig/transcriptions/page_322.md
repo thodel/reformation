@@ -1,52 +1,35 @@
 # Seite 322
 
-wie Ich gewa llot hab ver dietr
-dor warhrit In einen volbeinen
-hortzen / wöllichs ich vor die gekfar
-darr
-ab / da vns clarlich nachvellget /
-Die verdienstuss / die der Ezechias ge //
-than hatt / mitt dem alls derlit
-anzaigt / SSzichias hatt geweinott /
-nitt grossem weynen / Ee vnnd dann
-fsas von Jin gangn st enmitten
-n den Hoff / do Ist die stun des Hrern
-worden zuͦ im spraͤchennd / ker dich
-widen / vnnnd / ag Ezechie dem fürer
-mines volcks ch hab din gebett
-an//
-erhört / unsgesaͤchen din traͤhen / vnnd
-hab dich gesuͤnd gemacht / vnd wurd
-noch zuͤthun / zu dinen tagen ih Jar /
-dem herligeEangelio / Luce /
-Am e 1tͦ der heer dristus Biedi
-von Maria Magdalena / Sy hatt
-gewürckt ein guͦtt werck in mir /
-in wöllich worttn harlich eir
-der herr
-hoigt wint / das gott / das werck
-hhatt gelobt / das ettlich derduger
-verworfffen hatt / un das genapt
-guͦtt ouch in angenam / Alls wir
-vnch in der
-Schrishabn, Alls
-atthei/ / Am 2oteBeruff die
-Arberttrite / vngib neir den lon
-un wirdt deheiner dehein arbeitter
-gent der danuossig gatt / der
-Herr hatt ouch deheinen wellen
-von
-ii garttenn wöllen bestllen
-mïssig zuan, Suders zuͦarbeitten
-A
-sell
-ser
-we
-ir
-aseh
-gtl
-i
-sie
-ins
-pet
-Jes
+wie Ich gewandlot hab vor dir In
+der warheit In einem volkommen
+hertzen / woͤllichs Ich vor dir gethan
+hab / da unns darusß clarlich nachvollget /
+die verdienstnusß / die der Ezechias ge//
+than hatt / mitt dem alls der Text
+anzoͤigt / Ezechias hatt geweinott /
+mitt grossem weynen / Ee vnnd dann
+Esayas von Im gangen Ist enmitten
+In den hoff / do Ist die stimm des herrn
+worden zuͦ Im spraͤchend / ker dich
+widerumm / vnnd sag Ezechie dem fuͤrer
+mines volcks / & Ich hab din gebett
+erhoͤrt / vnn han gesaͤchen din traͤhen / unnd
+hab dich gesuͤnd gemacht / vnnd wurd
+noch zuͦthuͦn / zuͦ dinen tagen 15 Jar /
+Item usß dem heiligen Euangelio / Luce /
+am 14ten der Herr Cristus Redt
+von Maria Magdalena / Si hatt
+gewuͤrckt ein guͦtt werck In mir / &
+In woͤllichen wortten clarlich an//
+zoͤigt wuͤrdt / das gott / der herr das werck
+hatt gelobt / das ettlich der Juͤnger
+verworffen hatt / vnnd das genampt
+guͦtt ouch Im angenaͤm / Alls wir
+ouch In der Schrifft haben / Alls
+Matthei / am 20ten Beruͤff die
+Arbeitteiter / vnnd gib Inen den lon /
+Nun wurdt deheiner dehein arbeitter
+genant der / da muͤssig gatt / der
+Herr hatt ouch deheinen woͤllen
+In sin wyn gartten woͤllen bestellen
+muͤssig zegan / Sunders zuͦarbeitten

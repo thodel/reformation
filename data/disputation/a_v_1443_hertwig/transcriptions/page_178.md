@@ -1,28 +1,22 @@
 # Seite 178
 
-das er daruß uff das goͤttlich wortt geinden
-wölle/ darnach ein grosß geschrey / unnd Pouip //
-Alls ob ich siner meing zuͦgevallen waͤre /
-Nein Ich / sollichs werde sich nitt erfinden by
-den Aoth / So Ich gott erten minen erlöser /
-unnd der wellt / alls all from Cristen / sollen
-chuͤn / sollichs hab ich gethan / vnnd gelertt /
-Ich meister yliichen zwiglin / Js erkendt
-hab / darby nitt desterminder / Ein geistlicher
-wallt von gett nachglassen uff erd / wie
-dan das claclich angerögt hab mitt
-gottlicher Schrifft / sol sich erfinden / by
-den Notarien / unnd protestier / hie / ver eirier Am
-Ersamen gemeind / das Ich Neister ul //
-lichen zwinglis / gelouben noch siner ler
-nitt anhengig bin / noch sin wil / Jun ders
-by einiteyt Cristanlicher kilchen / vnnd
+Das er darusz vff das goͤttlich wortt grunden
+woͤlle / ꝛc darnach ein grossz geschrey / vnnd Pomp /
+Alls ob Ich siner meinung zuͦgeuallen waͤre /
+Mein Ich / sollichs werde sich nitt erfinden / by
+den Acten / So Ich gott erkenn minen erloͤser /
+vnnd der wellt / Alls all fromm Cristen / sollen
+thuͦn / sollichs hab Ich gethan / vnnd gelertt /
+Ee Ich meister vͦlrichen zwinglin / Je erkendt
+hab / darby nuͤtt desterminder / Ein geistlicher
+gewallt von gott nachgelassen vff erd / wie
+Ich dann das clarlich angezoͤugt hab mitt
+gottlicher Schrifft / Sol sich erfinden / by
+den Notarien / vnnd protestier / mich / hie / vor einer
+Ersamen gemeind / das Ich Meister vͦl//
+richen zwinglis / gelouben noch siner ler
+nitt anhengig bin / noch sin wol / Sunders
+by einikeyt Cristenlicher kilchen / vnnd
 loblichem harkommen beliben wil / vnnd
-ob es die nottuͤrfft ervordren wurd / darby
-zuͦsterben /
-Ie
-3
-de
-Vie
-6
-it
+ob es die notturfft eruordren wurd / darby
+zuͦsterben //

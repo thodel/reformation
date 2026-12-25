@@ -1,35 +1,32 @@
 # Seite 557
 
-Bartholden, usß bevelch h. schulthes
-unnd ràtt Dancksaͤgung.
-S.
-werdigen hochgelerten, edlen, ersamen, wysenn herrn unnd
-frommen Christen, ir synd von unsern trüwen lieben
-eidgnossen von Zürich, Glarus, Basel, schaffhauß
-Appenzell, Biel, Münttfüsen, Gaislach und Wellich mitt
-burger oder von andern stetten und landen, so har uff
-( diße disputation , gott se lob , pension Gäbissbaum zuͦ gutet ,
-erschinen sind zu fürderung der wahren unser
-herrn, schulthes klen und groß rhar, so man napt
-der zweyhundert aser bbliben statt Bernn, beallend
-mir ungeſtrichem warend tren uff das allerhöchſt ſe-
-dancken, das ir mitt üwer erlichen gegenwürtigen
-grosem kosten müg und arbeiten ir angesechen.
-disputarien besucht habend , und unallweg geholffen
-mitt allem üwern zuͦ tuͦn, ir göttlich fürnemen
-christenlich einolstrotten , erbietend sich hiermitt
-allem und yedem herschaffel und personen söliches )
-in Danckbar wyr nidermeren verheissen, insonder
-mitt hochen fleiß und gmeigtem wesen zuͦ allen
-so wie ir vermogen zwen ( beschulden und vordeme ) , dannoch alls
-dann uf gross Menge volk hie erschinnen da ,
-welicher yemant ettwas unruͤntt begegnett wure,
-deß doch min g herrn kan wissen tragen.
-und insonders leid wär , bittend si mencklichen
-Welle sölichs iren gnaͤd nitt veraryen, dann so
-wie es in irem wüssen wäre , wirdend sie sölichen
-mitt ungestrafft lassen, hiermit sol sölich
-üwer erlich gegenwirtikeit, cuspicerum, anwirt
-predigen unnd bewisen, deß ein heilgen statt
-Sant Gallen
-17 .
+Berchtoldus / vß beuelch h. Schultheis
+vnnd Ratt dancksagung /
+Erwirdig hochgelerten / edlen ersamen wisenn herrn vnnd
+frommen Christen ir siend von vnsern trüwen lieben
+Eidgnossen von Zürich / Glaris / Basel / Schaffhusen
+Appentzell / Biel / Sant gallen / Müllhusen geistlich und weltlich mitt//
+burger oder von anderen stetten und lenderen so har vff
+dise disputation / gott ze lob / vnsern gnädigen herrn zuͦ guͦtem /
+erschinen sind zuͦ fürderung der warheit / vnser
+g herrn / Schultheis klein und groß Rhat / so man nempt
+die zweyhundert diser loblichen statt Bern / beuelhend
+mir vngeschicktem üweren eren vff das allerhöchst ze//
+dancken / das ir mitt üwer erlichen gegenwürtikeit /
+grosem kosten müg und arbeit ir angesechne /
+disputation / besuͦcht habend / und in allweg geholffen
+mitt allem üwerm zuͦ tuͦn / ir göttlich fürnemmen
+Christenlich zeuolstrecken / erbietend sich hiermitt
+allen und yedenn / herschafften und personen sölichs
+in danckbarer wyß niemer mer zeuergessen / insonder
+mitt hochem flis und geneigtem willen / zuͦ allen
+ziten / so wit ir vermögen ist / beschulden und verdienen / demnach allß
+dann ein grose menge volk hie erschinen da /
+velicht yemant ettwas vnzucht begegnett were /
+deß doch min g herrn kein wüssen tragenn /
+vnd insonders leid were / bittend si mencklichen
+welle sölichs iren gnaden nitt verargen / dann so
+wit es in irem wüssen were / würdend si sölichs
+nitt vngestraffett lassen hiemitt sol sölich
+üwer erlich gegenwirtikeit / disputieren / antwürten
+predien vnnd biwäsen / deß ein loblichen statt

@@ -1,41 +1,33 @@
 # Seite 465
 
-in
-S.
-S.
-hatt Christus gebetten, das die júnger her uff einig
-ein andˀn man zuͦ siend, si es gepott und
-all
-gehabt hab, vil mer sind, der ussernalen helgen
-hievel er ein ding, was der grad und geist
-Ein recht
-und also sygend si ouch über
-für uns bitten orth ein halben
-flissig ist, daruber hie ussernich, dann der
-kùniglich pfand, das hie pfand, 31 von
-nachlosung der sünden und darvon für
-Die wirt bitt₎ ein ercklichen halg in der zyt
-so es gschicken oder zimmlich werth sin .
-von der einkeit aber, rett her Christus nitt.
-sunder von der, wie von menigst zunft in
-niderlichen
-disentzten der psalm ist uns. Dan
-sich meist zuͦ heilig des eß ain besseren
-förzeigen , die wäch gott zu ire hie bitten .
-M. Es des ussowertz kilchgott, fier uns bett uss
-17. augusti
-tag ist Berner, usß dem poppt. Brug 7. do
-Spricht her allmeytiger gott, daß Ostaruß
-volk , hör wurd das bëtt der abgestorben
-von Israel, des gelichen 2 march.
-Das fùr 2614 der ussernalen helgen hinwil,
-wel ich bewaren uss hie an 15, do er
-spricht, wann Moyses und Samuel vor mir
-stündend, so ist min sel nitt gegen dem volk.
-bier ist offenbar das der verschon Hierher hat
-gerett von den abgestorbenen im himel, dan zu der
-item sind sie langgast gstorbniert
-Ich frag üch, ob Moyses und Samuel
-zuͦkunfft ... im himel gewesen siend
-och nitt.
-wie man syg, wie
+G. M. hett Christus gebetten das die Jünger / hie vff ertrich /
+ein ding mitt im im siend / sines geists vnd
+gnaden halb / vil mer sind die vßerwelten helgen im
+himel ein ding nach der gnad vnd geist
+in Christo / vnd also mögend si ouch über //
+flüßiger für vns bitten im himel / bitten / dann die hie vff ertrich Dann der
+künglich prophet Dauid schribt psal. 31. von
+nachlasung der sünden vnd darnach für
+die wirt bitten ein iecklicher helger in der zit
+So es gschickt oder zimmlich wirt sin /
+Zwin / Von der einikeit aber / rett hie Christus nitt /
+Sunder von der die den menschen zimpt in
+diser zit der psalm ist mitt mitt vns / Dann
+Sanctus heist ein heiliger das ist glöubiger oder gotts //
+förchtiger / die werden gott zuͦ irer zit bitten /
+G M. Das die vßerwelten helgen gott für vns bitten / mögen
+mag ich bewaren vß dem prophet Baruch 3. do er
+Spricht herr Allmechtiger gott deß Israelischen
+volck // hör ietzund das bett der abgestorbnen
+von Israel / deßglichen 2 Mach. 15.
+G. M. Das fürbitt der vßerwelten helgen im himel
+wil ich bewären vß Hiere am .15. do er
+Spricht Wenn Moises vnd Samuel vor mir
+stündind So ist min sel nitt gegen dem volk /
+hie ist offenbar das der prophet Hieremias hatt
+grett von den Abgstorbnen im himel Dann zuͦ der
+zit sind si langest gstorben gsin /
+Z. Ich frag üch Ob Moises vnd Samuel vor der
+zuͦkunfft Christi im himel gewesen siend
+oder nitt /
+G. M. Nein Ich Ich sprich Nein /

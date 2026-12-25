@@ -1,48 +1,31 @@
 # Seite 302
 
-im der worten nimmer und ritter, das ist
-in
-und inckumb alle danß, das ist nun glic
-mittelt.
-werde und muͤtter.
-wenger. So unser bruder bekennet, daß die worten
-deß 20. dess ich tate, si in kriechett etc., nitt
-gleichen sin, aber wenn das, so man lechenn
-und wil aber, damit dawent haben,
-wort söllind verstanden, wertz üwer oder brieff
-mlichman, so wurde im baß der andern
-das, das wasser im der krieg gelasset ist, und
-nec
-gäbe, wider deß ort, wellend hebli
-von dem mblasß und groist bethen nitt besunder
-radstocken, dan es nitt in ir sag deret.
-S.
-S.
-S.
-S.
-S.
-d.
-Jach mittag.
-Hl .
-Johann uff ett pytatz relatigen fürtyen miner lieben
-S.
-herren und mittbruder, brüelher, wersölichs alles etc.
-Actum isti benuͤff unser beger und anleg mitt zuͦ
-diser veran, ob das hien och im hren oder verglichen.
-anhang reden, wie die Vernunfft solibw herfür
-gelangen mochte, der lob glich, die allain wellen her
-Uus werde der libchii ( lut der weg
-mitt
-nëmmend und essend des ips , ✳ min lebstgetilt , ✳ hieruff
-S.
-erwartend, wer lät der schleißere, das si uns nitt
-geschrifft bebringend , die wir das nachtmals am
-Bisshar
-andern verstand ze haben. Es habend sich
-der
-gewertet, vil beküngert, von den geburen
-und er gfen gnuß. etc. Ut, wie er von holtz
-gister empfert,
-fromen man, wie er gebenn, nit ungefarn.
-des
-1
+in den wort Naͤmend und essend, das ist XXX min
+lib, und trinckend alle daruß, das ist min bluͦt
+werde uns mitteilt mitteilt.
+Zwingli So unser bruder bekennet das die wort
+Jois. 20. Jesus hatt si an kuchett etc., nitt
+glich sin, den wort das ist min lichnam
+und wil aber damitt bewert haben das die
+wort soͤllind verstanden werden under dem brot ist
+min lichnam, so wurde im baß dienen,
+das, das wasser in die kruͤg gefasset ist und
+zuͦ was win gmacht, weder diß ort, Wellen hiebi
+von dem anblasen und geist Christi nitt besonder
+red halten, dan es nitt in zur sach dienet.
+Nachmittag.
+Pfarrer Uff hütt vergangen vilvaltigen fürtraͤgen miner lieben
+herren und mittbruder, bevelchen wir soͤliches alleß den
+Actis ist bieruff unser beger und anligen nitt zuͦ
+disputieren ob das brot oder im brot oder derglichen
+Zang reden, Wie die vernunfft soliches herfur
+bringen mocht, der lib Christi Allein wellend wir
+uns werde der lib Christi (lut der wort
+Naͤmmend und essend das ist min lib mittgeteilt, hieruff
+erwartend wir lut der schlußred das si uns mitt
+geschrifft bibringend, die wort des nachtmals ein
+andern verstand ze haben. Es habend sich verstat bißhar die
+sententiarii vil bekümbert, von den geburt
+und empfengniss Christi hat wie er vom heilig
+geist empfangen wie er geboren im lib der junk,,
+frow marie, wie er geboren die ungeoffneten

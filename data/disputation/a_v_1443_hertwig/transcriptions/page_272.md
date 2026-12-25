@@ -1,49 +1,28 @@
 # Seite 272
 
-1
-unnd sittmacl / der predicanten Zattly / vil gelertter
-maͤnner sind / mag der gegenteyll sich berathen /
-vnnd zwen / dry / bier eder mer / erkresen /
-die inn Jrer aller namen wider die Schlruss-
-leden / disputieren / hieneben so mag ouch ein
-Jeder / uff beyden pnthyen / die sinen sturen /
-denen schrifftlich old muͤndlich / beratten / vnnd
-beholffen sin / vnnd harfur bruͤrgen / was
-zuerkuͤndung gottlicher warheyt / dienstlich
-Ist alles nach vermog ußgeschribnen Man /
+Vnnd sittmal uff der Predicanten Parthy / vil gelertter
+maͤnner sind / mag der gegenteyl / sich beratten /
+vnnd zwen / dry / vier oder mer / erkiesen /
+Die Inn Irer aller namen wider die Schlusß//
+reden / Disputieren / Hieneben so mag ouch ein
+Jeder / uff beyden Parthyen / die sinen sturen /
+denen schrifftlich old muͤndtlich / beratten / vnnd
+beholffen sin / Vnnd harfur bringen / was
+Zuͦerkuͤndung gottlicher warheyt / dienstlich
+Ist / alles nach vermog ußgeschribnen Man//
 dats / der Disputation / Es soͤllen ouch / all
-Priester / Predicanten / Pfarrer / vnnd seel //
-orger / von Statt unnd land / bisszu end diser
-Dispntatz hie verhairen / vnnd nitt verrucken
-gennachhatt ticlaus Nanuel / Cogt zuͦ Brlaich
-nachvollgend red / gethan / unnd die in
-Sch
-Cewuͤrdigen gelertten / Is sol niemand er /
-Vchtten / das unnsere gnaͤdigen Herten allein
-begirig syen / das die furgetragnen Artikell
-burch Jre Predicanten / Sampt der lere /
-so fich dartiss fliͤffend schlufft / fluͤsst
-erhaltten werdent / Sunder allein Ist ir
-fürnaͤmmen / die wacheyt vons goͤttlichem
-wortt zuerserschen / Ob die Artickell / in
-gottlicher schrifft bestanden / oder ir wider/
-ulh
-rtt
-tr
-Hut
-äss
-at
-al
-s
-ar
-rntt
-Ceis
-Hach
-Li
-Crch
-bin
-st
-8
-s
-ul
-1
+Priester / Predicanten / Pfarrer / vnnd Seel//
+sorger / von Statt vnnd Land / bisß zuͦ end diser
+Disputatz hie verharren / vnnd nitt verruͤcken /
+Demnach hatt Niclaus Manuel / Vogt zuͦ Erlach /
+nachuollgend red / gethan / vnnd die In
+Och
+Erwuͤrdigen gelertten / Es sol niemand er//
+achtten / das vnnsere gnaͤdigen Herrn / allein
+begirig syen / Das die furgetragnen Artikell
+durch Ire Predicanten / Sampt der lere /
+so sich daruß fliessend schlusßt / fluͤsßt
+erhaltten werdent / Sunder allein Ist Ir
+fuͤrnaͤmmen / Die warheyt vons goͤttlichem
+wortt zuͦerforschen / Ob die Artickell / In
+gottlicher schrifft bestanden / oder Ir wider//

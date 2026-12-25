@@ -8,7 +8,7 @@
       245
     ]
   },
-  "alignment_score": 0.2035,
+  "alignment_score": 0.3063,
   "coarse": {
     "paragraphs": {
       "a": 1,
@@ -23,11 +23,11 @@
     "similarity": 0.0
   },
   "sentences": {
-    "units": 13,
-    "matched": 6,
-    "only_a": 5,
-    "only_b": 2,
-    "similarity": 0.4667,
+    "units": 12,
+    "matched": 7,
+    "only_a": 4,
+    "only_b": 1,
+    "similarity": 0.5052,
     "pairs": [
       {
         "op": "only_a",
@@ -48,113 +48,97 @@
         "similarity": 0.0
       },
       {
-        "op": "only_a",
+        "op": "match",
         "a": "vñ ouch der Kilchen die=\nner/ darumb mögent sy ouch höupter genant werden/ houpt ze sin vordert mer dañ ein wächter/",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "ophisn\nsouch houpter gerant werden / hanft zern\nvordert mer dan ein wechter / oder hirt\nDie kilch ist ein lyb dorine\nzuͦsin /",
-        "similarity": 0.0
+        "b": "sy ouch houͤpter genant werden / Houpt zesin\nvordert mer / dann ein wechter / oder hirt\nzuͦsin / Die kilch ist ein lyb /",
+        "similarity": 0.4186
       },
       {
         "op": "match",
         "a": "oder hirt zůsin\ndie Kilch ist ein lyb/ darumb hat sy ouch nur ein houpt/ Christum/ der ouch nitt schlächt ein Bischoff/",
-        "b": "hatt sy ouch nur ein hout Cristir der\nouch nit schlecht ein Bischoff sonders ein\nbischoff vnser Selen genant wirt /",
-        "similarity": 0.381
+        "b": "Dorumb\nhatt sy ouch nur ein houpt Cristum Der\nouch nit schlecht ein Bischoff / sonders ein\nbischoff vnser Selen genant wirt /",
+        "similarity": 0.4186
       },
       {
         "op": "match",
         "a": "sonders\nein Bischoff vnser sälen genant wirt/ damit die innerlich\nsorg vñ versechung der sälen/ so durch den geyst geschicht\nvñ Christo allein zůstat vermerckt wirt Der menschen\nBischofflich ampt/",
-        "b": "Damit die\nInnerlich sorg vnnd versechung der Selen / So Durch den geist geschicht vnnd\nChristo allein zuͦstar vermercbt wirt /",
-        "similarity": 0.52
+        "b": "Damit die\nInnerlich sorg vnnd versechung der Selen / So durch den geist geschicht vnnd\nChristo allein zuͦstat vermerckt wirt /",
+        "similarity": 0.56
       },
       {
         "op": "match",
         "a": "ist ouch wol vmb der selben willen/ so\nes aber stat im vssern wort/ so schafft es an der säl nüt/",
-        "b": "der\nmoͤnschen bischoff ampt / ist ouch woll vns\nder selen wielen / so es aber stat Im vsern\nwert / so schafft exan der hel nudt /",
-        "similarity": 0.4783
+        "b": "der\nmoͤnschen bischofflich ampt / ist ouch woll vmb\nDer selen willen / so es aber stat / Im vsßern\nwort / so schafft er /",
+        "similarity": 0.6047
       },
       {
         "op": "match",
         "a": "der geist Christi würcke denn. Senger. Verr sprach herr Berchtold/ so ich geredt Chri=\nstus sig ein ingelybet houpt der Kilchē/",
-        "b": "dar\nder geist Christ wurttl dem\nSennger/ yter Spracs her Bechteld / so ich gert\nChristus sig ein Ingelibet houpt der kilchen /",
-        "similarity": 0.4286
+        "b": "an der Seel nudt / dan\nDer geist Christi wuͤrcke denn / Sennger / Wyter Sprach her Berchtold / so ich geredt / Christus sig ein Ingelibet houpt der kilchen /",
+        "similarity": 0.5957
       },
       {
         "op": "match",
         "a": "rede ich\nda/ dz kein Apostel geredt habe vñ diewyl Chri\nstus gewesen sye eb die Kilchen/ wie könnt er dan ein in=\ngelybet houpt sin d' Kilchen?",
-        "b": "red ich da / das kein Apostell geredt hatt\nvnd diewyll Christus gewesen sye eb die\neilchen / wie kont er dan ein zugelibet houpt\nsen der kilchen /",
-        "similarity": 0.5556
+        "b": "red ich da / Das kein Apostell geredt hatt\nvnd diewyll Christus gewesen sie eb die\nkilchen / wie koͤnt er dann ein Ingelibet /",
+        "similarity": 0.4706
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "houpt\nsin der kilchen / Antwurt / Ich\nlasß woll nach der gotheit halb / Christi Das er\nvor der kilchen vnd von ewigkeit sie gewesen /",
+        "similarity": 0.0
       },
       {
         "op": "match",
         "a": "Antwurt: jch laß wol nach\nder gottheyt halb Christi/ das er vor der Kilchen vnnd\nvon ewigkeyt sye gewesen/ aber nach dem vnnd die ge=\nschrifft von Christo dem houpt vnser läbendige kilchen\nredt/",
-        "b": "Ih\nAntwurt\nlasß woll nach der gotheit holb / Das er\nvor der kilchen vnd von ewigkeit sie gewesen // Aber nach Den /",
-        "similarity": 0.4364
+        "b": "Aber nach dem / vnnd die gschrifft von\nChristo dem houpt vnser lebendig kilchen /",
+        "similarity": 0.4681
       },
       {
         "op": "only_a",
         "a": "Begryfft vnd betrifft ouch sin menscheyt/ sin lyden/ Q iij",
         "b": null,
         "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "vnnd die gschrifft von\nChristo dem houpt vnser leklndis kilchen",
-        "similarity": 0.0
       }
     ]
   },
   "fine": {
-    "similarity": 0.4627,
+    "similarity": 0.5524,
     "words": {
       "a": 250,
-      "b": 165
+      "b": 170
     },
     "segments": [
       {
-        "op": "replace",
-        "a": "Schlußred LXIII Berchtoldus ALle ingefürte geschrifft sagen nun von dienern der gemeind gottes wie vß vil gschrifften nun offt bewäret wie dañ ouch Bischoff das ist wä chter sind die die kilch mit dem wort gottes regieren sö len das ist weyden dañ in der geschichten den vij Vorrē am xx Capitel stat ποιμένειν Darumb volget nit Chri stus wirt ein Bischoff genant vñ ouch der Kilchen die ner darumb mögent sy ouch",
-        "b": "ophisn souch"
+        "op": "delete",
+        "a": "Schlußred LXIII Berchtoldus ALle ingefürte geschrifft sagen nun von dienern der gemeind gottes wie vß vil gschrifften nun offt bewäret wie dañ ouch Bischoff das ist wä chter sind die die kilch mit dem wort gottes regieren sö len das ist weyden dañ in der geschichten den vij Vorrē am xx Capitel stat ποιμένειν Darumb volget nit Chri stus wirt ein Bischoff genant vñ ouch der Kilchen die ner darumb mögent",
+        "b": ""
       },
       {
         "op": "equal",
+        "a": "sy ouch",
+        "b": "sy ouch"
+      },
+      {
+        "op": "replace",
         "a": "höupter",
-        "b": "houpter"
-      },
-      {
-        "op": "replace",
-        "a": "genant",
-        "b": "gerant"
+        "b": "hou pter"
       },
       {
         "op": "equal",
-        "a": "werden",
-        "b": "werden"
+        "a": "genant werden houpt",
+        "b": "genant werden Houpt"
       },
       {
         "op": "replace",
-        "a": "houpt ze sin",
-        "b": "hanft zern"
+        "a": "ze sin",
+        "b": "zesin"
       },
       {
         "op": "equal",
-        "a": "vordert mer",
-        "b": "vordert mer"
-      },
-      {
-        "op": "replace",
-        "a": "dañ",
-        "b": "dan"
-      },
-      {
-        "op": "equal",
-        "a": "ein",
-        "b": "ein"
+        "a": "vordert mer dañ ein",
+        "b": "vordert mer dann ein"
       },
       {
         "op": "replace",
@@ -167,9 +151,9 @@
         "b": "oder hirt"
       },
       {
-        "op": "delete",
+        "op": "replace",
         "a": "zůsin",
-        "b": ""
+        "b": "zu sin"
       },
       {
         "op": "equal",
@@ -179,22 +163,22 @@
       {
         "op": "replace",
         "a": "darumb hat",
-        "b": "dorine zu sin hatt"
+        "b": "Dorumb hatt"
       },
       {
         "op": "equal",
-        "a": "sy ouch nur ein",
-        "b": "sy ouch nur ein"
+        "a": "sy ouch nur ein houpt",
+        "b": "sy ouch nur ein houpt"
       },
       {
         "op": "replace",
-        "a": "houpt Christum",
-        "b": "hout Cristir"
+        "a": "Christum",
+        "b": "Cristum"
       },
       {
         "op": "equal",
         "a": "der ouch",
-        "b": "der ouch"
+        "b": "Der ouch"
       },
       {
         "op": "replace",
@@ -234,7 +218,7 @@
       {
         "op": "equal",
         "a": "so durch den",
-        "b": "So Durch den"
+        "b": "So durch den"
       },
       {
         "op": "replace",
@@ -258,88 +242,108 @@
       },
       {
         "op": "replace",
-        "a": "zůstat vermerckt",
-        "b": "zu star vermercbt"
+        "a": "zůstat",
+        "b": "zu stat"
       },
       {
         "op": "equal",
-        "a": "wirt Der",
-        "b": "wirt der"
+        "a": "vermerckt wirt Der",
+        "b": "vermerckt wirt der"
       },
       {
         "op": "replace",
-        "a": "menschen Bischofflich",
-        "b": "mo nschen bischoff"
+        "a": "menschen",
+        "b": "mo nschen"
       },
       {
         "op": "equal",
-        "a": "ampt ist ouch",
-        "b": "ampt ist ouch"
+        "a": "Bischofflich ampt ist ouch",
+        "b": "bischofflich ampt ist ouch"
       },
       {
         "op": "replace",
-        "a": "wol vmb",
-        "b": "woll vns"
+        "a": "wol",
+        "b": "woll"
       },
       {
         "op": "equal",
-        "a": "der",
-        "b": "der"
+        "a": "vmb der",
+        "b": "vmb Der"
       },
       {
         "op": "replace",
-        "a": "selben willen",
-        "b": "selen wielen"
+        "a": "selben",
+        "b": "selen"
       },
       {
         "op": "equal",
-        "a": "so es aber stat im",
-        "b": "so es aber stat Im"
+        "a": "willen so es aber stat im",
+        "b": "willen so es aber stat Im"
       },
       {
         "op": "replace",
-        "a": "vssern wort",
-        "b": "vsern wert"
+        "a": "vssern",
+        "b": "vsßern"
       },
       {
         "op": "equal",
-        "a": "so schafft",
-        "b": "so schafft"
+        "a": "wort so schafft",
+        "b": "wort so schafft"
       },
       {
         "op": "replace",
-        "a": "es an",
-        "b": "exan"
+        "a": "es",
+        "b": "er"
       },
       {
         "op": "equal",
-        "a": "der",
-        "b": "der"
+        "a": "an der",
+        "b": "an der"
       },
       {
         "op": "replace",
         "a": "säl nüt",
-        "b": "hel nudt dar"
+        "b": "Seel nudt dan"
       },
       {
         "op": "equal",
-        "a": "der geist",
-        "b": "der geist"
+        "a": "der geist Christi",
+        "b": "Der geist Christi"
       },
       {
         "op": "replace",
-        "a": "Christi würcke denn Senger Verr sprach herr Berchtold",
-        "b": "Christ wurttl dem Sennger yter Spracs her Bechteld"
+        "a": "würcke",
+        "b": "wu rcke"
       },
       {
         "op": "equal",
-        "a": "so ich",
-        "b": "so ich"
+        "a": "denn",
+        "b": "denn"
       },
       {
         "op": "replace",
-        "a": "geredt Chri stus",
-        "b": "gert Christus"
+        "a": "Senger Verr",
+        "b": "Sennger Wyter"
+      },
+      {
+        "op": "equal",
+        "a": "sprach",
+        "b": "Sprach"
+      },
+      {
+        "op": "replace",
+        "a": "herr",
+        "b": "her"
+      },
+      {
+        "op": "equal",
+        "a": "Berchtold so ich geredt",
+        "b": "Berchtold so ich geredt"
+      },
+      {
+        "op": "replace",
+        "a": "Chri stus",
+        "b": "Christus"
       },
       {
         "op": "equal",
@@ -369,7 +373,7 @@
       {
         "op": "replace",
         "a": "dz",
-        "b": "das"
+        "b": "Das"
       },
       {
         "op": "equal",
@@ -403,62 +407,62 @@
       },
       {
         "op": "equal",
-        "a": "gewesen sye eb die",
-        "b": "gewesen sye eb die"
+        "a": "gewesen",
+        "b": "gewesen"
       },
       {
         "op": "replace",
-        "a": "Kilchen",
-        "b": "eilchen"
+        "a": "sye",
+        "b": "sie"
       },
       {
         "op": "equal",
-        "a": "wie",
-        "b": "wie"
+        "a": "eb die Kilchen wie",
+        "b": "eb die kilchen wie"
       },
       {
         "op": "replace",
         "a": "könnt",
-        "b": "kont"
+        "b": "ko nt"
       },
       {
         "op": "equal",
-        "a": "er dan ein",
-        "b": "er dan ein"
+        "a": "er",
+        "b": "er"
+      },
+      {
+        "op": "replace",
+        "a": "dan",
+        "b": "dann"
+      },
+      {
+        "op": "equal",
+        "a": "ein",
+        "b": "ein"
       },
       {
         "op": "replace",
         "a": "in gelybet",
-        "b": "zugelibet"
+        "b": "Ingelibet"
       },
       {
         "op": "equal",
-        "a": "houpt",
-        "b": "houpt"
+        "a": "houpt sin",
+        "b": "houpt sin"
       },
       {
         "op": "replace",
-        "a": "sin d",
-        "b": "sen der"
+        "a": "d",
+        "b": "der"
       },
       {
         "op": "equal",
-        "a": "Kilchen",
-        "b": "kilchen"
-      },
-      {
-        "op": "insert",
-        "a": "",
-        "b": "Ih"
-      },
-      {
-        "op": "equal",
-        "a": "Antwurt",
-        "b": "Antwurt"
+        "a": "Kilchen Antwurt jch",
+        "b": "kilchen Antwurt Ich"
       },
       {
         "op": "replace",
-        "a": "jch laß wol",
+        "a": "laß wol",
         "b": "lasß woll"
       },
       {
@@ -468,13 +472,13 @@
       },
       {
         "op": "replace",
-        "a": "gottheyt halb Christi",
-        "b": "gotheit holb"
+        "a": "gottheyt",
+        "b": "gotheit"
       },
       {
         "op": "equal",
-        "a": "das er vor der Kilchen",
-        "b": "Das er vor der kilchen"
+        "a": "halb Christi das er vor der Kilchen",
+        "b": "halb Christi Das er vor der kilchen"
       },
       {
         "op": "replace",
@@ -493,18 +497,8 @@
       },
       {
         "op": "equal",
-        "a": "gewesen aber nach",
-        "b": "gewesen Aber nach"
-      },
-      {
-        "op": "replace",
-        "a": "dem",
-        "b": "Den"
-      },
-      {
-        "op": "equal",
-        "a": "vnnd die",
-        "b": "vnnd die"
+        "a": "gewesen aber nach dem vnnd die",
+        "b": "gewesen Aber nach dem vnnd die"
       },
       {
         "op": "replace",
@@ -519,7 +513,7 @@
       {
         "op": "replace",
         "a": "läbendige",
-        "b": "leklndis"
+        "b": "lebendig"
       },
       {
         "op": "equal",

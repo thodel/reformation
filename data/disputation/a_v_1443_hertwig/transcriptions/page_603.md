@@ -1,37 +1,33 @@
 # Seite 603
 
+bitten mogen / dann wir haben ge //
+schriben 1a Johannis 2o / So Jemand
+sundigott / So haben wir ein fürsprachen
+by de vor gott dem vatter / Jesum Cristum /
+So nun die lieben Heilgen Im / himmell
+sind glider Cristi / und das
+Houpt Cristus / für uns bittet /
+Warumb woltten dann sich / Sine
+glider Im nitt glichfoͤrmig machen
+Im gebett / das er aber spricht / das
+buͦch Appocalipsis / Sye nitt ein Bib //
+lisch buͦch vermeinen wir nein / dann
+allenthalb wo die Biblischen buͤcher
+getrükt werden In der kristanlichen kilchen
+So Ist allwaͤg damitt begriffen
+das Buͦch Appocalipsis / dann der
+Heilig Euangelist / Sannt Johans
+hatt dasselb geschriben //
+Zwingli
+Uff sinen Sillogismum / vollgott nitt
+Cristus Ist unnser mittler fürbitter
+oder fürstaͤnder 1a Johannis 2o / So
+sind ouch die heiligen fürbitter
 mittler
-bette noche, dan wir haͤrn ge
-thinben / Jofanisr ͦ / So Jennand
-Digott
-vor / So habe wir en fünsprichen
-by digott den vatter sum Cristüm /
-o nuindie lieben Ceihen Ii/ Himell
-bid glider Cristd
-und das
-hopt Cristis / für uns bittet /
-Watumb woltte den sich / Sine
-glider n nitt glich förmigmaͤchen
-gbett / das er Aber spricht / das
-uuch Appecalipsis / Sye nitt ei Bib //
-lisch bch vend wir nen / ddan
-allithalb wo die Fuiblische buͤcher
-getrukt wersi der kristalichekilhen
-ist allwaͤg daitt begriffen
-das Bach appocalipsis / dann der
-weilis Jinnrlist / Snt Johans
-hatt dasselb geschriben/ /
-wingli/
-ff sinen Bellogisun / vollgottmit
-ristus Ist unser miittler fürbiter
-oder fürstaͤndr 1ͦ Johanisz / So
-dauch die heilige fibittered wed
-sinestader / di
-tallein
-5
-ll we der da
-gottas sin Ist / den tod fuo ars ern
-litten hatt / allso mag anch denselb
-alllein ver nittler si / So die selign
-by gott nich der natu / vrd hisel
-ritt gott sind / So haben si den tode
+oder und
+fürstaͤnder / dann alle wie allein der da
+gottes sun Ist / den tod für uns er //
+litten hatt / Allso mag ouch derselb
+allein unnser mittler sin / So die seligen
+by gott nach der natur / und waͤsen
+nitt goͤtt sind / So haben si den tod

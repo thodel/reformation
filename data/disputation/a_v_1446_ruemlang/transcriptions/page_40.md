@@ -1,51 +1,41 @@
 # Seite 40
 
-geben
-libro
-getraf sölten
-Lut: 22.
-7 folio
-39
-und aller sein nachkommen, weliche sind
-allein die (so uns geists und glaubensund
-sich nitt weten schrecker, dann das Si usserlich
-das Evangelium predien, weliches das an alle
-käffe ist, da herr zesus das einig kopf machen
-dann
-söliche predigen zu Herren krefftig, gott gitt das
-wachsen.
-gantwurz
-Bichtiger, erhoff es wird im mitt schworen hatt
-marii Bützer, begert an mich geschrifftlich,
-zu bewären, das da heilig Sant Petrus ein
-sölichen gwalt habe, och das die regierung zu
-bevolhen, sich also wir verstreck, das er im
-in ech sine nachkomen, habe mögen machen ein
-hopt der kirchen, er verhoff sovil zu gott god geben
-das jow bewärt
-Aus 5. Spracz Churms zu perro für das Schiff
-in die tiefs, und spreitend ussz üwere negen
-zu vorhen wenn ein dis uszlegg Cristonn sollen
-legen möchten alß billich sein solts, etc. wod in
-gewert, die lerer gantz drey pſidanten
-Haus hatt klärlich zu verstan geben das speinis
-gewalt solt haben, die tiefe der disputation
-uffzelösen, Luc. 22. Sprach Thus zu petio
-das hab hir dich gebetten und die ettma
-bekert, bestärgi eins brüder, Matth. 16.
-Die bist patrus und uff der halßam wird iet
-buwer, nun kirchen und die pory da kall
-werden, da nitt mögen videsten und die
-wird ich geben, die soh lüssel deß richs der hinden
-und geben das die wirse buch uff erden
-das wirt gebruch sie Im schmaln und das
-zu erbundesti hoff erden das wie erben
-ein gnädiger Herr
-so is 21 da sprach der
-herr zu Petro Simon Joannisz hast nicht
-lieb, zwi mal word zu
-garum ja
-und
-De
-weise das Ich durch diebstunden
-da für
+vnd aller siner nachkomen / weliche sind
+allein die / so sins geists und glouben sind
+sich nitt witer strecken / dann das si usserlich
+das Euangelium predien / weliches doch on alle
+krafft ist / der herr Jesus das einig hopt mach
+söliche predig im hertzen krefftig / dann gott gitt das
+wachsen :/
+Bichtiger / er hoff es werd im nitt schwer zeuerantwurten herr
+Martin Butzer / begert an mich geschrifftlich
+zuͦ bewären / das der heilig sant petrus ein
+sölichen gwalt habe / och das die regierung im
+beuolhen / sich also wit verstreck / das er in
+in och sine nachkomen / habe mögen machen ein
+hopt der kirchen / Er verhoff souil im gott gnad gibt
+das zuͦ bewären
+Luce 5. sprach Christus zuͦ petro für das schiff
+in die tieffe / und spreitend uß üwere netz
+zuͦ vachen / wenn eim die ußlegung Crisostomi billich
+gelten sölte /
+legen möchte alß billich sin sölte / etc. ward im
+gwert die lerer anzien durch presidenten
+Christus hatt klarlich zuͦ verstan geben das petrus
+gwalt solt haben / Die tieffe der disputation
+uffzelösen / Luc: 22. sprach Christus zuͦ petro
+Luc. 22.
+ich han für dich gebett / und du ettwa
+bekert / bestätig dine brüder / Matth: 16.
+Du bist petrus und uff den felsen wird ich
+buwen min kirchen / und die portz der hell
+werden / der nitt mögen widerstan und dir
+wird ich geben / die schlüssel deß richs der himel /
+und alleß das du wirst binden uff erden
+das wirt gebunden sin in himeln und das
+du entbindest uff erden das wirt entbunden
+in den himlen / Johannis 21 da sprach der
+herr zuͦ petro / Simon Joannis / hast mich
+lieb / zwi mal ward im gantwurt ja
+und du weist das ich dich lieb han / und
+der herr etc.

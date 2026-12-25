@@ -5,7 +5,7 @@ das gedachtter unser bruͦder / die wort
 verstatt / von dem fleisch und bluͦtt im
 sacrament essen / So doch so haͤll / har//
 nach gatt / welcher  min fleisch isset
-und min blluͤtt trincket / der Hatt
+und min bluͤtt trincket / der Hatt
 das ewig leben / den wuͤrd Ich £ im leben behaltten
 zur lesten zytt / dann wir eygenlich
 wuͤssen / das Cristus nitt lyblich geessen /
@@ -24,14 +24,14 @@ und bluͤtts im Sacrament / zuͤm 3 ten
 haͤtten die Appostell / Sampt
 der kilchen die mit ihm das nacht //
 mal begangen / In dem Sacrament
-lichen essen / die erwaͤrsung des ewigen
-leberns / schon erlangett / und waͤre der
-tod Cristi al Inen uberfluͤssig/
-gewaͤsen / das aber wyttr volgt /in
+lichen essen / die erwaͤrbung des ewigen
+lebens / schon erlangett / und waͤre der
+tod Cristi an Inen uberfluͤssig/
+gewaͤsen / das aber wytter volgt / in
 den wortten Cristi min fleisch
 Ist warlich ein spyß / unn min bluͦt
 warlich ein trank / Sol glych alls
-wenig uff das Sanamet"liche"essen gezogen
+wenig uff das Sacrament"liche"essen gezogen
 werden als ouch die vorderen wort
 dan von stund an hernach  volget
 $nitt
@@ -39,5 +39,5 @@ haben
 Hie ver //
 wuͤndrett
 mich /
-£ im leben zur lesten zytt, dann wir eygenlich
+£ im leben
 behalten

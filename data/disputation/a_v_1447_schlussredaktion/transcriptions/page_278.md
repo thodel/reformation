@@ -1,38 +1,32 @@
 # Seite 278
 
-vnd
-vund
-Jere
-ne
-2
-ii2
-Die ander Schlußßred,
-vns nitt witter bunden / dann Si Ein gottlichen wott
-ggruͤndt vnd gebetten vind, Ja Solich Sarzungen,
-Snuder, oder ane das wort gotteo, sind vne von Chri/
-sto verlotten, slchen xv. vnd auch von gott/ Ctaie
-ewin Sagt dier hire ilf, Drum dis Sich das
-vlcl zu mii nachetz mnich mitt binem mund vnnd
-lofzen zuloben, vnd dich Sin hertz witt von mir
-kert, mich nun mitt menschen gebott vnd lerr
-firchtit, Sich darumb wird Ich noch mir wuͤnder/
-mitt disem vecl bigen, mundirberlich vnd Saezam,
-Das die wisshet Suner klugen, Iu gruͦnd frenm,
-vnd der verstand Siner vorstand gen, zu loden ga
-wirdt, Diß Sind die wort des herren, Die dich
-en gegenwuͤrti gee zitt, vor ougen erzigen / wir
-Sich dir / So manschen Satzuͤngen geru anthildton /
-Covnuerstanden an wort gottre abrennenn/
-Diewil min gott der herr nitt wel, das wir Jm
-Jendermitt dienon aͤch vnseem git bedumelenn //
-Dantrono mij xiͦ fa So das, die wir hoch ach
-ton, Ein gruͤnel vor gott ist, wutr xvjj. Do
-kan vnd mag, Ein Jitlicher fromeg krist, ex¬
-maͤssen, von welicher kllch oder versamlung die
-Syen, die von aller welt wellen geachtot vnd Je¬/
-nempt Sin vaͤtter Jn der geistlifnt, Meister
-end richter vler dis goͤttlich wort, Itrm dir
-Sich angenomen haben,/ dem volcb goites, mitt
-chroͤmung ewiger verdnnng, zugebieten, vnd zu /
-verbicten , die ding, die vne gott / wader gelatten
-noch rerbitten get. Jtein die da gewallen zeben,
+Die ander Schlusßred,
+vns nitt witter binden, dann Si Imm goͤttlichen wort
+gegruͤndt vnd gebotten Sind, Ja Solich Satzungen,
+Sunder, oder ane das wort gottes, Sind vns von Chri //
+sto verbotten, Mathei .xvͦ. vnd ouch von gott, Esaye
+.xxviiijͦ. Sagt der herr also, Darumb das Sich das
+volck zuͦ mir nachot, mich mitt Sinem mund vnnd
+laͤfzen zuͦloben, vnd doch Sin hertz witt von mir
+kert, mich nun mitt menschen gebott vnd lere
+foͤrchtet, Sich darumb wird Ich noch mer wunder,
+mitt disem volck began, wunderbarlich vnd Seltzam,
+Das die wißheit Siner kluͦgen, zuͦ grund farenn,
+vnd der verstand Siner verstaͤndigen, zuͦ boden gan
+wirdt, Diß Sind die wort des herren, Die Sich
+In gegenwuͤrtiger zitt, vor ougen erzoͤigen, Wie
+Sich die, So menschen Satzungen gern enthielten,
+So vnuerstanden am wort gottes abrennenn,
+Diewil nun gott der herr nitt wil, das wir Imm
+Jender mitt dienen, nach vnserm guͦt bedunckenn,
+Deutronomij .xijͦ. Ja So das, das wir hoch ach //
+ten, Ein gruͤwel vor gott Ist, Luce .xvjͦ. So
+kan vnd mag, Ein Jetlicher frommer krist, er //
+maͤssen, von welicher kilch oder versamlung die
+Syen, die von aller welt wellen geachtot vnd ge //
+nempt Sin, vaͤtter In der geistlikeit, Meister
+vnd richter vͤber das goͤttlich wort, Item die
+Sich angenommen haben, dem volck gottes, mitt
+troͤwung ewiger verdamnis, zuͦgebieten, vnd zuͦ //
+verbieten, die ding, die vns gott, waͤder gebotten
+noch verbotten hat, Item die da gewellen habenn,

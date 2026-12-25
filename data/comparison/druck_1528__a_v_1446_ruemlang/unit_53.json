@@ -2,21 +2,21 @@
   "unit": 53,
   "pages": {
     "druck_1528": [
-      146
+      72
     ],
     "a_v_1446_ruemlang": [
-      172
+      86
     ]
   },
-  "alignment_score": 0.1344,
+  "alignment_score": 0.2822,
   "coarse": {
     "paragraphs": {
-      "a": 1,
+      "a": 3,
       "b": 1
     },
     "counts": {
       "equal": 0,
-      "replace": 1,
+      "replace": 3,
       "delete": 0,
       "insert": 0
     },
@@ -24,122 +24,252 @@
   },
   "sentences": {
     "units": 13,
-    "matched": 2,
-    "only_a": 6,
-    "only_b": 5,
-    "similarity": 0.3721,
+    "matched": 9,
+    "only_a": 3,
+    "only_b": 1,
+    "similarity": 0.437,
     "pairs": [
       {
-        "op": "only_a",
-        "a": "Die erst\nBerchtolduß. [M]Eister Niclaus meint der man werde des wybs\nhoupt genannt/darumb das er jr oberer sye/ob\ner sy schon nit läbendig mache/Also söllend alle\noberer der Kilchen höupter genant werden.",
-        "b": null,
-        "similarity": 0.0
+        "op": "match",
+        "a": "Die erst\nvolgt daruß wie vormals anzeigt ist worden / das söl=\nliche gemeine versamlūg im geyst des herrn versamlet / ouch hab zerichte /",
+        "b": "wirt dem / ich keins wegs widersprich / sonder\nvolgt haruß wie vormal anzöugt ist worden\ndas söliche gemeine versamlung im geist deß\nherren versamlott /",
+        "similarity": 0.3556
+      },
+      {
+        "op": "match",
+        "a": "die gschrifft vō zeurteylen / dañ ye ge=\nschriben stat / der geistlich richt alle ding / hie nimpt die\nschrifft nüt vß /",
+        "b": "da ouch zuͦ richten hab die gschr vnd\nzuͦ vrteilen dann ie gschriben stat der geistlich\nricht alle ding hie nimpt /",
+        "similarity": 0.4878
+      },
+      {
+        "op": "match",
+        "a": "dz aber min herr Doctor wyter ynzücht\nvff die wort des herrn do er also sagt / welcher die Kilchẽ\nnit hört /",
+        "b": "die geschrifft\nnüt vß / das da aber min herr D\nwiter inzücht vff die wort deß herren / do er also sagt welicher die kirchen nitt höri\nder sig dir alß ein heid etc.",
+        "similarity": 0.4074
+      },
+      {
+        "op": "match",
+        "a": "sy dir als ein heyd / zc. Wie dz sollichs vō yn=\nnerlichen / geystlichen menschen / verstanden soll werden / der da alle ding richt zů dem glouben /",
+        "b": "wie das\nsölichs vom innerlichen geistlichen mentschen verstanden\nsöll werden / der da alle ding richt zuͦ dem\nglouben vnd zuͦ der liebi /",
+        "similarity": 0.5106
+      },
+      {
+        "op": "match",
+        "a": "vnnd zů der lieby / sag ich das darzů / das vns hie der herr hatt wöllen an=\nzeygen / ein vsserlichen / sichtberlichen richter /",
+        "b": "sag ich das\ndarzuͦ / das vns hie der herr hatt wellen anzeigen\nein vsserlichen sichtbarlichen richter damitt\nwir / in spänen vnd zwispaltikeit zuͦ friden\nvnd zuͦ einikeit /",
+        "similarity": 0.5417
       },
       {
         "op": "only_a",
-        "a": "Antwurt: Wir wellend jm gern zugeben/wo er mitt geschrifft bÿ-\nbringt/das ein mensch sölich recht vnnd gwallt/zu der\nChristeñlichen gemeÿnd habe/als ein mañ zu sinem Le-\nwyb/das er ein sölichen/jr houpt neme.",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_a",
-        "a": "Die höchst A-\npostel aber/als Petrus vnd Paulus sampt der gangen\nwelt/sind vnser/vnnd wir nit jr/sonders Christi/in der\nersten Epistel zun Corinthern am dritten capitel/Die-\nner sind sy der Kilchen/wie sy sich selbs rümend/vnnd\nnit Eegmachel/die Kilch wåre sunst nit from̃/so sy mer\ndann ein Gemachel hette/vnnd darumb blybt es noch/",
+        "a": "damit wir\nin spennen vnd zweyspaltigkeyt zů friden vnd zů eynig=\nkeyt vnsers rechten vnbeflecken glouben komen möch=\nten / dañ der herr ye seit /",
         "b": null,
         "similarity": 0.0
       },
       {
         "op": "match",
-        "a": "das die Kilch nur ein eynig houpt habe/Christum/wie\nouch nur einen gemachel/åben den selben Christum/der\ngeystlich vnd lyblich/jr allerding hilfft nach siner macht/",
-        "b": "gemachel gete. Darumb blist es noch, das des kilchen mir\nein oing forst habe Christus, wie ouch mir einen gemachel\nEben den selbigen Christum, der geistlich und leblich ir aller\nhilfft nach siner macht, wie ein jeder frommer\nEgmachel sinem wis nach sinem vermögen, also ist noch\nnitt bewiset, das yematt nöbent Christo magt, weder eymachel\nnoch houpt der kilchen gute werd, ✳ desz namen oberen\nhalb ist ouch gnuͦg gesagt.",
-        "similarity": 0.3232
+        "a": "so er dich nit hört / so nim ein oder\nzween zů dir / so er die selben ouch niet hören will /",
+        "b": "vnsers rechten vnbefleckten\ngloubens kommen möchten / Dann der herr\nie seit so er dich nitt hört so nimm\neinen oder zwen zuͦ dir /",
+        "similarity": 0.3721
       },
       {
         "op": "only_a",
-        "a": "wie ein yeder fromer Eegmachel sinem wyb/nach sinem\nvermögen. Also ist noch nit bewårt/das yemand nåben\nChristo möge/weder Eegmachel noch houpt/genempt\nSiich hienor werden.",
+        "a": "so sags\nder Kilchen / müß ye ein vsserlich / sichtbartlich Kilchenn\nsin / dann ye schimpfflich zehözen wer / das vns der herr\nein richter gesetzt het /",
         "b": null,
         "similarity": 0.0
       },
       {
-        "op": "only_a",
-        "a": "Des namen Oberer halb/ist ouch gnůg gesagn\nam ii. 12. vff. 58 diener nit oberer/sind allhellgen. Gott sye lob/das er sin\nblatt.",
-        "b": null,
+        "op": "only_b",
+        "a": null,
+        "b": "so er die selben\nouch nitt hören wil / so sags der kirchen\nmuͦß ie ein sichtbarliche vsserliche kirchen\nsin /",
         "similarity": 0.0
       },
       {
         "op": "match",
-        "a": "warheyt so gewalltig vns armen sunderen eroffnet hat/ das min herr Senger bekennen můß/er möge wider vns\nnüt schaffen/so allein mit Göttlicher geschrifft sölle ge-\nhandlet werden.",
-        "b": "Deiner nitt, oberer suns, all\nheiligen, gott sye lob. Das er sin warheitt so gwaltig\nund armen sundern eroffnet hatt, das min herr\nSenger bekennen muß , er mache wieder vns nichtz\nschaffenn , so allein mitt göttlicher gschrifft solle ghandlett\nwerden , nun ists offenbar wie Paulus 2 vor .",
-        "similarity": 0.4211
+        "a": "vnsichtbarlich vnd vnerkantlich / darumb noch hüt by tag volgt / das dieselb sichtbartlich\nKilch in einem waren glouben / vñ im namen des herrn\nversamlet /",
+        "b": "dann ie schimpflich zuͦ hören wäre\ndas vns der herr ein richter gesetzt hett vnsicht // barlich vnd vnerkantlich / darumb noch\nhütt hütt bitag volgett das die selb sichtbarlich\nkirch in eim waren glouben vnd im\nnamen deß herren versamlett /",
+        "similarity": 0.3548
+      },
+      {
+        "op": "match",
+        "a": "in hendlen des gloubens zů vrteylen / vnd ze=\nsprechen hab. Doctor Capito+\n\nJe mīn herr Doctor fürwẽdt / dz er disen spruch\nder geistlich richter alle ding vßtat vñ annimpt\nwie er vor gedütet ist /",
+        "b": "in hendlen deß\ngloubens zuͦ vrteilen vnd zuͦ sprechen hab . / Capito . Wie min herr D fürwendett das\ner disen spruch /",
+        "similarity": 0.4444
+      },
+      {
+        "op": "match",
+        "a": "nemen wir an / Das aber\ndaruß sölte volgen / das er die geschrifft / ouch möchte vr=\nteylen / die wyl er alle ding vrteylet /",
+        "b": "der geistlich richtett alle ding\nverstät vnd annimpt wie er vor gedütett\nist / nämmen wir an / das aber daruß\nsölte volgen das er die die / geschrifft",
+        "similarity": 0.4583
       },
       {
         "op": "only_a",
-        "a": "Nun ist es offenbar/wie Paulus in der\nanderen Epistel/zun Corinthern am dritten Capitel/ schrybt/das sy zur säligkeyt wyse/vnnd den menschenn\ngottes zu",
+        "a": "mag nit volgẽ / dañ\ndie art der red ist / das er vrteyle alles das / so zů vrteylen\nist / nun mag die schrifft als die gewüßlich vō geyst Got=\ntes ist /",
         "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "schrier, das be zur seligkheit lyße unnd den menschen\ngotzü allen gueten werden gschickt machett , darumb alles\ndas nitt guͦt sin muͦß, das sy nitt überflüssig leret.",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "unnd also, so der seliger bekunett, ✳ wann die leter und\nir uszlegungen nitt geben sölle. So wüß er nüt zuͦstraffen.",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "bekannt er fryg, das unser schluß reden in göttlicher\nschrifft gegründett sind darumb sy ... göttliche gröisse wolget sind, ✳ dem herrn sy, ✳ lb, ✳ das\ner in zuͦ sölicher erkantnusß gebracht hatt, doch\ner aber disen handel gott und gemeiner heiligen christen\nerlicher kilchen bruchet, und begib sich zuͦglichen clein\ndasselbe das dieselbig jarzim geläner und faltz, da\nwolte gott er verstuende sine eignen wort, dann die\ngemeind Heilg Cristenlich kilch ✳ allein die rechttlingenn\ngottes sind, uß dem wort gottes wider geben, sy dann\nblibe sy.",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "Darumb soliche kilchen dann im stil unnd\ngründnusse der warheit von Paulus gar wort. S. von\nhaben . den\nellicht\nden\njemand\nwen .",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "eher\nund\nerlebn . und\nSein\nwitt\nvon\ndas\nwerde\nerwurffen\nworden . seige\nfleißiger\nHuber\nsohnsüber",
         "similarity": 0.0
       }
     ]
   },
   "fine": {
-    "similarity": 0.2416,
+    "similarity": 0.5444,
     "words": {
-      "a": 273,
-      "b": 290
+      "a": 286,
+      "b": 254
     },
     "segments": [
       {
         "op": "replace",
-        "a": "Die erst Berchtolduß M Eister Niclaus meint der man werde des wybs houpt genannt",
-        "b": "gemachel gete"
+        "a": "Die erst",
+        "b": "wirt dem ich keins wegs widersprich sonder"
       },
       {
         "op": "equal",
-        "a": "darumb",
-        "b": "Darumb"
+        "a": "volgt",
+        "b": "volgt"
       },
       {
         "op": "replace",
-        "a": "das er jr oberer sye ob er sy schon nit läbendig mache Also söllend alle oberer der Kilchen höupter genant werden Antwurt Wir wellend jm gern zugeben wo er mitt geschrifft bÿ bringt das ein mensch sölich recht vnnd gwallt zu der Christen lichen gemeÿnd habe als ein man zu sinem Le wyb das er ein sölichen jr houpt neme Die höchst A postel aber als Petrus vnd Paulus sampt der gangen welt sind vnser vnnd wir nit jr sonders Christi in der ersten Epistel zun Corinthern am dritten capitel Die ner sind sy der Kilchen wie sy sich selbs rümend vnnd nit Eegmachel die Kilch wåre sunst nit from so sy mer dann ein Gemachel hette vnnd darumb blybt",
-        "b": "blist"
+        "a": "daruß",
+        "b": "haruß"
       },
       {
         "op": "equal",
-        "a": "es noch das",
-        "b": "es noch das"
+        "a": "wie",
+        "b": "wie"
       },
       {
         "op": "replace",
-        "a": "die Kilch nur",
-        "b": "des kilchen mir"
+        "a": "vormals anzeigt",
+        "b": "vormal anzöugt"
+      },
+      {
+        "op": "equal",
+        "a": "ist worden das",
+        "b": "ist worden das"
+      },
+      {
+        "op": "replace",
+        "a": "söl liche",
+        "b": "söliche"
+      },
+      {
+        "op": "equal",
+        "a": "gemeine versamlūg im",
+        "b": "gemeine versamlung im"
+      },
+      {
+        "op": "replace",
+        "a": "geyst des herrn versamlet",
+        "b": "geist deß herren versamlott da"
+      },
+      {
+        "op": "equal",
+        "a": "ouch",
+        "b": "ouch"
+      },
+      {
+        "op": "insert",
+        "a": "",
+        "b": "zu richten"
+      },
+      {
+        "op": "equal",
+        "a": "hab",
+        "b": "hab"
+      },
+      {
+        "op": "delete",
+        "a": "zerichte",
+        "b": ""
+      },
+      {
+        "op": "equal",
+        "a": "die",
+        "b": "die"
+      },
+      {
+        "op": "replace",
+        "a": "gschrifft vō zeurteylen",
+        "b": "gschr vnd zu vrteilen"
+      },
+      {
+        "op": "equal",
+        "a": "dañ",
+        "b": "dann"
+      },
+      {
+        "op": "replace",
+        "a": "ye ge schriben",
+        "b": "ie gschriben"
+      },
+      {
+        "op": "equal",
+        "a": "stat der geistlich richt alle ding hie nimpt die",
+        "b": "stat der geistlich richt alle ding hie nimpt die"
+      },
+      {
+        "op": "replace",
+        "a": "schrifft",
+        "b": "geschrifft"
+      },
+      {
+        "op": "equal",
+        "a": "nüt vß",
+        "b": "nüt vß"
+      },
+      {
+        "op": "replace",
+        "a": "dz",
+        "b": "das da"
+      },
+      {
+        "op": "equal",
+        "a": "aber min herr",
+        "b": "aber min herr"
+      },
+      {
+        "op": "replace",
+        "a": "Doctor wyter ynzücht",
+        "b": "D witer inzücht"
+      },
+      {
+        "op": "equal",
+        "a": "vff die wort",
+        "b": "vff die wort"
+      },
+      {
+        "op": "replace",
+        "a": "des herrn",
+        "b": "deß herren"
+      },
+      {
+        "op": "equal",
+        "a": "do er also sagt",
+        "b": "do er also sagt"
+      },
+      {
+        "op": "replace",
+        "a": "welcher",
+        "b": "welicher"
+      },
+      {
+        "op": "equal",
+        "a": "die",
+        "b": "die"
+      },
+      {
+        "op": "replace",
+        "a": "Kilchẽ nit hört sy",
+        "b": "kirchen nitt höri der sig"
+      },
+      {
+        "op": "equal",
+        "a": "dir",
+        "b": "dir"
+      },
+      {
+        "op": "replace",
+        "a": "als",
+        "b": "alß"
       },
       {
         "op": "equal",
@@ -148,108 +278,218 @@
       },
       {
         "op": "replace",
-        "a": "eynig houpt",
-        "b": "oing forst"
+        "a": "heyd zc",
+        "b": "heid etc"
       },
       {
         "op": "equal",
-        "a": "habe",
-        "b": "habe"
+        "a": "Wie",
+        "b": "wie"
       },
       {
         "op": "replace",
-        "a": "Christum",
-        "b": "Christus"
+        "a": "dz sollichs vō yn nerlichen geystlichen menschen",
+        "b": "das sölichs vom innerlichen geistlichen mentschen"
       },
       {
         "op": "equal",
-        "a": "wie ouch",
-        "b": "wie ouch"
+        "a": "verstanden soll werden der da alle ding richt zů dem glouben",
+        "b": "verstanden söll werden der da alle ding richt zu dem glouben"
       },
       {
         "op": "replace",
-        "a": "nur",
-        "b": "mir"
+        "a": "vnnd",
+        "b": "vnd"
       },
       {
         "op": "equal",
-        "a": "einen gemachel",
-        "b": "einen gemachel"
+        "a": "zů der",
+        "b": "zu der"
       },
       {
         "op": "replace",
-        "a": "åben",
-        "b": "Eben"
+        "a": "lieby",
+        "b": "liebi"
       },
       {
         "op": "equal",
-        "a": "den",
-        "b": "den"
+        "a": "sag ich das darzů das vns hie der herr hatt",
+        "b": "sag ich das darzu das vns hie der herr hatt"
       },
       {
         "op": "replace",
-        "a": "selben",
-        "b": "selbigen"
+        "a": "wöllen an zeygen",
+        "b": "wellen anzeigen"
       },
       {
         "op": "equal",
-        "a": "Christum der",
-        "b": "Christum der"
+        "a": "ein vsserlichen",
+        "b": "ein vsserlichen"
       },
       {
         "op": "replace",
-        "a": "geystlich",
-        "b": "geistlich"
+        "a": "sichtberlichen",
+        "b": "sichtbarlichen"
+      },
+      {
+        "op": "equal",
+        "a": "richter",
+        "b": "richter"
+      },
+      {
+        "op": "replace",
+        "a": "damit",
+        "b": "damitt"
+      },
+      {
+        "op": "equal",
+        "a": "wir in",
+        "b": "wir in"
+      },
+      {
+        "op": "replace",
+        "a": "spennen",
+        "b": "spänen"
       },
       {
         "op": "equal",
         "a": "vnd",
-        "b": "und"
+        "b": "vnd"
       },
       {
         "op": "replace",
-        "a": "lyblich",
-        "b": "leblich"
+        "a": "zweyspaltigkeyt",
+        "b": "zwispaltikeit"
       },
       {
         "op": "equal",
-        "a": "jr",
-        "b": "ir"
+        "a": "zů friden vnd zů",
+        "b": "zu friden vnd zu"
       },
       {
         "op": "replace",
-        "a": "allerding",
-        "b": "aller"
+        "a": "eynig keyt",
+        "b": "einikeit"
       },
       {
         "op": "equal",
-        "a": "hilfft nach siner macht wie ein",
-        "b": "hilfft nach siner macht wie ein"
+        "a": "vnsers rechten",
+        "b": "vnsers rechten"
       },
       {
         "op": "replace",
-        "a": "yeder fromer Eegmachel",
-        "b": "jeder frommer Egmachel"
+        "a": "vnbeflecken glouben komen möch ten",
+        "b": "vnbefleckten gloubens kommen möchten"
       },
       {
         "op": "equal",
-        "a": "sinem",
-        "b": "sinem"
+        "a": "dañ der herr",
+        "b": "Dann der herr"
       },
       {
         "op": "replace",
-        "a": "wyb",
-        "b": "wis"
+        "a": "ye",
+        "b": "ie"
       },
       {
         "op": "equal",
-        "a": "nach sinem vermögen Also ist noch",
-        "b": "nach sinem vermögen also ist noch"
+        "a": "seit so er dich",
+        "b": "seit so er dich"
       },
       {
         "op": "replace",
-        "a": "nit bewårt",
-        "b": "nitt bewiset"
+        "a": "nit",
+        "b": "nitt"
+      },
+      {
+        "op": "equal",
+        "a": "hört so",
+        "b": "hört so"
+      },
+      {
+        "op": "replace",
+        "a": "nim ein",
+        "b": "nimm einen"
+      },
+      {
+        "op": "equal",
+        "a": "oder",
+        "b": "oder"
+      },
+      {
+        "op": "replace",
+        "a": "zween",
+        "b": "zwen"
+      },
+      {
+        "op": "equal",
+        "a": "zů dir so er die selben ouch",
+        "b": "zu dir so er die selben ouch"
+      },
+      {
+        "op": "replace",
+        "a": "niet",
+        "b": "nitt"
+      },
+      {
+        "op": "equal",
+        "a": "hören",
+        "b": "hören"
+      },
+      {
+        "op": "replace",
+        "a": "will",
+        "b": "wil"
+      },
+      {
+        "op": "equal",
+        "a": "so sags der",
+        "b": "so sags der"
+      },
+      {
+        "op": "replace",
+        "a": "Kilchen müß ye",
+        "b": "kirchen mu ß ie"
+      },
+      {
+        "op": "equal",
+        "a": "ein",
+        "b": "ein"
+      },
+      {
+        "op": "replace",
+        "a": "vsserlich sichtbartlich Kilchenn",
+        "b": "sichtbarliche vsserliche kirchen"
+      },
+      {
+        "op": "equal",
+        "a": "sin dann",
+        "b": "sin dann"
+      },
+      {
+        "op": "replace",
+        "a": "ye schimpfflich zehözen wer",
+        "b": "ie schimpflich zu hören wäre"
+      },
+      {
+        "op": "equal",
+        "a": "das vns der herr ein richter gesetzt",
+        "b": "das vns der herr ein richter gesetzt"
+      },
+      {
+        "op": "replace",
+        "a": "het vnsichtbarlich",
+        "b": "hett vnsicht barlich"
+      },
+      {
+        "op": "equal",
+        "a": "vnd vnerkantlich darumb noch",
+        "b": "vnd vnerkantlich darumb noch"
+      },
+      {
+        "op": "replace",
+        "a": "hüt by tag volgt",
+        "b": "hütt hütt bitag volgett"
       },
       {
         "op": "equal",
@@ -258,211 +498,151 @@
       },
       {
         "op": "replace",
-        "a": "yemand nåben",
-        "b": "yematt nöbent"
+        "a": "dieselb sichtbartlich Kilch",
+        "b": "die selb sichtbarlich kirch"
       },
       {
         "op": "equal",
-        "a": "Christo",
-        "b": "Christo"
+        "a": "in",
+        "b": "in"
       },
       {
         "op": "replace",
-        "a": "möge",
-        "b": "magt"
+        "a": "einem",
+        "b": "eim"
       },
       {
         "op": "equal",
-        "a": "weder",
-        "b": "weder"
+        "a": "waren glouben vñ im namen",
+        "b": "waren glouben vnd im namen"
       },
       {
         "op": "replace",
-        "a": "Eegmachel",
-        "b": "eymachel"
+        "a": "des herrn versamlet",
+        "b": "deß herren versamlett"
       },
       {
         "op": "equal",
-        "a": "noch houpt",
-        "b": "noch houpt"
+        "a": "in hendlen",
+        "b": "in hendlen"
       },
       {
         "op": "replace",
-        "a": "genempt Siich hienor werden Des",
-        "b": "der kilchen gute werd desz"
+        "a": "des",
+        "b": "deß"
       },
       {
         "op": "equal",
-        "a": "namen",
-        "b": "namen"
+        "a": "gloubens zů",
+        "b": "gloubens zu"
       },
       {
         "op": "replace",
-        "a": "Oberer",
-        "b": "oberen"
+        "a": "vrteylen",
+        "b": "vrteilen"
       },
       {
         "op": "equal",
-        "a": "halb ist ouch",
-        "b": "halb ist ouch"
+        "a": "vnd",
+        "b": "vnd"
       },
       {
         "op": "replace",
-        "a": "gnůg gesagn am ii 12 vff 58 diener nit",
-        "b": "gnu g gesagt Deiner nitt"
+        "a": "ze",
+        "b": "zu"
       },
       {
         "op": "equal",
-        "a": "oberer",
-        "b": "oberer"
+        "a": "sprechen hab",
+        "b": "sprechen hab"
+      },
+      {
+        "op": "delete",
+        "a": "Doctor",
+        "b": ""
+      },
+      {
+        "op": "equal",
+        "a": "Capito",
+        "b": "Capito"
       },
       {
         "op": "replace",
-        "a": "sind allhellgen",
-        "b": "suns all heiligen"
+        "a": "Je mīn",
+        "b": "Wie min"
       },
       {
         "op": "equal",
-        "a": "Gott sye lob das er sin",
-        "b": "gott sye lob Das er sin"
+        "a": "herr",
+        "b": "herr"
       },
       {
         "op": "replace",
-        "a": "blatt warheyt",
-        "b": "warheitt"
+        "a": "Doctor fürwẽdt dz",
+        "b": "D fürwendett das"
       },
       {
         "op": "equal",
-        "a": "so",
-        "b": "so"
+        "a": "er disen spruch der geistlich",
+        "b": "er disen spruch der geistlich"
       },
       {
         "op": "replace",
-        "a": "gewalltig vns",
-        "b": "gwaltig und"
+        "a": "richter",
+        "b": "richtett"
       },
       {
         "op": "equal",
-        "a": "armen",
-        "b": "armen"
+        "a": "alle ding",
+        "b": "alle ding"
       },
       {
         "op": "replace",
-        "a": "sunderen",
-        "b": "sundern"
+        "a": "vßtat",
+        "b": "verstät"
       },
       {
         "op": "equal",
-        "a": "eroffnet",
-        "b": "eroffnet"
+        "a": "vñ annimpt wie er vor",
+        "b": "vnd annimpt wie er vor"
       },
       {
         "op": "replace",
-        "a": "hat",
-        "b": "hatt"
+        "a": "gedütet",
+        "b": "gedütett"
       },
       {
         "op": "equal",
-        "a": "das min herr Senger bekennen můß er",
-        "b": "das min herr Senger bekennen muß er"
+        "a": "ist",
+        "b": "ist"
       },
       {
         "op": "replace",
-        "a": "möge wider",
-        "b": "mache wieder"
+        "a": "nemen",
+        "b": "nämmen"
       },
       {
         "op": "equal",
-        "a": "vns",
-        "b": "vns"
-      },
-      {
-        "op": "replace",
-        "a": "nüt schaffen",
-        "b": "nichtz schaffenn"
-      },
-      {
-        "op": "equal",
-        "a": "so allein",
-        "b": "so allein"
-      },
-      {
-        "op": "replace",
-        "a": "mit",
-        "b": "mitt"
-      },
-      {
-        "op": "equal",
-        "a": "Göttlicher",
-        "b": "göttlicher"
-      },
-      {
-        "op": "replace",
-        "a": "geschrifft",
-        "b": "gschrifft"
-      },
-      {
-        "op": "equal",
-        "a": "sölle",
-        "b": "solle"
-      },
-      {
-        "op": "replace",
-        "a": "ge handlet",
-        "b": "ghandlett"
-      },
-      {
-        "op": "equal",
-        "a": "werden Nun",
-        "b": "werden nun"
-      },
-      {
-        "op": "replace",
-        "a": "ist es",
-        "b": "ists"
-      },
-      {
-        "op": "equal",
-        "a": "offenbar wie Paulus",
-        "b": "offenbar wie Paulus"
-      },
-      {
-        "op": "replace",
-        "a": "in der anderen Epistel zun Corinthern am dritten Capitel schrybt",
-        "b": "2 vor schrier das be zur seligkheit lyße unnd den menschen gotzü allen gueten werden gschickt machett darumb alles das nitt gu t sin mu ß"
-      },
-      {
-        "op": "equal",
-        "a": "das sy",
-        "b": "das sy"
-      },
-      {
-        "op": "replace",
-        "a": "zur säligkeyt wyse",
-        "b": "nitt überflüssig leret"
-      },
-      {
-        "op": "equal",
-        "a": "vnnd",
-        "b": "unnd"
+        "a": "wir an Das aber daruß sölte volgen das er die",
+        "b": "wir an das aber daruß sölte volgen das er die"
       },
       {
         "op": "insert",
         "a": "",
-        "b": "also so der seliger bekunett wann die leter und ir uszlegungen nitt geben sölle So wüß er nüt zu straffen bekannt er fryg das unser schluß reden in göttlicher schrifft gegründett sind darumb sy göttliche gröisse wolget sind dem herrn sy lb das er in zu sölicher erkantnusß gebracht hatt doch er aber disen handel gott und gemeiner heiligen christen erlicher kilchen bruchet und begib sich zu glichen clein dasselbe das dieselbig jarzim geläner und faltz da wolte gott er verstuende sine eignen wort dann die gemeind Heilg Cristenlich kilch allein die rechttlingenn gottes sind uß dem wort gottes wider geben sy dann blibe sy Darumb soliche kilchen dann im stil unnd gründnusse der warheit von Paulus gar wort S von haben"
+        "b": "die"
       },
       {
         "op": "equal",
-        "a": "den",
-        "b": "den"
+        "a": "geschrifft",
+        "b": "geschrifft"
       },
       {
-        "op": "replace",
-        "a": "menschenn gottes zu",
-        "b": "ellicht den jemand wen eher und erlebn und Sein witt von das werde erwurffen worden seige fleißiger Huber sohnsüber"
+        "op": "delete",
+        "a": "ouch möchte vr teylen die wyl er alle ding vrteylet mag nit volgẽ dañ die art der red ist das er vrteyle alles das so zů vrteylen ist nun mag die schrifft als die gewüßlich vō geyst Got tes ist",
+        "b": ""
       }
     ],
-    "ops": 35,
+    "ops": 53,
     "truncated": false
   }
 }

@@ -1,27 +1,24 @@
 # Seite 523
 
-wysen und wir so vil gnaigt habend.
-Dem clonhappel klosti hatt man erst gmachet,
-do man erasmum (do uff 2 hatt ufgoricht) deger
-der vertrag
-desz innen ers hinnäme, wöllend
-also bringg sin sölichen gschwörffen, die mitt uß
-den sträffer bestaͤtzend.
-Kleiner von
-in darvor spruch über¬
-und underwerff ✳ mit mitt gmeiner christeleit
-sein gluchen
-kilchen , wo ich gerirt hat , hiemit verwisen glaßen und
-folgen.
-Würgli, wer sich gernne chesleist, kly undt
-.
-log
-S.
-wisse, du underwiff, so ich gottes wort,
-zuͦ den pfarrern von Appenzell. Der
-biller stürme an gottes wort, so folgt, daß
-nit
-sicȳ den pfarer von Oppryell i mitt den
-klicher underwerff der sig gottes wort halte.
-Pfarrer, och biß es belib, wa er kum, dargan.
-Alls nüw wickel.
+worffen denen wir bild gemacht habend /
+Den darmhaspel Erasmi hatt man erst gmachet
+do man Erasmum (darfür hatt vffgworffen das er
+die wetagen deß inneren libs hinnäme) wellend
+also benügig sin sölicher gegenwürffen die nitt vß
+der schrifft beschechend /
+Pfarrer von App
+Min dartane spruch beuilch
+vnd vnderwirff / mich mitt gemeiner Christenlicher
+kilchen / wo ich gerirt hett / mich mich wisen zlasen vnd
+volgen /
+Zwingli /
+Wer sich gemeiner Christenlichen / kilchen vnder //
+wirfft der vnderwirfft sich gottes wort /
+Silogissmus /
+So nu der pfarrer von Appentzell die
+bilder schirmt one gottes wort / so volgt das
+sich der pfarer von Appentzell / nitt nitt der
+kilchen vnderwerfft die sich gottes wort hallt /
+Pfarrer
+Jch laß es beliben wie vor tan dargetan
+DER nund Artickel /

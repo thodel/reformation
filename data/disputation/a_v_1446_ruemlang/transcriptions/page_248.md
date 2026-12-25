@@ -19,7 +19,7 @@ dem brot der dancksagung empfangen werde mag
 mitt biblischer gschrifft nitt bibracht werden, Das
 bewiß Ich mitt luter gschrifft fürnemlich Jo. 6.
 das fleisch ist gar nitt nütz verstand geessenn
-deshalb Christus ie nitt hatt gewellen, wie dann wir
+deshalb Christus es nitt hatt gewellen, wie dann wir
 bißhar gemeinlich verstanden das wir in
 disem sacramentt fleisch und bluͦt wesenlich
 niessen witer in vorangezaigtem capittel Jo. 6.

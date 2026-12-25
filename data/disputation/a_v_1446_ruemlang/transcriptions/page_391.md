@@ -1,40 +1,32 @@
 # Seite 391
 
-So wort erstellig diß lees vnd bey öten
-ist, ouch vertröwen, wie ich ouch nit gfaß
-das es gara rediger misit sie oder
-Wir erkenn, das 7. october, das wölen
-oder syt und win
-wirdig deß todts
-allein
-ebenn ggesetzt, mit allein wirt worten gandet
-Rüsen, Hentzum, das herrn Jo der sacrament
-das es solches des kirchen sohns porto
-S.
-erst
-tag acorn 9, und nutz destermitt
-etc . Der gerecht₎ gottes sie gewesen , verstand
-Wer nitt dann so er im hieren gwesen
-Ist der erschining paulo gstrigen durch
-Engeliste zu dem g verordnet alß
-werbend actum. 7. Das gar das gantz geben
-hab uff mitt verordig der englen und
-haben aber in den bücher Wusten , das gott
-des gsatz habe geben. Wolt nun benant sein
-stünden
-er
-es were widermandt, das der stundt
-moss gerett
-amen. Er gott hatt üch wol gen, etc.
-gry gelt und aller ain andern erbergten.
-gleichen die engel gerett, so verstand wer ir
-das soͤlich würck be₎ gottag , den ɉ durch ein
-engel wirtck, im alß dem erst auͦcht und
-Hapsechen rechten zuͦ geben werden , so mans aber
-von den englen sein ist, mit destermunde
-der ar gottes, und ist das allem der sinen pray
-den ouglen in ander gstalt de got
-haben hat erschinen, also paures ouch umb
-die erst 6 goten abraͤmen bestetzen, dann
-doch die engel erschinen sind nach der gstalt.
-schen der
+So wirt er schuldig deß libs vnd bluͦtz Christi
+ist ouch verantwurt wir reden ouch nit alßo also /
+das im sacrament gar nützit sie sonder /
+wir erkennen das im sacrament / Das nebent
+dem brot vnd win Die meldung deß tods
+Christi gschech / nitt allein allein mitt worten sonder in
+vnseren hertzen Das ghört ghört zuͦ dem sacrament
+deß deß nachtmols / das vnser herr Jesus paulo
+erschinen erschinen sig Actorum 9 . vnd nütz destweniger
+zuͦ der gerechten gottes sie gewesen / gstand
+wir nitt Dann so er im himel gewesen
+so ist die erschinung paulo geschechen durch /
+engelische zuͦ dienung verordnet deß
+wir habend Actorum . 7 . Das gott das gsatz geben
+habe / vff mitt verordnung der englen vnd
+haben aber in den bücher Moses / das gott
+das gsatz habe geben / welte nu iemant striten
+es were widereinander das do stünde stünde an an
+einem ort / gott hatt mitt mose mose gerett gerett vnd
+gsatz geben vnd aber am am anderen / er heyg es /
+durch die engel geben / so verstand wir ie
+das sölich würckungen gottes / die er er durch sine
+engel würckt / im alß dem ersten auctor vnd
+hoptsecher / recht zuͦgeben werden / So mans aber
+von den englen seit ist nüt dester minder
+die er gottes / vnd ist doch allein die substantz
+der englen in einer gstalt die gott ge //
+haben hat / erschinen / also stat es ouch vmb
+die erschinung gottes / Abrahamen beschechen / dem
+doch iij engel erschinen sind nach der gstalt

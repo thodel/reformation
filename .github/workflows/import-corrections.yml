@@ -1,0 +1,113 @@
+name: Import corrections from tei
+
+# Brings the lines corrected on https://tei.dh.unibe.ch/korrektur/ into the
+# edition every hour (#100, epic thodel/agentic_historian#929) and publishes
+# them. The export is read with the secret KORREKTUR_EXPORT_TOKEN; until it is
+# set, the run ends with a notice and changes nothing.
+on:
+  schedule:
+    # hourly at :41 (off the hour; tei pulls the result at :55)
+    - cron: "41 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+# Same group as the Transkribus sync: both commit to main, and must not race.
+concurrency:
+  group: sync-transkribus
+  cancel-in-progress: false
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
+      sha: ${{ steps.commit.outputs.sha }}
+    env:
+      KORREKTUR_EXPORT_TOKEN: ${{ secrets.KORREKTUR_EXPORT_TOKEN }}
+      KORREKTUR_EXPORT_URL: ${{ vars.KORREKTUR_EXPORT_URL }}
+    steps:
+      - name: Check the token is set
+        id: token
+        shell: bash
+        run: |
+          if [[ -z "${KORREKTUR_EXPORT_TOKEN:-}" ]]; then
+            echo "::notice::KORREKTUR_EXPORT_TOKEN is not set yet; nothing to import (see thodel/agentic_historian deploy/korrektur-web/README.md)."
+            echo "ok=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "ok=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      # Without the page images, as in sync-transkribus.yml (9 s instead of 92 s).
+      - name: Checkout
+        if: steps.token.outputs.ok == 'true'
+        uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/data/disputation/*/images/
+            !/data/disputation/*/images_temp/
+
+      - name: Setup Python
+        if: steps.token.outputs.ok == 'true'
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        if: steps.token.outputs.ok == 'true'
+        run: |
+          python -m pip install --upgrade pip
+          pip install requests
+
+      - name: Import corrections
+        if: steps.token.outputs.ok == 'true'
+        run: python3 scripts/import_corrections.py --summary "$GITHUB_STEP_SUMMARY"
+
+      - name: Validate repository
+        if: steps.token.outputs.ok == 'true'
+        run: python3 scripts/validate_repo.py
+
+      - name: Guard against a destructive import
+        if: steps.token.outputs.ok == 'true'
+        run: python3 scripts/check_sync_diff.py
+
+      - name: Refresh coverage figures
+        if: steps.token.outputs.ok == 'true'
+        run: python3 scripts/build_coverage.py
+
+      - name: Commit and push
+        id: commit
+        if: steps.token.outputs.ok == 'true'
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/disputation/
+          if git diff --staged --quiet; then
+            echo "No corrections to commit."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git commit -m "chore: import line corrections from tei"
+          git push
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+  # A push made with GITHUB_TOKEN does not trigger Deploy Pages; call it.
+  deploy:
+    needs: import
+    if: needs.import.outputs.changed == 'true'
+    uses: ./.github/workflows/pages.yml
+    with:
+      ref: ${{ needs.import.outputs.sha }}
+    permissions:
+      contents: read
+      pages: write
+      id-token: write

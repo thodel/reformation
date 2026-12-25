@@ -1,41 +1,30 @@
 # Seite 383
 
-zum vatter, gantz erst und erst sinen gütten.
-wider künfftigen beigand ist geworden .
-das der herr nit mehr lyblich
-bi uns sich und schlagend nit ab , das er
-möge, sie uns die leiplich über doch und
-schuldig daruff sagend, wir
-blibend, so ir ewiglyg helben und dienen
-schrifft, die uns anzeig, er sie von uns.
-vater, lipdigt gantz und hatt die welt
-glas, die strasse, bitt uns nit von der
-wüß, das er leplich und doch
-und hestbarlich, so uns sie, Paulus, hett
-seyn
-ist ouch wol ettwas drinff
-brot, etc. Und das der rat von dem
-nachtmals
-Biet deß nachmals. In dem
-Gegenwil
-1
-vermeintend,
-unsern gehebel, Christi, lxpert, heilgen vermeind.
-der tausen wellend acht, wenn er
-disem
-wo ich peinlich dan 500 fl 32 von denen
-brieffend etc. Das uns alle fergwörffen
-wird aber einmal die wort des Nachtmals
-der herr
-gerett, ob er gantz hievel uff gfaaren syg.
-ist vor verantwurt
-des kaysers
-den lehen vergesind hatt, si versinßind,
-und der wort ist ouch vor vatter
-durch sinen griessen.
-der troͤster. Wirt er
-dersten nemen wol verloßen und est
-weder
-minder nutz tag, ut dicitur, vertröger
-won das dißes zu wenig
-wir bi uns
+zum vatter gangen ist vnd erst zum gricht /
+wider künfftig bringend nit mer denn
+das der herr / nit me sichtbarlich liplich
+bi vns sie / vnd schlagend nit ab / das er
+möge bi vns sin / liplich aber doch vn//
+sichtbarlich daruff sagend wir / wir
+blibend bi den einvaltig hellen vnd dürren
+gschrifft die vns anzeigen er sie von vns /
+zum vatter liplich gangen / vnd hatt die welt
+verlasen / die schrifft lert vns nit von der
+mittlen wiß / das er liplich vnd doch
+vnsichtbarlich bi vns sie / paulus hett /
+sunst ouch wol ettwas daruff / sine sine wort
+lutten / lasen / Namlich do er ret / von dem
+brot deß Nachtmals nachtmals in dem dann
+vnser gegenteil gegenteil / Christum liplich zuͦ haben vermeinend vermeinend /
+die Christen wellend acht nämen der
+worten pauli / Dann so offt ir von disem disem
+brot essend etc. / Das vns aber fürgworffen
+wirt abermal / die wort deß Nachtmals
+siend gerett / eb er der herr / gan himel vffgfaren sig /
+das ist vor verantwurt Das letst / das
+der herr verheisen hatt bi vns zuͦ sin / biß
+zuͦ end der welt ist ouch vor verantwürt
+durch sinen geist den tröster / wirt er
+die sinen nimmer mer verlasen vnd ist
+weder weder / nütz noch not lut der eignen
+wort / das er liplich mer bi vns vns sie /

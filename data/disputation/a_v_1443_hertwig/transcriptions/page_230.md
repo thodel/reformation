@@ -1,42 +1,31 @@
 # Seite 230
 
-lch
-Bcricht
-schicker
-abyt/
-rimern an ige / Soruht / das
-aller gewallt von gott sye / der gristlich
-gewallt / ist eiin gewvallt ges
-hart/
-dir
-wyl die Cistanheyt, gewaͤrtt / dar
-/ solz nieman widersprichen
-haͤtte an Herttere clare scheifft
-dawider /
-Derchtoldus
-Derr illgen Argüment ist
-jestern gnuͦgsan/ eiluͤttrott / Aber
-bitt Ir das er dens Heihen
-Paulem wol sbesaͤche/ ad Rimanas
-tredecimo / Jederman sye underthuͤnig /
-c gidis
-8
-ts
-tli
-+
-en
-ser
-Danlus in den Borern Mingt
-mitt usß / Er spricht, Aller gewallt
-st von gott/ unnd das er nitt allein
-jemeindt hab / den welltlichn gewallt
-Bezug Ich/ usß den vorgand worttn
-HPa nlitff
-o er spucht ,/ Eo Jettli //
-che Sel / sol gehorsan
-de
-höchern gewaltte / wenn mmen
-ein gewallt soltte sin der wertlich
-haͤtte daulus / der red / nitt
-bedorffen /
-Hercholdus
+Roͤmern am 13 / Spricht / das
+aller gewallt vom gott sye / der geistlich
+gewallt / ist ein gewallt gesin die //
+wyl die Cristanheyt hatt gewaͤrtt / dar //
+umm / sols niemann widerspraͤchen
+Er haͤtte dann heittere clare schrifft
+darwider /
+Berchtoldus
+Gericht //
+schriber
+abyt /
+Herr Gillgen Argument ist
+gestern gnuͦgsam erluͤttrott / aber
+Ich bitt in / das er den heilgen
+Paulum / wol besaͤche / ad Romanos
+tredecimo / Jedermann sye underthaͤnig /
+Egidius
+Paulus zu den Roͤmern / Nimpt
+nuͤtt usß / Er spricht / Aller gewallt
+Ist von gott / vnnd das er nitt allein
+gemeindt hab / den welltlichen gewallt
+Bezuͤg Ich / usß den vorganden wortten
+Pauli So er spricht / Ein Jettli //
+che Sel / Sol gehorsam sin den
+hoͤchern gewaltten / wenn nummen
+ein gewallt soltte sin der weltlich /
+So haͤtte Paulus / der red / nuͤtt
+bedoͤrffen /
+Berchtoldus

@@ -1,15 +1,8 @@
 # Seite 205
 
-des
-Ha
-sen ttschullivor allenn
-risten Hie/
-erlöser
-ristum v
-unnd behabtier /
-we
-fienen
-rouen
-e
-3
-ern
+selikeyt des Ich mich zum aller
+hoͤchsten enttschulldig vor allen Fromen
+Cristen hie / dann Ich dehein selig //
+macher / dehein erloͤser weiß / dann
+Jesum Cristum minen vnnsern Herrn /
+vnnd behaltter /

@@ -1,37 +1,33 @@
 # Seite 109
 
-tor.
-Die erst, so der geist uber Christi münster
-und in den geist des herrn und eigenen pfand
-deß göttlichen namen gnad gesworn und
-mög, warum wir dann so flüssig der ...
-ewachsten glouben preden. Wedoch sag
-framen geessen, ob si rett sig, moffen der herren
-Lorras
-Talunen und darum umbringen, sollen
-alle urteilen, es ist begeben, heiss bekant.
-das wo gott nitt lert, aller prediet, vyl
-und noch er ... hat Gott der Herr, ...
-Gruͤtzig, lieber, der her Christi, der lieb
-und ein Wort, unter der Christi Bestimmung.
-gewollt, das sie einander an verlassen
-wir und lernen, sollen, werden wir Ordnung
-gottsgot eerlich, diß aber pater,
-dritten cap, cum ac eius episcopi,
-das ort wol ich üch lesen. Wir ist im
-paulus, vor ist, apollo etc.
-der gross bader.
-1
-Da haben ir lebend gnuͦg. Helle schrifft, das gott
-durch sie grosse , allein lern , das da geb zu
-hönen uffgang und wil mehreswegen
-des weil fließiger predigt, das aussprechen
-wen im darum derer etc. Und also hab ich
-inn schrifftet, gantwür uff gut vertruwung
-strafflicht frag, das er aber doch
-Usern ein tag alij unbefleckung gebunden
-ſcholij hatt , ein nüw erwachſene ꝑ järig
-ob er auch lieben
-wie vordem aus dem
-wisse, ✳ in andere ussprich und
-200
+Die erst so der geist alle christen müse leren
+vnd / on den geist deß herren vnd eignen verstand
+deß göttlichen worts kein / gloub gehabt werden
+mög / warumb wir dann so flissig den nüw
+erwachsnen glouben predien / weliche frag
+frommen christen / ob si nitt sie / ein offenliche
+Calumni vnd leres läres vmbtriben / söllend ir
+alle vrteilen / Es ist doch allen christen bekant /
+das wo gott nitt lert / alle predien vergeben
+sind / noch dennost hatt gott der herr / die
+ordnung haben wellen damitt dester mer lieb
+vnd einikeit / vnder den christen bestünde
+gewellett / das si einander on vnderlaß
+wisend vnd lerend / sölten / weliche ordnung
+gottes gar klerlich durch den paulum am
+dritten cap: in der ersten Epistel / beschriben ist
+Cor:
+das ort wil ich üch lesen / Wer ist nun
+paulus wer ist Apollo etc. darumb muͦß ie
+der geist leren /
+Da haben ir lieben christen / hälle schrifft das gott
+durch sin geist / allein lert / das der gloub im
+hertzen vffgange / vnd wil nichtdestweniger
+das wir mitt flissigem predien / deß vsserlichen
+worts im / dartzuͦ dienend / vnd also hab ich
+imm schrifftlich geantwürt vff sin vn //
+schrifftliche frag / das er aber dabi
+vnsern einigen alten vnbefleckten glouben ge //
+scholten hatt / ein nüw erwachsnen x järigen
+glouben muͦß ich liden müsend wir liden
+wie sine andere vergebnen schmützreden

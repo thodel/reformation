@@ -1,60 +1,34 @@
 # Seite 194
 
-gewesen, als wir lesend an den ersten
-Do er also schriett uff den sabaten
-les
-amen. So ir selbs eim erbleichen under üch etc.
-Den apostel tag haben aber , habe die aber üben
-soelichs bedencken, das das wolb iedküm und
-deß gloubens der papst, so er sy göttlicher vatter
-durch das wort ergeret worden, ist aber me
-gewast, das söliche fer beiden reyen gebe,
-au Monveldig gehort, das der sonstietz und
-möchte, ghalti werden. Die summa aber unser
-antwurt ist vor ouch anzeigt, was da
-vorwendig fleissen vßz dem gebett gottes
-lieb gott von gantzem eren und dem nechsten alß
-doch selbs 21. was uß gefrytter schrifft
-notwendig
-ver
-pactum
-verkundig geschriften, wer also patten,
-gmeiner, der vatter, vorgebornen, dem gunstigen
-ſie genehrt , v. dann
-den vatter glieben und dergleichen das erkant ,
-an wir zu göttlichen stieffe gegründet ,
-Der bapplich kürz aber hatt vns uffgewogen des
-nitt allein uß der wort gottes, in der straffen
-vermaͤchset, nitt heiset, sonder es wönt, offenbar
-der selbig vordrig erfunden etc.
-Buchstabzwüngli, hiebeyer, ich lieben bruͦder, ettwas witer
-von der ewigen winckler Marty Jerden, usß der
-ursach, das uns die bestär, uß geben, dann wir des
-werde, verblutendt, so doch sie die allergrößeren
-schmach und argwan jr junckfrowſchafft vff
-brüchend und sprechend, es werde in gestroest
-nitt erfunden, das si entlich ein Junckfrow bleiben, so
-und ermessen nitt, daß hiauff 7 also stat. Darumb
-wirt üch Gott ein wunderzeychen geben
-S.
-S.
-des
-auch
-in
-rechnen
-und
-den
-2 .
-ordinari
-14 .
-und
-Den
-und
-und
-ist
-S.
-zu
-er
-1
-anno 3.
-herr
+gewesen / alß wir lesend am 16. der ersten zun
+Corintz. / Do er also schribett vff der sabaten
+einen lege lere / bi im selbs ein ietlicher vnder üch etc. /
+Der apostel tag halben aber / haben die alten eben
+sölichs bedacht das das volck zemen kume vnd
+deß gloubens der apostel sampt göttlicher gnaden
+durch das wort erinnert wurde / ist aber nie
+gewesen das sölche fir bi den rechten gloubigen für
+ein notwendig gebott / das die conscientz binden
+möchte / gehalten worden / Die summ aber vnser
+antwurt ist wir ouch anzeigett was da
+notwendig fließe vß dem gebott gottes
+lieb gott von gantzem hertzen vnd den nechsten alß
+dich selbs / itz was vß gesetzter schrifft
+notwendig notwendig gschlossen wirt wirt alß patrem eren in
+gemein / den vatter vngeboren sin / den sun
+dem vatter glich / vnd derglichen / das erken //
+en wir in göttlicher schrifft gegründett /
+Die Bäpstlich kirch aber hatt vns vffgetrochen das
+nitt allein vß dem wort gottes / in der schrifft
+isa. 7.
+vermasset / nitt flüsett / sonder es wirt offenbar
+dem selbigen widrig erfunden / etc.
+Buͦchstab Zwingli Hieby ger ich lieben brüder ettwas witer
+von der ewigen reinikeit Marie ze reden / vß der
+vrsach das vns die bebstär / vß geben / sam wir die er
+Marie / verkleinerindt / so doch si die allergrösten
+schmach vnd argwon / irer iunckfrowschafft vff ban
+bringend / vnnd sprechend es werde in geschrifft
+nitt erfunden das si entlich ein iunckfrow beliben sie /
+vnd ermessen nitt das Esaiaß / 7. also stat / darumb
+wirt üch gott ein wunderzeichen geben / wie nemment /

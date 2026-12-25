@@ -1,59 +1,32 @@
 # Seite 374
 
-mochter.
-unß gottlicher kraft und willen
-Weinim Pfefficona
-da ist der versticht vnd die uszriben an
-wyl man der 5. wunst, das so vibi
-herren, witer ouch dann wer wer uß
-ordneren gott und der wär mit unserm ougen
-Die voll der menschen mögend ichſe und nunn
-und angesechen 2000 verlädigen
-also, so wir bevachtrind, dann so sölichs radet
-Vnd diewil es vor den hieffaren beschehen .
-ist, sol des wort er ist uffgrienen, soͤl erben nitt
-antwurten.
-Burgermaister. Das wir der mikel des gedens vor
-erhalten anstanden vndt zu bewären , das
-von dieb Christī mit möge liplich , im brot
-grossen wend, hat uns ouch Paulus 1. boren
-ursach gegeben. Do er aber von nochmal rett
-und seyn bis wir am tod verkündig bisz das )
-er kommen und hatt dagelech wol gewüßers, wie
-in allerhalbem. Sin kurtz, ouch wie er inn
-Nostal gegenwirtig gesagt wirt, aber in
-so hat der sach der pfand, durch
-den heimel, ußan, wie das geistlich
-weser, der wittheit, eß sy, wie botten
-unser vatter, Thönel, nitt das der
-S.
-sechsbaren heimel. Gott oder Christum begriffen mögend
-vor disem
-so da im der schrifft uns fürhalten,
-gewesen
-das unser herr heimel gräben sech span
-von gott er darumb schickt, och sol uns
-gnadnen sig in der ursachen, hertlicher
-gottes in den erblibend, won
-kirchen
-Judicatum est
-S.
-vnd
-dann
-libend
-dorin
-S.
-herren
-befinden
-steg
-dum
-Ihm
-frem
-Herr
-den
-lib
-und werden
-Hansen
-klein
-geben
-kirchen
+vß göttlicher krafft vnd wirckung macht alß
+da ist die geschicht die vßteilung der 5.m
+broten vnder 5.m menschen vnd vnd das so über
+beliben wie er ouch Dann wie wir vß
+ordnung gottes vnd der natur mitt vnsern ougen
+die vile der menschen mögend sehen vnd nun
+ein oug ist oder ij / ein wort in vil oren gehört
+also / so wir betrachtend den so sölichs redet
+vnd / diewil es vor dem der himelfart beschechen
+ist / sol das wort er ist vffgefaren / sölichem nitt
+entgegen sin /
+Butzerus Das wir die artickel deß gloubens / vor
+erzelten anziend / Damitt zuͦ bewären / das
+der lib Christi / nitt möge liplich / im brot
+geessen werden / hatt vns ouch paulus .1 Cor. 11.
+vrsach gegeben / Do er eben vom nachtmal rett rett /
+vnd sagt das wir / sin tod verkündigen biß das
+er komme vnd hatt daglich wol gewüsset wie
+er allenthalben / sin kan Ouch wie er im
+nachtmal gegenwirtig gesagt wirt Aber in
+kurtzem kurtzem / So hatt die sach den verstand / durch
+den himel verstan wir das geistlich herrlich
+wesen / der gottheit alß so wir betten
+vnser vatter im himel / nitt das die
+sichtbaren himel / gott den herren begriffen mögind
+So da nun die gschrifft vns fürhaltet /
+das vnser herr / gen gen himel gefaren sig / verstan
+wir das er der menschheit nach von vns
+gnommen sig / in die vnsichtbar herrlikeit
+gottes / in der er blibend wirt /

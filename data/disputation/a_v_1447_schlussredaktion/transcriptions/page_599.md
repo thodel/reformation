@@ -1,25 +1,24 @@
 # Seite 599
 
-Dr funft Schrusßd /
-dins muͦrer,
-Dn hieon as lenalt iet vnser distnrtin,
-Nartinuis biczer/
-rfilld i stucten ist aue Schrst, de nndean talchell
-Namlich des vermeinten, Maͤsßoffers halb, das s.
-gristlich nonnem/ vnd doch lillich est /
-Egndine murer,
-ig frrgen her zuͦ merer er kandtnie, was dis voin
-ocfer ver, vndem illichns Schribt,
-Martiuͦg bicer,
-Andtint, Es eind die Jochchloubigen hercen/
-Er gebatt vnd ganee begaͤbnng Jn den willen gottes
-die werden Sein derren zubereit, Surch die Prediger
-die fuͤnngeli/ Danon faulus id ananos xv
-Ich ein ein diener Christi zuͦ den heiden, Mich Euen
-dar, das fuangelium gottrs, das die apfer der heuon
-nini t dunch den guligen n
-Egudis nuuer
-2
-as vns grandtwurt ist worden, das Cein ocfer, sten
-die glaͤuligen, mitt Jrem eete, vnd derglichlim,
-mag herr nitt vristanden warden,/ dum allei onfer ge¬/
+Die fuͤnfte Schlußred /
+Egidius murer /
+Wir haben es bewaͤrt / mitt vnser distinction /
+Martinus buczer /
+Dieselb distinction Ist ane Schrift / des andren teils halb /
+Naͤmlich des vermeinten Maͤsßopfers halb / das Si
+geistlich nennen / vnd doch liblich Ist /
+Egidius murer /
+Wir fragen hie / zuͦ merer erkandtnis / was das rein
+opfer Sye / von dem Malachias Schribt /
+Martinus buczer /
+Andtwurt / Es sind die Rechtgloͤubigen herczen /
+Ir gebaͤtt / vnd gancze begaͤbung In den willen gottes /
+die werden dem Herren zuͦbereit / durch die Prediger
+des Euangelij / Dauon Paulus ad Romanos .xvͦ.
+Ich bin ein diener Christi zuͦ den heiden / Reich Inen
+dar / das Euangelium gottes / das das opfer der heiden /
+angenaͤm sye / geheiligot durch den heiligen geist /
+Egidius murer /
+Das vns geandtwurt Ist worden / das Rein opfer / syen
+die gloͤubigen / mitt Irem bette / vnd derglichenn /
+mag hie nitt verstanden werden / dann alle vnser ge //

@@ -8,7 +8,7 @@
       222
     ]
   },
-  "alignment_score": 0.2162,
+  "alignment_score": 0.2244,
   "coarse": {
     "paragraphs": {
       "a": 2,
@@ -27,7 +27,7 @@
     "matched": 5,
     "only_a": 7,
     "only_b": 2,
-    "similarity": 0.5185,
+    "similarity": 0.5136,
     "pairs": [
       {
         "op": "only_a",
@@ -68,74 +68,79 @@
       {
         "op": "match",
         "a": "welches ort Joan. am vj. nit mag pro=\nbieren / noch bewåren / das an disem ort / sy all ein sölchen\nvesten gloubē haben gehan /",
-        "b": "Deina\n68\nDie ausß schlstnd\nprobieren / noch bewaͤren/ Das an disem\nort/ sy all ein soͤlchen vesten glouben higenn\ngehan/",
-        "similarity": 0.4889
+        "b": "Die erst schlußred\nprobieren / noch bewaͤren Das an disem\nort / sy all ein soͤlchen vesten glouben heigenn\ngehan /",
+        "similarity": 0.5116
       },
       {
         "op": "match",
         "a": "diewil doch der Judas sein\nglouben hatt / als Christus anzeygt Johannis am vj. Cap. Auch am selben ort / einer vß ůch ist der tüffel /",
-        "b": "Diewyl doch der Indas kein\nglouben hat / Als Christus anzeigt Johaus\nv cap: ouch am selben ort/ einer vss/ uch Ist der thuͦffell/",
-        "similarity": 0.5417
+        "b": "Diewyl doch / der Judas kein\nglouben hat / Als Christus anzoͤigt Johannis\nvj cap: ouch am selben ort / einer vsß\nuͤch Ist der thuffell /",
+        "similarity": 0.6122
       },
       {
         "op": "match",
         "a": "vnd\nob es schon also were / wie herr Berchtold seyt / so stat ge\nschrifft vffrecht. Er hatt gesprochen du bist Petrus dir\nwird ich geben die schlüssel des richs /",
-        "b": "vnnd ob es schon\nallso were/ wie her Berchtold seit/ so\nstat gschrifft vffrecht/ Er het gesprochen\nDu bist petrus/",
-        "similarity": 0.5714
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "Die wird Ich geben/ die schluͤssell des richs het woll moͤgen\nsagen / Ich wuͤrd uͤch allen geben /",
-        "similarity": 0.0
-      },
-      {
-        "op": "match",
-        "a": "Christus hett wol\nkönnē sprechē / ich wirds ůch all gebē / dz er aber spricht\nsy habent langest / min gegen wurff mit gschrifft verant=\nwurt sprich ich nein /",
-        "b": "Das\ner aber spricht / sy heigent langest/ nin\ngesenlff mit gschrifft verantwurtt\nsprich ich nein/ besonders die gschrifft han\nich klarlich vnnd heiter anzogen mag hi//",
-        "similarity": 0.3774
+        "b": "vnnd ob es schon\nallso were / wie her Berchtold seit / so\nstat gschrifft vffrecht / Er het gesprochen\nDu bist petrus Die wird Ich geben /",
+        "similarity": 0.6415
       },
       {
         "op": "only_a",
-        "a": "besonders die gschrifft han ich klar=\nlich vñ heyter anzogē / mag himel vñ ertrich nit darwider\ndz jr aber sprechen /",
+        "a": "Christus hett wol\nkönnē sprechē / ich wirds ůch all gebē / dz er aber spricht\nsy habent langest / min gegen wurff mit gschrifft verant=\nwurt sprich ich nein /",
         "b": null,
         "similarity": 0.0
       },
       {
+        "op": "only_b",
+        "a": null,
+        "b": "Die schlussell des richs het woll mogen\nsagen / Ich wuͤrd uͤch allen geben / Das\ner aber spricht / sy heigent langest /",
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "besonders die gschrifft han ich klar=\nlich vñ heyter anzogē / mag himel vñ ertrich nit darwider\ndz jr aber sprechen /",
+        "b": "min\ngegenwuͤrff mit gschrifft verantwurtt / sprich ich nein / besonders / Die gschrifft han\nich klarlich vnnd heiter anzogen mag hi//",
+        "similarity": 0.35
+      },
+      {
         "op": "match",
         "a": "so er die schlüssel allein hette / so wurd\ner allein müssen ein hirt sin / vermag das die gschrifft nit\nwil ich erzeygen Matthei am xvj. Capitel. Diewyl vñ\nhett",
-        "b": "mell vnnd ertrich nit darwider Das\naber sprechent/ So er die schluͤssell allein\nhette / So wurd er allein mussen ein\nhirt sin vermag Das die gschrifft\nnit will ich erzogen Johannis vvj.",
-        "similarity": 0.6129
+        "b": "mell vnnd ertrich nit darwider / Das ir\naber sprechent / So er die schlussell allein\nhette / So wurd er allein muͤssen ein\nhirt sin /",
+        "similarity": 0.4528
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "ͦ cap: Die wyl vnnd hett Christus petro die\nschluͤssell Insonderheit verheissen bedut vns\nein sonndrige oberkeit vnnd gewallt/ vnder",
+        "b": "vermag Das die gschrifft\nnit / will ich erzoͤigen Johannis xvj cap: Diewyl vnnd hett Christus petro die\nschlussell Insonderheit verheissen bedut vns\nein sonndrige oberkeit vnnd gewallt / vnder",
         "similarity": 0.0
       }
     ]
   },
   "fine": {
-    "similarity": 0.392,
+    "similarity": 0.4251,
     "words": {
       "a": 283,
-      "b": 166
+      "b": 164
     },
     "segments": [
       {
-        "op": "insert",
-        "a": "",
-        "b": "Deina 68"
+        "op": "equal",
+        "a": "Die erst",
+        "b": "Die erst"
+      },
+      {
+        "op": "delete",
+        "a": "Christus hart hirten vnd nit allein ein hirten sonders vil ingesetzt zu n Ephesern am iiij Cap In den geschich ten der Apostlen am xx Cap In der ersten Epistel Pe tri am v Cap Darum hand jr ein gschrifft wider vn ser",
+        "b": ""
       },
       {
         "op": "equal",
-        "a": "Die",
-        "b": "Die"
+        "a": "schlußred",
+        "b": "schlußred"
       },
       {
         "op": "replace",
-        "a": "erst Christus hart hirten vnd nit allein ein hirten sonders vil ingesetzt zu n Ephesern am iiij Cap In den geschich ten der Apostlen am xx Cap In der ersten Epistel Pe tri am v Cap Darum hand jr ein gschrifft wider vn ser schlußred so bringend sy Meyster Jacob Edlebach A Lß herr Berchtold inzůch zůbewåre Christu nit allein Petro sonders allen die schlüssel ver heyssen haben vnd das in solcher gestalt das Pe tro vß söllicher vrsach vnd den andern allen verheyssen habe das Petrus jn veriehen habe den sun sin des lå bendigen gotts das die andern nun all gloubt habē wil das bewåren Johannis am vj Cap Da Petrus in jr al ler namen sprach zů wem werden wir gon du hast die wort des låbens welches ort Joan am vj nit mag pro bieren",
-        "b": "ausß schlstnd probieren"
+        "a": "so bringend sy Meyster Jacob Edlebach A Lß herr Berchtold inzůch zůbewåre Christu nit allein Petro sonders allen die schlüssel ver heyssen haben vnd das in solcher gestalt das Pe tro vß söllicher vrsach vnd den andern allen verheyssen habe das Petrus jn veriehen habe den sun sin des lå bendigen gotts das die andern nun all gloubt habē wil das bewåren Johannis am vj Cap Da Petrus in jr al ler namen sprach zů wem werden wir gon du hast die wort des låbens welches ort Joan am vj nit mag pro bieren",
+        "b": "probieren"
       },
       {
         "op": "equal",
@@ -165,7 +170,7 @@
       {
         "op": "replace",
         "a": "haben",
-        "b": "higenn"
+        "b": "heigenn"
       },
       {
         "op": "equal",
@@ -179,13 +184,13 @@
       },
       {
         "op": "equal",
-        "a": "doch der",
-        "b": "doch der"
+        "a": "doch der Judas",
+        "b": "doch der Judas"
       },
       {
         "op": "replace",
-        "a": "Judas sein",
-        "b": "Indas kein"
+        "a": "sein",
+        "b": "kein"
       },
       {
         "op": "equal",
@@ -204,13 +209,23 @@
       },
       {
         "op": "replace",
-        "a": "anzeygt Johannis am vj",
-        "b": "anzeigt Johaus v"
+        "a": "anzeygt",
+        "b": "anzo igt"
       },
       {
         "op": "equal",
-        "a": "Cap",
-        "b": "cap"
+        "a": "Johannis",
+        "b": "Johannis"
+      },
+      {
+        "op": "delete",
+        "a": "am",
+        "b": ""
+      },
+      {
+        "op": "equal",
+        "a": "vj Cap",
+        "b": "vj cap"
       },
       {
         "op": "replace",
@@ -224,18 +239,18 @@
       },
       {
         "op": "replace",
-        "a": "vß",
-        "b": "vss"
+        "a": "vß ůch",
+        "b": "vsß u ch"
       },
       {
         "op": "equal",
-        "a": "ůch ist der",
-        "b": "uch Ist der"
+        "a": "ist der",
+        "b": "Ist der"
       },
       {
         "op": "replace",
         "a": "tüffel vnd",
-        "b": "thu ffell vnnd"
+        "b": "thuffell vnnd"
       },
       {
         "op": "equal",
@@ -300,12 +315,12 @@
       {
         "op": "equal",
         "a": "wird ich geben die",
-        "b": "wird Ich geben die"
+        "b": "wird Ich geben Die"
       },
       {
         "op": "replace",
         "a": "schlüssel",
-        "b": "schlu ssell"
+        "b": "schlussell"
       },
       {
         "op": "equal",
@@ -315,7 +330,7 @@
       {
         "op": "replace",
         "a": "Christus hett wol könnē sprechē",
-        "b": "het woll mo gen sagen"
+        "b": "het woll mogen sagen"
       },
       {
         "op": "equal",
@@ -349,13 +364,13 @@
       },
       {
         "op": "equal",
-        "a": "langest",
-        "b": "langest"
+        "a": "langest min",
+        "b": "langest min"
       },
       {
         "op": "replace",
-        "a": "min gegen wurff",
-        "b": "nin gesenlff"
+        "a": "gegen wurff",
+        "b": "gegenwu rff"
       },
       {
         "op": "equal",
@@ -370,7 +385,7 @@
       {
         "op": "equal",
         "a": "sprich ich nein besonders die gschrifft han ich",
-        "b": "sprich ich nein besonders die gschrifft han ich"
+        "b": "sprich ich nein besonders Die gschrifft han ich"
       },
       {
         "op": "replace",
@@ -394,13 +409,13 @@
       },
       {
         "op": "replace",
-        "a": "dz jr",
+        "a": "dz",
         "b": "Das"
       },
       {
         "op": "equal",
-        "a": "aber",
-        "b": "aber"
+        "a": "jr aber",
+        "b": "ir aber"
       },
       {
         "op": "replace",
@@ -415,12 +430,22 @@
       {
         "op": "replace",
         "a": "schlüssel",
-        "b": "schlu ssell"
+        "b": "schlussell"
       },
       {
         "op": "equal",
-        "a": "allein hette so wurd er allein müssen ein hirt sin vermag das die gschrifft nit",
-        "b": "allein hette So wurd er allein mussen ein hirt sin vermag Das die gschrifft nit"
+        "a": "allein hette so wurd er allein",
+        "b": "allein hette So wurd er allein"
+      },
+      {
+        "op": "replace",
+        "a": "müssen",
+        "b": "mu ssen"
+      },
+      {
+        "op": "equal",
+        "a": "ein hirt sin vermag das die gschrifft nit",
+        "b": "ein hirt sin vermag Das die gschrifft nit"
       },
       {
         "op": "replace",
@@ -434,8 +459,28 @@
       },
       {
         "op": "replace",
-        "a": "erzeygen Matthei am xvj Capitel Diewyl vñ",
-        "b": "erzogen Johannis vvj cap Die wyl vnnd"
+        "a": "erzeygen Matthei am",
+        "b": "erzo igen Johannis"
+      },
+      {
+        "op": "equal",
+        "a": "xvj",
+        "b": "xvj"
+      },
+      {
+        "op": "replace",
+        "a": "Capitel",
+        "b": "cap"
+      },
+      {
+        "op": "equal",
+        "a": "Diewyl",
+        "b": "Diewyl"
+      },
+      {
+        "op": "replace",
+        "a": "vñ",
+        "b": "vnnd"
       },
       {
         "op": "equal",
@@ -445,10 +490,10 @@
       {
         "op": "insert",
         "a": "",
-        "b": "Christus petro die schlu ssell Insonderheit verheissen bedut vns ein sonndrige oberkeit vnnd gewallt vnder"
+        "b": "Christus petro die schlussell Insonderheit verheissen bedut vns ein sonndrige oberkeit vnnd gewallt vnder"
       }
     ],
-    "ops": 33,
+    "ops": 37,
     "truncated": false
   }
 }

@@ -1,28 +1,25 @@
 # Seite 52
 
-daru
-gerat
-51
-hatt, Sprach er, wie mich der läbendig vatter
-uszgesennt hatt Also send ich ich, Marcus erclärt Es
-Also, gand ussz in Alle webt, und prediend das
-Evangelin) prediend das Evangelium allen creaturen,
-Lucas, es muß gepredigett werden in sinem nammen, die
-buß und vergebung der sünd, vnd das Ist das
-Evangelium, weliches Marcus also dartut wer
-gloubt und toufft wirt der wirt selig, wor
-mitt gloubt der wirt verdampt, als unvers dem
-umbstenden, dess handels, den die evangelisten
-schribend, ist offenbar, das die schlussel vesz richts
-der himmlen, sind die predig deß Evangelij
-die sund ufflösenn, und vertzichen, ist verkaufft
-den glaubigen, das man ir sund verzigen sind,
-durch Chrin), binden und vorbehalten die Smid
-Ist verkhunden dem unglenbiger das im sine fund
-unverzigen und vorbehalten sind, darumb hie, lit es
-bichtvatter das ir bewarend, durch ander schrifften
-das Thrus nitt ein einigs hapt sig, dann ob
-schon Ir tusend Spruch, in fürend von dem lerer
-Ampt oder dienstbarkeit des wort werdend ir doch
-nitt probieren, das Petrus och iemant anderst, Emmhopt,
-sig, also sind all zugefürt Spruch verantwurtet,
+hatt / sprach er / wie mich der läbendig vatter
+vßgesennt hatt also send ich üch / Marcus erclärt es
+also / gand vß in alle welt / vnd prediend das
+Euangelium / prediend das Euangelium allen creaturen /
+Lucas / es muͦß gepredigett werden in sinem namen / die
+buͦß vnd vergebung der sünd / vnd das ist das
+Euangelium / weliches Marcus also dartuͦt / wer
+gloubt vnd toufft wirt der wirt selig / wer
+nitt gloubt der wirt verdampt / alß vn vß den
+vmbstenden / deß handels / den die Euangelisten
+schribend / ist offenbar / das die schlüssel deß richs
+der himmlen / sind die predig deß Euangelij /
+die sünd vfflösenn / vnd vertzichen / ist verkunden
+den glöubigen / das inen ir sünd verzigen sind /
+durch Christum / binden vnd vorbehalten die sünd /
+ist verkhunden dem vngloubigen das im sine sünd
+vnuertzigen vnd vorbehalten sind / darumb hie / lit es
+bichtuatter das ir bewärend / durch ander schrifften
+das Christus nitt ein einigs hopt sig / Dann ob
+schon ir tusend sprüch / infürend von dem lerer
+ampt oder dienstbarkeit deß wortz werdend ir doch
+nitt probieren / das Petrus oder iemant anderst / ein hopt /
+sig / Also sind all ingefürt spruch verantwurtet / ./

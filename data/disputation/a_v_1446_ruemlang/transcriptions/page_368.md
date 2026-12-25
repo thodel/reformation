@@ -1,65 +1,33 @@
 # Seite 368
 
-religionem
-durch
-muͤßet wern ußsich. Dem das von Egre durch
-men zuͦ gedenck hatt, zuͦ der hat sig
-geläbt.
-verfolgung deß werden zuͦbt Termines ,
-nach kurtzem terminus figura extendi, welichen
-doch
-S.
-doch wir alß vaden thend und allen anzaigend,
-das wir noch nüwe weichen noch nüwe von
-uff den gangend zum letsten habend ouch
-der apostel, accordire, dan das desz nottung
-nicht anders geschehen, welch wir anzaigend, der also
-par Jesu Christo, aber gentzlich an, den ler der
-beschechen und der gemein und dem brieff dess
-brot₎ und dem gebett , hie sechen wir die einmācri-
-keit dess beschribens lüte, das es nit rempt,
-das ußtriben diß letst von Ulbluͦy Christum, sonders
-des brieffen dess brieff und ist allweg und villicht
-aber ein
-S.
-nonnihilaturn abitur. Diß jetzund
-Wir an fürder gnad und trang der spiritu
-der uns für so ussstand ir münster habend, dann
-Wir ouch eur, eedh wort gottes gloubend
-und so
-der wort offenlich erstanden werdent wider ainander
-S.
-nach so uss ansechen, so berüffend wir
-der jüneche diß gburgs mit der christuwen
-oder brieff, der gschrifft, zu ertel möchte noch wohl vilmer
-gnaden anzögen, der wir aber von kurtz
-wegem responend.
-herr von Sant Gallen uff Ingelager gebare. Zuͦ
-volck, verer erclärg, daß Piranöw deneyden
-der vierden anclüser, unnd ingehept ewer
-spruch usß dem seggen sagen: „Vormands erklärung
-beredend, wie wier vor unden wolten, er ist
-namlich das fleiss ist nit nüt
-den
-schampter.
-ist.
-S.
-geschworen .
-beiden
-eben .
-aus
-das
-nüt .
-und
-S.
-habe
-d
-fallen .
-d.
-den
-den
-etc .
-als
-beiden
-willen .
-und
+nützit witer vßtilgen / Denn das wort Christi duͦnd duͦn duͦntz /
+miner zuͦ gedencken vermag / Zuͦ dem hat sich Am //
+brosius deß worts bedüten / geübt Jeronimus / deßglichen deß worts
+representandi Tertulianus figura existendi / welichs
+doch wir alleß vallen lasend / vnd allein anzeigend
+Das wir weder nüwe meinung noch nüwe wort
+vff ban bringend / Zum lettsten habend ouch /
+die apostel / Actorum .2. Den bruch deß nachtmals
+nitt anderst gehalten weder wir anzeigend / da also
+stat Si hanckend hangten / hangten / aber gentzlich an / der ler der
+Apostlen / vnd der gemein / vnd dem brechen deß
+brots vnd dem gebett / Hie sechen wir die einfalti //
+keit deß beschribens Luce / Das ers nitt nempt
+das vßteilen deß lichnams vnd bluͦts Christi sonder
+das brechen deß brots ( vnd ist Alleosis vna e duabus
+speciebus vna alterius nomenclaturam obtinet ) Diß zeigend
+wir an für die grund vnd treng der schrifft
+die vns zuͦ dem verstand zwungen habend / Dann
+wir ouch eim ieden wort gottes gloubend vnd so
+die wort offenlich erfunden werdend / wider einanderen
+sin ( Nach dem ersten ansechen ) So berüffend wir
+Analogiam die änliche deß gloubens mitt dem Instrument
+oder brieff der gschrifft / ze vorteil möchtind wol noch vil mer
+gründen anzeigen / die wir aber von kürtze
+wegen ersparend /
+Pfarer von Sant gallen Vff Ingelegte probation / Zuͦ
+volkomener erklärung deß fürnämens betreffend
+die vierden conclusion / Sind Ingefürt ettlich
+sprüch vsß dem sechsten Johannis vormals erklärt /
+bezilend wir wie vor vnder welichen einer ist /
+Namlich das fleisch ist nit nütz der

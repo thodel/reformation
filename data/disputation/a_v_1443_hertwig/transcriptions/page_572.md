@@ -1,43 +1,35 @@
 # Seite 572
 
-uf
-E
-Ist gefloches zytt lang / vnder einen by //
-pil ener frowe / azoͤigt / da si ernert
-wielt ein zyt zwo zytt / vn en halbe
-zytt vor dem anesecht der schba
-Das ist des Eiitkrists GGollhatt
-einach im z Cappittell / / ewopocllipsis
-las sollich Jo ur nanot sol
-waͤre / Sn vorglyche sich ab mals
-ie a anzogne baszt uss/ Saniele /
-ech die 2 anzogne Schriffun usß Appo //
-alig vast wol Hesamen / Is spricht
-nich damel wytter Selig Jst der da
-erwartet ser / das sich ench glychfornye
-erfdt Matthei z / der da be/
-baret bissi das ed der werdt selig
-Diewil in damel sagt / von der
-Aersölg des ewigen opfers vierdthall
-tar vnd sich die wort des nien Cestamens
-5
-hen vorgendn / und nachged wortt
-danielis wol verglychen / wurdt
-vollge / das das opter So verthalb
-Jar / sol uffföre/ uff die maͤss diene /
-das auch hienis ng bezugt wende
-ristus hatt gesrihn an de /
-elben ortt / so r verd saͤche den
-grwell ver zerstoͤrung So gesagt Jst
-von deriele den prophete / del da
-statt J der heilighen statt / und der
-va lisst dar verstat de / Diewl
-Cristus,
-solliche wort hatt gesagt
-i silen fuͤngern / da si Infragten /
-wen sin zuͦlfft wuͤrde sin / hatt er ine
-dise wort zuͦ anzegng gesagt / wil
-3
-Corh
-I
-Al
+Ist geflochen ein zytt lang / under einem by //
+spil einer frowen / anzoͤigt / da si ernert
+wurdt ein zyt zwo zytt / vnnd ein halbe
+zytt von dem angesicht der Schlangen
+das Ist des Entkrists vollgott
+demnach Im 13 Cappittell / Appocalipsis
+das sollich 40 vnnd 2 manot sol
+waͤren / Nun verglychen sich abermals
+die 2 anzognen wort ussz Daniele /
+ouch die 2 anzognen Schrifften ussz appo //
+calipsi vast wol zesamen / Es spricht
+ouch Daniel wytter Selig Ist der da
+erwartet c 12 / das sich ouch glychformig
+erfindt Matthei 24 / der da be //
+harret bissz In das end der wurdt selig /
+Diewyl nun Daniel sagt / von der
+zerstoͤrung des ewigen opfers vierdthalb
+Jar / vnnd sich die wort des nuwen Testaments
+den vorganden / vnnd nachgenden wortten
+Danielis wol verglychen / wurdt
+vollgen / das das opfer So vierthalb
+Jar / sol uffhoͤren / uff die maͤssz diene /
+das ouch hieruß mag bezugt werden
+So Cristus hatt gesprochen an dem //
+selben ortt / So Ir werden saͤchen den
+gruwell der zerstoͤrung So gesagt Ist
+von daniele dem Propheten / der da
+statt In der heiligen statt / vnnd der
+da lisszt der verstande / Diewyl nun
+Cristus / solliche wort hatt gesagt
+zuͦ sinen Jungern / da si Inn fragten /
+Wenn sin zuͦkunfft wurde sin / hatt er Inen
+dise wort zuͦ anzoͤigung gesagt / wil

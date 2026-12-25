@@ -1,47 +1,29 @@
 # Seite 182
 
-8
-gott ist triw / er verzuͦcht sir
-ve rheisseg nitt / wir er Petro
-sunderlich verheissen hab / der gewalt
-der
-fluͤssell / dallso hab er
-Jn den
-ou
-enlich / gelen /
-entwedens von stind n ͦ den
-ohannis
-fin eine ken und
-6
-Cristns /
-a eih
-ur Hatt er /
-solt
-pysen
-sine Sihaffliir dan Batthe
-m poin / da hatt
-ach allen sre
-nistus
-gern ver sinen
-lyden / de gewallt gebrn z
-bind / vnnd zuent bis wasir
-bin uff der ertrigh wiedt geburd
-in de Himell / aber Matther
-am ge ͦ / hatt er Petro verheis
-zibindn in vil s homelln /
-Derr, Bergtolll/
-hirtten /
-3
-e
-3
-ie langenn vorred lass Jch vallen
-Dun zu den Spruch Matthei
-ann goj ͦ angezogn / Brib
-die antwrtt, Hekrus / hatt in
-namen aller appostell / demheren
-geantwirt / vnnd allso die ver
-heissn der Schlusselln / in
-nr alller made
-Ihans an
-fan
-Hatt il Cristes
+gott Ist truͤw / er verzuͤcht sin
+verheissung nitt / wie er Petro
+sunderlich verheissen hab / den gewallt
+der Schluͤssell / Allso hab er
+Inn den Suͤnderlich / ouch geben /
+entweders von stuͤnd an / oder
+Johannis xxj / Da er Cristus Im hatt er //
+kennt fur einen hirtten vnnd Im beuolhen zuͦ soͤlle spysen
+sine Schaͤfflin / dann Matthei
+am xviij / Da hatt Cristus
+ouch allen sinen Juͤngern / vor sinem
+lyden / den gewallt geben zuͦ
+binden / vnnd zuͦentbinden / was Ir
+binden vff dem ertrich wuͤrdt gebuͤnden
+In dem Himmell / aber Matthei
+am xvj / hatt er Petro verheis //
+sen zuͦbinden Im vil himmelln /
+Herr / Berchtolld /
+Die langen vorred lasß Ich vallen /
+dann zuͦ dem Spruch Matthei
+am xvj / angezogen / Gib Ich
+die antwuͤrtt / Petrus / hatt Im
+namen aller appostell / dem hern
+geantwuͤrt / vnnd allso die ver //
+heissung der Schlusselln / Im
+Ir aller namen empfangen /
+Johannis am xxj hatt Im Cristus

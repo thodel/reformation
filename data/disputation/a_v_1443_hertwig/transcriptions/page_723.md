@@ -1,29 +1,29 @@
 # Seite 723
 
-waͤrffen sinem wrtt / deren sich sin Heilige ge ///
-pons / vnnd kilch allein halttet / gehorsamen
-unnd gelychsorinigmachen / mitt ler vnnd
-leben / damitt sin namen / nitt in uns
-verlestrett / Sunders in erikeyt geheiligett /
-gebryßt / vnnd gelobt werde / hienitt sye
-die gnad ungers herrn Jesu Cristi / die liebe
-gottes / vnd gemeinschafft des hailigen geists
-mitt uns allen / Ainen /
-vsrbiettung zwingli / Bolampabis/
-Capitonis vnnd Buzers
-Prom wys, Gnaͤdig licl herrn unnd bruden/
-Machdem vnnd ir / durch all Artickell
-unnd schlusßreden hin / wol vermorkt haben /
-das wir nitt an allen ortten / alle geschrifft
-die zuͦ gegenwurttiger Sach diente / harfur ge //
-hogen / Sunder unns vernuͤgt den widersaͤchern
-uff jre gegenwurff geantwurt haben / wie //
-wol hie / mitt rechtter Satter / vnentwegter
-grund / von Berchtolden unnd ffrantzen vwern
-predicanten genuͦgsam anzoigt / IJst alles zuͦ
-In zuͦg / vnnd mindrung des kostens / der ettli//
-chen schwaͤr genuͤg / vnnd ze gewin des zyttes
-beschechen / Soverr aber jemand / sampt oder
+waͤrffen sinem wortt / deren sich sin heilige ge//
+spons / unnd kilch allein halttet / gehorsamen
+unnd gelychformig machen / mitt ler unnd
+leben / Damitt sin namen / nitt In uns
+verlestrott / Sunders In ewikeyt geheiligott /
+gebryßt / unnd gelobt werde / Hiemitt sye
+die gnad unsers herren Jesu Cristi / Die liebe
+gottes / und gemeinschafft des heiligen geists
+mitt uns allen / Amen /
+Erbiettung Zwinglii / Oͤcolampadii /
+Capitonis unnd Buzers &
+Fromm wyß / Gnaͤdig lieb herren unnd bruͤder /
+Nachdem unnd Ir / durch all Artickell
+unnd schlusßreden hin / wol vermerkt haben /
+Das wir nitt an allen ortten / alle geschrifft
+Die zuͦ gegenwurttiger Sach diente / harfur ge//
+zogen / Sunder unns vernuͤgt den widersaͤchern
+uff Ire gegenwurff geantwurt haben / wie//
+wol hie / mitt rechtter Satter / unentwegter
+grund / von Berchtolden unnd Frantzen uwern
+predicanten genuͦgsamm anzoͤigt / Ist alles zuͦ
+Inzug / unnd mindrung des kostens / Der ettli//
+chen schwaͤr genuͦg / unnd ze gewinn des zyttes
+beschechen / Souerr aber Jemand / sampt oder
 sunders / uwere disputation / mitt schrifftlichem
-ußbraͤchen zu widerfaͤchten vnnderstuͤnde/ Ee //
+ußbraͤchen zuͦwiderfaͤchten unnderstunde / Er//
 bietten wir unns mitt der hilff gottes harfur

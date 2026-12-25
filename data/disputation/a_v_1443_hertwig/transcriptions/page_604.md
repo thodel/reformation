@@ -1,41 +1,30 @@
 # Seite 604
 
-bis
-sur usrit alitnn/ So sid si enchnitt
-asr atlr der nasß wir von
-mittlen reden /da er spricht wann
-olen su inritt glychfornig sir
-antwurt das
-er gett ist,
-nitt / und das us gott / nitt sinen
-ortt / und gohe//
-Cristun u einen
-mttler verhesstt / und aber der selue
-Itheine / das bͦch appo nlipsts
-hannis bna geliste / woundt nitt
-Eehener Schrifft noch histog bybracht /
-gidins
-de
-3
-sins
-ttr
-Deh
-D
-d
-Das Merster ülnch zu Letst gesproch
-hatt / das Ruch Appoca lipsis
-uge nitt bewart werdn miit Ayl/
-lischer Schriffewindt Snritt helshen
-un glycher wys / wolt
-n Sp ruchen/
-Ire frangn wo
-er wittBiblischer Schrifftbybi ge
-oltt das Eua gelinm Jofa nis
-wäre Johanis / dassglyhe adren
-gchein ouͦch das er abergespeolen
-hatt / ob gly die uszerwölttlen
-zeilgen hiell, glid erCrist /
-hon woll get daeenitt Han
-das su gett fier vns bchlen, wil
-Ich bewad / das serlichs wol zer
-glouben Ist , dan das enworttsch
+fur vnns nit erlitten / So sind si ouch nitt
+unser mitler der mass wir von
+mittlern reden / da er spricht warumm
+soltten si im nitt glychfoͤrmig sin /
+Antwurt das Jhener gott ist / vnnd
+si nitt / vnnd das uns gott / mitt sinem
+wortt / vnnd geheiss Cristum zuͦ einem
+mittler verheisstt / vnnd aber der selbigen
+deheinen / das buͦch Appocalipsis sye
+Johannis Euͤangeliste / wuͤrdt mitt
+deheiner Schrifft noch Historj bybracht /
+Egidius
+Das Meister Uͦlrich zuͦ Letst gesprochen
+hatt / das Buͦch Appocalipsis
+moge nitt bewaͤrt werden / mit Byb//
+lischer schrifft wurdt im nitt helffen /
+dann glycher wyß / wolt ich zuͦ
+im spraͤchen / vnnd inn fragen wo
+er mitt Biblischer schrifft / bybringen
+woltt das Euangelium Johannis
+waͤre Johannis / dessßglychen andren
+buͤchern ouch / das er aber gesprochen
+hatt / ob glych die ußerwoͤltten
+heilgen in himmell / glider Cristi
+syen / vollget darumm nitt harnach
+das Si gott fuͤr uns bitten / wil
+Ich bewaͤren / das semlichs wol ze//
+glouben ist / dann / das ein moͤnttsch

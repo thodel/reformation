@@ -1,36 +1,34 @@
 # Seite 662
 
-as dchein faͤgfur moge sin / Iist
-mitt klarer Schrfft ir erlit /
-tang der Schlassred / genuͤgsam
-Dargethan / vnd belibt uch bestaͤndich
-und vnnerruht / den spruc aber
-Natthei 3
-So der Sulmeister
-uff das faͤgfür züchen wil / hatt
-en Sim / den ouch die vorganden
-wort Cristi / zum teyl anzoͤlgen
-ir hatt geredt wie nan sich mitt
-un bride versünen sölle / er das
-an die opfur nach bruch des gesate //
-uff den atlttar lege in disen vortte
-Awber / gibt der herr ein wenfell
-dantt er vns trybt zuͦmesune
-mitt unserm nachsten / vnnd Jst das
-die meinug So din geltten dich
-für gericht beruͤffte / vnd du jet z vnn-
-dewaͤge mitt Im waͤrest zum richt //
-ter / wie möchttest bas handren / dan
-das du dich mitt in guͤtteklich ver //
-truͤgest / dan sp so du die serlge
-des rechtte woͤltiest erwartten vnnd
-nöchttest aber der schülld nitt louͤgen
-ne / was volgte ders dar
-"eder das dicher richtter wir
-die vaͤckuss biss du die schulld
-bezaltest riss uff das mindest oittlin
-das ist nun das Eoempell / damitt
-ristus vns lert /So Jengnd
-sin
-bruͤder beleidigett / So verschuͤlldet er
-ich gegen tm darin sol ei flyssan
+Das dehein faͤgfur moge sin / Ist
+mitt klarer Schrifft In erluͤt//
+terung der Schlussred / genuͦgsam
+dargethan / vnd belibt noch bestaͤndig
+vnd vnuerruͤkt / Den Spruch aber
+Matthei 5to / So der Schuͦlmeister
+vff das faͤgfuͤr zuchen wil / hatt
+den Sinn / Den ouch die vorganden
+wort Cristi / Zum teyl anzoͤigen /
+Er hatt geredt wie man sich mitt
+dem bruͦder versuͤnen soͤlle / ee das
+man die opfer nach bruch des gesatzes
+vff den alttar lege In disen wortten
+aber / gibt der herr ein Exempell
+Damitt er vns trybt Zuͦuersuͤnen
+mitt vnnserm naͤchsten / vnnd Ist das
+die meinung So din geltten / Dich
+fuͤr gericht beruͦfftte / vnd du Jetz vnn//
+derwaͤgen mitt Im waͤrest Zum richt//
+ter / Wie moͤchttest bas handlen / Dann
+das du dich mitt Im guͤttenklich ver//
+truͤgest / dann ff so du die strenge
+Des rechtten woͤlttest erwartten / vnnd
+moͤchttest aber der schulld nitt louͤg//
+nen / was volgte anders daruss /
+Weder das dich der richtter wuͤrffe
+In die vaͤnknuͤss / biss du die schulld
+bezaltest / biss vff das mindest oͤrttlin /
+Das Ist nun das Exempell / Damitt
+Cristus vns lert / So Jemand sin
+bruͦder beleidigett / So verschulldet er
+sich gegen Im Darum sol er flyss an//

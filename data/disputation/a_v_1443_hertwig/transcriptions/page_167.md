@@ -1,34 +1,27 @@
 # Seite 167
 
-Diegeb/
-gewallt, hirten unnd leren / das ein
+gewallt / hirten unnd leren / das ein
 annder ding Ist
-Perr Berchtold
-rag den Pfarrer ein Stuͤck
-ob er usß denen iweyen Spruͤchen
-sie dan eollde das Ampt
-ver
-dienstbarkeyt/
-Cristus
-siner kilch verlasse hatt / Ober
-darus Infüren wolle / das wollche
-ein soͤllich Aampt hab in der
-bulchen Er
-n
-ze ein lerer / Ein
-Sirtt, vnnd waͤchtter /
-as en darn ein houpt der
-kilchen syer / daruff gebe anwuͤtt
-r
-Sarrer/
-ommen
-Cieben, Ciristen
-hab ingelegt / wider
-Herrn Berchtolle nines nligens
-vnnd meindt er solt mir ant /
-wint gebne
-ragt
-ohacht er an / vnnd
-soͤll / A Antwuͤggeben
-ab visshar allwag gefoͤrt
-das man vor soͤllt uffloͤsen / öb
+Herr Berchtold
+Ich frag den Pfarrer ein Stuͤck
+ob er usß denen zweyen Spruͤchen
+die dann mellden das ampt
+unnd dienstbarkeyt / So Cristus
+siner kilchen verlassen hatt / Ob er
+daruß Infuͤren woͤlle / das woͤllcher
+ein soͤllich Ampt hab In der
+kilchen / Er sye ein lerer / Ein
+Euͤangelist /
+App
+Ein hirtt / vnnd waͤchtter /
+das er dann ein houpt der
+kilchen sye / daruff gebe antwuͤrtt /
+Pfarrer /
+Frommen lieben / Cristen /
+Ich hab Ingelegt / wider
+Herrn Berchtolde / mines anligens
+vnnd meindt er soͤlt mir ant//
+wurt geben / So facht er an / vnnd
+fragt Ich mich / Ich soͤll / Im antwuͤrtgeben
+Ich hab bisßhar allwaͤg gehoͤrt
+das man vor soͤllt uffloͤsen / ob

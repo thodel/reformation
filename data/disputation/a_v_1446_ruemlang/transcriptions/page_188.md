@@ -1,47 +1,36 @@
 # Seite 188
 
-187
-1.
-1
-Buchstab.
-der
-in dem namen des
-und allers hiechsz hiers, etc.
-im hochgeblümt glatten worten
-sorg Paulus, Ioannem Rodgerum, 2. genomer hatt, damitt
-nitt verfüren sollend werden
-geprochen sind, wil ich kurtzlich der strafft ein
-griffen und das wir ouch andere schuffen kann
-bis bisch schuldig, siend inhalt ist jeglich. So sich doch
-gepurchen, den 20 und 21 des mayen vil den
-getan, die den diß buoch im begriffen hand etc.
-Darumb ich wol uff das fürgem ettliche etc.
-und Capittel anzeigen im welichen ettlichen
-worten und rech ohr̄n nitt beschriben sin̄ .
-anzeigt worden als matt 9. mars 4. 26 .
-Lut. 2. 4. 5. 13. und 19. 17. 10. 4. welicher (orn
-vor wurd, sum 600 lantzeig wort. Er
-Thurn hatt sich ouch erzeigt nach siner uffartigung
-stettmuͤß sinem jungen in viel reden, darzu
-der 2. tag, so er inen ist erschinen, actum
-und vnd hatt mitt inen von dem rich gotz gerett.
-und von andern göttlichen dingen. Was aber
-und wie er inen davon gsagt habe, wirt
-mitt kramendaren weg nit anzeigen.
-befalgs zuͦreden.
-Franciscus Vanda, Bittero, etc., in die vaͤrer. Es hab angenommen
-ettwa vol ort der straff der evangelischen stetten
-in welichen von ettlichen leeren und ouch
-wercken, unsers hern Jesu gelbet wirt
-der doch insunderheit in den schäfzen
-mitt wirtigett sind, das gestand wir gern
-sagen aber dabei , das die selbsten lernen und
-sampt 60 wick, deß herrn so met
-beſtreben ſind mit anders zugehaben
-und
-kirchen
-Gerichten
-und
-schon
-an
-gebraucht
+Buͦchstab in dem namen deß der helgen driualtikeit
+vnd alleß himelschen härs Amen / diewil ich /
+in hochgebluͦmbten glatten worten / von welichen vns
+Sctus paulus zuͦ den Coloss. 2. gewarnt hatt damitt
+nitt verfürt söllend werden / nitt bericht noch
+gebrucht bin / wil ich kürtzlich die schrifft an //
+griffen / vnd das wir ouch andere schrifften dann
+biblisch schuldig siend zehalten ist zeglouben / so Sctus Joans
+spricht am : 20 vnd 21. das Christus vil ding
+getan / die in disem buͦch nitt begriffen siend etc.
+Darumb ich wil vff das kürtzest ettliche ortt
+vnd capittel anzeigen in welichen ettliche
+wortt / vnd reden Christi / nitt beschriben sinn
+anzeigt werden alß Matt: 9. Marc: 4. 7. 6.
+Luc: 2. 4. 5. 13 vnd 19. Jtem Jo: 4. weliche ortt
+so nott wurde sin ich anzeigen welt [...]
+Christus hatt sich ouch erzeigt nach siner vffer //
+stentnuß sinen jungern in vil reden / durch
+die xxxx tag so er inen ist erschinen Actuum . 1.
+[...] vnd hatt mitt inen von dem rich gotz gerett
+vnd von andern göttlichen dingen was aber
+vnd wie er inen dauon gesagt habe / wirt
+mitt besundaren worten nitt anzeigt /
+Franciscus.
+rett sin meinung
+vnd befal es Butzero rett zuͦ reden / in die väder . Es sind anzogen
+ettwa vil ortt der schrifft der euangelischen schrifften
+in welichen von ettlichen leren / vnd ouch
+wercken / vnsers hern Jesu gemeldet wirt /
+die doch insunderheit / in der schrifft
+nitt veruaßett sind / das gestand wir gern /
+Sagen aber dabi / das die selbigen leren vnd
+reden / sampt den wercken deß hern so nitt
+beschriben sind / nüt anders inngehalten

@@ -1,57 +1,31 @@
 # Seite 184
 
-Meister Frantz Gnad und frid von gott etc. Eßerwolten
-geprüfnd noch dem min Bruder Bertoldt in der ersten
-unser schlußreden gnugsamlich erlierett hett, was daby des
-christenliche gemeind, dero das einig hoptse Christus Jesus
-nach dem andern Artikel unseres uralten
-lichen gloubens der also luter ußgloubn, in Jesum sin ein
-gebornen sun unsern herrn̄ merck mencklich unsern herrn̄
-unser herren unsern heiland, unsern libendingmacher, unseren
-entfallen unsern eingen bischoff und lemeister den unnd
-keinen andern, wohin frael noch uff etzlich bekennen.
-wer in disem bliben wir, klins andern sum hoc und her.
-wie dann diser artickel gnuͤgsamklich mitt gwaltiger
-gschrifften erlütert ist und gantz ungeschwiffen, bi denen so
-von gott gelert sind, ussz welichem volger nu der
-ander artickel der luter also: „Die kilch Christi macht
-nitt gstan und gebott, an gottes wort, Semon, erstlich
-verstan in davon dingen, so unser selb seligkeit antreffend.
-zum andern wir redend ouch bis nitt von Stattstan
-ungen, lantricht, ob von ordnungen, des lob unnd
-guͦt antreffend, wo soͤlich nitt wider gott sinne.
-zum andern wir redend hie von satzungen , die umb
-eroffend den göttlichen willen und das göttlich gefallen ,
-Das kein bloß waißweger mentsch mag erkennen.
-1 . Cor . 2 . Sonder trus sölichen gedancken sind alß forr
-von den gedaunck gottes, alsz himel und erden, es
-Darumb der einzig sin, der so ist an der
-schoß deß vatters jr 1. hett allein vmb den müsen
-offenbaren , welichem die summ uss der wocken
-Jägmuß geben hett matt 17. Disß ist min geliebter
-S.
-geschriben
-in
-und
-Johann
-Hans
-sollen
-umbhin
-es das
-issen
-müßen
-ließen
-6
-stille
-in aber
-ber
-und ins
-ist morgen
-Hanß
-durch
-kommen
-e ſage
-33
-ein
-der
-und
+Meister Frantz Gnad vnd frid von gott etc. vßerwelten
+gotzfründ / Nach dem nun bruͦder Bertoldt / in der ersten
+vnser schlußreden gnuͦgsamlich erlütrett hett / was da sig die
+Christenliche gemeind / dero das einig hopt sie Christus Jesus /
+Nach lut deß andern artickels vnsers vralten Christen//
+lichen gloubens der also lutet ich gloub in Jesum sin Ein//
+gebornen sun vnsern herren Merck mencklich vnsern herren /
+vnser houpt vnsern heiland / vnsern läbendig macher / vnsern
+enthalter / vnsern einigen bischoff vnd lermeister den vnnd
+keinen andern / weder in himel / noch vff ertrich / bekennen
+wir in disem bliben wir / keins andern stimm hörend wir /
+wie dann diser artickel gnuͦgsamcklich mitt gwaltiger
+gschrifft erlütrett ist vnd gantz vngetzwifflet bi denen so
+von gott gelert sind / vß welichem volget nuͦ der
+ander artickel / der lutet also / Die kilch Christi macht
+nitt gsatz vnd gebott / an gottes wort / Sol man erstlich
+verstan in denen dingen so vnser sel seligkeit antreffend.
+Zum andern wir redend ouch hie / nitt von Stattsatz//
+ungen / lantzrechten oder von ordnungen / die lib vnnd
+guͦt antreffend wo sölich nitt wider gott sind /
+Zum dritten wir redend hie von satzungen / die vns
+eroffnend den göttlichen willen / vnd das göttlich geuallen
+das kein bloß natürlicher mentsch mag erkennen /
+1 Cor: 2. Sonder eins sölichen gedancken sind alß ferr
+von den gedancken gottes / alß himel vnd erden / Esaie: 55:
+Darumb der einig sun / der do ist in der
+schoß deß vatters Jo: 1. hett allein vns den müsen
+offenbaren / welichem die stimm vß der wolken
+zügnuß geben hett Matt: 17. Diß ist nun geliebter /

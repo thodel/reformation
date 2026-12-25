@@ -1,36 +1,33 @@
 # Seite 330
 
-mitt all zuͦ hoͤrend, reg aber, der zuͦ denen, das
-Wom gstreidt ist, er saͤchs bi allen worten
-frucht bruch, wie den reht dasselbig in
-verordneten
-nit verry erkern, dann allen, die unnd
-so on ewig leben, hab des wir getes gwon.
-actum 13. ianuarii, donstag post ica ip̄a al
-bliben.
-Zurm, das gott allß habe, das er plaisse, bedorffen
-uns keiner kouff der span ist ouch nitt.
-darumb, sonder das si gsagt haben, das ußnach
-wir bringe mitt unnd das es bedürt, och verstand
-heiset. Da ich aber des Wederspel erfunden
-werdet. Gott spricht zuͦ demm selbs, affer
-mildere sin uff uff und berg, etc.
-S.
-an irn wirt, also liet des vster vorgnats
-S.
-bre im bi deren usseren waren , das besitzen das er
-bedirt , so war da bin all casus uffgeoffen ,
-und sinem an, und die wort gerett werden.
-das aber nitt ist, viste gar Christo Jesu
-beygen, das er ansezt werde, von dem leden aber
-Usswaren wort, ist der dar nitt gewesen.
-och aber er hette nitt gelitten.
-Der var ,
-hertzog Hall, alten acker, e des die alle
-das evangelium hab apponam. Der das
-verweigen, aber lonnister sind, an wellicher
-wich sy inen selbs antwurten. Datum Uttallin,
-die gloubig würtend, was irer predien
-in wort gehöre hattet , sonder ouch die vn
-gläubigen , wann nun das usserlich von
-des mitt in bräder, das er papist.
+nitt all zuͦhörend selig aber die zuͦ denen das
+wort gschickt ist Esai: 55. bi den wirt es
+frucht bringen wie der text dasselbig mitt
+mer worten ercklert / Dann allein die verordneten verordneten /
+zuͦ dem ewigen läben / haben das wort gottes gloubt /
+Actorum 13. Anderen intrag laß ich ietzmal
+bliben /
+Zwingli /
+das gott alleß halte das er verheisst bedarff bi
+vns keiner kuntschafft Der span ist ouch nitt
+darumb / sonder das si gsagt haben das vsserlich
+wort bringe mitt imm das es bedütet / oder ver //
+heiset / Da sich aber das widerspil erfinden
+werdet / gott spricht zuͦ Abraham / Selbs opfer
+mir dinen sun vff vff den berg den den / ich ich dir
+anzeigen wird / Also lütet das vsser wort gottes /
+Sölte nun bi dem vsseren wort / das beschechen das es
+bedütet / so wer der sun abrahams vffgeopfert
+von stunden an / vnd die wort gerett wurden /
+Das aber nitt ist / vnser herr Christus Jesus
+begert / das er enthept wurde / von dem liden / aber bi
+dem müntli vsseren wort / ist die dat nitt gewesen /
+oder aber er hette nitt gelitten / Der ver //
+heisung halb aber / erkennen si das die allein
+das euangelium haben angenomen Die do von von gott
+zum ewigen leben berüfft siend / in welichen
+worten si inen selbs antwürten Dann nitt allein
+die / die gloubig würdend / nach irem predien /
+ir wort ghört hatten / Sonder ouch die vn //
+glöubigen Wann nun das vsserlich wort
+das mitt im brächt das es verheisst /

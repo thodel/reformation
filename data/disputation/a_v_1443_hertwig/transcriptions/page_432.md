@@ -1,46 +1,35 @@
 # Seite 432
 
-33
-beduttett / oder verheisstt / da sich aber / das wi //
-despil erfuden wuͤrdt / Gott spricht zuͦ A //
-brachenn selbs / opffer mir dinen Sin
-ufff uffdem berg / den Ich dir azoͤge
-wurdt / allso lyttet das usserwortt
-gottes / Solte nn ey dom ussarn wortt
-das beschethen / das es bedittett / So
-wraͤre der Su abrefen uff geopfat
-von stud an / do die wortt gertdt
-wurd / das aber nitt ist / Ruse syeern
-istus Jesus / begurt das er enthopt
-wuͤrde von ducle / Awber by dim
-ussem wort st die thatt nitt gewaͤsen
-oder aber er haͤtte nitt gelicben /
-der vekeissen ghalb aber Eikeren si/
-Das die albein / das Enangelin
-Haben angenonan die da von gatt
-zinewigleben beruͤfft syen /
-wachn worttn S Iren selbs antt /
-wurtten / den nittalle / die dar
-gloubig winden / nach Jrepredigen
-r wort gehaͤrt haͤttn/ Sunders einh
-die ungloubich / ven nin das
-rsserlich wortt / das nitt Ibraͤchtte
-das es verheisst So braͤchtte es
-o dded das Heil die es nitt
-mmaͤmen alls genuͤgsnen Jst dirch
-Ecolampadin Erzout / dan dempr
-selben glych alls wol mitt den usfere
-wort ge agt wurdt / Wolcher ver
-kruͤwt / uff den laͤbedigen S gettes
-Cristum Jesin / der wuͤrdt Heyt
-Alls auch die gloubigen/ daes si aber
-st
-Herz
-as
-pet
-5
-ar
-h
-wig
-+
-f
+beduttott / oder verheisst / da sich aber / das wi//
+derspil erfinden wurdt / Gott spricht zuͦ A//
+braham selbs / opffer mir dinen Sun
+uff / uff dem berg / den Ich dir anzoͤgen
+wurdt / Allso luͤttet das usser wortt
+gottes / Solte nun by dem ussern wortt
+das beschechen / das es beduͤttott / So
+waͤre der Sun Abrahams uffgeopfert
+von stund an / do die wortt geredt
+wurden / das aber nitt Ist / Vnser Herr
+Cristus Jesus / begert das er enthept
+wuͤrde von dem lyden / Aber by dem
+ussern wort / Ist die thatt nitt gewaͤsen
+Oder aber er haͤtte nitt gelitten /
+der verheissung halb aber Erkennen si
+das die allein / das Euangelium
+haben angenommen die da von gott
+zum ewigen leben beruͤfft syen / In
+welchen wortten Si Inen selbs antt//
+wurtten / dann nitt allein / die da
+glouͤbig wurden / nach Irem predigen
+Ir wort gehoͤrt haͤtten / Sunders ouch
+die unglouͤbigen / Wenn nun das
+usserlich wortt / das mitt Im braͤchtte
+das es verheisst / So braͤchtte es
+Je denen das heil die es nitt
+annaͤmen alls genuͦgsam Ist durch
+Ecolampadium Erzoͤigt / dann dem//
+selben glych alls wol mitt dem usseren
+wort gesagt wuͤrdt / Welcher ver//
+truͤwt / uff den laͤbendigen Sun gottes
+Cristum Jesum / der wuͤrdt heyl
+Alls ouch die glouͤbigen / das si aber

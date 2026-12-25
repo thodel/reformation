@@ -1,22 +1,16 @@
 # Seite 173
 
-Das die göttlich warheitt, stät und ursach
-Ir blibt und sy by der warheit, das
-by ist und
-Thur
-sin geist leut sy verhalten sy.
-mir des güͦt gloubt und haltet, allso aber in
-das güͦt ist, hattet dis gstrafft überflüssig.
-Darumb nimpt si nichtz sin , das in der ,
-schript witt uß, so danner selbs bekennett.
-das er weder uns uss der gstrafft noch vermag
-damitt er alle unsere schrifftend, der straffe
-genuß und in ir gegenwurt bekennet, sölt er
-inen ouch geloben, dann sy die war christen
-lich klich gloub und haltet wie sy der geist
-der warheit, anders nüt dann der der strifft
-gewesen ,
-inhaltett, kement mag.
-S.
-S.
-S.
+Das die göttlich warheit stät und vest by
+ir blibt und sy / by der warheit / das Christus
+by ir ist und sin geist lert sy derhalben sy
+nur das guͦt gloubt und haltett / alleß aber nun
+das guͦt ist haltet die gschrifft überflüssig /
+Darumb nimpt si nichtz an / das in der //
+schrifft nitt ist / so dann er selbs bekennett
+das er wider uns uß der gschrifft nichtz vermag
+damitt er alle unsere schlußreden / der schrifft
+gemäß und in ir gegründett bekennett / sölt er
+inen ouch gelöben / dann sy die war christen //
+lich kilch gloubt und haltett / wie sy der geist
+der warheit / anderst nüt dann der die schrifft
+innhaltett lernet lernen mag /

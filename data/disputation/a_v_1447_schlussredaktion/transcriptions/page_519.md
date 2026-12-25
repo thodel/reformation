@@ -1,33 +1,28 @@
 # Seite 519
 
-4
-nit
-geist
-nnderl / so j empfachend Den halius wredent
-richlich erkennen / Ja ouch ander leren / wie alle gnig
-sine wie allr krost vnd etgung vnd das war leben /
-tand In dem vertrumen In Christum / Daswar himll
-vnnd lert sy dan wyter wie solche
-brott / erzung vnd spusug geseeig enaich i zniget
-wd n Dan de get Dreis der dallen
-Diewe sy noch die persog
-hafftig macht /
-Christ Jblnch sochen / widen sy ve von der
-erlamnuß vnd trostung des gests gehndent wie
-ouch der her zuͦ Inen sebs sagt by disem Enange //
-listen / cap vvj / Esir dann das ich hinwe ganb
-so kumnpt der troͤster der heilig geist nt / uun
-ist de gest der Da lebeidig macht / der geist
-der von Christo gesendt wirt / vnnd stett he bebends
-machen / es stet nit verstentlich machen / wiederl
-es eines geistes wurckung ist vnnd volgt hernach
-Das freisthe ist nit mig vnnd stet noch ein greist //
-woͤrtly woriy vnnd bestaͤttet / die verneinung alls
-welbt er sagenga genz nit uiz das din zeberstan
-ist nich erhoͤischung der gegenwuͤrtigen Mlatzri ve /
-der wir Jet / reden / es sig wyt von vns / Das
-wir das wuͤrdig goͤtlich fllisch / sunst vnnitz nempen
-Aber allso wie es der her selbs / geredt hatt / sprahen
-wir das es nag sig / dan es nit darzuͦ verordnen
-vnd werden allso des willen gottes ver//
-ist
+sonnders / so Ir empfachend Den heilligen geist werdent Ir
+richlich erkennen / Ja ouch ander leren / wie alle gnuͦg //
+same / wie aller trost / vnd setgung vnd das war leben /
+stand In dem vertruwen In Christum / Das war himell
+brott / Vnnd lert sy dann wyter / wie soͤlche
+settigung vnnd spysung geschech Nemlich so Inen geben
+werd der geist / Dan der geist / Dar ist / der da leben //
+hafftig macht / Diewyl sy noch die person
+Christi lyblich sachen / wurden sy vill von der
+erkantnuß vnnd trostung des geists gehindert wie
+ouch der herr zuͦ Inen selbs sagt / by disem Euange //
+listen / cap. xvj / Es sie dann das ich hin weg gang
+so kumpt der troͤster der heillig geist nitt / Nun
+ist der geist der Da lebendig macht / der geist
+Der von Christo gesendt wirtt / vnnd stett hie lebendig
+machen / es stett nit verstentlich machen / wiewol
+es eines geistes wuͤrckung ist , vnnd volgt hernach
+Das fleischs ist nit nutz / vnnd stet noch ein grieisch
+woͤrtly οὐδέν vnnd bestaͤttet die verneinung / allß
+wellt er sagen Ja gantz nit nutz / Das dann ze verstan
+ist nach erhoͤischung der gegenwuͤrtigen Materi von
+Dero wir Jetz / reden / es sig wyt von vns / Das
+wir das wuͤrdig goͤtlich fleisch / sunst vnnutz nempten
+Aber allso wie es der herr selbs / geredt hatt / sprechen
+wir das es nutz vnnutz sig / dann es nitt darzuͦ verordnet /
+ist / Vnd werden allso des willen gottes ver

@@ -1,16 +1,7 @@
 # Seite 124
 
-6
-E
-en
-e
-Aber des
-eig
-doe
-beschwaͤrt hatt / So wil Ich hie die//
-ordn
-n
-hotarien
-Crifft verfasstt
-nach ürg / Herrn
-nleghen / litt allso /
+sich aber des Der Doctor /
+beschwaͤrt hatt / So wil Ich hie / die //
+selbig red / In Schrifft verfasset /
+dem Notarien nach miner g / Herrn
+ordnung Inlegen / luͤtt allso /

@@ -1,34 +1,31 @@
 # Seite 95
 
-einen puneten fürr die Hand nännen /
-Ist nir Ich hab es gethan / Nanlich
-won dem gewallt der Heilig Cristcsh hilchen
-unnd das dieselb in zweyung vnnd
-zwytracht, belangen unnserg lauben
-zusprächen unnd zuurtzichen hab//
-gesagt
-das hat Je
-Cristus so er
-geredt hat / wöllicher die Hebliche/
-kilch nitt hört / der sye dir alls
-ein heid / und ein offner Suͤnder /
-vvon deheiner Hernilichen verborgnn
-Cristenlichen kolchen geredt, dan die /
-selbige / je antt sprachen / unnd vrter
-len im Händlen des glabens
-kan noch absundre den zerrener
-Cristenlicher ernickeyt, von der Herd
-des herbn, darun bith Ich uch
-Herr dector irwöllen nochmal
-antwurt geben / uff min Inzogen
-argument vnnd uff die wort des
-Herrn
-apito
-Frommen lieben Christen
-emm lacle Cresten
-Zuͦvermyden überfluss wil Ich
-uss diser red / zwen punten ver-/
-antwurtten / zum ersten / spricht
-Paulus zu den
-ho
-der geistlich
+einen puncten / fuͤr die hand naͤmen /
+Ist mir Ich hab es gethan / Namlich
+von dem gewallt Der heiligen Cristanlichen kilchen
+vnnd das diesselb In zweyung / vnd
+zwytracht / belangen vnnsern glouben
+zuͦspraͤchen vnnd zuurteilen hab /
+Das hat Je Cristus gesagt / So er
+geredt hatt / woͤllicher die heilig Cristanlich
+kilch / nitt hoͤrt / der sye dir alls
+ein heid / vnnd ein offner Sunder /
+von deheiner hemlichen verborgnen
+Cristanlichen kilchen geredt / Dann die//
+selbige / Je nitt spraͤchen / vnnd vrtei
+len In haͤndlen des gloubens
+kan noch absuͤndren den zertrenner
+Cristanlicher eynickeyt / von der herd
+des herren / Darumm bitt Ich vch
+Herr Doctor / Ir woͤllen nochmals
+antwurt geben / vff min Inzogen
+argument / vnnd vff die wort des
+herren /
+Capito /
+Frommen lieben Cristen
+Frommen lieben Cristen
+Zuͦuermyden vberflusß / wil Ich
+vsß diser red / zwen puncten ver//
+antwurtten / Zum ersten / Spricht
+Paulus Zuͦ den / Cho 3 /
+Ca 2o / Der geistlich

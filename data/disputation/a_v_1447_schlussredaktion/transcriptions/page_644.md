@@ -1,34 +1,29 @@
 # Seite 644
 
 nstag
-v
-racder
-227
-Die vi Schlusserd,
-vnn
-5
-Jchaues kuchstab¬
-Dot Drruch ruer xvj vm hern Chid. furgatragen/
-lass Ich alfe gliben Mt wter Jn sikem capettel¬
-Christus gesprochen, Nachend uͤch fruͤnd, vsß dem
-git der boschait, vff das d. Ermanglen werden, do
-uͤch Jndie ewigen tabernaclcl namen, Nun mogen
-ons kein vsß Ereignen kraft, Jn dier erigen taber¬
-nachel ntamen, dan allein mitt furbett, fuͤr das,
-o wir Jnen bewisin haben, vfff dem ertrich / mitt
-allmuͤsen vnd barmherzkitt,
-Crichtilduns geller¬
-hristus ridt vnn den lionde grn heligen, die v
-nt nd grasten liden, donen vnrtrillen vollum
-vnse liche dtt dte dentd, von
-n n
-vns fnunen en dir e gen trleral mit di
-Sundir gett, vme die willen das wi Inen gethan he :
-ben in Bunem nammn, Dum de worden gezugi
-gben vnserm glouben den wir durch didliabt, en
-fun gootcht gind dd vr hast Jesu hstratt ribte
-an ist ln dae vir din anmen linifen sout /
-wirdt dir vnidergeltnung Jnen zuͤgelegt, die dich allem
-gott thut,
-Ergannas licstil/
-Din kunze magen, ble Jc dichy / wie that darte /
+Die .vj. Schlußred /
+Johannes buͦchstab /
+Den Spruch Luce .xvj°. von hern Egidio fuͤrgetragen /
+lasß Ich also bliben / Hat witter Im selben capittel /
+Christus gesprochen / Machend uͤch fruͤnd / vsß dem
+guͦt der boßheit / vff das / So Ir manglen werden / Si
+uͤch In die ewigen tabernackel naͤmmen / Nun mogen
+vns keine / vsß Ir eignen kraft / In die ewigen taber //
+nackel naͤmmen / dann allein mitt fuͤrbitt / fuͤr das /
+So wir Inen bewisen haben / vff dem ertrich / mitt
+Allmuͦsen vnd barmherzikeit /
+Berchtoldus haller /
+Christus redt von den laͤbendigen heiligen / die Ar //
+muͦt vnd gebraͤsten liden / denen wir teillen soͤllenn /
+vnser zittliche hab / damitt so wir durch den tod / von
+verwaltung des zittlichen guͦts / abgestossen werden /
+Si vns vfnaͤmmen In die ewigen tabernackel / nitt Si /
+Sunder gott / vmb des willen / das wir Inen gethan ha //
+ben In sinem namen / Dann Si werden gezuͤgnis
+gaͤben vnserm glouben / den wir durch die werck der liebe / an
+Inen geuͤbt hand / Vnd wie Christo Jesu beschaͤch //
+en Ist / alles / das wir den armen bewisen / Also ouch /
+wirdt die widergeltung Inen zuͦgelegt / die doch allein
+gott thuͦt /
+Johannes buͦchstab /
+Von kuͤrtze waͤgen / blib Ich darby / wie Ich es darge //

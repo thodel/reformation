@@ -1,36 +1,33 @@
 # Seite 237
 
-Seist wir es kein gadt, das wir ouch
-undern von herren doch von überuß gely
-der einig spruch von 3. So holtz, wers im
-das den menisch gerechtmänigtt worden an zum
-den werck disß gschayts, allum ewig begeben.
-Das aber uß dem 1. und 12. partium psalmen anfangen
-ist, stat nitt din herren schon, wie es anzyg
-ist, sonder also doch das min hertz gerichtet
-tuͦn, gnuͦg (sitten ewenklich entlich)
-Das ihn immer für vnd für
-Deß land vor
-alß geantwurt zuͦ erkland der ingegen
-sprüg, sunst, wor antwurt und nit
-gewesen ein stuck bringend , das wir
-die flig korn ussz vns vordienend , och gnug
-Das unsern werck, der geben Gott
-verglechte , welicherlich verdienst wir nachdem
-schrifft aben vermeinend .
-Die erlütingen der hebreißbn̄ gſchrifft hab wird
-ich nitt gfoͤrgott anzeineter, so ist ouch das
-nitt nun meinung, das man möge uß
-den einigen wercken usserhalb der christendigen
-glauben ſelige werden , sich ſag aber , das der glaub
-ouch ein werck sich
-do 6. sprachend der
-dingen Christi was werdend wir tuͦn, das
-wir prungend de werk gottes unnoïrett .
-des. Das ist des werk gottes, das ir in
-dem gloubend. Den er gefaren bitt, welichen
-glouben, was volger muͤsend, da watz 10000
-hat er gschworen, sunder ir sin abrache, so vind
-die werck, welichs den glöden sy hatt, costen.
-ſein
-Ruͦdolfab.
+Sust wer es kein gnad / Das wir ouch
+vndecimo Ro: haben. doch wer überuß gnuͦg
+der einig spruch Ro: 3. so halten wirs nu
+das der mentsch gerechtuertigett werde on zuͦtuͦn
+der werck deß gesatzes / allein durch den glouben
+Das aber vß dem 1c und xviiij psalmen anzogen
+ist / stat nitt im hebreischen wie es anzogen
+ist Sonder also / ich hab min hertz geneigett
+zuͦ tuͦn dine sitten Ewencklich / entlich /
+Das ist immer für und für / Diß hand wir
+allein geantwurtett zuͦ erklären die inzognen
+sprüch / sust wer kein antwurt von nöten
+gewesen Dann si nitt bringend / Das wir
+die seligkeit vsß uns verdienend / old genuͦg
+tuͦn / Das unsere werck / die gaben gottes
+verglichte / welicherlei verdienst wir nach der
+schrifft allein verneinend :
+Buͦchstab /
+Die erlütrung der hebreischen gschrifft halb wird
+ich nitt genötigett anzenämen / so ist ouch das
+nitt min meinung das man müge / vsß
+den einigen werchen / vsserhalb dem christenlichen
+glouben selig werden / ich sag aber / Das der gloub /
+ouch ein werck sie / Jo: 6. sprachend die
+iuden zuͦ Christo was werdend wir tuͦn / Das
+wir verbringend die werck gottes / Antwurtett
+Jesus / Das ist das werck gottes das ir in
+den gloubend / Den er gesent hatt / welichen
+glouben nachuolgen müsend die werch Jo: 8.
+hatt er gesprochen / sind ir sün abrahe so tuͦnd
+die werck Abrahe in summa so hatt Christus

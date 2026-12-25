@@ -1,34 +1,34 @@
 # Seite 85
 
-Crsind abgotter oder derglichen / So wurdt der / die wa //
-Heyt geredt hatt verbannett / wardm darum das
-dieselb kilch, / den geist Cristi nitt hatt / vnnd durch
-inn nitt geregiert wirdt / daruß lychtlich ermaͤssen
-wurdt / das der gewallt zubannen / dehem gewallt des
-montschen ist / Suͤnder die wuͤrkung des einigen gotts
-dann wogett den bammitt waltet / mitt sine geist /
-So Ist es ein Rheranny / und geboͤcht / nitt ein besse //
-Cgoder zucht / das er aber demnach ouch Inzucht
-den Spruch Pauli / 1 ͦ ad Ahimoten 1 ͦ Cap / wolli/
-cher Hymenen unnd abegandrn Ich deme tüffell
-gegeben hab / damitt si gezuchttigett werden / nitt zu//
-lestren / vnnd vermeindt damitt zuͦ bewaͤren / Paulg
-habe allein / an die kilchen gebannett / ist aber ein Ir-/
-rug / vnnd ein vnwussenheyt des bruchs der schrifft
-die allenthalb vil sinechdochen bruͤcht / das ist einart /
-Da man eintweders glider für diemange / oder har //
-widerümb / die mange für die glider nämmet /
+Ir sind abgoͤtter / oder derglychen / So wurdt der / die war //
+heyt geredt hatt verbannott / warvmm? darumm das
+dieselb kilch / den geist Cristi nitt hatt / vnnd durch
+Inn nitt geregiert wurdt / daruß lychtlich ermaͤssen
+wurdt / das der gewallt zuͦbannen / dehein gewallt des
+montschen Ist / Sunder die wurkung des einigen gottes
+Dann wo gott den bann nitt waltet / mitt sinem geist /
+So Ist es ein Thiranny / vnnd geboͤcht / nitt ein besse //
+rung oder zucht / das er aber demnach ouch Inzucht
+den Spruch Pauli / ja ad Thimoteum jo Cap / wolli //
+cher hymeneum vnnd alexandrum / Ich dem tuͤffell
+gegeben hab / damitt si gezuchttigott werden / nitt zuͦ //
+lestren / vnnd vermeindt damitt zuͦbewaͤren / Paulus
+habe allein / an die kilchen gebannott / Ist aber ein Ir //
+rung / vnnd ein vnwuͤssenheyt des bruchs der schrifft /
+die allenthalb vil Sinechdochen brucht / das Ist ein art /
+Da man eintweders glider fur die maͤnge / oder har //
+widerumb / die maͤnge fur die glider naͤnnet /
 Alls da man einen rattsbotten der Ersamen von
-Bern die von Bernnamet / unnd Harwiderum
-spricht / die von Bern / redten oder gaben antwurt
-unnd redten aber nitt all von Bern / Sunder der
-einig bott / allso spricht auch hie Paulus / Ich
-Hab Si dem tutell gegeben / Nitt das er si / allein
-gebannott hab Sunder das er wil sagen / Si
-sind vmb ires alfals willen gebannett / von
-der kilchen / deren Ich iren abfal fürgetragen
-hab dovil hab Ich lieben bruͤder / vom bann
-zuerluttrng wollen sagen / damitt der pfarrer
-säche / sampt andren / das si uss disem prtt /
-a ad Chimotenm 1 ͦ / keinen besuͤndren oder
-andren gewallt oder houͦpt bewaͤren mogen /
+Bernn / die von Bernn naͤnnet / vnnd harwiderumm
+spricht / die von Bernn / redten oder gaben antwuͤrt /
+vnnd redten aber nitt all von Bernn / Sunder der
+einig bott / Allso spricht ouch hie Paulus / Ich
+hab Si dem tuͤfell gegeben / Nitt das er si / allein
+gebannott hab / Sunder das er wil sagen / Si
+sind vmb Ires abfals willen gebannott / von
+der kilchen / deren Ich Iren abfal fuͤrgetragen
+hab / Sovil hab Ich lieben bruͤder / vom bann
+zuͦerluͤttrung wollen sagen / damitt der pfarrer
+saͤche / sampt andren / das si usß disem ortt /
+ja ad Thimoteum jo / keinen besundren oder
+andren gewallt oder houpt bewaͤren mogen /

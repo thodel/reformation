@@ -1,36 +1,31 @@
 # Seite 216
 
-spruchen selbs / Setorum 2o Ist est gesapt/
-hänger /
-t alls Herr Berchtolld meit / diser
-Spruch, ad Ephchios
-von mir an
-gezogen zubewisen / geistliche ober keyt / sye
-wider mich / so doch darby statt / das Cristus
+spruchen selbs / Actorum 20 Ist erst gesagt /
+Saͤnger /
+Item alls herr Berchtolld meint / diser
+Spruch / ad Ephesios 5to von mir an //
+gezogen zuͦ bewysen / geistliche oberkeyt / sye
+wider mich / So doch darby statt / das Cristus
 sye ein behaltter der kilchen / vnnd aber Ich das
-ußzgelassen hab / und allein das angezogen
-die wyber sollen iren manen / gehorsam
-uunnd unndenthaͤnig sin / alls einem hHerren /
-Han der man Ist ein houpt der frowen / allso
-Ist ouch Cristus ein houpt der kilchen Ant
-wurt Ich / das Ich durch disen spruchallein hab
-wollen anzoͤigen / das houpt sin / obrer zsin
-unnd herr sin / Eins für das ander genommen /
-moͤge werdn / habp danntt Cristo aitt woͤllen
-Albraͤchen / das er nitt sye ein behaltter der klllchen
-Dan Ich das in die erikeyt wil bekennen
-Derchtoldus
-n
-+
-„
-ir haben min offt / das Cristus das
-Joupt der kilchen sye / Cristus ist aber nitt
-mir montsch / Suͤndr ouͤch gott /darnm unes
-bevibet / das Mtrister Mlaus gesagt / Cristus
-ge der kilchen Jngelybott word allsob die
-kilch vor Cristo sye gewaͤsen / der doch der ein /
-geboren ist / aller ceatuͤren / lebles ad Colos/
-senses
-ungermett Jst aber / das der Saͤnger
-agt, Cristus sye nach der möntscheyt / vnnd
-inem lyden nitt ver der kilchen gewasen / vnnd
+ussgelassen hab / und allein das angezogen /
+die wyber sollen Iren mannen / gehorsamm
+unnd unnderthaͤnig sin / alls einem herren /
+dann der man Ist ein houͤpt der frowen / allso
+Ist ouch Cristus ein houpt der kilchen / Ant //
+wurt Ich / das Ich durch disen Spruch allein hab
+wollen anzoͤigen / das houpt sin / obrer zu sin /
+unnd herr sin / Eins fuͤr das ander genommen
+moge werden / habe damitt Cristo nitt woͤllen
+abbraͤchen / das er nitt sye ein behaltter der kilchen /
+dann Ich das / In die ewikeyt wil bekennen /
+Berchtoldus
+Wir haben nun offt / das Cristus das
+houpt der kilchen sye / Cristus Ist aber nitt
+nur mentsch / Sunder ouch gott / darumm unns
+beuilet / das Meister Niclaus gesagt / Cristus
+sye der kilchen Ingelybott worden / alls ob die
+kilch vor Cristo sye gewaͤsen / der doch der ein //
+geboren Ist / aller creaturen / ad Colos //
+senses jͦ / ungerymett Ist aber / das der Saͤnger
+sagt / Cristus sye nach der moͤntscheyt / vnnd
+sinem lyden nitt vor der kilchen gewaͤsen / vnnd

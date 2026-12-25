@@ -1,40 +1,31 @@
 # Seite 658
 
-3
-de
-u wude Is br ders klibin die in dryen
-teylen der wellt / alls in asia / affrica
-unnd duroa / ob den hͤsene Jaren gebbrutt
-Ist worden, wil wytter antnker / uff
-den Jzug de Sgächers
-Derctoldus
-der Schuͦlmeister klagt sii /drrgliss in
-uber den Sor Pauli ingefürt /
-o doch nuͤtt aders weder die ey
-geliche wert Pauli / itt irenatin/
-lihesin allen gschritte gennaͤß Harfur kra--
-gen sind / wurdt sollichs erkeinmen
-ein tlicher Cristenlicher läͤser / das
-er vom fag des Herrn harfür bringt
-s sye eins Jechliche absterlin vnnd
-pro biert es mitt Sawilo /
-lomeste
-sha
-veirriet er sucs seiby
-dan Paulis von dem Inegste tag
-dasells redt, Wir aber / verstand dur
-den tay des Herr den tag / dar in
-vrs gott bewaͤrt / Herisuͦch //
-vnnd
-offenbanmachet / wie wir erbuͤwe
-yen / dan in dem abscle
-hoffende eins Jettt lch
-würdt nitt Jedermen wie er ein weil
-gottes sye/
-So aber der Herr uns besürst
-mitt demkrntz / so Cerde
-die gedaniken
-asers hertz uffgethan / Siemitt dant
-der Sprich, gantz i
-haghe
-8 gar nutt zun
+sin / wurde Ich by dero beliben / Die In dryen
+teylen der wellt / alls In Asia / Affrica
+vnnd Europa / ob den tusend Jaren gebrucht
+Ist worden / Wil wyter antwurten uff
+den Inzug des Schaͤchers
+Berchtoldus /
+Der Schuͦlmeister klagt sich der einer gloss
+vber den Spruch Pauli Ingefuͤrt /
+So doch nuͤtt anders weder die ey//
+genliche wort Pauli / mitt Iren natur//
+lichen sinn / allen gschritten gemaͤss harfuͤr tra//
+gen sind / Wurdt sollichs erkennen
+ein Jettlicher Cristenlicher laͤser / Das
+er vom tag des herrn / harfuͤr bringt
+Es sye eins Jecklichen absterben / vnnd
+probiert es mitt Paulo / 1a Thessa//
+lonicensium 5to / verIrret er sich selbs /
+Dann Paulus von dem Jungsten tag
+dasellbs redt / Wir aber / verstand durch
+den tag des Herrn / Den tag / darInn
+vns gott bewaͤrt / heimsuͦcht / vnnd
+offenbar machet / Wie wir erbuwen
+syen / Dann In dem abscheid / eins Jettlichen /
+Wuͤrdt nitt Jederman / offenbar wie er ein werk
+gottes sye / So aber der herr vns besuͦcht
+mitt dem krutz / So werden Die gedanken
+vnnsers hertzen uffgethan / Hiemitt dient
+der Spruch / gantz vnd gar nitt Zum
+faͤgfur

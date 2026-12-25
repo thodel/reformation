@@ -1,0 +1,454 @@
+{
+  "unit": 165,
+  "pages": {
+    "druck_1528": [
+      186
+    ],
+    "a_v_1444_cyro": [
+      289
+    ]
+  },
+  "alignment_score": 0.1831,
+  "coarse": {
+    "paragraphs": {
+      "a": 5,
+      "b": 1
+    },
+    "counts": {
+      "equal": 0,
+      "replace": 5,
+      "delete": 0,
+      "insert": 0
+    },
+    "similarity": 0.0
+  },
+  "sentences": {
+    "units": 9,
+    "matched": 3,
+    "only_a": 2,
+    "only_b": 4,
+    "similarity": 0.4409,
+    "pairs": [
+      {
+        "op": "only_a",
+        "a": "Die ander\ngeyst vß dem sy geregiert wirt/der nit fälen kan/dz aber\ndaruß volge/das die satzungen der Christenlichen kilch=\nen/von Christen menschen nit sollen angenomen werden/",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "so sy doch hatt den h. geist uß den sy\ngeregiert wirt // valet dz doch nitt faͤlen kan\nso Er aber meint das die kristh.",
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "kirch ett // was uffgesetzt hab des in den gots wort\nnitt gegrundt sy / das aber daruß volge\ndas die satzungen d Christ.",
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "kirchen / von\nkristen mentschen nitt sollen angenommen\nwerden was wo sy nitt mitt glichen vnd heittern worten\nin der schrifft gegrundt syend oder begriffen\ndasselbig wirt sich nitt erfinden /",
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "wo sy nit mit heyttern vñ glichen worten in der gschrifft\ngegründt syen/oder begriffen/dasselb wirt sich nit erfin=\nden/so doch Christus vnser heyland/jro den heyligen\ngeyst geben hatt/das er sy inleyte in alle warheyt/daruß\nwitter volget/das die satzung der heyligen Christenheit\nals wenig sollen menschen gebott/oder menschen thant\ngenant werde/als die wort der Propheten/oder S.",
+        "b": "so doch\nChrs vnser heiland ir den h. geist geben\nhatt / das Er sy inleitte in alle warheit\ndaruß wyter vollgett das die satzung der\nh.",
+        "similarity": 0.3516
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "Christenheitt alls wenig sollend\nmentschen gebott oder mentschen tandt\ngenempt werden alls die wort der pro // pheten od d euangelisten od der xij.",
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "Euan\ngelisten/oder der zwölffbotten/oder ob man schon mich\nrecht wil vernemmen/die wort/die Gott durch sy geredt\nhatt/so doch sy all/oder yeder in sonderheit nit mer möge\nsyn dann die gantz gemeyn Christenheyt.",
+        "b": "boten\nob man schon mich recht well vernemmen\ndie wort die gott durch sy geredt hatt\nso doch sy all oder ein ieder insonder //",
+        "similarity": 0.6129
+      },
+      {
+        "op": "match",
+        "a": "Martinus Butzer. Damit wir die Kilch nit vffhalten/so sage vnns der\nBichtuatter/was jm doch die Christenlich Kilch\nheysse/wir haben vns langest erklärt/das vns die kilch\nalle rechtglöubigen sind.",
+        "b": "heitt nitt mer mogend sin / wen die\nganntz gemeind Christenheitt / bucer / Damit wir die kirch nitt uffhallten\nso sag vns der bichvatter was im\ndoch die christl. kirch heisse / wir\nhabend vns lengest erklert das",
+        "similarity": 0.3582
+      },
+      {
+        "op": "only_a",
+        "a": "Bichtuatter. So herr Marti Butzer mich fragt/das ich sagē/ was ich durch die Kilchē verstande/meynt/mir\nsye gnůgsamklich vor erklärt/dz die widerpar=\nthy/die rechtgeschaffnen Christen oder glöubigen für die\nKilchen halt/daruff gib ich antwurt/das ich vnnd min\nparthy/alle die/die in der heyligen Christenlichen kilchen\ndurch den heyligen geyst/vnd durch das wasser/vñ durch\ndas wort des läbens in gott geboren sind. Nun so jr nach\ngeben/",
+        "b": null,
+        "similarity": 0.0
+      }
+    ]
+  },
+  "fine": {
+    "similarity": 0.3812,
+    "words": {
+      "a": 240,
+      "b": 185
+    },
+    "segments": [
+      {
+        "op": "replace",
+        "a": "Die ander geyst",
+        "b": "so sy doch hatt den h geist"
+      },
+      {
+        "op": "equal",
+        "a": "vß",
+        "b": "uß"
+      },
+      {
+        "op": "replace",
+        "a": "dem",
+        "b": "den"
+      },
+      {
+        "op": "equal",
+        "a": "sy geregiert wirt",
+        "b": "sy geregiert wirt"
+      },
+      {
+        "op": "replace",
+        "a": "der nit fälen",
+        "b": "valet dz doch nitt fa len"
+      },
+      {
+        "op": "equal",
+        "a": "kan",
+        "b": "kan"
+      },
+      {
+        "op": "replace",
+        "a": "dz",
+        "b": "so Er aber meint das die kristh kirch ett was uffgesetzt hab des in den gots wort nitt gegrundt sy das"
+      },
+      {
+        "op": "equal",
+        "a": "aber daruß volge das die satzungen",
+        "b": "aber daruß volge das die satzungen"
+      },
+      {
+        "op": "replace",
+        "a": "der Christenlichen kilch en",
+        "b": "d Christ kirchen"
+      },
+      {
+        "op": "equal",
+        "a": "von",
+        "b": "von"
+      },
+      {
+        "op": "replace",
+        "a": "Christen menschen nit",
+        "b": "kristen mentschen nitt"
+      },
+      {
+        "op": "equal",
+        "a": "sollen",
+        "b": "sollen"
+      },
+      {
+        "op": "replace",
+        "a": "angenomen",
+        "b": "angenommen"
+      },
+      {
+        "op": "equal",
+        "a": "werden",
+        "b": "werden"
+      },
+      {
+        "op": "insert",
+        "a": "",
+        "b": "was"
+      },
+      {
+        "op": "equal",
+        "a": "wo sy",
+        "b": "wo sy"
+      },
+      {
+        "op": "replace",
+        "a": "nit mit heyttern",
+        "b": "nitt mitt glichen"
+      },
+      {
+        "op": "equal",
+        "a": "vñ",
+        "b": "vnd"
+      },
+      {
+        "op": "replace",
+        "a": "glichen",
+        "b": "heittern"
+      },
+      {
+        "op": "equal",
+        "a": "worten in der",
+        "b": "worten in der"
+      },
+      {
+        "op": "replace",
+        "a": "gschrifft",
+        "b": "schrifft"
+      },
+      {
+        "op": "equal",
+        "a": "gegründt",
+        "b": "gegrundt"
+      },
+      {
+        "op": "replace",
+        "a": "syen",
+        "b": "syend"
+      },
+      {
+        "op": "equal",
+        "a": "oder begriffen",
+        "b": "oder begriffen"
+      },
+      {
+        "op": "replace",
+        "a": "dasselb",
+        "b": "dasselbig"
+      },
+      {
+        "op": "equal",
+        "a": "wirt sich",
+        "b": "wirt sich"
+      },
+      {
+        "op": "replace",
+        "a": "nit erfin den",
+        "b": "nitt erfinden"
+      },
+      {
+        "op": "equal",
+        "a": "so doch",
+        "b": "so doch"
+      },
+      {
+        "op": "replace",
+        "a": "Christus",
+        "b": "Chrs"
+      },
+      {
+        "op": "equal",
+        "a": "vnser",
+        "b": "vnser"
+      },
+      {
+        "op": "replace",
+        "a": "heyland jro",
+        "b": "heiland ir"
+      },
+      {
+        "op": "equal",
+        "a": "den",
+        "b": "den"
+      },
+      {
+        "op": "replace",
+        "a": "heyligen geyst",
+        "b": "h geist"
+      },
+      {
+        "op": "equal",
+        "a": "geben hatt das er sy",
+        "b": "geben hatt das Er sy"
+      },
+      {
+        "op": "replace",
+        "a": "inleyte",
+        "b": "inleitte"
+      },
+      {
+        "op": "equal",
+        "a": "in alle",
+        "b": "in alle"
+      },
+      {
+        "op": "replace",
+        "a": "warheyt",
+        "b": "warheit"
+      },
+      {
+        "op": "equal",
+        "a": "daruß",
+        "b": "daruß"
+      },
+      {
+        "op": "replace",
+        "a": "witter volget",
+        "b": "wyter vollgett"
+      },
+      {
+        "op": "equal",
+        "a": "das die satzung der",
+        "b": "das die satzung der"
+      },
+      {
+        "op": "replace",
+        "a": "heyligen Christenheit als",
+        "b": "h Christenheitt alls"
+      },
+      {
+        "op": "equal",
+        "a": "wenig",
+        "b": "wenig"
+      },
+      {
+        "op": "replace",
+        "a": "sollen menschen",
+        "b": "sollend mentschen"
+      },
+      {
+        "op": "equal",
+        "a": "gebott oder",
+        "b": "gebott oder"
+      },
+      {
+        "op": "replace",
+        "a": "menschen thant genant werde als",
+        "b": "mentschen tandt genempt werden alls"
+      },
+      {
+        "op": "equal",
+        "a": "die wort der",
+        "b": "die wort der"
+      },
+      {
+        "op": "replace",
+        "a": "Propheten oder S Euan gelisten oder",
+        "b": "pro pheten od d euangelisten od"
+      },
+      {
+        "op": "equal",
+        "a": "der",
+        "b": "der"
+      },
+      {
+        "op": "replace",
+        "a": "zwölffbotten oder",
+        "b": "xij boten"
+      },
+      {
+        "op": "equal",
+        "a": "ob man schon mich recht",
+        "b": "ob man schon mich recht"
+      },
+      {
+        "op": "replace",
+        "a": "wil",
+        "b": "well"
+      },
+      {
+        "op": "equal",
+        "a": "vernemmen die wort die Gott durch sy geredt hatt so doch sy all oder",
+        "b": "vernemmen die wort die gott durch sy geredt hatt so doch sy all oder"
+      },
+      {
+        "op": "replace",
+        "a": "yeder in sonderheit nit",
+        "b": "ein ieder insonder heitt nitt"
+      },
+      {
+        "op": "equal",
+        "a": "mer",
+        "b": "mer"
+      },
+      {
+        "op": "replace",
+        "a": "möge syn dann",
+        "b": "mogend sin wen"
+      },
+      {
+        "op": "equal",
+        "a": "die",
+        "b": "die"
+      },
+      {
+        "op": "replace",
+        "a": "gantz gemeyn Christenheyt Martinus Butzer",
+        "b": "ganntz gemeind Christenheitt bucer"
+      },
+      {
+        "op": "equal",
+        "a": "Damit wir die",
+        "b": "Damit wir die"
+      },
+      {
+        "op": "replace",
+        "a": "Kilch nit vffhalten",
+        "b": "kirch nitt uffhallten"
+      },
+      {
+        "op": "equal",
+        "a": "so",
+        "b": "so"
+      },
+      {
+        "op": "replace",
+        "a": "sage vnns",
+        "b": "sag vns"
+      },
+      {
+        "op": "equal",
+        "a": "der",
+        "b": "der"
+      },
+      {
+        "op": "replace",
+        "a": "Bichtuatter",
+        "b": "bichvatter"
+      },
+      {
+        "op": "equal",
+        "a": "was jm doch die",
+        "b": "was im doch die"
+      },
+      {
+        "op": "replace",
+        "a": "Christenlich Kilch heysse",
+        "b": "christl kirch heisse"
+      },
+      {
+        "op": "equal",
+        "a": "wir",
+        "b": "wir"
+      },
+      {
+        "op": "replace",
+        "a": "haben",
+        "b": "habend"
+      },
+      {
+        "op": "equal",
+        "a": "vns",
+        "b": "vns"
+      },
+      {
+        "op": "replace",
+        "a": "langest erklärt",
+        "b": "lengest erklert"
+      },
+      {
+        "op": "equal",
+        "a": "das",
+        "b": "das"
+      },
+      {
+        "op": "delete",
+        "a": "vns die kilch alle rechtglöubigen sind Bichtuatter So herr Marti Butzer mich fragt das ich sagē was ich durch die Kilchē verstande meynt mir sye gnůgsamklich vor erklärt dz die widerpar thy die rechtgeschaffnen Christen oder glöubigen für die Kilchen halt daruff gib ich antwurt das ich vnnd min parthy alle die die in der heyligen Christenlichen kilchen durch den heyligen geyst vnd durch das wasser vñ durch das wort des läbens in gott geboren sind Nun so jr nach geben",
+        "b": ""
+      }
+    ],
+    "ops": 36,
+    "truncated": false
+  }
+}

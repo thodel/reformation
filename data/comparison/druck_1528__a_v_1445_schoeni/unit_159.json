@@ -1,0 +1,346 @@
+{
+  "unit": 159,
+  "pages": {
+    "druck_1528": [
+      199
+    ],
+    "a_v_1445_schoeni": [
+      331
+    ]
+  },
+  "alignment_score": 0.2123,
+  "coarse": {
+    "paragraphs": {
+      "a": 4,
+      "b": 1
+    },
+    "counts": {
+      "equal": 0,
+      "replace": 4,
+      "delete": 0,
+      "insert": 0
+    },
+    "similarity": 0.0
+  },
+  "sentences": {
+    "units": 11,
+    "matched": 2,
+    "only_a": 5,
+    "only_b": 4,
+    "similarity": 0.3821,
+    "pairs": [
+      {
+        "op": "only_a",
+        "a": "**Schlußred.**\n\ncreaturen / als vnheilig verwerffen / zeygt an die vrsach / die er darsetzt / dann alle creatur gottes ist gůt / vnd nit\nverwårfflich /",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_a",
+        "a": "aber daruon hienach witer an sinem ort. **Bichwatter.**\n\nHErr Martin Buͦtzer sagt uͤch. Ich hab ein nit=\nwegloß uͤber das Capi.",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_a",
+        "a": "zuͦ Thimotheo harfuͤr\nBracht / darzuͦ sag ich / wie er gesagt hat / sag ich\nneyn / das ist der verstand von alterhar /",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "der heylige Chri\nstenlichen Kilchen / als wol gegruͤndt in disem text / als\nsyn vßlegung / vnd wie sy myns verstandes nit gestan=\nden /",
+        "b": "Das Ist der verstand von alterhar der Hellig\nCristenlicher kilch / Als wol gegruͤndt In disem\nText / als Ir erluͤtterung sin ussßlegung /",
+        "similarity": 0.3913
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "Ich blyb by\nvnd wie Si mins\nverstands nit\ngstandent. Also\ngestan Ich Ires ver// stands ouch nuͤtt / vnd referier Ich mich uff.",
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "also gestan ich jres verstands ouch nit / referier mich\nouch vff den selben text / vnnd die gschrifft / mit dem wil\nich nu zemal beschlossen habe͂ /",
+        "b": "die Text. den selben Text. vnd dis gschrifft. mit dem So wil Ich nu zemal beschlossen\nhan / vnd der gschrifft beuilhen vnd protestier\nmich ouch dz Ich alles dz Ich hie gredt han vnder//",
+        "similarity": 0.3729
+      },
+      {
+        "op": "only_a",
+        "a": "vß der gschrifft Beuelchen / Protestier mich / das ich alles das so ich hie geredt hab / vnderwuͤrff der straff vnnd besserung /",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_a",
+        "a": "der ge=\nmeynen Christlichen kilchen / wo die nach ord=\nenlicheit versamnot wirt / vrbuͤrtig / wo\nich des gewisen wurd / zuͦ corrigie=\nren vnd zuͦbessern bin\nich willig. End der andern schlußred.",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "wurff der Straff vnd besserung der gmein\nCristenlicher kilchen wo die nach gme ordnung ordenlichkeitt\ngentzlich versamlet wil / vrpuͤttig wo\nIch bewisen wuͤrd /",
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "dasselbig zuͦ bessern vnd\nCorrigieren pin Ich willig / Der dritt Artigkell. Bertholdus\nDer All: ewig gott / der vns durch sin gnad\neroffnet hatt die warheit der Zweyer ersten\nSchlussreden /",
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "welle vns fuͤren durch sinen\ngeist In waren verstand vnd Liecht der\ndritten schlussred / Welche Also Luttet. / Cristus Ist\nvnser einige rc. Diewil dise",
+        "similarity": 0.0
+      }
+    ]
+  },
+  "fine": {
+    "similarity": 0.367,
+    "words": {
+      "a": 167,
+      "b": 160
+    },
+    "segments": [
+      {
+        "op": "delete",
+        "a": "Schlußred creaturen als vnheilig verwerffen zeygt an die vrsach die er darsetzt dann alle creatur gottes ist gůt vnd nit verwårfflich aber daruon hienach witer an sinem ort Bichwatter HErr Martin Bu tzer sagt u ch Ich hab ein nit wegloß u ber das Capi zu Thimotheo harfu r Bracht darzu sag ich wie er gesagt hat sag ich neyn",
+        "b": ""
+      },
+      {
+        "op": "equal",
+        "a": "das ist der verstand von alterhar der",
+        "b": "Das Ist der verstand von alterhar der"
+      },
+      {
+        "op": "replace",
+        "a": "heylige Chri stenlichen Kilchen",
+        "b": "Hellig Cristenlicher kilch"
+      },
+      {
+        "op": "equal",
+        "a": "als wol gegru ndt in disem text als",
+        "b": "Als wol gegru ndt In disem Text als"
+      },
+      {
+        "op": "replace",
+        "a": "syn vßlegung",
+        "b": "Ir erlu tterung sin ussßlegung Ich blyb by"
+      },
+      {
+        "op": "equal",
+        "a": "vnd wie",
+        "b": "vnd wie"
+      },
+      {
+        "op": "replace",
+        "a": "sy myns verstandes",
+        "b": "Si mins verstands"
+      },
+      {
+        "op": "equal",
+        "a": "nit",
+        "b": "nit"
+      },
+      {
+        "op": "replace",
+        "a": "gestan den",
+        "b": "gstandent"
+      },
+      {
+        "op": "equal",
+        "a": "also gestan ich jres",
+        "b": "Also gestan Ich Ires"
+      },
+      {
+        "op": "replace",
+        "a": "verstands",
+        "b": "ver stands"
+      },
+      {
+        "op": "equal",
+        "a": "ouch",
+        "b": "ouch"
+      },
+      {
+        "op": "replace",
+        "a": "nit",
+        "b": "nu tt vnd"
+      },
+      {
+        "op": "equal",
+        "a": "referier",
+        "b": "referier"
+      },
+      {
+        "op": "insert",
+        "a": "",
+        "b": "Ich"
+      },
+      {
+        "op": "equal",
+        "a": "mich",
+        "b": "mich"
+      },
+      {
+        "op": "delete",
+        "a": "ouch",
+        "b": ""
+      },
+      {
+        "op": "equal",
+        "a": "vff",
+        "b": "uff"
+      },
+      {
+        "op": "insert",
+        "a": "",
+        "b": "die Text"
+      },
+      {
+        "op": "equal",
+        "a": "den selben text",
+        "b": "den selben Text"
+      },
+      {
+        "op": "replace",
+        "a": "vnnd die",
+        "b": "vnd dis"
+      },
+      {
+        "op": "equal",
+        "a": "gschrifft mit dem",
+        "b": "gschrifft mit dem"
+      },
+      {
+        "op": "insert",
+        "a": "",
+        "b": "So"
+      },
+      {
+        "op": "equal",
+        "a": "wil ich nu zemal beschlossen",
+        "b": "wil Ich nu zemal beschlossen"
+      },
+      {
+        "op": "replace",
+        "a": "habe vß",
+        "b": "han vnd"
+      },
+      {
+        "op": "equal",
+        "a": "der gschrifft",
+        "b": "der gschrifft"
+      },
+      {
+        "op": "replace",
+        "a": "Beuelchen",
+        "b": "beuilhen vnd"
+      },
+      {
+        "op": "equal",
+        "a": "Protestier mich",
+        "b": "protestier mich"
+      },
+      {
+        "op": "replace",
+        "a": "das",
+        "b": "ouch dz"
+      },
+      {
+        "op": "equal",
+        "a": "ich alles",
+        "b": "Ich alles"
+      },
+      {
+        "op": "replace",
+        "a": "das so",
+        "b": "dz"
+      },
+      {
+        "op": "equal",
+        "a": "ich hie",
+        "b": "Ich hie"
+      },
+      {
+        "op": "replace",
+        "a": "geredt hab vnderwu rff",
+        "b": "gredt han vnder wurff"
+      },
+      {
+        "op": "equal",
+        "a": "der straff",
+        "b": "der Straff"
+      },
+      {
+        "op": "replace",
+        "a": "vnnd",
+        "b": "vnd"
+      },
+      {
+        "op": "equal",
+        "a": "besserung der",
+        "b": "besserung der"
+      },
+      {
+        "op": "replace",
+        "a": "ge meynen Christlichen",
+        "b": "gmein Cristenlicher"
+      },
+      {
+        "op": "equal",
+        "a": "kilchen wo die nach",
+        "b": "kilchen wo die nach"
+      },
+      {
+        "op": "replace",
+        "a": "ord enlicheit versamnot wirt vrbu rtig",
+        "b": "gme ordnung ordenlichkeitt gentzlich versamlet wil vrpu ttig"
+      },
+      {
+        "op": "equal",
+        "a": "wo ich",
+        "b": "wo Ich"
+      },
+      {
+        "op": "replace",
+        "a": "des gewisen wurd zu corrigie ren vnd",
+        "b": "bewisen wu rd dasselbig"
+      },
+      {
+        "op": "equal",
+        "a": "zu bessern",
+        "b": "zu bessern"
+      },
+      {
+        "op": "replace",
+        "a": "bin",
+        "b": "vnd Corrigieren pin"
+      },
+      {
+        "op": "equal",
+        "a": "ich willig",
+        "b": "Ich willig"
+      },
+      {
+        "op": "delete",
+        "a": "End",
+        "b": ""
+      },
+      {
+        "op": "equal",
+        "a": "der",
+        "b": "Der"
+      },
+      {
+        "op": "replace",
+        "a": "andern schlußred",
+        "b": "dritt Artigkell Bertholdus Der All ewig gott der vns durch sin gnad eroffnet hatt die warheit der Zweyer ersten Schlussreden welle vns fu ren durch sinen geist In waren verstand vnd Liecht der dritten schlussred Welche Also Luttet Cristus Ist vnser einige rc Diewil dise"
+      }
+    ],
+    "ops": 24,
+    "truncated": false
+  }
+}

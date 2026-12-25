@@ -1,40 +1,35 @@
 # Seite 132
 
-131
-S.
-ponticali, erit in Christo es hatt hett
-der gross tag 13. und seyer es inen
-B. Ul Feyner und J.
-und ain lange predig laster hören.
-Von in thon, von dem jordenn der
-verstand. Do ward er erst
-artickel vˀlesen und gehorsamlich begeren mitt
-Stattschreiber, dawegen gehandlet, und kommen
-antragen. Und mitt sorglich zornend
-sig mir zuͦ recht und anders gar nit
-in yor worden.
-gdommel, er prostier, so er mit mer worten
-so söll annemmen der von Straßburg, so well
-er wär. Ist sonders der so ward
-Aber mal er und Gossnaller mitt schrifft schanden,
-Procurator hat er geschriben und all
-den ersten minen herren geladen und
-verbotten, von einem seinen gädigen herren welten
-und herren geistlich
-khom in die namen
-vpselle.
-Jesu Christo domino
-als dann herr Bertsold, pfarre ampt
-herren von Bern von deß bans, wor
-ein lange umbschweifende und bemehrt
-wellicher longen red , er doch bekant
-hett ein ban zuͦ sin, es sig ein pfarrer
-och min pfarr weliches ich gar von dem
-verstanden hab , dann der bann iſt ann vſſe ,
-still.
-schliessung, der christlichen gemeind
-welcher nit geschehen mag on gwalt, so er
-dann anzucht ettlich mißbuch so gehalten
-sörend worden mitt dem klagenden Berner
-der kilchen, missbruch zu Urspruch etc.
-S.
+Prouincial / Er. fr. L. Crist / es hatt hütt
+den gantzen tag m. B. vil seltzner red ingen
+fürt vnd ein lange predig laßen hören /
+Nota min herr kan das iederman der
+schmützen abstand / do ward der erst
+artickel verlesen vnd vmb gotz willen begert mitt
+schrifft darwider zehandlen / vnnd kein personen
+antasten / vnnd mitt schrifft zereden
+sig niemant verbotten etc. / vnnd anders gar nit
+inzogen werden /
+Prouincial / er protestier so er nit mer wider
+si söll antwurten / die von Straßburg so well
+er witer nit handlen / da do ward
+aber mal er vmb gotz willen mitt schrifft zehandlen gebetten
+Prouincial das er für nieman disputieren vnd allein
+in siner person min herren zuͦ gfallen vnd im
+verbotten sin von minen sinen gnädigen herren weltlich
+vnd geltz geistlich etc. /
+Pfarrer
+Appenzell /
+In dinem namen herr Jesu Christ Amen
+Alß denn herr Berchtold predicant miner g.
+herrenn von Bern von deß bans wegen
+ein lange vmbschweifende red brucht
+in welicher langen red / er doch bekennt
+hett ein bann zuͦ sin / es sig ein pfarrer
+oder ein pfarr / weliches ich gern von im
+verstanden hab / denn der bann ist ein vß //
+schließung / der christenlichen gemeind /
+welicher nitt geschehen mag on gwalt / so er
+denn anzücht ettlich mißbrüch so gehalten
+siend worden mitt dem kilchen bann oder mitt
+der kilchen / mißbrüch zuͦ versprechen bin ich

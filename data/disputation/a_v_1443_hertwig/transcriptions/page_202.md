@@ -1,38 +1,30 @@
 # Seite 202
 
-anch
-nlus wytter Prinor Chorinthitn
-ka irͦ / in der kilchen sind guͦberationes /
-vo nun regierngenr sind / miess
-da"
-sine
-wüt
-regieden und der geregiert
-den Hebeern /i letsten Sprucht
-der Heilig Paulus / Sund Ingedenck /
-uwer fürgessitztn / So ir achtee / das
-und ires lebes / vollget auch erem glou //
-bemach / Sin d gchorsen uwenn Pie /
-laten und flygesattn / vnd sind Jnen
-underwürffls da si wachen für
-ech / vnnd unssen gott rehndng fün
-rch geben /
-at
-Da/
-t
-sechtoldns,
-n demn/ das Ueiste Nuetane
-nzucht / vom inlyben, gesicht man
+auch Paulus wytter / Prima Chorinthiorum
+12ͦ / In der kilchen sind gubernationes /
+Wo nun regierungen sind / muͤssen sin
+regierer und der da geregiert wuͤrdt werden / Item
+zuͦ den Hebreern / am letsten Spricht
+der Heilig Paulus / Sind ingedenck /
+uwer fuͤrgesatzten / So ir achtten / das
+end ires lebens / vollget euch irem glou //
+bennach / Sind gehorsam uwern Pre //
+laten vnnd fuͤrgesatzten / vnnd sind Jnen
+vnderwuͤrfflich / dann si wachen fuͤr
+uch / vnnd mussen gott rechnung fur
+uch geben /
+Berchtoldus /
+An dem / das Meister Niclaus
+anzucht / vom inlyben / gesicht man
 offentlich / das er bekent / das Cristus
-as einig houpt / leben vnnd kiaifft
-st / vnd wil doch nitt verhaͤche
-as Cistus, vnser houpt / le be
-und kraͤfft sye / Sunders irämpt
-das ein Julybunng / So doch drfel
-opostell / alls iedt, Cristus
-st unns ingelybet /
-ders wil
+das einig houpt / leben / vnnd krafft
+ist / und wil doch nitt verJaͤchen /
+das Cristus / unnser houpt / leben
+vnnd krafft sye / Sunders naͤmpt
+das ein inlybung / So doch dehein
+Appostell / allso redt / Cristus
+Ist unns Jngelybet / Sunders vil
 mer / wir sind Cristo ingelybet /
-n andern / der Spruch usß den
-hesiern a vten / hatt er Jm sells
-uffgelosst / nitt nach ollgeh watten
+Zum andern / den Spruch usß den
+Ephesiern am vten / hatt er im selbs
+uffgeloͤsßt / mitt nachvollgenden wortten

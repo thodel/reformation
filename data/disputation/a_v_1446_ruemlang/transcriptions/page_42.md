@@ -1,45 +1,36 @@
 # Seite 42
 
-das
-ist
-lib
-u
-41
-und weß ein sant peters und aller
-6
-Ihro stbrief um ein uff erlichter dienst durch
-pomē geept wirt so ist wz mitt bewert
-das da schrifft nachzureden panis oder
-einiger anderer apostel gottes mich ein hopen
-de kirchen gange worden und sölte den
-bishermatter der sprechen pauli 🜁 4 dn. exsy
-Cor-Vorantwurger, do Paulus von
-und aus geliehen schreiben man soll Si halten
-fir diemer thuß und schaffner das ist
-predier der gehemmissen gottes württ
-das heiliger Evangelien, darvon pat es wy
-das er geschlossen kungen, was er gna das es
-zum jen. Hapt mager mög, gebürs ipz Ihr
-der geistlichen herr, er kan si enden, das
-si krefftig sind, sant Paulus Pernisler
-bungen mit Ihns Churösli da, schienen kan
-also
-die herren, andere, da er und geben, ihro die er
-und s: buden, in erkenn gebunden die mitt glaubt
-Dann das sie Sie und kinder Grafen die die werck abrah, und
-rcꝰ
-darumb so ein orden er gestrichen das kann von Ime
-Ist ein höpt mögen genept werden)
-Bichtiger, Herr Marti Butter, Langn nicht
-bewären, das da nam eins hopt, sam
-Z
-petern und sine machkommen mög geben
-werden, sein zu dem Spruch in ersten kurz: cap. 15.
-den ich ha beym gehörten von dem kunigsaue
-und zu der selbigen de jo verstoß, so sein er
-in alle gschifft, das sone der königdt
-Bemhapt ein gdtlich zu hab, zu gehöre und mög zu geleit
-werden wen sant peter och einem oden abt
-sind nachkommen erzellt allen die ursache
-seiner usserlichen reignung und für gewachs alß
-war die Weltlitz gwalt der auch von gewisen
+vnnd alleß tuͦn Sant peters vnd aller
+Apostlen nur ein vsserlicher dienst durch
+paulum genempt wurt So ist noch nitt bewert
+das der schrifft nach zuͦ reden petrus oder
+einiger andrer Apostel gottes müg ein hopt
+der kirchen genempt werden vnnd sölte der
+bichtuatter den spruch paulj am 4 der ersten
+zuͦn Cor: verantwurten / do paulus von im
+vnnd sins gelichen schribt man soll si halten
+für diener Christi vnnd schaffner das ist /
+predier der geheimnissen gottes namlich
+deß heiligen Euangelien / darum stat es noch
+das er geschrifft zeig / was er gnem das es
+inen zuͦm hopt machen mog / Christus ist allein
+der geistlich herr / er kan si endern / das
+si krefftig sind / Sant pauls petrus leer
+bringt nit / Christus leite si dann / niemant kan
+die hertzen / endern dann er vnd gebend also Christo die er
+vnd si binden / i. erkennen gebunden die / nitt gloubt /
+Dann das sind die sind kinder Abrahe die die werck Abrahe tuͦnd /
+darumb so eruordern er ich geschrifft das er petrus von sinem
+ampt ein hopt mog genempt werden :/
+Bichtiger / Herr Martj Butzer / langt mich an
+zuͦ bewären / das der nam eins hopts / Sant
+petern vnnd sinen nachkomen mög geben
+werden / Seit zuͦ dem spruch am ersten buͦch: cap. 15.
+den ich han harin gefürt von dem künig Saul
+vnnd in den selbigen / den zuͦ verstan / so seit er
+an alle gschrifft / das Saul dem künig der
+nam ein hopt / eigentlicher hab zuͦghört vnd mog zuͦgeleit
+werden wen Sant petern oder einem oder allen
+sinen nachkomen ertzellt allein die vrsach
+siner vsserlichen regierung vnd sins gwalts alß
+wer der weltlich gwalt der ouch von gott ist

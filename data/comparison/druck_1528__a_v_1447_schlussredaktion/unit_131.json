@@ -8,7 +8,7 @@
       243
     ]
   },
-  "alignment_score": 0.2257,
+  "alignment_score": 0.2661,
   "coarse": {
     "paragraphs": {
       "a": 3,
@@ -23,53 +23,59 @@
     "similarity": 0.0
   },
   "sentences": {
-    "units": 10,
+    "units": 11,
     "matched": 5,
     "only_a": 3,
-    "only_b": 2,
-    "similarity": 0.4732,
+    "only_b": 3,
+    "similarity": 0.4353,
     "pairs": [
       {
         "op": "only_b",
         "a": null,
-        "b": "gemidert\ngelen will vff Das antwurt masser Silie\nIr thuͤnd mir hie ze kuͤrt Ich beger die\neer Christi Inn dheinen weg zeminderic\nsonders zemeren /",
+        "b": "geben will / vff Das antwurt meister Niclus\nIr thuͤnd mir hie ze kurtz Ich beger Die\neer Christi / Inn dheinen weg zemindern /",
         "similarity": 0.0
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "Dan ich mit paulo\nzun Collossensern / am/ cap: Christum er // bennen / fuͤr das obrist houpt der heilligen\nkilchen / wannser Inn allen /",
+        "b": "sonnders ze meren / Dan ich mit paulo\nzun Collossensern / am j cap: Christum er // kennen / fur das obrist houpt der heilligen\nkilchen /",
         "similarity": 0.0
       },
       {
         "op": "match",
         "a": "**Die erſt**\ner jn allen den obriſten ſtand hat. Vñ ob ich ſchon ein an=\nder houpt vnder jm bekenn/oder andre houpter vß yn=\ngefürter gſchrifft:",
-        "b": "den obristn\nstand hat / Vnd ob ich schon / ein ander heie\nvnder Im beken / oder andre hoͤupter vsß Jngefuͤrter\ngschrifft Dan uͤwere parthy /",
-        "similarity": 0.4906
+        "b": "wann er Inn allen / den obristen\nstand hat / vnd ob ich schon / ein ander heupt\nvnder Im beken / oder andre houͤpter vsß Ingefuͤrter\ngschrifft /",
+        "similarity": 0.566
       },
       {
         "op": "match",
         "a": "dann üwere parthy/als Zwingli/vff\ngeſter offentlich bekennt vnd verjehen hat/das meiſter\nFrantz vñ Berchtoldus Haller/wol mögen hiezü Bern\nfür zween Biſchoff genempt werden.",
-        "b": "allß zwungl\nvff gester offentlich bekeut vnnd verJechen hat / Das meister / fran vnd Berchtoldus haller ell\nmagen hie zuͦ Bern /",
-        "similarity": 0.4255
+        "b": "Dan uͤwere parthy / allß zwingly\nvff gester offentlich bekent vnnd ver Jechen hat / Das meister frantz vnd Berchtoldus haller /",
+        "similarity": 0.4681
       },
       {
         "op": "match",
         "a": "Diewyl nun Chri\nſtus ouch ein houpt genempt/wirt darumb ſin eer nit ge\nmindert/ob ſchon meiſter Frantz vnd Berchtoldus/Bi=\nſchoff heyſſen.",
-        "b": "fur zwen Bischoff genempt\nwerden / Diewyl nun Christus / ouch\nein houpt genempt wirt / Wid dorunb\nsen ber / nit geedart / ob schon meiser franz lid\nBercholdis Bischoff heissen /",
-        "similarity": 0.3922
+        "b": "woll\nmogen hie zuͦ Bernn / fur zwen Bischoff genempt\nwerden / Diewyl nun Christus / ouch\nein houpt genempt wirt / wird dorumb\nsin eer /",
+        "similarity": 0.3913
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "nit geendert min gemindert / ob schon meister frantz vnd\nBerchtoldus / Bischoff heissen / Allso mein\nich ouch der houptern halb / nach minem\nverstand sye es ouch allso /",
+        "similarity": 0.0
       },
       {
         "op": "match",
         "a": "Alſo mein ich ouch der houptern halb/nach\nminem verſtand ſye es ouch alſo. **Berchtoldus.**\n[E]S iſt nun ſo offt geſagt/das ein houpt der Kil=\nchen ſin/ſye ſy läbendig vnd heyl machen.",
-        "b": "das mein\nich ouch der houpternhall / nach minem\nverstend sye es ouch allso\nBerchtoldus\nist nun so offt gesagt / Das ein heupt der\nkilchen sin /",
-        "similarity": 0.6333
+        "b": "Berchtoldus\nEs ist nun so offt gesagt / Das ein houpt der\nkilchen sin / sie sy lebendig vnd heill machen / so\nDas nun Christus allein vermag vnnd keindoch\nkein Creatur /",
+        "similarity": 0.4375
       },
       {
         "op": "match",
         "a": "So dz\nnun Chriſtus allein vermag vnd kein creatur/ vnd doch vnſer gegenteyl alles verſücht/das ſy näbend\nChriſto ein ander houpt der Kilchen gebend/vnd wellen\ndoch geſchenn ſin/als die ſo die eer Gottes ouch ſüchend.",
-        "b": "sie sylbenig vnd heail machen / so\nDas nun Christus allein vermag vnnd keden\nkein Creatur / vnd Doch vnser gecen theil\nalles versuͤcht / Das sy mebend Christ / ein",
-        "similarity": 0.4242
+        "b": "vnd Doch vnser gegen theill\nalles versuͦcht / Das sy nebend Christo / ein",
+        "similarity": 0.3137
       },
       {
         "op": "only_a",
@@ -92,26 +98,26 @@
     ]
   },
   "fine": {
-    "similarity": 0.3636,
+    "similarity": 0.4198,
     "words": {
       "a": 243,
-      "b": 175
+      "b": 181
     },
     "segments": [
       {
         "op": "insert",
         "a": "",
-        "b": "gemidert gelen will vff Das antwurt masser Silie Ir thu nd mir hie ze ku rt Ich beger"
+        "b": "geben will vff Das antwurt meister Niclus Ir thu nd mir hie ze kurtz Ich beger"
       },
       {
         "op": "equal",
         "a": "Die",
-        "b": "die"
+        "b": "Die"
       },
       {
         "op": "replace",
         "a": "erſt",
-        "b": "eer Christi Inn dheinen weg zeminderic sonders zemeren Dan ich mit paulo zun Collossensern am cap Christum"
+        "b": "eer Christi Inn dheinen weg zemindern sonnders ze meren Dan ich mit paulo zun Collossensern am j cap Christum"
       },
       {
         "op": "equal",
@@ -121,27 +127,27 @@
       {
         "op": "replace",
         "a": "jn",
-        "b": "bennen fu r das obrist houpt der heilligen kilchen wannser Inn"
+        "b": "kennen fur das obrist houpt der heilligen kilchen wann er Inn"
       },
       {
         "op": "equal",
-        "a": "allen den",
-        "b": "allen den"
+        "a": "allen den obriſten ſtand hat",
+        "b": "allen den obristen stand hat"
       },
       {
         "op": "replace",
-        "a": "obriſten",
-        "b": "obristn"
+        "a": "Vñ",
+        "b": "vnd"
       },
       {
         "op": "equal",
-        "a": "ſtand hat Vñ ob ich ſchon ein",
-        "b": "stand hat Vnd ob ich schon ein"
+        "a": "ob ich ſchon ein",
+        "b": "ob ich schon ein"
       },
       {
         "op": "replace",
         "a": "an der houpt",
-        "b": "ander heie"
+        "b": "ander heupt"
       },
       {
         "op": "equal",
@@ -161,7 +167,7 @@
       {
         "op": "replace",
         "a": "houpter vß yn gefürter",
-        "b": "ho upter vsß Jngefu rter"
+        "b": "hou pter vsß Ingefu rter"
       },
       {
         "op": "equal",
@@ -181,7 +187,7 @@
       {
         "op": "replace",
         "a": "als Zwingli",
-        "b": "allß zwungl"
+        "b": "allß zwingly"
       },
       {
         "op": "equal",
@@ -191,32 +197,32 @@
       {
         "op": "replace",
         "a": "bekennt vnd verjehen",
-        "b": "bekeut vnnd verJechen"
+        "b": "bekent vnnd ver Jechen"
       },
       {
         "op": "equal",
-        "a": "hat das meiſter",
-        "b": "hat Das meister"
+        "a": "hat das meiſter Frantz vñ Berchtoldus Haller",
+        "b": "hat Das meister frantz vnd Berchtoldus haller"
       },
       {
         "op": "replace",
-        "a": "Frantz",
-        "b": "fran"
+        "a": "wol",
+        "b": "woll"
       },
       {
         "op": "equal",
-        "a": "vñ Berchtoldus Haller",
-        "b": "vnd Berchtoldus haller"
+        "a": "mögen",
+        "b": "mogen"
       },
       {
         "op": "replace",
-        "a": "wol mögen hiezü",
-        "b": "ell magen hie zu"
+        "a": "hiezü Bern",
+        "b": "hie zu Bernn"
       },
       {
         "op": "equal",
-        "a": "Bern für",
-        "b": "Bern fur"
+        "a": "für",
+        "b": "fur"
       },
       {
         "op": "replace",
@@ -240,53 +246,33 @@
       },
       {
         "op": "replace",
-        "a": "darumb ſin eer",
-        "b": "Wid dorunb sen ber"
+        "a": "darumb",
+        "b": "wird dorumb"
       },
       {
         "op": "equal",
-        "a": "nit",
-        "b": "nit"
+        "a": "ſin eer nit",
+        "b": "sin eer nit"
       },
       {
         "op": "replace",
         "a": "ge mindert",
-        "b": "geedart"
+        "b": "geendert min gemindert"
       },
       {
         "op": "equal",
-        "a": "ob ſchon",
-        "b": "ob schon"
+        "a": "ob ſchon meiſter Frantz vnd Berchtoldus",
+        "b": "ob schon meister frantz vnd Berchtoldus"
       },
       {
         "op": "replace",
-        "a": "meiſter Frantz vnd Berchtoldus Bi ſchoff heyſſen Alſo",
-        "b": "meiser franz lid Bercholdis Bischoff heissen das"
+        "a": "Bi ſchoff heyſſen Alſo",
+        "b": "Bischoff heissen Allso"
       },
       {
         "op": "equal",
-        "a": "mein ich ouch der",
-        "b": "mein ich ouch der"
-      },
-      {
-        "op": "replace",
-        "a": "houptern halb",
-        "b": "houpternhall"
-      },
-      {
-        "op": "equal",
-        "a": "nach minem",
-        "b": "nach minem"
-      },
-      {
-        "op": "replace",
-        "a": "verſtand",
-        "b": "verstend"
-      },
-      {
-        "op": "equal",
-        "a": "ſye es ouch",
-        "b": "sye es ouch"
+        "a": "mein ich ouch der houptern halb nach minem verſtand ſye es ouch",
+        "b": "mein ich ouch der houptern halb nach minem verstand sye es ouch"
       },
       {
         "op": "replace",
@@ -299,24 +285,14 @@
         "b": "Berchtoldus"
       },
       {
-        "op": "delete",
-        "a": "E S",
-        "b": ""
-      },
-      {
-        "op": "equal",
-        "a": "iſt nun ſo offt geſagt das ein",
-        "b": "ist nun so offt gesagt Das ein"
-      },
-      {
         "op": "replace",
-        "a": "houpt",
-        "b": "heupt"
+        "a": "E S",
+        "b": "Es"
       },
       {
         "op": "equal",
-        "a": "der",
-        "b": "der"
+        "a": "iſt nun ſo offt geſagt das ein houpt der",
+        "b": "ist nun so offt gesagt Das ein houpt der"
       },
       {
         "op": "replace",
@@ -330,8 +306,18 @@
       },
       {
         "op": "replace",
-        "a": "ſye ſy läbendig",
-        "b": "sie sylbenig"
+        "a": "ſye",
+        "b": "sie"
+      },
+      {
+        "op": "equal",
+        "a": "ſy",
+        "b": "sy"
+      },
+      {
+        "op": "replace",
+        "a": "läbendig",
+        "b": "lebendig"
       },
       {
         "op": "equal",
@@ -341,7 +327,7 @@
       {
         "op": "replace",
         "a": "heyl",
-        "b": "heail"
+        "b": "heill"
       },
       {
         "op": "equal",
@@ -361,7 +347,7 @@
       {
         "op": "replace",
         "a": "vnd",
-        "b": "vnnd keden"
+        "b": "vnnd keindoch"
       },
       {
         "op": "equal",
@@ -371,7 +357,7 @@
       {
         "op": "replace",
         "a": "gegenteyl",
-        "b": "gecen theil"
+        "b": "gegen theill"
       },
       {
         "op": "equal",
@@ -390,13 +376,13 @@
       },
       {
         "op": "replace",
-        "a": "näbend Chriſto",
-        "b": "mebend Christ"
+        "a": "näbend",
+        "b": "nebend"
       },
       {
         "op": "equal",
-        "a": "ein",
-        "b": "ein"
+        "a": "Chriſto ein",
+        "b": "Christo ein"
       },
       {
         "op": "delete",
@@ -404,7 +390,7 @@
         "b": ""
       }
     ],
-    "ops": 31,
+    "ops": 29,
     "truncated": false
   }
 }

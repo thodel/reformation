@@ -1,49 +1,37 @@
 # Seite 95
 
-S.
-Gruͤss halb aber. Beken ich, es ist
-gerns uff erdenen glät
-Ihre
-wir, das alle stiess uff den gantz erschinen
-das syen kramen, das si mit
-das
-einen höchern
-woll, das ich inen mygen, ob wert
-in künden, ir wirt gebüren, aber
-herr vergib es vor schulden , wo
-im und da ouch ierde, das ich von
-geirlich nach den, da ich ein war der
-werde.
-gantz in eigner geden und laßn̄, als
-er ouch an eigenen urteil und
-verstand deß gottlich wern lieben
-Hans
-seinen
-15. tag 89.
-wen ich noch
-lagenghafft , alß sich
-erken hätt was
-one red wäre , darumb hatt es die
-xstalt , um jeder heiße müßen fürließen
-15.
-mitt pouulo weibel , wieder
-glouben lieben. So aber ouch Christ,
-geist hatt und das ander je mag
-der holtzbergaltt mitt sinem urteil,
-minder begeben, denen zu kommen.
-erkantnus der warheit und wirtzeit
-aber doch die sach aller Christen vff diesem
-da mal, da unser erkenn ist, stark
-werk ist. 1. Gortz, 1. das ist im Hauptstück
-Das
-gloubens, nämlich das der almechtig
-S.
-dann Christum Jesu gefälliger vertrauwer
-wiel si ewer klett, inn und vorg, man
-nitt irren. So näbtt aber wirth sinem
-vilen stücken auch oder der göttlichen
-gestiffter an rech personen megen (wie
-actum est,
-der drig ain holtzgelerter, den stritsch
-gmuͤt ist, siß nitt beruͤr, daran aller
-örer der beliben. Atque idem
+Deß irrens halb aber / beken ich es ist
+kein gmeind vff erden wenn glich müglich
+wär / das alle christen vff dem gantzen erd
+boden zämen kament das si nitt nitt in
+vilen dingen irren mögen / es wirt ie
+ir keiner sin / im wirt gebüren zebetten
+herr vergib vns vnser schuld / wo
+nun sünd / da ouch irrtumb / Darumb ich vor
+gefürt hab nach der ler pauli wie der
+gerecht in sin eigen glouben lept / Also
+muͦß er ouch sin eigen vrteil vnd
+verstand deß göttlichen worts haben / wie
+künt ich sagen ich gloub minem herr D.
+wenn ich noch nitt erkent hätte was
+sine red wäre / darumb hatt es die
+gestalt / ein ieder christ muͦß für sich
+selbs mitt paulo wüssen / wemm er
+gloubt häb / So aber ein christ me
+geist hatt wenn der ander so mag
+der hoch höcher begabt mitt sinem vrteil / dem
+minder begabten dienen zuͦ kommen in
+erkantnuß der warheit / vnd wirt sich
+aber doch die sach aller christen vff disem
+jamertal / da vnser erkantnuß stuck
+werck ist . 1. Cor. 13. das si im hoptstück
+deß gloubens nämlich das der almechtig
+durch Jesum christi christum ir gnädiger vatter sin
+wil / si ewencklich from vnd selig machen
+nitt irren / Do näbett aber werden si in
+vilen stücken ouch ortern der göttlichen
+geschrifften an rechten verstand sin mögen (wie
+ich dann acht) das ouch min herr D
+der doch ein hochgelerer der schrifft
+brümbt ist / sich nitt berümb / das er aller
+örter der biblien / natürlichen rechten

@@ -1,27 +1,26 @@
 # Seite 199
 
-vnser licbtr pfarrer vnd bridtr vn an
-zell erkent / Das Christus der her sin getd
-sie / ouch aller wellt behallter sye / Dam
-so vene vnnd solichs vsß rechtem waren
-gemben geredt / So wirt der pfarrer ken
-houpt / keinem behallter / keinem liecht / kein/
-annderm vater / noch vertroͤster niemer mer
-nachfragen //
-Dan welcher zuͦ dem
-runeken ster memer /
-mer / Johannis iiij cap: nach keinen an//
-Derm heill / nach keinem andern liecht / nch
-keinem andern hrost / Daby ich woll
-vermercken mag / Das by Im aller Crerth/
-trost / stanod sud / Sa In siͤnien dorumb ab
-ich got lob vnnd Danck //
-n su
+vnser lieber pfarrer vnnd bruͦder von Apen //
+zell erkent / Das Christus Der her sin gott behallter
+sie / ouch aller wellt behallter sye / Dann
+so verr vnnd soͤllichs vsß rechtem warem
+glouben geredt / So wurt Der pfarrer keinem
+houpt / keinem behallter / keinem liecht / keinem
+annderm vater / noch vertroͤster niemer mer /
+nachfragen / Dan welcher zuͦ Dem
+brunnen kumpt, Den Durstet niemer //
+mer / Johannis iiij cap. nach keinem an //
+Derm heill / nach keinem andern liecht / nach
+keinem andern trost / Daby ich woll
+vermercken mag / Das by Im aller Creaturen
+trost / schnoͤd sind / Ja In summa Dorumb sag
+ich got lob, vnnd Danck. /
+Am [...] Eindlifften tag Jenners /
 Pfarrer
-Ier Srm susun en hir wit man
-pomen Christen alsß ich has master
-Olrich zwingkly gefragt / mit sinem Bi //
-spell vnnd exempell / des vensters halb von/
-Den zwgen luchtern / So hant er geantnut
-Er hab das nit angezagen / Das er dans
-vff Das goͤttlich wirt grunden / welle¬
+In Dinem Namen herr Jesu Christe Amen /
+Fromen Christen allß ich hab meister
+Vͦlrich Zwingkly gefragt / mit sinem Bi //
+spell vnnd exempell / Des vensters halb von
+Den zweyen liechtern / So hatt er geantwurt
+Er hab Das nit angezogen / Das er Daruß
+vff Das goͤttlich wort grunden / welle. /

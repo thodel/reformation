@@ -1,45 +1,32 @@
 # Seite 173
 
-5
-unnd Jr heiland sye
+vnnd Ir heiland sye
 Pfarrer
-Eo den Hen
-Pehell In /
-gefürt hatt / wie die zwölffbotten /
-ritt syen liechtter der wellt wäsenlich
-das eraben haͤtte es desß utt bedoͤrffen / de
-Ingefuͤrt anemand dar widder ist
-er
-hatt / des / das / abergeredt Ist word
-wie de
-sin
-herl Berchtolld / Ichosagt
-ristus, Syer allei das wäsenlich
-biecht / vnn die wölff Botten
-nitt, glouͦbt Jedermen, Aber
-das Eyempell /8
-zli
-zwli /
-dir
-Meister
-geredt hatt / von den
-liecht geben / won der Semen/ dur
-das feister / erken Ich eigenlich wol//
-das an alles mittell / dars dar
-war lrocht Ist / und er amfat
-es liechttes / Aber der schen
-en dda durchtrugt das venster /
-Acht Ich / er laͤsß es ourch ein lelt
-Allso auch / zuͦ st nufun
-miner Schlusßhred / Erken ich gott
-6
-den
-Herrnd Jesi Cristen / mun
+zwo
+Alls dann Herr Berchtold In //
+gefuͤrt hatt / wie die zwoͤlffbotten /
+nitt syen Liechtter der wellt / waͤsenlich
+haͤtte es desß nutt bedoͤrffen / dann
+niemannd darwider Ist gesin /
+das er aber das er aber darneben Ingefuͤrt hatt / das geredt Ist worden / S
+wie dann Herr Berchtolld / Ich sagt
+Cristus Sye allein das waͤsenlich
+liecht / vnnd die zwoͤlff Botten
+nitt / gloubt Jedermann / Aber
+das Exempell vnnd Bispill / So Meister
+Uͦlrich zwingli geredt hatt / von dem
+liecht Im mir geben / von der Sunnen / durch
+das fenster / erken Ich eigenlich wol /
+das an alles mittell / das das
+war liecht Ist / vnd der anfang
+des liechttes / Aber der schyn
+der da durchtringt das venster /
+Acht hoff Ich / er lasß es ouch ein liecht
+sin / Allso ouch / zuͦ mitt Infurung
+miner Schlusßred / Erken Ich gott
+den Herrn Jesum Cristum / min
 behaltter / vnnd aller wellt / Ein
-soupt zuͦsin / Aber / das nitt sye/
-ein vero dwtt haut nach gelassen
-von siwen goͤttlich wortt /
-werd wider ich da nieman
-darnebe
-8 vnnd
-Bispill /
+houpt zuͦ sin / Aber / das nitt sye /
+ein verordnott houpt nachgelassen
+von sinem goͤttlichen wortt /
+werd wider mich / da niemann

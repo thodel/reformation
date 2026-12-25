@@ -1,28 +1,28 @@
 # Seite 17
 
-wir Churfürst ist ein Hempt Rüer kilchen, und Ee Ihre
-eins auss heiland, Als nun der man ist ein
-fürst unnd furer, ein gepietter, E. Regierer
-und Schirmer gwer hussfremen und allen
-hatt alle gütter mit ira gmein, duldet ech
-in allen Schwachheit, Als die blöder
-geschryfft, Also ist khrecht ein Lünst, vnnd
-jurer, vnnd gepietter, Esare 33. Ezehiel
-7. Ein Regiener unnd Schirmer Smer
-gespens, der kilchen vnnd also allen Se In Im
-verhoffenn, vnnd mag mag e. Mittlich
-han, mit vnns ihn aller unnser Schwacheitt,
-Hebre: 4. Dann diewil gott zu einigen
-Som Ein vnns dargestreckt, Wie wär
-möglich das er vnns mielle ding, mit
-Im geben hätte, Rom .8.o vnnd wie das
-heil des Lips, statt an verwaltung des
-haupts, als auch dz heil und Lotz allen
-gleubigen statt In Chrein Dann Er Ist ein
-Heiland sich Aibs, vnnd wie die glider
-krofftbes sich, vnnd nit verwegend, In
-verwaltung des heups, Als ich die
-glider ihr das fls Chur, dankilchen ver-
-megen mit an Chro, dann wie das rebscheff
-kein fuhr weitt wo es dem winstek im
-Ingelibett klipi, Also vth wir so mi
+wie Chrs Ist ein Houpt Siner kilchen / vnnd Er Ist
+sins Lips heiland / Als nu der man Ist ein
+fürst / vnnd fürer / ein gepietter / Ein Regierer /
+vnnd Schirmer Siner Hußfrouwen vnd alle
+hatt alle gütter mit Ira gmein / Duldet ouch
+Si In aller Schwachheit / Als die blödere
+geschöpff / Also Ist Chrs ein fürst / vnnd
+fürer / vnnd gepietter / Esaie 33o. Ezehiel
+37o. Ein Regierer vnnd Schirmer Siner
+gespons / der kilchen / vnnd also allen so In Im
+verhoffenn / vnnd mag mag Ein Mittlich
+han / mit vnns In aller vnnser Schwacheitt /
+Hebre: 4o. Dann diewil gott Sin einigen
+Sun für vnns dargestreckt / Wie wär
+möglich / Das Er vnns nit alle ding / mit
+Im geben hätte / Rom. 8o. vnnd wie das
+Heil des Lips / statt In verwaltung des
+Houpts / Also ouch dz heil vnnd Läben aller
+glöubigen statt In Chro. Dann Er Ist ein
+heiland sins Libs / vnnd wie die glider
+krafftlos sind / vnnd nit vermogend / An
+verwaltung dies houpts / Als ouch die
+glider Chri dies Libs Chri / der kilchen ver
+mogen nit an Chro. / Dann wie das rebschoß
+kein frucht treitt wo es dem winstok nit
+Ingelibett blipt / Also ouch wir so nit

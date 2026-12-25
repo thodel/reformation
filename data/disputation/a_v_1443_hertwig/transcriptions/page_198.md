@@ -1,42 +1,35 @@
 # Seite 198
 
-6
-unnd
+licher kilchen / lan Ich nach / fuͤrnaͤmlich /
+Cristo Jesu / Alls dem obristen houpt /
+Ingelybet der kilchen / das Ist allen Crist //
+gloubigen moͤntschen / Ich mein aber / die
+Schrifft geb zuͦ / das durch sin ordnung /
+vnnd gheiss sines gottsworts vnn siner
+Zwoͤlffbotten andre obren / Prelaten / regenten
+vnnd
 houpter
-licher kilichen / lan Ich nrach furrenlich/
-risto Jesu / alls dem obristen houͦpt
-Ingelybet der kilchen, das ist aller Crist/
-gloubigen maͤrtschen sIch vnein aber / die
-chrifft geb zu / das durch sin ordnung /
-unnd geheiss sines gottsworts vn
-met
-Powelaten /
-zwölffbotte ndre obrei/cregen
-te
-In der kilchen ouch soͤllen sin / dan
-da / dehei gehauck wil haben / in vmb
-des / worttehei pt / alls glych eng
-wie
-Fr / das aii der / houpt Prelaten /
-unnd obern / Alls da Spricht der Heilis
-wpostell Pauls zu de Römgen
-An
-den / was vei gett ist / das Ist
-geordnett / Nun Jst die helig
-stanlich kilch, auch von Cristo Jise
-ensernherrn daren muͤssouch ein
-or oudg darinn sin , wir fude
-durch den Prapheten Job annpden
-n der versalndg in der kilch
-der Hell / das ist alle vnordnng / Aber
-der kilchen tesu cristi / acht Ich nitt
-das si vnvolkommer sye / dan die
-nagog der fuden / die hatt gehapt /
-Hoipter / obrer / ichtter, detronamp
-ann gen, und an gpein / was
-da Jst gesin fuͤnster unnd / Jrrig
-in /
-das man daselbs / hatt muͤssen zu
-einem ertscheid komen alls für die obren /
-Allso mein ich ouch sye by vnser
-istenlichen kilch / billich/
+In der kilchen ouch soͤllen sin / dann Ich
+da / dehein gezanck wil haben / Im vmb
+des worttes houpt / alls glych eins
+fur wie das ander / houpt / Prelaten /
+vnnd obern / Alls da Spricht der heilig
+Appostell Paulus / zuͦ den Roͤmern
+am 13 den / was von gott Ist / das Ist
+geordnett / Nun Ist die heilig Cri//
+stanlich kilch / ouch von Cristo Jesu /
+vnserm herrnn / darum muͦsß ouch ein
+Ordnung dar Inn sin / wir finden
+durch den Propheten Job am x den /
+In der versamnung / In der kilchen
+der hell / das Ist alle vnordnung / Aber
+In der kilchen Jesu cristi / acht Ich nitt
+das si vnuolkommer sye / dann die Si//
+nagog der Juden / die hatt gehapt /
+houͤpter / obrer / Richtter / Detronomi
+am xvij / vnnd am xxviij / was
+da Ist gesin finster vnnd Irrig /
+das man daselbs hin hatt muͤssen zuͦ//
+einem entscheid komen / alls fuͤr die obren /
+Allso mein Ich ouch sye by vnnser
+Cristanlichen kilchen / billich /

@@ -1,46 +1,31 @@
 # Seite 380
 
-w
-Dit
-D
-ew
-ebed
-r
-wit
-thucg
-ores
-wear
-1b
-die viend schlußred
-on / den kunngels geiten able / Den onanfelo br //
-Zum
-schluset Jnn Imbevelchnus / des glaubens /
-anndern / frucht / oder wercki des globens ouch
-zum denen mitt anhangenden zeichen diser din //
-gen zu eine bestuͤtigung habenn wir Iun der
-gesthngten der xi° am xij cap: da der huͤter
-Paulum vnnd darnabam fraget / Ir hern was
-ist not das ich thu vff das ich salig werd / haben
+Die vierd schlußred
+ben / Dem Euangelio / glouben aber Dem euangelio be //
+schluͤßt Inn Im beuelchnus / des gloubens / Zum
+anndern / frucht / oder werck des gloubens ouch
+zum dritten / mitt anhangenden zeichen diser din //
+gen zuͦ einer bestaͤttigung / habenn wir Inn / der
+geschichten / der xijb: am xvj cap: da der huͤter
+Paulum vnnd Barnabam / fraget / Ir hern was
+ist not das ich thuͤ / vff das ich saͤlig werd / haben
 sy Im geantwurt / gloub Inn dem hern / Jesum
-sowurst dusalig vnnd din huͤßsgesud vber sol //
-lichs ist er gethoͤnffett worden / Derglichen Marti //
-am lesten cap: Der da gloubt vnnd tonfft wirtt /
-vsß welchen Ich schlussen will
-wirt saͤlig /
-Das glouben Inn In / Johanns am vj cap: verfacht
-(wie ob angezaigt /) Inn der ertheihlung der
-Demnach wundertt
-leer / des evangelij
-min her vnnd brinder / Das ich die wortt ver //
+so wirst du saͤlig / vnnd din hußgesind , vber soͤl //
+lichs ist er gethoͤuffett / worden / Derglichen Marci //
+am lesten cap: Der da gloubt vnnd toufft wirtt /
+wirt saͤlig / vsß woͤlchem Ich schluͤssen will
+Das glouben Inn In / Johannus am vj cap: verfacht
+( wie ob angezoͤigt / ) Inn der ertheillung der
+leer / des euangelij Demnach wundertt
+min her vnnd bruͦder / Das ich die wortt ver //
 stand vom lyblichen essen / vrsachet mich zuͦ //
-soͤllichen die angezeͤigten / vsgetruckten wort / mit
-verstand vnnd erklaͤrung / der gelerten / In der gab
-der wessagung der rienischen vnnd oradenschen /
-kilchen mit wellchen ich nitt suͤnders / lut miner
-herren mandr probieren / fuͤruin / Der glichenn /
-abluh Christum geisen gebe ir de vanis leten / nt
-mitt gsuͤndem verstand weyß ich Jetzmal dar//
-Das aber meister vlrich
-wider zefechten /
-Ingefuͤrt hatt / ein argument / Das heill wuͤrde an
-vserlichen dingen stan / vnd nitt an der gnad
+soͤllichem die angezoͤigten / vßgetruckten wortt / mit
+verstand vnnd erklaͤrung / der gelerten / In der gab /
+der wyßsagung / der orientischen / vnnd occidentischen /
+kilchen mitt wellchen / ich nitt suͦnders / lutt miner
+herren Mandat ze probieren / furnim / Der glichenn /
+liblich Christum geessen / gebe nit das ewig lebenn /
+mitt gsundem verstand / weyß ich Jetzmall nit dar //
+wider zefechten / Das aber meister Vͦlrich
+Ingefuͤrt hatt / ein argument / Das heill wurde an
+vsserlichen dingen stan / vnd nitt an der gnad

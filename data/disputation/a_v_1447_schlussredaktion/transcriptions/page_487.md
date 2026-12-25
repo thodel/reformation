@@ -1,30 +1,28 @@
 # Seite 487
 
-med wil ich solnche awrart sumone nnch
-haben /
-Alles das so Christus Je gethan
-so es vns fruchtbar sin soll vnnd nutzligh von
-Ins In glouben / vnd geist verstanden vnnd ange
-Damit aber das
-nomen werden soll
-vsrrch nie degefundert Als astrnd die it
-min lye / vnd trinckend / Das ist min blint sunst
-hene Christus Das brott Inn diehennd ge //
-nomen / vnnd danck gesagt vnnd gesprechenn /
-nemend vnnd essend / Das thuͦn nun zegedencken
-vnnd herte / Das wortt / das ist min lyy nach //
-Doͤrffen Derglichen / zum kelch / heite er dans
-gesagt vnnd Inen geben / sprechend/ trinkrnd all
-Daruß so offt Ir sollichs werdent kruceen / S.
-thunds In miner gedechnins / vnnd bedoͤnfftent
-Die wort / Das ist min bluͦt / nit daby stan
-Dan der andern worten / gedechtuns zehalltenn /
-vnd danckborket daby erzeigen gnuͦg wert //
-dann Je Inn / den worten Christi Ist nit
-Ia vnnd nein sonders Ja Ja vnnd nei nein /
-i Exi zun Charinthern / am cap: ly welchen
-allan ein Jepllicher Christgetuliger verstan sol //
-wort / glauben / vrd vserlichs zuͦ smen gise
-Das wir den kelch / Dami vns Das llu
-Doristi gerachen / Damkar sin salen / unnd sin
-tas verlunden / vnn den andern pimktein / so cs
+red / Will ich soͤlliche antwurt sumarie gegeben /
+haben / Alles das so Christus Je gethan
+so es vns fruchtbar sin soll / vnnd nutzlich von
+vns Im glouben / vnd geist verstanden vnnd ange /
+nomen werden soll / Damit aber das
+vsserlich nitt abgesundert / Als essend das ist
+min lyb / vnd trinckend / Das ist min bluͦtt / sunst
+hette Christus das brott / Inn die hennd ge //
+nomen / vnnd danck gesagt vnnd gesprochenn /
+nemend / vnnd essend / Das thuͦnd min zegedencken /
+vnnd hette / Das wortt / das ist min lyb nitt be //
+doͤrffen / Derglichen / zum kelch / hette er danck
+gesagt / vnnd Inen geben / sprechende / trinckend all
+daruß so offt Ir soͤllichs werdent trincken / So
+thuͦnds In miner gedechtnus / vnnd bedoͤrfftent
+die wort / Das ist min bluͦt / nit daby stan
+dan der anndern worten / gedechtnus zehalltenn /
+vnd danckbarkeit daby erzoͤigen gnuͦg were /
+dann Je Inn / den worten Christi / Ist nitt
+Ja vnnd nein / sonnders / Ja Ja / vnnd nein nein /
+ij Ep: zun Chorinthern / am j cap: by welchem
+allein ein Jegklicher Christgloͤubiger verstan soll /
+wortt / glouben / vnnd vsserlichs zuͦ samen gesetzt
+Das wir den kelch / Damit vns das bluͦt
+Christi gereichet / danckbar sin soͤllen / vnnd sinen
+tod / verkunden / von dem anndern punckten / so es /

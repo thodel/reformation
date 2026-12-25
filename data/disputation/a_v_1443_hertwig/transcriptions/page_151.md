@@ -1,35 +1,33 @@
 # Seite 151
 
-iuu lyb nmit allen zusche der
-kilchn
-s wittenber unnd dero
-von zuͤrich /
-Sunders vil midren
-mer / wo aber das vortruen uff
-den einigen heiland Jesuͤn
-gesatzt würd / da hatt man / das ewig
-ben / Johaniss to / vnnd mogen solche
-zweynng entlich nitt schaden / das
-vertruͤwen uff gott wöͤlches der er /
-woltten leben Ist / würdt frtharen /
-unnd durch gottes geist noch vol /
-komme werd vn dehein end nie ///
-mor mer nanen, wider sallichs
-das die schrifftlich warheyt Ist
-litt de worts / wär an much
-gloubt der hatt das eweig lebe
-att der Sromattaaber ewr alle
-uifft Ein Jnred gethan /Es sye
-nit genog das einer gloube / das
-Cristus erlöset habe / i
-muͤsse darby ouch glouben alles
-das , das die gomen Cristämlich
+min lyb mit allein zwuschen der
+kilchen zuͦ Wittenberg vnnd dero
+von Zuͤrich / Suͤnders vil annderen
+mer / Wo aber das vertruwen uff
+den einigen heiland Jesum
+gesatzt wuͤrd / Da hatt man / das ewig
+leben / Johannis 6 to / vnnd mogen solche
+zweyung entlich nitt schaden / Das
+vertruwen uff gott / woͤlches der er //
+woͤltten leben Ist / wuͤrdt fuͤrtfaren /
+vnnd durch gottes geist noch vol //
+kommen werden / vnn dehein end nie //
+mer mer naͤmen / wider sollichs
+das die schrifftlich warheyt Ist /
+luͤtt des worts / waͤr an mich
+gloubt der hatt das ewig leben /
+hatt der Prouincial aber an alle
+Schrifft Ein Jnred gethan / Es sye
+nit genuͦg das einer gloube / das
+Jnn Cristus erloͤset habe / Er
+muͦsse darby ouch glouben alles
+das / Das die gemein Cristanlich
 kilch / die er doch verstatt / alle ge //
-truͤffken vnnder enen vil verwerfft
-ner sind / die dchrinen glouben
-nii erschnackit haben gegloubet
-haͤtt un hangenomen / veneindt
-das zuͦbewdren / das wir selbs
-beklneettliche kaͤtzer verdampt
-die solliͤchs gluubt halten /
-Darzu sagen wir nein wer
+touͤfften vnnder denen vil verworff //
+ner sind / die deheinen glouben
+nie erschmacket haben gegloubet
+haͤtt vnn angenomen / Vermeindt
+das zuͦbewaͤren / das wir selbs
+bekennen ettliche kaͤtzer verdampt
+sin / die sollichs glouͤbt haben /
+Darzuͦ sagen wir nein / waͤr

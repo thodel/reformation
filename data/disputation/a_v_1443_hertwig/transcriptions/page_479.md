@@ -1,40 +1,37 @@
 # Seite 479
 
-o lassen sich nitt veletzn / dis worte
-zin gedaͤchtnuss nin / dan so wir
-glychrch beduͤttdt ,/ oder Ist ein figir / meinen /
-wir doch nuuͤtzit aders danct / we //
-der das eseinwidergedaͤcht sss sye /
-undwolle vnsi wort / beitte
-oder figeer siin uͤtzt wytterus till /
-ge / dten das wert Cristi / thuͤnd
-er mind zagden be vermag / zu
-der, hatt sich
-brosus / des worts
-bedutten geuͦbt, Dessglich Ihuo /
-nnns Ddes wert zepresentardi /
-ertllianich Nigura giste di Wol //
-lichs wir doch alles valle las
-en
-on allein anzoige / das wir we //
-der niiwe meingen nch muͤge wort
-uff ban vringen s letsten
-haben ouch die Appstell / Actern
-0 / den bruch des nacht mals nitt
-anderst gehaltte weder wir anhzoͤigen /
-Ja alllso statt / Si Hauptten aber
-gentzlich an / der ler der appostill
-Eder gennnd / vn der braͤcheng
-des brotts ord den gebett / hie
-ichn wir die efaltikeyt des be //
-schribas anch, dasas nitt
-nämpt das usstrylen des lybs
-und blitts
-risti, S der das
-braͤchen des brotts/ und Jst alle/
-esis / vbi e durbas gpailug / altern
-ooinlatmre abfimet / Dis
-oigen wir an sffinr die grund / und
-traͤng der Schiifft / die uns zuͦ
-dem verstand zwinngn haben
-dan wir euchrinn ird wort / goͤttes
+So lassen sich nitt verletzen / das wort
+zuͦ gedaͤchtnisß min / dann so wir
+glych reden beduttet / oder Ist ein figur / meinen
+wir doch nuͤtzit anders damit / We //
+der das es ein widergedaͤchtnusß sye /
+vnnd wollen vnser wort / bedutten
+oder figur sin / nutzit wytter usßtill //
+gen / dann das wort Cristi / thuͦnd
+es minen zuͦgedenken vermag / zuͦ
+dem / hatt sich Ambrosius / des worts
+bedutten geuͤbt / Desßglichen Ihero //
+nimus / des wort representandi /
+Tertillianus figura existendi / Wol //
+lichs wir doch alles vallen lassen
+vnd allein anzoͤigen / das wir we //
+der nuwe meinung noch nuwe wort
+uff bann bringen / Zum letsten
+haben ouch die Appostell / Actorum
+2ͦ / den bruch des nachtmals nitt
+anderst gehaltten weder wir anzoͤigen /
+da allso statt / Si hangotten aber
+gentzlich an / der ler der Appostell
+vnnd der gemeind / vnn der braͤchung
+des brotts vnd dem gebett / hie
+saͤchen wir die einfalttikeyt des be //
+schribens Luce / das ers nitt
+naͤmpt das uszteylen des lybs
+vnd bluͦtts Cristi / Sunder das
+braͤchen des brotts / ( vnd Ist alle //
+esis / ubi e duobus comparibus / alterum
+nomenclaturam obtinet ) disß
+zoͤigen wir an / fuͤr die grund / vnd
+traͤng der Schrifft / die vns zuͦ
+dem verstand zwungen haben /
+Dann wir ouch einem Jeden wort gottes

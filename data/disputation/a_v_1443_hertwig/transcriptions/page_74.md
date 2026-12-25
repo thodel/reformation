@@ -1,50 +1,28 @@
 # Seite 74
 
-45
-st sin gnad das er unns verzucht die
-zund und unns solliche sin gnad der //
-kuͤndt / durch sine Appostell / die dan
-sines wortts digner sind / dlls hutt
-us Prulo
-gehört ist in den ten
-schristte
-zu den
-vaͤr ist Paulus waͤr ist Appollo
-d
-u
-Cho am dan allein diener des Soen
-zten
-i -
-loubt hann, der da pflantzder
-bygn
-aber
-It mitt//
-der da vestett ist nitt / gott gibt das
-dychen dan obsthon der priester
-absolmier odtr
-Denstr
-sprcht Ich entbind dich von Funen
-geletibet
-Sunden wuirdt mir nitt genug beschechen
-Hand
-minenertron
-Ich sye dan
-durch den glauben versichertt Gott
-Ist der so uffthut, vm mignandn
-obeschrifft
-wurdt beschliessen, Er thutt uff
-unnd niemand wurdt ufthuͦm Isage / 22
-ergentlich
-darn Ist der gewalt die Suͤnd
-zuͦvergern allein gottes / Aber
-verkandung vergebung der Suͤnd
-erkund die
-der gleibigen ver
-e worbe
-haltung dem
-und der ungloubigen
-vampt der
-Ist er ein " dienstbarkeyt unnd bevelch
-der Appostelln / vnnd vorkundern
+Jst sin gnad das er unns verzuͤcht die
+Sund unnd unns solliche sin gnad ver //
+kuͤndt / durch sine Appostell / die dann
+sines wortts diener sind / Alls huͤtt
+uss Paulo gehoͤrt Jst in der jten Eppistell zuͦ den Cho / am 3ten
+Waͤr Jst Paulus waͤr Jst Appollo dem Jr geloubt hand
+dann allein diener des So dem Jr ge //
+loubt hand / der da pflantzt Jst nuͤtt / der
+Jst nuͤtt / der da waͤssert beguͤsst Jst nuͤtt / gott aber gibt das
+dychen / dann obschon der Priester
+spricht / Jch absolvier oder entbind dich / von dinen
+Sunden / wurdt mir nitt genuͦg beschechen
+Jch sye dann Jn minem Hertzen
+durch den glouben versichertt Gott
+Jst der So uff thuͦt / dann niemand
+wurdt beschliessen / Er thuͦt uff beschluͤsszt
+unnd niemand wurdt uffthuͦn / Esaye / 22ͦ
+darum Jst der gewalt eygentlich / die Suͤnd
+zuͦvergeben allein gottes / Aber
+verkundung vergebung der Suͤnd
+der gloubigen / verkund verkundeng die vorbe //
+haltung der Sund der ungloubigen
+Jst das ampt der [...] ein dienstbarkeyt unnd bevelch
+der Appostelln / unnd verkundern
 des worts
-Pfarrer von Appatzel /
+Pfarrer von Appatzell /

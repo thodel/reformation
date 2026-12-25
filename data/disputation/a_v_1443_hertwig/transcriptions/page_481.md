@@ -1,42 +1,33 @@
 # Seite 481
 
-de yls Crist nitzlich oden gtt si /
-wn vil mer das waͤse / das dasarch
-behtt werd sol andt selber da
-ristich nit allein genossen / lyb //
-lich ane geist vd gloub / Sum
-ders auch gekruszget vnsen suͤnd
-bezalend Bezall
-urfruchebar ist / dergli/
-Houch uber isen Spr
-s ei erklaͤlng Ist / die der Schrif
-+
-Allso zugegd sin noͤchtte / durch
-wellichs lyblichs aureren nitt
-bywaͤstich geist,/ die ussetzigen ge //
-rtingt wrr / Solts m des
-lyb / vnd fleisch vn tr sn / der us
-r heilungeist esofugen in den
-volkomen llesgottheyt hattt geworett al
-yt der
-3
-Cragt vff
-disen verstand / dhitt es der
-möutsch guistlich / das ist So ers
-n sune herhechyt So Jst ey
-gͤtt und nittzlich / de wie
-die kaust macht uffgblasen
-hur sich sells / aber witt derliebe
-ist sio nzbar / allso ouch der
-lye Cristi nitt alben genuͤtzget
-es ouch lyblich gelossen
-mitt den geist nitt unng lich si
-Souilist nagit /dun wo daby stinde das
-wortli min fleisch / ist keinmitz
+des lybs Cristi nutzlich oder guͦtt sin /
+wie vil mer das waͤsen / das dadurch
+bedutt werden sol an Im selber / dann
+Cristus nit allein genossen / lyb //
+lich / ane geist vnd glouben / Sun //
+ders ouch gekrutzget / vnser sund
+bezalend bezalung vnfruchtbar Ist / dergli //
+chen ouch uber disen Spruch /
+Es ein erklaͤrung Ist / die der Schrifft
+Allso zuͦgegen sin moͤchtte / durch
+wollichs lyblichs anruͤren mitt
+bywaͤsenden geist / die ussetzigen ge //
+reinget werden / Solte nun des
+lyb / vnnd fleisch vnnutz sin / der usß
+dem heilgen geist empfangen In dem
+Alle volkommenheyt der gottheyt hatt gewonett ad
+Colossenses 2ͦ / Tragt uff zum
+disen verstand / Thuͦtt es der
+moͤntsch geistlich / das Ist So ers
+In sinem hertzen thuͦt So Ist es
+guͦtt vnd nuttzlich / dann wie
+die kunst macht uffgeblasen
+fuͤr sich sells / aber mitt der liebe
+Ist si nutzbar / Allso ouch der
+lyb Cristi nitt allein gecrutzget
+Sunders ouch lyblich genossen
+mitt den geist nitt vnnutzlich sin
+mag Souil Ist vnser verstand by disem Spruch / dann wo darby stuͤnde das
+wortli min fleisch / Ist kein nutz
 waͤren wir wol entschlossen /
-olampadine /
-wire
-unszy
-verstand
-by disem
-druch,
+Ecolampadius /

@@ -1,36 +1,31 @@
 # Seite 158
 
-wei
-5
-e-
-E
-3
-Vertr Wytter Herr Proumeiall / danitt Ir nitt
-misßnerstanden / Eines ersamen vatts / vnnd der
-presidenten meinug / vwer wurdelst erloupt
-zu disputieren / mitt der schrifft / vnnd nitt
-Allein mitt Schrifft / die mitt heitteren / vnnd
-usgetruckten wortte sye wider die Schlusßred
-der predianten / Sun der ouch mitt schrifft /
-usß wollicher ir darthun / vnnd anzoigen mo //
-gen / das usß derselbigen Schrifft / warhafftig /
-klich vollge / das da dye wider die Schlussred
-der predlcanten /
-Cappetorudti Martiith batzei / protestaton /
-er pronnial beklagt sich / Er habe nitt
-platz uff unser red zuantwurtten / die unkri //
-steulich / vnnd wider die warheyt sye / Nun
-haben wir nichts mitt im zethun / dan soverr
+Vnn Wytter herr prouincial / damitt ir nitt
+misßuerstanden / Eines ersamen ratts / vnnd der
+presidenten meinung / uwer wurde ist erloupt
+zuͦdisputieren / mitt der schrifft / vnnd nitt
+allein mitt Schrifft / die mitt heitteren / vnnd
+ußgetruckten wortten / sye wider die Schlusßred
+der predicanten / Sunder ouch mitt schrifft /
+usß wollicher ir darthuͦn / vnnd anzoͤigen mo //
+gen / das usß derselbigen Schrifft / warhafftig //
+klich vollge / das da sye wider die Schlusßred
+der predicanten /
+Cappitonis vnd Martini butzeri protestation /
+Der prouincial beklagt sich / Er habe nitt
+platz uff unser red zuͦantwurtten / die unkri //
+stenlich / vnnd wider die warheyt sye / Nun
+haben wir nichts mitt im zethuͦn / dann souerr
 er / wider die zwo ersten Schlusßreden / an
 denen der gantz Cristenlich handell statt /
-In unser kilchen / geschriben / vnnd gehandlott hatt /
-Derohalb hatten weir vnnser gnaͤdigen herrn
+in unser kilchen / geschriben / vnnd gehandlott hatt /
+derohalb hatten wir / vnnser gnaͤdigen herrn
 von Bern gebetten / Inn zuͦbeschriben / von
-dem haben wir allein mitt Im zuͦhandlen
-begertt / So aber er / die gemeinen inred, wider
-die gemein Cristanlichler / nach siner altten
-gewonheyt an schrifft ingefürt hatt / st ben
-voten gewaͤsen / dieselben zuner antwurtten /
-und das habe wir mitt Schrist unnd
-dienstlich den zwo ersten Schlisßreden gethan /
-Nun hatt er / frgen platz/ mitt Schrifft / wider
+dem / haben wir allein mitt im zuͦhandlen
+begertt / So aber er / die gemeinen Inred / wider
+die gemein Cristenlich ler / nach siner altten
+gewonheyt an schrifft ingefuͤrt hatt / Ist von
+noͤten gewaͤsen / dieselben zuͦuerantwurtten /
+Vnnd das haben wir mitt Schrifft vnnd
+dienstlich / den zwo ersten Schlusßreden gethan /
+Nun hatt er / fryen platz / mitt Schrifft / wider

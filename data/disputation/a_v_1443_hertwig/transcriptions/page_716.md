@@ -1,46 +1,23 @@
 # Seite 716
 
-8
-Bevolchen haber / Sant Paulus Spricht ad
-hesios 4 / Ein herr / Ein gitt / Ein
-fouff / vnnd ein gloub sye so Allso ouch
-ein gemeine Cristanliche versandng
-geregiert wurdt von dem heilig geist //
-Wolcher IJm selbs nitt widerwerttig
-b denselben Jubelile / und eld
-listte
-Jotts
-geffert in dewaren wortJn
-zu /
-berichtie lassen vnd volgen alls ein
-gehorsamer / des wich allso offelic
-otestiert habe , heoballdus huͤtter
-Pfarrer zuͦ Aspazell / Anten
-Herchtolldus
-Derr gofarer Ich bitt vcl Ir wöllen
-alibe / biy der
-kilchen / die
-wortt
-Zeilognristanlichen
-istas / durch sie geist
-und goltiregiert / So werd ir ane zwy
-tell dehein unser Schlissredh widarfprä//
-3
-ff obbemelttem Sam stag nach Imbes / hand
-die walschen / Namlich der dorter / So der Apt
-er
-mnandt
-s
-de
-att
-Abt
-ueri
-lihe
-„alaen
-Eha
-ses
-eiht
-llich
-llts
-siiste
-der
+bevolchen haben / Sant Paulus Spricht ad
+Ephesios 4b / Ein herr / Ein gott / Ein
+touff / vnnd ein gloub sye etc Allso ouch
+ein gemeine Cristanliche versammung
+geregiert wurdt von dem heiligen geist /
+Wolcher Im selbs nitt widerwerttig
+Ist / by demselben zuͦbeliben / vnd eb Ich
+geIrrt haͤtte In dem waren wort gotts / mich zuͦ //
+berichten lassen / vnd volgen alls ein
+gehorsamer / des Ich mich allso offenlich
+protestiert hab / Theoballdus Huͦtter
+Pfarrer zuͦ Appazell / Amen
+Berchtolldus
+Herr Pfarrer Ich bitt vch Ir woͤllen
+beliben / by der heiligen Cristanlichen
+kilchen / die Cristus / durch sinen geist
+vnd gott wortt regiert / So werden Ir / ane zwy //
+fell deheiner vnnser Schlussreden widerspraͤ //
+chen /
+Uff obbemelttem Samstag nach Imbes / hand
+die wilschen / Namlich der doctor / So der Apt

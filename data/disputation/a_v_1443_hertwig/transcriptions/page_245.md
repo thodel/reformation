@@ -1,43 +1,32 @@
 # Seite 245
 
-saͤndtnuss / sinen Juͤngen in vil reden/
-durch die vierzig tag Aells er inen
-st erschinen, Adi
-anite
-und hatt mitt Inen / von der ri
-von
-gottes geredt / unan
-ngen was aber/
-dre goͤttlichrn
-ebt / daron gesaͤgt hatt/
-nen siwurdt
-sis er mitt
-nttlesndren wortte
-ditt anhgigt / daodt
-ifns koll fur meins
-unnd bchalch elbcheroin die faͤdren zureden
-artiusren zer 1
-arer
-s sind mzogen ertwo vol oitt /
-der schniff Euangelischen Schr
-ten / ii woͤllichn von ettlichen leren
-unnd ouch wercken / vrselSer Jesu
-gemelldett wurdt/ die doch Insunder /
-eyt / in der Schrifft nit verfasst
-ind / / das gestan wir gern/ Sagen
+staͤndtnisß / sinen Jungern In vil reden /
+durch die vierzig tag / alls er Inen
+Ist erschinnen / Actuum am j ten
+vnnd hatt mitt Inen / von dem Rych
+gottes geredt / vnnd von andren goͤttlichen
+dingen / was aber / vnnd / wie er mitt
+Inen / geredt daruon gesagt hatt / wurdt mitt bsundren wortten
+nitt anzoigt / Da redt franciscus kolb sin meinung
+vnnd beualch es Bucero In die faͤdren zuͦreden
+Martinus Butzer /
+M . Bucer
+Es sind anzogenn ettwo vil ortt /
+der Schriff Euangelischen Schriff
+ten / In wollichen von ettlichen leren
+vnnd ouch wercken / vnnsers Herrn Jesu
+gemelldott wurdt / die doch Insunder//
+heyt / In der Schrifft nit verfasset
+sind / das gestan wir gern / Sagen
 aber darby / das dieselbigen leren /
-unnd reden / Sampt den wercker
-es hernn so nt beschriben Sind //
-Nut anders Egehaltt unnd
-gelert habte , dan das in dem
-geschiben überfluchig gelaͤser
-würdt / ou
-der Schri
-Piutus Paule von
-vor det Appet
-itt gewaͤser Ist / allso schribet
-un diewil du von kndtheyt
-uff , heilige
-Postenorad
-t werst
-ums tem
+vnnd reden / Sampt den wercken
+des Herrn so nit beschriben Sind /
+Nut anders Inngehaltten vnnd
+gelert haben / dann das In dem
+beschriben vberflussig gelaͤsen
+wurdt / dann Sanctus Paulus von
+der Schrifft / So vor der Appostel
+zytt gewaͤsen Ist / allso schribet /
+Vnnd diewyl du von kindtheyt
+vff / heilige Schrifft weist / etc
+Posteriore ad Thimoteum 3 /

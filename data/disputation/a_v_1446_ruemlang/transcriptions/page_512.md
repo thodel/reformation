@@ -1,46 +1,30 @@
 # Seite 512
 
-daß
-liben
-Zurich.
-heute .
-Februarius
-S.
-welche
-ich
-etwas
-Weg .
-den 29 .
-drei .
-lasse.
-wider zu
-hrn
-Burspas. Die unsern, so der todt nachgeschickt, kand
-ouch zum teylgrund in dem büchernn, maist von
-herr Bertholm an wenig gemelden herren 49.
-wirt anzeigt, wie Josaph der begrebniß sin on
-Conratisschen
-vatters etc. Carleff erürt nitt gesenklag.
-tag begangen aber, darumb es den gstrefft, nitt
-widrig oder toden nach sorg sibend zhalten , do
-moeſis und laren ſind geſtorben iſt, etweder
-XX tag von dem kind von spaal erwarten
-wo 4. juny 20. decembris 34. Werchenn nitt
-wedig ist, ouch der 3000 schalten. Das aber
-der heligen apostler nitt haben jartag begangen, ist
-sich nitt zuverwundern, wenn si muͦß, ir alle
-wol ußgan. Das evangelium zuͦverkungen damitt
-und erfüllt wird doppherius so on urber
-an den gspuren hatt in allß ewig eyn ussgenommen.
-Ires ursprung. 18. Ist aber sömlichs, bald
-noch iren hertz angefangen. Daselbig kouff ist
-usssaß, wann sie jetzmal nüt geler, dann
-luͤtigs, hatt nitt kommen bestriben, was man
-hundert jaren und 4 jar, nach im bestetet,
-Zurspelg gleyß, das der schulmeister hinfürung
-bewen k fesser, das bestatten und klagen.
-so er usß dem elten tygament aufgebringen
-ist nitt beschechen, der selben damitt usß dem
-fogt ir zelself. Wir aber von unsern daten
-dienß fürsten, wen, Sardor, besunderwegenn.
-bestatt, damitt den nachkomend in closter
+Buͦchstab . Die ämpter so den toden nachgeschechen hand
+ouch zuͦm teil grund / in den büchern Moisi von
+herr Bertolden an wenig gemeldett Gen. 49.
+wirt anzeigt wie Joseph die begrebtniß sins
+vatters in dem Caldeisch Cananeischen ertrich mitt groser klag
+7 tag begangen haben / Darumb es der gschriffte nitt
+widrig den toden noch nach ouch sibend zehalten / Do
+Moises vnd Aaron sind gestorben ist ietweder
+xxx tag von den kinden von Israel beweint
+worden Num. 20. Deut. 34. welichem nitt
+widrig ist ouch den xxx zehalten / Das aber
+die helgen apostlen nitt haben jartzit begangen ist
+sich nitt zeverwundern wann si muͦsten in alle
+welt vßgan das Evangelium zeverkünden damitt
+vnd erfüllt wurd die prophetig So der prophet
+David gsprochen hatt in alleß ertrich ist vßgangen
+ires getön psal. 18. Ist aber sömlichs bald
+nach iren ziten angfangen / Dieselbig konst ist
+vßlaß / wann si ietzmal nüt giltet / Dann
+Lucas / hatt nitt können beschriben was inn
+hundert jaren vnd ijc jaren nach im beschechen ist .
+Bertoldus Alleß das der schulmeister herfürbringt
+bewert kein fegfür / das bestatten vnd klagen
+so er vß dem alten testament herfürbringt
+ist nitt beschechen / die selen damitt vß dem
+fegfür zelösen / wie aber von vnserem doten
+dienst fürgeben wirt / sonder si sunderlichen
+bestatten damitt iren nachkommen in dester

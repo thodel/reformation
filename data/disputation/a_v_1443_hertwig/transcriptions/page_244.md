@@ -1,49 +1,32 @@
 # Seite 244
 
-3
-Büchstab / ahulioster nepfuzen
-ligen/
-In dem namenn der Her drvaltikey
-unn alles himelschn Heres
-Dinen / Diewyl ich / In hoch
-geblümbten glatte wortten / vor wöl//
-lich unnd Sant Pauͦlus zuͦ der
-Colossesem ain Ainden gewar //
-nott hatt / damitt zitt verfurt sol // n
-ler werd / nitt bericht noch gebrucht
-bie/ wil ich kürtzlich die Schrifft
-angriffen vnd das wir ouch / an//
-rt schrifftn / dan Byblisch / schill/
-ich
-syen zuhaltten ist zeglouben /
-oi Sardtus Johanes sszucht an
-zwentzigosten vnd am ein zwentzigosten /
-das Cristus vil dug gethan
-die i desen bch at begrif-
-sen syen S
-da o
-ch wil
-uff das kürtzest ettlich ort und
-appittell / anzuiggn, in willichen
-ettlich wort und red Cristi
-nit beschriben sin anhisgt werd
-alls MMatthei an
-Nawir An
-der
-ten und hoten
-Ame / ann est, Ab
-den
-m S a 1z en unn
-am 15 iphalis An f
-voͤllche oitt / SSo ich darin er //
-vordrett, wurd anzigen Cristus
-hatt sich ouch erzegt mach siner uffer //
-nr
-e
-li
-i
-at
-na
-l
-6
-ser
+Joh . Buͦchstab . Schulmeyster zoffingen
+In dem nammen der Heiligen driualtikeyt
+vnnd alles himmelschen Heres
+Amen / Diewyl Ich / Im hoch//
+gebluͤmbten glatten wortten / vor woͤl//
+lichen vnns Sant Paulus zuͦ den
+Colossenssern am anndern gewar//
+nott hatt / damitt wir nitt verfuͤrt sol//
+len werden / nitt bericht noch gebrucht
+bin / wil Ich kurtzlich die Schrifft
+angriffen / vnnd das wir ouch / an//
+dre schrifften / dann Byblisch / schull//
+dig syen zuͦhaltten Ist zeglouben /
+So Sanctus Johannes spricht / am
+zwentzigosten / vnnd am ein zwentzigosten /
+das Cristus vil ding gethan
+die Im disem buͦch nit begrif//
+fen syen etc / dann Ich wil
+vff das kurtzest ettlich ort vnd
+Cappittell / anzoigen / Im wellichen
+ettlich wort vnnd reden Cristi
+nit beschriben sin / anzoͤigt werden /
+Alls Matthei am ix den
+Marci am 4 ten oder vnnd 6 ten /
+Luce / am 2 am 4 den
+Am 5 am 13 / vnd vnnd
+am 19 Johannis am 4 den
+Woͤlliche ortt / So Ich darinn er//
+uordrott / wurd anzoͤigen Cristus
+hatt sich ouch erzoͤgt nach siner vffer//

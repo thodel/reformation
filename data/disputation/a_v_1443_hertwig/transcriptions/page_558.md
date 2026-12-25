@@ -1,42 +1,31 @@
 # Seite 558
 
-Fuͤr/
-vonnffe s württ widernn uffgehaltte oder representurt
-nitt der hochwurdigen
-dem
-Wcramet / I
-der heiligen äss / vnd
-das diss war sye So bazg ichs/ mitt
-disen Jtzargezogz Spruch / Actorn
-da Hatt nr ntwürt geben
-err artimie Buͤtzer / Es stande
-nitt opffern / Suders diedie / ntwurt
-das es heitter hie statt opfern ud
-Ist vendollietschet / durr kon hoch ud
-wolgelertn Erasen
-Aherrdan
-der an allon zwyfell / die Sach wol
-besichttiget hatt / nch by diser
-lebt / der Ghuegschen sprich wol
-er faren ist desß habe wir zuͦ
-einer zuͦgurnsß sin Egge mplar hie
-ge erttig / das aber har
-Dhactinis Burer Spricht es stande /
-dienen / wie du altte kranslat/ hatt
-wöltte wir gee wirsse / was dasselb
-sur ein asigen ienst waͤre gefir
-zuͦ merer eiben dtuss der waheyt
-Nirnus Batz er /
-Dnitt wir uff dech aan bellgen /
-Si
-wöͤlle wir uff das Jetz if gefürt/ har //
-nach antwörttte und frde die guͦt
-Ee herrn, ob Si mitt Je rosso pher
-verneine den ewöͤltte utzit ziherff en
-oder nitt
-t
-3
-gc
-as
-er
-Sch
+vorangzeigt wuͤrdt widerum uff fuͤr gehaltten oder representiert
+mitt dem hochwurdigen Sacrament / In
+dem Ampt der heiligen maͤsß / und
+das disß war sye So bezuͤg Ichs / mitt
+disen Jtzangezognen Spruch / Actorum
+13 da hatt mir antwuͤrt gben
+Herr Martinus Buͤtzer / Es stande
+nitt opffern / Suͤnders dienen / Antwurt
+Ich / das es heitter hie statt opfern / und
+Ist verdollmetschet / duͤrch den hoch und
+wolgelertten Erasmum Roterodamum
+der an allen zwyfell / die Sach wol
+besichttiget hatt / noch by diser zyt
+lebt / und der Griegschen sprach wol
+erfaren Ist / desß haben wir zuͦ
+einer zuͤgnuͤsß Sin Exemplar hie
+gegenwuͤrttig / das aber herr
+Martinus Buzer Spricht es stande /
+dienen / wie die Altte tranßlatz hatt
+Woͤltten wir gern wussen / was dasselb
+fuͤr ein aͤmsiger dienst waͤre gesin /
+zuͦ merer erkandtnuͤsß / der waheyt
+Martinus Buͤtzer /
+Damitt wir uff der ban beliben / So
+woͤllen wir uff das Jetz Ingefuͤrt / har //
+nach antwuͤrtten und fragen die guͦt //
+ten herrn / ob Si mitt Irem maͤsßopffer
+vermeinen den erwoͤltten utzit zuͦhelffen
+oder nitt /

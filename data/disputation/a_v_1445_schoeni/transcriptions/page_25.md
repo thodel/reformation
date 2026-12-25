@@ -1,25 +1,24 @@
 # Seite 25
 
-(1)
-Hierumb gepunt uns allen ein uffsächen zehaber
-das wir seye in der kilchen so von Gott erwelt
-und am schlecht uff die vermischen
-und im schlecht uff die verzinschte kilcher wie
-wir durch alle Propheten und geschrifft finden, das
-die stat Gottes Scheinsalen ein höllige statt
-genompt würd, von wegen der Inwenen, und
-widemb geistlich ein Sedema ver Egiptus, die
-sind nu nit abtrümig gewasen von Hernsalen
-der Höliger statt getter, die sich nü haben begaben
-In dir abgeitenien oder ungerechtigken beflegt,
-also auch nu sollen nit gezelt werden als ab¬
-trünng von Cristenlicher gemeinde, Die da
-In dem Globen in Christum sich beflissen, zu
-verharren, und umb unserm willen ein lieb
-tragen gegen mencklichen, unmüglich Ist es
-das solliche mi in Cristenlich er gewid burger
-sind, den übenden nem Ich aber hie
-ein erkärnis aller sunderlicher Stäcken in der
-geschafft, Seden das verrüwen in Gott
-Christen Scheßner sie gesanten, durch welchen
-gleiben man bereits ist das weit gotts zehöre
+Hierumb gepuͤrt vns allen ein uffsaͤchen zehaben
+das wir syen In der kilchen so von Gott erwelt
+vnd nit schlecht uff die vermischet
+vnd nit schlecht uff die vermischet kilchen wie
+wir durch alle propheten vnd geschrifft finden / das
+die Stat Gottes Jherusalem / ein heillige statt
+genempt wurd / von waͤgen der Inwonern / vnd
+widerumb geistlich ein Sodoma vnd Egiptus / Die
+sind nu nit abtruͤnig gewaͤsen von Jerusalem
+der heiligen statt gottes / die sich nit hetten begaͤben
+In die abgoͤtteryen oder mit vngerechtigkeit beflegt /
+also ouch nu soͤllen nit gezelt werden als ab//
+truͤnnig von Cristenlicher gemeinde / Die da
+In dem Glouben In Christum sich beflissen / zuͦ
+verharren / vnd vmb Cristus willen ein lieb
+tragen gegen mencklichem / vnmuͤglich Ist es
+das soͤlliche nit In Cristenlicher gemeind burger
+syend / Den Glouben nem Ich aber hie.
+nit erkantnis aller sunderlicher stuͤcken In der
+geschrifft / Sunder das vertruwen In Gott /
+vnd Christum Jhesum sin gesanten / durch welichen
+glouben man bereit Ist / das wort gotts zehoͤren

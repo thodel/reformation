@@ -1,40 +1,34 @@
 # Seite 559
 
-Jer diaceus pfarrer zeͦ Saigen / vff anzib
-Des
-der elb hert Mat
-a C vnd
-Domendurs zuͦ kußnachthant sichffen a ke //
-lechenherrid der gupt
-kant / Das er das Enangelium gepredigot hal
-piftierzei Sogen
-vnd alle Cerunomen abgestellt / So vill Im moͤg /
-vnd rechenshiffr
-uber des sicraments halb / habe
-lich
-der ber //
-vs den Euangelisten Macher / Mlato Cuchifle
-vnnd paulo den buͦchstaben annders nit verstan /
-den / vnd also geprediget / wie der pfarrer von
-nd wie dersel bericht
-sint gallen /
-also sig er ouch / durch meister vlrich vnnd
-ander bericht beinge Sich der erklaͤrung
-vnd wie er hiever vff
-woll /
-dem ersten hand vest gewesen Alls
-well er Jetz ouch by disern / vest / vnnd
-handt hafft sin / so vill Im got sin hilff
-verlicht n.
-onrades Son en fothocker
-predicant zuͦ Vbm hat
-Rachnogend red offenlich gelihen
-vnd Dennchnngelt vpt nachliss
-der prefdenen
-n vsan by gnd app
-vomen Christerlichen / lieben hen vnd orider
-ich bin nitt der meynung hie / Das ich die schluͤsse/
-widerfergten welle / sonders halt ich sy fur christengeich
-vnd In goͤttlicher gschrifft so woll gegruͤnder / das
-weder thuffe noch moͤnschen ettwdas darwider
-vermogen / Darzuͦ hab ich diesgligen einer christenlich
+Her Mathias pfarrer zuͦ Soͤngen / vff anzug Des
+Comendurs zuͦ kuͤßnacht Alß Collatorn vnd
+lechenherrn der gnempt
+pfarr zuͦ Soͤngen /
+vmb rechenschafft
+der ler hatt sich der selb herr Math offenlich be //
+kant / Das er Das Euangelium gepredigot hab /
+vnd alle Cerimonien abgestellt / So vill Im mog //
+lich . Aber Des sacraments halb / hab er
+vsß den Euangelisten Matheo / Marco Luca . Joe
+vnnd paulo den buͦchstaben annders nit verstan //
+den / vnd also gepredigot / wie Der pfarrer von
+sant gallen / vnd wie Derselb bericht /
+also sig er ouch / Durch meister vͦlrich vnnd
+ander bericht / benuͤge Sich / Der erklaͤrung
+woll / vnd wie er hieuor vff
+Dem ersten handt vest gewesen . Allso
+well er Jetz ouch by diserm / vest / vnnd
+handt hafft sin / so vill Im got sin hillff
+verlicht etc
+Conradus Som von Rotenacker
+predicant zuͦ Vlm / hatt
+nachuolgend red offenlich gelaͤsen
+vnd Demnach ingeleit vsß nachlasß
+Der presidenten
+Mitt dem Cursiuen Setzend das
+Fromen Christenlichen / lieben hern vnd bruͤder
+ich bin nitt der meynung hie / Das ich Die schlußred
+widerfechten welle / sonders hallt ich sy fur christenlich
+vnd In goͤttlicher gschrifft so woll gegrundet / Das
+weder thuffell noch moͤnschen ettwas Darwider
+vermogen / . Darzuͦ hab ich / Dieselbigen einer christenlichen

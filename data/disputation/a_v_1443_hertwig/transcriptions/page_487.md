@@ -1,37 +1,36 @@
 # Seite 487
 
-agt / das wir sin tod ueck digen
-his das er Eo e /und hatt doch
-glych wel gewuͤsßt wiew allen /
-Pchalbe sin kan / uch wie er
-nachtal / gegewurttug ge /
-hapt wurdt aber Jn brtzem
-hatt die sach den versta /
-durch den Eell / verstin wir
-das geistlich herlich wäͤsten
-der gottheyt / Alls so wirbatze
-wsu vatter dimell / autt
-das die sicht baren He elgett
-den Herrn / begrissen mchen /
-So denn mr die Schrifft
-uis frhalltet / das viser herr
-han Heell gefore sye/ ver /
-tan wir / das er dermötstheyt
-Nach von us ge oensye / n
-die unsichtban Herlikeey gette
-ders er belibn wurdt zur
-gerechtn des vattrs / das ist
-hochsten gewallt bi
-gall
-letste gericht / dda wirdt ereist
-lyblich wid erkone/ usß dei
-ils Ichnn offsbar, So
-die aedd gottes allso
-Halttt das Cristus Jesus äch
-irer uffatt / nitt solle liblich
-by urs sin / das er noch vil weier
-ag lyblich Imbrott gessen wel //
-d die zyt das er lyblich bi
-uns sye / ud venvsghardlit
-werde / erdre Jst largest usß / durch
-i geist und kafft / us selig
+sagt / das wir sin tod verkundigen
+bisß das er komme / und hatt doch
+glych wol gewuͤsßt wie er allen//
+thalben sin kan / Ouch wie er
+in nachtmal / gegenwirttig ge//
+hapt wurdt aber in kurtzem
+So hatt die sach den verstand /
+durch den himell / verstan wir
+das geistlich herlich waͤsen
+der gottheyt / Alls So wir baͤtten
+unser vatter in himell / nitt
+das die sichtbaren himel / gott
+den herrn / begriffen mogen /
+So dann nun die Schrifft
+uns furhalltet / das unnser Herr
+gan himell gefaren sye / ver//
+stan wir / das er der moͤtscheyt
+nach von uns genommen sye / in
+die unsichtbare herrlikeyt gottes
+in dero er beliben wurdt zur
+gerechten des vatters / das ist
+in hochsten gewallt bisß zum
+letsten gericht / da wurdt er allerst
+lyblich widerkommen / usß dem
+schlusß Ich nun offenbar / So
+es die Ordnung gottes allso
+halttet das Cristus Jesus nach
+siner uffart / nitt solle lyblich
+by uns sin / das er noch vil weinger
+mag lyblich im brott gessen wer//
+den / die zytt das er lyblich by
+uns sye / unnd von uns gehandlet
+werde / die ist langest usß / durch
+sin geist unnd krafft / uns selig

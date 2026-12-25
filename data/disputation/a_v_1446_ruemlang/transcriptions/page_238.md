@@ -1,63 +1,36 @@
 # Seite 238
 
-35.
-Malt, 25. anpflegen, wer er wurde am letsten giechen,
-hie den ußgewalen gon Spässen, konrendt tuͦn, ir
-gedencklich, manes vatters, bespend des richs och
-zuͦ Christ ist von anfang der wort, mitt
-hatt gefangen und er hand mey gespottet etc.
-Bispanis. Das on Jo. 6. Das ist das wack gottes weg.
-mattis
-gloubend an dem egenannten ergannd hatt. Ist dann
-nachkomend und am nachgeferende red,
-kiesque. Minusquam aspernos et lesis Iamiam
-keitte, und sprächend, wellend wir nitt
-mitt eurn andern hassen und eyn andern sagenden leuthe.
-das wirt unser jetz summa. Wir muͤßend stetten
-och der glichen ettwas tuͦn. Da wer schribend nitt
-Jacbn̄ , würde aber im nachethwenden red also
-genemmet. Demnach hott ouch der herren gernn
-Der doch feger mag werck von denen welten
-O, ych, glouben, iren und vatter, nach irer reden
-Dan glaubd ein werck gottes , obs ist ein Werck
-des der got geltz wurd, also het er gesagt, ir
-frag nach werck damitt die gott grädend.
-glaubtend, ir an mich, des wer und rett
-gottlesg werck und wuͤrde nun vatter
-gefallen. Das andre alles ist, das er erkent,
-hern Bartholos Barthlitzerg, parrochier.
-Büchsabius. Ir brüder, mir zum sitzen glesen, ouch volkomme
-schreffe, alsß ouch gestorn, in der andern schlüß red.
-Do ich kain herren 2 spruch eynind in der
-schluß red, ouch darvndt hinphilipp 1. börg, ist geben
-etc. 1. part. 2. Christus bitt, fier unds gret
-1. jar, verjechen, sy wiste, das er nun Christo geliebten
-S.
-nur
-pietate
-kirchen
-sie
-worden ,
-und
-gerne
-es
-minem
-ſein
-nichts
-dum
-auch
-auch
-Iesu
-werden .
-das
-15. augusti
-eyn
-glob
-den
-kro
-bitt
-in
-ralienen .
-kirchen
-tuus
-war ein
+Matt: 25 anzöugt / wie er werde am lettsten gricht
+zuͦ den vßerwelten gotz sprechen / komend här ir
+gebenedieten / mines vatters / besitzend das rich das
+üch zuͦ gerüst ist von anfang der welt / mich
+hatt gehungert und ir hand mich gspyst etc. /
+Butzerus /
+Das am Jo: 6. Das ist das werck gottes / das ir
+gloubend an den / den er gesant hatt ist ein
+nachkomende / red / ein nacheffenrende red zuͦ
+kriesch / Mimisis gnant als ob [...] ettlich zamen
+μίμησις
+imitatio /
+kämend und sprächend wellend wir nitt
+mitt einander zachen und ein ander sagendt daruff
+Das wirt vnser zech sin / wir müsend schriben
+old der glichen ettwas tuͦn / Da wer schriben nitt
+zachen / würde aber in nachefferender red also
+genennett / Dermasen hatt ouch der herr getan /
+Die iuden fragten nach wercken / von denen wolt er
+si zuͦ glouben zien / und nämmett nach irer red /
+Den glouben ein werck gottes / das ist ein werck /
+das bi gott gelten wurde / alß hett er gesagt ir
+fragen nach wercken damitt ir gott geuällend /
+gloubtend ir an mich das wer ein recht
+göttlich werck / und wurde mim vatter /
+geuällen Das ander alleß ist in der erklerung
+herr Berchtolds überflissig verantwurt /
+Buͦchstabus. /
+Ir bringend mir zun zitten glosen / one volkomne
+schrifft / alß ouch gestern in der andern schlußred
+Do ich harin fuͦrt / iij sprüch ietzund in diser
+schlußred ouch dienende / zuͦn philip: 1. üch ist geben
+harum etc. / 1 pet: 2. Christus hatt für uns gelitten
+1 Jo: 2. / welicher spricht das er in Christo belibe /

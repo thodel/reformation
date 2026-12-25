@@ -1,30 +1,28 @@
 # Seite 357
 
-mechtgkeit vnnd warheitt/ Dann die wer
-des herren warheit fud / vohenu am gvicap
-Diewyl dann er vnns verheissen / hatt / Damut
-vnnd gschrifft die anndre gschrifft erklaͤrt
-So hatt er gesagt / das abret / das ich uͤch wird
-gebenn / Ist un fleisch welches ich geben wirt
-fuͤr das lebenn der wellt / soͤllichs alles / hatt er //
-stattett / Im nachtmall/
-Namlich das erhott
-das brot genomen / i die hend hatt danck gesagt
-ouch brechen / vnnd des gebenn sinen zungern / das
-gesagt. Nemiend / aͤssennd / Das ist min lyb der
-glichen genomen den kelch / danck gesagt vnnd
-Inen geben / sagennde / trinckend all varusß das
-ist min blutt des nuwen thestaments werlches
-fur vill vergossen wuͤrd zuͦ verzichung der
-suͤnd
-Iun hallt In vnnser gleub / onge
-zwyffellt / So im Christus bevolchen hatt
-soͤllichs gethun werden / Inn siner gedechtuns
-Mi ist gewuͤsß / alles das so vnmoglich den
-moͤnschen by gott vermoglich Mlachei am Pap
-vnnd paulus zum Rhoͤmern am iiij / Ducas
-cap
-eister Clrich zwigen
-Der erst Spruich Das bret das a rch
-gebenn / wurd Ist min fleisch wllches Jen vn
-Das lebenn der welld gengeben wit Johanns amd/
+mechtigkeitt vnnd warheitt . Dann die wortt
+des herren / warheit sind / Johannis am xvii cap:
+Diewyl Dann er vnns verheissen / hatt / Damitt
+vnnd gschrifft die anndre gschrifft erklaͤre /
+So hatt er gesagt / Das brot / Das ich uͤch wurd
+gebenn / Ist min fleisch / welches ich geben wirtt
+fur das lebenn der wellt / soͤllichs alles / hatt er //
+stattett / Im nachtmall / Namlich da er hatt
+Das brott genomen / in die hend / hatt danck gesagt /
+ouch brochen / vnnd das gebenn sinen Jungern . Daby
+gesagt . Nemend / aͤssennd . Das ist min lyb Der //
+glichen genomen / den kelch / Danck gesagt vnnd
+Inen geben / sagennde / trinckend all darusß Das /
+ist min bluͦtt des nuwen thestaments wellches /
+fur vill vergossen wurd / zuͦ verzichung der
+sund Nun hallt In / vnnser gloub / onge /
+zwyffellt / . So nu Christus beuolchen hatt /
+soͤllichs gethuͦn werden / Inn siner gedechtnus
+Nu ist gewusß / alles das so vnmoglich denn
+moͤnschen by gott vermoglich Mathei am xix
+vnnd paulus zun Rhoͤmern am iiij / Lucas
+jo cap:
+Meister Vlrich Zwingli
+Der erst Spruch Das brot Das ich uͤch
+gebenn / wurd / Ist min fleisch welches Ich vmb
+Das lebenn der welld hingeben wirt Johannis am vj

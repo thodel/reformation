@@ -1,40 +1,32 @@
 # Seite 606
 
-dd
-enge
-e
-nse
-de
-ein
-4a
-256
-Die fuͤnfer Schusheed,
-als ob Er gott gyr, Mun werden dise wort Damelih
-vnd Pauli, Einndren nitt wideig, Sunder fast
-hichfornng efunden / alget ruter harnach, da/
-malis xij ͦ von emor zitt, vnd zragen zeten, vnnng
-emer halben ztt, Buch glich Saruich, von tusend
-znichundert vnd mutzg tagen,/ Derglchen wirauh
-haben En Apecrlipsi. Das die kilch zu dier miste Jst
-Hoflchan, ein gtling vnder eunem bysil oer
-Erwmn anzgt, Da de eruet wuͤdt euzt zuo
-t vnd on halll zit vordem angisicht dur Seben¬
-hnn dar st dis fndchsts en amch Jrn
-zun nuit ris an, in vnglcgen dn
-aerrde d gnis agin et iff dulig
-og ie n n gn dten fe s e
-n
-e st n d i i dich
-ge sfunig n fnnde ten Din D di er
-a ass en die nd denr vdt alcg Dack min
-dei n de us nots
-de dals far vnd Sich Sie wirt das nuͤwen dr /
-stanants / din vn gnden vnd znthn din wrten
-Damli evergeichen, wdt vigen, das das
-opfan S veeddhalb tar gol vfhoren, vffdir wast
-dernatt Das oih hurur mig lazriget wordum,
-De Chrstus get gstrochen in dunsilken det
-Si twerden gechen din gril die zstirug¬
-S gesigt Jst von Smill dem Crocheten, deron
-Stat endir arligen datt vnd du di list dar
-o
+Die fuͤnfte Schlusßred /
+als ob Er gott sye / etc / Nun werden dise wort Danielis
+vnd Pauli / Einandren nitt widrig / Sunder fast
+glichfoͤrmig erfunden / volgot witer harnach / Da//
+nielis .xijͦ. von einer zitt / vnd zwoͤyen ziten / vnnd
+einer halben zitt / Ouch glich darnach / von tusend
+zwoͤyhundert vnd nuͤntzig tagen / Derglichen wir ouch
+haben In Apocalipsi / Das die kilch In die wuͤste Ist
+geflochen / ein zitt lang / vnder einem byspil einer
+frowen anzoͤigt / Da Si ernert wirdt ein zit / zwo
+zit / vnd ein halbe zit / vor dem angesicht der Schlan//
+gen / das Ist des Endchrists / Volgot demnach Im
+xxxj .xiij. capittel Apocalipsis / das Solich vierzig vnd
+zwen manot sol waͤren / Nun verglichen Sich
+abermals / die zwoͤy anzognen Ort vsß Daniele /
+ouch die zwo anzognen Schriften vsß Apocalipsi /
+fast wol zuͦsamen / Es Spricht ouch Daniel witer /
+Saͤlig Ist / der da erwartot etc / xijͦ. ca. Das Sich ouch
+glichfoͤrmig erfindt / Mathei .xxiiijͦ. Der da be//
+harrot bisß In das End / der wirdt saͤlig / Diewil nun
+Daniel sagt / von der zerstoͤrung des ewigen opfers /
+vierdhalb Jar / vnd Sich die wort des nuͤwen Te//
+staments / den vorganden vnd nachganden worten
+Danielis / wol verglichen / wirdt volgen / das das
+opfer / So vierdhalb Jar sol vfhoͤren / vff die Maͤsß
+dienett / Das ouch hierus mag bezuͤgot werdenn /
+So Christus hat gesprochen an demselben Ort /
+So Ir werden saͤchen / den gruͤwel der zerstoͤrung /
+So gesagt Ist / von Daniele dem Propheten / der da
+Stat In der heiligen Statt / vnd der da list / der

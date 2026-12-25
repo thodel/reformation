@@ -8,7 +8,7 @@
       212
     ]
   },
-  "alignment_score": 0.2137,
+  "alignment_score": 0.2193,
   "coarse": {
     "paragraphs": {
       "a": 4,
@@ -23,11 +23,11 @@
     "similarity": 0.0
   },
   "sentences": {
-    "units": 13,
-    "matched": 4,
-    "only_a": 7,
-    "only_b": 2,
-    "similarity": 0.5072,
+    "units": 11,
+    "matched": 6,
+    "only_a": 5,
+    "only_b": 0,
+    "similarity": 0.4494,
     "pairs": [
       {
         "op": "only_a",
@@ -48,52 +48,40 @@
         "similarity": 0.0
       },
       {
-        "op": "only_a",
+        "op": "match",
         "a": "capitel von zweyen\ngeredt wirt/allen befolchen iſt. Bringend gſchrifft wider\ndie ſchlüßred/dann die ſo jr yngefürt habend/bewärend\nnür.",
-        "b": null,
-        "similarity": 0.0
+        "b": "Die erst schlusred\nbrungent schrifft wider Die schlußred / Dann\nDie so Ir Ingefuͤrt hand / bewaͤrend nudt . / Zengger / Min furnemen ist gsin /",
+        "similarity": 0.3182
       },
       {
-        "op": "only_a",
+        "op": "match",
         "a": "Senger\n\nANzezeigen iſt min fürnemen gſin/das Petro ſon\nderlich gewallt ſye geben der ſchlüſſeln/zebinden\nvnnd entbinden im himmel.",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "fesan\nstretter\nbeist\nanfe\nsent\nund i\nsnsan\nein\nfancet\n85\nDie erst schlubred\nbringent schrifft wider die schlußred/ dann\ndie so Ir ingefuͤrt hand/",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "bewaͤrend nudt. Beutger/ imi furnemen ist gsin/ anzezeigen/ Das\npetra sonderlich gewallt sy geben der schluͤssell\nzebunden vnd entbinden Im himell Awenn\nich das mag/",
-        "similarity": 0.0
+        "b": "anzezoͤigen / Das\npetrus sonderlich gewallt sy geben / Der schlussell\nzebinden vnd entbinden Im himell Wenn\nich Das mag erzoͤigen /",
+        "similarity": 0.3415
       },
       {
         "op": "match",
         "a": "Wenn ich das mag\nerzeigen/das ich meyn zum theyl erzeigt han/ſo\nwirt es richtig ſin wider üwer Schlußred.",
-        "b": "erzeigen / Das ich mein zum\ntheill erzeigt han/ so wirt es richtig sin wider\nvnd das Ir vill anzeigt\nüwer schlußred/",
-        "similarity": 0.6829
-      },
-      {
-        "op": "match",
-        "a": "Vnnd das jr\nvil anzeigt mit ſchrifft/wie Petrus für ſy all geantwurt\nhabe/dienet nit zů diſer ſach. Zůdem ſpruch Johanis am\nxx.",
-        "b": "mit gschrifft/ wie petrus fur sy all geantwurt/ heig dient nit zuͦ diser sach/ zuͦ dem spruch\nJohannis / bv/ So ir sprechent Christus habe/",
+        "b": "Das ich mein zum\ntheill erzoͤigt han / so wirt eß richtig sin wider\nüwer schlußred / Vnd Das Ir vill anzoͤigt\nmit gschrifft /",
         "similarity": 0.5
       },
       {
         "op": "match",
+        "a": "Vnnd das jr\nvil anzeigt mit ſchrifft/wie Petrus für ſy all geantwurt\nhabe/dienet nit zů diſer ſach. Zůdem ſpruch Johanis am\nxx.",
+        "b": "wie petrus fur sy all geantwurt\nheig Dient nit zuͦ Diser sach / Zuͦ Dem spruch\nJohannis / xx / So Ir sprechent Christus habe /",
+        "similarity": 0.5217
+      },
+      {
+        "op": "match",
         "a": "cap. ſo jr ſprechend: Chriſtus habe da geleyſtet Pe=\ntro vnd allen anderen jüngern/die ſchlüſſel/ſprich ich al=\nſo/das der ſelb zů der ſundrigen verheiſſung Petri/Ma\nthei am xvj.",
-        "b": "Da geleistet petro / vnnd allen andern Juͤngern/ die Schluͤssell/ Sprich ich allso/ Das der// selb zuͦ der sundtrigen verheissung behipetri/",
-        "similarity": 0.4074
+        "b": "Da geleistet petro / vnnd allen andern / Jungern / Die Schlussell / Spruch ich allso / Das Der // selb zuͦ Der sundrigen verheissung Chri petri\nMathei xvj cap:",
+        "similarity": 0.4643
       },
       {
         "op": "match",
         "a": "capitel/nit dienen mag: dann die wort vnd\nſprüch ſind vnglich. Der ſpruch/yeztgenannt/Mathei\nxvj. capit. wyßt alſo: Ich wird dir geben die Schlüſſel:",
-        "b": "Mathti vvj ͦ cap: nit dienen mag / Dann\nDer\ndie wort vnd spruch sind vnglich\nspruch jetzgenant/ Mathei vvj ͦ cap: wysst\nallso Ich wirt Dir geben die schluͤssell\nwas du bindst vff dem ertrich Das\nwirt bunden Inn dem himell Aber\ndiser spruch Johannis xx ͦ cap: wysst also",
-        "similarity": 0.4384
+        "b": "nit Dienen mag / Dann\nDie wort vnd spruch sind vnglich Der\nspruch Jetzgenant / Mathei xvj cap: wyßt\nallso, Ich wirt Dir geben Die schlussell\nWas Du bindst vff Dem ertruch Das\nwirt bunden Inn Dem himell / Aber\nDiser spruch Johannis xxͦ cap: wyßt, also",
+        "similarity": 0.5507
       },
       {
         "op": "only_a",
@@ -110,17 +98,12 @@
     ]
   },
   "fine": {
-    "similarity": 0.4218,
+    "similarity": 0.4806,
     "words": {
       "a": 254,
-      "b": 168
+      "b": 158
     },
     "segments": [
-      {
-        "op": "insert",
-        "a": "",
-        "b": "fesan stretter beist anfe sent und i snsan ein fancet 85"
-      },
       {
         "op": "equal",
         "a": "Die erſt",
@@ -129,27 +112,37 @@
       {
         "op": "replace",
         "a": "der gſchrifft funden wirt das etwan wenigen verheiſſen iſt worden vñ aber vilen geleyſtet als Matthei am iiij capitel ſprach der Herr zů Petro vnd Andrea Volgen mir nach ich wird vß üch machen fiſcher der menſchen Nun werden durch den propheten Jeremie xvj capit all Apoſtel fiſcher genempt darumb das ſy mit dem netz des worts Gottes die menſchen fachen ſolten Vnd deß halb der gwalt der Mathei am iiij capitel von zweyen geredt wirt allen befolchen iſt Bringend gſchrifft",
-        "b": "schlubred bringent schrifft"
+        "b": "schlusred brungent schrifft"
       },
       {
         "op": "equal",
         "a": "wider die ſchlüßred dann die ſo jr",
-        "b": "wider die schlußred dann die so Ir"
+        "b": "wider Die schlußred Dann Die so Ir"
       },
       {
         "op": "replace",
-        "a": "yngefürt habend bewärend nür Senger",
-        "b": "ingefu rt hand bewa rend nudt Beutger imi furnemen ist gsin"
+        "a": "yngefürt habend bewärend nür Senger ANzezeigen iſt",
+        "b": "Ingefu rt hand bewa rend nudt Zengger"
       },
       {
         "op": "equal",
-        "a": "ANzezeigen",
-        "b": "anzezeigen"
+        "a": "min fürnemen",
+        "b": "Min furnemen"
       },
       {
-        "op": "delete",
-        "a": "iſt min fürnemen gſin",
-        "b": ""
+        "op": "insert",
+        "a": "",
+        "b": "ist"
+      },
+      {
+        "op": "equal",
+        "a": "gſin",
+        "b": "gsin"
+      },
+      {
+        "op": "insert",
+        "a": "",
+        "b": "anzezo igen"
       },
       {
         "op": "equal",
@@ -159,7 +152,7 @@
       {
         "op": "replace",
         "a": "Petro ſon derlich",
-        "b": "petra sonderlich"
+        "b": "petrus sonderlich"
       },
       {
         "op": "equal",
@@ -174,12 +167,22 @@
       {
         "op": "equal",
         "a": "geben der",
-        "b": "geben der"
+        "b": "geben Der"
       },
       {
         "op": "replace",
-        "a": "ſchlüſſeln zebinden vnnd",
-        "b": "schlu ssell zebunden vnd"
+        "a": "ſchlüſſeln",
+        "b": "schlussell"
+      },
+      {
+        "op": "equal",
+        "a": "zebinden",
+        "b": "zebinden"
+      },
+      {
+        "op": "replace",
+        "a": "vnnd",
+        "b": "vnd"
       },
       {
         "op": "equal",
@@ -188,13 +191,23 @@
       },
       {
         "op": "replace",
-        "a": "himmel Wenn",
-        "b": "himell Awenn"
+        "a": "himmel",
+        "b": "himell"
       },
       {
         "op": "equal",
-        "a": "ich das mag erzeigen das ich",
-        "b": "ich das mag erzeigen Das ich"
+        "a": "Wenn ich das mag",
+        "b": "Wenn ich Das mag"
+      },
+      {
+        "op": "replace",
+        "a": "erzeigen",
+        "b": "erzo igen"
+      },
+      {
+        "op": "equal",
+        "a": "das ich",
+        "b": "Das ich"
       },
       {
         "op": "replace",
@@ -208,28 +221,38 @@
       },
       {
         "op": "replace",
-        "a": "theyl",
-        "b": "theill"
+        "a": "theyl erzeigt",
+        "b": "theill erzo igt"
       },
       {
         "op": "equal",
-        "a": "erzeigt han ſo wirt es richtig ſin wider",
-        "b": "erzeigt han so wirt es richtig sin wider"
+        "a": "han ſo wirt",
+        "b": "han so wirt"
       },
       {
-        "op": "insert",
-        "a": "",
-        "b": "vnd das Ir vill anzeigt"
+        "op": "replace",
+        "a": "es",
+        "b": "eß"
       },
       {
         "op": "equal",
-        "a": "üwer Schlußred",
-        "b": "üwer schlußred"
+        "a": "richtig ſin wider üwer Schlußred",
+        "b": "richtig sin wider üwer schlußred"
       },
       {
-        "op": "delete",
-        "a": "Vnnd das jr vil anzeigt",
-        "b": ""
+        "op": "replace",
+        "a": "Vnnd",
+        "b": "Vnd"
+      },
+      {
+        "op": "equal",
+        "a": "das jr",
+        "b": "Das Ir"
+      },
+      {
+        "op": "replace",
+        "a": "vil anzeigt",
+        "b": "vill anzo igt"
       },
       {
         "op": "equal",
@@ -249,17 +272,17 @@
       {
         "op": "replace",
         "a": "habe dienet",
-        "b": "heig dient"
+        "b": "heig Dient"
       },
       {
         "op": "equal",
         "a": "nit zů diſer ſach",
-        "b": "nit zu diser sach"
+        "b": "nit zu Diser sach"
       },
       {
         "op": "replace",
         "a": "Zůdem",
-        "b": "zu dem"
+        "b": "Zu Dem"
       },
       {
         "op": "equal",
@@ -268,13 +291,23 @@
       },
       {
         "op": "replace",
-        "a": "Johanis am xx cap",
-        "b": "Johannis bv"
+        "a": "Johanis am",
+        "b": "Johannis"
+      },
+      {
+        "op": "equal",
+        "a": "xx",
+        "b": "xx"
+      },
+      {
+        "op": "delete",
+        "a": "cap",
+        "b": ""
       },
       {
         "op": "equal",
         "a": "ſo jr",
-        "b": "So ir"
+        "b": "So Ir"
       },
       {
         "op": "replace",
@@ -299,22 +332,22 @@
       {
         "op": "replace",
         "a": "anderen jüngern",
-        "b": "andern Ju ngern"
+        "b": "andern Jungern"
       },
       {
         "op": "equal",
         "a": "die",
-        "b": "die"
+        "b": "Die"
       },
       {
         "op": "replace",
-        "a": "ſchlüſſel",
-        "b": "Schlu ssell"
+        "a": "ſchlüſſel ſprich",
+        "b": "Schlussell Spruch"
       },
       {
         "op": "equal",
-        "a": "ſprich ich",
-        "b": "Sprich ich"
+        "a": "ich",
+        "b": "ich"
       },
       {
         "op": "replace",
@@ -323,63 +356,63 @@
       },
       {
         "op": "equal",
-        "a": "das der ſelb zů der",
-        "b": "Das der selb zu der"
-      },
-      {
-        "op": "replace",
-        "a": "ſundrigen",
-        "b": "sundtrigen"
-      },
-      {
-        "op": "equal",
-        "a": "verheiſſung",
-        "b": "verheissung"
-      },
-      {
-        "op": "replace",
-        "a": "Petri Ma thei am xvj capitel",
-        "b": "behipetri Mathti vvj cap"
-      },
-      {
-        "op": "equal",
-        "a": "nit dienen mag dann",
-        "b": "nit dienen mag Dann"
+        "a": "das der ſelb zů der ſundrigen verheiſſung",
+        "b": "Das Der selb zu Der sundrigen verheissung"
       },
       {
         "op": "insert",
         "a": "",
-        "b": "Der"
+        "b": "Chri"
       },
       {
         "op": "equal",
-        "a": "die wort vnd ſprüch ſind vnglich",
-        "b": "die wort vnd spruch sind vnglich"
+        "a": "Petri",
+        "b": "petri"
       },
       {
-        "op": "delete",
-        "a": "Der",
-        "b": ""
+        "op": "replace",
+        "a": "Ma thei am",
+        "b": "Mathei"
       },
       {
         "op": "equal",
-        "a": "ſpruch",
-        "b": "spruch"
+        "a": "xvj",
+        "b": "xvj"
+      },
+      {
+        "op": "replace",
+        "a": "capitel",
+        "b": "cap"
+      },
+      {
+        "op": "equal",
+        "a": "nit dienen mag dann die wort vnd ſprüch ſind vnglich Der ſpruch",
+        "b": "nit Dienen mag Dann Die wort vnd spruch sind vnglich Der spruch"
       },
       {
         "op": "replace",
         "a": "yeztgenannt",
-        "b": "jetzgenant"
+        "b": "Jetzgenant"
       },
       {
         "op": "equal",
-        "a": "Mathei",
-        "b": "Mathei"
+        "a": "Mathei xvj",
+        "b": "Mathei xvj"
       },
       {
         "op": "replace",
-        "a": "xvj capit wyßt alſo",
-        "b": "vvj cap wysst allso"
+        "a": "capit",
+        "b": "cap"
+      },
+      {
+        "op": "equal",
+        "a": "wyßt",
+        "b": "wyßt"
+      },
+      {
+        "op": "replace",
+        "a": "alſo",
+        "b": "allso"
       },
       {
         "op": "equal",
@@ -394,17 +427,17 @@
       {
         "op": "equal",
         "a": "dir geben die",
-        "b": "Dir geben die"
+        "b": "Dir geben Die"
       },
       {
         "op": "replace",
         "a": "Schlüſſel",
-        "b": "schlu ssell"
+        "b": "schlussell"
       },
       {
         "op": "equal",
         "a": "was du",
-        "b": "was du"
+        "b": "Was Du"
       },
       {
         "op": "replace",
@@ -414,12 +447,12 @@
       {
         "op": "equal",
         "a": "vff dem",
-        "b": "vff dem"
+        "b": "vff Dem"
       },
       {
         "op": "replace",
         "a": "erdtrich",
-        "b": "ertrich"
+        "b": "ertruch"
       },
       {
         "op": "equal",
@@ -434,7 +467,7 @@
       {
         "op": "equal",
         "a": "dem",
-        "b": "dem"
+        "b": "Dem"
       },
       {
         "op": "replace",
@@ -444,7 +477,7 @@
       {
         "op": "equal",
         "a": "Aber diſer ſpruch Johannis",
-        "b": "Aber diser spruch Johannis"
+        "b": "Aber Diser spruch Johannis"
       },
       {
         "op": "delete",
@@ -458,13 +491,13 @@
       },
       {
         "op": "replace",
-        "a": "capitel wyßt",
-        "b": "cap wysst"
+        "a": "capitel",
+        "b": "cap"
       },
       {
         "op": "equal",
-        "a": "alſo",
-        "b": "also"
+        "a": "wyßt alſo",
+        "b": "wyßt also"
       },
       {
         "op": "delete",
@@ -472,7 +505,7 @@
         "b": ""
       }
     ],
-    "ops": 36,
+    "ops": 40,
     "truncated": false
   }
 }

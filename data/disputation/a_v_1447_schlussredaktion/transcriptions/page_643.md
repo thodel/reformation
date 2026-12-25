@@ -1,29 +1,28 @@
 # Seite 643
 
-crorch ri
-riz
-Die rj. Schlussred
-Mrister vlrich zwingli
-Dae morftohamie het din Sum, dasdiss fuͤre zuͦ
-dem ainten laben, gitt n krnmnen vnd tssim Ci¬/
-stum, was dirnit aber das vff der Scthluͤs grad¬
-Chidrus nir
-Druedn Icgmmn / rier xnj galatn ge ter
-dir ade fud grifutr lrn
-g
-din frn is hetrunngen/
-Mrstn Derch gnuige
-Dae rur am ei dien ans giscenli htm /
-tugn e ch l
-nnden c k gus e
-vnd nn n n us nd ret tu vn h
-Denen dnice dinehznum Ei fann de ift git
-n d u e in
-d u dn endn n
-ind ne in gmn, dae di vst getirtrunt ginet
-v nnd rnn Di Serss dse zet Schadn, endr
-reis nd tund wtie ken n lir nag trn
-clisten endeson Jiet liben, nrirden amllich vot
-v n n ein ein pir
-son angegen, Dundars ner gsigt ist, fur ein er¬
-dutote parden gottes
+Die .vj. Schlußred
+Meister Vͦlrich Zwingli /
+Das wort Johannis hat den Sinn / das disß fuͤre zuͦ
+dem ewigen laͤben / gott erkennen / vnd Jesum Chri //
+stum / was dienot aber das vff die Schlußred /
+Egidius muer /
+Diewil der Rich man / Luce .xvj°. gebaͤtten hat In
+der hell / fuͤr die hie vff ertrich / vil mer soͤllen
+wir glouben / das die vserwelten Im himmel /
+Gott fuͤr vns bitten mogen /
+Meister Vͦlrich Zwingli /
+Das Luce am .xvj. der maß geschriben / Ist ein
+Inleitung vnd ler / das die abgescheidnen / vergaͤblich
+baͤtten / werden ouch nitt erhoͤrt / ob Si glich baͤttenn /
+vnd dienot die meinung vns / vnd nitt Inen / vnd Ist
+ein Parabola / παραβολή Gott hat Sich saͤlb vorgebildot durch
+Abraham / durch den Lazarum / Ein Jeden / der vff gott
+vertruͤwt / dann souil vermag לעזריה Lazurya Cui robur
+est deus / Durch den Richen / die kinder diser welt /
+vnd wil anzoͤigen / das / die vff gott vertruͤwt sind /
+von Stund an / So Si vsß diser zitt Scheiden / In die
+Schoß vnd froͤid gottes kommen / Die aber nach Iren
+gluͤsten / In disem zitt laͤben / werden ewiklich ver //
+dampt / vnd wirdt hie Abraham / nitt fuͤr sin per //
+son angezogen / Sunders wie gesagt Ist / fuͤr ein be //
+duͤtote person gottes /

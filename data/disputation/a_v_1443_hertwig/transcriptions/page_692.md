@@ -1,62 +1,34 @@
 # Seite 692
 
-/
-asti das Cohenotous, ved Aytus
-oͤltten von erbare unsträfflch manen
-Bischoff priester vd diaor erwollen
-dan er waren bydenselbigen zytte nitt
-chrifftiert Jg vnner machlytt luͤtt /
-die vo ugend uff die Schris enach
-kinden die zi demwinen cristanlche gloübe
-selben
-dientewieinotens die / von Ju/
+gesin das Thimoteus / und Titus
+soͤltten von erbaren unstraͤfflichen mannern
+Bischoff Priester und diacon erwoͤllen
+dann es waren by denselbigen zytten nitt
+schrifftglert Jung unuͤermachlott luͤtt /
+die von Jugend uff die Schrifft / erkendt
+kuͤnden die zuͦ dem waren Cristanlichen glouͤben
+dienten / wie Thimoteus die selben von Ju//
 gend uff / hatt konnen und gewusßt
-eo Csimotherj / das man diehelben
-hatt
-sgen darzu geerdnott/ wantie / dar
-Aleel
-b warn die / vernͤchlolte an
-darzu verordntt / damitt ud dester
-i Erfällt wirden / die wert Cristi -
-s er sprich Matthei ayto / Allso
-sol luͤchtte uwerliecht vor den etschenn
-das si saͤchen uwer guͦtten werks
-vollt harnach, war einding
-lert / und das thit / der werdt go
-gracht i de aych der Himelli
-Slichs wurdt i den Pen
-soltie ersin / die vilmer / nach
-demEloisc / dda ach dend
-geveigt geistsnd zuleben dan destfoben
-latt siclesiastes 12 /die igend
-rd der will snd schindd / darum
-was nott / das die / So ein sömlichen
-vererhortte waren Elangelischen
-glouben verkuͤndtte / sich nach iren
-lere erzoͤigtn / das aber tgesort
-Ist / das be verbibte / Syr des tifells
-sue
-ler / Bib Ich zͦ / trder wys/ wie
-3
-3
-De
-+
-5
-U
-geicl
-n
-s
-si
-Sept
-Vertih
-ge
-sis
-es
-p
-gtt
-aht
-hutt
-ti
-+
-P0
-get
+2a Thimothei 3ͦ / das man dieselben
+Jungen darzuͦ geordnett haͤtte waren / dar//
+umb waͤrden die aͤltten vermaͤchlotten mann
+darzuͦ verordnett / damitt und dester
+ee Erfuͤllt wuͤrden / die wort Cristi
+So er spricht Matthei 2 5to / allso
+sol luͤchtten uwer liecht vor den moͤntschen
+das si saͤchen uwer guͦtten werk ec
+Vollgt harnach / waͤr ein ding
+lert / und das thuͦt / der wuͤrdt grosß
+geacht In dem rych der himmellen /
+Semmlichs wuͤrdt In den Jungen
+seltten erfunden / die vil mer / nach
+dem fleisch / dann nach dem fleisch
+geist geneigt sind zuͦleben dann es geschriben
+statt Ecclesiastes 12 / die Jugend
+und der will sind schnoͤd / darumm
+was nott / das die / So ein soͤmlichen
+unerhortten waren Euangelischen
+glouben verkuͤndtten / sich nach Iren
+leren erzoͤigten / das aber Ingefuͤrt
+Ist / das Ee verbietten / Sye des tuͤfells
+ler / Gib Ich zuͦ / In nach der wysß / wie

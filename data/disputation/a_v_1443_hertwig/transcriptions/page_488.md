@@ -1,40 +1,34 @@
 # Seite 488
 
-6
-Henachen wndt er byvis sn boss zuͦ
-end du wellt / zund nitt disem ar-/
-guͤrrt wuͤrdt bewaͤrtt / Cas Cristus
-lyblichen Sacrametitt si kar
-ydt / er gan Hinell gefaren Jst / das
-er aber Ean nacht mal nitt I dembrott
-des s
-Sanamaeuts byblich gewaͤsen sye
-aben die Sgir genug gesaͤch
-z beleib Je liblich / und sichtbalich
-by Als sitzo / So Hatt er nittzwe
-lyb gehept das der en d brott
-i wäre gesu/ uder anor haͤtte
-daas brett dargercicht / So hatts
-die wachens des notschlich lyes
-er 6
-nilt wodn eely dn das zu amach
-eindg Liaschlichen lyb / und uuch
-brott gewaͤs enware zo de So
-zogt uner geeit aalls
-ob vaser brderhielte / das
-wir ektwas andors esse
-aacht
-mal / adin ger gesse ha //
-ben / das wytter/ rgworf
-Ist
-ristus sye eiseittt dem vntr
-danen eegh er wol / sin lybz
-krafft des werthe des nachtnal
-as lyblich usztiln in britt / dis
-Beschlisstt nitt ,/ dan wiewol die
-gyttheyt Lacch
-ristus nt dem
-attei eins ist / So belibt dochiin
-wetsche yt ein ware ötscheyt / nitt
-der vottheyt vermischef lrnt vnd
-lyb ein warer notschlichelys
+Zemachen wurdt er by uns sin bisß zuͦ
+end der wellt / unnd mitt disem ar//
+guͤment wuͤrdt bewaͤrett / das Cristus
+lyblich Im Sacrament nitt sin kan /
+sydt den er gan himmell gefaren Ist / das
+er aber Im nachtmal nitt In dem brott
+des Sacraments lyblich gewaͤsen sye
+haben die Junger genuͦg gesaͤchen /
+Er beleib Je liblich / und sichtbarlich
+by Inen sitzen / So hatt er nitt zwen
+lyb gehept das der ein Im brott
+waͤre gesin / unn der ander haͤtte
+das brott dargereicht / So hatts
+die warheyt des moͤntschlichen lybs
+nitt mogen erlyden / das er zuͦ ein mal
+ein ly moͤntschlichen lyb / und ouch
+brott gewaͤsen waͤre zuͦ dem So
+zuͤgt unser gegenwurff an / alls
+ob unser bruder hiellten / das
+wir ettwas anders essen Im nacht//
+mal / dann die Junger gessen ha//
+ben / das wytter furgeworffen
+Ist Cristus sye eins mitt dem vatter
+dann mog er wol / sin lyb In
+krafft der wortten des nachtmals
+uns lyblich ußteilen Im brott / disß
+Beschluͤsßt nitt / dann wiewol die
+gottheyt nach Cristus mit dem
+vatter eins Ist / So belibt doch sin
+moͤntscheyt ein ware moͤntscheyt / mitt
+der gottheyt unuermischet wann und
+sin lyb ein warer mentschlicher lyb

@@ -1,35 +1,30 @@
 # Seite 231
 
-Cieben Fremen Cristen / der Herr bruͤrh
-mitt nuwes / dan das / vor / genuͤgsamch
-lich verantwuͤrtt Ist / darzu so thuͤnd Jr
-der Schrifft gewallte / den PPaulis / mii
-weon der welltlichen oberkeyt redt / vnnd
-referier mich ad adta / vnnd uff der
-klaren aept / Pauli ad Bo/
-manos / ann guis / zetz gelaͤsen /
-ge dins
-us peffzür
-Ich mif
-ad /atte /
-as Paulus Su de Rlömern
-an dryzechend / nitt allein / gereot
-habe/ von den welttlichn gewaltt /
-offenbar gnuͦg /
-och so bezug Jchs
-wytter / usß der an dren Eapis
-den
-orintern a zerhenh
-appittell / zo er sprcht / wen /
-ch / ettwas mer / er / soͤltte suchen / ere
-von unnsenn gewallt /s hie bergimpt
-Paulas, von irem gewalht /
-as ist Je geredt von dem
-geistli
-chn gewallt darn sol es nitt
-widersprochen werdenman hätte
-dan geittere S
-elbs ußtruckee /
-rfft
-erchtoldu
-wie das
+Lieben frommen Cristen / der herr bringt
+nuͤtt nuͤwes / dann das / vor / genuͦgsamck //
+lich verantwurtt ist / darzu so thuͦnd Ir
+des refferier
+Ich mich
+ad acta /
+der Schrifft gewallte / dann Paulus / hie
+von der welltlichen oberkeyt redt / vnnd
+referier mich ad Acta / vnnd uff den
+klaren Text / Pauli ad Ro //
+manos / Am xiij / Jetz gelaͤsen /
+Egidius
+Das Paulus zuͦ den Roͤmern
+Am dryzechenden / nitt allein / geredt
+habe / von dem welttlichen gewaltt /
+Ist offenbar gnuͦg / doch so bezuͤg Ichs
+wytter / usß der andren Eppistell
+zuͦ den Chorintern Am zechenden
+Cappittell / So er spricht / wenn
+So Ich / ettwas mer / ere er / soͤltte suͦchen /
+von vnnserm gewallt / etc hie beruͤmpt
+sich / Paulus / von Irem gewallt /
+das ist Je geredt von dem geistli //
+chen gewallt / darumm sol es nitt
+widersprochen werden / man haͤtte
+dann heittere Schrifft / die das //
+selbs ußtruckte /
+Berchtoldus

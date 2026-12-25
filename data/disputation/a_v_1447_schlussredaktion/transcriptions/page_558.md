@@ -1,38 +1,30 @@
 # Seite 558
 
-De
-owirleren
-Dez olugich
-2
-er geredt hatt/ Ich bin Das leleundig brott / hatt
-welen vßtlegen / wie so zeverssan weren / vnd salto
-geredt vns das brott aber / Das ich uͤch gebenn
+Die 4 Slußred
+er geredt hatt / Ich bin Das lebenndig brott / hatt
+wellen vßlegen / wie sy zeverstan weren / vnd hat also
+geredt / vnd Das brott aber / Das ich uͤch gebenn
 wirtt / Ist min fleisch / Das ich vmb das lebenn /
-nn hatt er sinen
-Der weld geben wirtt /
-lichnam miit zuͦ essen geben / vmb das leben der
-welld / sonnder In tod / Daruß wept das er
-Paselben nit redt vom zeessenden fleisch / Sonders
-von dem sterbenden oder gekrutzgoten / danon gng //
-wir geben ouch den worten kein
-gseit ist
-ri sende ie e gs wortt ven /
-stan¬
-Buch stab /
-Dnrnte von Die vseng ugane rge dae
-Jaltinns verschmen vf end parthyen geten //
-enerdern erlucert / Lists chs h miner ant /
-win dasels geeen / beaben / Sag wyter zuͦbe //
-hau Diser schlure Dieweyl das
-Isandat Diser Disputatien luer / Das man
-soll Die dunkle / wort / nitt haͤlen schrifften /
-Diewyl min
-vslacgen / vnd erkliren /
-Die vier Enagelisten vnd paulus / so entrechtens//
-ell ich mich den selbigen
-klich schriben /
+Der weld geben wirtt / nun hatt er sinen
+lichnam nitt zuͦ essen geben / vmb das leben der
+welld / sonnder In tod / Daruß volgt Das er
+Daselben nit redt / vom zeessenden fleisch . Sonders
+von dem sterbenden oder gekrutzgoten / Dauon gnuͦg //
+gseitt ist . wir geben ouch den worten kein
+gloß sonder wir leren Die wort gotes / vß gotes worten ver //
+stan . /
+Buͦchstab .
+Diewyl wir Das vj cap: Johannis vff Donstag
+Johannis verschinen vff beid parthyen gegenn
+ein andern erlutertt / Lasses ichs by miner ant //
+wurt Daselbs gegeben / beliben / . Sag wyter zuͦ be //
+schluß Diser schlußred Diewyl Das
+Mandat Diser Disputation lutett / Das man
+soll Die dunckle / wortt / mitt haͤlen schrifften /
+vßleggen / vnd erklaͤren / Diewyl nun
+Die vier Euangelisten vnd paulus / so eintrechteng //
+klich schriben / Will ich mich den selbigen
 vnderwurffig machen /
-umgl
-alllist
-Allrnsr len vnnd red is on ersteln
-Dammb lassen / wir alle Christglauligen erkeinen
+Zwingli
+All vnser leer vnnd red ist ouch alle allein Der selben
+Darumb lassen / wir alle Christgloͤubigen erkennen /

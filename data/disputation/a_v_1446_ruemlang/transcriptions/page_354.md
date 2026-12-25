@@ -1,34 +1,32 @@
 # Seite 354
 
-Pater, amoyent eis, es ist allum omi milito reipublicae
-zw 6. So volgt, das tag trank, das nüw tapferem
-sin mag.
-antwort ich, kein trank vermag das
-Casperum sui paratibus bluͦt Christi. Wer er gott
-hat, guͦt gott, das ist in bluͦt besmüllen.
-cęsarem, und Lucas an sage, 2 minder
-Zwingli das sind ... kein Trank mag
-das Nüw Testament sin, das Blut
-ist und trunck als si redind, so muͦß doch
-nützen ,
-gleit Christi mitt des eüteren responer. Amen.
-proferat, ut fiat prophanis in definitum et ex rebus ecclesiae
-Risotelius, Zöuel uß solichs, den lesenden
-den antz zuͦ erkennen.
-Zwingli so volgt nun das die wort
-des nun tristaner, mitt unnsend schlechtlich
-noch ursach verstanden worden , sonder das
-Mormann, das ist dörff und nachkommen.
-das Trank des Nachts, ein Testament
-wirt , und aber nitt ein testament ist sonder
-allein den Namen empfangen von dem
-S.
-ain jetzgen ist, krieg bißhel. Das aber
-das Blut Christi nit das Testament
-die von Paulus ... von stund an
-darauf spricht in meinem Blut, welchen Sinn
-matts und wärg, mitt den worten ußstücken,
-Blut für die Menge
-nachlässige der Sünd Hoff also unsere Brüder
-kernend, bas vor mitt dem spruch. Amen. 17. den
-die bestindung und rispüren gse, wenn
+Pfarer Antwurt ich / es ist allein ein nüw testament
+Zwing / So volgt / das das kein tranck / das nüw testament
+sin mag /
+Pfarer / Antwurt ich / kein tranck vermag das nüw
+testament sin vber das bluͦt Christi / wie er gerett
+hatt / durch Matt. das ist min bluͦt deß nüwen
+testament vnd Lucas ouch sagt / in minem bluͦt
+Zwing / Das sind ir eigne wort / kein tranck mag
+das nüw testament sin Das bluͦt Christi
+ist ein tranck alß si redind / So muͦß das
+bluͦt Christi nitt das nüw testament sin /
+Pfarer / Ne fiat processus in infinitum / et ex teo teologo
+Aristotelicus Aristotelicus beuil ich solichs / den lesenden in
+den actis zuͦ erkennen /
+Zwing / So volgt nun Das die wort Das tranck ist
+das nüw testament / nitt müsend schlechtlich
+noch wesenlich verstanden werden / sonder das per
+metonimiam Das ist durch ein nachnemmen /
+das tranck deß nachtmals / ein testament gnempt
+wirt / vnd aber / nitt ein testament ist / sonder
+allein / den namen empfacht von dem deß es
+ein zeichen ist / ein küntlich bispil Das aber
+das bluͦt Christi nitt das testament sie lerend
+die wort pauli / selbs so er von stund an
+daruff spricht / in minem bluͦt / welichen sinn
+Matth vnd Marcus / mitt den worten vßtrucken / we //
+lichs bluͦt / für die menge vergossen wirt zuͦ
+nachlasung der sünden / hoff also vnsere brüder / er //
+kennind das wir mitt dem spruch Gen. 17 / da
+die beschnidung ein testament gnempt wirt /

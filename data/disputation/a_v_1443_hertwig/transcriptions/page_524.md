@@ -1,33 +1,33 @@
 # Seite 524
 
-ie gunffte Schlusserel/
-l drchtoldus /
-as Jst / unnser gennd / iͦ Jehannis It / wollicher
-Cristum hatt arkendt / der weisst das er gott
-unnd moͤntsch / ein heiland Jst der wellt / vnnd
-das niemand mag zum vaͤtter kommen dan
-Allein durch Cristum / Johannis sto / dann er Ist
-dem vatter so lieb / das er umb sinentwillen /
-unns begnaͤdigett / Er hatt ouch das werk
-der erlosung volkomnen bsgricht an alle
-mittgchilffen / Esaye Si Er hatt uff alle wyss //
-uff das genuͤgsannst fur vns bezalt vnnd genuͦg
-gethan am crütz / dan das wir im vertrüwen
-Wellicher minlouͦgnet / das Cristus / unns er //
-löst hab / oder vermeindt / das er unns / nitt
-uff ein mal erlösst hab / oder das er unns /
-nitt uff alle wysß erloͤsst hab / wie wir soltten er //
-losst werden / der macht Cristum zuͦ eine vnvolloumen
-Priester / und erloͤser / vnnd verlouͤgnett allso sinen /
-das beschicht min / durch alle / So Cristum / von
-nuiwem uff opfern woͤllen / dann si verfuginen /
-das wir /durch das vertruͤren / uff die volkonne
-usprichteng unnsers Herrn Hesn Cristi / selig werden
-vnnd geben das heil den werken / Suͤnder der
-maͤss / wider lare schrifft / Setzen ouch die maͤsss
-unnder die besten werck / wiesi jetz gebrucht
-Obschon die priester die aller boͤsten sind / So
-wöllen ouch muittpriester / mitthelffer vnnd miett
-erlöser sin / damitt die ere gottes / der unuspra /
-chenlich Schatz des lydens Cristi / verschuͤpfft / vnd
-ufff das hochst verschmaͤcht wurdt / das werd
+Die funffte Schlusszred /
+Berchtoldus /
+Das Ist / vnnser grund / ja Johannis 4to / Wollicher
+Cristum hatt erkendt / der weisszt das er gott
+vnnd moͤntsch / ein heiland Ist der wellt / vnnd
+das niemand mag zum vatter kommen dann
+allein durch Cristum / Johannis 6to / dann er Ist
+dem vatter so lieb / das er vmb sinentwillen /
+vnns begnaͤdigott / Er hatt ouch das werk
+der erlosung volkommen uszgericht an alle
+mittgehilffen / Esaye 63 / Er hatt uff alle wyß /
+uff das genuͦgsamist fur vns bezalt / vnnd genuͦg
+gethan am crutz / dann das wir Im vertruwen /
+Wollicher nun lougnet / das Cristus / vnns er //
+loͤszt hab / oder vermeindt / das er vnns / nitt
+uff ein mal erloͤsszt hab / oder das er vnns /
+nitt uff alle wyß erloͤsszt hab / wie wir soltten er //
+loͤsszt werden / der macht Cristum zuͦ einem vnuolkommen
+Priester / vnd erloͤser / vnnd verlougnott allso sinen /
+das beschicht nun / durch alle / So Cristum / von
+nuwem uff opfern woͤllen / dann si vermeinen /
+das wir / durch das vertruwen / uff die volkomne
+uszrichtung vnnsers herrnn / Jesu Cristi / selig werden /
+vnnd geben das heil den werken / Sunder der
+maͤsß / wider clare schrifft / Setzen ouch die maͤsß
+vnnder die besten werck / wie si Jetz gebrucht /
+Ob schon die priester die aller boͤsten sind / Si
+woͤllen ouch mittpriester / mitthelffer / vnnd mitt
+erloͤser sin / damitt die ere gottes / der vnusspraͤ //
+chenlich Schatz des lydens Cristi / verschupfft / vnd
+uff das hoͤchst verschmaͤcht wurdt / das werden

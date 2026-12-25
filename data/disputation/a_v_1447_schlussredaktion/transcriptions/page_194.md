@@ -1,34 +1,27 @@
 # Seite 194
 
-sort
-emn
-16
-Die eist Schriored
-pomen / Christen aes her Serchtrld an /
-zucht / die Epistell zun Cornithern / i° gm
-der eechtig maen
-dij ͦcap:
-ley gaben / geben hatt / sinen lieben Jnngern / das
-Im Doch niemnd abitAllen christ
-franegeu nnnns un ist arll weussnd Dis
-got der allmechtig die moͤnschen begabet /
-mit menchetley gaben / vnnd denocht ein
-h lich los vnd am
-zesagen schnldig ist / mit was gaben er ue
-Aber In Dem so
-ouch begabet hat /
-er mich anzucht / mich gefragt / es sye ein /
-her / Darumb moge bein anderer her sin /
-vnnd den text furgewendt / den Ich Im
-vorbracht han / Wie der her Jesus
-sprach / Ich bin Das liecht / der wellt //
-deßglichen ouch zuͦ sinen Jingern Ir sind
-das liecht der wellt / /
-Aber eim
+Die erst Schlusred
+Fromen Christen, allß her Berchtold an //
+zucht / Die Epistell zun Corinthern / 1a. Im
+xij cap: wie got Der almechtig mancher //
+ley gaben / geben hatt / sinen lieben Jungern / Das
+Im Doch niemand ab ist / Allen christ //
+gloͤubigen / moͤnschen ist woll wuͤssend / Das
+got Der allmechtig Die moͤnschen begabet /
+mit mencherley gaben / vnnd Dennocht ein
+Jedes christen moͤnsch / billich lob / vnd Danck
+zesagen schuldig ist / mit was gaben er Ine
+ouch begabet hat / Aber In Dem so
+er mich anzucht / mich gefragt / es sie ein
+her / Darumb moge kein anderer her sin /
+vnnd Den text furgewendt / Den Ich Im
+vorbracht han / wie Der her Jesus
+sprach / Ich bin Das liecht / Der wellt /
+Deßglichen ouch zuͦ sinen Jungern Ir sind
+Das liecht Der wellt / etc / Aber einn
 her vnnd vill aͤmpter siend woll / got sy
 ein her wesenlich vnnd ein liecht wesen //
-lich
-Aber sin Jnnger siend ein liecht
-pandipatue Das ist theilhafftigklich old von
-Im empfengklich / So er nun nachol
-lassenn het / Her Berchtold Das die
+lich Aber sin Junger siend ein liecht
+participatiue Das ist theilhafftigklich old von
+Im empfengklich / So er nun nachge
+lassenn het / Her Berchtold / Das Die

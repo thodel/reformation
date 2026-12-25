@@ -1,0 +1,470 @@
+{
+  "unit": 94,
+  "pages": {
+    "druck_1528": [
+      113
+    ],
+    "a_v_1444_cyro": [
+      183
+    ]
+  },
+  "alignment_score": 0.1909,
+  "coarse": {
+    "paragraphs": {
+      "a": 2,
+      "b": 1
+    },
+    "counts": {
+      "equal": 0,
+      "replace": 2,
+      "delete": 0,
+      "insert": 0
+    },
+    "similarity": 0.0
+  },
+  "sentences": {
+    "units": 10,
+    "matched": 5,
+    "only_a": 4,
+    "only_b": 1,
+    "similarity": 0.3808,
+    "pairs": [
+      {
+        "op": "only_a",
+        "a": "Schlußred. XLIX\nnempt ein liecht der welt/das ist er wäsenlich vnd sunst\nniemands anders/die Aposteln aber sind liechter d welt/",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_a",
+        "a": "genempt per participationem das sy erlüchtet sind/vonn dem\nwarē liecht Christo: wie nü Christus ist ein einig houpt/ ein eynig liecht/also mag dhein ander houpt/dhein an=\nder liecht wesenlich sin/dann er allein.",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "Kurtz daruon/al\nles das der Pfarrer heryn zogen hat/zeigt vns kein an=\nder houpt an/dann Christum Jesum.",
+        "b": "mag dhein ander houpt dhein ander liecht\nwesenlich sin dan Er allein / kurtz darvon\nAlles so der pfarrer harzu zoͤgen\nhatt zougt uns kein ander houpt\nan dan chrm Jes.",
+        "similarity": 0.3137
+      },
+      {
+        "op": "match",
+        "a": "Pfarrer. [K]ommen Christē/als herr Berchtold anzücht/ die erst Epistel zun Corinthern/im xij. capitel. Wie Gott der allmechtig mancherley gaben ge\nben hat sinen liebē jüngern/das jm doch niemand ab ist.",
+        "b": "pfar / fromme christen / alls h. berchtold an// zucht die Epi / ad chor. 1.a ca. 12.o / wie gott\nder allmechtig mengerley gaben\ngeben hatt sinen lieben jungern das\njm doch niemand ab ist /",
+        "similarity": 0.5
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "allen\nchrist gloubigen mentschen / jst wider\nwussen dz gott der allmechtig die mentschen\nbegabett mitt mengerley gaben\nund demnacht ein jeckh.",
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "Allen Christglöubigen menschen ist wol wüssend/das\nGott der Allmechtig die menschen begabet mit mancher\nley gaben/vnnd dennoch ein yedes Christen mensch/säl\nlich lob vnnd danck zesagen schuldig ist/mit was gaben\ner jnn ouch begabet hat.",
+        "b": "Christen\nmensch billich lob und danck ze sagen schuldig\nist mitt was gaben Er jnn ouch\nbegabet hatt / Aber in an den so Er mich anzucht [...] mich ge//",
+        "similarity": 0.3582
+      },
+      {
+        "op": "match",
+        "a": "Aber in dem so er mich anzücht/ mich gefraget/es sye ein herr/darumb möge kein ande=\nrer herr sin/vnnd den text fürgewendt/den ich im vor=\nbracht han/Wieder der Herr Jhesus sprach:",
+        "b": "fragt es sy ein [...] houpt ein her / darumb mag\nkein anderer her sin und den text\nfurgwendt den jch jm verbracht.",
+        "similarity": 0.3571
+      },
+      {
+        "op": "match",
+        "a": "Jch bin das\nliecht der wellt. Deßglychen ouch zů sinen jüngeren: Jr\nsind das liecht der welt. zc. Aber ein herr vnnd vil ämp=\nter sy sind wol.",
+        "b": "han wie der h. Jes. sprach jch bin\ndas liecht der wellt / desglichen\nouch zuͦ sinen jungern / jr sind dz",
+        "similarity": 0.375
+      },
+      {
+        "op": "only_a",
+        "a": "Gott syge ein Herr wesenlich/vnnd ein\nliecht wesenlich/aber sine jünger sy sind ein liecht Participa\ntiue/das ist theylhafftiglich/oder von jm empfengklich.",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_a",
+        "a": "So er nun nachgelassen hat/Herr Berchtold/das die\njünger des herren Jesu Christi habind den empfangnen\ngewallt/Volget ye daruß/das sy ouch höupter mögend\nn",
+        "b": null,
+        "similarity": 0.0
+      }
+    ]
+  },
+  "fine": {
+    "similarity": 0.399,
+    "words": {
+      "a": 266,
+      "b": 155
+    },
+    "segments": [
+      {
+        "op": "delete",
+        "a": "Schlußred XLIX nempt ein liecht der welt das ist er wäsenlich vnd sunst niemands anders die Aposteln aber sind liechter d welt genempt per participationem das sy erlüchtet sind vonn dem warē liecht Christo wie nü Christus ist ein einig houpt ein eynig liecht also",
+        "b": ""
+      },
+      {
+        "op": "equal",
+        "a": "mag dhein ander houpt dhein",
+        "b": "mag dhein ander houpt dhein"
+      },
+      {
+        "op": "replace",
+        "a": "an der",
+        "b": "ander"
+      },
+      {
+        "op": "equal",
+        "a": "liecht wesenlich sin",
+        "b": "liecht wesenlich sin"
+      },
+      {
+        "op": "replace",
+        "a": "dann",
+        "b": "dan"
+      },
+      {
+        "op": "equal",
+        "a": "er allein Kurtz daruon",
+        "b": "Er allein kurtz darvon"
+      },
+      {
+        "op": "replace",
+        "a": "al les das",
+        "b": "Alles so"
+      },
+      {
+        "op": "equal",
+        "a": "der Pfarrer",
+        "b": "der pfarrer"
+      },
+      {
+        "op": "replace",
+        "a": "heryn zogen hat zeigt",
+        "b": "harzu zo gen hatt zougt"
+      },
+      {
+        "op": "equal",
+        "a": "vns kein",
+        "b": "uns kein"
+      },
+      {
+        "op": "replace",
+        "a": "an der",
+        "b": "ander"
+      },
+      {
+        "op": "equal",
+        "a": "houpt an",
+        "b": "houpt an"
+      },
+      {
+        "op": "replace",
+        "a": "dann Christum Jesum Pfarrer K ommen",
+        "b": "dan chrm Jes pfar fromme"
+      },
+      {
+        "op": "equal",
+        "a": "Christē",
+        "b": "christen"
+      },
+      {
+        "op": "replace",
+        "a": "als herr",
+        "b": "alls h"
+      },
+      {
+        "op": "equal",
+        "a": "Berchtold",
+        "b": "berchtold"
+      },
+      {
+        "op": "replace",
+        "a": "anzücht",
+        "b": "an zucht"
+      },
+      {
+        "op": "equal",
+        "a": "die",
+        "b": "die"
+      },
+      {
+        "op": "replace",
+        "a": "erst Epistel zun Corinthern im xij capitel",
+        "b": "Epi ad chor 1 a ca 12 o"
+      },
+      {
+        "op": "equal",
+        "a": "Wie Gott der allmechtig",
+        "b": "wie gott der allmechtig"
+      },
+      {
+        "op": "replace",
+        "a": "mancherley",
+        "b": "mengerley"
+      },
+      {
+        "op": "equal",
+        "a": "gaben",
+        "b": "gaben"
+      },
+      {
+        "op": "replace",
+        "a": "ge ben hat",
+        "b": "geben hatt"
+      },
+      {
+        "op": "equal",
+        "a": "sinen liebē jüngern das jm doch niemand ab ist Allen",
+        "b": "sinen lieben jungern das jm doch niemand ab ist allen"
+      },
+      {
+        "op": "replace",
+        "a": "Christglöubigen menschen",
+        "b": "christ gloubigen mentschen"
+      },
+      {
+        "op": "equal",
+        "a": "ist",
+        "b": "jst"
+      },
+      {
+        "op": "replace",
+        "a": "wol wüssend das",
+        "b": "wider wussen dz"
+      },
+      {
+        "op": "equal",
+        "a": "Gott der Allmechtig die",
+        "b": "gott der allmechtig die"
+      },
+      {
+        "op": "replace",
+        "a": "menschen begabet mit mancher ley",
+        "b": "mentschen begabett mitt mengerley"
+      },
+      {
+        "op": "equal",
+        "a": "gaben",
+        "b": "gaben"
+      },
+      {
+        "op": "replace",
+        "a": "vnnd dennoch",
+        "b": "und demnacht"
+      },
+      {
+        "op": "equal",
+        "a": "ein",
+        "b": "ein"
+      },
+      {
+        "op": "replace",
+        "a": "yedes",
+        "b": "jeckh"
+      },
+      {
+        "op": "equal",
+        "a": "Christen mensch",
+        "b": "Christen mensch"
+      },
+      {
+        "op": "replace",
+        "a": "säl lich",
+        "b": "billich"
+      },
+      {
+        "op": "equal",
+        "a": "lob",
+        "b": "lob"
+      },
+      {
+        "op": "replace",
+        "a": "vnnd",
+        "b": "und"
+      },
+      {
+        "op": "equal",
+        "a": "danck",
+        "b": "danck"
+      },
+      {
+        "op": "replace",
+        "a": "zesagen",
+        "b": "ze sagen"
+      },
+      {
+        "op": "equal",
+        "a": "schuldig ist",
+        "b": "schuldig ist"
+      },
+      {
+        "op": "replace",
+        "a": "mit",
+        "b": "mitt"
+      },
+      {
+        "op": "equal",
+        "a": "was gaben er jnn ouch begabet",
+        "b": "was gaben Er jnn ouch begabet"
+      },
+      {
+        "op": "replace",
+        "a": "hat",
+        "b": "hatt"
+      },
+      {
+        "op": "equal",
+        "a": "Aber in",
+        "b": "Aber in"
+      },
+      {
+        "op": "replace",
+        "a": "dem",
+        "b": "an den"
+      },
+      {
+        "op": "equal",
+        "a": "so er mich anzücht mich",
+        "b": "so Er mich anzucht mich"
+      },
+      {
+        "op": "replace",
+        "a": "gefraget",
+        "b": "ge fragt"
+      },
+      {
+        "op": "equal",
+        "a": "es",
+        "b": "es"
+      },
+      {
+        "op": "replace",
+        "a": "sye",
+        "b": "sy"
+      },
+      {
+        "op": "equal",
+        "a": "ein",
+        "b": "ein"
+      },
+      {
+        "op": "replace",
+        "a": "herr",
+        "b": "houpt ein her"
+      },
+      {
+        "op": "equal",
+        "a": "darumb",
+        "b": "darumb"
+      },
+      {
+        "op": "replace",
+        "a": "möge",
+        "b": "mag"
+      },
+      {
+        "op": "equal",
+        "a": "kein",
+        "b": "kein"
+      },
+      {
+        "op": "replace",
+        "a": "ande rer herr",
+        "b": "anderer her"
+      },
+      {
+        "op": "equal",
+        "a": "sin",
+        "b": "sin"
+      },
+      {
+        "op": "replace",
+        "a": "vnnd",
+        "b": "und"
+      },
+      {
+        "op": "equal",
+        "a": "den text",
+        "b": "den text"
+      },
+      {
+        "op": "replace",
+        "a": "fürgewendt",
+        "b": "furgwendt"
+      },
+      {
+        "op": "equal",
+        "a": "den ich im",
+        "b": "den jch jm"
+      },
+      {
+        "op": "replace",
+        "a": "vor bracht",
+        "b": "verbracht"
+      },
+      {
+        "op": "equal",
+        "a": "han",
+        "b": "han"
+      },
+      {
+        "op": "replace",
+        "a": "Wieder",
+        "b": "wie"
+      },
+      {
+        "op": "equal",
+        "a": "der",
+        "b": "der"
+      },
+      {
+        "op": "replace",
+        "a": "Herr Jhesus",
+        "b": "h Jes"
+      },
+      {
+        "op": "equal",
+        "a": "sprach",
+        "b": "sprach"
+      },
+      {
+        "op": "replace",
+        "a": "Jch",
+        "b": "jch"
+      },
+      {
+        "op": "equal",
+        "a": "bin das liecht der wellt",
+        "b": "bin das liecht der wellt"
+      },
+      {
+        "op": "replace",
+        "a": "Deßglychen",
+        "b": "desglichen"
+      },
+      {
+        "op": "equal",
+        "a": "ouch zů sinen",
+        "b": "ouch zu sinen"
+      },
+      {
+        "op": "replace",
+        "a": "jüngeren Jr",
+        "b": "jungern jr"
+      },
+      {
+        "op": "equal",
+        "a": "sind",
+        "b": "sind"
+      },
+      {
+        "op": "replace",
+        "a": "das liecht der welt zc Aber ein herr vnnd vil ämp ter sy sind wol Gott syge ein Herr wesenlich vnnd ein liecht wesenlich aber sine jünger sy sind ein liecht Participa tiue das ist theylhafftiglich oder von jm empfengklich So er nun nachgelassen hat Herr Berchtold das die jünger des herren Jesu Christi habind den empfangnen gewallt Volget ye daruß das sy ouch höupter mögend n",
+        "b": "dz"
+      }
+    ],
+    "ops": 37,
+    "truncated": false
+  }
+}

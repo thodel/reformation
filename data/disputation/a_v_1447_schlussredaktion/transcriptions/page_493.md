@@ -1,28 +1,27 @@
 # Seite 493
 
-Hiereuie vlvj cap sin / wfs das mchlist
-pfarrer vn s.
-Eedie frag antwurt ich / Das das murthe
-stament / sie verzuͤhung vnd nachlassung der
-sunnd Im bluͦt Jesu Christi / wie Da stat has
-ͦ cap:
-Das pelt zesu reiniget vts
-von vnrsern sunden /
-m
-oun das thestament ist de kyyemctlisen
-der suͤnd / so ist schon erfochten / vnnd vnnsere bri/
-der gewuͤsß gmacht / Das so hiestat / Das trah
-ist das nuw thestament, das tranck nitidie
-thestament ist daruß sy danm erlernen / Da de
-wort thestament / an dem ort aols viel ist albs
-zeichen des thestaments/
-Vfarrer vons g
-Das ore trank nn n v ta thstomet
-soll darsy verstanden werden / vnd zuͦgesetzt In mi /
-nem blut Dan soͤlichen verstend ger hill vnd
-klir gipt Machens / so er sagt Das ift nun
-bluͦt Des nuen thestaments / welches ver //
-gossen wirt / zuͦ verzichug der suͤnd / Darunch
-nochmals der handell nit erobert oder der sprih
-o Mathei nitt gnuͦgsaen erklart / alls vnser her
-vnnd bruder vermeint
+Hieremie xxxj cap: stat / ob sy das nachlassind
+Pfarrer v. S. g.
+Vff die frag antwurt ich / Das das nuw the//
+stament / sie verzichung vnd nachlassung der
+sund / Im bluͦt Jesu Christi / wie Da stat 1a Jois
+1ͦ cap: das bluͦt Jesu reiniget vns
+von vnnsern sunden /
+Zwingli
+So nun Das thestament / ist die frye nachlassung
+der sund / so ist schon erfochten / vnnd vnnsere bruͤ//
+der gewuͤsß gmacht / Das so hie stat / Das tranck
+/ ist Das nuw thestament, das tranck nit das
+thestament ist / Daruß sy dann erlernen / Das das
+wort thestament / an dem ort alls vill ist / alls
+zeichen des thestaments. /
+Pfarrer von s. g.
+Das das tranck nit sie das nuw thestament /
+soll darby verstanden werden / vnd zuͦgesetzt / In mi//
+nem bluͦt, Dan soͤllichen verstand gar haͤll vnd
+klar / gipt Matheus / so er sagt / Das ist min
+bluͦt Des nuwen thestaments / welches ver//
+gossen wirt / zuͦ verzichung der sund / Darumb
+nochmals der handell nit erobert oder der spruch
+Mathei nitt gnuͦgsam erklaͤrt / alls vnser her /
+vnnd bruͦder vermeint /

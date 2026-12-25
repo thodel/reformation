@@ -1,55 +1,32 @@
 # Seite 172
 
-gemachel gete. Darumb blist es noch, das des kilchen mir
-ein oing forst habe Christus, wie ouch mir einen gemachel
-Eben den selbigen Christum, der geistlich und leblich ir aller
-hilfft nach siner macht, wie ein jeder frommer
-Egmachel sinem wis nach sinem vermögen, also ist noch
-nitt bewiset, das yematt nöbent Christo magt, weder eymachel
-noch houpt der kilchen gute werd, ✳ desz namen oberen
-halb ist ouch gnuͦg gesagt. Deiner nitt, oberer suns, all
-heiligen, gott sye lob. Das er sin warheitt so gwaltig
-und armen sundern eroffnet hatt, das min herr
-Senger bekennen muß , er mache wieder vns nichtz
-schaffenn , so allein mitt göttlicher gschrifft solle ghandlett
-werden , nun ists offenbar wie Paulus 2 vor .
-schrier, das be zur seligkheit lyße unnd den menschen
-gotzü allen gueten werden gschickt machett , darumb alles
-das nitt guͦt sin muͦß, das sy nitt überflüssig leret.
-unnd also, so der seliger bekunett, ✳ wann die leter und
-ir uszlegungen nitt geben sölle. So wüß er nüt zuͦstraffen.
-bekannt er fryg, das unser schluß reden in göttlicher
-schrifft gegründett sind darumb sy ...
-göttliche gröisse wolget sind, ✳ dem herrn sy, ✳ lb, ✳ das
-er in zuͦ sölicher erkantnusß gebracht hatt, doch
-er aber disen handel gott und gemeiner heiligen christen
-erlicher kilchen bruchet, und begib sich zuͦglichen clein
-dasselbe das dieselbig jarzim geläner und faltz, da
-wolte gott er verstuende sine eignen wort, dann die
-gemeind Heilg Cristenlich kilch ✳ allein die rechttlingenn
-gottes sind, uß dem wort gottes wider geben, sy dann
-blibe sy. Darumb soliche kilchen dann im stil unnd
-gründnusse der warheit von Paulus gar wort.
-S.
-von
-haben .
-den
-ellicht
-den
-jemand
-wen .
-eher
-und
-erlebn .
-und
-Sein
-witt
-von
-das
-werde
-erwurffen
-worden .
-seige
-fleißiger
-Huber
-sohnsüber
+gemahel hette / Darumb blipt es noch das die kilchen nur
+ein einig hopt habe Christum / wie ouch nur einen gemahel /
+Eben den selbigen Christum / der geistlich vnd liplich ir aller
+ding hilfft nach siner macht wie ein yeder frommer Eeman
+Egmahel / sinem wib nach sinem vermögen / also ist noch
+nitt bewärt das yemant näbent christo möge weder Egemahel
+noch houpt der kilchen gnempt werden / deß namen obers
+halb ist ouch gnuͦg gesagt Diener nitt oberer sind all
+heiligen / gott sye lob / das er sin warheit so gwaltig
+vns armen sündern eroffnett hatt / das min herr
+Senger bekennen muͦß / Er möge wider vns nichtz
+schaffenn / so allein mitt göttlicher gschrifft sölle ghandlett
+werden / nuͦ ists offenbar wie Paulus 2 Cor: 3
+schribt / das si zur seligkheit wyse / vnnd den mentschen
+gotz zuͦ allen guͦten wercken gschickt machett / darumb alles
+das nitt guͦt sin muͦß / das sy nitt überflüssig leret
+Vnnd also so der Senger bekennett / wann die lerer vnd
+ir vßlegungen nitt gelten sölle so wüß er nüt zuͦschaffenn /
+bekennt er fryg / das vnsere schlußreden in göttlicher
+schrifft gegründett sind / Darumb sy ouch die
+göttliche gwüsse warheit sind / dem herrn sye lob / das
+er in zuͦ sölicher erkantnu erkantnuß bracht hatt / Das
+er aber disen handel gott / vnd gemeiner heiligenn christ //
+enlicher kilchen beuilhett / vnd begibt sich zuͦgeläben dem /
+dasselbig das dieselbig harinn geloube vnd halte / da
+wolte gott er verstünde sine eignen wort / Dann die
+gemeind heilig christenlich kilch / allein die rechtglöubigen
+gottes sind / vß dem wort gottes wider geborenn / by dem
+blibe sy / Darumb soliche kilchenn dann / ein sul vnnd
+grundtueste der warheit von Paulo gnant wirt /

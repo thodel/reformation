@@ -1,30 +1,27 @@
 # Seite 140
 
-53
-die erst Schlußred
-aber Das sollicher Spruch / von einer kilchen  vnd
-von gemeinen / Concilio verstanden soll werden /
-Esß ist aber mit harumb von noͤten Das Da
-allwegen /  wo einer sinen  nechsten erzuͤrnet vnd
+Die erst Schlußred
+aber Das soͤllicher Spruch / von einer kilchen vnd
+von gemeinem Concilio verstanden soll werden /
+Esß ist aber nit harumb von noͤdten / Das da
+allwegen / wo einer sinen nechsten erzuͤrnt vnd
 beleidiget / vnnd ob schon glich der selb / weder
-Inn noch einen mitt Ime foren welt / Das Da //
+Inn noch einen / mitt Ime hoͤren welt / Das da //
 rumb ein gemein concilium besamlet vnnd
-gehaltten werd / Harumb Inn kleinen hendlen /
-den glouben nit hefftig beruͤrend / oder sust
-Dheiner anndern kilchen /  Ist man wyter nötig /
-Aber In hochen stucken des gloubens vnnd wo
-sich halß starck zertrennert / Christen licher einigkeit
+gehallten werd / Harumb Inn kleinen hendlen /
+Den glouben nit hefftig beruͤrend / Oder sust
+Dheiner anndern kilchen / Ist man wyter noͤtig .
+Aber In hochen stucken des gloubens / vnnd wo
+sich halßstarck zertrenner / Christenlicher einigkeit
 zweyent / vnnd kein einige kilchen hoͤren wellen /
-Ist von noͤdten der gemeinen Christenlichen
-Kilchen In soͤllichen handlen vnnd schwaͤren louffen
-Zehanndlen /  Damit nit die einigkeit der
-Christenlichen kilchen Inn vill sekten vnd Inn
-viel Rhoten / Zertheillt vnnd Zertrent  werden als
-wir jetz leider vor handen sechen / Es hat yetz
+Ist von noͤdten Der gemeinen Christenlicher
+kilchen / In soͤllichen haͤndlen / vnnd schwaͤren loͤuffen
+zehanndlen / Damit nit die einigkeit Der
+Christenlichen kilchen Inn vill sekten / vnd Inn
+vill Rhoten / zertheillt / vnnd zertrent werden Als
+wir Jetz leider vor handen sechen / Es hat Jetz
 Martin luter / sin wittenbergesche kilchen beredt /
-Er habe den rechten waren glouben vnnd ver //
-stand der gschrifft /
-Deß gleichen alle sine
-anhenger / Im krefftengklich stat vnnd glouben
-geben /
-Es hat meister vlrich Zwingkly
+Er habe Den rechten waren glouben vnnd ver //
+stand Der gschriffte / Deßglichen alle sine
+anhenger / Im krefftengklich stat vnnd gloubenn
+geben / Es hat meister Vͦlrich Zwingkly

@@ -1,31 +1,28 @@
 # Seite 714
 
-2
-zof
-ir minde Schlussed,
-ie helligt Ee, Jst keinem Stand vorbetten In der Jer
-schrift, Sunders uri vnd vnkuschett zu vernuͤden,
-allon Standen bottenn//
-Birchtidin hatler¬
-is Schluͤssnd Jst Si haita vnd bir In gutre vitt
-Das Si miet vil vnd linger red bedarft, Allen Christen
-Ist zuwussen, das der Erlich Stand von gett tnge ¬
-seit est, Denesis vndij d vnd daruon niemand vß gr¬
-nenen wirdt, Dann die Christus Mathei wiii¬
-vßnimpt, Namlich die da vntougenlich sind zu der
-Er, alss von muͤter lib geboren, Eetlich vonden Mant¬
-schen verschutten, Ectlich die Sich Salbs vorshuntten
-haben, vmb das duch gots willen, So volgot bon no/
-ten, das niemand die Eevorlotten mag werdenn
-Dann das wort kusch ein, vnd aie Er laben, tas
-sit nitt Jedefman Sunder denen Ey gaͤben Ist
-Dannen bar buch Paulus Spricht primna ad Corin/
-thaob vijͦ von den funckfriwen, hab ich kein gelott
-des herren, war wil dann ane Ee zulaͤben gebie¬
-ten, alsoouch daulus, j ad Chinotheum in
-Es sol ein Rischoff vnstriflich sin, Eins mbe mamnt
-der sinem eignen hue wol fuͤrstande, der gehersamr
-Binder habe, mitt aller redlikrit / Also ouch ad Citum
-1capite, Dramldun dit Schrift, Eelichen Stand
-niemand verbuͤtt, niemand vßniinpt, dinn dier Chri¬
-2
+Die nuͤnde Schlußred /
+Die heilig Ee / Ist keinem Stand verbotten In der ge //
+schrift / Sunders huͦry vnd vnkuͤscheit Zuͤ vermiden /
+allen Staͤnden bottenn /
+Berchtoldus haller /
+Dise Schlußred Ist So heitter vnd clar In gottes wort /
+Das Si nitt vil vnd langer red bedarff / Allen Christen
+Ist Zuͤwuͤssen / das der Eelich Stand / von gott / Inge //
+setzt Ist / Genesis . jͦ . vnd . ijͦ . vnd daruon niemand vßge //
+nommen wirdt / Dann die Christus Mathei . xviiijͦ .
+vßnimpt / Namlich die da vntougenlich Sind Zuͤ der
+Ee / also von muͤter lib geboren / Ettlich von den Ment //
+schen verschnitten / Ettlich die Sich Saͤlbs verschnitten
+haben / vmb des Rich gots willen / So volgot von noͤ //
+ten / das niemand die Ee verbotten mag werdenn /
+Dann das wort kuͤsch sin / vnd ane Ee laͤben / fas //
+sot nitt Jederman / Sunder denen Es gaͤben Ist /
+Dannenhar ouch Paulus Spricht / prima ad Corin //
+thios . vijͦ . von den Junckfrowen / hab Ich kein gebott
+des herren / waͤr wil dann ane Ee Zuͤlaͤben gebie //
+ten / Also ouch Paulus / jͣ . ad Thimotheum . iijͦ .
+Es sol ein Bischoff vnstraͤflich sin / Eins wibs mann etc /
+der sinem eignen hus wol fuͤrstande / der gehorsame
+kinder habe / mitt aller redlikeit / Also ouch ad Titum
+. jͦ . capite / Diewil dann die Schrift / Eelichen Stand
+niemand verbuͤtt / niemand vßnimpt / dann die Chri //

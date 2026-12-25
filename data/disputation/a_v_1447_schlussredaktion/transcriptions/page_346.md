@@ -1,38 +1,31 @@
 # Seite 346
 
-e
-anded
-Don
-2
-1a
-Die dritt Scheussnd
-min herren zuge gen , ouch guͦten vnd liaben krnder
-vnd randtlit von Appouzll, gethan, Jst hutt lung/
-mitt vil amogner schrift, darvon geredt, darumb
-nitt nott ist, vil mer daruen zureden, Damtt vnd
-er aber ockrunen min meinug der ten varhanden
-Schlussred, wil Ich ein klevie moumg darzuͦ reden,
-Ich bekrun wol, wie Sant Piulus erdt zu den Jomern/
-das da nitt sind guicgsume lidung diser gett, zu der/
-zukinftigen glon, die da vns offinbar widt, dir¬
-iumb wie nett worden elangen von vnsirn worcken,
-gmifsue dir Salilnt, wir umi he worchteld, zet
-en der Schluessred ouch angezigt het, Dann wann
-vss den wonkn din ghocfes ad n grichtiktt
-So hetetr git omb euuist glitem, darumb dir
-gugn ide nsin itt rdanstlch
-ind zuedlllt Dann Christut vnsir hrer, hat
-di Jungfam vnser suͤnd, vff sin ruͤggen trie/
-au dun Eruh fit vns gnug gethean, Nach mitdist /
-muder, wirdt vait darut votzen, das vns gott dar/
-s der wercken So wir vss guien gnaden tund,
-nit belonen wade, veie dann das huitt mzigt hat
-Martin buczer, vss dem Spruch Angustun, Das
-Er werd, die weuch So Er Jn vns wuͤrclt, belonenn,
-Darumb wril Ich mn die Schlusßßrid nitter be¬
-1
-velchen der Schrift,
-Borchtoldus haller
-3
-Der ffanrar predigen dehrnnen wie Ir hir mitt
-der waͤrheit bekeunen, So handlen Ir mit wider
+Die dritt Schlußred /
+min herren zuͦgegen / ouch guͦten vnd lieben bruͤder
+vnd Landtlüt von Appenzell / gethan / Ist hütt lang /
+mitt vil anzogner schrift / daruon geredt / darumb
+nitt nott Ist / vil mer daruon zuͦreden / Damitt vnd
+Ir aber erkennen min meinung / der Jetz vorhanden
+Schlußred / wil Ich ein kleine meinung darzuͦ reden /
+Ich bekenn wol / wie Sant Paulus redt zuͦ den Roͤmern /
+das da nitt sind gnuͦgsame lidung diser zitt / zuͦ der
+zuͦkünftigen glory / die da vns offenbar wirdt / dar //
+umb wir nitt werden erlangen von vnsern wercken /
+gnuͦgsame der Saͤlikeit / wie min her Berchtold / hütt
+In der Schlußred / ouch angezoͤigt hat / Dann wann
+vsß den wercken des gesatztes waͤr ein geraͤchtikeit /
+So haͤtte gott vmb sunst gelitten / Darumb der
+gnuͦgsame halb vnser werck / vns nitt verdienstlich
+sind zur saͤlikeit / Dann Christus vnser herr / hat
+die gnuͦgsame vnser sünd / vff sin ruggen tragen /
+An dem krütz für vns gnuͦg gethan / Noch nütdest //
+minder / wirdt nitt darus volgen / das vns gott dar //
+umb der wercken / So wir vsß sinen gnaden tünd /
+nitt belonen werde / wie dann das hütt anzoͤigt hat
+Martin butzer / vsß dem Spruch Augustini / Das
+Er werd / die werck So Er In vns würckt / belonenn /
+Darumb wil Ich nun die Schlußred / witter be //
+uelchen der Schrift /
+Berchtoldus haller /
+Der Pfarrer predigen daheimen / wie Ir hie mitt
+der warheit bekennen / So handlen Ir nüt wider

@@ -1,54 +1,33 @@
 # Seite 328
 
-meister
-S.
-diewil er und empfangen wird, das
-warten, es muͤß er for inn menschen ettwas
-erkonnesß sin, sol er gelert mögen worden, wann man
-in der eim unbekante vom Fürgüb, so wort
-doch einer mühne erstar gelitten, er verstand
-dann ouch die wort und so aber die
-pfendig sind, so wir der nechst gedrig
-dem
-morgt, das er erkenn das von dem de gott
-wir nach demptn sind pordrett worden darvor
-und siner herren nitt geben, sonder also kraft
-etwas uszurichten , witals das gesagen den
-geist geben , der do erluchten , der gibt sölchen
-erkannuss, es wer ir uss der wiss, das
-wir den usserlich von wegen der gen
-der person die sölich ussricht, won ret. Gott
-Paulus, episcoporum et sig mitis episcopo,
-Wir solt dan des ussorig von gottes
-höchg käffa herren und sölch , die vom dochmahlen
-noch bruch, das si lùtend, so wurd der apper
-und alle predigen , alle sie zuͦso ra , verbübige
-machen. Dann si rech der, wen diß gheubens
-und werde
-von geheis,
-allein
-f.
-werlichs abgelechen, ab der weg ist, also ist der
-würklich deß gernd war wir thatz Marti über
-trahend
-Die wort aber und sacramens haben laßen
-um das si daruf die beduͤtung
-Pfärer, uff den durlag, so der vonn vertröster, doch bedütend
-sagen wir also, gott der herr, derselbig hat ir und
-allweg den alten und meren testament, so er
-verhept hat, och bevolhen, doch erpatett
-beiden
-habe
-und
-wäsen
-worden
-reden
-1683
-gend
-darff
-Frecken
-22
-einen
-beiden
-des
-seinen
+innerlichen meister meister vnd empfachig wurd der
+warheit / es müß ie for im menschen ettwas
+erkantniß sin / sol er gelert mögen werden / Wann man
+jm jar eim vnbekante wort fürhüb / so wirt
+doch einer nützit dester gelerter / er verstand
+dann ouch die wort / vnd so aber die wort
+verstendig sind / wirt der mensch inwendig
+erwegt / das er erkenn das / von dem dem do gerett
+wirt / Darzuͦ sind verordnett worden die wort
+vnd sind inen inen nitt geben sonderliche krafft
+ettwas vß zerichten / Witers dann gesagt / Aber der
+geist gottes / der do erlüchtet / der gibt sölche
+erkantniß / es wer ie vß der wiß / das
+wir den vsserlichen wort me zuͦgeben dann
+der person die sölich vsserlich wort rett / Sant
+paulus spricht er sig nüt / Apollo sig ouch
+nüt / Wie solt dann das vsserlich wort sölche
+höche krafft han / vnd sölten die wort das machen
+vnd bringen / das si lütend / so wurden die apostel
+vnd alle prediger / alle ire zuͦhörer / glöubig
+machen / Dann si reden die wort deß gloubens
+vnd wurde wurde / der gloub denen zuͦgehört /
+welichs allesamt alleß ab dem weg ist / Also ist die
+würckung deß herren wie wirs haben Marci vltimo
+Die wort aber vnd sacramenten haben das in hab tragend nun
+inn / das si bedüten die bedütung
+Pfarrer /
+Vff den intrag so die wort verheisend / oder bedütend etc. /
+sagen wir also / gott der herr / derselbig hatt ie vnd
+allweg im alten vnd nüwen testament so er
+verheisen hatt oder beuolhen / das erstattett

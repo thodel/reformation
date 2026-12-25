@@ -1,43 +1,35 @@
 # Seite 408
 
-ser
-6
-h
-solchs zuͤbewaͤren / si mad hie
-harin zucht , die wort das ist
-min glychan Gon dem aber der
-in ist / so thut ermittzitte ders
-dn grod Petit picipuͤn / das ist
-somil / das er biwaͤren sol / das
-bewaͤrt er nitt dem das in span
-statt / alls do einer sprich / Waim
-Hast d den Göthusß derkilicher
-ete und dob irheina bre aneo
-wurt / da darern das Jchsgethan
-hab, Gan
-3
-eirtt Alctorn
-das er rest / Er habz vnn
-glychnss willen hach gozogen /
-in wer ir leykltaieg brngn war
-uus / ier erwor dirten ahernle
-dotzu mahitt J heiftgn /
-zers
-haͤlle wort der Schrifft daru
-ur eler no moͤchtten , das das
-wort soltten urrstacch werks in dem
-brett iist mir Lychdas
-uorig von der Hrind I haͤnt /
-lch elas Ih ste / Jrdoch so ha-
-bon si sie
-gotle begeben , Erstlich
-dars dars brett / nitt wäsenlich
-lyblich sye der rlychnon Cristi / dan/
-nach So habu si sntt ire eign
-nind geredt , die wort sullen allso
-ursta zwerrs in ader vnder
-den britt / Jst der alochrn Cristi
-und red Jet zu ztrn
-e wëllen
-ch in den kinpfattlassen, wie/
-de aychrnen Cnsti / n oder under
+solchs zuͦbewaͤren / fur unnd fur /
+harin zucht / die wort / das Ist
+min Lychnam von dem aber der
+Span Ist / So thuͦt er mitt nit anders
+dann / quod petit purcipium / das Ist
+souil / das er bewaͤren sol / das
+bewaͤrt er mitt dem das Im Span
+statt / alls do einer spraͤch / Warumm
+hast du den Goͤtzen usß der kilchen
+gethan / vnnd er geb dehein andre antw//
+wurt / dann darumm das Ichs gethan
+hab / Zuͦ dem 2 ortt Actorum
+2o / das er redt / Er habs umm
+glychnusß willen harin gezogen /
+Zuͦ einer Inleyttung benuͤgen wir
+vns / Wir eruordroten aber nit
+dotzuͦmal nitt Inleittungen / Sunders
+haͤlle wort der Schrifft darusß
+wir erlernen moͤchtten / das die
+wort soltten verstanden werden / In dem
+brott Ist min Lychnam / das
+vbrig von der hand Im haͤndt//
+schuͦch / Lasß Ich stan / Jedoch so ha//
+ben sy sich Jetz begeben / Erstlich
+das das brott / nitt waͤsenlich
+lyblich sye der Lychnam Cristi / den//
+nach So haben si / mitt Irem eignen
+mund geredt / die wort sollen allso
+verstanden werden / In oder unnder
+dem brott Ist der Lychnam Cristi /
+Vnnd reden Jetz zum 3ten / Si woͤllen
+sich In den kampf nitt lassen / wie
+der Lychnam Cristi / In oder vnnder

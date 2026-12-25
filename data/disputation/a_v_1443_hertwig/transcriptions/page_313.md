@@ -1,34 +1,36 @@
 # Seite 313
 
-hatt Cristus gesprochen / Sind Jr
-Sien abzache / So thund die worck
-Abracht, in Suma So Hatt Cristus
-Matthe / 25 Cappittell / Anzoigt / wie er
-werde an letssten gericht zo de
-gszerwältten gotts Spraͤchr / koie
-dar ir gebenedzte mines vatterz/
-Besitzen das rych / das uch zuͦgericht Jst
-von anfang der wellt moch hatt
-hehuͤnget / vnnd ir haben mach ge //
-Bitzraie/
-Das eit Johennis, sth das ist das
-erck gottes das ir gloub /
-on den er gesandt hatt / Jst ein nach
-aͤffinde red zu Briegsch Mymesis dest
-mitatio genant / Als so ettlich zesamen kaͤmeen
-onnd spraͤchen , woͤller wir nitt
-miiteandren zaͤchn / vnd ei ann/
-dren sagten daruff / das wierdr
-unnser zaͤch sin / wir muössen schriben /
-odr derlychn / ettwas tkin / da
-waͤre schribn nitt zaͤchten, würde aber
-n nachgaͤfslender zred / allso genaͤmtt /
-der massen / hatt ouch dee Herge //
-than / die Jnen fragtnnach watken
-von dene wolt er sinn glaben
-zuhten / vnd naͤmpt nach ir red
-den glouben Ei werck gottes /
-das Istem werck das by gott gelch
-wurdie / Alls hatte er gesagt / ir
-Jraghen nach wercken / dautt ir gett/
-gevallen
+hatt Cristus gesprochen / Sind Ir
+Sun Abrahe / So thund die werck
+Abrahe / In Summa So hatt Cristus
+Matthei / 25 Cappittell / anzoͤigt / wie er
+werde am letssten gericht zuͦ denn
+vßerwoͤltten gotts Spraͤchen / komen
+har Ir gebenedyten mines vatters /
+Besitzen das rych / das vch zuͦgericht Ist
+von anfang der wellt / mich hatt
+gehungert / vnnd Ir haben mich ge//
+spyßt etc
+M Butzerus /
+Das ort Johannis / 6to / das Ist das
+werck gottes das Ir glouben /
+an den er gesandt hatt / Ist ein nach
+aͤffende red / zuͦ Griegsch Mymesis Id est
+Imitatio /
+genant / Alls so ettlich zesamen kaͤmen
+vnnd spraͤchen / woͤllen wir nitt
+miteinandren zaͤchen / vnnd ein ann//
+dren sagten daruff / das wurdt
+vnnser zaͤch sin / wir muͤssen schriben /
+oder derglychen / ettwas thuͦn / da
+waͤre schriben nitt zaͤchen / wurde aber
+In nachaͤffender red / allso genamtt /
+der massen / hatt ouch der Herr ge//
+than / die Juden fragten nach wercken
+von denen wolt er si zum glouben
+zuchen / vnnd naͤmpt nach Ir red
+den glouben Ein werck gottes /
+das Ist ein werck das by gott geltten
+wurde / Alls haͤtte er gesagt / Ir
+fragen nach wercken / damitt Ir got
+geuallen

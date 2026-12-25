@@ -1,20 +1,19 @@
 # Seite 243
 
-unnd die zerstroͤwt / mitt den Ceremomen
-dantt si desterminder war naͤmmen
-Was da redte nnerlich das ewig wortt ni /
-nen 1
-Es naͤmme lange wyl ziterzellen
+vnnd die zerstroͤwt / mitt den Ceremonien /
+damitt si desterminder war naͤmmen /
+was da redte Innerlich das ewig wortt mitt
+Inen / Es naͤmme lange wyl zuͦerzellen
 die schaͤdlichen missbruch / vnnd grusamlich
 abgotterien / So alle wellt / allenthalben
-erfüllt ist / durch moͤntschen satzuͤngen /
-nnd darun / So ermanen / vnnd bitten
-ill Cristenlich bruder / die da disen
-artikell unnder stand zuͦ widerfaͤchtten /
-das sich ein Jettlicher in sinem hertzen erkuch
-ber sich der luͤttren warheyt zuerfaren/
-unnd unns derselben In Cristanlicher lieb
-zuͦberichtten geneigt sye / damitt das niemach
-n die grnsamliche unnergebne Sund vallt/
-unnd die bekandte warheyt widerstrebe / da
-unnd all / gott vor behuͤtte
+erfullt Ist / durch moͤntschen satzungen /
+Vnnd darum / So ermanen / vnnd bitten Ich
+vch all Cristanlich bruͤder / die da disen
+Artikell vnnderstand zuͦwiderfaͤchtten /
+das sich ein Jettlicher In sinem Hertzen erkund
+Ob er sich der luttren warheyt zuͦerfaren /
+vnnd vnns derselben In Cristanlicher lieb
+zuͦberichtten geneigt sye / damitt das nieman
+In die grusamliche vnuergebne Sund valle /
+vnnd die bekandte warheyt widerstrebe / da
+vnns all / gott vor behuͤtte

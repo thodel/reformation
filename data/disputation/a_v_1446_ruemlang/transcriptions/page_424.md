@@ -1,48 +1,31 @@
 # Seite 424
 
-.
-Es gelt der vogt für und für biß das
-aber sind in anwallen wendend, abgerd und
-dem
-das rich dem vatter übergeben
-ein kung mittlings dorf, sonder gott sech
-daran
-schriben.
-alsdann aller herrn Paulus Pfeiffer 1. 10. 15.
-und wen sölchens u. pfer diß gern sin oder
-täglich in allen anderen, biß zu der
-quibus
-sunder.
-S.
-absterben brüben zu Welichan opfer dann
-Uff 9. tag zuͦ Rom, 12. ommen, bedenckten
-archiepiscopo, etc. Ipse est ouch geantwurt.
-uff der eiger, deß erstelamens und deß äglichen
-oppos in grati. Dominus est in mea gloriam.
-unser wirt, operlaut, und vermeint, uns aber
-und vatter täglich so söllend ouch wir unser
-eygne lib und danck ouch täglichen uffopferen.
-woligen alles uns der große sinen
-unsern ouch und ewiger apperers wäcker.
-Uß der aller wirt gar nitt folgen, das guͦt
-und bluͦt, im der weyß myr
-täglich propfen werden , sr haben besiken
-on das
-bevolhen und wirt in Christo
-an der yederk und alle andere gnuͤgen.
-anzeigen
-erfüllen sin, wie er überflüssig angezeigt,
-Nos palam contra Hainricum, hac also gestionem
-Ist klar genug, das er inen litt an understere
-geben. Das opfer aber der messz wieniger
-witer diewegen pfen und ouch darum
-nostram ansage. Sag, so mag nüt
-S.
-und sein
-in diser
-S.
-herr
-hat
-S.
-Ich
-Bùschstab.
+Es gilt aber vor vor gott für vnd für biß das
+alle sünd der erwelten werdend abgetan vnd
+Christus das rich dem dem vatter übergeben das es
+ietz keins mittlers dörfe / sonder gott sig
+alleß in in allem daruon daruon paulus schribt schribt 1 Cor. 15
+vnd wirt sölches opfer deß herren sin tod
+ouch teglich in allen erwelten biß si der sünden sünden gar
+absterben / geübet geübet / zuͦ welichem opfer dann
+vns paulus zun Ro: 12 ermanet / gedenckt sin
+ouch . Coloß: primo / also ist ouch geantwurt
+vff die figur / deß osterlemlis vnd deß täglichen
+opfers im gsatz / Christus ist ein ein mal gstorben
+vnser wares osterlämmli vnd vertritt vns aber
+vor dem vatter täglich so söllend ouch wir vnser
+eigne lib vnd danck ouch täglich vffopfern
+welichs alles in vns der geist Christi jesu
+vnsers einigen vnd ewigen / opferers / würcket /
+vß dem allem wirt gar nitt volgen das sin
+lib vnd bluͦt / in der meß müse /
+täglich geopfert werden / ir haben deß kein
+beuelch / vnd wirt in Christo ondaß on das die figur
+Melchizedeck vnd alle andere genuͦgsam
+erfüllet sin / wie vor überflissig angezeigt angezeiget
+ist /
+Buͦchstab Das paulus den Hebreern / hatt also geschriben /
+ist klar gnuͦg das er inen hatt den vnderscheid
+geben / Das opfer aber der meß wirt hie //
+nach witer / durch propheten vnd ouch das
+nüw Testament anzeigt / Es ist noch nüt /

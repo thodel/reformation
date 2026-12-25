@@ -1,33 +1,27 @@
 # Seite 537
 
-pinna
-ist Die wi scbn solch si wocten de
-bibens / mitt christenlicher halltung des natest
-bisß zuͦ eind der wellt / zuͦ hallen nit vnderlaldt
-Dar Chuisus Insebs das ertrich vfftdvn
-schbarlicher wyß nit abgeschlagen hrt / sondlis
-soͤllen die wort / ann disen ort wie ouch
-actorn / ca / on einer herlichen govalchen /
-zuͦkunfft / vnnd silhbarlicher eroffnung vertenden
-werden/
-As ein richter / der lebendigen vnd
-todten / so er doch sagt athei am lesten ca
-Ich bin by uͤch bisß ann das eind der oeellt
-Darzehen iber die gschrifft millet / Die
-armen habend Ir allwts by uͤch / mich werdent
-Ir aber nitt illielg haben /
-Ist allso zeversten
-weie soͤlliche entschidet / Paulis ijͦ xx zu/hhern /
-am v / cap
-vnnd so wir Jesumn er//
-lonnen / thuͤnd wir Doch solliche / net nach
-Dem fleisch
-Wellches allein vff die
-vsserlichen sichsarlichen bewaung zeverstan /
-ist
-Dan wir Je Christum siser nach
-gemeinen gemben / vnston mytbruͦstr In flench
-gelitten haben vnnd vns erloͤsgt bekenen / Alse
-Wirt er nitt mer byj vns verachtlich bywonen
-onders wirt konen / Das ist sich eroffnen In
-Der herligken sins vaters mit sinen eigeln /
+ist Das wir sollen / soͤllich sin wollthat des
+lidens / mitt christenlicher halltung des nachtmalls /
+bisß zuͦ ennd der wellt / zuͦ hallten nit vnderlassen /
+Dan Christus Im selbs das ertrich vffer vn //
+sichbarlicher wyß nit abgeschlagen hatt / sonders /
+soͤllen die wort ann disem ortt / Wie ouch
+actorum 1o ca: Von einer herlichen gwalltigen
+zuͦkunfft / vnnd sichbarlicher eroffnung verstanden
+werden / Als ein richter / der lebendigen vnd
+todten / so er doch sagt / Mathei am lesten ca:
+Ich bin by uͤch bisß ann das ennd der wellt /
+Dargegen aber die gschrifft meldet / Die
+armen habend Ir allweg by uͤch / mich werdent
+Ir aber nitt allweg haben / Ist allso ze verstan
+Wie soͤllichs entscheidet / paulus ija Ep: zun Chorin:
+am v / cap / Vnnd so wir Iesum er //
+kennen / thuͦnd wir doch sollichs / nitt nach
+dem fleisch / Wellches allein vff die
+vsserlichen sichbarlichen bywonung ze verstan
+ist / Dan wir Ie Christum suster nach
+gemeinem glouben / vnsern mitbruͦder Im fleisch
+gelitten haben vnnd vns erloͤßt bekennen / Also
+wirt er nitt mer by vns verachtlich bywonen
+sonders wirt komen / Das ist sich eroffnen In
+der herligkeit sins vatters / mit sinen engeln /

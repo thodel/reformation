@@ -1,30 +1,29 @@
 # Seite 511
 
-sin Das die diely lebendig macbe / sowpeiden
-wir Im sotrament / mit lyblichem fleisch vnd
-bluͦt Je nitt gespoßst / so sy nudt nutzent /
-Zum vierden / Das die arigke des gloubens
-Er ist vffgefaren zuͦ den himeln vnd soczt zu
-Der gerechen gottes vatterg / almechtigen / vnnd
-Dannen er kuͤnfftig ist zuͦ richten die lebende //
-gen vnd todten / nit erliden magen das ervon
-sinent wegen / hie lyblich sye wir geshwvigen
-geessen werde / Dan wirwuͤssen vsß luca
-am ij cap: das er nach der moͤnscheit wuchs
-vnd zunam am alter vnd wyscheit ic daran
-wir woll merckend / Das sin menscheit mil
-nach der gotthent / vnendtlich vnd vnermesß //
-lich sonnder Ingetilet vnnd ermesstlich der
-moͤnstlichen / sulstantz nach gewesen ist. Daris
-allem vegen / Das sin manstit nii mer dan
-an einem ort / ordenlich sin mag/ ob glich die
-Deßhall er lib
-krafft gotes allenthalb ist
-lich by vns ondenlich net sin mag / nach warch
-wort / am xvj vnd Cucas achorn j cap: bisß
-an den tag da er zuͦ gericht sitzen wirtt /
-nach den artigkren des glaubens / Zum
-funffen / spricht paulus zum Mebrehern / ij cap
-Er hatt die Englische natur nitt an sich g//
-nomen / (In welchem wirt aller hoͤchsten vnnd
-ndersten freauren namr ver sanden / sonder
+sin Das die Seele lebendig mache / So werden
+wir Im sacrament / mit lyblichem fleisch vnd
+bluͦtt Je nitt gespyßt / so sy nudt nutzennt /
+Zum vierden / Das die artigkell / des gloubens
+Er ist vffgefaren / zuͦ den himeln vnd sitzt zuͦ
+der gerechten gottes vatters / almechtigen / vnnd
+Dannen er kuͤnfftig ist / zuͦ richten / die lebendi //
+gen vnd todten / nit erliden mogen das er von
+sinent wegen / hie lyblich sie / wir geschwigen
+geessen werde / Dan wir wuͤssen vsß Luca
+am ij cap. Das er nach der moͤnscheit wuͦchs
+vnd zuͦnam am alter vnd wyscheitt etc daran
+wir woll merckend / Das sin menscheit nitt
+nach der gottheitt / vnendtlich / vnd vnermesß //
+lich / sonnder Ingezilet vnnd ermesßlich der
+moͤnstlichen / substantz nach gewesen ist . Daruß
+allem volgett / Das sin moͤnscheit nit mer dan
+an einem ort / ordenlich sin mag / ob glich die
+krafft gottes allenthalb ist / Deßhalb er lib //
+lich by vns ordenlich nit sin mag / nach Marcis
+wort / am xvj / vnd Lucas actorum jͦ . cap: bisß
+an den tag da er zuͦ gericht sitzen wirtt / etc
+nach den artigklen des gloubens / . Zum
+funfften / spricht paulus zun Hebrehern / ij cap:
+Er hatt die Englische natur nitt an sich ge //
+nomen / ( In welchem wirt aller hoͤchsten vnnd
+nidersten Creaturen natur verstanden ) sonnder

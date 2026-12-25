@@ -1,37 +1,32 @@
 # Seite 151
 
-off ſi all , eſt
-Zwingli, sechend ir frowen Christi wirt,
-repter, Niclaus, ir wychend, desyren
-erwähnigig sind, da werd jeden
-Lynsiger gester von der Oten deret, wie
-ohne stähli also ußdan vnd spitten dienst ge
-darus als pred Christi closter ubrigett, beid
-hatt er in Christett fragett. Darus sagt
-S.
-das der jünger mänger, das
-kaiser Luthers bratz, etc.
-alß oben .
-Ihre
-sopter geb, das er wolt uns in stadt und
-der wolle der apostel, wie
-etc .
-Wingli
-an einem
-lib
-Ich beger lieben bruͦder zuͦ erlütung desz wortes,
-Weid minus schäffte gar wenig zereden und betrügt mich
-zum ersten, das ich der leter spruch nitt darumb wol
-anzuͦg, das ich damitt der gschaffen krafft oder gnaden
-bewaren wolte, sonder das auch der vordern, des
-bapstes, in irer leere, des sy dem evangelio ufgelechend,
-verstand ein fùlld weibel den sy her fechtend an¬
-ze zeichen, ir wüssend min lieber herr meister
-Niclaus, das der herlig Augustinus über dess dinnal
-beschriben frag und empfangen peri also in einer
-summa est: Darumb das Peterus die mal thurn
-verleugnet hatt, darumb hatt inn gott harwiderumb
-zum dritten mal gefragt, ob er dem herb habe, und zum
-dritten mal der schäffli zewenden bevolhen, usß verlichten
-worten wir vermerckend, das Thomas Petio hatt
-wollen vor den jüngeren den bösen lümbden und
+vff si all / etc. /
+Senger
+Zwingli / Sechend ir frommen Christen vorab /
+meister Niclaus / ir wüsend das ir den
+lerern anhängig sind / da wüsend ir das
+Augustinus dise wort / da Christus dixit weid
+mine schäfli also vßleit vnd spricht
+darumb das petrus Christum dristet verlöugnett darumb
+hatt er in dristett fragett / darumb hatt
+er das den jüngern erzöigt das sin abfal
+im kein bösen lümbden brächt vnd inen ze
+verstan geb / das er widerumb in stand vnd
+die wirde der Apostlen were /
+Zwingli /
+Ich beger lieben brüder / zuͦ erlüterung deß wortz Jo: 21.
+Weid mine schäffle gar wenig zereden / vnd bezüg mich
+zum ersten das ich der lerer spruch nitt darumb wil
+anzüchen das ich damitt der der gschrifft / krafft oder gwalt
+bewären welle / Sonder das auch die widerpart / deß
+Bapsts / in irer lerer die sy dem Euangelio verglichend
+verstand bin findend / wider den sy hie fechtend an //
+zezeigen / Ir wüssend min lieber herr Meister
+Niclaus / das der heilig Augustinus über dise drümal
+beschechnen frag / vnd empfälch petri also in einer
+Summa rett / darumb das Petrus drümal Christum
+verlougnett hatt / darumb hatt inn gott harwiderumb
+zum drittenmal gefragt ob er inn lieb habe / vnd zum
+dritten mal die schäffli zeweiden beuolhen / vß welichen
+worten wir vermerckend / das Christus Petro hatt
+wellen vor den jüngern den bösen lümbden vnd

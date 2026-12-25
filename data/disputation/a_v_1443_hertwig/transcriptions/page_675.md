@@ -1,36 +1,35 @@
 # Seite 675
 
-Alles das der Srlmerster actiunr
-kruͤngt / bewaͤrt dehein haͤgfuͤr / das
-lestäͤtten / udd lag
-So er usß dem
-altten / estent harfür brugt
-st nitt beschoth die Selen darnct
-dem faͤgfr zuͦerlosen / Wie aber
-won unin todten die sn / fürgeben
-wurdt / Snn der Si sind erlich bostattott /
-Danit iren nachkommen in dester
-saͤdter gedachtusß waͤre / die verhensseg
-den vatten baschechen / vnnd sind vol
-mer beschechn umb de laͤbendigen
-wilten / dann umb der todten willen /
-uunser todten dienst aber / Sind nitt ann //
-das de beschwarn der armen vnnd
-zuͦguss eins ungloubens / Sir schlach
-aberhis nitt nitt ab / das man ji eine
-hech Cristenlichen notschen / kristemlich
-end zalich / ane aller bracht be //
+Alles das der Schuͦlmeister / harfuͤr
+bringt / bewaͤrt dehein faͤgfuͤr / das
+bestaͤtten / und klagen / So er usß dem
+altten Testament harfuͤr bringt
+Ist nitt beschechen / die Selen darmitt
+usß dem faͤgfir zuͦerloͤsen / Wie aber
+von unsern todten diensten / fuͤrgeben
+wurdt / Sunder Si sind erlich bestattott /
+damit iren nachkommen / in dester
+staͤdter gedachtnusß waͤre / die verheissung
+den vaͤttern beschechen / vnnd sind vil
+mer beschechen / umb der laͤbendigen
+willen / dann umb der todten willen /
+vnnser todten dienst aber / Sind nuͤtt ann //
+ders dann beschwaͤrden der armen / vnnd
+zuͤgnuͤsß eins ungloubens / Wir schlachen
+aber hiemitt nitt ab / das man in einen
+ieden Cristanlichen moͤntschen / kristanlich
+vnd zimlich ane allen bracht be //
 grabe / das er von den Appostelln
-hefür bringt / Si haben deheen tarzytt
-begangen / darum das Si In der gatz
-wwellt hanem zogen sye / das Eiagiden
-zupredigen / Sagrn wir darzuͦ / wo /
-inhrigfür waͤre / vnd den sele moͤchtte
-von uns dar geholffen werd / due
-zwyfell die Appostell haͤtten eo ge //
-lert ud gepredigett / Eo si schon es selbs
-utt hälle haltu nogen / das wider/
-pil erfindt sich aber /by dem Heiligen/
-Paulo 1 ad Chesselonesisf /Ich wil
-ich nitt verhaltten Liebe bruͤden von
-dene die da schlaffe / uff das ir nitt
+harfuͤr bringt / Si haben dehein iarzytt
+begangen / darumm das Si in der gantzen
+wellt harumm zogen syen / das Euangelium
+zuͦpredigen / Sagen wir darzuͦ / wo
+ein faͤgfuͤr waͤre / vnd den Selen moͤchtte
+von uns darusß geholffen werden / one
+zwyfell die Appostell haͤtten es ge //
+lert und gepredigott / Ob si schon es selbs
+nitt haͤtten haltten mogen / das wider //
+spil erfindt sich aber / by dem heiligen
+Paulo 1a ad Thessalonicenses 4to / Ich wil
+vch nitt verhaltten lieben bruͤder / von
+denen die da schlaffen / uff das ir nitt

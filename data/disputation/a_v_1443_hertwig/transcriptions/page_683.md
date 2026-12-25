@@ -1,29 +1,28 @@
 # Seite 683
 
-8Jetzmal belibe /
-ifstab/
-ch weiss sunders uss der Schrifft nitt
-dwytter darzi zered / dann allein
-das si anfen klich sind uffgericht vor
-denzu underisng der vnger
-schiten dische / So die Schrifften
-att laͤser lonnen / denselben waren
-die billder für die buͤcher anzoigt /
-iewyl Jro zu eben vil gemacht /
-urd nan sui sinst niendertz
-dweisst Biulruche drn allso fur
-zichn zchab, So dna dertnach
-Jetz alleuthalbe v derricht, das
-a wol weist das na die bill //
-die nitt anbebten noch us " goͤttli/ Ins
-chor er sol habtte / der su
+Ichs Jetzmal beliben /
+Buͦchstab /
+Ich weisß sunders usß der Schrifft nitt
+wytter darzuͦ zereden / dann allein /
+das si anfenklich sind uffgericht wor //
+den zuͦ underwysung der unge //
+schikten moͤntschen / So die Schrifften
+nitt laͤsen konnen / denselben waͤren
+die billder fuͤr die buͤcher anzoͤigt /
+Diewyl iro nun eben vil gemacht /
+und man si sunst niendert zuͦ
+weisßt zuͦbruchen / dann allso fur
+zeichen zehaben / und man dermas //
+sen Jetz allenthalben underricht / das
+man wol weist das man die bill //
+der nitt anbetten noch uff mitt goͤttli //
+cher er sol haltten / Sunder fuͤr
 zeichen zehaben / Ratt Ich / von
-wegen ergeneuss zuͦ geren und zuͦ
-nernirden si lassen zuͦ beliben / Hie //
-mit wil
-disen d artickell
-beschlosse haben /
-wingli /
-Dir wiasnn wol / das die wi
-derstand / die die Ballder schirme
-balld missen uffhor / Soueirman
+wegen ergernuͤsß zuͦ geben und zuͦ //
+vermyden si lassen zuͦ beliben / hie //
+mit wil Ich disen Artickell
+beschlossen haben /
+Zwingli /
+Wir wuͤssen wol / das die wi //
+derstaͤnd / die die Billder schirmen
+balld muͤssen uffhoͤren / Souerr man

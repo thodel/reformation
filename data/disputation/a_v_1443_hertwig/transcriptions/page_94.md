@@ -1,37 +1,32 @@
 # Seite 94
 
-Fromne Lieben Cristen / uff min Inad
-sammenthafftig ingefuͤrt / wider beyd
-erst Schlussred / der widerporthy / gibt
-antwurt doctorhabrinis Capito / unnd
-zucht Hartn / wie das ein zwyfaltige
-Cristenliche kilch sye, Naanlich ein
-geistliche / die do sye in geist / das hye
-ouch
-der lyb des herrn der, d allein
-Durck den  fen geregiert werd
-sölliche kilche, habe nenand
-dan der Herr
-richtten
-zu regienen nach zevrteylen / wieden
-Palus azoigt / da er sagt, den
-gezechtten richt niemand, er richt aber
-aller ding / solt min Herr Doctor
-haruß beschlossen haben, das
-dart gerocht, So er alle dung mag
-richtn ouch die Schrifft zurichten
-hab " gerat doch bisßhar von inen
-end t ist werdn mamlich
-Schrifft, lyde dyheinen Rrchte
-wil aber hir sagen
-PPaulus
-der gerecht, word nit geacht das
-da an zwyfel warst, wie
-er an einem andren ert sagt /
-gerechtter / ist dehein gesatz sehen
-ns et
-gesatt unnd redt hie Paulus
-nitt von der Cristenlichekulichen die der
-genstlich lib des Herrn Jst dach
-lass Ich das vallen, So auch min her
-Joctor ermandt Ich solle früntlich
+Frommen Lieben Cristen / vff min Inred
+sammenthafftig Ingefuͤrt / wider beyd
+erst Schlusßred / der widerparthy / gibt
+antwurt / Doctor fabricius Capito / vnnd
+zucht harIn / wie das ein zwyfaltige
+Cristanliche kilch sye / Namlich ein
+geistliche / Die do sye Imm geist / das sye
+der lyb des herren / Der / die ouch allein
+durch den geist herren geregiert werd /
+Soͤlliche kilchen / habe niemand
+zuͦ regieren richtten noch zeurteylen / dann der herr / wie dann
+Paulus / anzoͤigt / Da er sagt / den
+gerechtten richt niemand / er richt aber
+alle ding / Solt nun herr Doctor
+haruß beschlossen haben / das
+der gerecht / So er alle ding mag
+richtten / ouch die Schrifft zurichten
+hab / So doch bisßhar von Inen
+vermeint verneint / Ist word / namlich
+die Schrifft / lyde / deheinen Richter
+Paulus wil aber hie sagen
+Der gerecht werd nit gericht / Das
+da an zwyfel war Ist / wie
+er an einem anndren ort sagt /
+Den gerechtten / Ist dehein gesatz fuͤr
+gesagt gesatzt / Vnnd redt hie Paulus
+nitt von der Cristanlichen kilchen / die der
+geistlich lyb des herren Ist / Doch
+lasß Ich das vallen / So mich min her
+Doctor ermandt Ich soͤlle fruͤntlich

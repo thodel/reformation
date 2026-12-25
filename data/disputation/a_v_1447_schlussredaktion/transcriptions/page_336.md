@@ -1,57 +1,32 @@
 # Seite 336
 
-o
-e
-wstien
-wirde
-ln
-ei nn
-of
-n
-guͤtin
-aken
-getstug
-e
-eten / ench
-fus
-en di Jn
-indind
-eihen den
-gnge
-eicg
-n
-na
-4
-acnan
-120.
-Dis dat Scheuisfrid
-wid zch nitt gmoͤttit angnanem, S. ist ouch
-nitt das min moͤuuch, das ian moͤge vsß den
-unngen worclen vshidthalhin dem Christlichen
-glouben Saͤlig worden, Ech Sag aber, daz der
-gloub, ouch ein wercl dye, ohannis am vj Sprachen
-die Junger zu Christo wat worden wir tun, das
-wir vorbringen die weech gottes, Andtwuͦrt Jesus
-Par Jst dag worck fottez, das Jr In den glouben,
-ben Er gesandt hat, welichem glouben naͤchvol¬
-gen aguͤsten die neck Johanig am viij. hat
-Ristunt gsenchen Sind Jr Sin riche, d.
-nnd dr drrckderchr, Eu Sumi/ Si het Christug
-chii s anzigt vi trnndd an listi g //
-richt In sin vsaewelten gottis Sfraichen/ Eei ¬
-h e s
-das lich dae uch zugricht ist vemn anfang der
-uet huget nd tr hlen mich
-gefeist
-MMartiung buzor
-Dis ist dis mocl gottes,
-as Oet Johannig v///
-den
-das Er glouben, in den i Er gesandt hat, Ist ein
-michafrande rad, zu Crirchisch, Nunesis, tdefflarn/
-Emitanio Jmant Alo S kitlich zusamen kan
-mon, vnd Sprachen wellen wir nitt mitt xiij 20
-andren zachen vnd emnandren digten darut, das
-widt vnser zich sin wir muͤssin Schriben¬
-der derglichen ewres chi, Da wireSchrilen nitt
-zichen, wuͤrde aber In nachefrender rid, lso ge¬
+Die dritt Schlußred /
+wird Ich nitt genoͤtiget anzenaͤmmen / So Ist ouch
+nitt das min meinung / das man moge / vsß den
+einigen wercken / vsserthalben dem Christlichen
+glouben / saͤlig werden / Ich sag aber / das der
+gloub / ouch ein werck sye / Johannis am .vj. sprachen
+die Junger zuͦ Christo / was werden wir tuͦn / das
+wir verbringen die werck gottes / Andtwurt Jesus /
+Das Ist das werck gottes / das Ir In den glouben /
+den Er gesandt hat / welichem glouben nachuol //
+gen muͤssen die werck / Johannis am .viij. hat
+Christus gesprochen / Sind Ir suͤn Abrahe / so
+tuͦnd die werck Abrahe / In summa so hat Christus
+Mathei .xxv°. anzoͤigt / wie Er werde am lesten ge //
+richt / zuͦ den vßerwelten gottes spraͤchen / kom //
+mend har Ir gebenedyeten mines vatters / besitzend
+das Rich / das vͤch zuͦgericht Ist von anfang der
+welt / Mich hat gehungrot / vnd Ir haben mich
+gespist etc /
+Martinus butzer /
+Das Ort Johannis .vj°. Das Ist das werck gottes /
+das Ir glouben / an den / den Er gesandt hat / Ist ein
+nachaͤfrende red / zuͦ Griechisch / Mimesis / Idest Latine
+μίμησις
+Imitatio / genant / Als so Ettlich zuͦsamen kaͤ //
+men / vnd spraͤchen / wellen wir nitt mitt ein //
+andren zaͤchen / vnd einandren sagten daruf / das
+wirdt vnser zaͤch sin / wir muͤssen schriben /
+oder derglichen etwas thuͦn / Da waͤre schriben nitt
+zaͤchen / wurde aber In nachaͤfrender red / also ge //

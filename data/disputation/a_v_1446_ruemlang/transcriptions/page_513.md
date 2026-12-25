@@ -1,33 +1,29 @@
 # Seite 513
 
-verheißung
-stäter verdrastnisß worind, der
-vatter bestigen und sind vil menschen
-umb des erbendts wollen, dann umb der
-volck, welle, unsere tody dienst aber sinen
-mit anderst dann besweren der armen und
-Jugens eins ungefährigen, wer schlachend aber
-hiemitt nitt ab des man eim edelguͦten, geistlichen
-Zürich.
-Meyster, Töstler und Jerg an allen broten.
-begeben, das er von der apostlen aufredung
-habind kein dantzer begangen, verindern
-sine
-si in der gantz welt hab ich
-das engelten zeprader seyen wer,
-wo ein feffer were und den selen möchte ,
-von uns komen, so helff werd, anzwifel
-Die apostel hettend glert und predert 368.
-man wirt selbs recht haben moͤgen, das
-Widerspel erfindt sich aber bidem heilgend
-gantz. Item 4. ich wil üch nitt ghalten
-lieben bruͦder, von denen die daschaffend uff
-das ir nitt trürig sind wie die ander die
-dem hofflich handenn, dann so wir gloubend,
-Das ist uns gestorben und uffgestandt, ist
-S.
-wir gott ouch, der da ernstlich, so die
-geseit, mitt im fuͤren, hie uff Paulus eigentlich
-von der abstorffn vnd verbüren wir söllend
-nitt sorgf... für sie sin , als die kein
-hoffnus deß künfftig loͤbend, wan
+stäter gedechtniß werind / der verheisung verheisung den
+vettern beschechen / vnd sind vil mer bschechen
+vmb der läbendigen willen dann vmb der
+todtnen willen / vnsere toden dienst aber sind
+nüt anderst dann beschwerden der armen / vnd
+zügnüs eins vngloubens / wir schlachend aber
+hiemitt nitt ab das man ein ietlichen christlichen
+mentschen / christenlich vnd zimlich zimlich on one allen bracht
+begrabe / das er von den apostlen herfürbringt
+si habind kein jartzit begangen darumb das
+si in der gantzen welt harumb zogen siend siend
+das Evangelium / zepredien sagen wir dartzuͦ dartzuͦ /
+wo ein fegfür were / vnd den selen möcht
+von vns daruß gholffen werden / onzwifel
+die apostel hettends glert vnd prediet ob si
+schon nitt selbs hetten halten mögen / Das
+widerspil erfindt sich aber bi dem heiligen
+Paulo 1 Tess. 4. Ich wil üch nitt verhalten
+lieben brüder / von denen die da schlaffend vff
+das ir nitt trürig siend wie die andern die
+kein hoffnung hend / Denn so wir gloubend
+das Jesus gestorben vnd vffgestanden ist So
+wirt gott ouch die da entschlaffen sind durch
+Jesum / mitt im füren / hie rett Paulus eigentlich
+von den abgstorbnen / vnd verbütet wir söllend
+nitt sorgfeltig für si sin / alß die kein
+hoffnung hettind deß künfftigen läbens / wer

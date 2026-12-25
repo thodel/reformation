@@ -1,31 +1,27 @@
 # Seite 190
 
-2b
-4
-Die eist schlierd
-Das
-er nur ein benelch Daruß mathen /
-so aber ein gewallt gehan / vnnd ein vnderscheid /
-hatt / so vermenbend / den heiligen Enangelisten /
-As mich desend hat min himerscher vatr
-Item vsß der
-Allso send ich uͤch ouch //
-Dernon / sone vn dirtem bes wie erar //
-en en veren / sin getliche klcgen wie
-es din antlig hant die vordrig spruch ottach
-hirten eitlich lerer / . In wellichen clar //
-Lich angaget w ein e e gewe
-e a en vnnd
+Die erst schlusred
+er mir ein beuelch daruß machen / Das
+sy aber ein gewallt gehan / vnnd ein vnderscheid /
+hatt / so vermerckend / den heiligen Euangelisten /
+Allß mich gesendt hat min himelscher vater
+Allso send ich vͤch ouch / Item vsß der
+Declaration / so ich vor darthan hab / wie er ge //
+setzt hab zuͦ regieren / sin goͤtliche kilchen / wie
+es dan anzoigt hatt der vordrig spruch / ettlich
+hirten ettlich lerer / etc In wellichem clar //
+lich anzoͤget wirtt / ein empfolchner gewallt /
+vnd Das ein annder ding / ist / hirten vnnd
 leren /
-Berchldus.
-Ich ig den pforer an eib aer viss dem/
-zweyen seruchen / die dan meldent das ein
-amet vnd denstbarken so Christue siner klchen
-verlassen / hat / ob er darusß Jnfuͤren welle /
-Das weliucher ein soͤllich ampthatt / In der
-kirchen / er sy ein lere ein / Eumgtist ein hart /
-vnd wechil / Das er darumb ein houpt der
-kilchen / sy / Daruff gebe antwurt
-hes pfarror vn
-ppezell
-oenlen rist a er twemnn
+Bertholdus. /
+Ich frag den pfarrer ein stuck / ob er vsß denen
+zweyen spruchen / Die dan meldent das ein
+ampt / vnd dienstbarkeit / so Christus siner kilchen
+verlassen / hat / Ob er darusß Infuͤren / welle /
+Das wellicher ein soͤllich ampt hatt / In der
+kirchen / er sy ein lerer / ein / Euangelist / ein hirt
+vnd wechter / Das er darumb ein houpt der
+kilchen / sy / Daruff gebe antwurt /
+Theo: pfarrer von
+Appenzell /
+Fromen lieben Christen / Ich hab Ingeleit wider

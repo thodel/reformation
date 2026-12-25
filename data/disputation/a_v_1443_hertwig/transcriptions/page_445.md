@@ -1,36 +1,35 @@
 # Seite 445
 
-gevonen den kelch / hatt danikgesagt
-nd iun ire gegeben / Spruchend
-Duuken darnon all / das Ist nin
-bluͤtt des nuͤween Justaments , wöͤllchs
-kur vil vergossi würdt zuͦverzicheng
-der Suͤnd / In wölchen wortten / wir
-gelouben / das mitt usßgcteilt sin / So
-die wort anzoigen / vnnd das waͤt
-eulich son wieles der Her gcheissen
-hatt da wie das bluͤtt Cristi
-ußgegossen worcdn ist / zuͦverzucheg
-der Suͤnd / vnnd geheissen worde / da
-so si trüncken haben / das bluͤtt
-des niewen zigstaments / glycher
-gestallt Noysen vnd Cristim zuͦ //
-neglychen / haben wir Epodi r
-da er hatt genomen / das buͤch des pnnddes
-vnnd hatt es gelaͤsen / zuͦhören dem
-voll / die da haben gesagt / Alle die
-wölen
-ding / So der herr Hatt goredt / werden
-wir thuͤn / vnd werden werdenge ///
-horsam / allso hatt er genoine das
-bluͦtt / und ußgespraͤng indas
-olk / vnd gesagt / das ist das blyt
-des pundes / wolchen get nitt uch
-hroffen hatt / Ober alle disse wortt /
-uss wolliche Allemn damitt vnd
-Aber / die figur / dem gelich sye / So es
-beduͤttett hatt / wie da waͤsenlich bluͦtt
-gewaͤsen / der gestallt / Jmliecht vnnd
-der warheyt hatt Cristus geredt
-das ist min lluͤtt / dhalben / wie die
-wort luͤtten / uss allmaͤchttikeyt / vnnd
+genommen den kelch / hatt danckgesagt
+und Inn Inen gegeben / Spraͤchend
+Drincken daruon all / das Ist min
+bluͤtt des nuͤwen Testaments / woͤllchs
+fuͤr vil vergossen wuͤrdt zuͦuerzuͤchung
+der Suͤnd / Jn woͤlchen wortten / wir
+gelouben / das mitt usßgeteilt sin / So
+die wort anzoͤigen / vnnd das waͤ//
+senlich sin wie es der herr geheissen
+hatt / dann wie das bluͤtt Cristi
+ußgegossen worden Ist / zuͦuerzuͤchung
+der Suͤnd / vnnd geheissen worden / das
+so si truncken haben / das bluͤtt
+des nuͤwen Testaments / glycher
+gestallt Moysen vnd Cristum zuͦ//
+uerglychen / haben wir Exodi 24
+Da er hatt genomen / das buͦch des pundes
+unnd hatt es gelaͤsen / zuͦhoren dem
+volk / die da haben gesagt / Alle die
+ding / So der herr hatt geredt / werden woͤllen
+wir thuͦn / vnnd werden werden ge//
+horsamm / Allso hatt er genomen das
+bluͦtt / vnd ußgespraͤngt In das
+volk / vnd gesagt / das Ist das bluͦtt
+des pundes / wolchen got mitt uch
+troffen hatt / Vber alle dise wortt /
+usß wollichen Allem damitt vnd
+aber / die figur / dem gelich sye / So es
+beduͤttott hatt / wie da waͤsenlich bluͦtt
+gewaͤsen / der gestallt / Im liecht vnnd
+In der warheyt hatt Cristus geredt
+Das Ist min bluͤtt / derhalben / wie die
+wort luͤtten / usß allmaͤchttikeyt / vnnd

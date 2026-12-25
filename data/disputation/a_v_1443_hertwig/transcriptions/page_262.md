@@ -1,59 +1,33 @@
 # Seite 262
 
-16
-Diewyl Jr gestern / haben zugeben / den
-Autag / vnnd zwölffbette ntag / von der
-eilchn mogen uffsin gesetzt worden /
-mogen ouch dist Stuck bestan / das
+Diewyl Ir / gestern / haben zuͦgeben / den
+Suntag / vnnd zwoͤlffbotten tag / von der
+kilchen mogen uff sin gesetzt worden /
+mogen ouch dise Stuck bestan / das
 aber Ich gefragt / ob der Bapst / waͤre der
-widercrist / wolt zcmitt syblischer
-rifft / darwider geredt haben /
-Aber wytter an die sach zuͦgriffen
+widercrist / wolt Ich mitt Byblischer
+Schrifft / darwider geredt haben /
+aber wytter an die sach zuͦgriffen /
 das wir ouch andre Schrifften
-n der Bybli nitt begriffen
-vnnd lehh
-ristanlicher orda g /dienund / e
-Halets moͤgen / find lich by dem
-eiligen Paulo /
-hësolha / Capite V
-su den Chorither
-Das er anzuͦcht
-in eten Herentin as
-er / spricht byse geschwetz verderben
-guͦtt sitten
-hen
-dessgelichen z
-Epirsiem an
-ten / zucht
-er Hartin / alls ob es aderschwo
-et warhaffterklich geschribn stand /
-Stand uff der di schlaffest
-höwothen
-zucht er / wir Jamer un Mabees
-Moisi sye widerstanden Jch zuͦ
-itum an ersten / Cretens es sind
-allwaͤgen ligner gesir dessgelichen
-Aetin an gei vnnd angpten
-werdeen ouch schrifft Ingefurtt, Alls
-obesi an derschwo in Hyblifh Schriffen
-gefunndn wurden
-MHazer
-üllen
-tab
-Dat
-br /
-an
-bilt
-die
-E
-s
-eb
-116+
-Do
-nuͤs
-sullt
-le
-lli
-not
-3
-Es
+In der Bybli nitt begriffen / Zuͦ
+Cristanlicher ordnung unnd lere dienend / ouch
+halten mogen / find Ich by dem
+Heiligen Paulo / zuͦ den Chorinthern
+Eppistola 1a / Capite C 15o / Das er anzuͦcht
+den Poeten Therentium / das
+er / spricht boͤse geschwetz verderben
+guͦtt sitten / Desßgelichen zuͦ
+den Ephesiern am Vten / zuͦcht
+er harIn / alls ob es anderschwo
+ort warhafftecklich geschriben stand /
+Stand uff der du schlaffest
+Item 2a ad Thimothen 3o
+zuͦcht er / wie Jannes und Mambres
+Moisi sye widerstanden / Item zuͦ
+Titum am ersten / Cretenses sind
+allwaͤgen lugner gesin / Desßgelichen
+Actum am xvij unnd am xxten
+werden ouch schrifften Ingefuͤrtt / alls
+ob si anderschwo In Byblischen Schrifften
+gefunden wurden /
+M Buͤzer /

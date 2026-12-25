@@ -1,30 +1,25 @@
 # Seite 616
 
-gar mitt das awuffen der Halgen
-dr wie gett io hatt guben
-sisgist nt manigfaltiket
-ir gaben ud gaden / zeichen zethuͤnd/
-das wat gotts zupredichn / die heich zu glouben
-zubken / wider alle gwallt derwellt / das
-tuͤffells und des teddes / das Jst Jr err /
-Darinen si fürsten / oder die fu rnämd
-der gened gottes genampt werd
-3
-3
-3
-Süchstab
-r haben noch nitt bewärt / das
-si nitt für uns bitte mogen
-Penftolllis
-st azoͤigt genigsan / das
-wir haben ein kigen mitter //
-od
-hiothen r
-ha
-und das bett / diewyl es sol / usss
-i gloubt bischertz vn dder h
-dg und aber die uszerwoͤltte het
-dmmesid / So vollget das sudtiee
+gar nitt / das anruͤffen der heligen /
+Sunder wie gott Inen hatt geben
+sinen geist mit manigfaltikeyt
+siner gaben und gnaden / zeichen zethuͦnd /
+das wort gotts zuͦpredigen / die heiden zum glouben
+zuͦbekeren / wider allen gewallt der wellt / des
+tuͤffells und des todes / das ist ir ere /
+darum si fuͤrsten / oder die fuͤrnaͤmen
+In der gemend gottes genampt werden
+Buͦchstab
+Ir haben noch nitt bewaͤrt / das
+si nitt fuͤr uns bitten mogen
+Berchtolldus
+Es ist anzoͤigt genugsam / das
+wir haben ein einigen mittler /
+1ͣ ad Thimotheum 2ͦ / 1ͣ Johannis
+2ͦ / und das bett / diewyl es sol / usß
+dem glouben beschechen und der hoff //
+nung / und aber die ußerwoͤltten heligen
+daruber sind / So vollget das si den nitt
 betten /
-uchstab/
-ee igfinrte Sprich/ wurden
+Buͦchstab /
+Uwer Ingefuͤrten Spruch / wurden

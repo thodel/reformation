@@ -1,27 +1,16 @@
 # Seite 224
 
-So offt fürwerfft der herr
-kilchen nitt der heilig geist, lehr Sy ouch
-Geland mir alles zu
-mitt dem zu ſatz , das
-des kilun umb die gloubigen herstund mitt
-der von glouben abretten seye, mogen
-gwässen und leeren, den düfflen anhangend
-wie die sind, die
-Sagt, Sant
-unnd er vor.
-bieten, das bant Paulus, nitt, wer
-doch wie vast die Christenbach betrts bibeg
-man möge uss vorhin gesaget, hieruff
-Sage der buchvatter , mein so offt er
-wolle . Die gschrifft lit am tag , dero werden
-die schäffli Christi folgen was doch er
-er
-S.
-sin part thuͦnd.
-S.
-S.
-S.
-der
-2
-S.
+So offt fürwirfft der herr laß sin
+kilchen nitt der heilig geist / lere sy ouch
+gebend wir alles zuͦ mitt dem zuͦ satz / das
+die kilch vns die gloubigen heisennd / nitt
+die vom glouben abtretten sind / irrigen
+gwüssen vnd leren der düfflen anhangend
+wie die sind die spyß vnnd ee ver //
+bieten das sagt sant / sach sant Paulus / nitt wir /
+Doch wie vast die Christenlich kilch kilch /
+irren möge ist vorhin gesaget Hieruff
+sage der bichtuatter / nein so offt er
+welle / die gschrifft lit am tag / dero werden
+die schäffli Christi volgen / was joch er
+vnd oder sin part thüend /

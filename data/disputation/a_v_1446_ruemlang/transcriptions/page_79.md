@@ -1,42 +1,36 @@
 # Seite 79
 
-verschriben .
-20.
-F
-domini pastori.
-er will der pittner und underwysen
-vil tag an gnaden, so vil. Desgriest
-und wisen burgermaister und raut der statt
-für euch todlen, das er sich cum epistolis
-kiby und gme concilio wol lasten, wohin
-Pronuncial. Mag 7. 8. 9. der jaren schluß und halb, die da
-alle gnad und guͦter stetten die ferg. Erst recht
-das die selb tag die und fromm vetter
-auchstatt machen wir veranntlich und aber
-verstand, der da durgewer fürgnomen,
-derselbig ist zwischen und von Wernhafftig
-danne ich denen zur lutung oder schlüßind
-Die zwo schlüß und dargegen sey, wel. Uß
-das
-Diethelm
-erlich der erst. Die hertzlybister
-bitt , die dann er geist zu geben
-und Spont ewenklicher erhaben und regern
-wir , alß sie die stimm desz fomeh nitt
-thôrr also ist ir und sie spone und gehet
-christo frowen, welicher ir sinn nitt gern
-Die ander hernach si dann von dem
-zuͦm aller sachen.
-getrüwen lieben nachbaren.
-lehen ein kyt und keyser abnemmen
-und bi irer gelauf, so vil und gmainlich
-ist der wagner. Der gotzse gwalt in
-sachen des gloubers zu handlen finden
-und und diewil oder bedienigen schlußend
-sölichs vernommen und allein des einigen
-von gottes in handlen. Haben richten
-wollen sÿn, so wil ich das kurtzlichen
-werden solich schlüss und zuͦ besitig der
-miner pylo dann. So dick und
-S.
-vil und sind zwey und zuwachs
+prima protestatio
+Prouincial / Item er will disputieren vnd vnderwürfflich
+wel nach eim gemeinen concilio deßgelichen
+der gebür oberkeit / vnd was er vn
+förmlich handlen das er sich ein Cristenlich
+kilchen vnd gemein concilio wel lassen wisen
+Prouincial /
+sag zuͦ ersten der zweien schlußreden halb / die da
+belangend vnd berürend die heilig Cristen kilch /
+das die selben nach lut vnd form vnd den
+buͦchstaben nach nitt vncristenlich sind aber ir
+verstand / der da durch si wirt fürgnomen /
+derselbig ist irrisch vnd vnwarhafftig
+darumb ich dann zur lüterung gemelter schlußred
+dise zwo schlußred dargegen setzen wil / vnd ist
+das nemlich die erst Die heilig Cristen
+lich kilch / die durch den geist irs gmahels
+vnd Spons ewencklich erhalten vnd regiert
+wirt / alß si die stimm deß frombden nitt
+hört also ist ir vnd irem Spons vnd gmahel
+Christo frombd / welicher ir stimm nitt hört /
+Die ander harumb si dann von der
+Cristenlichen herd alß zertrenner all zertrenner / [...] von der Crist
+lichen einikeit vnd ketzer absünderet
+vnd bi iren die ein sul Sul vnd gruntuest
+ist der warheit / der höchst gwalt in
+sachen deß gloubens zuͦ handlen funden
+wirt vnd diewil aber bed ietzgemelt schlußred
+Sölichs verneinen vnd allein das einig
+wort gottes in handlen deß gloubens richter
+wellend sin / So wil ich das kürtzlichen
+wider sölich schlußred zuͦ beuestigung der
+minen also darthuͦn / So dick vnd
+vil vnd sich zweiung vnd zwitracht

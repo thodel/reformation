@@ -1,29 +1,26 @@
 # Seite 166
 
-forten
-64
-Die erst sclsßsred
-will der nu syn / wo mur zwen oder dry
-In sinem namen versamlbt sind / Was darff
-man sich erst vmbseͤchen / vmb ein gemein
-dan kein gschrifft vorhanden
-Concilliiu
-ist / Das so der huͤff grosser / sy darumb
-der her Dester mer / by Inen sin welle /
-So muͦß ouch ein jeder gloͤubiger empfuͤnden
+Die erst schlußred
+will der nu syn / wo nur zwen oder dry
+In sinem namen versamlot sind / was darff
+man sich erst vmbsechen / vmb ein gemein
+Concilium Dan kein gschrifft vorhanden
+ist / Das so der huff groͤsser / sy darumb
+der her dester mer / by Inen sin welle /
+So muͦß ouch ein Jeder gloͤubiger empfinden
 vnd nit waͤnen / Das der her by Im sye / das
-er mit paulo sprechen moge / Ich laben nit /
+er mit paulo sprechen moge / Ich laͤben nit /
 Ich richten nit / Ich reden nit / sonders
 Jesus Christus / der duͦt es / In mir alles /
-n Der verantwurtung der gestrigen Inred
-Des provicials / hab ich hut an Dem ort
-gelaͤsen vnd do er wider die haͤle wort
-unsers herren Jesu Als er heisset / Den
-bruͦder / so sich uͤber bezuͤgte warnung nit
-bessern will / der kilchen anzaͤigen / fuͤrgeben hat /
-Das die kilch / nit allein ein sondere versam //
-lung / sonder die gantze / gemeine kilch Im Conclio
-versamllt / heissen soͤlle / vnd hat fuͤrgeben / das In
-gemeinen suͤnden woll nit not sie / eins gemeinen
+In der verantwurtung / der gestrigen Inred
+des prouincials / hab ich hut an dem ort
+gelaͤsen / vnnd do er wider die haͤle wort
+vnsers herren Jesu Als er heisset den
+bruͦder / so sich uͤber bezugte warnung nit
+bessern will / der kilchen anzoͤigen / furgeben hat /
+Das die kilch / nit allein ein sondre versam //
+lung / sonder die gantze / gemeine kilch Im Concilio
+versamlot / heissen soͤlle / vnd hat furgeben / Das In
+gemeinen sunden / woll nit not sie / eins gemeinen
 Concilij zeerwarten / Sonnders es moge / ein Jede
-gemeind gotes / soͤlche straffen / aber so es /
+gemeind gotes / soͤlche straffen /. Aber so es /

@@ -2,124 +2,442 @@
   "unit": 156,
   "pages": {
     "druck_1528": [
-      409
+      175
     ],
     "a_v_1446_ruemlang": [
-      461
+      202
     ]
   },
-  "alignment_score": 0.1185,
+  "alignment_score": 0.2982,
   "coarse": {
     "paragraphs": {
-      "a": 6,
+      "a": 8,
       "b": 1
     },
     "counts": {
       "equal": 0,
-      "replace": 6,
+      "replace": 8,
       "delete": 0,
       "insert": 0
     },
     "similarity": 0.0
   },
   "sentences": {
-    "units": 13,
-    "matched": 1,
-    "only_a": 8,
+    "units": 11,
+    "matched": 7,
+    "only_a": 0,
     "only_b": 4,
-    "similarity": 0.3265,
+    "similarity": 0.4647,
     "pairs": [
       {
-        "op": "only_b",
-        "a": null,
-        "b": "Am 2. jar haben gstriben 1. jar 2. So jemman\nsündiget so haben wir ein fürspres vor\ngott den vatter Jesu Christum, so nun die\nlieb herren, ir handel sind, geben.",
-        "similarity": 0.0
+        "op": "match",
+        "a": "**Schlußred.**\n\nzůcht/vß dero flůßt/nemen wir ouch an:was nit/das laſ\nſend wir faren. **Bůchſtab.**\n\nJEwyl ich angezeigt hab/das man ſchuldig iſt/",
+        "b": "ouch an / was nitt das land wir faren / Buͦchstab / Diewil ich anzeigt hab / das man schuldig ist die\nsatzungen der Apostlen zehalten vnd mir damitt nitt schrifft\nbracht wirt /",
+        "similarity": 0.4364
       },
       {
         "op": "match",
-        "a": "**Schlußred.**\n\nlipsis sye nit ein Byblisch bůch/vermeinen wir neyn: dan\nallenthalb wo die Biblischen bůcher getruckt werden in\nder Christlichen Kilchen/so ist allweg damit begriffen\ndas bůch Apocalipsis/daß der heylig Euangelist Sant\nJohans/hat das selb geschriben.",
-        "b": "Gruͤssen\nund des hopt über für uns bitt, wais\nWolß dem sich sins gleder im nitt glegen. Jönnig maister, im gott, das er aberspößn\ndas buͦch apocalypsis, die nitt ein biblosch\nbuch vermeinen, wir nenn dem closter\nwo die Biblischen bücher getrückt werden in der\nChristetlicher Kirch, so ist allweg damit\nden kug buͦg gepreipys.",
-        "similarity": 0.3265
+        "a": "die ſatzungen der Apoſtlen zů halten/vnnd mit\nnit gſchrifft bracht wirt/was die ſelben ſatzun=\ngen ſyen/vnd aber ſömlich puncten durch mich\nanzogen/vß den ſatzungenn der Apoſtlen kommen ſin/",
+        "b": "was dieselbigen satzungen siend / vnd aber\nsömlich puncten durch mich anzogen / vß den satzungen\nder Apostlen komen sin / vor xijc jaren /",
+        "similarity": 0.4906
       },
       {
-        "op": "only_a",
-        "a": "**Zwingly**\n\nVß sinen Silogismum volgt nit/ Christus ist vn\nser mittler/fürbitter/oder fürstender. j. Johan\nnis. ij. So sind ouch die heiligen/fürbitter/mit=\nler/vñ fürständ:",
-        "b": null,
-        "similarity": 0.0
+        "op": "match",
+        "a": "vor zwölffhundert jaren vnnd mer/beſchriben/zůg ich\nmich vff den hochgelertẽ Ecolampadiũ/der ſölichs für\nander vß wyßt/by Ignatio/einem junger Johanis des\nEuangeliſten/by Origene vnd andren/erfunden werdẽ.",
+        "b": "vnd mer\nbeschriben züg ich mich vff den hochgelerten / Ecolompadium\nder sömlichs für ander vß weißt bi Ignatio / einem\njünger Johannis deß Euangelisten /",
+        "similarity": 0.5818
       },
       {
-        "op": "only_a",
-        "a": "dann wie alleyn der/der Gottes sun ist/ den tod für vns erlittẽ hat/ also mag ouch der selb allein\nvnser mittler sin.",
-        "b": null,
-        "similarity": 0.0
+        "op": "match",
+        "a": "Beuilch hiemit min ynzug dem vnpartyeſchen läſer. **Martinus butzer**\n\nOB jr ſchrifft oder nit ſchrifft/wider vns habend/re=\nferier ich vns zun Actis.",
+        "b": "bi Origene vnd andren\nfunden werden / befilch hiebi minen inzüg / dem vnpar // thyschen läser . / Bützerus\nOb ir schrifft oder nitt schrifft für vns haben referier\nich /",
+        "similarity": 0.36
       },
       {
-        "op": "only_a",
-        "a": "So die Säligen by Gott/ nach der na\ntur vnd wäsen/nit göter sind/ so haben sy den tod nit für\nvnns erlitten/",
-        "b": null,
-        "similarity": 0.0
+        "op": "match",
+        "a": "**Theobaldus Hůter Pfarrrer**\n**zů Appenzell.**\n\nVff die meinůg mines ſpruchs/ſo ich hie yngefůrt\nhab/Audiam quid loquatur in me Dominus, Pſal.",
+        "b": "vns vff die Acta\nHußhin\nPfarrer von Appenzell vff die meinung mins spruchs // So ich hie in\ngefürt // psalmo : lxxxviii Audiam quid quid in me etc.",
+        "similarity": 0.4167
       },
       {
-        "op": "only_a",
-        "a": "so sind sy ouch nit vnser mittler: dermaß\nwir von mitlern reden/Sa er spricht: Warumb soltend\nsy jm nit glychförmig sin:",
-        "b": null,
-        "similarity": 0.0
+        "op": "match",
+        "a": "lxxxv viij. Ich wird loſen was der Herr in mir wirdt re=\nden/in welichen worten der Prophet anzeygt/ ein vffſehen zehaben/vff den geyſt Gottes.",
+        "b": "ich wird\nhören was der heil min gott vnd herr in mir wirt reden / min herr\nvnd gott in welchen worten der prophet anzeigt an ein\nvffsechen zuͦ han vff den geist gottes /",
+        "similarity": 0.5085
       },
       {
-        "op": "only_a",
-        "a": "Antwurt: darumb/das yhe\nner Gott ist/ vnnd sy nit: vnd das vns Gott mit sinem\nwort vnd gheyst/Christum zů einem mittler verheyst/",
-        "b": null,
-        "similarity": 0.0
+        "op": "match",
+        "a": "Wie dan ge\nſter nach der lenge daruon geredt iſt wordẽ/welcher geiſt\ngottes by dem geſpons vnd gemahel Jeſu Chriſti iſt/vñ\nvff",
+        "b": "wie dann gester nach der\nlenge daruon grett ist worden / welicher geist gottes bi der\nSpons vnd gmahel Jesu Christi ist vnd blipt vnd so nun\nsatzungen vnd ordnungen in der Christenlichen kilchen gebrucht\nvnd angesechen sind /",
+        "similarity": 0.459
       },
       {
-        "op": "only_a",
-        "a": "vnd aber der Säligen keinen. Das Bůch Apocalipsis/ sye Johannis Euangeliste/ wirt mit keiner schrifft noch\nbystoß bybracht. **Durer**\n\nDAs M.",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_a",
-        "a": "Vlrich zů lest gesprochenn hat/ Das\nBůch Apocalipsis/ mögenit bewärt werdẽ mit\nBiblischer schrifft/wirt jm nit helffen: dan gly=\ncherwyß/wölt ich zů jm sprechen/vnd jn fra=\ngen:",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_a",
-        "a": "Wo er mit Biblischer gschrifft bybringen wölt/das\nEuangelium Johannis/wäre Johannis/deßglychen an=\ndren bůchern ouch. Das er aber gsprochen hat: Ob glich\nSdd",
-        "b": null,
+        "op": "only_b",
+        "a": null,
+        "b": "vnd gelert / nitt onzimlich zuͦ sin / Dann alß wir habend / 2 . Timoth . 2 . Do er spricht also / h Empfilch die ding den christglöubigen mentschen weliche\nwerden sin gschickt /",
         "similarity": 0.0
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "Der\nheilig kundgriest syn. Doch hatt dasselbig\ngeschrieben. sine selb gester volget nitt, etc. Es ist\nmittler fürbitter, eich feyster\nüber 20000, so sind ouch die leuten mittler\nfürbrieren und fürstender , da wie allein der\nder gottis sun ist, den rad für uns erbetten.",
+        "b": "die andaren zuͦ leren oder beuelhen / Das si\naber haben ein beuelch probier ich das durch die gschichten der\nxij botten Am xx /",
         "similarity": 0.0
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "hatt, also mag ouch derselb allen unsern mittler\nsin. So der seligen begott nach der natur und\nweser, nitt gott sind, so habennd si den rad\nfür uns nitt erbetten, so sy uns giong nitt\nSertum\nunsern witer, witer von mittler reden\nDa er spricht, wodab sölt si von mett geig\nso ring sin, antwurter, darumb das oneger\nS.",
+        "b": "Habend üch ein vffsechen vnd der\ngantzen härd in welicher in üch der helig geist gsetzt hatt\nbischoff oder hirten zuͦ regierung regieren /",
         "similarity": 0.0
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "und das umb gott möcht\ngott, ist und si\neinem wort vnd verboten , etwan so nüemlich\nmittler, vergriffst und leder. den herren\ndomino per\nZwingli.",
+        "b": "die kilchen gottes / weliche er über // komen hett durch mitt sin bluͦt / in welichem klarlich anzeigt\nwirt / das regieren / die kilchen /",
         "similarity": 0.0
       }
     ]
   },
   "fine": {
-    "similarity": 0.2649,
+    "similarity": 0.4277,
     "words": {
-      "a": 236,
-      "b": 217
+      "a": 185,
+      "b": 292
     },
     "segments": [
       {
+        "op": "delete",
+        "a": "Schlußred zůcht vß dero flůßt nemen wir",
+        "b": ""
+      },
+      {
+        "op": "equal",
+        "a": "ouch an was",
+        "b": "ouch an was"
+      },
+      {
         "op": "replace",
-        "a": "Schlußred lipsis sye nit",
-        "b": "Am 2 jar haben gstriben 1 jar 2 So jemman sündiget so haben wir"
+        "a": "nit",
+        "b": "nitt"
+      },
+      {
+        "op": "equal",
+        "a": "das",
+        "b": "das"
+      },
+      {
+        "op": "replace",
+        "a": "laſ ſend",
+        "b": "land"
+      },
+      {
+        "op": "equal",
+        "a": "wir faren",
+        "b": "wir faren"
+      },
+      {
+        "op": "replace",
+        "a": "Bůchſtab JEwyl",
+        "b": "Bu chstab Diewil"
+      },
+      {
+        "op": "equal",
+        "a": "ich",
+        "b": "ich"
+      },
+      {
+        "op": "replace",
+        "a": "angezeigt",
+        "b": "anzeigt"
+      },
+      {
+        "op": "equal",
+        "a": "hab das man ſchuldig iſt die ſatzungen der Apoſtlen",
+        "b": "hab das man schuldig ist die satzungen der Apostlen"
+      },
+      {
+        "op": "replace",
+        "a": "zů halten vnnd mit nit gſchrifft",
+        "b": "zehalten vnd mir damitt nitt schrifft"
+      },
+      {
+        "op": "equal",
+        "a": "bracht wirt was",
+        "b": "bracht wirt was"
+      },
+      {
+        "op": "replace",
+        "a": "die ſelben ſatzun gen ſyen",
+        "b": "dieselbigen satzungen siend"
+      },
+      {
+        "op": "equal",
+        "a": "vnd aber ſömlich puncten durch mich anzogen vß den",
+        "b": "vnd aber sömlich puncten durch mich anzogen vß den"
+      },
+      {
+        "op": "replace",
+        "a": "ſatzungenn",
+        "b": "satzungen"
+      },
+      {
+        "op": "equal",
+        "a": "der Apoſtlen",
+        "b": "der Apostlen"
+      },
+      {
+        "op": "replace",
+        "a": "kommen",
+        "b": "komen"
+      },
+      {
+        "op": "equal",
+        "a": "ſin vor",
+        "b": "sin vor"
+      },
+      {
+        "op": "replace",
+        "a": "zwölffhundert",
+        "b": "xijc"
+      },
+      {
+        "op": "equal",
+        "a": "jaren",
+        "b": "jaren"
+      },
+      {
+        "op": "replace",
+        "a": "vnnd",
+        "b": "vnd"
+      },
+      {
+        "op": "equal",
+        "a": "mer beſchriben zůg ich mich vff den hochgelertẽ",
+        "b": "mer beschriben züg ich mich vff den hochgelerten"
+      },
+      {
+        "op": "replace",
+        "a": "Ecolampadiũ",
+        "b": "Ecolompadium"
+      },
+      {
+        "op": "equal",
+        "a": "der",
+        "b": "der"
+      },
+      {
+        "op": "replace",
+        "a": "ſölichs",
+        "b": "sömlichs"
+      },
+      {
+        "op": "equal",
+        "a": "für ander vß",
+        "b": "für ander vß"
+      },
+      {
+        "op": "replace",
+        "a": "wyßt by",
+        "b": "weißt bi"
+      },
+      {
+        "op": "equal",
+        "a": "Ignatio einem junger",
+        "b": "Ignatio einem jünger"
+      },
+      {
+        "op": "replace",
+        "a": "Johanis des",
+        "b": "Johannis deß"
+      },
+      {
+        "op": "equal",
+        "a": "Euangeliſten",
+        "b": "Euangelisten"
+      },
+      {
+        "op": "replace",
+        "a": "by",
+        "b": "bi"
+      },
+      {
+        "op": "equal",
+        "a": "Origene vnd andren",
+        "b": "Origene vnd andren"
+      },
+      {
+        "op": "replace",
+        "a": "erfunden",
+        "b": "funden"
+      },
+      {
+        "op": "equal",
+        "a": "werdẽ",
+        "b": "werden"
+      },
+      {
+        "op": "replace",
+        "a": "Beuilch hiemit min ynzug",
+        "b": "befilch hiebi minen inzüg"
+      },
+      {
+        "op": "equal",
+        "a": "dem",
+        "b": "dem"
+      },
+      {
+        "op": "replace",
+        "a": "vnpartyeſchen",
+        "b": "vnpar thyschen"
+      },
+      {
+        "op": "equal",
+        "a": "läſer",
+        "b": "läser"
+      },
+      {
+        "op": "replace",
+        "a": "Martinus butzer",
+        "b": "Bützerus"
+      },
+      {
+        "op": "equal",
+        "a": "OB jr ſchrifft oder",
+        "b": "Ob ir schrifft oder"
+      },
+      {
+        "op": "replace",
+        "a": "nit",
+        "b": "nitt"
+      },
+      {
+        "op": "equal",
+        "a": "ſchrifft",
+        "b": "schrifft"
+      },
+      {
+        "op": "replace",
+        "a": "wider",
+        "b": "für"
+      },
+      {
+        "op": "equal",
+        "a": "vns",
+        "b": "vns"
+      },
+      {
+        "op": "replace",
+        "a": "habend re ferier",
+        "b": "haben referier"
+      },
+      {
+        "op": "equal",
+        "a": "ich vns",
+        "b": "ich vns"
+      },
+      {
+        "op": "replace",
+        "a": "zun Actis Theobaldus Hůter Pfarrrer zů",
+        "b": "vff die Acta Hußhin Pfarrer von"
+      },
+      {
+        "op": "equal",
+        "a": "Appenzell",
+        "b": "Appenzell"
+      },
+      {
+        "op": "replace",
+        "a": "Vff",
+        "b": "vff"
+      },
+      {
+        "op": "equal",
+        "a": "die",
+        "b": "die"
+      },
+      {
+        "op": "replace",
+        "a": "meinůg mines",
+        "b": "meinung mins"
+      },
+      {
+        "op": "equal",
+        "a": "ſpruchs ſo ich hie",
+        "b": "spruchs So ich hie"
+      },
+      {
+        "op": "replace",
+        "a": "yngefůrt hab",
+        "b": "in gefürt psalmo lxxxviii"
+      },
+      {
+        "op": "equal",
+        "a": "Audiam quid",
+        "b": "Audiam quid"
+      },
+      {
+        "op": "replace",
+        "a": "loquatur",
+        "b": "quid"
+      },
+      {
+        "op": "equal",
+        "a": "in me",
+        "b": "in me"
+      },
+      {
+        "op": "replace",
+        "a": "Dominus Pſal lxxxv viij",
+        "b": "etc"
+      },
+      {
+        "op": "equal",
+        "a": "Ich wird",
+        "b": "ich wird"
+      },
+      {
+        "op": "replace",
+        "a": "loſen",
+        "b": "hören"
+      },
+      {
+        "op": "equal",
+        "a": "was der",
+        "b": "was der"
+      },
+      {
+        "op": "insert",
+        "a": "",
+        "b": "heil min gott vnd"
+      },
+      {
+        "op": "equal",
+        "a": "Herr in mir",
+        "b": "herr in mir"
+      },
+      {
+        "op": "replace",
+        "a": "wirdt re den",
+        "b": "wirt reden min herr vnd gott"
+      },
+      {
+        "op": "equal",
+        "a": "in",
+        "b": "in"
+      },
+      {
+        "op": "replace",
+        "a": "welichen",
+        "b": "welchen"
+      },
+      {
+        "op": "equal",
+        "a": "worten der Prophet",
+        "b": "worten der prophet"
+      },
+      {
+        "op": "replace",
+        "a": "anzeygt",
+        "b": "anzeigt an"
       },
       {
         "op": "equal",
@@ -128,301 +446,81 @@
       },
       {
         "op": "replace",
-        "a": "Byblisch",
-        "b": "fürspres vor gott den vatter Jesu Christum so nun die lieb herren ir handel sind geben Gru ssen und des hopt über für uns bitt wais Wolß dem sich sins gleder im nitt glegen Jönnig maister im gott das er aberspößn das bu ch apocalypsis die nitt ein biblosch"
+        "a": "vffſehen zehaben",
+        "b": "vffsechen zu han"
       },
       {
         "op": "equal",
-        "a": "bůch vermeinen wir",
-        "b": "buch vermeinen wir"
+        "a": "vff den",
+        "b": "vff den"
       },
       {
         "op": "replace",
-        "a": "neyn dan allenthalb",
-        "b": "nenn dem closter"
+        "a": "geyſt",
+        "b": "geist"
       },
       {
         "op": "equal",
-        "a": "wo die Biblischen bůcher getruckt werden in der",
-        "b": "wo die Biblischen bücher getrückt werden in der"
+        "a": "Gottes Wie",
+        "b": "gottes wie"
       },
       {
         "op": "replace",
-        "a": "Christlichen Kilchen",
-        "b": "Christetlicher Kirch"
+        "a": "dan ge ſter",
+        "b": "dann gester"
       },
       {
         "op": "equal",
-        "a": "so ist allweg damit",
-        "b": "so ist allweg damit"
+        "a": "nach der lenge daruon",
+        "b": "nach der lenge daruon"
       },
       {
         "op": "replace",
-        "a": "begriffen das bůch Apocalipsis daß",
-        "b": "den kug bu g gepreipys"
+        "a": "geredt",
+        "b": "grett"
       },
       {
         "op": "equal",
-        "a": "der",
-        "b": "Der"
+        "a": "iſt wordẽ",
+        "b": "ist worden"
       },
       {
         "op": "replace",
-        "a": "heylig Euangelist Sant Johans hat das",
-        "b": "heilig kundgriest syn Doch hatt dasselbig geschrieben sine"
+        "a": "welcher",
+        "b": "welicher"
       },
       {
         "op": "equal",
-        "a": "selb",
-        "b": "selb"
+        "a": "geiſt gottes",
+        "b": "geist gottes"
       },
       {
         "op": "replace",
-        "a": "geschriben Zwingly Vß sinen Silogismum volgt nit Christus",
-        "b": "gester volget nitt etc Es"
-      },
-      {
-        "op": "equal",
-        "a": "ist",
-        "b": "ist"
-      },
-      {
-        "op": "delete",
-        "a": "vn ser",
-        "b": ""
-      },
-      {
-        "op": "equal",
-        "a": "mittler fürbitter",
-        "b": "mittler fürbitter"
-      },
-      {
-        "op": "replace",
-        "a": "oder fürstender j Johan nis ij",
-        "b": "eich feyster über 20000"
-      },
-      {
-        "op": "equal",
-        "a": "So sind ouch die",
-        "b": "so sind ouch die"
-      },
-      {
-        "op": "replace",
-        "a": "heiligen fürbitter mit ler",
-        "b": "leuten mittler fürbrieren"
-      },
-      {
-        "op": "equal",
-        "a": "vñ",
-        "b": "und"
-      },
-      {
-        "op": "replace",
-        "a": "fürständ dann",
-        "b": "fürstender da"
-      },
-      {
-        "op": "equal",
-        "a": "wie",
-        "b": "wie"
-      },
-      {
-        "op": "replace",
-        "a": "alleyn",
-        "b": "allein"
-      },
-      {
-        "op": "equal",
-        "a": "der der",
-        "b": "der der"
-      },
-      {
-        "op": "replace",
-        "a": "Gottes",
-        "b": "gottis"
-      },
-      {
-        "op": "equal",
-        "a": "sun ist den",
-        "b": "sun ist den"
-      },
-      {
-        "op": "replace",
-        "a": "tod",
-        "b": "rad"
-      },
-      {
-        "op": "equal",
-        "a": "für vns",
-        "b": "für uns"
-      },
-      {
-        "op": "replace",
-        "a": "erlittẽ hat",
-        "b": "erbetten hatt"
-      },
-      {
-        "op": "equal",
-        "a": "also mag ouch",
-        "b": "also mag ouch"
-      },
-      {
-        "op": "replace",
-        "a": "der selb allein vnser",
-        "b": "derselb allen unsern"
-      },
-      {
-        "op": "equal",
-        "a": "mittler sin So",
-        "b": "mittler sin So"
-      },
-      {
-        "op": "replace",
-        "a": "die Säligen by Gott",
-        "b": "der seligen begott"
-      },
-      {
-        "op": "equal",
-        "a": "nach der",
-        "b": "nach der"
-      },
-      {
-        "op": "replace",
-        "a": "na tur",
-        "b": "natur"
+        "a": "by dem geſpons",
+        "b": "bi der Spons"
       },
       {
         "op": "equal",
         "a": "vnd",
-        "b": "und"
+        "b": "vnd"
       },
       {
         "op": "replace",
-        "a": "wäsen nit göter",
-        "b": "weser nitt gott"
+        "a": "gemahel",
+        "b": "gmahel"
       },
       {
         "op": "equal",
-        "a": "sind so",
-        "b": "sind so"
+        "a": "Jeſu Chriſti iſt vñ",
+        "b": "Jesu Christi ist vnd"
       },
       {
         "op": "replace",
-        "a": "haben",
-        "b": "habennd si den rad für uns nitt erbetten so"
-      },
-      {
-        "op": "equal",
-        "a": "sy",
-        "b": "sy"
-      },
-      {
-        "op": "replace",
-        "a": "den tod nit für vnns erlitten so sind sy ouch nit vnser",
-        "b": "uns giong nitt Sertum unsern witer witer von"
-      },
-      {
-        "op": "equal",
-        "a": "mittler",
-        "b": "mittler"
-      },
-      {
-        "op": "delete",
-        "a": "dermaß wir von mitlern",
-        "b": ""
-      },
-      {
-        "op": "equal",
-        "a": "reden",
-        "b": "reden"
-      },
-      {
-        "op": "replace",
-        "a": "Sa",
-        "b": "Da"
-      },
-      {
-        "op": "equal",
-        "a": "er spricht",
-        "b": "er spricht"
-      },
-      {
-        "op": "replace",
-        "a": "Warumb soltend sy jm nit glychförmig",
-        "b": "wodab sölt si von mett geig so ring"
-      },
-      {
-        "op": "equal",
-        "a": "sin",
-        "b": "sin"
-      },
-      {
-        "op": "replace",
-        "a": "Antwurt",
-        "b": "antwurter"
-      },
-      {
-        "op": "equal",
-        "a": "darumb das",
-        "b": "darumb das"
-      },
-      {
-        "op": "replace",
-        "a": "yhe ner",
-        "b": "oneger S und das umb gott möcht"
-      },
-      {
-        "op": "equal",
-        "a": "Gott ist",
-        "b": "gott ist"
-      },
-      {
-        "op": "delete",
-        "a": "vnnd sy nit",
-        "b": ""
-      },
-      {
-        "op": "equal",
-        "a": "vnd",
-        "b": "und"
-      },
-      {
-        "op": "replace",
-        "a": "das vns Gott mit sinem",
-        "b": "si einem"
-      },
-      {
-        "op": "equal",
-        "a": "wort vnd",
-        "b": "wort vnd"
-      },
-      {
-        "op": "replace",
-        "a": "gheyst Christum zů einem",
-        "b": "verboten etwan so nüemlich"
-      },
-      {
-        "op": "equal",
-        "a": "mittler",
-        "b": "mittler"
-      },
-      {
-        "op": "replace",
-        "a": "verheyst",
-        "b": "vergriffst"
-      },
-      {
-        "op": "equal",
-        "a": "vnd",
-        "b": "und"
-      },
-      {
-        "op": "replace",
-        "a": "aber der Säligen keinen Das Bůch Apocalipsis sye Johannis Euangeliste wirt mit keiner schrifft noch bystoß bybracht Durer DAs M Vlrich zů lest gesprochenn hat Das Bůch Apocalipsis mögenit bewärt werdẽ mit Biblischer schrifft wirt jm nit helffen dan gly cherwyß wölt ich zů jm sprechen vnd jn fra gen Wo er mit Biblischer gschrifft bybringen wölt das Euangelium Johannis wäre Johannis deßglychen an dren bůchern ouch Das er aber gsprochen hat Ob glich Sdd",
-        "b": "leder den herren domino per Zwingli"
+        "a": "vff",
+        "b": "blipt vnd so nun satzungen vnd ordnungen in der Christenlichen kilchen gebrucht vnd angesechen sind vnd gelert nitt onzimlich zu sin Dann alß wir habend 2 Timoth 2 Do er spricht also h Empfilch die ding den christglöubigen mentschen weliche werden sin gschickt die andaren zu leren oder beuelhen Das si aber haben ein beuelch probier ich das durch die gschichten der xij botten Am xx Habend üch ein vffsechen vnd der gantzen härd in welicher in üch der helig geist gsetzt hatt bischoff oder hirten zu regierung regieren die kilchen gottes weliche er über komen hett durch mitt sin blu t in welichem klarlich anzeigt wirt das regieren die kilchen"
       }
     ],
-    "ops": 31,
+    "ops": 42,
     "truncated": false
   }
 }

@@ -1,36 +1,33 @@
 # Seite 539
 
-der
-1. timotheus, 3. Petternd wer ouch der vrrer der verstand
-glouben.
-Das wer nog under den alten gstan, seend sag, egnitt
-volgt, darumb nitt, das wir kumpt, tuͦn söllend, das
-mögend, und derselbige nitt halten, wann die 4
+1 Timoth. 5 verlasend wir ouch dem urtel den der verständigen
+glöubigen dann
+Buͦchstab /
+Das wir noch under dem alten gsatz siend sag ich nitt
+volgt darumb nitt das wir kein glüpt tuͦn söllend oder
+mögend / und die selbigen nitt halten wann die ij
 spruch deß propheten Davids an angezeigten orten
-ouch uff uns armeid, deß wer kompt,
-haben uß der gepflegen Esavia 1966, er also spricht: „Darum
-herr wirt erkent ussz Egypten und der Egypter
-werdent inn erkant in dest tag, werdent
-inn eren zuͦ geistlichem opfern und in gaben.
-S.
-werden dem herrn gliepten geben und derselbigen letst
-das dest gschetz, dann uff unsern herren, diser
-christian, hand wer koufstrafft 30000 und
-march 2. septembris stat usque Eberstindiam, das
-berüfft einen sum wirr desweg de
-nechst schuldig siend glayz zehalt, wirt folgen,
-Gos wirt soͤmlichest gott vil mer schuldig siend, so
-petūs gesprek hatt t word . 5 . Man muß gott
-me gehorsamen, den dem meyster, des der
-Spurg entsetzen etc. Weder uns sie gib ich nitt zuͦ
-Wann an heiter anzeigt , das gott mißfallen
-eum vortuere, progressum carumb eliget,
-daruff sprichet, gott, duͦn, soͤldest das laß
-den pfrund, do er bapst, das essen und ver
-trüwen, ein ding, seind nien, eß nitt an, doch
-paulus sum glupt aber von den schwartzen
-och anders willen getan habe , weiß ich nitt
-aber
-Der texn aber zeyt an, das er eum gliept
-gott haben.
-trüggab
+ouch uff uns dienend / deß wir kontschafft
+haben uß dem propheten Esaia 19 so er also spricht der
+herr wirt erkent uß Egipten / und die Egipter
+werdend inn erkennen in disem tag. Werdend
+inn eren in geistlichen opfern und in gaben /
+werden dem herren glüpten ge verloben und dieselbigen leisten etc.
+das dise prophetig diene uff unsern herren Jesum
+Christum / hand wir kontschafft Osee .11 und
+Matth. 2. so gschriben stat uß Egipten han ich
+berüfft minen sun / witer das wir dem
+nechsten schuldig siend glüpten zehalten wirt volgen
+das wir sömlichs gott vil mer schuldig siend so
+Petrus gesprochen hatt Actor. 5. Man muͦß gott
+me gehorsamen den dem mentschen / das der
+spruch Ecclstes .5. wider uns sie gib ich nitt zuͦ /
+wann er heiter anzeigt das gott mißfalt /
+ein untrüwe verheißung darumb er glich
+daruff spricht alleß das so du verlobest das leist
+den verstand Jo. 6. dasse das essen und ver//
+trüwen ein ding siend nim ich nitt an das
+Paulus sin glüpt aber / von der schwachen
+oder anderer willen getan habe, weiß ich nitt
+der text aber zeigt an das er ein glüpt
+getan habe. /

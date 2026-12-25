@@ -1,30 +1,29 @@
 # Seite 733
 
-pm
-Di viiij / Schlussnd
-e Spruch ltorum v : Das mon gatt mat Schildit eie
-dann dem Mantschen, mag die vnseguͤrntz nitt erli¬
-den vnd von kurce migen, Sbeurlch Ich uinns teils,
-ouch den Actis, vnd Cristenlichen liser, Sig also //
-Daulus het dru mal gisprochen/ Crnithoruim vij ͦ
-vr gett in totllichen birift zet / As windli E
-Dictir Jchruas diecalunadid,
-Der Schitlmristir mag nit liweren, duch den dprich
-Actorum vͦ Dann Ju glichem val, we einer eticas
-ver hies einem mentschen, das zu mentklichem Schrdem
-das anentschen dirnot, Sas Er as vitt halten,/ Also ouch
-S. In dem gelubd, das gott geschichen, Etwis erfunden
-wirdt, das der Er gottes naͤchteillig, Jst ouch vnbillich /
-zelichs gehalten nirden,/ Witter eff den Spruch
-Tuli vss der eisten tyistil zu den Cornuthten, am
-vij. Daschr Spricht, Ein Jeder klile Inderberuffung,
-In welcher Ey beruͤft Ist, S redt Prulus, von dem vs:
-sillichen Stand / dicen Szum glubin beeuͤft wurden/
-De die Eurchtiu, vnd die leschuntenen, Nun Jstder /
-Cristenlich gloub / nitt in Salche Staͤnd zubundenn
-Dann welt dir Schulmaisti is arhuetem, Ey
-oe eelen enn tdir Jndenn Stind / ale Ei lust Ist,
-Do vnd hr alle Christin i zm gladen Cribt
-virden, dr Er alschliczu, Als lischlist die dirgu /.
-mont ouch mit¬
-I hanns euchstab,
+Die .viiij. Schlußred /
+Der Spruch Actorum .v°. Das man gott mer Schuldig sye /
+dann dem Mentschen / mag die consequentz nitt erli//
+den / vnd von kürtze waͤgen / So beuilch Ich mins teils /
+ouch den Actis / vnd Cristenlichen laͤser / Sag also /
+Paulus hat drü mal gesprochen .jª. Corinthiorum .vij°.
+wie gott ein Jecklichen beruͤft hat / Also wandle Er /
+Doctor Johannes Oecolampadius /
+Der Schuͦlmeister mag nüt bewaͤren / durch den Spruch
+Actorum .v°. Dann In glichem val / wo einer etwas
+verhieß einem mentschen / das zuͦ mercklichem Schaden
+des mentschen dienot / Sol Er es nitt halten / Also ouch /
+So In dem gelübd / das gott geschaͤchen / Etwas erfunden
+wirdt / das der Er gottes naͤchteillig / Ist ouch vnbillich /
+solichs gehalten werden / witter vff den Spruch
+Pauli / vsß der ersten Epistel zuͦ den Corinthern / am
+.vij. Da Er Spricht / Ein Jeder blibe In der beruͤffung /
+In welcher Er beruͤft Ist / Da redt Paulus / von dem vs//
+serlichen Stand / deren So zum glouben beruͤft wurden /
+Als der knechten / vnd der beschnittnen / Nun Ist der
+Cristenlich gloub / nitt an Solche Staͤnd gebundenn /
+Dann welt der Schuͦlmeister also arguieren / Es
+sol bliben ein Jeder In dem Stand / als Er beruͤft Ist /
+So wurde Er allen Christen / So zum glouben beruͤft
+werden / die Ee abschlachenn / Also beschlüst das Argu//
+ment ouch nüt /
+Johannes buͦchstab /

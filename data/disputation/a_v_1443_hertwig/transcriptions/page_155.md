@@ -1,41 +1,34 @@
 # Seite 155
 
-möntschliche inred / an Schrifft vallen lassen
-ur
-e
-was er aber weinet / an Schrif
-An Si zuversachen / wider vns Jn gomein
-oder unnns ePrediger von
-Strasß/
-buͤrg zuͦhaben / Er woͤlle solche / So
-er nach hie Ist / oder von Hina
-kompt in Schrifft verfassen, sil
-In dariff genugsan geantwürt
-nnd surig undis selbs in
-druck verschaffet weren / diewyh
-aher hie aller / iin gottes were
-dütt miner herrn Mandt vor
-Bernn
-allei gehan Slett werd
-so bring sol / 8 dol Im vön aine liebe bied
-er dasselb
-harfar /
-genuͤgsen antwürt widerfaen /
-lrich ziinglic /
-protestation / von einer Statt
-Hurich waͤgen /
-min Herern von zuruch der st
-Daltten lich d redlich S tatt /
-dri sich
-wyfflich und
-getruͤwlich / Je und Je / ve gehaltten
-sye zu krigs / frids / oder kriegs
-zytten /esunders anzogen sind / Saupt
-durch nich verfürt/ wiewol
-sollichs billich erspnt / waͤre / zumpt sich
-doch nitt / ein so loblich oit / unnd
-das vordrist / einer Eydtgnoschafft /
-unverantwuͤrt lassen / uff das sag Ich/
-das die genanten min Herrn / durch
-ter umb / biss uff das vierd blatt
-by diserin zeichen 3
+moͤntschliche Jnred / an Schrifft vallen lassen
+was er aber vermeinet / an Schrifft
+an Si zuͦuerursachen / wider vns Jn gemein
+oder vnnns Prediger von Strasß //
+burg zuͦhaben / Er woͤlle solche / So
+er noch hie Jst / oder von hinnen
+kompt Jn Schrifft verfassen / sol
+Jmm daruff genuͦgsam geantwuͤrt
+vnnd durch vnnns selbs Jn
+druck verschaffet werden / Diewyl
+aber hie allein Jm gottes wort
+Luͤtt miner Herrn mandat von
+Bern allein gehandlott werden
+sol / So bring er dasselb harfuͤr / Sol Jm von minen lieben Bruͤdern
+genuͦgsam antwuͤrt widerfaren
+M Uͦlrich Zwinglis /
+Protestation / von einer Statt
+Zurich waͤgen /
+So min Herren von Zurich der so
+altten erlichen redlichen Statt /
+die sich frommlich wysslich vnnd
+getruͤwlich / Je vnnd Je / ve gehaltten
+Es sye zuͦ kriegs / frids / oder kriegs
+zytten / Besunders anzogen sind / Sampt
+si / durch mich verfuͤrt / wiewol
+sollichs billich erspart waͤre / Zimpt sich
+doch nitt / ein so loblich ort / vnnd
+das vordrist / einer Eydtgnoschafft
+vnuerantwuͤrt lassen / Uff das sag Jch /
+Das die genanten min Herren / durch
+ker vmb / bisß uff das vierd blatt
+by diserm zeichen

@@ -1,40 +1,32 @@
 # Seite 361
 
-Wir haben herren 11. Wir wollen daselbst
-vorstellig in sinem brod, da daruff doch
-vom Brot , lieb verstanden werden , schwere
-wol daruff, war es an diesem ort
-den pfand also, wie er es nahm
-hatte er auch meldung von dies
-Wort von den Zechen angeführt
-lasen wir also argumente
-hette zo renden und besondern umgebrochen
-wie er erkennt, wohl das oft ein Ding
-den Namen des Behaupt, dass es gemacht ist
-ist, das dient aber hier nicht. Dann
-wo der lychnam Christi über dem Brot gemacht
-wenn, so war er der Wandlung
-Substanz des Brotes, in der ...
-des lychnams Christi, welche ...
-gangen, die mit uns nicht erkennen.
-und tuͦnde das erst und der reiplach.
-Dann wo ... anders so wäre nicht
-sant
-allen das Geschlecht, das ...
-Augspurg, in anderer auch des epistolat
-och und des Korns, wo vorgessen
-erklärt ist, den
-Zurich, 16. decembris
-etwas anderes sinen hatt, weder gen
-mein lieb wyr anzeygen, bedorff
-tac
-Denn
-kumb pantwurff dem nach
-sinn stryt er nit wider und des aber
-sunt
-umb, das aber
-zu laussen im de worten, so vil alle
-das er mit anstöden der lieb
-deus hominem pacem
-und
-S.
+wir haben Hiere. 11. wir wellend inlasen
+das holtz in sin brot etc. / Da durch das
+wort brot / lib verstanden wirdet / ich hetts
+wol darfür / were es an disem ort
+der verstand pauli also . wie ers nammset
+brot / hette er ouch meldung tan deß
+wort wins / von den zeichen ingefürt
+lasend wir alß Argumenten rationis
+den hörenden und lesenden darumb zerkennen /
+Zwingli / wir erkennen wol das offt ein ding
+den namen deß behept / Daruß es gmacht
+ist / das dient aber hiehar nitt / Dann
+wo der lichnam Christi vß dem brot gemacht
+wer / so wer hie die verwandlung der
+substantz deß brotz / in die substantz
+deß lichnams Christi weliche versub//
+stantzung sin si mitt uns nitt erkennen /
+und tuͦnd das recht und Christenlich /
+Dann wo im anderst so were nitt
+allein das geschlecht oder sam samen abrahams
+angenommen sonder ouch das geschlecht
+oder samen deß korns / wie vor gnuͦgsam
+erclärt ist Den spruch Jeremie 11. der
+ettwas ein andern sinn hatt / weder ge//
+meinlich wil wirt anzeigt bedarff
+keins verantwurten den denn nach nach sinem sinn
+strit er nitt wider uns / das aber
+zum lettsten in den worten pauli allein
+stat Das ir er nitt entscheidet den lib
+deß herren / paulus für und für

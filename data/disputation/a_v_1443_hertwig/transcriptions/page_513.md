@@ -1,44 +1,36 @@
 # Seite 513
 
-Palthenis claier / von
-Appatzell / pfarrer zuͦ Hutrris
-achden / alls den lage zytt / di v
-zuͦ Appatzall / glych wie eich maadln
-vil ner / ein grosser zwyspalt / gesi
-bnch, der i Cyrchisuhall
-Handrer deil Airtikl
-olche 4
-2
-Coelisie von den
-ptis /
-seri ud obren ar gesa de
-mb fiidrs udbiikeyt welenn
-Peisst wal, mielthwcl / dar
-allen
-ulcher frid us
-lompt/P
-so wil
-gotles zvocht
-En ersten
-ffrege, Heren Diebolde zuͦttern
-dharer z apotzell / Os
-er / das will es vnd stus sye
-in disem Cristalchen gosprich
-was ritt gottl ihe wrt Er //
-habtten wide ud bybracht
-das er sich bey dselben Apöltte
-lase 6 dd desellen vnder /
-hen / dan ursich diser frag Jst /
-das ersich i kuͤcze / eich lachden
-alls in die antwuch von linelerrn
-worh / Er waͤr er wölt
-aherr uff dise dist tation
-das er sich hätte lassen locken /
-un ußte cklich geredt, Er
-wolle wol hie har / nach sier
-Derrn utricht
-main
-ddoch sio wile
-er nütt a / den was zu Bad
-dispuͤturt sye vage sen
-von vil oͤiter ud och die
+Waltherus clarer / von
+Appatzell / pfarrer zuͦ Hunnwyl
+Nachdem / Alls dann lange zytt / by uns
+Zuͦ Appatzell / glych wie ouch an andren
+vil mer / ein grosser zwyspalt / gesin
+Ist / und noch / der 4 Conclusionhalb
+vnnd andrer vil Artiklen mer
+wolche 4 Conclusion / von dem
+Sacrament redt / So habenn unser
+Herrnn vnnd Obren uns har gesandt
+umb frides vnnd einikeyt willenn
+Weisszt wole moͤrklich wol / das
+solcher frid allein uss gottes wort
+kompt / So wil ich zum ersten
+frogenn / Herrenn dieboldenn Huͦttern
+Pfarrern zuͦ Appatzell / Ob
+er des willens unnd sinns sye
+Hie In disem Cristanlichen gespraͤch /
+was mitt goͤttlichem wort / Er //
+haltten wurde / vnnd bybroucht
+das er sich by demselben woͤltte
+lassen finden / vnnd demselben under //
+gen / dann ursach diser frag Ist /
+das er sich In kurtzenn / ouch nachdem
+alls Im die antwurt von minen herrenn
+Ist worden / Er waͤre erwoͤlt
+hie har uff dise disputation
+das er sich haͤtte lassen merckenn /
+und ußtrucklich geredt / Er
+woͤlle wol hie har / nach siner
+Herrnn beuelch / doch so woͤlle
+er nutt an naͤmenn dann was zuͦ Baden
+disputiert sye unnd angenommenn
+von vil oͤrtern / und ouch die

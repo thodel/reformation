@@ -1,32 +1,31 @@
 # Seite 658
 
-26o
-Die vß Schlussrd
-wider gottie millen gett. Dar aber dachy wirdt In
-gefuͤrt, So bitten Siauch fur vns, Jst nͦttraͤcht,
-dann ob wir glich bischar, von furbitt Christi, haben
-laͤssen reden, Jst doch dasselb allein, vms guits ver¬
-stands nillen beschaͤchen, titt das / Jmanders byr
-weder wir Jetz In den worten jͦ Eohanig / ij capite¬
-haren werden, da also Stat, Mine kind, Ich Schrib
-uͤch dise ding, das Jr nitt eunden / vnd alaber einer
-Suͤndote, So haben wir ainen fuͤrstaͤnder oder vertro
-ster by dem vatter, Jrsum christum dengerichtenn/
-vnd dor Jst die gnid gnig kur vnser buͤndtie/ Hie
-morclen wir, das Christus nitt mitt angschiftem
-flaͤchenn oder niderfallen, fuͤr vns bett, wie wir
-batten verstan wellen, Sunder das sin gebictt J.
-nist erhoͤrt Als Jtebreorum vͦ Stat, Er Jst zur
-Ditt eines ffrischs, das Ist tode / erhoͤrt worden) In
-die ontkeit gungt, Dan dasselb mitzit anders,
-naderdr Ealung fur vnser suͤnd ist, Saber
-Dadch eett die est alung tur vnser eund, nie¬
-mand kin mag, wederder eung Cristus, Dann
-niemand gott vnd mentsch, niemand ein einiger
-mittler gottes vnd dee mentschen Jst, weder Er
-So volgot nitt, Christug hat die braft oder gwalt,
-dar niuh haben es die vßerwelten ouch, Der aber,
-das Christur gott Jst muͤste volgen / Sind
-die Saligen ouch gott i° Das gar nitt znmpt¬
-Das die Baligen fuͤr vns, flichsam ouch die kugel
-fur vns bitten, lassend wir nitt nach, Dannes
+Die . vj . Schlusßred /
+wider gottes willen setzt / Das aber darby wirdt In //
+gefuͤrt / So bitten Si euch fuͤr vns / Ist nitt raͤcht /
+dann ob wir glich bisshar / von fuͤrbitt Christi / haben
+lassen reden / Ist doch dasselb allein / vmb guͦts ver //
+stands willen beschaͤchen / Nitt das Im anders sye /
+weder wir Jetz In den worten . jͣ. Johannis . ijͦ. capite /
+hoͤren werden / da also Stat / Mine kind / Ich Schrib
+vͤch dise ding / das Ir nitt suͤnden / vnd ob aber einer
+Suͤndote / So haben wir einen fuͤrstaͤnder oder vertroͤ //
+ster by dem vatter / Jesum christum den geraͤchtenn /
+vnd der Ist die gnaͤdigung fuͤr vnser suͤnd etc / Hie
+mercken wir / das Christus nitt mitt angsthaftem
+flaͤchenn oder niderfallen / fuͤr vns bitt / wie wir
+baͤtten verstan wellen / Sunder das sin gebaͤtt Ei //
+nist erhoͤrt ( Als Hebreorum . vͦ. Stat / Er Ist zur
+zitt sines fleischs / das Ist tods / erhoͤrt worden ) In
+die ewikeit gnuͦg / Dann dasselb nuͤtzit anders /
+weder die bezalung fuͤr vnser suͤnd Ist / So aber
+Solich gebaͤtt / das Ist bezalung fuͤr vnser suͤnd / nie //
+mand tuͦn mag / weder der einig Christus / Dann
+niemand gott vnd mentsch / niemand ein einiger
+mittler gottes vnd der mentschen Ist / weder Er /
+So volgot nitt / Christus hat die kraft oder gwalt /
+darumb haben es die vßerwelten ouch / Oder aber /
+das Christus gott Ist / muͤßte volgen / So Sind
+die Saͤligen ouch gott etc / Das gar nitt zimpt /
+Das die Saͤligen fuͤr vns / glichsam ouch die Engel
+fuͤr vns bitten / lassend wir nitt nach / Dann es

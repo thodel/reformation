@@ -1,52 +1,31 @@
 # Seite 544
 
-ch vid
-w
-ord
-sertt
-ae
-De
-nte
-Diede
-as
-hes
-ile
-nd ki
-se
-alas
-ca / vn
-mese
-erach
-2
-Ii t olusrd
-goetes des vatters / all mechtigen / verment danit
-er moge nit mer / by vns vff erd lyblich sin / argiert /
-Darums mog er nit Im sorrament sin / allso her Marti
-buner / hewter gesagt / Christus mog nit zemal lot
+Die 4. Slußred
+gottes des vatters / allmechtigen / vermeint Damit
+er moge nit mer / by vns vff erd lyblich sin / arguiert,
+Darumb mog er nit Im sacrament sin / allso her Marti
+bucer / heitter gesagt / Christus mog nit zemal an
 zweyen orten / liblich sin / antwurt / ich Im / Das
-ers nit woll betrachtet hatt / die allmechtgkt
-gate en duncn den heeigen Eangesten vn
-angezeigt wie der engel / zuͦ Marie sprach / Es wirt
-nit vnmoglich sin oy got alles wolt / So er wil
-Ingefun er sicze zuͦ der gerechten / gottes / sagenn
-Aber das er Jen by vns nit
-wir ouch /
-mig sin Elich / Lussnt wir nt nach / Dam
-derr haben v ernere sernffr t x van
-vamlus vn hnnsben In damastum wolltt /
-vnd Do er nachet Damasto, hatt I vmbgeben
-ein glast vom himel vnd s er viel vff Das
-epricht / hort er ein stu zu Im sprechede / bauls
-Daule was durchechiest mich welcher sprach
-Aber er antwut Ich
-her wer bist thudn /
-bin Jesus / den du durchechtest, Da sechent
-Christen / wie der her Jesuns vor Damaseo
-bs panls was / vnd nidt destminder gesessen ist
-zuͦ der gerechten / gotes sins vatter / Ilen//
-zun Chermithi am So ca pauens ouch anzeͤygt /
-So dan
-Peein den spruch Sarti am xin
-ecwar uͤch wirt sagen / e Ist Christus / dort
-ist er / sollend Jesß nit glauben / Dist wort wel/
-ben nit verstanden werden / von vnserm Sacrament
+ers nitt woll betrachtett hatt / Die allmechtgkeitt
+gottes / allß Durch den heilligen / Euangelisten Lucan
+angezoͤigt wie der engell / zuͦ Marie sprach / Es wirt
+nit vnmoglich sin by gott alles wort /. So er
+Ingefurt wie er sitze zuͦ der gerechten / gottes / sagenn
+wir ouch / Aber das er / Ietz by vns nit
+mog sin lyblich / Lassendt wir nit nach / Dann
+wir haben vßgetruckte schrifft / actorum ixͦ ca: wie
+paulus von Iherusalem In Damascum wolltt /
+vnd do er nachet Damasco, hatt Inn vmbgeben
+ein glast vom himell / vnd so er viell vff Das
+ertrich / hort er ein stimm zuͦ Im sprechende / Saule
+Saule was durchechtest mich. welcher sprach
+her wer bist thu du / Aber er antwurt Ich
+bin Jesus / Den du durchechtest. Da sechent
+Christen / wie der her Jesus vor Damasco
+by paulo was / vnd nudt dest minder gesessen ist
+zuͦ der gerechten / gottes sins vatters / Item
+ja zun Chorinth: am xv ca: paulus ouch anzoͤgt /
+Item den spruch Marci am xiij So dan
+ettwar uͤch wirt sagen / Hie Ist Christus / Doͤrt
+ist er / soͤllend Irß nit glouben /. Dise wort wel //
+len nit verstanden werden / von vnserm Sacrament

@@ -1,36 +1,31 @@
 # Seite 355
 
-erzwingen .
-mitt eigner willen, das unde dise von
-ouch muͤstend yprach worden, eyn sechen deß episcopio
-denen sonder so wir hie ✳ in den worten selbs
-und mitt dem gruntlichen phleiß des schärren
-zwinge gegend, das das trunck nit
-weselich das testament sye, so zucken.
-S.
-wirden, glichsamē on den gestrife
-celer
-thenn, an welicher man erkent, das
-an der raden deß gottliepten wann.
-Osterr, wer lasends, si uss vorgangem antwurt
-beliben
-weg. So lasend wers der unser erbärig arben.
-S.
-weg. Das aber deß Osterlambts ist angergt, sig, das
-praesens quoque veneg gratissimum, id est
-bistuͦm, den die eptisch etsch bediet.
-ouch das lommli bedürtet. Sagend werden
-das lant sich selb nitt sordt, ist kund, das
-gesetzt.
-was ouch das jaͤrlich vest, nitt vergriffen
-zuͦ gedencknuͦß eines andern sandern
-gedechtnuß der egristiger erlichs.
-wir wol mögend merck, das allso
-wenig das lang sie selbs beditnuß
-wenn sonder der egnossen erlaͤss, also
-wo ig, eß der lechman Christi ein gedressnusß
-brieff legnens egen. Sondor wer doch
-dann ein usser zeyten, in der gelegtnuß
-und dancktagung, der egyptisch, dess
-in baden, zeiger was er williger seel.
-Exod. 12
+nitt erzwingen erzwingen / wellend das darumb dise wort
+ouch müsend verstanden werden ein zeichen deß testa
+mentz sonder so wir hie / in den worten selbs
+vnd mitt dem gruntlichen verheissen deß testamentz er
+zwungen habend / das das tranck nitt
+wesenlich das testament sig So züchen
+wir dann dann / glichsamme ort der gschrifft /
+herin / an welichen man erlerne erlerne / die
+art der reden deß göttlichen wortz.
+Pfarer wir lasends bi vnser vorgetragner antwurt
+beliben /
+Zwing / So lasend wirs bi vnser erclärung beliben
+Zwing / Das aber deß deß / Osterlambs halb / ist angezeigt sig das
+osterlamb gegenwirtig gwesen vnd hab nütz
+desterminder die egiptischen erlösung bedütet
+ouch das lemmli bedütet Sagend wir das
+das lamm sich selb nitt bedüten kond / es
+was ouch / das järlich vest / nitt ingesetzt ingesetzt /
+zuͦ gedechtnüß eins lamms Sonder zuͦ
+Exod: 12
+gedechtnüß der egiptischen erlösung / Daran
+wir wol mögend mercken / das allß
+wenig das lamm sin selbs bedütnüß
+was / sonder der egiptischen erlösung / also
+wenig / ist der lichnam Christi ein gedechtnüß
+deß lichnams Christi / sonder wie das
+lamm / ein vsser zeichen / in der gedechtnüß
+vnd dancksagung / der egiptischen erlösung
+ein bedütend zeichen was in welichem sich

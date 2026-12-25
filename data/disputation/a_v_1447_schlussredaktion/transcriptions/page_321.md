@@ -1,31 +1,31 @@
 # Seite 321
 
-Die ander Scheussred
-dir Ey vnd dpßvibieten / in tufelschi len ieden
-het, bliben, die ouch von Christ geuchich abiued
-ad Colossenses ij ͦ Diewil dann ein vermen
-kilch, wie Er delbs bekent, die Spißvarbut,d
-Dye mn glich zu ettlicher zitt, So ligt Jr am tid
-das Si tufelsche ler furgibt, wie kan das nun
-gütter meinung beschichen, wer wil Einem geͦ
-zetrinclen galen, der monnugg enj zehelffumn
-Damitt die Sach geendet werde, So referieren
-wir vns vff dire angerognen Spruch / Er wrdt
-sin kilch ouch nitt entsthuldigen von Selichem
-der Erhalb, darumb das Si dieselb nitt Strate
-butt, Sunders vordrot, das Si verlobt werde, Da
-Sant Paulus heist tufelsche ler, den bruch ottliche
-croaturen, als vnheilig verwaͤrffen, zoigt an die
-vrsach, die Er darsetzt, dann alle crectur gottes /
-Ist gut, vnd e waͤrflich / Aber daruon heamnatz met
-witter an Sinem ort,
-Weprus grad,
-Dier artin buͤczar Sagt uch : Ich hab ein mure
-gloß uͤber das capittel zu hummotheo, hirfur
-bracht, Darzu dag Ich wie ir gesagt het //
-Sag Ich neid, Das Ist dir verstand von alter
-har, der heiligen christenlichen kilchen, als
-wol gegruͤndt Jn disem tept, als Sin vßleg¬
-ug vnd wie Si mins verstandes nitt gestin
-den, also gestan Ech Jres verstandes ouch nitt /
-rferter mich ouich vff denselben tept vnd de
+Die ander Schlußred
+der Ee vnd spiß verbieten / ein tufelsche ler erkendt
+hat / bliben / die ouch von Christo genczlich abzücht /
+ad Colossenses .ijͦ. Diewil dann sin vermeinte
+kilch / wie Er selbs bekent / die spiß verbüt / Es
+sye nun glich zuͦ ettlicher zitt / So ligt Je am tag /
+das Si tüfelsche ler fürgibt / wie kan das nun
+guͦtter meinung beschaͤchen / wer wil Einem gift
+zetrincken gaͤben / der meinung / Im zehelffenn /
+Damitt die sach geendot werde / So referieren
+wir vns / vff die angezognen sprüch / Er wirdt
+sin kilch ouch nitt entschuldigen von solichem /
+der Eehalb / darumb das Si dieselb nitt strags ver //
+bütt / sunders vordrot / das Si verlobt werde / Dann
+Sant Paulus heist tüfelsche ler / den bruch ettlicher
+creaturen / als vnheilig verwaͤrffen / zoͤigt an die
+vrsach / die Er darseczt / dann alle creatur gottes /
+Ist guͦt / vnd nitt verwaͤrflich / Aber daruon hienach
+witter an sinem ort /
+Alexius grad /
+Her Martin buczer sagt üch / Ich hab ein nüwe
+gloß / über das capittel zuͦ Thimotheo / harfür
+bracht / Darzuͦ sag Ich / wie Er gesagt hat
+sag Ich nein / Das Ist der verstand von alter //
+har / der heiligen christenlichen kilchen / Als
+wol gegründt In disem text / als sin vßleg //
+ung / Vnd wie Si mins verstandes nitt gestan //
+den / also gestan Ich Ires verstandes ouch nitt /
+Referier mich ouch / vff denselben text / vnd die

@@ -1,39 +1,35 @@
 # Seite 321
 
 Alls do Herr Poley / da gesprochen hatt /
-nuins bekennenslhalb / Cristics hab für
+mins bekennens halb / Cristus hab fuͤr
 all Suͤnd gelitten / anzoͤigt alls ob Ich
-neiszwas dawider gelrediget haͤtt
-oigt er an / das Jit Je de Herrn
-i / das Je eitzochen hab / eden ino
-prediget / das der Herr unns
-usgeschlos, nit gelisßt hab von allen Sund / i
-on ob einer schon redte / wy
-vor auch azegen hab / Cristis
-Habe allei die Erbsund Hiwig
-Aiome / und sust niemand ann
-das / mein Ich Es sye Cristanlich
-geredt, Alls er da ubersum Spruch
-gar Jlendts daruber Spri
-aͤtte Ich geracht / Ey rsoͤlc un wbeit unnsar
-ouch verdienstlich lussen sin / die
-uss glouͤbekomen, Es waͤre
-ein arne sach / So ein suͤnder / unn
-nus muttwilla vn sins bössen
-leben willen bettete fastets geb
-Allnoͤsen
-Das in das nit
-ir soltte / dienstlich gegen gott/
-und, das so uss sinen gnaden / dess
-hab ein Eweinpell / von den kung
-Fzechia / an dr
-buͦch san dem
-2o Cappittell / da er krauck ist gesin /
-un zu im kam der Prophet / Esapas
-sprach zu in/ du wurdst sterben /
-dnn würdst nittleben / doskert er si
-angesicht guhen die wand / nn
-peh batt de herren / spraͤchende/
-Ich bitt dich dr wollest Ingedencksin
-das Ich das
-d
+neißwas darwider geprediget haͤtte
+zoͤigt er an / das Ich Je den Herrn
+Jesu / das Je entzogen hab / oder noch
+geprediget / das der Herr unns
+nit erloͤsßt hab von allen Suͤnden / das Ich das ußgeschlossen /
+vnn ob einer schon redte / wie
+Ich vor ouch anzogen hab / Cristus
+habe allein die Erbsund hinwaͤg
+genommen / vnnd suͤnst niemand ann//
+ders / mein Ich Es sye Cristanlich
+geredt / Alls er dann uber uff min Spruch
+gar Ilendts daruber Springt /
+haͤtte Ich geracht / Er hatte soͤltte unns unnsere werck
+ouch verdienstlich lassen sin / die
+so usß glouben kommen / Es waͤre
+ein arme sach / So ein suͤnder / umm
+sins muͦttwillen vnn sins boͤsen
+leben willen bettete fastete / geb
+Allmuͦsen / & das Im das nit
+sin soltte / verdienstlich gegen gott /
+unnd das so usß sinen gnaden / desß
+hab Ich ein Exempell / von dem kung
+Ezechia / am 4den buͦch / an dem
+20 Cappittell / da er kranck Ist gesin /
+vnn zuͦ Im kam der Prophet / Esayas
+sprach zuͦ Im / du wurdst sterben /
+vnn wurdst nitt leben / do s kert er sin
+angesicht gegen der wand / vnnd
+sprach batt de Herren / spraͤchende /
+Ich bitt dich du wollest Ingedenck sin

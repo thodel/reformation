@@ -1,42 +1,32 @@
 # Seite 117
 
-erben der strafft dem Gaspardt,
-guter uffgnochen hab , das bald
-wir hie am fache , das nun auch
-hatt etc.
-S.
-gefragt.
-Nun ist es, das urteil der wagen hieinn
-zugkant worden , bleilich aber geistlich des ist christe oder
-wir den großen schir mitt hatt. Ist nitt so
-zuͦgestellett und kummen concilio, kummen bapst
-sind sie geistlich , so werden si für sich
-unwider und ouch lassen für uns urteil en.
-deshalb der eydig Tütschendori gar christelich
-genommen ist , der wan schon alle condition
-urteil
-nun
-wirt der ost weder mir vordern
-worden
-gefasst, verh, meren, wie hertz lieber, eder
-sin legen urteil und erkantnus
-erbermet
-ist den
-warheit in sine herren,
-den geist den Warheit , von wellicher
-S.
-der herr sagen, er der geist der warheit
-nitt der Babst , nitt de consilia ,
-wann ich in alle wagen gelain ze
-dorumb sunderlich unwartt sein,
-etwasß ver, deß gemuͤtends, ber der üch
-entscheidung
-begeren,
-erst von eur conlege zu entragen, das
-S.
-doch wie er erst nie uff
-wesen ist und man mer wohin
-der 20. unnderden. Der also
-lutett , dann so nitt gestorben mag !
-S.
-ß
+nebent der schrifft dem / Christlichen volck zuͦ
+glouben uffgetrochen haben / das ort wellend
+wir hie anfachen / das kein oug gesechen
+hatt etc. /
+Nun ist es das urteil der warheit hierinn
+merckend es wol
+klärlich allen geistlichen das ist christen / dann
+wer den geist Christi nitt hatt ist nitt sin
+zuͦgestellett und keinem concilio / keinem bapst
+sind si geistlich / so werden si für sich
+urteilen und uns ouch lasen für uns urteilen
+deßhalben der ietzig disputatz gar christenlichen
+fürgenommen ist / dann wan schon alle concilia
+bi einander werend / dazuͦ ouch christlich
+urteilen so wirt dannost weder mir mir noch dir
+geholffen werden / mag wir hetten dann / ieder
+sin eigen urteil und erkantniß der
+warheit in sinem hertzen / erlernett durch
+den geist der warheit / von wellichem
+der herr sagt / er der geist der warheit
+nitt der Babst / nitt die concilia /
+würt üch in alle warheit geleiten Jo: 16.
+darumb sind trülich verwarett frommen / L.
+Christen / vor deß provincials / ler der üch
+begert eine bescheidung entscheidung in sachen gloubens /
+ererst / von eim concilio zuͦ erwarten / das
+doch bi wie er es erst beschriben nie uff erden ge
+wesen ist und nimmer mer werden wirt /
+Lut siner lxvi wunderreden / der also lutet
+lutett / dann so nitt geschechen mag etc. /

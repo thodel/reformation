@@ -1,32 +1,31 @@
 # Seite 744
 
-39
-bieten, vnd erwarten, damitt Ir erfunden wordenn
-gotruw arbeittor In dem wingarten des herrenn,
-Dann der horr Spricht, wr xvjͦ wir ein grisß
-duch Est , vmb ein getruwen nd fuͤrsicgtigen histle/
-ter, den sin hevr hetzt uͤber ei gesind, das Er Jnen zu
-rechter zitt Er Spis gaͤbe,/ Salig Est der kurcht / wer
-lich an sin harr findt also tund wann er kuͤmpt,
-warlich bag Ich vͤch, Er wirdt fun / uͤber alle sine
-gutter geczen, Sa aber derselbit kurcht, Ju rinem
-horczen briten wirdt, min horr vorzuͤcht zekomrim,
-vnd facht an zuschlichen die kurcht vnd dienst, ouch
-stin vnd zuͦtrincken rudoch vill buffen/ So nelnt
-die birn dassbligen kurchts kenn / on dem tag¬
-e ch t vnd zide stnd, dir er ntt
-wis vnd wdt kin Jerschmagteen vnd wirdt Iin
-sin lon gailen mitt den vnglounͦbigen, Hie horen Jr
-Erlm gruder vnd Biesere, Jt sind dir der horr
-bet gesigt dere rigesind / das Juͦ sen drmas geißt
-das goblich wirt den Sthatz muo vndalts / hiein
-tragen zu suner zitt daͤlig worden Er sui / So och
-d horr wirdt finden ilsi tim J. Er vdt uͤch¬
-Oler alle enie guitter Deczen / Do abrr er vutruwo/
-lich,/ dem gesind gottes vorstand , vnd die Schifli
-getrs, der Er niden gibten, Schrend vnd beschna¬
-rend, mitt den truncknen truncken sind, mitt
-dan hueen lonffen, ondalst nintwillen mitt dem
-gesind gottes, So sind gwuͤss, das der herr,/ Do
-Er uͤch sinen Jum allerminsten versachen, kinen
-wirdt / vnd uͤch Je beden richten, zerschmaͤttrrun,
+bitten / vnd erwarten / damitt Ir erfunden werdenn /
+getruͤw arbeitter / In dem wingarten des herrenn /
+Dann der Herr Spricht / Luce. xijͦ. wie ein grosß
+ding Ist / vmb ein getruͤwen vnd fuͤrsichtigen hußhal //
+ter / den sin herr setzt uͤber sin gesind / das Er Inen zuͦ
+rechter zitt Ir Spiß gaͤbe / Saͤlig Ist der knecht / we //
+lichen sin herr findt also tuͦnd wann er kumpt /
+warlich Sag Ich uͤch / Er wirdt Inn / uͤber alle sine
+guͤtter setzen / So aber derselbig knecht / In sinem
+hertzen sagen wirdt / min herr verzuͤcht zekommenn /
+vnd facht an zuͦschlachen die knecht vnd dienst / ouch
+ze essen vnd zuͦtrincken / vnd sich voll suffen / So wirdt
+der herr desselbigen knechts kommen / an dem tag /
+da Er sich nitt versicht / vnd zuͦ der stund / die Er nitt
+weiß / vnd wirdt Inn zerschmaͤttern / vnd wirdt Im
+sin lon gaͤben mitt den vngloͤubigen / Hie hoͤren Ir
+lieben bruͤder vnd Selsorger / Ir sind die der herr
+hat gesatzt uͤber sin gesind / das Ir Im die war spiß /
+das goͤttlich wort / den Schatz nuͤws vnd alts / harfuͤr
+tragen zuͦ siner zitt / Saͤlig werden Ir sin / So uͤch
+der herr wirdt finden also tun / Ja Er wirdt uͤch /
+uͤber alle sine guͤtter Setzen / So aber Ir vntruͤw //
+lich / dem gesind gottes vorstand / vnd die Schaͤfli
+gottes / die Ir weiden solten / Scherend vnd beschwaͤ //
+rend / mitt den truncknen truncken sind / mitt
+den huͦrern louffen / vnd also muͦtwillen mitt dem
+gesind gottes / So sind gwuͤsß / das der herr / So
+Ir uͤch sinen zum allerminsten versaͤchen / kommen
+wirdt / vnd uͤch ze boden richten / zerschmaͤtternn /

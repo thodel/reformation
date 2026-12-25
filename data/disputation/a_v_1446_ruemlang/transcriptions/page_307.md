@@ -1,28 +1,28 @@
 # Seite 307
 
-unnd verlend nitt underm ander den alten, denen
-dann aber eins dastan des wördi.
-kasper und hernachufgett, witer ich wol nitt
-das ir gemeiner stend der tüfel, das ist des zemitt
-gemainschafft in der regierung, deß aller, der das es
-nitt heissen ußreiber der tüfel und stāt dattottett tauff
-koufvertrösten und volgett, witer ir magend nitt truwen
-den den kelch deß herren und den kelch, das
-Tüfelss, wo nu an dem ort der kilch der tüfel
-mit baden des in dem kilchachtrank des tüffel
-wesenlich stend, also ist es ouch mitt dem keltz
-deß herrn , das er darumb nitt wesentlich unnd
-bißlich das bluten Thres innhelt unnd aber .
-eins tags er ze mögend nitt gemain haben an dem
-tisch deß herren und an dem tisch der nüfflen,
-Da sichte man ussz den worten , das die nit ein teil
-eben habend genommen , von dem tüfflen , über das
-dienen gemeinschafft habend gehept in dem wirtz
-der abgottenn, das ist der tüfflen, also ouch hier
-der christen, so von deß hern̄ test gespiset werden,
-berichten uns der warten cleinen thurn sin.
-der uns forthin durch sich selbs gesprott.
-hatt ) und also ist offenbarlich das das worn
-kompasier, liebwill usszeilung heisset, unnd des
-der paulen, unsern widersächern gantz nüt.
-zuͦ Peter und beweret.
+vnnd teilend nitt vndereinander den altare darumb
+dann aber eins dastat das wörtli / κοινωνοὶ
+κοινωνοὶ vnd harnach volgett witer ich wil nitt
+das ir gemeiner siend der tüfel das ist das ir nitt
+gemeinschafft in der abgöttery / ist aber clar das es
+nitt heißt vßteiler der tüfel vnd stat da κοινωνοὺς
+κοινωνοὺς / vnd volgett witer ir magend nitt trin //
+cken den kelch deß herrn / vnd den kelch deß /
+Tüfels / wie nu an dem ort der kelch der tüfel /
+nitt bedütet das in dem kelch oder tranck / die tüfel
+wesenlich siend / also ist es ouch mitt dem kelch
+deß herrn / das er darumb nitt wesentlich vnnd
+liplich das bluͦt Christi innhelt / vnnd aber
+eins sagt er ir mögend nitt gemein haben an dem
+tisch deß herrn vnd an dem tisch der tüfflenn /
+da sicht man vsß den worten / das die nitt ein teil
+eben habend genommen / von den tüfflen / aber das
+sie ein gemeinschafft habend gehapt / in dem dienst
+der abgöttern das ist der tüfflen / also ouch wir
+diener Christen so von deß herrn tisch gespiset werden
+bezügen vns die waren diener Christi sin /
+der vns forthin durch sich selbs gespisett
+hatt / vnd also ist offenbarlich das das wort
+κοινωνία / hie nitt vßteilung heißt / vnnd dises
+ort Pauli vnsern widersechern / gantz nüt
+zuͦ stat vnd bewert.

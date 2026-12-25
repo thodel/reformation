@@ -2,458 +2,140 @@
   "unit": 333,
   "pages": {
     "druck_1528": [
-      438
+      342
     ],
     "a_v_1447_schlussredaktion": [
-      676
+      545
     ]
   },
-  "alignment_score": 0.1822,
+  "alignment_score": 0.3175,
   "coarse": {
     "paragraphs": {
-      "a": 1,
+      "a": 4,
       "b": 1
     },
     "counts": {
       "equal": 0,
-      "replace": 1,
+      "replace": 4,
       "delete": 0,
       "insert": 0
     },
     "similarity": 0.0
   },
   "sentences": {
-    "units": 12,
-    "matched": 2,
-    "only_a": 7,
+    "units": 14,
+    "matched": 7,
+    "only_a": 4,
     "only_b": 3,
-    "similarity": 0.367,
+    "similarity": 0.439,
     "pairs": [
       {
         "op": "only_a",
-        "a": "Die ſibend\nMatth. am viij. an Petro nit einen ganzen volkōmen\nglauben fundē hat. So er zů jm ſprach / O du klein glöu\nbiger /",
+        "a": "**Die vierdt**\n\nſprechende/ Saule Saule wʒ durchechtreſt mich. Welch\ner ſprach Herr wår biſt du/ aber er antwurt/ Jch bin Je\nſus den du durchechtreſt:",
         "b": null,
         "similarity": 0.0
       },
       {
         "op": "only_a",
-        "a": "warumb haſt du gezwiflet : glich als wol/mag der\nmenſch glouben/vnd doch nit ſo krefftig/das er im glou=\nben volkōmen ſye /",
+        "a": "da ſehend Chriſten/ wie der herr\nJeſus vor Damaſco by Paulo was/ vnd nüt deſtermins\nder geſeſſen iſt zů der gerechten Gottes ſyns vatters.",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_a",
+        "a": "Jtem j. zun Corinthiern am v v. Capi. Paulus ouch an=\nzeygt. Jtem den ſpruch (Darcz am viij. cap. So dañ et=\nwas üch wirdt ſagen/",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_a",
+        "a": "hie iſt Chriſtus dort iſt er/ ſöllend\njeß nit glouben. Siſe wort wellend nit verſtanden wer=\nden von vnſerm Sacrament ſo wir ſagen/",
         "b": null,
         "similarity": 0.0
       },
       {
         "op": "match",
-        "a": "wañ Matth. am xix. von dem jüng=\nling geſagt wirdt / der alle gebott gehalten hatt / ſprach\ndannocht Chriſtus zů jm /",
-        "b": "20\nDaevij Schluͤsßred/ wann / athei xviiij: von dem Jungliuch gesigt\nwirdt, der alle gebett gehalten hatt, Sprach dan\nnacht Christur zu En, wilt du vollimen sin\ngang vnd verkiuff alles, das du hast /",
-        "similarity": 0.3704
+        "a": "Chriſtus iſt\nim Sacrament/ vnder der geſtalt wyns vnd brots/ als\nwir vngezwyffelt glouben/ ſyn fleyſch vñ blůt zeſin/ ſon=\nder gar vff die letſte zyt/",
+        "b": "So wir sagen / Christus ist Im Sacrament / vnder der\ngestalt wins vnd brotts / Als wir vngezwyffellt\nglouben / sin fleisch vnnd bluͦt zesin /",
+        "similarity": 0.4898
       },
       {
-        "op": "only_a",
-        "a": "wilt du volkommen ſin/gang\nvnd verkouff alles das du haſt / vnnd gibs den armen. Hieby iſt zů glouben / wann der jüngling /",
-        "b": null,
+        "op": "match",
+        "a": "in welcher der Herr ſy warnet. Es werden ſchwåre kůmbernus vnd trůbſal vfferſtan\ndie noch nie ſind geſin/ von anfang der welt/",
+        "b": "Sonder gat vff\nDie lesten zyt, In welcher der her sy warnett / Es werden schwaͤre / kumernuß vnd truͤbsal vfferstan\nDie noch nie siend gsin /",
+        "similarity": 0.4583
+      },
+      {
+        "op": "match",
+        "a": "wie dan̄ der\nText vor vnnd nach klarlich anzeygt/ das diſer ſpruch\nnit verſtande ſoll werdė geredt/ von diſem Sacrament\nlybs vnd blůts Chriſti.",
+        "b": "von anfang der weld / wie\nDan der text vor vnd nach klaͤrlich anzoͤigt / Das\nDiser spruch nit verstanden soll werden /",
+        "similarity": 0.4783
+      },
+      {
+        "op": "match",
+        "a": "**Zwingli +**\n\n[A]lles das hie anzogen/ iſt gnůgſam vorhin ver=\nantwurt gar wenig vßgenomen. Als er erſt=\nlich ſpricht wie ich dargeben hab/",
+        "b": "geredtt\nvon disem Sacrament / lybs vnd bluͦts Christi / Zwingli / Alles Das hie anzogen Ist / gnuͦgsam vorhin\nverantwurt gar wenig vßgenomen /",
+        "similarity": 0.4
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "Als er\nerstlich spricht wie ich dargeben hab / man soͤlle\nist / verkeren / Im bedutet / ist nit also geredt / Sonders\nist /",
         "similarity": 0.0
       },
       {
         "op": "match",
-        "a": "alſo ane alle\nhouptſünd geſtorben / das er nitt verdampt wåre wor=\nden/vnd danocht nit volkommen geſin : vnd ob er glich\nnit verdampt wåre geſin/hette er denocht für das übrig\ngereyniget mögen werden /",
-        "b": "vnd gabe\nden armen, Hieby Jst zuglouben,/ wann der fuͤngt¬\nling also ane alle hoptfund gestorben, das Er nitt\nverdampt waͤrl worden, vnd danocht nitt vollom¬\nmen gefin, vnd ob /",
-        "similarity": 0.3636
+        "a": "man ſölle Jſt\nverkern/ jn Bedůtet/ iſt nit alſo geredt/ ſonders Jſt wirt\ngenomen fůr bedůtet/ zeychnet/ oder wirdt gebrucht zů\ningedechtnus.",
+        "b": "wirt genomen / fur bedutet / zeichnet / oder wirt\ngebrucht zuͦ Ingedechnus. Es muͦß ouch hierumb\nnit an allen orten / ist /",
+        "similarity": 0.3333
       },
       {
-        "op": "only_a",
-        "a": "vnnd darnach behalten/das\nwir mögen ermäſſen/vß dem lxv. Pſalmen/ſo er ſpricht\nWir ſind durchgangen das waſſer/vnnd das fhür/vnd\ndu haſt vnns geſürt in die rüw.",
-        "b": null,
-        "similarity": 0.0
+        "op": "match",
+        "a": "Es můß ouch hierumb nit an allen orten/ Jſt/ fůr bedůtet genomen werden/ ſonder da vns die ge=\nchrifft vñ ånliche des gloubės darzů zwingt.",
+        "b": "fur bedutett / genomen werden / sonnder Da vns die gschrifft vnd aͤnliche des glou// bens / Darzuͦ zwingt Das die Apostell vnd Euange//",
+        "similarity": 0.4255
       },
       {
-        "op": "only_a",
-        "a": "Deßglichen Hieremie. am xxxj. Si werden in dem weynen kommen / vnnd ich\nwird ſy in der barmhertzigkeyt widerumb füren / vnnd\nwird ſy harzů füren/durch die vngeſtümikeit der waſſer\nin den rechten wåg/der da fürt zů dem ewigen läben:find\nich niendert /",
-        "b": null,
-        "similarity": 0.0
+        "op": "match",
+        "a": "Dʒ die Apo\nſtel vñ Euangeliſten nienen Bedůtet/ geſchribė habė/ iſt\nkein wunder/ wir habė vß der art jr ſprach gnůgſam",
+        "b": "listen nienen bedutet / geschriben / haben / ist kein\nwunder / wir haben vsß der art Ir sprach gnuͦg// sam anzoͤigt /",
+        "similarity": 0.4878
       },
       {
-        "op": "only_a",
-        "a": "das eyner durch die pyn / es ſye waſſer oder\nfür/in die rüw/vnd in das ewig läben gefürt werde/dañ\ndurch das fågfür.",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_a",
-        "a": "Zwingly\n[S]uil wir verſtond/lang die gantze ſumm ſynes\nArguments/oder innred/dahinn/das ettlicher\ngloub/vnuolkomē ſye / deßhalb jr vnuolkom=\nmenheit/bedörffe durch das fågfür/geuolkomnet/oder\ngebeſſert werden. Sagen wir des gloubens halb alſo/das\ndiß der",
-        "b": null,
+        "op": "only_b",
+        "a": null,
+        "b": "Das sy In soͤlcher reden / Ist / fur be// dutet bruchen / Deßhalb der kilchen dhein\nIrtumb / Daruß entstan / mag / Das er Inzogen /",
         "similarity": 0.0
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "Er hich nitt verdampt waͤre\ngesin, hatte Er danocht fuͤrdas uͤbrig, geroiget\nmogen werden, vnd darnach behalten, Das wie\nmogen ermaͤssen, vsß dem lxx.",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "Psilmen, So\nEer owicht, wir sund durchgangen das wasser,\nvnd das fu, vnd du hast vns gafurtin die Ruw/ Daß lichen Jrrre xxij Di naden Jn dem\nweinen komen, vnd Ech wird dy ender barm¬\nhatzkritt niderummb huen /",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "vnd mid di harzu tn / ran, durch die vngestumi krit der wasser, Jn\nden rochtrn wag, der da furt zu dem ewigen laben,\nfund Ich niendert, das kuer durch die pun, Es\ner wissr dder fuͤr, Euder ruur vnd Jndie arit\nleben gefuit nrde, dann durch das faͤgfur,\nristen Dluch zmnuiglt,\noil ru vorstand, langt dir gancze Bum enas\ngninente, der Jnred dagin das ettlichern\nJlund vniklaen r dis al vnillanan / tn dch die fagkur, gerilkonmat",
+        "b": "wider\nDen spruch / Das fleisch ist dhein nutz. Ist erklaͤrt\nvnnd verantwurt. Das er Inzogen Das / fleisch vnnd Das bluͦt / habind es Dir nit geoffenbaret /",
         "similarity": 0.0
       }
     ]
   },
   "fine": {
-    "similarity": 0.3489,
+    "similarity": 0.4444,
     "words": {
-      "a": 260,
-      "b": 210
+      "a": 261,
+      "b": 225
     },
     "segments": [
       {
-        "op": "replace",
-        "a": "Die ſibend Matth am viij an Petro nit einen ganzen volkōmen glauben fundē hat So er zů jm ſprach O du klein glöu biger warumb haſt du gezwiflet glich als wol mag der menſch glouben vnd doch nit ſo krefftig das er im glou ben volkōmen ſye",
-        "b": "20 Daevij Schlu sßred"
+        "op": "delete",
+        "a": "Die vierdt ſprechende Saule Saule wʒ durchechtreſt mich Welch er ſprach Herr wår biſt du aber er antwurt Jch bin Je ſus den du durchechtreſt da ſehend Chriſten wie der herr Jeſus vor Damaſco by Paulo was vnd nüt deſtermins der geſeſſen iſt zů der gerechten Gottes ſyns vatters Jtem j zun Corinthiern am v v Capi Paulus ouch an zeygt Jtem den ſpruch Darcz am viij cap So dañ et was üch wirdt ſagen hie iſt Chriſtus dort iſt er ſöllend jeß nit glouben Siſe wort wellend nit verſtanden wer den von vnſerm Sacrament",
+        "b": ""
       },
       {
         "op": "equal",
-        "a": "wañ",
-        "b": "wann"
+        "a": "ſo wir ſagen Chriſtus iſt im Sacrament vnder der geſtalt",
+        "b": "So wir sagen Christus ist Im Sacrament vnder der gestalt"
       },
       {
         "op": "replace",
-        "a": "Matth am xix",
-        "b": "athei xviiij"
-      },
-      {
-        "op": "equal",
-        "a": "von dem",
-        "b": "von dem"
-      },
-      {
-        "op": "replace",
-        "a": "jüng ling geſagt",
-        "b": "Jungliuch gesigt"
-      },
-      {
-        "op": "equal",
-        "a": "wirdt der alle",
-        "b": "wirdt der alle"
-      },
-      {
-        "op": "replace",
-        "a": "gebott",
-        "b": "gebett"
-      },
-      {
-        "op": "equal",
-        "a": "gehalten hatt ſprach",
-        "b": "gehalten hatt Sprach"
-      },
-      {
-        "op": "replace",
-        "a": "dannocht Chriſtus",
-        "b": "dan nacht Christur"
-      },
-      {
-        "op": "equal",
-        "a": "zů",
-        "b": "zu"
-      },
-      {
-        "op": "replace",
-        "a": "jm",
-        "b": "En"
-      },
-      {
-        "op": "equal",
-        "a": "wilt du",
-        "b": "wilt du"
-      },
-      {
-        "op": "replace",
-        "a": "volkommen",
-        "b": "vollimen"
-      },
-      {
-        "op": "equal",
-        "a": "ſin gang vnd",
-        "b": "sin gang vnd"
-      },
-      {
-        "op": "replace",
-        "a": "verkouff",
-        "b": "verkiuff"
-      },
-      {
-        "op": "equal",
-        "a": "alles das du haſt",
-        "b": "alles das du hast"
-      },
-      {
-        "op": "replace",
-        "a": "vnnd gibs",
-        "b": "vnd gabe"
-      },
-      {
-        "op": "equal",
-        "a": "den armen Hieby",
-        "b": "den armen Hieby"
-      },
-      {
-        "op": "replace",
-        "a": "iſt zů glouben",
-        "b": "Jst zuglouben"
-      },
-      {
-        "op": "equal",
-        "a": "wann der",
-        "b": "wann der"
-      },
-      {
-        "op": "replace",
-        "a": "jüngling",
-        "b": "fu ngt ling"
-      },
-      {
-        "op": "equal",
-        "a": "alſo ane alle",
-        "b": "also ane alle"
-      },
-      {
-        "op": "replace",
-        "a": "houptſünd",
-        "b": "hoptfund"
-      },
-      {
-        "op": "equal",
-        "a": "geſtorben das er nitt verdampt",
-        "b": "gestorben das Er nitt verdampt"
-      },
-      {
-        "op": "replace",
-        "a": "wåre wor den",
-        "b": "wa rl worden"
-      },
-      {
-        "op": "equal",
-        "a": "vnd danocht",
-        "b": "vnd danocht"
-      },
-      {
-        "op": "replace",
-        "a": "nit volkommen geſin",
-        "b": "nitt vollom men gefin"
-      },
-      {
-        "op": "equal",
-        "a": "vnd ob er",
-        "b": "vnd ob Er"
-      },
-      {
-        "op": "replace",
-        "a": "glich nit",
-        "b": "hich nitt"
-      },
-      {
-        "op": "equal",
-        "a": "verdampt",
-        "b": "verdampt"
-      },
-      {
-        "op": "replace",
-        "a": "wåre",
-        "b": "wa re"
-      },
-      {
-        "op": "equal",
-        "a": "geſin",
-        "b": "gesin"
-      },
-      {
-        "op": "replace",
-        "a": "hette",
-        "b": "hatte"
-      },
-      {
-        "op": "equal",
-        "a": "er",
-        "b": "Er"
-      },
-      {
-        "op": "replace",
-        "a": "denocht für das übrig gereyniget",
-        "b": "danocht fu rdas u brig geroiget"
-      },
-      {
-        "op": "equal",
-        "a": "mögen werden",
-        "b": "mogen werden"
-      },
-      {
-        "op": "replace",
-        "a": "vnnd",
-        "b": "vnd"
-      },
-      {
-        "op": "equal",
-        "a": "darnach behalten das",
-        "b": "darnach behalten Das"
-      },
-      {
-        "op": "insert",
-        "a": "",
-        "b": "wie mogen erma ssen vsß dem lxx Psilmen So Eer owicht"
-      },
-      {
-        "op": "equal",
-        "a": "wir",
-        "b": "wir"
-      },
-      {
-        "op": "replace",
-        "a": "mögen ermäſſen vß dem lxv Pſalmen ſo er ſpricht Wir ſind",
-        "b": "sund"
-      },
-      {
-        "op": "equal",
-        "a": "durchgangen das waſſer",
-        "b": "durchgangen das wasser"
-      },
-      {
-        "op": "replace",
-        "a": "vnnd",
-        "b": "vnd"
-      },
-      {
-        "op": "equal",
-        "a": "das",
-        "b": "das"
-      },
-      {
-        "op": "replace",
-        "a": "fhür",
-        "b": "fu"
-      },
-      {
-        "op": "equal",
-        "a": "vnd du haſt",
-        "b": "vnd du hast"
-      },
-      {
-        "op": "replace",
-        "a": "vnns geſürt in",
-        "b": "vns gafurtin"
-      },
-      {
-        "op": "equal",
-        "a": "die rüw",
-        "b": "die Ruw"
-      },
-      {
-        "op": "replace",
-        "a": "Deßglichen Hieremie am xxxj Si werden in",
-        "b": "Daß lichen Jrrre xxij Di naden Jn"
-      },
-      {
-        "op": "equal",
-        "a": "dem",
-        "b": "dem"
-      },
-      {
-        "op": "replace",
-        "a": "weynen kommen vnnd ich",
-        "b": "weinen komen vnd Ech"
-      },
-      {
-        "op": "equal",
-        "a": "wird",
-        "b": "wird"
-      },
-      {
-        "op": "replace",
-        "a": "ſy in der barmhertzigkeyt widerumb füren vnnd wird ſy",
-        "b": "dy ender barm hatzkritt niderummb huen vnd mid di"
-      },
-      {
-        "op": "equal",
-        "a": "harzů",
-        "b": "harzu"
-      },
-      {
-        "op": "replace",
-        "a": "füren",
-        "b": "tn ran"
-      },
-      {
-        "op": "equal",
-        "a": "durch die",
-        "b": "durch die"
-      },
-      {
-        "op": "replace",
-        "a": "vngeſtümikeit",
-        "b": "vngestumi krit"
-      },
-      {
-        "op": "equal",
-        "a": "der waſſer",
-        "b": "der wasser"
-      },
-      {
-        "op": "replace",
-        "a": "in",
-        "b": "Jn"
-      },
-      {
-        "op": "equal",
-        "a": "den",
-        "b": "den"
-      },
-      {
-        "op": "replace",
-        "a": "rechten",
-        "b": "rochtrn"
-      },
-      {
-        "op": "equal",
-        "a": "wåg der da fürt zů dem ewigen läben",
-        "b": "wag der da furt zu dem ewigen laben"
-      },
-      {
-        "op": "replace",
-        "a": "find",
-        "b": "fund"
-      },
-      {
-        "op": "equal",
-        "a": "ich niendert das",
-        "b": "Ich niendert das"
-      },
-      {
-        "op": "replace",
-        "a": "eyner",
-        "b": "kuer"
-      },
-      {
-        "op": "equal",
-        "a": "durch die",
-        "b": "durch die"
-      },
-      {
-        "op": "replace",
-        "a": "pyn",
-        "b": "pun"
-      },
-      {
-        "op": "equal",
-        "a": "es",
-        "b": "Es"
-      },
-      {
-        "op": "replace",
-        "a": "ſye waſſer oder für in die rüw",
-        "b": "er wissr dder fu r Euder ruur"
+        "a": "wyns",
+        "b": "wins"
       },
       {
         "op": "equal",
@@ -462,18 +144,328 @@
       },
       {
         "op": "replace",
-        "a": "in das ewig läben gefürt werde",
-        "b": "Jndie arit leben gefuit nrde"
+        "a": "brots",
+        "b": "brotts"
       },
       {
         "op": "equal",
-        "a": "dañ durch das",
-        "b": "dann durch das"
+        "a": "als wir",
+        "b": "Als wir"
       },
       {
         "op": "replace",
-        "a": "fågfür Zwingly S uil wir verſtond lang",
-        "b": "fa gfur risten Dluch zmnuiglt oil ru vorstand langt dir gancze Bum enas gninente der Jnred dagin das ettlichern Jlund vniklaen r dis al vnillanan tn dch"
+        "a": "vngezwyffelt",
+        "b": "vngezwyffellt"
+      },
+      {
+        "op": "equal",
+        "a": "glouben",
+        "b": "glouben"
+      },
+      {
+        "op": "replace",
+        "a": "ſyn fleyſch vñ blůt",
+        "b": "sin fleisch vnnd blu t"
+      },
+      {
+        "op": "equal",
+        "a": "zeſin",
+        "b": "zesin"
+      },
+      {
+        "op": "replace",
+        "a": "ſon der gar",
+        "b": "Sonder gat"
+      },
+      {
+        "op": "equal",
+        "a": "vff die",
+        "b": "vff Die"
+      },
+      {
+        "op": "replace",
+        "a": "letſte",
+        "b": "lesten"
+      },
+      {
+        "op": "equal",
+        "a": "zyt in welcher der",
+        "b": "zyt In welcher der"
+      },
+      {
+        "op": "replace",
+        "a": "Herr",
+        "b": "her"
+      },
+      {
+        "op": "equal",
+        "a": "ſy",
+        "b": "sy"
+      },
+      {
+        "op": "replace",
+        "a": "warnet",
+        "b": "warnett"
+      },
+      {
+        "op": "equal",
+        "a": "Es werden",
+        "b": "Es werden"
+      },
+      {
+        "op": "replace",
+        "a": "ſchwåre kůmbernus",
+        "b": "schwa re kumernuß"
+      },
+      {
+        "op": "equal",
+        "a": "vnd",
+        "b": "vnd"
+      },
+      {
+        "op": "replace",
+        "a": "trůbſal",
+        "b": "tru bsal"
+      },
+      {
+        "op": "equal",
+        "a": "vfferſtan die noch nie",
+        "b": "vfferstan Die noch nie"
+      },
+      {
+        "op": "replace",
+        "a": "ſind geſin",
+        "b": "siend gsin"
+      },
+      {
+        "op": "equal",
+        "a": "von anfang der",
+        "b": "von anfang der"
+      },
+      {
+        "op": "replace",
+        "a": "welt",
+        "b": "weld"
+      },
+      {
+        "op": "equal",
+        "a": "wie dan der Text vor",
+        "b": "wie Dan der text vor"
+      },
+      {
+        "op": "replace",
+        "a": "vnnd",
+        "b": "vnd"
+      },
+      {
+        "op": "equal",
+        "a": "nach",
+        "b": "nach"
+      },
+      {
+        "op": "replace",
+        "a": "klarlich anzeygt",
+        "b": "kla rlich anzo igt"
+      },
+      {
+        "op": "equal",
+        "a": "das diſer ſpruch nit",
+        "b": "Das Diser spruch nit"
+      },
+      {
+        "op": "replace",
+        "a": "verſtande",
+        "b": "verstanden"
+      },
+      {
+        "op": "equal",
+        "a": "ſoll",
+        "b": "soll"
+      },
+      {
+        "op": "replace",
+        "a": "werdė geredt",
+        "b": "werden geredtt"
+      },
+      {
+        "op": "equal",
+        "a": "von diſem Sacrament lybs vnd",
+        "b": "von disem Sacrament lybs vnd"
+      },
+      {
+        "op": "replace",
+        "a": "blůts",
+        "b": "blu ts"
+      },
+      {
+        "op": "equal",
+        "a": "Chriſti Zwingli",
+        "b": "Christi Zwingli"
+      },
+      {
+        "op": "replace",
+        "a": "A lles",
+        "b": "Alles"
+      },
+      {
+        "op": "equal",
+        "a": "das hie anzogen iſt",
+        "b": "Das hie anzogen Ist"
+      },
+      {
+        "op": "replace",
+        "a": "gnůgſam",
+        "b": "gnu gsam"
+      },
+      {
+        "op": "equal",
+        "a": "vorhin",
+        "b": "vorhin"
+      },
+      {
+        "op": "replace",
+        "a": "ver antwurt",
+        "b": "verantwurt"
+      },
+      {
+        "op": "equal",
+        "a": "gar wenig vßgenomen Als er",
+        "b": "gar wenig vßgenomen Als er"
+      },
+      {
+        "op": "replace",
+        "a": "erſt lich",
+        "b": "erstlich"
+      },
+      {
+        "op": "equal",
+        "a": "ſpricht wie ich dargeben hab man",
+        "b": "spricht wie ich dargeben hab man"
+      },
+      {
+        "op": "replace",
+        "a": "ſölle Jſt verkern jn",
+        "b": "so lle ist verkeren Im"
+      },
+      {
+        "op": "equal",
+        "a": "Bedůtet iſt nit alſo geredt ſonders",
+        "b": "bedutet ist nit also geredt Sonders"
+      },
+      {
+        "op": "replace",
+        "a": "Jſt",
+        "b": "ist"
+      },
+      {
+        "op": "equal",
+        "a": "wirt genomen fůr bedůtet",
+        "b": "wirt genomen fur bedutet"
+      },
+      {
+        "op": "replace",
+        "a": "zeychnet",
+        "b": "zeichnet"
+      },
+      {
+        "op": "equal",
+        "a": "oder",
+        "b": "oder"
+      },
+      {
+        "op": "replace",
+        "a": "wirdt",
+        "b": "wirt"
+      },
+      {
+        "op": "equal",
+        "a": "gebrucht zů",
+        "b": "gebrucht zu"
+      },
+      {
+        "op": "replace",
+        "a": "ingedechtnus",
+        "b": "Ingedechnus"
+      },
+      {
+        "op": "equal",
+        "a": "Es",
+        "b": "Es"
+      },
+      {
+        "op": "replace",
+        "a": "můß",
+        "b": "mu ß"
+      },
+      {
+        "op": "equal",
+        "a": "ouch hierumb nit an allen orten",
+        "b": "ouch hierumb nit an allen orten"
+      },
+      {
+        "op": "replace",
+        "a": "Jſt",
+        "b": "ist"
+      },
+      {
+        "op": "equal",
+        "a": "fůr",
+        "b": "fur"
+      },
+      {
+        "op": "replace",
+        "a": "bedůtet",
+        "b": "bedutett"
+      },
+      {
+        "op": "equal",
+        "a": "genomen werden",
+        "b": "genomen werden"
+      },
+      {
+        "op": "replace",
+        "a": "ſonder",
+        "b": "sonnder"
+      },
+      {
+        "op": "equal",
+        "a": "da vns die",
+        "b": "Da vns die"
+      },
+      {
+        "op": "replace",
+        "a": "ge chrifft",
+        "b": "gschrifft"
+      },
+      {
+        "op": "equal",
+        "a": "vñ",
+        "b": "vnd"
+      },
+      {
+        "op": "replace",
+        "a": "ånliche",
+        "b": "a nliche"
+      },
+      {
+        "op": "equal",
+        "a": "des",
+        "b": "des"
+      },
+      {
+        "op": "replace",
+        "a": "gloubės",
+        "b": "glou bens"
+      },
+      {
+        "op": "equal",
+        "a": "darzů zwingt",
+        "b": "Darzu zwingt"
+      },
+      {
+        "op": "replace",
+        "a": "Dʒ",
+        "b": "Das"
       },
       {
         "op": "equal",
@@ -482,11 +474,51 @@
       },
       {
         "op": "replace",
-        "a": "gantze ſumm ſynes Arguments oder innred dahinn das ettlicher gloub vnuolkomē ſye deßhalb jr vnuolkom menheit bedörffe durch das fågfür geuolkomnet oder gebeſſert werden Sagen wir des gloubens halb alſo das diß der",
-        "b": "fagkur gerilkonmat"
+        "a": "Apo ſtel",
+        "b": "Apostell"
+      },
+      {
+        "op": "equal",
+        "a": "vñ",
+        "b": "vnd"
+      },
+      {
+        "op": "replace",
+        "a": "Euangeliſten",
+        "b": "Euange listen"
+      },
+      {
+        "op": "equal",
+        "a": "nienen Bedůtet",
+        "b": "nienen bedutet"
+      },
+      {
+        "op": "replace",
+        "a": "geſchribė habė",
+        "b": "geschriben haben"
+      },
+      {
+        "op": "equal",
+        "a": "iſt kein wunder wir",
+        "b": "ist kein wunder wir"
+      },
+      {
+        "op": "replace",
+        "a": "habė vß",
+        "b": "haben vsß"
+      },
+      {
+        "op": "equal",
+        "a": "der art jr ſprach",
+        "b": "der art Ir sprach"
+      },
+      {
+        "op": "replace",
+        "a": "gnůgſam",
+        "b": "gnu g sam anzo igt Das sy In so lcher reden Ist fur be dutet bruchen Deßhalb der kilchen dhein Irtumb Daruß entstan mag Das er Inzogen wider Den spruch Das fleisch ist dhein nutz Ist erkla rt vnnd verantwurt Das er Inzogen Das fleisch vnnd Das blu t habind es Dir nit geoffenbaret"
       }
     ],
-    "ops": 38,
+    "ops": 40,
     "truncated": false
   }
 }

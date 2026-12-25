@@ -1,45 +1,34 @@
 # Seite 559
 
-gedins mtrer
-Die geben a twurt
-e
-das wirgohn
-r nitt
-der metrng sind / zersülren oder
-behilfflich sin dom iden / abler risti
-des wir vermein un sitey / Ja //
-zenachen sus lydens / alls nocht
-Epempell goben
-itt geschaffe die
-Gott
-tig
-s er Herr
-dche
-" E ratu
-vr Eole / das se erluchtte die gant
-wellt, Wen abererer wäreine
-Jnbeschbossen I envnsterhes / wär die
-io mit schlldig
-das haͤtte
-volkeine / volbracht iJr aalpt dar zuͦ
-lich
-geschaffn Jst / der nörtst wars
-Aber schulidig / das er nitt uffthaͤte
-danitt er beluchttbt ochtte were
-Allso vennore wir Hie aucch / Cistis
-Habe gerug gothan/ gntz wd hor
-dir solle uns aber trihteftig
-achen mitt de berachtlichn opfer
-der ns
-Juzer
-rist s sagt Mienad kanpt
-zu
-Der , der vatter zuch Jm das / Johalis
-st/ dasu waͤnd die mässnachel
-s teylhafftie nacn deh wey
-ristis und allso San das
-gnasCrcht
-ben noch statt unser Sallogisns /
-att Cristus allgs gethan / us vollen /
-dett / So thun voch mits /
-gidins murer
+Egidius murer
+Wir geben antwurt / das wir nitt
+der meinung sind / das wir woͤllen zuͦerfuͤllen ader
+behilfflich sin dem Lyden Cristi
+Sunders wir vermeinen uns allein teylhafftig
+zemachen sins lydens / Alls moͤcht Ich
+Ein Exempell geben / Gott der Herr
+hatt geschaffen die herlich Edele Creatur
+der Sunnen / das se erluchtte die gantz
+wellt / Wenn aber einer waͤre Innen
+Inbeschlossen In ein vinsterhuͤß / waͤr die
+Sunn nit schuͤlldig / Sunnders haͤtte
+volbracht volkomen //
+lich Ir Ampt darzuͦ si
+geschaffen Ist / der moͤntsch waͤre
+aber schuͤlldig / das er nitt uffthaͤte
+damitt er beluͤchtett moͤchtte werden
+Allso vermeinen wir hie ouch / Cristus
+habe genuͦg gethan / gantz und gar /
+Wir sollen uns aber teilhaftig
+machen mitt dem betrachtlichen opfer
+der maͤsß
+M Butzer
+Cristus sagt / Niemand kompt zuͦ
+mir / der vatter zuch Inn dann / Johannis
+6to / darumm waͤrden / die maͤsßmacher
+nimand teylhafftig machen des lydens
+Cristi / unnd allso Ins an das gnaden liecht
+fuͤren / noch statt unser Sillogismus /
+hatt Cristus Alles gethan / unnd vollen //
+dott / So thuͦn wir Ir nuͤts /
+Egidius murer

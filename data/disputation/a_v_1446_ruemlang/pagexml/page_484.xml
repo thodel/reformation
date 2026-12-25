@@ -1,87 +1,84 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15 http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15/pagecontent.xsd">
     <Metadata>
         <Creator>agentic_historian ruemlang</Creator>
         <Created>2026-10-16T10:52:53Z</Created>
-        <LastChange>2026-10-16T12:54:15.011+02:00</LastChange>
+        <LastChange>2026-12-23T20:04:36.948+01:00</LastChange>
         <Comments>{"arbiter": "gpt-oss-120b", "geometry_from": "A", "models": {"A": "qwen3vl-medieval-german-v3", "B": "trocr-kurrent-xvi-xvii", "C": "qwen3.5-4b-german-kurrent-xvi-xix-page-v1"}, "models_present": ["A", "B", "C"], "pipeline": "agentic_historian ruemlang", "print_passage_score": 0.845, "summary": {"llm": 9}}</Comments>
     </Metadata>
     <Page imageFilename="Get" imageWidth="2479" imageHeight="3508">
+        <ReadingOrder>
+            <OrderedGroup id="ro_1798052676948" caption="Regions reading order">
+                <RegionRefIndexed index="0" regionRef="r_1"/>
+            </OrderedGroup>
+        </ReadingOrder>
         <TextRegion id="r_1" custom="readingOrder {index:0;}">
             <Coords points="496,178 2268,178 2268,982 496,982"/>
-            <TextLine id="r_1_tl_1" custom="readingOrder {index:0;} atr {basis:llm-A; conf:0.85;}">
+            <TextLine id="r_1_tl_1" custom="readingOrder {index:0;}">
                 <Coords points="536,184 1943,184 1943,302 536,302"/>
                 <Baseline points="538,271 1240,244 1943,255"/>
                 <TextEquiv>
-                    <Unicode>erschienen sin, hab desshalb sin gewartet, biß</Unicode>
+                    <Unicode>erschinen sin hab deßhalb sin gewartett biß vff</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_2" custom="readingOrder {index:1;} atr {basis:llm-C; conf:0.80;}">
+            <TextLine id="r_1_tl_2" custom="readingOrder {index:1;}">
                 <Coords points="502,286 2147,286 2147,391 502,391"/>
                 <Baseline points="504,370 908,345 1289,333 2147,341"/>
                 <TextEquiv>
-                    <Unicode>den hüttigen tag, aber ich sich dann noch nit, denn ist</Unicode>
+                    <Unicode>den hüttigen tag / Aber ich sich inn noch nitt / ob nun er</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_3" custom="readingOrder {index:2;} atr {basis:llm-B; conf:0.75;}">
+            <TextLine id="r_1_tl_3" custom="readingOrder {index:2;}">
                 <Coords points="530,360 2184,360 2184,477 530,477"/>
                 <Baseline points="532,446 791,430 1458,411 2184,403"/>
                 <TextEquiv>
-                    <Unicode>ach yemant von sinem wägen mitt siner schrifft hierwäre</Unicode>
+                    <Unicode>oder yemant von sinettwegen / mitt siner schrifft hie wäre</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_4" custom="readingOrder {index:3;} atr {basis:llm-C; conf:0.85;}">
+            <TextLine id="r_1_tl_4" custom="readingOrder {index:3;}">
                 <Coords points="502,438 2262,438 2262,570 502,570"/>
                 <Baseline points="504,533 793,514 2262,485"/>
                 <TextEquiv>
-                    <Unicode>dar mich miner ler halben anzichen wolt, bin ich bereit</Unicode>
+                    <Unicode>der mich miner ler halben anziechen welt / bin ich bereit</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_5" custom="readingOrder {index:4;} atr {basis:llm-A; conf:0.70;}">
+            <TextLine id="r_1_tl_5" custom="readingOrder {index:4;}">
                 <Coords points="534,522 2205,522 2205,631 534,631"/>
                 <Baseline points="536,601 912,582 2205,572"/>
                 <TextEquiv>
-                    <Unicode>im vordenser gemeind gottsg antwurten zegeben, welmecht</Unicode>
+                    <Unicode>im vor diser gemeind gottes / antwurt zegeben / wil mich</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_6" custom="readingOrder {index:5;} atr {basis:llm-B; conf:0.65;}">
+            <TextLine id="r_1_tl_6" custom="readingOrder {index:5;}">
                 <Coords points="536,590 2217,590 2217,723 536,723"/>
                 <Baseline points="538,694 1033,667 2217,648"/>
                 <TextEquiv>
-                    <Unicode>ouch desz hier offennlich besigett und protestiren haben</Unicode>
+                    <Unicode>ouch deß hie offennlich betzügett vnd protestiert haben</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_7" custom="readingOrder {index:6;} atr {basis:llm-A; conf:0.60;}">
+            <TextLine id="r_1_tl_7" custom="readingOrder {index:6;}">
                 <Coords points="534,676 2184,676 2184,810 534,810"/>
                 <Baseline points="536,764 963,760 2184,719"/>
                 <TextEquiv>
-                    <Unicode>und hoff ich hab vor allen fromen Christen, was ein</Unicode>
+                    <Unicode>vnd hoff ich hab / vor allen fromen Christen / wys eim</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_8" custom="readingOrder {index:7;} atr {basis:llm-B; conf:0.75;}">
-                <Coords points="541,766 1774,766 1774,976 541,976"/>
-                <Baseline points="543,855 848,838 1774,812"/>
+            <TextLine id="r_1_tl_8" custom="readingOrder {index:7;}">
+                <Coords points="1879,764 541,766 541,976 1774,976 2160,863 2160,764"/>
+                <Baseline points="543,855 848,838 1774,812 1881,822 2160,818"/>
                 <TextEquiv>
-                    <Unicode>christenlichen prædier gebürt , gehandelt ,</Unicode>
-                </TextEquiv>
-            </TextLine>
-            <TextLine id="r_1_tl_9" custom="readingOrder {index:8;} atr {basis:llm-A; conf:0.30;}">
-                <Coords points="1879,764 2160,764 2160,863 1879,863"/>
-                <Baseline points="1881,822 2160,818"/>
-                <TextEquiv>
-                    <Unicode>S.</Unicode>
+                    <Unicode>Christenlichen predier / gebürt / gehandlett /</Unicode>
                 </TextEquiv>
             </TextLine>
             <TextEquiv>
-                <Unicode>erschienen sin, hab desshalb sin gewartet, biß
-den hüttigen tag, aber ich sich dann noch nit, denn ist
-ach yemant von sinem wägen mitt siner schrifft hierwäre
-dar mich miner ler halben anzichen wolt, bin ich bereit
-im vordenser gemeind gottsg antwurten zegeben, welmecht
-ouch desz hier offennlich besigett und protestiren haben
-und hoff ich hab vor allen fromen Christen, was ein
-christenlichen prædier gebürt , gehandelt ,
-S.</Unicode>
+                <Unicode>erschinen sin hab deßhalb sin gewartett biß vff
+den hüttigen tag / Aber ich sich inn noch nitt / ob nun er
+oder yemant von sinettwegen / mitt siner schrifft hie wäre
+der mich miner ler halben anziechen welt / bin ich bereit
+im vor diser gemeind gottes / antwurt zegeben / wil mich
+ouch deß hie offennlich betzügett vnd protestiert haben
+vnd hoff ich hab / vor allen fromen Christen / wys eim
+Christenlichen predier / gebürt / gehandlett /</Unicode>
             </TextEquiv>
         </TextRegion>
     </Page>

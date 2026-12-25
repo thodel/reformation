@@ -1,27 +1,21 @@
 # Seite 90
 
-apiso hatt darzu geredt, wie es zu
-Strasßburg ergansen / unnd letst gesagt
-diewyl die zwa Schlusßreden der
-predicanten, wider s
-Schlussred /
-mitt im zu disputieren
-Der Pronuwill / Sich erbetben siner
-ensanhalb zudispitben nitt usß
-osan /
-befelch mmes Heruwen
-noch von Fribuͤrg / Pwie obstatt
-Doctor Connadt /
-Iich Sag zu dem Eisten der
-Pli
-zweyer
-reden halb
-unnd betraffend
-soba belangend die Heilig Crsalich kilchen /
-das Dieselben nach lut unnd firn
-und den buchstaben nch / nitt
-unbristenlich sind Aber ir verstand
-würdt fürgemomnen /
-der da duch s
-derselb ist Jarrisch unnd unwalhafftig
-darm Ich dan, zuerluttung benaupter
+D. Capito / Hatt darzuͦ geredt / wie es zuͦ
+Strasßburg ergangen / Vnnd letst gesagt
+Diewyl die zwo Schlusßreden der
+Predicanten / wider sin Schlusßred /
+mitt Im zuͦdisputieren
+Der Prouincial / Sich erbotten siner
+Personhalb zuͦdisputieren / nitt usß
+beuelch mines Herren von Losann /
+noch von Friburg / wie obstatt
+Doctor Conradt /
+Ich Sag zuͦ dem Ersten / der
+zweyer Schlusßredenhalb
+So da belangend vnnd betraͤffend die Heilig kristanlich kilchen /
+das dieselben nach lut vnnd form
+vnnd den buͦchstaben nach / nitt
+vnkristanlich sind Aber Ir verstand
+der da / durch si wuͤrdt fuͤrgenommen /
+derselb Ist Irrisch / vnnd vnwarhafftig /
+Darumm Ich dann / zuͦerluͤttrung benampter

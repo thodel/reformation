@@ -969,6 +969,9 @@
     .conc-item:hover { background: rgba(26,58,107,0.12); }
     .conc-item.partial { border-style: dashed; color: #8a5a00;
       border-color: rgba(138,90,0,0.4); background: rgba(138,90,0,0.06); }
+    .ub-hand { font-size: 0.82rem; margin: 0.2rem 0 0.5rem; display: flex; flex-wrap: wrap; gap: 0.3rem; align-items: center; }
+    .ub-hand-label { color: var(--ink-soft); margin-right: 0.2rem; }
+    .conc-item.unchecked { border-style: dashed; }
     .conc-item.missing { border-style: dotted; color: #999; background: transparent;
       text-decoration: line-through; }
     .vg-seg-bar { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center;
@@ -1025,6 +1028,65 @@
       margin: 0.6rem 0 0; background: rgba(26,58,107,0.03); border-radius: 0 4px 4px 0; }
     .rights-note a { color: #1a3a6b; }
     .rights-inline { font-size: 0.76rem; color: var(--ink-soft); margin-top: 0.35rem; }
+    /* Redaktionen (js/redaktionen.js). Farbe tragen nur die beiden
+       Hauptvorlagen, Cyro blau und Hertwig orange (Validator: alle Paare
+       bestanden); Schöni und Rümlang bleiben grau und sind beschriftet. */
+    .vg-switch { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0 0 1rem; }
+    .vg-switch a, .rd-tabs a { text-decoration: none; display: inline-block; }
+    .rd-root { --rd-c: #257de0; --rd-h: #f47230; --rd-o: #8a8a8a; background: #fff; border: 1px solid rgba(0,0,0,0.12);
+      border-radius: 6px; padding: 1rem 1.2rem 1.4rem; }
+    .rd-tabs { display: flex; flex-wrap: wrap; gap: 0.3rem; margin-bottom: 1rem; }
+    .rd-root h3 { margin: 1.6rem 0 0.5rem; color: #1a3a6b; font-size: 1.1rem; }
+    .rd-root h4 { margin: 0 0 0.3rem; color: #1a3a6b; font-size: 0.95rem; }
+    .rd-root p, .rd-list { max-width: 52rem; }
+    .rd-root p { margin: 0.4rem 0 0.8rem; }
+    .rd-list { margin: 0.3rem 0 0.8rem; padding-left: 1.2rem; }
+    .rd-lead-text { font-size: 1.05rem; }
+    .rd-caption { font-size: 0.85rem; color: var(--ink-soft); }
+    .rd-scroll { overflow-x: auto; }
+    .rd-stemma, .rd-profile { display: block; width: 100%; min-width: 720px; max-width: 960px; height: auto; font-family: var(--font-body); }
+    .rd-t { font-size: 15px; font-weight: 600; fill: var(--ink); text-anchor: middle; }
+    .rd-s { font-size: 12px; fill: var(--ink-soft); text-anchor: middle; }
+    .rd-left { text-anchor: start; } .rd-right { text-anchor: end; }
+    .rd-box { fill: #fff; stroke: #9aa3ad; stroke-width: 1.5; }
+    .rd-box.C { stroke: var(--rd-c); stroke-width: 3; } .rd-box.H { stroke: var(--rd-h); stroke-width: 3; }
+    .rd-group { fill: #f4f5f6; }
+    .rd-seg.C { fill: #d9e9fc; } .rd-seg.H { fill: #fde3d5; }
+    .rd-edge { fill: none; stroke: #b3bac2; stroke-width: 1.3; }
+    .rd-edge.C { stroke: var(--rd-c); stroke-width: 2.6; } .rd-edge.H { stroke: var(--rd-h); stroke-width: 2.6; }
+    .rd-head { fill: #98a1aa; } .rd-head.C { fill: var(--rd-c); } .rd-head.H { fill: var(--rd-h); }
+    .rd-band { fill: #f4f5f6; } .rd-axis { stroke: #b8b8b8; } .rd-grid { stroke: #dedede; }
+    .rd-bar { fill: var(--rd-o); } .rd-bar.C { fill: var(--rd-c); } .rd-bar.H { fill: var(--rd-h); }
+    .rd-hit { fill: transparent; } .rd-hit:hover { fill: rgba(26,58,107,0.08); }
+    .rd-details { margin: 0.8rem 0; } .rd-details summary { cursor: pointer; font-weight: 600; color: #1a3a6b; font-size: 0.9rem; }
+    .rd-table { border-collapse: collapse; font-size: 0.86rem; margin: 0.4rem 0 0.8rem; }
+    .rd-table th, .rd-table td { text-align: left; vertical-align: top; padding: 0.3rem 0.7rem 0.3rem 0;
+      border-bottom: 1px solid rgba(0,0,0,0.08); font-variant-numeric: tabular-nums; }
+    .rd-table thead th { color: var(--ink-soft); font-size: 0.78rem; border-bottom-color: rgba(0,0,0,0.25); }
+    .rd-table a, .rd-root p a, .rd-list a { color: #1a4f9c; }
+    .rd-small { font-size: 0.8rem; }
+    .rd-day th { background: #f4f5f6; color: #1a3a6b; padding: 0.45rem 0.5rem; }
+    .rd-num, .rd-none { color: var(--ink-soft); }
+    .rd-note { display: block; font-size: 0.75rem; font-weight: 400; color: var(--ink-soft); }
+    .rd-moved, .rd-miss { background: #fff6da; }
+    .rd-lead { font-weight: 700; }
+    .rd-key { white-space: nowrap; margin-right: 0.5rem; }
+    .rd-key::before { content: ""; display: inline-block; width: 0.6rem; height: 0.6rem; border-radius: 2px; margin-right: 0.3rem;
+      background: var(--rd-o); }
+    .rd-key.rd-C::before { background: var(--rd-c); } .rd-key.rd-H::before { background: var(--rd-h); }
+    .rd-filter { display: flex; flex-wrap: wrap; gap: 0.4rem 1rem; align-items: center; font-size: 0.88rem; margin: 0.6rem 0; }
+    .rd-filter select { font-family: var(--font-body); font-size: 0.88rem; padding: 0.3rem; }
+    .rd-finding { border-top: 1px solid rgba(0,0,0,0.12); padding: 0.8rem 0 0.2rem; }
+    .rd-root .rd-check { font-size: 0.8rem; color: var(--ink-soft); margin: 0 0 0.4rem; }
+    .rd-steps a { margin-right: 1rem; }
+    .rd-synopsis { display: grid; gap: 1.2rem; max-height: 75vh; overflow-y: auto; }
+    .rd-text { font-size: 0.86rem; line-height: 1.6; overflow-wrap: anywhere; }
+    .rd-root .rd-page { font-size: 0.78rem; margin: 0.5rem 0 0.2rem; }
+    .rd-root mark { background: none; color: inherit; border-radius: 2px; }
+    .rd-root .rd-m-C { background: #d0e4fc; } .rd-root .rd-m-H { background: #fdd9c6; }
+    .rd-root .rd-m-O, .rd-root .rd-m-R { background: #dcdcdc; }
+    .rd-root .rd-m-own { text-decoration: underline; text-decoration-color: #b9b9b9; text-underline-offset: 3px; }
+    .rd-c-C { background: #e3effd; } .rd-c-H { background: #feeade; } .rd-c-O, .rd-c-R { background: #ececec; }
   </style>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/openseadragon/4.1.0/openseadragon.min.js"></script>
 </head>
@@ -1094,7 +1156,9 @@
     <h2 class="section-title">Übersicht</h2>
     <p class="section-subtitle">Inhaltsverzeichnis des Drucks vom 23. März 1528,
       gegliedert nach Schlussrede oder nach Sitzungstag.
-      Ein Klick öffnet die Seite mit Faksimile, Transkription und Übersetzung.</p>
+      Ein Klick öffnet die Seite mit Faksimile, Transkription und Übersetzung.
+      «S.» zählt die Bilder des Digitalisats (e-rara, Transkribus), nicht die
+      gedruckte Blattzählung: Blatt I<sup>r</sup> ist S. 17.</p>
 
     <div class="ub-controls">
       <div class="ub-mode" role="group" aria-label="Gliederung">
@@ -1240,7 +1304,19 @@
 
   <div id="vergleich" class="section-page">
     <h2 class="section-title">Vergleich</h2>
-    <p class="section-subtitle">Synoptischer Vergleich zweier Fassungen, Seite für Seite.</p>
+    <p class="section-subtitle">Die Redaktionen der Disputation und ihre Drucke nebeneinander.</p>
+
+    <div class="vg-switch" id="vg-switch">
+      <a class="vg-toggle" data-part="redaktionen" href="#/vergleich/redaktionen">Redaktionen der Disputation</a>
+      <a class="vg-toggle" data-part="paare" href="#/vergleich/druck_1528__a_v_1447_schlussredaktion">Zwei Fassungen, Seite für Seite</a>
+    </div>
+
+    <div class="rd-root" id="rd-root" style="display:none">
+      <div class="rd-tabs" id="rd-tabs"></div>
+      <div id="rd-view"></div>
+    </div>
+
+    <div id="vg-pairs">
 
     <details class="vg-matrix-wrap" id="vg-matrix-wrap">
       <summary>Ähnlichkeitsmatrix aller Fassungen</summary>
@@ -1286,6 +1362,7 @@
         <p class="vg-empty">Wählen Sie links eine Einheit.</p>
       </div>
     </div>
+    </div>
   </div>
 
   <div id="suche" class="section-page">
@@ -1310,6 +1387,7 @@
 </footer>
 
 <script src="js/fuzzy_search.js"></script>
+<script src="js/redaktionen.js"></script>
 <script>
 const OSD_PREFIX_URL = "https://cdnjs.cloudflare.com/ajax/libs/openseadragon/4.1.0/images/";
 
@@ -2241,9 +2319,9 @@ function showSection(event, id) {
     initUebersicht();
     updateUebersichtUrl();
   } else if (id === 'vergleich') {
-    initVergleich();
-    renderSimilarityMatrix();
-    renderDivergenceHeatmap();
+    // The redactions are the way in; a pair of versions is one click further.
+    window.location.hash = '#/vergleich/redaktionen';
+    openRedaktionen('');
   }
 }
 
@@ -2505,11 +2583,20 @@ function navigateToDisputationFromUrl() {
 
 // Handle browser back/forward (hash changes)
 window.addEventListener('hashchange', () => {
+  // The redactions of the disputation: #/vergleich/redaktionen[/...]
+  const redaktionenView = Redaktionen.parseUrl(window.location.hash);
+  if (redaktionenView !== null) {
+    showSectionById('vergleich');
+    openRedaktionen(redaktionenView);
+    return;
+  }
+
   // Back and forward through comparison links.
   const vergleichParams = parseVergleichUrl();
   if (vergleichParams) {
     const section = document.getElementById('vergleich');
-    if (!section || !section.classList.contains('active')) {
+    const pairsHidden = document.getElementById('vg-pairs').style.display === 'none';
+    if (!section || !section.classList.contains('active') || pairsHidden) {
       showSectionById('vergleich');
       initVergleich();
       renderSimilarityMatrix();
@@ -3095,6 +3182,7 @@ function lesehilfeAnchorLabel(quelle) {
   return {
     alignment: "über den Textvergleich verankert",
     landmark: "über eine Struktur-Landmarke verankert",
+    hand: "über eine Handangabe der Sichtung verankert",
     interpolation: "zwischen Ankern interpoliert",
     terminal: "vom Buchende her geschätzt",
   }[quelle] || quelle;
@@ -4493,7 +4581,21 @@ function parseVergleichUrl() {
   };
 }
 
+function setVergleichPart(part) {
+  document.getElementById("rd-root").style.display = part === "redaktionen" ? "" : "none";
+  document.getElementById("vg-pairs").style.display = part === "paare" ? "" : "none";
+  document.querySelectorAll("#vg-switch a").forEach((a) => {
+    a.classList.toggle("active", a.dataset.part === part);
+  });
+}
+
+function openRedaktionen(view) {
+  setVergleichPart("redaktionen");
+  Redaktionen.show(view);
+}
+
 async function initVergleich() {
+  setVergleichPart("paare");
   populateVergleichSelectors();
   populateSegmentSelector();
   typParseFilterFromHash();
@@ -4744,6 +4846,11 @@ const SEGMENT_TABLE = "data/segments/druck_1528_segments.tsv";
 const DAYS_TABLE = "data/segments/druck_1528_days.tsv";
 const TOC_VARIANT = "druck-1528";
 let uebersichtRows = null;
+// Hand-collected starts of the Schlussreden and sessions per manuscript (the
+// Beobachtungen document), checked against the transcriptions where there is
+// one. Optional: without the file the overview stays as it was.
+const MANUAL_ANCHORS = "data/segments/manual_anchors.tsv";
+let uebersichtAnchors = [];
 let uebersichtDays = null;
 let uebersichtMode = "thesis";
 
@@ -4770,6 +4877,12 @@ async function initUebersicht() {
   } catch (e) {
     host.innerHTML = '<p class="vg-warn">Das Inhaltsverzeichnis konnte nicht geladen werden.</p>';
     return;
+  }
+  try {
+    const resp = await fetch(MANUAL_ANCHORS);
+    if (resp.ok) uebersichtAnchors = parseTsv(await resp.text());
+  } catch (e) {
+    uebersichtAnchors = [];
   }
   try {
     const resp = await fetch(DAYS_TABLE);
@@ -4835,6 +4948,28 @@ function markerLink(row) {
      onclick="event.preventDefault(); openTocSegment(${page});">S.&nbsp;${page}</a>`;
 }
 
+const HAND_PART = {beginn: "Beginn", vormittag: "vormittags", nachmittag: "nachmittags",
+  abschluss: "Abschluss", beleg: "Beleg", kolumnentitel: "Kolumnentitel", unsicher: "unsicher"};
+
+function handAnchorChip(a) {
+  const key = a.witness;
+  const name = escapeHtml(shortWitness(key));
+  const checked = /^Text:|Segmenttabelle/.test(a.pruefung || "");
+  const cls = "conc-item" + (checked ? "" : " unchecked");
+  const part = HAND_PART[a.teil] || a.teil || "";
+  const title = [a.beleg, a.pruefung, a.quelle].filter(Boolean).join(" · ");
+  const label = `${witnessSigil(key)}${name} S.&nbsp;${escapeHtml(a.page)}${part && a.teil !== "beginn" ? ` <small>${escapeHtml(part)}</small>` : ""}`;
+  const variantId = VARIANT_BY_KEY[key];
+  if (!variantId) return `<span class="${cls}" title="${escapeHtml(title)}">${label}</span>`;
+  const prefix = groupOfVariant(variantId) === "print" ? "drucke" : "disputation";
+  return `<a class="${cls}" href="#/${prefix}/${escapeHtml(variantId)}/${escapeHtml(a.page)}" title="${escapeHtml(title)}">${label}</a>`;
+}
+
+function handAnchorLine(label, anchors) {
+  if (!anchors.length) return "";
+  return `<div class="ub-hand"><span class="ub-hand-label">${label}:</span>${anchors.map(handAnchorChip).join("")}</div>`;
+}
+
 function renderUebersicht() {
   const host = document.getElementById("ub-body");
   if (!host || !uebersichtRows) return;
@@ -4889,6 +5024,8 @@ function renderUebersicht() {
       <summary>${label}
         <span class="ub-group-meta">${group.rows.length} Abschnitt${group.rows.length === 1 ? "" : "e"} · S.&nbsp;${escapeHtml(first)}–${escapeHtml(last)}</span>
       </summary>
+      ${group.key ? handAnchorLine("In den Handschriften (Handangaben)",
+          uebersichtAnchors.filter((a) => a.art === "these" && a.these === String(group.key))) : ""}
       <div class="ub-group-body">${group.rows.map(uebersichtItem).join("")}</div>
     </details>`;
   }).join("");
@@ -4923,6 +5060,8 @@ function renderUebersichtByDay(rows, query) {
         <span class="ub-group-meta">${hits.length} Abschnitt${hits.length === 1 ? "" : "e"} · S.&nbsp;${first}–${last}</span>
       </summary>
       <div class="ub-day-quote">«${escapeHtml(day.printed)}» (${markerLink(day)})${day.note ? ` – ${escapeHtml(day.note)}` : ""}</div>
+      ${handAnchorLine("Sitzungsbeginn in den Handschriften (Handangaben)",
+          uebersichtAnchors.filter((a) => a.art === "sitzung" && a.datum === day.date))}
       <div class="ub-group-body">${hits.map((r) => uebersichtItem(r, first, last)).join("")}</div>
     </details>`;
   }
@@ -5596,6 +5735,12 @@ updatePredigten();
 
 // Check URL for deep linking
 (function initDeepLink() {
+  const redaktionenView = Redaktionen.parseUrl(window.location.hash);
+  if (redaktionenView !== null) {
+    showSectionById('vergleich');
+    openRedaktionen(redaktionenView);
+    return;
+  }
   // A shared comparison link must open the Vergleich tab, not the default one.
   const vergleichParams = parseVergleichUrl();
   if (vergleichParams) {

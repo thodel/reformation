@@ -1,33 +1,29 @@
 # Seite 431
 
-mas
-al vnsnd wis du sepumn biduten is der
-keach der beirdiung den wir lereden eing//
-monschafft des bruts Christ Das ist erbidert
-das wir gememnlich durch des blut Christ erlos
-sid Vnnd aber eins das brot die wrbrcher
-die imn ein gemansceifft des lobe Cs
-Das ist bezugt vns das vor Die sund die da
-gemeulich dusch den bys Christi das leben
-gaben vnnd glider Christ sund Da erklaͤrt er
-sich selbs vnd sagt die vrsach Danwir dic
-vill sind ein brot einleb / Ist ze geruss das
-wir nit wesenlich das saramen tli brat sin
-o sind wid ouch it vnder oder nit dem
-Erytt Aber darumb sind wir geistlichs
-Das wir all theilhafftig sy
-brot
-vnnd gemeinscgiff en von den gemelsten
-brot vnd werden ouch bye geacht fur ein bro/
-Diewyl wir theilhoffcg sind eins sotramen
+woll verstand / was Die sacrament beduten Ist nit Der
+kelch Der benediung Den wir benedien / ein ge //
+meinschafft Des bluͦts Christi? Das ist er bedutet
+Das wir gemeinlich durch Das bluͦt Christi erloͤßt
+sind / Vnnd aber eins / Das brot Das wir brechen
+ist / Das nit ein gemeinschafft Des lybs Christi
+Das ist bezugt vns Das wir Die sind / Die Da
+gemeinlich Durch Den lyb Christi Das leben
+haben vnnd glider Christi sind / Da erklaͤrt er
+sich selbs / vnd sagt / Die vrsach . Dan wir / Die
+vill / sind ein brot / ein lyb / Ist Je gwusß Das
+wir nitt wesenlich Das sacramentlich brot sind
+So sind wir ouch nit vnder / oder mit Dem
+brott Aber Darumb sind wir geistlich Im
+brot / Das wir all theilhafftig sind
+vnnd gemeinschafft haben / von Dem himelschen
+brot / vnd werden ouch hie geacht fur ein brot
+Diewyl wir theilhafftig sind / eins sacrament //
 lichen brots / vnd kumpt hernach wyter ein
-Sechend den
-Exempell spricht allso /
-tragel noͤch Den flrisch / Ist es nitt /
-die so essend Das vpsfer sud gememeni
-allchars is ist s haben all gemeinschaff /
-einem allthar / by dem sy gott pitten vnng
-thee er eiandern den alltar
-rumd dan aber eins Daf stat das woͤrth
-vnnd horn vgen wyer Js
-Rorcai
+Exempell / spricht allso, Sechend Den
+Ißrahell nach Dem fleisch . Ist es nitt / Das
+Die so essend / Das opffer / sind gemeiner des
+allthars? Das ist sy haben all gemeinschafft In
+einem allthar / by Dem sy gott pitten vnnd
+theillen nit vnder einandern / Den alltare / Da //
+rumb Dan aber eins / Das stat / Das woͤrtly
+Κοινωνοί vnnd harnach volget wyter, Ich

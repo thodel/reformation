@@ -1,28 +1,26 @@
 # Seite 69
 
-Bluch zwiugli von Zurich /
-Satt das wörttli Ein erluͤttrott / usß
-den Griegschen / mitt dem Accent / unnd
-ane anrut spricht, das In dem Grieg //
-schen / einer / für einiger / zuverstan sye /
-Mitruchen nach Janbe
-unfangs hatt M Franz / Cnd
-unnd frid von Cristo Jsu unnser
-e
-Herrn / et. unnd pater noster gebettett
+Uͦlrich Zwingli von Zurich /
+Hatt das woͤrttli Ein erluͤttrott / vsß
+den Griegschen / mitt dem accent / vnnd
+ane accent / Spricht / das in dem Grieg /
+schen / Einer / fur einiger / zuͦverstan sye /
+Mittwochen nach Jmbes /
+Anfangs hatt M. Frantz / Gnad
+vnnd frid von Christo Jesu vnnserm
+Herrn / etc vnnd ein Pater noster gebettett
 worden /
-gnradt schmid / der Comeider
-N/
-von küsßnach / hatt anfangs ereffnett /
-wie si allen denen, So u sich anders
+M. Conradt schmid / der Commendur
+von kuͤsßnach / hatt anfangs eroffnott /
+wie si allen denen / So sich annders
 dann des gottlichen worttes gebruchen
-varIn wöllen reden /
-Dssgelichen abermals angezeigt /
-das die so wider die Schlisßreden
-disputieren wollen / sich zesamen setzen
-mogen
+darin woͤllen reden /
+Dessgelichen abermals angezoͤigt /
+das die So wider die Schlusßreden
+disputieren woͤllen / sich zesamen setzen
+mogen /
 Demnach denen von Appatzell / So har
-gesandt, von iren herrn unnd aben
-Damlich Herr ZHeebaldus Hutter
-Pfarrer zuͦ Appazell / Herr Jost
-Isepch forer / Pfarrer zu Erisow /
+gesandt / von iren herren vnnd obern
+Namlich herr Theobaldus huͦtter
+Pfarrer zuͦ Appazell / herr Jost
+Joseph forer / pfarrer zuͦ Erißow /

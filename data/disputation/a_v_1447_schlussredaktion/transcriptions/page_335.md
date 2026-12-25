@@ -1,35 +1,32 @@
 # Seite 335
 
-oan
-alapos
-vnd
-Dr datt Schrissnd
-3
-Ich St uchen / echen Das andir dat Dimler
-Est ouch nttt wider vns / dnn Je billich Jst, das, der von
-gott barmhortzkrit otlangit het, das Er wideruml //
-ergen sinem nichsten auch bumhertzchrit bewist
-damitt Ist aber noch nitt bwrart, das duchilligen
-mcl di gottlich bwomhetzhrit von zlichen maͤfften
-Suͤnder as gelibt alig gnd, wii zuu Jumlen
-ani vnd iiii charlich anpeigt wordt, Das
-ibr Jndo vnd zit vndantir li / duist
-waͤre es Schoin gende, Das wir ouch vj nd an
-manig haben, Soch vare uͤber vy guͤig, der
-eini Dpruch zun Jomwn am ain So halten
-wir muͤn dag dar montsch, geraͤchtuͤltigot werd /
-aue zuthun der wercl des gesareg, allein durch
-den geulin, Das abir vs den, vnd zom
-sn ngzigen ist it nt n Halru/
-shen nie haunign st Suͤndrs ils tce ten
-nn gen ganaugt zu ti din sten eiigen
-ortlich das ist Emin fin vnd fuͤr Cis hilm
-l nnd t u lin de Jngrig
-nrn derucd Dunst ar dchein ndemuͤnt vun
-niten genuͤsen, dum sy nitt heuigen, dis wt
-v hngten o
-vnsore warch die Jalon gottes ver glichten vor/
-lichie vndns n nichde Schrifft, all
-verveilden,
-Eohannes lichstab /
-Die alitrung die galrrischen Schritthill ¬
+Die dritt Schlußred /
+ad ipsas לָהֶן / ad ipsos לָהֶם
+es Stat / Lachem / nitt Lachen / Das ander Ort Danielis /
+Ist ouch nitt wider vns / dann Je billich Ist / das / der von
+gott barmherczikeit erlangot hat / das Er widerumb /
+gegen sinem naͤchsten / ouch barmherczikeit bewise /
+damitt Ist aber noch nitt bewaͤrt / das dieselbigen
+werck / die goͤttlich barmherczikeit verglichen moͤchten /
+Sunder es belibt alles gnad / wie zun Roͤmern
+am . iij . vnd . iiij . clarlich anzoͤigt wirdt / Daß
+alles gnad Sye / vnd nitt verdienter lon / Sunst
+waͤre es dehein gnad / Das wir ouch . xj . ad Ro //
+manos haben / Doch waͤre über vs gnuͦg / der
+einig Spruch zun Roͤmern am . iij . So halten
+wir nun / das der mentsch / geraͤchtuertigot werde /
+ane zuͦthuͦn der werck des gesaczes / allein durch
+den glouben / Das aber vsß dem . jc vnd . xviij .
+Psalmen / angezogen Ist / Stat nitt Im Hebrei //
+schen / wie es anzogen Ist / Sunders also / Ich hab
+min hercz geneigt / zuͦ tuͦn dine Sitten / ewencklich /
+entlich / das Ist Immer für vnd für / Diß haben
+wir allein geandtwurt / zuͦ erklaͤren die Ingezog //
+nen Sprüch / Sunst waͤre dehein andtwurt von
+noͤten gewaͤsen / dann Si nitt bringen / das wir
+die saͤlikeit vsß vns verdienen / oder gnuͦg tuͦn / das
+vnsere werck / die gaben gottes verglichten / we //
+licherley verdienst / wir nach der Schrifft / allein
+verneinen /
+Johannes buͦchstab /
+Die erlütrung der Hebreischen Schrifthalb /

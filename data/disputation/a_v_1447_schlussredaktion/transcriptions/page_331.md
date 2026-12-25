@@ -1,32 +1,30 @@
 # Seite 331
 
-1
-60
-Die dutt Schlussnd /
-gestrage wider die nott Christi lutet So Er gpaht
-Netheiam xij ͦ von einem Jetlichen vnnien wort
-das die monschen reden, werden Sirechnuncg darue
-gaͤben, Ietruͤz prima / am iiij ͦ cap. So der goracht
-kum behalten wirdt, wo werden dum die boshch
-Irgen, vnd die Suͤnder lliben oder erschinen, Hier /
-aums diewil wir min von ainem zeden vnmicen woet //
-muͦssen rechhnung gaͤben, vnd der geraͤcht Schwarlich
-behalten wirdt, we wirdt eg dann dem günder gm,/
-V Bintus famlug Spricht In dr erstin zu den (.
-rutthern am vj / Ir soͤllen nitt Jrren, wider di hui/
-rer, noch ander offenlich zunderth, werden das rich
-der hinel besiczen wol Jst es war, So finer In ii/
-nom vnglauben bischat gelibt den gliulen motzsung
-dem touff e rich name, wurden Imn sin zund g/
-Er verhar gethan,/ nit chaden wo aber der monsch
-nich dem teuff, In heptfund vilt, miß er dich
-Iigen gett mitt bicht ru pruͤteinz oder guten /
-nucken versunen / zunst virdt s emnich suen won
-fin den n h ist net mir min
-sin, derwil ho Jn hoptfuͤnden verharrot /
-Nartinug bucyr¬
-as dar dag awcg lalon hab / vnd In als dchem
-zuͤnd, Eutlich hab Ich gesigt, Schaiden nigge, hat
-Christing gils goredt mietdistworger mißrichen
-schaft galen worden, fuͤr ein Jrdes vnuiczes wort
-vnd nas vnracht Est, Alor En der lachnng
+Die dritt Schlußred /
+gestrags wider die wort Christi lutet / So Er spricht
+Mathei am . xij . von einem Jetlichen vnnüczen wort
+das die menschen reden / werden Si rechnung daruon
+gaͤben / Petrus prima / am . iiij . cap . So der geraͤcht
+kum behalten wirdt / wo werden dann die boßhaf //
+tigen / vnd die sünder / bliben oder erschinen / Hier //
+umb diewil wir nun / von einem Jeden vnnüczen wort /
+muͤssen rechnung gaͤben / vnd der geraͤcht Schwarlich
+behalten wirdt / wie wirdt es dann dem sünder gan /
+So Sanctus Paulus Spricht In der ersten zuͦ den Co //
+rinthern am . vj . Ir soͤllen nitt Irren / weder die huͦ //
+rer / noch ander offenlich sünder etc / werden das rich
+der himmel besiczen / wol Ist es war / So Einer In ei //
+nem vnglouben bißhar gelaͤbt / den glouben mittsampt
+dem touff / an sich naͤme / wurden Im sin sünd / so
+Er vorhar gethan / nüt schaden / wo aber der mensch /
+nach dem touff / In hoptsünd valt / muͦß Er Sich
+gegen gott / mitt bicht / rüw / penitencz / oder guͦten
+wercken / versuͤnen / sunst wirdt Im nach sinen werc
+ken gaͤben / vnd Im der tod Christi / nitt mer nücz
+sin / diewil Er In hoptsünden verharrot /
+Martinus buczer /
+Das der das ewig laͤben hab / vnd Im also dehein
+sünd / Entlich hab Ich gesagt / Schaden moge / hat
+Christus saͤlbs geredt / nitt destaweniger muͦß raͤchen //
+schaft gaͤben werden / für ein Jedes vnnüczes wort /
+vnd was vnrecht Ist / Aber In der Rechnung /

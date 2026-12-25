@@ -1,31 +1,28 @@
 # Seite 233
 
-1 ein
-taͤnig Iren mannen/ allß/ im hern/ wan ein man
-ist ein houpt der fromn glich allß Christus
-ist ein houpt der kilchenn/ vnnd er ist ein be//
-Demnach das ich
-hallter sin lybs etc.
-aber daby ein gevallen habe/ oder daran sige/ Das
-Christenlich kilch soͤlle ein herren han der sy bei
-schware/ uberniesse/ Chiramischen gewallt bruchte/
+taͤnig Iren mannen / allß Im eim hern / wan ein man
+ist ein houpt der frouwen glich allß Christus
+ist ein houpt der kilchenn / vnnd er ist ein be //
+hallter sins lybs / etc Demnach das ich
+aber daby ein geuallen habe / oder daran sige / Das
+Christenlich kilch soͤlle ein herren han / Der sy be //
+schwaͤre / vberniesse / Thirannischen gewallt bruche /
 Da bin Ich ouch mins hern predicanten meynung
-Aber nudt desminder oberer vnnd prelaten erkennen
-In der kilchen/ die da lerend werend vnd strafft/
-mein ich es sye billich ouch annder fursechung thuitt
-zytlichen notturfft Iren schaffen wo sy mogend da
-zu anzeig spricht paulus In der ersten Epistell
-zuͦm Chornthern ini ͦ cap:. Was begaͤrend ir
-Iterm
-Ich wirt zuͦ uͤch kon mitt der ruten//
-In der erstanderen Epistell zum Chorinthern am
-lesten Capittell/ Spricht paulus aber zuͦ Inenn
-Ich bin Drymall zuͦ uͤch komen/ kom ich mers
-will ich uͤch nudt uͤber sechen / Mag ein jegklich
-Christ woll gedencken wo die ordnungen nit
-weren/ vnd jegklicher machte/ was er wellte/
-wie es zuͦ wurde gan/ Spricht ouch paulus
-wyter In der ersten Epistell zum Chognther/
-am vij ͦcap: In der kilchen sind gubernatio nen
-wo nun / regierungen sind/ Da muͦß sin ein
-oberer vnnd der geregiert wirt/ Item zun
+Aber nudt destminder oberer vnnd prelaten erkennen
+In der kilchen / Die da lerend / werend vnd straffen
+mein ich es sye billich / ouch annder fursechung thuͤen
+zytlicher notturfft Iren schaffen / wo sy mogend Des
+zuͦ anzoͤig spricht paulus In der ersten Epistell
+zum Chorinthern iiij cap: Was begerend Ir
+Ich wurt zuͦ uͤch kon mitt der ruͦten / Item
+In der erst andern Epistell zum Chorinthern am
+lesten Capittell / Spricht paulus aber zuͦ Inenn /
+Ich bin drymall zuͦ uͤch komen / kom ich mer / so
+will ich uͤch nudt vbersechen /. Mag ein Jegklicher
+Christ woll gedencken / wo die ordnungen nit
+weren / vnd Jegklicher machte / was er wellte /
+wie es zuͦ wurde gan /. Spricht ouch paulus
+wyter / In der ersten Epistell / zum Chorinthern
+am xij cap: In der kilchen sind gubernationes
+wo nun regierungen sind / Da muͦß sin ein
+oberer / vnnd der geregiert wirt / Item zun

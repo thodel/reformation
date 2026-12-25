@@ -1,38 +1,34 @@
 # Seite 314
 
-domino spiritu patrum etc. Meo gloriam
-flaiszend von vatter gotz der sy in weltmütung
-Ich alsz nütz unspaͤrdig und onntesst ir, des
-mit üch red. Dz tranck der dancksagung
-kirchen
-damitt wir danck sagen, ist des nitt der
-gernnd erß dey thun, etc. Die sol
-Rappia, das est me communes priestri
-werden vnd andere
-communicares,
-uspræul . ) Diß bewän ich mitt
-Item aniekel desz glaubens , stond communicus
-das eß genend der helgen. Da wer commino
-gratiam, kaiuopiam, aber deß wort
-klärer
-Hannochß och uns folgen, witer inuw
-des brots, das wir drey ist, des nitt dergand
-deß lehens Christi. Aber ochend wir des Paulus
-Spilt und uff die bedürniß den jahr , das die , die
-mori sacramentum liberandam evangeli
-ein kilch mittwanden ſind , und nempt
-also, das so das sacram ent deß lehens
-und bluͦn lben mittel an niessend. De
-und och genommen, deß legt er, der
-bluͦtz blibe. Das den also sye so vilgen har
-nach eim pysapodastes 4 lb. Rittero, das ist
-ein ursach warüber die Christen die eümerlin
-sororibus evangelii.
-und bluͦch Christi gesprach. Und spricht also
-Pro
-Denn ein botter ( bin hand wir diß wirli
-dann ) ein offen ſiebn̄ , das er erſelle wil , vaſus ,
-Wamb er den chrisß der gemeind astledigens
-und blyb Cristi Christo tat. Ir sye eren
-ac Ewen vnd ein liehman sind wie das
-mange, werck man her erstlich.
+Darumb spricht Paulus ir ir mine geliebten
+fluchend von dem götzen dienst ich wil mitt üch
+reden alß mitt verständigen vnd ermessend ir / das
+ich mitt üch red / das tranck der dancksagung
+damitt wir dancksagend / ist das nitt die
+gemeind deß bluͦts Christi? hie sol
+κοινωνία das ist gemeind / communio vertütscht
+werden vnd nitt communicatio / gemeind gmeind /
+vnd nitt vßteilung. / Diß bewär ich mitt
+dem artickel deß gloubens / Sanctorum communionem
+das ist gemeind der helgen / da wirt communio
+den latineren / den griechen: κοινωνία / Aber diß wirt
+härnach noch klärer klärer / es volgt witer in worten
+das brot das wir brechen ist das nitt die gemeind
+deß lichnams Christi? hie sechend wir das Paulus
+spilt vff die bedütnüß der zeichen / das die / die
+einerlei sacrament mitt einander bruchtind /
+ein kilch mitt einander siend / vnd nempt
+also / die so das sacrament deß lichnams /
+vnd bluͦts Christi mitt einander niessend / die
+gemeind och gmeinsamy deß lichnams vnd
+bluͦts Christi / Das dem also sye so volgt her //
+nach ein prosapodasis .i. cause redditio das ist
+ein vrsach warumb er die Christen die einerlei
+sacrament bruchen / die gemeind deß lichnams
+vnd bluͦts Christi genempt hab / vnd spricht also
+Dann ein brot brot / (hie hand wir diß wörtli
+dann) ein offen zeichen das er erzellen wil / vrsach /
+warumb er die Christen die gemeind deß lichnams
+vnd bluͦts Christi genempt hatt /). Ja spricht er ein
+bro brot vnd ein lichnam sind wir die
+menge menge / merck nun hie erstlich /

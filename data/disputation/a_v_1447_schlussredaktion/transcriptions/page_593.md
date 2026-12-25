@@ -1,31 +1,28 @@
 # Seite 593
 
-hrigtlen
-15
-Die kunfer Schlissred /
-dem horon,/ vnd band gefastet, het gesprichen der
-heileg geist, Sundret mit Carmbam vnd Saulum
-In das werct, zu welchem Ich Si beruͤft hab,O
-mig net anders foͤrmcklich nich der Schrift darge¬
-ben werden, Als wit hoffen, dann allein das opfer
-der Maͤss,
-2
-Martiung buczer
-achhit dir Dier gisami, das nit gropfeit
-werden mag Darub os schen Schrift vflracht
-weden moͤcht, die zeich die widergedaͤchtnis ein
-opfer nonnet, das dich gat nitt Ist, noch dancht
-moͤcht man ntt sagen, egentlich daruon zuerden,
-das die Maͤssmacher opfieten, Das ort xii:
-Actorum, angetogen, das lutet also, Als Si aber dane
-herren dienten vnd fasteten, Stat nitt opfreten,
-Dann gricr heben wir Drtlenzi aulliep das heist
-nitt, alb Si opfroten, Wir haben ad ptelrios
-Sind Se nitt all dienstbrliche geist, Sa haben wir
-gricr iloenron, Da waͤrdt sich gar uͤbel runen
-welt man os vertilmetschen opferlichr geist, Der¬
-fichen habon nie Jun ioͤrmarn von dem waltlichen
-gnalt, das Er ein dieneri eir des horren, zu den
-Roinern xvij . da giben nid ruich/ Cstagn//
-gidiug nuter,
-recg Crigt di Degchn her antfgristen
+Die fuͤnfte Schlußred /
+dem herren / vnd hand gefastot / hat gesprochen der
+heilig geist / Sundret mir Barnabam vnd Saulum /
+In das werck / zuͦ welchem Ich Si beruͤft hab / Hie
+mag nitt anders foͤrmcklich nach der Schrift darge //
+ben werden / Als wir hoffen / dann allein das opfer
+der Maͤß /
+Martinus buczer /
+Noch Stat der Silogismus / das nitt geopfrot
+werden mag Darumb ob schon Schrift vfbracht
+werden moͤcht / die glich die wider gedaͤchtnis ein
+opfer nennet / das doch gar nitt Ist / noch danocht
+moͤcht man nitt sagen / eygentlich daruon zuͦreden /
+das die Maͤßmacher opfroten / Das ort .xiij.
+Actorum / angezogen / das lutet also / Als Si aber dem
+herren dienoten vnd fastoten / Stat nitt opfroten /
+Dann grece haben wir λειτουργοῦντων das heist
+nitt / als Si opfroten / Wir haben ad Hebreos .x.
+Sind Si nitt all dienstbarliche geist / Da haben wir
+grece λειτουργικά πνεύματα / Da wurdt sich gar vͤbel rimen /
+welt man es vertolmetschen / opferliche geist / Der //
+glichen haben wir zum Roͤmern / von dem waͤltlichen
+gwalt / das Er ein dienerin sye des herren / zuͦ den
+Roͤmern .xiij. da haben wir ouch / λειτουργοί.
+Egidius murer /
+Das Er Spricht / der Silogißmus sye nitt vfgeloͤst /

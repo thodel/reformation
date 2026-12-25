@@ -1,38 +1,34 @@
 # Seite 331
 
-wol
-So brestn es er, ouch derer, als wol, die es
-mitte an nämen aldß gygen ist ditz bolöp
-zaigen, dann soelich glich also vil mit
-dem ussner von gheit wirt. Wolechen
-vömer, uff den lebendigen sin gewesen.
-Heilig
-ergern gesin, der wir gern herberg
-auch die geben bis ! Das si aber dabei
-bekommen, das der glouben, och des wort gott
-allain die lätend, die von gotßlaͤsse
-umb dargeben etc. Ich gewunnen, das darum
-ussen, won seligs nitt bitt, dann doch
-Uster, Wern, bests, ist er nitt gott, sonder
-allm ein usstelich wort und in bede
-och offnung diß göttlicher willen, die her
-gegangen mitten lassig umb kirke ange-
-erstret, so si uns nitt zuͦnderend.
-Kongelinen ist.
-Gott Hettberg
-halb, das yo der von dient.
-das kundigeren eß ein kaiser gottes
-euch gloubend, das inen farl, auch des
-Esen uss der 5. ist angen, der uns
-Da das usser von der Caspar Kabeli ist am
-1
-der kaiser gottes, so der clag unsern, won das
-erhain uns alle. Der kaiser die gott
-lich sin, dem so unß bittel
-gewürt haben .
-u. f. g.
-Nar. Ich und uwer lieber diß rych, das sich in unsern
-wirti das Widerspil erfinden, bin ald dair
-den hirnach und luth uff Abrahm ingern
-Sage der Tyer gen 22. k, so solle nemen
-und solle gen in das ewigen
+So brecht es ie / ouch denen das heil heil / die es
+nitt annämen alß gnügsam ist durch Ecolampadium
+erzeigt / Dann den selben glich alß wol mitt
+den vsseren wort geseit wirt / Welicher
+vertrüwt / vff den lebendigen sun gottes
+Christum Jesum / der wirt geheilt / geheilt heilig / alß
+ouch die glöubigen / Das si aber dabi
+bekennen / das den glouben oder das wort gottes
+allein die annämend / die von gott berüfft
+sind dargeben si sich gewunnen / das das
+vsser wort sölichs nitt tuͦt / dann das
+vsser wort . das ist ie nitt gott / sonder
+allein ein vsserlich wort vnd ein bedütung
+oder offnung deß göttlichen willes / die herin
+gezognen schrifften laß ich vmb kürtze ange //
+effert dann si vns mitt inen dienend /
+Euangelium ist nüt dann das das Euange //
+lium in halte / das zuͦ den Ro: da stat
+das Euangelium ist ein krafft gottes eim
+ieden gloubenden zum heil / ouch das
+vß Esaia vß dem 55 ist anzogen / dient vns /
+dann das vsser wort deß Euangelij ist nitt
+die krafft gottes sonder das vsser wort das das
+erclärt vns allein die krafft die gott
+durch sinen sun zuͦ vnserem heil
+gewürckt hatt /
+Pfarrer /
+Ich verneind nemlich deß ersten das sich in vnseren
+worten das widerspil erfinde / beuelend wir
+den hörenden vnd lesenden von Abraham ingefürt /
+Sagt Zeigt der text gen: 22 er sölle nämen
+sin sun vnd sölle gan in das ertrich etc.

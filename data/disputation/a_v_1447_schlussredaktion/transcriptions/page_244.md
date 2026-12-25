@@ -1,31 +1,27 @@
 # Seite 244
 
-ri
-1
-6
-die erst schlis red
-aider banpt der klcgen gebed vnnd woelben / dach
-geschen sin / allß de so die eer gettes anch
-suchent / Hab ich hieruber / nit dem senger
-zuͦ schnach sonders der warheit zuͦ guͦt Das
-vrtheil der christen angerifft /
+Die erst schlusred 97
+ander houpt der kilchen gebend / vnnd wellen doch
+gesechen sin / allß die so die eer gottes ouch
+suͦchent / Hab ich hieruber / nit dem senger
+zuͦ schmach / sonders der warheit zuͦ guͦt Das
+vrtheill der christen angeruͤfft /
 Senger
-Der spruͤczen hale von nir anzigen usß der gschist 2
-der oberkeit hall hat her Peratord mit be
-antwurt / sy dienen albein vc die weltag ober //
-men ich nein dmn paulus zun hebls /
-am lesten cap: gar hener von / den fuͤrgesezten
-redt / Die Das wort gotes verkunden / ouch den
-spruͤch In den geshichten der xi / b: xx cap:
-urch mich anzogen / Harumb lasß ich mich
-vff den christenlichen laͤser//
+Der spruchen halb von mir anzogen vsß der gschrifft
+Der oberkeit halb / hat her Berchtold mir ge //
+antwurt / Sy dienen allein vff die welltlich ober //
+keit / mein ich nein / Dann paulus / zun Hebre //
+am lesten cap: gar heiter von den furgesetzten
+redt / die das wort gotes verkunden / ouch den
+spruch In den geschichten der xij b: xx cap:
+Durch mich anzogen / Harumb lasß ich mich
+vff den christenlichen laͤser /
 Berchtoldus
-Alle Ingefuͤrte gschrifft / Sagen nun von dinem
-Der gemeind gotes wie vsß vill schrifften / min offt
-bewaͤret / wie dan ouch Bischoff Das ist wechter
-sind die / die kilch mit dem wort gats regieren
-soͤllen / das ist weiden / dan in der geschichten der
-vij ͦ: xx cap: stat / batrizie :
-Dorumb
-poer nit Christis / wiet ein Bistatft genant
-vnnd ouch der kiochen diener / Dorunb mager
+Alle Ingefuͤrte gschrifft / Sagen nun von dienern
+der gemeind gotes / wie vsß vill schrifften / nun offt
+bewaͤret / wie dann ouch Bischoff Das ist wechter
+sind / die / die kilch mit dem wort gotes regieren
+soͤllen / Das ist weiden / Dann in der geschichten der
+xij b: xx cap: stat / ποιμενεῖν. Dorumb
+volget nit / Christus / wirt ein Bischoff genant
+vnnd ouch der kilchen diener / Dorumb mogent

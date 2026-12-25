@@ -150,6 +150,31 @@ def landmark_anchors(witness: str, thesis_starts: dict[int, int]) -> list[dict]:
     return anchors
 
 
+MANUAL_ANCHORS = ROOT / "data" / "segments" / "manual_anchors.tsv"
+
+
+def manual_anchors(witness: str) -> list[dict]:
+    """Handangaben der Sichtung (Beobachtungen-Dokument, geprüft 4.12.2026):
+    Schlussreden- und Sitzungsanfänge mit der Druckseite, auf die sie fallen.
+
+    Nur Zeilen mit einer Druckseite werden Anker; Nachmittagssitzungen,
+    Kolumnentitel und unsichere Angaben stehen in der Tabelle, aber nicht in
+    der Karte. Die Prüfung gegen den Text steht in der Spalte ``pruefung``.
+    """
+    if not MANUAL_ANCHORS.exists():
+        return []
+    import csv
+    out = []
+    with MANUAL_ANCHORS.open(encoding="utf-8") as f:
+        for row in csv.DictReader(f, delimiter="\t"):
+            if row["witness"] != witness or not (row.get("druck") or "").strip():
+                continue
+            out.append({"ms": int(row["page"]), "druck": int(row["druck"]), "quelle": "hand",
+                        "landmarke": (f"{row['these']}. Schlussrede" if row["art"] == "these"
+                                      else f"Sitzung {row['datum']} {row['teil']}")[:60]})
+    return out
+
+
 def load_ink(ink_path: Path | None) -> dict[str, dict[int, float]]:
     if ink_path and ink_path.exists():
         raw = json.loads(ink_path.read_text(encoding="utf-8"))
@@ -264,7 +289,8 @@ def interpolate(witness: str, anchors: list[dict], writable: list[int]) -> list[
 
 
 def build(witness: str, thesis_starts: dict, ink: dict) -> dict:
-    anchors = alignment_anchors(witness) + landmark_anchors(witness, thesis_starts)
+    anchors = (alignment_anchors(witness) + landmark_anchors(witness, thesis_starts)
+               + manual_anchors(witness))
     writable = written_pages(witness, ink)
     if writable:
         anchors.append({"ms": writable[-1], "druck": BASE_LAST_PAGE,
@@ -277,7 +303,7 @@ def build(witness: str, thesis_starts: dict, ink: dict) -> dict:
     return {
         "witness": witness, "base": BASE,
         "method": "build_print_anchors.py: Alignment + Thesen-Landmarken + "
-                  "Terminalanker, linear interpoliert über beschriebene Seiten",
+                  "Handangaben + Terminalanker, linear interpoliert über beschriebene Seiten",
         "anchors_kept": len(kept), "anchors_dropped": len(dropped),
         "dropped": dropped[:20],
         "by_source": counts,
@@ -290,7 +316,7 @@ def validate(witness: str, thesis_starts: dict, ink: dict) -> dict | None:
     hard = alignment_anchors(witness)
     if len(hard) < 3:
         return None
-    soft = landmark_anchors(witness, thesis_starts)
+    soft = landmark_anchors(witness, thesis_starts) + manual_anchors(witness)
     writable = written_pages(witness, ink)
     if writable:
         soft = soft + [{"ms": writable[-1], "druck": BASE_LAST_PAGE,

@@ -1,52 +1,41 @@
 # Seite 166
 
-S.
-Herr iste segen isto farn geret. Sonntag
-Senger, lieben frommen Christen, als ir gestrafft, das ist uff
-Buparz
-Beccalans.
-Samstag ze aber schon, wie Herr Berchtold uff min anzug
-eben schmachlich geantwurt hatt und über ir span was in
-Die Judenramenten wol ich nun antwurt, hie in geschrifft
-inlegen. Zum ersten als Herr Berchtold sprach, lieben fromen
-Christen Merckend, ir welicher under uns mer die er gotz
-söche, in dem so ich erkennt, Christum Jesu für ein ewig hopt, der
-Christenlichen kilchen und aber Meister Niclaus sölichs fer ouch
-ein andren menschen gern wol uff das antwurt, doch
-Meister Niclaus ir thünd mer her ze kien, ich beger
-der er ehren in kein weg ze mindern, sonder jemarm dann
-ich mitt Paulo Tolssi, Thum, allen für das oberschop
-der
-der heiligen kilchen, wann er in allmeyn obersen stand hatt,
-und ob ich schon ein ander hopt unter im, bekenn och andere
-hopter ussz ungefürter geschrifft dann übere partheg alß
-zwingli uff gestern offencklich bekenn und veriechen hatt
-des Meisters Franz vñ Berchtoldus Haller, wol mögend
-bee zu Bern für zwen bischoff ampt werden , diewol nun
-thurn ouch nit bischoff, gsiner wirt, wirt darumb gen
-nitt gemundert, ob schon Meister Frantz und Berchtoldus heisend
-Also mein ich ouch der hoptman halb nach minem verstand
-Sieg es ouch also
-Ist min so offt gesagt, das ein hopt der kilchen sin sie si
-lebendig und stail machen, so das nun Christus allein verstand
-mag und kein erbarer, und doch unser gegenwil allso
-versuͦchen, das sie wihent Christo ein ander hopt der kilchen
-gebend und wollend doch sprechen sin ✳ desz der dat bis er
-hab
-gottes auch suchend , habe der ich hierüber nitt dem senger zu schmach ,
-sonder der Warheit zu gut das urtel der Christen ange
-rueffer
-Senger, der sprüchen halb von mir angen, uß der gschrifft
-der oberker halb, hatt der herr Bernold mer geantwurt
-S.
-dienend allein uff die weltlich oberker, wenn dehren
-dann Paulus in den hebren Ultima gar heiter von dem
-S.
-S.
-de
-S.
-S.
-S.
-dantzen
-S.
-15 .
+/ facie ista Signo isto facie priori Am Sonntag
+Senger /
+Lieben frommen Christen Alß ir gestern spat das ist vff
+Sambstag zeabet gehört wie herr berchtold / vff min anzug
+eben schmächlich geantwurt hatt vnd aber ze spat was in
+die vederen zeantwurten / wil ich min antwurt hie in geschrifft
+inlegen / Zum ersten Alß herr Berchtold sprach Lieben frommen
+Christen merckend hie welicher vnder vns mer die er gotz
+suͦche / in dem so ich erkenn Christum Jesum für ein einig hopt der
+Christenlichen kilchen vnd aber Meister Niclaus söliche eer ouch
+eim anderen mentschen geben wil vff das antwurt ich
+Meister Niclaus Ir thüend mir hie ze kurtz / Ich beger
+die Er Christi in kein weg ze minderen Sonder zemeren Dann
+ich mitt Paulo Coloss: j Christum erkenn für das Oberst hopt
+der heiligen kilchen wann er in allen den obersten stand hatt
+vnd ob ich schon ein ander hopt vnder im bekenn oder andere
+höpter / vß ingefürter geschrifft / dann üwere partheg Alß
+zwingli vff gestern offencklich bekennt vnd veriechen hatt
+das Meister Frantz vnd Bertoldus haller / wol mögend
+hie zuͦ Bern für zwen bischoff gnempt werden / Diewil nun
+Christus ouch ein bischoff gnempt wirt / Wirt darumb sin Er
+nitt gemindert / ob schon Meister Frantz vnd Bertoldus heisend /
+Also Mein ich ouch der höpteren halb / Nach minem verstand /
+sig es ouch also /
+Butzerus /
+Bertoldus .
+Es ist nun so offt gesagt das ein hopt der kilchen sin sie si
+lebendig vnd heil machen / So das nun Christus allein ver //
+mag vnd kein Creatur / vnd doch vnser gegenteil alleß
+versuͦcht / das si näbent Christo ein ander hopt der kilchen
+gebend vnd wellend doch gsechen sin / Alß die die so die Er
+gottes ouch suͦchend / habe habe ich hierüber nitt dem Senger zuͦ schmach /
+Sonder der warheit zuͦ guͦt das vrtel der Christen ange //
+rüfft
+Senger /
+Der Sprüchen / halb von mir anzogen / vß der gschrifft
+der Oberkeit halb / hatt der herr Bertold mir geantwurt / Si
+dienend allein vff die Weltlich oberkeit / Mein ich Nein /
+dann Paulus zuͦ den Hebre: vltimo / gar heiter von dem

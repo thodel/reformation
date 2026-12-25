@@ -1,34 +1,33 @@
 # Seite 235
 
-Sie gedächtnuß
-et de ce que
-Das auchin gegen
-dargelichs wort ouch gesin, so dem seligen man
-Tobia, so er spricht, mitt dem allmaͤgen und
-glouben werden abgerüngtt die sund
-Bupone. Der labita haben ist der egen klor der lass
-achs beliben̄ Konclus gebett und abmußen
-sind von gott angenommen worden, ob stat, aber
-mitt, das er gott damitt ettwas abverdienen
-hatt, das sinen worten göttliche gnad, verglichen
-hatt, es ist ouch nitt vbel gott von Tobia
-wiewol die selbig tipon nitt gelesen ist. Das
-mitt glaub , und allmußen , die stünden ge-
-reinigt werd, dann ie ir von gott
-gloubett und den glouben, nitt den werck.
-da lieb ſberwißen , je me die liebe gottesſ
-an uns zuͦ nützyn, ir lieben wir dartzelb
-gewinnen, er wa die begert zum sachen im
-gemuͦden wirt, der schuͦltheissen solt
-leistig ment, der recklich gen Bärstetten
-wir wissen an vorderlich,
-Wir man aber sehe alluß, das gerichtette des
-eig me kamerer vermitt hatt, was in gebe,
-noch den osten, so war er und unwyter kastin
-und alle jura gutz warck , die möchten den
-gottes nutz nitt verglichen, zuͦ dem
-so ſind alle guten werk , nitt vnser , sonder
-des guͦtts gottes im und wirtland, der an
-aber es sit, wir angistig ratten
-gschriben hatt, das gott sin eiger werck in
-uns berett.
+In der gebetz uff die gdechtnuß / uff für das angsicht gotz
+Derglichen wirt ouch gfunden / bi dem seligen man
+Tobia / so er spricht / mitt dem allmuͦsen und
+glouben werden abgereinigett die sünd. /
+Butzerus /
+Der Tabita halben ist der text klar da laß
+ichs beliben Cornelius gebett und allmuͦsen
+sind von gott angenommen worden / es stat aber
+nitt / das er gott damitt / ettwas abuerdienett
+hätt / Das sine werck göttliche gnad / verglicht
+hetten / es ist ouch nitt vbel grett vom Tobia /
+wiewol die selbig histori nitt biblisch ist / Das
+mitt gloub / und allmuͦsen / die sünden ge //
+reinigtt werden / dann ie me man gott
+gloubett und den glouben mitt den wercken
+der lieb / bewisen / ie me die liebe gottes
+in uns zuͦ nimpt / ie lieber wir dann gott
+gewünnen ie mer die begird zuͦn sünden in uns
+gemindert wirt / Der schuͦlmeister sott
+flisig mercken die ercklerung herr Berchtolds /
+guͦte werck muͦß man an vnderlaß tuͦn
+wen man aber schon alleß das getan hette das
+noch nie keiner vermöcht hatt / was im gebotten ist
+noch demochten / so wer er ein vnnützer knecht /
+und alle sine guͦten werck / Die möchten die
+gnad gab gottes noch nitt verglichen / Zuͦ dem
+so sind alle guͦten werck / nitt vnser / sonder
+deß geists gottes in uns würckend / Do er //
+findt es sich wie Augustinus recht
+gschriben hatt / das gott sin eigne werck / in
+uns belonett / etc.

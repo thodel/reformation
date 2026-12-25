@@ -8,7 +8,7 @@
       200
     ]
   },
-  "alignment_score": 0.1005,
+  "alignment_score": 0.2911,
   "coarse": {
     "paragraphs": {
       "a": 5,
@@ -23,11 +23,11 @@
     "similarity": 0.0
   },
   "sentences": {
-    "units": 13,
-    "matched": 1,
-    "only_a": 9,
-    "only_b": 3,
-    "similarity": 0.4545,
+    "units": 10,
+    "matched": 7,
+    "only_a": 3,
+    "only_b": 0,
+    "similarity": 0.4248,
     "pairs": [
       {
         "op": "only_a",
@@ -42,64 +42,46 @@
         "similarity": 0.0
       },
       {
-        "op": "only_a",
+        "op": "match",
         "a": "das er daruß vff das göt=\nlich wort gründen welle/ darnach ein groß geſchrey vnd\npomp/ als ob ich ſiner meynung zügefallen wåre/",
-        "b": null,
-        "similarity": 0.0
+        "b": "Die erst schluß red\nDarnach ein grosß geschrey vnnd pomp / alls\nob ich siner meynung zuͦgefallen / waͤre. / Mein ich soͤllichs werde sich nit erfinden /",
+        "similarity": 0.32
       },
       {
-        "op": "only_a",
+        "op": "match",
         "a": "meyn\nich ſöllichs werde ſich nitt erfinden/ by den Acten/ ſo ich\nGott erkenn mynen erlöſer/ vnnd der welt/ als all from\nChriſten ſöllen thůn/",
-        "b": null,
-        "similarity": 0.0
+        "b": "by Den acten. So ich got erkenn minen\nerloͤser / vnnd Der wellt / Alß all fromm\nChristen soͤllten thuͦn /",
+        "similarity": 0.4348
       },
       {
-        "op": "only_a",
+        "op": "match",
         "a": "ſöllichs hab ich gethon vnd gelert/ ee vnd ich meyſter Vlrich Zwingli ye erkent hab/ dar=\nby nūt deeſter minder ein geyſtlicher gewalt/",
-        "b": null,
-        "similarity": 0.0
+        "b": "soͤllichs hab ich ge // than vnd gelert / Ee / vnd ich Meister Vͦlrich\nZwingkly ye nie erkent / hab / Darby nuddester //",
+        "similarity": 0.4545
       },
       {
-        "op": "only_a",
+        "op": "match",
         "a": "nachgelas=\nſen vff erd/ wie ich dann das klarlich anzeygt hab/ mitt\ngötlicher geſchrifft/ ſoll ſich erfinden by den Notarien/",
-        "b": null,
-        "similarity": 0.0
+        "b": "minder ein geistlicher gwallt / nachgelassen\nvff erd / wie ich Dan Das clarlich / an // zoͤigt hab / mit goͤtlicher gschrifft /",
+        "similarity": 0.3
       },
       {
-        "op": "only_a",
+        "op": "match",
         "a": "vnnd Proteſtier mich hie vor einer ganzen erſamen ge=\nmeind/ das ich meyſter Vlrichs Zwingli glouben/ noch\nſiner leer/ nit anhengig/",
-        "b": null,
-        "similarity": 0.0
+        "b": "soll sich\nerfinden by Den notarien / vnd protestier\nmich hie vor euer gantzen ersamen ge // meind. Das ich meister Vͤlrichs Zwinglis\ngloͤuben /",
+        "similarity": 0.4
       },
       {
-        "op": "only_a",
+        "op": "match",
         "a": "noch ſin wil/ ſonders by eynigkeit\nChriſtenlicher Kilchen/ vnd löblichen harkomen/ belibē\nwil/ vñ ob es die not eruorderen wurd/",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "darer\npfr\nnet\nDie eist soliß rd\n10\nDinoch ein gusß geschis / vnd pamg alls\nob nn sine nn wane\non ne wd sin in enfuden\nb en n en do n vet erbamn mnen\nerlaser vnd der wel asall from\nChristen soͤbben thin /",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "salichs galich ge// t er ch\nn\nminder ein geistlicher gwvollt / nchgelassen / dn en\nzet e gotlicher gschrifft / sall c\nerfnden be den notrnn vnd prenseil\nmuch hie vor einer gantzen ersanmen ge ///",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "meind Das ich meister vͤlrichs zwinglic\nee nden noca siner leer nit angecg / och\nsin will / Sonders dy enngkat christenlicher\nkilchen vnnd lolichen haͤrkomen /",
-        "similarity": 0.0
+        "b": "noch / siner / leer / nit anhengig / noch\nsin will / Sonnders by einigkeit christenlicher\nkilchen / vnnd loblichem harkomen / belibenn\nwill / vnnd ob es Die nodt eruordern /",
+        "similarity": 0.4091
       },
       {
         "op": "match",
         "a": "darby zü ſterben. **Zwingli.**\n\nRomen Chriſten dz ſich der pfarrer bezügt wie\ner nit mins gloubens ſye/ vñ hat aber daby ge=\nſter offentlich veriechen/",
-        "b": "belibenn\nvnnd ol es die nedt eriondern / will\nwnd dachi zuͦstelben / Wingli\nromen Christen Das sich der pfaren\nbezugt wie er nit mins gloubens sie vnd\nhat aber Daby gester offenlich verJechen / er\nerkenne gat den hern Jesum Christum sinen",
-        "similarity": 0.4545
+        "b": "wurd Darby zuͦ sterben / Zwingli\nFromen Christen Das sich Der pfarrer\nbezugt wie er nit mins gloubens sie. vnd\nhat aber Daby gester offentlich verJechen / er\nerkenne got Den hern / Jesum Christum sinen",
+        "similarity": 0.6552
       },
       {
         "op": "only_a",
@@ -110,56 +92,166 @@
     ]
   },
   "fine": {
-    "similarity": 0.24,
+    "similarity": 0.47,
     "words": {
       "a": 230,
-      "b": 145
+      "b": 170
     },
     "segments": [
       {
         "op": "replace",
-        "a": "Schlußred Am eindlifften tag Jenners Pfarrer I",
-        "b": "darer pfr net Die eist soliß rd 10 Dinoch ein gusß geschis vnd pamg alls ob nn sine nn wane on ne wd sin in enfuden b en"
+        "a": "Schlußred Am eindlifften tag Jenners Pfarrer I N dinem namē herr Jeſu Chriſte Amen From men Chriſten als ich hab meiſter Vlrich Zwing ly gefraget mit ſinem byſpil vnnd exempel des fenſters halb von den zweyen liechtern ſo hat er geant wurt er hab das nit anzogen das er daruß vff das göt lich wort gründen welle",
+        "b": "Die erst schluß red"
       },
       {
         "op": "equal",
-        "a": "N",
-        "b": "n"
+        "a": "darnach ein",
+        "b": "Darnach ein"
       },
       {
         "op": "replace",
-        "a": "dinem namē herr Jeſu Chriſte Amen From men Chriſten als ich hab meiſter Vlrich Zwing ly gefraget mit ſinem byſpil vnnd exempel des fenſters halb von den zweyen liechtern ſo hat er geant wurt er hab das nit anzogen das er daruß vff das göt lich wort gründen welle darnach ein groß geſchrey",
-        "b": "en do n vet erbamn mnen erlaser"
+        "a": "groß",
+        "b": "grosß"
       },
       {
         "op": "equal",
+        "a": "geſchrey",
+        "b": "geschrey"
+      },
+      {
+        "op": "replace",
         "a": "vnd",
-        "b": "vnd"
-      },
-      {
-        "op": "delete",
-        "a": "pomp als ob ich ſiner meynung zügefallen wåre meyn ich ſöllichs werde ſich nitt erfinden by den Acten ſo ich Gott erkenn mynen erlöſer vnnd",
-        "b": ""
+        "b": "vnnd"
       },
       {
         "op": "equal",
-        "a": "der",
-        "b": "der"
+        "a": "pomp",
+        "b": "pomp"
       },
       {
         "op": "replace",
-        "a": "welt als all",
-        "b": "wel asall"
+        "a": "als",
+        "b": "alls"
       },
       {
         "op": "equal",
-        "a": "from Chriſten",
-        "b": "from Christen"
+        "a": "ob ich ſiner meynung",
+        "b": "ob ich siner meynung"
       },
       {
         "op": "replace",
-        "a": "ſöllen thůn ſöllichs hab ich gethon vnd gelert ee vnd ich meyſter Vlrich Zwingli ye erkent hab dar by nūt deeſter",
-        "b": "so bben thin salichs galich ge t er ch n"
+        "a": "zügefallen wåre meyn",
+        "b": "zu gefallen wa re Mein"
+      },
+      {
+        "op": "equal",
+        "a": "ich",
+        "b": "ich"
+      },
+      {
+        "op": "replace",
+        "a": "ſöllichs",
+        "b": "so llichs"
+      },
+      {
+        "op": "equal",
+        "a": "werde ſich",
+        "b": "werde sich"
+      },
+      {
+        "op": "replace",
+        "a": "nitt",
+        "b": "nit"
+      },
+      {
+        "op": "equal",
+        "a": "erfinden by den Acten ſo ich",
+        "b": "erfinden by Den acten So ich"
+      },
+      {
+        "op": "replace",
+        "a": "Gott",
+        "b": "got"
+      },
+      {
+        "op": "equal",
+        "a": "erkenn",
+        "b": "erkenn"
+      },
+      {
+        "op": "replace",
+        "a": "mynen erlöſer",
+        "b": "minen erlo ser"
+      },
+      {
+        "op": "equal",
+        "a": "vnnd der",
+        "b": "vnnd Der"
+      },
+      {
+        "op": "replace",
+        "a": "welt als",
+        "b": "wellt Alß"
+      },
+      {
+        "op": "equal",
+        "a": "all",
+        "b": "all"
+      },
+      {
+        "op": "replace",
+        "a": "from",
+        "b": "fromm"
+      },
+      {
+        "op": "equal",
+        "a": "Chriſten",
+        "b": "Christen"
+      },
+      {
+        "op": "replace",
+        "a": "ſöllen thůn ſöllichs",
+        "b": "so llten thu n so llichs"
+      },
+      {
+        "op": "equal",
+        "a": "hab ich",
+        "b": "hab ich"
+      },
+      {
+        "op": "replace",
+        "a": "gethon",
+        "b": "ge than"
+      },
+      {
+        "op": "equal",
+        "a": "vnd gelert ee vnd ich",
+        "b": "vnd gelert Ee vnd ich"
+      },
+      {
+        "op": "replace",
+        "a": "meyſter Vlrich Zwingli",
+        "b": "Meister V lrich Zwingkly"
+      },
+      {
+        "op": "equal",
+        "a": "ye",
+        "b": "ye"
+      },
+      {
+        "op": "insert",
+        "a": "",
+        "b": "nie"
+      },
+      {
+        "op": "equal",
+        "a": "erkent hab",
+        "b": "erkent hab"
+      },
+      {
+        "op": "replace",
+        "a": "dar by nūt deeſter",
+        "b": "Darby nuddester"
       },
       {
         "op": "equal",
@@ -168,78 +260,88 @@
       },
       {
         "op": "replace",
-        "a": "geyſtlicher gewalt nachgelas ſen vff erd wie ich dann das klarlich anzeygt hab mitt",
-        "b": "geistlicher gwvollt nchgelassen dn en zet e"
+        "a": "geyſtlicher gewalt nachgelas ſen",
+        "b": "geistlicher gwallt nachgelassen"
       },
       {
         "op": "equal",
-        "a": "götlicher",
-        "b": "gotlicher"
+        "a": "vff erd wie ich",
+        "b": "vff erd wie ich"
       },
       {
         "op": "replace",
-        "a": "geſchrifft ſoll ſich erfinden by",
-        "b": "gschrifft sall c erfnden be"
+        "a": "dann",
+        "b": "Dan"
       },
       {
         "op": "equal",
-        "a": "den",
-        "b": "den"
+        "a": "das",
+        "b": "Das"
       },
       {
         "op": "replace",
-        "a": "Notarien vnnd Proteſtier mich",
-        "b": "notrnn vnd prenseil much"
+        "a": "klarlich anzeygt",
+        "b": "clarlich an zo igt"
       },
       {
         "op": "equal",
-        "a": "hie vor einer",
-        "b": "hie vor einer"
+        "a": "hab",
+        "b": "hab"
       },
       {
         "op": "replace",
-        "a": "ganzen erſamen",
-        "b": "gantzen ersanmen"
+        "a": "mitt götlicher geſchrifft",
+        "b": "mit go tlicher gschrifft"
       },
       {
         "op": "equal",
-        "a": "ge meind das ich",
-        "b": "ge meind Das ich"
+        "a": "ſoll ſich erfinden by den Notarien",
+        "b": "soll sich erfinden by Den notarien"
       },
       {
         "op": "replace",
-        "a": "meyſter Vlrichs Zwingli glouben noch",
-        "b": "meister v lrichs zwinglic ee nden noca"
+        "a": "vnnd",
+        "b": "vnd"
       },
       {
         "op": "equal",
-        "a": "ſiner leer nit",
-        "b": "siner leer nit"
+        "a": "Proteſtier mich hie vor",
+        "b": "protestier mich hie vor"
       },
       {
         "op": "replace",
-        "a": "anhengig noch",
-        "b": "angecg och"
+        "a": "einer ganzen",
+        "b": "euer gantzen"
       },
       {
         "op": "equal",
-        "a": "ſin",
-        "b": "sin"
+        "a": "erſamen ge meind das ich",
+        "b": "ersamen ge meind Das ich"
       },
       {
         "op": "replace",
-        "a": "wil",
-        "b": "will"
+        "a": "meyſter Vlrichs Zwingli glouben",
+        "b": "meister V lrichs Zwinglis glo uben"
       },
       {
         "op": "equal",
-        "a": "ſonders",
-        "b": "Sonders"
+        "a": "noch ſiner leer nit anhengig noch ſin",
+        "b": "noch siner leer nit anhengig noch sin"
       },
       {
         "op": "replace",
-        "a": "by eynigkeit",
-        "b": "dy enngkat"
+        "a": "wil ſonders",
+        "b": "will Sonnders"
+      },
+      {
+        "op": "equal",
+        "a": "by",
+        "b": "by"
+      },
+      {
+        "op": "replace",
+        "a": "eynigkeit",
+        "b": "einigkeit"
       },
       {
         "op": "equal",
@@ -248,33 +350,43 @@
       },
       {
         "op": "replace",
-        "a": "vnd löblichen harkomen belibē wil vñ ob",
-        "b": "vnnd lolichen ha rkomen belibenn vnnd ol"
+        "a": "vnd löblichen",
+        "b": "vnnd loblichem"
       },
       {
         "op": "equal",
-        "a": "es die",
-        "b": "es die"
+        "a": "harkomen",
+        "b": "harkomen"
       },
       {
         "op": "replace",
-        "a": "not eruorderen wurd darby",
-        "b": "nedt eriondern will wnd dachi"
+        "a": "belibē wil vñ",
+        "b": "belibenn will vnnd"
       },
       {
         "op": "equal",
-        "a": "zü",
-        "b": "zu"
+        "a": "ob es die",
+        "b": "ob es Die"
       },
       {
         "op": "replace",
-        "a": "ſterben Zwingli",
-        "b": "stelben Wingli"
+        "a": "not eruorderen",
+        "b": "nodt eruordern"
       },
       {
         "op": "equal",
-        "a": "Romen Chriſten",
-        "b": "romen Christen"
+        "a": "wurd darby zü ſterben Zwingli",
+        "b": "wurd Darby zu sterben Zwingli"
+      },
+      {
+        "op": "replace",
+        "a": "Romen",
+        "b": "Fromen"
+      },
+      {
+        "op": "equal",
+        "a": "Chriſten",
+        "b": "Christen"
       },
       {
         "op": "replace",
@@ -283,18 +395,8 @@
       },
       {
         "op": "equal",
-        "a": "ſich der",
-        "b": "sich der"
-      },
-      {
-        "op": "replace",
-        "a": "pfarrer",
-        "b": "pfaren"
-      },
-      {
-        "op": "equal",
-        "a": "bezügt wie er nit mins gloubens",
-        "b": "bezugt wie er nit mins gloubens"
+        "a": "ſich der pfarrer bezügt wie er nit mins gloubens",
+        "b": "sich Der pfarrer bezugt wie er nit mins gloubens"
       },
       {
         "op": "replace",
@@ -308,8 +410,18 @@
       },
       {
         "op": "replace",
-        "a": "ge ſter offentlich veriechen",
-        "b": "gester offenlich verJechen"
+        "a": "ge ſter",
+        "b": "gester"
+      },
+      {
+        "op": "equal",
+        "a": "offentlich",
+        "b": "offentlich"
+      },
+      {
+        "op": "replace",
+        "a": "veriechen",
+        "b": "verJechen"
       },
       {
         "op": "equal",
@@ -319,12 +431,12 @@
       {
         "op": "replace",
         "a": "gott",
-        "b": "gat"
+        "b": "got"
       },
       {
         "op": "equal",
         "a": "den",
-        "b": "den"
+        "b": "Den"
       },
       {
         "op": "replace",
@@ -342,7 +454,7 @@
         "b": "sinen"
       }
     ],
-    "ops": 23,
+    "ops": 36,
     "truncated": false
   }
 }

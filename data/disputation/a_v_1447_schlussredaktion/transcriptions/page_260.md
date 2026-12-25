@@ -1,47 +1,26 @@
 # Seite 260
 
-cer e
-rren
-nit
-wind
-fen
-Dsen
-zu
-pg
-ler
-le
-108
-Die erst schlsßsied
-Die gnd vnsers herren / Jesu ghtrist / sig mitt
-vns allen amen /
-Das Christus sige
-Jonser einig heupt / der vns leberig macht sin
-vndd vnnd barmnhertzigden / vnns mitthert / Ist
-das aber daby nit soͤlle sin
-war
-ein geistlicher gewallt / oder regnnent mag mit
-dan
-er gstarifft nit erzaigt werden
-rht
-Pamlus zun Rloͤiern am xiij cap: Das aller
-Der gestlich gwallt ist /
-gewallt von gott sy //
-ein grall sn Diewe De Christenheit
-agewere / Daruml sol es nimand eri //
-een Erheren Dan hene Cenegskhift
-Darwider
-Berchtoldus
-Hot Degen / argumen / Is geser gnigsam
-Wber ich pit ich In / das
-Cerluthert /
-Panu
-er den heiligen pͦ ͦlu woll geseche zum
-Derman sig
-Rfoͤmern am xiij cap¬
-vnd lird boͤlicher rif
-vnderthainig der oberkeit en. Jetzordenlich ver //
+Die erst schlußred
+Die gnad vnsers herren / Jesu Christi / Sig mitt
+vns allen amen / Das Christus sige
+vnser einig houpt / Der vns lebendig macht sin
+gnad vnnd barmhertzigkeit / vnns mittheilt / Ist
+war / Das aber Daby nit soͤlle sin
+ein geistlicher gewallt / oder regiment mag mit
+der gschrifft nit erzoͤigt werden / Dann
+paulus zun Rhoͤmern am xiij cap: spricht Das aller
+gewallt von gott sye / Der geistlich gwallt ist
+ein gwallt gsin / Diewyl die Christenheitt
+hatt gewertt / Darumb soll es niemand wi //
+dersprechen / Er hetten / Dann heitter klare gschrifft
+Darwider /
+Berchtoldus /
+Her Gilgen / argument / Ist gester gnuͦgsam
+erluͤthert / Aber ich pitt ich In / Das
+er den heilligen palum paulum / woll geseche / zun
+Rhoͤmern am xiij cap: Jderman sig
+vnderthaͤnig der oberkeit etc / Jetz ordenlich vnd wurd soͤlicher text / ver //
 lesen
-lls
-mit s
-Panlus zuͦn Rhainern Nimpt undt vsß
-fErspaicht aller goellt ist von gar vnnd das
+Gillg /
+Paulus zun Rhoͤmern. Nimpt nudt nuͤt vsß
+Er spricht aller gwallt ist von gott / vnnd das

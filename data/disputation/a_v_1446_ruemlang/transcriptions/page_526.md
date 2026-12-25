@@ -1,54 +1,32 @@
 # Seite 526
 
-Bürgab in dem nam de holtz, diewilcker etc. Die
-heilig, e. Wern was im gely, uch im nüwen
-laßenen bauw stand verbotten , denn allein ich dem
-seis inn selbs verbiten, und das der so im derselbs
-reiset ,
-Peter, der sy solle bliben, wol ich ein kertz ertheil
-uss der goetlich schrifft, der heiligen, Amen. S. pan
-geschriben das anno und Zephira hattend
-zuͦ des guͦt. Dasselbegg möchtend ze tuͦn, wer si
-wolten, er und si dasselbig der aposteln überyalend,
-aber nach der si sönclichs hingebens vnd der Apostled
-plappen behertend, si ein rechnung leg, ledig der
-verlüpsen , daß hat starb man ins pächlin , so
-ein ettliche, daß ein dingen getruwt, vor dergleicht
-macht im selbigen sömlichs durch die glüpt un-
-zummeilich, nam Christus in evangelio spiritu
-vôlver red sol sein , da da mem wie dan
-spruch Paulus zuͦ im timotheo verantwurt, sy
-also, das nitt sin mainung, es gun, das ain
-gelerter bischoff muͤst ein wib ban. Wann der gelt
-hette ouch ely vor oberst priester in joch der
-Eagleist, ouch Teutsch und reü musen
-weder han. Es ist aber der wenig paradisim.
-das zinstag und Titus sölch von erberen̄ und
-strafflich, nemern bischoff, priester und diocem
-erwoben, wann es wurd, ir der selb egenant
-zeit₎ nitt gstifft glatt , jung unvermehlet lut
-der von Zugend uff der straffen komend der zuͦ der
-marmen Christi lehen, so von detten, wie leuters
-derselbigen von Züngg uff hatt kommen und gret
-zungen, geberd,
-haupt zu
-geordnett ,
-S.
-Das man dieselbß darum
-S.
-durch
-worden .
-kommen .
-und
-de
-vnd
-gesetzt .
-vor
-S.
-vor
-durch
-ehe
-durch
-das
-Basel.
-Iure
+Buͦchstab / In dem namen der heligen drivaltikeit amen Die
+heilig Ee / wirt weder im alten noch im nüwen
+testament keinem stand verbotten / denn alleinig dem
+ders im selbs verbütet / und das der so im dieselb
+verbütett / im verbieten darbi sölle bliben / wil ich ein kurtz exempel
+uß der göttlichen gschrifft inherfüren Actuum 5. stat
+geschriben Das Ananias und Zaphira hattend
+zitlich guͦt / dasselbig möchtend si tuͦn war si
+wolten Ee und si dasselbig den Aposteln übergabend /
+Aber nach dem si sömlichs hingaben und den Apostlen
+verlopten / behieltend si ein teil hemmlich wider die
+glüpt / deß starb starb Ananias gächlingen also
+ein ietlicher / dem ein ding gezimpt vor der glüpt /
+macht im selbs sömlichs durch die glüpt un//
+zimmlich / wann Christus im Euangelio spricht /
+üwer red sol sin ja ja . Nein Nein Dem
+spruch Pauli zum Timotheo / verantwurt ich
+also / Das nitt sin meinung ist gsin das ein
+ietlicher bischoff müst ein wib han / wann der gstalt
+hette ouch Christus der oberst priester jung Johannes der
+Euangelist / ouch Timotheus und Titus müsten
+wiber han / Es ist aber die meinung pauli gsin /
+das Timotheus und Titus sölten von Erberen / un//
+sträfflichen mennern bischoff priester und Diacon
+erwellen / Wann es warend in denselbigen
+ziten nitt gschrifft glert / jung unvermechlet lüt
+die von jugend uff / der gschrifften kondend die zuͦ dem
+waren Christenlichen glouben dienten / wie Timotheus
+dieselbig von junget uff hatt können und gwisst
+2 Timoth: 3. Das man dieselbigen jungen darzuͦ gordnet geordnett hette /

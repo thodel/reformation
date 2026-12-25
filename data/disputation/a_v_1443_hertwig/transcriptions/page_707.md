@@ -1,37 +1,37 @@
 # Seite 707
 
-gelubd eder verheissungen / die wir ussathalb denh
-dan die geluͤbd von dene Salode redt/
-das usß dem Psarme hachn würdt
-dorechtter / gezohen hatt by den abtte / uff Jrer ley
-geluͤlden gedienett /By uns aber / do wir
-dehein ander geluͤbd hab / woeder den
-einngen glouben / dan wie fry sind / wie/
-gehörtt Ist / So vermanott uns der Prophett
-nuͤtzt anders / werer / Sien wir warlich
-Cristen Im glouben / So sollen wir
-auch Cristenlich leben / dann ouch / auch unn //
-er herr Crists Jesus / vnns nuͤtzit
-nders zuͦmuͤttet So er spricht Jofrns st
-wie nich nin vatter gesadt hatt /
-Ichach de wille des vattas
-leb / allso euch woͤlchernich Isset
-das ist uff nuch vertrawt / Sol ouch
-nir nachleben, das geluͤbd Pauli / stryttet
-nitt wider uns / dann Pau lis / hatt und
-der schwachen wille / sich gelychnett / ein ge //
-luͤbd oder wallfart Sehabe gan Jeru /
-alem / dawitt die schwachen nitt so ein sy
-gross abschuche ab inn haͤtten / alls
-Acturnm z1 ͦ ge eygentlich gemerckt /
-den Spruch 1 d imoteum Stͦ / verlaͤssen
-wr ouch dem urteil der verstabigen gleuͦlige /
-uchstab
-sglouben
+geluͤbd oder verheissungen / die wir usserthalb dem
+glouͤben
 gethan
-haͤnd /
-as wir noch vnder dem altte gesat
-datwin
-sye / Sag Ich nitt wollgt / nitt / das
-wir dehen gelibde thuͤn sölle oder mogen
-od deselben nitt haltee / wandies2 /Sprich
+hand /
+dorechtter /
+dann die geluͤbd von dene Salomon redt /
+das usß dem Psalmen harIn wuͤrdt
+gezogen hatt by den altten / uff Irer ley
+gelubden gedienott / By uns aber / So wir
+dehein ander geluͤbd haben / weder den
+einigen glouben / dann wir fry sind / wie
+gehoͤrtt Ist / So vermanott uns der Prophett
+nuͤtzit anders / weder / Sien wir warlich
+Cristen Im glouben / So soͤllen wir
+ouch Cristenlich leben / dann ouch / ouch unn//
+ser herr Cristus Jesus / unns nuͤtzit
+anders zuͦmuͦttet So er spricht Johannis 6t
+Wie mich min vatter gesaͤndt hatt /
+vnd Ich nach dem willen des vatters
+leb / allso ouch woͤlcher mich Isßt
+das Ist uff mich vertruͤwt / Sol ouch
+mir nachleben / das geluͤbd Pauli / stryttet
+nitt wider uns / dann Paulus / hatt umb
+der schwachen willen / Sich gelychnott / ein ge//
+luͤbd oder wallfart zehaben gan Jeru//
+salem / damitt die schwachen / nitt so ein so
+grosß abschuͤchen ab Inn haͤtten / alls
+Actorum 2j / ge eygentlich gemerckt /
+den Spruch ja ad Thimoteum 5to / verlassen
+wir ouch dem urteil der verstandigen glouͤbigen /
+Buͦchstab
+Das wir noch under dem altten gesatzt
+syen / Sag Ich nitt / Vollgt darumm nitt / das
+wir dehein gelubde thuͦn soͤllen oder mogen
+vnd dieselben nitt haltten / Wann die / 2 / Spruͤch

@@ -1,50 +1,28 @@
 # Seite 416
 
-6
-tiger sich vereinbare /
-colampandins /
-err Beneduct lasst allwaͤg mitt /
-louffen / solche wortt / nach lüͤtt der
-wortten des Hernnnacht als / gatt
-aber er noch nitt sollche erklart das si
-nogen dienen/ darind müssen
-wir Jn die lasse fuͤvobe / dlls
-vergaͤbnlich wert / Aber uffd en Sprat
-dderj
-z den Chetem anstee
-unn uff das ando Cn ppittel des
-Buchs Eoodi / gibs ich ein sollch ant/
-württ / das diss nichts bewaͤrt / dan es
-nitt beduͤttott vff das Sacramtlich brott /
-diewyl Joul hie hatt das volb
-wölle vn derwyse / Bie wölch
-I dem glouben, allwaͤg Crrstim
-Das war Osterlam / an Cruͤtz für
-ens geopffert mossen sol / un nt
-albin zue der zutt der Sacrament
-enffachtng / Sllches volck, wil er / das
-es tllwaͤg rein / sye / un von Jn abe
-esudrtt were / die offnen suͤnder /
-wolche verglychet werden dem Suͦcteyn
-oder den gesoffleten brtt / dan wie
-die alttn/ ir lyblich osterlan asse
-en
-ie
-e
-6
-dais
-+
-1
-e
-chen
-tiih
-li
-nil
-ab
-pto
-s
-as
-l
-Het
-do
-ritl
+figur sich vereinbare /
+Ecolampadius /
+Herr Benedict lasßt allwaͤg mitt//
+louffen / solche wortt / nach lutt der
+wortten des herren nachtmals / vnnd hatt
+aber er noch nitt sollche erklaͤrt das si
+Imm mogen dienen / darumm muͤssen
+wir Im die lassen fuͤrgeben / Alls
+vergaͤbenlich wort / Aber uff den Spruch
+der 1sten zuͦ den Chorintern am 5ten
+vnnd uff das and 12 Cappittel / des
+Buͦchs Exodi / gib Ich ein sollch ant//
+wurtt / das disß nichts bewaͤrt / dann es
+nitt beduͤttott uff das Sacramentlich brott /
+diewyl Paulus hie hatt das volk
+woͤllen underwysen / Wil Im woͤlchs
+In dem glouben / Allwaͤg Cristum
+das war Osterlamm / am Cruͤtz fur
+vns geopffert niessen sol / vnnd nitt
+Allein zuͦ der zytt der Sacrament
+enpfachung / Sollches volck / wil er / das
+es Allwaͤg rein / sye / vnnd von Im ab//
+gesuͤndrott werden / die offnen suͤnder /
+wolche verglychet werden dem Suͤrteyg
+oder dem gehoͤffleten brott / dann wie
+die altten / Ir lyblich Osterlamm assen

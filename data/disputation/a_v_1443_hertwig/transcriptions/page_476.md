@@ -1,26 +1,26 @@
 # Seite 476
 
-nach den articlen des gloubens / zum füͤnffer spricht
-Haulus / ad hebrers 2ͦ ͦ Eir Hatt die Enangelischen
-Ingellsche natut / nitt an sich genomen u in wolli //
-chein wuͤrdt aller höchsten / vnnd nidristen cre //
-atuͤren / natur verstanden Sunders des geschlechts
-oder Samen abrahams hatt er an sich genomen
-damitt er den bruͤdern die er erloͤssen solt / In
-allwaͤg gelych waͤre / tc In wollichen wortten
-ẅr wol saͤchen / das er die wortt / das Ist min
-aychnam nitt allso geredt hatt / das das brott /
-vnnd wyn / sin lychnam / unnd bluͤtt sye /
-der aber das brott unnd wyn / muͦsshten von
-im / alls wol angenomen sin / alls ouch
-die montscheyt / vnnd so das / muͤsste er
-sich ouch zutrloͤsung brotts unnd wyns / un //
-derwuͤnd haben / davon genug gesagt / aun
-chsten Syuͤcht Paulus 2 ad Cornthios
-Allso erkeimen wir heit fürhin
-niemand nach dem fleisch / unnd ob ir wir
-glych, Cristum nach dem fleisch erkandt
-Haben / So erkennen wu Inn nitt mer / nach
-dem ffleisch n Jn wollichen wortten / wir
-ouch saͤchen / das Paulus in dem usserlichen
-Eleisch Cristi / ger die erlisung mitzetsuicht /
+nach den articlen des gloubens / Zum fuͤnfften Spricht
+Paulus / ad Hebreos 2ͦ / Er hatt die Euangelischen
+Engellsche natur / nitt an sich genommen ( In wolli //
+chem wuͤrdt Aller hoͤchsten / unnd nidristen cre //
+aturen / natur verstanden ) Sunders des geschlechts
+oder Samen Abrahams hatt er an sich genomen
+damitt er den bruͤdern die er erloͤsen solt / In
+allwaͤg gelych waͤre / etc In wollichen wortten
+wir wol saͤchen / das er die wortt / das Ist min
+Lychnam nitt allso geredt hatt / das das brott /
+unnd wyn / Sin lychnam / unnd bluͦtt sye /
+Oder aber das brott unnd wyn / muͤsßten von
+Im / Alls wol angenommen sin / Alls ouch
+die moͤntscheyt / unnd so das / muͤsßte er
+sich ouch zuͦ erloͤsung brotts unnd wyns / un //
+derwuͤnden haben / dauon genuͦg gesagt / Zum
+Sechsten Spricht Paulus 2ͣ ad Corinthios
+5to / Allso erkennen wir hin fuͤrhin /
+niemand nach dem fleisch / unnd ob Ir wir
+glych / Cristum nach dem fleisch erkandt
+haben / So erkennen wir Inn nitt mer / nach
+dem fleisch etc In wollichen wortten / wir
+ouch saͤchen / das Paulus In dem usserlichen
+fleisch Cristi / wer die erloͤsung nuͤtzit suͦcht /

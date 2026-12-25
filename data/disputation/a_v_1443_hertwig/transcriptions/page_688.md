@@ -1,36 +1,24 @@
 # Seite 688
 
-sffh
-sete
-I
-3
-D
-scae
-EEp
-Isarrr von apparill / al derkilchn
-underwurfft / die binn gottswortt hallt /
-Sfarenn Appazell
-Iih lass er beliben wie vor dargethan
-Nund artickech
+pfarrer von Appazell / mit der kilchen
+underwurfft / die [...] sich gotts wortt hallt /
+Pfarrer vonn Appazell
+Ich lasß es beliben wie vor dargethan
+Der Nuͤnd Artickell
 Berchtoldus
-i Heilig Ee
-dehernen
-Stand
-Ist vnbottn id Schrifft / su die
-Huͦry zu
-flisserrd, Ist so hertter vnd
-clar in gottes wyortt / das ssi nitt vif
-und lauger red bedarff / Allen Ciy ///
-ten iJst zewissen / das der eelich stand
-von gott Jgesatst
-und
-Sunsis
-Dappittell unnd darvon
-nenad uszgeneen windt ,/ da
-die Cristus
-Matther 1g ußmpt
-lich die da vntrugnlich sid
-in der da aAllso von eedter Bob
-geboren / Ecklich von demnetsche
-verschnitte / Ettlich die sich selbs
-weschitte habd und des lich gotts
+Die Heilig Ee ist deheinen Stand
+Ist verbotten in der Schrifft / Sunders
+Huͦry zuͦn
+Dise Schlusßred / Ist so heitter und
+clar in gottes wortt / das si nitt vil
+und langer red bedarff / Allen Cri //
+sten Ist zewissen / das der eelich stand
+von gott ingesatzt ist / Genesis
+1 und 2 Cappitell unnd darvon
+niemand ußgenommen wurdt / dann
+die Cristus Matthei 19 ußnimpt
+Namlich die da untougenlich sind
+zu der Ee allso von muͦtter lyb
+geboren / Ettlich von dem moͤntschen
+verschnitten / Ettlich die sich selbs
+verschnitten haben umb des rych gotts

@@ -1,31 +1,30 @@
 # Seite 403
 
-Alls mener herrrMacdallittott
-das nienand die warheyt sol lassen
-underlign / wil Ich i Erufft
-desselben Souurten / auch in der Sart
-reden wider den msßverstand
-dar widersaͤcher ,/ vnnd sag albo erstlichen / unns es
-overz sii mitt dem oitt / des kancken
-wybs / anes 8
-uen mitt dem oitt
-der sandnn des heiligen geists / da
-furig zunig gewäsen sad / Atorum
-itt vermente Jr Sinech
-dochem bewaͤrt haben / den wil Ich
-wytter zu iren fuͤrtrag reden
-Pfairer
-ff den Funtrag mies Liren Htrr
-Bruͦders / hab ich darn / utt mermalen
-geantwirtt unn bin die fuͤdren
-werfasset / darby Ich es / lass beliben
-des froͤielius Sund verstanh den Spruch vor dem
-hemorrisse glouͤben / Cie 8ͦ Ein Ergebuͤng
-Donnsers hertzen mitt hettzlichen
+Alls miner Herrn Mandatt luttott /
+das niemand die warheyt sol lassen
+underligen / wil Ich in krafft
+desselben Puncten / ouch zuͦ der Sach
+reden wider den misßuerstand
+der unnser widersaͤcher / vnnd sag allso erstlichen /
+Souerr si mitt dem ortt / des krancken
+wybs / Luce 8ͦ unnd mitt dem ortt
+der saͤndung des heiligen geists / da
+fuͤrig zungen gewaͤsen sind / Actorum
+2ͦ / Nitt vermeinen / ir Sinech//
+docham bewaͤrt haben / denn wil Ich
+wytter zuͦ irem fuͤrtrag reden
+Pfarrer
+Uff den fuͤrtrag mines Lieben Herrn
+Bruͦders / hab ich hutt mermalen
+geantwurtt unnd ist darumm / in die faͤdren
+verfasset / darby Ich es / lasß beliben
+Vnnd verstan den Spruch von dem
+glouben des froͤwlins hemorroisse Luce 8ͦ Ein Ergebung
+vnnsers hertzen mitt hertzlichem
 vertruwen in Cristum / vnnd aller
-sin er wortten /
-wingli
-bverr Er das vertrienn Aller
+siner wortten /
+Zwingli
+Souerr Er das vertruwen Aller
 wortten Cristi Allso verstatt
 das alle wort Cristi Jesu / von
-den glouͤbig war sin geloubt
+den gloͤubigen war sin geloubt

@@ -1,37 +1,37 @@
 # Seite 73
 
-ze gedencken, weder das Paulus den Ban nach Cristan
-insatz gebrucht hab, also wir eigentlich sechent
-da er also spricht, so wir zusammen kommend, ouch min
-geist (das ist min senn, min meinung und urtel, das
-ich in der erlütigung deß göttlichen geistes, als üwer
-kirchen apostel spricht) so gebend mit der kraft unsern
-herren Jesu Christi, den den ein sölichs laster, uff im hatt, den
-tüffel zu verderbnüß, deß fleisches damitt die sel
-friheit werde an den tag dess herren Jesu hofstand vor
-eigentlich das Paulus nitt allein geblunnet hatt, sonder der
-ich will auch euch hier anzeigen, lieber Herr Pfarrer
-von Appenzell, warumb der Apostel Paulus den Bann
-der underbruch deß fleischs nemen, er nement fleisch, das
-wie usserlich fromm, ouch jetzberg, do er spricht, noch mitt
-rechtmachungen deß fleischs für das wir sprechend
-usserliche rechtmachungen, och usserliche dienst, bibil
-da ein kindbotten nach dem grymmosten der zwo
-türn, och buß niben, nach irem usgang ußgoffen matt,
-sy des opfer hertwendig nitt gerett noch vonn, daruß dann
-wol gert, das sölichs opfer allen ein usserlich rechtmach
-ung ist gewesen und sovil gern, das es der fridenn
-widerumb in der gemeind zekommen geschickt hatt , daran
-wir wol merckend, das Paulus fleischlich rechtmachungen
-nennett wofür usserlich rechtmachung also gut er im
-hie ouch, do er spricht, gend an dem tüffel zuo verderb
-unß daß fleisch für usserlich verdeptniß dann der bannst
-nützit anders, weder ein uffgesessnen und usschliessen, alß
-bösen glebs , das vorhin vor gott schon verworffen ist , unnd
-mitt sunden verwercken, desshalb der pfarrer der rad unser
-liebend bruͦders, des lompady nitt billich verworffen.
-in dero er gesagt hatt, usß dem pfeffer, des er
-verderbnuß och verkomen, ist uß der selb Israel
-Dann gleich wie die priester im alten Testamenten, den
-ussgezigen nitt macht, sonder allein erkant und bestowen
-den
+zegedencken / weder das Paulus den ban / nach disem
+insatz / gebrucht hab / alß wir eigentlich sechend 1 Cor: 5.
+da er also spricht so ir / zemmen kommend / ouch min
+geist ( das ist min sinn min meinung vnd vrtel das
+ich in der erlüchtung / deß göttlichen geistes / alß üwer
+kilchen apostel sprich ) so gebend mitt der krafft / vnsers
+herrn Jesu Christi den der ein söliches / laster / vff im hatt / dem
+tüffel zuͦ verderbnuß deß fleischs damitt die sel ge //
+fristet werde an dem tag deß herrn Jesu / hie hörend wir
+eigentlich das Paulus nitt allein gebannet hatt sonder die
+kilch vnd er / Ich wil ouch üch hie anzeigen lieber herr pfarrer
+von Appenzell / warumb der apostel Paulus den bann
+die verderbnuß deß fleischs nemme / er nennet fleisch das
+wir vsserlich nemmend / alß Hebre: 9 do er spricht / rech mitt
+rechtmachungen deß fleischs / für das wir sprechend
+vsserliche rechtmachungen / oder vsserliche dienst / bispil /
+da ein kindbetteri nach dem gsatz Moses der zwo
+turtur oder sust tuben / nach irem vßgang vffopfert macht
+sy das opfer innwendig nitt gerecht noch rein / daruß dann
+volgett / das sölich opfer / allein ein vsserlich rechtmach //
+ung ist gewesen / vnd souil getan das es die frowen
+widerumb in die gemeind zekommen geschickt hatt / daran
+wir wol merckend das Paulus fleischlich rechtmachungen
+nennett / w für vsserlich rechtmachung also duͦt er im
+hie ouch do er spricht gebend in dem tüfel / zuͦ verderb //
+nuß deß fleisch für vsserlich verdeptniß / dann der bann ist
+nützit anders / weder ein vffsatz vßsatz vnd vßschliesen deß
+bösen glieds / das vorhin vor gott schon verworffen ist / vnnd
+mitt sünden verwürckt / deßhalb der pfarrer die red vnsers
+lieben bruͦders Oecolampadij / nitt billich verwirfft /
+in dero er gesagt hatt vß dem propheten Osea / din
+verderbtnuß oder vmmkommen / ist vß dir selb o Israel /
+Dann glich wie die priester im alten testament / den
+vßsetzigen nitt machten / sonder allein erkanten vnd beschowe //
+tten /

@@ -2,13 +2,13 @@
   "unit": 9,
   "pages": {
     "druck_1528": [
-      28
+      26
     ],
     "a_v_1446_ruemlang": [
-      31
+      20
     ]
   },
-  "alignment_score": 0.1441,
+  "alignment_score": 0.1442,
   "coarse": {
     "paragraphs": {
       "a": 2,
@@ -23,159 +23,325 @@
     "similarity": 0.0
   },
   "sentences": {
-    "units": 9,
-    "matched": 1,
-    "only_a": 7,
-    "only_b": 1,
-    "similarity": 0.3256,
+    "units": 15,
+    "matched": 2,
+    "only_a": 4,
+    "only_b": 9,
+    "similarity": 0.3934,
     "pairs": [
       {
         "op": "only_a",
-        "a": "fo zwyfellt der einfaltig nit onbillich/das villicht nit ein\nvntrüw da verborgen sye. Südem ersten/vmb der an=\nderen eygenschafftlichen übungen willen/die das houpt\nhatt über die glider des lybs/das es die andren glider wy\nset vnd regierr/in den ossern wercken.",
+        "a": "V\nDie erst\nvnnd widerumb geystlich / Sodoma vnnd Egyptus. Sie sind nun nit abtrünnig gewesen von Jherusalem/ der heyligen statt Gottes/die sich nit hand geben inn die\nAbgotteryen/o8mit ungerechtigkeit befleckt.",
         "b": null,
         "similarity": 0.0
       },
       {
         "op": "only_a",
-        "a": "Südemandren/ das die göttlich gschriffranzeigt/das Christus ouch har\ngesetzet einen Sratthalter der gemeinen kirchen/hie off\nerdenn/des gewalt/ouch in dem himel krafft hat.",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_a",
-        "a": "Von\ndem hand wir Johañis am erste capitel/Das Andreas\nfinen brüder Simonem zü dem Herren Jesu fürt/vnd\nfprach:",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_a",
-        "a": "Wir hand Messiam funden. Do der Herr Jez\nsus Symonem ansach/do sprach er: Su bist Symo ein\nsun Johannis/du wirst hinfür heyssen Cephas/d3 wirt\nvsgeleyt/Petrus.",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_a",
-        "a": "Cephas ist Griechisch/vnd bedüt ein\nhoupt. Item Matthei am vj. capit. Su bist Petrus/ vnd off den velsen wird ich buwen min Kirch:",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_a",
-        "a": "Und die\nporten der helle werdend dir nit mogen widerston: Vnd\ndir wird ich geben die Schlüssel des Rychs der himlen/",
+        "a": "Also ouch\nnun/söllen nit gezellt werden/als abtrünnig von Chri-\nstenlicher gmeynd/die da in dem glouben in Christo sich\nBeslissen zeuerharren/vnd vmb Chriftus willen ein liebe\ntragen gegen mengklichem/vnmoglich ist es/das sõlich\nnit in Christenlicher gemeynd burger sind.",
         "b": null,
         "similarity": 0.0
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "willen, die das hocht hatt über die glider\ndeß liben das es die andern glider wisett und\nregiern, in den usseren wercken, zu dem\nandern (das die göttlich geschrifft, anzeigt)\n(das Thrus) ouch hatt gesetzett Einen statthalter\nder gemeinen kilchen) hie uff erden, (deß\ngwalt auch in dem himel krafft hatt, von\ndem hand wir, Jois primo, da Andrees\nsinen bruoder Simonem zu dem herrn Jesu für\nund sprach vor hand messeam funden,\nDa der herr Jesus Simonen Ansach do\nSprach er Clubist Simon ein Sun vois\nDu Wirst, furhin herr heisen Cephas, Clas\nwirn ussgelegt Petrus, Tephas ist griechisch\nund ledurch ain hopp, Item Matt.",
+        "b": "mencklicher / vnmüglich ist es / das söliche nit\nin Cristi gen bürger sind / den glouben nenn\nich aber hie / nitt erkantnus /",
         "similarity": 0.0
       },
       {
         "op": "match",
-        "a": "vnd alles das du wirst binden off erden/das wirt gebun\nden sin in den himmlen: vn was du entbindest off erden/",
-        "b": "16. du bist Petrus und uff den felsen wird\nIch buwen nun kirch keltz, und die\nporten der helle werden dir nitt mögen\nwiderstan, und der werd ich geben des\nschlüsseren deß richs der himmlen, unnd\nalles das an wirst buch uff erden, das\nwirt gebüngen sin in den himlen unnd\nwas du entbindest uff erden, das wirt\nanbringen in den heubn,\nvendidit purkrecht",
-        "similarity": 0.3256
+        "a": "Den glouben\nnenn ich aber hie nit erkantnuß aller sonderlichen stucké\nin der geschriffe: sonder das vertruwen in Gott/vndin\nJesum Chriftum fin gesandten/durch welichen glouben\nman bereyt ist/dz woit gottes zehozen/vnd also mit så\nlicher begird/dz man ee die gantze welt blassen/begårt/",
+        "b": "aller sünderlicher stücken\nin der geschrifft sonder deß vertrüwen in gott\nvnd in Jesum Christum / sin gesanten / durch welichen\nglöuben /",
+        "similarity": 0.3235
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "man bereit ist / das wort gottes\nzehören / vnd also mitt sölicher begird das\nman ee die gantzen welt / verlasen begertt\ndann disen glouben in Christum /",
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "dan disen gloube in Chriftu. So wir nun sölichen glou-\nben begåren/zu bekennen vi vßspreiten/vnd dem wort\nGottes an allen ortë gloubé geben/sind wir gewiß/das\ndheyn verbannung der mentschen/mog vns vstilgen/",
+        "b": "So wir nun\nsolichen glouben begerend zuͦ beken vnd vßspreiten\nvnd dem wort gottes an allen orten glouben\ngeben sind wir gewüss das kein planung der\nmenschen mög vns vßtilgen vß dem buͦch der\nlebendigen och billich zellen alls abrünnig von\nCristellicher gemeinsami zuͦ vorab /",
+        "similarity": 0.4634
       },
       {
         "op": "only_a",
-        "a": "das wirt entbunden sin in den himmlen. Berchtoldus. Kommen fürgeliebten Christen/der Bychtuar\nter hat in anfang finer red/zum güten theyl vn=\nser Schlußred/mit vier sprüchen der geschrifft\nBestätiger/des ich im grossen danck weyß/wie Christus\ndes ynfluß halb/syedas houpt der Christenlichenn ge=\nmeynd/doch so manglet jm/das wir sprechend/er sy ein\neynig houpt. Siewylin dheinem spruch durch in an30=\ngen/von",
+        "a": "vs dem Büch der labenden: oder billich zelle/als abrrün-\nnig von Christelicher gemeinsame/zunozab/diewyl wir\nBegirig/allen glidern Chrifti/in warer liebe anzchange.",
         "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_a",
+        "a": "Alexius Grat/Prediger ordens/bycht-\nuarter in der Jsel zü Bern. Die heylig gmenn Chriftenlich filch/de\nro einig houpe Chriftus ist/die ist geboren\nbfz dem worx Gottes in dem fy blybt/vnd\nborer keins frombden stim. Sise",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "diewil\nwir begerig in warer lieb allen glidern aller Cristo Christi / in warer lieb / anzehangen / Friburg Solotur // nemo / Schaffhusen wurden berüfft\nSchaffhusen /",
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "Herr Heinrich Lingg / wie sin herren\nhier zuͦ gang zuͦ gelosen in sin kost har zekon / deß er sich erlütrett /",
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "vnd sig kon ler hie\nzeersuͦchen / vnd die ersten schluß red / ouch dick\nin geprediget vnd si cristenlich halte vnd\nsich in vnderschrib\nAlls Schaffhusen berüfft ist erschinen h.",
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "He. Linggi hat\n[...]\nvrsach angzöigt sines harkomens nemlich das er von\nsinen herren nitt darzuͦ verordnett / darzuͦ im noch\nsonder nitt abgeschlagen sie /",
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "sich har zefügen / deßhalb\ndiewil er bi sinen herren dargeben werden / alls er vn// cristenlich geprediget habe er sich / hargefügt /",
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "desthalb\nred vnd antwurt zegeben / vnd noch langem\nsich erlütrett das er in die schlußreden wie söliche\ndurch die predicanten von Bern eroffnett /",
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "gehelle / vnd\nhalt si gerecht / vnd sig bereit yeder darumb so darwi\nder reden / antwurt vnd bericht zegeben /",
         "similarity": 0.0
       }
     ]
   },
   "fine": {
-    "similarity": 0.4235,
+    "similarity": 0.2735,
     "words": {
-      "a": 255,
-      "b": 170
+      "a": 223,
+      "b": 267
     },
     "segments": [
       {
-        "op": "delete",
-        "a": "fo zwyfellt der einfaltig nit onbillich das villicht nit ein vntrüw da verborgen sye Südem ersten vmb der an deren eygenschafftlichen übungen",
-        "b": ""
+        "op": "replace",
+        "a": "V Die erst vnnd widerumb geystlich Sodoma vnnd Egyptus Sie sind nun nit abtrünnig gewesen von Jherusalem der heyligen statt Gottes die sich nit hand geben inn die Abgotteryen o8mit ungerechtigkeit befleckt Also ouch nun söllen nit gezellt werden als abtrünnig von Chri stenlicher gmeynd die da in dem glouben in Christo sich Beslissen zeuerharren vnd vmb Chriftus willen ein liebe tragen gegen mengklichem vnmoglich",
+        "b": "mencklicher vnmüglich"
       },
       {
         "op": "equal",
-        "a": "willen die das",
-        "b": "willen die das"
+        "a": "ist es das",
+        "b": "ist es das"
       },
       {
         "op": "replace",
-        "a": "houpt",
-        "b": "hocht"
+        "a": "sõlich",
+        "b": "söliche"
       },
       {
         "op": "equal",
-        "a": "hatt über die glider",
-        "b": "hatt über die glider"
+        "a": "nit in",
+        "b": "nit in"
       },
       {
         "op": "replace",
-        "a": "des lybs",
-        "b": "deß liben"
+        "a": "Christenlicher gemeynd",
+        "b": "Cristi gen"
       },
       {
         "op": "equal",
-        "a": "das es die",
-        "b": "das es die"
+        "a": "burger sind Den glouben nenn ich aber hie",
+        "b": "bürger sind den glouben nenn ich aber hie"
       },
       {
         "op": "replace",
-        "a": "andren",
-        "b": "andern"
+        "a": "nit erkantnuß",
+        "b": "nitt erkantnus"
       },
       {
         "op": "equal",
-        "a": "glider",
-        "b": "glider"
+        "a": "aller",
+        "b": "aller"
       },
       {
         "op": "replace",
-        "a": "wy set",
-        "b": "wisett"
+        "a": "sonderlichen stucké",
+        "b": "sünderlicher stücken"
       },
       {
         "op": "equal",
-        "a": "vnd",
-        "b": "und"
+        "a": "in der",
+        "b": "in der"
       },
       {
         "op": "replace",
-        "a": "regierr",
-        "b": "regiern"
+        "a": "geschriffe",
+        "b": "geschrifft"
       },
       {
         "op": "equal",
-        "a": "in den",
-        "b": "in den"
+        "a": "sonder",
+        "b": "sonder"
       },
       {
         "op": "replace",
-        "a": "ossern",
-        "b": "usseren"
+        "a": "das",
+        "b": "deß"
       },
       {
         "op": "equal",
-        "a": "wercken",
-        "b": "wercken"
+        "a": "vertruwen in Gott",
+        "b": "vertrüwen in gott"
       },
       {
         "op": "replace",
-        "a": "Südemandren",
-        "b": "zu dem andern"
+        "a": "vndin",
+        "b": "vnd in"
       },
       {
         "op": "equal",
-        "a": "das die göttlich",
-        "b": "das die göttlich"
+        "a": "Jesum",
+        "b": "Jesum"
       },
       {
         "op": "replace",
-        "a": "gschriffranzeigt",
-        "b": "geschrifft anzeigt"
+        "a": "Chriftum fin gesandten",
+        "b": "Christum sin gesanten"
+      },
+      {
+        "op": "equal",
+        "a": "durch welichen glouben man",
+        "b": "durch welichen glöuben man"
+      },
+      {
+        "op": "replace",
+        "a": "bereyt",
+        "b": "bereit"
+      },
+      {
+        "op": "equal",
+        "a": "ist",
+        "b": "ist"
+      },
+      {
+        "op": "replace",
+        "a": "dz woit",
+        "b": "das wort"
+      },
+      {
+        "op": "equal",
+        "a": "gottes",
+        "b": "gottes"
+      },
+      {
+        "op": "replace",
+        "a": "zehozen",
+        "b": "zehören"
+      },
+      {
+        "op": "equal",
+        "a": "vnd also",
+        "b": "vnd also"
+      },
+      {
+        "op": "replace",
+        "a": "mit så licher",
+        "b": "mitt sölicher"
+      },
+      {
+        "op": "equal",
+        "a": "begird",
+        "b": "begird"
+      },
+      {
+        "op": "replace",
+        "a": "dz",
+        "b": "das"
+      },
+      {
+        "op": "equal",
+        "a": "man ee die",
+        "b": "man ee die"
+      },
+      {
+        "op": "replace",
+        "a": "gantze",
+        "b": "gantzen"
+      },
+      {
+        "op": "equal",
+        "a": "welt",
+        "b": "welt"
+      },
+      {
+        "op": "replace",
+        "a": "blassen begårt dan",
+        "b": "verlasen begertt dann"
+      },
+      {
+        "op": "equal",
+        "a": "disen",
+        "b": "disen"
+      },
+      {
+        "op": "replace",
+        "a": "gloube",
+        "b": "glouben"
+      },
+      {
+        "op": "equal",
+        "a": "in",
+        "b": "in"
+      },
+      {
+        "op": "replace",
+        "a": "Chriftu",
+        "b": "Christum"
+      },
+      {
+        "op": "equal",
+        "a": "So wir nun sölichen",
+        "b": "So wir nun solichen"
+      },
+      {
+        "op": "replace",
+        "a": "glou ben begåren",
+        "b": "glouben begerend"
+      },
+      {
+        "op": "equal",
+        "a": "zu",
+        "b": "zu"
+      },
+      {
+        "op": "replace",
+        "a": "bekennen vi",
+        "b": "beken vnd"
+      },
+      {
+        "op": "equal",
+        "a": "vßspreiten vnd dem wort Gottes an allen",
+        "b": "vßspreiten vnd dem wort gottes an allen"
+      },
+      {
+        "op": "replace",
+        "a": "ortë gloubé",
+        "b": "orten glouben"
+      },
+      {
+        "op": "equal",
+        "a": "geben sind wir",
+        "b": "geben sind wir"
+      },
+      {
+        "op": "replace",
+        "a": "gewiß",
+        "b": "gewüss"
       },
       {
         "op": "equal",
@@ -184,288 +350,8 @@
       },
       {
         "op": "replace",
-        "a": "Christus",
-        "b": "Thrus"
-      },
-      {
-        "op": "equal",
-        "a": "ouch",
-        "b": "ouch"
-      },
-      {
-        "op": "replace",
-        "a": "har gesetzet",
-        "b": "hatt gesetzett"
-      },
-      {
-        "op": "equal",
-        "a": "einen",
-        "b": "Einen"
-      },
-      {
-        "op": "replace",
-        "a": "Sratthalter",
-        "b": "statthalter"
-      },
-      {
-        "op": "equal",
-        "a": "der gemeinen",
-        "b": "der gemeinen"
-      },
-      {
-        "op": "replace",
-        "a": "kirchen",
-        "b": "kilchen"
-      },
-      {
-        "op": "equal",
-        "a": "hie",
-        "b": "hie"
-      },
-      {
-        "op": "replace",
-        "a": "off erdenn des gewalt ouch",
-        "b": "uff erden deß gwalt auch"
-      },
-      {
-        "op": "equal",
-        "a": "in dem himel krafft",
-        "b": "in dem himel krafft"
-      },
-      {
-        "op": "replace",
-        "a": "hat Von",
-        "b": "hatt von"
-      },
-      {
-        "op": "equal",
-        "a": "dem hand wir",
-        "b": "dem hand wir"
-      },
-      {
-        "op": "replace",
-        "a": "Johañis am erste capitel Das Andreas finen brüder",
-        "b": "Jois primo da Andrees sinen bruoder"
-      },
-      {
-        "op": "equal",
-        "a": "Simonem zü dem",
-        "b": "Simonem zu dem"
-      },
-      {
-        "op": "replace",
-        "a": "Herren",
-        "b": "herrn"
-      },
-      {
-        "op": "equal",
-        "a": "Jesu",
-        "b": "Jesu"
-      },
-      {
-        "op": "replace",
-        "a": "fürt",
-        "b": "für"
-      },
-      {
-        "op": "equal",
-        "a": "vnd",
-        "b": "und"
-      },
-      {
-        "op": "replace",
-        "a": "fprach Wir",
-        "b": "sprach vor"
-      },
-      {
-        "op": "equal",
-        "a": "hand",
-        "b": "hand"
-      },
-      {
-        "op": "replace",
-        "a": "Messiam",
-        "b": "messeam"
-      },
-      {
-        "op": "equal",
-        "a": "funden",
-        "b": "funden"
-      },
-      {
-        "op": "replace",
-        "a": "Do",
-        "b": "Da"
-      },
-      {
-        "op": "equal",
-        "a": "der Herr",
-        "b": "der herr"
-      },
-      {
-        "op": "replace",
-        "a": "Jez sus Symonem",
-        "b": "Jesus Simonen"
-      },
-      {
-        "op": "equal",
-        "a": "ansach do sprach er",
-        "b": "Ansach do Sprach er"
-      },
-      {
-        "op": "replace",
-        "a": "Su bist Symo",
-        "b": "Clubist Simon"
-      },
-      {
-        "op": "equal",
-        "a": "ein sun",
-        "b": "ein Sun"
-      },
-      {
-        "op": "replace",
-        "a": "Johannis",
-        "b": "vois"
-      },
-      {
-        "op": "equal",
-        "a": "du wirst",
-        "b": "Du Wirst"
-      },
-      {
-        "op": "replace",
-        "a": "hinfür heyssen",
-        "b": "furhin herr heisen"
-      },
-      {
-        "op": "equal",
-        "a": "Cephas",
-        "b": "Cephas"
-      },
-      {
-        "op": "replace",
-        "a": "d3 wirt vsgeleyt",
-        "b": "Clas wirn ussgelegt"
-      },
-      {
-        "op": "equal",
-        "a": "Petrus",
-        "b": "Petrus"
-      },
-      {
-        "op": "replace",
-        "a": "Cephas",
-        "b": "Tephas"
-      },
-      {
-        "op": "equal",
-        "a": "ist Griechisch vnd",
-        "b": "ist griechisch und"
-      },
-      {
-        "op": "replace",
-        "a": "bedüt ein houpt",
-        "b": "ledurch ain hopp"
-      },
-      {
-        "op": "equal",
-        "a": "Item",
-        "b": "Item"
-      },
-      {
-        "op": "replace",
-        "a": "Matthei am vj capit Su",
-        "b": "Matt 16 du"
-      },
-      {
-        "op": "equal",
-        "a": "bist Petrus vnd",
-        "b": "bist Petrus und"
-      },
-      {
-        "op": "replace",
-        "a": "off",
-        "b": "uff"
-      },
-      {
-        "op": "equal",
-        "a": "den",
-        "b": "den"
-      },
-      {
-        "op": "replace",
-        "a": "velsen",
-        "b": "felsen"
-      },
-      {
-        "op": "equal",
-        "a": "wird ich buwen",
-        "b": "wird Ich buwen"
-      },
-      {
-        "op": "replace",
-        "a": "min",
-        "b": "nun"
-      },
-      {
-        "op": "equal",
-        "a": "Kirch",
-        "b": "kirch"
-      },
-      {
-        "op": "insert",
-        "a": "",
-        "b": "keltz"
-      },
-      {
-        "op": "equal",
-        "a": "Und die porten der helle",
-        "b": "und die porten der helle"
-      },
-      {
-        "op": "replace",
-        "a": "werdend",
-        "b": "werden"
-      },
-      {
-        "op": "equal",
-        "a": "dir",
-        "b": "dir"
-      },
-      {
-        "op": "replace",
-        "a": "nit",
-        "b": "nitt"
-      },
-      {
-        "op": "equal",
-        "a": "mogen",
-        "b": "mögen"
-      },
-      {
-        "op": "replace",
-        "a": "widerston Vnd dir wird",
-        "b": "widerstan und der werd"
-      },
-      {
-        "op": "equal",
-        "a": "ich geben",
-        "b": "ich geben"
-      },
-      {
-        "op": "delete",
-        "a": "die Schlüssel",
-        "b": ""
-      },
-      {
-        "op": "equal",
-        "a": "des",
-        "b": "des"
-      },
-      {
-        "op": "replace",
-        "a": "Rychs",
-        "b": "schlüsseren deß richs"
+        "a": "dheyn verbannung",
+        "b": "kein planung"
       },
       {
         "op": "equal",
@@ -474,81 +360,121 @@
       },
       {
         "op": "replace",
-        "a": "himlen vnd",
-        "b": "himmlen unnd"
+        "a": "mentschen",
+        "b": "menschen"
       },
       {
         "op": "equal",
-        "a": "alles das",
-        "b": "alles das"
+        "a": "mog vns",
+        "b": "mög vns"
       },
       {
         "op": "replace",
-        "a": "du",
-        "b": "an"
+        "a": "vstilgen vs",
+        "b": "vßtilgen vß"
       },
       {
         "op": "equal",
-        "a": "wirst",
-        "b": "wirst"
+        "a": "dem",
+        "b": "dem"
       },
       {
         "op": "replace",
-        "a": "binden off",
-        "b": "buch uff"
+        "a": "Büch",
+        "b": "bu ch"
       },
       {
         "op": "equal",
-        "a": "erden das wirt",
-        "b": "erden das wirt"
+        "a": "der",
+        "b": "der"
       },
       {
         "op": "replace",
-        "a": "gebun den",
-        "b": "gebüngen"
+        "a": "labenden oder",
+        "b": "lebendigen och"
       },
       {
         "op": "equal",
-        "a": "sin in den",
-        "b": "sin in den"
+        "a": "billich",
+        "b": "billich"
       },
       {
         "op": "replace",
-        "a": "himmlen vn",
-        "b": "himlen unnd"
+        "a": "zelle als abrrün nig",
+        "b": "zellen alls abrünnig"
       },
       {
         "op": "equal",
-        "a": "was du entbindest",
-        "b": "was du entbindest"
+        "a": "von",
+        "b": "von"
       },
       {
         "op": "replace",
-        "a": "off",
-        "b": "uff"
+        "a": "Christelicher gemeinsame zunozab diewyl",
+        "b": "Cristellicher gemeinsami zu vorab diewil"
       },
       {
         "op": "equal",
-        "a": "erden das wirt",
-        "b": "erden das wirt"
+        "a": "wir",
+        "b": "wir"
       },
       {
         "op": "replace",
-        "a": "entbunden sin",
-        "b": "anbringen"
+        "a": "Begirig",
+        "b": "begerig in warer lieb"
       },
       {
         "op": "equal",
-        "a": "in den",
-        "b": "in den"
+        "a": "allen glidern",
+        "b": "allen glidern"
       },
       {
         "op": "replace",
-        "a": "himmlen Berchtoldus Kommen fürgeliebten Christen der Bychtuar ter hat in anfang finer red zum güten theyl vn ser Schlußred mit vier sprüchen der geschrifft Bestätiger des ich im grossen danck weyß wie Christus des ynfluß halb syedas houpt der Christenlichenn ge meynd doch so manglet jm das wir sprechend er sy ein eynig houpt Siewylin dheinem spruch durch in an30 gen von",
-        "b": "heubn vendidit purkrecht"
+        "a": "Chrifti",
+        "b": "aller Cristo Christi"
+      },
+      {
+        "op": "equal",
+        "a": "in warer",
+        "b": "in warer"
+      },
+      {
+        "op": "replace",
+        "a": "liebe anzchange Alexius Grat Prediger ordens bycht uarter",
+        "b": "lieb anzehangen Friburg Solotur nemo Schaffhusen wurden berüfft Schaffhusen Herr Heinrich Lingg wie sin herren hier zu gang zu gelosen"
+      },
+      {
+        "op": "equal",
+        "a": "in",
+        "b": "in"
+      },
+      {
+        "op": "insert",
+        "a": "",
+        "b": "sin kost har zekon deß er sich erlütrett vnd sig kon ler hie zeersu chen vnd die ersten schluß red ouch dick in geprediget vnd si cristenlich halte vnd sich in vnderschrib Alls Schaffhusen berüfft ist erschinen h He Linggi hat vrsach angzöigt sines harkomens nemlich das er von sinen herren nitt darzu verordnett darzu im noch sonder nitt abgeschlagen sie sich har zefügen deßhalb diewil er bi sinen herren dargeben werden alls er vn cristenlich geprediget habe er sich hargefügt desthalb red vnd antwurt zegeben vnd noch langem sich erlütrett das er in die schlußreden wie söliche durch die predicanten von Bern eroffnett gehelle vnd halt si gerecht vnd sig bereit yeder darumb so darwi"
+      },
+      {
+        "op": "equal",
+        "a": "der",
+        "b": "der"
+      },
+      {
+        "op": "replace",
+        "a": "Jsel zü Bern Die heylig gmenn Chriftenlich filch de ro einig houpe Chriftus ist die ist geboren bfz dem worx Gottes in dem fy blybt",
+        "b": "reden antwurt"
+      },
+      {
+        "op": "equal",
+        "a": "vnd",
+        "b": "vnd"
+      },
+      {
+        "op": "replace",
+        "a": "borer keins frombden stim Sise",
+        "b": "bericht zegeben"
       }
     ],
-    "ops": 46,
+    "ops": 35,
     "truncated": false
   }
 }

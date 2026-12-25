@@ -1,31 +1,30 @@
 # Seite 47
 
-ma sin
-d
-Bertoldus Fromen Christen uff gesser uss der
-handel, so weit brachn, das der bichtuatter
-probieren solt, alles so, Churms bevolhen hatt Petro,
-dun zu einem höpt gemacht, hatt unser Bruder Bützer
-anz'ongett, Das Petrus Pairlis und all Apostel, allein
-Diener nitt Höpter nitt herrn und hatt das bewaret
-1 Cor: 4. Also sol vns der Mentsch acht alß Oeuer
-gottes und ussreiler der geheimnussen Item 1 Cor:
-wer ist Paulus (wor ist Apollo) Dann Dioner gottes
-durch das er gloubt hend, Also der pflantzett ist
-nüt, der begüßten ist mit, Aber gott gitt das dihen-
-das macht alleß, Petrum nitt zu einem hopt, wie per etrus
-selbs spricht 1 pene (weiden Cleshard Christi die
-under üch ist, und versechend si nitt genötiget
-Sonder selbs willig, nitt ussz schentlichn gwüs
-süch, sonder ussz geneigtem gemüt, nitt als die
-herischen, über das voll gottes, sonder werdend
-vorbild der härd, hie sechend der frommen Chrißen
-das dienst und ampt der Apostlen, Si nitt kopter
-noch herrn mag machen) sonder diener dann so
-der gwalt Petri inn zu einem hopt machte, so
-volgett, das all Apostel houpter steend gsin, dann Sie
-all den bevelch und dernstiglich gehept,
-Zum andern So wer Paulis Mer, ein hoͤyn fur
-ander, darumb das er mer gearbeiret hatt 1 cor 15
-zum dritten macht leren ein zu einem hopt, so
-volpa das Petrus Allem ein hopt sig gsin,
+ma sin /
+Bertoldus Frommen Christen vff gester ist der
+handel so wit bracht / das der bichtuatter
+probieren solt / alleß so Christus beuolhen hatt Petro /
+inn zuͦ eim hopt gemacht / hatt vnser Bruͦder Butzer
+anzöugett das Petrus Paulus vnd all apostel / allein
+diener nitt höpter nitt herren vnd hatt das bewarrt /
+1 Cor : 4 . also sol vns der mentsch achten alß diener
+gottes / vnd vßteiler der geheimnussen Item 1 Cor : 3
+wer ist Paulus / wer ist Apollo / dann diener gottes /
+durch die ir gloubt hend / also der pflantzett ist
+nüt / der begüßt ist nüt / aber gott gitt das dihen /
+das macht alleß / Petrum nitt zuͦ eim hopt / wie Petrus
+selbs spricht 1 pet : 5 weiden die härd Christi die
+vnder üch ist / vnd versechend si nitt genötiget
+sonder selbs willig / nitt vsß schentlichen gwins
+suͦch / sonder vsß geneigtem gemüt / nitt alß die
+herrschen / über das volk gottes / sonder werdend
+vorbild der härd / Hie sechend ir frommen Christen
+das dienst vnd ampt der apostlen / si nitt höpter
+noch herren mag machen / sonder diener dann so
+der gwalt Petri inn zuͦ einem hopt machte / so
+volgett das all apostel höupter siend gsin / dann si
+all den beuelch vnd dienst glich gehept /
+Zum anderen so wer Paulus mer / ein hopt für
+ander / darumb das er mer gearbeitet hatt / 1 Cor 15 .
+Zum dritten macht leren ein / zuͦ eim hopt / so
+volgt das Petrus allein ein hopt sig gsin /

@@ -1,63 +1,38 @@
 # Seite 436
 
-werde.
-So grosserleyger herpörr werd sin, biß zuͦ end
-der welt, was hat aber deßelben weltpriester
-nechsten capfer sig. Der pman ghaben sol
-sich anzwifel, mercklich gut, das wir gott
-nitt och so spröden erörentend, alsdas zuͦ diser volkomen
-sich an Christum bestelde gethatt, doch wär aber
-und gegen mitt so man abbristen, das weder
-S.
-gott ist uffgricht, so wir andere trost
-ze handen und gott buͤchend, wäser demelbruderg
-gott.
-S. Opfer, davor daniel strot mag
-mitt sinem her Juch opfer dem dasselbigen
-und tocht wern, sonder es muͦss ain ander
-opfer sin , das werde uffhoren zu end der
-weler iiij der
-Ungleich die jud noch offend, so ist
-doch die krafft desz usszerdorffers hingnomen
-Wiewol hieby gemeinlich da Juden durch die
-gantz welt, sin sich selb erkennen, das sy ir
-pręserturus minima bonum.
-S.
-S.
-grosstruͦms hin, ist, allß sölt ain an der, der
-dicit
-S.
-beforder, so ist gwüss, das ouch die andern deß
-Uppernn hinn eß. Herren 7. deshalb
-noch für und für spart, das Daniel von dem
-Rüd schm opfer rett
-S.
-Mag nitt verpandh worden von dem opfer
-der juden. Dann obgletz dasselbig nach der Ordnung
-hette uffghorn, so mag darumb nitt folgen. Das
-hie an diesem ort von dem selbigen gerett
-wordt, da diewil spurt, egress
-allen wider uffgehon, nütz dar hinwiter wol
-sichs bewegen, hand der geistreister und der
-Christus rex cęsar.
-habe .
-darum
-S.
-herr
-vns
-regel .
-den
-Den 1 .
-prs
-etc .
-worden .
-die
-und
-vergnügung
-ihm
-er
-1528
-ſin der
-1
-Wuͦrer.
-lib
+So grusamlicher zerstört werde werde sin biß biß zuͦ end
+der welt / was sol aber das inen helfe / das die
+meß ein opfer sig Der vermanung halb / sol
+sich onzwifel mencklich hüten Das wir gott
+nitt also schwerlich erzürnend alß das jüdisch volck
+sich an Christo beschuldiget hatt / das wurde aber
+uns gegnen nitt so man abbricht das wider
+gott ist uffgricht / sunder sunder so wir andere tröst /
+heiland / und gött suͦchend / weder den lebendigen
+gott. /
+Murer
+Dises opfer davon Daniel schribt mag
+nitt sin der juden opfer dann dasselbig bi
+inen noch wert / sunder es müß ein ander
+opfer sin / das werde uffhören zuͦ end der
+welt / iiij jar
+Z
+Ob glich die juden noch opferind / so ist
+doch die krafft deß usseren opfers hingnommen
+wiewol hieby gemeinlich die juden durch die
+gantzen welt / in sich selbs erkennen das si ir
+priestertuͦmb nimma kennend / so nun nun ir
+priestertuͦmb hin ist / alß sich ouch an der dat
+befindt / so ist gwüß das ouch ouch die ordnung deß / ires
+uffopfers hin ist / Hebre. 7. Deßhalb
+noch für und für bstat das Daniel von dem
+jüdischen opfer rett /
+Murer /
+Es mag nitt verstanden werden von dem opfer
+der juden Dann obglich dasselbig nach ir ordnung
+hette uffghört / so mag darumb nitt volgen Das
+hie an disem ort von dem selbigen gerett
+werde die wil dann Daniel spricht dises
+allein werde uffhören iiij jar Hiemitt wil
+ichs bevolhen han der geschrifften und dem
+christenlichen läser

@@ -1,59 +1,34 @@
 # Seite 550
 
-härde, unter weliche üch gesezt, hatt den hellig griss
-bestoffen, das eß zuͦ gmeinen wechten und gepuren
-im wort gottes zu werden, die gemeind gottes
-er durch sin eigen bluͦt eworben hat und gemülich
-lern und fueren den weg gottes, und dem herrn
-beruͤren, ain gruͤst volk und das predigen mitt
-forcht gottes das thurn sinem jungen empfelchen hatt.
-S.
-zu predigen, im jügmuß zegeben. Das thun, Jesus unser
-eins hopt und hielend für uns gestorben und sinem
-hembschm vatter uffgepfer an kurtk und erobert
-allen die jm vermeinten und sich sinen allen haben
-forchtend und liebend des ewer aben unnd
-das wir darbi jünger thurn, erkennt werden, so
-war einanderen liebhaben, lieber Thomas, uns hatt ers
-gehept, dann statt des gry und propheten, der
-raten, war gottes ernst und er, wöllend ouch
-das volck gottes wiste mit beladen mitt eigen
-müssigen biderben, ernstlichen sagung sonnder.
-gottes wort mülich vorhan unnd nüt unstrafflichem
-lieben nach der bar pęniem fürbald der härd sin.
-.
-so werdend ir wenn erschinen, wirt deroth herr
-den. Ouch unverweserlichen klen empfangen vastend
-Zehenden des gott rett Ezechiel 3. Oßwusten buͦch
-6
-hab doch dem hoff huß Oͤstrol zuͦ einem wochter
-bester und was du usß üwermund heruß mitt
-dem solt duß von mirerwegen warnen, wenn
-ich zuͦ dem gottlosen spruch, du muͤß deß todss sterben.
-und du inn nitt wiewesen , das auf es im sageß
-unnd inn vor sinem gottlosen wesen warheyt.
-damitt du inn by läben behaltest so wir dan
-gottes in siner eignen messeran schriben, sin bluͦt
-aber werd ich von diener handen erworden.
-stilstand
-S.
-erben
-weſen
-mütigen
-14. aug
-einem
-mannen .
-welen .
-Genn
-und
-unter dem
-curisten .
-und
-worden .
-von
-und
-volget .
-nach
-sein
-oder
-auch
+härd / vnder weliche üch gsetzt hatt der heilig geist
+zuͦ bischoffen / das ist zuͦ getrüwen wechteren vnd dieneren
+im wort gottes / zuͦ weiden die gemeind gottes weliche
+er durch sin eigen bluͦt erworben hatt vnd si trülich
+leren vnd füren den weg gottes / vnd dem herren
+bereiten ein gerüst volk / vnd das predigen mitt
+forcht gottes das Christus sinen jungern empfolhen hatt
+zepredigen / im zügnüß zegäben das Christus Jesus vnser
+einig hopt vnd heiland für vns gestorben vnd sinem
+himelschen vatter vffgeopfert am krütz vnd erobert
+allen die im vertrüwen vnd sich sinen allein halten
+förchtind vnd liebend das ewig leben / vnnd
+das wir darbi junger Christi erkennt werden so
+wir einanderen liebhaben wie Christus vns hatt lieb
+gehept / darum statt das gsatz vnd propheten der
+recht war gottes dienst sunder / wellend ouch
+das volk gottes witer nitt beladen / mitt eigen
+nützigen bürdinen mentschlicher satzung sonnder in
+gottes wort trülich vorgan / vnnd mitt vnsträfflichem
+läben nach der ler petri ein fürbild der härd sin /
+so werdend ir wenn erschinen wirt der ertz hirt
+der die vnuerwesenlichen kron empfachen / vassend
+zehertzen das gott rett Ezechiel: 3. O mentschen sun
+ich hab dich dem huͦß huß Israel zuͦ einem wechter
+bestelt vnd was du vß minem mund hörest / mitt
+dem solt du si von minettwegen warnen / wenn
+ich zuͦ dem gottlosen sprich du must deß tods sterben
+vnd du inn nitt warnest / das du es im sagest /
+vnnd inn vor sinem gottlosen wesen warnest /
+damitt du inn by läben behaltest so wirt der
+gottloß in siner eignen missetat sterben / sin bluͦt
+aber wird ich von diner hand ervo ervorderen /

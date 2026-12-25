@@ -1,38 +1,30 @@
 # Seite 414
 
-d
-e
-a
-asen
-anien
-eiten
-Conotton
-Die vierd schlustred
-136
-Das ale welt den serich nit velen wutt / er stra
-fur vns / vnnd lut allo / Der kelch oder das trauc der
-Benedrnus Den wie benedien isst er mit die gemein //
-ch des bluns Chris vnnd Das brott das wir/
-kuen n di gense de hee
-Eewussennd le o ein klein vesnd halen / Des gat
-schen was non heistt nanlich ein gemensofft
-ein vshellnns / Aabß zun Somen xv cax: paulis
-n gen nen die ret gckuch / s erspanche
-es e die von aredona / vnnd achail fit gutlic/
-geschem ein gemeinschifft zenhund In die armen
-garigen ie de snd n galun wist gemen /
-oee di aden dan en vstheilung Das o
-Den armen hieefflich walten syn vid In der ichn
-zuͦn huna vii g Crrtenders
-r
-Der kran Des Dane gug e beneduns / ist
-ein genmanschafft Dis ist ein vstheillung des blnts
-vnnd das brott das wir brechen ist ein vshelling
-des lebs Christi kan mur min her dortor mitt
-gschrifften erzwingen / ein anndern verstand / so //
+Die vierd schlußred
+das alle wellt Den spruch nitt vellenn wirtt , Er stett
+fur vns / vnnd lutt allso / Der kelch oder das tranck der
+benediung / Den wir benedien / ist er nitt Die gemein //
+schafft des bluͦtts Christi / vnnd Das brott Das wir
+brechen / ist Das nitt Die gemeinschafft Des lybs Christi
+Es wussennd alle so ein kleinen verstand haben / Des griec //
+ischen was / κοινωνία heißt nemlich ein gemeinschafft
+Κοινωνία
+ein vßtheillung / Allß zun Romern xv cap: paulus
+In glicher form / Das wortt gebrucht / so er sprichtt
+es hatt Die von Macedonia / vnnd achaia fur guͦt an //
+geßechenn / ein gemeinschafft zethuͦnd / In Die armen
+heilligen / Die Da sind zuͦ Jherusalem was ist gemein //
+schafft / Da anders Dan ein vßtheillung / Das sy
+Den armen hillfflich woͤllten sin vnd In Der ij Ep:
+zun Chorinthern am viij cap: wirt widerumb
+κοινωνία fur ein vßtheillung genomen / allso ouch hie
+Der kelch / Der Dancksagung / old benediung / ist
+ein gemeinschafft / Das ist ein vßtheillung Des bluͦts
+vnnd Das brott das wir brechen / ist ein vßtheillung
+Des lybs Christi / kan nur min her Doctor mitt
+gschrifften erzwingen / ein anndern verstand / so /
 wellen / wir Ine hoͤren /
-edlampadius
-2f
-Damit man vff der ban bel / so wil ich ertlich/
-Inred sparen / bisß vff sin szyt wellt gernn das
-die widerpirty das ouch thoͤe / Es will her /
+Ecolampadius /
+Damit man vff der ban belib / so will ich ettlich
+Inred sparen / bisß vff sin ßyt , wellt / gernn das /
+Die widerparty / Das ouch thaͤte / , Es will her /

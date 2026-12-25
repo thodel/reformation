@@ -1,30 +1,29 @@
 # Seite 596
 
-166
-2
-Die finfer Schissrd /
-Christi, vnd alß an die Jnden lacht fuͤten,/ ach hat
-vuser Sclogißmius, hats Christus allie gethan / vnd voll
-endet, So tund Jr mits,
-gidais mire
-2
-as Ee Cpricht Ee kin niamand zuͤ Suͦm, Ee syͦ
-dann, das Inn der vatter zuͤche, darwider sind wit
-nitt Sunder wir betten got den heregn / Ein mpt
-der hailigen / uͤss, vnd habten Jm fue / das biden /
-Sines Sume, das vns der votter zutenklich zi Im
-zuchen welle vnd wellen das nitt tim sß vnsorm
-hucht dder ogter nstur, Suͤnders mitt haft dar
-nnd gattre,
-Martinus baczer,
-ache tind chi Crstn / E get wretn gafugt /
-weden danst e grusin, danon re nt
-ran eiij l Dig th ko ist enenstach
-kit risen / dun du een e momlen
-ach de wnn dnlnhenhen Crnanmn
-Le tgn n n Sande ge
-n
-dandum fs dich ge n udin tn
-zuen e dein n rnenaschnt ded tien
-zug zecgt, da mat daht, do eri dernst hue al nstan
-Dan drrden, Daulus nenet de waͤltlichen aeren
+Die fuͤnfte Schlußred /
+Christi / vnd also an das gnaden liecht fuͤren / Noch Stat
+vnser Silogißmus / Hats Christus alles gethan / vnd voll
+endot / So tuͤnd Ir nuͤts /
+Egidius murer /
+Das Er Spricht / Es kom niemand zum Sun / Es sye
+dann / das Inn der vatter zuͤche / darwider sind wir
+nitt / Sunder wir bitten gott den herren / Im Ampt
+der heiligen Maͤß / vnd halten Im fuͤr / das liden
+Sines Suns / das vns der vatter guͤtenklich / zuͦ Im
+zuͤchen welle / vnd wellen das nitt tuͦn / vß vnserm
+gwalt / oder eigner natur / Sunders mitt hilff der
+gnad gottes /
+Martinus buczer /
+Solichs tuͦnd alle Christen / Er hat witter gefragt /
+was der dienst Sye gewaͤsen / dauon Lucas Acto //
+rum .xiij. meldot / Sag Ich / Es Ist ein ernstlich ge //
+baͤtt gewaͤsen / dann das baͤtten allwaͤg gemeinlich
+zum fasten / In der Schrift gesaczt wirdt / Doch So Ist
+ouch / die vͤbung der ler mitt gangen / Darumb meldot
+Lucas / Propheten vnd Lerer / nitt aber Sacerdotes / das
+Ist opferer / Das Er aber fuͤrgeworffen hat Erasmum
+Roterodamum / Ist Sich zuͦ verwundren / dann bißhar
+haben Si / by der alten vertolmetschung / die Si Jeremino
+zuͦschriben wellen bliben / wir haben zwoͤy haͤller ort
+angezoͤigt / da man Sicht / das ein dienst hie sol verstan //
+den werden / Paulus nennet die waͤltlichen obren

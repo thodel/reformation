@@ -1,34 +1,32 @@
 # Seite 145
 
-Dem wer so imm langer gewond und besitzung
-gelopt hand bedunckt mich, wo sin mag
-der her, 1. pont. 7. das ich ouch recht in grob und
-hoffnung und glouben, so ich darumb
-anordert, bin und wol das tuͦn früntlich
-und gütlich, mir und anderen zu witter
-underwesung, alß der ledig pauly spise, ad
-Salate sancte. Ir sind einander underwysen in der
-geist, ✳ der guͦtt kier. ✳ ich bitte aber üch alle
-mine herr und frommen christen, wie ich es
-ysamlett sind drey gry wellen. Was meinung
-dann ieder ſagt , nüt an mich ſeyn raſob ich
-ettwas wurde reden, das glich nitt jetlichem nach
-sinen glouben gefiel, dem ich gestert, nit
-und beydig her offschlich von got und dem frommen
-tagenß, das ich mitt wäser und willen ach
-mit lib und fronenheit , mit welchen
-beger furzuͦnämen, werd den rechten warren
-Christi leigen glouben, weder der raten pfarnd
-uß erlegen, geynen und es mit dem
-beagette da ihm vor sich sowol ich es
-jetz widerruͤffer han. Witer, priester, ergang
-das ouch dispietren wellen, den
-genommen, cheliger Christoberger, glouben, etc., cathar,
-ewachen. Ich wil ouch für niemans stost
-der her mit selbs. Es hatt sich
-begaben in ettlichen antwurt vor die dispu
-tuen hand von dem spruch, Matth. 16. Do
-wie
-Thurn zuͦsene gesprochen hatt,
-Der schlüssel, was die bünst uß
-erst gegen
+Den wir so in langer gewerd und besitzung
+gehept hand bedunckt mich not sin / Nach
+der ler / deß helgen / 1 petri . 3 . das ich ouch rechnung geb umb
+min hoffnung und glouben / So ich darumb /
+eruordert bin und wil das tuͦn früntlich
+und gütlich / mir und andern zuͦ witerer
+underwisung / alß der helig paulus spricht ad
+Galat : 6 . Ir sönd einandern underwisen in dem
+geist / der gütikeit / Ich bitte aber üch alle
+mine herren und frommen christen / wie ir hie
+versamlett sind durch gotz willen / was meinung
+dann ieder sig / nüt an mich zezürnen / ob ich
+ettwas wurde reden / das glich nitt ietlichem nach
+sinem glouben gefiel / Dann ich protestier mich
+und bezüg hie offenlich vor gott und den frommen
+christen / das ich mitt wüßen und willen oder
+mitt kib und freuenheit / nüt wil oder
+beger fürzuͦnämen / wider den rechten waren
+christenlichen glouben / wider den rechten verstand
+deß helgen gotzwort / und ob mir das
+begegnette da gott vor sig / so wil ich es
+ietz widerrüfft han / Witer protestier ich ouch
+dar das durch minß disputierens willen / den
+gemeinen helgen christenlichen glouben / kein nachteil /
+erwachsen / Ich wil ouch für niemantz dispu//
+tieren . den für mich selbs / Es hatt sich
+begäben in ettlichen antwurten dero / die dispu//
+tiert hand / von dem spruch / Matth : 16 . do
+Christus zuͦ petro gsprochen hatt / werd ich wird gib
+dir gen die schlüßel was du binst uff

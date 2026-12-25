@@ -1,39 +1,32 @@
 # Seite 329
 
-So hiehaben geleret gheß ewig. Gatt
-wir und ist alles grecht worden.
-sol. Item darglich auch hernn am 18. bider
-unserm gnedigen herren bracht der pfruog mit
-oder Christus yse dan begett nütz schwere
-S.
-Kirch esa . H. nun wan des da uſerm .
-von mir münd , das wir mitt zu
-mir ler komen, sonder wann ein verstat
-darzu ich es hab wollen , darzu ich es hab ich ,
-gesant . Dann derglichen ouch dem saul
-gedencken ward, die amelchiten zuͦ enlich art
-den pfruog und den lig inn erstatt
-Underzügten , das der grist alleß in
-umb
-würken vmmen wir ir
-wir glaubtend aber , das bilden wonst , die
-mittelwirkig kaiser diß grosss ze gefeigts
-so wär der uszwendig sein. Och wir
-wenig mitybar , von der soberigen laß
-das du mag in siner wirt bretten.
-soͤltz die wern daruff nit mer bringen, den
-edictum, so hat der epistol und peter
-vertrauwter der herr, hat sie apostel usß
-gspant und gatt gsagt, gand und preden
-Gegenwarten
-des königlichen allen trawten, der da gebotten
-Dem ir des evangelium, es in kaiser
-gottes zuͦ willen ercklet, gärbigß gewiß
-ist ,
-S.
-Das unser pflanz und
-verhanden mützen ist. Aber Gott
-wagen Gott und die kraft, min worten
-durch der pred
-und verkündert daß worten
-Rom.
+So si haben gelütet alß namlich / hatt er gerett
+ein wort so vnd ist alles gmacht worden
+psal: 32. Derglichen ouch / Gen: am 18. bi der
+vnfruchtbaren Sara bracht die verheisung mitt
+den verheißnen Isac Dann bi gott nütz schwers
+ist / Ouch Esa: 55. min wort das da vßgatt
+von minem mund / Das wirt nitt zuͦ
+mir ler kumen . sonder wirt tuͦn vnd erstatten
+darzuͦ ich es hab wellen / darzuͦ ich es hab vß //
+gesant / Dann derglichen ouch / Dem Saul
+beuolen ward / die Amelechiter zuͦ ertödten lut
+der verheisung / ward der sig im erstatett /
+Ander inzug Das der geist alleß in
+vns müß würcken verneinen wir nitt
+wir gloubend aber / das bi den worten. Die
+mittwürckig krafft deß geists zuͦ gefügt sig
+Sust wer die vßwendig stimm oder wort
+wenig nützbar / von der Zobarig laß
+ich den intrag in siner wirde beliben
+Sölten die wort das nitt mitt bringen das
+si lütend / so heten der apostel vnd prediger /
+Antwürten wir der herr / hatt sine apostel vß //
+gsant / vnd hatt gsagt gand vnd predien
+das Euangelium allen creaturen creaturen / der da gloubt etc. /
+Dann ie das euangelium ist ein krafft
+gottes zuͦ heil eim iecklich glöubigen / Rom. 1. / gewiß
+ist / Ro. 1. Das vnser pflantzung vnd
+weßerung nütz ist / Aber gott der das
+wachsen gitt vnd die krafft, nun werden
+durch die predigen vnd verkündigung deß wortz

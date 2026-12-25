@@ -1,36 +1,32 @@
 # Seite 417
 
-nitt unghellete brott / Allso wil er / das
-wir mit unssern glauben J Cristum
-sollen gesellschafft haben / nitt den vie
-ungehöͤfflett brott se
-aber err
-das
-zeno diet sagt, wie
-das die fign / vn das da gefiguriet
-st sol glichmaͤssig sin / Gevallt mir
-wol / So er Cermoui gegen deret
-moum wil verglichn / So Haben
-die altten das osterle lyblich
-gessen mit danckagng ir erlesueng /
-Allso halttn ouch wir vnser wei
-vonsir /
-mou / vdiers
-In zo braͤchung
-des / Snrametlich brotts nitt dart/
-angng urser gelösag die fignr
-Aber / das durch das laͤneli/ die
-elösang furbedut winrdt / Jst
-Drsto sells efüllt word am cruͤt //
-end durch vnsern gloube / Sou
+mitt ungehebleten brott / allso wil er / das
+wir mitt In unserenn glouben In Cristum
+sollen gesellschafft haben / mitt den die
+ein ungehoͤfflott brott sind / das
+aber Herr Benedict sagt / wie
+das die figur / unn das da gefiguriert
+Ist / sol glichmaͤssig sin / Geuallt mir
+wol / So er Ceremonij gegen Cere //
+monij wil verglichen / So haben
+die altten das osterlamm lyblich
+gessenn / mit dancksagung Ir erloͤsung /
+Allso haltten ouch wir unser Cere //
+monij / unn unnser dienst In ze braͤchung
+des / Sacramentlichen brotts mitt dank //
+sagung unser erloͤsung die figur
+Aber / das durch das Laͤmmli / die
+erloͤsung fuͤrbeduͤt wuͤrdt / Ist In
+Cristo selbs erfuͤllt worden / am cruͤtz /
+und durch unsern glouben / Souil
 von dem /
-Ssarrer von Sant
+Pfarrer von Sant
 Gallen /
-Affantwürt Dortor Eieranpe //
-di / allen Jntrag zuverantwürtten
-mitt ecklaͤn g der odackhagung / So by
-dem nachtnal des herrn gebrucht
-sol werden weis Ich nit vil zuwider/
-allein das beger Ich zu versichrug
-vsers glorbens / das nit Schrifft
-bewaͤrt zuͦwern das gleibe sye/
+Uff antwurt Doctor Ecolampa //
+dij / allen Intrag zuͦuerantwuͤrtten
+mitt erklaͤrung der dancksagung / So by
+dem nachtmal des herrnn gebrucht
+sol werden / weiß Ich nit vil zuͦwider
+Allein das beger Ich zuͦ versichrung
+unsers gloubens / das mit Schrifft
+bewaͤrt zuͦwerden / das glouben sye essen

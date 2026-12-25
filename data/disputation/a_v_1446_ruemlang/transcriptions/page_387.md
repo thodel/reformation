@@ -1,36 +1,35 @@
 # Seite 387
 
-Ist gott hofflich e « t₎ allsz dann stätz für und für
-alle ein g juchend uff den glouben unnd verstaͤtten.
-Sagend wir ouch man solle es nun, aber das der lebli mit
-vergessenn, das wir zuͦ zit dem glouben, ligend und
-Des wir der liebi gottes zugen söllend , deß parbus .
-spricht hette ich allen glouben und liebenn
-wer es mir nitt nütz dann so vor dem kost¬
-belyben schatz vor fleisch und bluͦt nieman, ✳ soͤllend
-wir es allweg mitt glouben, liebi und hoffnung, ein
-alsß uns Paulus ermant, das wir des werden lechnen
-söllend wesen, tröwt uns, wie er zuͦ den comitior
-wir das unverwerlich müste, wend stüldig an dem
-lieb und blut deß herren volhett wol daruß, das da
-ist, war fleisch und blut. Eher dann, waͤr es
-nitt da sunder schlechten brot , der apostel parls
-hette wol gesagt, wernstüldig an den herr und nitt
-an dem leb deß herren, die gloß so meister Ulrich
-S.
-über das wirtli unverdigt dargegen,
-nimm ich nitt an. Dann es mitt gnuͤgsam beweret
-verschriblicher geschrifften, alß ich verfaß ist von des
-sprüchen erst uffgefaͤren zuͦ den heimben
-setzend zuͦ der gerichten gottes deß vatters, der fallnoch
-was vermeint, damitt er mag, nitt mehr uns
-uff ouch leiplich sin, arguͦert, darumb mag er nitt
-im sacrament sin allso H. Mari Bücher pfecher geſagt
-Tag mag nitt zuͦ mal an zweyen orten leplich sin,
-Antwurt ich im das er nitt wol betrachtett hat.
-die allnach ufter gottes deß lieben herren, er geprest
-luter anzezöngen, wie der angel zuͦ Maria
-sprach, es were nitt unmuͦglich sin, die gab
-alles wort, so er angehoͤrt, wie er sig zuͦ
-der genanten gottes sagend, wie ouch diser dobar
-1.
+Ist gott heßlich etc. / Item Allß dann stätz für vnd für
+alle ding züchend vff den glouben vnnd vertruwen /
+Sagend wir ouch man sölle es tuͦn / Aber dabi der liebi nitt
+vergessenn / das wir zuͦ ziten dem glouben zuͦgebend
+das wir der liebi gottes zuͦgen söllend / Alß paulus
+Spricht hette ich allen glouben vnd die liebi nitt
+wer es mir nitt nütz dann So wir den kost//
+berlichen schatz war fleisch vnd bluͦt niesen / Söllend
+wir das allweg mitt glouben / liebi / vnd hoffnung tuͦn /
+Alß vns paulus ermanett Das wir das wirdenclichen
+söllend niesen / tröwt vns wie er zuͦ den Corinther
+wer das vnwirdenclich nüßt werd schuldig an dem
+lib vnd bluͦt deß herren / volgett wol daruß das da
+ist war fleisch vnd bluͦt Christi dann wer es
+nitt da Sunder schlecht brot / der Apostel paulus
+hette wol gesagt wirt schuldig an dem brot vnd nitt
+an dem lib deß herren / Die gloß So Meister Uͦlrich
+Z. über das wörtli vnwirdig dargetan / nemmend
+nimm ich nitt an / dann es nitt gnuͦgsam bewerrt
+vß biblischer geschrifft alß ich verhoff Item von dero
+Sprüchen Er ist vffgeffaren zuͦ den himmlen
+sitzend zuͦ der gerechten gottes deß vatters deß allmech//
+tigen / vermeint damitt er möge nitt me by vns
+vff erden liplich sin Arguiert darumb mög er nitt
+im sacrament sin Allso H. Marti Butzer heiter gesagt
+Christus mag nitt zuͦ mal an zweyen orten liplich sin /
+Antwurt ich im das er nitt wol betrachtett hatt /
+die allmechtikeit gottes Alß durch heligen Evangelisten
+Lucam angezöugt wie der engel zuͦ maria
+Sprach es wirt nitt vnmüglich sin bi gott
+alleß wort / So er ingefürt wie er sitze zuͦ
+der gerechten gottes Sagend wir ouch / Aber das er
+ietz

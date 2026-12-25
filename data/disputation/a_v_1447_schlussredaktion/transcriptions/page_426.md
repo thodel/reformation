@@ -1,35 +1,31 @@
 # Seite 426
 
-12
-die vid schlisend
-14
-Nandich Ind veffaiden aung weden / Das wi/
-Dvff vnnser vernuͤmfft buwten / vnnd spizfindigkent /
-ens fhyssen der Jnred zalben vß dem ( cap zund herni/
-In der Epistel:
-Das wir gesprochen / hannd / es
-sil verchischt wrrden / gemeinsame / oder gemeinsteifft
-traugt vnnser bruͦder allchamier daruff / es soll ein
-vsheillung verstanden werden / wil sich bcherlffen /
-min werden
-des gritischen woͤrtlj kamann I
+Die vierd schlußred
+Benedicht / Inred / verstanden / mag werden / Das wir
+vff vnnser vernunfft buwten / vnnd spitzfindigkeitt /
+vns flyssen / der Inred halben vß dem x cap. zum Chorin:
+In der j Epistel: Das wir gesprochen / hannd / es
+soll verthuscht werden / gemeinsame / oder gemeinschafft
+trengt vnnser bruͦder allthammer daruff / es soͤll ein
+vßtheillung verstanden werden / will sich behellffen /
+des grieischen woͤrtly κοινωνία Nun werden
 wir vns ouch lassen vff all verstendigen der sprachen /
-Das wie es Inn latin / vnnd gricischen stett / vff Im
-toag ein gemeinschafft / vnnd gestoschafft vnnd nitt /
-ein vstheillung man sech Das woͤrtly von / srunnen
-heran / So ist keiner der nun nit mer dan ange//
-fangen hart / zelernen / Der weis das rromoe oder ropt
-ist allß vill allß gemein vnnd ratone ein matgsell
-so gemeinschafft nit Im hatt / Die spruch aber durch
-allchamer inzagen von woͤrtly fparisu haben ouchist /
-Inn / ein gemeinschofft vnnd leinden sich nie vffge //
-mein sin Dan vff vstwillen mon mag In zwen //
-erly weg gemeinschafft haben / In einen dung
-das weinger ist / dan wir / oder uͤber vns ist / also
-mogen wir haben gemeinschafft Im Inneinen der
-gnoden / so mogen weir ouch haben / gemeinschafft Jt
-vi d sn
-mittemandern In / vnd alis sind wie gselen vn
-o a ggenstnden wede dar
-wira n den
-hb Christ Dann er ist vnnser aller (so wr
+Das wie es Inn latin / vnnd grieischen stett / vff Im
+trag ein gemeinschafft / vnnd geselschafft vnnd nitt
+ein vßtheillung / man sech das woͤrtly vom / Brunnen
+heran / So ist keiner der nun nit mer dan ange
+fangen hatt / zelernen / der weis das κοινός / oder κοινόν
+ist allß vill allß gemein / vnnd κοινωνός ein mitgsell /
+so gemeinschafft mit Im hatt / Die spruch aber durch
+allthammer inzogen / von woͤrtly κοινωνία haben ouch vff
+Inn / ein gemeinschafft / vnnd lennden sich me vff ge /
+mein sin dan vff vßtheillen / man mag In zwey //
+erley weg gemeinschafft haben / In einem ding
+Das weniger ist / dan wir / oder vͤber vns ist, also
+mogen wir haben gemeinschafft Im Innemen / der
+gnaden, so mogen / wir ouch haben / gemeinschafft Im
+vßgeben / Die gnaden nemen wir Christen allsamen
+mitteinandern In / vnnd allso sind wir gsellenn / vnd
+also soll das gegenwurtig ort verstanden werden / Das
+wir all Christen / gemeinschafft haben / an dem
+lyb Christi / Dann er ist vnnser aller ( so wir

@@ -1,48 +1,35 @@
 # Seite 398
 
-Jo
-bs
-E
-" Caefst / noteaast
-ain eoste wie wir sn / gesellen des lye den /
-sctrosts/d
-Allls ouch des / bralts
-So waͤren wir
-euͤch ußteyler der lyevnanfaͤchttungen
-Das wurdes abe sum vil nigt dea
-ierinen
-hergen / den dem Cristen / Aberan
-visem artt zuͦ den Chorite / an 10
-haben wir geeischafft / unde
-gesellschafft / sind ouch ein gesellschaff
-vnserin Herrn Criste jesu / wil dar/
-neln vnabgesthlangen hall ddas die
-diener der kilch genemlih mitenzadre
-odir suderlich die Sacrament uszteilen
-Aber diss Ist zoͦ allen gestibeed
-ie nachgge wortten / dalklarendts
-" dan
-o er spricht / Petir vil / sid ein
-bott / vnd in lyb / die woct wir
-all eies biotts teilhafflig sind / dan
-wir sind teifhafftig / zun ite
-dadom
-nitmadre das hunelisceen brotts
-ristujeso / vnd harnach be/
-wachaff zugen wir uns dess / durch das da /
-teicklch
-In d
-craentlich brott /
-Sactameren /
-sarrer allthe
-ie
-6
-3
-s bruugt nin Herr Dostor har //
-Pur, das Breeschifh wort datarer /
-kinonia / hess ein gesellschafft / das ver//
-nem
-das an vilen oitter
-Cerstandch Eee/
-ddensbige /bedut g habe / Aber dariss
-wuͤrdt niit vollgen / das es hie ouch müs
+Am ersten wie wir sind / das Ist / κοινωνοί gesellen des lyden /
+Alls ouch des brotts / trosts So waͤren wir
+euͤch vßteyler der lyden / vnn anfaͤchttungen
+das wuͤrde / aber dienen / vil mer dem
+Schergen / dann dem Cristen / Aber hierumm an
+disem ortt zuͦ den Chorinten / am 10
+So haben wir gemeinschafft / vnnd ein
+gesellschafft / sind ouch ein gesellschafft
+In vnnserm Herrn Cristo Jesu / Wil dar /
+neben vnabgeschlangen hallen / das die
+diener der kilchen / gemeinlich miteinandren
+oder suͤnderlich die Sacrament vßteilen
+Aber disß Ist zuͦ allen geschriben / vnnd
+die nachgenden wortten / dies Erklaͤrendts
+So er spricht dann Wir vil / sind ein
+brott / vnnd ein lyb / diewyl wir
+alle eins brotts teilhafftig sind / dann
+wir sind teilhafftig / zum 1 ten des
+miteinandren / des himelschen brotts
+Cristi Jesu / vnnd harnach be//
+zugen wir vns desß duͤrch das Sa//
+warhaff//
+tencklich /
+In den
+Sacramenten /
+cramentlich brott /
+Pfarrer allthan /
+Es bringt min Herr doctor Har//
+fur / das Grieschisch wort κοινωνία .1.
+kinonia / Heisß ein gesellschafft / das ver//
+nein Ich Im nicht / das an vilen ortten /
+denselbigen verstand oder beduͤttung habe / Aber darusß
+wurdt nit vollgen / das es hie ouch muͤsß

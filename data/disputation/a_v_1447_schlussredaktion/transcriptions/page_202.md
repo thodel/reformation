@@ -1,31 +1,26 @@
 # Seite 202
 
-ve
-auch
-bo
-die erst schlusred
-zuͦgeben / vmb dise schwere / Spen hie zuͦ //
-geten Dan es mier kust die kbeim ist
-Diewyl vorzwoͤlff
-uͤberlegen / sin wil /
-hundert Saren vnnd mer So vill helliger
-getrr mannen / ouch darzn gehandelen //
-aber die sich Jetz widermmb In Spet
-Diewpl aber ge m
-komen / ist.
-n
-vodern glonben zesten / den wir so In
-n
-bedumcbt mich nodt sin / nach der
-letr des heiltigen / paͤuly In der ein
-ersten test ij tap.: Das ich ong rech //
-mng gte vmb nun hoffnung vnnd
-glouben / So ich dorumb erurdert bin //
-vnnd will Das thuͦi fruntlich vnnd
-guͤtlich / min vnnd andern zuͦ wyterer /
-Allß der heillig
-vnderwysuns
-panlub spricht zum galachern / vj cap:
-Ir sollennd emendern vnder wysen Im geist
-Der saͤnfftmutigit / Ich pitt aber vch
+Die erst schlusred
+Zuͦgeben / vmb Diß schwere / Spen hie zuͦ //
+gegen / Dan es miner kunst / Die klein ist
+vberlegen / sin will / Diewyl vor zwoͤlff
+hundert Jaren vnnd mer / So vill heilliger
+gelerter maͤnner / ouch DarIn gehandellt /
+entscheid vnnd lutrung geben / hand / vnd
+aber Die sach Jetz widerumb In Span
+kommen / ist. Diewyl aber es mir
+schwer ist / von soͤlchem lang geuͤbten / vnser
+vordern glouben / zestan / Den wir so Inn
+langer gewerd / vnnd besitzung gehept hand /
+bedunckt mich nodt sin / nach Der
+leer Des heilligen / petri pauly In Der
+ersten Epist: iij cap: Das ich ouch rech //
+nung / geb / vmb min hoffnung vnnd
+glouben / So ich Dorumb eruordert bin /
+vnnd will Das thuͦn fruntlich vnnd
+guͤtlich / mir vnnd andern zuͦ wyterer /
+vnderwysung. Allß Der heillig
+paulus spricht zun galathern / vj cap:
+Ir soͤllennd einandern vnderwysen Im geist
+Der saͤnfftmuͤtigkeit / Ich pitt aber vch
 All min hern / vnd fromen Christen /

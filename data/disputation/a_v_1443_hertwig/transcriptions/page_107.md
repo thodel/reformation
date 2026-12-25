@@ -1,38 +1,34 @@
 # Seite 107
 
-geist / So mun Herr
-gegen die goͤttlich schrifft
-or ein fäl hatt / ist er
-die alles gutt leret / na ad hn
-ezkemen
-mothem / tereid / daruus mag er wol thr
-darchun / ob wi möntschlych loder geiflicfen den
-Gal urkeylen / dar annde Snic
-betraͤffend / das min BruͤderCapiben
-gesagt hatt / Er lütte / woin urtteill
-uͤber die Sund / hatt er nitt ane
-chrifft geredt , das es mit man
-thlechttem Mein verantwuͤerde
-in dess
-Deter
-hatt / din es statt darvor / Sun //
-digett aber din vruder s
-das aber min Herr Dactor / sollichs
-zum teyl wil zugebin wie das die
-huifft erfoͤischt / vnnd meindt aber dar moge
-by / was schwaret / dem naͤchste leydr
-begegnen / dan so er von eianikeyt
-umsers unvermasßgoten loubens
-abrysset / das gestan Ich In nun
-gein, Ich bitt aber in vnnd all
-genein / das man wol damiff
-wär dech saͤchen / die zertrenung n glouͤben
-wir man redt anrichtten /
-vie das lebin der gdoubigen
-der gloub ist , allso mggen
-schwaͤrliher nitt verletzt
-ware / dan So sy Jm geleuber
-verrret werden / i wysen
-aber zumn ig louben / in Vnsheren
-sum Cristum allem / dahaͤr
-die syen
+geist / So min Herr Doctor ein faͤl hatt / Ist en //
+gegen die goͤttlich schrifft /
+Die alles guͦtt leret / 2ᵃ ad Thi
+motheum / tercio / Daruͦß mag er wol thuͦn erkennen
+darthuͦn / Ob wir moͤntschlich oder geistlich In den
+val urteylen / Den anndren Spruch
+betraͤffend / Das min Bruͦder Capito
+gesagt hatt / Er lutte / vom urtteil
+uber die Sund / hatt er nitt ane
+Schrifft geredt / Das es mit man
+schlechttem Nein / verantwurt werden
+mog / wie Inn dess min Herr Doctor anzoͤgen
+hatt / Dann es statt daruor / Sun //
+digett aber din Bruͦder ꝛc
+Das aber min Herr Doctor / sollichs
+Zum teyl wil zuͦgeben / wie das die
+Schrifft erhoͤischt / unnd meindt aber dar //
+by / was schwaͤrers moge dem naͤchsten leyds
+begegnen / Dann so er von einikeyt
+unnsers unuermassgoten glouͦbens
+abrysset / Das gestan Ich Im nun
+gern / Ich bitt aber Inn unnd all
+gemein / Das man wol daruff
+saͤchen / waͤr doch die syen / Die Zertrennung Im glouben
+wie man redt anrichtten /
+Wie das leben der gloubigen
+der gloub Ist / allso mogen
+si schwaͤrlicher nitt verletzt
+werden / Dann So si Im gelouben
+verIrret werden / wir wysen
+aber Zum glouben / In unnsern Herrn
+Jesum Cristum allein / Dahaͤr

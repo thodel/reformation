@@ -1,32 +1,31 @@
 # Seite 729
 
-1
-Dr um Sthlusßred/
-dann Nachrni ij Stat von Christo, Ermudt an
-Manzareer genant werden, Etinn dicituͤr Maarens /
-cuntate Mazarath, est bill dassell gelubed oich
-vfgehoͤrt hat In Christo, wir sind nochdes Sins,
-das wir vnder dem gesatzt nitt mer sind, Sundens
-under der gnd, dann das gesatzt Jst min ein Sthul¬
-furer geiasen zu Christo, So mn Christus kimnen
-Ist, So bedorffen wir das Schulfuͤrere mimenn /
-Bundars wir beuigen vns, der eingen gnad gottas/
-ders wie versicheret werden duͤrch den glouͦbenn,
-vnd io der gloub, allrin von gottrs hrist kuͤmpt
-fohannig vi ͦ vnd wo der geist gottes Jst, da//
-Ist Jrht ind lorinthi ir i so algon das
-dero geist vnd Constienz fej Jst, dir da sind Jn
-Christo Jrsi, wie wellen beir allwag vorstunden/
-werden, das wir nitt reden von der gelubd, vnd truwo,
-Die der montsch zunem nachsten Schuldig Jst,
-wie reden allein von den gelulden, die man Erlichen,
-Vssirthill dem glouben, der Cinstien zuhelffenn,
-oder gaͤlikrit zu erlangen, gethan hat, Hie har
-Dunit, dis ad Cralachal inj geschriben Ist, Eulr
-siaste v . Est mer fuͤr vns, weder für Jun, dann Er
-Schilt daselbs, dir thorachten verhrissungen, Nun
-sind Je vnser gelibd oder vorheisfungen, die wir
-vsserthalb dem glouben gethan hnd, torechter dann
-die gelubd von denen Dalamon redt, Das vss
-dem Efalmen, harin wirdt gejogen, hat by den al/
-tom, vff trcliy gelubden gedernet, ky bus aber¬
+Die .viiij. Schlußred /
+dann Mathei .ijo. Stat von Christo / Er wirdt ein
+Natzareer genant werden / Etiam dicitur Nazareus /
+A ciuitate Nazareth / Deßhalb dasselb geluͤbd ouch
+vfgehoͤrt hat In Christo / wir sind noch des Sins /
+das wir vnder dem gesatzt nitt mer sind / Sunders
+vnder der gnad / dann das gesatzt / Ist nun ein Schuͦl//
+fuͤrer gewaͤsen zuͦ Christo / So nun Christus kommen
+Ist / So bedoͤrfften wir des Schuͦlfuͤrers nuͤmmenn /
+Sunders wir benuͤgen vns / der einigen gnad gottes /
+dero wir versicherot werden durch den gloubenn /
+Vnd so der gloub / allein von gottes geist kumpt /
+Johannis .vjo. vnd wo der geist gottes Ist / da
+Ist fryheit .ija. ad Corinthios .iijo. So volgot / das
+dero geist vnd Conscientz fry Ist / die da sind In
+Christo Jesu / Wir wellen hie allwaͤg verstanden
+werden / das wir nitt reden von der geluͤbd / vnd truͤw /
+die der mentsch sinem naͤchsten Schuldig Ist /
+wir reden allein von den geluͤbden / die man Irlichen /
+vsserthalb dem glouben / der Conscientz zuͦhelffenn /
+oder saͤlikeit zuͦ erlangen / gethan hat / Hie har
+dienot / das ad Galathas .iijo. geschriben Ist / Eccle//
+siaste .vo. Ist mer fuͤr vns / weder fuͤr Inn / dann Er
+Schilt daselbs / die thoraͤchten verheissungen / Nun
+sind Je vnser geluͤbd oder verheissungen / die wir
+vsserthalb dem glouben gethan hand / torechter dann
+die geluͤbd von denen Salomon redt / Das vsß
+dem Psalmen / harin wirdt gezogen / hat by den al//
+ten / vff Irerley geluͤbden gedienot / By vns aber /

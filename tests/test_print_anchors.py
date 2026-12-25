@@ -34,7 +34,7 @@ def test_schema_und_grenzen(witness):
     assert data["pages"], f"{witness}: leere Karte"
     for e in data["pages"]:
         assert 1 <= e["druck_von"] <= e["druck_bis"] <= 496, e
-        assert e["quelle"] in ("alignment", "landmark", "terminal",
+        assert e["quelle"] in ("alignment", "landmark", "hand", "terminal",
                                "interpolation", "unbestimmt"), e
 
 
@@ -94,3 +94,18 @@ def test_builder_validierung_dichter_zeuge():
     # bei 27). Die Schranke laesst Luft fuer Datenschwankung, faengt aber
     # einen Rueckfall in Richtung des alten Fehlers.
     assert median <= 20, f"Medianfehler {median} Druckseiten"
+
+
+def test_handangaben_sind_belegt_und_landen_in_der_karte():
+    """Die Handangaben (Beobachtungen-Dokument, 4.12.2026) tragen eine Prüfung,
+    und die mit Druckseite verankern die Karte - für Schöni die meisten Anker."""
+    import csv
+    rows = list(csv.DictReader((ROOT / "data" / "segments" / "manual_anchors.tsv")
+                               .open(encoding="utf-8"), delimiter="\t"))
+    assert rows and all(r["pruefung"] and r["quelle"] for r in rows)
+    assert {"these", "sitzung"} == {r["art"] for r in rows}
+    data = json.loads((ROOT / "data" / "disputation" / "a_v_1445_schoeni" / "print_anchors.json")
+                      .read_text(encoding="utf-8"))
+    assert data["by_source"].get("hand", 0) >= 3
+    schlussredaktion = {r["page"]: r for r in rows if r["witness"] == "a_v_1447_schlussredaktion"}
+    assert schlussredaktion["354"]["these"] == "4", "die 4. Schlussrede beginnt auf S. 354, nicht 355"

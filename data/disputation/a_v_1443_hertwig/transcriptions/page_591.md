@@ -1,36 +1,32 @@
 # Seite 591
 
-Das tleischristi lyblich gesse itt das
-estann ist/
-vers auch sin eygn bitt
-ittt das ostamet Ist
-der das
-tdem das Testamet ist usfgericht
-wie ast und vormals gehaͤrt / diel
-strter ber oder ußsuͤcheter / sind die
-Isostell / Ist wol recht geredt
-s tellen aber das Restawut / usß
-das ist die vergeboe nachlassug
-der Sun / wie Lur/ atthe
-a8 das das nachlasssg der Suͤned
-ganen well h / das von Jeharsse
-od Mania anzogen Jst / geloben
-wir gean / ddas dieuͦtter Cristi /
-Johans in sye bevolchen und er dero / zucht /
-tig / vnnd getruͤwlich/ gewarttett habe /
-Danbarger
-err Berchtold wider uwer Schlistd
-Argnuer Ich / die da halttet / Cristin
-don Herruvffo phernden vatler / frir
-die sis der laͤbech ird todten osye
-der Schrifft widrig / Baldet aber
-ichsye der Schrifft ehaͤllig / uss
-den Substa tilichen vrette / Cristi
-unssers he d mr o21
-pricht / diss Ist der kelch, der ustgossen
-wirdt sin uwer, vnd sil s
-E
-der montschen Sprichtouch daruch, so
-dick ir das thiͤd / So thn d erin
-Marci
-ultimo / geprediget söllr werden / darch die
+das fleisch Cristi lyblich gessen nitt das
+Testament Ist / Sunders ouch sin eigen bluͦtt
+nitt das Testament Ist / Sunder das
+mit dem das Testament Ist uffgericht
+wie erst vnd vormals gehoͤrt / die Te//
+stamentter aber oder ußrichtter / sind die
+Appostell / Ist wol recht geredt
+Si teylen aber das Testament / uß
+das Ist die vergebne nachlassung
+der Suͤnden / wie Luce / 24 / Matthei
+28 / Marci ultimo / das das nachlassung der Suͤnd
+geprediget soͤlle werden / durch die
+gantzen welt hin / das von Johansen
+vnd Maria anzogen Ist / gelouben
+wir gern / das die Muͦtter Cristi /
+Johansen sye beuolchen vnd er dero / Zuͤcht//
+tig / vnnd getruͤwlich / gewarttott habe /
+Mannberger
+Herr Berchtold / wider uwer Schlussred
+Arguier Ich / die da Inhalttet / Cristum
+den Herren uffopfern dem vatter / fur
+die Suͤnd der laͤbenden vnd todten / sye
+der Schrifft widrig / Beduͤnkt aber
+mich / es sye der Schrifft einhaͤllig / uß
+den Substantzlichen wortten / Cristi
+unsers Herren / Luce 22 / So Er
+spricht / disß Ist der kelch / der ußgossen
+wurdt fuͤr uwer / vnd vil suͤnd
+der moͤntschen Spricht ouch darnach / so
+dick Ir das thuͦnd / So thund es In

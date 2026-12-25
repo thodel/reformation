@@ -1,44 +1,29 @@
 # Seite 576
 
-3
-r
-wachsse nirn Jich Lrich nritt ar / Hatt
-aich Orkeinr von nir nie gehör
-Pas Ich lchimloy missbinchese
-gelobt hab / Ich hab auhantt g sagt
-Clas Joanes in Appocalipsi
-wer
-dem epfer der maͤss geschraͤbn hab /
-8 has aber allein die zwyfalttug
-ziechng der vierdthelb Jarenfalb
-gefirt / aitt kedtbar wird
-n Apporalicsi zum kwyl
-run daniele Sich verrlich dier
-itthalbr der vrendthelb daren / Ich
-hab ach noch nitt genugsen verstad
-as mn Ca dottor habtr gorde
-das da wol sÿche, wol
-off hiet begeedie dene n /
-vortwben uSo zutödte / des willonh /
-ch gantz vnd gar nitt bi/ die
-erblueng uder die wert danulis
-von nir vorhin dargethan / bydene/
-solbiche belibent
-olampadins
-lass ouch beliben by miner erkla/
-ilg / hieor gethan
-E Dettwas/
-Lagell hatt / wil
-erklaͤren
-fu noch
-ti wykter
-Janrer von Appezid
-3
-bar
-us
-asd
-8
-i
-edd
-Ee
-De
+wachssen nimm Ich mich nitt an / hatt
+ouch dheiner von mir nie gehoͤrt /
+das Ich ethinerley missbruchen Ie
+gelobt hab / Ich hab ouch nitt gsagt
+das Johannes In Appocalipsi / von
+dem opfer der maͤss geschriben hab /
+Ich hab aber allein die zwyfalttig
+Inziehung der vierdthalb Jarenhalb
+Ingefuͤrt / damitt kundtbar wurde
+Johannem In Appocalipsi zum teyl
+dem Daniele Sich verglichen der
+Zytthalb der vierdthalb Jaren / Ich
+hab ouch noch nitt genuͦgsam verstand
+des min Herr doctor habtt geredt
+das man wol saͤche / wolche
+uff huͤtt begeren die andern zuͦ //
+vertryben und zuͦtoͤdten / des willens
+Ich gantz und gar nitt bin / die
+Erklaͤrung uber die wort Danielis
+von mir vorhin dargethan / by den //
+selbigen beliben Ich
+Ecolampadius
+Ich lasß ouch beliben by miner erklaͤ //
+rung / hieuor gethan / vnnd so uerre
+Er ettwas mangell hatt / wil Ich Im noch wytter
+erklaͤren /
+Pfarrer von Appazell

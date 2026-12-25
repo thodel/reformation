@@ -1,38 +1,26 @@
 # Seite 254
 
-s n
-d
-av
-Er te
-des
-d
-die/
-46
-1o2
-die erst schlußred
-silche krchen / Din ein Sul vnnd grnndrgs//
-Der warheit von paulo genant wiͤt / Das
-Sie goͤtlich warheit / staͤt vnnd vest by Ir belibt
-vnnd der warhet das Christis h
-Der halb
-rist vnnd sin geist gflert sy//
-ss nir das gut geoubt vnnd holbtet Aller
-aber / nin Das guͦt ist / hallter die gschriffn
-Darumb mimpt sy nichts
-uberflussg
-an / Das Im der gschrisft nit ist / so
-Den er sels bekut / Das er wider vis
-mit der gschrifft / wider gichts vermag /
-Jamit er all vnnser schlußreden / Der
-vschrifft genieß vnd In Ir gegrundt be //
-kennet soilt er Jyen ouch geleoen / Dan
-sy die waͤr Christenlich kilch gloubt vnd
-thalltet
-wie sy der geist der warheit
-anderst nuidt / din die gschrifft Inholent
-lernen mag/
-Jer Damer chatt /
-Lutpriester zuͦ gaindist
-wyl
-Jo ni dij ding vermercet / oder begriffen
-werden In Christs a ist die gathent
+Die erst schlußred
+soͤlche kilchen / Dann ein Sull vnnd grundveste
+Der warheit / von paulo genant wirt / Das
+Die goͤtlich warheit / staͤt vnnd vest / by Ir belybt
+vnnd sy by der warheit / Das Christus by
+Ir ist / vnnd sin geist glert sy / Derhalb
+sy nur Das guͦt gloubt vnnd halltet / Alles
+aber / nur Das guͦt ist / halltet Die gschrifft
+vberfluͤssig Darumb nimpt sy nichts
+an Das Inn der gschrifft nit ist / So
+Den er selbs bekent Das er wider vns
+mit der gschrifft / wider nichts vermag /
+Damit er all vnnser schlußreden / Der
+gschrifft gemeß / vnd In Ir gegrundt be //
+kennet / soͤllt er Iren ouch geleben / Dann
+sy die war Christenlich kilch gloubt vnd
+halltet / Wie sy der geist der warheit
+anderst nudt / Dann die gschrifft Inhaltett
+lernen mag /
+Her Daniel schatt /
+Lutpriester zuͦ gaundiß
+wyl . /
+So nu dry ding vermerckt / oder begriffen
+werden / In Christo / Das ist die gotheitt /

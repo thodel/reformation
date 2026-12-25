@@ -1,34 +1,33 @@
 # Seite 263
 
-Des Suntagshealben Ist nit geredt woden
-das inn die kilch gebotten hab / sum
-ders zu guͦtt der gemuned Ist en frywilli
-angenmen werd derglyck de
-postelltag / wiewol dieselllgenn / mi/
-lycher mnassen / angenonde unnd
-wäsen sind / darun wär hierin
-ettwas gebuͤtett / unnd die onsateit/ buch
-der
-ein widercrist / die anndren
-ot alle samen / bringen nichts wide
-onser Schluͤssred / wi reden selbs
-ouch vil Jn predigen das von wortt z
-wort in der Bybel nitt statt / Es
-Ist aber Iy der Bybell gegruͤndott /
-zuͦlmester /
-Ancas der Euͤangelist / Astun an
-exx / zoit an / die wandlung Pauli
-darch vil Landtschafften zuverkuͤnd
-das roch gtes und Sprocht dens
-allso / Palus durch wandlet / S
-nin vnd Cilieiam dbestaͤttigend
-die kilchn / vnd gebotte zchaltte die
-gebott det Appostellui unn der Aktein
-in Ist nit annders das genaf
-werde / die gebott der Asstvnd
-der Altern dan die satz len der
-Apposelln / die an die andeen
-leren / So Euangelio geschrid
-standn gehalttin soller werden,/ unnd
-zuͦ rogienug der Cristelichen kilchen
-geordnett sind / woͤllichs wytter in
+Des Sunntags halben Ist nit geredt worden
+das Inn die kilch gebotten hab / Sun
+ders zuͦ guͦtt der gemeind Ist er frywillig
+angenomen worden derglychen der
+Appostell tag / wiewol dieselbigen / nie
+glycher massen / angenomen unnd ge
+waͤsen sind / darumb waͤr hierInn
+ettwas gebuͤtett / vnnd die conscientz bindet
+der Ist ein widercrist / die anndren
+ort alle samen / bringen nichts wider
+vnnser Schluͤsßred / wir reden selbs
+ouch vil Im predigen / das von wortt zuͦ
+wort In der Bybell nitt statt / Es
+Ist aber In der Bybell gegruͤndott /
+Schuͦlmeister /
+Lucas der Euͤangelist / Actuum am
+xv / Zoͤigt an / die wandlung Pauli
+durch vil Landtschafften / zuverkuͤnd
+das rych gottes vnnd Spricht demnach
+allso / Paulus durch wandlet / Sy
+riam vnnd Ciliciam / bestaͤttigend
+die kilchen / vnnd gebotte zehaltten / die
+gebott der Appostelln vnn der Aͤltern
+Nun Ist nit anders das genant
+werde / die gebott der Appostell / vnnd
+der Aͤlternn / dann die satzungen der
+Appostelln / die an die andren
+leren / So Im Euͤangelio geschrib
+standen / gehaltten soͤllen werden / vnnd
+zuͦ regierung der Cristelichen kilchen
+geordnott sind / woͤllichs wytter In

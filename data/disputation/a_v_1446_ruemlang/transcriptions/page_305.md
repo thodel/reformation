@@ -1,36 +1,33 @@
 # Seite 305
 
-Grollstorf vnd sudanz ein gottschafft
-darin aber
-im vorhin vor herren taf ihrem felden gehabt werden .
-unabgeschlagen, hab das die diener
-kaiser, etc., klag, ut emandat etc. In
-bier die sacramenten ußreben, aber deß ist zuͦ allen gschriben.
-und die nachgeltz, wir die erckendtig geessgen
-Da wir vil h. lst bren und ein lib . Daniel
-wir all ein gen teilhafttig und dann wir
-so teilhafttig zum ersten, inen landen ein
-bemeltsch broi Christi Joff und Leutig befelch
-Wir uns soloch warhafftig
-dem sacrament dien der sacramenten
-Vesamer, es bringe min herr doctor zuo Eßig, das
-verstand oder
-Kirbißen vom Korporia heiß ein geſellſchafft das
-vernem ich im nitt , das am uben ort den
-selbigen bedürung hab, den daruß wir nitt
-folgen, das es hie ouch müß haben, denn 2 cor. 13.
-so Paulus spricht: „Der gnad unsers herren Jesu Christi
-und liebi gottes und gemeinßafft deß heyligen geysen
-mit üch allen. Stat ouch, das worten
-koufes und wir genommen für die
-ussreiten, daß geltz gräts, wie er außgalt.
-brachten , derhalben ) es ouch bey 1 Cor . 10. also gewunden
-wirt. Dem was gemessan, statt nitt
-so blue thū , wir sprechen den keltren
-der danckhagung gegen ein ußerlichen deßblutt
-Thun und diewil bis und blut biemanderen stand,
-mag es nitt anderst verstanden werd dann von
-weiber uffteilungen
-Der nachvolgett tret, dem
-von vmb Wustend ein brot und ein lib , drumb des
-wir von an broten und von ein keltz .
+geselschafft und sind ouch ein gesellschafft
+in unserem houpt Jesu Christi wil darumb darneben neb
+unabgeschlagen haben / das die diener der
+kilchen / gmeincklich mitteinandren oder insunder//
+heit die sacramenten ußteilen / aber diß ist zuͦ allen gschriben
+und die nachgenden wort die ercklärends / so er spricht
+Dann wir vil sind / ein brot und ein lib / diewil
+wir all einß brotz teilhafftig sind Dann wir
+sind teilhafftig zum ersten mitteinandren deß
+himelischen brotz Christi Jesu / und hernach bezügen
+wir uns solichs warhafftencklich gmelt in
+dem sacrament durch das sacramentlich brot /
+Althammer / Es bringt nun herr doctor herfür das
+krichisch wort Κοινωνία heiß ein gesellschafft das
+vernein ich im nitt / Das an vilen orten den
+selbigen // verstand oder // bedütung hab / Aber daruß wirt nitt
+volgen / Das es hie ouch müß haben / Denn .2 Cor: 13.
+so Paulus spricht / Die gnad unsers herren Jesu Christi
+und liebi gottes / und gemeinschafft deß helgen geists
+sig mitt üch allen / Stat ouch das wörtli
+Κοι Κοινωνία und wirt genommen für die
+ußteilung deß helgen geists wie es ers ouch Galis
+brucht / derhalben es ouch hie .1. Cor: 10. also genommen
+wirt / Denn was gemeinsami hett mitt
+dem bluͦt Christi / wir sprechen der kelch
+der dancksagung sig ein ußteilung deß bluͦtz
+Christi und diewil lib und bluͦt bieinandren stand
+mag es nitt anderst verstanden werden dann von
+beider ußteilunge / Der nachvolgett text Denn
+wir vil wir vil sind ein brot und ein lib / darumb das
+wir von eim brot und von eim kelch /

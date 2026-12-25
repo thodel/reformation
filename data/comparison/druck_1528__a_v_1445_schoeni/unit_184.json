@@ -1,0 +1,410 @@
+{
+  "unit": 184,
+  "pages": {
+    "druck_1528": [
+      225
+    ],
+    "a_v_1445_schoeni": [
+      367
+    ]
+  },
+  "alignment_score": 0.1623,
+  "coarse": {
+    "paragraphs": {
+      "a": 1,
+      "b": 1
+    },
+    "counts": {
+      "equal": 0,
+      "replace": 1,
+      "delete": 0,
+      "insert": 0
+    },
+    "similarity": 0.0
+  },
+  "sentences": {
+    "units": 10,
+    "matched": 3,
+    "only_a": 5,
+    "only_b": 2,
+    "similarity": 0.4501,
+    "pairs": [
+      {
+        "op": "match",
+        "a": "Schlußred CV\npro mundi uita, verſacht vñ ſchlüſt in jm ſinen lyb/für vns\ngegeben werden zů erlöſung/darum der Euangeliſt dz\nwort/Dabo z würet in dem ſpruch anzücht/dann er ye/lut\ndes erſten ſyn fleyſch lyblich geeſſen/verheyßt.",
+        "b": "verfacht vnnd Schluͤst In Im Sinen ,\nlib fuͤr vnns gegaͤben werden zu erloͤsung / darumb der Euangelist das wort\nDabo Zwuͤrend In dem Spruch anzuͤcht\ndann Er ye Lutt des ersten Sin\nfleisch Liblich Zuͦaͤssen verheist /",
+        "similarity": 0.4048
+      },
+      {
+        "op": "match",
+        "a": "Zum an=\ndern/bekent er die almechtigkeit/darumb aber nit vol=\nge/Gott vermag das/darumb iſt es/geſtand ich jm nit\nab/dann der Prophet ſagt/alle ding die er hatt wellenn\n (vnd ſtat nit mögen) hatt er than im himel vnd vff er=\nden/diewyl vñ aber ſin wort håll lut/vnd (ob gott wil)\nallweg der Chriſtlich verſtand alſo gewäſen/wirt er nie\nmand von den vßtrucken wortē/anderſt zůuerſtan in=\nleiten.",
+        "b": "Zum\nAnndern / bekennt Er die Allmechtig\nkeit / darumb Er aber nit volge gott\nvermag dz darumb Ist es . gestand Ich\nIm nit ab /",
+        "similarity": 0.3265
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "dann der [...] Prophet sagt\nalle die ding die er hatt wellen\nvnnd stat nit mugen / hatt Er gthan\nIn himel vnnd uff Erden /",
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "diewil\nvnnd aber Sin wort hel Lutt / vnnd\nob gottwil allweg der Cristenlich ver// stand also gewaͤsen / wuͤrd Er niemand\nvon den usstruckten worten anderst zu\nverstan Inleiten /",
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "Er hat ouch verheiſſen/vñ das er verheyſſen hat/ hat er im nachtmal erſtattet/darmit vñ ein gſchrifft die\nandre vßlege.",
+        "b": "Er hatt ouch verheissen\nvnnd das Er verheissen hatt / hatt Er Im\nnachtmal erstattet / Darmit vnnd Ein\ngschrifft die anndre usßlege /",
+        "similarity": 0.619
+      },
+      {
+        "op": "only_a",
+        "a": "Zwingli\n[D]Iſer ſpruch Johannis am vj. cap. Das brot/zc. ſoll dheins wegs geteylt werdē/es hat ouch der\npfarrer in ſynem teylen der worten diß wörtly\n(welches) vßgelaſſen/das doch den gantzen ver\nſtand bringt/die wort lutend alſo.",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_a",
+        "a": "Das brot das ich üch\ngebē wird iſt min fleiſch/welches fleiſch ich hingebē wird/ vmb das läben der welt.",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_a",
+        "a": "Hie ſicht man/das in dē andern\npuncten/åben von dem fleyſch geredt wirt/von dē ouch\nin dem erſten geredt iſt.",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_a",
+        "a": "So nun der nachgēd punct ouch\nvom pfarrer erkent wirt/das er lute von dē fleiſch Chri\nſti in tod hingeben/vñ diß wörtli (welches fleyſch) dar=\nzwüſchen ſtande/anzeygt das fleych/dz im vordern teyl\nſtatt/ſo volgt das/wie der ander punct von dē getödtē\nlichnam Chriſti lutet/dz ouch der erſt den verſtand hab/",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_a",
+        "a": "das die ſpyß/die er vns gebē werde/ſye ſin fleyſch getödt\nSo",
+        "b": null,
+        "similarity": 0.0
+      }
+    ]
+  },
+  "fine": {
+    "similarity": 0.3395,
+    "words": {
+      "a": 290,
+      "b": 140
+    },
+    "segments": [
+      {
+        "op": "replace",
+        "a": "Schlußred CV pro mundi uita verſacht vñ ſchlüſt",
+        "b": "verfacht vnnd Schlu st"
+      },
+      {
+        "op": "equal",
+        "a": "in jm ſinen",
+        "b": "In Im Sinen"
+      },
+      {
+        "op": "replace",
+        "a": "lyb für vns gegeben",
+        "b": "lib fu r vnns gega ben"
+      },
+      {
+        "op": "equal",
+        "a": "werden zů",
+        "b": "werden zu"
+      },
+      {
+        "op": "replace",
+        "a": "erlöſung darum",
+        "b": "erlo sung darumb"
+      },
+      {
+        "op": "equal",
+        "a": "der Euangeliſt",
+        "b": "der Euangelist"
+      },
+      {
+        "op": "replace",
+        "a": "dz",
+        "b": "das"
+      },
+      {
+        "op": "equal",
+        "a": "wort Dabo",
+        "b": "wort Dabo"
+      },
+      {
+        "op": "replace",
+        "a": "z würet",
+        "b": "Zwu rend"
+      },
+      {
+        "op": "equal",
+        "a": "in dem ſpruch",
+        "b": "In dem Spruch"
+      },
+      {
+        "op": "replace",
+        "a": "anzücht",
+        "b": "anzu cht"
+      },
+      {
+        "op": "equal",
+        "a": "dann er ye",
+        "b": "dann Er ye"
+      },
+      {
+        "op": "replace",
+        "a": "lut",
+        "b": "Lutt"
+      },
+      {
+        "op": "equal",
+        "a": "des erſten",
+        "b": "des ersten"
+      },
+      {
+        "op": "replace",
+        "a": "ſyn fleyſch lyblich geeſſen verheyßt",
+        "b": "Sin fleisch Liblich Zu a ssen verheist"
+      },
+      {
+        "op": "equal",
+        "a": "Zum",
+        "b": "Zum"
+      },
+      {
+        "op": "replace",
+        "a": "an dern bekent",
+        "b": "Anndern bekennt"
+      },
+      {
+        "op": "equal",
+        "a": "er die",
+        "b": "Er die"
+      },
+      {
+        "op": "replace",
+        "a": "almechtigkeit",
+        "b": "Allmechtig keit"
+      },
+      {
+        "op": "equal",
+        "a": "darumb",
+        "b": "darumb"
+      },
+      {
+        "op": "insert",
+        "a": "",
+        "b": "Er"
+      },
+      {
+        "op": "equal",
+        "a": "aber nit",
+        "b": "aber nit"
+      },
+      {
+        "op": "replace",
+        "a": "vol ge",
+        "b": "volge"
+      },
+      {
+        "op": "equal",
+        "a": "Gott vermag",
+        "b": "gott vermag"
+      },
+      {
+        "op": "replace",
+        "a": "das",
+        "b": "dz"
+      },
+      {
+        "op": "equal",
+        "a": "darumb iſt es geſtand ich jm nit ab dann der Prophet ſagt alle",
+        "b": "darumb Ist es gestand Ich Im nit ab dann der Prophet sagt alle"
+      },
+      {
+        "op": "insert",
+        "a": "",
+        "b": "die"
+      },
+      {
+        "op": "equal",
+        "a": "ding die er hatt",
+        "b": "ding die er hatt"
+      },
+      {
+        "op": "replace",
+        "a": "wellenn vnd",
+        "b": "wellen vnnd"
+      },
+      {
+        "op": "equal",
+        "a": "ſtat nit",
+        "b": "stat nit"
+      },
+      {
+        "op": "replace",
+        "a": "mögen",
+        "b": "mugen"
+      },
+      {
+        "op": "equal",
+        "a": "hatt er",
+        "b": "hatt Er"
+      },
+      {
+        "op": "replace",
+        "a": "than im",
+        "b": "gthan In"
+      },
+      {
+        "op": "equal",
+        "a": "himel",
+        "b": "himel"
+      },
+      {
+        "op": "replace",
+        "a": "vnd",
+        "b": "vnnd"
+      },
+      {
+        "op": "equal",
+        "a": "vff",
+        "b": "uff"
+      },
+      {
+        "op": "replace",
+        "a": "er den diewyl vñ",
+        "b": "Erden diewil vnnd"
+      },
+      {
+        "op": "equal",
+        "a": "aber ſin wort",
+        "b": "aber Sin wort"
+      },
+      {
+        "op": "replace",
+        "a": "håll lut vnd",
+        "b": "hel Lutt vnnd"
+      },
+      {
+        "op": "equal",
+        "a": "ob",
+        "b": "ob"
+      },
+      {
+        "op": "replace",
+        "a": "gott wil",
+        "b": "gottwil"
+      },
+      {
+        "op": "equal",
+        "a": "allweg der",
+        "b": "allweg der"
+      },
+      {
+        "op": "replace",
+        "a": "Chriſtlich verſtand",
+        "b": "Cristenlich ver stand"
+      },
+      {
+        "op": "equal",
+        "a": "alſo",
+        "b": "also"
+      },
+      {
+        "op": "replace",
+        "a": "gewäſen wirt",
+        "b": "gewa sen wu rd"
+      },
+      {
+        "op": "equal",
+        "a": "er",
+        "b": "Er"
+      },
+      {
+        "op": "replace",
+        "a": "nie mand",
+        "b": "niemand"
+      },
+      {
+        "op": "equal",
+        "a": "von den",
+        "b": "von den"
+      },
+      {
+        "op": "replace",
+        "a": "vßtrucken",
+        "b": "usstruckten"
+      },
+      {
+        "op": "equal",
+        "a": "wortē anderſt",
+        "b": "worten anderst"
+      },
+      {
+        "op": "replace",
+        "a": "zůuerſtan in leiten",
+        "b": "zu verstan Inleiten"
+      },
+      {
+        "op": "equal",
+        "a": "Er",
+        "b": "Er"
+      },
+      {
+        "op": "replace",
+        "a": "hat",
+        "b": "hatt"
+      },
+      {
+        "op": "equal",
+        "a": "ouch verheiſſen",
+        "b": "ouch verheissen"
+      },
+      {
+        "op": "replace",
+        "a": "vñ",
+        "b": "vnnd"
+      },
+      {
+        "op": "equal",
+        "a": "das er",
+        "b": "das Er"
+      },
+      {
+        "op": "replace",
+        "a": "verheyſſen hat hat",
+        "b": "verheissen hatt hatt"
+      },
+      {
+        "op": "equal",
+        "a": "er im nachtmal erſtattet darmit",
+        "b": "Er Im nachtmal erstattet Darmit"
+      },
+      {
+        "op": "replace",
+        "a": "vñ",
+        "b": "vnnd"
+      },
+      {
+        "op": "equal",
+        "a": "ein gſchrifft die",
+        "b": "Ein gschrifft die"
+      },
+      {
+        "op": "replace",
+        "a": "andre vßlege Zwingli D Iſer ſpruch Johannis am vj cap Das brot zc ſoll dheins wegs geteylt werdē es hat ouch der pfarrer in ſynem teylen der worten diß wörtly welches vßgelaſſen das doch den gantzen ver ſtand bringt die wort lutend alſo Das brot das ich üch gebē wird iſt min fleiſch welches fleiſch ich hingebē wird vmb das läben der welt Hie ſicht man das in dē andern puncten åben von dem fleyſch geredt wirt von dē ouch in dem erſten geredt iſt So nun der nachgēd punct ouch vom pfarrer erkent wirt das er lute von dē fleiſch Chri ſti in tod hingeben vñ diß wörtli welches fleyſch dar zwüſchen ſtande anzeygt das fleych dz im vordern teyl ſtatt ſo volgt das wie der ander punct von dē getödtē lichnam Chriſti lutet dz ouch der erſt den verſtand hab das die ſpyß die er vns gebē werde ſye ſin fleyſch getödt So",
+        "b": "anndre usßlege"
+      }
+    ],
+    "ops": 31,
+    "truncated": false
+  }
+}

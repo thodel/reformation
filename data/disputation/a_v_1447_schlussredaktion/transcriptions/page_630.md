@@ -1,36 +1,30 @@
 # Seite 630
 
-D
-30
-t dabe
-Du Sachlt Schlisfred¬
-ir gnadigen gworen hilen mich darzi wouordret
-Ist eo uch nitt zu wuͤssen gethan, das wuͤssen
-mine herren wol
-idius murer,
-26
-i gad vnsire hevee Jisu Christi, sse mit runs
-allen, amen, Diewil ein gancze christanliche ge¬/
-moind, Je vnd Jr gehalten get, das furbieisder hoch:
-gelibten Jnuckfroͤwen Dari, vnd der lieben vßer¬
-welten heiligen, vorwundret vns nitt ein wanig,
-das min hevren Predicanten, mett den Jren, Ein
-soͤmliche Schlusfred, haben laͤssen vffgen, So doch
-Christut, vnser aller bester Schulmeister, vns mil
-zu vorstan heat gaͤben, das vl laren werden gebrucht,
-d nitt Jedirnm zu nuͤssen Jst, lli vm gett ezen/
-ade di nrtschau strmlich sitachrii: zu tit
-lch ler oder pflanczig, der da nitt kumpt von
-gie minem hnn aschen aitrr, dier ndt vegron /
-tot, So nin dise ler oder momnug die dachscten
-Damerstn otirm vrtisendt n ach amit ist
-den duchde Digenu staer astre
-nndn h bing a d st deumd ange
-2emin wrden, die Erder hetlgelelten gelarerin
-arsti / vnd dicluben huligen, darungens ellich
-linhzullein gerten einl. Drs aler dir Conclu /
-sinn dee sten Jnhatit Cristus e fuͤr vne g/
-storben, das geouben wir il, S ali nitter fuͤrge/
-wondt wirdt fi gel ein onniger mittlir vnd
-das da//
-26
+Die Saͤchßte Schlußred /
+Mine gnaͤdigen herren / haben mich darzuͦ eruordrot /
+Ist es vͤch nitt Zuͦ wuͤssen gethan / das wuͤssen
+mine herren wol /
+Egidius murer /
+Die gnad vnsers herren Jesu Christi / sye mitt vnns
+allen / amen / Diewil ein gancze christanliche ge//
+meind / Je vnd Je gehalten hat / das fuͤrbitt der hoch//
+gelobten Junckfrowen Marie / vnd der lieben vßer//
+welten heiligen / verwundrot vns nitt ein wenig /
+das min herren Predicanten / mitt den Iren / Ein
+soͤmliche Schlußred / haben lassen vßgan / So doch
+Christus / vnser aller bester Schuͦlmeister / vns wol
+Zuͦ verstan hat gaͤben / das vil leren werden gebrucht /
+da nitt Jederman Zuͦ wuͤssen Ist / ob Si von gott syen /
+oder den mentschen / Namlich Mathei: xv°. Ein Jet//
+liche ler oder pflanczung / die da nitt kumpt von
+gott minem himelschen vatter / die wirdt vsgeruͤ//
+tot / So nun dise ler oder meinung der Sechßten
+Conclusion / etwan vor tusend Jaren / ouch erweckt Ist
+worden / durch den Vigilantium / Ist aber vßgeruͤ//
+tot worden / dise lange Zitt / vnd Ist widerumb ange//
+nommen worden / die Er der hochgelobten gebaͤrerin
+Christi / vnd der lieben heiligen / darumb vns billich
+allen daby Zuͦbliben geraten sin sol / Das aber die Conclu//
+sion des ersten Innhaltet / Christus sye fuͤr vns ge//
+storben / das glouben wir all / So aber witter fuͤrge//
+wendt wirdt / Also das da sol ein einiger mittler vnd

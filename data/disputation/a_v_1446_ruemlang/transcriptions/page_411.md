@@ -1,39 +1,35 @@
 # Seite 411
 
-Wir . Saben mir ouch noch nitt bebrarten , das
-Weltz.
-ettwas anderst mochten hab ich
-Und ist erpurt, wie Heinr Anger, der
-Melchisperg , wann und brot geopfer haben .
-dann er par gschriben, er habe wun und dien
-fryherbacht darab, das er ist ain priester gesin,
-gott deß höchsten. Diß wird er ertzgst
-ain priester, uss hertzog Friderich, der
-wann, do er daselbig inn hett, so der uff
-herz Meisters wol ussen gelasen , witer sit ,
-und mal der ordnung vergriffen, anders
-mit ist und erfunden mag werden, denn des
-hatt
-er geopfort beede , wie und bron vermüsser
-folgen , sitten alobris nachsren wuchen .
-priester, ampt von Iwöber, so
-muss er ye ouch ettwas han, wie Paulus
-brieffschreibt das er opfre , mag anderist nit
-harfuerbrann, was mit dermassen geschrifft,
-damitt der letzer und des das baden
-wirt, vanglicher mögen werden.
-Herberg, damitt wir uss der span kommen und
-redenā, so stand wir, Christus, Säg ein priester,
-mag, den lieben g meystrang, bekain
-der greg parlyß herbi 7. Iunii, erstem
-kainen weltischenn, min, künden den gerichten,
-gsto ist, demnach der küng der gerechtickter,
-als unser geweibet.
-S.
-andern, ist wolgetrock, ain künig diß
-dies also auch Christus.
-zum dienst , welches jedoch ist
-278. 2.
-ipse et propter
-kirchstab
-S.
+Buͦchstab /
+Ir haben mir ouch / noch nitt bibracht das
+Melch. ettwas anderst geopfert hab hab /
+Gilg Murer /
+In disem text wirt heiter anzeigt das
+Melchisedeck win vnd brot geopfert habe
+dann es stat gschriben / er habe win vnd brot
+fürherbracht darumb / das er ist ein priester gsin
+gott deß höchsten / diß wördli er ist gsin
+ein priester deß höchsten statt nitt vergeben da
+wenn so er dasselbig nitt hett söllen opfern
+hett Moises wol vssen gelasen / witer sit //
+vnd mal die ordnung Melchisedeck anders
+nüt ist vnd erfunden mag werden denn das
+er geopfert hab hatt / win vnd brot so muͦß ie
+volgen / Sittemal Christus nach siner ordnung
+ein priester gnempt wirt in ewikeit so
+muͦß er ie ouch ettwas han wie paulus
+schribt das er opfre / mag anderst nit
+herfürbracht werden mitt biblischer gschrifft
+damitt die figur vnd das das bedüt
+wirt / verglicht möge werden
+Bertoldus /
+Damitt wir vß dem span kommend vnd
+iederman verstand wie Christus sig ein priester
+nach der ordnung Melchisedech / erklärt
+der heilig paulus in Heb. 7. Zum ersten /
+heißt Melchisedech ein küng der gerechtikeit
+also ist Christus ein küng der gerechtikeit ja er
+ist selbs vnser gerechtikeit. 1 Cor. 1. Zum
+andern / ist Melchisedeck / ein küng deß
+fridens also ouch Christus. Eph. 2.
+Zum dritten Melchisedech ist gsin ein priester

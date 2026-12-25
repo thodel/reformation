@@ -1,34 +1,32 @@
 # Seite 615
 
-Düchstab
-don kuͤtze wegn / bilib Ich darby wie
-es dargethan has / Sag wyler die
-Appostell / haben uff den ertrich fur
-die wöntschen gebetten Ettlich fun durch
-den wille gottes gesid / nd ettlich
-laͤbe dig geracht ich beger schrifft
-as si /Mlichs J lziell nitt mer
-nenog / der wolre sollicher ge //
-wallt genon en sye / So doch dir
-grophet
-da eid spricht / is psallt
-ott wie sind dine Pruͤnd / vast ge //
-eirot werden vnd vast Jst gestebt warh
-Jr Herrlikeyt / Wo wäre bn der A/
-postell herlikert gesteikt / So si In
-ewigen leben / mirdet vennoͤchttt / dan
-erde
-erchtaldns
-ie Appostill / diewyl si uff disen
-tt/ habe geubt / den beelch Cristi
-haben si gebettott, geprediget / gesi
-genacht / gelouͦbt ui dlieb gehapt / Nach//
+Buͦchstab
+Von kutze wegen / belib Ich darby wie
+Ich es dargethan hab / Sag wyter die
+Appostell / haben uff dem ertrich fur
+die moͤntschen gebetten / Ettlich fn durch
+den willen gottes gesund / vnd ettlich
+laͤbendig gemacht / Ich beger schrifft
+das si semlichs Im himell nitt mer
+vermogen / Oder wo Inen sollicher ge //
+wallt genomen sye / So doch der
+Prophet dauid spricht / 138 Psalmo
+Gott wie sind dine fruͤnd / vast ge //
+erot worden / vnnd vast Ist gesterkt worden
+Ir herrlikeyt / Wo waͤre nun der Ap //
+postell herlikeyt gesterkt / So si Im
+ewigen leben / minder vermoͤchten / dann
+uff erden /
+Berchtolldus /
+Die Appostell / Diewyl si uff disen
+zytt / haben geuͤbt / den beuelch Cristi
+haben si gebettott / geprediget / gesund
+gemacht / geloubt vnnd lieb gehapt / Nach //
 dem si aber usß disen zytt von gott
-benufft sind / hatt Jnergett ein bessens
-geben / das si der ewicehroud niessen
-darnn vollgett nilsso nan arguibren
-vil / von den ast vnd thatte der
-laͤberditen / uff die/ abgesto abnen / ni
-So er
-fürt / de sprich
-dem öch Po salmen dewart/
+beruͦfft sind / hatt Inen gott ein bessers
+geben / das si der ewigen froͤud niessen
+darum vollgott nit / So man arguieren
+wil / von dem ampt vnnd thatten der
+laͤbendigen / uff die abgestorbnen / Zum
+2 So er Infuͤrt / den Spruch
+usß dem Buͦch Psalmen bewaͤrt

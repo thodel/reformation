@@ -1,41 +1,33 @@
 # Seite 258
 
-tt
-de
-Ichulmeister Buͤchstab /
-Her tarhin buzer / Hatt
-zuͤgeben,/ dan Satag / vndd zwoͤlffr
-bettentag uffgesetzt si worde / von
-der kilchn,/ Fröwt mich / wan alles
-das / So die Ckilch halttet / unmtt
-gestraps wider das gotts wartt
-fichttet / ist nit zuvewerffen / dr
-ant
-Sals / zu den hy
-lippern / s zter allso schribt /
-o ir ettwas an Ars eessinh
-dars wuͤrdt auch uͤch gott offen /
-hodten vorstan
-Ich allso, So die
-pristenlich kolch / gott dem allnacher
-tige ettws zu Erere lob
-setzet vn odiiott / das sollichs
-krafft diser woat
-ouch usß dem/
-g0/
-stenlich besten moge / /das ey i
-Non
-spistell
-oeppitelle derselbig
-hen/ auch allso schubt / wueben
-bre der wag werhafft
-was schehafftig Jst / was ge//
-locht ist / was hwilig odeer
-lein ist, was billich Ist/ was
-enrs guͦtten uidens / ist/ etwan
-ein tigend e In krafft diser
-weyen sprch Parli / be//
-tah alle groͤtten / Cristamliche
-aidungen / Alls uffsatzug der Ja //
-stag jyrtagen / gesan / euch loblich
-Critzzaͤnin wöllichen geschechen
+Schuͦlmeister Buͦchstab /
+Alls Herr Martin buͤzer / Hatt
+zuͦgeben / den Sunntag / vnnd zwoͤlff//
+bottentag / uffgesetzt sin worden / von
+der kilchen / froͤwt mich / wann alles
+das / So die kilch halttet / und nitt
+gestrapss wider das gotts wortt
+fichttet / ist nit zuͦuerwerffen / dann
+Sant Paulus / zuͦ den phi//
+lippern / Am 3ten allso schribt /
+So ir ettwas anders ersinnet
+Das wuͤrdt ouch uch gott offen//
+baren verstan Ich allso So die
+Cristanlich kilch / gott dem allmaͤcht//
+tigen ettwas zuͦ Ere und zuͦ lob
+setzet und ordnott / das sollichs
+In krafft diser wortten / Cri//
+stanlich bestan moge / ouch usß dem das er Im
+4ten Cappittell derselbigen siner Ep//
+pistell ouch allso schribt / Lieben
+bruder was warhafft ist /
+was schamhafftig ist / was ge//
+recht ist / was heilig oder
+rein ist / was billich ist / was
+eins guͦtten lumdens / ist / etwann
+ein tugend etc In krafft diser
+zweyen Spruͤchen pauli / be//
+stand alle guͦtten / Cristanlichen
+ordnungen / Alls uffsatzung der fa//
+stagen fyrtagen / gesang / ouch loblich
+Cruͤtzgaͤng In woͤllichen geschechen

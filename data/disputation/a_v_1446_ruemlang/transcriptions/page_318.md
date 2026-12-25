@@ -1,39 +1,36 @@
 # Seite 318
 
-Petter von St. Gallen, nach dessen unsers Anfangs, ...
-12.
-Zuschen.
-weliches
-mich schloßend, das uns lieber vetter, desz nachtvolen
-Demütiglich, auch wo er ... und haben geschrieben,
-was er den ers thon sye, wortendel und erperg
-dergleichen sin Blut empfangend, verursacht uns
-erst von dem zu reden, der ... Exordium 12. welche
-unsern pfründen Paulus erkent. 1. or 5. so er egenan
-dargegen steben, mit soͤlichem von im, unser ußstandt, der
-Christus ist aufgefahren, wie sy haben wesentlich und
-leiplich der Oesterrich gessen und soͤlchas geaydt werd.
-zuͦ euren ewigem gloggnuß sum. Der Welser gotts
-jungen in ecripso erzeigt, mitt vorbewärung deß
-jährlichen erben angelechnet, sollen wir schriften, das
-lann thun, müssn hir der wirtz nemend und
-essend, das ist ein leben, darbi uns nundarum glicht
-gestalt der arbeitung, deß herstenn pharaons und
-bewarnung von der ewigen, das uff das sich der statt
-utt dem lieben , das ist an der warheit und
-widerumb , ihre warheit – ꝫcꝭ . dafzig ich , worumb
-Herr Benedict laße allweg mitt louffen söbel vom
-nach lüt, der wort deß herrn nacht ads und latt.
-aber er noch nitt söliche erckär, das si imm mögend
-denn darumb musend wir in söliche last
-fürgen alsz verliche waren aber uff der spruch
-1. cor. h. und uß d. Ered. 12 capittel gebrug
-sylich antwürren, das deß nützit lantvatter
-es nitt duren, upp das garnördich brot.
-erlittet
-Paulus hat das Volk wollen unterweisen
-und der glouben, allweg Christi, des wir oder
-hab, etc. Cuius fier vobis greffert, inest sol
-und nicht allein zu der Zeit der Sacramentempfang
-empfangen, solches Volk will er das
-allen ꝫcꝭ , sich und von an abgeſünden
+Pfarer von S. gallen Nach Abscheid unsers anfangs nach der
+vierden schlußred / das uns lut der worten deß nachtmals
+Christi einmütencklich durch die euangelisten und paulum beschriben
+wie er den lib chri Christi / wesendlich und liplich
+der glichen sin bluͦt empfachind ursachet / uns zuͦ
+erst von dem lib zuͦ reden Die figur Exod: 12 weliche
+unsers verstands paulus ercklärt / .1 Cor: 5 so er Christum
+dargegen stellet / mitt sölichen worten unser osterlamb / der
+Christus / ist uffgeopfert / wie si haben wesentlich und
+liplich das osterlamb gnossen und sölichs geheisen worden
+zuͦ einer ewigen gedechtnüß tuͦn / der woltat gottes
+inen in egipto erzeigt / mitt vorbewarung deß
+zitlichen tods / dergelichen söllend wir Christen / das
+lamm christum niesen / lut der worten nemmend und
+essend das ist min lib etc. / darbi uns ermanen / glicher
+gestalt / der erlösung / deß helschen pharaonis und
+bewarung vor dem ewigen tod uff das sich der schatt
+mitt dem liecht / das ist mitt der warheit und
+pra Lb. /
+widerumb / die warheit mitt der figur sich vereinbare
+Huschin Herr Benedict laßt allweg mitt louffen sölche wort
+nach lut der worten deß herren nachtmals und hatt
+aber er noch nitt sölche ercklärt das si imm mögind
+dienen Darumb müsend wir im sölchs lasen
+fürgen alß vergebliche wort Aber uff den spruch
+1 Cor: 5. und uß dem Exod: 12 capittel gib ich
+ein sölich antwurt / Das diß nützit bewert Dan
+es nitt dütet uff das sacramentlich brot / Diewil
+paulus hie / hatt weliches das volck wellen underwisen / welichs die
+in dem glouben / allweg Christum das war oster //
+lamb / am crütz für uns geopffert niesen sol
+und nitt allein zuͦ der zit der sacramenten
+empfachung / Soliches volck wil er das es
+allweg rein einig / sig und von im abgesündert

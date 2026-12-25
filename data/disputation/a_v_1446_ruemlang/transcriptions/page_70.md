@@ -1,68 +1,36 @@
 # Seite 70
 
-S.
-Der kilchen nitt der all gemeinen christenlichen
-kilchen , dann die uff disem zit nitt zu send
-kompft, ouch nitt der kilchen so bapst und
-beschoff zuͦ kummen, dann das nitt gros kopf
-beschehen müße oder offen funden ze verbunden
-auch nitt (dannen laß ouch bestoff allen), der
-einige person ist, sunder der kilchen
-so ist beguͦgend und hinnein schin, won
-und volgung desselben in welicher brieff
-Ander wort und sundert, also hatt der
-romische kilch so ist do pfaller der glouwig
-deselb am bauch, der vacht zuͦ volkommen.
-er und anwüsten in summa were, begegen
-herren hatt er kilch von Bern von Appenzell
-und wo man gern bekent, wyr söllind auß
-darbi eürsamen, warumb der bann von Christo
-buͦch, so es gerstüchim
-reg
-auch umb ander zweyter gewerben wellen, wie er dann
-gefärben muͤß, auß eynem gsin bescher
-so der allt umb die offnen bünder
-und ergernuß wiben. NüWlich aber ouch
-das alle so mitt dem ban bescher unngantz
-soll suchen spilar, fuͤrer, verhörigerster etc.
-offner unnsern sünden seyen, bsend und
-meister Stutz diser gelerter oder goͤtlicher
-und gott.
-S.
-Sunder wolden beilhen.
-buchend sich
-gelanett, sige umb geltschuld och ir freihait
-und gwatt yesteren.
-kertz ist der evangelium
-gottlich, so er werlich, yeder dann hat
-der pfarr tag minen gsagt, wirt die einig
-schlußend.
-So wartend die pfärrn der pfarrn den
-artickel von gwalt ir responeren, oder es
-domino Myconio, antistiti
-des
-habe
-wesen
-kirchen
-1 lb .
-des
-latus
-fall
-et
-an
-ehe
-kalb
-die
-doch
-das
-ren
-war
-hab.
-nach
-b .
-kirchen
-den
-hoß
-reden .
-das
-etc .
+Der kilchen nitt der all gemeinen Christenlichen
+kilchen / dann die uff disem zit nitt zuͦsamen
+kompt ouch nitt der kilchen so bapst und
+bischoff zemen kamen / dann das mitt grosem kosten
+beschechen müst den offnen sünder ze verbannen
+ouch nitt dem prelaten oder bischoff allein / dann er
+ein einige person ist / sunder der kilchen /
+so Christum bezügend in hörung sines worts
+und volgung desselben in welicher der offen
+sünder wonett und sündett / also hatt die
+Römisch kilch / das ist die versamlung der glöubigen
+daselbs ein bevelch den bapst zuͦ verbannen / so
+er ein unverschemter sünder were / derglichen
+bevelch hatt ein kilch von Bern / von Appentzell /
+und wo man Christum bekennen / wir söllend ouch
+darbi ermessen warumb der bann von Christo
+bevolhen sig nitt geltschulden in zuͦ ziechen /
+oder umb ander zitlicher hendeln willen / wie er dann
+in gefarlichen mißbruch ist gsin bißhar
+sonder allein umb der offnen sünden
+und ergernüß willen / nü lit es am tag
+das alle so mitt dem bann bißhar umgangen
+all sufer spiler / huͦrer / bluͦtvergieser in
+offnen unverschemten sünden sitzen lasend und
+zuͦ einer schmach disers edlen götlichen banns
+von gott umb der sünderen willen bevolhen
+verbannett sig bruchend si umb geltschuld oder ir friheit
+und gwalt ze schirmen / das ist der bevelch
+gottes geben einer ietlichen kilchen und pfarr darumb hatt
+der pfarer noch nüt bracht wider die erst
+schlußred . /
+Do wartend die presidenten den pfarrern den
+artickel vom gwalt ze reservieren dann es
+den nochgenden artickel antreff. //

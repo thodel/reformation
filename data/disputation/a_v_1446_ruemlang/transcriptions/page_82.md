@@ -1,57 +1,35 @@
 # Seite 82
 
-S.
-zu trât in unsern waren
-ist von nöten das do ein richter funden worden
-der den zuckenden wolff durch seinen gewalt
-hinweg trieb und abgebunden von der heid
-deß herrn und anzoͤuge, wellicher ein herr och
-ze kinden waffendig, biß der ist schon die
-echlichen kirchen, och der statt 18 gestrichen
-welicher der kirch nitt hört, der sol der sein
-alsß ein heus und ein offner sunder etc.
-Taper, frater L. Ochs, der jung, das hatt d.
-michel, inhalt und meinung sins für
-länder ersämt Gott und in allen demm
-men der kirchen zweyfelig genommen und
-uß weltlicher ursach anzeige
-warumb die usserlich genemme unß alweg in
-zwifelich aneckhlich glaubens sprach, sol
-dann ye ein richter sin muß, uff das nun
-zum handel fürderlich geschriben auff den
-wellen wir doch erst der gellig, erlisplich
-Els der
-ein
-sopt. etc.
-ein jeder mit
-und erkären, w eich also, das der selbig ist
-S.
-die verhandlung im geist der gläubigen
-als gliben omnes haben , weliche und
-hopt Christo unsern herren, liebredig, geaͤt.
-und allem rechten wirt, darumb denn
-Paulus Spira, der gristlich amptschwiter
-von Niemant gerichtet, er rächt aber
-aber ding, desshalb, so wil der gestrafft
-den
-gewisend, uff dem hauß gottes ist. Mag
-S.
-kung sänglicher ußbring. Luter, irrn
-sumpten fürgenomen worden, dann der
-selbige. Semal der geist gottes wider liegen
-selbs nitt sin mag.
-id
-auch
-k
-1525 .
-E f g
-heute
-und
-ihm
-deren
-der
-Den
-er
-die alte
-S.
-und
+zuͦ trit in vnsern waren vnbefleckten glouben glouben
+ist von nöten das do ein richter funden werd
+der den zuckenden wolff durch sinen gwalt in
+hin weg trib vnd absündere von der herd
+deß herrn / vnd anzöuge / welicher ein hirt oder
+zuckender wolff sig / diß a ist aber die
+chilchen kirchen alß da matt 18 geschriben stat
+welicher die kirch nitt hört der sol dir sin
+alß ein heid vnd ein offner sünder etc. /
+Capito Fromen l. Christen / Der leng nach hatt D C T
+provincial inhalt vnd meinung sins für
+nämen anzöugett / vnd in dem den na //
+men der kirchen zwispeltig genomen / vnd
+vß weltlicher muͦtmasung vrsach anzöigt
+warumb die vsserlich gemein versamlung in
+zwispeltigen articklen deß gloubens sprechen sol
+dann ie ein richter sin müß / vff das nun
+zum handel am fürderlichesten griffen werd
+wellen wir das erst die helig cristenlich
+kilchen der einig hopt Christus ist har fürnämen
+vnd erklären / nemlich also das die selbig ist
+die versamlung im geist aller glöubigen
+alß glider eines libs weliche von irem
+hopt Christo vnserm herrn / lebendig gemacht
+vnd allein regiert wirt / darumb denn
+Paulus spricht der geistlich mentsch wirt
+von niemant gerichtett er richtett aber
+alle ding / deßhalb diewil die geschrifft
+gewüßlich von dem geist gottes ist / mag
+kein füglicher vsserlich mittel irrung
+hin zelegen fürgenomen werden / dann die
+selbig / sittmal der geist gottes wider sich
+selbs nitt sin mag

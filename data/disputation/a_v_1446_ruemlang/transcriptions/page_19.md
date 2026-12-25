@@ -1,30 +1,30 @@
 # Seite 19
 
-wäre es Hüptchen erlacht
-Züsschen, biewe zu angeschwenden alß er einigen
-und der erligen brieff zu hanen dass Saat
-für das Herren günligest loster das ein
-kist, mög uffgertigt wöhn, herrumb mitt kün
-begrt des zeverawenen, er stax yeder
-ersten zu sein leben damahr anzufricht, wie erst
-am jungstn tag verüwett ze veranntwung
-und großer usperger zu ha uff das vrd
-gottes dan der menszz da wo wir
-d mässen gemällen, wegen mitt ergt tho,
-ist anderden, viel gottes und ein andern
-viel der märschen Bieds geärt uns
-Herrn uffsetz jhrer das wir sind zu
-der kilcher, die von gott erwallt, und mitt
-schleczen uff die vönnissen kilchen, wie wir
-durch jll praepkher und strafft fink, das
-die statt gottes zuisals, ein helge statt
-genempt wirt von wegen der zuwort
-und widerumb geistlichen ein sodana und
-Egeptis, die sind in mitt abtrüning gewesen
-von Irnüsselm der tag statt gottes (die sig mitt
-habend geben in die abgotterin, och mitt
-ungereczielt befleckt, also auch in Söllend
-nitt geydt werden als abrüningen von
-Cristenlischer gemeinde die do In dem glaubt
-Ihme sich beflisend zu verharre
-und umb Trius wollen ein beytragen gegen
+Do ward es Husschin erloupt
+Husschin / hie vor si antzogen worden alß abtrünnig
+von der heligen Cristen gemein hand deß si antz
+für das aller grülichest laster das einem
+krist mög vffgelegt werden / hierumb mitt kurtz
+beger das zeverantwurten / Es stat yedem
+cristen zuͦ sin leben dermassen anzerichten / wie ers
+am jüngsten tag vertruwett zeverantwurten /
+vnd grösser vffsetzen zuͦ han vff das vrteil
+gottes dann der menschen dann wo wir
+den menschen geuallen / werden nitt knecht Christi /
+Nun ist ander das vrteil gottes vnd ein ander
+vrteil der menschen / hierumb gebürt vns
+all ein vffsetz zehan das wir siend in
+der kilchen / die von gott erwellt / vnd nitt
+schlechtz vff die römisch kilchen / wie wir
+durch all propheten vnd schrifft finden / das
+die statt gottes Jerusalem / ein helge statt
+genempt wirt von wegen der inwoner
+vnd widerumb geistlich ein Sodoma vnd
+Egiptus / Die sind nun nitt abtrünnig gewesen
+von Jerusalem der helgen statt gottes die sich nitt
+habend geben in die abgotterien / och mitt
+vngerechtikeit befleckt / Also ouch nun söllend
+nitt gezelt werden alß abtrünnig von
+Cristenlicher gemeinde die do in dem glouben
+in Christum sich beflisend zuͦ verharren /
+vnd vmb Cristus willen ein lieb tragen gegen

@@ -1,0 +1,148 @@
+{
+  "unit": 450,
+  "pages": {
+    "druck_1528": [
+      459
+    ],
+    "a_v_1447_schlussredaktion": [
+      701
+    ]
+  },
+  "alignment_score": 0.5577,
+  "coarse": {
+    "paragraphs": {
+      "a": 5,
+      "b": 1
+    },
+    "counts": {
+      "equal": 0,
+      "replace": 5,
+      "delete": 0,
+      "insert": 0
+    },
+    "similarity": 0.0
+  },
+  "sentences": {
+    "units": 3,
+    "matched": 3,
+    "only_a": 0,
+    "only_b": 0,
+    "similarity": 0.6703,
+    "pairs": [
+      {
+        "op": "match",
+        "a": "Schlußred. CCXXII\nBerchtoldus Haller. ES iſt gnuͤgſam erkleͤrt/im anfang dißer ſchluß-\nred. Das welcher gloubt in Chriſtum Jeſum/",
+        "b": "Die .vij. Schlusßred / Berchtoldus haller / Es Ist gnuͦgsam erklaͤrt / Im anfang diser Schlusß // red / das welcher gloubt In Christum Jesum /",
+        "similarity": 0.7442
+      },
+      {
+        "op": "match",
+        "a": "werden nitt kommen in das gericht/ ſonder vom\ntod zum laͤben hindurch tringen. Johannis v. By den\nklaren worten Pauli/",
+        "b": "wer // de nitt kommen In das gericht / Sunder vom tod zum\nlaͤben hindurch tringen / Johannis .vͦ. By den\nklaren worten Pauli /",
+        "similarity": 0.8837
+      },
+      {
+        "op": "match",
+        "a": "laſſen wir es belyben. Sich hienos\nam 208. blat. Buͦchſtab. WJe ich das vormals verantwurt hab/darby",
+        "b": "lassen wir es blibenn / Johannes buͦchstab / Wie Ich das vormals verandtwurt hab / daby blib Ich / vnd beuilch es der Schrift / Berchtoldus haller / So referieren wir vns ad acta /",
+        "similarity": 0.383
+      }
+    ]
+  },
+  "fine": {
+    "similarity": 0.6617,
+    "words": {
+      "a": 60,
+      "b": 73
+    },
+    "segments": [
+      {
+        "op": "replace",
+        "a": "Schlußred CCXXII",
+        "b": "Die vij Schlusßred"
+      },
+      {
+        "op": "equal",
+        "a": "Berchtoldus Haller ES iſt gnu gſam",
+        "b": "Berchtoldus haller Es Ist gnu gsam"
+      },
+      {
+        "op": "replace",
+        "a": "erkle",
+        "b": "erkla"
+      },
+      {
+        "op": "equal",
+        "a": "rt im anfang",
+        "b": "rt Im anfang"
+      },
+      {
+        "op": "replace",
+        "a": "dißer ſchluß",
+        "b": "diser Schlusß"
+      },
+      {
+        "op": "equal",
+        "a": "red Das welcher gloubt in Chriſtum Jeſum",
+        "b": "red das welcher gloubt In Christum Jesum"
+      },
+      {
+        "op": "replace",
+        "a": "werden",
+        "b": "wer de"
+      },
+      {
+        "op": "equal",
+        "a": "nitt kommen in das gericht",
+        "b": "nitt kommen In das gericht"
+      },
+      {
+        "op": "replace",
+        "a": "ſonder",
+        "b": "Sunder"
+      },
+      {
+        "op": "equal",
+        "a": "vom tod zum la ben hindurch tringen Johannis v By den klaren worten Pauli laſſen wir es",
+        "b": "vom tod zum la ben hindurch tringen Johannis v By den klaren worten Pauli lassen wir es"
+      },
+      {
+        "op": "replace",
+        "a": "belyben Sich hienos am 208 blat",
+        "b": "blibenn Johannes"
+      },
+      {
+        "op": "equal",
+        "a": "Bu chſtab",
+        "b": "bu chstab"
+      },
+      {
+        "op": "replace",
+        "a": "WJe",
+        "b": "Wie"
+      },
+      {
+        "op": "equal",
+        "a": "ich das vormals",
+        "b": "Ich das vormals"
+      },
+      {
+        "op": "replace",
+        "a": "verantwurt",
+        "b": "verandtwurt"
+      },
+      {
+        "op": "equal",
+        "a": "hab",
+        "b": "hab"
+      },
+      {
+        "op": "replace",
+        "a": "darby",
+        "b": "daby blib Ich vnd beuilch es der Schrift Berchtoldus haller So referieren wir vns ad acta"
+      }
+    ],
+    "ops": 9,
+    "truncated": false
+  }
+}

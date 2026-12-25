@@ -1,43 +1,29 @@
 # Seite 227
 
-Das gib
-daten
-ouch naich, das aber
-ristus / Sye / das einig
-ipt das Jibt Ich moch nitt nach
-das ursach / das das wort
-Cristus Ist
-in zyttlich wort vrn
-Cistus geber
-Alls dren wir haben /
-von dem selben
-der zyt
-rrstis
-worden
-r HerrIst gebore in der zytt/
-Alls wir dem habn ance
-den proheten, Esaga /
-en wal en erchtter wnd
-a
-aach
-c8 /das Crist
-nach der Crstas / ont ssye /
-montscheyt der Cristanli //
+Das gib Ich ouch nach / das aber
+dann Cristus / sye / das einig
+houpt / das gibt Ich noch nitt nach /
+vnnd das ursach / das das wort
+Cristus / Ist ein zyttlich wort / vnnd
+Ist Cristus geboren in der zyt
+Alls dann wir haben / Cristus
+der herr Ist geboren worden in der zytt /
+Alls wir denn haben Luce
+vnnd den proheten / Esayam /
+Nimm war ein tochtter wirdt
+empfachen etc / vnnd dann
+von demselbigen
+sag Ich / das Cristus alls
+nach der
+moͤntscheyt
+Cristus / etc nit sye / ein einigs houpt
 mag genant werden
-darn
-hompt
-kilchen, alle
-ius zwouple
-argum ont bedarff desiiner
-unnser /
-twiert / ist in
-Ar
-rede
-clarlich verar twïrt / das Cristus
-vns hir gele weie wirdt für /
-den
-so wager got von ergkyyt
-Euderlett /
-ar gewaͤsen unnd /
-bitsch worden Jst
-Samiel Schatt /
+der Cristanlichen kilchen / allein
+M Uͦlrich Zwingli
+Disß argument bedarff deheiner
+antwurt / ist in vnnser vordrigen reden
+clarlich verantwurt / das Cristus
+vnns hie genommen wurdt / fuͤr //
+den / So warer got von ewigkeyt
+har gewaͤsen / vnnd in der zytt moͤntsch worden ist
+Daniel Schatt /

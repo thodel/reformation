@@ -1,42 +1,33 @@
 # Seite 117
 
-Das
-veJatzet / unnd/
-Marten Butzer / vnnd recht, zuͦgelassen hatt ve
-dan es vollgetl Je nitt Es Est nitt
-won Er redt von der Suͤnd / dar
-Noder nisti so redt er nit vom glouͤben / dann Je
-der nissgloub / by Jnen die liöc
-oder allein Sund genant wirdt/
-das da aber
-Marttin buzer / so
-hoch und treffenlich ermandt hatt
-ise Cristalich versammngi einv //
-+
-achen zehaben/ waͤr Je die scin, ddie
-do rottuͤngen / zertrenungen vnd
-erten machenn Jn der Cristenheyt /
-unnd harfur zucht / das sollichs by
-Inen nit funden werd / Da
-allein Chesüm Cristum predigen
-unnd sig by Inen , deher wyb noch
-man / dehein Herr noch kuecht /
-nder sye all ens Jm Herrn
-erwiderun In unper kilchen
-werden wil rottigen funden
-Nannlich goustlich
-Proest er vnnd
-und
-Weltlich
-Wugen /wanger
-ley oddens / Barfuͤsse fr Byer
-vnnd Rugusiner / die euch einan //
-dren toͤdt lich hasisen / dracht
-Er wrssets by slber / was
-aber fritschste vnnd lieb / zwüschen
-Inen selbs syen,
-sterifften
-gen an ire
-wider ewan /
-dren schriben / derglichn doch
-gouben
+Martin Butzer / vnnd das recht verJatzet / vnnd zu nachgelassen hatt
+dann es vollgott Je nitt / Es ist nitt
+von Er redt von der Suͤnd / darumm
+so redt er nit vom glouͤben / oder miss
+glouͤben / dann hie
+der missgloub / by Inen die hoͤch
+oder allein Suͤnd genant wuͤrdt /
+Das da aber Marttin buzer / so
+hoch vnd treffenlich ermandt hatt
+dise Cristanlich versamuͤng ein vff /
+saͤchen zehaben / waͤr Je die syen / die
+do rottuͤngen / zertrennuͤngen / vnnd
+Secten machen in der Cristenheyt /
+vnnd harfur zuͤcht / das sollichs by
+Inen nit fuͤnden werd / dann si
+allein Jesuͤm Cristum predigen /
+vnnd sig by Inen / dehein wyb noch
+mann / dehein herr noch knecht /
+Sunder syen all eins im herrnn
+Herwiderumm in vnnser kilchen
+werden vil rottuͤngen funden /
+Nammlich geistlich vnnd weltlich
+priester vnnd Leyen / manger //
+ley ordens / Barfuͤsser pref Bredyer
+vnnd Auguͤstiner / die ouch einan //
+dren toͤdtlich hassenn / Eracht
+Ich / Er wuͤsse es by Im selber / was
+aber fruͤntschafft vnnd lieb / zwuͤschen
+Inen selbs syen / zoͤigen an Ire
+schrifften / So Si wider einan /
+dren schriben / derglichen doch /

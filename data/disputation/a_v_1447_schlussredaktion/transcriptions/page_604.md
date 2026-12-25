@@ -1,39 +1,30 @@
 # Seite 604
 
-e
-nfieen
-vf
-enichen
-s
-rh
-ar
-Die fuͤnfte Schlussred,
-Hristir Cluch zunigen
-lich die Juden noch apfreten, So Ist dach dir kitt
-des vßseren Opfere higenommen wiewol hily gge¬
-moilich, die Juden durch die gangen welthin,/
-Sich Salls erkennen, das Si Jr priesterthum, nitt
-mer erkennen So min Jr Priesterthum hin Jst,
-Als Sich ouch an der thet befindt So Jst ouch Je¬/
-wuͤss, das ouch die ordnung des vfopfers hugenom
-min Jst,/ od Jabreos vij. Daßhall noch fur vnd
-fur bestat,/ das Samel von dem zudischen opfer redt,
-2
-ndung muor
-r malt nitt vorstanden werden von dem opfer der liͦ/
-den, dann ob glich dasselbig nich Jr ordinnung, het¬/
-te ufgehoͤrt, So mag darumb nitt volgen, das hie
-an disem det, von danselbichen geredt nrrde / Dann
-dar Damal vchrist, das as allain werde vfhoren
-vrdien kar, lachen hlin dir
-Schrift, vnd dem christlichen lisor
-Cocter Jahannes
-Dcolumpad n
-2 Dazul Schribt En zuiseeles wig / von vff ruͤg
-dar Opfer, Einmal vff vderdglll Eu Als am Si
-bruden capittel, Solche Jst erfult vnder dem an¬
-thocho, vor der ztt Chrise, Zum andern / by dar
-zitt der zerstoͤrung ferusilem Solche vfhoͤrnng
-das Offers die waͤrt fuͤr vnd fuͤr wir Mister
-Drich gesigt het
-25
+Die fuͤnfte Schlusßred /
+Meister Vͦlrich zwingli /
+Ob glich die Juden noch opfroten / So Ist doch die kraft
+des vsseren Opfers / hingenommen / wie wol hieby ge//
+meinlich / die Juden / durch die gantzen welt hin /
+Sich Saͤlbs erkennen / das Si Ir priesterthum / nitt
+mer erkennen / So nun Ir Priesterthum hin Ist /
+Als Sich ouch an der that befindt / So Ist ouch ge//
+wuͤsß / das ouch die ordnung des vfopfers / hingenom//
+men Ist / Ad Hebreos .vijͦ. Deßhalb noch fuͤr vnd
+fuͤr bestat / das Daniel / von dem Juͤdischen opfer redt /
+Egidius murer /
+Er mag nitt verstanden werden / von dem opfer der Ju//
+den / dann ob glich dasselbig / nach Ir ordnung / hat//
+te vfgehoͤrt / So mag darumb nitt volgen / das hie
+an disem Ort / von demselbigen geredt werde / dann
+der Daniel Schribt / das es allein werde vfhoͤren
+vierdhalb Jar / Hiemitt wil Ichs beuolchen haben der
+Schrift / vnd dem christlichen laͤser /
+Doctor Johannes
+Ecolampadius /
+Der Daniel Schribt In zwoͤyerley waͤg / von vfhoͤrung
+der Opfer / Ein mal vff vierdhalb Jar / Als am Si//
+benden capittel / Solche Ist erfuͤlt vnder dem An//
+thiocho / vor der zitt Christi / Zum andern / by der
+zitt der zerstoͤrung Jerusalem / Solche vfhoͤrung
+des Opfers / die waͤrt fuͤr vnd fuͤr / wie Meister
+Vͦlrich gesagt hat /

@@ -1,27 +1,23 @@
 # Seite 712
 
-rm
-Dy
-207
-Die viij Schrussrnd
-darfuͤr
-frißnnun it rfgewarstin das Ey die netagten des
-Enneren lilbe hin naͤme wellend also bemigigt
-en bolicher gegonuͤrffen, dir nitt vss der ochrift
-beschaͤthen,
-Lgrtlidus hitre /
-Cug
-ein dirgethon Spruch brurlch, vnd vndermieft
-mich / gemeiner Christenlichen kilchen, wo Ich
-gorrt haͤtte / mich wisen zuͦlaͤssen, vnd zu volgent
-Hrister dlrch zuinger
-rusng
-Dar Sich grueie Christenlichen kilchen vn /
-derurft, Dar vndiemuft dice greti nut, D.
-min der Pfarrer vm Appenzell,/ die belder s schirmt /
-aie gotteg wort, Se volget, das Sich der Sfaper
-von Apfrmzill, nitt der kelchen vnderwirft, die
-Sich gottes wort halt
-Dhieliedut hitie
-vnsicg
-ie liss ee librn vir vir dingiten
+Die . viij . Schlußred /
+Eraßmum darfuͤr hat vfgeworffen / das Er die wetagen des
+Inneren libs hin naͤme / wellend also benuͤgig
+sin / Solicher gegenwuͤrffen / die nitt vsß der schrift
+beschaͤchen /
+Theobaldus huͤter /
+Cursiu
+Min dargethan Spruͤch / beuilch / vnd vnderwirff Ich
+mich / gemeiner Christenlichen kilchen / wo Ich
+geirt haͤtte / mich wisen Zuͤlassen / vnd Zuͤ volgen /
+Meister Vͦlrich Zwingli /
+Cursiff
+Waͤr Sich gemeiner Christenlichen kilchen vn //
+derwirft / Der vnderwirft Sich gottes wort / So
+nun der Pfarrer von Appenzell / die bilder / schirmt
+ane gottes wort / So volgot / das Sich der Pfarrer
+von Appenzell / nitt der kilchen vnderwirft / die
+Sich gottes wort halt /
+Theobaldus huͤter /
+Cursiff
+Ich lasß es bliben / wie vor dargethan /

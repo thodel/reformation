@@ -8,7 +8,7 @@
       215
     ]
   },
-  "alignment_score": 0.233,
+  "alignment_score": 0.2574,
   "coarse": {
     "paragraphs": {
       "a": 3,
@@ -23,11 +23,11 @@
     "similarity": 0.0
   },
   "sentences": {
-    "units": 12,
-    "matched": 4,
-    "only_a": 5,
-    "only_b": 3,
-    "similarity": 0.3706,
+    "units": 11,
+    "matched": 5,
+    "only_a": 4,
+    "only_b": 2,
+    "similarity": 0.4545,
     "pairs": [
       {
         "op": "only_a",
@@ -48,66 +48,60 @@
         "similarity": 0.0
       },
       {
-        "op": "only_a",
+        "op": "only_b",
+        "a": null,
+        "b": "er Im sonnderlich verheissen hatt / oder Jo // hannis xxj / Da er Ime hett beuolchen Die\nherd zeweiden / Der schaffen / Zum Dritten\nmall etc .",
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
         "a": "da er jm hat beuolchen die härd zeweyde der schaaffen/zü\ndritten mal.zc. Berchtoldus+\nAller hafft stadt daruff/ das Meyster Niclaus\nsin erste red bewår/",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "er Im sonderlich verheissen hatt/ oder Jo/ hanns xxvj./ Da er ime hett bevolchen die\nherd zeweiden/ der schaffen/ Zum Dritten\nmall t.",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "Berchtoldus\nller hafft stat daruff Das meisen\nNilus sin erste red/ Da er vermeint peto\nallein die schluͤssell verheissen sin/",
-        "similarity": 0.0
+        "b": "/ Berchtoldus\nAller Hafft stat Daruff, Das meister\nNiclus sin erste red / Da er vermeint petro\nallein Die schlussell verheissen sin /",
+        "similarity": 0.3478
       },
       {
         "op": "match",
         "a": "da er vermeint Petro allein\ndie schlüssel vheyssen sin/dz vermag der text\nnit: dann es stadt nit: Tibi soli dabo, sonders fry:",
-        "b": "Das\nvermag der text nit dan es stat nit\nlibi soll dabo sonders fre/ Sy sind im ouch\nnit geleistet/",
-        "similarity": 0.3721
+        "b": "Das\nvermag Der text nit Dan es stat nit\ntibi soli dabo. sonders / fry / Sy sind Im ouch\nnit geleistet /",
+        "similarity": 0.5116
       },
       {
         "op": "match",
         "a": "sy\nsind jm ouch nit geleystet/jm allein/ in denen worten/Jo\nhannis am lestenenn capitel/ Weyd mine schåffly: dann\nschåffly weyden ist allen verkündern des wort gottes be\nuolchen.",
-        "b": "Ime allein In denen wortenn\nJohannis am lesten cap: weid mine schaͤffli\ndan schaͤffli weiden/ Ist allen verkundern/",
+        "b": "Ime allein In Denen wortenn\nJohannis am lesten cap: weid mine schaͤffly\nDan schaͤffly weiden / Ist allen verkundern /",
         "similarity": 0.32
       },
       {
         "op": "match",
         "a": "Vnnd noch hürrbytag/ diewyl die leystung der\nschlüslen allen Apostlen geben ist/ so streckt sich ouch die\nverheyssung vff sy all.",
-        "b": "vnd noch\ndes wort gotes bevolchen/ hut by tag Die wyl die leystung der\nschluͤsselln/ allen Apostlen geben ist/",
-        "similarity": 0.3902
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "so\nstreck sich ouch die verheissung vff sy all// Dingli\n21\nIch beger lieben brider zu erlutrung des\nworts Johannus xvj ͦ cap:",
-        "similarity": 0.0
+        "b": "Des wort gotes beuolchen / Vnd noch\nhut by tag Die wyl Die leistung Der\nschlusselln / allen Apostlen geben ist / so\nstreck sich ouch Die verheissung vff sy all /",
+        "similarity": 0.5714
       },
       {
         "op": "match",
         "a": "Zwingly+\nIch begår lieben brüd/ zü erlürrung des worts\nJohannis/im xxj. capit. Weyd mine schåffly/ gar wenig zü reden/vnd bezüg mich zum ersten/",
-        "b": "Weid mine\nschaͤffly gar wenig zuͦ reden/ vnd bezuͦg mich\nzum ersten / Das ich der lerer spruch nit",
-        "similarity": 0.4
+        "b": "Zwingli\nIch beger lieben bruͤder zuͦ erlutrung Des\nworts Johannis xxj cap: Weid mine\nschaͤffly gar wenig zuͦreden /",
+        "similarity": 0.5217
       },
       {
         "op": "only_a",
         "a": "das ich der lerer sprüch nit darum wil anzüchen/ das ich\ndamit der geschrifft krafft oder gewallt bewåren welle/ sonder das ouch die widerparth des Bapstes in jrer leer/ die sy",
         "b": null,
         "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "Vnd bezug mich\nZum ersten / Das ich Der lerer spruch nit",
+        "similarity": 0.0
       }
     ]
   },
   "fine": {
-    "similarity": 0.4372,
+    "similarity": 0.4793,
     "words": {
       "a": 220,
-      "b": 146
+      "b": 143
     },
     "segments": [
       {
@@ -117,13 +111,13 @@
       },
       {
         "op": "equal",
-        "a": "er jm sonderlich",
-        "b": "er Im sonderlich"
+        "a": "er jm",
+        "b": "er Im"
       },
       {
         "op": "replace",
-        "a": "verheyssen hat",
-        "b": "verheissen hatt"
+        "a": "sonderlich verheyssen hat",
+        "b": "sonnderlich verheissen hatt"
       },
       {
         "op": "equal",
@@ -132,23 +126,23 @@
       },
       {
         "op": "replace",
-        "a": "Johannis xxj",
-        "b": "Jo hanns xxvj"
+        "a": "Johannis",
+        "b": "Jo hannis"
       },
       {
         "op": "equal",
-        "a": "da er",
-        "b": "Da er"
+        "a": "xxj da er",
+        "b": "xxj Da er"
       },
       {
         "op": "replace",
         "a": "jm hat",
-        "b": "ime hett"
+        "b": "Ime hett"
       },
       {
         "op": "equal",
         "a": "beuolchen die",
-        "b": "bevolchen die"
+        "b": "beuolchen Die"
       },
       {
         "op": "replace",
@@ -158,7 +152,7 @@
       {
         "op": "equal",
         "a": "der",
-        "b": "der"
+        "b": "Der"
       },
       {
         "op": "replace",
@@ -173,22 +167,12 @@
       {
         "op": "replace",
         "a": "mal zc",
-        "b": "mall t"
+        "b": "mall etc"
       },
       {
         "op": "equal",
-        "a": "Berchtoldus",
-        "b": "Berchtoldus"
-      },
-      {
-        "op": "replace",
-        "a": "Aller",
-        "b": "ller"
-      },
-      {
-        "op": "equal",
-        "a": "hafft",
-        "b": "hafft"
+        "a": "Berchtoldus Aller hafft",
+        "b": "Berchtoldus Aller Hafft"
       },
       {
         "op": "replace",
@@ -198,12 +182,12 @@
       {
         "op": "equal",
         "a": "daruff das",
-        "b": "daruff Das"
+        "b": "Daruff Das"
       },
       {
         "op": "replace",
         "a": "Meyster Niclaus",
-        "b": "meisen Nilus"
+        "b": "meister Niclus"
       },
       {
         "op": "equal",
@@ -217,23 +201,13 @@
       },
       {
         "op": "equal",
-        "a": "da er vermeint",
-        "b": "Da er vermeint"
-      },
-      {
-        "op": "replace",
-        "a": "Petro",
-        "b": "peto"
-      },
-      {
-        "op": "equal",
-        "a": "allein die",
-        "b": "allein die"
+        "a": "da er vermeint Petro allein die",
+        "b": "Da er vermeint petro allein Die"
       },
       {
         "op": "replace",
         "a": "schlüssel vheyssen",
-        "b": "schlu ssell verheissen"
+        "b": "schlussell verheissen"
       },
       {
         "op": "equal",
@@ -248,12 +222,12 @@
       {
         "op": "equal",
         "a": "vermag der text nit",
-        "b": "vermag der text nit"
+        "b": "vermag Der text nit"
       },
       {
         "op": "replace",
         "a": "dann",
-        "b": "dan"
+        "b": "Dan"
       },
       {
         "op": "equal",
@@ -267,28 +241,8 @@
       },
       {
         "op": "equal",
-        "a": "nit",
-        "b": "nit"
-      },
-      {
-        "op": "replace",
-        "a": "Tibi soli",
-        "b": "libi soll"
-      },
-      {
-        "op": "equal",
-        "a": "dabo sonders",
-        "b": "dabo sonders"
-      },
-      {
-        "op": "replace",
-        "a": "fry",
-        "b": "fre"
-      },
-      {
-        "op": "equal",
-        "a": "sy sind jm ouch nit",
-        "b": "Sy sind im ouch nit"
+        "a": "nit Tibi soli dabo sonders fry sy sind jm ouch nit",
+        "b": "nit tibi soli dabo sonders fry Sy sind Im ouch nit"
       },
       {
         "op": "replace",
@@ -298,7 +252,7 @@
       {
         "op": "equal",
         "a": "allein in denen",
-        "b": "allein In denen"
+        "b": "allein In Denen"
       },
       {
         "op": "replace",
@@ -323,37 +277,47 @@
       {
         "op": "replace",
         "a": "schåffly dann schåffly weyden",
-        "b": "scha ffli dan scha ffli weiden"
+        "b": "scha ffly Dan scha ffly weiden"
       },
       {
         "op": "equal",
-        "a": "ist allen verkündern",
-        "b": "Ist allen verkundern"
-      },
-      {
-        "op": "insert",
-        "a": "",
-        "b": "vnd noch"
-      },
-      {
-        "op": "equal",
-        "a": "des wort",
-        "b": "des wort"
+        "a": "ist allen verkündern des wort",
+        "b": "Ist allen verkundern Des wort"
       },
       {
         "op": "replace",
-        "a": "gottes be uolchen Vnnd noch hürrbytag diewyl",
-        "b": "gotes bevolchen hut by tag Die wyl"
+        "a": "gottes be uolchen Vnnd",
+        "b": "gotes beuolchen Vnd"
       },
       {
         "op": "equal",
-        "a": "die leystung der",
-        "b": "die leystung der"
+        "a": "noch",
+        "b": "noch"
+      },
+      {
+        "op": "replace",
+        "a": "hürrbytag diewyl",
+        "b": "hut by tag"
+      },
+      {
+        "op": "equal",
+        "a": "die",
+        "b": "Die"
+      },
+      {
+        "op": "replace",
+        "a": "leystung",
+        "b": "wyl Die leistung"
+      },
+      {
+        "op": "equal",
+        "a": "der",
+        "b": "Der"
       },
       {
         "op": "replace",
         "a": "schlüslen",
-        "b": "schlu sselln"
+        "b": "schlusselln"
       },
       {
         "op": "equal",
@@ -368,7 +332,7 @@
       {
         "op": "equal",
         "a": "sich ouch die",
-        "b": "sich ouch die"
+        "b": "sich ouch Die"
       },
       {
         "op": "replace",
@@ -383,7 +347,7 @@
       {
         "op": "replace",
         "a": "Zwingly",
-        "b": "Dingli 21"
+        "b": "Zwingli"
       },
       {
         "op": "equal",
@@ -403,7 +367,7 @@
       {
         "op": "replace",
         "a": "brüd",
-        "b": "brider"
+        "b": "bru der"
       },
       {
         "op": "equal",
@@ -417,13 +381,23 @@
       },
       {
         "op": "equal",
-        "a": "des worts",
-        "b": "des worts"
+        "a": "des worts Johannis",
+        "b": "Des worts Johannis"
+      },
+      {
+        "op": "delete",
+        "a": "im",
+        "b": ""
+      },
+      {
+        "op": "equal",
+        "a": "xxj",
+        "b": "xxj"
       },
       {
         "op": "replace",
-        "a": "Johannis im xxj capit Weyd",
-        "b": "Johannus xvj cap Weid"
+        "a": "capit Weyd",
+        "b": "cap Weid"
       },
       {
         "op": "equal",
@@ -437,18 +411,18 @@
       },
       {
         "op": "equal",
-        "a": "gar wenig zü reden vnd",
-        "b": "gar wenig zu reden vnd"
+        "a": "gar wenig zü reden",
+        "b": "gar wenig zu reden"
       },
       {
         "op": "replace",
-        "a": "bezüg",
-        "b": "bezu g"
+        "a": "vnd",
+        "b": "Vnd"
       },
       {
         "op": "equal",
-        "a": "mich zum ersten das ich der lerer sprüch nit",
-        "b": "mich zum ersten Das ich der lerer spruch nit"
+        "a": "bezüg mich zum ersten das ich der lerer sprüch nit",
+        "b": "bezug mich Zum ersten Das ich Der lerer spruch nit"
       },
       {
         "op": "delete",
@@ -456,7 +430,7 @@
         "b": ""
       }
     ],
-    "ops": 35,
+    "ops": 33,
     "truncated": false
   }
 }

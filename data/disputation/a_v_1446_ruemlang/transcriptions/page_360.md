@@ -1,38 +1,33 @@
 # Seite 360
 
-iro vormal gebiet, auch in der wyß malen
-erschienen und welle also sagen, welicher nit
-meit noch ratten glouben, zuͦ der natmal koper
-der verschlos , er und pachten die kilz lohn )
-Dem die kilch eci legam Christi ouch gepantwern.
-und wolle geselben also sagen , welcher in einem
-göysen mach erst, der herff, schär, consciens,
-e feh. Iren und ge im under üch
-De der natmal Christi nitta ettwas
-ungeſchickte beladend Soſirbe man wol , das
-yben on consciemus, und an den innemmen
-dem mal komen, wie er ouch in ewigem
-verwerchen
-molt erstred und pachten von tod und der
-gurnde Christi und seel, etc. Mit dem wort
-also nützen bewint.
-Pfarr, etc. Lange erlaͤsige, so Maister Ulrich, hatt
-dagehört, über unßne ingesähen spruch, wie
-von Augspurg, lassen wir den oprand luten
-siner worten dem besondern erkennen, uff des
-verlihen sin, 6 uns gewüß seig, so re 14. tag
-1525 .
-et aber jomem, Paulus etiam es brot,
-Dann es so sey, es brot und muͦt wäters, ist
-gewiß, das eur burg da ußtrifft ist, des meines
-ein eigner der armen behalt, daruß es
-gemacht wirt, alsz der mentsch, wirt geheiser
-einich, diewil er uss einrig gepabet ist.
-auch der schlange, waise hatt gefallen, den nemen
-der ruten, so der begert also spricht, das
-Zorbona.
-ut patronis hat verschluckt, die ...
-Davon die nam jeng, durch maister Ulrich
-angefürt, mitt sonder gebien, verglichen ouch
-S.
-I
+wie vormal ghört / ouch in den götzen malen
+erschinen / und welle also sagen / welcher nitt
+mitt rech rechten glouben / zuͦ dem nachtmal kompt
+der verschetzt ie und verachtet die kilch Christi /
+(Dann die kilch der lichnam Christi ouch gnempt wirt) /
+und welle in desto also sagen welcher in ein
+götzen mal erschin / der dörffe sich der conscientz halb
+nützit nützit zerinnren / so nun under üch
+sind Die das nachtmal Christi mitt ettwas
+ungeschickte beladend / so sicht man wol / das er
+eben on conscientz / und on er erinnerung zuͦ
+dem mal komen / wie er ouch in den götzen
+malen erschinend und verachten verachten den tod / und die
+gemeind Christi / und habind si mitt den worten
+also nützit bewert /
+Pfarrer / Ein lange erclärung / so Meister Uͦlrich hatt
+ingefürt / über unsere ingefürten spruch / wie
+vorn angezeigt / lasen wir den verstand lut
+siner worten Dem lesenden erkennen / uff das
+ietlicher sin sins gewüß sig so Ro. 14. das
+er aber vermeint / paulus er nemme nemme es brot /
+Darumb so sie es brot / und nüt witers / ist
+gewüß das ein bruch der gschrifft ist / das mermal
+ein ding / den namen behalt / daruß es
+gemacht wirt alß der mentsch / wirt geheisen
+ertrich / diewil er vß ertrich gestaltet ist Gen. 2.
+Ouch der schlang / Moisi hatt behalten den namen
+der ruͦten So der text / also spricht / die
+ruͦt Aaronis hatt verschluckt die ruͦten der zouberer zouberer
+Darumb die nammsung / durch Meister Uͦlrich /
+ingefürt / nitt sonders probiert / Derglichen ouch

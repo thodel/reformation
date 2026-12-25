@@ -1,31 +1,28 @@
 # Seite 690
 
-6
-24
-Die vij. Schrussred /
-sinem hat, So wieden harnach dir gettlison, gar
-mitt eer harten /Straffi gestraft, Hierumb Jn
-dehemen wig, mg die ort zuͦm haͤghur dionen,
-Dtrhannrs uchstas ¬
-ise glis Ist mitt vider mich Sunn S.
-Schriflichs Jn Jro haltet, das das woͤrtli Cocez
-ein einge gefauclins sir, Derglichen ouch tin¬
-den wir, Esalmo/j pexjj fur uß vondem/
-lickie mn Seb, vnd diewil dchzem vollomne schrift
-harfur wirdt gebracht, das das wiͤrtli kerker,
-ein enigt gefaucli y widt diser toet math /
-minem für gaben, vist lliben,
-Daeti Echanuns Dacllann dune
-Imn besaͤcge ly dem frocheiten Esig / wont vn vnd
-nich gangr, So wiedt Sich mil orfinden, Oe dise
-mi glob, Ein frimlde eyr, oder nitt, In dem/1
-1 Psalmen, at man uss dem tittel
-vnd xxx
-dessilben Psalmen wee veemrtlin wae dee Dund
-virstendenhis, durckden frcker, Dum derilb
-Dsian, het nii delche vlerschrift kin veistand
-Dand, Si hn in tnder heili vin nrechein vil
-zu vormorcken, das der Sund begatt get, von Sanl
-Erlediget zu werden, vnd vonsrier anfachtnug
-welchr anfichtug Er wien korker nomet, Also
-ich So wid kitten disen Esalmen, Brgaͤren wir//
+Die .vij. Schlusßred /
+sinem Hus / So werden harnach die gottlosen / gar
+mitt einer harten Straff / gestraft / Hierumb In
+deheinen waͤg / mag das Ort zum faͤgfuͤr dienen /
+Iohannes buͦchstab /
+Dise gloß Ist nuͤtt wider mich / dann Si nutzit
+Schriftlichs / In Iro haltet / das das woͤrtli Carcer /
+ein ewige gefaͤncknis sye / Derglichen ouch fin//
+den wir / Psalmo .jc. xxxxjo. fuͤr vß von dem
+kerker min Sel / vnd diewil dehein volkomne schrift
+harfuͤr wirdt gebracht / das das woͤrtli kerker /
+ein ewige gefencknis sye / wirdt diser text / nach
+minem fuͤrgaͤben / vest bliben /
+Doctor Iohannes Oecolampadius /
+Man besaͤche by dem Propheten Esaya / was vor vnd
+nach gange / So wirdt Sich wol erfinden / Ob dise
+min glos / Ein froͤmbde sye / oder nitt / In dem .jc.
+vnd .xxxxj. Psalmen / Mag man vsß dem tittel
+desselben Psalmen / wol vermercken / was der Dauid
+verstanden hab / durch den kerker / Dann derselb
+Psalm / hat ein Solche vͤberschrift / Ein verstand
+Dauid / da Er was In der huͤle / von welchem wol
+zuͦ vermercken / das der Dauid begaͤrt hat / von Saul
+Erledigot zuͦ werden / vnd von siner anfaͤchtung /
+welche anfaͤchtung Er einen kerker nennet / Also
+ouch / So wir baͤtten disen Psalmen / Begaͤren wir /

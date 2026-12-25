@@ -1,42 +1,33 @@
 # Seite 480
 
-Item so wir zu dem helgen ganz unnd die kilchen̄ ,
-hernsöchend, daselbs unser gebett zuͦ verfuͤren ist,
-nitt on ursach dann wir habend deß ein zu gmüß
-Gan : 28 . Do sich verwundert Jacob , von sülst
-legerstat und sprachs, so wir forchten, ist diser statt
-btie ich mit anders dann das his gottes , und
-der thor desz him̄els , werd ist auch in Tempel bauen etc .
-unnd der heiligen apostel Petrus und Johannes, sind
-in Tempel gangen zuͦ der nützstund uß begert
-bette, und hatt thun an eim ort meynander.
-werck gewürckt, dann am andern, item 3. reg. 8.
-habend wir wer der Sabmon stünd vor dem
-deß herrnn mitt ussgestreckten och ußge¬
-santen handen und sprach, oh herr, min gott,
-sich an das gebett durch knechten , und erhör das
-lobgesang und bett, welichs ain knecht bitt.
-hier vor diren vff das deine augen offen
-sind, do sag und nacht über desselb huͦt.
-Item in nachvolgendem text bitt er den herren
-S.
-rechends vnd so ein frömbder von Withar , wurd
-kommen, der nitt von demm volk Israel were.
-umb aines namen willen etc. und so er wirt
-kommen und wirt bitten an diser statt , du
-werdeſt inn erhören zum final im firmam etc .
-daran in wonnig und wendest im allß, das
-uns walichs der frombottung wirt bitten. Hie ist
-zenacken, so der fromman Hensler der vatterfar
-thunend, gott zuͦ lob und er und zuͦ ir gedergruͦß
-der heiligen wol nit .
-ouch 4
-ein groß
-wir habend
-Reg . 13 hatt gott im alten
-Testamentum
-wunderlicher geraten durch den
-etc .
-die
-S.
-expedum .
+Item so wir zuͦ den helgen gand vnnd die kilchen
+heimsuͦchend / daselbs vnser gebett zuͦ volfüren / ist
+nitt on vrsach dann wir habend deß ein zügniß
+Gen: 28. Da sich verwundert Jacob / von siner
+legerstat vnd sprach / O wie forchtsam ist dise statt
+hie ist nüt anders dann das hus gottes / vnd
+der thor deß himmels / Christus ist ouch in Tempel komen etc.
+Vnnd die heiligen Apostel Petrus vnd Johannes sind
+in Tempel gangen zuͦ der nünden stund deß begert
+bettes / vnd hatt Christus an eim ort me wunder //
+werck gewürckt dann am andern / Item 3 Reg: 8
+Habend wir wie der Salomon stuͦnd vor dem
+Altar deß herrnn / mitt vßgestreckten och vßge //
+spanten henden / vnd sprach O herr min gott
+sich an das gebett dins knechts / vnd erhör das
+lobgesang vnd bett / welichs din knecht bitt
+hie vor dir / Vff das dine ougen offen
+siend / do tag vnd nacht über dises hus /
+Item in nachvolgendem Text bitt er den herrnn /
+sprechende vnd so ein frömbder von withar / wurd
+kommen / der nitt von dinem volk Israel were /
+vmb dines namen willenn etc. / vnd so er wirt
+kommen vnd wirt bitten an / diser statt / Du
+werdest inn erhören im himel im firmament
+diner inwonung / vnd werdest tuͦn alleß das
+vmb welichs der frömbdling wirt bitten / hie ist
+zemercken / so die frommen Mentschen / die wallfart
+thüend gott zuͦ lob vnd er / vnd zuͦ der gedechtniß
+der heiligenn / wol tuͦt / Item wir habend
+ouch 4 Reg. 13 Hatt gott im alten Testament
+ein groß wunderzeichen getan / durch durch den /

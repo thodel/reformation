@@ -1,28 +1,27 @@
 # Seite 595
 
-Diefuͤnftr Shisered,
-Martinir buͤcher¬
-at vu uff de emn klbmn / d rlern aprn i
-Das Jrsengefuit, harnach andtwurten, vnd trafin
-di guͦttris horten / obli mitt Jren nͤssocfin vor¬
-momen den orwidten vczit zuhelfen, odir nitt
-Didiue mn
-2
-ii gaben andtwugt Diencee ritt der momung nnd
-das wir wellen erfullen de n Rchilflich ein , dem liden Gnoch
-Christi, Sunders wie vermeinen vns allein trilhaftig
-zumachen enie lidens, Als moͤcht Ich ein Erampll
-gaben, Cott der herr hat gesthaffen deie fdla Certtur
-Der Dunen, das Si erluchte dire gnu wygt, Aun
-ebie riner waͤrr Jnbeschlis sen In ein vnister ni wir hus
-de Sinmn nitt Schuldig Sunders hette vabricht vallaien //
-lich Er ampt dirzi Si geschoffen Jst, dee montsch wirl
-ali Shildig das Er vtt vftite, damitt Er kiluchtit
-moͤchte werden, Also verineien wir hie ouch, Chri¬
-stut hall gmig gethan gant vnd ger wir bolken vns
-d tlig nuchen, mmet den Cotrichlichen ostrr
-der Mas,
-Martinis kinge/
-histie gihe annd tricge / gu an, dacratern
-zud tnn dum, Jrgeu i Dune nrden der
-sncher, munnd tristig mchen die liudius
+Die fuͤnfte Schlußred /
+Martinus buczer /
+Damitt wir vff der ban bliben / So wellen wir / vff
+das Jecz Ingefuͤrt / harnach andtwurten / vnd fragen
+die guͦtten herren / ob Si mitt Irem maͤßopfer ver //
+meinen den erwelten vczit zuͦhelfen / oder nitt /
+Egidius murer /
+Wir gaͤben andtwurt / Das wir nitt der meinung sind /
+das wir wellen erfuͤllen oder noch behilflich sin / dem liden
+Christi / Sunders wir vermeinen / vns allein teilhaftig
+zuͦmachen sins lidens / Als moͤcht Ich ein Exempel
+gaͤben / Gott der herr hat geschaffen die Edle Creatur
+der Sunnen / das Si erluͤchte die gancz welt / wann
+aber einer waͤre Inbeschlossen In ein vinsternis hus / waͤr
+die Sunn nitt Schuldig / Sunders haͤtte volbracht vollkommen //
+lich Ir ampt / darzuͦ Si geschaffen Ist / Der mentsch waͤre
+aber Schuldig / das Er nitt vftaͤte / damitt Er beluͤchtot
+moͤchte werden / Also vermeinen wir hie ouch / Chri //
+stus habe gnuͦg gethan / gancz vnd gar / wir soͤllen vns
+aber teilhaftig machen / mitt dem betrachtlichen opfer
+der Maͤß /
+Martinus buczer /
+Christus sagt / Niemand kumpt zuͦ mir / der vatter
+zuͤch Inn dann / Johannis .vj. Darumb werden die
+Maͤßmacher / niemand teilhaftig machen des lidens

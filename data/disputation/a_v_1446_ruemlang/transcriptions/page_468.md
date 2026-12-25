@@ -1,37 +1,31 @@
 # Seite 468
 
-S.
-Donnstag vor mittag
-Den spurch leet 16 fut herr Egidie Fergenag
-laß ich also bliben. Hatt witer im selbigen capittel etten
-sprachen machend üch frund uß dem guͦt der Boszhert
-uff das so ir mangeln werbend, si üch in des ewigen
-habernach naimend, nu mögend uns kung usß
-erst kafft in der ewigen tabernael einem. Dann
-allain mitt fürbitt, für das sy in der statt hand
-uf demmisch, mit alluß och Säckampfer.
-Eyn rett vor den lobenlesen helgen, erden und
-grosß erbend. Dann wer willen söllend unser prediger hab,
-damitt so wer durch den tod von Plaletzig des
-zitlicher gnädig abgstoßen werdind , es uns uffnämind .
-in die ewigen tabenackels witt si sonder gott umb
-desswellen, das wir inen gern hand, in sinem
-namen dann si wach zignus geben unsern glarren
-den ver durch die werck der liebi, etc.
-gruͤbt hand ✳ und weg Christi Jesu bestetig ist
-alles, das wir den andernsten also ouch wern
-die Wegenberg und zuͦgeler. Der doch allain gott
-dut
-Büchsers von Kitzeweg, bles dis darbi, wie ichs daran han.
-Sag, witer der apostlen hand uff dem ewigen fier
-mensch geberth, ettwas, duͦg und wollen gotz prednnd.
-ettlich läbendig gmacht. Ich beger gstorffe, das si
-simlichs im handlett, mer unvergend, och wor
-inn samliger gwalt gnomen, sige, so doch der
-Gspfer, unnd 100 rösten 1’000’000 psalmen, gott
-Wie sind die frund vast, geert worden.
-Buchstab.
-23.
-Den
-in allare
-R. pria.
+Vff Donnstag vor Mittag /
+Buͦchstab Den Spruch Luc. 16. für herr Egidius fürgetragen
+laß ich also bliben / Hatt witer im selbigen capittel Christus
+gsprochen Machend üch fründ vß dem guͦt der boßheit
+vff das so ir manglen werdend / si üch in die ewigen
+tabernacel nämend / nun mögend vns keine vß ir
+eignen krafft in die ewigen tabernacel nämen Dann
+allein mitt fürbitt / für das so ir wir in bewisend hend
+vff dem ertrich / mitt allmuͦsen oder barmhertzikeit
+B Christus rett von den lebendigen helgen die armuͦt vnd
+bresten lidend / Denen wir teilen söllend vnser zitliche hab /
+damitt so wir durch den tod / von verwaltigung deß
+zitlichen guͦtz abgstosen werdind / Si vns vffnämind
+in die ewigen tabenackel / nitt si sonder gott vmb
+deßwillen das wir inen getan hend / in sinem
+namen Dann si werden zügnus geben vnserm glouben
+den wir durch die werck der liebi an inen
+geübt hand / vnd wie Christo Jesu beschechen ist
+Enallage Alleß das wir den armen bewisend / Also ouch wirt
+die widergeltung inen zuͦgeleit / Die doch allein gott
+duͦt
+Buͦchstab / Von kürtze wegen blib ich darbi wie ichs dartan han /
+Sag witer Die Apostlen hand vff dem ertrich K 11. pria für die
+mentschen gebetten / ettlich durch den willen gotz gsund vnnd
+ettlich läbendig gmacht Ich beger gschrifft das si
+sömlichs im himel nitt me vermögend oder wo
+inn sömlicher gwalt gnomen sig . So doch der
+prophet Dauid Spricht / im xxxviij psalmen / gott
+wie sind dine fründ vast geert worden

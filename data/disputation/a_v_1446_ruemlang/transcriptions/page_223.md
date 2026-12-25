@@ -1,30 +1,29 @@
 # Seite 223
 
-lesse, der Christ biß zu end des capitels so
-wir er klareig guͦg gsechen, das kain christz
-Söliche gebott varuar den bischmatter redett
-siner brüdern ufflegen mag, noch vil weniger
-Die gantz christenlich gemein sey ist an
-gespons Christi und kan nitt weder das häll
-wort gottes tuͦn, das er aber were in Jogen.
-hatt, wan üch hör, der hort nach ouch lut
-gebend wir gern zuͦ vor da prediett, das den
-apostolam deß den bevelhen werd. Namach
-das heilig evangelium, das man Thoman hörtz
-so man soͤlichen hoͤret, wer wil aber sagen,
-das man thain höre, so man lernen der
-taefflen anmeist alsz daselbs verbott der spen¬
-den er, sunderung der tag etc. Hanns Burer
-damitt die gwüssen söllend verbunden werden .
-also dises offenbar, so Christus beth der
-schrifft gelerten uff dem stul meister,
-thöran, das er mitt gemain hatt, das by
-alles annämen söltind, das si glatt
-Er hette sy buͤst vor iren her Marti
-nitt gewarnett ✳ sunder hatt von dem gerett
-das sy uß dem gan myl laretten, das
-werend sölichs beredten, das sant Peter
-selbs sagt, ✳ wider si noch ir vetter gott
-de magno mogetur. Actum 15.
-zuͦ letst.
-das der beherren bekhmatter zum
+lese der christ biß zuͦ end deß capitels so
+wirt er klarlich gnuͦg gsechen / das kein Christ
+söliche gebott darvon der bichtvatter redett
+sinen brüdern ufflegen mag / noch vil weniger
+die gantz Christenlich gemein Si ist ein
+gespons Christi und kan nitt wider das häll
+wort gottes tuͦn / Das er aber witer inzogen
+hatt / Wer üch hört der hört mich ouch Luc : 10 .
+gebend wir gern zuͦ wer da prediett das den
+Apostlen diß ortz bevolhen ward / Namlich
+das heilig Evangelium / das man Christum höre /
+So man sölichen hörett / Wer wil aber sagen
+das man Christum höre / So man leren der /
+tüfflen annimpt alß da sind verbott der spis /
+der Ee / Sunderung der tag / etc. Somit Soverr
+damitt die gwüssen söllend gebunden werden
+Also ists offenbar / Do Christus hieß die /
+schrifft gelerten uff dem stuͦl Moisi Mose /
+hören das er nitt gemeint hatt / das sy
+alleß annämen söltend / das si leretten
+Er hette sy sust vor irer ler Matth : 16
+nitt gewarnett / Sunder hatt von dem gerett
+das sy uß dem gsatz Mose leretten / das
+warend söliche burden / das Sant Peter
+selbs sagt / weder si noch ire vetter hetten
+si tragen mögen / Actum : 15 . Zuͦ lettst
+das der bichtva bichtvatter nu

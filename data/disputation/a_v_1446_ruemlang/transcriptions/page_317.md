@@ -1,26 +1,23 @@
 # Seite 317
 
-Deus eaque vestrum servatorem etc.
-das die kilch mitt einander treden, ein brot
-reden ligam etc. So er von Stuͦlz an
-schuͦssen und ursach giben, wenne er ouch
-der kaiser ein bren und ein leitgang
-S.
-haben. Der weil all nitt glauten
-erhalten sind, und einem botten, her ist aber
-audire, prospicieturus et absque versatu
-und den wortli, den syeber Datum
-weliches ein ursachen giben , worumb es großes
-15.
-hab, ein brot und eine lochmann.
-Jedoch so wirt hie, desz liechtmess kain
-leypig. Und gedacht aber deß wort greden
-in einer sum , das wir die Lage , das
-die christenleyg gnad und gnad deß
-liebtag und bluͦtzhen und ein brot.
-und nun liebensam ſiend .
-Ich befelch aber noch gantz und min erbenn
-der christlicher bäber.
-Zwüggli und war.
-Fritag
-mittag.
+dann si deß usseren sacramentlichen brotshalb
+das die kilch mitt einander teilt / ein brot
+und ein lichnam ist / so er von stund an
+spricht und ursach gibt / warumb er ouch
+die kilchen ein brot und ein lichnam gsprochen
+habe / dann wir all mitt einander
+teilhafft sind teilend von einem brot / hie ist aber ein
+andere / prosapodosis ist / das ist ein ursach
+in den wörtli do er spricht Dann /
+welichs ein ursach gibt / warumb er es ers / gsprochen
+hab / ein brot und einen lichnam /
+Jedoch so wirt hie / deß lichnams Christi
+liplich nitt gedacht / aber deß wirt gedacht
+in einer summ / das wir die menge / das
+ist die christenlich gmeind / ein gmeind deß
+lichnams und bluͦtz Christi sind / ein brot /
+und ein lichnam siend /
+Althamer. / Ich befilch abermals sin und min erklärung
+den christenlichen läser. /
+Zwingli / und wir. /
+Fritag vor Mittag

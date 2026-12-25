@@ -1,30 +1,29 @@
 # Seite 405
 
-1
-abe paulns zuͦn Rhamern lert / der darggsond
-ollwyagen konon uakenan / der Das is
-allso / Das die vßlegung dem glauben gemaͤß sye
-Wa wir nun annemen / soͤlche vstleguig her
-pfarrers oder anndrs / ouch Dan das vns seͤllich//
-satramenttlich brott / vns bedute den lyb Christi
-so wurd solchs dem glouben zuͦ wider sin / Dan
-vnser gloub hellt Inu das dersun gottes / Die
-moͤnschliche natur ansich genomen hal / vsß de
-samen Abrache vnnd noch engell / noch bein
-annder Crettur / So aber der lyb Christ wesenlch
-wirtt brott sin vsßkrafft des worts wesenlich/
-sewirtt ouch dis daruff wegen as Chtristus
-vnd allso gat het das lrat In son maur
-genomen welches Christenlche oren / schuchen zuͦ //
-hoͤren vnd allso winrd bise sin vslegeng nitt
-gemeß sin Christenlichen geaben / wallt aber
-er ein andern Eragun ider fgur zuͦ rade Ingiren
-In dise woret / so muͤsst er ouch soͤlche bestaͤtzen
-zend wiet sich nndt dest wenger ouch ofuden /
-das sich ander figmiluch reden woder die ein /
-falliken des glaubens sethzen / emlich abs
-Durch nm hein Die pedonen gesigt ist arder
-Die arngen E ist vffgefaren zu hiueln ud
-ist zuͦ knfftig zu richten / vͤber die lebendigen /
+alß paulus zun Rhoͤmern lert / Der Da wyßsagt der
+soll wyssagen secundum Analogiam fidei. Das ist
+allso / Das die vßlegung dem glouben gemaͤß sye /
+Wa wir nun annemen / soͤlche vßlegung her
+pfarrers oder anndre / ouch / Dan das vns soͤllich
+sacramenttlich brott / vns bedute den lyb Christi
+so wurd soͤlchs dem glouben zuͦ wider sin / Dann
+vnser gloub hellt Inn das der Sun gottes / die
+moͤnschliche natur an sich genomen hab / vsß dem
+samen Abrache / vnnd noch engell / noch kein
+annder Creatur, So aber der lyb Christi wesenlich
+wirtt brott sin / vsß krafft des worts wesenlich /
+so wirtt ouch das daruff volgen / das Christus
+vnnd allso gott / hett das brott Inn sin natur
+genomen / welches Christenliche oren / schuchen zuͦ //
+hoͤren vnd allso wurd dise sin vßlegung nitt
+gemeß sin Christenlichem glouben, Wollt aber
+er ein anndern tropum oder figur zuͦ reden / Infuͤren
+In dise wortt / so muͤßt er ouch soͤlche bestaͤtigenn /
+vnd wirt sich nundtt dest weniger ouch erfinden /
+Das sich annder figurlich reden / wider die ein //
+falltigkeit des gloubens setzen / Nemlich alls
+Durch min hern die predicanten / gesagt ist wider
+Die artigkell / Er ist vffgefaren / zun himeln, vnd
+ist zuͦkunfftig zuͦ richten / vber die lebenndigen /
 vnd todten
-pfaktervon Donze /
+Pfarrer von Santgal:

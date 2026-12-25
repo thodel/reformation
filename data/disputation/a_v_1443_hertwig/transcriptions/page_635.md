@@ -1,21 +1,19 @@
 # Seite 635
 
-den gelertten / vnnd vor diser Cristen lichen
-geneind / rechlng vnnd antwurtt / miner ler
-geben / haͤrderderum / Iun ouch siner jed
-nitt heiligerschrifft / wysen / unnd leren
-Bin gaͤntzlich der hoffting gewaͤsen / Er wuͤrde
+den gelertten / vnnd vor diser Cristanlichen
+gemeind / rechnung unnd antwurtt / miner ler
+geben / haͤrwiderumm / Jnn ouch siner Irrthum /
+mitt heiliger Schrifft / wysen / unnd leren /
+Bin gaͤntzlich der hoffnung gewaͤsen / Er wurde
 sinem hochen erbietten nach / erschinen sin /
-hab desshalb sin gewarttott / biss e
-den
-uͤttigen tag / Aber Ichsich In / nöch nitt /
-Oo un der / oder
-emandt von sinen
-waͤgen / nitt siner schrifft / hie waͤre / da
-ernͤch niuner hrehallir / aziechen wöllt /
-Bir Ich bereytffun vor diser gemeirdeigettes
-antwurtt zuͦ geken / Bilmich ouc d
-Hie offenlich protestirt / vnnd bezugett ha//
-ben vnnd hoff Ich hab vor allen Irom//
-men gristen / wie ein Cristanlicher prediger /
-gebatt / gehandlett /
+hab desßhalb sin gewarttott / biss uff den
+huͤttigen tag / Aber Ich sich Inn / noch nitt /
+Ob nun Er / oder iemandt von sinen
+waͤgen / mitt siner schrifft / Hie waͤre / da
+er mich miner lere halber / anziechen woͤllt /
+Bin Ich bereyt / Im vor diser gemeind gottes
+antwurtt zuͦgeben / Wil mich ouch desß
+Hie offenlich protestirt / vnnd bezugott ha//
+ben vnnd hoff Ich hab vor allen from//
+men cristen / wie ein Cristanlicher prediger /
+gebuͤrtt / gehandlott /

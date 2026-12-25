@@ -2,12 +2,12 @@
 
 wir in ihm und  er Jn uns belibe /
 sundern er redt hie allein / von der
-vereinigng des gottlichn geistes mit
+vereinigung des gottlichen geistes mit
 dem gemütte / gerad wie ouch sin
 moͤntscheyt / mitt gott vereinbart ist /
 Et hoc per comparationem  / et non
 er Equioarationem  / Jez "dann"/ vollgt wyt
-ters / so wurdt ouch / dermich Istt / vn
+ters / so wurdt ouch / der mich Istt / vnd
 ters / so wirdt ouch / der mich Isst / vm
 minet willen lebenn / Hie saͤchen
 wir aber offentlich / das erst anzeigt
@@ -17,17 +17,17 @@ denn das lyblich essen nitt / usß well //
 chem aber bewaͤrt Jst / das brott unnd
 essen in 6 ten Capittell  genztlich
 nitt genommenwird fur ein usser
-oder Sacramenttlich brott /noch fur das
-lyblich essen das lychnams  und
+oder Sacramenttlich brott / noch fur das
+lyblich essen des lychnams  und
 bluͤtts Cristi demnach alls Herr
 pfarrer anzaͤigt / Es standen hie dis
 woͤrttli dabo / das Jst Ich wird
 geben / das sye ein verheissendes wortt
 gestan wir gern / Es verheisst aber nuͤt
-anderes  wed weder,  das Cristius
+anderes  wed weder,  das Cristus
 syn moͤntscheyt / ( die er / per Aleosim /
 chann ab Inferiore  parte carnem
-naͤmpt / ) das Cristus sein maͤnschheit
+naͤmpt / ) das Cristus sein moͤnschheit
 und das leben der wellt werde Jn
 tod geben und in summa so
 hoffen wir jetzmal eygntlich bewaͤrt sin /

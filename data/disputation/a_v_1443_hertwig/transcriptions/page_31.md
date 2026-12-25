@@ -1,40 +1,34 @@
 # Seite 31
 
-n
-no noch nein, wölle nitt disputieren
-Sunders, by dem merteyl der Cri-
-sin geloub, sye vor
-stanheyt beliben, vnd sunst
-Lüsend Jaren, In den Concilien
-Disputiert,
-Dazu Herr
-Beachtold gesagt,
-Er habe gefragt, was er
-für die
-Cristanlich kilch sye,
-(Achtte)
-habe er, geantwurtt, Die Cri-
-stanlich gemeinde, Hertz der Cristanlichen möntz
-Ist wess s
-sich tröste,
-Daruff Herr Berchtold-
-geantwürtt
-gefragt, war inn sie
+no noch nein / woͤlle nitt disputieren
+Sunders / by dem merteyl der Cri //
+stanheyt beliben / Sin geloub / sye vor
+Tusend Jaren / unnd sunst In den Concilien
+disputiert /
+Darzuͦ Herr Berchtold gesagt /
+Er habe gefragt / was er
+fur die Cristanlich kilch sye /
+Achtte /
+habe er / geantwurtt / Die Cri //
+stanlich gemeinde / Hertz der Cristanlichen mentsch
+Daruff herr Berchtold gefragt / war Inn er Si
+stande / Im woͤllichem houpt / Alls
+wess si
+sich troͤste
+Geantwurtt
 das wortt
-stande, im wöllichem houpt, alls
 gottes
-er, geantwurtt, Cristi, daruff Herr
-Berch-
-das sye ir Artickell, haben
-told,
-darum Schrifft dargelegt
-die sölle er, mitt Schrifft umbstossen
-Als er gefragt, Ob er Schrifft
-darwider Hab, darzu er gesagt
-Er habe, dehein Schrifft, in
-wölle deheine darthun, Geloube
-wie an die Comilien, mitt der mer-
-teyl der Cristanheÿt,
-Herr Hanns von Murtten, Gibt
-Artickell fur gerecht
-den ersten
+er / geantwurtt / Cristi / Daruff herr
+Berch //
+told /
+Das sye ir Artickell / haben
+darumm Schrifft dargelegt /
+Die soͤlle er / mitt Schrifft umbstossen
+Alls er gefragt / Ob er Schrifft
+darwider hab / Darzuͦ er gesagt
+Er habe / dehein Schrifft / no
+woͤlle deheine darthuͦn / Geloube
+wie an die Concilien / mitt der mer //
+teyl der Cristanheyt /
+Herr Hanns von Murtten / Gibt
+den ersten Artickell fur gerecht

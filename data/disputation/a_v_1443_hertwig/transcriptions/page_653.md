@@ -1,37 +1,28 @@
 # Seite 653
 
-o7
-wingli
-Ist alles verantwint / man
-veissst wol / was fur urd was//
-er an dere ortte heisst /
-ril
-uchstab
-iste Sprlch Subestaͤtle / mitt einen
-Spruch vss dentmen Restanet
-Sagt Sant
-ruthion /
-1
-Paulus / prin Co//
-das wrck eis
-berufft nitt sinm ma / du bist mïr /
-n
-d so du durh das wasst wandess
-gan / So bi Ich bydir / vnd die vasser
-werd dich nit bedeken / vnd so du
-urch das für würdest gan/ So wur //
-dest du ritt verbront / die hittz wuͤdt
-ch nitt verbrende /
-Pr
-der
-rer / din heliger gott Ißrahell
-sin Heil nacher
-Esaye /
-richt er vo
-en Calderr, allso / die glut des
-fins / Ou wurdest uber si sithen
-die werg di zuͦ einer hilff sin
-in ist weder das Irdisch fuͤr /
-nioch das hellisch dadürch der
-montsch geweinagett mog werden
-dan allein das faͤgfür
+beruͤfft mitt dinem namen / du bist min /
+Und so du durch das wasser wurdest
+gan / So bin Ich by dir / und die wasser
+werden dich nit bedeken / Und so du
+durch das fuͤr wuͤrdest gan / So wur //
+dest du nitt verbroͤnnt / die hittz wurdt
+dich nitt verbrennden / dann Ich der
+herr / din heiliger gott Ißrahell
+din heilmacher etc / desßglichen
+47 / Esaye / Spricht er von
+den Caldeern allso / die gluͦt des
+fuͤrs / du wuͤrdest uber si sitzen /
+die werden dir zuͦ einer hilff sin /
+Nun Ist weder das Irdisch fuͤr /
+Noch das hellisch dadurch der
+moͤntsch gereinegett mog werden /
+dann allein das faͤgfuͤr
+Zwingli
+Disß Ist alles verantwurt / man
+weisßt wol / was fuͤr und was //
+ser an denen ortten heisßt /
+Buͦchstab
+Disen Spruch Schrifft zuͦbestaͤtten / mitt einem
+Spruch / usß dem nuwen Testamet
+Sagt Sant Paulus / prima Co //
+rinthiorum 1ͦ / das werck eins

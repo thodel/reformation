@@ -1,42 +1,29 @@
 # Seite 602
 
-bb/
-in ettlicher / harche und gullc schalen
-Hollgereuchs wolchs sind die ebett
-der heilign ie aischribt der hilig
-ohanes / as gobetteder vßerwöͤbltt
-heilig Jin Himell /
-winglei //
-eIst genuͤg gesagt / wie die usßher /
-veoltt gols ir der gelikeyt / Cristi
-glider sind / u unser netglider ,
-vnd das si / unser nuttgliden /
-dusß lychnus / So noch
-Ist / sye,
-dermogen die wort Paulint
-prin doͤrthren, 12 / dan die maͤngell
-die da der hiegigen kilchn zugebe/
-werd / gehn
-eatt /
-Appocalips / Naͤnn wir defein
-Ischafft an / dan es nitt ein Bil /
-lisc buͦch ist , Wiewol alles das
-si dergdychen har in mochtten
-as duent / vnd nitt Inen
-gidis
-chen
-So Meister vrich spucht / e
-gibt nach de ußerwolt Hellie
-ise ell / syeng lydn Cristi / ader
-nitt wie wirglider Cisti geapt
-merdn
-5
-de volgt aber / das die
-vßerwolte heilighen gett fin vrs
-8
-c
-uhs
-Ctch
-lih
-libt
-ie
+ein Jettlicher / harpfen vnnd gullden schalen
+vollgeroͤuchs welchs sind die gebett
+der heiligen Hie beschribt der heilig
+Johannes / das gebett der ußerwoͤltten
+heiligen Im himmell
+Zwingli
+Es ist genuͦg gesagt / Wie die usßer//
+woͤltten gotes in der selikeyt / Cristi
+glider sind / vnnd unser mitglider /
+vnnd das si / unser mittglider /
+dess lychnams / So noch hie ist / syen /
+vermogen die wort Pauli nitt /
+prima Corinthiorum 12 / dann die maͤngell
+die da der hiegigen kilchen zuͦgeben
+werden / gezimmen inen nitt / uss
+Appocalipsi / Naͤmen wir dehein
+kuntschafft an / dann es nitt ein Bib//
+lisch buͦch ist / Wiewol alles das
+si derglychen harin moͤchtten zuchen
+uns dient / vnnd nitt inen /
+Egidius
+Wo Meister Uͦlich spricht / vnnd
+gibt nach die ußerweltten heiligen
+im himmell / syen glyder Cristi / aber
+nitt / wie wir glider Cristi genampt
+werden / Uss dem volgt aber / das die
+ußerwelten heiligen gott fuͤr uns

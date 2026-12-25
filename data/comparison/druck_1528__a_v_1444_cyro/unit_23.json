@@ -1,0 +1,464 @@
+{
+  "unit": 23,
+  "pages": {
+    "druck_1528": [
+      40
+    ],
+    "a_v_1444_cyro": [
+      53
+    ]
+  },
+  "alignment_score": 0.126,
+  "coarse": {
+    "paragraphs": {
+      "a": 1,
+      "b": 1
+    },
+    "counts": {
+      "equal": 0,
+      "replace": 1,
+      "delete": 0,
+      "insert": 0
+    },
+    "similarity": 0.0
+  },
+  "sentences": {
+    "units": 9,
+    "matched": 5,
+    "only_a": 4,
+    "only_b": 0,
+    "similarity": 0.3842,
+    "pairs": [
+      {
+        "op": "only_a",
+        "a": "IIX\nDie erst\nBichematter. M Arti Butzer/hat mich mit langer red gebetten/ wer wolmitt minder gnüg geſyn. Wer vmb-\nschweyff macht/das vrteyllend die vernünffti\ngen.",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_a",
+        "a": "Ich han von dem regiment vnnd Petro (wer mich\nrecht verstanden hatt) von der vsserlichen regierung der\nKirchen anfangs geredt /",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "so kompt Marti Butzer hår\nvon dem ynnerlich en regiment. Seshalb ich vor am an\nfang zügeben hab/vnnd will ouch zügeben haben/das\nChristus deshalb syedas eynig houpt der Kirchen.",
+        "b": "vnd mitt von den Jnerlichen regiment\ndeshalb ich vor am anfang zuͦgeben\nhab / vnd will ouch zuͦgeben haben\ndas chrs deßhalb sye einig das\neinig houpt der kilchen /",
+        "similarity": 0.3934
+      },
+      {
+        "op": "match",
+        "a": "Ich\nhan aber der vsserlichen regierung halb/dz ich hoff/gnüg\ngeschrifft in disen z weyen sprüche/oder dryen. Sir wird\nich geben die schlüssel der himmlen/zc.",
+        "b": "Jch han\naber der vsserlicher regierung\nhalb dz ich hoff gnuͦg schrifft\nin disen ij spruchen / oder iij / darzuͦ\ndir wird Jch geben die slussell der\nhimeln etc vnnd weyd mini sch\nschaͤffly /",
+        "similarity": 0.4762
+      },
+      {
+        "op": "match",
+        "a": "Vnd weyd my-\nne schaffli/auch den/den Christus vnser heiland zu allen\nfinen jüngern gſagt batt/nach finer vfferstende/Joann;",
+        "b": "ouch den / den chrs\nvnser heyland zuͦ allen sinen\nJungern gsagt hatt nach\nsiner vfferstende / Jo. vlt. nem // mend / hin den h.",
+        "similarity": 0.3721
+      },
+      {
+        "op": "match",
+        "a": "am letſten Capitel. Nemmend hin den heyligen geyst/ denen jr die sünd vergeben/denen sind sy vergeben/dené\nirs Behalten/denen sind sy behalten/mit denen ſprüchen\nhoff ich beschlossen habe.",
+        "b": "geist denen Jr die\nSunden vergaͤbend denen sind sy ver // gaͤben / denen Jrs behallten denen\nsind sy behallten /",
+        "similarity": 0.3137
+      },
+      {
+        "op": "match",
+        "a": "Sz ein solcher Stathalter Chri\nsti mit so vil gewalts begabt/der da nit alleyn Begrifft/ oder in sich Beschlüßt/die vſſeren regierung die dann nütt\nanderst/wen über die vsseren werck/sonders ouch über\ndie innern/wenn die selbigen durch bekantnus oder vsser\nveriechung/denselbige Statthaltern oder regierern er=\noffnet wirt.",
+        "b": "mitt denen\nspruchen / hoff ich zuͦ beslossen haben\ndz ein sollicher statth. Chri mitt\nsouyl gwalltes / begaͤbt / der\nda nitt allein begrifft vnd\noder in sich beslust die vssern\nregierung die dan nitt anderst\nwen vber die vssern werck sonders",
+        "similarity": 0.3656
+      },
+      {
+        "op": "only_a",
+        "a": "Will ouch daby ein mal/08 zwey gemeldet\nmißbrüch/weder gerechuertiget noch verantwurt habe. Es ist aber klar/das sünd vergeben/oder nit vergeben/",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_a",
+        "a": "die Conscients oder feel antrifft. Darum hoffenich/ich be\ndd:ffe sin nüt/dz S. Peters innere regierung über keine\nmensche oder oberkeit wyter Bewaredseff/blypt by dene\nsprüchen/zc. Off",
+        "b": null,
+        "similarity": 0.0
+      }
+    ]
+  },
+  "fine": {
+    "similarity": 0.3245,
+    "words": {
+      "a": 265,
+      "b": 148
+    },
+    "segments": [
+      {
+        "op": "replace",
+        "a": "IIX Die erst Bichematter M Arti Butzer hat mich mit langer red gebetten wer wolmitt minder gnüg geſyn Wer vmb schweyff macht das vrteyllend die vernünffti gen Ich han",
+        "b": "vnd mitt"
+      },
+      {
+        "op": "equal",
+        "a": "von",
+        "b": "von"
+      },
+      {
+        "op": "replace",
+        "a": "dem",
+        "b": "den Jnerlichen"
+      },
+      {
+        "op": "equal",
+        "a": "regiment",
+        "b": "regiment"
+      },
+      {
+        "op": "replace",
+        "a": "vnnd Petro wer mich recht verstanden hatt von der vsserlichen regierung der Kirchen anfangs geredt so kompt Marti Butzer hår von dem ynnerlich en regiment Seshalb",
+        "b": "deshalb"
+      },
+      {
+        "op": "equal",
+        "a": "ich vor am",
+        "b": "ich vor am"
+      },
+      {
+        "op": "replace",
+        "a": "an fang zügeben",
+        "b": "anfang zu geben"
+      },
+      {
+        "op": "equal",
+        "a": "hab",
+        "b": "hab"
+      },
+      {
+        "op": "replace",
+        "a": "vnnd",
+        "b": "vnd"
+      },
+      {
+        "op": "equal",
+        "a": "will ouch",
+        "b": "will ouch"
+      },
+      {
+        "op": "replace",
+        "a": "zügeben",
+        "b": "zu geben"
+      },
+      {
+        "op": "equal",
+        "a": "haben das",
+        "b": "haben das"
+      },
+      {
+        "op": "replace",
+        "a": "Christus deshalb syedas eynig",
+        "b": "chrs deßhalb sye einig das einig"
+      },
+      {
+        "op": "equal",
+        "a": "houpt der",
+        "b": "houpt der"
+      },
+      {
+        "op": "replace",
+        "a": "Kirchen Ich",
+        "b": "kilchen Jch"
+      },
+      {
+        "op": "equal",
+        "a": "han aber der",
+        "b": "han aber der"
+      },
+      {
+        "op": "replace",
+        "a": "vsserlichen",
+        "b": "vsserlicher"
+      },
+      {
+        "op": "equal",
+        "a": "regierung halb dz ich hoff",
+        "b": "regierung halb dz ich hoff"
+      },
+      {
+        "op": "replace",
+        "a": "gnüg geschrifft",
+        "b": "gnu g schrifft"
+      },
+      {
+        "op": "equal",
+        "a": "in disen",
+        "b": "in disen"
+      },
+      {
+        "op": "replace",
+        "a": "z weyen sprüche",
+        "b": "ij spruchen"
+      },
+      {
+        "op": "equal",
+        "a": "oder",
+        "b": "oder"
+      },
+      {
+        "op": "replace",
+        "a": "dryen Sir",
+        "b": "iij darzu dir"
+      },
+      {
+        "op": "equal",
+        "a": "wird",
+        "b": "wird"
+      },
+      {
+        "op": "replace",
+        "a": "ich",
+        "b": "Jch"
+      },
+      {
+        "op": "equal",
+        "a": "geben die",
+        "b": "geben die"
+      },
+      {
+        "op": "replace",
+        "a": "schlüssel",
+        "b": "slussell"
+      },
+      {
+        "op": "equal",
+        "a": "der",
+        "b": "der"
+      },
+      {
+        "op": "replace",
+        "a": "himmlen zc Vnd",
+        "b": "himeln etc vnnd"
+      },
+      {
+        "op": "equal",
+        "a": "weyd",
+        "b": "weyd"
+      },
+      {
+        "op": "replace",
+        "a": "my ne schaffli auch",
+        "b": "mini sch scha ffly ouch"
+      },
+      {
+        "op": "equal",
+        "a": "den den",
+        "b": "den den"
+      },
+      {
+        "op": "replace",
+        "a": "Christus",
+        "b": "chrs"
+      },
+      {
+        "op": "equal",
+        "a": "vnser",
+        "b": "vnser"
+      },
+      {
+        "op": "replace",
+        "a": "heiland",
+        "b": "heyland"
+      },
+      {
+        "op": "equal",
+        "a": "zu allen",
+        "b": "zu allen"
+      },
+      {
+        "op": "replace",
+        "a": "finen jüngern",
+        "b": "sinen Jungern"
+      },
+      {
+        "op": "equal",
+        "a": "gſagt",
+        "b": "gsagt"
+      },
+      {
+        "op": "replace",
+        "a": "batt",
+        "b": "hatt"
+      },
+      {
+        "op": "equal",
+        "a": "nach",
+        "b": "nach"
+      },
+      {
+        "op": "replace",
+        "a": "finer",
+        "b": "siner"
+      },
+      {
+        "op": "equal",
+        "a": "vfferstende",
+        "b": "vfferstende"
+      },
+      {
+        "op": "replace",
+        "a": "Joann am letſten Capitel Nemmend",
+        "b": "Jo vlt nem mend"
+      },
+      {
+        "op": "equal",
+        "a": "hin den",
+        "b": "hin den"
+      },
+      {
+        "op": "replace",
+        "a": "heyligen geyst",
+        "b": "h geist"
+      },
+      {
+        "op": "equal",
+        "a": "denen",
+        "b": "denen"
+      },
+      {
+        "op": "replace",
+        "a": "jr",
+        "b": "Jr"
+      },
+      {
+        "op": "equal",
+        "a": "die",
+        "b": "die"
+      },
+      {
+        "op": "replace",
+        "a": "sünd vergeben",
+        "b": "Sunden verga bend"
+      },
+      {
+        "op": "equal",
+        "a": "denen sind sy",
+        "b": "denen sind sy"
+      },
+      {
+        "op": "replace",
+        "a": "vergeben dené irs Behalten",
+        "b": "ver ga ben denen Jrs behallten"
+      },
+      {
+        "op": "equal",
+        "a": "denen sind sy",
+        "b": "denen sind sy"
+      },
+      {
+        "op": "replace",
+        "a": "behalten mit",
+        "b": "behallten mitt"
+      },
+      {
+        "op": "equal",
+        "a": "denen ſprüchen hoff ich",
+        "b": "denen spruchen hoff ich"
+      },
+      {
+        "op": "replace",
+        "a": "beschlossen habe Sz",
+        "b": "zu beslossen haben dz"
+      },
+      {
+        "op": "equal",
+        "a": "ein",
+        "b": "ein"
+      },
+      {
+        "op": "replace",
+        "a": "solcher Stathalter",
+        "b": "sollicher statth"
+      },
+      {
+        "op": "equal",
+        "a": "Chri",
+        "b": "Chri"
+      },
+      {
+        "op": "replace",
+        "a": "sti mit so vil gewalts begabt",
+        "b": "mitt souyl gwalltes bega bt"
+      },
+      {
+        "op": "equal",
+        "a": "der da",
+        "b": "der da"
+      },
+      {
+        "op": "replace",
+        "a": "nit alleyn",
+        "b": "nitt allein"
+      },
+      {
+        "op": "equal",
+        "a": "Begrifft",
+        "b": "begrifft"
+      },
+      {
+        "op": "insert",
+        "a": "",
+        "b": "vnd"
+      },
+      {
+        "op": "equal",
+        "a": "oder in sich",
+        "b": "oder in sich"
+      },
+      {
+        "op": "replace",
+        "a": "Beschlüßt",
+        "b": "beslust"
+      },
+      {
+        "op": "equal",
+        "a": "die",
+        "b": "die"
+      },
+      {
+        "op": "replace",
+        "a": "vſſeren",
+        "b": "vssern"
+      },
+      {
+        "op": "equal",
+        "a": "regierung die",
+        "b": "regierung die"
+      },
+      {
+        "op": "replace",
+        "a": "dann nütt",
+        "b": "dan nitt"
+      },
+      {
+        "op": "equal",
+        "a": "anderst wen über die",
+        "b": "anderst wen vber die"
+      },
+      {
+        "op": "replace",
+        "a": "vsseren",
+        "b": "vssern"
+      },
+      {
+        "op": "equal",
+        "a": "werck sonders",
+        "b": "werck sonders"
+      },
+      {
+        "op": "delete",
+        "a": "ouch über die innern wenn die selbigen durch bekantnus oder vsser veriechung denselbige Statthaltern oder regierern er offnet wirt Will ouch daby ein mal 08 zwey gemeldet mißbrüch weder gerechuertiget noch verantwurt habe Es ist aber klar das sünd vergeben oder nit vergeben die Conscients oder feel antrifft Darum hoffenich ich be dd ffe sin nüt dz S Peters innere regierung über keine mensche oder oberkeit wyter Bewaredseff blypt by dene sprüchen zc Off",
+        "b": ""
+      }
+    ],
+    "ops": 37,
+    "truncated": false
+  }
+}

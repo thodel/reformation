@@ -1,46 +1,46 @@
 # Seite 21
 
-der anders vor, sind so wederponffigst da wer sollend si
-meinten und
-mitt Ime disqu
-tieren welle,
-möchte das ein
-So lich schluß red
-deß won gottes ge-
-prediett.
-Appenzell,
-wir sie abgaonigtt disen rüstenlichen dispu-
-In mania von gesottes und Si habet als uss restaliter tey das
-von Lepawll das nott gottes
-geprediett, und das voll dor praes.
-von Appenzellöller huß
-sind so somant wederponffigst da wer sollend si
-fürkommen, und was der Ecolampadius p̄dicam und
-beywldung erlitten das bekennen sie rüstelig
-Sant gälle.
-Das an erst artickel sich einhellig siff gegrüde
-wie die er das wozuen das si dawider nit
-können nach vernagen, und habend das gepredirtt
-und betzügett,
-Biel,
-Gredicant zu Biel, werd nitt wederferten unnd
-bekannt das Si cristenlichen sind,
-Müllhusen
-Bruder und meiner Hn Chor, mitt dem
-dass wen gottes zu Wülhuß, bekandt, die
-schlussred so verrolch und bissen zu verschriben geben
-dorwider und sigehanns
-und wer es gho sed berit
-Gisstellitz als rechten und Nachand es predietten
-usia tuonii p. gebri,
-Röwil, absens
-herr Bertold der Jörg miwdorffer ein pueer sein
-mitt büthli har gestrifft und den Barschlagen
-Anrastatt und er mitt hie ber laßen
-mir herr kosten, jbar syge tod vormeintes
-stand zu dem g. das bützli hinßen ouch zu
-verantwung ist gstll
-und nun und
-von gericht.
-so er her in
-gripsit
+Appenzell /
+Wie si abgeuörtigett vff dise cristenliche disputation
+in namen iro selbs vnd si haben zuͦ Appenzell das wort gottes / als vß cristelicher anregung das
+geprediett / vnd das volk daruff gewisen /
+vnd so in widerpartyig yemant von Appenzell oder sust / da wer
+der anders ver//
+meinte / vnd
+mitt inen dispu//
+tieren welle /
+möchte das tuͦn
+söllend si
+fürkommen / vnd was Ecolampadius der predicant vnd
+bertholdus erlüteren das bekennend si cristelich
+Sant gallen.
+Das der erst artickel sig einhellig stiff gegründt
+alle diener deß wortz
+sölich schlußred
+deß wort gottes ge//
+prediett
+das si dawider nüt
+könnent noch vermogen / vnd habend das geprediett
+vnd betzügett /
+Biel /
+Predicant zuͦ Biel / wend nitt widerfechten vnnd
+bekennend das si cristenlich siend /
+Müllhusen /
+Brüder vnd menner in Christo / mitt diener
+deß wort gottes zuͦ Müllhusen / bekennen die
+schlußred so Bertold vnd bißher zuͦ verstand gen
+cristenlich alls recht vnd wir hand es prediett
+vnd wer es gehan darwider vnd si [...] vnd bereit in willen ze
+verantwurten zegeben /
+Rotwil / absens /
+Herr Bertold der Jörg Nüwdorffer ein predicant
+büchli har geschrifft vnd den ratschlag
+vnd min herren nitt
+vor gericht
+an sinstatt vnd er nitt hie aber beschriben
+in miner herren kosten / sich har zefügen
+so er aber nitt
+zuͦ gegen
+vnd vermeint es
+stand inen zuͦ das büchli hinfür ouch ze
+verantwurten / ist angestellt

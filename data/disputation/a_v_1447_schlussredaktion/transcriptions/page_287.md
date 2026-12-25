@@ -1,33 +1,31 @@
 # Seite 287
 
-s
-6
-Dr ander Schluͤßs red
-anridchen eit/ Jst anch lichn beuch zu zet sind
-Schon geraͤsen, Als mie laͦsen im xvi: de astar
-zu den Cornithern, Da Er also Schribt, vff der di
-bichen einer bere by sein Dalbs ein Jetlicher vnder vnh
-Dar Apstlen tag heil aber haben die obten / oden
-Silichs bedacht, das das volch zuͦsamen kam vnd de
-foubens der Apostel, Sampt den gottlichen guiden
-Durchdas wort erimmeret wurde, Ist aber nir ge
-wisen, das Slich firen, ly den Jachtglaͤuligen, Ii
-ein nittwandig gelat, das die Canstian luden
-silt, gehalten wordin, Dae Sum aler vnser
-andtwurt Jst vor ouch anzeigt/ was di nitnandt
-flist vss dem gebott gates, lieb gott von gauczin
-hercen, vnd din naichsten als dich Silbs, Jtem lu
-vsß gesezt der Schrift notnaendig bischlissen
-wirdt, Als patrem esse Jngenitum, den vetter
-vngeleren ein, Don Sun dim vatter glich, vnd
-derglichen, das erkennon mi in gegtlichie Schaift
-Igeundt, Die Cepstlich kilch aber het vns vf
-getrochen das nitt allein vssß dem wort gottas, ti//
-der Schrift verfassset, nitt fluͤst, Suͤnder es win
-offmbir, demsellen widrig erfuͤndenn,
-Cristit Vlrich zuingls /
-Dir Erchar Ich lieben Euder, Ettvrh witter / vn
-da omgen in
-vnsich, Die vns dir Bisstlet vs gaͤben, Sun wit
-die Er Awir verkleinss us et So doch Si dir abler // ardt
-gristen Schmich vnd arinan Jr Junchhrausteift
+Die ander Schlußred
+angesaͤchen hat / Ist ouch Solcher bruch / zur zitt Pauli
+Schon gewaͤsen / Als wir laͤsen am xvj. der ersten
+zuͦ den Corinthern / Da Er also Schribt / vff der Sa
+bathen einen lere by Im Saͤlbs ein Jetlicher vnder vͤch
+Der Apostlen tag halb aber / haben die alten / Aͤben
+Solichs bedacht / das das volck zuͦsamen kaͤm / vnd des
+gloubens der Apostel / Sampt den goͤttlichen gnaden
+durch das wort erinnerot wurde / Ist aber nie ge//
+waͤsen / das Solich fyren / by den Rechtgloͤubigen / fuͤr
+ein notwaͤndig gebott / das die Constientz binden
+soͤlt / gehalten worden / Die Summ aber vnser
+andtwurt / Ist vor ouch anzoigt / was da notwaͤndig
+fluͤst vsß dem gebott gottes / Lieb gott von gantzem
+hertzen / vnd din naͤchsten als dich Saͤlbs / Item was
+vsß gesetzt der Schrift / notwaͤndig beschlossen
+wirdt / Als patrem esse Ingenitum / den vatter
+vngeboren sin / Den Sun dem vatter glich / vnd
+derglichen / Das erkennen wir In goͤttlicher Schrift
+gegruͤndt / Die Baͤpstlich kilch aber hat vns vf//
+getrochen / das nitt allein vsß dem wort gottes / In
+der Schrift verfassot / nitt fluͤst / Sunder es wird
+offenbar / demselben widrig erfundenn /
+Meister Vͦlrich zwingli /
+Hie begaͤr Ich lieben bruͤder / ettwas witter / von
+der ewigen Reinikeit Marie zuͦreden / vsß der
+vrsach / Das vns die Baͤpstler vsgaͤben / Sam wir
+die Er Marie verkleinaͤrindt / So doch Si / die aller
+groͤsten Schmach / vnd argwan Ir Junckfrowschaft

@@ -1,37 +1,33 @@
 # Seite 143
 
-InBöheinn Harfuir/
-hracht brochehatt der allt vyrn/
-ne altten Serten / wider Harsur
-bracht / vnnd vil Sertr , vnnd zo
-trennug angericht / Manlich da
-ryheyt des wortts gewaͤse Ist /
-an anden ertten/ hatt er nitt
-dem weltlichungewalt / das wort
-zuͤndentrunkir vn derstand
-Oben uff die wyß / hatdlet
-er Jet E
-nder
-den much iiffgan
-des uangelij by unng tutst
-Wo er die welttlich obertet
-verbetten das prodig ompt
-nitt aingen mac, ber vegtti
-unnd verwirrig
-Oanst firrugalitt / die un //
-billich zertletnng arrichtten
-has wil dr gett allso
-habe anit die sien leren
-uff defrine maͤnsche/ aͤchn,
-dder uff die versichrg
-des heiligigerste wierdig
-In Herchen
-der muss
-on gott geleiet van in sinen
-Hertzen allso versichrutt sin /
-das er / wo nitt allei eir Cont
-iln / nit allen die gact
-wellt / Sunders auch die Eligt
-von himoll mit zewthnen
-oider Ei an den
-frgebrn / das er mit Paulo
+Hussen In Boͤhemen / harfuͤr //
+bracht brochen / Hatt der allt vyend
+sine altten Secten / wider harfur //
+bracht / unnd vil Secten unnd zer
+trennung angericht / Namlich da
+fryheyt des wortts gewaͤsen Ist /
+an andern orten / hatt er mitt
+dem weltlichen gewalt / Das wort
+zuundertrucken . unnderstanden /
+Eben uff die wyß / handlet
+er Jetz Sunder undern nach uffgang
+des Euangelij by unns tutschen /
+Wo er die welttlich oberkeyt / zuͦ
+uerbetten das predig ampt
+nitt bringen mag / bewegt er
+Sunst Irrig unnd verwirrig luͤtt / die un //
+billich zertrennung anrichtten
+Das wil dann gott allso
+haben damit die sinen leren
+uff deheinen moͤnschen saͤchen /
+Sunder uff die versichrung
+des heiligen geists Inwaͤndig
+Im hertzen / Ein Jeder muͦsß
+von gott gelert unnd In sinen
+hertzen allso versichrott sin /
+Das er / wo nitt allein ein Con //
+cilium / nit allein die gantz
+wellt / Sunders ouch die Engell
+vom himmell / mit zeychnen
+unnd wunder Ein anders
+furgeben / Das er mit Paulo

@@ -1,61 +1,37 @@
 # Seite 54
 
-53
-ach gewer red Berchtoldi semg etc. an
-Viellige zu dienst und führe von Ihre
-Er wirdigen gunstigen wer guderen gnedig herren
-gester hanzig das wist dess heer Borchnyer geredtet
-hatt oder diensterberkeit halb och
-wie
-Coppon
-af
-Gäneder halber
-si sit
-unanwie, das das ein kümig antzinsen
-dem oczt ein kümigen, Ist nütz onzulitzen
-omminglich derhöri bracht ob ihro einer
-ein woh
-und undertan
-ist och gen wem ein abwie
-zu werglichen mitt gegen einem, ein herzog zu
-einiglichen mag gern werden ein under-
-taner, er ryst auch ein Oberer, zu verglichkeit
-der Kunig Sorpt er ein undertaner,
-verglichtett gegen zum vordernant lütz
-ist er ein oberer und wirt genempt
-ein Hapt Cas ist eins
-ich vp mir
-2o verantworten betzug
-obtinuit
-das ander
-Ditt muglich gbob ouch das weniger müglich das
-ist
-in das höpt zenasse
-hpe ich erst ordenlichst ze veram, noch
-Harnach vlgend
-♀
-das erben die nitt
-der grund und usa s
-wol behalten kan, mag, beym das zu der spdikon die
-nochmal offen (welle er darnach aber antwurf)
-ennemt
-bei der
-Danach begegen die pfarrt das der Biebtiger
-belibt, von dem glet
-gschrifft, und
-Obstands
-frommam Christi
-Bertholdt
-es hat ein beyde gestreid die
-der
-No
-r
-an
-wir bringen, das einer
-Ich bey
-und ein die er mitt einander sich
-♀
-einem rich, und so man die gleichinn
-gesch wuchen hadel habett so wil er damitt
-bewäre, das petrus ein Cæor und ein
-hohe sig das er ein örer sige,
+Nach getaner red Berchtoldi fieng an der
+Bichtiger in dinem / namen süser herr Jesu
+Erwirdigen günstigen wisen gnedigen herren
+gester han ich / das erst deß herr Berchtold gemeldett
+hatt der / diensterberkeit halb och die er / wie
+si sich dienen mänend halber wyssen gnuͦgsam /
+verantwurt / das duͦt ein künig ouch ist
+dennocht ein künig / ist nütz onzimlich
+och noch / onmüglich derhar bracht ob schon einer
+ist och gen wern ein oberer och vnderer vnd vndertan /
+zuͦverglichen mitt gegen eim / ein hertzog in
+eim künigrich mag gen werden ein vnder //
+taner / er ist ouch ein oberer / zuͦ verglichett
+dem künig so ist er ein vndertaner /
+zuͦ verglichett gegen sinen vndertanen lüten
+ist er ein oberer vnd wirt genempt
+ein hopt das ist eins
+Vff das ander zuͦ verantwurten bezügt ich / ist mir das es
+nitt müglich gloub ouch das weniger müglich
+im nitt müglich / der er nitt in das
+hopt [...] ordenlich in das hopt ze uassen // ze verantwurten / wie sin
+die der / grund vnnd vrsach harnach volgend / so uil das er ich die nitt
+wol behalten kan / mag / beger das im der predicant die
+nochmal offne / welle er darnach aber antwurten /
+Darnach begerten ermanten die presidenten das der Bichtiger mitt bi der
+gschrifft belibe / vnd nitt damitt von den glichnussen abstande /
+Berchtoldus
+frommen Christen /
+Berch es hatt ein bösen bescheid die glichnussen
+so die / er har für bringt das einer er ein
+künig ouch hertzog / vnd ein diener mitt einander sig
+in eim rich / vnd so man die glichnuß
+gegen vnser handel haltett so wil er damitt
+bewären / das Petrus ein diener vnd ein
+hopt sig das er ein diener sige /

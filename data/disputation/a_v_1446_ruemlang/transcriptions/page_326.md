@@ -1,53 +1,35 @@
 # Seite 326
 
-haben
-den
-des
-das
-An
-leben
-pfarrer , wir verlassend vns uff der vorangestigen
-S.
-erklädigd von uns erstatt , dem armen zu
-ubermal, breder ding ysen gesetzt wirt.
-und leid, geistlich litt oder heruß und leiplich
-ordnung etc .
-nun
-und großen söllend worden. Amen.
-.
-wellicher sölichs empfachs sol sollich uff
-von in wem gott und wiewogtt wolle. An
-der da zuͦgott och sinem wort och heichenn
-Jügart, seligett glouben und pittin vonn.
-Das der lib , —itt werde ußgrieben , weil
-nungenbrochen .
-vil. Diser vil beruͤrt
-verliessend.
-wir nuc uß der arta.
-Wir lasend uns ouch uff der erberen usß
-offner gottsgworn, von uns gefürbracht.
-wie ouch die acta domini. Do ander red
-Das ain vastmal mitt dem minder, der
-lassen, dann leplich gesen worden.
-verfue¬
-gar ein verführung und sein , wann s vnser
-meine liplich sind, und nützit dann
-liplichs erst ligen und entpfadleten
-wider volg, das wir den liegen egenannten
-auch fürdich ist. Miß der erst ist der
-der erberding lauffen, es sy schalen, das
-ihm
-ouch ein reden, der dargeben
-hatt, von apflis eigen gott
-gelert
-Thorer, so weit im hand die handlgn der legen, der actis beigenn
-depravatio et malignitatem
-und lieg goder erckleid.
-er in der letst red, bevolchen, wer allem dem
-ist von gott geben solle werden
-offenlich
-nos et
-wir da streffe, ung und sin veynend.
-und
-wung, wie empfand, ouch aber so von gott gelert
-etc . etc .
+Pfarer / Wir verlassend vns vff die vorangezeigten
+erklärung von vns beschechen / Dann Christus im
+abentmal / beide ding zuͦsamen gesetzt wort
+vnd lib / geistlich mitt dem hertzen / vnd liplich
+durch den mund mund genossen söllend werden Dann
+welicher sölichs empfacht sol billich vff in
+vertruwen das tuͦnd wir ob gott wil alle / Dann
+der do zuͦ gott oder sinem wort oder zeichen
+zuͦgat / sol gott glouben vnd vertruwen / Heb. 11.
+Das der lib / nitt werde vßgeteilt / wie
+min herr M Uͦl. gester sol bewert
+haben so verlasend verlasend wir vns vff die Acta /
+Zwing. Wir lasend vns ouch vff die erclärung vß
+offnem gottes wort / von vns herfürbracht
+wie ouch die acta inhalten Die ander red
+Das im nachtmal mitt dem mund der
+lichnam Christi liplich geessen werde / erkennen wir
+gar ein vngefüge vnfüge red sin / Dann so vnsere
+mund liplich sind / vnd nützit dann
+liplichs essen mögend / vnd entpfintlichs
+wurde volgen / das wir den lichnam Christi
+empfintlich essen müsten Der geist ist der
+do läbendig machett etc. Empfälend das
+ouch eim ieden / der da gloubmesigen mesigen verstand
+hatt / [...] wir empfälends ouch den so von gott
+gelert sind etc.
+Pfarer So wir nun hand die handlung der segen den Actis beuolhen /
+vnd sich ander erklärung ingetragen vnd namlich
+ietz in der letsten red / beuelhen wir allen denen
+so von gott gelert söllen werden / was das
+offenlich wort der schrifft vermog vnd vnd sin verstand
+Zwingl. Wir empfälend / ouch den so von gott gelert
+sind /

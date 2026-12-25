@@ -1,37 +1,30 @@
 # Seite 684
 
-nd
-ml
-sed
-meens
-6
-2
-cg
-Die vij Schlusbred,
-Eimn, wie ein dieb In der nacht it Darums Ich
-hie, by dem blossentept kliben / Ob mr aber ein
-glos wurdr nottrirftig bin,/ wurde Ich by devo lliben,
-Die En dryen toillen der welt, Als Jn Eesi Africa
-vnd Eukopa,/ ob den tuͤsend tiren ggebrucht Jst wor¬
-den,
-Cerchteldug haller,
-er Schilmeisen kligt Sch, kure geit dir den
-stich dinl Jngfirt Sodich uit indirs , nnader
-die eygenlichen wort tnuli mitt Erem natmnlichen
-zu allen geschrfsten gemaͤß harfur getrigen
-sind, widt zelichs erkennen, Ein Jotlicher christ¬
-licher lasor, Das Er vom tag dis herren, harfur
-bringt, Es Sye eig Jecklichen absterben, vnd pro //
-biert es mitt Paulo, prina thissalonicrnsun
-va vorfret Er gich Salls, Dann Paulig von dem
-fungsten tag diselbe redt, wir aber vrstand dunch
-den tag dis herren, den tatt darum vne gott bewirt /
-hounsuͤcgt, ond offenbir nuchet, wie wir atbuwen
-open, Dann Jn dem abscheid oins Jetlichen / wirt
-niet Jederman offonbar, wie Er ein martl gottes
-or Do aber der herr vns brfuͤcht mitt dem wrucz
-De warden die gedancken vnfurs hechen ufgethin //
-Hiem donot der Sprich, ganundgar mit
-zum fagfur,
-fohamrs buͤchstal //
-Ich llib bim hallen teyt,
+Die .vij. Schlußred /
+kommen / wie ein dieb In der nacht etc / Darumb Ich
+hie / by dem blossen text bliben / Ob mir aber ein
+glos wurde notturftig Sin / wurde Ich by dero bliben /
+die In dryen teillen der welt / Als In Asia Africa
+vnd Europa / ob den tusend Jaren / gebrucht Ist wor //
+denn /
+Berchtoldus haller /
+Der Schuͦlmeister klagt Sich / Einer glos über den
+Spruch Pauli Ingefuͤrt / So doch nüt anders / weder
+die eygenlichen wort Pauli / mitt Irem natürlichen
+Sinn / allen geschrifften gemaͤß / harfür getragen
+sind / wirdt solichs erkennen / Ein Jetlicher christ //
+licher laͤser / Das Er vom tag des herren / harfür
+bringt / Es Sye eins Jecklichen absterben / vnd pro //
+biert es mitt Paulo / prima Thessalonicensium
+.vo. verIrret Er sich Saͤlbs / Dann Paulus von dem
+Jüngsten tag daselbs redt / wir aber verstand durch
+den tag des herren / den tag darinn vns gott bewaͤrt /
+heimsuͦcht / vnd offenbar machet / wie wir erbuwen
+syen / Dann In dem abscheid eins Jetlichen / wirt
+nitt Jederman offenbar / wie Er ein werck gottes
+Sye / So aber der herr / vns besuͦcht mitt dem Crütz /
+So werden die gedancken vnsers hertzen vfgethan /
+Hiemitt dienot der Spruch / gantz vnd gar nüt
+zum faͤgfür /
+Johannes buͦchstab /
+Ich blib bim haͤllen text /

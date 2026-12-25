@@ -1,68 +1,58 @@
 # Seite 25
 
-sin warmuͤng gethan
-„ unnd Jr
-lere Bohenfch
-unnd kaͤtzer
-habe er
-ft schmachbuͤchlin /
-DHarüff/ ein JBuchlin lassen usegan
-In wöllichen v
-gptt wider
-gott/
-Das wortt Cristi / darzuͦ
-Dinen Matt zu Strassbu g
-geschmuͤtzt /
-uff sollichs /
-predsnten/
-darzu se beyd / / Em buͤchlin
-Cristh genart zu fr entschull warhaffter ent ver //
-nen / vnnd,
-de Statt
-zuͦ unschuded,
+Ein warnung gethan
+Daruff habe er ein schmachbuͤchlin / Buͤchlin lassen ußgan
+Jn woͤllichem er
+gott wider
+gott /
+Das wortt Cristi / Darzuͦ
+Einen Ratt zuͦ Strasßburg
+geschmuͤtzt / Uff sollichs /
+unnd ir
+lere Boͤhemsch /
+unnd kaͤtze //
+risch genant /
+Darzuͦ si beyd / predicanten Ein buͤchlin
+zuͦ ir entschuͤll warhaffter ant ver //
+antwuͤrttung des handells / ußget ußtrucken
+lassen
+inen
+unnd
+der Statt
+zuͦ unschuld
+inen / unnd
+der Statt
+zuͦ unschuld /
+Daruff ein dehein ant der
+doctor / dehein antwuͤrtt geben /
+Uff sollichs sind Si / abguerttigott
+von mitt iren herrn willen mitt zuͦ Strasßburg
 desßgelichen
-darhorn
-miusne,
-si ensch
-geschmtitzt,
-gutt
-dant wuͤrttung des handells / ußoget ußtrucken
-aruͦff er
-de
-las
-ir der ue
-doctor / dehein antwurtt geben /
-vnnd
-der statt
-zuͦ veschell
-sollichs sind Si/ aleverthigett
+doctorn
+muͤrner /
+so si ouch
+geschmuͤtzt /
 mitt
-willen patt /
-vont viren herrn / zu Srassburg
-omadten handluͤngfürzenan
-een Docto ess ntwu
-tt zzugeben
-Uund alls si Inn / nitt hie geffiiden
-von dern
-aben Si min herrn / Bittlich
-angekert / unnd vormogen
-nen uff fr wideruin zuschriben
-ben tmltbosten uff die iren
-der gedachtten von Bernn koͤsten /
-Halzuͦkommen / zuͦ fuͤrdruͤng der warhet //
-gesßgelich dater mürner / with wortte
-Cerifften
-Riewyl er sich / ouch mit fsicheruge
-gen Inen lassen +fm ouch zuͦschriben /
-e
-vernaͤhoch/ verhoffen /
-lich vernaͤnth
+Dern doctor Conradten handluͤng fuͤrzenaͤmen antwuͤrtt zuͦgeben
+Unnd alls Si inn / nitt hie gefunden
+Haben Si min herrn / von Bern bittlich
+angekert / unnd vermogen
+inen im uff sr widerumm zuͦschriben
+ben / mitt kosten uff der iren
+der gedachtten von Bern kosten /
+harzuͦkommen / zuͦ fuͤrdruͤng der warheit /
+Desßgelichen doctor muͤrner /
+Diewyl er sich / ouch mit buͤchern schrifften unnd wortten ge //
+gen inen
+mercken
+vernaͤ hoch //
+lich vernaͤm //
 men /
-ullich
-vnns rychlich erbustenh
-ll beruͤffung / nitt Abschlachen
-Mitt erbietten / bisß zu ußgang der
+lassen /
+unnd So er ouͤch nitt erschinen /
+min herrn inn geschriben / gebetten
+im ouch zuͦschriben /
+verhoffen Si / werden soͤllich
+ob beruͦffuͤng / unnd rychlich erbietten / nitt abschlachen /
+Mitt erbietten / bisß zuͦ ußgang der
 disputation zuͦbeharren /
-+ unnd So er ouch nitt orschinen
-mun herrn Jn geschaͤben / gebetten
-It

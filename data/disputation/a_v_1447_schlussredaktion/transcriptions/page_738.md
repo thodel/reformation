@@ -1,31 +1,30 @@
 # Seite 738
 
-breuchsa
-Cimtt alsag
-316
-Johnne luchstib
-nin brschlusb, Harmitt wellen wir all vnsir reden
-beschlissen, vnd den Christonlichen laͤser vermant
-haben, zubetrichten Nrr vff onfer grgeuparthy
-Wil hochglieter luten sind / vnd s rus, dehein bun¬
-dars gelotter man nitt Jst, damitt alle Sathenn
-rus zudienend, off das geschicllichast darzethan/
-wurden, So haben wir Solichs ouch vornacher nie
-geboucht noch grubt, Darumb wie alle Christen
-batten, an vnser einfaltibrit, fuͤr gut zhabenn
-vnd vns / So wir nidt allwaͤgen bin Scheopftsten
-grndtinirt arten zu venechen, Dam ein Jnt /
-licher Do Sclita Dachon nit wel grult / Do tlindt
-vff einen Jrden gegrmmͤrff, Schraͤtlichen andt ¬
-wurten kan, Dolt koris allie Ju besten, fiet tit //
-Mhrbrdu huͦtar
-Pie endumiff mich gemauis hristlchen
-tkrchen ve nucg lj allein Schlushredin, So list
-her gehalten sind, glineiner cheistenlichen kilchen
-Ewvolchen haben, Sant Jaulus Spricht ad
-Ees n n g t vnd
-Ein gloub yge / i Also ouch ein gemeine christen/
-lichs versdimlung, geregiort wirdt von dem heili¬
-gen geist,/ walicher em gallt nitt iderwartig
-Ist edamsillen zuliben Vndas Ich gnit
-Bate dendem murru wit gottes, mab zubirchten
+Johannes buͦchstab /
+[...] hienach stat
+[...] mitt Cursiua
+Zum beschluß / Hiemitt wellen wir all vnser reden /
+beschlossen / vnd den Christenlichen laͤser vermant
+haben / zuͦbetrachten / wie vff vnser gegenparthy /
+vil hochgelerter luͤten sind / vnd by vns / dehein sun //
+ders gelerter man nitt Ist / damitt alle Sachenn
+vns zuͦdienend / vff das geschicklichost dargethan
+wurden / So haben wir Solichs ouch vornacher nie
+gebrucht noch geuͤbt / Darumb wir alle Christen
+bitten / an vnser einfaltikeit / fuͤr guͦt zehabenn /
+vnd vns / So wir nitt allwaͤgen bim Scherpftsten
+geandtwurt haͤtten / zuͦ verzichen / Dann ein Jeck //
+licher / So Soliche Sachen nitt wol geuͤbt / So Jlends
+vff einen Jeden gegenwurff / Schwaͤrlichen andt //
+wurten kan / Gott ker es alles zum besten / fiat fiat /
+Theobaldus huͦter
+Ich vnderwirff mich / gemeiner Christenlichen
+kilchen / wil ouch by allen Schlußreden / So biß //
+har gehalten sind / gemeiner christenlichen kilchen
+beuolchen haben / Sant Paulus Spricht ad
+Ephesios .iiij. Ein herr / Ein gott / Ein touff / vnd
+Ein gloub sye / etc Also ouch ein gemeine christen //
+liche versamlung / geregiert wirdt von dem heili //
+gen geist / welicher Im saͤlbs nitt widerwertig
+Ist / by demselben zuͦbliben / Vnd ob Ich geirt
+haͤtte / In dem waren wort gottes / mich zuͦberichten

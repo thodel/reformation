@@ -1,32 +1,32 @@
 # Seite 277
 
-Die ander Schluͤsßred
-Di von gott gelirt vind/ Dsß milichem vte
-min dae nnder AArtichel, Der lutet alse, Die Jebr
-Christi , machot nitt gesatzt noch gebott, ane gottis
-wirt, Ail mmn erstlich virstan,/ In denen dingen der
-vnsor Sob dalckrit mtraͤffend Zum anden
-Iden nir ouch hie nitt von Sttt Sazungeu
-Vnderrchten der vrordnungen, die lib vnd zit
-atriffend, wo Seliche nitt wider gott Sind
-um detten / wie erden hie von Cazangem
-Dd vns eraffien don gettlichen williuͦ vnd die
-goͤllich grinttenn, Das dhein eriss natrliche¬
-mensch mag erkrimnen,/ j d Corii ij Sunden
-Eius Solichen gedicken, Sind als vrer von den
-dumhen gatze e um nd ziden. i
-eyo Darumb der hunng Sun, der da Ist Jn des
-Oloßdie vetere, Johamins 1jͦ gat llamn ras der
-mͤssen offankiren, mlichem die Seimn isßder
-molcken, zugnis guben het, Mathei, xvij.
-Ist min zluter vun Jn wlichem chh ain m
-gruallen hab, den Sollen Jr horeun, lliche/
-Eunger Sun, den Sinen het verlotten, das Si
-Sich ntt siflin lissin meister in Iff ertrich
-uch Simen indren msthe brlrnnen, dann Jn
-allom Nachn xiiji. het oichden dinon
-beuolchen, das Si mit anders Sollen predi gen
-vnd loren, dann das cEr Inengebetten het, seth/
-vltim, Harumb So halten wir, In nichzen
-dem tril diß andren Artickels, Das aller mon¬
-schen Sazuͤngen, So man nent der kilchen gelitt
+Die ander Schlusßred
+So von gott gelert Sind, Vsß welichem volgot
+nun der ander Artickel, Der lutet also, Die kilch
+Christi, machot nitt gesatzt noch gebott, ane gottes
+wort, Sol man erstlich verstan, In denen dingen, die
+vnser Sel Saͤlikeit antraͤffend, Zum andrenn,
+Reden wir ouch hie nitt von Statt Satzungenn,
+Landsrechten, oder verordnungen, die lib vnd guͦt
+antraͤffend, wo Soliche nitt wider gott Sind,
+Zum dritten, Wir reden hie von Satzungenn,
+Die vns eroffnen den goͤttlichen willen, vnd das
+goͤtlich geuallenn, Das dehein blosß natuͤrlicher
+mensch mag erkennen, jͣ. ad Corin. ijͦ. Sunder
+Eins Solichen gedancken, Sind als verr von den
+gedancken gottes, Als himmel vnd Erden, Esaye
+lvͦ. Darumb der Einig Sun, der da Ist In der
+Schoß des vatters, Johannis .jͦ. Hat allein vns, den
+muͤssen offenbaren, welichem die Stimm vsß der
+wolcken, zuͤgnis gaͤben hat, Mathei .xvijͦ. Diß
+Ist min geliebter Sun, In welichem Ich ein wol //
+geuallen hab, Den Soͤllen Ir hoͤrenn, Welicher
+Einiger Sun, den Sinen hat verbotten, das Si
+Sich nitt soͤllen lassen meister naͤmmen vff ertrich,
+Ouch keinen andren meister bekennen, dann Inn
+allein, Mathei xxiijͦ. Er hat ouch den Sinen
+beuolchen, das Si nuͤt anders Soͤllen predigen
+vnd leren, dann das Er Inen gebotten hat, Mathei
+vltimo, Harumb So halten wir, In nachgen //
+dem teil diß andren Artickels, Das aller men //
+schen Satzungen, So man nent der kilchen gebott,

@@ -1,24 +1,22 @@
 # Seite 38
 
-umb
-Trineb: ♂
-37
-Wisenn ist ein rigenschafft des hopts, Aber nitt ein
-söliche das wer Si habe, darumb das hopt put werden
-mogen Paulus nemmet Chrum dahar das hoft der kirchen
-das er si durch sin geiss läbendig und selig machett, wie
-nun bruder Berchtold Anzogen hatt, Sölichs vermag nu
-niemant dann allem Christus, und alleß das
-Sant Peter och ennger apostel ye vermöcht hatt,
-Ist nichtz mer dann usserlich predien, deß Evangelions
+wisenn / ist ein eigenschafft deß hopts / Aber nitt ein
+söliche das wer si habe / darumb das hopt gnent werden
+moge / Paulus nemmet Christum dahar das hopt der kirchen
+das er si durch sin geist läbendig und selig machett / wie
+min bruͦder Berchtold anzogen hatt / Sölichs vermag nun
+niemant dann allein Christus / und alleß das
+Sant Peter och einiger apostel ye vermöcht hatt /
+ist nichtz mer dann usserlich predien / deß Euangelions
 weliches doch unkrafftig ist wo es nitt der einig
-meister Chrus Im hertzu läbendig unnd
-krefftig machett, darumb ir muß ir herr Bichmatter
-schrifft härbringen, das Sant Peters ampt beuelch,
-und werck so wen sich strecken, das er er darumb
-der kirchen hopt gupt werde, nach der gschrifft
-zereden, die gschriffe lassen ein dienst sin, 1 Cor. 4.
-unnd erkennen dahar Petern ein diener der kirchen
-Machett inn deshalb zu keinem hopt, dann
-Nach Paulo der E kirchen hopen sein, daß Ir
-Heiland Smm, wie ussz paulo anzogē Ephes. 5.
+Crinth: 3.
+meister Christus im hertzen läbendig unnd
+krefftig machett / Darumb ir müst ir herr Bichtuatter
+schrifft harbringen / das Sant Peters ampt beuelch /
+und werck so wit sich strecke / das er er darumb
+der kirchen hopt gnempt werde / nach der gschrifft
+zereden / Die gschrifft laßt ein dienst sin / 1 Cor 4.
+unnd erkennen dahar Petrum ein diener der kirchen
+machett inn deßhalb zuͦ keinem hopt / Dann
+nach Paulo der ke kirchen hopt sin / ist ir
+heiland sin / wie uß Paulo anzogen Ephes: 5. /

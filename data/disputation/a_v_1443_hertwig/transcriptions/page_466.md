@@ -1,55 +1,31 @@
 # Seite 466
 
-b
-di
-kail
-eiler
-Hean
-adnrtht
-is
-lct
-des
-gele
-dazen //
-littes
-sen
-eh
-as
-dast
-Erl
-6
-darttun/
-gangenwndd das brott ud derwen /harer getragen /
+gangen wurdt das brott und der wyn / darinn harumm getragen /
+usserlichen beduͤtten / unnser in die verein//
+barung des glouͤbens / durch den wir / uff
+den tod Cristi Jesu verlassen sind
+und statt allso noch vest / das ein gegen//
+wurttig ding / nit ein gedaͤchtnuͤsß oder
+beduttnuͤsß sin selbs sin mag /
+Pfarrer
+Das das brott / vnnd wyn / sollichs allein
+sye / Bekennen wir nochmals nitt / ver//
+lassen uns allso uff unnser Ingetragne
+erklaͤrung / So wir wurdt / villicht wytters uff anzoͤig
 nitt
-osserlichn beduͤtten vnnsser indle veren
-larug des glouͦbers / dirch den wir / uff
-intrd Cristi JJesu verlasssens sind
-And statt allso noch vest / das ein gege//
-wurttig durg / nit ein gedaͤchtusß oder
-beduttnuss sin selbs sin mag /
-farrer
-al das brott / nnd win / sollichs allein
-ye / Betennen wir nochmals nitt / ver/ //
-lassen vns allso uff unser Inetrague
-sbise
-shuteebst
-erklaͤrng / So / wirdt / villichts pffenz
-Ir ecklaͤreng / zitt der gnad gottes ent //
+Ir erklaͤrung / mitt der gnad gottes ent//
 schliessen werden /
-wingli
-Pr vernelassd vns auch sosf
-die grid urd erkles von uns
-azoͤgt usß haͤllein gottes wortt
-farrer von Sant
+Zwingli
+Wir veranlassend uns ouͤch / uff
+die gruͤnd und erklaͤrung von uns
+anzoͤgt usß haͤllem gottes wortt
+M Pfarrer von Sant
 Gallen /
-s
-Es
-3
-Potter ellaͤnn toss den Huͤllen
-gottes wertt , wider die vierd Conclision
-Naͤmen wir für unns die wert Pauli
-uder 1 du den Cruch / anij Cappite
-o diselben allsoantten / danm wolcher
-da wurdt essen / disers brott / un wurdt
-druken denkelch des henn unwürdig
-des wirdt schalldig des lybs / und blittz
+Wytter erklaͤrung usß dem haͤllen
+gottes wortt / wider die vierden Conclusion /
+Naͤmmen wir fuͤr unns die wort Pauli
+In der 1 zuͦ den Corinthe / am 11 Cappite
+So dieselben allso Lutten / darumm wolcher
+da wurdt essen / disers brott / unn wurdt
+drinken den kelch des herenn unwuͤrdig
+der wurdt schulldig des lybs / und bluͦtts

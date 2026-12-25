@@ -1,38 +1,38 @@
 # Seite 83
 
-das Ich In der erluchttung des gottlichen geistes / alls
-iwer kilchen Appostell sprocht / / So gebend / mitt der
-kerafft unnsers herrn Jesu Cristi / den der ein solliches
-laster uff im hatt / dem tufell zu verderbnuss des
-Fleischs / damitt die Sel gefristet werde / an dem
-tog des Herrn Jesu hie hören wir eygentlich, / das
+Das Ich In der erluchttung des gottlichen geistes / alls
+uwer kilchen Appostell spricht /) So gebend / mitt der
+krafft vnnsers herrn Jesu Cristi / den der ein solliches
+laster uff Im hatt / dem tufell zuͦ verderbnusß des
+fleischs / damitt die Sel gefristet werde / an dem
+tag des herrn Jesu / hie hoͤren wir eygentlich / das
 Paulus nitt allein gebannott hatt / Sunders die kilch
-vnnd er / Ich wil ouch uch hie anzoigen / dieber Herr
+vnnd er / Ich wil ouch uch hie anzoͤigen / lieber herr
 Pfarrer von Appatzell / warum der Appostell Paulus
-den Ban / die verderbursßdes fleischs nemme / Er
-vennet fleisch / das wir usserlich nammen / alls ad
-hebreos g / da er spricht / Mitt recht machungen
-des fleischs / für das wir sprachen / usserliche recht //
-machiigen / oder usserlichen dienst / Byspil / da ein
-kindtbetterin nach dem gesatzt Mosis / die zwoLureu
-oder sunst tuͤben / nach irem ußgang uffopffert / macht
-si das opfer / inwaͤndig nitt gerecht noch rein / dar //
-us dann vollgett / das sollich opfer / allein ein usser //
-lich rechtmacheng ist gewaͤsen / unnd sovil gethan /
-das es die frowen / widerum In die gemeind ze //
-komen geschikt hatt / daran wir well mercken /
-das Paulus fleischlich rechtnachungen memnet
-für usserlich rechtmachuingen / Allso thuͦtt er Jm
-hie ouch / da er spricht gebe inn dem thuͤffell /
-zuverdnuss des fleischs für usserlich verderbuusß
-Dan der bann ist nützit annders / weder ein uß //
-sat / vnd ußschliessen des bosen glides / das vorhin
-vor gott / schon verworffen ist / unnd mitt sunden
-verwurkt / desshalb der Pfarrer die red / unnsers
-lieben bruͦders Erolampadn / nitt billich verwurfft /
-in dero er gesagt / usß dem Propheten osca / sin ver //
-derbnuͤsß der umb kommen / ist usß dirselbs / 5 Is //
-rahell / dann glych wie die priester im altten Costa //
-ment den ussetzigen nitt machtten / Sunders allein er //
-kandten / und beschowoten / den der vorlin ussetzig was /
-Allso vedampt oder ueschlußßt die kilch enkeinen /
+den Bann / die verderbnusß des fleischs nenne / Er
+nennet fleisch / das wir usserlich naͤnnen / alls ad
+hebreos 9 / Da er spricht / Mitt rechtmachungen
+des fleischs / fur das wir spraͤchen / usserliche recht //
+machungen / oder usserlichen dienst / Byspil / da ein
+kindtbetterin nach dem gesatzt Mosis / die zwo Turtur
+oder sunst tuben / nach Irem ußgang uffopffert / macht
+si das opfer / Inwaͤndig nitt gerecht noch rein / dar //
+uß dann vollgott / das sollich opfer / allein ein usser //
+lich rechtmachung Ist gewaͤsen / vnnd sovil gethan /
+das es die frowen / widerumm In die gemeind ze //
+kommen geschikt hatt / daran wir wol mercken /
+das Paulus fleischlich rechtmachungen nennet
+fur usserlich rechtmachungen / Allso thuͦtt er Im
+hie ouch / da er spricht gebe Inn dem thuffell /
+zuͦverdnusß des fleischs / fur usserlich verderbnusß
+Dann der bann Ist nuͤtzit annders / weder ein uß //
+satz / vnd ußschliessen des boͤsen glides / das vorhin
+vor gott / schon verworffen Ist / vnnd mitt sunden
+verwurkt / desßhalb der Pfarrer die red / vnnsers
+lieben bruͦders Ecolampadij / nitt billich verwurfft /
+In dero er gesagt / usß dem propheten Osea / din ver //
+derbnusß oder vmbkommen / Ist usß dir selbs / o Iß //
+rahell / dann glych wie die Priester Im altten Testa //
+ment / den ussetzigen nitt machtten / Sunders allein er //
+kandten / vnd beschowoten / den der vorhin ussetzig was /
+Allso verdampt oder ußschlusßt die kilch enkeinen /

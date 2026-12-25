@@ -1,30 +1,26 @@
 # Seite 586
 
-r
-2
-16
-2x
-Die funfer Scllusßred ,
-Martinus bucor,
-i dee hrer Sfricht, Lhund un dis zu gedachtnie
-Ist hill, dis thuͦn nittopfren heist, wndt oich durch
-Dindum riheru a gnuigsim erllidt /
-Da Er Spricht, So oft Jr vndem brat ossen i
-vnd wewil vasi ey der Schrift / otwan fuͤr op:
-fim genamin wrdt So Srt diach darbi wil man
-opfire als an Schuif, der derhlichen, Hie Jst aler
-hall das thun eston hrist, Dir zusatzhill, Ist
-vn Jesagt dise di mit hcller Schrift vmegestissin
-snnd lut gern Sirthtelden dichrrition vber diser
-Schluͤsred
-tohannas buchstab
-ramll tr zubisan,/ das kicres aucl aeu m hrist
-opfrrm, wirdt vns hr auch zugelistenn
-Martinug buczer¬
-Den est dae Jin am rifoginnz, Jit Enst aum
-an rinen det, vnwigen eins zuge satsten woͤrtlis
-fern, darumb enuͤͦßal hie ouch opforn hussen,
-D ondich lulich dis indnseil sßgitricet ist
-Eihannas luchstab¬
-E dir gegennrch iss Suile g.ͦ der ttieriaen /
-andtnurt Ich kurchlich also, Paulus het den
+Die fuͤnfte Schlußred /
+Martinus butzer /
+So der herr Spricht / Thuͦnd mir das zuͦ gedaͤchtnis /
+Ist haͤll / das thuͦn nitt opfern heist / wirdt ouch durch
+Paulum .j.a Corinthiorum .xj.o ca. gnuͦgsam erklaͤrt /
+Da Er Spricht / So oft Ir von dem brot essen etc /
+Vnd wiewol עָשָׂה Assa by der Schrift / etwan fuͤr op //
+fern genommen wirdt / So Stat doch darby / was man
+opfere / als ein Schaf / oder derglichen / Hie Ist aber
+haͤll / das thuͦn essen heist / Der zuͦsaͤtz halb / Ist
+vor gesagt / das Si mitt haͤller Schrift vmbgestossen
+sind / lut hern Berchtolden declaration / vͤber dise
+Schlußred /
+Johannes buͦchstab /
+Diewil Ir zuͦlassen / das facere ouch etwan heist
+opferen / wirdt vns hie ouch zuͦgelassenn /
+Martinus butzer /
+Was Ist das fuͤr ein consequentz / facere heist etwan
+an einem Ort / von waͤgen eins zuͦgesatzten woͤrtlis /
+opfern / darumb muͦß es hie ouch opfern heissenn /
+Da aber doch da klarlich das widerspil vßgetruckt Ist /
+Johannes buͦchstab /
+Vff die gegenwuͤrff vsß Paulo zuͦ den Hebreern /
+Andtwurt Ich kurtzlich also / Paulus hat den

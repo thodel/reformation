@@ -2,20 +2,20 @@
 
 Mittwoch vor Imbiss
 Parrer von Santt Gallen
-Min Herr unnd mitbruͤder Meister Ulrich
+Min Herr vnnd mitbruͤder Meister Vlrich
 nach naͤchtigem fürtrag / wil in die all //
-maͤchttikeyt nit geredt haben, dann gott
+maͤchttikeyt nit geredt haben / dann gott
 gewuͤsß nitt alles das thutt So er
 vermag / warumb aber sin wort luttet
-und was es verfacht  vollsereckt er / alls $
-$ die Verheissung Johannis / Hie / am  6 ten / ob wir aber
+und was es verfacht  vollstreckt er / alls $
+johannis / Hie / am  6 ten / ob wir aber
 glych sollichs mitt unsser vernunfft nitt
 vernaͤmend / wie wir nit wuͤssen  wöl //
 lichs ist / der waͤg der geist / ouch in was
 gestalt die bein in dem lyb de mutter
 zusammen  verfuͦgt werden / derglychen wuͤssen
 wir nitt die werck gottes Ecclesiastes
-am vj ͦ / Sagt min Herr darby/ Christus
+am vj ͦ / Sagt min Herr darby/ Cristus
 belibe by der Schrifft / alls sinen wortt /
 ist warhafftig / So wir es aber nitt begriffen/
 soͤllen wir / allen unsern verstand in die
@@ -29,4 +29,5 @@ danken vnd die waͤg des Herrn Esaye
 am 55 / nun ist naͤchtig angezogen
 der Spruch Johannis am 6 ten  / das brot
 wellichs ich geben  wird / Ist min fleisch
-beistung
+$ die ver
+heissung

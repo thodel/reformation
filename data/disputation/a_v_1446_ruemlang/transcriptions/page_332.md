@@ -1,29 +1,25 @@
 # Seite 332
 
-und
-Bùrckh
-si welicher vertruw, die bevelchstatt.
-aber got wellen erpachen.
-in land, wie der rex mag, und es ist
-obeſtellen ,
-1 .
-Christi weisen mercklich, das er sin willen zu
-gegeben.
-so welle si vatters vyllicht von der
-verheilung , weisst man wol das der se vom
-eß wort gottes walt er in unfrüster
-einig zu halten und rpe von dem vierten verlächtig
-Eurzue fürbringen , Adam alles , so die Apostlissanten
-lieber, hab si nitt uß ir selbs gever, an dem
-dominus. Das ist im der kaiser gotes, gfaadt,
-lett gewaist ist das der usser wort, also
-mittel und Instrument zuͦ dess so gott wol
-wer er sagen, durch die propheten und meister
-ich bin den gott, söliche uhrsorg, in den
-künsen wort fürder und der gend mit
-gott mitt allen gnaden, so man in
-damitt selig, gebe er des übrig sytel uch
-und ernstlich beyder.
-etc .
-nach mittag .
-Pater
+bi bi welicher Abraham / die bevelch bevelch hatt
+wellen erstaten / hatt der her sin hand abgstelt
+Ist aber von gott
+abgestellt sin hand
+abgestellt /
+wie der text vermag / vom leiden Jesu
+Christi / weißt mencklich das er sin willen in
+den willen / sins vatters übergeben gegeben von der
+pheisung / weyßt man wol das der so som
+deß wort gottes vilmal in die iij vnfrüchtbar
+ertrich infallen / vnd erst in dem vierden vilältig
+frücht fürbringen / Dann alleß so die apostel tan
+haben / haben si nitt vß in selbs sonder in dem
+namen / das ist in der krafft gottes / gehand //
+lett / gewüß ist / Das die vsseren wort / alß
+mittel vnd instrument sind / deß so gott wil
+wie er sagt / durch die propheten vnd Moisen
+Ich bin din gott / söliche pheisung / in den
+kurtzen worten / fürend vnd bringend mitt /
+gott mitt allen sinen güteren / so man im
+demütencklich gloübt das übrig befil ich
+den christenlichen läser /
+Nach mittag. /

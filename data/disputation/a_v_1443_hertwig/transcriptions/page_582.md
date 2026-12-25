@@ -1,45 +1,32 @@
 # Seite 582
 
-33
-6
-vo
-hi daruen gurdt
-i -
-sstab /
-oschon Abell bessa Ist gesu
-hirr
-Benhtoli
-de
-das opfr / wurdt dasselb / darnd
-nitt llethalben nissse sin, Sag wytter
-uff den anfanggefurtt / das die
-dasß ein gruwell vol gett syet vor wegen
-des zuͦslthis / der
-sn kriacen / kley
-dung / Persone ber Ichmtt schrifft
-nch mitt gengsenn von IIm vnderricht
-er kostlich nasßgewaͤnderhalb /
-aben wir glychfförmige vorbedut /
-uss J gesatzt salls Epedi
-z
-nd wie Maria nagdalera / den
-glouben in Cristum / Litt usszaͤrdi
-gen sicht basn wercken bestaͤttett hatt samo
-mo
-AAllso mag ouch ein jettlicher
-rist / nach sinem willer/ gott mitt
-usßwadigen d
-gabe und derc
-minen dienen Wiewol har Jnn zuͦ
-ytte/ grosß missbruch geuͦlt werden
-Der Sunhalb / vnnd missbriche / So von
-wytter igefürt / Beger Ich nitt zu
-brschirmen Sunder sig ich / das wir vil/
-nfuͦgs daruon haben / wan Jherene
-geschuibn Statt / urser Sard
-haben
-veerhdrott dir guͦstabing un w
-grsschlych Esee/
-Hthokzucn
-ist dehrin
-warrheyt dehenh dna" dehanvissen
+hin daruon gurdt
+Buͦchstab /
+Ob schon Abell besser Ist gesin / dann
+das opfr / wuͤrdt dasselb / darumm
+nitt allenthalben muͤssen sin / Sag wytter
+uff den anfang von Herrn Berchtold Ingefurtt / das die
+maͤsß ein gruwell vor gott sye / von wegen
+des zuͦsatzes / Ceremonien / kertzen / kley //
+dungen / Personen / bin Ich mitt schrifft
+noch nitt genuͦgsam von Im vnderricht
+der kostlichen maͤsßgewaͤnderhalb /
+haben wir glychfoͤrmige vorbeduͤt //
+tnuͤsß Im gesatzt / alls Exodi 28 /
+35 / 35 39 /
+Vnd wie Maria magdalena / den
+glouben In Cristum / mitt usßwaͤndi //
+gen sichtbarn wercken bestaͤttott hatt / Luce
+7mo Allso mag ouch ein Jettlicher
+Crist / nach sinem willen / gott mitt
+usßwandigen dingen gaben und Cere //
+monien dienen / Wiewol har Inn zuͦ
+zytten / grosß misßbruch geuͤbt werden /
+der Suͤndhalb / vnnd misßbruͤchen / So von
+Im wytter Ingefuͤrt / Beger Ich nitt zuͦ //
+beschirmen / Sunder sag Ich / das wir vil
+unfuͦgs daruon haben / Wann Jhereme
+5to geschriben Statt / unser Suͤnd haben
+verhindrott die guͦtten ding von uns /
+dessglychen Osee / 4 Es Ist dehein
+warrheyt dehein barmhertzikeyt dehein wuͤssen

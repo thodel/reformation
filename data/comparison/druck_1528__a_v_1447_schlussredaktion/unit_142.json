@@ -8,7 +8,7 @@
       259
     ]
   },
-  "alignment_score": 0.13,
+  "alignment_score": 0.2857,
   "coarse": {
     "paragraphs": {
       "a": 4,
@@ -23,47 +23,47 @@
     "similarity": 0.0
   },
   "sentences": {
-    "units": 10,
-    "matched": 2,
-    "only_a": 4,
-    "only_b": 4,
-    "similarity": 0.341,
+    "units": 8,
+    "matched": 4,
+    "only_a": 2,
+    "only_b": 2,
+    "similarity": 0.4066,
     "pairs": [
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "Zwingli\nMan weißt woll vsß dem wort Christi\nDer vatter ist / min groͤsserer / oder groͤsser\nweder / ich / Woll wie gott ein houpt\nChristi ist.",
+        "similarity": 0.0
+      },
       {
         "op": "match",
         "a": "**Schlußred.**\n\n**Zwingli.**\n[Initial V] Sʒdem woꝛt Chꝛiſti. Der vatter iſt min gröſ-\nſerꝛ/oder gröſſer weder ich/weißt man wol/wie\nGott ein houpt Chꝛiſti iſt/dann wie der vatter\nein merer Chꝛiſti alleyn der menſcheyt Chꝛiſti halb ge-\nnempt wirt/Alſo wirt er ouch allein der menſcheyt halb/",
-        "b": "wingl\nNan waset welaß den wert Cerid\nder vatter ist / min groͤserer / oder groͤsser\nweder / ich // woll wie gott ein hen\nChristi ist\nDan orie der vater ein ne/",
-        "similarity": 0.325
+        "b": "Dann wie der vatter / ein merer\nChristi allein der / moͤnscheit Christi halb\ngenempt wirtt / Allso wirt er\nouch allein /",
+        "similarity": 0.3478
       },
       {
-        "op": "only_a",
+        "op": "match",
         "a": "ſin houpt genempt/ Niſi uelit hic inducere prioritatem originis, de qua\napud Theologos. Das aber hiehar nit dienet/darzů dienent die\nwoꝛt/die ich zum erſten zun Thimotheo j.",
-        "b": null,
-        "similarity": 0.0
+        "b": "der moͤnscheit halb / sin houpt ge // nempt / Nisi velit hic inducere / priori // tatem Originis de qua apud theologos / Das\naber hiehar nit dienet /",
+        "similarity": 0.6038
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "Christi allein des / moͤnscheit Christi hell\ngenempt wirtt / Allso wirt er\nouch allein / der moͤnscheit hal / sin houpt g//",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "nempt / Sist wilt hrr maubere / prot\nlatem orwune al gna apul thebleges / Das\naber hiehar nit dienet / Darzuͦ dyenent\nDie wortt /",
+        "b": "Darzuͦ dyenent\nDie wortt / Die ich zum ersten zum thi // motheo / jͣ Epist: vj cap: erst hab anzogen / Das Christus allein /",
         "similarity": 0.0
       },
       {
         "op": "match",
         "a": "Epiſt. vj. ca-\npitel erſt hab angezogen/das Chꝛiſtus allein der heylig/ allein der gewaltig oder fürſt (für welches wir hie/das\nwoꝛt houpt bruchen) genempt wirt.",
-        "b": "Die ich zum ersten zum tbi// matheo / j ͦ Epist: vj ͦ cap: erst hab anzogen / Das Christis allein / der heillig allein der\ngewillie oder fuͤrst ( fuͤr wellches wihiy //",
-        "similarity": 0.3571
+        "b": "Der heillig / allein der\ngewalltig oder furst ( fur wellches wir hie / Das wortt houpt bruchen / genempt wirtt / Daniel\nNun alle ding vnderwegen glan So dunckt\nmich Ich heig verstanden vsß Jetzgen worten\nMeister vlrichs Zwinglis /",
+        "similarity": 0.3548
       },
       {
-        "op": "only_a",
+        "op": "match",
         "a": "**Daniel.**\n[Initial N] On alle ding vnderwegen glon/ſo dunckt mich\nich hab verſtanden vß yeczigen woꝛten/meyſter\nOlrich Zwinglis/das die fürſten werden ge-\nhalten/für höupter vnnd damit abgeſtanden.",
-        "b": null,
-        "similarity": 0.0
+        "b": "Das die fursten / werden gehallten / fur hoͤupter vnnd damit\nabgestanden. Her Joͤrg gilg Murer pfarrer\nzuͦ Rapfferßwyl",
+        "similarity": 0.32
       },
       {
         "op": "only_a",
@@ -76,42 +76,40 @@
         "a": "cap. ſpricht/das aller gewalt von gott ſye/der geyſtlich",
         "b": null,
         "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "Das woͤrtt houpt bruͤchen / genemgt wirtt\nDatie\nNin ali dus inderlichet gen Sodens\nmuch Ich heig verstanden vß Jezgenweren\nMeister vlrichs zwuglis /",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "Das die furste / werden gehallen / fuie heupter vnnd dand\nabgestanden\nGilg\nDer Joch erer pfatren\nzuͦ Rapfferßwyl /",
-        "similarity": 0.0
       }
     ]
   },
   "fine": {
-    "similarity": 0.3068,
+    "similarity": 0.5028,
     "words": {
       "a": 209,
-      "b": 143
+      "b": 145
     },
     "segments": [
       {
+        "op": "delete",
+        "a": "Schlußred",
+        "b": ""
+      },
+      {
+        "op": "equal",
+        "a": "Zwingli",
+        "b": "Zwingli"
+      },
+      {
         "op": "replace",
-        "a": "Schlußred Zwingli Initial V Sʒdem woꝛt Chꝛiſti",
-        "b": "wingl Nan waset welaß den wert Cerid"
+        "a": "Initial V Sʒdem woꝛt Chꝛiſti",
+        "b": "Man weißt woll vsß dem wort Christi"
       },
       {
         "op": "equal",
         "a": "Der vatter iſt min",
-        "b": "der vatter ist min"
+        "b": "Der vatter ist min"
       },
       {
         "op": "replace",
         "a": "gröſ ſerꝛ",
-        "b": "gro serer"
+        "b": "gro sserer"
       },
       {
         "op": "equal",
@@ -131,27 +129,27 @@
       {
         "op": "replace",
         "a": "weißt man wol",
-        "b": "woll"
+        "b": "Woll"
       },
       {
         "op": "equal",
-        "a": "wie Gott ein",
-        "b": "wie gott ein"
+        "a": "wie Gott ein houpt",
+        "b": "wie gott ein houpt"
       },
       {
         "op": "replace",
-        "a": "houpt Chꝛiſti",
-        "b": "hen Christi"
+        "a": "Chꝛiſti",
+        "b": "Christi"
       },
       {
         "op": "equal",
-        "a": "iſt",
-        "b": "ist"
+        "a": "iſt dann wie der vatter ein merer",
+        "b": "ist Dann wie der vatter ein merer"
       },
       {
         "op": "replace",
-        "a": "dann wie",
-        "b": "Dan orie"
+        "a": "Chꝛiſti alleyn",
+        "b": "Christi allein"
       },
       {
         "op": "equal",
@@ -160,18 +158,18 @@
       },
       {
         "op": "replace",
-        "a": "vatter",
-        "b": "vater"
+        "a": "menſcheyt Chꝛiſti",
+        "b": "mo nscheit Christi"
       },
       {
         "op": "equal",
-        "a": "ein",
-        "b": "ein"
+        "a": "halb",
+        "b": "halb"
       },
       {
         "op": "replace",
-        "a": "merer Chꝛiſti alleyn der menſcheyt Chꝛiſti halb ge nempt wirt Alſo",
-        "b": "ne Christi allein des mo nscheit Christi hell genempt wirtt Allso"
+        "a": "ge nempt wirt Alſo",
+        "b": "genempt wirtt Allso"
       },
       {
         "op": "equal",
@@ -180,23 +178,33 @@
       },
       {
         "op": "replace",
-        "a": "menſcheyt halb",
-        "b": "mo nscheit hal"
+        "a": "menſcheyt",
+        "b": "mo nscheit"
       },
       {
         "op": "equal",
-        "a": "ſin houpt",
-        "b": "sin houpt"
+        "a": "halb ſin houpt",
+        "b": "halb sin houpt"
       },
       {
         "op": "replace",
-        "a": "genempt Niſi uelit hic inducere prioritatem originis de qua apud Theologos",
-        "b": "g nempt Sist wilt hrr maubere prot latem orwune al gna apul thebleges"
+        "a": "genempt",
+        "b": "ge nempt"
       },
       {
         "op": "equal",
-        "a": "Das aber hiehar nit dienet darzů",
-        "b": "Das aber hiehar nit dienet Darzu"
+        "a": "Niſi uelit hic inducere",
+        "b": "Nisi velit hic inducere"
+      },
+      {
+        "op": "replace",
+        "a": "prioritatem",
+        "b": "priori tatem"
+      },
+      {
+        "op": "equal",
+        "a": "originis de qua apud Theologos Das aber hiehar nit dienet darzů",
+        "b": "Originis de qua apud theologos Das aber hiehar nit dienet Darzu"
       },
       {
         "op": "replace",
@@ -221,7 +229,7 @@
       {
         "op": "replace",
         "a": "zun Thimotheo",
-        "b": "zum tbi matheo"
+        "b": "zum thi motheo"
       },
       {
         "op": "equal",
@@ -251,12 +259,12 @@
       {
         "op": "replace",
         "a": "Chꝛiſtus",
-        "b": "Christis"
+        "b": "Christus"
       },
       {
         "op": "equal",
         "a": "allein der",
-        "b": "allein der"
+        "b": "allein Der"
       },
       {
         "op": "replace",
@@ -271,42 +279,62 @@
       {
         "op": "replace",
         "a": "gewaltig",
-        "b": "gewillie"
+        "b": "gewalltig"
       },
       {
         "op": "equal",
-        "a": "oder",
-        "b": "oder"
+        "a": "oder fürſt für",
+        "b": "oder furst fur"
       },
       {
         "op": "replace",
-        "a": "fürſt für welches wir hie",
-        "b": "fu rst fu r wellches wihiy"
+        "a": "welches",
+        "b": "wellches"
       },
       {
         "op": "equal",
-        "a": "das",
-        "b": "Das"
+        "a": "wir hie das",
+        "b": "wir hie Das"
       },
       {
         "op": "replace",
         "a": "woꝛt",
-        "b": "wo rtt"
+        "b": "wortt"
       },
       {
         "op": "equal",
-        "a": "houpt",
-        "b": "houpt"
+        "a": "houpt bruchen genempt",
+        "b": "houpt bruchen genempt"
       },
       {
         "op": "replace",
-        "a": "bruchen genempt wirt Daniel Initial N On alle ding vnderwegen glon ſo dunckt mich",
-        "b": "bru chen genemgt wirtt Datie Nin ali dus inderlichet gen Sodens much"
+        "a": "wirt",
+        "b": "wirtt"
       },
       {
         "op": "equal",
-        "a": "ich",
-        "b": "Ich"
+        "a": "Daniel",
+        "b": "Daniel"
+      },
+      {
+        "op": "replace",
+        "a": "Initial N On",
+        "b": "Nun"
+      },
+      {
+        "op": "equal",
+        "a": "alle ding vnderwegen",
+        "b": "alle ding vnderwegen"
+      },
+      {
+        "op": "replace",
+        "a": "glon",
+        "b": "glan"
+      },
+      {
+        "op": "equal",
+        "a": "ſo dunckt mich ich",
+        "b": "So dunckt mich Ich"
       },
       {
         "op": "replace",
@@ -315,68 +343,58 @@
       },
       {
         "op": "equal",
-        "a": "verſtanden vß",
-        "b": "verstanden vß"
+        "a": "verſtanden",
+        "b": "verstanden"
       },
       {
         "op": "replace",
-        "a": "yeczigen woꝛten meyſter Olrich Zwinglis",
-        "b": "Jezgenweren Meister vlrichs zwuglis"
+        "a": "vß yeczigen woꝛten meyſter Olrich",
+        "b": "vsß Jetzgen worten Meister vlrichs"
       },
       {
         "op": "equal",
-        "a": "das die",
-        "b": "Das die"
+        "a": "Zwinglis das die fürſten werden",
+        "b": "Zwinglis Das die fursten werden"
       },
       {
         "op": "replace",
-        "a": "fürſten",
-        "b": "furste"
+        "a": "ge halten",
+        "b": "gehallten"
       },
       {
         "op": "equal",
-        "a": "werden",
-        "b": "werden"
+        "a": "für",
+        "b": "fur"
       },
       {
         "op": "replace",
-        "a": "ge halten für höupter",
-        "b": "gehallen fuie heupter"
+        "a": "höupter",
+        "b": "ho upter"
       },
       {
         "op": "equal",
-        "a": "vnnd",
-        "b": "vnnd"
+        "a": "vnnd damit abgeſtanden",
+        "b": "vnnd damit abgestanden"
       },
       {
         "op": "replace",
-        "a": "damit",
-        "b": "dand"
-      },
-      {
-        "op": "equal",
-        "a": "abgeſtanden",
-        "b": "abgestanden"
-      },
-      {
-        "op": "delete",
         "a": "Herr",
-        "b": ""
+        "b": "Her Jo rg"
       },
       {
         "op": "equal",
         "a": "Gilg",
-        "b": "Gilg"
+        "b": "gilg"
       },
       {
         "op": "replace",
-        "a": "Durer Pfarrer",
-        "b": "Der Joch erer pfatren"
+        "a": "Durer",
+        "b": "Murer"
       },
       {
         "op": "equal",
-        "a": "zů",
-        "b": "zu"
+        "a": "Pfarrer zů",
+        "b": "pfarrer zu"
       },
       {
         "op": "replace",
@@ -384,7 +402,7 @@
         "b": "Rapfferßwyl"
       }
     ],
-    "ops": 29,
+    "ops": 32,
     "truncated": false
   }
 }

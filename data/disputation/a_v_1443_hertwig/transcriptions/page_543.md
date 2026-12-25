@@ -1,33 +1,31 @@
 # Seite 543
 
-t nottwaͤndig / ddas einn ander opfer
-Aelchiseden un Crusto
-werde an zoͤgt / dan der tod
-risti
-en syttemal das Si dasselb mtt der
-chriffchitt har furbringe nogen / Se
-beliben wir / wie vormals anzuit
-ist / uvndbeelchen dan Schrifftn, der
-taran / und eine Jittlich Cristar /
-lichen läser /
-wurgli //
-as es nott sye / das wir Ein ander
-Opfer i Cristo,
-weder sinen
-tod anzoͤige / das reden si vnnd er //
-vordren wie si / das si darum schrifft
+Es Ist nottwaͤndig / das ein ander opfer
+mit Melchisedech vnn Cristo
+werde anzoͤgt / dann der tod Cristi
+vnn syttemmal das Si dasselb mitt der
+Schrifft nitt harfur bringen mogen / So
+beliben wir / wie vormals anzoͤigt
+Ist / vnnd beuelchen den Schrifften / der
+Notarien / vnd einen Jettlichen Cristen//
+lichen laͤser /
+Zwingli
+Das es nott sye / das wir Ein ander
+opfer In Cristo / weder sinen
+tod anzoͤigen / das reden si / vnnd er//
+vordren wir si / das si darum schrifft
 bringen
-gedun muͤrer
-aum Ist es wettwär dih / das
-Melchiserchitt den tod Cristi
-nitt verglycht mag wec vnnd syt//
-temmal Cristus Ist ein Prester / lach
-der oidnng Melchisedech und es
-itt nag sie derkod / So bitten wir
-Gorr der widerp arthy / das
-i uns nade / usß dar Schriffs was
-pher Melchisdech / uffgeopfrt habe //
-das ewellich sol waͤrer / das aber
-win gli//
-b Jist genuͤg anhoͤigt / das die vorbill //
-gdes alten Aestmeits nitt
+Egidius murer
+Darum Ist es nottwaͤndig / das
+Melchisedech mitt dem tod Cristi
+nitt verglycht mag werden / vnnd syt//
+temal Cristus Ist ein priester / nach
+der ordnung Melchisedech / vnnd es
+nitt mag sin / der tod / So bitten wir
+min Herren / der widerparthy / das
+si vns naͤmen / usß der Schrifft was
+opfer Melchisedech / uffgeopfert habe /
+das ewecklich sol waͤren / das aber
+Zwingli
+Es Ist genuͦg anzoͤigt / das die vorbill//
+dung des alten Testaments nitt

@@ -1,32 +1,27 @@
 # Seite 584
 
-mid
-renden
-refn
-andlers
-d
-Die fucfte Schlissidd /
-all nustr vristanden vrdden / wie Si as darzilen //
-dis dich ritt ist / So htat abs / Die grisheit het Jer
-opfer vfgeopfrit, vnd nitt die wischeit hat win
-ond ei f n he vnstand
-flctrnt der Schrift blifrnn
-gidis nuurer/
-sch bebon hy muem vndeigen vrestand / vr grint /
-Amit Jst der Jst ouch istatiget durch den hailigen
-Ceprtann, vnd darby lasß Echo blibenn,
-Hrister derich zwinglr //
-Irtund dem Ciprimno vnrecht,
-Johannas luchstab,
-De If din anfang hern Cerchtilden, gestron ange //
-zgen wil Ich vff dis kurcest, aue allis nnderafrrn /
-andtwurten, Sag also, Die Opruch am anfang ge //
-meldet, Sind ein tril In der deigten, vnd ein tril In
-der Sicheten Schluͤssend begriffen, dunub ths¬
-en stlis zi vndtmuͤten Das enr der cse
-fun an gut arcl grichet wuidt lischicht gach
-Der ouch urtt indem Bicrimenten, Die eisin pa //
-str une trerur nit vorandtnaten, Casalie dir
-Distir nntthilffer eiin Ist de Schrift nitt zu
-vnder Soanc illi schen shulged tur
-ein andren zulitten, fatili v. vnd allenthalkenn,
+Die fuͤnfte Schlußred /
+also muͤßte verstanden werden / wie Si es dargeben /
+das doch nitt Ist / So Stat also / Die wißheit hat Ire
+opfer vfgeopfrot / vnd nitt / die wißheit hat win
+vnd brot vfgeopfrot / lassend es by rechtem verstand
+bliben / der Schrift blibenn /
+Egidius murer /
+Ich bliben by minem vordrigen verstand / wie geant //
+wurt Ist / der Ist ouch bestaͤtigot durch den heiligen
+Ciprianum / vnd darby lasß Ichs blibenn /
+Meister Vͦlrich zwingli /
+Ir tuͦnd dem Cipriano vnrecht /
+Johannes buͦchstab /
+Vff den anfang hern Berchtolden / gestern ange //
+zogen / wil Ich vff das kuͤrtzest / ane alles wideraͤfren /
+andtwurten / Sag also / Die Spruͤch am anfang ge
+meldot / Sind ein teil In der dritten / vnd ein teil In
+der Sechsten Schlußred begriffen / darumb Ich si
+Jetz vsßlaß / zuͦ verandtwurten / Das aber die Maͤsß /
+fuͤr ein guͦt werck geachtot wirdt / beschicht glich
+wie ouch mitt andren Sacramenten / Die boͤsen prie //
+ster wil Ich ouch nitt verandtwurten / Das aber die
+Priester mitthelffer syen Ist der Schrift nitt zuͦ
+wider / So ouch alle mentschen Schuldig sind / fuͤr
+ein andren zuͦbitten / Jacobi .v.o vnd allenthalbenn /

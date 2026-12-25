@@ -1,46 +1,36 @@
 # Seite 133
 
-gelebt haben, Bi unorschic
-dern
-ware
-aller /guͤtten werrten
-diseru s glouben predigen wey-
-nnd begeren
-uns des todes / wo sich
-unser ler ai der
-by heinigg ottlicher Schrifft Die das
-ewig gotter walheytn ist woͤllen wir beliben
-erdun gne n
-sund diech
-etr eben
-digen Herrn darun hie / uss gaͤntz Cristanliche
-von Bern / das söllcher alter gloub/
-by eiler goͤttlichn gemeind
-hie zu dern en tag
-3 6
-gebracht werde / vin abychriben
-sublicho/
-Die muwe mont schei/ /
-In zej
-des rerteils /
-Jaren / ͦ durch enont /
-schlichammttikeyt Iugerissten /
-unnd den enisaltigen volck
-f
-getrochenfnd jo Die an/
-der frag / iuitt dero den
-Protcial / den hällen glant
-Pes herlichen Seiachs / der /
-geistlich richtt alles / en ronch
-Vfftribe,
-dan / die
-dise / So der geist
-risten,/ das ist die
-igeistlichen / alle warheyt lere //
-und Ich nit anndren die
-flyssig ersuchen / vnnd noch derch
-nit unttemandreni stmmen /
-unn besn der S Ich mritt den an //
-sther nitt halte / des
-Apramenttt
-venich dan ettwan / hoch
+gelebt haben / Ein vnerschoͤpffte
+brunn / aller waren gutten wercken
+disern pred glouben predigen wir vnnd begeren
+vnns des todes / wo sich
+vnnser ler annders befinde
+by heiniger goͤttlicher Schrifft / die das
+ewig gottes wortt warheyt Jst / woͤllen wir beliben
+Vnnd sind ouch Jetz eben
+darumm hie / vsß gantz Cristannlicher
+ordnung gne //
+digen Herrn
+von Bern /
+das soͤllcher alter gloub /
+by einer goͤttlichen gemeind
+hie zuͦ Bern an tag
+gebracht werden / vnnd abgetriben
+die nuwen moͤntschen fuͤndli so das
+Jn vj C Jaren / des merteils durch moͤnt//
+schlich anmuͤttikeyt Jngerissen /
+vnnd dem einfaltigen volck
+vffgetrochen sind / die ann//
+der frag / mitt dero der
+Prouincial / dem haͤllen glantz
+des herlichen Spruchs / der
+geistlich richts alles / ein rouch
+vfftribe / Jst dise / So der geist
+dann / die Cristen / das Jst die
+geistlichen / alle warheyt lere /
+vnnd Jch mit anndren / die Schrifft
+flyssig ersuͤchen / vnnd noch dennoch
+nit mitteinandren stimmen /
+vnnd besunnders Jch mitt dem Lu//
+ther / nitt halte / des Sacraments halb
+dern / Jch dann ettwa / hoch

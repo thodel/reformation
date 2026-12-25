@@ -1,42 +1,34 @@
 # Seite 515
 
-Jetze
-lange
-zett
-onnd die andren / all vor/
-ab Ich nich nach ordn und
-atzg der gemeine Cristalifklilchen
-vst bisshaͤr la ge zytt
-gehaltte, bin des Suns / So wyt
-hnicht dem wort gottes nitt wytter
-bericht wird / von ger lther Cristal/
-Ekilchen / ntt zestan / so er aber
-wir die tilss uselegt /Näupt
-die Baͤpstlifkichchen / frag
-/ vo die siye gestr / vor vierig
-der se dertharen,
-uch sin ler o und mer dg
-vie er si s brüch hatt gehas / Sob
-gemeiel ristilichikalchen b
-J mitt Jst gehalte,
-Baltherus,
-iewil dir Parrevon Appgtzell
-vor mals / allwreg ud Jetz
-auch der verssta ds der wortt
-risti / das Ist min lyb / deruͤnst
-hatt /lich dus uss krafft derselige
-das brotin den lyb / udder wyne
-i das blͤtt / Cristi verwa dlich
-mend 1
-Ist clay / das er sollch
-usßde ge
-Pt, das Cristus
-polchs wört gereidt vd doln
-die kraufft veilassen habe /
-Also woͤlcher der nahlird
-die, uber das frtt spricht mosß
-die zal der wortte / uu drn
-gestid Crist / by der Har dachalte
-6
-E
-vns
+vnnd die andren / all vor /
+hab Ich mich nach ordnung und
+satzung der gemeinen Cristanlichen kilchenn
+So an unst bisszhaͤr lange zytt
+gehaltten / bin des Sinns / So wyt
+Ich mitt dem wort gottes nitt wytter
+bericht wurd / von gemeltter Cristanlich
+kilchen / nitt zestan / So er aber
+mir die kilchen ußlegt / Naͤmpt
+si die Baͤpstlich kilchenn etc / frag Ich
+In / wo die sye gesin / vor vierzig
+funfftzig oder hundert Jaren / So
+doch sin ler vnnd meinung
+wie er si Jetz ein lange zytt In bruch hatt gehapt / So by
+der gemeinen Cristanlichen kilchen bruch
+In nitt Ist gehaltten /
+Waltherus /
+Diewyl der Pfarrer von Appatzell
+sich vormals / allwaͤg und Jetz
+ouch des verstands der wortten
+Cristi / das Ist min lyb / beruͦmpt
+hatt / Nammlich das uss krafft derseligen
+das brot In den lyb / vnnd der wyn
+In das bluͦtt / Cristi verwandlett
+werd / So Ist clar / das er sollich
+uss dem grund zuͦcht / das Cristus
+solche wort geredt / vnnd denen
+die krafft verlassen haben /
+Allso wolcher der nachkumend
+die / uber das brott spricht muͦß
+die zal der wortten / und denn
+verstand Cristi / by der hand behaltt

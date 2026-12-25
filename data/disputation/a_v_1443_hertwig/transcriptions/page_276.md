@@ -1,40 +1,36 @@
 # Seite 276
 
-Crommen Cristen / So man besicht
-den Euangelise hanem / am ein
-vien von xej Cappittll ouch am
-zwoͤlfften / So erfundt es sich / das wie
-wir ein gott hand / ein erloser / allso auch
-ein einigen lermeister / vnnd lere dermas
-sen das der heilig geist , nitt ein
-anndre ler / dan Cristus gelert hatt
-der kilchn gottes furtrat / des Ic
-much lasse uff die Spruch des Euan //
-gelisten selbs / waͤrden sollich Spruch gelaͤ//
-sen, Ech unnd wytter Matthei ai
-letsten / eren si haltten die sing
-die Ich gebotter hab , uff den
-uch der Jugefert ist / Ad di
-notheum / wie das die kilch gottes / sye
-ein Sul / unnd gruͤndtfeste der warkeyt
-tan niemand verneinen, dan si usfe
-der warheyt / goͤttlichs wortte bestaͤt /
-gegrundt / vnn befaͤstigett ist vnnd
-nitt uff die satzungen der möntschen,
-und war unns en andre ley ehrugt
-vvann Cristi / der soͤllen wir nitt
-hören, SenindrJohaͤnis / zum letsten
-haben diehessaloingeengenomen
-wie Predig Pauli / nitt alls ein ler
-eins möntschen / Suͤndens alb das gotts
-wort selbs / das wases euch / un der
-heilig grist / hatt das bezuget und
-ver
-lesiglett / die Hessalonichtn Po
-mn ein ander glid / kämer
-E
-oderischen
-ein kilchen die unns daswert getts
-lringt / wolle wirsi geren heren
-Sychtvatter /
-6
+Frommen Cristen / So man besicht
+den Euangelisten Johannem / am xiiij
+vie unnd xvj Cappittell ouch am
+Zwoͤlfften / So erfindt es sich / das wie
+wir ein gott hand / ein erloͤser / Allso ouch
+ein einigen lermeister / vnnd lere / dermas //
+sen das der heilig geist / nitt ein
+anndre ler / dann / Christus gelert hatt
+der kilchen gottes fuͤrtragt / des Ich
+mich lassen uff die Spruch des Euan //
+gelisten selbs / waͤrden sollich Spruch gelaͤ //
+sen / Joh vnnd wytter Matthei am
+letsten / Leren si haltten die ding
+die Ich gebotten hab / Uff den 2ten
+Spruch der Ingefuͤrt Ist / Ad Thi //
+motheum / Wie das die kilch gottes / sye
+ein Sul / unnd grundtfeste der warheyt
+kan niemand verneinen / dann si uff
+der warheyt / goͤttlichs wortts bestaͤt /
+gegruͤndt / unnd befaͤstigott Ist / vnnd
+nitt uff die satzungen der moͤntschen /
+Und waͤr unns ein anndre ler bringt /
+dann Cristi / den soͤllen wir nitt
+hoͤren / Secunda Johannis / Zum letsten
+haben die Thessalonicenser / angenommen
+die predig Pauli / nitt alls ein ler
+eins moͤntschen / Sunders alls das gotts
+wort selbs / das was es ouch / unnd der
+heilig geist / hatt das bezuget und
+versiglott / die Thessalonicenser / wo
+nun ein ander glid / kaͤme / oder Joch schon
+ein kilchen / die unns das selb wort gotts
+bringt / woͤllen wir si geren hoͤren
+Bychtvatter /

@@ -1,42 +1,37 @@
 # Seite 410
 
-1
-das ist nur die Suvra
-des Juͤfells ein/1
-uff das vollür
-de wortt / darrn Sgricht PaulusJr
-mingliebten fliechn vonn dem hoͤtzen
-die rst /
-verstachen
-wil mitt vch ren allsde
-Senaͤssen ir das
-nitt uch red / das tramk der dack-
-agng / daritt wir dancksagen / Jst
-das litt die gemeind des bluͤts Cri //
-sti / ie sol kanonia / das ist ge//
-werduitstt nein / Comnunio / vn nitt lolu//
-werden / nicatio gemoin, vndnt usßtrilnng /
-diss bewaͤr ich / nitt dem Artickell des
-gloubens / Samtorun nnnumonem /
-das ist gemeind der hailigen / da wuͤrdt
-latien /den
-Domumo / don Griegsch / kaeno-/
-mia
-siro Aber disß wuͤrdt Hee/
+das Ist nun die Summa
+des Tufells sin / Uff das vollgen nun
+die wortt / darumm Spricht Paulus / Ir
+min geliebten fliechen von dem Goͤtzen
+dienst / Ich wil mitt uch reden / alls den
+verstandigen / vnnd ermaͤssen Ir das Ich
+mitt uch red / das tranck der danck//
+sagung / damitt wir dancksagen / Ist
+das nitt die gemeind des bluͦts Cri//
+sti / hie sol koenonia / das Ist ge//
+mein / Communio / verduͤtscht
+werden / vnnd nitt Commu//
+nicatio gemein / vnd nit usßteilung /
+disß bewaͤr Ich / mitt dem Artickell des
+gloubens / Sanctorum communionem /
+das Ist gemeind der heiligen / da wuͤrdt
+Communio / den Latinen den Griegschen / koeno//
+nia ge Aber disß wuͤrdt her //
 nach noch klaͤrer / Es vollgt wytter
-n wertten / das brett dis wir
-braͤcn Jstars at di gomeind
-des lybs Cristin Hie saͤchn wir
-das Paulus syilt uff die biedutn
-der zichn dsdie / So Einelen
-Sanamert mitt er ad bruͤchn / Ein
-bilch nittinandron syen / vn ämpt
-Allso / die / sodas Saum ent des
-chnus / vnd bbitts Cristi nitt
-einandren messen/ die gewind oder
-gemeisas / des ayes vnd bliͤts
-risei / das dem allso sye / So
-vollgt harnach / Ein prosopodasisen misen
-reddiero / das ist ein ursach / warum er /
-die Cristen / die ewrle Sacamet bruͤchen
-die gmend des archas und bltts
+[...] In wortten / das brott das wir
+braͤchen Ist das nit die gemeind
+des lybs Cristi / Hie saͤchen wir
+das Paulus spilt uff die beduͤtnusß
+der zeichen / das die / So einerley
+Sacrament mitteinanden bruchen / Ein
+kilch mitteinandren syen / vnnd naͤmpt
+Allso / die / so das Sacrament des
+Lychnams / vnd bluͤtts Cristi mitt//
+einandren niessen / die gemeind oder
+gemeinsame / des Lybs vnd bluͦts
+Cristi / das dem allso sye / So
+vollgt harnach / Ein prosopodasis .i. cause
+redditio / das Ist ein ursach / Warumm er /
+die Cristen / die einerley Sacrament bruchen
+die gmeind des Lychnams vnd bluͤtts

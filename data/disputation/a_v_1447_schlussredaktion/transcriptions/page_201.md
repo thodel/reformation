@@ -1,26 +1,24 @@
 # Seite 201
 
-belallir / vnd der ganzen welt / Bezus nchnd
-Das ich den glouben ouch hab /
-Vnd liß
-Daby ein Jeden Christen / Das vnthell wie //
-sich des pfarrers red / der warheit vnnd
-dem getrigen verzechen vergliche vnnd vor //
-an / Lasß much ouch vff sine wort / Die
-von den schribern / In die acta vewvaser
-sind
-Meister Nicbas
+behallter / vnnd Der gantzen wellt / Bezug ich mich
+Das ich Den glouben ouch hab / vnd laß
+Daby ein Jeden Christen / Das vrtheill wie
+sich Des pfarrers red / Der warheit vnnd
+Dem gestrigen verJechen vergliche / vnnd vor //
+an / Lasß mich ouch vff sine wort / Die
+von Den schribern / In Die acta vervasset
+sind etc.
+Meister Niclus
 Christen Senger
-von Soffingen
-n den mmen vistere aicen agaen /
-Jesuͦ Christi verlich vns got / der himelsch/
-vatter / durch die gnad gots des heiligen
-geists / ware / rechte / christenlich erkantins
-sines heilligen warts / vnd götlicher gschrisft /
-Erwurdig / gronechag / Edel / vest / firsute
-wyß liben / gndigen / hern / vnd guden fund //
-Ouch fromen / biderben Christen wie Irhie //
+von Zoffingen. /
+In Dem namen / vnsers lieben Hern /
+Jesu / Christi verlich vns got Der himelsch //
+vatter / Durch Die gnad gots Des heilligen
+geists / ware / rechte / christenlich erkantnus
+sines heilligen worts / vnd goͤtlicher gschrifft /
+Erwurdig / großmechtig / Edel / vest / fuͤrsichtig /
+wyß / lieben / gnedigen / hern / vnd guͦten frund
+Ouch fromen / biderben Christen wie Ir hie
 versamlot sind / vmb erkantnus goͤtlicher
-warheit /
-wiewoll ist das ich
-mich nit vnderstond / entscheid vnd lutreins
+warheit / wiewoll ist Das ich
+mich nit vnderstand / entscheid vnd lutrung

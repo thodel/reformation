@@ -1,41 +1,35 @@
 # Seite 159
 
-Wien, ysen ichs von minem herren Pederus
-das sich min recht hopt ist, das erlich
-das uns selig nutz machen und unser guͦtten
-sag, das mag eren plan, es ist,
-wa her Berchtoldt des bisburgern
-herren schrifft des zuͦs nitt moge
-gen werden der kilchen muß ich erwarten .
-der der heilig Paulus, zum kath. h. gott mit
-ein andren ystand dess hoptz also sprechend,
-die wöber auß nit understanden und mann als
-ein herren, wenn manne ist, im hopt der
-frowen, glich als Christus, sines bischofs, ist der kilchen
-2.
-und er ist ein behalten , er
-demnach das
-ich aber ✳ daselbst ✳ ein stàr sitz, das christlich
-kirch söll ein herrn ha, der e bescheyere über
-nicht vernieschen, walt brucht, daß sin uch ouch
-destermin der oberen vnd platz erkennen
-der kilchen, der do lerend werd.
-und straffend man, eß es sig billich. Such
-ander fùrsechen, ✳ thùend, ✳ ein vilichen, ✳ erlisst,
-wa si mögen inen schaffen, alß zuͦ anzoͤug spotten.
-Paulus. Der 4. zuͦ dem comtathorn, was
-begärend ist dem wird zu völlen mitt der
-2.
-2. Corneliam, 3. decembris,
-noch zuͦ üch kommen, kum ich nu so wilentz
-Utt översechen mag ain erlediger christ
-wol dencken, wo der ordnung nitt waren.
-und etslicher machte, wohn wetts, wie es
-zuͦ wurde gan. Spricht ouch Paulus, witer
-1. cor. 12. In der kilchen sind guͦtbermanen
-wo im regierung sind das muß ein oberst
-und der dagegert von hertz Eber Uli
-Zurich.
-darbi ain gefallen
-hab redt oder
-prudentes aliorum
+Witer verstan ich von minem herren predicanten
+das sig ein recht hopt gnent in der kilchen
+das uns selig mög machen und unser heiland
+sig / das mag kein prelat sin noch kein bischoff etc.
+wan herr Berchtoldt das bibringt mitt
+heiterer schrifft das sust nüt mög kein hopt
+gnent werden der kilchen muͦß ich erwarten . /
+Aber der heilig paulus / zuͦn Eph. 5. gitt mir
+Berch ein anderen verstand deß hoptz Also Sprechend /
+die wiber sönd sin undertänig iren mannen alß
+eim herren / wenn ein man ist ein hopt der
+frowen / glich alß Christus ein hopt ist der kilchen
+und er ist ein behalter sins libs etc. / Demnach das
+ich aber darbi ein gevallen hab und oder darbi ein daran sie das Christenlich
+kirch söll ein herren han / der si beschwere / über//
+niese / tirannischen gwalt bruche / da bin ich ouch
+miß herr predicanten meinung / Aber nüt//
+dester minder / oberer und prelaten erkennen
+in der kilchen / die do lerend / werend /
+und strafend / mein ich es sig billich / ouch
+andere fürsechen thüend in zitlicher notürfft
+wa si mögen inen schaffen / deß zuͦ anzöug Spricht
+Paulus . 1 Cor 4. Zuͦ den corintheren / waß
+begärend ir ich wird zuͦ üch kon mitt der
+ruͦten Item 2. Cor: ultima / Spricht paulus aber zuͦ inen / ich bin drü
+mal zuͦ üch kommen / komm ich me So wil ich
+üch nitt übersechen. Mag ein ietlicher christ
+wol dencken / wo die ordnungen nitt wären /
+und ietlicher machte was er wette / wie es
+zuͦ wurde gan / Spricht ouch paulus witer
+1. Cor: 12. In der kilchen Sind gubernationes
+Wo nu regierungen sind / das muͦß ein oberer sin
+und der da geregiert wirt sin / Item Ebre. ultima

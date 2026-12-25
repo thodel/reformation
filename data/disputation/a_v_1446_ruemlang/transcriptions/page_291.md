@@ -1,31 +1,30 @@
 # Seite 291
 
-uff donnstag vor mittag.
-Pfarrer von Sant Gallen, als er rechte lehen, so ir
-articklen deß gloubens, aber uff die nachtag sag.
-minem herrn von Orelampadii, 14. octobris
-wider zu aßern, uff ursachtt mich zu dieser Antwort
-im gegen. Der sprüch Pauli 1. cor. 10. und das
-welches wir brechend, ist das nicht die ußgelegt des
-libbs Christi. Dann die wisse mitt den anderen accidantibus
-uns darzuͦ ursachet. Daruff wer sagend, doch widerwertig
-und allweg unsern psond einer christelichen
-erklärung ) vermogend der obrige personen worn , für im
-erst umb der leb Christi mitt geteillter werck, und das
-mitt sölichem verstand, als daß 3000 hatt der
-her angeblasen sine burger und gesagen, wärend hin
-gan hertz giest etc. Wirt das der kloster der hertzog
-geist wär, sonder das er mitt sölichem mittel inen
-gegebn̄ ward, wie ouch ist, das für im ysen und
-dunocht die anestistn̄ desz pfans beleibt, ouch gott in dem
-mentſchen und beide Nationen , das wasen unnötigen
-Ouch si man sagt, mitt ainem boͤcher, das ist riffenn.
-ist doch der becher, nitt die natur deß risswuns. Und
-wir noch stäts wider die viorch concenſion belibend
-vff den worten das ist mir lieb , über den worten
-Wellend wir nitt jangen, allain das der summa das
-das es nitt an Fügerich oder
-octo
-das wir inn abarmal estand, sonder der erb Christi
-und das bluͦt egen.
-Guschin.
+Vff donnstag vor mittag /
+Pfarrer von Sant Gallen / alß er necht beliben bi den iii
+articklen deß gloubens aber vff die nechtig frag
+mins herr Doctor oecolampadij nitt er mitt worten
+wider zuͦ äffren vff vrsachett mich zuͦ diser antwurt
+im gegeben der spruch Pauli 1 Cor. 10. vnd das
+brot weliches wir brechend / ist das nitt die vßteilung deß
+libs Christi dann die wiße / mitt den anderen accidentibus
+vns darzuͦ vrsachett / daruff wir sagend / (doch vnderwer //
+fend wir / allweg vnsern verstand / einer christenlichen
+erklärung) vermogend die obangezognen wort / das im
+brot vns der lib Christi mitt geteilett werde / vnd das
+mitt sölichem verstand / alß da ist Jo: 20 hatt der
+herr angeblasen sine junger vnd gesagt / nämmend hin
+den helgen geist / etc. / nitt das der blast der heilig
+geist wäre sonder das er / mitt sölchem mittel / inen
+gegeben ward / wie ouch ist das für / im isen vnd
+dennocht die substantz deß isens belibet ouch gott in dem
+mentschen vnd beide naturen / ires wesens vnuerletzet
+ouch so man sagt mitt einem becher / das ist riffwin
+ist doch der becher / nitt die natur deß riffwins darumb
+wir noch stäts wider die vierden Conclusion belibend
+vff den worten das ist min lib / über den worten
+wellend wir nitt zanggen / allein das der sinn da
+belib / das es nitt ein figürlich brot sig oder oder bedütlich
+brot sig das wir im abentmal essend sonder der lib Christi
+vnd das blut Christi.
+Huschin /

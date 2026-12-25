@@ -1,49 +1,28 @@
 # Seite 256
 
-vnd
-Crise
-ensen
-d
-evn
-dnech
-vsch
-ches
-Da
-and hen
-vnd
-gridt
-at m
-net
-it
-at
-1
-10
-Oe eist schlgred
-recgt eer das wirte einig mag die
-red nit erliden / wenn nach der gotheitt
-so ist er eing mit got Den vatttlsvnd helpenn 2
-geist das sud nin deg personen / Das ist get/
-der vatter / gott der Bun / got der heillig geist
-De den snd das rhet wesenlich hoipt der
-christenlichen krlchen / Dieselliy rherend laben //
-die machen / Im leben behallen / vnd das heil
-geben Dorns mag nit gseit wer den Das
-Aber woll das
-Christus sye das eung haupt/
-hompt der Christenlichen kcen / nit got dem
-vatter vnnd heilligen geist /
-wingkly
-Der gutt ger erkent noch nit / Das ob glich
-Dry personen / Inn der gotthei / sind die drc
-persanen / nudtdesterninder ein einiger get sye / vnd
-Das so von Dem vnter geredt wirt oder vom sun
-vndedesternder vnder
-oder vom heilligen geist //
-Jegklichs person / der einig got verstanden wirtt /
-Da nit not ist lenger von zesagen / Dan es gar
-spotlich wer //
-Das man in der loblichen/
-Dispucanon liesse soͤlich argwenige argument machen
-Die da vnderstunden / die einigen einigkeit des
-einigen gotes / ze vylen oder vill macen / Darumb/
-Das dry personen sind.
+Die erst schlußred
+recht / Aber das woͤrtly einig / mag Die
+red nit erliden / Wenn nach der gotheitt /
+so ist er einig mit got Dem vatter vnd helgenn
+geist / Das sind nun dry personen / Das ist got
+Der vatter / gott der Sun / got der heillig geist /
+Die dry sind das recht wesenlich houpt der
+christenlichen kilchen / Die das selbig regierend / leben //
+dig machen / Im leben behallten / vnd das heill
+geben / Dorumb mag nit gseit werden Das /
+Christus sie das einig houpt / Aber woll das
+houpt der Christenlichen kilchen / mit got Dem
+vatter / vnnd heilligen geist /
+Zwingkly
+Der guͦtt her erkent noch nit / Das ob glich
+Dry personen / Inn der gottheit / sind die dry
+personen / nudtdesterminder ein einiger got sye / vnd
+Das so von dem vatter geredt wirt / oder vom Sun
+oder vom heilligen geist / nudtdesterminder vnder
+Jegklichs sin person / Der einig got verstanden wirtt /
+Da nit not ist lenger von zesagen / Dann es gar
+spoͤtlich wer / Das man in der loblichen /
+Disputation / liesse soͤllich argwenige argument machen
+Die da vnderstuͤnden / die einigen einigkeit des
+einigen gottes / ze vylen oder vill machen / Darumb /
+Das Dry personen sind . etc

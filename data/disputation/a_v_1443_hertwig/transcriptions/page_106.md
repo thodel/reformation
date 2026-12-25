@@ -1,55 +1,31 @@
 # Seite 106
 
-E
-n Womerern /8/
-das aber mn
-Herr doctor unris anogen hatt / alls ob
-wir unbillich ein vn derscheid rder Bücher
-In Iaen Pestament wie mam
-dee
-s naͤgpt verfasset sind /
-ag ich dar
-das mer denn vor Nuͤsend inre
-derselbig unnderscheid unnd urtel
-gemacht
-duch erken die / So / den eben
-geist gottes gehapt habe/ Als alle den/
-glouͤbye noch hutt by tag habin / dar
-nstbins der vor der zytt
-Cun
-stantin dir grossen geschribe / melldet hatt
-Eppis
-n de Buch
-Eelesästita historia
-genant / Jin zten
-Cappittell /
-Buch am
-Dute
-das ouch die alttenn,/
-die
-Annder Eppistell Petri / die Eist
-Jacobi /
-ppotlllipsih Johannis
-nitt des waͤrtts gehalttnn habirn wil
-Alls die Annd
-lier
-vierzechen
-e/ Alls die
-din ngelia din die
-Eppistell Pailt, Die bist
-Petr / Jen Jghanis Diewyl de
-niemand
-risti Ist / Er habe
-iun dan sinen geist /
-ömenp
-am ache/
-id
-und wir visti
-,sinen geist dessffalb haben
-bi
-o moͤgenn wir aber, die fell
-warheyt / wie die Altten / dur
-densselben
-eiuggen /
-Heilggeist erbemzen
-unnd ureilen / Ar wöll
+Zum Roͤmerern / 8ͦ / Das aber min
+Herr Doctor unns anzogen haͤtt / alls ob
+wir unbillich / ein vnnderscheid der Buͤcher
+So Im Nuwen Testament wie man
+des die naͤmpt verfasset sind / Sag Ich daruff
+Das mer dann vor Tusend Jaren
+derselbig unnderscheid unnd urteil
+gemacht Ist / Durch eben die / So eben den
+geist gottes gehapt haben / Alls den alle
+glouͤbigen / noch huͤtt by tag haben / Dann
+Eusebius der vor der Zytt Con
+stantini des grossen geschriben hatt / melldet
+In den Buch Ecclesiastica Historia
+genant / Im 3ten Buch am xxvjten
+Cappittell / Das ouch die altten / die
+annder Eppistell Petri / Die Erst
+Eppistell Jacobi / Appocalipsis Johannis /
+nitt des waͤrtts gehaltten haben
+alls wie die anndren / alls die
+Vier Euangelia unn die
+gantz vierzechen Eppistell Pauli / Die Erst
+Petri / den Johannis / Diewyl dann
+niemand Cristi Ist / Er habe
+dann sinen geist / Zum Roͤmern am achten / unnd wir Cristi
+sind / sinen geist dessthalb haben /
+So mogen wir aber / eben die selb
+warheyt / wie die altten / durch
+denselben heiligen einigen geist erkennen
+unnd urteilen / an woͤllichen

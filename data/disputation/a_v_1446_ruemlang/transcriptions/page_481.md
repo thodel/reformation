@@ -1,37 +1,33 @@
 # Seite 481
 
-Negestorbnus lib . Hef Helistus , der noch nitt
-selig was, wie unser helgen, firsellig stund im
-nüwen Testamentes doman hatt ein todthoopel
-geworffen im claggrab, Helißi und von duriem
-der beinen ist widerumb lëbenden worden , dabei
-man wol mercken mag, das gott durch
-der Aggestorbenen zeichen duͦt. Hiemit under
-wirff ich mich gemeiner christlichen erben
-mich zuͦ wesen, wo ich nitt glichkornig wer.
-gsin dem göttlichen wort :
-wangelung. Antwurte, das die usservalten seligen
-gehorsams und einhelligs willens , fand gottes
-sind erkennen wir, dann wir bittend, das
-gottes will bescheche, uff erden wer im himel, an
-Jerffel, das im handel sich niemant, weder
-gotts willen seyn , das aber dabey wir
-ingefuͤrt. So bittend si ouch für
-umb. Ist
-mitt rechten , dann ob wir glieben bißhar von fürbitt
-und habend lassen reden Ist das dasselb allenn
-umb guͦtz verstanden wollen geschechen̄ mit der
-im anderst sye , wach wer fretz in den worten
-so 2 hören werden, da also stat mine kinde
-Ich schrib voben diese dunft das er nitt sündind
-S.
-und ob aber einer sündatte, so habend wir einen
-fürstander oder verpröster bi dem
-vatter Jesum :
-Ehren, der gerichten und daruß der gädigung
-für vnser sind vnd wir merkand wir das
-erkennes mitt ✳ mitt angsthafftem fliben oder
-niderfallen für uns bitt wie wir beten
-verstan wellend. Sonder das sin gebett, inß
-erhört. Caesarem tres 5. stat.
-Er ist zur zeit seines
+Abgestorbnen Heli Hel Helisen / der noch nitt
+selig was / wie vnser helgen si selig sind im
+nüwen Testament do man hatt ein todten corpel
+geworffen in das grab Helisei / vnd von anrüren /
+der beinen ist widerumb läbendig worden / dabi
+man wol mercken mag das gott durch
+die abgstorbnen zeichen duͦt / hiemitt vnder //
+wirff ich mich gemeiner Christenlicher kilchen
+mich zuͦ wisen wo ich nitt glichförmig wer
+gsin dem göttlichen wort
+Zwinglius / Antwurt das die vßerwelten / seligen
+gehorsams vnd einhelligs willens / siend gottes
+siend / erkennen wir / dann wir bittend das
+gottes will beschäche / vff erden wie im himel / an
+zwifel das im himel sich niemant / wider
+gottes willen setzt Das aber daby wirt
+ingefürt / So bittend si ouch für vns / ist
+nitt recht / dann ob wir glich bißhar von fürbitt
+Christi habend lassen reden ist doch dasselb allein
+vmb guͦtz verstands willen geschechen / nitt das
+im anderst sye / werden wir ietz in den worten
+1 Jo: 2 hören werden da also stat mine kind
+ich schrib üch dise ding das ir nitt sündind
+vnd ob aber einer sündatte / so habend wir einen
+fürstander oder vertröster bi dem vatter Jesum
+Christum den gerechten / vnd der ist die gnädigung
+für vnser sünd etc. / hie merckend wir das
+Christus nitt / mitt angsthafftem flähen oder
+niderfallen / für vns bitt wie wir betten
+verstan wellend / sonder das sin gebett einist
+erhört / (: Alß Heb: 5 stat Er ist zuͦr zit sines

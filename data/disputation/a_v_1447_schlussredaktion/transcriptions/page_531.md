@@ -1,29 +1,26 @@
 # Seite 531
 
-wil er hist sleisch vnseie wire maur anger/
-men / vnd zuͦ soͤllicher herlicheit gebracht haer
-vill uͤber naturliche ding / hatt er hie vff
-erden gewuͤrcket
-Aber nit / das sinen lyb
-nit heil gelassen ein waren moͤnchlichen lyb
-sin /
-Dermassen ist aber nit allenthallen
-gesenwirig gsy / Es ist ei egeitstchafft den
-gaͤtlichen mur / de slichnisen Igefuͤrent ly//
-men sich ouch nit Es ist gar wyt von ein //
-andern / das eij ong zuͦmar vrler gestllr vasse
-vnd ein wort / von vilen oren eupfigen wede
-dan das ein warer naturlicher les der sin
-eignie grasse end ldmaß haben soll / sy zuͤmal
-an villn oren / vnnd In den solir allßo bekenen
-Das vnser her ein waren natolichen moͤnsch //
-lichen lyb hab / Doch jetzinder glarifmertt
-chmlltren wir sine eer gar nichts / sondernachen
-sogrs Denlich das bor In so guͦt vid
-gnedig uͤber vns presen / Das er hatt vnser buiden/
-vd vus aller dich dallen die sind vßgernen
-petled glich wotrden vff das wr darch Im
-kinder gottes wurdent /
-pfarrer vis.ͦ
-as so rff lang zigtfir awnnd trorr
-i
+Wyl er vnser fleisch / vnsere ware natur angeno //
+men / vnd zuͦ soͤllicher herlicheit gebracht hatt /
+vill vber naturliche ding / hatt er hie vff
+erden gewurcket Aber nit / Das sinen lyb
+nit hette gelassen ein waren moͤnschlichen lyb
+sin / Dermassen ist aber nit allenthalben
+gegenwuͤrtg gsin / Es ist ein egentschafft der
+goͤttlichen natur / Die glichnussen Ingefuͤrett ry //
+men sich ouch nitt , Es ist gar wyt / von ein //
+andern / Das ein oug zuͦmall viler gestallt vasse
+vnd ein wort / von vilen oren empfangen werde .
+Dan Das ein warer naturlicher lyb der sin
+eigne groͤsse vnd lidmaß haben soll / sie zuͦmal
+an vilen orten / vnnd In dem so wir allso bekennen
+Das vnser her ein waren naturlichen moͤnsch //
+lichen lyb hab / Doch Jetzunder glarificierett
+schmeleren / wir sine eer gar nichts / sonders / machen
+sy gros / , Nemlich Das wir In so guͦt vnd
+gnedig vber vns prysen / Das er hatt vnser bruͦder
+vnd vns aller ding ( allein die suͤnd vßgenomen )
+wellend glich werden / vff Das wir durch Inn
+kinder gottes wuͤrdent /
+Pfarrer v. s. g.
+Das so vff lannge Ingefuͤrte antwurt vber

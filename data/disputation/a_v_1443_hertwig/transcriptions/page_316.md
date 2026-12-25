@@ -1,45 +1,29 @@
 # Seite 316
 
-wallen nitt handlen / zn Colossen sen
-sind die erwöltten casti gieruͤugen von Paile
-verworffe
-Ad Colossenses /r
-Duchstab/
-ie gschrifft durch mich bisßchan inge //
-fürt, by deselbigen / lass Ich es Jet
-unnder beliben / verleugen Cristum
-nitt / Ein volkomme genuͦg th
-fue aller wellt sinnd / doch nit den
-geding / das wir unns at dartelbn
-genug hugung Cristi / unns ouch
-teilhafftig nachen / wie Ich zum kayl/
-arzoͤigt Ist hab /
-Martinns buzerus /
-Hott sye lob / drr der Sohuͤbmneister
-röstum osum / bekedt/ unnd
-gpnnuͦs
-volkomneschlgeng / da iIst er
-ein volkone gemug thuͦgung /
-werden wi
-S
-ger wur nitt nit un ein wercken
-wytter mogs .
-Ihun-
-das gedin
-as er aber / l
-setzet
-wi nuͤssen urs / ses genug
-thigens teilhafftig mach Sl
-wir das
-nitt unsser
-ben wir
-g
-Es in get, ve
-s hand n
-Et /statt /deli
-anuubff
-er user
-gantz eigen und habm l i
-unn genwein an 8
-negen
-6
+willen nitt handlen / zun Colossensern
+sind die erwoͤltten castigierungen von Paulo
+verworffen / Ad Colossenses / 2o
+Buͦchstab /
+Die gschrifft durch mich bisßhar inge//
+fuͤrt / by derselbigen / lasß Ich es jetz
+unnder beliben / verleugnen Cristum
+nitt / Ein volkomme genuͦg thuͤgung
+fuͤr aller wellt sund / doch mit dem
+geding / das wir unns mit derselben
+genuͦg thuͤgung Cristi / unns ouch
+teilhafftig machen / wie Ich zum teyl
+anzoͤigt ist hab /
+Martinus buzerus /
+Gott sye lob / das der Schuͦlmeister
+Cristum Jesum / bekendt / unnser
+volkomne genuͦg thuͤgung / dann ist er
+ein volkomne genuͦg thuͤgung / So [...] werden wir
+gen wir nitt mit unnsern wercken
+ge wytter mogen zuͦthuͦn / das er aber das geding hinzu setzet
+wir muͤssen unns / sines genuͦg
+thuͤgens teilhafftig machen / Sagen
+wir das soͤllichs in got / unnd
+nitt unnser macht hand statt / Gelou//
+ben wir in gott an unnsern hern / So ist er unnser
+gantz eigen unnd haben teyl teyl
+unnd gemein an siner genuͦg thuͤg//

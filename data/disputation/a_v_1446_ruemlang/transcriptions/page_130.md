@@ -1,33 +1,22 @@
 # Seite 130
 
-gottlicher gstrifft nitt hatt werden sechen mögen.
-der christen bedenckend ✳ und richtendt ✳ wie
-erbietend uns aber darbi, er bringe herfür was
-im gebiebt Warheit ist ir selbs nimmer unglich
-wir wellend im gluͦgsamen antwurt geben.
-So aber uff dies ort allein sol mit geschrift
-gehandlett worden, ander tant nitt gehoͤrt, schrib er
-sol imm überflüssig geantwurt werden wer
-habend ouch der erwerdigen herrn der präsidorten flieg
-gebett, sy söllend inn vergönnen, uff dismal
-unwiter purn sins gevallens, wellendt wer
-niemant uff antwurten dann allen so
-uß der
-schrifft von dem wider die zwo ersten schließenden
-fùrgbracht wurde ✳ und all ander redt, frygen, lesen
-So aber sölichs nitt hatt von weg unsern gnaden herren
-von Bern mandat sin mögen, so wellend wir
-ſum gebettſ haben es thus mitt gſchrifft herfür
-was er mag, sölle inn verantwurten werden.
-1
-das alle christen sechend, das wer die er gottes
-süchend.
-S.
-vor
-2.
-den
-worden .
-den
-und
-der
-S.
+göttlicher gschrifft nitt hatt widerfechten mögen /
+Di ir Christen bedenckend / vnd richtends / wir
+erbietend vns aber darbi / er bringe herfür was
+im geliebt / warheit ist ir selbs niemer vnglich /
+wir wellend im gnuͦgsam antwurt geben
+So aber vff diß ort allein sol mitt geschrifft
+gehandlett werden / ander tant nitt gehört / schrib er
+sol imm überflüssig geantwurt werden / wir
+habend ouch die erwirdigen herrn die presidenten flisig
+gebetten / si söllend imm vergonnen / vff dismal
+antwurt zetuͦn sins geuallens / wellend wir
+nienart vff antwurten dann allein so vß der
+schrifft von imm / wider die zwo ersten schlußreden
+fürgebracht wurde / vnd all ander reden fürgan lasen
+So aber sölichs nitt hatt von wegen vnser g herrn
+von Bern mandat sin mogen / so wellend wir
+inn gebetten haben / er thüe mitt gschrifft herfür
+was er moge / sölle imm verantwurten werden /
+das alle Christen sechend das wir die er gottes
+suͦchend

@@ -1,54 +1,33 @@
 # Seite 448
 
-de Syelmeister und der pfister.
-selen und etzmal ingeseit, wan gleit
-lichen summe zu verantworten. In der Schlussrede, ob er
-da man
-empfahen, das ouch von den crüntzis, wie
-S.
-handlen, witer uff min fürgenommen
-das es ein mißbruch sei, das Brot der
-danckhag anbette. Weisig nitt, das das brot
-sollen ... aber das unter der Gestalt
-verbüreret
-Ursz beton ist, wedichs kein gschrifft.
-und weist g halb von Meßing, als beider
-ypalam deß garaniertz sagen ich mit dann was
-gemain Christi leut kley annimmt, welich ouch haben
-Berchtolden. Es par gott, etc. Du solt Gott din herren
-.
-gehor tt und in aller deren. Dieweil im
-mitt kler gschrifft, weder der verreß
-schliessend begaͤben, ist das der lieb und der
-bluͦt thun wort leg.
-brot der
-dancktagung sig, so sol es ir mitt anbetett
-werden, dan man wirdt gut mitt anbotten
-dann das sacramentleß brot. Wellend hiemitt
-nitt, nachtorhan, och vernewen, der sacrament
-sonder nach der burgen Christi, so sol und handlen.
-geweil ich habt, da leg Christi under der
-gspalt, diß brot und mitt im brot, und dem
-selbiger. Aber han ich weder das erst
-litt gehandelt, sonder gereden in den
-Gebothwin , wird das der messen ein gulden
-sig vor Gott, das si gross gachter wirt, gmand
-ich nitt, wann der gstalt, ouch des nach alhern
-mag jeder brug, ouch des uffgepferen Christi ain
-einen arthruſ von Hinweil Göttingerum werden .
-ist
-worden .
-der
-vor .
-Das
-Brunnerin
-sein .
-app .
-lib
-lagen .
-herr
-haben
-handel
-Buchprel .
-b
-Buchstab
+der schuͦlmeister vnser schlüßred /
+Buͦchstab / Üwer red red ietzmal ingefürt / wirt glimpf //
+licher sin zeuerantwürten in der schlüßred vo von
+dem fegfür da man da man ouch von den Cerimonijs wirt
+handlen / witer vff min min fürgnomne meinung
+das es ein mißbruch sig das brot der
+dancksagung anbetten / weiß ich nitt das das brot
+sölle angebettet werden / aber das vnder der gstalt
+deß brotz ist / weliches kein kein gschrifft verbütet verbütet
+von niesung halb / von niesung halb beder
+gstalt deß sacramentz sag ich nüt dann was
+gemeini Christenlich kilch / annimpt / wil ich ouch halten /
+Berchtoldus / Es stat gschriben Du solt gott din herren
+anbetten / vnd im allein dienen / diewil nu
+mitt keiner gschrifft wider die vierden
+schlußred bibracht ist das der lib vnd das
+bluͦt Christi wesenlich im brot der
+dancksagung sig / so sol es ie ie nitt anbetett
+werden / dann man würde sust nüt anbetten
+dann das sacramentlich brot / Wellend hiemitt
+nitt verachtet han / oder verüneren / die sacrament
+sonder nach dem beuelch Christi si haben / vnd handlen
+Buͦchstab / Diewil ich halt / den lib Christi vnder der
+gstalt deß brotz vnd nitt im brot / vnd den
+selbigen anbetten / han ich wider das erst gebott
+nitt gehandlett / sonder geton das mir darinn
+gebotten wirt / witer das die mesß ein grüwel
+sig vor gott darumb si groß geachtet wirt gstand
+ich nitt wann der gstalt ouch das nachtmal Christi
+nach irem bruch / ouch das vffopfferen Christi am
+krütz geschechen ein grüwel möcht gnempt werden

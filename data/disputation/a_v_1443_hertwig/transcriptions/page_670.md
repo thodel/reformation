@@ -1,27 +1,24 @@
 # Seite 670
 
-vbg
-wingli
-gen
-wer
-mn mag s Jn der Hell nitt suin / Jm Eheimell
-darff es sin mitt / So muͤß es im mittell sin /
-wir das faͤgfur nämmen / dan zweyverhiechhen
-werden hie gemellt / Beulch vnnd vnnderwursf
-mich / gemeiner Cristenlichen kilchen wo Ich
-gefrrt hatte / Protrstiermich ouch / hie niemand
-metz verhoͤnthaben / dan Ichmicherken eins
-kleinen verstandes / In sollichen grossen haudlen /
-Antreffend vnnsern einigen glouchen /
-Bh
-3
-Die gantze Sum des Pfarrers argument wil //
-das wir fur unnser fuͤnd mussen genuͤg fuͤn /
-vnnd desshalb das fuͤgfur bewaͤren / vnnd ist
-aber vorhar genuͦg anzolgt / das Cristus unser
-erlöser bezalng / mittler versüners allein ist /
-wie den In korganden Schlussien genuͦwsenn
-anzoͤigt / das aber dand gestrafft / vnnd
-das gwbor kind gestorben , Bewaͤrtt
-anom, dehein fägfur / dan solliche sauff
+Pelagius Pfarrer
+zuͦ Trogen /
+Nun mag es In der Hell nitt sin / Im Himell
+darff es sin nuͤtt / So muͦß es Im mittell sin /
+wir das faͤgfur naͤmmen / dann zwey verziechen
+werden hie gemellt / Beuilch vnnd vnnderwurff
+mich / gemeiner Cristanlichen kilchen / wo Ich
+geIrrt haͤtte / Protestier mich ouch / hie niemand
+nutz verhoͤnt haben / dann Ich mich erkenn eins
+kleinen verstandes / In sollichen grossen handlen /
+antreffend vnnsern einigen glouben /
+Zwingli
+Die gantze Summ des pfarrers argument wil /
+das wir fur vnnser Sund muͤssen genuͦg thuͦn /
+vnnd desßhalb das faͤgfuͤr bewaͤren / vnnd Ist
+aber vorhar genuͦg anzoͤigt / das Cristus vnser
+erloͤser bezalung / mittler / versuͤner etc allein Ist /
+wie dann In vorganden Schlusßreden genuͦgsam
+anzoͤigt / das aber dauid gestrafft / vnnd
+das geboren kind gestorben / Bewaͤrtt
+darumm / dehein faͤgfur / dann solliche straff
 hie In zytt beschechen Ist / Si Ist ouch / nitt

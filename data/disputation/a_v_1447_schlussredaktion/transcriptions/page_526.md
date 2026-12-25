@@ -1,31 +1,29 @@
 # Seite 526
 
-Die iij Custrnd 2i6
-gewisstet / Das er das edel fetisch zuͦ salicen he //
-lichen essen / nitt hatt wellenm vererdnen / Hierumb
-thuͤnd sin bewerung bie nichts woider die ord //
-Istouch nichs darange //
-nung gottes /
-rcenn Das sclen Das waredi min nit darh
-stant ein grieischer nugtel Dass Der hatt/
-In siner krafft / Das ertringt eitwas wyters wie
-wie es ouch haben / Im anfang des Evangeli
-Johannis / In anfang was das bort iri 60
-Do ist ein artigkell o
-Co ir arig lap brae //
-Der thuͦt vns noch so vill Das wir erkennen
-Das aber Das woret was by gott / vnnd wie
-Da mitt stert / by den namen geist / min gei
-vnnd ist doch der geist Christi / der da lcheidis
-macht so ist es ouch nit von uyten / das by dem
-wortly fleisch stand min fleisch Chierumb sin
-Pleug / so er sigt / der flnschlich verstand sy
-Ben iu ist ein gehrnei geis vnnd rdti dar
-he noch ein wortt vnnd zuch das Capntel
-In ein Sum sprechend / die wort Die ichaigh
-red sind der geist vnnd das leben / Das
-ist wie ich uͤch gesagt hab / All so glouben
-vnnd vertruwen macht / vns leben hafftig / vnnd
-zeigt an den geist gotes Im vns ullrches so ein
-Christ In sinen geerzen versichert ist / wirtt
-eer sich des trost / gern benigen / lassen ///
+Die iiij Slußred
+gewissett / Das er das edell fleisch zuͦ soͤllichem lyb //
+lichen essen / nitt hatt wellenn verordnen / Hierumb
+thuͦnd sin bewerung hie nichts / wider die ord //
+nung gottes / Ist ouch nichs daran ge //
+legenn / Das schon Das woͤrtli min nit darby
+statt / ein grieischer artigkell daby ἡ Der hatt
+In siner krafft / Das er tringt ettwas wyters / wie
+wir es ouch haben / Inn anfang des Euangelij
+Johannis / In anfang was das wort καὶ ὁ λό //
+γος ἦν πρὸς τὸν θεὸν / Do ist ein artigkell ὁ
+Der thuͦt vns noch so vill das wir erkennen /
+Das aber das wortt / was by gott / vnnd wie
+Da nitt stett / by dem namen geist / min geist
+Vnnd ist doch der geist Christi / der da lebendig
+macht / so ist es ouch nit von noͤten / Das by dem
+woͤrtly fleisch stand / min fleisch , Hierumb sin
+vßlegung / so er sagt / der fleischlich verstand / sig
+kein nutz ist ein gezwungne glosß / vnnd redt der
+her noch ein wortt / vnnd zucht das Capittell
+Inn ein Summ sprechennd / Die wort Die ich uͤch
+red / sind der geist vnnd das leben / Das
+ist wie ich uͤch gesagt hab / Allso glouben
+vnnd vertruwen macht / vns lebenhafftig / vnnd
+zoͤigt ann den geist gotes / Inn vns / welches so ein
+Christ In sinem hertzen / versichert ist , wirtt
+er sich des trost / gern benuͤgen lassen /

@@ -1,33 +1,29 @@
 # Seite 455
 
-aze vler
-zyt
-Erderwtangkut zuͦfig / vnd vis Insclenhes
+widerwerttigkeit zuͦfuͤgt / vnnd vns Im selben hoch /
 schetzenn / Das ist erkennen / Das wir die
-Edlen kinder gottes siennd zun Roͤmern am vy
-die Dancksagung aber von dero man hie redt
-ist nit allein die da ein Jegklicher Christ by Im
-selbs / go lob vnnd danck seitt vmb Den tod /
-ines suns sonnders das die Christen Jnder
-gemeind / zuͦsamen komend / vnnd das sy hemen/
+Edlen kinder gottes siennd / zun Roͤmern am v cap
+Die dancksagung aber / von dero man hie redt /
+ist nit allein die da ein Jegklicher Christ zuͦ aller zyt / by Im
+selbs / gott lobt / vnnd danck seitt / vmb den tod /
+sines suns / sonnders / Das die Christen In der
+gemeind / zuͦsamen komend / vnnd das sy hemlich
 Im hertzen tragen / offenlich gegen den anndern
-glidern Inn dem nachtmall bezigen /
-pfatrer von sant /
-ver
-f an eister vlrichs des ung
-bambs vnnder Moyse vnnd so bedut wirt nit
-vnns Im xuwen thestament In Christ/
-verlengrung zeverhuten / bevelchens wir den/
-acbs / vnd Clristenlichem laͤser Das wir alen
-ein wortt habind das Inn vsserlicher messing vn
-Da versichre wie dann Johzannis am vj ͦ cas
-tat voranglsogen geben wir soͤlliche anwurt so
-vnnd Jnn den worten des nachtmalls statt/
-welcher fuͤr uch geben wirt / vnnd werches ben
-fuͤr uͤch vergossen wirtt In sollichen sinen weren
-verstan wir die verheissung sin / allso mitt den
-worten / Christi vnd mit dem vsserlichen erwrach
-vnd wirt / so es Im geist vnnd glouben genossen/
-rechten
-wirtt / der trost der Seelenn / von der In len
-Johannis / am vj cap: fleisch ist nit mutzswen
+glidern / Inn dem nachtmall bezugen /
+Pfarrer von sant g:
+Vff die verantwurtung / Meister vͦlrichs / Des
+lambs vnnder Moyse vnnd so bedut wirt mit
+vnns Im nuwen thestament In Christo
+verlengrung zeverhuͤten, beuelchens wir den
+actis / vnd Christenlichem laͤser, Das wir aber
+ein wortt habind / Das Inn vsserlicher niessung /
+Das vns versichre / wie dann Johannis am vj cap:
+stat vorangezogen / geben wir soͤlliche antwurt / so
+vnnd Inn den worten des nachtmalls statt /
+welcher fur uͤch geben wirtt / vnnd welches bluͦt
+fur vch vergossen wirtt, In sollichen sinen worten /
+verstan wir / Die verheissung sin / allso mitt den
+worten / Christi / vnd mit dem vsserlichen erwachst
+vnd wirt / so es Im rechten geist vnnd glouben / genossen /
+wirtt / Der trost der Seelenn, von der Inleitung
+Johannis / am vj cap: Fleisch ist nit nutz / wellen

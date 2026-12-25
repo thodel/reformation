@@ -1,39 +1,38 @@
 # Seite 294
 
-klich / das Cristus Spricht Lice /
-am gden / der uch hortt der Hort mich
-un deroch verschmaͤcht / der verschiiacht
-nuch, itatthei, an
-ij / uff
-dem Stul oysi / sind gesaͤsse/ die
-phariseer vnd die Schriber / die binden
-Josamen / schwaͤr / vnnd untraͤglich burdin /
-legen die / vff die Schuͦlttern der montschen
-Dober mit irem nunster vnger / bewä///
-gen si die nitt / das si saͤgen / das haltten
-unnd thuͤnd / Aber nach Jren wercken söl /
-len ir nit thun / do merck ein fettlicher
-frommor Crist / das Cristuis unnser
+cklich / das Cristus Spricht Luͤce /
+am x den / der uch hoͤrtt der Hoͤrt mich
+vnnd der uch verschmaͤcht / der verschmaͤcht
+mich / Item Matthei / am xxiij / uff
+dem Stuͦl Moysi / Sind gesaͤssen die
+Phariseer vnnd die Schriber / die binden
+zesamen / schwaͤr / vnnd untraͤglich burdin /
+legen die / uff die Schuͦlttern der moͤntschen /
+Aber mit Irem minster vinger / bewaͤ //
+gen si die nitt / das si sagen / das haltten
+vnnd thuͦnd / Aber nach Iren wercken soͤl //
+len Ir nit thuͦn / do merck ein Jettlicher
+frommer Crist / das Cristus vnnser
 Herr / dise wortt hatt geredt / zuͦ sinen
-Iungern, die er doch / usß dem altten gesazt
-genomen hatt / zuerbuͤwuͤng der kilchn
-In dem nuͤwen gesatzt / vnnd sigt inen
-doch / die Buͤrdinen sind schwaͤr / vnnd
-unkraͤglich / vnnd die so si ufflegen /
-die sagen / vnnd thuͤnd es nitt / erwollts
-Aber darum / von der gehorsame nitt ab/
-vlineren / Suͤnders er sprach / halttends
-nnd thuͤns / da Jst / Alls mich beduͤuckt
-clarer heittrer ewept, das die Satuge
-vnnd Ordnugen / der Cristahlilchen
-billich In demuͤttikeyt / sillen angenomten
-werdn vnnd nach vermoͤgen gefaltttin
-werd / dahoff auch das diee bywon
-Cristi / in der Hellgn Cristalichik ilchen
-das wor vermoge / das man die kelche
-solle hören / alls inn, So aber der
-hept zu himothes / vor geschriben
-von Martibizer / geleyt würdt / uff
+Jungeren / die er doch / usß dem altten gesatzt
+genomen hatt / zuͦerbuwung der kilchen
+In dem nuwen gesatzt / vnnd sagt Inen
+doch / die Burdinen sind schwaͤr / vnnd
+untraͤglich / vnnd die so si ufflegen /
+die sagens / vnnd thuͦnd es nitt / Er wollts
+aber daruͤmm / von der gehorsame nitt ab //
+soluieren / Suͤnders er sprach / halttends
+vnnd thuͦns / da Ist / Alls mich beduͤnckt /
+clarer heittrer Text / das die Satzunge
+vnnd Ordnungen / der Cristanlich kilchen
+billich In demuͤttikeyt / soͤllen angenommen
+werden / vnnd nach vermogen gehaltten
+werden / verhoff ouch das die bywonung
+Cristi / In der Heilgen Cristanlichen kilchen
+das wol vermoge / das man die kilchen
+soͤlle hoͤren / alls Inn / So aber der
+Text zuͦ Thimotheo / vorgeschriben /
+von Martin butzer / geleyt wurdt / uff
 die kilchen / vnnd da nitt redt von der
-kilchen / Sundens von denen / die durch un-
-glauben / vnnd Jrsal / Ptruitten sind ver/
+kilchen / Sunders von denen / die durch vn //
+glouben / vnnd Irsal / ußtraͤtten sind von

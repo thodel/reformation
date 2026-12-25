@@ -1,39 +1,33 @@
 # Seite 309
 
-was Jn
-mitt dem Allmuͤsen vnnd glouͤben
-werden abgereinigett die Sünd //
-Inant Baitter
-Der habita halbe ist der
-gebottensst
-eyt lar / da lass Ichs beliben /
-Worneluis gebett vnd allunosen /
-nd von gett angeneen wordr
-Es statt aber nitt / das er gott dant
-ottwas abverdienot haͤttt / das sine
-werck / gottliche gnad verglychet
-haͤtten Es ist oichnit ubell geredt
-von hobia / wiewol diesselb
-Histori nitt Byblifh ist / das mitt
-gloub, vnnd allnuͤssen / die Suͤnden /
-gereiniget werdn dn Je mer man
-gotte glouͦbet / vnnd den glouben
-nitt der wercken der lieb bewyset /
-mer die lieb gottes J unn Juupt
-allieler wir gött gewunen / Je mer
-Abegirden
-ddie llocl zucs auden i vas gemudtet
-wurdt / der Shumäster Solt fhyssig
-meiken
-brlenene de Erclaͤrung Herr
-Berchtollden,/ guͦtte werck / mossmar
-ajvngderlass thuͤn wan nan aber
-var wla
-schon all es dab
-dd
-gethan schaltte,
-noch nie deheines nie gemöctt ghatt
-das deh anlitscht dochaniegethant
-Nocht denocht waͤre er ein unnntzer
-kuecht / un vlle sinie guͦtten werck
-edie moͤchtte die gnad gottes noch
+mitt dem Allmusen vnnd glouben
+werden abgereinigett die Sund /
+Martinus / Butzer
+Der Thabita halber Ist der
+Text clar / da lasß Ichs beliben /
+Cornelius gebett vnnd allmuͦsen
+sind von gott angenommen worden /
+Es statt aber nitt / das er gott damit
+ettwas abuerdienot haͤtte / das sine
+werck / goͤttlicher gnad verglychot
+haͤtten / Es Ist ouch nit vbell geredt
+von Thobia / wiewol dieselb
+histori nitt Byblisch Ist / das mitt
+gloub / vnnd allmusen / die Sunden
+gereinigot werden / dann Je mer man
+gotte gloubet / vnnd den glouben
+mitt den wercken der lieb bewyset /
+Je mer die lieb gottes In vns zuͦnimpt
+Je lieber wir dann gott gewunnen / Je mer
+die lieb der begirde / zuͦ Sunden In vns gemindert
+wurdt / der Schuͦlmeister Solt flyssig
+bekennen mercken / die Erclaͤrung Herrn
+Berchtollden / guͦtte werck / muͦsß man
+vnderlasß On vnnderlasß thuͦn / wann man aber
+schon alles das [...] gethan haͤtte /
+was Im
+gebotten Ist /
+das dehein mentscht doch nie gethan / noch nie deheiner nie gemoͤcht hatt
+Nocht dennocht waͤre er ein vnnutzer
+knecht / vnnd alle sine guͦtten werck
+die moͤchtten die gnad gottes noch

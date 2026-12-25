@@ -1,44 +1,31 @@
 # Seite 684
 
-E
-3
-ge
-rntt
-dihe
-D
-ch
-ess gottes wortt redn sol / Aberdie
-bllder darn Si
-Ir lruͤch konen
-and / un ran wirsse das Si nitt
-Huͤverten syen/ woge nan si wol be//
-halten, ergernuͤss zuͦnerugeen / Er
-seri wir ein red
-suhis
-tschlyhan guͦet
-san der gett der alle
-sg wryßt Ee vd si beschechen
-att wol gewisst / wen na all //
-er uffrichtte / A traͤffe lichen ortten /
-das Si nach der zytt verert wirde
-Darum hatt ers ouch verbohten/ Wen
-nn wir usß fürwitz / Sagen woͤllen
-wir nogins wal behaltt So man
-nitt verer / v woll es dawiet
-in geaple ortle bhaltte / huͤnd
-wir glych / alls der / Sin tochter /
-lasst zuͦ aller uwikeyt / und spricht
-darzu / Si weisst wol / das Si recht
-chen sol / wölcher gern by gesar ist
-der Eipt unbe dergefar / Eolesta
-stici
-Des
-die Billder
-shalb wir wol wuͤssen / war
-sen / an kein oit / da
-si der verrdehalb / einige anzug geben
-darzuͦ Jst die clarheyt gottes worts
-Allso a ablen oiken erschine / das
-such an dero abthun / wenig mer
+usß gottes wortt reden sol / Aber die
+billder darum Si in bruch komen
+sind / unn man wisse das Si nitt
+zuͦvereren syen / moge man si wol be //
+haltten / ergernusß zuͦvermyden / Er //
+kennen wir ein red moͤntschilichen guͦt
+dunkens sin / dann der gott der alle
+ding weyßt Ee und si beschechen
+hatt wol gewisßt / wenn man bill //
+der uffrichtte / an traͤffenlichen ortten /
+das Si nach der zytt verert wurden /
+darumm hatt ers ouch verbotten / Wenn
+nun wir usß fuͤrwitz / Sagen woͤllen /
+wir mogens wol behaltten / So man
+si nitt verere / und wollens damitt
+in genampten ortten behaltten / Thuͦnd
+wir glych / Alls der / Sin tochtter /
+lasßt zuͦ aller uppikeyt / und spricht
+darzuͦ / Si weisßt wol / das Si recht
+thuͦn sol / Woͤlcher gernn by gefar ist
+der kompt umb in der gefar / Eclesia
+stici 3o / Desßhalb wir wol wuͤssen / war
+die billder gehoͤren / an kein ort / da
+si der vererung halb / einigen anzug geben
+darzuͦ ist die clarheyt gottes worts
+Allso an allen orten erschinen / das
+sich an dero abthuͦn / wenig mer
 verergern /
-harer von wpzell/
+Pfarrer von Appazell /

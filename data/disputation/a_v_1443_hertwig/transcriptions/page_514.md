@@ -1,41 +1,31 @@
 # Seite 514
 
-3
-Hälig Cristalichellch di en de
-hhundert
-Bust
-tbnn verstatt Netz bil ar gebrucht
-Hatt / Such so hatt er sie
-Het
-iser std / Abenaln dar gaae
-killchen lleinn der vonffen / ud des
-gottilichen worts ritt gedacht / So frag
-Iallso / ait alle nieg
-macbegt nitt ve gab dich siye /
-undernrn In / dar er noch het
-usslasse / Ob er sich wolde ds vort
-gottes vdewi rfflich achen / ve
-dens Bapst
-die nissbuch de sioliche
-widein siss verlugsen ud
-dasstllb gady/ woler soͤll nhs
-vergicht
-alich mitt goftlich
-witt allein handlen
-Nahdem vnnd/
-wurdt
-gehandlott glbs wingadiherrn
-von Senn aich ein Cristlliho berkeyt
-o
-Appatzll / oikn in brelch
-gelelattt hand /
-farrer von Aphatzell/
-as un unsere hern von Appatzolt
-Hie har gese dt haben / Jst ner and
-Sweidyr
-zwolt orchen
-s er dsagt von den
-si /dor loblichn sydegnschaff
-der sis tatinhabb Mloblich
-gehaltten worden Ist / duch ain
-Nuchgelietde herenn var Hern /
+Heilig Cristanlich kilch (die er das Bapst//
+thuͤm verstatt) Jetz vil hundert Jar gebruͤcht
+hatt / Ouch so hatt er sich Jetz In
+diser Stund / abermalen der genanten
+killchen / allein underworffen / und des
+goͤttlichen worts nitt gedacht / So frag
+Ich In allso / damit alle muͤg
+unnd arbeyt nitt vergaͤblich sye /
+unnderman Im / dar er noch hetz
+usßlasse / Ob er sich wolle dem wort
+gottes / underwuͤrfflich machen / unn
+dem Bapst / und die B
+unnd die misßbuͤch die solchem
+widrig sind verlassen / unnd
+derselben gnaden / wo er soͤllichs
+vergicht / namlich mitt goͤttlichen
+wortt allein zuͦ handlen So wurdt
+gehandlott Allso Nachdem unnd min Gnaͤdig herren
+von Bern ouch ein Cristanlich oberkeyt
+von Appatzell / der In beuelch
+geben hatt / hand /
+Pfarrer von Appatzell /
+Das vns unsere herren von Appatzell
+hie har gesandt haben / Ist niemand
+darwider / So er dann sagt von den
+zwoͤlff ortten der loblichen Eydtgnoschaff
+der disputation habb / So loblich
+gehaltten worden Ist / durch min
+hochgebietenden herren von Bernn /

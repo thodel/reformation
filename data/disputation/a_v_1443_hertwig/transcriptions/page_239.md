@@ -1,18 +1,17 @@
 # Seite 239
 
-dem / den willen gottes / So st alle wellt schall
+dem / den willen gottes / So Ist alle wellt schull //
 dig / dasselbig anzenaͤmmen / die kilch von
-Bern, gebuttett aber darum niemand nͤtzet
-unders gott / diewyl aber unnser wider
-parth / dem wortt gottes / durch unns für getre//
-gen nitt glouben wil / So dan Jendert eun
-Petrus oder Jarobus wäre / Ein warer Appo //
-stell Cristi / woͤltten wir / vnnsern widerwer
-tigen zuͦ guͦtt / ouch gern / sollicher zuͦguͦng
-zuͦhören / zuͦ sollichem kommen / wo find S//
-aber / das herr daniel sagt / der Bapst
-ye darzuͦ erwoͤllt / Ist nitt gennig / Er muͤsss
-ouch / Sant Petters geist haben / dan der natt //
-lich möntsch / verstatt der gottlichen dingen
-mitt
-ad Cornithios 2 Capite
+Bernn / gebuttott aber darumm niemand nuͤtzit /
+Sunders gott / diewyl aber unnser wider //
+parth / dem wortt gottes / durch unns fuͤrgetra //
+gen nitt glouben wil / So dann Jendert ein
+Petrus oder Jacobus waͤre / Ein warer Appo //
+stell Cristi / woͤltten wir / unnsern widerwert //
+tigen zuͦ guͦtt / ouch gern / sollicher zuͤgung
+zuͦhoͤren / zuͦ sollichem kommen / wo sind si
+aber / das herr Daniel sagt / der Bapst
+sye darzuͦ erwoͤllt / ist nitt genuͦg / Er muͤsßte
+ouch / Sant Petters geist haben / dann der natur //
+lich moͤntsch / verstatt der gottlichen dingen
+nuͤtt 1a ad Corinthios 2o Capite /

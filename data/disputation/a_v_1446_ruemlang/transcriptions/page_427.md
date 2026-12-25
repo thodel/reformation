@@ -1,39 +1,34 @@
 # Seite 427
 
-Der verordnet 4 lb. 10 s. 20000 und
-schribens mag gute worden nach der gschrifft
-ein tägliche Opfer, dann wiewohl es nicht statt, mit
-Ußbruch worg im heyligen Evangelio, das im andern
-gschriben, ir söllend Christum uffroffen. 2. der mess
-so haben wir doch des gute zugunß
-Actum 13. aprilis stat also: „Ee sind ettliche
-in der kilch zu verharben etc . und so derselbigē gep
-hand Gott dem Herren und
-gsprochen der hertz gest, Savater, der Buceren und
-in das Werk zu welchem ich mich berufen hab
-S.
-es mag nüt anders) fornixlet, uß der glyept
-dargegen werden also verhoffen, dem allem des opfer
-der mass.
-Züsseur nach stat der seligssins. Das mit graffern
-A c. touxpourter
-October .
-consensu
-werden mag, das es ob schon schrifft uffraten
-Wach möchte die glich die wieder gedachte
-ain aͤpter, wuͦrtt. Das doch gar nitt ist, wils
-deroßer mester man nitt sag, erst recht darvon
-zuziehen, das der messmacher opperten, das er
-actum 13. angeyagen. Das lüte also, alß si aber
-dem herrn dienen und vasten, stat nit offnet.
-dann guͦter haben, wer, ut tugendot. Das er ist
-nit alsß die apfaren. Wir haben ym treben 10000
-si nitt all denstbarliche geist do haben wir gar
-Do wern sech gar vllertinen
-wolt mans verolmettschuo opfrdiche perster , & c .
-den stillstands
-glogen habe wir zuͦ rrouw ihren haben , das er
-ain ein ... sich deß herrn
-aber auch, ut tapis, ut corpi et ut corpori
-S.
-den
+h M
+Die widergedechtnüß Christi sines lidens vnd
+sterbens mag gnempt werden nach der gschrifft
+ein teglich opfer Denn wiewol es nitt stat mitt
+vßtruckten worten im heilgen Euangelio oder in anderen
+gschrifften ir söllend Christum vffopferen in der Meß
+so haben wir doch deß guͦte zügnüß / in den in dem
+Actor 13 capittel stat also / Es sind ettlich gsin
+in der kilchen zuͦ Antiochein etc. vnd so dieselbigen geop //
+fert hend / gott dem herren vnd hend gvastet / hatt
+gsprochen der heilig geist / sonderen mir Barnabam vnd
+Saulum in das werck / zuͦ welchem ich si berüfft han /
+hie mag nüt anders formcklich nach der gschrifft
+dargeben werden alß wir hoffen / denn allein das opfer
+der Meß /
+Butzerus
+Noch stat der Silogißmus Das nit geopfert
+werden mag / darumb ob schon schrifft vffbracht
+werden möcht die glich die widergedechtnüß
+ein opfer nemmett / ( Das doch gar nitt ist ) noch /
+dennoster möcht man nitt sagen eigentlich daruon
+zreden / das die Meßmacher opferten das ort
+Actor: 13 angezogen / Das lutet also / alß si aber
+dem herren dienten vnd vastenten / stat nit opferten
+dann grece haben wir λειτουργούντων / Litturgundon Das heißt
+nitt alß si opferten / Wir haben zun Hebre: 1. Sind
+si nitt all dienstbarliche geist do haben wir grece /
+λειτουργικὰ πνεύματα Liturgica pneumata / Do wirt sich gar übel rimen
+Welt mans vertolmettschen opferliche geister / der
+glichen haben wir zun Römeren / von dem weltlichen gwalt das er
+ein dienarin sig deß herren Rom: 13. Da
+aber ouch / λειτουργὸς λειτουργὸς et λειτουργοὶ

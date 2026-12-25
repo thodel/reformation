@@ -1,45 +1,32 @@
 # Seite 628
 
-+
-mrlibten kischen unnd erorre Jark fworren
-hariam / das si uns ouch teyl hafftig
-nach / ir gnad / drrt si voll Jst / ame /
-hess wir ein figu haben / i den
-aaltren
-estament von 1 Bersaber
-der motter Saͤlomofis / Bieng zu Irem
-S
-Salomon / Et was von Jmn zuͦt
-ahe
-begeren
-Atwurt iro Salomon /
-ond sprach, Bege min nuͤtter, wann
-es
-ist nitt billich / das Ich nin angesticht
-von dir warde / zo feggn
-d
-ite
-volkomurklich / wurdt die Pu kfrow
-n
-uͦng
-Ire sen sppraͤchen /
-geeb ich hab gnad
-dins d
-.
-n und ob es dir gevallt
-o schenck mir die Sel für die Ichbitte //
-i dim wollk / für wollehs
-errstlich bitten / Dise figi windt
-igt hesstt
-Hie mitt
-wil Ich leschlossen haren / die Schussters
-vn fürbitt der heiligen /
-wingli /
-as Cristus smn Cruͦtter vorert
-Das / nach vrrnagn des ge
-Ahes Bewät tt das si dar
-zoe zuͦ gott geracht , der iro rͤtt//
-lichen gewallt gelen dan vo statt
-geschriben /saye ir Ich wind
-min ere / deheine andre geben / wir
-aichen / Johadis 2 ͦ dadiet kfrar
+gelobten kuschen und ewigen Junckfrowen
+Mariam / das si uns ouch teylhafftig
+mach / Ir gnad / deren si voll Ist / Luce jͦ
+desß wir ein figur haben / In dem
+altten Testament von Bersabee
+der muͦtter Salomonis / Gieng zuͦ Irem
+Sun Salomon / Etwas von Im zuͦ
+begeren bitten / Antwurt Iro Salomon /
+und sprach / Beger min muͦtter / Wann
+es Ist nitt billich / das Ich min angesicht
+von dir waͤnde / 3ͦ Regum 2ͦ Cappite
+Ja volkomencklich / wurdt die Junckfrow
+Maria zuͦ Iren Sun spraͤchen /
+O kung / ob Ich hab gnad funden In
+dinen ougen / und ob es dir gevallt
+So schenck mir die Sel fur die Ich bitten
+und min volk / fur wollichs Ich
+ernstlich bitten / dise figur wurdt
+anzoͤugt Hester 7ͦ / Hiemitt
+wil Ich beschlossen haben / die Schlussred
+von furbitt der heiligen /
+Zwingli /
+Das Cristus Sin muͦtter verert
+hab / nach vermogen des ge//
+satzes / Bewaͤrt nitt das si darin
+sye zuͦ gott gemacht / oder Iro goͤtt//
+lichen gewallt geben / dann es statt
+geschriben Esaye 42 / Ich wurd
+min ere / deheinen andren geben / Wir
+sichen / Johannis 2ͦ / da die Junckfrow

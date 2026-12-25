@@ -1,36 +1,32 @@
 # Seite 232
 
-Das er gewallt szo Jn den kilchen
-Habe wir noch nie verneint, nach ver//
-tand der Schrifft, wolcher gewallt daren
-noch desein n der Bupt nacht
-der Ist ei dienstbilckeh unnd
-der Spruch den Hërt
-billg / Harfur bigt, erlitttt das selbs /
-so Pauluslanp spraht,/ und
-wch etware wyt ter berumpt
-von den gewallt /
-gottder, goben hatt / zobesser Vnnd herr unnf
-nitt zuverderben
-volchen faulus dalls en trie //
-wer Appostell gettsmatt l
-wyud ver / predigenhosseriicht hatt / vnd
-kuͤnden
-des worts /
-gant, un
-gan / nüct widen
-lussred / dess referier Ich
-mich / allwaͤgen nd Acta /
-gidins
-Peer Borrftoltd spricht
+Das ein gewallt sye In der kilchen /
+Haben wir noch nie verneint / nach ver//
+stand der Schrifft / woͤlcher gewallt darumm
+noch dehein ander Houpt macht
+Sunders Ist ein dienstbarkeyt / vnnd
+der Spruch den herr [...]
+Gillg / harfuͤr bringt / erluͤttrott das selbs /
+So paulus paulus spricht / vnnd so
+Ich mich ettwas wytter beruͤmpt
+von dem gewallt / So mir
+gott der herr vnns geben hatt / zuͦbessern / vnnd
+nitt zuͦuerderben
+Welcher Paulus alls ein truͤ//
+wer Appostell gottes / mitt leben vnnd
+predigen vnnd verkuͤnden des worts / vssgericht hatt / vnnd
+Ist gantz vnnd gar / nuͤtt wider
+vnnser schluͤssred / desß referier Ich
+mich / Allwaͤgen ad Acta /
+Egidius /
+Das Herr Berchtolld spricht /
 Es sye ein geistlicher gewallt / der
-da ven gott geber Jstzu einer
-erbuͤwung / dadurch wir sollen
-verkund das wörtt gottes / Nu
-an/ So min ein geistlicher ge //
-wallt ist / So musß auch en obeneg
-in, die ddas egiment füre
-das wil ich bewaͤrer / uss dem
-alete Cestament , Allso / Ein
-Jettliche figuͤr / sol erfüllt werden /
-lif
+da von gott geben Ist / zuͦ einer
+erbuwenng / daduͤrch / wir sollen
+verkuͤnden das wortt gottes / Nimm
+Ich an / So nun ein geistlicher ge//
+wallt Ist / So muͦsß ouch ein oberkeyt
+sin / die das Regiment fuͤre /
+Das wil Ich bewaͤren / vsß dem
+Altten Testament / Allso / Ein
+Jettliche figur / sol erfuͤllt werden /

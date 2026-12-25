@@ -1,29 +1,27 @@
 # Seite 223
 
-Neta uff Santag / na/
+Acta uff Sunntag / nach
 Imbis /
-err daniel schatt
-Lüttpruͤster zuͦ uͤnndisteyt /
-o nin dry ding wermerckt
-odir begriffen werden in Criste
-das Jst die gottheyt allein / die
-möntschert allein svn die gottheyt / unnd
-Wie möntscheyt mitteinandren vereindt /
-n Cristo / Mun jetz frag ich, os
-Cristus nach der goottheyt / allein / an //
-Der
-genumen sye en houͦpt / Cristenlichen
-kilchen / oder nach der mönt schett allein /
-lls
-oder anch den / die gottheyt / vnnd
-möͤntscheyt vereindt ist Jn einer Berson /
-Hrister v̈lach zmmigt
-Cristus Jesus warer gett unnd montsch
-ierum er ouch / Cristus Jesur heisst /
-ist nach beyden natren / Ein houpt
-der Cristelicchn bilchen / mitt der
-erluͤttlung / das er nach der gottheyt für //
-namlich vnnd eigenlich / das waͤsen
-Aller digen Jst / vnnd nach der möntstet
-das bezalend getoͤdt oyffer / das die gott /
-lich gerechttikeyt mitt unns versuͤ̈nt hatt /
+Herr Daniel schatt
+Luͤttpriester zuͦ Gundißwyl /
+So nun dry ding vermerckt
+oder begriffen werden in Cristo
+das ist die gottheyt allein / die
+moͤntscheit allein / vnnd die gottheyt / vnnd
+die moͤntscheyt mitteinandren vereindt /
+In Cristo / Nun Jetz frag Ich / ob
+Cristus nach der gottheyt / allein / an//
+genommen sye ein houpt / der Cristanlichen
+kilchen / oder nach der moͤntscheit allein /
+Oder nach dem alls die gottheyt / vnnd
+moͤntscheyt vereindt ist in einer Person /
+Meister Uͦlrich Zwingli
+Cristus Jesus warer gott vnnd moͤntsch /
+darumm er ouch / Cristus Jesus heißt /
+Ist nach beyden naturen / Ein houpt
+der Cristanlichen kilchen / mitt der
+erluͤttrung / das er nach der gottheyt fur//
+naͤmlich vnnd eigenlich / das waͤsen
+aller dingen ist / vnnd nach der moͤntscheit
+das bezalend getoͤdt opffer / das die goͤtt//
+lich gerechttikeyt mitt vnns versuͤnt hatt /

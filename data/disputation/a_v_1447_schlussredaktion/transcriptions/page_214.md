@@ -1,34 +1,26 @@
 # Seite 214
 
-ant
-st
-ander
-fenit
-16r
-8
-die erst schlubred
-verheissen vnnd geben/ So hatt er wider In die
-klaren wort/ Christi/ Johannis am xx ͦ cap: Den
-die wort sind so klar/ Mathei vvj ͦ cap: Daso
-die verheissung daselbs istt/ anzeigt / Aber
-Johannus xx ͦ cap: Die leistung/ allen geben
-ist. So streckt ssich ouch billich die verheissung
-na o
-ouch vff sy all/
-ich Im ein glicht red vsß der gschrifft hab
-anzeigt Da der her wenigen verheisst
-vnd aber vilen leistet/ Muß darumb / nit
-In aller gschrifft allso sin/ Sonder hab allein
-ein glichnus geben / nach art der gschrifft/
-vnd het des woll nudt/ bedoͤrffen/ dan de
-gegenwurtigen wort sind fuͤr sich selbs/ heitter//
-vnnd klar guͦg/
-Benger/
-IIch fed darwider undt/ Das Christus
-allen zwoͤlffbotten/ den gewallet der schluͤssell
-geben hab / Mathei vvii ͦ cap: oder Johannis
-xx ͦ cap: Ich red aber Darwider Das aber
-petro nut sin sonderlich verheissung ouch da
-geleistet sye/ Das briunge by/. Ich gloub ee das
-Christus petro von stund an geleistert heige/do/
-n a
+Die erst schlusred
+verheissen vnnd geben / So hatt er wider In Die
+klaren wort / Christi / Johannis am xx cap: Denn
+Die wort sind so klar / Mathei xvj cap: . / Das
+Die verheissung Daselbs istt / anzoͤigt / Aber
+Johannis xx cap: Die leistung / allen geben
+ist, So streckt sich ouch billich Die verheissung
+ouch vff sy all / Demnach so
+ich Im ein gliche red vsß Der gschrifft hab
+anzoͤigt / Da Der her wenigen verheisßt
+vnd aber vilen leistet / Muͦß Darumb nit
+In aller gschrifft allso sin / Sonnder hab allein
+ein glichnus geben / nach art Der gschrifft /
+vnd het Des woll nudt bedoͤrffen / Dan Die
+gegenwurtigen wort sind fur sich selbs / heitter /
+vnnd klar gnuͦg . /
+Zenger /
+Ich Red Darwider nudt / Das Christus
+allen zwoͤlffboten / Den gewallt Der schlussell
+geben hab / Mathei xviij cap: oder Johannis
+xx cap: Ich red aber Darwider Das aber
+petro nit sin sonderlich verheissung ouch Da
+geleistet sie / Das bringe by, Ich gloub ee Das
+Christus petro von stund an geleistet heige / Do

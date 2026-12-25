@@ -1,35 +1,32 @@
 # Seite 319
 
-worden, der offnen sunder, welche pgliept worden
-dem Surtag och den perhafften tag, dann wo
-Oster
-erlach ir liplich usser Hanns Asper.
-ungeheſſletem brot, also wil er das wir
-unserm glouben in Christum. Söllend gefallschaft
-han mitt dem der ein vngeheſſlet brot sind
-das aber ben Benedikt sagen, wie das die Figur
-und das da gefuͤrnt ist, seligligntig sin.
-gefallen, nit wol, so er erinnert gegen Crützow.
-wol gelegen. So habend der alten des Osterlans
-leiplich gsin, mitt der dankagung jarr,
-lüpttind, also haben ouch wir unser trüwen
-und unsern dienst in brugg deß
-daran meyen, mitt dachtagen unser erbauwen
-Die fügir aber, das durch das lanndt
-der erlesung fürbediet, wen ist im leben.
-selbs er fülle , werden am cristi und durch
-unserm glouben.
-Johans von S. Gallen, uff Antonen Dorotheum,
-allen intrag mitt ercklänung der
-danckagung, so bi der natmaldes herren
-brucht soll werden, wiss ich nitt wol zuͦ weder
-allein des beger ich.
-uffgegang unsern
-glouben, biß mitt straffen erkern, ze worten
-des gloubens die essen, so nun (alsß ers nempt)
-Das sacramentlich brot , vns desselben und
-Joh. Christi eintwegen. Wiewil ir sölt uns
-erinnern das wësen ſelbenn damitt und alle
-screven.
-leben dester uff einen lecher, sinen und
-erblin, dann der alten wend es wisse
+werden / die offnen sünder / weliche verglichet werden
+dem / surteig oder dem geheffletten brot / Dann wie
+die alten ir liplich oster osterlamb assen / mitt
+ungeheffletten brot / Also wil er das wir in
+unserm glouben in Christum / söllend gesellschafft
+han / mitt denen / die ein ungehefflet brot sind
+Das aber herr Benedictt sagt wie das die figur
+und das da gefiguriert ist sol glichmesig sin
+gefellt mir wol so er cerimoni gegen cerimoni
+wil verglichen / So habend die alten das osterlamb
+liplich gessen / mitt der dancksagung irer er //
+lösung / Also halten ouch wir unser Cerimonien
+und unsern dienst in brechung deß
+sacramentlichen brots / mitt dancksagung / unser erlö //
+sung / Die figur aber / das durch das lemmle /
+die erlösung fürbedüt wirt ist in Christo
+selbs erfüllet worden / am Crütz und durch
+unsern glouben /
+Pfarrer / von S gallen / uff antwurt Doctor ecolampadii
+allen intrag zuͦ verantwurten / mitt ercklärung der
+dancksagung So bi dem nachtmal deß herren
+gebrucht söll werden / weiß ich nitt vil zuͦ wider
+allein das beger ich zuͦ versicherung unsers
+gloubens / baß mitt schrifften ercklert zuͦ werden
+das glouben sie essen / So nun (alß ers nempt)
+das sacramentlich brot / uns deß lidens und
+tods Christi erinneren / wievil me sölt uns
+erinnern das wäsen selbern damitt und alle
+liebi sinen / dester volkommenlicher / sinen in uns
+erclärn / Dann die alten under dem Moise

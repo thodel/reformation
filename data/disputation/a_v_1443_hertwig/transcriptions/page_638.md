@@ -1,42 +1,36 @@
 # Seite 638
 
-ttrhte
-das derglob Soo dee vortirdICristen
-esin die thuͤre sis lydens und stabins /
-dchein faͤ̈gfin erlyd nag/ dann mitt
-verralichs Ist i denne / die Jn Cristo
-esu sind / Ist dan mitt verdanlich ar
-Inen, So werdt ouch mitt gilichs oden
-raffwrirdigs/ ein ine si, ad Ao
-anes 8
-Es erfndt sich euch mitt
-dehenier Schrifft das vor der möntsch /
-werdung Cristi / Ei faͤg fir sye ge //
-sin / Moch vil minder, So er ni
-sinen Sterbe us erloͤsßt hatt / Es
-Ist ouch Criste licher liebe viderwerttig
-dan all todten dienst / Es sye dell /
-naisser / vigills / ketzen / apile/
-beschechen unglych / mitt anand
-3
-dir pursole / vil rychlicher vd
-uberflussiger / derychn weder den /
-Armen, Es volgte ouch das die ar/
-men En hinder sß haͤtten Jn das
-lich gotts zu kon darch solche todin
-dest / unb ir aurnitt walln / dar
-zu nacht das haͤgfir verdachttli/
-das die werk / S es loͤschen sill enn /
-Alle nitt gellt erkaufft misssen
-verden / unnd namlich von de pfaffen
-Samtt naͤngen arilen / das bött
-vor damtn oabysthuttn wuͤrdt
-ir wtoln alber Hieritt ruͤtt
-abgeschlugn haden das So Ein
-risten
-von diser zyt bir offt landt
-Cristanlich/ v
-zulich bistattet
-werde, Wie euch AbrachanSi
-fworden Saran , Jose
-Sin
+das der glub / vnnd das vertruwen In Cristum
+Jesum die thuͤre sins lydens vnnd sterbens /
+dehein faͤgfur erlyden mag / dann nutt
+verdamlichs Ist an denen / die In Cristo
+Jesu sind / Ist dann nutt verdamlich an
+Inen / So wurdt ouch nutt pinlichs oder
+straffwurdigs an Inen sin / ad Ro
+manos 8ͦ Es erfindt sich ouch mitt
+deheiner Schrifft / das vor der moͤntsch//
+werdung Cristi / Ein faͤgfur sye ge//
+sin / Noch vil minder / So er mitt
+sinem Sterben vns erloͤsßt hatt / Es
+Ist ouch Cristenlicher liebe widerwerttig
+dann all todten dienst / Es sye Sell//
+maͤssen / vigilien / ketzen / ampelen /
+beschechen vnglych / mitt anmaͤnung
+der personen / vil rychlicher vnd
+vberflussiger / den rychen weder den /
+armen / Es volgte ouch / das die ar//
+men Ein hindernusß haͤtten In das
+rych gotts Zuͦkommen durch solche todtten
+dienst / vmb Ir armuͦtt willen / dar//
+zuͦ macht das faͤgfur verdachttlich
+das die werk / So es loͤschen soͤllen /
+Alle mitt gellt erkoufft muͤssen
+werden / vnnd namlich von den pfaffen /
+Damitt maͤngem armen / das brott
+vor dem mund abgeschnitten wurdt
+Wir wollen aber hiemitt nitt
+abgeschlagen haben das So Ein
+Cristen / von diser Zyt beruͤfft wurdt
+Cristenlich / vnd Zimlich bestattet
+werde / Wie ouch Abraham / Sin
+Hußfrowen Saram / Joseph Sin

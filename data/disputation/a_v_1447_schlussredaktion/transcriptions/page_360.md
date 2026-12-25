@@ -1,44 +1,27 @@
 # Seite 360
 
-mg
-por
-de
-eldi
-agnde
-senden
-stind
-verl
-nach
-nhe
-br
-vitt
-kgr
-so
-Die vierd schlisred
-anzucht / dan er de lutt des eisten sin sreisch
-zum gundern / be //
-liblich geessen verheisßt
-kent / er die allmechtigkeitt Darumb aber niat
-volge / gott vermag / Das darumb ist es / gestand
-Dann der prophet sagt /
-ich Im nitt / ab /
-alle ding die er hatt wellen / vnd stat nit mogen //
-hatt er than Im hinitlr vnnd vff erden / Diewel
-vnnd aber sin wortt haͤll bintt vnd (ob got willz
-allweg der Christlich verstand alls gewisen / wurdt
-er niemand von den vßtruͤckten worten / anderst zu //
-verstan Jnleitten / Er hatt ouch verheissen /
-vnnd das er verheissen hatt/ Hatt er Im nacht //
+Die vierd schlußred
+anzucht / Dann er Je lutt Des ersten sin fleisch
+liblich geessen verheisßt . Zum anndern / be //
+kennt / er die allmechtigkeitt Darumb aber nitt
+volge / gott vermag Das / Darumb ist es / gestand
+ich Im nitt / ab / Dann der prophet sagt
+alle ding Die er hatt wellen / ( vnd stat nit mogen )
+hatt er than / Im himell vnnd vff erden / . Diewyl
+vnnd aber sin wortt haͤll lutt vnd ( ob got will )
+allweg der Christlich verstand allso gewaͤsen / wurdt
+er niemand von den vßtruckten worten / anderst zuͦ //
+verstan Inleitten / . Er hatt ouch verheissen /
+vnnd das er verheissen hatt . Hatt er Im nacht //
 mall erstattet / Darmit vnd ein gschrifft die
-4
-andre vsßlege / /
-osrgly
-iser Spuug Johans am vj cap: Das
-bretr v soll dheis wier gechellt werden / es
-hatt ouch der pfarter In sinem theillen der wor //
-en dis woͤrtsj / welches / vß gelassen / Das doch
-den hanchen verstand rmet Die wvorer lutend
-allso / Das brott das ichs uͤch geben oirtt Ist nun
-fleisch / welches fleisch ich hingeben wurd / vmb //
-Das lebenn der welt / Hie sicht man / Das Indem
+andre vsßlege . /
+Zwingly
+Diser Spruch Johannis am / vj cap: Das /
+brott etc soll dheins wegs getheillt werden / es
+hatt ouch der pfarrer / In sinem theillen der wor //
+ten / Disß woͤrtli / welches / vßgelassen / . Das doch
+Den gantzen verstand bringt / . Die wortt lutend
+allso / Das brott das ich uͤch geben wirtt / Ist min
+fleisch / welches fleisch / ich hingeben wurd / vmb
+Das lebenn der wellt / Hie sicht man . Das In dem
 anndern puncten / eben von dem fleisch geredtt

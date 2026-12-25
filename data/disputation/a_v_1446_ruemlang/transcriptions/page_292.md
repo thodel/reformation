@@ -1,33 +1,32 @@
 # Seite 292
 
-wilt suchen nach dem von Jung, Schipand aber den
-natürlichen verstand der Worte, damit sich kein derselb zu tag
-und thurn sin er belib, hierumb die ar zuͦ reden, wie
-herr Benedict pflegen, das im der woy gebisst
-min lieb sig sovil gß in dem brot ist minn erb.
-haben wir dergleichen art der sprach
-ussz göttlicher schrifft hatt, so aber noch nit anzaigt
-und erfunden sich, das gar ain fremder wiss
-zuͦ recht ist, so sprechen das ain schwoͤrum, das ich
-wesser, so man verstan will, darumb ain schwoͤrum
-sin des wasser. Also ouch so sind es frowen
-wiss zu reden , so man spricht der becher ist riffirm
-so erfunden sich ir klerlich, das der botten dißinen
-wesen silber, och usß einer anderen marte ist, und
-mit win, wiewol er den win helle, aber wo
-man sölich red brucht, do muͤß man ein
-wyn annämen , von welchem doch herr Benedict
-und sein anhang s großen abschüchen wegen , das
-exempel oder brucht, das kreff ist, ist für
-ist ouch ain unbrüchliche red, man moͤcht wol
-spruch, das ist ist für, das es ain schlechter beschech
-iminel usserhalb der schrifft , So er aber ein pommen und
-der stifte und hie ist an der spruch ussz der
-Ertisel 1. cor. 10. und sagt Paulus S. etc. Das
-stort des wirt erchen, das ist ain ussteilich, also hatt
-es geistten, deß libs chr. darum gen er uff die
-Wor Pauli ardent, herfür dann si im trost
-stillstand im halten disſ text iſt solicher bot das
-wer erchannd, ist des nitt le genan schrifft deß
-liebs lohren. Da stat nitt ußwillenn.
-26. septembris.
+Wir suͦchen ouch kein wort zang / begerend aber den
+natürlichen verstand der worten damitt sich kein irrsal zuͦtrag
+vnd Christo sin er belib / hierumb die art zuͦ reden / wie
+herr Benedict pflegt / das in den worten das ist
+min lib / sig souil alß in dem brot ist min lib /
+haben wir begert derglichen art der sprach
+vß göttlicher schrifft hatt si aber noch nitt anzeigt /
+vnd erfindt sich das gar ein frombde wiß
+zuͦ reden ist / sprechen das ein schwumm sig das
+wasser / so man verstan will dardurch im schwumm
+sin das wasser / also ouch so sind es frombd
+wiß zuͦ reden so man spricht der becher ist riffwin
+so erfindt sich ie klerlich das der becher in sinem
+wesen silbern oder vß einer andern materi ist / vnd
+nitt win wiewol er den win hellt / aber wo
+man sölich red brucht do muß man ein
+tropum annämen / von welchem doch herr Benedict
+vnd sin anhang so grosen abschüchen tragen / das
+exempel das er brucht das für ist isen ist für /
+ist ouch ein vnbrüchliche red / man möcht wol
+sprechen das isen ist fürin / darumb es ein schlechter behilff
+ist vnd vssenthalb der schrifft / so er aber kumpt in
+die schrifft vnd zücht an den spruch vß der
+Epistel 1 Cor: 10 vnd sagt paulus sprech / das
+brot das wir brechen / das ist ein vßteilung (also hatt
+ers getüscht) deß libs christi. da bringt er vß vns die
+wort pauli anderst herfür dann si im texst
+stand inhalt diß texst ist solicher das brot das
+wir brechend / ist das nitt die gemeinschafft deß
+libs Christi / da stat nitt vßteilung / es stat

@@ -1,37 +1,30 @@
 # Seite 291
 
-lrüͤchen, Eden allso Halttet es sich
-mitt der Ee / von wellichem hienach
-gehand lott wuͤrdt /
+bruͤchen / Eben allso halttet es sich
+mitt der Ee / von woͤllichem / hienach
+gehandlott wuͤrdt /
 Buchstab /
-Diewy Ich hütt ouch von uffsathun
-der vasten gesagt / unnd Herr
-iuzer syricht / die verbiettg der
-syen nach den worttin / oli
-des tusfels hatzun gen / unkd gebet
-a
-P
-prich Ich neu / usß den oösts
-Godi / 2 / vnnd Helias / zͦ Regum /
-unnd Cristus Jesuns Matthei
-in eden jjeder svierzig tag gesastett
-Hatt die heilig kilch, semlichs
-Hieris angenomen / vnnd angesaͤchn
-sdie wortt Pauli / So er spprucht
-iu den philippernanm
-ueh
-ten
-ist geb zethun das
-Jer mitt allein an Cristuͤm
-glouben / Sinders ouch das ir
-lydn, un haben ouchder
-sch
-den / bampf So ir den nir
-gesaͤchn haben / piima petrisr / vnrch
-ristus hatt si , ich geliftenn
-und uch gebente ein Epepell ver //
-lassen das ir nochnolgen lon
-stap
-mer
-an der Ersten
-Ichnuis an andie / da erspricht
+Diewyl Ich huͤtt / ouch von uffsatzung
+der vasten gesagt / vnnd Herr
+Butzer spricht / die verbiettung der
+Spyß / syen nach den wortten Pauli
+In des tuͤffels Satzungen / vnnd gebot
+Sprich Ich nein / dann usß dem das Moyses
+Exodi / 24ͦ / vnnd Helias / 3ͦ Regum /
+19ͦ / vnnd Cristus Jesus Matthei
+am 4den Jeder / vierzig tag gefastett
+hatt die heilig kilch / semlichs
+hieruß angenomen / vnnd angesaͤchen
+die wortt Pauli / So er spricht
+zuͦ den Philippern / am 1ten
+Ir uch Ist geben zethuͦnd / das
+Ir nitt allein an Cristum
+glouben / Sunders ouch das Ir
+fur hin lyden / vnn haben ouch den//
+den selben kampff / So Ir an mir
+gesaͤchen haben / prima petri / 2ͦ /
+Cristus hatt fuͤr uch vnns gelitten
+vnnd uch geben ein Exempell ver//
+lassen / das Ir nachuolgen Siner
+fuͦßstapfen / Item an der Ersten
+Johannis am andren / da er spricht

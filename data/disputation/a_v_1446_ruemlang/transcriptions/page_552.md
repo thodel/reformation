@@ -1,57 +1,32 @@
 # Seite 552
 
-S.
-deren
-eeglicher
-willen
-beiden
-Sontag
-und
-erſehen
-des
-wienacht
-sag
-es
-gewesen
-decembris
-kann
-denn
-sich
-freunden
-petit
-ben
-Den
-auffem
-18
-hat
-geübt
-vnd
-Unnd die schrifft gottes, die ir mich sölh schärrend
-und beschwerend , mitt den wincken truncken sind .
-mitt dem herren kouffend und also mit wöllend
-mitt dem gsinde gottes. So sind gwüß, das der
-her, so ir sich inn in aller müntz vergebend,
-komen wirt und üchzebaden richten, geschmeetend.
-und ülvern̄ bon geben̄ mitt dem ungloÿigen̄ .
-das vassend Johansen dann gott üch nitt unnserst
-Sogenülich warnett in summa subend die er
-gottes und das heil, wöür stifflen und thuond
-des ussz liebi, der da gar von rumen herin
-guͦter gwässen ✳ und von ungefarbtem gluben ✳
-So werden ir ein gaiden gott erfahren, hiemitt
-bittend, wie alle, die so ersuoren habend unnd
-die geschrifft harfirgenaysen uff dem gegenteil
-wellend in kain weg an uns sinen, so vor
-mit rechten wort begernett wörend, dann
-solichs an alle. Bitterkern beschechen sin bayrgend
-Wir auffe an gott, den gerichten rechter unnd ermanen
-sy und all fromm, beheissen. Wellend gott, denn
-künig der ewigkeit dem unvergucklichen
-unsichsamen und allen wesen, die er in articklen
-und sich eben dest unsenn einigem hopt
-trost und heiland ✳ mitt geltsner dienut unnd
-warum glouben underweschen, sinen wort, deren
-sich sin heilige spönd und kilch allem herbet
-gehorsamen und glichförmig mache mitt
-und leben, damitt sin namen nitt in
-uns verlosten, sonder in ewigken geheiligt.
+[...]
+vnnd die schäffli gottes die ir weiden sölten schärend
+vnd beschwerend / mitt den truncknen truncken sind /
+mitt den hüreren louffend vnd also mut willend
+mitt dem gsind gottes / do sind gwüß das der
+herr so ir üch sinen im aller minsten versechend
+kommen wirt / vnd üch zebaden richten zerschmetteren
+vnd üweren lon geben / mitt den vnglöubigenn /
+das vassend zehertzen dann gott üch nitt vmmsust
+so getrülich warnett / in summa suͦchend die er
+gottes vnd das heil üwer schäfflin / vnd thuͦnd
+das vß liebi die da gat von reinem hertzen
+guͦter gwüßni / vnd von vngeferbtem glouben /
+so werden ir ein gnädigen gott erfaren / hiemitt
+bittend wir alle die so disputiert habend / vnnd
+die geschrifft harfürgetragen vff dem gegenteil /
+wellend in keinen weg an vns zürnen so wir
+inen mitt ruͦchen worten begegnett wärend / dann
+solichs an alle / bitterkeit beschechen sin betzügend
+wir [...] an gott den gerechten richter vnnd ermanend
+sy vnd all fromm Christen wellend gott dem
+künig der ewigkeit / dem vnuergencklichen
+vnsichtbaren vnd allein wisen / die er in ewikeit
+geben / vnd sich Christo Jesu vnserm einigem hopt /
+trost vnd heiland / mitt gelaßner diemüt vnnd
+warem glouben vnderwerffen / sinem wort deren
+sich sin heilige gspons vnd kilch allein haltett /
+gehorsamen vnd glichförmig machen mitt
+ler vnd läben / damitt sin namen nitt in
+vns verlestert / sonder in ewigkeit geheiligett

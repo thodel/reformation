@@ -1,34 +1,31 @@
 # Seite 485
 
-istlich unsert
-Aḧrtr er/
-klaͤng uober die algtzog
-wsl mitt gebuer alt wit /
-voin kürtze wwillen / bevelchen wir
-Eistalich
-den Astis / unn delaͤser /
-Pcolempadun /g
-i beuclche es enh der
-kilch Cristi / vnd dem Criste
-lichs laser /
-farrer
-don den dry artickelln / dih
-glouͤbens / Mclich das er sye
-doffgefene zin Huneln / sollen
-wuss vu alle Cistaliche
-arcen da Cristus das nacht /
-mal hatt Iunpatzt, uft den
-wvertle / aͤandessen das ist
-min lyb / Ist er bysi / gern
-och ufferc gewaͤste die Hrele//
-sart
-och nitt vollfert / darnn
-das er gan gnell gestigen /
-usß gottlicher krafft So er es vor
-Hattgeredt / I staͤrblich leben /
-nitt zuenttgen sn geh lan / di //
-wyl und Cristus nach gemeine
-dorsoem glouls /wie biben
-nns sien / nitt dem vattd Jhanmo
-und in garb si allen
-gewallt i Himell und uff eiden
+Erstlich unser ingefuͤrte er//
+klaͤrung uber die angezognen
+worte mitt gebner antwirt /
+umm kuͤrtze willen / bevelchen wir /
+den Actis / und dem Cristanlichen laͤser /
+Oecolampadius
+Wir bevelchen es ouch der
+kilchen Cristi / und dem Cristan//
+lichen laͤser /
+Pfarrer
+Von den dry artickelln / des
+gloubens / Namlich das er sye
+uffgefaren zun Himeln / sollen
+wuͤssen alle Cristanliche
+hertzen / da Cristus das nacht//
+mal hatt ingesatzt / mitt den
+worten / naͤmen und essen das ist
+min lyb / Ist er by sinen Jungern
+noch uff erden gewaͤsen / die himell//
+fart noch nitt vollfuͤrt / darumm
+das er gan himmell gestigen /
+usß gottlicher krafft / So er es vor
+hatt geredt / in staͤrblichen leben /
+nitt zuͦ enttgegen sin geh kan / die//
+wyl und Cristus nach gemeinen
+unserm glouben / wir bekennen
+in eins sin / mitt dem vatter Johannis
+10 unnd in gegeben sin allen
+gewallt / in himell und uff erden

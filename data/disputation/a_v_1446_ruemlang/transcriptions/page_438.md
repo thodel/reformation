@@ -1,51 +1,34 @@
 # Seite 438
 
-ainde. 2. Tals. 2. Decembris, wol heruff
-und gebend diser wort ein verstand,
-also spricht: „Eß sol üch niemant ankomen.“
-1
-weg verfüren , item es sig dem stat des den
-ze wittern vorhin komen und geſtaltener werden
-das menstz der sum̄d , der sum der verderbnuß
-den sitz widersezt und uffrichten wirt über
-das des got gesin wirt, oder gerat von
-deß oder in der tempelgen ſigen und ſich
-ersteygt, alß ab er gott seye. Es nu werden
-diſe vier Danielis und Pauli einander
-nitt vortrig sonder vast gleichsamig erfunden
-volgt, witer heraft Daniel 12. Von einer
-zuͦ und 4 ziten und mensalben ziten, ouch
-glay hortag von 10 und 15 tagen.
-Danieliſ ver ouch hand geſtaltet geſin, wes wir
-kilch in der wüste ist gefloben ein zim lang .
-sonder ein biſapelman frowen anzeige, ob ſi
-erigt
-enentt wirt ein zit und iwo ir und ein
-halbe zit vor der angeſiſten der ſchlang, des iſt
-deß enttliches .
-volgt, daran
-des ist
-xlii capittel paralepi. Dassein legis verpiet
-und ist, so er so l wärem, ain vergleichend
-ſich eben als die i anzoͤgen, aſſo i vſſ Danieli
-ouch die i anzoͤgen geſchriſſen vſſ geſtaltet ge
-vast wol zuͦsamen.
-Es spricht ouch daniel
-witer , ein xij selig ist da dochmahl .
-sein
-so das sy aus glichfoͤring erfilden matt₎
-29
-Der da verharet biß an das end der wern
-solch dieweil nit dWhilstlam sagt van
-im zinserung desz ewigenopfers ny
-in das
-und sig der wort, daß man erspannen
-der
-ist im
-sein
-allen
-an
-Deß
-solle
-habe
-seiner
+Pauli. 2 Tess. 2 Dienend wol hieruff
+und gebend diser worten ein verstand so er
+also spricht / Es sol üch niemant in keinen
+weg verfüren Dann es sig dann sach das die
+zwitracht vorhin komme / und geoffenbaret werde
+der mensch der sünd / der sun der verderbnuß
+der sich widersetzt und ufferheben wirt über
+alleß das gott gnempt wirt / oder das geeret wirt /
+also das er in dem tempel gotz sitze / und sich
+erzeigt alß ob er gott sige etc. / Nun werden
+dise wort Danielis / und Pauli ein anderen
+nitt widrig / sonder vast glichförmig erfunden /
+volgt witer hernach Daniel 12. von einer
+zit und ij ziten und einer halben zit / ouch
+glich hernach von xijc und lxxxx tagen /
+Derglichen wir ouch hand / in Apocalipsi / das die
+kilch in der wüsti ist geflohen ein zit lang
+under eim bispel einer frowen / anzeigt do si
+ernert / ernert wirt ein zit und zwo zit / und ein
+halbe zit / vor dem angesicht der schlangen das ist
+deß entchrists / volgt darnach im
+xiij capittel Apocalipsi Das sömlichs viertzig
+und ij monat sol wären / nun verglichend
+sich abermals die ij anzognen ort uß Daniele /
+ouch die ij anzognen gschrifften uß Apocalipsi
+vast wol zuͦ samen / Es spricht ouch Daniel
+witer / am xij selig ist der da erwartet etc. /
+das sich / sich ouch glichförmig erfindet Matth. 24.
+Der da verharret biß an das end der wirt
+selig / Diewil nun Daniel sagt von jar
+jar zerstörung deß ewigen opfers iiij jar
+und sich die wort deß nüwen Testamentz

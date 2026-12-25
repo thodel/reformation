@@ -1,31 +1,32 @@
 # Seite 723
 
-Die viiij Schluͤssered,
-Dangen,/ das aler diß hrindean, darnins die hriyhatt /
-der Er verschliesse, das Jst nitt, Dann wir vor
-gehoͤrt haben, primna ad Cornithios vii . das denon/
-Die gebrent worden, erloubt Jsti zufeyen, der zu
-glichen / vnd hir Jst dehenige schlicht der mont¬
-schen vb genomon/ un sualein heillich gesit / So
-Ee Inder gemennd Stat, ouch In der gemeind riestan¬
-den worden, Demnach So verwundrot vns zer,
-dis amaen widt Es unt Jmn muen testnmont /
-niet Ben weiden, das im priaster nig ein m
-ranen So doch der heilig Dulug, prunnad er
-mochrum ii. ad Citum ͦ Slichs So offinbir ougt
-n n gesch na lis nidt
-n gu dirgelt
-waren da wir ginisslich dachen, das die tochtern,
-net vss gury unmisten gaberan gun Sunder helich
-zusin So zunbt ouch dem der ein wib hat / emn
-histet zunden n ie dh ein
-i n s i n da a it di eupt ich
-dam Bisthiff d dahein wib hat, Ein wib zunamon/
-Das anzugt winde vr dchemin dun wiscl / am
-e her german naͤte demn Er Christun erkandt,
-bokummlrot vns nitt, Si haben aber wiber gehopt,
-darus wir etlernen, das ein wib halen, nitt daruol
-Ist das omar mag im Bischcff ei, Ernnag auch
-der Schulmristir, nitt laraͤren dee nein, das dr
-hemnen der Apestlin, ein wil genomenhab / mich
-dan istin Dun he mgitun dir min/
+Die .viiij. Schlußred /
+dingen / das aber diß Erindren / darumb die fryheit
+der Ee verschliesse / das Ist nitt / Dann wir vor
+gehoͤrt haben / prima ad Corinthios .vijͦ. das denen /
+die gebrent werden / erloubt Ist / zuͦfryen / oder zuͦ
+Eelichen / vnd hie Ist dehein geschlaͤcht der ment//
+schen vßgenommen / Nun sol ein Jecklich gesatzt / So
+Es In der gemeind Stat / ouch In der gemeind verstan//
+den werden / Demnach So verwundrot vns ser /
+das anzogen wirdt / Es mog Imm nuͤwen testament /
+nitt bewaͤrt werden / das ein priester mog ein wib
+naͤmmen / So doch der heilig Paulus / prima ad Thi//
+motheum .iijͦ. ad Titum .jͦ. Solichs So offenbar sagt /
+vnd In geschichten am .xxj. capittel / gelaͤsen wirdt
+von Philippo / das Er vier toͤchtern haͤtte / die gelert
+waͤren / da wir gwuͤsßlich saͤchen / das die toͤchtern /
+nitt vsß huͦry muͤßten geboren sin / Sunder Eelich//
+en / Zimpt aber dem der ein wib hat / ein Bischoff
+zuͦsin / So zimbt ouch dem der ein wib hat / ein
+Bischoff zuͦwerden / Zimpt ouch harwiderumb eim
+ein Bischoff zuͦsin / der ein wib hat / So zimpt ouch
+dem Bischoff So dehein wib hat / Ein wib zuͦnaͤmmen /
+Das anzoͤigt wirdt / wie deheiner der Apostel / ein
+wib habe genommen / nach dem Er Christum erkandt /
+bekuͤmbrot vns nitt / Si haben aber wiber gehept /
+darus wir erlernen / das ein wib haben / nitt daruor
+Ist / das einer mog ein Bischoff sin / Es mag ouch
+der Schuͦlmeister / nitt bewaͤren das nein / das de//
+heiner der Apostlen / ein wib genommen hab / nach
+dem Apostolat / Dann solche negatiua oder nein /

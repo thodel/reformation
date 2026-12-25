@@ -1,45 +1,33 @@
 # Seite 171
 
-Perchtold anzuͦcht die Eppistz den
-horitern prioris/ aain szwöͤlfften
-appite / wie gott der all maͤchttig
-nancherley gaben/ jeben hab / sinen
-Inngern / das
-doch niemond ab
-s allen Cristalichen möntschen/
-t wol wusseen / das gott
-den allmaͤchttig die aontschen
-begabett nt mancherles / gaben
-unnnd dannocht
-billich / 3o lyb vnd //
-ettliche Cristet
-möntsch dack zesachen schinldg
-Dieuh/
-tt was gaben / ir Inbege
-bot / aAber in den, alls er mich
-anzuͤcht / ïchgofrag
-anzugen hatt / Es sye ein herr
-darn meg dehein annnd rer
-herrssin / vnnd den zept
-firgowandt, So Ich ir
-ver
-gebracht hab / wie der err
-esug
-Sprach / Ich bin daslicht
-der wellt / dess gloͤchen
-ungeen Ar
-usine
-d das hecht
-der wellt / Aer ein Herr / vnnd
-vil aͤmpter , syen wol / hott sye
-Herr / waͤsainlich / vnnd ein
-liecht waͤstrlnh/ Aber sine/
-iger ssyer en lecht sartiipan
-tine / das ist teilhafftenklich / von/
-in erpsaͤnchklichs /
-bassen Hatt
-vo eis mn nachge /
-Derr Berchtold / das
-die iniiger des
-Hetrunl Jesu Crist
-habin der eipsangnen gewallt /
+Berchtold anzuͤcht die Eppistell zuͦ den
+Chorintern / prioris / am zwoͤlfften
+Cappitell / wie gott der allmaͤchttig /
+mancherley gaben / geben hab / sinen
+Iungern / das Im doch niemannd ab
+Ist / allen Cristalichen moͤntschen
+Ist wol wuͤssen / das gott
+den Allmaͤchttig die moͤntschen
+begabott mit mancherley / gaben
+vnnd dannocht ein Iettlicher Cristen
+moͤntsch / billich / Im lob vnnd danck zesagen schulldig
+Ist / In mitt was gaben / Er Inn ouch bega //
+bot / Aber Im dem / Alls er mich
+anzogen hatt anzuͤcht / mich gefragt / Es sye ein Herr
+darum mog dehein annderer
+Herr sin / vnnd den Text
+furgewaͤndt / So Ich Im vor
+gebracht hab / wie der Herr
+Jesus Sprach / Ich bin das liecht
+der wellt / desßglichen ouch zuͦ sinen
+Iungern Ir sinnd das liecht
+der wellt / Aber ein Herr / vnnd
+vil aͤmpter / syen wol / Gott sye
+ein Herr / waͤsenlich / vnnd ein
+liecht waͤsenlich / Aber sine
+Iunger syen ein liecht participa //
+tiue / das Ist teilhafftencklich oder von
+Im enpfaͤncklich / So er nun nachge //
+lassen hatt / Herr Berchtold / das
+die Iunger des Herren Jesu Cristi
+haben den enpfangnen gewallt /

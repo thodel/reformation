@@ -1,43 +1,34 @@
 # Seite 482
 
-gleischs, das ist todts erhorn worden) in der
-janckaen gnug , dann dasselb nützit anders weder die
-bezahlung für unser frundt ist, so aber gütlich gebett,
-Das ist bezalung für vnser sünd , niemann tum
-mag, weder der rüwig Christo, dann niemant gott
-und menschen niemant ein eünger mittler
-gottes und der menschen ist, weder er, so vöghet
-nitt. Thoman hatt der krafft ouch gewalt darumb,
-habends die ußenwelten ouch ( och aber das 66te )
-gott ist , müße folgen , so sind die seligen ouch
-gott etc . Das gar nitt jimpt , das die seligen
-hër vns glichsam , sam ouch die engel für vns
-bittend , lassend wir nitt nach , dann es ist argumenta
-ex non consessio, wir lassend nitt nach, des die
-engel für und bitten, sölicher wyß, so es niemant
-Wir er kennen wol , das si dienstige geist sind etc . )
-Lieber herr, kön, grösster ungeschwelter
-fürstender sin mag werden. Gruͤtz, das ort
-und und das Christo an einem ort,
-wunder gewonckt hab, weder an dem anderen, und
-Des sebmon z Reg : 8 gebeth habe , welicher zu den
-tempel kame etc. Isß allß erkant, da Christus
-Jo. 4 spricht, es kompt die zyt, da die waren
-an setzen, weder uff dem berg noch zu Hierusalem
-werch anbette etc. und Matth. 24, wann man
-üch sagen wirt, Christo ist im veld gand nitt
-hinusz d. Der tod ligenn herüser, hatt also
-nitt krafft ze lebendig machen, das er ouch lebendig
-gelichs nitt gehapt, sonder alle wunderwerck
-sind gottlicher nitt menschlicher kaiser, dann
-ouch thurn spricht, der vatter, der in mir
-iſt dit die werck
-deß
-S.
-15.
-das
-sch .
-1.
-von
-sitten .
-S.
+fleischs das ist tods erhort worden :) in die
+ewickeit gnuͦg / dann dasselb nützit anders weder die
+betzalung für vnser sünd ist / so aber sölich gebett
+das ist betzalung für vnser sünd / niemant tuͦn
+mag / weder der einig Christus / dann niemant gott
+vnd mentsch / niemant ein einiger mittler /
+gottes vnd der mentschen ist weder er / so volgett
+nitt Christus hatt die krafft oder gewalt / darumb /
+habends die vßerwelten ouch / oder aber das Christus
+gott ist / müste volgen / so sind die seligen ouch
+gott etc. / Das gar nitt zimpt / das die seligen
+für vns glich sam / sam ouch die engel für vns
+bittend / lassend wir nitt nach / dann es ist arguieren
+ex non concessis. Wir lassend nitt nach das die
+engel für vns bitten / sölicher wyß si es meinend /
+wir erkennen wol / das si dienstige geist sind etc. /
+Lieber / Aber kein gwüsser vngezwiffletter
+fürstender sin mag weder Christus Das ort
+Gen: 28 vnd das Christus an einem ort me
+wunder gewürckt hab weder an dem andern / vnd
+das Salomon 3 Reg: 8 gebetten habe welicher in den
+tempel käme etc. / ist alleß abkennt da Christus
+Jo: 4 spricht / Es kompt die zit da die waren
+anbetter weder vff dem berg / noch ze Herusalem
+werden anbetten etc. / vnnd Matth: 24 wenn man
+üch sagen wirt / Christus ist im veld gand nitt
+hinuß etc. / Der tod lichnam Helisei hatt also
+nitt krafft ze läbendig machen / das er ouch läbendig
+sölichs nitt gehapt / sonder alle wunder werck
+sind gottlicher / nitt mentschlicher krafft dann
+ouch Christus spricht der vatter der in mir
+ist duͦt die werck

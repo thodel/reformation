@@ -8,7 +8,7 @@
       225
     ]
   },
-  "alignment_score": 0.1587,
+  "alignment_score": 0.1724,
   "coarse": {
     "paragraphs": {
       "a": 1,
@@ -23,11 +23,11 @@
     "similarity": 0.0
   },
   "sentences": {
-    "units": 10,
-    "matched": 5,
-    "only_a": 5,
-    "only_b": 0,
-    "similarity": 0.4741,
+    "units": 12,
+    "matched": 4,
+    "only_a": 6,
+    "only_b": 2,
+    "similarity": 0.399,
     "pairs": [
       {
         "op": "only_a",
@@ -42,40 +42,52 @@
         "similarity": 0.0
       },
       {
-        "op": "only_a",
+        "op": "match",
         "a": "so erkennen ich ein Obersten hirten / vn̄\nder Kilchen / vnd Christum als ein war ingely=\nber houpt der Kilchen. Senger.",
+        "b": "obresten hirten / vnnd houpt der kilchen / Vnnd Christum allß ein war Ingelibet houpt\nDer kilchen / Senger / In dem namen vnsers lieben hern /",
+        "similarity": 0.4762
+      },
+      {
+        "op": "only_a",
+        "a": "[I]N dem namen vnsers lieben Herrn Jesu Chri=\nsti / als min herren die predicante͂ / in jren schluß\nreden fuͤrgenommen hand /",
         "b": null,
         "similarity": 0.0
       },
       {
         "op": "match",
-        "a": "[I]N dem namen vnsers lieben Herrn Jesu Chri=\nsti / als min herren die predicante͂ / in jren schluß\nreden fuͤrgenommen hand /",
-        "b": "obresten hrgen/ vnnd houpt/ der kilchen\nVnnd Christum allß ein war Ingelibet haupt\nDer kilchen/ euger\nIn dem namen vnsers lieben hern Jesu\nChristi allß min herren die predicanten\nIn Iren schlusßreden furgenomen hannd/",
-        "similarity": 0.3571
-      },
-      {
-        "op": "match",
         "a": "ein einig houpt ze sin\nChristenlicher Kilchen / lan ich nach / fuͤrnemlich Christu͂\nJesum als das Oberest houpt / yngeliber der Kilchen /",
-        "b": "zesns: ein einig houpt Jesaum. Christenlicher kilchen/ Ean ich nach/ furnemlich Christus esl/ Alß dem obristen/ houpt Ingelibet Der\nkilchen /",
-        "similarity": 0.4878
+        "b": "Jesu\nChristi allß min herren die predicanten / In Iren schlusßreden furgenomen hannd / ein einig houpt Jesus Jesum , Christenlicher kilchen / Lan ich nach /",
+        "similarity": 0.3721
       },
       {
         "op": "match",
         "a": "Das ist allen Christgloͤubigen menschen. Ich meyn aber\ndie geschrifft geb zů / das durch sin ordnung vnd geheyss\nsins Gottwort /",
-        "b": "Das ist allen Christ glaubigen/ moͤnschen / Ich mein aber die gschi\ngeb zuͦ Das Durch sin ordnung vnd\ngeheiß sins gots wort/",
-        "similarity": 0.6364
+        "b": "furnemlich Christo Jesu\nAlß dem obristen / houpt Ingelibet Der\nkilchen / Das ist allen Christ glouͤbigen\nmoͤnschen Ich mein aber die gschrift\ngeb zuͦ /",
+        "similarity": 0.3478
       },
       {
-        "op": "match",
+        "op": "only_a",
         "a": "vnd siner zwoͤlffbotten andre Oberer / Prelaten / Regente͂ vn̄ Hoͤupter / in d’ Kilchen ouch soͤl=\nlen syn / den ich da kein zanck wil han /",
-        "b": "vnnd siner zwollffboten\nandre oberer/ prelaten/ fegenten vnd houpter\nInn der kilchen/ ouch soͤllen sin Denn\nIch da kein zangk will han /",
-        "similarity": 0.449
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "Das durch sin ordnung vnd\ngeheiß sins gots wort / vnnd siner zwollffboten\nandre oberer / prelaten / Regenten vnd houͤpter / Inn der kilchen /",
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "ouch soͤllen sin , Denn\nIch da kein zangk will han / vmb das\nwort houpt , Allß glich eins wie das\nannder /",
+        "similarity": 0.0
       },
       {
         "op": "match",
         "a": "vm dz wort houpt\nals glich eins wie das ander houpt / Prelaten / oð Oberer\nals da spricht d heylig zwoͤlffbot zun Rhoͤmern am xiij.",
-        "b": "vmb das\nwort houpt/. Allß glich eins wie das\ntonet\nannder/ prelaten/ oder oberer/ Allll da\nspricht / Der heillig zwolff pot zum Rhoͤnen",
-        "similarity": 0.44
+        "b": "houpt prelaten / oder oberer / Allß da\nspricht / Der heillig zwoͤlffpot zum Rhoͤmern",
+        "similarity": 0.4
       },
       {
         "op": "only_a",
@@ -92,16 +104,16 @@
     ]
   },
   "fine": {
-    "similarity": 0.3407,
+    "similarity": 0.3825,
     "words": {
       "a": 240,
-      "b": 124
+      "b": 126
     },
     "segments": [
       {
         "op": "replace",
         "a": "Die erst Berchtoldus I Ch bin mit meyster Jacoben eins das nun vber hundert jar har ein eynig volkon en gnu gsam",
-        "b": "obresten hrgen vnnd"
+        "b": "obresten hirten vnnd"
       },
       {
         "op": "equal",
@@ -110,28 +122,38 @@
       },
       {
         "op": "replace",
-        "a": "sye das ist Christus vnd nit der Bapst nach inhalt vnser schlußred Edlebach I Ch sprich herr Berchtold erkennt sich mit mir eins sin so erkennen ich",
-        "b": "Vnnd Christum allß"
+        "a": "sye das ist Christus vnd nit der Bapst nach inhalt vnser schlußred Edlebach I Ch sprich herr Berchtold erkennt sich mit mir eins sin so erkennen ich ein Obersten hirten vn der Kilchen vnd",
+        "b": "Vnnd"
       },
       {
         "op": "equal",
-        "a": "ein",
-        "b": "ein"
+        "a": "Christum",
+        "b": "Christum"
       },
       {
         "op": "replace",
-        "a": "Obersten hirten vn",
-        "b": "war Ingelibet haupt"
+        "a": "als",
+        "b": "allß"
       },
       {
         "op": "equal",
-        "a": "der Kilchen",
-        "b": "Der kilchen"
+        "a": "ein war",
+        "b": "ein war"
       },
       {
         "op": "replace",
-        "a": "vnd Christum als ein war ingely ber houpt der Kilchen Senger I N",
-        "b": "euger In"
+        "a": "ingely ber",
+        "b": "Ingelibet"
+      },
+      {
+        "op": "equal",
+        "a": "houpt der Kilchen Senger",
+        "b": "houpt Der kilchen Senger"
+      },
+      {
+        "op": "replace",
+        "a": "I N",
+        "b": "In"
       },
       {
         "op": "equal",
@@ -171,7 +193,7 @@
       {
         "op": "replace",
         "a": "schluß reden fu rgenommen hand",
-        "b": "schlusßreden furgenomen hannd zesns"
+        "b": "schlusßreden furgenomen hannd"
       },
       {
         "op": "equal",
@@ -181,27 +203,17 @@
       {
         "op": "replace",
         "a": "ze sin",
-        "b": "Jesaum"
+        "b": "Jesus Jesum"
       },
       {
         "op": "equal",
-        "a": "Christenlicher Kilchen",
-        "b": "Christenlicher kilchen"
-      },
-      {
-        "op": "replace",
-        "a": "lan",
-        "b": "Ean"
-      },
-      {
-        "op": "equal",
-        "a": "ich nach",
-        "b": "ich nach"
+        "a": "Christenlicher Kilchen lan ich nach",
+        "b": "Christenlicher kilchen Lan ich nach"
       },
       {
         "op": "replace",
         "a": "fu rnemlich Christu Jesum als das Oberest",
-        "b": "furnemlich Christus esl Alß dem obristen"
+        "b": "furnemlich Christo Jesu Alß dem obristen"
       },
       {
         "op": "equal",
@@ -221,7 +233,7 @@
       {
         "op": "replace",
         "a": "Christglo ubigen menschen",
-        "b": "Christ glaubigen mo nschen"
+        "b": "Christ glou bigen mo nschen"
       },
       {
         "op": "equal",
@@ -241,12 +253,12 @@
       {
         "op": "replace",
         "a": "geschrifft",
-        "b": "gschi"
+        "b": "gschrift"
       },
       {
         "op": "equal",
         "a": "geb zu das durch sin ordnung vnd",
-        "b": "geb zu Das Durch sin ordnung vnd"
+        "b": "geb zu Das durch sin ordnung vnd"
       },
       {
         "op": "replace",
@@ -281,7 +293,7 @@
       {
         "op": "replace",
         "a": "Regente vn Ho upter in d",
-        "b": "fegenten vnd houpter Inn der"
+        "b": "Regenten vnd hou pter Inn der"
       },
       {
         "op": "equal",
@@ -330,13 +342,13 @@
       },
       {
         "op": "replace",
-        "a": "ander houpt",
-        "b": "tonet annder"
+        "a": "ander",
+        "b": "annder"
       },
       {
         "op": "equal",
-        "a": "Prelaten",
-        "b": "prelaten"
+        "a": "houpt Prelaten",
+        "b": "houpt prelaten"
       },
       {
         "op": "replace",
@@ -351,7 +363,7 @@
       {
         "op": "replace",
         "a": "als",
-        "b": "Allll"
+        "b": "Allß"
       },
       {
         "op": "equal",
@@ -360,21 +372,31 @@
       },
       {
         "op": "replace",
-        "a": "d heylig zwo lffbot zun",
-        "b": "Der heillig zwolff pot zum"
+        "a": "d heylig",
+        "b": "Der heillig"
       },
       {
         "op": "equal",
-        "a": "Rho",
-        "b": "Rho"
+        "a": "zwo",
+        "b": "zwo"
       },
       {
         "op": "replace",
-        "a": "mern am xiij Cap Was von gott ist das ist geordnet nun ist die hey lig Christenlich Kilch von Christo Jesu darumb mu ß ouch ein ordnung darin sin wir finden durch den Prophe ten Job am v Cap In der versamlung der Kilchen der hell da ist alle vnordnu g aber in der Kilchen Jesu Chri stiacht",
-        "b": "nen"
+        "a": "lffbot zun",
+        "b": "lffpot zum"
+      },
+      {
+        "op": "equal",
+        "a": "Rho mern",
+        "b": "Rho mern"
+      },
+      {
+        "op": "delete",
+        "a": "am xiij Cap Was von gott ist das ist geordnet nun ist die hey lig Christenlich Kilch von Christo Jesu darumb mu ß ouch ein ordnung darin sin wir finden durch den Prophe ten Job am v Cap In der versamlung der Kilchen der hell da ist alle vnordnu g aber in der Kilchen Jesu Chri stiacht",
+        "b": ""
       }
     ],
-    "ops": 28,
+    "ops": 29,
     "truncated": false
   }
 }

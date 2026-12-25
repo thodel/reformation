@@ -1,44 +1,33 @@
 # Seite 113
 
-Da er um zuͦ messer hett machen,
-rotz und seckli, wir preden, das
-söllt min anomen Gott gebetten.
-ein hapt, ich seckere
-S.
-denen
-nach
-dico .
-den
-strafft, ufflegen, die den zwölff articklen
-erst gebunden, deß alii christi lehen
-man geseit, alle diewil ich den
-artickel und gebruch, in wil abrufen
-gryl und wirt byst haben, dann
-Bapst Nieber und nüwer herren
-neben mittler und guͦter
-zuͦ
-das ich uff sölichs ußrifflete, im
-ein keyser antwurt geben zu erkennen.
-von Putanung anrechte. So gestrafft
-Bäpriester, des die messz dasß buͦchs guͦt
-werck sich und er aber sölches hin
-bei volbrungē , wer aber leren nach
-un gestrafft, das wir und man
-und als alles ware gsyn werck .
-glich habe mögen und wissend sie uff die
-einig bünderbeger, lieber, ain wäpper
-alln guͦt werck, der aldß eins nachtt
-man waiß auch wol, wie farsyend
-De libello sacristi e ordine, des
-verwents
-ein trewaux selverzeichung ( da si vor
-S.
-und zu haben vernehmen, und das
-geistlichen und würdigen, darum
-gebist leben. Was soll er
-sagen, lieber Christus, welcher
-ordet ein andern
-hat
-sondern abgott, gehepten, ich bin
-selbs, eß berett worden, und den
-gelegen
+Da man vnns zuͦ missett wir machend
+rotten vnd Seckten wir predien doch man
+sölle nun an einen gott glouben / nuͦr
+ein hopt Jhesum Christum erkennen / nur nach der
+einigen helgen gschrifft geleben / vnd nach bi den zwölff artickeln
+crist gloubens deß alten christenlichen gloubens
+hin dan gestellett alle siderwachssne ler /
+artickel vnd gebruch / nun wil aber vnser
+gegenteil ein näben hopt haben / den
+Bapst / näben vnd nüwe leren /
+näben mittler vnd gnuͦgtuͦung vnd
+das ich vff söliche vnschrifftliche inred /
+ein kurtze antwurt gäbe / zuͦ erkennen /
+wer zertrennung anrichte / So gestan alle
+Bäpstischen das die Meß daß best best guͦt
+werck sig / vnnd kan aber söliches kein
+lei volbringen / wir aber leren nach
+der geschrifft das wib vnd man /
+jung vnd alt alle ware guͦten werck /
+glich haben mögen / vnd wissend si vff die
+einig brüderlichen lieb / ein Meistern
+aller guͦten werck / die alleß eins machett /
+man weist ouch wol / wie hoch si iren
+Indelibilem characterem ordinis / das ist
+ein verwente verwente selverzeichnung / die si vor
+den leien leien zuͦ haben vermeinen / vnnd darumb
+geistlicher vnd wirdiger dann die Leien
+zuͦ sin gebrisen haben / was sol man
+sagen / Lieb: Christen / welicher orden och hatt nitt
+ein sondern / abgott / gehept / ich bin
+selbs deß berett worden / vnd den

@@ -1,34 +1,35 @@
 # Seite 25
 
-der kilchen das habe
-von Impat uff
-gern und gehört,
-4. Apt von Freinsperg, Absens
-Apt von gottszatt, von wegen der disputation
-so angesecht habe er gerechört, das Thuis
-das höchsten und er well im halten und er geben
-war gerecht und woll und rißenlichen und
-welle daruff sterben
-Apt von trub, das er nitt well widerfahrn,
-und erkam zu gerecht und gön
-Probst von Wiltz das er noch kann guter Christi
-darwider solle noch reden und Jachsz,
-Probst von Ettisswil, welßh
-Probst von Wangen, approbanitt
-Probst von Buchss Approbanitum in krefftj erkennen
-probst und Chorherr von Nüwenburg und
-war da wäre vnd darwider ein welts
-möchte das tuom
-so wurch zweye und miner berüfftl.
-copiro Si Magen das si herfür standen
-Crobst und Stifft hera zu Wienn, das Si Blatz hergend
-probst wil darbi beliben, und dubi, wie herr
-Beschold gerett und geb zu gönn und gewesen
-senger) weißt nit und approbirt zu
-Herr Jorg von Kennipal gcristenbitz und gewehr
-Herr Josti, Herr Hans Jstensmid, Herr Hans
-schirmeyer, Herr Urba Baüngen,
-von Uolrich Am Hennrich Pfister,
-Caplanten herr Hans Täschenmayer approben,
-schott inn umb gott
-vollendert
+Apt von freinisperg / Absens
+Apt von gottstatt / von wegen der disputation
+so angesechen habe er gereng gehört / das Christus
+das höpt vnd er well in halten vnd er geb in
+der kilchen das hab er
+von jugent vff
+glert vnd gehört /
+war gerecht vnd well vnd cristenlich. vnd
+welle daruff sterben /
+Apt von truͦb / das ers nitt well widerfechten /
+vnd erkenn in gerecht vnd guͦt /
+Probst von Wiler / das er noch kein guͦter Christ
+darwider sölle noch könne reden / reden vnd fechten /
+Probst von Ettißwil / welsch /
+Probst von Wangen / Approbauitt
+Probst von Buͦchse Approbauit in krefften erkent
+probst vnd Chorheren von nüwenburg vnd
+wer da wäre vnd darwider tuͦn welte /
+möchte das tuͦn / nemo /
+Do wurden Treger vnd murer berüfft alß
+Capito si ansagen das si herfür standen
+Probst vnd Stifft heren zuͦ Bern / das si Blatz hergend
+Probst wil darbi beliben / vnd Dübi / wie herr
+Berchtold gerett vnd geb in guͦt vnd gerecht
+Senger / weißt nit vnd Approbiert in
+hatt inn vmb gotz
+wellen ermördt /
+Herr Jörg von Rennispach q cristenlich vnd
+gerecht /
+Herr Jost / Herr Hans Jsenschmid / Herr Hans
+schürmeyer / Herr Vrban Bamg. /
+Herr Uͦlrich / Herr Heinrich pfister /
+Caplanen Herr Hans täschenmacher Approbieren /

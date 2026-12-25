@@ -1,29 +1,27 @@
 # Seite 265
 
-Such bierer am
-Liiij valt/
-Criss vnnd Dron bed sud gfuͦ ein
-figur des eingen Christi / zun hebrchern
-am iij / v / vnd vj cap:
-Danachin
-der pruh vss na ist vor dien
-tagen verantwurtet ich lasß mich an die
-aca /
-iilg Nuͤrer
-ix ist noch nit genig besteeichen vid
-will Dach lai beliben / Ich befilch nin
+Moyses vnnd Aaron beid sind gsin ein
+figur des einigen Christi / zun Hebrehern
+am iij / v / vnd vj cap: Dannachin
+Suͦch hieuor am
+xiiij blatt /
+Der spruch vsß Luca ist vor dryen
+tagen verantwurtet / ich lasß mich an die
+acta /
+Gilg Murer
+Mir ist noch nit gnuͦg beschechen vnd
+willß darby lan beliben / Ich befilch min
 theill der gschrifft /
-Master Jme Dalus
-llß her Bercheld In der antwurt
-Menster Sulus von zoffugen geredt hett//
-Christum nemen ein Ingelibet houpt den
-welches
-kilchen sie ein Irthum
-ich nut ouch geredt hab / Dorumb es
-mir zuͦverantwurten stat / Bprich ich
-Christun ein Jugellt houpt sun ist kein
-Irtum / o es ni asß has vsßglat
+Meister Jacob Edlibach
+Allß Her Berchtold In der antwurt
+Meister Niclus von Zoffingen geredt hett
+Christum nemen ein Ingelibet houpt der
+kilchen sie ein Irthum / welches
+ich nun ouch geredt hab / Dorumb es
+mir zuͦ verantwurten stat / Sprich ich
+Christum / ein Ingelibt houpt sin / ist kein
+Irthum / So es nit vsß hasß vsßgeleit
 wirtt / sonnder Christenlich / Darumb nem
-ich In vnser Jngelilet houpt / Dis
-er Im selbs / die kilchen Ingelibot hett
-vnnd nit die kilch Ir Inn danen
+ich Inn / vnser Ingelibet houpt / Das
+er Im selbs Die kilchen / Ingelibot hett /
+vnnd nit Die kilch Ir Inn / Dannen

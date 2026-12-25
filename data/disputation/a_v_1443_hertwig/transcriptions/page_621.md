@@ -1,45 +1,30 @@
 # Seite 621
 
-arst vor Eimell ware hoͤbren / Sinder
-buurch die Eigell / die alls ouch ader
-visiben angericht / dir Speuch Petru
-dienet gar nitt zuͦ sinem fürnaͤmen
-san er allso lüttt / Ich wil aber flys
-thuͤn / das ir alletlalbe haben aich
-minen usßgag / sollichs in gelaͤcht
-nuͤss zuhalten amn wir haiben de
-utt din kilohen hablen ei ollgol
-in wir uch kuͤst gethan Bie sin//
-keufft vnfers
-ie
-Herrn Jesu Cristi
-Buchstab /
-8 dargethan Hab/
-Darly belib Jch
-8, aAm Bich
-das Helid Ein frnd Jobe
-ein tob ein ratt gibt / damitt Job
-von siner wͤdewerttikyt etledigett
-würde / vd
-Einel
-ells
-pricht
-da würdt
-inn/
-der da suir vi sinas
-redt, usß dergliche / vnd verben di
-die frn keyt des zuotschen würdt
-uͤben ir erbarn vnd sagen
-gledig
-In / dant er miitt abstig
-n die herstörng
-Eschafft,
-kr unb bittie
-e
-Hie habrnwör
-gell ngen
-wie vil ure die Eta//
-Sanetus Pailis spricht
-ad Colichos st
-ssen Jr ntt
-8krafft un
+erst von Himell waͤren kommen / Sunder
+durch die Engell / die alls ouch ander
+visionen angericht / der Spruch Petri
+dienet gar nuͤt zuͦ sinem fuͤrnaͤmen
+dann er allso lutet / Ich wil aber flysß /
+thuͦn / das Ir allenthalben haben nach
+minen usßgang / sollichs In gedaͤcht //
+nusß zuͦhalten / dann wir haben de
+nitt den kluͦgen fablen geuollget
+da wir uch kundt gethan / die krafft und zu //
+kunfft unsers Herrn Jesu Cristi
+Buͦchstab /
+Wie Ichs dargethan hab /
+darby belib Ich / Ich find / am Buͦch
+Job / 33 / das Heliu Ein frund Jobs
+dem Job ein ratt gibt / damitt Job
+von siner widerwerttikyt entledigett
+wurde / und spricht / So da wurdt
+Ein Engell sin / der da fur uns Inn eins
+redt / usß derglichen / und verkundt
+die fromkeyt des moͤtschen / wurdt
+sich uͤben In erbarmen und sagen
+Erledig Inn / damit er nitt abstig
+In die zerstoͤrung ꝛc / Hie haben wir
+kuntschafft / das die Engell mogen
+fur uns bitten / wie vil mer die Hei //
+ligen / So Sanctus Paulus spricht
+1a ad Corinthos 6to / Wussen Ir nitt

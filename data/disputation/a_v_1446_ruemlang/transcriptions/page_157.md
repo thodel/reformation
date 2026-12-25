@@ -1,41 +1,33 @@
 # Seite 157
 
-Ich Sprich
-In Meister JacobGrr Untald er kan siz ih
-biry und
-322
-si so erke Ich e oberstschoy
-redt der ky und thd alss er vor Igelier
-hopzen den kilchen
-Nach Mittag
-kum
-Jmgr
-odr dr uhrr zuzohe en de
-Ass mi her der Ediratz im ze schlusrih
-igond hand, e einng hopf Johobise
-licher hirchn, dan ich noch frnemlich chros
-desu Alss dem oeristen hept  ingelibet der
-Etdey Thnistgke vis nensche ich mei
-1208 p
-abri die striffe iezu, das durch sin erdung
-und gheis sin en gotzwor und ner X bott
-andere oberer planz rgen und hoper in der
-Eilh mn sollend sin den 17 da Eipurg
-wil han unb das wort hopt als elich auss
-wirdas ander hopt plat och oberer alss dagf
-spricht der heilig Fiybottg vo 17 was
-von Gott ist das ist geordertt wie isr der helb
-agenb  a
-criste list kibz vol Ehro jah dee
-org darin 2 wer fuch dich de pphen
-Job den gg sechenden in der versambnngg der
-Eilch der hell da it alle unofdnuff aber
-in der kilchen iehn shr achich itt gssev
-fallenner sih dann die supph der inden ber
-shan
-bett sk hopter oberer richtet den 17
-und ann XX VII, Was da ist gese fister
-und irri das man daselbshi hatt min
-gals fi deroben zu einen enscheid kommens also mennt
-16 sig 6 unser büisslich kergen auch
-billice.
+Meister Jacob / Ich sprich / herr Berchtold erkent sich mitt
+mir ein sin / so erkenn ich ein obersten hirten und hopt
+und hirten der kirchen / und Christum alß ein war ingelibt
+hopt der kilchen /
+Nach mittag /
+Senger / In dem namen unser l. herren / Jesu Christi Amen
+Alß min herren die predicanten in irer schlußreden
+fürgenomen hand / ein einig hopt Jesum christen
+licher kirchen / lan ich nach fürnemlich Christo
+Jesu Alß dem obersten hopt / ingelibet / der
+kirchen / das ist / aller Christglöubigen mentschen / Ich mein
+aber die schrifft geb zuͦ / das durch sin ordnung
+und geheiß sines gotzwort und siner xij botten /
+andere / oberer / prelaten / regenten / und höpter in der
+kilchen ouch söllend sin / denn ich da kein zang
+wil han umb das wort hopt / Alß glich einß
+wie das ander / hopt / prelat / oder oberer / Alß dann
+sprichtt der heilig xij Apostel bott Ro: 13 / was
+von gott ist / das ist geordnett / nun ist die helig
+christenlich kilch von Christo Jesu darumb das muͦß ouch ein
+ordnung darinn sin / wir finden durch den propheten
+Job / am zechenden in der versamlung der
+kilchen der hell / da ist alle unordnung / Aber
+in der kilchen Jesu Christi acht ich nitt das si un
+folkomner sie dann die Sinagog der Juden / die
+hett ghan kein höpter / oberer richter Deu: 17.
+und am xxviij. was da ist gesin finster
+und irrig / das man daselbshin hatt müsen
+zuͦ einem entscheid kommen / alß für die obren / Also mein ich
+ouch es sig bi unser christenlichen kirchen auch
+billich /

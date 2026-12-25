@@ -1,41 +1,43 @@
 # Seite 18
 
-Zürich
-Hatt Cliß sin mein plegen
+Nach getaner offnung vnd bestätigung
+vsß grund der geschrifft / beruͦfft er wer dar//
+wider disputieren / ouch mitt erbieten einer
+antwurt / wer die versamlung nitt Cristenlich
+schmechte /
+Item die presidenten houschetten wer darwider tuͦn vnd darwider
+fürbringen mitt göttlicher geschrifft das er herfür
+stünd Erstmal von Costentz / Basel / Walliß vnd
+vom bischoff von Losen /
+Darnach wurden ouch in latin durch presidentes Lausaneses
+vociert
+vnd alß niemand kamm /
+Zürich / Darnach der Cünrat schmid von küßnacht / wie dann
+si geschickt sigen kein wider spann vnd könnd ouch mögen
+nitt darwider do si Cristenlich gestellt /
+Vnd wer von Zürich angegen wend helffen verantwurten
+wer darwider disputieren /
+Darnach wurden die von Lucern berüfft / Demnach vri
+schwytz / vnderw. Zug / glaris / Lusanes /
+Hatt diß sin mei//
 nung in gschrifft
-ungelten
-garten
-Nach gesaner offnung und beszätigung
-ussz grund der geschrifft, berufft er wer dar-
-wider disputieren, auch mitt erbietz einer
-antwurt, wer die versamlung nitt cristenlich
-schmëchts.
-Item des phedens Honschetth wer darwider von und darwel
-fübung, nitt göttlicher geschrifft, das er herfür
-sünd erstmal von Castern Basel, Wallisz und
-vom bißhoff von Losen.
-Darnach wurden ouch in latin durch pfelders Lausaneses
-vriert und Als niemand kamm,
-Darnach da Cümar sind von Einschratt, Werdann
-Si gestricken, sich kann wider spät und käid mög mögen
-mitt dorwider der Si Cristenb. gestellt.
-Und wer von Zürich gepr. wed helffen verantworten
-(wor damit dispitiert)
-Dorweg werden die von Lucid berüfft, Clang vor
-Biny vnderw. Züg glaub, Elsowes,
-Brunner
-Friedli, von Glarus die gestreffend gleich aufrecht und herr
-komen alssmen zu hatt wellen verrül und zu glaub
-# wels in wegen rat bege zu und der pfarrt hochschreiben, da
-in gschrifft in legen
-I Si non habet sonn Eein ganzen kommen und erstwo mitt zewiderhaft,
-et solutio in hoc, und die das er also gelen, wie ergebe und besitzett
-na
-daß er hie daran zugeben siner der Ex
-Basel, Husz Die Schlusstad (wirt von H.
-do prædicam zu ꝑ mitt widerfforten ſind an mitt die
-sonder dewil si das arg beant krie anno ut peydd
-ob quam das einander und zu schaden vorzu-
-Herr begred aufz red, diewol ettlich vermüdes
-u. kleinung, sind, das sie künftlich
-und sagt es &d pfadres
+ingeleit
+glaris
+Fridlin [...] Brunner / von glaris die geschrifft zuͦ glaris erschinen vnd har
+komen alß man in hatt wellen vertriben vnd zuͦ glaris am
+rat begert in vnd den pfarrer harzeschicken / da im
+kein antwurt kam / vnd erschinen nitt zewiderfechten
+sonder das er also gelert / wie erzelt vnd bezügett
+das er hie antwurt zegeben siner ler [...]
+wil sin lerung
+in gschrifft inlegen /
+Item si non habent [...]
+da solutionem in for//
+ma /
+Basel / Husschin Die schlußred wirt von herrn
+den predicanten zuͦ B. nitt widerfochten sind ouch nitt der
+sonder diewil si das ouch bekennt bereit antwurt zegeben
+ob yemant das eruordert / vnd so presidentz vergünt
+herr begerend ouch red / diewil ettlich vermeind das
+si abtrünnig siend / das si kürtzlich
+vnd setzt es ad presidentes

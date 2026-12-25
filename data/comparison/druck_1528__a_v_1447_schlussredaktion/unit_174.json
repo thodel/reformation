@@ -2,21 +2,21 @@
   "unit": 174,
   "pages": {
     "druck_1528": [
-      202
+      183
     ],
     "a_v_1447_schlussredaktion": [
-      328
+      303
     ]
   },
-  "alignment_score": 0.1815,
+  "alignment_score": 0.25,
   "coarse": {
     "paragraphs": {
-      "a": 1,
+      "a": 4,
       "b": 1
     },
     "counts": {
       "equal": 0,
-      "replace": 1,
+      "replace": 4,
       "delete": 0,
       "insert": 0
     },
@@ -24,536 +24,186 @@
   },
   "sentences": {
     "units": 17,
-    "matched": 3,
-    "only_a": 10,
-    "only_b": 4,
-    "similarity": 0.3655,
+    "matched": 7,
+    "only_a": 5,
+    "only_b": 5,
+    "similarity": 0.6189,
     "pairs": [
       {
-        "op": "only_a",
-        "a": "Die dritte\ndas er nit alleding vns mit jm gäbe: Wär wil die vß=\nerweltẽ Gottes beschuldigen: Gott ist hie/",
-        "b": null,
+        "op": "only_b",
+        "a": null,
+        "b": "Die ander Schlußred / die Thessalonicenser angenommen die predig Pauli / nitt als ein ler eins menschen / Sunder als das gots // wort Saͤlbs /",
         "similarity": 0.0
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "nd\nvfe\ne\nrisd\nn de\ndun\nndnd\nder ven\nEd\nenit\nnvnse\nven vnt\nfnt\ngorte\nnnd b\nist\natvrten\ntus\ned\nenamet\nt\nsmite\n3s\nDie daett Schluͤssred\nDitt Ist hir,/",
+        "b": "das was Es ouch / vnd der heilig geist\nhat das bezuͤgot / vnd versiglot die Thessalonicenser / wo nun ein ander glid kaͤme /",
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "oder Joch Schon ein\nkilchen / die vns dasselb wort gots bringt / wellen\nwir Si gern hoͤren / Alexius grad / Her Berchtold /",
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "zuͦandtwurten vff min Red / gitt zuͦ / Als dann war Ist / das der heilig geist nuͤtt anders\nlere / weder das Christus lert /",
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "Hat aber damitt noch\nnitt gnuͦgsamklich bewaͤrt / das der heilig geist / den\nnachkommenden In der heiligen christenlichen kilchen /",
         "similarity": 0.0
       },
       {
         "op": "match",
-        "a": "der da recht=\nuertiget/ wär wil verdamnen: Christus ist hie/ der ge=\nstorben ist/ ja vil mer der vferweckt ist/",
-        "b": "der drrichtvortiget , wir wil verdam / non, Christus Jst hie, der gestorben Jst, Ja vil\nmer der vferweckt Jst welcher tst zur geraͤchten\ngottes, vnd vertritt vwes, Hie vornaͤmenn Er from¬\nmon christen, das gott eii gnedig verhrissen/",
-        "similarity": 0.3051
+        "a": "**Schlußred. LXXIII**\n\nnit verkuͤndt oder ingesprochen habe / etwas / das mit\nvßgetruckten worten / in dem Euangelio / oder in den\nEpistlen /",
+        "b": "nuͤtt verkuͤndt oder Ingesprochen habe / Etwas / das mitt\nvsgetruckten worten / In dem Euangelio / oder In den\nEpistlen / oder In den andren Biblischen Schriften /",
+        "similarity": 0.6667
+      },
+      {
+        "op": "match",
+        "a": "oder in den anderen Biblischen geschrifften / in\nsonderheit nit begriffen sye / so doch der herr Jesus selbs\nspricht. Ich hab uͤch noch vil zuͤsagen /",
+        "b": "Insunderheit nitt begriffen sye / So doch der herr\nJesus Saͤlbs Spricht / Ich hab uͤch noch vil zuͦsagen etc /",
+        "similarity": 0.6809
+      },
+      {
+        "op": "match",
+        "a": "2c. Hette sy der\nheylig geyst nit mer geleert / dann als vil in der gschrifft\nvnd Euangelio vergriffen ist / so volgte das Christus\ndise vorred.",
+        "b": "Haͤtte Si der heilig geist / nitt mer gelert / dann\nals vil In der Schrifft vnd Euangelio vergriffen\nIst / So volgte das Christus dise vorred /",
+        "similarity": 0.68
+      },
+      {
+        "op": "match",
+        "a": "Ich hab uͤch noch vil / 2c. vergebens geredt\nhette / es waͤre doch vor gnuͤgsamklich geschriben vnd ge\nsagt /",
+        "b": "Ich hab uͤch\nnoch vil etc / vergaͤbens geredt haͤtte / Es waͤre doch\nvor gnuͦgsamklich geschriben vnd gesatzt /",
+        "similarity": 0.7442
+      },
+      {
+        "op": "match",
+        "a": "vnd waͤre gnuͤg / das man es geschriben hette / vnd\nwaͤre der leerer uͤberfluͤssig / das er aber das witer beue\nstiget vñ bestetiget mit der gschrifft.",
+        "b": "vnnd\nwaͤre gnuͦg / das man es geschriben haͤtte / vnd waͤ // re der lerer uͤberfluͤssig / Das Er aber das witter\nbeuestigot vnd bestaͤtigot /",
+        "similarity": 0.6552
+      },
+      {
+        "op": "match",
+        "a": "Darrb. am lesten. Leerend sy alle ding / die ich uͤch hab gebottẽ / beuestigen\njm dise syn gloß nit / dañ das blibt noch stan /",
+        "b": "mitt der Schrift / Mathei\nvltimo / Lerend Si alle ding / die Ich uͤch hab gebot // ten / Beuestigen Im dise Sin glos nitt /",
+        "similarity": 0.4348
       },
       {
         "op": "only_a",
-        "a": "welcher ist zur ge\nrechten Gottes/ vnnd vertritt vns. Hie vernemmen\njr frommen Christen/ das Gott sin gnädig verheyssen/ vnnd sin liebe gegen vns/",
+        "a": "ich hab uͤch\nnoch vil zuͤsagen. **Berchtoldus.**\n\nEr Bichtuatter hatt sich nit vernuͤgt / an der\nantwurt uͤber den spruch Johannis am xvj.",
         "b": null,
         "similarity": 0.0
       },
       {
         "op": "only_a",
-        "a": "mit sinem eygnen Sun bezü=\nget/ so er inn tod für vnns geben ist. Zum andren/ wär\nwil die vßerweltenn beschuldigen/",
+        "a": "Ich hab uͤch noch vil zuͤsagẽ / sonders vermeint\ndaruß zuͤerhalten / das der heylig geyst / die Kilchen vil\ngelert hab durch die vaͤtter /",
         "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_a",
-        "a": "so Gott der ist/ der sy\nrechtuertiget/ vmb Christus willenn/ In jm hat Gott\nder vatter ein wolgefallen. Es ist ouch kein namen vn=\nder dem himmel/",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_a",
-        "a": "in dem vnns heyl widerfare/ dann der\nnamen vnsers Herren Jhesu Christi/ Actorum am iiij. capitel. Dann er hat sich selbs für vnns geben/",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "vnd\nSin liebe gegen vas mitt Sinem eignen bin bein/ get, So Er In tod frir vns gaͤben Jst, Zum am¬/",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "dren wer wil die vferwelten beschuͤldigen, do gett\nder Jst , der bi rrchtvertiget, umb Christus willen,\nIn Jm aet gott dir vettir ain wrolgvallen, Es\nIst ouch kein namnen vnder dem hunel In dem\nvns hul widerkare, dunm dernanan vnsers harren\nfisu christi, Actrum uigz Dum Er het sich\naele fin vns geben I die Er vnz eclistr von\naller bischeit, ad itum is:",
         "similarity": 0.0
       },
       {
         "op": "match",
-        "a": "vff das er\nvns erlöste von aller boßheit. Zum Tito ij. Er spricht\nouch mit namen von aller boßheit/ dann er ist die begnã\ndigung für vnser sünd/",
-        "b": "Er Spricht ouch mitt\nnamen von aller losheit, dann Er Ist die begnadi¬\nfu ser d vnd t fur vnser eund\nallein, Sunder fur der ganchnwilt pruͤm, Johen/",
-        "similarity": 0.4211
+        "a": "das schon nit in der gschrifft\ngruͤndt ist / sag ich widerumb / Christus spricht / ich hab\nuͤch vil zuͤsagen /",
+        "b": "dann das\nblibt noch Stan / Ich hab uͤch noch vil zuͦsagen /",
+        "similarity": 0.4706
       },
       {
         "op": "only_a",
-        "a": "vnnd nit für vnser sünd allein/ sunder für der gantze welt/ in der ersten Epist. Joan. ij. Sölich vnd derglichen gottes wort/",
+        "a": "aber nit anders / dann die geschrifft hat\nalles guͤts / vñ ist gnuͤgsam vnd volkomen den menschẽ\nzuͤ vnderwysen zum heyl ij.",
         "b": null,
         "similarity": 0.0
       },
       {
         "op": "only_a",
-        "a": "habend vns bewegt\nmit diser Schlußred zů bekennen/ das Christus sye al=\nlein vnser wyßheit/ gerechtigkeit/ erlösung/ vnnd begnã\ndigung/",
+        "a": "zuͤ Thimotheum am iij. cap. Darum̃ nit guͤt sin mag / vñ also von dem geyst der war\nheit nit geleert werden /",
         "b": null,
         "similarity": 0.0
       },
       {
         "op": "only_a",
-        "a": "für aller welt sünd. Daruß volget/ das ein an=\nderen vdienst der säligkeit/ oder ein ander gnügthůn für\ndie sünd/",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_a",
-        "a": "bekennen/ ist Christum verleügnenn: dann er\nspricht durch den Propheten Esaiam lviij. ca. Jch hab\nvmb mich gesehen/ vnd niemand was min gehilff:",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "mip is Solich vnd derglichen gottet nort, ha/ ben vnz bewegt, nittt diser Schluͦssred zubekennen,\ndas Christire dye allein vnsor wischeit, geraͤchtiklat¬\neclosung vnd legnidigung fuͤr aller wult zuͤnd\nDarus volget, das ein andrer verdienst der Saͤli¬\nbrit, oder ein ander gungtim fuͤr die Sund, bekennen\nIst Christum verlengnen, Dann Er spricht durch\nden Propheten Psayam Exiijͦ:",
-        "similarity": 0.0
-      },
-      {
-        "op": "match",
-        "a": "Jch\nhab gesücht/ vnd niemand was der mir behülfflich wäre. Was ist das anders/ dan das Christus allein volbracht\nhat das werck vnser erlösung/",
-        "b": "Ich hab vmb mich\ngesichen vnd nienand was min helffe gehilft,\nIch hat gesuͤcht, vnd niemand was der mir behalf¬\nlich ware / was Jst das anderg, dann das Chri¬",
-        "similarity": 0.3704
-      },
-      {
-        "op": "only_a",
-        "a": "darumb ist dhein mit ver\ndienst/ noch verdienst der dem werck der erlösung vnnd\newiger säligkeit gemåß sye. Hiemit söllen aber all from\nChristen",
+        "a": "wz in der gschrifft nit grund hatt\nBewaͤrend / das der geyst gottes anders gelert habe / dañ\nin der gschrifft verfasset sye / vñ das nach lut des Man\ndats.",
         "b": null,
         "similarity": 0.0
       }
     ]
   },
   "fine": {
-    "similarity": 0.3558,
+    "similarity": 0.3978,
     "words": {
-      "a": 297,
-      "b": 282
+      "a": 293,
+      "b": 265
     },
     "segments": [
       {
         "op": "insert",
         "a": "",
-        "b": "nd vfe e risd n de dun ndnd der ven Ed enit nvnse ven vnt fnt gorte nnd b ist atvrten tus ed enamet t smite 3s"
+        "b": "Die ander"
       },
       {
         "op": "equal",
-        "a": "Die",
-        "b": "Die"
-      },
-      {
-        "op": "replace",
-        "a": "dritte das er nit alleding vns mit jm gäbe Wär",
-        "b": "daett Schlu ssred Ditt Ist hir der drrichtvortiget wir"
-      },
-      {
-        "op": "equal",
-        "a": "wil",
-        "b": "wil"
-      },
-      {
-        "op": "replace",
-        "a": "die vß erweltẽ Gottes beschuldigen Gott ist",
-        "b": "verdam non Christus Jst"
-      },
-      {
-        "op": "equal",
-        "a": "hie der",
-        "b": "hie der"
-      },
-      {
-        "op": "replace",
-        "a": "da recht uertiget wär wil verdamnen Christus ist hie der ge storben ist ja",
-        "b": "gestorben Jst Ja"
-      },
-      {
-        "op": "equal",
-        "a": "vil mer der vferweckt",
-        "b": "vil mer der vferweckt"
-      },
-      {
-        "op": "replace",
-        "a": "ist",
-        "b": "Jst"
-      },
-      {
-        "op": "equal",
-        "a": "welcher",
-        "b": "welcher"
-      },
-      {
-        "op": "replace",
-        "a": "ist",
-        "b": "tst"
-      },
-      {
-        "op": "equal",
-        "a": "zur",
-        "b": "zur"
-      },
-      {
-        "op": "replace",
-        "a": "ge rechten",
-        "b": "gera chten"
-      },
-      {
-        "op": "equal",
-        "a": "Gottes",
-        "b": "gottes"
-      },
-      {
-        "op": "replace",
-        "a": "vnnd",
-        "b": "vnd"
-      },
-      {
-        "op": "equal",
-        "a": "vertritt",
-        "b": "vertritt"
-      },
-      {
-        "op": "replace",
-        "a": "vns",
-        "b": "vwes"
-      },
-      {
-        "op": "equal",
-        "a": "Hie",
-        "b": "Hie"
-      },
-      {
-        "op": "replace",
-        "a": "vernemmen jr frommen",
-        "b": "vorna menn Er from mon"
-      },
-      {
-        "op": "equal",
-        "a": "Christen das Gott",
-        "b": "christen das gott"
-      },
-      {
-        "op": "replace",
-        "a": "sin gnädig verheyssen vnnd",
-        "b": "eii gnedig verhrissen vnd"
-      },
-      {
-        "op": "equal",
-        "a": "sin liebe gegen",
-        "b": "Sin liebe gegen"
-      },
-      {
-        "op": "replace",
-        "a": "vns mit",
-        "b": "vas mitt"
-      },
-      {
-        "op": "equal",
-        "a": "sinem",
-        "b": "Sinem"
-      },
-      {
-        "op": "replace",
-        "a": "eygnen Sun bezü",
-        "b": "eignen bin bein"
-      },
-      {
-        "op": "equal",
-        "a": "get so er",
-        "b": "get So Er"
-      },
-      {
-        "op": "replace",
-        "a": "inn",
-        "b": "In"
-      },
-      {
-        "op": "equal",
-        "a": "tod",
-        "b": "tod"
-      },
-      {
-        "op": "replace",
-        "a": "für vnns geben ist",
-        "b": "frir vns ga ben Jst"
-      },
-      {
-        "op": "equal",
-        "a": "Zum",
-        "b": "Zum"
-      },
-      {
-        "op": "replace",
-        "a": "andren wär",
-        "b": "am dren wer"
-      },
-      {
-        "op": "equal",
-        "a": "wil die",
-        "b": "wil die"
-      },
-      {
-        "op": "replace",
-        "a": "vßerweltenn beschuldigen so Gott",
-        "b": "vferwelten beschu ldigen do gett"
-      },
-      {
-        "op": "equal",
-        "a": "der",
-        "b": "der"
-      },
-      {
-        "op": "replace",
-        "a": "ist",
-        "b": "Jst"
-      },
-      {
-        "op": "equal",
-        "a": "der",
-        "b": "der"
-      },
-      {
-        "op": "replace",
-        "a": "sy rechtuertiget",
-        "b": "bi rrchtvertiget"
-      },
-      {
-        "op": "equal",
-        "a": "vmb Christus",
-        "b": "umb Christus"
-      },
-      {
-        "op": "replace",
-        "a": "willenn",
-        "b": "willen"
-      },
-      {
-        "op": "equal",
-        "a": "In",
-        "b": "In"
-      },
-      {
-        "op": "replace",
-        "a": "jm hat",
-        "b": "Jm aet"
-      },
-      {
-        "op": "equal",
-        "a": "Gott",
-        "b": "gott"
-      },
-      {
-        "op": "replace",
-        "a": "der vatter ein wolgefallen",
-        "b": "dir vettir ain wrolgvallen"
-      },
-      {
-        "op": "equal",
-        "a": "Es ist ouch kein",
-        "b": "Es Ist ouch kein"
-      },
-      {
-        "op": "replace",
-        "a": "namen vn der",
-        "b": "namnen vnder"
-      },
-      {
-        "op": "equal",
-        "a": "dem",
-        "b": "dem"
-      },
-      {
-        "op": "replace",
-        "a": "himmel",
-        "b": "hunel"
-      },
-      {
-        "op": "equal",
-        "a": "in dem",
-        "b": "In dem"
-      },
-      {
-        "op": "replace",
-        "a": "vnns heyl widerfare dann der namen",
-        "b": "vns hul widerkare dunm dernanan"
-      },
-      {
-        "op": "equal",
-        "a": "vnsers",
-        "b": "vnsers"
-      },
-      {
-        "op": "replace",
-        "a": "Herren Jhesu",
-        "b": "harren fisu"
-      },
-      {
-        "op": "equal",
-        "a": "Christi",
-        "b": "christi"
-      },
-      {
-        "op": "replace",
-        "a": "Actorum am iiij capitel Dann",
-        "b": "Actrum uigz Dum"
-      },
-      {
-        "op": "equal",
-        "a": "er",
-        "b": "Er"
-      },
-      {
-        "op": "replace",
-        "a": "hat",
-        "b": "het"
-      },
-      {
-        "op": "equal",
-        "a": "sich",
-        "b": "sich"
-      },
-      {
-        "op": "replace",
-        "a": "selbs für vnns",
-        "b": "aele fin vns"
-      },
-      {
-        "op": "equal",
-        "a": "geben",
-        "b": "geben"
-      },
-      {
-        "op": "replace",
-        "a": "vff das",
-        "b": "I die"
-      },
-      {
-        "op": "equal",
-        "a": "er",
-        "b": "Er"
-      },
-      {
-        "op": "replace",
-        "a": "vns erlöste",
-        "b": "vnz eclistr"
-      },
-      {
-        "op": "equal",
-        "a": "von aller",
-        "b": "von aller"
-      },
-      {
-        "op": "replace",
-        "a": "boßheit Zum Tito ij",
-        "b": "bischeit ad itum is"
-      },
-      {
-        "op": "equal",
-        "a": "Er spricht ouch",
-        "b": "Er Spricht ouch"
-      },
-      {
-        "op": "replace",
-        "a": "mit",
-        "b": "mitt"
-      },
-      {
-        "op": "equal",
-        "a": "namen von aller",
-        "b": "namen von aller"
-      },
-      {
-        "op": "replace",
-        "a": "boßheit",
-        "b": "losheit"
-      },
-      {
-        "op": "equal",
-        "a": "dann er ist die",
-        "b": "dann Er Ist die"
-      },
-      {
-        "op": "replace",
-        "a": "begnã digung",
-        "b": "begnadi fu ser d vnd t"
-      },
-      {
-        "op": "equal",
-        "a": "für vnser",
-        "b": "fur vnser"
-      },
-      {
-        "op": "replace",
-        "a": "sünd vnnd nit für vnser sünd",
-        "b": "eund"
-      },
-      {
-        "op": "equal",
-        "a": "allein sunder für der",
-        "b": "allein Sunder fur der"
-      },
-      {
-        "op": "replace",
-        "a": "gantze welt in der ersten Epist Joan ij",
-        "b": "ganchnwilt pru m Johen mip is"
-      },
-      {
-        "op": "equal",
-        "a": "Sölich vnd derglichen",
-        "b": "Solich vnd derglichen"
-      },
-      {
-        "op": "replace",
-        "a": "gottes wort habend vns",
-        "b": "gottet nort ha ben vnz"
-      },
-      {
-        "op": "equal",
-        "a": "bewegt",
-        "b": "bewegt"
-      },
-      {
-        "op": "replace",
-        "a": "mit",
-        "b": "nittt"
-      },
-      {
-        "op": "equal",
-        "a": "diser",
-        "b": "diser"
-      },
-      {
-        "op": "replace",
         "a": "Schlußred",
-        "b": "Schlu ssred zubekennen das Christire dye allein vnsor wischeit gera chtiklat eclosung vnd legnidigung fu r aller wult"
-      },
-      {
-        "op": "equal",
-        "a": "zů",
-        "b": "zu"
+        "b": "Schlußred"
       },
       {
         "op": "replace",
-        "a": "bekennen das Christus sye al lein vnser wyßheit gerechtigkeit erlösung vnnd begnã digung für aller welt sünd Daruß",
-        "b": "nd Darus"
+        "a": "LXXIII nit",
+        "b": "die Thessalonicenser angenommen die predig Pauli nitt als ein ler eins menschen Sunder als das gots wort Sa lbs das was Es ouch vnd der heilig geist hat das bezu got vnd versiglot die Thessalonicenser wo nun ein ander glid ka me oder Joch Schon ein kilchen die vns dasselb wort gots bringt wellen wir Si gern ho ren Alexius grad Her Berchtold zu andtwurten vff min Red gitt zu Als dann war Ist das der heilig geist nu tt anders lere weder das Christus lert Hat aber damitt noch nitt gnu gsamklich bewa rt das der heilig geist den nachkommenden In der heiligen christenlichen kilchen nu tt"
       },
       {
         "op": "equal",
-        "a": "volget das ein",
-        "b": "volget das ein"
+        "a": "verku ndt oder ingesprochen habe etwas das",
+        "b": "verku ndt oder Ingesprochen habe Etwas das"
       },
       {
         "op": "replace",
-        "a": "an deren vdienst",
-        "b": "andrer verdienst"
+        "a": "mit vßgetruckten",
+        "b": "mitt vsgetruckten"
+      },
+      {
+        "op": "equal",
+        "a": "worten in dem Euangelio oder in den Epistlen oder in den",
+        "b": "worten In dem Euangelio oder In den Epistlen oder In den"
+      },
+      {
+        "op": "replace",
+        "a": "anderen",
+        "b": "andren"
+      },
+      {
+        "op": "equal",
+        "a": "Biblischen",
+        "b": "Biblischen"
+      },
+      {
+        "op": "replace",
+        "a": "geschrifften in sonderheit nit",
+        "b": "Schriften Insunderheit nitt"
+      },
+      {
+        "op": "equal",
+        "a": "begriffen sye so doch der herr Jesus",
+        "b": "begriffen sye So doch der herr Jesus"
+      },
+      {
+        "op": "replace",
+        "a": "selbs",
+        "b": "Sa lbs"
+      },
+      {
+        "op": "equal",
+        "a": "spricht Ich hab u ch noch vil zu sagen",
+        "b": "Spricht Ich hab u ch noch vil zu sagen"
+      },
+      {
+        "op": "replace",
+        "a": "2c Hette sy",
+        "b": "etc Ha tte Si"
       },
       {
         "op": "equal",
@@ -562,111 +212,131 @@
       },
       {
         "op": "replace",
-        "a": "säligkeit",
-        "b": "Sa li brit"
+        "a": "heylig geyst nit",
+        "b": "heilig geist nitt"
       },
       {
         "op": "equal",
-        "a": "oder ein ander",
-        "b": "oder ein ander"
+        "a": "mer",
+        "b": "mer"
       },
       {
         "op": "replace",
-        "a": "gnügthůn für",
-        "b": "gungtim fu r"
+        "a": "geleert",
+        "b": "gelert"
       },
       {
         "op": "equal",
-        "a": "die sünd bekennen ist Christum",
-        "b": "die Sund bekennen Ist Christum"
+        "a": "dann als vil in der",
+        "b": "dann als vil In der"
       },
       {
         "op": "replace",
-        "a": "verleügnenn",
-        "b": "verlengnen"
+        "a": "gschrifft",
+        "b": "Schrifft"
       },
       {
         "op": "equal",
-        "a": "dann er spricht durch den Propheten",
-        "b": "Dann Er spricht durch den Propheten"
+        "a": "vnd Euangelio vergriffen ist so volgte das Christus dise vorred Ich hab u ch noch vil",
+        "b": "vnd Euangelio vergriffen Ist So volgte das Christus dise vorred Ich hab u ch noch vil"
       },
       {
         "op": "replace",
-        "a": "Esaiam lviij ca Jch",
-        "b": "Psayam Exiij Ich"
+        "a": "2c vergebens",
+        "b": "etc verga bens"
       },
       {
         "op": "equal",
-        "a": "hab vmb mich",
-        "b": "hab vmb mich"
+        "a": "geredt",
+        "b": "geredt"
       },
       {
         "op": "replace",
-        "a": "gesehen",
-        "b": "gesichen"
+        "a": "hette",
+        "b": "ha tte"
       },
       {
         "op": "equal",
-        "a": "vnd",
-        "b": "vnd"
+        "a": "es wa re doch vor gnu gsamklich geschriben vnd",
+        "b": "Es wa re doch vor gnu gsamklich geschriben vnd"
       },
       {
         "op": "replace",
-        "a": "niemand",
-        "b": "nienand"
+        "a": "ge sagt vnd",
+        "b": "gesatzt vnnd"
       },
       {
         "op": "equal",
-        "a": "was min",
-        "b": "was min"
+        "a": "wa re gnu g das man es geschriben",
+        "b": "wa re gnu g das man es geschriben"
       },
       {
         "op": "replace",
-        "a": "gehilff Jch hab gesücht",
-        "b": "helffe gehilft Ich hat gesu cht"
+        "a": "hette",
+        "b": "ha tte"
       },
       {
         "op": "equal",
-        "a": "vnd niemand was der mir",
-        "b": "vnd niemand was der mir"
+        "a": "vnd wa re der",
+        "b": "vnd wa re der"
       },
       {
         "op": "replace",
-        "a": "behülfflich",
-        "b": "behalf lich"
+        "a": "leerer",
+        "b": "lerer"
       },
       {
         "op": "equal",
-        "a": "wäre Was",
-        "b": "ware was"
+        "a": "u berflu ssig das er aber das",
+        "b": "u berflu ssig Das Er aber das"
       },
       {
         "op": "replace",
-        "a": "ist",
-        "b": "Jst"
+        "a": "witer beue stiget vn bestetiget mit",
+        "b": "witter beuestigot vnd besta tigot mitt"
       },
       {
         "op": "equal",
-        "a": "das",
-        "b": "das"
+        "a": "der",
+        "b": "der"
       },
       {
         "op": "replace",
-        "a": "anders dan",
-        "b": "anderg dann"
+        "a": "gschrifft Darrb am lesten Leerend sy",
+        "b": "Schrift Mathei vltimo Lerend Si"
       },
       {
         "op": "equal",
-        "a": "das",
-        "b": "das"
+        "a": "alle ding die ich u ch hab",
+        "b": "alle ding die Ich u ch hab"
       },
       {
         "op": "replace",
-        "a": "Christus allein volbracht hat das werck vnser erlösung darumb ist dhein mit ver dienst noch verdienst der dem werck der erlösung vnnd ewiger säligkeit gemåß sye Hiemit söllen aber all from Christen",
-        "b": "Chri"
+        "a": "gebotte",
+        "b": "gebot ten"
+      },
+      {
+        "op": "equal",
+        "a": "beuestigen jm dise",
+        "b": "Beuestigen Im dise"
+      },
+      {
+        "op": "replace",
+        "a": "syn gloß nit dan",
+        "b": "Sin glos nitt dann"
+      },
+      {
+        "op": "equal",
+        "a": "das blibt noch stan ich hab u ch noch vil zu sagen",
+        "b": "das blibt noch Stan Ich hab u ch noch vil zu sagen"
+      },
+      {
+        "op": "delete",
+        "a": "Berchtoldus Er Bichtuatter hatt sich nit vernu gt an der antwurt u ber den spruch Johannis am xvj Ich hab u ch noch vil zu sage sonders vermeint daruß zu erhalten das der heylig geyst die Kilchen vil gelert hab durch die va tter das schon nit in der gschrifft gru ndt ist sag ich widerumb Christus spricht ich hab u ch vil zu sagen aber nit anders dann die geschrifft hat alles gu ts vn ist gnu gsam vnd volkomen den mensche zu vnderwysen zum heyl ij zu Thimotheum am iij cap Darum nit gu t sin mag vn also von dem geyst der war heit nit geleert werden wz in der gschrifft nit grund hatt Bewa rend das der geyst gottes anders gelert habe dan in der gschrifft verfasset sye vn das nach lut des Man dats",
+        "b": ""
       }
     ],
-    "ops": 53,
+    "ops": 20,
     "truncated": false
   }
 }

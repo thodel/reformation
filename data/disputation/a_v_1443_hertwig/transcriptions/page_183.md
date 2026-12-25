@@ -1,40 +1,32 @@
 # Seite 183
 
-ines Ampts emendt die
-haͤffl uwerden , das aber
-von binden unn ertbind / Mtthe
-an gem geschiben statt / ist
-tag
-ureh
-golen
-klärtt / das er den gentinen kilch
-agt sye / dell hatt daruͤff den
-yt gelaͤsen
-Dester stibeunre
-mei Siser ert / mowe
-siie uslegung nitt elyden
-darn dr gri
-rristus alls
-gefragt habe / enn Petr alleir
-8geantwürtt , geantwuͤrtt für sy all / 8dasden
-er Inen allen ddar
-Alunsell hab geben / da
-wen das die mindg
-Cristi
-wäre gesin / So haͤtte / er wol
-gib uͤch dre Scllussch
-alle / wie et ras für all
-ol geantwrt hatt / der Lept
-aber offrembar/ das enn
-nach aller frag / hatt gesprichn
-Petro / Ich vnnd Brr
-gebnn dre
-Ihlussell / Nim
-Ist di zuͦgebl und alleusz //
-ebin unglyc
-er Rept
-theytter vnd clar, wen
-man
-gen
-mir brügt, nach miner
-gnoͤdt h Serenvon Ben m andat /
+sines ampts ermandt die
+Schaͤfflin zuͦweiden / Das aber
+vom binden vnn entbinden / Matthei
+am xviij geschriben statt / Ist
+disß wochen tag genuͦgsam er //
+klaͤrtt / Das es der gemeinen kilchen
+gesagt sye / Dekk hatt daruff den
+Text gelaͤsen /
+Meister Niclaus
+Ich mein diser Text / moge
+die vßlegung nitt erlyden /
+Darum Das Si Cristus alls
+gefragt habe / vnn petrꝰ allein
+geantwuͤrtt fur si all / geantwuͤrtt / Das darum
+er Inen allen darum die
+Schlussell hab geben / Dann
+wenn das die meinung Cristi
+waͤre gesin / So haͤtte / er wol
+gesprochen / Ich gib vch die Schlussell
+allen / wie petrus fuͤr all
+al geantwurt hatt / der Text
+Ist aber offenbar / das er
+nach aller frag / hatt gesprochen
+zuͦ petro / Ich wurd dir
+geben die Schlussell / Nun
+Ist dir zuͦgeben vnnd allen zuͦ //
+geben vnglych / Der Text
+Ist heytter vnnd clar / Wenn
+man mir bringt / nach miner
+gnaͤdigen Heren von Bern mandat /

@@ -1,30 +1,28 @@
 # Seite 651
 
-/das
-Allso wurdt anch in dem ussalmen
-fir und wassen fur angst ud treb /
-sal genen mͤtt derd vis gott an
-ficht Jn diser zytt / nitt sür enhhägfur/
-züsst sust euch ein waͤgfasser/
-esßhalb dise ort alle / dehein haͤgfur/
+sin / das Ist das wir predigen in E
+Allso wuͤrdt ouch in dem Psalmen
+fuͤr und wasser / fuͤr angst und truͤb //
+sal genommen mitt denen uns gott an //
+ficht in diser zytt / nitt fuͤr heinigerley faͤgfuͤr /
+Es Muͤsßt sunst ouch ein waͤgfasser sin /
+desßhalb dise ort alle / dehein faͤgfuͤr
 bewaͤren /
-Büchstab /
-den der glaub Petri Jn den ge //
-nuͤgsam was / das ei i
-disten
-glouͤbet / das er der Simn gotts waͤre /
-vucde alle su der Selig / die soli
-oich geloben/ das das blͦtt Cristi
-Alles abwäsche / das wir an der
-rochung hi derhaben / Ist mitt de /
-heiner Schrifft lewät dn Paulus
-richt ad Wo os
-dar
-gott ese hedn werde goben / ach
-uine werben / die wort des Psrofhite
-dannds vauch Jhermie / diewyh
-nitt offebarer Schrifft / nitt wi -/
-derhochtle werden wourd ich si nach
-mien fürgel lassen bestan /
-wougle
-ugele
+Buͦchstab /
+Wenn der gloub Petri in dem ge //
+nuͦgsam was / das er in Jesum Cristum
+gloubet / das er der Sun gotts waͤre /
+wurden alle suͤnder Selig / die solichs
+ouch gelouben / das das bluͦtt Cristi
+alles abwaͤsche / das wir an der
+rechnung hinder haben / Ist mitt de //
+heiner Schrifft bewaͤrt / dann Paulus
+spricht ad Romanos 2ͦ / das
+gott einen Jeden werde geben / nach
+sinen werken / die wort des Propheten
+dauids und auch Jheremie / diewyl
+si / mitt offenbarer Schrifft / nitt wi //
+derfochten werden wurd Ich si nach
+minem fuͤrgeben lassen bestan /
+De
+Zwingli

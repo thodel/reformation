@@ -1,47 +1,33 @@
 # Seite 318
 
-ennin
-dese
-eichd
-en
-wt
-h
-gengh
-ki
-Ewiuh
-ns
-fite
-t den
-1
-Die nidie Schristred
-22
-oilr de end rirlntr des beisß / die Er Sundrung der
-tag i, Souorr damitt die gewiͤssen sollen gebuͤnden
-worden, Also Jst Es offenbar, Als Christur haess
-die Schriftgalirten vff dem Seub wys hoͤren, das
-Er nitt gemeint hat, das Si alles arnamen golten,
-das Si lerten, Er hatte Si gunst vor Jr ler, Matkei
-xvj ͦ nitt gewarnot, Sineder hatt von dem geredt,
-das Si vsf dem geseyt wasi larten, das waren Soliches
-buͤrdnien, das Sant Jrter dalbs dagt, neder Si noch
-Ere vaͤtter, haͤtten Si tragen megen, Actorum, xv.
-zu list, das der Bicht vetter, mit go offt fuͤr¬
-rurht, der herr lisse ein kilchen nitt, der heilig
-grist lere Si ouch, Gaͤbin nit allas zu, mitt dem
-zusatz, das die kilch, vns die gloubigen heist, nitt die
-Dom glouben vtratten sind / Jrrigen gewuͤsson,/ vnd
-leren der tufal, anhangen, wie die eind, die Cpißß
-vnd Et vorliten, Das bigt Sant Paulug nitt wir
-Doch wire hast die christlich kilch Jrren moge, Ist
-vorhin gesigt, hieruf Sagz der kichtvatter nei
-So offt Er welle, die Schrift ligt am tag, dero
-werden die Schafli Christi volgen, was toch Er
-vnd Sin parth thugenn,
-Van Riii ta noo
-AAlerius grad,
-In dem namen Jesu Zunen, Eresumen, erwind/ ge /
-wysen, vnd Er all verfunnet fromen christenn
-Distern hett Ich furgehalten, Eetlich Spruch zube¬
-waͤren, das die christen monschen, Schuldig wa //
-von Inhoren die gelitt der hatligen gememen christ¬
-lichen kaechen, Namlich ducr am v. Der uͤch
+Die ander Schlußred /
+Als da sind verbott der spiß / der Ee / Sundrung der
+tag etc / Souerr damitt die gewuͤssen soͤllen gebunden
+werden / Also Ist Es offenbar / Als Christus hieß
+die Schriftgelerten vff dem stuͦl Moysi / hoͤren / das
+Er nitt gemeint hat / das si alles annaͤmmen solten /
+das si lerten / Er haͤtte si sunst vor Ir ler / Mathei
+. xvjͦ . nitt gewarnot / Sunder hat von dem geredt /
+das si vsß dem gesaczt Mosi lerten / das waren soliche
+burdinen / das Sant Peter selbs sagt / weder si / noch
+Ire vaͤtter / haͤtten si tragen mogen / Actorum . xvͦ .
+Zuͦ lest / Das der Bichtvatter / mir so offt fuͤr//
+wirft / der herr lasse sin kilchen nitt / der heilig
+geist lere si ouch / Gaͤben wir alles zuͦ / mitt dem
+zuͦsacz / das die kilch / vns die gloͤubigen heist / nitt die
+vom glouben abtraͤtten sind / Irrigen gewuͤssen / vnd
+leren der tuͤfel / anhangen / wie die sind / die spiß
+vnd Ee verbieten / Das sagt Sant Paulus / nitt wir /
+Doch wie fast die christlich kilch Irren moge / Ist
+vorhin gesagt / Hieruf sage der Bichtvatter nein /
+So offt Er welle / die Schrift ligt am tag / dero
+werden die Schaͤfli Christi volgen / was Joch Er
+vnd sin parth / thuͤgenn /
+Am xiiij tag Jenners
+Alexius grad /
+In dem namen Jesu / Amen / Ersamen / erwuͤrdigen /
+wysen / vnd Ir all versamnot frommen christenn /
+Gestern hatt Ich fuͤrgehalten / Ettlich spruͤch zuͦ be//
+waͤren / das die christen menschen / schuldig waͤ//
+ren / zuͦ hoͤren die gebott der heiligen gemeinen christ//
+lichen kilchen / Namlich Luce am . x . Der vͤch

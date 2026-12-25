@@ -1,32 +1,27 @@
 # Seite 463
 
-mis vestander Ist vor genug geantzu/
-Sye vezychng dr Sud /
-Do frach
-wingle/
-muwor -
-farrer /
-Vntwirtt ich / Es Ist allein / Eiie mins
-Sestamet /
-6
-si / ob zwey Listan et
-yen oder non eins 1
-wingli//
-dehein/
-o vollgt, das dls trant / das mire
-Zestant sin mag
-farrer
-nitweit Ich , dehein / tranck vermag das
-nuw lansta nit sin, Aber das Eluͤt
-nisti / wie er geredt datt durch
-Matthem das Ist nin bye Elutt
-des minn Nestamets / und eucas
-einch sagt in minen bluͤtt /
-wingle/
-das sind ileygir wort / dehe
-tranki mag das nur Cestament
-si / das bliltt Cristi Ist ein trank
-Alls si rer
-so muss das bluͤtt Crist
-nitt ndas nu Restame sin /
+Mines verstandes Ist vor genuͦg geantwurt
+Sye verzychung der Sund /
+Zwingli
+Nun frag Ich si / ob zwey nuͤwe Testament
+syen oder nun eins /
+Pfarrer /
+Antwurtt Ich / Es Ist allein / Ein nuͤw
+Testament /
+Zwingli
+So vollgt / das das dehein trank / das nuͤw
+Testament sin moͤg
+Pfarrer
+Antwurt Ich / dehein tranck vermag das
+nuͤw Testament sin / Aber das blut
+Cristi / wie er geredt hatt durch
+Mattheum / das Ist min lyb blutt
+des nuwen Testaments / vnnd Lucas
+ouch sagt In minem blutt /
+Zwingli
+Das sind Ir eygne wort / dehein
+trank / mag das nuw Testament
+sin / das blutt Cristi Ist ein trank
+(Alls si reden) So muͦsß das blutt Cristi
+nitt das nuͤw Testament sin /
 Pfarrer

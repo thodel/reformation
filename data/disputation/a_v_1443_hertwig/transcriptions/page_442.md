@@ -1,42 +1,30 @@
 # Seite 442
 
-36
-dewerk / veder an niue gliibn nach
-an den ussem worten stand / Desshalb
-Aber ir meindg zuͦ lugk ligt / daen
-Die krafft der wn dewercten / nitt a
-unserni glouben / Su ders an derwal
-gottes standt vnnd sind die ert / die Cristes
-on star kei glouͦben redt nitt dar-
-wider / da von Hie nitt statt Jst wach
-nottuͤrfft zuͦreden
-Pretrant
-Pfarrer von Sant Ballen /
-valer
-Der wuͤssen wol / die das wort der
-montschen / alls des möntschen Iist / mitt
-vernag
-bar Aber so wir handlen uss
-der beutlch und wortt gottes / so thuͤtt
-es nitt allein natbrliche dun Su ler
-ubemrat rlich / das eroffnt sich
-den wortte / das Petrus
-van Herrn atwurtt / ebietter
-durch die ggantze nacht abeittend
-Haben wu nichts gefagn in dinem
-wortt aber wil ich usspade das
-netz / alls si sollichs gerha haben
-mbschlossen ei grosse filei der
-fischen, llso nuchtte zygefirt
-awerg der Spruch Hprimapatri am
-derd oumanefso / ouch dieerst
-Bovelusen / dannen ob gott wil /
-t
-+ns
-ly
-er
-ue
-S
-5
-ar
-ligt
+derwerk / weder an minen glouben / noch
+an den ussern worten stand / desßhalb
+aber ir meinung zuͦ rugk ligt / dann
+die krafft der wunderwercken / nitt an
+unserm glouben / Sunders an der wal
+gottes stand vnnd sind die ort / die Cristus
+von starkem glouben redt nitt dar//
+wider / Da von hie nitt statt ist nach
+notturfft zuͦreden /
+Predicant
+Pfarrer von Sant Gallen /
+Wir wissen valet wol / das das wort des
+moͤntschen / Alls des moͤntschen ist / nuͤtt
+vermag / Wa Aber so wir handlen usß
+der bevelch vnnd wortt gottes / So thuͦtt
+es nitt allein natuͤrliche ding Sunder
+ubernatuͤrlich / Das eroffnet sich
+In den wortten / das Petrus
+dem Herrn Antwuͤrt / Gebietter
+durch die gantze nacht arbeittend
+haben wir nichts gefangen / In dinem
+wortt aber / wil Ich ußspannen das
+netz / alls si sollichs gethan / haben
+si umbschlossen ein grosse file der
+fischen / Allso moͤchte zuͦgefurt
+werden der Spruch Prima Petri am
+1 / unnd Romanos 10 ouch die erst
+Conclusion / darumm ob gott wil /

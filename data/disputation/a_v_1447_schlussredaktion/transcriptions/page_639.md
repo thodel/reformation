@@ -1,26 +1,26 @@
 # Seite 639
 
-Die vj Schlusßred,
-das allein Christo zu hert, Mamlich das battensse
-himmel, So soͤlle ob ouch nitt zugelegt werden, danen
-hie vff ertrich, das aber nitt ein muth,
-Hristen Dlrich zmingli
-ist tstallie vprandtirt / vnd wrdis on vlg hr
-Christur Srat fuͤr vns da aben,/ darnune wirgottrs
-wart halin, vnd wir ollen hie fur ein andren bt
-ten dernub win ouhguris rort heben Dircher
-ndi d bligen dien fun vie vnten, diram
-An Sehrin gottes wort haben, dirulch ech allenn
-l en rhe
-Ddie num
-ndmrt/ nnde mangncg ru/som di
-Hhustus fur vne vget hnz heull Sonnigs auhs
-wit dchin Schrift esteligen niden den hn
-ban Jn hns Da onrn h iss din harn
-fin Rungilista, tͦ hame Zvij Ssrcht Chrn
-snd
-ars ich tnmn gabin vff die di ein dungezen /
-alignn an an dung end tyt kirn
-nd dr hn nur, Sund Si min emi dug mitt
-Cerist de vnd an allen gnifil, tnen dis latt
-nit istleigen worden mitt aillischer Schrift/
+Die . vj . Schlußred /
+das allein Christo zuͦhoͤrt / Namlich das baͤtten Im
+himmel / So soͤlle es ouch nitt zuͦgelegt werden / denen
+hie vff ertrich / das aber nitt sin mag /
+Meister Vͦlrich zwingli /
+Disß Ist alles verandtwurt / vnd wie das ein volg sye /
+Christus Stat fuͤr vns da oben / darumb wir gottes
+wort haben / vnd wir soͤllen hie fuͤr ein andren bit //
+ten / darumb wir ouch gottes wort haben / So volge
+nun / das die Saͤligen da oben / fuͤr vns bitten / darumb
+wir dehein gottes wort haben / Beuilch Ich allenn
+gloͤubigen / die Sich gottes wort allein lassen versicheren /
+Egidius murer /
+Dise andtwurt / wirdt nitt gnuͦg sin / dann So
+Christus fuͤr vns bittet Im himmel / So mags ouch
+mitt deheiner Schrift / abgeschlagen werden / den hei //
+ligen Im himmel / Das bewaͤr Ich / vsß dem heili //
+gen Euangelisten / Johannis . xvij°. Spricht Chri //
+stus / vatter / die Er die du mir gaͤben hast / die
+hab Ich Inen gaͤben / vff das Si ein ding syen /
+glich wie ouch wir ein ding sind / Ich In Inenn /
+vnd du In mir / Sind Si nun ein ding mitt
+Christo / So wirdt aue allen zwifel / Inen das baͤtt
+nitt abgeschlagen werden / mitt biblischer Schrift /

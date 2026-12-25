@@ -1,43 +1,36 @@
 # Seite 626
 
-56
-Dir bruchen gein / das die Cislickie/
-brucht / aber Jodes in sinem waͤrd / Es
-bechor Jinaltte destamef
-wollich diet kinder Issrahels /
-n
-deer si da und zal der heiligen
-chrifft, nie haben angenome /
-ulzt zuͦbewaͤren / E wie vor durch
-Geolamenden, geredt Ist / Allso sind ouch
-dem niire westamet / die
-bewarnuss der kilchen / Ist Litt das be//
-wären der zuͦ/ mickendischeffe
-ders das bwwaͤn aller recht /
-glouͤbigen / die Bücher / ders kintschifft
-win nitt a name I bewarnuss
-der schwarn hand o dos gli
-lous /
-berwaͤrffes wir nitt / Gelyc
-wie auch die Mlyber der
-teilen
-t vawerff wer So da
-aer erastluich sachen bezigen sol /
-impt J ma ir Etschafft
-nitt an / So min dise disputatien
-in so grosß ansaͤchen hatt / halen
-wir / nach dem brin / aller goleitte
-ord gottsförhttien / Allein lassen
-ie ktschafft geltte / diemerad
-uwerffen nag / Mitt dasd
-den
-huͤfft deren si sich liagen
-utzit sye /das der Prrdi crt
-lussed
-muchtte schwoͤcher, ders das
-nan geiss erdrg hieltte wie
-vor gesagt ,/ der Eppistell zuͦ den zobreern
-halb 1saige wirher / das wir hie / eine
-hab /
-derteib lallse / war si gschronen
-c8 f̈nr nin Perso / Erken rett
+Wir bruchen gern / das die Cristanlich kilch
+brucht / aber Jedes In sinem waͤrd / Es
+sind buͤcher Im altten Testament
+wellich die kinder Ißrahels / In
+der Summ da und Zal der heiligen
+Schrifft / nie haben angenommen /
+utzit zuͦbewaͤren / Wie vor durch
+Ecolampadium / geredt Ist / Allso sind ouch
+In dem nuwen Testament / die
+bewaͤrnusß der kilchen / Ist nitt das be//
+waͤren der zuͦsamenkomenden Bischoffe
+Sunders das bewaͤren aller recht//
+gloubigen / die Buͤcher / dero kuntschafft
+wir nitt naͤmen / In bewaͤrnusß
+der schwaren handlen des glou//
+bens / verwaͤrffen wir nitt / Gelych
+wie ouch die Wyber In der
+kilchen nit verworffen werden / So man
+aber ernstlich sachen bezugen sol /
+Nimpt In man Ir kuntschafft
+nitt an / So nun dise disputation
+Ein so grosß ansaͤchen hatt / haben
+wir / nach dem bruch / aller gelertten
+und gottsfoͤrchttigen / Allein lassen
+die kuntschafft geltten / die niemand
+verwerffen mag / Nitt das In
+den Schrifften / deren si sich klagen
+utzit sye / das der Predicanten Schlussred
+moͤchtte schwoͤchern / Sunders das
+man gewisse ordnung hieltte wie
+vor gesagt / der Eppistell zuͦ den Hebreern
+halb / sagen wir hie / das wir hie / einen
+Jeden sin urteil lassen / war si gschriben
+hab / Ich fur min Person / Erkenn nitt

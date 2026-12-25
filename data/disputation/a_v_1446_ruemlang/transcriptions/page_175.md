@@ -1,47 +1,35 @@
 # Seite 175
 
-einig
-Was er gottheit, so söln si lang nitt gotz
-oder vatter und gott etc. Eberli gipt das man 20 person, das ist
-Gott, den vatter, gott, etc. In der got, der
-herberg gesin, der 4.
-umb des recht, wapfleig
-zyt der christleyker kriegen, da dasselbig niger
-ergandtg machend, im läbt bezaln und abschähen
-gandt. Darumb mag nitt gspit worden, das Christus
-das er hopt. Vor wol das hopt der
-Christi kaiser nit gott her vatter und got
-und heyligen geist.
-wüß. Du guͦt herr, erkent noch nitt, derselb
-glich in
-samen inn der gütter, und die
-sambt der keyser, der und ewiger gott
-sy und das so von der vatter gerett, wen
-ouch von sinen och von helliger grist nitt
-gester, der under verbliben pfarr der einig
-S.
-verstanden werden , da nitt not ist lenger von
-Gsangen , dann es gar spötlich war , das man
-den liebliesten patienten, liesß söliche argwungen
-wom gott ergernen mass. Dise do under,
-stüden, die einig einkeit laß einig getraͤt
-2. febr. och vil ist u. g. da 5 das 4 personen
-uff sölichen , ist sie argieren unkraffung all
-gewil er uns nitt anzeige, und der wort
-gott und mensch sey. So blibe ir und sie
-dingen, etc.
-ob wir gles diß wort
-schrifft.
-S.
-hopt der kilch.
-uß der
-G. B.
-tag des dritz vollende
-beschach ist.
-hatt.
-et
-S. Inter annos
-mogler meister Ulrich
-hatt geseit, am anfang deß eysig und
-das ich noch nitt erkenn, der
-geben .
+Nach der gottheit so ist er einig einig mitt gott //
+dem vatter und gott dem heilgen geist / das sind nun iij person / das ist
+gott der vatter gott der sun und gott der
+heilig geist / die iij sind das recht wesenlich
+hopt der christenlichen kilchen die dasselbig regieren
+läbendig machend / im läben behalten und das heil
+gend / darumb mag nitt gseit werden das Christus
+sig das einig hopt / aber wol das hopt der
+christenlichen kilchen mitt gott dem vatter und gott
+dem heilgen geist /
+Zwingli / Der guͦt herr erkent noch nitt das ob
+glich iij personen in der gottheit sind die iij
+personen nüt dester minder / ein einiger gott
+sie / und das so von dem vatter gerett wirt
+oder vom sun oder vom heilgen geist nütz
+dester minder under ietlicher person der einig
+gott verstanden wirt / da nitt not ist lenger von
+ze sagen dann es gar spöttlich wär / das man
+in der loblichen disputation / liesse söliche arg
+wonig gott argument machen / die do under //
+stünden / die einig einikeit deß einigen gottes
+ze filen oder vil ze machen / darumb das iij personen sind
+uff sölichs ist sin argument unkrefftig all //
+diewil er uns nitt anzeigt einen / der warer
+gott und mentsch sig so blipt für und für
+der einig Christus das einig hopt der kilchen
+ob wir glich diß wort einig uß der
+schrifft diß wort einig nit nie bewert
+hatt / das doch volkomenlich in den actis beschriben
+beschechen ist /
+Schatt / Der wolgelert / meister Ulrich Z
+hatt geseit am anfang diser ietzigen red
+das ich noch nitt erkenn die einigkeit

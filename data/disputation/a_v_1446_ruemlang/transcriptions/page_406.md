@@ -1,43 +1,34 @@
 # Seite 406
 
-auch da man sich vermissen thun gott dem
-vatter uffgepffenn ✳ der gschrifft wedig ist ✳ unnd
-dem præstenumb ufen bliden und sterben̄ ein
-lestrung
-Das si aber der missericht halb ein grüwel
-sieg vor gott, er findt sich also.
-allso das usenthalb dem anstatt thuͦn in der wessz
-eygebrucht erfinden wirt, das der er gottes nutz
-dem glouben und der liebe wödig, ist ein
-grüwel vor gott.
-Also das der priester sacrament, edlenn empfacht,
-und deren erb mittriben solten , über die achßlen büten
-wider den der christi.
-2. Das christenliche furhern brochn weren, mitt derselbenn
-klaiden, keyser, ceremonien personam
-und zet.
-priestern nach werden und zuhallt ir pfruͦnden.
-des an glouben und lieb. So vil an usswendigen
-frucht erkenn mag wurd₎, von priesteren, der ein
-eygenlichenn lebend sind, der mess alltag gefaltz wirt
-wesst, das nitt die sacrament von gott zuͦgesetzt
-verlesen.
-4. Doß Zerlich die sacrament verbotten werden, so sy in
-ergemeist lebend und die pfaffen ob sy schon die bösten
-sind all tag die sacrament handlen
-s. Das die messen , gott geb wie der pfaff , allwegen gut
-sept , dan läbendigen und da todel heilſam , so doch das
-gericht gottes mitt goͤber der ietzigen thuͦ kompt
-sondern über den ders unwirdig brucht .
-c. Der bracht und vnkosten da meß kleidniß zu
-gold silber, oder sammett, weliches dem gbragen
-widerig, darumb des verdienſt vor inn geschickt
-witt unnd den leib, des den armen, so lechen.
-S.
-S.
-es
-in
-wegen
-einen
-da je
-er
+bruch da man sich vermißt Christum gott dem
+vatter vffzeopfern / der gschrifft widrig ist / vnnd
+dem priestertuͦmb / opfer / liden / vnd sterben ein
+lestrung /
+Das si aber der mißbruchen halb ein grüwel
+sig vor gott / erfindt sich also /
+Alleß das vsserthalb dem insatz Christi in der meß
+ietz gebrucht erfunden wirt / das der er gottes nach//
+teilig / dem glouben vnd der liebi widrig ist ein
+grüwel vor gott /
+1. Also das der priester die sacrament allein empfacht
+vnd denen ers mitteilen solt / über die achßlen bütet
+wider die dat Christi .
+2. das christenliche friheit brochen wirt / mitt der salben
+kleider / krützer / cerimonien / personen vnd ziten den
+priestern / nach widum vnd innhallt ir pfrunden .
+3. das an glouben vnd liebi souil an vßwendigen
+fruchten erkennt mag werden / von priestern die eines
+ergerlichen lebens sind / die meß alltag gehalten wirt /
+heißt das nitt die sacrament von gott ingesetzt
+verlestren /
+4. das ierlich die sacrament verbotten werden so si in
+ergerniß läbend / vnd die pfaffen ob sy schon die bösten
+sind / all tag die sacrament handlen /
+5. das die meß / gott geb wie der pfaff / allweg guͦt
+sige / den läbendigen vnd den todten heilsam so doch das
+gerichtt gottes nitt über die insatzung Christi kompt
+sonder über den ders vnwirdig brucht /
+6. der bracht vnd vnkosten der meßkleidung in
+gold silber / siden sammett / weliches dem glouben
+widerig / darumb das verdienst dar inn gesücht
+wirtt / vnnd der liebi das den armen sölichs

@@ -2,472 +2,123 @@
   "unit": 207,
   "pages": {
     "druck_1528": [
-      248
+      216
     ],
     "a_v_1447_schlussredaktion": [
-      395
+      344
     ]
   },
-  "alignment_score": 0.1399,
+  "alignment_score": 0.3543,
   "coarse": {
     "paragraphs": {
-      "a": 4,
+      "a": 7,
       "b": 1
     },
     "counts": {
       "equal": 0,
-      "replace": 4,
+      "replace": 7,
       "delete": 0,
       "insert": 0
     },
     "similarity": 0.0
   },
   "sentences": {
-    "units": 11,
-    "matched": 1,
-    "only_a": 3,
-    "only_b": 7,
-    "similarity": 0.3714,
+    "units": 12,
+    "matched": 7,
+    "only_a": 2,
+    "only_b": 3,
+    "similarity": 0.4406,
     "pairs": [
       {
-        "op": "only_b",
-        "a": null,
-        "b": "mit\nfiguͤren / vnnd bedutnus / det aber im Nuwen d\nvill Nersts vnnd Christus / sich vnderscheiden / vffden Jntrag\ngeacht werden soͤllen\nder allten satramenten /",
-        "similarity": 0.0
+        "op": "match",
+        "a": "Die dritt\ndas gott der herr das werck hat gelobt/dz etlich der jün\nger verwoꝛffen hatt/vnd das genempt gůt/ouch jman\ngenem/als wir ouch in der gschrifft haben/als Matth.",
+        "b": "Die dritt Schlußred / das genaͤmpt guͦt / ouch Im angenaͤm / Als wir\nouch In der schrift haben / als Mathei am .xx.",
+        "similarity": 0.3929
+      },
+      {
+        "op": "match",
+        "a": "am xx. Berůff die arbeiter/vnnd gib jnen den lon/nun\nwirt dheiner dhein arbeyter genant/der da můssig gat/",
+        "b": "Beruͤff die arbeitter / vnd gib Inen den lon / Nun\nwirdt deheiner / dehein arbeitter genant / der da\nmuͤssig gat /",
+        "similarity": 0.5
+      },
+      {
+        "op": "match",
+        "a": "der herr hatt ouch dheinen in sin wyngarten wellen be=\nstellen/můssig zegon/sonders zů arbeyte. Wir habē ouch\nein klaren spruch j.",
+        "b": "Der herr hat ouch deheinen In sin\nwingarten wellen bestellen / muͤssig zuͦgan / sun // ders zuͦarbeitten / Wir haben ouch ein klaren spruch\nprima Corinthiorum am .iij.",
+        "similarity": 0.5098
+      },
+      {
+        "op": "match",
+        "a": "Corinth. am iij. Wie der herr ein yet=\nlichen belonen welle/nach siner arbeyt/vnnd klarlich be=\nschlüßt/wir sind gehilffen gottes/da sol herr Poley/vnd\nsin mitparthy wol betrachten/was der Apostel gemeint\nhatt/mit der clausel/wir sind mitthelffer gottes.",
+        "b": "wie der herr Ein\nJetlichen belonen welle / nach siner arbeit / Vnd clar // lich beschluͤst / Wir sind gehilffen gottes / Da\nsol her Poley /",
+        "similarity": 0.4545
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "soͤllen nit geschlissen werden\ndas der lyb Christi Inn worten / des nachtial\nverfasser werdent / dan glicher gestalt / wiesin\nmin her Doctor Inlaßt vff ducam /",
+        "b": "vnd sin mittparthy / wol betrachten / was der Apostel gemeint hat / mitt der clausel / Wir sind mitthelffer gottes / Herr Poley\nSo herr Pfarrer nitt verlougnet christum /",
         "similarity": 0.0
       },
       {
         "op": "match",
-        "a": "Die vierde\n\ndas der lyb Christi in worten des Nachtmals verfasset\nwerde/dann glicher gestalt wie sich min herr Doctor ins=\nlaßt vff Lucam/glicher maß gründen wir vnns vff die\nhällen sprüch vnnd beschribung Matthei vnnd Marci\nwelliche/allen vnglichen verstand mit jr klarheit abzü=\nletnen starck gnůg.",
-        "b": "glicher\nmaß grunden wir vns vff dyer haͤlen Spruch\nvnnd beschribung Mathei vnd Marci welliche\nalleir vnglichen verstand Ir klarhent /",
-        "similarity": 0.3714
+        "a": "Herr Poley. Sich hieuoꝛ\nam 91. blatt. S herr Pfarrer nit verlougnet Christum/ver\nston wir/mitt gantzem synem verstand/nach\nart zů reden der gschrifft:",
+        "b": "verstan\nwir / mitt ganczem sinem verstand / nach art zuͦre // den der schrift / Wirdt vns vnd den vnsern behilflich\nsin /",
+        "similarity": 0.3043
+      },
+      {
+        "op": "match",
+        "a": "wirt vns vnd den vn\nsern behůlfflich syn/Ist war/vnsere werck sind\nnit verdienstlich vß vns/aber vß dem geyst Christi/vñ\nsouil sprůch/wie vozhin ouch/alß yetz verantwurt wer=\nden.",
+        "b": "Ist war / vnsere werck sind nitt verdienstlich / vsß vns / aber vsß dem geist Christi / Vnd souil\nSpruͤch / wie vorhin ouch /",
+        "similarity": 0.4815
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "als Jecz verandtwurt wer // den / So Es vsß gnaden / So Ists Jecz nitt vsß den\nwercken / Ad Romanos am .xj.",
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "So es vß gnade/so ists yetz nit vß den wercken/zůn\nRömern am xj. Ist kein wunder das min herr Pfarrer\ndie sach nit merckt/dann die vnwüssenden der gerechtig\nkeit gottes/eigne süchen/sind nit vnderwürfflich der ge=\nrechtigkeit gottes/zůn Römern am x.",
+        "b": "Ist kein wunder / das min Herr Pfarrer / die Sach nitt merckt / dann die vnwuͤssenden der geraͤchtikeit gottes / eigne suͦchen /",
+        "similarity": 0.4412
       },
       {
         "op": "only_a",
-        "a": "Ecolampadius. +\n\nS nimpt mich frömb warumb min herr Pfar=\nrer/ein abschüchen treyt võ dem wörtly Sacra\nment/das da zů klarem verstand diser Materia\nen dienet/aber wir gebruchen vns der nit vngern/dann\nwir nit wellen sin/die da begern die Sacrament zů vn=\neren/aber welten fast gern/dz man den natürlichen/göt\nlichen verstand in jrem bruch hielte/vñ verwerffen da=\nneben nit die namen des Testaments Christi/oder des\nherren Nachtmals/dann sy vns ouch dienent/zů offen=\nbarung söllicher warheyt:",
+        "a": "Vñ damit referie\nren wir vns an die gschrifft der Notarien. Bezügt die\ngantz erklä=\nrung der Berchtold\nin anfang di=\nser schlußred.",
         "b": null,
         "similarity": 0.0
       },
       {
         "op": "only_a",
-        "a": "vnnd namlich so Lucas den\nKelch nempt/dz nüw Testament/haben wir ein gewal\ntige anzeygung/das sölliches tranck ein gedenck zeychen\nsye des Testaments Christi/wie wol es das nüw Testa=\nment genempt wirt/dan vß der Epistel zun Hebreren\nvnd ouch vß dem Propheten Jheremie am xxxj.",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_a",
-        "a": "Capi. finden wir das/das Testament vnnd pündtnus stat in\nverzichung der sünden/vnd ist aber sölliches Testament\noder ouch pündtnus/allein in dem tod vnd sterben vns\nsers herrn Jesu Christi versichert/vnd versiglet worden\nwie denn ouch die hertzen der glöubigen/allein also vol=\nkomenlich versichert werden/darby ouch können wir nit\nverneinen/dz die Sacrament im nüwen gesatz/nit ouch\nbedüren vnd figuren sind/wir müssen ye sagen/das der\ntouff",
+        "a": "Theobaldus Hütter. A Ls Pelagius fürbracht hat/den spruch zů den\nRhömern am xj. So es vß gnaden/zc. wüssen\nwir wol/das alle vnsere werck syen vß gnaden\ngottes",
         "b": null,
         "similarity": 0.0
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "abzuͦleinen\nstarck gnuͦg\nDrolampadins / b nimpt much froͤmbd warumb nuin\nHer pfarrer ein ab schuchen treitt von dem\nworthy satrament /",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "Des da / so zuͦ klarem ver // stand / diser Matherien bienet / aber wir gebruchen\nvns der nitt vngern / Dann wir nitt wellenn\nsin /",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "die da begeren / die satramenten zuͦ vnkran/ Aer wellten vast gern / das mon den nacurlichen\ngoͤttlichen verstand In Irem bruch hiellte vnnd\nverwerffen /",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "Darmeben nit die namen dee thestamen\nChrist oder der hiden en Dan\nsy vnns ouch dienent zuͦ offenbarung soͤllichen\nwarheit /",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "vnd Nemlich so Lucas den\nkelch nempt / Das me thest ament habem wer\nein gewaltee anzeigung / das soͤlliches tranck en\n26",
+        "b": "Sind nitt vnderwuͤrflich der geraͤch // tikeit gottes / zun Roͤmern am .x. Vnd damitt\nreferieren wir vns an die Schrift der Notarienn /",
         "similarity": 0.0
       }
     ]
   },
   "fine": {
-    "similarity": 0.322,
+    "similarity": 0.5288,
     "words": {
-      "a": 258,
-      "b": 183
+      "a": 277,
+      "b": 226
     },
     "segments": [
       {
-        "op": "replace",
-        "a": "Die vierde",
-        "b": "mit figu ren vnnd bedutnus det aber im Nuwen d vill Nersts vnnd Christus sich vnderscheiden vffden Jntrag geacht werden so llen der allten satramenten so llen nit geschlissen werden"
-      },
-      {
         "op": "equal",
-        "a": "das der lyb Christi",
-        "b": "das der lyb Christi"
-      },
-      {
-        "op": "replace",
-        "a": "in",
-        "b": "Inn"
-      },
-      {
-        "op": "equal",
-        "a": "worten des",
-        "b": "worten des"
-      },
-      {
-        "op": "replace",
-        "a": "Nachtmals verfasset werde dann",
-        "b": "nachtial verfasser werdent dan"
-      },
-      {
-        "op": "equal",
-        "a": "glicher gestalt",
-        "b": "glicher gestalt"
-      },
-      {
-        "op": "replace",
-        "a": "wie sich",
-        "b": "wiesin"
-      },
-      {
-        "op": "equal",
-        "a": "min",
-        "b": "min"
-      },
-      {
-        "op": "replace",
-        "a": "herr",
-        "b": "her"
-      },
-      {
-        "op": "equal",
-        "a": "Doctor",
-        "b": "Doctor"
-      },
-      {
-        "op": "replace",
-        "a": "ins laßt",
-        "b": "Inlaßt"
-      },
-      {
-        "op": "equal",
-        "a": "vff",
-        "b": "vff"
-      },
-      {
-        "op": "replace",
-        "a": "Lucam",
-        "b": "ducam"
-      },
-      {
-        "op": "equal",
-        "a": "glicher maß gründen wir",
-        "b": "glicher maß grunden wir"
-      },
-      {
-        "op": "replace",
-        "a": "vnns",
-        "b": "vns"
-      },
-      {
-        "op": "equal",
-        "a": "vff",
-        "b": "vff"
-      },
-      {
-        "op": "replace",
-        "a": "die hällen",
-        "b": "dyer ha len"
-      },
-      {
-        "op": "equal",
-        "a": "sprüch vnnd beschribung",
-        "b": "Spruch vnnd beschribung"
-      },
-      {
-        "op": "replace",
-        "a": "Matthei vnnd",
-        "b": "Mathei vnd"
-      },
-      {
-        "op": "equal",
-        "a": "Marci welliche",
-        "b": "Marci welliche"
-      },
-      {
-        "op": "replace",
-        "a": "allen",
-        "b": "alleir"
-      },
-      {
-        "op": "equal",
-        "a": "vnglichen verstand",
-        "b": "vnglichen verstand"
-      },
-      {
-        "op": "delete",
-        "a": "mit",
-        "b": ""
-      },
-      {
-        "op": "equal",
-        "a": "jr",
-        "b": "Ir"
-      },
-      {
-        "op": "replace",
-        "a": "klarheit",
-        "b": "klarhent"
-      },
-      {
-        "op": "equal",
-        "a": "abzü",
-        "b": "abzu"
-      },
-      {
-        "op": "replace",
-        "a": "letnen",
-        "b": "leinen"
-      },
-      {
-        "op": "equal",
-        "a": "starck",
-        "b": "starck"
-      },
-      {
-        "op": "replace",
-        "a": "gnůg Ecolampadius S",
-        "b": "gnu g Drolampadins b"
-      },
-      {
-        "op": "equal",
-        "a": "nimpt",
-        "b": "nimpt"
-      },
-      {
-        "op": "replace",
-        "a": "mich frömb",
-        "b": "much fro mbd"
-      },
-      {
-        "op": "equal",
-        "a": "warumb",
-        "b": "warumb"
-      },
-      {
-        "op": "replace",
-        "a": "min herr Pfar rer",
-        "b": "nuin Her pfarrer"
-      },
-      {
-        "op": "equal",
-        "a": "ein",
-        "b": "ein"
-      },
-      {
-        "op": "replace",
-        "a": "abschüchen treyt",
-        "b": "ab schuchen treitt"
-      },
-      {
-        "op": "equal",
-        "a": "võ dem",
-        "b": "von dem"
-      },
-      {
-        "op": "replace",
-        "a": "wörtly Sacra ment das",
-        "b": "worthy satrament Des"
-      },
-      {
-        "op": "equal",
-        "a": "da",
-        "b": "da"
+        "a": "Die dritt",
+        "b": "Die dritt"
       },
       {
         "op": "insert",
         "a": "",
-        "b": "so"
-      },
-      {
-        "op": "equal",
-        "a": "zů klarem",
-        "b": "zu klarem"
-      },
-      {
-        "op": "replace",
-        "a": "verstand",
-        "b": "ver stand"
-      },
-      {
-        "op": "equal",
-        "a": "diser",
-        "b": "diser"
-      },
-      {
-        "op": "replace",
-        "a": "Materia en dienet",
-        "b": "Matherien bienet"
-      },
-      {
-        "op": "equal",
-        "a": "aber wir gebruchen vns der",
-        "b": "aber wir gebruchen vns der"
-      },
-      {
-        "op": "replace",
-        "a": "nit",
-        "b": "nitt"
-      },
-      {
-        "op": "equal",
-        "a": "vngern dann wir",
-        "b": "vngern Dann wir"
-      },
-      {
-        "op": "replace",
-        "a": "nit wellen",
-        "b": "nitt wellenn"
-      },
-      {
-        "op": "equal",
-        "a": "sin die da",
-        "b": "sin die da"
-      },
-      {
-        "op": "replace",
-        "a": "begern",
-        "b": "begeren"
-      },
-      {
-        "op": "equal",
-        "a": "die",
-        "b": "die"
-      },
-      {
-        "op": "replace",
-        "a": "Sacrament",
-        "b": "satramenten"
-      },
-      {
-        "op": "equal",
-        "a": "zů",
-        "b": "zu"
-      },
-      {
-        "op": "replace",
-        "a": "vn eren aber welten fast",
-        "b": "vnkran Aer wellten vast"
-      },
-      {
-        "op": "equal",
-        "a": "gern",
-        "b": "gern"
-      },
-      {
-        "op": "replace",
-        "a": "dz man",
-        "b": "das mon"
-      },
-      {
-        "op": "equal",
-        "a": "den",
-        "b": "den"
-      },
-      {
-        "op": "replace",
-        "a": "natürlichen göt lichen",
-        "b": "nacurlichen go ttlichen"
-      },
-      {
-        "op": "equal",
-        "a": "verstand in jrem bruch",
-        "b": "verstand In Irem bruch"
-      },
-      {
-        "op": "replace",
-        "a": "hielte vñ",
-        "b": "hiellte vnnd"
-      },
-      {
-        "op": "equal",
-        "a": "verwerffen",
-        "b": "verwerffen"
-      },
-      {
-        "op": "replace",
-        "a": "da neben",
-        "b": "Darmeben"
-      },
-      {
-        "op": "equal",
-        "a": "nit die namen",
-        "b": "nit die namen"
-      },
-      {
-        "op": "replace",
-        "a": "des Testaments Christi",
-        "b": "dee thestamen Christ"
-      },
-      {
-        "op": "equal",
-        "a": "oder",
-        "b": "oder"
-      },
-      {
-        "op": "replace",
-        "a": "des herren Nachtmals dann",
-        "b": "der hiden en Dan"
-      },
-      {
-        "op": "equal",
-        "a": "sy",
-        "b": "sy"
-      },
-      {
-        "op": "replace",
-        "a": "vns",
-        "b": "vnns"
-      },
-      {
-        "op": "equal",
-        "a": "ouch dienent zů",
-        "b": "ouch dienent zu"
-      },
-      {
-        "op": "replace",
-        "a": "offen barung söllicher warheyt vnnd namlich",
-        "b": "offenbarung so llichen warheit vnd Nemlich"
-      },
-      {
-        "op": "equal",
-        "a": "so Lucas den Kelch nempt",
-        "b": "so Lucas den kelch nempt"
-      },
-      {
-        "op": "replace",
-        "a": "dz nüw Testament haben wir",
-        "b": "Das me thest ament habem wer"
-      },
-      {
-        "op": "equal",
-        "a": "ein",
-        "b": "ein"
-      },
-      {
-        "op": "replace",
-        "a": "gewal tige anzeygung",
-        "b": "gewaltee anzeigung"
+        "b": "Schlußred"
       },
       {
         "op": "equal",
@@ -476,21 +127,471 @@
       },
       {
         "op": "replace",
-        "a": "sölliches",
-        "b": "so lliches"
+        "a": "gott der herr das werck hat gelobt dz etlich der jün ger verwoꝛffen hatt vnd das genempt gůt",
+        "b": "gena mpt gu t"
       },
       {
         "op": "equal",
-        "a": "tranck",
-        "b": "tranck"
+        "a": "ouch",
+        "b": "ouch"
       },
       {
         "op": "replace",
-        "a": "ein gedenck zeychen sye des Testaments Christi wie wol es das nüw Testa ment genempt wirt dan vß der Epistel zun Hebreren vnd ouch vß dem Propheten Jheremie am xxxj Capi finden wir das das Testament vnnd pündtnus stat in verzichung der sünden vnd ist aber sölliches Testament oder ouch pündtnus allein in dem tod vnd sterben vns sers herrn Jesu Christi versichert vnd versiglet worden wie denn ouch die hertzen der glöubigen allein also vol komenlich versichert werden darby ouch können wir nit verneinen dz die Sacrament im nüwen gesatz nit ouch bedüren vnd figuren sind wir müssen ye sagen das der touff",
-        "b": "en 26"
+        "a": "jman genem",
+        "b": "Im angena m"
+      },
+      {
+        "op": "equal",
+        "a": "als wir ouch in der",
+        "b": "Als wir ouch In der"
+      },
+      {
+        "op": "replace",
+        "a": "gschrifft",
+        "b": "schrift"
+      },
+      {
+        "op": "equal",
+        "a": "haben als",
+        "b": "haben als"
+      },
+      {
+        "op": "replace",
+        "a": "Matth",
+        "b": "Mathei"
+      },
+      {
+        "op": "equal",
+        "a": "am xx",
+        "b": "am xx"
+      },
+      {
+        "op": "replace",
+        "a": "Berůff",
+        "b": "Beru ff"
+      },
+      {
+        "op": "equal",
+        "a": "die",
+        "b": "die"
+      },
+      {
+        "op": "replace",
+        "a": "arbeiter vnnd",
+        "b": "arbeitter vnd"
+      },
+      {
+        "op": "equal",
+        "a": "gib jnen den lon nun",
+        "b": "gib Inen den lon Nun"
+      },
+      {
+        "op": "replace",
+        "a": "wirt dheiner dhein arbeyter",
+        "b": "wirdt deheiner dehein arbeitter"
+      },
+      {
+        "op": "equal",
+        "a": "genant der da",
+        "b": "genant der da"
+      },
+      {
+        "op": "replace",
+        "a": "můssig",
+        "b": "mu ssig"
+      },
+      {
+        "op": "equal",
+        "a": "gat der herr",
+        "b": "gat Der herr"
+      },
+      {
+        "op": "replace",
+        "a": "hatt",
+        "b": "hat"
+      },
+      {
+        "op": "equal",
+        "a": "ouch",
+        "b": "ouch"
+      },
+      {
+        "op": "replace",
+        "a": "dheinen",
+        "b": "deheinen"
+      },
+      {
+        "op": "equal",
+        "a": "in sin",
+        "b": "In sin"
+      },
+      {
+        "op": "replace",
+        "a": "wyngarten",
+        "b": "wingarten"
+      },
+      {
+        "op": "equal",
+        "a": "wellen",
+        "b": "wellen"
+      },
+      {
+        "op": "replace",
+        "a": "be stellen můssig zegon sonders",
+        "b": "bestellen mu ssig"
+      },
+      {
+        "op": "equal",
+        "a": "zů",
+        "b": "zu"
+      },
+      {
+        "op": "replace",
+        "a": "arbeyte",
+        "b": "gan sun ders zu arbeitten"
+      },
+      {
+        "op": "equal",
+        "a": "Wir habē ouch ein klaren spruch",
+        "b": "Wir haben ouch ein klaren spruch"
+      },
+      {
+        "op": "replace",
+        "a": "j Corinth",
+        "b": "prima Corinthiorum"
+      },
+      {
+        "op": "equal",
+        "a": "am iij Wie der herr ein",
+        "b": "am iij wie der herr Ein"
+      },
+      {
+        "op": "replace",
+        "a": "yet lichen",
+        "b": "Jetlichen"
+      },
+      {
+        "op": "equal",
+        "a": "belonen welle nach siner",
+        "b": "belonen welle nach siner"
+      },
+      {
+        "op": "replace",
+        "a": "arbeyt vnnd klarlich be schlüßt",
+        "b": "arbeit Vnd clar lich beschlu st"
+      },
+      {
+        "op": "equal",
+        "a": "wir sind gehilffen gottes da sol",
+        "b": "Wir sind gehilffen gottes Da sol"
+      },
+      {
+        "op": "replace",
+        "a": "herr",
+        "b": "her"
+      },
+      {
+        "op": "equal",
+        "a": "Poley vnd sin",
+        "b": "Poley vnd sin"
+      },
+      {
+        "op": "replace",
+        "a": "mitparthy",
+        "b": "mittparthy"
+      },
+      {
+        "op": "equal",
+        "a": "wol betrachten was der Apostel gemeint",
+        "b": "wol betrachten was der Apostel gemeint"
+      },
+      {
+        "op": "replace",
+        "a": "hatt mit",
+        "b": "hat mitt"
+      },
+      {
+        "op": "equal",
+        "a": "der clausel wir sind mitthelffer gottes Herr Poley",
+        "b": "der clausel Wir sind mitthelffer gottes Herr Poley"
+      },
+      {
+        "op": "replace",
+        "a": "Sich hieuoꝛ am 91 blatt S",
+        "b": "So"
+      },
+      {
+        "op": "equal",
+        "a": "herr Pfarrer",
+        "b": "herr Pfarrer"
+      },
+      {
+        "op": "replace",
+        "a": "nit",
+        "b": "nitt"
+      },
+      {
+        "op": "equal",
+        "a": "verlougnet Christum",
+        "b": "verlougnet christum"
+      },
+      {
+        "op": "replace",
+        "a": "ver ston",
+        "b": "verstan"
+      },
+      {
+        "op": "equal",
+        "a": "wir mitt",
+        "b": "wir mitt"
+      },
+      {
+        "op": "replace",
+        "a": "gantzem synem",
+        "b": "ganczem sinem"
+      },
+      {
+        "op": "equal",
+        "a": "verstand nach art zů",
+        "b": "verstand nach art zu"
+      },
+      {
+        "op": "replace",
+        "a": "reden",
+        "b": "re den"
+      },
+      {
+        "op": "equal",
+        "a": "der",
+        "b": "der"
+      },
+      {
+        "op": "replace",
+        "a": "gschrifft wirt",
+        "b": "schrift Wirdt"
+      },
+      {
+        "op": "equal",
+        "a": "vns vnd den",
+        "b": "vns vnd den"
+      },
+      {
+        "op": "replace",
+        "a": "vn sern behůlfflich syn",
+        "b": "vnsern behilflich sin"
+      },
+      {
+        "op": "equal",
+        "a": "Ist war vnsere werck sind",
+        "b": "Ist war vnsere werck sind"
+      },
+      {
+        "op": "replace",
+        "a": "nit",
+        "b": "nitt"
+      },
+      {
+        "op": "equal",
+        "a": "verdienstlich",
+        "b": "verdienstlich"
+      },
+      {
+        "op": "replace",
+        "a": "vß",
+        "b": "vsß"
+      },
+      {
+        "op": "equal",
+        "a": "vns aber",
+        "b": "vns aber"
+      },
+      {
+        "op": "replace",
+        "a": "vß",
+        "b": "vsß"
+      },
+      {
+        "op": "equal",
+        "a": "dem",
+        "b": "dem"
+      },
+      {
+        "op": "replace",
+        "a": "geyst",
+        "b": "geist"
+      },
+      {
+        "op": "equal",
+        "a": "Christi",
+        "b": "Christi"
+      },
+      {
+        "op": "replace",
+        "a": "vñ",
+        "b": "Vnd"
+      },
+      {
+        "op": "equal",
+        "a": "souil",
+        "b": "souil"
+      },
+      {
+        "op": "replace",
+        "a": "sprůch",
+        "b": "Spru ch"
+      },
+      {
+        "op": "equal",
+        "a": "wie",
+        "b": "wie"
+      },
+      {
+        "op": "replace",
+        "a": "vozhin",
+        "b": "vorhin"
+      },
+      {
+        "op": "equal",
+        "a": "ouch",
+        "b": "ouch"
+      },
+      {
+        "op": "replace",
+        "a": "alß yetz verantwurt",
+        "b": "als Jecz verandtwurt"
+      },
+      {
+        "op": "equal",
+        "a": "wer den So es",
+        "b": "wer den So Es"
+      },
+      {
+        "op": "replace",
+        "a": "vß gnade",
+        "b": "vsß gnaden"
+      },
+      {
+        "op": "equal",
+        "a": "so ists",
+        "b": "So Ists"
+      },
+      {
+        "op": "replace",
+        "a": "yetz nit vß",
+        "b": "Jecz nitt vsß"
+      },
+      {
+        "op": "equal",
+        "a": "den wercken",
+        "b": "den wercken"
+      },
+      {
+        "op": "replace",
+        "a": "zůn Römern",
+        "b": "Ad Romanos"
+      },
+      {
+        "op": "equal",
+        "a": "am xj Ist kein wunder das min herr Pfarrer die sach",
+        "b": "am xj Ist kein wunder das min Herr Pfarrer die Sach"
+      },
+      {
+        "op": "replace",
+        "a": "nit",
+        "b": "nitt"
+      },
+      {
+        "op": "equal",
+        "a": "merckt dann die",
+        "b": "merckt dann die"
+      },
+      {
+        "op": "replace",
+        "a": "vnwüssenden",
+        "b": "vnwu ssenden"
+      },
+      {
+        "op": "equal",
+        "a": "der",
+        "b": "der"
+      },
+      {
+        "op": "replace",
+        "a": "gerechtig keit",
+        "b": "gera chtikeit"
+      },
+      {
+        "op": "equal",
+        "a": "gottes eigne",
+        "b": "gottes eigne"
+      },
+      {
+        "op": "replace",
+        "a": "süchen",
+        "b": "su chen"
+      },
+      {
+        "op": "equal",
+        "a": "sind",
+        "b": "Sind"
+      },
+      {
+        "op": "replace",
+        "a": "nit vnderwürfflich",
+        "b": "nitt vnderwu rflich"
+      },
+      {
+        "op": "equal",
+        "a": "der",
+        "b": "der"
+      },
+      {
+        "op": "replace",
+        "a": "ge rechtigkeit",
+        "b": "gera ch tikeit"
+      },
+      {
+        "op": "equal",
+        "a": "gottes zůn",
+        "b": "gottes zun"
+      },
+      {
+        "op": "replace",
+        "a": "Römern",
+        "b": "Ro mern"
+      },
+      {
+        "op": "equal",
+        "a": "am x Vñ",
+        "b": "am x Vnd"
+      },
+      {
+        "op": "replace",
+        "a": "damit referie ren",
+        "b": "damitt referieren"
+      },
+      {
+        "op": "equal",
+        "a": "wir vns an die",
+        "b": "wir vns an die"
+      },
+      {
+        "op": "replace",
+        "a": "gschrifft",
+        "b": "Schrift"
+      },
+      {
+        "op": "equal",
+        "a": "der",
+        "b": "der"
+      },
+      {
+        "op": "replace",
+        "a": "Notarien Bezügt die gantz erklä rung der Berchtold in anfang di ser schlußred Theobaldus Hütter A Ls Pelagius fürbracht hat den spruch zů den Rhömern am xj So es vß gnaden zc wüssen wir wol das alle vnsere werck syen vß gnaden gottes",
+        "b": "Notarienn"
       }
     ],
-    "ops": 39,
+    "ops": 48,
     "truncated": false
   }
 }

@@ -2,21 +2,21 @@
   "unit": 78,
   "pages": {
     "druck_1528": [
-      190
+      97
     ],
     "a_v_1446_ruemlang": [
-      217
+      117
     ]
   },
-  "alignment_score": 0.148,
+  "alignment_score": 0.1328,
   "coarse": {
     "paragraphs": {
-      "a": 4,
+      "a": 1,
       "b": 1
     },
     "counts": {
       "equal": 0,
-      "replace": 4,
+      "replace": 1,
       "delete": 0,
       "insert": 0
     },
@@ -24,204 +24,434 @@
   },
   "sentences": {
     "units": 15,
-    "matched": 1,
-    "only_a": 10,
+    "matched": 5,
+    "only_a": 6,
     "only_b": 4,
-    "similarity": 0.3385,
+    "similarity": 0.4189,
     "pairs": [
       {
+        "op": "only_a",
+        "a": "Schlußred\nmeinten gewalt des Bapſts/ vnd der Concilien/ in fuͤr=\nſchribung der Articklen des gloubens/ ſo ſy naͤbend der ge\nſchrifft dem Chriſten volck zuͤ glouben vffgetrochen ha\nben/",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_a",
+        "a": "das ozt welle wir hie anfahen. Das kein oug geſehen\nhatt/zc. Vnd iſt ſoͤlliches ozt verleſen. ¶ Nun iſt ye das vrteyl d warheit hierin klaͤrlichen alle\ngeyſtliche dz iſt Chriſte(merckens wol)deñ wer/",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_a",
+        "a": "dẽ geyſt\nChriſti nit hat/ iſt nit ſin zuͤ geſtellet vñ keyne Concilio/ keine Bapſt. Sind ſy geyſtlich/ ſo werdet ſy fuͤr ſich vrtei\nlen/",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_a",
+        "a": "vñ vns ouch laſſen fuͤr vns vrteylẽ/ des halbẽ die ye=\ntzig Disputatz/ gar Chriſtelich fuͤrgenomen iſt/ deñ wañ\nſchon alle Coͤcilia by einandern waͤren/",
+        "b": null,
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "nebent der schrifft dem / Christlichen volck zuͦ\nglouben uffgetrochen haben / das ort wellend\nwir hie anfachen / das kein oug gesechen\nhatt etc.",
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "/ Nun ist es das urteil der warheit hierinn\nmerckend es wol\nklärlich allen geistlichen das ist christen / dann\nwer den geist Christi nitt hatt ist nitt sin\nzuͦgestellett und keinem concilio /",
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "keinem bapst\nsind si geistlich / so werden si für sich\nurteilen und uns ouch lasen für uns urteilen\ndeßhalben der ietzig disputatz gar christenlichen\nfürgenommen ist /",
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "dann wan schon alle concilia\nbi einander werend / dazuͦ ouch christlich\nurteilen so wirt dannost weder mir mir noch dir\ngeholffen werden /",
+        "similarity": 0.0
+      },
+      {
         "op": "match",
-        "a": "Die ander\nButzer+\n\nDarum ſo volget/ dz\nnit ſin mag/ die ſoͤlichs gebotten hat/ vñ wil ich\nein klaren silogiſmum vß den worten Pauli ſezenn.",
-        "b": "Hertzog Hans, so volgott sagend, wir. Das besenden\ndie christenlich recht nit sin mag, die sölichen\ngebotten hat und wol euch ein claren, seligsten\nnun vſſ den worten Pauli bruder , welichs\ner und spiß pletz sind vom glouben ab.",
-        "similarity": 0.3385
+        "a": "darzuͤ ouch Chri\nſtenlich vrteylentent/ ſo wirt denoſt weder mir noch dir ge\nholffen moͤgen werden/ wir hettend dañ yeder ſin eygen\nvrteyl vnd erkantnus der warheyt in ſinem hertzener=\nlernet durch den geyſt der warheyt/",
+        "b": "mag wir hetten dann / ieder\nsin eigen urteil und erkantniß der\nwarheit in sinem hertzen / erlernett durch\nden geist der warheit /",
+        "similarity": 0.3103
+      },
+      {
+        "op": "match",
+        "a": "von welchẽ der herr\nſagt/ er der geyſt der warheyt wirt uͤch (nit der Bapſt/ nit die Concilia) in alle warheyt geleytẽ/",
+        "b": "von wellichem\nder herr sagt / er der geist der warheit\nnitt der Babst / nitt die concilia / würt üch in alle warheit geleiten Jo:",
+        "similarity": 0.5217
+      },
+      {
+        "op": "match",
+        "a": "Joan. am xvj. Darumb ſind truͤwlich verwarnet/ fromen lieben Chri\nſten/ vor des Prouincials leer der uͤch begert entſcheidig\nin ſachen des gloubens/",
+        "b": "16. darumb sind trülich verwarett frommen / L. Christen / vor deß provincials / ler der üch\nbegert eine bescheidung entscheidung in sachen gloubens /",
+        "similarity": 0.3913
+      },
+      {
+        "op": "match",
+        "a": "er erſt von einẽ Concilio zeerwar\nten/ das doch wie er es bſchribt/ nie vff erden geweſen iſt/ vnd niemmer mer werden wuͤrdt/",
+        "b": "ererst / von eim concilio zuͦ erwarten / das\ndoch bi wie er es erst beschriben nie uff erden ge\nwesen ist und nimmer mer werden wirt /",
+        "similarity": 0.5714
+      },
+      {
+        "op": "match",
+        "a": "lut ſiner. lxvj. wun=\nderrede/ die alſo lutend/ dañ ſo nit geſchehe mag das/ zc. Nun vermerckend hie/ das der Prouincial die gemey=\nnen Kilch haltet/",
+        "b": "Lut siner lxvi wunderreden / der also lutet\nlutett / dann so nitt geschechen mag etc. /",
+        "similarity": 0.3
       },
       {
         "op": "only_a",
-        "a": "Welich die Le vnnd ſpyß verbieten/ ſind vom glouben\nabgetretten/ vnd bringend tuͤfels ler. Die Concilia vnd\nPrelaten/ ſo jr fuͤr Chriſtlich Kilch zellen/",
+        "a": "alle getoͤufften/ wo iſt nun ye ein Con\ncilium, ex aſſenſu, & auctoritate / vß gehaͤl vnnd beuelch / oder\ngewalt/",
         "b": null,
         "similarity": 0.0
       },
       {
         "op": "only_a",
-        "a": "habend ſpyß\nvnd Le verbotten/ darum ſy vom glouben abgetretten/ vnd dhein Chriſtlich Kilch gewaͤſen. Bichtuatter+\n\nSo man ie der kuͤrze der red begaͤrt/",
+        "a": "wie er dann ſelbs/ auctoritas verduͤtſchen will/ al=\nler getoͤuffte gehalten worden/ wʒ habend die in India/ gehaͤl/ oder gewalt dem Concilio zuͤ Conſtentz gegeben/ L",
         "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_a",
-        "a": "in 8 ſo ſchwaͤ\nren ſach/ ſo wil ich kuͤrzlich vff die red Martini\nBuzers/ alſo anwurt geben/ Das die ſazunge\nder heilige Chriſtenlichen Kilchen/",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_a",
-        "a": "die da ſind von abbruch\nder ſpyß/ der Le/ der Feſt/ vnd ander derglychen/ voͤ der\nheiligen Chriſtliche Kilche geſetzt/",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_a",
-        "a": "nit ſind ſazunge der\nvngloͤubigen/ noch der tuͤfel/ ſunders in der ſchrifft inge\nmein/ fuͤr guͦt gehaltẽ/",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_a",
-        "a": "vnd durch die Chriſtliche Kilche/ vff zyten/ perſonen/ vernuͤnfftigklich vñ rechtenklich ge\nordnet. Das aber diſe ſtuͦck/ vnd was derglichen moͤchte\nſin/",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_a",
-        "a": "in der ſchrifft gegruͤndet ſind/ das haben wir an vil or\nten. Des in ſunderheit zuͦ bewaͤren von allen ſtuͦcken/",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_a",
-        "a": "dz\nwurde zelang. Ich wil aber danocht etliche beſtimen/ vñ\ndie ort anzeigẽ/ da die ſelben fuͤr guͦt geachtet ſind/",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_a",
-        "a": "in hoff\nnung/ ein yetlicher fromer gehorſamer Chriſt/ werde ſich\nſoͤlicher ordnuͤg der Chriſtenheit nit beſchwaͤren/ in dem\nh̊ truͤwẽ/",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_a",
-        "a": "dz der regierer der heilig geiſt/ die heilige Chriſtli\nchen Kilche/ zuͦ ſeiner beſchwaͤrlichẽ oð vnbillichẽ ſazung\nleyte oder wyſe. Des fleiſchaͤſſens halb/ hat die heilige ge-\nſchrifft",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "garren und bringend tüfels kor, die concilia\nund platz, so ir für christenliche kilchherren\nhabe spys und er potten. Daniehers\nvon glouben abgeritten und\nchristlichen recht gewesen.",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "Burger. So man er der kürste spered, sovil begert,\nKilch. So wil ich kurtzlich uff der red warnen,\nbeyers also antwurt gan, das die satzung, die\nherren Christenlicher, kley, die da sind von\nappruch der spisz, dar es der vesz unnd\nander derglichen von der hagen christenlichen\nkriegen gesetzt, nitt sind, satzung der ungloubigen\nnoch den tüfel, sonder in den schriften im\ngenommen, für gut gehalten und denen der lewt\nliess uff ziten, pören, vernüffentligem\nund rechterclag geordnet, das aber, das sich\nund was der gliehen möchten müßen , in der\nschrifft gegündtend.",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "Das haben wir an vil\nbewaren\norien, daß zuͦsunderger zuͦ bewegen, und\nAller stuck, als unnd yelang, y verleßen\nbestimmen.",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "marchen und die orn anjingen, da die\nselben lütiger gerichten lede. In achttag\nein eelichen frommen, gehorsamer, treister\nwerde sich sölicher ordnung der christenherren\nnitt beschweren, in dem vertruwen des\nregieren den heilig grist der helgen christlichen\nrecht zuo kumen beschwerlichen oder unbillichen\negissem.",
         "similarity": 0.0
       }
     ]
   },
   "fine": {
-    "similarity": 0.2759,
+    "similarity": 0.3782,
     "words": {
-      "a": 270,
-      "b": 223
+      "a": 307,
+      "b": 206
     },
     "segments": [
       {
+        "op": "replace",
+        "a": "Schlußred meinten gewalt des Bapſts vnd",
+        "b": "nebent"
+      },
+      {
+        "op": "equal",
+        "a": "der",
+        "b": "der"
+      },
+      {
+        "op": "delete",
+        "a": "Concilien in fu r ſchribung der Articklen des gloubens ſo ſy na bend der ge",
+        "b": ""
+      },
+      {
+        "op": "equal",
+        "a": "ſchrifft dem",
+        "b": "schrifft dem"
+      },
+      {
+        "op": "replace",
+        "a": "Chriſten",
+        "b": "Christlichen"
+      },
+      {
+        "op": "equal",
+        "a": "volck zu glouben vffgetrochen",
+        "b": "volck zu glouben uffgetrochen"
+      },
+      {
+        "op": "replace",
+        "a": "ha ben",
+        "b": "haben"
+      },
+      {
+        "op": "equal",
+        "a": "das",
+        "b": "das"
+      },
+      {
+        "op": "replace",
+        "a": "ozt welle",
+        "b": "ort wellend"
+      },
+      {
+        "op": "equal",
+        "a": "wir hie",
+        "b": "wir hie"
+      },
+      {
+        "op": "replace",
+        "a": "anfahen",
+        "b": "anfachen"
+      },
+      {
+        "op": "equal",
+        "a": "Das kein oug",
+        "b": "das kein oug"
+      },
+      {
+        "op": "replace",
+        "a": "geſehen",
+        "b": "gesechen"
+      },
+      {
+        "op": "equal",
+        "a": "hatt",
+        "b": "hatt"
+      },
+      {
+        "op": "replace",
+        "a": "zc Vnd iſt ſo lliches ozt verleſen",
+        "b": "etc"
+      },
+      {
+        "op": "equal",
+        "a": "Nun iſt",
+        "b": "Nun ist"
+      },
+      {
+        "op": "replace",
+        "a": "ye",
+        "b": "es"
+      },
+      {
+        "op": "equal",
+        "a": "das",
+        "b": "das"
+      },
+      {
+        "op": "replace",
+        "a": "vrteyl d",
+        "b": "urteil der"
+      },
+      {
+        "op": "equal",
+        "a": "warheit",
+        "b": "warheit"
+      },
+      {
+        "op": "replace",
+        "a": "hierin kla rlichen alle geyſtliche dz",
+        "b": "hierinn merckend es wol klärlich allen geistlichen das"
+      },
+      {
+        "op": "equal",
+        "a": "iſt",
+        "b": "ist"
+      },
+      {
+        "op": "replace",
+        "a": "Chriſte merckens wol",
+        "b": "christen dann wer"
+      },
+      {
+        "op": "equal",
+        "a": "den",
+        "b": "den"
+      },
+      {
+        "op": "replace",
+        "a": "wer de geyſt",
+        "b": "geist"
+      },
+      {
+        "op": "equal",
+        "a": "Chriſti",
+        "b": "Christi"
+      },
+      {
+        "op": "replace",
+        "a": "nit hat",
+        "b": "nitt hatt"
+      },
+      {
+        "op": "equal",
+        "a": "iſt",
+        "b": "ist"
+      },
+      {
+        "op": "replace",
+        "a": "nit",
+        "b": "nitt"
+      },
+      {
+        "op": "equal",
+        "a": "ſin zu",
+        "b": "sin zu"
+      },
+      {
+        "op": "replace",
+        "a": "geſtellet",
+        "b": "gestellett"
+      },
+      {
+        "op": "equal",
+        "a": "vñ",
+        "b": "und"
+      },
+      {
+        "op": "replace",
+        "a": "keyne",
+        "b": "keinem"
+      },
+      {
+        "op": "equal",
+        "a": "Concilio",
+        "b": "concilio"
+      },
+      {
+        "op": "replace",
+        "a": "keine",
+        "b": "keinem"
+      },
+      {
+        "op": "equal",
+        "a": "Bapſt Sind",
+        "b": "bapst sind"
+      },
+      {
+        "op": "replace",
+        "a": "ſy geyſtlich",
+        "b": "si geistlich"
+      },
+      {
+        "op": "equal",
+        "a": "ſo",
+        "b": "so"
+      },
+      {
+        "op": "replace",
+        "a": "werdet ſy fu r",
+        "b": "werden si für"
+      },
+      {
+        "op": "equal",
+        "a": "ſich",
+        "b": "sich"
+      },
+      {
+        "op": "replace",
+        "a": "vrtei len",
+        "b": "urteilen"
+      },
+      {
+        "op": "equal",
+        "a": "vñ vns ouch",
+        "b": "und uns ouch"
+      },
+      {
+        "op": "replace",
+        "a": "laſſen fu r",
+        "b": "lasen für"
+      },
+      {
+        "op": "equal",
+        "a": "vns",
+        "b": "uns"
+      },
+      {
+        "op": "replace",
+        "a": "vrteyle des halbe die ye tzig",
+        "b": "urteilen deßhalben der ietzig"
+      },
+      {
+        "op": "equal",
+        "a": "Disputatz gar",
+        "b": "disputatz gar"
+      },
+      {
+        "op": "replace",
+        "a": "Chriſtelich fu rgenomen",
+        "b": "christenlichen fürgenommen"
+      },
+      {
+        "op": "equal",
+        "a": "iſt",
+        "b": "ist"
+      },
+      {
+        "op": "replace",
+        "a": "den wañ",
+        "b": "dann wan"
+      },
+      {
+        "op": "equal",
+        "a": "ſchon alle",
+        "b": "schon alle"
+      },
+      {
+        "op": "replace",
+        "a": "Co cilia by einandern wa ren darzu",
+        "b": "concilia bi einander werend dazu"
+      },
+      {
+        "op": "equal",
+        "a": "ouch",
+        "b": "ouch"
+      },
+      {
+        "op": "replace",
+        "a": "Chri ſtenlich vrteylentent",
+        "b": "christlich urteilen"
+      },
+      {
+        "op": "equal",
+        "a": "ſo wirt",
+        "b": "so wirt"
+      },
+      {
+        "op": "replace",
+        "a": "denoſt",
+        "b": "dannost"
+      },
+      {
+        "op": "equal",
+        "a": "weder",
+        "b": "weder"
+      },
+      {
         "op": "insert",
         "a": "",
-        "b": "Hertzog Hans so volgott sagend wir Das besenden"
+        "b": "mir"
       },
       {
         "op": "equal",
-        "a": "Die",
-        "b": "die"
+        "a": "mir noch dir",
+        "b": "mir noch dir"
       },
       {
         "op": "replace",
-        "a": "ander Butzer Darum ſo volget dz",
-        "b": "christenlich recht"
+        "a": "ge holffen mo gen",
+        "b": "geholffen"
       },
       {
         "op": "equal",
-        "a": "nit ſin mag die",
-        "b": "nit sin mag die"
+        "a": "werden",
+        "b": "werden"
       },
       {
-        "op": "replace",
-        "a": "ſo lichs",
-        "b": "sölichen"
-      },
-      {
-        "op": "equal",
-        "a": "gebotten hat",
-        "b": "gebotten hat"
-      },
-      {
-        "op": "replace",
-        "a": "vn wil ich",
-        "b": "und wol euch"
+        "op": "insert",
+        "a": "",
+        "b": "mag"
       },
       {
         "op": "equal",
-        "a": "ein",
-        "b": "ein"
+        "a": "wir",
+        "b": "wir"
       },
       {
         "op": "replace",
-        "a": "klaren silogiſmum vß",
-        "b": "claren seligsten nun vſſ"
+        "a": "hettend dan yeder",
+        "b": "hetten dann ieder"
       },
       {
         "op": "equal",
-        "a": "den worten Pauli",
-        "b": "den worten Pauli"
+        "a": "ſin",
+        "b": "sin"
       },
       {
         "op": "replace",
-        "a": "ſezenn Welich die Le vnnd ſpyß verbieten",
-        "b": "bruder welichs er und spiß pletz"
-      },
-      {
-        "op": "equal",
-        "a": "ſind vom glouben",
-        "b": "sind vom glouben"
-      },
-      {
-        "op": "replace",
-        "a": "abgetretten",
-        "b": "ab garren"
-      },
-      {
-        "op": "equal",
-        "a": "vnd bringend",
-        "b": "und bringend"
-      },
-      {
-        "op": "replace",
-        "a": "tu fels ler",
-        "b": "tüfels kor"
-      },
-      {
-        "op": "equal",
-        "a": "Die Concilia vnd",
-        "b": "die concilia und"
-      },
-      {
-        "op": "replace",
-        "a": "Prelaten",
-        "b": "platz"
-      },
-      {
-        "op": "equal",
-        "a": "ſo jr",
-        "b": "so ir"
-      },
-      {
-        "op": "replace",
-        "a": "fu r Chriſtlich Kilch zellen habend ſpyß",
-        "b": "für christenliche kilchherren habe spys"
+        "a": "eygen vrteyl",
+        "b": "eigen urteil"
       },
       {
         "op": "equal",
@@ -230,38 +460,8 @@
       },
       {
         "op": "replace",
-        "a": "Le verbotten darum ſy vom",
-        "b": "er potten Daniehers von"
-      },
-      {
-        "op": "equal",
-        "a": "glouben",
-        "b": "glouben"
-      },
-      {
-        "op": "replace",
-        "a": "abgetretten",
-        "b": "abgeritten"
-      },
-      {
-        "op": "equal",
-        "a": "vnd",
-        "b": "und"
-      },
-      {
-        "op": "replace",
-        "a": "dhein Chriſtlich Kilch gewa ſen Bichtuatter",
-        "b": "christlichen recht gewesen Burger"
-      },
-      {
-        "op": "equal",
-        "a": "So man",
-        "b": "So man"
-      },
-      {
-        "op": "replace",
-        "a": "ie",
-        "b": "er"
+        "a": "erkantnus",
+        "b": "erkantniß"
       },
       {
         "op": "equal",
@@ -270,38 +470,248 @@
       },
       {
         "op": "replace",
-        "a": "ku rze der red bega rt in 8 ſo ſchwa ren ſach",
-        "b": "kürste spered sovil begert Kilch"
+        "a": "warheyt",
+        "b": "warheit"
       },
       {
         "op": "equal",
-        "a": "ſo wil ich",
-        "b": "So wil ich"
+        "a": "in ſinem",
+        "b": "in sinem"
       },
       {
         "op": "replace",
-        "a": "ku rzlich",
-        "b": "kurtzlich"
+        "a": "hertzener lernet",
+        "b": "hertzen erlernett"
       },
       {
         "op": "equal",
-        "a": "vff",
-        "b": "uff"
+        "a": "durch den",
+        "b": "durch den"
       },
       {
         "op": "replace",
-        "a": "die",
+        "a": "geyſt",
+        "b": "geist"
+      },
+      {
+        "op": "equal",
+        "a": "der",
         "b": "der"
       },
       {
+        "op": "replace",
+        "a": "warheyt",
+        "b": "warheit"
+      },
+      {
         "op": "equal",
-        "a": "red",
-        "b": "red"
+        "a": "von",
+        "b": "von"
       },
       {
         "op": "replace",
-        "a": "Martini Buzers",
-        "b": "warnen beyers"
+        "a": "welche",
+        "b": "wellichem"
+      },
+      {
+        "op": "equal",
+        "a": "der herr ſagt er der",
+        "b": "der herr sagt er der"
+      },
+      {
+        "op": "replace",
+        "a": "geyſt",
+        "b": "geist"
+      },
+      {
+        "op": "equal",
+        "a": "der",
+        "b": "der"
+      },
+      {
+        "op": "replace",
+        "a": "warheyt wirt u ch nit",
+        "b": "warheit nitt"
+      },
+      {
+        "op": "equal",
+        "a": "der",
+        "b": "der"
+      },
+      {
+        "op": "replace",
+        "a": "Bapſt nit",
+        "b": "Babst nitt"
+      },
+      {
+        "op": "equal",
+        "a": "die Concilia",
+        "b": "die concilia"
+      },
+      {
+        "op": "insert",
+        "a": "",
+        "b": "würt üch"
+      },
+      {
+        "op": "equal",
+        "a": "in alle",
+        "b": "in alle"
+      },
+      {
+        "op": "replace",
+        "a": "warheyt geleyte Joan am xvj",
+        "b": "warheit geleiten Jo 16"
+      },
+      {
+        "op": "equal",
+        "a": "Darumb ſind",
+        "b": "darumb sind"
+      },
+      {
+        "op": "replace",
+        "a": "tru wlich verwarnet fromen lieben Chri ſten",
+        "b": "trülich verwarett frommen L Christen"
+      },
+      {
+        "op": "equal",
+        "a": "vor",
+        "b": "vor"
+      },
+      {
+        "op": "replace",
+        "a": "des",
+        "b": "deß"
+      },
+      {
+        "op": "equal",
+        "a": "Prouincials",
+        "b": "provincials"
+      },
+      {
+        "op": "replace",
+        "a": "leer",
+        "b": "ler"
+      },
+      {
+        "op": "equal",
+        "a": "der",
+        "b": "der"
+      },
+      {
+        "op": "replace",
+        "a": "u ch",
+        "b": "üch"
+      },
+      {
+        "op": "equal",
+        "a": "begert",
+        "b": "begert"
+      },
+      {
+        "op": "replace",
+        "a": "entſcheidig",
+        "b": "eine bescheidung entscheidung"
+      },
+      {
+        "op": "equal",
+        "a": "in ſachen",
+        "b": "in sachen"
+      },
+      {
+        "op": "delete",
+        "a": "des",
+        "b": ""
+      },
+      {
+        "op": "equal",
+        "a": "gloubens",
+        "b": "gloubens"
+      },
+      {
+        "op": "replace",
+        "a": "er erſt",
+        "b": "ererst"
+      },
+      {
+        "op": "equal",
+        "a": "von",
+        "b": "von"
+      },
+      {
+        "op": "replace",
+        "a": "eine",
+        "b": "eim"
+      },
+      {
+        "op": "equal",
+        "a": "Concilio",
+        "b": "concilio"
+      },
+      {
+        "op": "replace",
+        "a": "zeerwar ten",
+        "b": "zu erwarten"
+      },
+      {
+        "op": "equal",
+        "a": "das doch",
+        "b": "das doch"
+      },
+      {
+        "op": "insert",
+        "a": "",
+        "b": "bi"
+      },
+      {
+        "op": "equal",
+        "a": "wie er es",
+        "b": "wie er es"
+      },
+      {
+        "op": "replace",
+        "a": "bſchribt",
+        "b": "erst beschriben"
+      },
+      {
+        "op": "equal",
+        "a": "nie vff erden",
+        "b": "nie uff erden"
+      },
+      {
+        "op": "replace",
+        "a": "geweſen",
+        "b": "ge wesen"
+      },
+      {
+        "op": "equal",
+        "a": "iſt vnd",
+        "b": "ist und"
+      },
+      {
+        "op": "replace",
+        "a": "niemmer",
+        "b": "nimmer"
+      },
+      {
+        "op": "equal",
+        "a": "mer werden",
+        "b": "mer werden"
+      },
+      {
+        "op": "replace",
+        "a": "wu rdt",
+        "b": "wirt"
+      },
+      {
+        "op": "equal",
+        "a": "lut ſiner lxvj",
+        "b": "Lut siner lxvi"
+      },
+      {
+        "op": "replace",
+        "a": "wun derrede die",
+        "b": "wunderreden der"
       },
       {
         "op": "equal",
@@ -310,221 +720,31 @@
       },
       {
         "op": "replace",
-        "a": "anwurt geben",
-        "b": "antwurt gan"
+        "a": "lutend dan",
+        "b": "lutet lutett dann"
       },
       {
         "op": "equal",
-        "a": "Das die",
-        "b": "das die"
+        "a": "ſo",
+        "b": "so"
       },
       {
         "op": "replace",
-        "a": "ſazunge der heilige Chriſtenlichen Kilchen",
-        "b": "satzung die herren Christenlicher kley"
+        "a": "nit geſchehe",
+        "b": "nitt geschechen"
       },
       {
         "op": "equal",
-        "a": "die da ſind von",
-        "b": "die da sind von"
+        "a": "mag",
+        "b": "mag"
       },
       {
         "op": "replace",
-        "a": "abbruch",
-        "b": "appruch"
-      },
-      {
-        "op": "equal",
-        "a": "der",
-        "b": "der"
-      },
-      {
-        "op": "replace",
-        "a": "ſpyß",
-        "b": "spisz dar es"
-      },
-      {
-        "op": "equal",
-        "a": "der",
-        "b": "der"
-      },
-      {
-        "op": "replace",
-        "a": "Le",
-        "b": "vesz unnd ander derglichen von"
-      },
-      {
-        "op": "equal",
-        "a": "der",
-        "b": "der"
-      },
-      {
-        "op": "replace",
-        "a": "Feſt",
-        "b": "hagen christenlichen kriegen gesetzt nitt sind satzung der ungloubigen noch den tüfel sonder in den schriften im genommen für gut gehalten"
-      },
-      {
-        "op": "equal",
-        "a": "vnd",
-        "b": "und"
-      },
-      {
-        "op": "replace",
-        "a": "ander derglychen vo",
-        "b": "denen"
-      },
-      {
-        "op": "equal",
-        "a": "der",
-        "b": "der"
-      },
-      {
-        "op": "replace",
-        "a": "heiligen Chriſtliche Kilche geſetzt nit ſind ſazunge",
-        "b": "lewt liess uff ziten pören vernüffentligem und rechterclag geordnet das aber das sich und was"
-      },
-      {
-        "op": "equal",
-        "a": "der",
-        "b": "der"
-      },
-      {
-        "op": "replace",
-        "a": "vnglo ubigen noch der tu fel ſunders",
-        "b": "gliehen möchten müßen"
-      },
-      {
-        "op": "equal",
-        "a": "in der ſchrifft",
-        "b": "in der schrifft"
-      },
-      {
-        "op": "replace",
-        "a": "inge mein fu r gu t gehalte vnd durch die Chriſtliche Kilche vff zyten perſonen vernu nfftigklich vn rechtenklich ge ordnet Das aber diſe ſtu ck vnd was derglichen mo chte ſin in der ſchrifft gegru ndet ſind",
-        "b": "gegündtend"
-      },
-      {
-        "op": "equal",
-        "a": "das haben wir an vil",
-        "b": "Das haben wir an vil"
-      },
-      {
-        "op": "replace",
-        "a": "or ten Des in ſunderheit",
-        "b": "bewaren orien daß"
-      },
-      {
-        "op": "equal",
-        "a": "zu",
-        "b": "zu"
-      },
-      {
-        "op": "replace",
-        "a": "bewa ren von allen ſtu cken dz wurde zelang Ich wil aber danocht etliche beſtimen vn",
-        "b": "sunderger zu bewegen und Aller stuck als unnd yelang y verleßen bestimmen marchen und"
-      },
-      {
-        "op": "equal",
-        "a": "die",
-        "b": "die"
-      },
-      {
-        "op": "replace",
-        "a": "ort anzeige",
-        "b": "orn anjingen"
-      },
-      {
-        "op": "equal",
-        "a": "da die ſelben",
-        "b": "da die selben"
-      },
-      {
-        "op": "replace",
-        "a": "fu r gu t geachtet ſind",
-        "b": "lütiger gerichten lede"
-      },
-      {
-        "op": "equal",
-        "a": "in",
-        "b": "In"
-      },
-      {
-        "op": "replace",
-        "a": "hoff nung",
-        "b": "achttag"
-      },
-      {
-        "op": "equal",
-        "a": "ein",
-        "b": "ein"
-      },
-      {
-        "op": "replace",
-        "a": "yetlicher fromer",
-        "b": "eelichen frommen"
-      },
-      {
-        "op": "equal",
-        "a": "gehorſamer",
-        "b": "gehorsamer"
-      },
-      {
-        "op": "replace",
-        "a": "Chriſt",
-        "b": "treister"
-      },
-      {
-        "op": "equal",
-        "a": "werde ſich",
-        "b": "werde sich"
-      },
-      {
-        "op": "replace",
-        "a": "ſo licher ordnu g",
-        "b": "sölicher ordnung"
-      },
-      {
-        "op": "equal",
-        "a": "der",
-        "b": "der"
-      },
-      {
-        "op": "replace",
-        "a": "Chriſtenheit nit beſchwa ren",
-        "b": "christenherren nitt beschweren"
-      },
-      {
-        "op": "equal",
-        "a": "in dem",
-        "b": "in dem"
-      },
-      {
-        "op": "replace",
-        "a": "h tru we dz",
-        "b": "vertruwen des regieren den heilig grist"
-      },
-      {
-        "op": "equal",
-        "a": "der",
-        "b": "der"
-      },
-      {
-        "op": "replace",
-        "a": "regierer der heilig geiſt die heilige Chriſtli chen Kilche zu ſeiner beſchwa rliche oð vnbilliche ſazung leyte",
-        "b": "helgen christlichen recht zuo kumen beschwerlichen"
-      },
-      {
-        "op": "equal",
-        "a": "oder",
-        "b": "oder"
-      },
-      {
-        "op": "replace",
-        "a": "wyſe Des fleiſcha ſſens halb hat die heilige ge ſchrifft",
-        "b": "unbillichen egissem"
+        "a": "das zc Nun vermerckend hie das der Prouincial die gemey nen Kilch haltet alle geto ufften wo iſt nun ye ein Con cilium ex aſſenſu auctoritate vß geha l vnnd beuelch oder gewalt wie er dann ſelbs auctoritas verdu tſchen will al ler geto uffte gehalten worden wʒ habend die in India geha l oder gewalt dem Concilio zu Conſtentz gegeben L",
+        "b": "etc"
       }
     ],
-    "ops": 40,
+    "ops": 62,
     "truncated": false
   }
 }

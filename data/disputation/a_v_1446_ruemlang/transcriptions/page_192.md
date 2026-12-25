@@ -1,55 +1,37 @@
 # Seite 192
 
-disß dertzy siner göttlichen warheyt, sessler
-berobt hette, und so eum lange zyt under ain
-gester gestellt, das doch wider si in wort wäre,
-würde volkh, das er besser nitt tuͦn
-geniwaert hert an hinen strassen über gsin, so er
-Sprüchen 10. dich dann umb hievor herren und guͦter
-herr, sonst hin sol fier sine straff.
-Büppers. Dise inred ist zum teil weder nach
-gevordt schlußreden, da dann wider das erdichte
-fristlichen
-opfer an fuͤß und irumb.
-von leglispten gegen Wern kyr gen gesezet ist, so ist
-antwurten.
-ouch im vorgangten antwurt anzeigett, wie
-Wie da kirch gottet irem mögen , es ihn geweß .
-der let den bluͦmchier 1200 velen jar, uß rechter
-ordnung gottes. Darumb aber hatt der egen der
-summa et reich nitt plöster, dann nitt müglen
-gewesen, das der ewern in ir selb bliben watter.
-Datum so haben offen ettliche gleder der keyser nitt
-gewüssen , das doch andere wol wüße haben und ist
-also die warheit binn kirchen allweg beliebnn
-mit
-Aber nitt glicher mass, bi allen glegen der
-Kirch . Leben und bitt zum vth das etc . uff
-der ban belibend, und uff das unvogtwaͤr
-Berg. 17.
-buchstab.
-immer ze antwurten.
-M. Beyer, hatt ein anlasseren von der
-alsß sag also, die kilch gibt gott und siner
-wird.
-schrifft.
-nun viel wort zu ( das im fieb lischen
-mitt vergrieffen sind, gehalten,
-vorigen pörtegg verwege derselbigen nitt
-diß peter superiorius , filius prim̄ coequalis ,
-spiritus sanctus ab viroque procedens. Beata virgine
-intelligendum et dei genitriter, desy ligen, so furer man den sun
-Virginare eiusque
-mangouch anderer apostel und heilig tag seite,
-S.
-der
-etc .
-itum
-d
-der
-worden .
-gen .
-V .
-vor
-daß
-h .
+deß liechts siner göttlichen warheit bißhar
+beroubt hette / vnd so ein lange zit vnder ein
+geschier gestellett / das doch wider sin wort wäre /
+Luc: 8. würde volgen / das er bißhar nitt ein
+getrüwer hirt an sinen schaffen were gsin / so er
+spricht Jo: 10. ich bin ein guͦter hirtt / ein guͦter
+hirtt setzt sin sel für sine schaff .
+Butzerus /
+Dise inred ist wider zum teil weder nach //
+gende schlußreden / da dann wider das erdicht
+opffer der meß vnd verwenter fleischlicher irrtumb /
+von liplicher gegenwertikeit Christi gesetzt ist / so ist
+ouch in vorganden antwurtt antwurten / anzeigett wie /
+wit die kirch gottes irren mög / es ist gewesen
+die zit der blintheit ietz vil jar / vß rechter
+ordnung gottes / Darumb aber hatt der herr die
+sinen / entlich nitt verlasen dann nitt müglich
+gewesen / das die erwelten in irrtumb beliben Matt: 24.
+Datzuͦ / so haben offt ettliche glider der kirchen nitt
+gewüßt / das doch andere wol gwüßt haben vnd ist
+also die warheit bi der kirchen allweg beliben
+Aber mitt nitt glicher maß / bi allen glidern der
+kirchen . Lieben vnd bitt im üch das ir vff
+der ban belibend / vnd vff das vmbschweifen
+betzüg ich mich nimmer ze antwurten . /
+Buͦchstab /
+H. Martin Butzer / hatt ein anlaß tan von der
+meß Sag also die kilch gibt gott / vnd siner
+wirdigen muͦter vil wort zuͦ / die in biblischen
+schrifften nitt vergriffen sind / gloubt dennocht
+vnser gegen parthig / verwerfe dieselbigen nitt
+alß . pater ingenitus / filius patri coequalis /
+Spus sctus ab vtroque procedens / Beata virgo Maria
+dei genitrix que intelligendum de virginitate eius / Deßglichen so firet man den Sun //
+nentag ouch ander apostel vnd helig tag setzt /

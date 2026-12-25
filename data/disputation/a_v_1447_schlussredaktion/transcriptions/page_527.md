@@ -1,30 +1,27 @@
 # Seite 527
 
-pfarter vn so h
-rstlich vnsere ingefurten erklarung vͤber die
-aigezognen wort / mit gegebner antwurt / vmb
-kuͤrtze willen bevelchen wirs den aclie vnnd
-Dem Christenlicher laͤser
-Ehramedins
-Dir beuelcheig ouch der kilchen (hristu alben/
-Christlichen / laͤsern //
-Pfarrer vnsg./
-Nan den degen arigkeen des gloubens sam /
-lich das er sy vffgefarn gen himeln / soͤlen doussen
+Pfarrer v. s. g.
+Erstlich vnsere ingefuͤrten erklaͤrung vͤber die
+angezognen wort / mit gegebner antwurt / vmb
+kuͤrtze willen beuelchen wirß den actis vnnd /
+dem Christenlicher laͤser
+Ecolampadius
+Wir beuelchens ouch der kilchen Christi / allen
+Christlichen / laͤsern. /
+Pfarrer v. s. g. /
+Von den dryen artigklen / des gloubens Nam //
+lich Das er sy vffgefarn gen himeln / soͤllen wuͤssen
 alle Christliche hertzen / Da Christus das
 nachtmall hatt Ingesetzt / mit den wortenn
-nemend vnnd essend das ist nimn lyb / ist er by
-sinen Inngeren noch vff eiden gewesen / vnnd die
-hunerfone nochnls m wfirt Darb d
-gen hmel gesteen vsß goͤtlichr krafft so erss
-vor hatt geredet / Ims sterblichen leben nit zu
-eoye vnnd Christas
-entgegen sin / kan
-nach geneinen vnseren gloͤnben vor beteinen
-In eris sin nit dem vatter / So hannis am x1.
-vnnd Im gegpben sin aller gwallt Im himell
-sollte der nit wyß vnnd
-vnnd vff erdenn /
-Muͤtell wuͤssen / sinen lyb mogen ittheilten
-offt ange zognen woren /
-In brafft der
+nemend vnnd essend / das ist min lyb / ist er by
+sinen Jungern noch vff erden gewesen / vnnd die
+himelfart / nochmals nit volfuͤrt / Darumb das er
+gen himell gestigen vsß goͤtlicher krafft / so ersß
+vor hatt geredet / Imß sterblichen leben nit zuͦ
+entgegen sin / kann , Diewyl vnnd Christus
+nach gemeinem vnserm glouben . wir bekennen
+In eins sin mit dem vatter / , Johannis am x ca
+vnnd Im gegeben sin aller gwallt / Im himell
+vnnd vff erdenn / soͤllte der nit wyß vnnd
+Mittell wuͤssen / sinen lyb mogen mittheillen
+In krafft der offt angezognen wortenn /

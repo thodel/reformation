@@ -1,34 +1,28 @@
 # Seite 296
 
-nges
-hab
-drung dertag 6 overr damitt die gewuͤssen
-sollen gebund werden / Allso Jstes offenbar /
-Alls Cristus hiess die Schrifftglerten uff
-dem Stul Moys hören / das er nitt gemeindt
+die spruͤch / die Ich angezogen hab /
+drung der tag etc Souerr damitt die gewuͤssen
+sollen gebunden werden / Allso Ist es offenbar /
+Alls Cristus hiesß die Schrifftglerten uff
+dem Stuͦl Moyse hoͤren / das er nitt gemeindt
 hatt / das si alles annaͤmen soltten / das si lereten /
-Er haͤtte si suͤnst vor irer ler Matthei 16 nitt
+Er haͤtte si suͤnst vor Irer ler Matthei 16 nitt
 gewarnott / Suͤnder hatt von dem geredt / das
-sdem gesatst Mosi lereten / das waren
-solliche Birdinen / das Sant Petter selbs sagt /
-veder si / noch Jre vaͤtter / hatten si tragen
-mogen / Actorum 1 zuͦ letst das der Bycht//
-vatter / min So offt furwuͤrfft / der Herr / las/
-se sin kilchen nitt / der heilig geist lere si
-ouch / Beben wir alles zu / tt dem zu //
-satz / das die kilch / unns die gloubigen heisset /
-Nitt die vom glouben abtraͤtten sind Jrri //
-gen gewussen / vnnd leren der tiffell an //
-hangen , wie die sind / die spyß / vnnd ee /
-verbietten / das sach Sant Paulus nitt wir //
-loch wie fast die Cristanlich kilch / irren
-möge / ist vorhin gesagtt / Hieruͤff sage
-der bychtvatter / Nein / So offt er wolle / die
-schrifft ligt am tag / deo werden die schaffli um
-ris vollgen was Jocher / odis chin Parch/
-mmn
-as
-I
-i
-l
-5
+si usß dem gesatzt Mosi lereten / das waren
+solliche Burdinen / das Sant Petter selbs sagt /
+Weder si / noch Ire vaͤtter / haͤtten si tragen
+mogen / Actorum 15 / Zuͦletst das der Bycht //
+uatter / nun So offt furwuͤrfft / der Herr / las //
+se sin kilchen nitt / der Heilig geist lere si
+ouch / Geben wir alles zuͦ / mitt dem zuͦ //
+satz / das die kilch / vnns die glouͤbigen heisset /
+Nitt die vom glouben abtraͤtten sind Irri //
+gen gewuͤssen / vnnd leren der tuffell an //
+hangen / Wie die sind / die spyß / vnnd ee /
+verbietten / das sagt Sant Paulus nitt wir /
+doch wie fast die Cristanlich kilch / Irren
+moge / Ist vorhin gesagtt / Hieruff sage
+der bychtuatter / Nein / So offt er woͤlle / die
+schrifft / ligt am tag / dero werden die schaffli
+Cristi vollgen / Was Joch er / oder vnnd sin Parth /
+thuͤgen /

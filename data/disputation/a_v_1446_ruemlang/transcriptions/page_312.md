@@ -1,37 +1,33 @@
 # Seite 312
 
-und erst des ist, das desser uß der
-gen worten mittgemelt werd.
-zwüschen . So unser bruder anzeigt , wann wir mitt
-meyheilind wider uns fürgelogen wirt.
-nachtmal, so sag es mitt
-man
-G. Leßner.
-So wie er nemen das man rechus waren glaubn
-zuͦ dem nachmahl bring. Werlicher geb
-priest, sie uff Bern jasen, so man er aber
-mitt den tunckher red, verstan, welte von meiste
-ouch glouben, das das fleiß und blut eben wistlich
-da wir, och woheden deplach gegen werde.
-lesend, was nitt tag, das es wird uns
-mit den Pergner reden, ouch verkleypt.
-Das er aber söliches überwäre für vnd fürhaim
-jungen, die wort, das ist minen ergan, von
-den 2 aber der span ist , so dundt nützit
-anders, quam quod peut principum, ist, sovil
-das er, gewäner solt, das bewirt er,
-das im span stät, also er mit spruch
-worüber haptu , den gotzen uss den kirchen tod und
-kain ander
-domino
-zugehorsam anwir und, ✳ dan es
-das ichs, so han zuͦ der andern an thoren.
-Das er ritt er halb umbgützmuͤß wellen.
-sam Joß zuͦ einer mellig, ewigen weibung.
-wir enwern oder soviel mit anbringē
-sonder hälle wort der ſchrifft , Laniß Wit-
-erleram moëten , das die worten , söltind pfanden
-werden, etc. Bor ist min liebiger, argwegen
-von der hand zu händißhu , laß ich schon
-ir derben , so habend si ſich erſtand an begäben .
-entsetzt, das das bion, nit wesen, doch
+vnd essend das ist min lib / das er vns dur /
+der worten mittgeteilt werd /
+Zwingli: So vnser bruͦder anzeigt / wann wir nitt
+me gloubind weder vns fürgelegt wirt im
+nachtmal / so sig es nitt gnuͦg / lassen wir nach /
+so verr er meint das man man rechten waren glouben
+müsse zuͦ dem nachtmal bringen / welicher gloub
+vertröst sie / vff Christum Jesum / so verr er aber /
+mitt der tuncklen red verstan welte man müste
+ouch glouben / das das fleisch vnd bluͦt Christi wesenlich
+da wer / och wesenlich liplich gessen wurd /
+liessend wirs nitt nach / dann es wurd vns
+mitt der verborgen red ein oug verkleipt /
+Das er aber söliches ze bewären für vnd für harin
+zuchet / die wort das ist min lichnam / von
+denen aber der span ist / so duͦt er nützit
+anders quam quod petit principium / ist sovil
+das er / bewären solt / das bewert er mitt dem
+das im span stat / Alß da einer sprach /
+warumb hastu / den götzen vß der kilchen tan vnd
+er geb kein kein ander ander antwurt denn dann / Darumb
+das ichs tan han / Zuͦ dem andern ort Actor 2.
+Das er rett er habs vmb glichnüß willen
+harinzogen zuͦ einer inleitung / benügen wir vns /
+wir ervorderen aber dozmal nitt inleitungen
+sonder hälle wort der schrifft / Daruß wir
+erlernen möchten / das die wort / söltind verstanden
+werden in dem brot ist min min lichnam / das übrig
+von der hand im händschuͦ / laß ich stan /
+ie doch so habend si sich ietzand an begäben /
+erstlichen / das das brot / nitt wesenlich

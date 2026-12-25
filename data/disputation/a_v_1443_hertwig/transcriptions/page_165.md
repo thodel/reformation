@@ -1,32 +1,28 @@
 # Seite 165
 
-hürtt / unnd nitt alls ei habs herr
-der wie der hirtt den Schaͤfflin
-vorgatt / Si zuweyden / Allso hatt
-ristus geordnott, Appostell /
-Euͤangtlisten / Prophetten Hurten vund
-lerer / zuerbefrug des lybs Cristi //
-in das Ampt den dienstbarkeyt /
-wie Pan life / Jo den
-phesiem
-enn vierden selbs redt / darunn schlusst
-der opfarrer noch nitt unnders
-dans das vor genuͦgsann klich im
-verantwurt ist / aidre schnafft
-bring er harfur die zun houpt
-Ddiene / dann wo si verstad
-bestunde / wirrden Sowil hersster
-Alls vil Bischoff / dJa
-n dener
-kilich dar Parluͤs in
-inein angeron le
-Spruch,
-in den Horttin in Spheso
-dere il watrn / sollicht wortt
+Hirtt / vnnd nitt alls ein Halsherr
+Sunder wie der hirtt den Schaͤfflin
+vorgatt / Si zuͦweyden / Allso hatt
+Cristus geordnott / Appostell /
+Euangelisten / Propheten hirten vnd
+lerer / zuͦerbuwung des lybs Cristi /
+In das Ampt der dienstbarkeyt /
+wie Paulus / zuͦ den Ephesiern
+am vierden selbs redt / Darumm schlusßt
+der pfarrer noch nuͤtt annders
+dann das vor genuͦgsamklich Im
+verantwurt Ist / Andre schrifft
+bring er harfur Die zum houpt
+diene / Dann wo sin verstand
+bestunde / So wurden Souil hoͤupter
+Alls vil Bischoff / Ja In einer
+kilchen / dann Paulus In
+sinem angezognen Spruch /
+Zuͦ den Hirtten In Epheso
+deren vil waren / solliche wortt
 geredt hat
-limen
-tfarrer von Appazell /
-E herbaldris/
-Cristen / Alls Herr
-berchteld amaͤrt / das deher
-vandrer gewalltsye / dobnn der
+Pfarrer von Appazell /
+Theobaldus /
+Frommen Cristen / Alls Herr
+Berchtold anzoͤigt / Das dehein
+Andrer gewallt sye / dann der

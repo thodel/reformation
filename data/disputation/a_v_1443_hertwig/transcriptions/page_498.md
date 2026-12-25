@@ -1,28 +1,26 @@
 # Seite 498
 
-dom biott das
-t
-wacht
-in dem dan vnser gegenteyl / Cristun lyblich
-Die Criste/ wöllen ocht nanve
-der wortnn Pauli/ dan so afft
-r von dise prett esse, das
-Das aberfürgewurffn wurdt aber
-nale / die wottes nachtals
-syyen geredt / Ab der her gaulhen
-well gefaren sye / das Jst vor ver/
-antwirt / das letst das der herr
-verheissen hatt by us zisin bis
-ennd der wellt / Ist ouch vor vorart//
-wort dah
-stine gust den träͤster
-udt er die sienn went verlassen
-vnd Jst wt der ntz och att
-tt sirer bigda werttn / das e
-lyblch m erdbyws sye / Allso
-verailweit sn wnrdt
-ielcht wytter erklärt / das
-r ad Chorithus angeogen
-Sfure
+litten lassen Namlich do er redt von
+dem brott des nachtmals /
+Jn dem den vnser gegenteyl / Cristum lyblich
 zehaben
-uernit /
+vermeine /
+die Cristen woͤllen acht naͤmen /
+der wortten Pauli / dann so offt
+Jr von disem brott essen / etc das
+vns aber fuͤrgeworffen wuͤrdt aber//
+maln / die wortt des nachtmals
+syen geredt / Ob der Her gann him//
+mell gefaren sye / das Jst vor ver//
+antwurt / das letst das der Herr
+verheissen hatt by vns zuͦsin biss zuͦ
+end der wellt / Jst ouch vor verant//
+wurt durch sinen geist den troͤster
+wurdt er die sinen niemer verlassen
+vnd Jst weder nuͤtz noch nott /
+Lutt siner Eignen wortten / das er
+lyblich mer by vns sye / Allso
+Jst ouch verantwurtt / vnn wurdt
+villicht wytter erklaͤrt / das uss
+2o ad Chorinthios 5to angezogen Jst
+Pfarrer /

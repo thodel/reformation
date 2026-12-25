@@ -1,68 +1,34 @@
 # Seite 378
 
-kommen, wer so liebs mitt andern verstanden
-er nach der gotzherren gnedigsten wesen gewert
-S.
-und ernncket allweg ist und beredt, so er
-usstand, wand zuͦ der gerechtigen nach der
-Menschherr, dann im vor, nach der gotzen
-alles underworffen psal. 8. Dann es sparg geschriben
-Do tt 17. ich hab doch verblut varen uff der
-ich hab des wirck volbracht, das du ver¬
-baptistischen datums, des ich soll nun 12 verhar dienig
-bilder selbenn , mit den kirchenen , weliche soben
-gehapt hab bi dir ab und die werk wurde fer-
-quaten aurum, 2. die hast im gemundern
-alweg under der engel, der glichen auch
-deß er ist inn gangen zuͦ bessern und nuͦren und
-ussz der grab eyerget alleß, und gebenn des
-flissprachtliche tringung der gottlichen
-S.
-durch
-S.
-dem menschlichen wesen, so nu vorhin
-Bar Kutzler , zuͦpfürn worden ist , er
-ig den menschheit nach von uns genommen
-der unschriben horiker gottes wolichs
-Gemel
-herriker getan, rief der herr und end. So
-ist die gevist gottzen kein sonders ort , uß
-( deßen allem , wo dan lib Christi ) also an ein
-sonder omn sein müßen , möchte er , Thro-
-phorus gnugs worden , das ist gott allein .
-durch die gnade im herren habend, ist
-also entlich unser verstand, doch vorbehalt
-allweg, wo wer, wo rath, glouben, verhiebend
-ernstlichen bericht, darß nun Christum
-brot der dankesagung genossen
-werden, weder der ander anckel, ist, ut
-verstanden werden sol
-sal
-K
-darum
-in
-uf
-auch
-das
-und
-und des
-verwenden
-fallen
-er durch
-worden
-für
-über das
-und
-wile
-menschlichen
-deß
-iis
-kirchen
-wie
-wurde
-noster
-quod
-haben.
-de
-et
-es
+konnend wir sölichs nitt anderst verstan Dann
+er nach der gottheit glicheß wesens / gewaltz
+vnd herlikeit allweg gsin vnd beliben / sol es
+verstanden werden zuͦ der gerechten sitzen / nach der
+mentschheit Dann im vor / nach der gotheit
+alleß vnderworffen / psal. 8. Dann es statt gschriben
+Jo. 12 17 Jch hab dich verclärt / vatter vff der
+erden / Jch hab das werck volbracht das du mir
+hast geben das ich soll tuͦn ietz verclär du mich
+bi dir selben / mitt der clarheit / weliche ich
+gehapt hab bi dir eb vnd die welt wurde / der //
+gstalt ouch. Heb. 2. Du hast in gemindert
+a wenig vnder die engel / Dergelichen ouch
+alß er ist ingegangen zuͦ beschlossnen türen vnd
+vß dem grab / erzeiget alleß / vnd probiert die
+vnußsprechenliche vereingung / der göttlichen natur
+zuͦ dem menschlichen wesen / so nun vorhin
+durch min herr Butzer / ingefürt worden ist / er
+sig der menschheit nach von vns genommen
+in die vnsichtbaren herrikeit gottes / weliche
+herrikeit gottes erfüllet himmel himel vnd erden / so
+ist die gerechte gottes kein sonders ort / vß
+disem allem / wo der lib Christi also an einem
+sondern ort sin müste / möchte er / Theo //
+phorus gnempt werden / das ist / gott allein .
+durch die genad in jm habend / Jst
+also entlich / vnser verstand / doch vorbehalten
+allweg wo wir nitt recht gloubtend och hieltend
+Christenlicher bericht Daruß nun Christum
+liplich im brot der dancksagung gnossen
+werden wider den andern artickel zuͦ sin nitt
+verstanden werden sol /

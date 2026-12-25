@@ -13,7 +13,7 @@ zu geben, das mag mitt schrifft nitt bibracht
 werden desshalb das argument uffhoͤrt, wir erkennen
 ouch in den allmechtigen sin Aber wir daruß volget
 nitt gott vermag das, so ist es ouch, Dann
-er moͤechte die steine sul zuͦ Heliasen
+er moͤchte die steine sul zuͦ Heliasen
 und predienden Johansen keren, si sind
 aber darumb nit die predienden Helias
 und Johannes, Darzuͦ so tuͦt gott wider

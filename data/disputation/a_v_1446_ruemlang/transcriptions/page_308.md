@@ -1,39 +1,33 @@
 # Seite 308
 
-libgenommen .
-S.
-Teilhafftigs ſind , nimpt nügt , am̄ pfand wir
-vos vosque venisse.
-sicȝ
-geistlichen leb, welches ist die gemein Gottes
-Paulus aber spricht nitt, wir syen das brot das brochen
-wir brechen, sunst eß der keltz sich
-selbs, darumb der erst spruch vom lyb Christi
-ussgeteilt im brot, der ander vom geislichen
-verstanden muͤß werden.
-unser antwurt hatt dehar nit abbruch,
-saltem
-1.
-dieweil wir, Clarlich dargoton haben, das her
-ein gemessafft verstanden werden soll, und wiles
-noch klarlicher darumb man laß nitt werden.
-dem Ertzsher und fier und wert nitt folgen.
-daruff, an einem andern ort ochs zweyen
-den die gewüßchafft zur ußzribungen ergo
-es muͦß aber ouch also verstanden werden, der ort
-Die wir haben anzogen und zu sinistren
-iij der zeyt, bis och klerig uss geschafft
-an sie gar außkaufft , aber von dem
-usszeilung, diener hiehar her munt und noch
-weniger dan desteriss der 2 br. 13, da es
-Der genampt hoff der herberg grise seig
-nit ouch all wyß die usstellung nit unser
-aber wir haben ein gehallstafft in appag
-Sölches Geistes , dass hatt man philop . 2. capital
-Ist ergan und genanßt, acht das grises.
-Uhramen ich underworff mir und sine ußlegung den
-Clarissimo libro lester.
-umbgse, Elß üwer herren, wonder lüter deß
-S.
-niemant der warheit, etc. Es ist underlegen, wiewol ich
-uß kraft desselben punken tag her satz und wider
+teilhafftig sind / nimpt nützit ihenem verstand wir
+bekennen den selbigen text zuͦ verstanden werden von den dem
+geistlichen lib / welliches ist die gemein gottes
+Paulus aber / spricht nitt / wir siend das brot das brochen wirt oder // das
+wir brechend / sunst bräch vnd eß die kilch sich
+selbs / darumb der erst spruch / vom lib Christi
+vßgeteilt im brot / der ander vom geistlichen
+verstanden muͦß werden.
+Huschin / Vnser antwurt hatt Althamer nit abbrochen /
+diewil wir / clarlich dargetan haben das hie
+ein gemeinschafft verstanden werden sol / vnd wil es
+noch klarlicher dartuͦn man leß nitt me dann
+den text stetts // für vnd für / vnd wirt nitt volgen
+daruff / an einem andern ort oder so zweien
+dient die gemeinschafft für vßteilung ergo
+es muͦß hie ouch also verstanden werden die ort
+die wir haben anzogen / vnd in sunderheit
+vsß Ioan zeigend vns doch klarlich vnser gemeinschafft
+an / sin gemeinschafft / aber mitt der
+vßteilung / dient hiehar gar nüt / vnd noch
+weniger der beschluß 2 Cor: 13 da es
+stat / die gemeinschafft deß heiligen geists sig
+mitt üch allen / ist die vßteilung mitt vnser /
+aber wir haben ein gesellschafft im empfachung
+sölches geistes deß hatt man Philip: 2. capittel
+ist irgen ein gemeinschafft deß geists /
+Althamer Ich vnderwirff mine vnd sine vßlegung dem
+Christenlichen leser /
+Zwingli Alß miner herren mandat lutet das
+niemant die warheit sol lasen vnderliggen wil ich
+vsß krafft desselben punckts ouch zur sach. reden wider

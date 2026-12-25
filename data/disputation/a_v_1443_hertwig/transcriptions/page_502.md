@@ -1,34 +1,33 @@
 # Seite 502
 
-syglegt / dessglichen / das uszer wöͤllt vass
-Paulus / ouch nuitt nen zuͦstimpt / da wol zit -
-hersten ist / ein Jettlichen Cristen mint schen / wen
-die meinng des herrn ware vff datten gewaͤsen /
-fEs waͤre haͤtter angezogt worden /bttlicher un //
-der Inen / haͤtte es uff dutten angezöigt / oder ußß //
-gelegt / dan soltte man das worttli Ist / hie
-uff dutten nämmen / wie si sagen / möchtte unns
-wol schaden / darus entspringen / an unnserm
-ungezwyffleten glouͦben / In andren ortten
-mans ouch allso naͤmmen wölte / Namlich
-ais i ͦ / das wortt Ist fleisch worde
-wce 2ͦ das, huͦtt ist unns geboren / der
-behaltter der wellt / Soͤltte min an disen beyden
-oitten / das worttli Ist für beduͤtten genomen
-unns
-werden / Was gtts, darusmöchte entstan / in kuff/
-tiger zytt ich von dem Spruch Johannis Sst / fleisch
-Ist nitt mit / Gestern nach der laͤnge / durch
-Benedicum Pfarrer zu Sant Gallen darge //
-than Wil steister ulrich / mitt siner decla /
-vatton / vnnd verstand zuchen uff das fleisch
-risti / wollichen sinen verstand Ich nitt annun
-Dann der Jechus Chistus / redt schlechttenklich /
-Aleisch ist dehein nutz / Lasst haruß das
-worttlin / min /So er doch vor alliraͤg / vnnd
-der merenteil / wo er von sinem fleisch redt
-gesprochen / min fleischt darby wol zuͦner-/
-stan Ist / das der Herr nitt von sinem fleisch
+ussgelegt / dessglychen / das usserwoͤllt vass
+Paulus / ouch mitt Jnen zuͦstimpt / da wol zu//
+uerstan Jst / eim Jettlichen Cristen moͤntschen / wenn
+die meinung des herren ware uff dutten gewaͤsen /
+Es waͤre heitter angezoͤigt worden / Ettlicher vn//
+der Jnen / haͤtte es uff dutten angezoͤigt / oder uss//
+gelegt / dann soltte man das worttli Jst / hie
+uff dutten naͤmmen / wie si sagen / moͤchtte vnns
+wol schaden / daruss entspringen / an vnnserm
+vngezwyffloten glouben / An andren ortten
+So mans ouch allso naͤmmen woͤlte / Namlich
+Johannis 1o / das wortt Jst fleisch worden / Jtem
+Luce 2o Cap. huͤtt Jst vnns geboren / der
+behaltter der wellt / Soͤltte nun / an disen beyden
+ortten / das worttli Jst / fuͤr beduͤtten genommen
+werden / Was guͤtts vnns daruss moͤchte entstan / Jn kuͤff//
+tiger zytt / Jtem von dem Spruch Johannis 6to / fleisch
+Jst nitt nuͤtz / Gestern nach der laͤnge / durch
+Benedictum Pfarrer zuͦ Sant Gallen darge//
+than etc Wil Meister Uͦlrich / mitt siner decla//
+ration / vnnd verstand zuchen uff das fleisch
+Cristi / wollichen sinen verstand Jch nitt annimm /
+Dann der Jehus Cristus / redt schlechttenklich /
+Fleisch Jst dehein nuͤtz / Lasst haruss / das
+woͤrttlin (min /) So er doch vor allwaͤg / vnnd
+der merenteyl / wo er von sinem fleisch redt
+gesprochen / min fleisch etc darby wol zuͦuer//
+stan Jst / das der herr nitt von sinem fleisch
 geredt hatt / Sunders von dem fleischlichen
-eerstand / alls der herr ouch anhoigt / Matthei
-18 fleisch vnnd bluͤtt / haben dir das nitt
+verstand / Alls der herr ouch anzoͤigt / Matthei /
+16 / Fleisch vnnd bluͦtt / haben dir das nitt

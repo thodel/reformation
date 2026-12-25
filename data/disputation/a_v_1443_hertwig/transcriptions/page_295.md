@@ -1,33 +1,33 @@
 # Seite 295
 
-aer kilchen / daren so hoff Ich nie
-Argbstand stiff / vnnd sye vestenk//
-lich bewärtt /
-+Aartinos bäzer /
-er Bochtvatter sagt / der Spruch 1ͦ ad
-himoteum gvarto ende nitt von der Cristar //
-lichen kilchen / sinders von den abgetrattnen
-vom glouͤben / das sagen ouch wir / darunm
-Aber / so sine Coneilien / unnd Prelaten / Ee /
-unnd spyß verbietten / so ligt es am iag / das
-si mitt wenigers sind / dan die Cristanlich kilch /
-ff dise Soruch wöllen wir die Sach / gesatzt
-haben / ouch uff disen / Sächen zu / das uch
-nitt widerfaie ein rouber / ad Colossenses
-lap/ von dem ortt an / Laͤse derCrist
-biss zu end des Cappittells / da wirdt er klar //
-lich genuͤg saͤchen / das dehein Crist / solliche
-gebott / danon der Bychtvatter redet / sinen
-bruͤdern / ufflegen mag / noch vil weniger
-die gantz Cistenlich gemeind / si Ist ein
-gespons Cristi / unnd kan nitt wider das
-haͤll wort gottes thuͤn / das er aber wytter
-nzogen hatt / War uͤch hort / der hört
-mich ouch / auͦte 10 / Geben wir / gern zuͦ
-wer da predigatt / das den Appostelln dist/
-ortts bevolchen ward / Namlich das heilig
-fuangelum / das man Cristum hoͤre /
-so man sollichen hoͤret/ waͤr wil aber
+der kilchen / darumm so hoff Ich min
+Argument stand styff / vnnd sye vestenk //
+lich bewaͤrott /
+Martinus buͤzer /
+der Bychtuatter sagt / der Spruch / 1a ad
+Thimoteum quarto / Rede nitt von der Cristan //
+lichen kilchen / Sunders von den abgetrattnen
+vom glouben / das sagen ouch wir / darumm
+Aber / so sine Concilien / vnnd Prelaten / Ee /
+vnnd spyß verbietten / So ligt es am tag / das
+si nutt wenigers sind / dann die Cristanlich kilch /
+uff disen Spruch woͤllen wir die Sach / gesatzt
+haben / ouch uff disen / Saͤchen zuͦ / das uch
+nitt widerfare ein rouber / ad Colossenses 2o /
+Cap / von dem ortt an / Laͤse der Crist
+biss zuͦ end des Cappittells / da wurdt er klar //
+lich genuͦg saͤchen / das dehein Crist / solliche
+gebott / dauon der Bychtuatter redet / sinen
+bruͤdern / ufflegen mag / Noch vil weniger
+die gantz Cristanlich gemeind / Si Ist ein
+gespons Cristi / vnnd kan nitt wider das
+haͤll wort gottes thuͦn / das er aber wytter
+Inzogen hatt / Waͤr uch hoͤrt / der hoͤrt
+mich ouch / Luce 10 / Geben wir / gern zuͦ
+waͤr da predigett / das den Appostelln diss
+ortts beuolchen ward / Namlich das Heilig
+Euangelium / das man Cristum hoͤre /
+so man sollichen hoͤret / Waͤr wil aber
 sagen / das man Cristum hoͤre / So
-man lere der tuffelln amimpt / alls
-da sind verbott der Spyst / der be / sim/
+man lere der tuffelln annimpt / alls
+da sind verbott der Spyß / der ee / sun //

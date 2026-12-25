@@ -16,21 +16,21 @@ das ist min fleisch
 aber er vermeint die wort sind unnutz nutz ab
 fleisch ist nitt nütz, In disem spruch
 Das brot das ich wird geben, da wort verstanden,
-namlich deß ayss verheisung uff das
+namlich deß ersten verheisung uff das
 nachmahl thuen , das ander wort aber dabo
-mundi vera , verfarben und schlußen
-sinem lieb füren uns gegen worden.
-zuͦ erlosung. Darumb der kriegleist des
-wort habe, zwiret in dem spruch
-anziechen, dann er es lut, daß er sich
-ein fleisch, leplich grasen verheissen.
-ain andren, bekent er, daß allmachtiger
-darus aber nitt recht, gott vermag, es
+mundi vera , verfacht und schluͤßte in
+in sinem lib für uns gegeben worden.
+zuͦ erlosung. Darumb der Evangelist das
+wort dabo, zwuͤret in dem spruch
+anzuchen, dann er es lut, lut desß ersten
+ein fleisch, liplich grasen verheissen.
+ain andren, bekent er, die allmachtigkeit
+darus aber nitt volge, gott vermag, es
 darumb ist es geſtand ich im nitt ab
-dann der pfarrer sagt, alle die ding
-der er hatt wellen, und stät nitt mogen.
+dann der prophet sagt, alle die ding
+der er hatt wellen, und stat nitt mogen.
 hatt er dan den himel und uff erden
-Aberwil und aber sin wort häll lüt.
+Dieweil und aber sin wort häll lüt.
 1.
 154.
 Prae domino

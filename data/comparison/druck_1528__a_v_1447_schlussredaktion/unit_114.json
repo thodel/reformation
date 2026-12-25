@@ -5,10 +5,10 @@
       123
     ],
     "a_v_1447_schlussredaktion": [
-      214
+      213
     ]
   },
-  "alignment_score": 0.1724,
+  "alignment_score": 0.1947,
   "coarse": {
     "paragraphs": {
       "a": 6,
@@ -23,17 +23,23 @@
     "similarity": 0.0
   },
   "sentences": {
-    "units": 13,
+    "units": 11,
     "matched": 3,
     "only_a": 5,
-    "only_b": 5,
-    "similarity": 0.4535,
+    "only_b": 3,
+    "similarity": 0.5145,
     "pairs": [
       {
-        "op": "only_a",
-        "a": "**Schlußred. LIIII**\n\nsend/dem sind sy behalten. Vnnd blyb noch hüttbytag\ndarby/ob schon Petrus für all vff die frag Christi geant\nwurt hab/So hat nach dem allem Christus jm sonder=\nlich den gwalt der schlüßlen verheyssen.",
-        "b": null,
+        "op": "only_b",
+        "a": null,
+        "b": "niemend hin Den heilligen geist, wem Ir\nDie sund abland / Dem sind sy abglassen, wem\nIrß behalltend Dem sund sy behallten /",
         "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "**Schlußred. LIIII**\n\nsend/dem sind sy behalten. Vnnd blyb noch hüttbytag\ndarby/ob schon Petrus für all vff die frag Christi geant\nwurt hab/So hat nach dem allem Christus jm sonder=\nlich den gwalt der schlüßlen verheyssen.",
+        "b": "Vnd\nbelyb noch hut by tag Darby / ob schon\npetrus fur all / vff Die frag Christi ge // antwurt hab / . So het nach Dem allem\nChristus /",
+        "similarity": 0.5397
       },
       {
         "op": "only_a",
@@ -42,16 +48,22 @@
         "similarity": 0.0
       },
       {
-        "op": "only_a",
-        "a": "bringt aber daby nit zügnüß offner geschrifft/das Chri=\nstus das hie ouch than habe/die schlüssel allen verheissen\nhab:",
-        "b": null,
+        "op": "only_b",
+        "a": null,
+        "b": "Ime sonderlich Den gewallt\nDer schluͤsseln verheissen / . Vnd allß min\nher Berchtold inzucht / Christus hab etwan\nme sonderlich verheissen /",
         "similarity": 0.0
       },
       {
-        "op": "only_a",
+        "op": "match",
+        "a": "bringt aber daby nit zügnüß offner geschrifft/das Chri=\nstus das hie ouch than habe/die schlüssel allen verheissen\nhab:",
+        "b": "Das er nacher\nandern ouch geben / hat / bringt aber Daby\nnit zugnis offner gschrifft / Das Christus\nDas hie ouch than heige /",
+        "similarity": 0.4878
+      },
+      {
+        "op": "match",
         "a": "dann es volgt nit daruß/Christus hat dz an einem\nanderen ort gethan/darumb hat ers hie ouch than/dann\nder text ist hie heyter/das ers sonderlichs gethan vnnd\ngeredt hab.",
-        "b": null,
-        "similarity": 0.0
+        "b": "Die schlussell\nallen verheissen hab / Dan es volgt nit\nDaruß Christus hett Das an einem andern\nort than / Darumb het erß hie ouch than\nDan Der text ist hie heitter /",
+        "similarity": 0.5161
       },
       {
         "op": "only_a",
@@ -60,251 +72,117 @@
         "similarity": 0.0
       },
       {
-        "op": "only_b",
-        "a": null,
-        "b": "ant\nst\nander\nfenit\n16r\n8\ndie erst schlubred\nverheissen vnnd geben/ So hatt er wider In die\nklaren wort/",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "Christi/ Johannis am xx ͦ cap: Den\ndie wort sind so klar/ Mathei vvj ͦ cap: Daso\ndie verheissung daselbs istt/ anzeigt /",
-        "similarity": 0.0
-      },
-      {
-        "op": "match",
+        "op": "only_a",
         "a": "capitel/das die verheyssung daselbs ist an=\nzeigt. Aber Johannis am xx. capitel/die leystung al=\nlen ggeben ist/so streckt sich ouch billich die verheyssung\nouch vff sy all.",
-        "b": "Aber\nJohannus xx ͦ cap: Die leistung/ allen geben\nist. So streckt ssich ouch billich die verheissung\nna o\nouch vff sy all/",
-        "similarity": 0.4231
+        "b": null,
+        "similarity": 0.0
       },
       {
-        "op": "match",
+        "op": "only_a",
         "a": "Demnach so ich im ein glyche red vß der\ngeschrifft hab anzeygt/da der Herr wenigen verheyst/ vnd aber vilen leystet/müß darumb nit in aller gschrifft\nalso sin:",
-        "b": "ich Im ein glicht red vsß der gschrifft hab\nanzeigt Da der her wenigen verheisst\nvnd aber vilen leistet/ Muß darumb /",
-        "similarity": 0.56
+        "b": null,
+        "similarity": 0.0
       },
       {
-        "op": "match",
+        "op": "only_a",
         "a": "sonder hab allein ein glychnuß gebe/nach art der\ngschrifft/vnd hett des wol nüt bedörffen/dan die gegen=\nwürtigen wort sind für sich selbs heyter vnd klar gnůg. **Senger**\n\nD ij",
-        "b": "nit\nIn aller gschrifft allso sin/ Sonder hab allein\nein glichnus geben / nach art der gschrifft/ vnd het des woll nudt/",
-        "similarity": 0.3774
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "bedoͤrffen/ dan de\ngegenwurtigen wort sind fuͤr sich selbs/ heitter// vnnd klar guͦg/ Benger/ IIch fed darwider undt/",
+        "b": null,
         "similarity": 0.0
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "Das Christus\nallen zwoͤlffbotten/ den gewallet der schluͤssell\ngeben hab / Mathei vvii ͦ cap: oder Johannis\nxx ͦ cap: Ich red aber Darwider Das aber\npetro nut sin sonderlich verheissung ouch da\ngeleistet sye/",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "Das briunge by/. Ich gloub ee das\nChristus petro von stund an geleistert heige/do/ n a",
+        "b": "Das ers son // derlichs gethan vnd geredt hab / Berchtoldus\nMeister Niclaus fuͤrt har In / Das petro\nsonderlich Die schlussell verheissen sig vnnd\ngeben / verstat erß sonnderlich / Das ist allein",
         "similarity": 0.0
       }
     ]
   },
   "fine": {
-    "similarity": 0.3215,
+    "similarity": 0.3959,
     "words": {
       "a": 247,
-      "b": 176
+      "b": 147
     },
     "segments": [
       {
         "op": "replace",
-        "a": "Schlußred LIIII send dem sind sy behalten Vnnd blyb noch hüttbytag darby ob schon Petrus für all vff",
-        "b": "ant st ander fenit 16r 8"
+        "a": "Schlußred LIIII send",
+        "b": "niemend hin Den heilligen geist wem Ir Die sund abland"
       },
       {
         "op": "equal",
-        "a": "die",
-        "b": "die"
+        "a": "dem sind sy",
+        "b": "Dem sind sy"
       },
       {
         "op": "replace",
-        "a": "frag Christi geant wurt hab So hat nach dem allem Christus jm sonder lich den gwalt der schlüßlen verheyssen Vnnd als min Herr Berchtold ynzücht Christus hab etwan mer son derlich verheyssen das er nacher andren ouch geben hat bringt aber daby nit zügnüß offner geschrifft das Chri stus das hie ouch than habe die schlüssel allen",
-        "b": "erst schlubred"
+        "a": "behalten Vnnd blyb",
+        "b": "abglassen wem Irß behalltend Dem sund sy behallten Vnd belyb"
       },
       {
         "op": "equal",
-        "a": "verheissen",
-        "b": "verheissen"
+        "a": "noch",
+        "b": "noch"
       },
       {
-        "op": "delete",
-        "a": "hab dann es volgt nit daruß Christus hat dz an einem anderen ort gethan darumb hat ers hie ouch than dann der text ist hie heyter das ers sonderlichs gethan vnnd geredt hab Berchtoldus Meyster Niclaus fürt haryn das Petro sonderlich die schlüssel verheyssen syend vnd geben verstadt ers sonderlich das ist allein verheyssenn",
-        "b": ""
+        "op": "replace",
+        "a": "hüttbytag",
+        "b": "hut by tag"
       },
       {
         "op": "equal",
-        "a": "vnnd geben so",
-        "b": "vnnd geben So"
+        "a": "darby ob schon Petrus für all vff die frag Christi",
+        "b": "Darby ob schon petrus fur all vff Die frag Christi"
+      },
+      {
+        "op": "replace",
+        "a": "geant wurt",
+        "b": "ge antwurt"
+      },
+      {
+        "op": "equal",
+        "a": "hab So",
+        "b": "hab So"
       },
       {
         "op": "replace",
         "a": "hat",
-        "b": "hatt"
+        "b": "het"
       },
       {
         "op": "equal",
-        "a": "er wider",
-        "b": "er wider"
+        "a": "nach dem allem Christus",
+        "b": "nach Dem allem Christus"
       },
       {
         "op": "replace",
-        "a": "jnn",
-        "b": "In"
+        "a": "jm sonder lich",
+        "b": "Ime sonderlich"
       },
       {
         "op": "equal",
-        "a": "die klaren wort Christi Johannis am",
-        "b": "die klaren wort Christi Johannis am"
+        "a": "den",
+        "b": "Den"
       },
       {
         "op": "replace",
-        "a": "zwentzigosten capitel dann",
-        "b": "xx cap Den"
-      },
-      {
-        "op": "equal",
-        "a": "die wort sind so klar",
-        "b": "die wort sind so klar"
-      },
-      {
-        "op": "replace",
-        "a": "Mat thei am xvj capitel das",
-        "b": "Mathei vvj cap Daso"
-      },
-      {
-        "op": "equal",
-        "a": "die",
-        "b": "die"
-      },
-      {
-        "op": "replace",
-        "a": "verheyssung",
-        "b": "verheissung"
-      },
-      {
-        "op": "equal",
-        "a": "daselbs",
-        "b": "daselbs"
-      },
-      {
-        "op": "replace",
-        "a": "ist an zeigt",
-        "b": "istt anzeigt"
-      },
-      {
-        "op": "equal",
-        "a": "Aber",
-        "b": "Aber"
-      },
-      {
-        "op": "replace",
-        "a": "Johannis am",
-        "b": "Johannus"
-      },
-      {
-        "op": "equal",
-        "a": "xx",
-        "b": "xx"
-      },
-      {
-        "op": "replace",
-        "a": "capitel",
-        "b": "cap"
-      },
-      {
-        "op": "equal",
-        "a": "die",
-        "b": "Die"
-      },
-      {
-        "op": "replace",
-        "a": "leystung al len ggeben",
-        "b": "leistung allen geben"
-      },
-      {
-        "op": "equal",
-        "a": "ist so streckt",
-        "b": "ist So streckt"
-      },
-      {
-        "op": "replace",
-        "a": "sich",
-        "b": "ssich"
-      },
-      {
-        "op": "equal",
-        "a": "ouch billich die",
-        "b": "ouch billich die"
-      },
-      {
-        "op": "replace",
-        "a": "verheyssung",
-        "b": "verheissung na o"
-      },
-      {
-        "op": "equal",
-        "a": "ouch vff sy all",
-        "b": "ouch vff sy all"
-      },
-      {
-        "op": "delete",
-        "a": "Demnach so",
-        "b": ""
-      },
-      {
-        "op": "equal",
-        "a": "ich im ein",
-        "b": "ich Im ein"
-      },
-      {
-        "op": "replace",
-        "a": "glyche",
-        "b": "glicht"
-      },
-      {
-        "op": "equal",
-        "a": "red",
-        "b": "red"
-      },
-      {
-        "op": "replace",
-        "a": "vß",
-        "b": "vsß"
+        "a": "gwalt",
+        "b": "gewallt"
       },
       {
         "op": "equal",
         "a": "der",
-        "b": "der"
+        "b": "Der"
       },
       {
         "op": "replace",
-        "a": "geschrifft",
-        "b": "gschrifft"
+        "a": "schlüßlen verheyssen Vnnd als",
+        "b": "schlu sseln verheissen Vnd allß"
       },
       {
         "op": "equal",
-        "a": "hab",
-        "b": "hab"
-      },
-      {
-        "op": "replace",
-        "a": "anzeygt",
-        "b": "anzeigt"
-      },
-      {
-        "op": "equal",
-        "a": "da der",
-        "b": "Da der"
+        "a": "min",
+        "b": "min"
       },
       {
         "op": "replace",
@@ -313,106 +191,226 @@
       },
       {
         "op": "equal",
-        "a": "wenigen",
-        "b": "wenigen"
+        "a": "Berchtold",
+        "b": "Berchtold"
       },
       {
         "op": "replace",
-        "a": "verheyst",
-        "b": "verheisst"
+        "a": "ynzücht",
+        "b": "inzucht"
       },
       {
         "op": "equal",
-        "a": "vnd aber vilen",
-        "b": "vnd aber vilen"
+        "a": "Christus hab etwan",
+        "b": "Christus hab etwan"
       },
       {
         "op": "replace",
-        "a": "leystet",
-        "b": "leistet"
+        "a": "mer son derlich verheyssen",
+        "b": "me sonderlich verheissen"
       },
       {
         "op": "equal",
-        "a": "müß darumb nit in aller gschrifft",
-        "b": "Muß darumb nit In aller gschrifft"
+        "a": "das er nacher",
+        "b": "Das er nacher"
       },
       {
         "op": "replace",
-        "a": "also",
-        "b": "allso"
+        "a": "andren",
+        "b": "andern"
       },
       {
         "op": "equal",
-        "a": "sin sonder hab allein ein",
-        "b": "sin Sonder hab allein ein"
+        "a": "ouch geben hat bringt aber daby nit",
+        "b": "ouch geben hat bringt aber Daby nit"
       },
       {
         "op": "replace",
-        "a": "glychnuß gebe",
-        "b": "glichnus geben"
+        "a": "zügnüß",
+        "b": "zugnis"
       },
       {
         "op": "equal",
-        "a": "nach art der gschrifft vnd",
-        "b": "nach art der gschrifft vnd"
+        "a": "offner",
+        "b": "offner"
       },
       {
         "op": "replace",
-        "a": "hett",
-        "b": "het"
+        "a": "geschrifft",
+        "b": "gschrifft"
       },
       {
         "op": "equal",
-        "a": "des",
-        "b": "des"
+        "a": "das",
+        "b": "Das"
       },
       {
         "op": "replace",
-        "a": "wol nüt bedörffen",
-        "b": "woll nudt bedo rffen"
+        "a": "Chri stus",
+        "b": "Christus"
       },
       {
         "op": "equal",
-        "a": "dan",
-        "b": "dan"
+        "a": "das hie ouch than",
+        "b": "Das hie ouch than"
       },
       {
         "op": "replace",
-        "a": "die gegen würtigen",
-        "b": "de gegenwurtigen"
+        "a": "habe",
+        "b": "heige"
       },
       {
         "op": "equal",
-        "a": "wort sind",
-        "b": "wort sind"
+        "a": "die",
+        "b": "Die"
       },
       {
         "op": "replace",
-        "a": "für",
-        "b": "fu r"
+        "a": "schlüssel",
+        "b": "schlussell"
       },
       {
         "op": "equal",
-        "a": "sich selbs",
-        "b": "sich selbs"
+        "a": "allen verheissen hab",
+        "b": "allen verheissen hab"
       },
       {
         "op": "replace",
-        "a": "heyter vnd",
-        "b": "heitter vnnd"
+        "a": "dann",
+        "b": "Dan"
       },
       {
         "op": "equal",
-        "a": "klar",
-        "b": "klar"
+        "a": "es volgt nit daruß Christus",
+        "b": "es volgt nit Daruß Christus"
       },
       {
         "op": "replace",
-        "a": "gnůg Senger D ij",
-        "b": "gu g Benger IIch fed darwider undt Das Christus allen zwo lffbotten den gewallet der schlu ssell geben hab Mathei vvii cap oder Johannis xx cap Ich red aber Darwider Das aber petro nut sin sonderlich verheissung ouch da geleistet sye Das briunge by Ich gloub ee das Christus petro von stund an geleistert heige do n a"
+        "a": "hat dz",
+        "b": "hett Das"
+      },
+      {
+        "op": "equal",
+        "a": "an einem",
+        "b": "an einem"
+      },
+      {
+        "op": "replace",
+        "a": "anderen",
+        "b": "andern"
+      },
+      {
+        "op": "equal",
+        "a": "ort",
+        "b": "ort"
+      },
+      {
+        "op": "replace",
+        "a": "gethan",
+        "b": "than"
+      },
+      {
+        "op": "equal",
+        "a": "darumb",
+        "b": "Darumb"
+      },
+      {
+        "op": "replace",
+        "a": "hat ers",
+        "b": "het erß"
+      },
+      {
+        "op": "equal",
+        "a": "hie ouch than",
+        "b": "hie ouch than"
+      },
+      {
+        "op": "replace",
+        "a": "dann",
+        "b": "Dan"
+      },
+      {
+        "op": "equal",
+        "a": "der text ist hie",
+        "b": "Der text ist hie"
+      },
+      {
+        "op": "replace",
+        "a": "heyter",
+        "b": "heitter"
+      },
+      {
+        "op": "equal",
+        "a": "das ers",
+        "b": "Das ers"
+      },
+      {
+        "op": "replace",
+        "a": "sonderlichs",
+        "b": "son derlichs"
+      },
+      {
+        "op": "equal",
+        "a": "gethan",
+        "b": "gethan"
+      },
+      {
+        "op": "replace",
+        "a": "vnnd",
+        "b": "vnd"
+      },
+      {
+        "op": "equal",
+        "a": "geredt hab Berchtoldus",
+        "b": "geredt hab Berchtoldus"
+      },
+      {
+        "op": "replace",
+        "a": "Meyster",
+        "b": "Meister"
+      },
+      {
+        "op": "equal",
+        "a": "Niclaus",
+        "b": "Niclaus"
+      },
+      {
+        "op": "replace",
+        "a": "fürt haryn",
+        "b": "fu rt har In"
+      },
+      {
+        "op": "equal",
+        "a": "das Petro sonderlich die",
+        "b": "Das petro sonderlich Die"
+      },
+      {
+        "op": "replace",
+        "a": "schlüssel verheyssen syend vnd",
+        "b": "schlussell verheissen sig vnnd"
+      },
+      {
+        "op": "equal",
+        "a": "geben",
+        "b": "geben"
+      },
+      {
+        "op": "replace",
+        "a": "verstadt ers sonderlich",
+        "b": "verstat erß sonnderlich"
+      },
+      {
+        "op": "equal",
+        "a": "das ist allein",
+        "b": "Das ist allein"
+      },
+      {
+        "op": "delete",
+        "a": "verheyssenn vnnd geben so hat er wider jnn die klaren wort Christi Johannis am zwentzigosten capitel dann die wort sind so klar Mat thei am xvj capitel das die verheyssung daselbs ist an zeigt Aber Johannis am xx capitel die leystung al len ggeben ist so streckt sich ouch billich die verheyssung ouch vff sy all Demnach so ich im ein glyche red vß der geschrifft hab anzeygt da der Herr wenigen verheyst vnd aber vilen leystet müß darumb nit in aller gschrifft also sin sonder hab allein ein glychnuß gebe nach art der gschrifft vnd hett des wol nüt bedörffen dan die gegen würtigen wort sind für sich selbs heyter vnd klar gnůg Senger D ij",
+        "b": ""
       }
     ],
-    "ops": 30,
+    "ops": 31,
     "truncated": false
   }
 }

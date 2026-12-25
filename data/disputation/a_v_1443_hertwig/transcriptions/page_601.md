@@ -1,30 +1,27 @@
 # Seite 601
 
-3
-sch frage uff dise Jrel / Ob nittdie
-useiwoltte heiligeun / Shen ell / all
-urser mittglider syin/
-wingli
-ntte/
-twurt si sind vnser glid
-des einigen gottshalb den si Jetz be // nindn/
-eezn mitt niessen / vndJnaͤnen
-der maglenhalb die wir kagen
-disemm zytt / Sind si nitt men
-unser mittzglider / dan due heyt
-ligen gottes berit / dehenn hitz / nch
-lbeyt / noch Schmertz mer , wie
-rie statt
-Jesßhalb si / nitt
-der glidern sund / vondern Paiclis
-an geaͤpten ertt redt
-gidis /
-o die licben Halnen nittglider
-nisti sund / So muisse Si aich
-Ver glider sen / dan es ist alls
-ei lyb / So noͤgen si ouch / sin uns
-bitee / das bewaze Ich / zuͦ eine uberfliss
-dem uuch appocalipsi
-sdo das lan das biͤch nam /
-da ficlen / die vier thier / vnd / Rif
-Eltisten / fur das lam / vnnd hatt
+Ich fragen uff dise Inred / Ob nitt die
+ußerwoltten heiligen Im himmell / all
+unser mitt glider syen /
+Zwingli
+Antwurt si sind unser mitt glider
+des einigen gottshalb den si Jetz und in be //
+sitzen mitt niessen / und Innaͤmen
+der maͤnglen halb / die wir tragen
+In diserm zytt / Sind si nitt mer
+unser mitt glider / dann die hey //
+ligen gottes beruͤrt / dehein hitz / noch
+Arbeyt / noch Schmertz mer / Wie
+Esaie statt / deßhalb si / nitt
+der glidern sind / von denen Paulus
+an genampten ortt redt
+Egidius /
+So die lieben Heiligen mitt glider
+Cristi sind / So muͤssen Si ouch
+unser glider sin / dann es Ist alls
+ein lyb / So mogen si ouch / für uns
+bitten / das bewaͤren Ich / zuͦ einem uberfluß
+uß dem Buͦch Appocalipsi 5to /
+und do das lamm das buͦch namm /
+da fielen / die vier thier / vnnd / 24
+Elteisten / fur das lamm / vnnd hatt

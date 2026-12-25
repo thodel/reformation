@@ -1,51 +1,30 @@
 # Seite 696
 
-a
-I
-vrer
-3
-Alith
-d
-r
-eede
-viss
-+
-sobe
-Stt
-sitt
-das
-gttt
-Binr
-30
-Itt
-h
-die niemand an / Ee verbietten / Sye uss
-dem gewallt der ausfelludoch allein
-Allls die Martrancten / und Ratia //
-ucte verbette haben / Shrytet wider
-den Spruch
-Panli / Prmen ad
-hieneten gto / da Ppaulusn ddaselbe
-vserickenlich redt / Es werden In nach
-bomnend zytten / Ettlich vom glouͤben
-tratten / die were die Ee ved spyß
-verbietteen So nn die / die die es /
-verbietten / von gloubn hraͤtten / So
-wollgt / das alle die si verbiet
-de shall syen / das aber
-sie geidt würdt / wir machen uns
-elbs die ee verbetten / Ist vor genuͤg
-nrzoͤigt / das wir gott nitt vecheisser
-ollen / das er vs nittgeben wih
-unnd wo aber das geschicht / das
-es wie vor gesagt Ein vormassen /
-heyt ist nitt ein gehorsane oden
-gloub / dan wo gloub ist / da Ist
-die hochste pflicht / wo man suͤnst
-geluͤbde thiott / ist ein gewuss
-das gloub da nitt ist a
-icstab/
-nichen
-Ist clar / das Anamas nitt gehaltten
-hatt / Sunst waͤri er nott gaͤchlugen
-gestorben / der kunrscheit halb / wurdt
+die niemand an / Ee verbietten / Sye usß
+dem gewallt der Tuͤffelln / doch allein
+Alls die Marcioniten / und Tatia//
+niten verbotten haben / Strytet wider
+den Spruch Pauli / prima ad
+Thimoteum 4to / dann Paulus daselbs
+usßtruͤckenlich redt / Es werden In nach//
+kommenden zytten / Ettlich vom glouben
+traͤtten / die werden die Ee und spysß
+verbietten So nun die / die So die ee /
+verbietten / vom glouben traͤtten / So
+vollgt / das alle die si verbietten /
+Usß dem Tuͤfell syen / das aber
+hie geredt wuͤrdt / wir machen uns
+selbs die ee verbotten / Ist vor genuͦg
+anzoͤigt / das wir gott nitt verheissen
+soͤllen / das er uns nitt geben wil /
+Unnd wo aber das geschicht / das
+es wie vor gesagt Ein vermaͤssen//
+heyt Ist / nitt ein gehorsame oder
+gloub / dann wo gloub Ist / da Ist
+die hochste pflicht / Wo man sunst
+geluͤbde thuͦtt / Ist ein gewuͤsß zeichen
+das gloub da nitt Ist
+Buͦchstab /
+Es Ist clar / das Ananias nitt gehaltten
+hatt / Sunst waͤre Er nitt gaͤchlingen
+gestorben / der kunscheit halb / wurdt

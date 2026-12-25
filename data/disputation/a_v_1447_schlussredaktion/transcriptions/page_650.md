@@ -1,29 +1,28 @@
 # Seite 650
 
-216
-Die vj Schlusend
-zels sing mandnvit detr, (Er hait guren frglen gebit/
-ten von dir vnd Stat darby/ dann Ich hab fuͤnden,
-Endem Ich m gnaͤdig ein, namlich So dich der
-Snnder bebert,
-Jchannas lichstab /
-ae di Sprich tas mach minen furgaͤben bistande/,/
-wil Ich derglich ein andern harin fuͤren, Zacharie
-Stat also geschriben, Das der hugel gottes anfacht,/
-vnd Spricht, Hoerder Scharen, wie lang erbar¬
-mest du dich nitt uͤber Jrusalem, vnd die Sertt
-Inda, wider woeliche du erzurnt bist, vnd dis Ist
-Erg das Sybenzigost far, vnd der herr andtwurt
-dem angel, dret inn eedet guͦte vnd trestliche wort dni
-Me gben vader kndstecft daeder kngil mno/
-gen fur vus bittenn¬
-Datir Johrmas dicolimp idiuns
-Aen Srig zechrrecht m Sgunistan
-auch mitt vnstuden, Er vtit m dn die din en
-n at acht de du got /
-on zien hiit zio E fst ai ain schanat
-aunde die Jst, Jn dem Jesicht, durch furgaten
-dehn ut die kt lo ndt de Cichet golut/
-das d hit d nd bug trusbini Schan
-nhenden e sch
-ende wirt, als bictende wort, harls naͤmenn
+Die .vj. Schlußred
+gelis suis mandauit de te / etc Er hat sinen Englen gebot //
+ten von dir / vnd Stat darby / dann Ich hab funden /
+In dem Ich Im gnaͤdig bin / namlich / So Sich der
+Sunder bekert /
+Johannes buͦchstab /
+Das der Spruch Job nach minem fuͤrgaͤben bestande /
+wil Ich derglich ein andren harin fuͤren / Zacharie .jo.
+Stat also geschriben / Das der Engel gottes anfacht /
+vnd Spricht / Herr der Scharen / wie lang erbar //
+mest du dich nitt vͤber Jerusalem / vnd die Stett
+Juda / wider weliche du erzuͤrnt bist / vnd das Ist
+Jetz das Sibenzigost Jar / vnd der herr andtwurt
+dem engel / der In mir redet guͤte vnd trostliche wort /
+Hie haben wir aber kundtschafft / das die Engel mo //
+gen fuͤr vns bittenn /
+Doctor Johannes Oecolampadius
+Diser Spruch Zacharie / Ist vom Schuͦlmeister
+ouch nitt verstanden / Es Stat nitt da / das der En //
+gel gebaͤtten hab / Es Stat ouch nitt da / das gott
+sin gebaͤtt erhoͤrt hab / Es Ist aber ein Schematis //
+mus / das Ist / In dem gesicht / durch fuͤrgaͤben
+Solicher wort des Engels / wirdt der Prophet gelert /
+das die zitt der widerbuwung Jerusalem Schon
+vorhanden sye / Es moͤcht einer als bald vnwirsch //
+ende wort / als bittende wort / hierus naͤmmenn /

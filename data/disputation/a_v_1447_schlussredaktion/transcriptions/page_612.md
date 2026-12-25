@@ -1,38 +1,27 @@
 # Seite 612
 
-Mend
-m
-eri
-de de
-dnden
-rist
-ardt
-n
-12
-257
-Die fuͤnftr Schrissned/
-priestrethuin die alten testiments, grgen dem Dril¬
-sterthum Christi Jefu, Namlich wie die Priester
-des altin Lstaments, opfroten galen vnd opfer
-fuͤr die Suͤnd, Al het Christus Jefus der obeist Crie¬
-ster, Sich baͤlbs fuͤr vnfer suͤnd vfgeopfret, vnd maͤt
-dem einigen opfer vollendet vnd vollomen gemacht
-alle geheiligeten / vnd des bezuͤg Ech mich vff den
-toxt,
-Mristd tchnmas mamlirger,
-ise andewirt hab Ich vorstandin, wi her Brech
-tod Sricht, dis dir tect zragen virde / iff Chrr¬/
-stum den hewen, vnd vind aber diewort Rauli/
-Htebreos v:ͦ lang nach Christo gesprechen,
-Dann Jn montschlicher gesicht, hat Caulus
-Christum nie gesaͤchen vorgniem tod,
-tartunig Bucer
-1
-abu hat gui huͦangelium, das Jst alle en Schrift/
-durch die offenbarung Josu christi, empfangen,
-ad Galcthas 1 ͦ vsß dem volget darumb nitt,
-das die Massein opfer sye volget ouch nitt, das
-die Schrift fauli, zwifelhaftig eir,
-Mastir tchanns manliig
-Caulus dar heilig Apostel, redt namlichen, das
-der hoch vnd obrist Priester, werde bitten für die
+Die fuͤnfte Schlußred /
+priesterthuͦm des alten testaments / gegen dem Prie//
+sterthum Christi Jesu / Namlich / wie die Priester
+des alten Testaments / opfroten gaben vnd opfer /
+fuͤr die Suͤnd / Also hat Christus Jesus der obrist Prie//
+ster / Sich saͤlbs / fuͤr vnser suͤnd vfgeopfrot / vnd mitt
+dem einigen opfer vollendot vnd vollkommen gemacht
+alle geheiligoten / vnd des bezuͤg Ich mich vff den
+text /
+Meister Johannes mannberger /
+Dise andtwurt hab Ich verstanden / wie her Berch//
+told Spricht / das der text gezogen werde / vff Chri//
+stum den herren / vnd sind aber die wort Pauli /
+ad Hebreos .v.ͦ lang nach Christo gesprochen /
+Dann In mentschlicher gesicht / hat Paulus
+Christum nie gesaͤchen / vor sinem tod /
+Martinus butzer /
+Paulus hat sin Euangelium / das Ist alle sin Schrift /
+durch die offenbarung Jesu christi / empfangen /
+Ad Galathas .j.ͦ vsß dem volgot darumb nitt /
+das die Maͤsß ein opfer sye / volgot ouch nitt / das
+die Schrift Pauli / zwifelhaftig sye /
+Meister Johannes mannberger /
+Paulus der heilig Apostel / redt namlichen / das
+der hoch vnd obrist Priester / werde bitten fuͤr die

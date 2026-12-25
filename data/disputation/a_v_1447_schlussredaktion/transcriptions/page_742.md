@@ -1,33 +1,31 @@
 # Seite 742
 
-310
-Erichr Echr vnd tosr vnd gchaß gatzie / d J/
-manog / xv ͦ Sunder mitt besserung vnd ernuͤwe/
-vung vnsers laͤbrns, dumitt dasalligrochtgeschat
-fen vnd mitt gott, von vns volbracht werde, ls
-dem volil gottes, vnd waren Christen gebuͤrt, Dann
-das wirdt vor gott niemand entsthuldigen wo//
-man nitt naͤch erkandter warheit laͤbt vnd handlet,
-Dann So wir das thuͤr wort gottes, vnd Euange ¬
-lium Josu Christi horten vnd anitt darnach, vnser
-laben thun vnd lissen, richtoten, wurde es vnt ib
-lein verkundt, zu einer zugmig vnser billichen
-nch fur geliten bruder,
-verd anus,
-Pfarror, Dalsorger, vnnd Predecanten, vnd ille
-die Sich des wort gottrs zu predyen Jn vnser gna//
-digen herren vnd vnd gebiet vnder ziͤchen, Ich bett
-vnd erman uͤch, vmb des namen willen vnsers har¬
-von Jesu christi Jrwellend bedencken vͤwer nut,
-vnd beruͤff, vnd acht haben vff uch galbs vnd iff
-die gane herd, vnder walche vcl gesazt hat der
-hulig geist, zu bistboffen, dis Jst zu getruͤwen
-wachteen, vnd dieneen ein wilt goetis, zuͦ weiden
-der Iemneind gottes, weliche Er, durech sin epgrer
-klit orwoclen het vnd itrurlch laron vnd tu //
-renden wag gottes / vnd dem herren berrctten ein
-gorust villl vnd die pendern mitt fucht gottre¬
-das Christus einen fungeen brulchen get, zu pir :
-San ti zugans zigt ben Die hesenn tohns¬
-vnsir aung bit end helnd fin ons gstuben,
-vnd ginem humnelschen vitter, rfgrepfrit im ern
+Ezechie / Jehu / vnd Josie / vnd geheiß gottes / ad Ro //
+manos. xvͦ. Sunder mitt besserung vnd ernuͤwe //
+rung vnsers laͤbens / damitt dasselbig recht geschaf //
+fen vnd mitt gott / von vns volbracht werde / Als
+dem volck gottes / vnd waren Christen gebuͤrt / Dann
+das wirdt vor gott niemand entschuldigen / wo
+man nitt nach erkandter warheit laͤbt vnd handlot /
+Dann So wir das thuͤr wort gottes / vnd Euange //
+lium Jesu Christi horten / vnd nitt darnach / vnser
+laͤben / thun vnd lassen / richtoten / wurde es vns al //
+lein verkuͤndt / zuͦ einer zuͤgnus vnser billichen
+verdamnus / Demnach fuͤr geliebten bruͤder /
+Pfarrer / Selsorger / vnd Predicanten / vnd alle
+die Sich des wort gottes zuͦ predyen / In vnser gnaͤ //
+digen herren Land vnd gebiet vnderziechen / Ich bitt
+vnd erman uͤch / vmb des namen willen vnsers her //
+ren Jesu christi / Ir wellend bedencken uͤwer ampt /
+vnd beruͦff / vnd acht haben vff uͤch saͤlbs / vnd vff
+die gantze herd / vnder welche uͤch gesatzt hat der
+heilig geist / zuͦ bischoffen / das Ist zuͦ getruͤwen
+waͤchtern / vnd dienern Im wort gottes / zuͦ weiden
+die gemeind gottes / weliche Er / durch sin eygen
+bluͦt erworben hat / vnd Si truͤwlich leren vnd fuͤ //
+ren den waͤg gottes / vnd dem herren bereitten ein
+geruͤst volck / vnd das predyen mitt forcht gottes /
+das Christus sinen Jungern beuolchen hat / zuͦ pre //
+dyen / Im zuͤgnus zuͦ gaͤben / Das Christus Jesus /
+vnser einig hopt / vnd heiland / fuͤr vns gestorben /
+vnd sinem himelschen vatter / vfgeopfrot am kruͤtz /

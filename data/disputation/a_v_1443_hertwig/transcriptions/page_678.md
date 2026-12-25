@@ -1,33 +1,30 @@
 # Seite 678
 
-++
-Paules zu den Phessaleundsspricht
-das nan nitt soͤlle trude / vnb
-die abgstorbend / waͤre nach Iige //
-sutn verstad / wider die Schrifft von
-Pbraham vn cob von Joso ph eWie
-uchn dan dem Herrn Jrsu / die
-fröwen, vnd anndere / Ein mittlyd
+Paulus zuͦ den Thessalonicensern / spricht
+das man nitt soͤlle truͤren / umb
+die abgestorbnen / waͤre nach Inge//
+furten verstand / wider die Schrifft / von
+Abraham / von Jacob / von Joseph etc Wie
+ouch dann dem herrn Jesu / die
+frowen / und annderen / Ein mittlyden
 gehapt haben / das sind aber die
-wort danli / ir bruͤder / weir sollen
-och von den abgestorbnen wÿsen / uff
-das ir nitt kirüren / E Paulus legt hie
-usß / die urstaͤnde / das wir nitt allso sollen
-triar unb die todte / Alls die heiden
-thaͤtten,/ die nitt glouͦbe die urstende des
-lybs vnd verbittett nitt / das man
-sin die abgertorbus ritt soͤlle betten /
-erchtolldus
-an larg red / an Schrfft hart
-gefürt , bedarff dehener antwunt
-Palus oerbn
-vd
-essalo,
-nicenses / Ein ungloubig heuren / deren
-die dehein hoffna habe des kuff /
-tigen deres / diewyl aber wir glouͤben
-das Cistus von str tod erstande
-vnnd wir in Cristo wrdn uff
-crsten vnd allso bydem hernn sin
-alle zytt / So sollen wir us mil disen
-wobten uder eiandre trssten/ wie
+wort pauli / Ir bruͤder / wir sollen
+uch / von den abgestorbnen wysen / uff
+das Ir nitt truͤren / etc Paulus legt hie
+uß / die urstaͤnde / das wir nitt allso sollen
+truren umb die todten / alls die heiden
+thaͤtten / die nitt glouben die urstende des
+lybs / und verbuttott nitt / das man
+fur die abgestorbnen nitt soͤlle betten /
+Berchtolldus
+Ein lang red / an Schrifft harIn
+gefuͤrt / bedarff deheiner antwurt
+Paulus verbut ad Thessalo//
+nicenses / Ein unglouͤbig truren / deren
+die dehein hoffnung haben des kunff//
+tigen lebens / diewyl aber wir glouben /
+das Cristus vom ste tod erstanden
+Ist / unnd wir In Cristo werden uff//
+erstan / und allso by dem herrn sin /
+alle zytt / So sollen wir uns mit desen
+wortten under einandren troͤsten / wie

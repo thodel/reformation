@@ -1,43 +1,30 @@
 # Seite 512
 
-ih
-vsen
-sln
-psend
-s erie
-schen
-ges
-21
-Di Cluserig
-Des geschlechis der somen / abrchans hatt er
+Die 4. Slußred
+Des geschlechts oder samen / abrahams / hatt er
 an sich genomen / Damit er den bruͤdern / die er
-erloͤsenn sollt Inn allweg / glich were /. In
+erloͤsenn sollt / Inn allweg / glich were etc In
 wellichen worten wir woll sechen / Das er
-die wortt Das ist min lichnam nit alls
-geredt hatt / Das das brott / sen lyend win
+die wortt Das ist min lichnam nit allso
+geredt hatt / Das das brott / sin lyb vnd win
 sin lichnam vnnd bluͦtt sie / oder aber das
-brot vnnd win / muͤsstend von Im woll alsolin
-als
-sin
-ogenomen / benderglo woll die menscheitt vnd /
-so das muste er sich ouch zuͦ erloisung brar
-Ind wins vnderwinden haben / da von gug
-Bn echten Spricht paulus
-gesagt /
-Aso erkennend wir
-ij Epi: am vͦcap:
-fuhin niemand nach dem fleisth vnnd ab
-i neistu nach den flasch erken
-haben / so erkennen wir Inn nit mer nach
-Dem fleisch In welchen worten wir
-ouch sechent / Das paulus In dem vsserlichen
-freisch Christi uͤber die erloͤsung / nutzit
-Sum Sibenden wellen wir
-sucht e
-ouch anzeigt haben / Das ort Machei voii
-Da Christus / die fuͤr falsch propheten anzogt
-Die Christum hie oder doͤrt winrdint zeigen
-Dann welche Inn Im brott zeigen die zoigen
-In verzrlicheran / weder / die die da sprechenn
-er Ist Im huͦß oder er Ist Im veld / sri gost
-arliender lallichffrepter So wair mun durch lichi
+brot vnnd win / muͤßtend von Im woll also an
+genomen werden sin als woll die menscheitt vnd /
+so das / muͤßte er sich ouch zuͦ erloͤsung brots
+vnnd wins vnderwunden haben / da von gnuͦg
+gesagt / Zum Sechten Spricht paulus
+ijͣ Epi: am v cap: Also erkennend wir
+furhin niemand / nach dem fleisch vnnd ob
+wir gluch Christum nach dem fleisch erkent
+haben / so erkennen / wir Inn nit mer nach
+Dem fleisch etc In welchen worten / wir
+ouch sechent . Das paulus In dem vsserlichen
+fleisch Christi vber die erloͤsung / nutzit
+suͦcht / etc Zum Sibenden wellen wir
+ouch anzoͤigt haben / Das ort Mathei xxiiijͦ
+Da Christus / die fur falsch propheten anzoͤigt
+Die Christum hie oder doͤrt wurdint zoͤigenn
+Dann welche Inn Im brott zoͤigen / Die zoͤigen
+In verIrlicher an / . weder / die die da sprechenn
+er Ist Im huß / oder er Ist Im veld / Req post
+articulos Cathastrophi So wir nun durch liecht

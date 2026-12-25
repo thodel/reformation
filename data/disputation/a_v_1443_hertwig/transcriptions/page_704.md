@@ -1,48 +1,29 @@
 # Seite 704
 
-st / Si haben geunkuͤschett oder vnerr
-beclich gelept / Ee vnd
-si / der ee nerch
-gofragt haben / Si syen auch des an///
-achens zur kilchen kommen / Sam si
-der gantz verlarssie wittwen gewobsen
-das doch siitt sye gesin / vnd haben
-Allso betrug gethan / das Ist Paulo
-den lersste glonben braͤchen vnnd vendt
-hie des glubts nuutzit gedacht / dan
-Dem uffnaͤme der witt wen / werde
-alle gelegeheyte nzoͤugt / die zuͤ
-albe lordrng dieren / wer Paulne
-lart dar by nitt / das nan insin
-inucherley glibden solle atnuͤtte
-darun so dient diss ort / nitt / die
-moͤntschlichen gelubo zubewaͤren
-don der hand am pfluͤg / me
-zedt
-Cristus / von denen die
-das Eangmllungnedlge ddas die
-fuͤnfann / mitt hundesich saͤchensoͤllen /
-rerdt nitt vo den gelitden
-die von de nötschen erdarst sind /
-din in denselben furfarn ist hin//
-dersich gan
-Damstag nach Durenti/
-fin vor imbes /
-Düchstab,
-Be
-n
-8 cs
-Arch
-rf
-slich
-sb
-e
-uclich
-A
-Uer
-slets
-Düss
-3
-Att
-itht
-S
+Ist / Si haben geunkuschott oder uner //
+berlich gelept / Ee unnd si / der er nach //
+gefragt haben / Si syen ouch des an //
+sachens zur kilchen kommen / Sam si /
+der gantz verlassznen wittwen gewaͤsen
+das doch si nitt syen gesin / unnd haben
+allso betrug gethan / das ist Paulo
+den Ersten glouben braͤchen / unnd wuͤrdt
+hie des glubts nuͤtzit gedacht / dann In
+dem uffnaͤmen der wittwen / werden
+alle gelegenheyten anzoͤugt / die zur
+selben ordnung dienen / Aber Paulus
+lert darby nitt / das man Inen I
+Einicherley glubden solle anmuͦtten /
+darumm so dient disß ort / nitt / die
+moͤntschlichen gelubd zuͦbewaͤren /
+Von der hand am pfluͦg / Luce
+9 / Redt Cristus / von denen die
+das Evangelium predigen das die
+furfaren / nitt hindersich saͤchen soͤllen /
+unnd redt nitt von den gelubden
+die von den moͤntschen erdacht sind /
+dann In denselben furfaren ist hin //
+dersich gan /
+Samstag nach Vincentii /
+fru vor Imbes /
+Buchstab /

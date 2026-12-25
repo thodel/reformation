@@ -1,47 +1,34 @@
 # Seite 708
 
-D
-bes
-D
-e
-„
-ttr
-sts
-ris
-Itt
-des Prophete dands /an angezoigtn ortie
-ouch uff ues diene / des wir kült schafft
-haben uss dem prophete Esaya aru
-16
-er allso spricht / der herr wurdt
-erkendt uss Egipten / vnnd die Egipt er
-werden Im erkenen / in disen tag / werd
-Inn eren In geistliche epfern / und In
-gaben werden dem heren geluͤbde
-verloben / und dieselligen leysten ,/ si
-das dise Propchety / diene uff unswen
-wenn Jrsun Cristum / haͤben win
-kutschafft ssee / am 1ͦ und Matthei
-So gescheiben statt / usß Egipte hab
-ch beruͤfft winen Sim Mytter / das
-wir dem naͤchsten schulldig sye geluͤlde
-zuhalten wurdt vollgen / das wir ser /
-lichs gott vil mer schülldig syen / So
-Petris gespraihen hatt / Ast ern n
-Man muͤß gett naghorsan
-en dem mofsche / das der Spnih
-Eelesistes
-wider uns sye / gib
-nitt zuͦ / waner heytter azoͤigt
-das gott misßfalt / in untruwee ver /
-heisseng / darum er glych danff spricht
-lles das so die verlobest das leisf
-in verstand Johnis 5 / das essen
-erd vntruͤren ein ding sye /
-Iin J
-nitt an / das Peilis sin gelubd aber / von
-der schwachen / oder anndr er will e gethan
-habe / Beiss ich nitt / der lept aber
-an / das er ein gelubd gether habe /
-wingli
-ugt
+des Propheten Davids / an angezoͤigten ortten
+ouch uff uns dienen / des wir kuntschafft
+haben usß dem Propheten Esaya am 19
+So er allso spricht / der herr wurdt
+erkendt usß Egipten / unnd die Egipter
+werden Inn erkennen / In disem tag / werden
+Inn eren In geistlichen opfern / und In
+gaben / werden dem herren gelubde
+verloben / und dieselbigen leysten / etc
+das dise Prophety / diene uff unseren
+herren Jesum Cristum / haben wir
+kuntschafft Osee / am 11 unnd Matthei
+2 / So geschriben statt / usß Egipten hab
+Ich berufft minen Sun / Wytter / das
+wir dem naͤchsten schulldig syen gelubde
+zuͦhaltten / wuͤrdt vollgen / das wir sem //
+lichs gott vil mer schulldig syen / So
+Petrus gesprochen hatt / Actorum
+5to Man muͦß gott mer ghorsamen
+dann dem moͤntschen / das der Spruch
+Ecclesiastes 5to wider uns sye / gib
+Ich nitt zuͦ / Wann er heytter anzoͤigt /
+das gott misßfalt / Ein untruwe ver //
+heissung / darumm er glych daruff spricht
+Alles das so du verlobest das leist /
+den verstand Johannis 6to / das essen
+und vertruwen ein ding syen / Nimm Ich
+nitt an / das Paulus sin gelubd aber / von
+der schwachen / oder anndrer willen gethan
+habe / Weisß Ich nitt / der Text aber zoͤigt
+an / das er ein gelubd gethan habe /
+Zwingli

@@ -1,33 +1,33 @@
 # Seite 423
 
-st ekire bas wir der Ellen kinder
-Boma / gottes sid 11 die damk sagig aber
-norum von ders nan Hie redt / Jst mit allein
-die / da er HytlocherCristen / zu
-In sells
-aller zyt igott lab / und sae danck
-sagt, unb den tod sines Sus / Suders
-da / die Cristen / in der gemein zie//
-ant komen / vnd das Si heulich
-nhertzen tragen offelich, gegen
-den andren gliderach den nacht /
-nal bezuͤgen
-Harrer von Sant Ballen /
-Ach Sieverantwurtene Mtnst übrrche
-des Laid under Moyse / vnnd so
-beduͤtt wiͤrdt mitt vns Jir nuiwen
-Pestament in Cristo verlaͤng en
-zuͤverhuͤchen Bevelchen wir de Hotis
-rand Cuistalichlaser / vilmals
-daglychst fugezonn / Alls Ceir
-usseulichn, usserthalb / dem ver//
-tinen in Cristum trost suͤchen
-wöllen /
-8
-Das wir ein wortihabe / das in
-nosserlicher nissung / vns uersichre
-wie dan Johannis sto statt / voran//
-gezogen, Geben wir solche ant //
-winrt / So i den wortt
-ch
-nachtwals statt / wolcher für geben
+Ist erkennen das wir der Edlen kinder
+gottes sind / die dancksagung aber
+Roma //
+norum
+5to
+von dero man hie redt / ist nit allein
+die / da ein Jetlicher Cristen / zuͦ
+aller zyt by Im selbs gott lob / vnnd sage danck
+sagt / vmb den tod sines Suͤns / Sunders
+da / die Cristen / in der gemein zuͦ //
+samen komen / vnd das Si heimlich
+im hertzen tragen offenlich / gegen
+den andren glideren / in dem nacht //
+mal bezuͤgen
+Pfarrer von Sant Gallen /
+Uff die verantwuͤrttung Meister Vͦlrichs
+des Lamms vnder Moyse / vnnd so
+beduͤtt wurdt mitt vns im nuͤwen
+Testament in Cristo / verlaͤngrung
+zuͦverhuͤtten / Bevelchen wir den actis
+vnnd Cristanlichen laͤser / vilmals
+derglychen ist angezogen / Alls wir
+in usserlichen / usserthalb dem ver //
+truwen in Cristum trost suͦchen
+woͤllen / S
+Das wir ein wort haben / das in
+usserlicher nuͤssung / vns versichre
+wie dann Johannis 6to statt / voran //
+gezogen / Geben wir solche ant //
+wurt / So in den wortten des
+nachtmals statt / welcher fuͤr uch geben

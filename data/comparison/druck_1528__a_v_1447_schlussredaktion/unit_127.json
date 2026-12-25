@@ -8,7 +8,7 @@
       238
     ]
   },
-  "alignment_score": 0.2308,
+  "alignment_score": 0.2696,
   "coarse": {
     "paragraphs": {
       "a": 6,
@@ -23,77 +23,65 @@
     "similarity": 0.0
   },
   "sentences": {
-    "units": 13,
-    "matched": 5,
-    "only_a": 5,
-    "only_b": 3,
-    "similarity": 0.4718,
+    "units": 11,
+    "matched": 7,
+    "only_a": 3,
+    "only_b": 1,
+    "similarity": 0.5156,
     "pairs": [
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "waen\nherde\nhet\naner\ni\nDie erst schus red\nstatt/ ouch paulus zum Romern/ am vn cap: spricht\nAlles das da geschriben/",
-        "similarity": 0.0
-      },
       {
         "op": "match",
         "a": "X.I Die erſt\n\niſt vns zů leer vñd vnderwyſuñg geſchriben. Jtem das\ngeredt wirt ſo einer prediget/ vñ den andern vnderwiſt\nvñd leeret/",
-        "b": "ist/ Ist vns zuͦ leer vnd\nvnderwysung geschriben/ Item das geredt wort\nso einer predigbt vnnd den anndern vnderwysst\nvnd leret/",
-        "similarity": 0.4889
+        "b": "Die erst schlusred / statt / ouch paulus zun Roͤmern / am xv cap: spricht\nAlles das da geschriben ist / Ist vns zuͦ leer vnd\nvnderwysung geschriben /",
+        "similarity": 0.3265
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "Item das geredt wort\nso einer prediget / vnnd den anndern vnderwyßt\nvnd leret / allß die Apostell vnd predicanten / zuͦ\nDickermall reden /",
+        "similarity": 0.0
       },
       {
         "op": "match",
         "a": "als die Apoſtel vñd predicanten/ zů dicker=\nmal reden/ von vnderwiſung vñd leer willen/ ſo nit ge=\nſchriben ſtat/ wyter findt man in der gſchrifft ein heim=\nlich verkündt wort Gottes/",
-        "b": "allß die Apostell vnd predicanten/ zuͦ\ndickermall reden/ von vnderwysung vnd leer willen\nso nit geschriben stat/ Wyter findt man In der\ngschrifft ein heimlich verkundt wort gottes von got\nIngesprochen vnnd gelert/",
-        "similarity": 0.6875
+        "b": "von vnderwysung vnd leer willen\nso nit geschriben staͤt / Wyter findt man In der\ngschrifft ein heimlich verkundt wort gottes /",
+        "similarity": 0.6154
       },
       {
         "op": "match",
         "a": "von gott ingeſprochen vñd\ngelert Pſal. am lxxviij. Jch will loſen/ was gott in mir\nrede. Jtem Apocalipſis am iij.",
-        "b": "psalmo/ am vi ͦ cap: Ich will losen/ was got/ In mir rede/ Item\nApocalipsis/ am iij ͦ cap: Ich stand zuͦ diner\npricht gyt\nthur vnnd klopffen/",
-        "similarity": 0.4348
+        "b": "von got\nIngesprochen vnnd gelert / psalmo / am 84 cap: Ich will losen / was got / In mir rede / Item\nApocalipsis / am iij cap:",
+        "similarity": 0.619
       },
       {
-        "op": "only_a",
+        "op": "match",
         "a": "Cap. Jch ſtand zů diner\nthür vñd kłopffen an/ ſpricht gott/ laſt man mich yn ſo\nkom ich hinyñ/ vñnd nůß das nachtmal mit den ſelben/",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "an / Ich/ Dat man mich In\nSo kum ich/ hinIn/ vnnd nüͤß das nachtmall\nmit denselbenn hievon spricht auch paulus\nIn der andern Epist:",
-        "similarity": 0.0
+        "b": "Ich stand zuͦ diner\nthur vnnd klopffen / an, Ich spricht got Lat man mich In\nSo kum ich / hin In /",
+        "similarity": 0.4348
       },
       {
         "op": "match",
         "a": "hieuon ſpricht ouch Paulus in der anderen Epiſtel: zůñ\nCorinthern am letſten Cap. Wend jr ein erfarung ſůchẽ\ndes ſin mir redt/",
-        "b": "zum Chorinthern am lossen/ Cap: Wenndt ir ein erfarung suͤchen des der\nIn mir redt Christus / Nnn frag ich nun\nWas ic meynng\nherren die predicanten/",
-        "similarity": 0.3265
-      },
-      {
-        "op": "only_a",
-        "a": "Chriſtus. Nun frag ich min herren die\npredicanten/ was jr meynung ſye in jren gemelten arti=\nkelen/ ob die Kilch geboren werde/",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_a",
-        "a": "vß denen gottes wor=\nten/ alleſampt/ oder vß einem beſonder. Berchtoldus. [M]Eyſter Niclaus hat ingefürt ein lange red dar\nuff ein kurtze antwurt.",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "zrein\nIn/ gemellten arngelen/ ob die kilch geporen/ werde/ vsß denen gotes worten/ Allesamptt\noder vsß einem befonnder\nBerchtoldus\nAerester Nuclus haͤtt ingefuͤrt/",
-        "similarity": 0.0
+        "b": "vnnd nüß das nachtmall\nmit denselbenn, hieuon spricht ouch paulus\nIn der andern Epist: zun Chorinthern am lesten\nCap: Wenndt ir ein erfarung suͦchen des der\nIn mir redt /",
+        "similarity": 0.5385
       },
       {
         "op": "match",
+        "a": "Chriſtus. Nun frag ich min herren die\npredicanten/ was jr meynung ſye in jren gemelten arti=\nkelen/ ob die Kilch geboren werde/",
+        "b": "Christus / Nun frag ich min\nherren die predicanten / was ir meynung\nsy In Irem gemellten artigklen / oͤb die kilch geporen\nwerde /",
+        "similarity": 0.6818
+      },
+      {
+        "op": "match",
+        "a": "vß denen gottes wor=\nten/ alleſampt/ oder vß einem beſonder. Berchtoldus. [M]Eyſter Niclaus hat ingefürt ein lange red dar\nuff ein kurtze antwurt.",
+        "b": "vsß denen gotes worten / Allesamptt\noder vsß einem besonnder\nBerchtoldus / Meister Niclus hatt ingefürt ein lange red\nDaruff ein kurtze antwurt Die kilch gotes\nIst geborenn vsß dem wort gottes / Das gott",
+        "similarity": 0.3929
+      },
+      {
+        "op": "only_a",
         "a": "Die Kilch gottes iſt ge\nboren vß dem wort Gottes das Gott läbendig\nmacht/ ja er redt in vnſere hertzen/",
-        "b": "ein lange red\ndie kilch gotes\nDaruff ein kurtze antwurt\nIst geborenn vsß Dem wort gottes/ Das gott",
-        "similarity": 0.4211
+        "b": null,
+        "similarity": 0.0
       },
       {
         "op": "only_a",
@@ -110,26 +98,26 @@
     ]
   },
   "fine": {
-    "similarity": 0.457,
+    "similarity": 0.5023,
     "words": {
       "a": 245,
-      "b": 197
+      "b": 193
     },
     "segments": [
       {
-        "op": "replace",
-        "a": "X",
-        "b": "waen herde het aner"
+        "op": "delete",
+        "a": "X I",
+        "b": ""
       },
       {
         "op": "equal",
-        "a": "I Die erſt",
-        "b": "i Die erst"
+        "a": "Die erſt",
+        "b": "Die erst"
       },
       {
         "op": "insert",
         "a": "",
-        "b": "schus red statt ouch paulus zum Romern am vn cap spricht Alles das da geschriben ist"
+        "b": "schlusred statt ouch paulus zun Ro mern am xv cap spricht Alles das da geschriben ist"
       },
       {
         "op": "equal",
@@ -163,13 +151,13 @@
       },
       {
         "op": "equal",
-        "a": "ſo einer",
-        "b": "so einer"
+        "a": "ſo einer prediget",
+        "b": "so einer prediget"
       },
       {
-        "op": "replace",
-        "a": "prediget",
-        "b": "predigbt vnnd den anndern vnderwysst"
+        "op": "insert",
+        "a": "",
+        "b": "vnnd den anndern vnderwyßt"
       },
       {
         "op": "equal",
@@ -199,7 +187,7 @@
       {
         "op": "replace",
         "a": "dicker mal",
-        "b": "dickermall"
+        "b": "Dickermall"
       },
       {
         "op": "equal",
@@ -218,13 +206,13 @@
       },
       {
         "op": "replace",
-        "a": "ge ſchriben",
-        "b": "geschriben"
+        "a": "ge ſchriben ſtat",
+        "b": "geschriben sta t"
       },
       {
         "op": "equal",
-        "a": "ſtat wyter findt man in der gſchrifft ein",
-        "b": "stat Wyter findt man In der gschrifft ein"
+        "a": "wyter findt man in der gſchrifft ein",
+        "b": "Wyter findt man In der gschrifft ein"
       },
       {
         "op": "replace",
@@ -269,7 +257,7 @@
       {
         "op": "replace",
         "a": "lxxviij Jch",
-        "b": "vi cap Ich"
+        "b": "84 cap Ich"
       },
       {
         "op": "equal",
@@ -303,18 +291,8 @@
       },
       {
         "op": "equal",
-        "a": "ſtand zů diner",
-        "b": "stand zu diner"
-      },
-      {
-        "op": "insert",
-        "a": "",
-        "b": "pricht gyt"
-      },
-      {
-        "op": "equal",
-        "a": "thür",
-        "b": "thur"
+        "a": "ſtand zů diner thür",
+        "b": "stand zu diner thur"
       },
       {
         "op": "replace",
@@ -327,9 +305,19 @@
         "b": "an"
       },
       {
+        "op": "insert",
+        "a": "",
+        "b": "Ich"
+      },
+      {
+        "op": "equal",
+        "a": "ſpricht",
+        "b": "spricht"
+      },
+      {
         "op": "replace",
-        "a": "ſpricht gott laſt",
-        "b": "Ich Dat"
+        "a": "gott laſt",
+        "b": "got Lat"
       },
       {
         "op": "equal",
@@ -358,13 +346,13 @@
       },
       {
         "op": "replace",
-        "a": "hinyñ vñnd nůß",
-        "b": "hinIn vnnd nü ß"
+        "a": "hinyñ vñnd",
+        "b": "hin In vnnd"
       },
       {
         "op": "equal",
-        "a": "das",
-        "b": "das"
+        "a": "nůß das",
+        "b": "nüß das"
       },
       {
         "op": "replace",
@@ -383,23 +371,13 @@
       },
       {
         "op": "equal",
-        "a": "hieuon ſpricht",
-        "b": "hievon spricht"
-      },
-      {
-        "op": "replace",
-        "a": "ouch",
-        "b": "auch"
-      },
-      {
-        "op": "equal",
-        "a": "Paulus in der",
-        "b": "paulus In der"
+        "a": "hieuon ſpricht ouch Paulus in der",
+        "b": "hieuon spricht ouch paulus In der"
       },
       {
         "op": "replace",
         "a": "anderen Epiſtel zůñ Corinthern",
-        "b": "andern Epist zum Chorinthern"
+        "b": "andern Epist zun Chorinthern"
       },
       {
         "op": "equal",
@@ -409,7 +387,7 @@
       {
         "op": "replace",
         "a": "letſten",
-        "b": "lossen"
+        "b": "lesten"
       },
       {
         "op": "equal",
@@ -443,33 +421,13 @@
       },
       {
         "op": "equal",
-        "a": "mir redt Chriſtus",
-        "b": "mir redt Christus"
+        "a": "mir redt Chriſtus Nun frag ich min herren die predicanten was jr meynung",
+        "b": "mir redt Christus Nun frag ich min herren die predicanten was ir meynung"
       },
       {
         "op": "replace",
-        "a": "Nun",
-        "b": "Nnn"
-      },
-      {
-        "op": "equal",
-        "a": "frag ich",
-        "b": "frag ich"
-      },
-      {
-        "op": "replace",
-        "a": "min",
-        "b": "nun Was ic meynng"
-      },
-      {
-        "op": "equal",
-        "a": "herren die predicanten",
-        "b": "herren die predicanten"
-      },
-      {
-        "op": "replace",
-        "a": "was jr meynung ſye",
-        "b": "zrein"
+        "a": "ſye",
+        "b": "sy"
       },
       {
         "op": "equal",
@@ -478,13 +436,13 @@
       },
       {
         "op": "replace",
-        "a": "jren gemelten arti kelen",
-        "b": "gemellten arngelen"
+        "a": "jren gemelten arti kelen ob",
+        "b": "Irem gemellten artigklen o b"
       },
       {
         "op": "equal",
-        "a": "ob die Kilch",
-        "b": "ob die kilch"
+        "a": "die Kilch",
+        "b": "die kilch"
       },
       {
         "op": "replace",
@@ -529,7 +487,7 @@
       {
         "op": "replace",
         "a": "beſonder",
-        "b": "befonnder"
+        "b": "besonnder"
       },
       {
         "op": "equal",
@@ -538,28 +496,28 @@
       },
       {
         "op": "replace",
-        "a": "M Eyſter Niclaus hat ingefürt",
-        "b": "Aerester Nuclus ha tt ingefu rt"
+        "a": "M Eyſter Niclaus hat",
+        "b": "Meister Niclus hatt"
       },
       {
         "op": "equal",
-        "a": "ein lange red",
-        "b": "ein lange red"
+        "a": "ingefürt ein lange red",
+        "b": "ingefürt ein lange red"
       },
       {
         "op": "replace",
         "a": "dar uff",
-        "b": "die kilch gotes Daruff"
+        "b": "Daruff"
       },
       {
         "op": "equal",
-        "a": "ein kurtze antwurt",
-        "b": "ein kurtze antwurt"
+        "a": "ein kurtze antwurt Die Kilch",
+        "b": "ein kurtze antwurt Die kilch"
       },
       {
-        "op": "delete",
-        "a": "Die Kilch gottes",
-        "b": ""
+        "op": "replace",
+        "a": "gottes",
+        "b": "gotes"
       },
       {
         "op": "equal",
@@ -574,7 +532,7 @@
       {
         "op": "equal",
         "a": "dem wort Gottes das Gott",
-        "b": "Dem wort gottes Das gott"
+        "b": "dem wort gottes Das gott"
       },
       {
         "op": "delete",
@@ -582,7 +540,7 @@
         "b": ""
       }
     ],
-    "ops": 47,
+    "ops": 44,
     "truncated": false
   }
 }

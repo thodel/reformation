@@ -1,39 +1,34 @@
 # Seite 268
 
-A Jm
+Martin Buzer /
+Von der offenbarung gottes die er zuͦ
+allen gloubigen redt / Ist vorhin uberfluͤssig
+Im
 hertzen
-HActorum
-Marti Bnzen/
-Don der osterbang gottes die er zuͦ
-allen glouͤbigen redt, JJst vorkin überflussich
-duch Merster Plrich sag / und mich
-anzoigt, derglychen euch von den Ord//
-gen der rechtgloubigen gemeind ,
-ouch dem cregieren das doch weyden
-Heisst / Actoren 50
-deren bisch
-des alles refenier Ich nich uff die Acta/
-Psanier
-wytter
-Vund nachdem vysßhär nitt anzigen Ist
-In den vorgenantte Cappittell / Spricht
-am zen E allso / vin Jetz enffilch
-uch
-gott / vnd dem wort sinier gnade /
-der da mächttigtst / zuerbuwen / vnnnd zugebe /
-die Bebschafft in allen gefeiligeten
-woͤllchem wept / clrlich vollgett /
-die Erbschafft zulerte in allen sinen
-ußerwöͤltten / clarlich gemerckt / was gott
-sinem gespons unnd gemacheill / der
-Crstanlichenkilchen bevolchen z deJst
-euch
-Mrtunh Baizer
-referier mich ad acta / von dusen
-agezgnen Sprach selbs /
-Parer
-Ist mur wol genachett , vnnd geb das
-zu / einem multtenlaͤser / ob das die
-367
-3
-f
+durch Meister Ulrich Zwingli / vnnd mich
+anzoͤigt / derglychen ouch von den Ord//
+nungen der rechtgloͤubigen gemeind /
+ouch dem regieren das doch weyden
+heisst / Actorum 2ͦ deren bischoff ꝛc
+des alles referier Ich mich uff die Acta
+Pfarrer
+Vnnd nachdem bysßhaͤr nitt wytter anzogen Ist
+In den vorgenantten Cappittell / Spricht
+Actorum
+am 20ten
+Er allso / vnd Jetz empfilch Ich uch
+gott / vnd dem wort siner gnaden /
+der da maͤchttig Ist / zuͦerbuwen / vnnd zuͦgeben /
+die Erbschafft In allen geheiligoten
+usß woͤllchem Text / clarlich vollgett /
+die Erbschafft zuͦleren In allen sinen
+ußerwoͤltten / clarlich gemerckt / was gott
+sinem gespons vnnd gemachell / der
+Cristanlichen kilchen bevolchen ꝛc Es Ist
+ouch
+Martinus Buzer
+Ich referier mich ad acta / von disen
+angezognen Spruch selbs /
+Pfarrer
+Ist mir wol gemachett / vnnd gib das
+zuͦ / einem miltten laͤser / ob das die

@@ -1,35 +1,29 @@
 # Seite 439
 
-worten
-Ou vergand und naggandhe, so wellt wol
-gleichend , wirn folgt als des opfs .
-4 jar sol uffhören uff Rubeder mey.
-Dient desselbs ouch hierß mag beruͤren.
-worden, so gelych statt gesprochen, ain den selben herrn
-so ir wurdend sey, den im wol der zerstörg
-der do gfaͤrt ist, ut amiche, pohlen
-der der sat in der heiligen stat, sond der cla
-lesst der verstandt. Artikel in Christi
-Söhnliche wort hatt gesprochenhußend jungen ins
-dem fragtend, wenn sie zuͦ künfft
-würt, sun hatt er in diser wirt zu
-S.
-anzeigung gestelt , wol ich hie mischwels verstanden
-jam, das der gnädiger der jenstörg sie
-der zerst vogt und hinwegtünung der messen
-S.
-und allen concionieren, wenn wir inen
-biblischen verſchrifften Iſſum 17 wie vorgemelt ,
-ouch usserthalb der sibelscher gschwistern koufft,
-worden .
-und das der apostel geopferet, des ist
-messenheyr hand , breger also von unser
-gsantzege uns ain daruß ein jet anhopteigen
-der jetzher der apostelen, doch des hochwirdigen
-sammen, deß lebs Christi nitt fiermopfer
-sig gehalten worden , sag mann
-allum
-verstanden.
-witer darzu, deß alleinig umb den
-sind wolle ein zit lang uffhörd werden .
-Grisen.
+Den vorganden und nachganden worten / Danielis wol
+verglichend / wirt volgen das das opfer so
+iiij jar sol uffhören uff uns die meß
+dienet Deße das ouch hieruß mag bezügt
+werden so Christus hatt gsprochen an / an dem selbigen ort
+So ir werdend sechen den grüwel der zerstörung
+der do gseit ist von dem Danielen dem / propheten
+der da stat in in der heiligen stat / und der da
+lißt der verstands Diewil nun Christus
+sömliche wort hatt gesprochen zuͦ sinen jungern /
+Do si inn fragtend wenn sin zuͦ kunfft
+würde sin / hatt er inen dise wort zuͦ
+anzeigung geseit / Wil ich hie minß teils verstanden
+han / das der grüwel der zerstörung sie
+die zerstörung und hinwegtüung der meß
+und allen Cerimonien / wann / wenn wir innerthalb
+biblischer gschrifften alß Actorum 13 wie vorgmelt /
+ouch usserthalb der biblischen gschrifften kontschafft
+hand / hand das die Apostel geopfert / das ist
+meß gehept hand / beger also von unser
+gegen parthig uns ein jar oder ein zit anzezeigen
+sit der zit här der Apostlen / das das hochwirdig
+Sacrament / deß libs Christi nitt für ein opfer
+sig gehalten worden. Sag mins / verstands
+witer dartzuͦ / Das es alleinig / alleinig umb der
+sünd willen ein zit lang uffhören werde. /
+Huschin /

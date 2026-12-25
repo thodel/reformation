@@ -1,35 +1,34 @@
 # Seite 23
 
-gott und das
-wäre Sie
-vnd 80 ß. +
-für gehört
-Oefglich
-E                                                                wahret
-hatt abgesprochen) (und hingewent das es in
-mett vom Bischoff zu Pressburg erkombt
-wie wol er sich zu legen verwürtzt
-und alß 8 g. gen Eidgößen tod laßen da über- Als sie ein pauss
-Da hatt er ein smaczbuch lösen usga und
-et der behuussen und ketzerißen wenig wider
-da er und vier zu geantworten und zwar und da
-statt jo unser all, da er mög
-antwur g vnd diewol nun
-von 13. ein disprae fürgenommen, sonderlichen habet si hitzhoppt
-und sind mitt ir für wilden abgedoriget
-der widg nitt d. T. handlung für
-zeneinet, do habe di g. Er bittlig aus
-gefert und ein g'antwie erlangen, das
-sz gad In gestriben, mitt der ob zu der
-Eo bedur das
-und hürdig der warheit der kosten hab zu er gottet
-eror hatt sich vermänd Hochbrief erlaßen ist.
-Ich vnd wonen
-gesch. ✳ und so er mitt erschieden haben
-Si ouch nun hatt anbere Imzestriben das
-zugeschrieben, verhoffend sie werdend zu
-rechlich erbien mitt abschlätz und wer
-in der so si zu straffburg gnädigen das
-Zeverantwurg und Wiewol si mitt er-
-ßur mitt erbieh zu ußnag. Der dispo-
-tand zu erhären,
+Ob einem jar weret etc. /
+hatt abgeschlagen / vnd fürgewent das es im
+nitt vom Bischoff zuͦ Strassburg erloubt
+wie wol er sich sin begeren vnderrichten /
+vnd alls er si nitt vermög alls si ein [...]
+an gemein Eidgnossen haben lassen vßgen / darüber//
+Da hatt er ein schmachbuͦch lassen vsgan vnd
+ir ler behimsch vnd ketzerisch nempt wider
+gott vnd das
+wort Christi /
+da er vnd Butzer inen geantwurt hand vnd der
+Statt zuͦ vnschuld / da er noch nie
+antwurt gen / vnd diewil min g. herren
+von B. ein disputation fürgenomen / sind erschinen haben si sich hargefügt
+vnd sind mitt ir herren willen abgeuörtigett
+der meinung mitt D. C. handlung für//
+zenemen / do haben si min g. herren bittlich
+vnd so si in nitt
+hie gfunden
+ankert vnd ein g. antwurt erlangett das
+ir gnad im geschriben / mitt dem ob in der
+kost bedure das si den kosten han zuͦ er gottes
+vnd fürderung der warheit
+Desglichen ist Murner hatt sich hochlich vernemen erlassen in
+gschrifft vnd worten vnd so er nitt erschinen habend
+si ouch min herren ankert im zeschriben das
+zegescheen / verhoffend si werdend ir
+rechtlich erbieten nitt abschlachen vnd wer
+ir ler so si zuͦ Strassburg gen das
+zeuerantwurten / vnd wiewol si nitt er//
+schinen mitt erbieten zuͦ vßtrag der dispu//
+tation zeuerharren /

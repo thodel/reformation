@@ -1,40 +1,34 @@
 # Seite 640
 
-1
-das
-in geben Ir diser zyt / dein voll Iszra-
-Hell / dus ey hatt er inen geantwurt / Es
-i nitt ir uwerm erkeimnen Cie zytt
-oder ouͤgenelib / Die min vattor gesuzt hatt //
-sinem gewallt / desßglychn So spricht
-Paulus /in der kifn Eppisll zi der
-Ceuͤnthern / 2ͦ capitt/ Es hatts de hein ou /
-nie gehort noch deheinang nie gesaͤchen
-6
-hucht Cristus i Eigelio
-ghanis / o + i dem huß mines vrttis
-vil wonugen / das huß des vat /
-sers Jst ubfalttig Ehas der belonng / Ist g
-das rch der Hinmelle / die nun chor den
-gell das ader huiß / Ist das
-der Straffung / von den da
-pucht Palis od Ephesios , Er
-st abgestigen / zu dem nidien tey ten
-ds ertrichs / ginden wir / Ein obren
-tryl der hell / Ein mittlen teyl / vd
-den aller nidtiste teyl / von dim
-obren teyl hale wir
-0
-Regum
-apite, derHerr, derrodt
-od nachet labe dig / Er fürt iin
-Hollen v
-s fiert widor har
-von
-damattlen teyleder Helle / Schrilt
-der prophet danicn Psalus s5
-herr du hast erlost nin sel / von
-der nidren Helle / Ich wir find
-ouch ein Statt der Hell / zachane g
-Statt allso geschriben Herr due hast
-dine gfalgue/ usgefurt / in de
+Zuͦ dem Herren / Herr ob du werdest wider//
+um geben / In diser Zyt das rych dinem volk Ißra//
+hell / das ry hatt er Inen geantwurt / Es
+Ist nitt In vwerem erkennen / die Zytt
+oder ougenblik / die min vatter gesatzt hatt /
+In sinem gewallt / desßglychen / So spricht
+Paulus / In der Ersten Eppistell zuͦ den
+Corinthern / 2ͦ capite / Es hatts dehein or /
+nie gehort noch dehein oug nie gesaͤchen / etc
+So Spricht Cristus In Euangelio
+Johannis / 14 / In dem huß mines vatters
+sind vil wonungen / das huß des vat//
+ters Ist vil zwifalttig / Eins der belonung / Ist
+das rych der Himmelln / die nun choͤr der
+Engelln / das ander huß / Ist das
+huß der Straffung / von dem da
+spricht Paulus ad Ephesios / Er
+Ist abgestigen / Zuͦ dem nidren teylen
+des ertrichs / finden wir / Ein obren
+teyl des hell / Ein mittlen teyl / vnd
+den aller nidristen teyl / von dem
+obren teyl haben wir jͦ Regum
+2ͦ Capite / der Herr / der toͤdt
+vnd machet labendig / Er fuͤrt Zun
+Hellen / vnd fuͤrt wider haruß / von
+dem mittlen teyle der hellen / Schribt
+der Prophet Dauid Psalmo 85 /
+Herr / du hast erlost min sel / von
+der nidren helle / etc wir finden
+ouch ein Statt der Hell / Zacharie 9
+Statt allso geschriben / Herr du hast
+dine gfangnen vßgefuͤrt / In dem

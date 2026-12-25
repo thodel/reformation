@@ -1,46 +1,37 @@
 # Seite 35
 
-vogt
-noch grundschein
-und
-Das er sie bey regner ihre so
-ungutricus leben, er ist auch ucher wissbrief
-das wir uns
-fäll.
-202.
-so wir im volgend es bit ein tag
-Zu was Cristelwilicher läben, umb der Rappa
-gefürt hab, so er suam Söldnern abdasz gittet
-Chrißenlich Blut zemer gesagt, die gschrifft
-umb
-Zeigen gighan am wer der Statthalter
-Tho. sig mag sinen leplichen bwerter
-et Spriten Jo 16. Ich seye sich die Wochen
-des ich von üsz gang
-es ist üsch
-den so ich mitt von üth gang so were
-der eröffnet mitt zu ütz kommen, so wüs aber
-von üth gang worden zu tüch landen
-sechenden lieber Iro-Fristi das der geist
-gottes unwaltett das rief schreiben im puech
-kilche und hört si zu ein eingetrit
-recht gschaffen christelischen läben, es erschinnen
-Lisz wol bim Hediger paulo ad galt 3 kronen
-weles die heizt erst geisten sind die uns
-kein cratir geben mag der Spruch Joch
-erschen form zogen, liett also die
-best Summa ein sine Ioüa die wirst
-gemapt cephas (welickos vermitschafft
-wirn, ein felfer sig denominarium
-perra, das zenag mit das pernse
-hope seg petris ist auch ein stein, mitt
-dess hindanen Ouch nitt ein egsten
-sonder der uffbuwen wirm uff das
-dann wolichs Thums ist, vor
-in jeder erst epistel bezugett
-et felos
-cap. 2. das wir H. Gölle der büwe
-werden so ein hus gottes alß lëbendigen
-staun, daß g
-schon verstanden wir das
-Beiter
+Das er sin kilchen regier vnd füre zuͦ eim
+tugentrichen läben / er ist ouch vnser wißheit
+1 Cor. 1. darumb wirt vns nüt fälen
+so wir im volgend es ligt am tag
+zuͦ was cristenlichem läben vns der Bapst
+gefürt hab / so er sinen söldneren ablaß gitt
+Christenlich bluͦt zeuergiesen die gschrifft
+zeigt vns gnuͦgsam an wer der statthalter
+Christi sig nach sinem liplichen abwesen
+er spricht Jo. 16. Ich sagen üch die warheit
+es ist üch nütz das ich von üch gang
+dann so ich nitt von üch gang so wirt
+der tröster nitt zuͦ üch komen So ich aber
+von üch gang wird ich in zuͦ üch senden
+Sechend lieben fromen christen das der geist
+gottes verwaltett das rich Christi inn siner
+kilchen / vnd fürt si zuͦ eim tugentrichen
+rechtgschaffnen christenlichen läben / es erschint
+sich wol bim heligen paulo ad galat. 5.
+weles die frücht deß geists sind die vns
+kein creatur geben mag Der spruch Jois
+am ersten harinzogen / lutett also du
+bist Simon ein sun Jona du wirst
+genempt Cephas weliches vertütschett
+wirt / ein felser sig denominatiuum a
+petra / das vermag nitt das petrus ein
+hopt sig petrus ist ouch ein stein / nitt
+deß fundamentz ouch nitt ein eggstein
+oder grundstein /
+sonder der vffbuwen wirt vff das
+fundament weliches Christus ist / wie
+er selbs inn siner ersten epistel bezügett
+cap. 2. das wir all söllend erbuwen
+werden zuͦ eim hus gottes alß läbendig
+stein / daruß gnuͦgsam verstanden wirt das

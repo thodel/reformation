@@ -1,32 +1,30 @@
 # Seite 728
 
-m
-31
-Darviiij Schlissrnd¬
-trstaments, lich wie dir opfer, algangen byen, dier
-stand Ich nutt, wann das dir opferdes hesarzeb al/
-gangen byen, wirdt binget Indem xxx viiij¬
-Esalmen, Aber miendert Stat, das alle gelulden,
-hinwreg gonamon syen, Eo Stat aber geschnkenn/
-Pale siastes v. So i gott etwas hast verlolt, kolt
-di das nidt vechindren zuleisten,/ nann gott miß //
-falt, ein vntruͤwe vnd torachtige verheissung,
-Deschlichen Sfilmo xxxxviij rist dem hoch¬
-sten din geluld, vnd Sfalmo lxxv Daloben
-vnd lristen dem horten virerem gott witter/ das
-war Christeofen der gned, kein gelubs wer, bollen
-nch mogen thun, dann der galubd die gliubens /
-vernen Ich, Dann gauctug Paulus, der ouch den
-glouben, Ja ein voklomnen gehapt hat, hat sin
-hopt Ju Concherig beschoren, wann Jr hatt ein gr¬/
-luld gehupt,/ Sagt der teyt Actruͤm peiii ͦ Ist
-i zwfl me de ge gen Da
-Sprus, Ahinoctei vj lasß fch ey minam
-fuͤr gaͤben blibenn,
-Hrista Darcht zuangli
-is halon gistron guig ameigt , das dir geluil /
-den des alten testaments,/ So Si den merom teil,
-vssrlicht geuden sind tenisen, vnd deschalb mitt
-anden opfren verschmen / Als ad thabite vnn /
-ndin vndt Dar Mazraet gill Jstouch
-n en sti gusend
+Die .viiij. Schlußred /
+testaments / glich wie die opfer / abgangen syen / ge//
+stand Ich nitt / wann das die opfer des gesatzes ab//
+gangen syen / wirdt bezuͤgot In dem .xxxxviiij.
+Psalmen / Aber niendert Stat / das alle geluͤbden /
+hinweg genommen syen / Es Stat aber geschribenn /
+Ecclesiastes .vo. So du gott etwas hast verlobt / solt
+du das nitt verhindren zuͦleisten / wann gott miß//
+falt / ein vntruͤwe vnd toraͤchtige verheissung /
+Deßglichen Psalmo .xxxxviiijo. Leist dem hoͤch//
+sten din geluͤbd / vnd Psalmo .lxxvo. Geloben
+vnd leisten dem Herren vͤwerem gott / Witter / das
+wir Christen In der gnad / kein gelubd mer / soͤllen
+noch mogen thuͦn / dann die geluͤbd des gloubens /
+vernein Ich / Dann sanctus Paulus / der ouch den
+glouben / Ja ein volkomnen gehapt hat / hatt sin
+hopt In Cenchreis beschoren / wann Er hatt ein ge//
+luͤbd gehapt / Sagt der text / Actorum .xviijo. Ist
+ane zwyfel / nitt wider gott gesin / Den
+Spruch .ja. Thimothei .vo. laß Ich by minem
+fuͤrgaͤben blibenn /
+Meister Vͦlrich Zwingli /
+Wir haben gestern gnuͦg anzoͤigt / das die geluͤb//
+den des alten testaments / So Si den merern teil /
+vsserliche gaben sind gewaͤsen / vnd deßhalb mitt
+andren opfren verschinen / Als ad Hebreos .viiijo.
+erfunden wirdt / Der Nazareer halb Ist ouch
+gehoͤrt / das Si ein vorbild Christi gewaͤsen sind /

@@ -8,7 +8,7 @@
       255
     ]
   },
-  "alignment_score": 0.1677,
+  "alignment_score": 0.2548,
   "coarse": {
     "paragraphs": {
       "a": 6,
@@ -23,11 +23,11 @@
     "similarity": 0.0
   },
   "sentences": {
-    "units": 10,
-    "matched": 1,
-    "only_a": 4,
-    "only_b": 5,
-    "similarity": 0.386,
+    "units": 8,
+    "matched": 3,
+    "only_a": 2,
+    "only_b": 3,
+    "similarity": 0.439,
     "pairs": [
       {
         "op": "only_a",
@@ -38,90 +38,68 @@
       {
         "op": "only_b",
         "a": null,
-        "b": "alein vnd die monschit alem vnnd d\ngahat vnnd moͤnschat / mit einanderen verent\nin Christo / nun ies frag ich ob Christus\nnach der gothet allein angenomen /",
+        "b": "allein / vnnd die moͤnscheit allein / vnnd die\ngotheit vnnd moͤnscheit / mit einandern vereint\nin Christo / nun ietz frag ich /",
         "similarity": 0.0
       },
       {
         "op": "match",
         "a": "Nun yetz\nfrag ich/ob Chriſtus nach der Gottheit allein/angenom̄\nmen ſyge/ein houpt der Chriſtenlichen Kilch/oder nach\nder menſchheit allein/oder als die Gottheyt vñ menſch=\nheit/vereynt in einer perſon.zc.",
-        "b": "sy / ein honpl\nder Christenlichen kilch / oder nach Der\nmonscheit allein oder allß die gotheit vnnd\nmoͤnscheit verent in einfr Peisen /",
-        "similarity": 0.386
+        "b": "ob Christus\nnach der gotheit allein / angenomen / sy / ein houpt\nDer Christenlichen kilch / oder nach Der\nmoͤnscheit allein / oder allß die gotheit vnnd\nmoͤnscheit vereint in einer person /",
+        "similarity": 0.5846
       },
       {
-        "op": "only_a",
+        "op": "match",
         "a": "Zwingly. CHriſtus Jeſus warer Gott vnd menſch/dar=\numb er ouch Chriſtus Jeſus heyßt/iſt nach bey=\nden naturen/ein houpt der Chriſtenlichen Kil=\nchen/mit der erlütterung/das er nach der Gottheit für=\nnemlich vnd eygentlich/das wäſen aller dingen iſt/vnd\nnach der menſchheit das bezaler/gerödt/opfer/dz die göt\nlich gerechtigkeyt mit vns verſünet hat/bedarff nit ge=\nſchrifft:",
-        "b": null,
+        "b": "etc\nZwingly\nChristus Jesus warer got vnnd moͤnsch\nDorumb er ouch Christus Jesus heißt / Ist\nnach beiden naturen / ein houpt der christen //",
+        "similarity": 0.3256
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "lichen kilchen / mit der erlutrung Das\ner nach der goͤttheit furnemlich vnnd eigent // lich Das wesen aller dingen ist /",
         "similarity": 0.0
       },
       {
-        "op": "only_a",
-        "a": "Berüff daruber zů kůndſchafft das gantz E=\nuangelion Johannis/vnnd die Epiſtel zun Hebreern/ fürnemlich für andre g̃ſchrifft. Daniel Schatt.",
-        "b": null,
+        "op": "only_b",
+        "a": null,
+        "b": "vnnd\nnach der moͤnscheit / Das bezalet / getoͤdt\nopffer Das die goͤttlich gerechtigkeit / mit\ngerechtig vns versuͤnt hat /",
         "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "Berüff daruber zů kůndſchafft das gantz E=\nuangelion Johannis/vnnd die Epiſtel zun Hebreern/ fürnemlich für andre g̃ſchrifft. Daniel Schatt.",
+        "b": "bedarff nit gschrifft\nberuͤff daruber zuͦ kundtschafft Das\ngantz Euangelion Johannis vnnd Die Epistell\nzun Hebreern / furnemlich fur anndre gschrifft\nDaniell schatt\nDas Christus ein warer got vnnd moͤnsch\nsy / ein houpt der Christenlichen kilchen . Ist",
+        "similarity": 0.4068
       },
       {
         "op": "only_a",
         "a": "Als Chriſtus ein warer Gott vnnd menſch ſye/ ein houpt der Chriſtenlichẽ Kilchen/Iſt recht/ aber das wörtly Einig/mag die red nit erlyden\ndañ nach der Gottheit/ſo iſt er einig mit Gott dẽ vatter",
         "b": null,
         "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "wingly\nCristus Jefir brugr get vndnaith\ndorung erouch Christus Jefus heaist Ist\nnach beiden naturen / ein houpt der christen // lichen krchen /",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "mit der erlicrung Das\ner nach der goͤttheit fuͤrnemlich vnnd eigent // lich / Das wesen aller dingen ist / vnnd\nnach der moͤnscheit /",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "Das bezalet / getodt\nIffer Das die goͤttlich gerechtigkit / mit\ngerechtig vns versunt hat / bedarff nit gschiff\nDas\nberuff daruber zuͦ kundt schafft\n2\nganz Emangelion Johannis vnnd die Epister\nzun Hebregern /",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "fuͤrnemlich fur adre gschaigt\nDamell schatt\nDas Cchrists ein lone get vnd mnstch\nsy ein houpt der Cchristenlichen kichen Is",
-        "similarity": 0.0
       }
     ]
   },
   "fine": {
-    "similarity": 0.3776,
+    "similarity": 0.4812,
     "words": {
       "a": 192,
-      "b": 147
+      "b": 153
     },
     "segments": [
       {
-        "op": "replace",
-        "a": "Die erſt Herr Daniel Schatt Lütprieſter zů Gundiſchwyl S nun dry ding vermerckt oder begriffen wer dend in Chriſto das iſt die Gottheit allein",
-        "b": "alein"
+        "op": "delete",
+        "a": "Die erſt Herr Daniel Schatt Lütprieſter zů Gundiſchwyl S nun dry ding vermerckt oder begriffen wer dend in Chriſto das iſt die Gottheit allein vnd die Menſchheyt",
+        "b": ""
       },
       {
         "op": "equal",
-        "a": "vnd die",
-        "b": "vnd die"
+        "a": "allein vnnd die",
+        "b": "allein vnnd die"
       },
       {
         "op": "replace",
-        "a": "Menſchheyt allein",
-        "b": "monschit alem"
-      },
-      {
-        "op": "equal",
-        "a": "vnnd",
-        "b": "vnnd"
-      },
-      {
-        "op": "replace",
-        "a": "die Gottheit",
-        "b": "d gahat"
+        "a": "Gottheit",
+        "b": "mo nscheit allein"
       },
       {
         "op": "equal",
@@ -131,7 +109,7 @@
       {
         "op": "replace",
         "a": "menſchheit miteinandern vereynt",
-        "b": "mo nschat mit einanderen verent"
+        "b": "die gotheit vnnd mo nscheit mit einandern vereint"
       },
       {
         "op": "equal",
@@ -141,7 +119,7 @@
       {
         "op": "replace",
         "a": "yetz",
-        "b": "ies"
+        "b": "ietz"
       },
       {
         "op": "equal",
@@ -151,7 +129,7 @@
       {
         "op": "replace",
         "a": "Gottheit",
-        "b": "gothet"
+        "b": "gotheit"
       },
       {
         "op": "equal",
@@ -165,23 +143,13 @@
       },
       {
         "op": "equal",
-        "a": "ein",
-        "b": "ein"
-      },
-      {
-        "op": "replace",
-        "a": "houpt",
-        "b": "honpl"
-      },
-      {
-        "op": "equal",
-        "a": "der Chriſtenlichen Kilch oder nach der",
-        "b": "der Christenlichen kilch oder nach Der"
+        "a": "ein houpt der Chriſtenlichen Kilch oder nach der",
+        "b": "ein houpt Der Christenlichen kilch oder nach Der"
       },
       {
         "op": "replace",
         "a": "menſchheit",
-        "b": "monscheit"
+        "b": "mo nscheit"
       },
       {
         "op": "equal",
@@ -201,27 +169,37 @@
       {
         "op": "replace",
         "a": "Gottheyt vñ menſch heit vereynt",
-        "b": "gotheit vnnd mo nscheit verent"
+        "b": "gotheit vnnd mo nscheit vereint"
       },
       {
         "op": "equal",
-        "a": "in",
-        "b": "in"
+        "a": "in einer perſon",
+        "b": "in einer person"
       },
       {
         "op": "replace",
-        "a": "einer perſon zc Zwingly",
-        "b": "einfr Peisen wingly Cristus Jefir brugr get vndnaith dorung erouch"
+        "a": "zc",
+        "b": "etc"
       },
       {
         "op": "equal",
-        "a": "CHriſtus",
-        "b": "Christus"
+        "a": "Zwingly CHriſtus Jeſus warer",
+        "b": "Zwingly Christus Jesus warer"
       },
       {
         "op": "replace",
-        "a": "Jeſus warer Gott vnd menſch dar umb er ouch Chriſtus Jeſus heyßt",
-        "b": "Jefus heaist"
+        "a": "Gott vnd menſch dar umb",
+        "b": "got vnnd mo nsch Dorumb"
+      },
+      {
+        "op": "equal",
+        "a": "er ouch Chriſtus Jeſus",
+        "b": "er ouch Christus Jesus"
+      },
+      {
+        "op": "replace",
+        "a": "heyßt",
+        "b": "heißt"
       },
       {
         "op": "equal",
@@ -241,7 +219,7 @@
       {
         "op": "replace",
         "a": "Chriſtenlichen Kil chen",
-        "b": "christen lichen krchen"
+        "b": "christen lichen kilchen"
       },
       {
         "op": "equal",
@@ -251,7 +229,7 @@
       {
         "op": "replace",
         "a": "erlütterung",
-        "b": "erlicrung"
+        "b": "erlutrung"
       },
       {
         "op": "equal",
@@ -261,7 +239,7 @@
       {
         "op": "replace",
         "a": "Gottheit für nemlich vnd eygentlich",
-        "b": "go ttheit fu rnemlich vnnd eigent lich"
+        "b": "go ttheit furnemlich vnnd eigent lich"
       },
       {
         "op": "equal",
@@ -301,7 +279,7 @@
       {
         "op": "replace",
         "a": "bezaler gerödt opfer dz",
-        "b": "bezalet getodt Iffer Das"
+        "b": "bezalet geto dt opffer Das"
       },
       {
         "op": "equal",
@@ -311,7 +289,7 @@
       {
         "op": "replace",
         "a": "göt lich gerechtigkeyt",
-        "b": "go ttlich gerechtigkit"
+        "b": "go ttlich gerechtigkeit"
       },
       {
         "op": "equal",
@@ -331,7 +309,7 @@
       {
         "op": "replace",
         "a": "verſünet",
-        "b": "versunt"
+        "b": "versu nt"
       },
       {
         "op": "equal",
@@ -340,48 +318,48 @@
       },
       {
         "op": "replace",
-        "a": "ge ſchrifft",
-        "b": "gschiff Das"
+        "a": "ge ſchrifft Berüff",
+        "b": "gschrifft beru ff"
       },
       {
         "op": "equal",
-        "a": "Berüff daruber zů",
-        "b": "beruff daruber zu"
+        "a": "daruber zů",
+        "b": "daruber zu"
       },
       {
         "op": "replace",
-        "a": "kůndſchafft das gantz E uangelion",
-        "b": "kundt schafft 2 ganz Emangelion"
+        "a": "kůndſchafft",
+        "b": "kundtschafft"
+      },
+      {
+        "op": "equal",
+        "a": "das gantz",
+        "b": "Das gantz"
+      },
+      {
+        "op": "replace",
+        "a": "E uangelion",
+        "b": "Euangelion"
       },
       {
         "op": "equal",
         "a": "Johannis vnnd die",
-        "b": "Johannis vnnd die"
+        "b": "Johannis vnnd Die"
       },
       {
         "op": "replace",
         "a": "Epiſtel",
-        "b": "Epister"
+        "b": "Epistell"
       },
       {
         "op": "equal",
-        "a": "zun",
-        "b": "zun"
-      },
-      {
-        "op": "replace",
-        "a": "Hebreern fürnemlich",
-        "b": "Hebregern fu rnemlich"
-      },
-      {
-        "op": "equal",
-        "a": "für",
-        "b": "fur"
+        "a": "zun Hebreern fürnemlich für",
+        "b": "zun Hebreern furnemlich fur"
       },
       {
         "op": "replace",
         "a": "andre g ſchrifft Daniel",
-        "b": "adre gschaigt Damell"
+        "b": "anndre gschrifft Daniell"
       },
       {
         "op": "equal",
@@ -390,28 +368,38 @@
       },
       {
         "op": "replace",
-        "a": "Als Chriſtus",
-        "b": "Das Cchrists"
+        "a": "Als",
+        "b": "Das"
       },
       {
         "op": "equal",
-        "a": "ein",
-        "b": "ein"
+        "a": "Chriſtus ein warer",
+        "b": "Christus ein warer"
       },
       {
         "op": "replace",
-        "a": "warer Gott vnnd menſch ſye",
-        "b": "lone get vnd mnstch sy"
+        "a": "Gott",
+        "b": "got"
       },
       {
         "op": "equal",
-        "a": "ein houpt der",
-        "b": "ein houpt der"
+        "a": "vnnd",
+        "b": "vnnd"
       },
       {
         "op": "replace",
-        "a": "Chriſtenlichẽ Kilchen Iſt recht aber das wörtly Einig mag die red nit erlyden dañ nach der Gottheit ſo iſt er einig mit Gott dẽ vatter",
-        "b": "Cchristenlichen kichen Is"
+        "a": "menſch ſye",
+        "b": "mo nsch sy"
+      },
+      {
+        "op": "equal",
+        "a": "ein houpt der Chriſtenlichẽ Kilchen Iſt",
+        "b": "ein houpt der Christenlichen kilchen Ist"
+      },
+      {
+        "op": "delete",
+        "a": "recht aber das wörtly Einig mag die red nit erlyden dañ nach der Gottheit ſo iſt er einig mit Gott dẽ vatter",
+        "b": ""
       }
     ],
     "ops": 32,

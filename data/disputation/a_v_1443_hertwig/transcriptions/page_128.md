@@ -1,45 +1,35 @@
 # Seite 128
 
-vnnd ppein propositron / oder winderred
-Er hatt si gement Poradexa / das aber
-dehein Cristanlich genfend die Schristeder
-mass zuurteilen hab / das si daruber sye /
-ettwas da anzenamen oder zuwerweiffen
-diss haben wir / Je unn Je verneing /
-das aber drwruͤft der Promal
-much gefragt hab / waͤr Jt sollich urteil
-der kilchn zuͦgeben hab / Sag Ich
-das wir sollchsleyder / byvilen erfindn
-s urteil der frem Crist / ob nitt ouch
-der froumenk Sollicher meining sye /
-mach den Innhalt siner vwans ogre
-wunder redn / Sampt der, wij / die
-Ich uwer lieb hie verlaͤsen wit / die
-Notarien vermercken min die hal /
-das si die harnach usß sinem eig
-nen gekruckte Buchlin / in die
-Asta / brih gen mogen, vnnd luttet
-allso die p ge wunderred /
-Darum achtten wir / das usß gottlichem ratt
-beschechen sye / das die kilch vil bnangelia //
-wollicher ettliche ghaltten wurden / das si
-die Appostelln / alls Geelnas / Matthias
-Bartholomeis / soltten geschriben haben //
-ferworffen hatt / vnnd unns zuͦglouben für
-geben / wie Maraus vnnd lucas / die nitt Appo
-stel gewäsen geschriben haben /
+unnd xxviij proposition / oder wunderred
+Er hatt si genant Paradoxa / Das aber
+dehein Cristanlich gemeind die Schrifft der
+masß zuͦurteilen hab / Das si daruber sye /
+ettwas da anzenaͤmen oder zuͦuerwerffen /
+Disß haben wir / Ie vnnd Ie verneint /
+Das aber daruff der Prouincial
+mich gefragt hab / waͤr Ie sollich urteil
+der kilchen zuͦgeben hab / Sag Ich
+Das wir sollichs leyder / by vilen erfunden /
+Es urteil der from Crist / ob nitt ouch
+der Prouincial Sollicher meinung sye /
+nach dem Innhalt / siner voranzognen
+wunderreden / Sampt der / xxviij / die
+Ich uwer lieb / hie verlaͤsen wil / Die
+Notarien vermercken nun die zal /
+Das si die harnach usß sinem eig //
+nen getruckten Buͤchlin / In die
+Acta / bringen mogen / vnnd luttet
+Allso die / xxv wunderred /
+Darum achtten wir / Das usß gottlichem ratt
+beschechen sye / Das die kilch vil Euangelien /
+wollicher ettliche gehaltten wurden / Das si
+die Appostelln / Alls Thomas / Matthias
+Bartholomeus / soltten geschriben haben /
+ferworffen hatt / vnnd unns zuͦglouben fuͤr //
+geben / wie Marcus vnnd Lucas / die nitt Appo //
+stel gewaͤsen geschriben haben /
 Die 26
-Damtt offen lich kiendt werde Jodermen
-wie die uber heilig kilch alle ebrrtrifft /
-das ouch byiro wurde sin / das gericht aller
-leren / euch der appostolischen / allso das
-t
-3
-6
-8
-e
-en
-D
-as
-di
-ie
+Damitt offenlich kundt werde Jederman
+wie die uber heilig kilch alle ubertrifft /
+Das ouch by Iro wurde sin / das gericht aller
+leren / ouch der Appostolischen / Allso das

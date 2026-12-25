@@ -1,63 +1,37 @@
 # Seite 412
 
-Melchi zedek.
-daß der sichs gots, das ist ouch Christus,
-S.
-S.
-Werden Melchischen hatt geopfarr aber nitt
-den lebenn und under den lehen, der
-hatt sich selbs geopfers — sollend wir auch tum
-Wir paulyt laut 1500000. In meinem fursteyligen
-seltzer ist nitt bekenn, in der eystreffe
-et
-noch sein tod verborgen , also ihn auch götliche
-gebirn mitt jemassen , kalz . Dariß erwisst
-wenn der ewekeit der proteststafft lye, was der
-ordnung meldt, und so ir lang uß
-den trot legend, so wendend ir nit finden, das
-Melchiore
-und ald brot groppfurd und dem
-herren. Darumb so wach yl ouch nitt bebringen,
-das der messer, eim oppfer, sige
-Mein nach der und mir anwisen jar ge irer bevelch
-S.
-Basileę.
-wie mald besiedick, eß ein feger Christi gsin zuͦ
-den ersten , sey er gsein kein küngen der gereckikant ,
-e. ordnung durch gen verrolet zu ofern ver-
-nemen wir nitt das er aber gesprochen het
-wie er in den tagen mit der dodelwalch
-und Melachs von und der ußgeoffenhabt
-das haben wir nitt vormal vermeint.
-sonder er hab es uffgepfenn gott dem all¬
-machtigen zuͦ lob und zu er von deswirdig
-was darbi stat, er ist gsin, ein präster
-an
-deß hochsten ghoͤrt ein priestert zuͦ, doch
-eropfra hett, er nu, und brot her
-fürtrag von deß wegen, das er präster ist,
-so muͦß ers er ouch gepfert haben. Donn
-deß wirl einem geb ursache, wunderlich
+deß aller höchsten gottes / das ist ouch Christus /
+Zum vierden Melchisedech hatt geopfert aber nitt
+dem Abraam win vnd brot / Christus aber
+hatt sich selbs geopfert das söllend wir ouch tuͦn
+wie paulus lert Ro. 12. Zum fünften / das
+gschlecht Melch Melchizedek / ist nitt bekent in der gschrifft
+ouch sin tod verborgen / also ist Christus Christi götliche
+geburt nitt zermessen / Esa. 53. Daruß ermessen
+wirt / die ewikeit der priesterschafft Christi / nach der
+ordnung Melchisedeck / vnd so ir lang vff
+dem text ligend / so werdend ir nitt finden das
+Melchisedeck win vnd brot geopfert hab hab dem
+Abraham / Darumb so werden ir ouch nitt bibringen
+das die Meß ein opfer sig
+G Murer
+Nach dem vnd mir antwirt hatt gen herr Bertold
+wie Melchisedick sig ein figur Christi gsin zuͦ
+dem ersten sig er gsin ein küng der gerecktikeit /
+Dise ordnung durch herr Bertolden ingfürt ver //
+nemen wir nitt / das er aber gsprochen hett
+wir finden im text nitt nitt / das Melch:
+win v Abrahe win vnd brot vffgopfert habe
+das haben wir nitt vormal vermeint /
+sonder / er habes vffgopfert gott dem all //
+mechtigen / zuͦ lob vnd zuͦ er / von deß wördes
+wegen / das darbi stat er ist gsin ein priester
+deß höchsten Nun nun ghört eim priester zuͦ / das
+er opfre / hett er nun win vnd brot her //
+für tragen / von deß wegen das er priester ist gsin
+so muͦß ers ie ouch gopfert haben / Denn
+diß wördli einim gibt vrsach warumb ers
 habe herfürtragen
-Alles vˀhoͤret red schuͦssen mit wider vns.
-heudt dato
-est
-worden .
-daß
-kirchen
-des
-des
-ich
-sein
-und
-etwas
-und
-1.
-fallen .
-1545.
-und
-in
-1.
-Die
-haben
-per
+Bertoldus
+Bertoldus /
+All üwere red schlüßt nüt wider vns. /

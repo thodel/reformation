@@ -1,33 +1,30 @@
 # Seite 469
 
-und vast ist gesterckt worden, ir henckere etc.
-Wo wir under apostler henrider gesteckt, so
-Si im ewüssen lëben nünder vermochten bann uff
-einem
-Die apostol, weliche uff disem ziten habend geübt,
-da bericht egen hend, so bätet, predet, gsund
-gemachet, gloubt und lebghalt nach dem seiber
-ussz deß zers von Gott berufft, sind hertten
-gott ain bessers geben, das sy der ewig frömd nicht
-unnd volget mitt so man argewerter wil von dem
-ampt und datum der löbendigen uff die abstrebung
-Zum andern, so er inen sen, und sprach uß seinem palter:
-bewon gang und gar nit dan anlaß, der
-herren sonder wergott hatt und gern sin geist.
-mitt menigältig gaben und gnedigen zeichen zetünd,
-das wir gottes gepurwen. Der keiser ist gmainen seckel
-korn, wch allen gwalt der welt, desz tüfels und
-das robs, das ist ir an das gefiessen, das der
-fürnemen, in den gemaind gottes gnuog werden.
-und bith mögenden .
-Es ist anzeigen gussam das wir haben an einigk
-selbige
-Ich muͤß 2 und 1 sol, 2 und das bett diewil es
-sol uß dem graben bestaetß und der hafftig und
-aber die ussnewerley teils daruber sind, so velyrn,
-das si nitt bittend.
-üwer ingefürer sprung, wirt uns glegt, uß
-wol verhalten , das wir läbendig fürwenden
-Bürgel, ir hand uch mitt bewirt, das si nitt für
-Berol.
-novembr .
+Vnd vast ist gesterckt worden ir herrlikeit etc. /
+Wo were nun der Apostlen herrlikeit gesterckt so
+si im ewigen läben minder vermöchten dann vff
+erden
+Bertoldus / Die Apostel diewil si vff disem zit / habend geübt
+den beuelch Christi hend si bätet . prediet / gsund //
+gmachet / gloubt vnd liebghebt / nach dem si aber
+vß diser zit von gott berüfft . sind hatt inen
+gott ein bessers geben das si der ewigen freüd niesen
+darumb volget nitt so man Argüieren wil von dem
+Ampt vnd daten der läbendigen / vff die abgstorbnen
+Zum andern so er infürt den spruch vß den psalmen
+bewert gantz vnd gar nit das Anrüffen der
+helgen sonder wie gott hatt inen geben sin geist /
+mitt menigvältigen gaben vnd gnaden zeichen zetünd /
+das wort gottes zepredien die heiden zum glouben zebe //
+keren / wider allen gwalt der welt / deß tüfels vnd
+deß todes / das ist ir er Darumb si fürsten oder die
+fürnämen in der gmeind gottes gnempt werden . /
+Buͦchstab / Ir hand noch nitt bewert das si nitt für /
+vns bitten mögind /
+Bertol Es ist anzeiget gnuͦgsam das wir haben ein einigen mittler
+.1 Timoth: 2. vnd 1 Jo: 2. vnd das bett diewil es
+sol vß dem glouben bestechen vnd der hoffnung / vnd
+aber die vßerwelten helgen darüber sind so volget
+das si nitt bettend .
+Buͦch / üwer ingefürte sprüch würden vns glich alß
+wol verhalten / das wir läbendigen für einander

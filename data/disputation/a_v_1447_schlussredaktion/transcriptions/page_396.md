@@ -1,32 +1,28 @@
 # Seite 396
 
-odir
-3
-Di viend schlißtred
-11
-gdens zichen sig Des tastemens Christ
-wiewoll / es / Das nuun testament genempt
-wirtt vsß der Episteld sun hebreten / vnnd ouch
-vsß dem prophetten / Jherenne : am xvvj ͦ cap:
-fden a n dne at
-In verzichnug der sunnden / vnnd ist aber soͤlches
-chestament ader ouch pundtnus / allein In dem
-d nd seen ene he Je Christi ver //
-ichert / vnnd versiglet worden / wie den ouch
-Die herczen der geeubigen allen illso vorkomen //
-lich versichert werden / Darby ouch konnen
-Cor n verneen dae e sanit zm gu //
-wen gesot rt vuth dnen vnnd fguren sind
-ie missen gesagen Das der tonft
-Der de ist Im soerament / Im mren getacz
-ein figur ist / der ordergelaͤrung / des moͤnscheny
-vsß dem geist / wirt dadurch vnsers hern /
-Allß wer er noch
-Christi nit verleignet
+Die vierd schlußred
+gedenck zeichen sig / Des thestaments Christi
+wiewoll / es / Das nuw testament genempt
+wirtt dann / vsß der Epistell zun hebrehern / vnnd ouch
+vsß dem prophetten / Jheremie am xxxj cap.
+finden wir Das / Das testament vnd pundtnus stat
+In verzichung der sunden / vnnd ist aber soͤllches
+thestament / oder ouch pundtnus / allein In dem
+tod / vnnd sterben / vnsers hern Jesu Christi / ver //
+sichert / vnnd versiglet worden / wie denn ouch
+Die hertzen der gloͤubigen / allein Allso volkomen //
+lich versichert werden / Darby ouch koͤnnen
+wir nit verneinen / Das Die sacrament / Im nu //
+wen gesatz / nit ouch beduten vnnd figuren sind /
+wir muͤssen Je sagen j Das der touff /
+Der da ist Im sacrament / Im nuwen gesatz
+ein figur ist / Der widergebaͤrung / des moͤnschen /
+vsß dem geist / wirt dadurch vnsers herrn
+Christi nit verleignet / Allß wer er noch
 nitt komen / wie die allten / ein vffsechen
-gehapt hand vff den zuͦ kunfftigen Christim
-lso sagen wr dancd / by visern Sara //
-menten / Das Christus schen lonensig Es
-hatt ein annder vndersched die figur mitt
-Christo gestra verglichen / oder die Cer //
-nomen / des alltengesatz alls ist beschundung
+gehapt hand / vff den zuͦ kunfftigen Christum
+Allso sagen wir Danck by vnsern Sacra //
+menten / Das Christus schon komen sig Es
+hatt ein annder vnderscheid Die figur mitt
+Christo / gestrax verglichen / oder Die Ceri //
+monien / Des allten gesatz, allß ist beschnidung

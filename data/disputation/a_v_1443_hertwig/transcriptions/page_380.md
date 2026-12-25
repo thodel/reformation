@@ -1,42 +1,30 @@
 # Seite 380
 
-Darrn wir noch staͤttige wider die gͦ Errn
-lüsin bilib vi den worten das
-min lyb / uber eden wortte / wöll
-wir buitt zankeen / allein das der sin
-da belibe / das es nit en
-arlich brett
-ye oder bebittbich / ddas wi in abent/
-mal essen
-ir der lyb Cristis
-und das blt Cristi/
-vil Jozmal /
-glapadins
-E
-n
-+
-ris
-3
-3
-sir suͤchn euch dehein wortgezanck/
-begde aber / den natwrlichen vaͤstand
-der wortte / dant sichdeheinnfrrsal zuͦr
-trag / vn Cristo sin er kelib / Hierum
-die art zuͦrest / wie Herr Beadiflegt
-das ir de workten / das ist nin lyb //
-sye somil / alls in dem brott ist min
-lyb / haben wir begert / dirglych
-art der Sprach usß göttlicher Schrifft
-att si aber noch nitt anzoͤrgt / vnd
-erfundt sich / das gaͤr ein fründe wüss
-5
-zuͦredn ist / Spraͤchten das ein schwn sye
-das wasser / So nan versten wil / dar/
-durchin
-Schrunsye das wasser /
-Allso ouch / so sind es fruinbd wyss zu //
-eden /
-o man syucht der Baͤcher Ist
-riffwyn / So nffnindt sich Je claͤrlich
-das der baͤchr ii sinen beaͤhen
-Silbrin der usß einer anznater
+Darumm wir noch staͤttigs wider die 4o Con //
+clusion beliben by den wortten das
+Ist min lyb / uber den wortten / wellen
+wir nitt zanken / allein das der sinn
+da belibe / das es nit ein figurlich brott
+sye oder beduͤttlich / das wir Im abent //
+mal essen / Sunders der lyb Cristi /
+unnd das bluͦtt Cristi / Souil Jetzmal /
+Ecolampadius
+Wir suͦchen ouch dehein wortgezanck /
+begeren aber / den naturlichen verstand
+der wortten damit sich dehein Irrsal zuͦ //
+trag / unnd Cristo sin er belib / Hierumm
+die art zuͦreden / wie Herr Bendict / pflegt
+das In den wortten / das Ist min lyb /
+sye souil / alls In dem brott Ist min
+lyb / Haben wir begert / derglychen
+art der Sprach uss goͤttlicher Schrifft /
+Hatt si aber noch nitt anzoͤigt / unnd
+erfindt sich / das gar ein froͤmbde wyß
+zuͦreden Ist / Spraͤchen / das ein schwumm / sye
+das wasser / So man verstan wil / dar //
+durch Im Schwumm sye das wasser /
+Allso ouch / so sind es froͤmbd wyß zuͦ //
+reden / So man spricht der Baͤcher Ist
+ryffwyn / So erfindt sich Ir claͤrlich
+das der baͤcher In sinem waͤsen
+Silbrin / oder uss einer andern matery

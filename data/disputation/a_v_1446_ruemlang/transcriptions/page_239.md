@@ -1,35 +1,33 @@
 # Seite 239
 
-Der sol wir thun gewandlet
-durch simsim meister, uß geygster isten an des
-da bey einig gelt nötiget, es seer
-sol kurz ist, antwurt nit uff die
-iij sprung, gester ungern, das Christus eyn seyn
-zuͦ uͦppen von den leiden, das undogtt zuͦ
-schicken, und nitt alls enwellend, doch er
-schriest sag, herrn das an Christum,
-im im hals ablaß, so im nüwen Togaren
-schriben par, irerung und anpruͦfen,
-alsß Christus spricht: „O, in eß, eß, eß, orn, anis
-so wurd es etc. Disi march 16. octobris
-wie mir vil nachgandh, so sittfals verbringen
-sin kurtz uffsatz nämen und nit uß
-nachvolgen. No 12. So dann hand hin gern
-bpiß dem so im dienstig so truͦck
-dann.
-S.
-Büssenis. Der antwurt blb, uff 11. spruch gestor
-in jogenus referier ich mich vff da orta ,
-Die nun antwum anderst haben , dann erst
-en greffett hatt. Die andern spruch alle sann
-diewil si den bewärend, das eim anderer
-Bdienst, die seligkeit und
-tuen, etc.
-erstlich so oberspred si kummer antwurt, sunder
-genug erklären , den oer p saution disz anickels
-so gen Bernn befolchen, etc. hatt. Das wort
-vor vns nitt eigen liden , ervellend
-söllend , sondern gedienlich annäme was
-und Gott uns bewahrt doch gnugsam
-Der Spruch von den selb angezogen, Matthe 16.
-das wir uns all sollen verlegen, doch jetzt
+Der sol wie Christus gewandlett hatt ouch wandlen
+durch sömlich schrifften ouch gnuͦgsam offenbar das
+der bloß einig glaub nitt gnuͦgsam ist zuͦ der
+sel selikeit ist Antwurtt mir vff die selben
+iij Spruch gester ingfürt / das Christus liden Sig
+zuͦ verstan / von dem liden das vns gott zuͦ //
+schickt / vnd nitt selbs erwellend doch mit one
+schrifft Sag hierby das an Christum glouben
+in im halt alleß so im nüwen Testament
+gschriben stat zuͦ erbung vnd anzenämen /
+Alß Christus Spricht Jo: 6. Es sig denn sach das
+ir werden essen etc. / Item Matth: 16. Ob ettlicher
+wer mir wil nachuolgend sol sig selbs verlöugnen
+Sin krütz vff sich nämmen vnd mir also
+nachuolgen / Ro: 12. So din fiend hungert
+So Spiß inn So inn dürstest so trenck
+inn / etc. /
+Bützerus / Der antwürt halb / vff iij Spruch gester
+inzogen / referier ich mich vff die Acta /
+Die nun antwurt anderst haben Dann ers
+ietz geeffrett hatt / Die andern Spruch alle samen
+diewil Si nitt bewärend / das ein anderer
+verdienst der selligkeit vnd gnuͦg tuͦn See / Dann
+Christus So dörffend Si keiner antwurt Sind
+gnuͦg erklärt / in der probation diß artickels
+So herr Berchtold forhin geben hatt / Das wir
+aber vns nitt eigen liden / erwellend
+Söllend / sonder gedultig annämen waß
+vns gott zuͦsendet / bewarett doch gnuͦgsam
+Der Spruch von im selb anzogen Matth. 16.
+das wir vns selb Söllend verlöugnen / ieg ietz

@@ -1,38 +1,29 @@
 # Seite 407
 
-Das Jn den wortten des Nachtwast
-muͤch in den kapff / nitt geben wurde
-muͤtt was fer un gestallt / Er der
-lyb / uns werde mitteilt / uff die sicht /
-binliche / Ader robe wyss wih ei
-Hand in dem handtschut
-funng
-Allein
-das die wortt boliben nirgen
-weten
-das er vns clatt der wöchef
-wingli
-Naͤmen
-vn es
-das ist
-minlyb nittgeteilt werde /
-unnser brider anzigt / wen wir
-nitt einer glouben/ weder vns
-ffürgelegt wuͤrdt inn nachtal /
-o sye es ntt guug / lassen wir
-nach/ Sone Er ndt / das man
-rechtten wiren globben / nisse
-In dem nachtmal brungn / wilcher
-gloub vertröst fye / uff Cristun
-sin
-ouerr er aber mitt der
-ducklen red / vrsta, wiltte / mar
-mussste ouch gloubn / das dars
-hleisch vnen Elütt
-Cristi wä //
-alich da wäre / der wäslch
-lyblich ge ssen
-unrde / lussen
-wr vcl nitt mach daney
-wurde vns mitt der vrberen
-red ein oag verklriben das er aber
+Das in den wortten des Nachtmals
+mich in den kampff / nitt geben wurde
+mitt was form unnd gestallt / Er der
+lyb / vns werde mitteilt / uff die sicht//
+barliche wyß / oder grobe wyß / wie ein
+hand in dem haͤndtschuͦch sin moͤcht / Allein
+das die wortt beliben mogen Naͤmen unnd essen das ist min lyb
+das er vns Lutt der wortten wortten
+mittgeteilt werde /
+Zwingli
+So vnnser bruͦder anzoͤigt / Wenn wir
+nitt mer glouben / weder vns
+furgelegt wurdt Imm nachtmal /
+so sye es nitt gnuͦg / lassen wir
+nach / Souerr Er meindt / das man
+rechtten waren glouben / musse
+zuͦ dem nachtmal bringen / welcher
+gloub vertroͤst sye / uff Cristum
+Jesum / Souerr er aber mitt der
+dunklen red / verstan woͤltte / man
+mussßte ouch glouben / das das
+fleisch unnd bluͦtt Cristi waͤ//
+senlich da waͤre / oder waͤsenlich
+lyblich gessen wurde / Lussen
+wir [...] es nitt nach / dann es
+wurde vns mitt der verborgnen
+red ein oug verkleiben / das er aber

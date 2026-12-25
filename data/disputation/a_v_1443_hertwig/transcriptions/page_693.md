@@ -1,31 +1,29 @@
 # Seite 693
 
-Irrein
-die Jrngen Mactiam / und Tatiani
-gethain haben / Sömlichs beschicht aber
-ge use zetle mitt / wie vorgemelldet
-WanIch für nin Persoll / nitt kla //
-jon ka / das mir die es verbotten
-sye gesi / ich haͤtte si aber mirselbs
-durch geluͤbde nögen verbietten /
-wingli /
-nania / vnd Sahir vorschlache
-ist dehein geluibdurich gewaͤ̈sen /
-zeder ein glychsnery darnn Si
-gott gestrafft hatt / dan Potris
-pricht Das nitt der arkert dine
-gewallt / vnd so du inn verkoufft
-hast / So Jst das gellt aber In dinen
-gewallt gewasse / in wollchen wort //
-sen wir metken das er da mit zit
-ggelopt hattouch das die Appostell
-nitt
-wutztgelubd uffnamen / Sudens das
-gebar die schulld / anie das
-die Crister usß fryenwillen ire
-getter i die geineind gaben, da
-wolt Anamas gesaͤch n sin / Sam
-er ouch snas guͦtherhaͤtte i gemeind
-geben das aber nitt was / uil die
-gottlose / und kalsches wille, wardt
-Er vnr gett gestdafft / dan Petrus
+die Irrenden Irrigen Martiani / und Tatiani
+gethan haben / Soͤmlichs beschicht aber
+zuͦ by unsern zytten nitt / wie vorgemelldot
+Wann Ich fur min person / nitt kla//
+gen kan / das mir die ee verbotten
+sye gesin / Ich haͤtte si aber mir selbs
+durch gelubde mogen verbietten /
+Zwingli /
+Anania / unnd Saphira verschlachen
+Ist dehein gelubd bruch gewaͤsen /
+Sunder ein glychsnery / darum Si
+gott gestrafft hatt / dann Petrus
+spricht / Was nitt der acker in dinem
+gewallt / und so du Jnn verkoufft
+hast / So ist das gellt aber in dinem
+gewallt gewaͤsen / in wollchen wort//
+ten wir merken das er da nuͤtzit
+gelopt hatt / ouch das die Appostell
+nuͤtzit nitt geluͤbd uffnamen / Sunders das
+gebar die schulld Ananie / das
+die Cristen usß fryem willen ire
+guͤtter in die gemeind gaben / da
+wolt Ananias gesaͤchen sin / Sam
+er ouch sine guͤtter haͤtte in gemeind
+geben das aber nitt was / umb die
+gottlose / und falsches willen / wardt
+Er von gott gestrafft / dann Petrus

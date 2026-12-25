@@ -1,40 +1,32 @@
 # Seite 300
 
-np
-ed
-eden
-ripe
-etkin
-pir
-esten
-wrntien
-i23
-Di andee Schlushred¬
-end Ir bachen ouch nar Sich die, So die articheb
-fuͤr guͦt Ekennen, So truͤlich zuͦsimen haltenn,
-darumb litt vnd Erman Ich uch abermls vmb
-gots millen, Jr die widerspricher, wellend uͤch ouch
-risinn thun, Enn nden stece nntt gott
-Bit Schrihen vnd erden, das warden vnfer gnadig
-herren, zum hachsten ml verguͤt / vnd als ein gna:
-dig mogevallen, mitt grosser dancklu krit annam¬
-men, dich das dis alling beschache, mich drdnung
-Junhalt vnd anwisen des christenlichen darumb
-angesachnen / andats
-Alegint Jrid Biechthttar Jndir
-Jusel, Predeger ordens
-sn diu em namen gar Ersu chriser, Eesimen wisen
-uͤnstigen lieben garren, Die ander Schluͤsßred,
-Jit ittlich zitt difrutiort, desilbig hat nich minem
-verstand, zurnteil, Der erst, Die kilch Christi
-machet nitt gesitzt noch Statuten, aur das gottes
-wort Dison tail halt Ich fut war, Den andern
-teil, der da lutet, das darus vilge vnd leschache, das
-alle monstelich Caezungen die von vne / der kilchom
-gebett grnant vind vnsir censtienz nitt andirs
-Bunde Bun ae ugs i In gecrvnt Jegrundt gind
-der gebetten, Denselben gib Ich ouch zu / In rrchtem
-gsundem veestand, Dansalben verstand zecht zu¬
-fuͤchen Sollin wir han en die Schrift / Nun brait /
-tohninis am xvj Ich hab rch nach vil zufigen, Jr
-moͤgens aber tenz nitt trigen / wann aber der grist
+Die ander Schlußred /
+.123.
+end / Ir Saͤchen ouch / wie Sich die / So die Artickel
+fuͤr guͦt bekennen / So truͤwlich zuͦsamen haltenn /
+darumb bitt vnd Erman Ich uͤch abermals vmb
+gots willen / Ir die widerspraͤcher / wellend uͤch ouch
+zuͦsamen thuͦn / Einandren trostlich sin / mitt hilff /
+Rat / Schriben vnd reden / das werden vnser gnaͤdig
+herren / zum hoͤchsten wol verguͦt / vnd als ein gnaͤ //
+dig wolgeuallen / mitt grosser danckbarkeit annaͤm //
+men / doch das das allwaͤg beschaͤche / nach Ordnung
+Innhalt vnd anwisen / des christenlichen darumb
+angesaͤchnen Mandats /
+Alexius grad / Bichtvatter In der
+Insel / Prediger ordens /
+In dinem namen Her Jesu christe / Ersamen wysen
+guͤnstigen lieben Herren / Die ander Schlußred /
+Jetzt ettlich zitt disputiert / die selbig hat nach minem
+verstand / zwen teil / Der erst / Die kilch Christi
+machot nitt gesetzt noch Statuten / ane das gottes //
+wort / Disen teil halt Ich fuͤr war / Den andern
+teil / der da lutet / das darus volge vnd beschaͤche / das
+alle menschlich Satzungen / die von vns / der kilchen
+gebott genant Sind / vnser conscientz nitt anders
+binden / dann als vil Si Im gotswort gegruͤndt sind /
+oder gebotten / Denselben gib Ich ouch zuͦ / In rechtem
+gesundem verstand / Denselben verstand Recht zuͦ //
+suͦchen / Soͤllen wir gan In die Schrift / Nun Stat
+Johannis am. xvj. Ich hab uͤch noch vil zuͦsagen / Ir
+mogens aber Jetz nitt tragen / wann aber der geist

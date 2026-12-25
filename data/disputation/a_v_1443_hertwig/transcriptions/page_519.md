@@ -1,28 +1,25 @@
 # Seite 519
 
-vos gethlefers brotts, Das wort
-vfamier
-das brott das Ich nih
-grbn n ist ach genghe ge/
-herslott / wie ver aigezuͤigt
-ihstab/
-er Ransubstanhationhalbz dienen
-us wol zu / die vort Johannis st
-wir
-Das lbrtt das Ich uͤch gob / wik Jst
-sin fleisch / dan uuch inen ver//
-tad / So nöcht das ach usßle d/
-der auͤthnsche artt bisszhar gedis
-puͤtiert nit zodiene / derglyche
-die worttdes nachtnals / Soman
-sieselbe an alle glos / sol haltten
-würdt das brett nitt mer / Su dars
-die gestallt gesachen
-wingli /
-sas ert Johennis
-+
-va oben geruͤg nklaͤnt / das Brisu /
+das geschlecht des brotts / das wort
+Johannis 6to das brott das Ich uch
+geben wurd etc Ist ouch genuͦgsam ge //
+handlott / wie vor angezoͤigt Ist /
+Buͦchstab /
+Der Transubstantiationhalb / dienen
+vns / wol zuͦ / die wort Johannis 6to
+das brott das Ich uch geben / wurd wil / Ist
+min fleisch / dann nach minem ver //
+stand / So moͤcht das nach ußlegung
+der Luthrischen artt bisszhar gedis //
+putiert / nut zuͦ dienen / derglychen
+die wortt des nachtmals / So man
+dieselben an alle glos / sol haltten /
+wurdt das brott nitt mer / Sunders
+die gestallt gesaͤchenn
+Zwingli /
+Das ort Johannis 6to Ist
+da oben genuͦg erklaͤrt / das Cristus
 die wortt da er gesagt hatt
-ein das laͤlbsig brott 8
-Hatt wöllen usalen wie si
-uͤverstan wären und hatte llso
+Ich bin das laͤbendig brott etc
+hatt woͤllen ußlegen wie si
+zuͦuerstan waͤren vnnd hatt allso

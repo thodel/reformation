@@ -1,37 +1,29 @@
 # Seite 436
 
-id
-eder
-win
-va
-dens
-ien
-wl
 Die vierd schlußred
-18 2o
-# Di ablnug de arigen Dcgigi gle n
-spruͤchen vnnd Jetziger erfler ung Des gliubens
-bringe ich dhein gschrifft die da wyfe zuͦ
-glochen / Das fleisch vnnd bluͦt lblich / geessen
+Vff Die ableinung Der huttigen Ingezognen erkle
+spruͤchen / vnnd Jetziger erklerung Des gloubens
+bringe ich dhein gschrifft / Die Da wyse zuͦ
+glouben / Das fleisch vnnd bluͦt lyblich / geessen
 werde / behillff ich mich der Inleittung der
-mͤssung des lamlins / exodi am vij cap: vid
-Der fungelisten anteigugen / so vns geissen / naͤmn
-vnnd essend Das ist min lyb / In welchen worten
-der lyb Christi getssen / oder genossen mines ver //
-stands beuolen wirt von der orten der geist //
+niessung Des lamlins / Exodi am xij cap: vnd
+Der Euangelisten anzoͤigungen / so vns heissen / nemend
+vnnd essend / Das ist min lyb / In welchen worten
+Der lyb Christi geessen / oder genossen / mines ver
+stands beuolen wirt / von den orten / Der geist /
 lichen niessung bekennen ich / Das alles so
-otarens etaizt visprugtar go wer die
-wort welcher lyb fuͤr ich geben wirtt vnnd
-wllches bluͦt fur uͤchvergossen wiet / nit mer
-mossad tn glen Dan so vn Dargereut
-were weng trostlich vff das so er verment
-entliden sin / des glonbens falb / eins Jeden worte
-hab ich vor ockent / Das mit verglyhung der
-8thrfft vnnd Christenlichtn verstand vff den
-piut acheen a i cap it gewu das
-e eurnen zungen / nit der gest gall / selbs
-wesn rrn vnd li In lchnsten
-zuͦ Ilenune eins kliden verstands Ingefurt / dan
-Die genhnusen ii alwethen gestrie glich o
-den so man darey vergliche luis sollicherd
-alles vallen / vnnd sog wa hut miermmlls das
+vßwenig beschicht vnfruchtbar etc / So wir die
+wort / welcher lyb fur vͤch geben wirtt vnnd
+welches bluͦt fur vͤch vergossen wirt / nit mer
+niessend Im glouben / Dan so vns Dargereicht
+were wenig trostlich / vff Das so er vermeint
+entladen sin / Des gloubens halb / eins Jeden worts /
+hab ich vor bekent / Das mit verglychung der
+gschrifft vnnd Christenlicher verstand / vff den
+spruch actorum am ij cap: ist gewuͤß Das
+Die furinen zungen / nit Der geist gotes / selbs
+wesenlich gewesen / vnnd hab soͤllichs In glichnussen
+zuͦ Inleitung eins klaren verstands Ingefurt / Dan
+Die glichnussen nit allwegen / gestrax glich sind
+Dem so man darby verglichen / vnd lasß soͤllichs vnd
+alles vallen / vnnd sag wie hutt mermalls / Das

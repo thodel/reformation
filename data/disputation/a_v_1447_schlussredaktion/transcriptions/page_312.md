@@ -1,41 +1,34 @@
 # Seite 312
 
-la
-eicn
-tnd
-geen
-nige
-en
-1
-i2
-Die andes Schlushred.
-vnd rochtenloch grordngt, Das aber dife Stucs vnd mas
-derglichen machten din In der Schrift gegrundt sind
-das haben wir an vil daten, Deß Jnfunderheit zubewa :
-ren wvon allen Stuclen, das wurde zulang, Ich wil aber 1
-danocht ettliche bestimen, vnd die Oet ampigen, da diefel¬
-ben fuͤr guit geachtet dind, In hoffmunt Ein Jotlicher
-froͤiner gehorsamer cheist, norde Sich, Slicher Ordnung
-der christricheit,/ nitt beschwaͤren, En dem vertruwen, das
-der rigtrar der hrilig geist, die hatligen hristlichen kilch
-en zun dehrng bystewarlichen odie vnlillichenn daczuunh
-leite oder wise, Des flrischessens halb, hat die heilig
-Schrift ein grund, In der Eristel zu den Jaͤmern am
-eiij Eo Jst zut nat krisch tssen ondntt vom
-trcken / noch etwrs andees, En dem din bruder ge er¬
-gret ndt Die Jstonhics vnd attlicher ander ubin¬
-ten raml vll Jn die Schrist Jst, mein Ich Eo dir vmd
-Eurce mn gug di dcrch mli inder it histil
-zn din Canichrunn am v di er ils Spricht vi
-Ben n e d
-nir gnere, Jn vll gedilt, Jn trulsliceit In natkiit
-dn mstakrit In Struchen En gehruchnis In nachzen
-zi Jasten Jn lustent n halrt en ligntnit/
-term Jchelis am ii Sagt gott der harr, Crbrron vch
-in gem nen gen n kisten
-Cirinen Jn Eligeni von der fuͤschitt / da haben
-wie e Cornithirum, vij ͦ d lutet die halb capittel¬
-von der kuscheit zuhaltrn, Ish disen nenigenn,
-u vilen angrigten tepten, Jst guͦt zu mercken, das
-die Sanungen dir halligen christenhuit, der Ctus//
-Einhall dir elt oind / In der, Jpistl zu Mhiimo¬
+Die ander Schlußred /
+.129.
+vnd rechtenlich geordnot / Das aber dise stuck / vnd was
+derglichen moͤchten sin / In der schrifft gegruͤndt sind /
+das haben wir an vil orten / Deß Insunderheit zuͦbewaͤ //
+ren / von allen stucken / das wurde zuͦlang / Ich wil aber
+danocht ettliche bestimmen / vnd die ort anzoͤigen / da diesel //
+ben fuͤr guͦt geachtot sind / In hoffnung / Ein Jetlicher
+frommer gehorsamer christ / werde sich / solicher ordnung
+der christenheit / nitt beschwaͤren / In dem vertruͤwen / das
+der regierer der heilig geist / die heiligen christlichen kilch //
+en / zuͦ deheiner beschwaͤrlichen oder vnbillichen satzung /
+leite oder wise / Des fleischessens halb / hat die heilig
+schrifft ein grund / In der Epistel zuͦ den Roͤmern am
+.xiiij. Es Ist guͦt nitt fleisch Essen / vnd nitt win
+trincken / noch etwas anders / In dem din bruͦder ge er //
+grot wirdt / Des fastens halb / vnd ettlicher andrer uͤbun //
+gen / wiewol vil In der schrifft Ist / mein Ich / Es sye vmb
+kuͤrtze willen gnuͦg / der spruch Pauli / In der .ij. epistel
+zuͦ den Corinthern / am .vj. da Er also spricht / wir
+soͤllen vns saͤlbs In allen dingen erzoͤigen / als die die //
+ner gottes / In vil gedult / In truͤbsaͤlikeit / In notikeit /
+In aͤngstikeit / In streichen / In gefencknis / In wachen /
+In fasten / In kuͤscheit / In heilikeit / In langmuͤtikeit etc /
+Item Johelis am .ij. sagt gott der herr / Bekeren uͤch
+zuͦ mir / In gantzem uͤwerem hertzen / In fasten / In
+weinen / In klagen etc / von der kuͤscheit / da haben
+wir .j.a Corinthiorum .vij.o da lutet das halb capittel /
+von der kuͤscheit zuͦhalten / vsß disen wenigenn /
+vsß vilen angezoͤigten texten / Ist guͦt zuͦmercken / das
+die satzungen der heiligen christenheit / der stuc //
+ken halb die erzelt sind / In der .j. Epistel zuͦ Thimo.

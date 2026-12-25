@@ -8,7 +8,7 @@
       209
     ]
   },
-  "alignment_score": 0.2372,
+  "alignment_score": 0.3255,
   "coarse": {
     "paragraphs": {
       "a": 7,
@@ -23,11 +23,11 @@
     "similarity": 0.0
   },
   "sentences": {
-    "units": 10,
-    "matched": 3,
-    "only_a": 3,
-    "only_b": 4,
-    "similarity": 0.389,
+    "units": 9,
+    "matched": 4,
+    "only_a": 2,
+    "only_b": 3,
+    "similarity": 0.5488,
     "pairs": [
       {
         "op": "only_a",
@@ -44,64 +44,58 @@
       {
         "op": "match",
         "a": "am xvj. Capitel angezogen/gib\nich die antwurt/Petrus hatt in namẽ aller Apo\nſtlen dem herrn geantwurtet/vñ alſo die verheyſſung d\nſchlüßlen in jrer aller namen empfangen Johannis am\nxxj.",
-        "b": "Drea\naller apostlen/ dem herren/ geantwurtet/ vnd also\ndie verheissung der Schluͤsslen In Irer aller\nnamen/ empfangen / Johannis xxia:",
-        "similarity": 0.4615
+        "b": "aller apostlen / dem herren / geantwurtet . vnd also\nDie verheissung der Schluͤsslen In Irer aller\nnamen / empfangen / Johannis xxj ca:",
+        "similarity": 0.5
       },
       {
         "op": "match",
         "a": "Capitel. Hat jn Chriſtus ſins ampts ermant/die\nſchäffly zů weyden/das aber von binden vñd entbinden\nMatth. xviij. Capi.",
-        "b": "hat Ine\nChristus sins ampts ermant/ die schaͤfflig zuͦ// werden/ Mathei xviiͦ cap: geschriben stat/ Is dis tags\ngnugsam erklaͤrt/",
-        "similarity": 0.3333
+        "b": "Hat Ine\nChristus sins ampts ermant / die schaͤffly zuͦ // weiden / Das aber von binden vnd entbinden\nMathei xviij cap:",
+        "similarity": 0.7
       },
       {
         "op": "match",
         "a": "geſchriben ſtat/iſt dis tags gnůg=\nſam erklärt/das es der Kilchen geſetzt ſy/ꝛc. Berchtoldus hatt daruff den text geleſen.",
-        "b": "Das es der kilchen geseit sy / Ber: hat doruff den text\ngelesen/ Bunger/ Iich mein diser text moge die vstlegung\nnit erliden /",
-        "similarity": 0.3721
+        "b": "geschriben stat / Ist dis tags\ngnuͦgsam erklaͤrt / Das es der kilchen geseitt sy / etc\nBer: hat doruff den text\ngelesen /",
+        "similarity": 0.6047
       },
       {
-        "op": "only_a",
+        "op": "only_b",
+        "a": null,
+        "b": "Penninger / Ich mein diser text moge die vßlegung\nnit erliden / Darumb das Christus sy all ge // fragt heige / vnnd petrus allein fur sy all geant //",
+        "similarity": 0.0
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "wurt / Das darumb er Inen allen die schlussell heig\ngeben / Dan wen das die meynung Christi\nwere gsin / , So hette er woll gesprochen /",
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
         "a": "**Sennger.**\n \n\nI Ch mein dißer text möge die vßlegung nit erly=\nden/darumb das Chriſtus ſy all gefragt heyge/ vnd Petrus allein für ſy all geantwurt/darum\ner jne allen die ſchlüſſel heyg geben/dañ weñ das die mey\nnung Chriſti were geſin/ſo hette er wol geſprochen/jch\ngib üch die ſchlüſſel alle/wie Petrus für alle geantwurt\nhatt/der text iſt aber offenbar das er nach aller frag het\ngeſprochen zů Petro/ich wird dir geben die ſchlüſſel/nun\niſt dir zegeben vñ allen zegebẽ vnglich/der text iſt heiter\nvnd",
-        "b": null,
-        "similarity": 0.0
+        "b": "Ich\ngib uͤch die schluͤssell allen / , wie petrus fur\nall geantwurt hat / Der text ist / aber offenbar\nDas er nach aller red frag het gesprochen zuͦ petro\nIch wirt dir geben die schlussell /",
+        "similarity": 0.3906
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "Darumb das Christus sy all ge// fragt heige/ vnnd Petrus allein fur sy all geant// alle\nwurt/ Das darumb er Inen/",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "die schlu ssell heig\ngeben/ Dan wen das die meynung Christi\nwere gsin/ So hette er woll gesprochen/ Ich\ngib uch die schluͤssell allen/",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "wie petrus fuͤr\nall geantwuret hat. Der text ist/ aber offenla\nfrag\nDas er nach aller vd het gesprochen zuͦ petro\nIch wirt dir geben die schluͤssell/",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "nun ist die\nze geben / vnd allen zegeben / vnglich der text ist\nheitter vnd klar Awen man mir bringt\nnach miner g. herren von Bernn Mandat/",
+        "b": "nun ist dir\nzegeben / vnd allen zegeben / vnglich / Der text ist\nheitter / vnd klar . wen man mir bringt\nnach miner g. herren von Bernn Mandat /",
         "similarity": 0.0
       }
     ]
   },
   "fine": {
-    "similarity": 0.4444,
+    "similarity": 0.5187,
     "words": {
       "a": 231,
-      "b": 165
+      "b": 170
     },
     "segments": [
       {
         "op": "replace",
         "a": "Dicerſt für einen hirten vñd ſoll ſpiſen ſine ſchäffly dann Matth xviij Cap Da hatt Chriſtus ouch allein ſinen jüngern voz ſinem lyden den gewalt geben zebinden vñd entbin den was jr binden vff",
-        "b": "Drea aller apostlen"
+        "b": "aller apostlen"
       },
       {
         "op": "equal",
@@ -116,7 +110,7 @@
       {
         "op": "equal",
         "a": "geantwurtet vñ alſo die",
-        "b": "geantwurtet vnd also die"
+        "b": "geantwurtet vnd also Die"
       },
       {
         "op": "replace",
@@ -129,14 +123,24 @@
         "b": "In Irer aller namen empfangen Johannis"
       },
       {
+        "op": "delete",
+        "a": "am",
+        "b": ""
+      },
+      {
+        "op": "equal",
+        "a": "xxj",
+        "b": "xxj"
+      },
+      {
         "op": "replace",
-        "a": "am xxj Capitel",
-        "b": "xxia"
+        "a": "Capitel",
+        "b": "ca"
       },
       {
         "op": "equal",
         "a": "Hat",
-        "b": "hat"
+        "b": "Hat"
       },
       {
         "op": "replace",
@@ -151,7 +155,7 @@
       {
         "op": "replace",
         "a": "ſchäffly",
-        "b": "scha fflig"
+        "b": "scha ffly"
       },
       {
         "op": "equal",
@@ -160,28 +164,38 @@
       },
       {
         "op": "replace",
-        "a": "weyden das aber von binden vñd entbinden Matth xviij Capi",
-        "b": "werden Mathei xvii cap"
+        "a": "weyden",
+        "b": "weiden"
       },
       {
         "op": "equal",
-        "a": "geſchriben ſtat",
-        "b": "geschriben stat"
+        "a": "das aber von binden vñd entbinden",
+        "b": "Das aber von binden vnd entbinden"
       },
       {
         "op": "replace",
-        "a": "iſt",
-        "b": "Is"
+        "a": "Matth",
+        "b": "Mathei"
       },
       {
         "op": "equal",
-        "a": "dis tags",
-        "b": "dis tags"
+        "a": "xviij",
+        "b": "xviij"
+      },
+      {
+        "op": "replace",
+        "a": "Capi",
+        "b": "cap"
+      },
+      {
+        "op": "equal",
+        "a": "geſchriben ſtat iſt dis tags",
+        "b": "geschriben stat Ist dis tags"
       },
       {
         "op": "replace",
         "a": "gnůg ſam erklärt",
-        "b": "gnugsam erkla rt"
+        "b": "gnu gsam erkla rt"
       },
       {
         "op": "equal",
@@ -191,7 +205,7 @@
       {
         "op": "replace",
         "a": "geſetzt",
-        "b": "geseit"
+        "b": "geseitt"
       },
       {
         "op": "equal",
@@ -201,7 +215,7 @@
       {
         "op": "replace",
         "a": "ꝛc Berchtoldus hatt daruff",
-        "b": "Ber hat doruff"
+        "b": "etc Ber hat doruff"
       },
       {
         "op": "equal",
@@ -211,7 +225,7 @@
       {
         "op": "replace",
         "a": "Sennger I Ch",
-        "b": "Bunger Iich"
+        "b": "Penninger Ich"
       },
       {
         "op": "equal",
@@ -225,18 +239,8 @@
       },
       {
         "op": "equal",
-        "a": "text möge die",
-        "b": "text moge die"
-      },
-      {
-        "op": "replace",
-        "a": "vßlegung",
-        "b": "vstlegung"
-      },
-      {
-        "op": "equal",
-        "a": "nit",
-        "b": "nit"
+        "a": "text möge die vßlegung nit",
+        "b": "text moge die vßlegung nit"
       },
       {
         "op": "replace",
@@ -256,12 +260,12 @@
       {
         "op": "equal",
         "a": "Petrus allein für ſy all",
-        "b": "Petrus allein fur sy all"
+        "b": "petrus allein fur sy all"
       },
       {
         "op": "replace",
         "a": "geantwurt darum",
-        "b": "geant alle wurt Das darumb"
+        "b": "geant wurt Das darumb"
       },
       {
         "op": "equal",
@@ -270,18 +274,18 @@
       },
       {
         "op": "replace",
-        "a": "jne allen",
+        "a": "jne",
         "b": "Inen"
       },
       {
         "op": "equal",
-        "a": "die",
-        "b": "die"
+        "a": "allen die",
+        "b": "allen die"
       },
       {
         "op": "replace",
         "a": "ſchlüſſel heyg",
-        "b": "schlu ssell heig"
+        "b": "schlussell heig"
       },
       {
         "op": "equal",
@@ -325,8 +329,18 @@
       },
       {
         "op": "equal",
-        "a": "geſprochen jch gib üch die",
-        "b": "gesprochen Ich gib uch die"
+        "a": "geſprochen jch gib",
+        "b": "gesprochen Ich gib"
+      },
+      {
+        "op": "replace",
+        "a": "üch",
+        "b": "u ch"
+      },
+      {
+        "op": "equal",
+        "a": "die",
+        "b": "die"
       },
       {
         "op": "replace",
@@ -335,38 +349,38 @@
       },
       {
         "op": "equal",
-        "a": "wie Petrus",
-        "b": "wie petrus"
+        "a": "wie Petrus für",
+        "b": "wie petrus fur"
       },
       {
         "op": "replace",
-        "a": "für alle geantwurt hatt",
-        "b": "fu r all geantwuret hat"
+        "a": "alle",
+        "b": "all"
       },
       {
         "op": "equal",
-        "a": "der text iſt aber",
-        "b": "Der text ist aber"
+        "a": "geantwurt",
+        "b": "geantwurt"
       },
       {
         "op": "replace",
-        "a": "offenbar",
-        "b": "offenla frag"
+        "a": "hatt",
+        "b": "hat"
       },
       {
         "op": "equal",
-        "a": "das er nach aller",
-        "b": "Das er nach aller"
+        "a": "der text iſt aber offenbar das er nach aller",
+        "b": "Der text ist aber offenbar Das er nach aller"
       },
       {
-        "op": "replace",
-        "a": "frag",
-        "b": "vd"
+        "op": "insert",
+        "a": "",
+        "b": "red"
       },
       {
         "op": "equal",
-        "a": "het geſprochen zů Petro ich",
-        "b": "het gesprochen zu petro Ich"
+        "a": "frag het geſprochen zů Petro ich",
+        "b": "frag het gesprochen zu petro Ich"
       },
       {
         "op": "replace",
@@ -381,22 +395,12 @@
       {
         "op": "replace",
         "a": "ſchlüſſel",
-        "b": "schlu ssell"
+        "b": "schlussell"
       },
       {
         "op": "equal",
-        "a": "nun iſt",
-        "b": "nun ist"
-      },
-      {
-        "op": "replace",
-        "a": "dir zegeben",
-        "b": "die ze geben"
-      },
-      {
-        "op": "equal",
-        "a": "vñ allen zegebẽ vnglich der text iſt",
-        "b": "vnd allen zegeben vnglich der text ist"
+        "a": "nun iſt dir zegeben vñ allen zegebẽ vnglich der text iſt",
+        "b": "nun ist dir zegeben vnd allen zegeben vnglich Der text ist"
       },
       {
         "op": "replace",
@@ -411,10 +415,10 @@
       {
         "op": "insert",
         "a": "",
-        "b": "klar Awen man mir bringt nach miner g herren von Bernn Mandat"
+        "b": "klar wen man mir bringt nach miner g herren von Bernn Mandat"
       }
     ],
-    "ops": 32,
+    "ops": 33,
     "truncated": false
   }
 }

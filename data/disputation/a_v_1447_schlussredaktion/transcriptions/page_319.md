@@ -1,33 +1,33 @@
 # Seite 319
 
-Die ander Scheushred,
-hert / der hort nuch ni ward anu verandtwurt /
-einer Jenzechenden ned Ale waͤre das, allein den vnd
-gern gesaͤgt, Eyselbig vslegnug nam Ich nitt am
-wann mich beducht, dolle man die prediger harren
-So solle man nochals billich, vnd billicher, ouch de
-vorstanden guͦbaruerer Schule /g bin zuhoͤren, Di dich
-gsthrben dt ad rckreas xij: Sind arbersim vum
-fuͤrgesiczten , zum andren, ward m andemt
-galen, vff den Stauch / nathri xxiij. vffdim Stis
-Moysi n, das dasselbig solt verstanden worden, von
-das beschwaͤrnie die alten gesaczs, moin Ich Er sili
-uch billich vorstanden wordin von dem das vsß dest
-Schrift die atri eder miren Cistamente gouamman ze
-Vo le Sthon alle ein dum get, vnd mtt der glcten
-nort Sodich dir gert dis gesigt hat zuͦ einen Jin
-eu i n vnd i n
-tmmacht Ein Siligifunis wie das ein rcllicher / ot //
-da wider den Scruch ttiuli ad Chimo, in vethin
-sn den gut sunsten reschiften get vnd
-lich zuwaerden / dasilkig gctr de lir die tufflat
-Uff danselen indt niten Ich ieso, zuecklarnng
-die So gestern geredt Jst worden, wann man sech
-ein Jetlicher der dassell verliit, het die lor der ti
-flon / dis zib Ich zu Jn rachtem veestand, waczer
-dann Jnder momung sind Eoenung Enzuͤfueen, on
-dann Sant Cauluͦt das anzoͤigt, vondeu kaͤtzerien
-die Sich In kunftiger zitt orhalm rden, aledi
-waren die Nanichen, doe da die Spisen verlotten /
-mainten, Eo waͤrr ni tril gettes ettwann die u,
-vnd derglichen, wir man darvon list n, welicher
+Die ander Schlußred /
+hoͤrt / der hoͤrt mich etc / ward mir verandtwurt / mitt
+einer Inziechenden red / Als waͤre das / allein den predi //
+gern gesagt / Dieselbig vßlegung nam Ich nitt an /
+wann mich bedunckt / soͤlle man die prediger hoͤren /
+So soͤlle man nochals billich / vnd billicher / ouch die
+vorstanden gubernierer schuldig sin zuͦhoͤren / So doch
+geschriben stat ad hebreos .xijͦ. Sind gehorsam üwern
+fürgesaczten etc / Zum andren / ward mir andtwurt
+gaͤben / vff den spruch Mathei .xxiijͦ. vff dem stuͦl
+Moysi etc / das dasselbig solt verstanden werden / von
+der beschwaͤrnis des alten gesaczes / mein Ich / Er soͤlle
+ouch billich verstanden werden / von dem / das vsß der
+schrift des alten oder nüwen Testaments genommen Ist
+Ob Es schon allein ein sinn hat / vnd nitt die glichen
+wort / So doch der herr das gesagt hat zuͦ sinen Jun //
+gern / Si soͤlten es halten vnd tuͦn / ward mir ouch
+gemacht Ein silogismus / wie das ein Jecklicher / der
+da wider den spruch Pauli ad Thimo. iiijͦ. verbutte
+spisen / die gott zuͦniessen erschaffen hat / vnd Ee //
+lich zuͦwerden / derselbig haͤtte die ler der tüffel etc /
+Vff denselben andtwurten Ich also / zuͦ erklaͤrung
+des / So gestern geredt Ist worden / wann man spricht
+Ein Jetlicher der dasselb verbüt / hat die ler der tü //
+flen / das gib Ich zuͦ / In rechtem verstand / weliche
+dann In der meinung sind / Irrung Inzuͦfuͤren / als
+dann Sant Paulus das anzoͤigt / von den kaͤczeryen /
+die sich In künftiger zitt erheben wurden / Als da
+waren die Manichei / die da die spisen verbotten /
+meinten / Es waͤre ein teil gottes ettwann darinn /
+vnd derglichen / wie man daruon list etc / welicher

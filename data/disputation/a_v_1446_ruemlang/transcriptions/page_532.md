@@ -1,39 +1,34 @@
 # Seite 532
 
-brunstt Jaub verstucht worden , das einer sich
-selbs vor einem ernst sölle, lasend wir nach, in dem
-gstetzt, daß Kunglii ist allen anfachen
-gungen , das aber diß erinnern darumb die trchein
-der ee verschleise, das ist nitt dann wer vor
-ghoͤr habend (so 7. das domino der geportt
-wordend erlopt, ist ze furderhlichen und teyß
-kein gfallten der menschen ussgenomen und sich
-einen jertag gsin, so es imm der gemeind stat
-aus in den gmeind verpauch werden dem herren
-verwundert und ir das anzogen wirt, es mög
-an müwm Testament nitt bewärt werden .
-das ain priester mög ain weib nämmen, so
-das den heilig Paulus, 1. touche 3. ad tecum pere
-S.
-so ofenbar seet und inn gstreten,
-gelassen wirt von Philippo, das er ver
-rachtes hette der glatt werden wurd, so
-wir gwüßlig sechind, das der tochter mitt usß
-fuͦrg fuͦnff gebotten, in sonder elischem zunft
-aber den den am wort hatt am bestatt
-ze sin, so zumpt ouch den der ain weis hatt
-ein bischoff zewonen, ziempter anß hanredens,
-tuus
-und of beschäpft ist den 2. weib hatt, so
-bimpt ouch den bischoff der mit ein verbatt
-einem weh jeärenn. Das anheysen wert, werckeren
-der apostol, und was hab mag, dann er thun
-erker habe ein verbgenommen, bekümberet uns
-nitt so habend aber urber gehept, das eß
-wer erkennd, das eur wes haben, nitt darüber ist
-des kaiser mög ein gestoff sin, es mag ouch
-dasselbester, ut beidairum das nemmen
-Brentio
-S.
-und die
-der
+brunst ze vil versuͦcht werd / Das einer sich
+selbs vor erinnern sölle / lasend wir nach / in dem
+gscheffte deß Euangelii vnd in allen anfachenden
+dingen / Das aber deß erinnren darumb die friheit
+der ee verschliese das ist nitt Dann wir vor
+ghört habend 1 Cor: 7. Das denen die gebrent
+werdind erloupt ist zefrien och elichen / vnd hie ist
+kein gschlecht der mentschen vßgenommen nun sol
+ein ietlich gsatz so es in in der gemeind stat
+ouch in der gemeind verstanden werden / Demnach
+verwundert vns ser / das anzogen wirt / es mög
+im nüwen Testament nitt bewärt werden
+das ein priester mög ein wib nämmen so
+doch der heilig paulus / 1 Timoth: 3. Ad Titum primo
+sölichs so offenbar seit vnd inn gschichten 21
+gelesen wirt von philippo / das er siben vier
+tochteren hette die glert werdind werind / Do
+wir gwüßlich sechind das die tochteren nitt vß
+huͦrig muͦsten geborn sin sonder elichen / Zimpt
+Obiectio
+aber dem der ein wib hatt ein bischaff
+zesin / so zimpt ouch dem der ein wib hatt
+ein bischoff zewerden / Zimpt ouch harwiderumb /
+eim ein ein bischaff zesin der ein wib hatt / so
+zimpt ouch dem bischoff der nitt ein wib hatt
+ein wib zenämen das anzeigt wirt wie keiner
+der Apostlen / ein wib hab nach dem er Christum
+erkent / habe ein wib gnommen / bekümbert vns
+nitt si habend aber wiber gehept daruß
+wir erlernend das ein wib haben / nitt daruor ist
+das einer mög ein bischoff sin / Es mag ouch
+der schuͦlmeister nitt bewären das nein /

@@ -1,35 +1,34 @@
 # Seite 339
 
-Zurich.
-Ich trag, der schon deß evangelii und des
-Schwider
-ouch sag.
-ouch ouch in der pfant wortheissen
-hie vonn, so er spricht in die massen,
-moßen .
-wie ich das nun usßsprich.
-Das wen sy ein leutth deß gmeind
-zweiglei. Deß pfruͦnden mögend si sich nitt anrämen,
-Pomer.
-etc .
-das Hans Uli K. ussricht vom
-kürffe den deßß jennen, brachte hab, da
-en andist geiger etc. (gar petz
-sy taette, ✳ herr, so du michs heist, ✳ so
-Wilichs nun , wo ist aber hie das usser
-wir sydeshalb (die wolt das ist min lehen)
-durch den und andere grund, noch nit
-bewarn sind, das si gnögend dem leetman
-ihn im das brot bringen, und behüs
-mich das uff ein verliesen christen leyen.
-verstanden .
-Derglichen so wer geret und geantwurt
-von kappen deß wirt gon, wirt, ob gott wil,
-die hörend kirtz und eheſtelliben laſen .
-wol erkennen.
-pfarr. Eßon grad syg witer mitt uns sovil und
-uls von verglichung ussz dem alten testamen
-zuͦ den worten deß nationals von dem des
-Christi und seiner gegenwircket geüschett
-hatt, ist der gschrifft bevolhen, uff sölichs
-wellend wir anzeigen, die wort des Kelchs
+Zwingli /
+Ich trag die person deß einuältigen vnd bins
+ouch sagen mir herr pfarer was heist
+hie wort Do er spricht in dinem wort
+wil ich das netz netz vßspreiten /
+Pfarer /
+Das wort sig ist ein beuelch deß herren
+Zwingli /
+Deß verstands mögend si sich nitt annämen
+das petrus mitt keim vsserlichen wort den
+huffen der vischen zemen bracht hab / Dan
+si nütz anderst vermögend den sam petrus
+spräche / herr / so du michs heist / so
+wil ichs tuͦn / wo ist aber hie das vsser
+wort ? deßhalb die wort das ist min lichnam
+durch den vnd andere gründ / noch nitz
+bewert sind / das si vermögind den lichnam
+Christi in das brot bringen / vnd bezüg
+mich das / vff ein ietlichs christenen läsers
+verstand. /
+Pfarer. //
+Derglichen so wir gerett vnd geantwürt
+von krafft deß wort gotz wirt ob gott wil
+die hörend kilch vnd Christenlicher leser
+wol erkennen. /
+Pfarer /
+Gotz gnad sig witer mitt vns souil vnd
+vns von verglichung vsß dem alten testament
+zuͦ den worten deß nachtmals von dem lib
+Christi vnd siner gegenwirtikeit geursachett
+hatt / ist der gschrifft beuolhen / Vff sölichs
+wellend wir anzeigen / die wort deß kelchs

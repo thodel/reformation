@@ -1,27 +1,26 @@
 # Seite 167
 
-den gluben belange / Cl sie die sach / mit
-durch ein jede gemeind / sonder ein gemein
-concilut vßzerichten / Damit nit dise kilch
-eine meynung anneme vnd die anndr
-vnd werde also zuͦgerichte
-Das widerspill /
-Zertrennung / vnnd spaltung / wie er des exemn
-Pels wyß / Die kilch ze wyttenberg / vnnd Imrich
+den glouben belange / So so sie die sach / nit
+durch ein Jede gemeind / sonder ein gemein
+concilium vßzerichten / Damit nit dise kilch
+eine meynung anneͤme / vnd die anndre
+Das widerspill / vnd werde also zuͦgericht
+zertrennung / vnnd spaltung / wie er des exem //
+pels wyß / die kilch ze wyttenberg / vnnd zurich
 so des sacraments halben / mißhaͤlig sind ange //
-zogen / Hieruff ist nun antwurt / am ersten
+zogen / Hieruff ist min antwurt, am ersten /
 Das sine Inred an schrifft ist / vnnd des //
-halb Dsßorts nit zeverantwurten / Der
+halb / disß orts nit zeverantwurten / Der
 text Ist klar / Das er redt / von der gemeind
-Wellcher der suͤndig bruͦder moͤge / von eim
-jeden angegeben werden / So will der pre //
-minciall selber vnder Dem namen / Suͤnd / den
-orts ouch ketzery vnnd valsche leer verstanden
-haben / Daruß dan volgent / das er sollch
-ze vrtheillen / ouch einem Jeden Christen / mußs
-zuͦgeben / Dan nach dem gepot Christ
-so soll ein jeder sin suͤndigen bruͦder straffen /
-das kan er / nun nit vogbittich thun / Er hat
-Inn dan vor recht vnd billich allß ein siͤnder
-vnd Irrigen geurtheillet / zum annderen / ds
-wyll sin moͤnschliche Ined / by den en/
+wellcher der sundig bruͦder / moͤge / von eim
+Jeden angegeben werden / So will der pro //
+uinciall selber / vnder dem namen / Suͤnd / dises
+orts / ouch ketzery vnnd valsche leer verstanden
+haben / Daruß dan volget / Das er soͤllichs
+ze vrtheillen / ouch einem Jeden Christen / muͦß
+zuͦgeben / Dann nach dem gepot Christi
+so soll ein Jeder sin sundigen bruͦder straffenn
+Das kan er / nun nit vnbillich thuͦn / Er hab
+Inn dan vor recht vnd billich allß ein sunder
+vnd Irrigen geurtheillet / Zum anndern / die //
+wyll sin moͤnschliche Inred / by den ein //

@@ -1,37 +1,32 @@
 # Seite 351
 
-Also vermöchte mitt siner unbetworn uß
-lagung, so wirt er sin gwisenn nit verhaimen.
-noch keines. Es wirt erhaben erfunden, das
-Der spruch klar für vmb ist und der apostel
-wol mag verstanden, verstand und begriffen land.
-Hoff verantwurung, muͦß her Jocoris über
-dominum imperatore etc. Solis et evangelii et fidei rectoribus
-verloß ich dan zuͦsörenden und lesen solichs.
-verkommen, von dem Wirtli einem mitt von
-glichung deß spruchs Pauli , verstan ich
-durch das wort einem so verütscht werden ,
-S.
-S.
-Spann, erklärung der von 50 in einer
-sein und popand , umb ain glehrach verstanden .
-werden sol , von der Figur gewesten 17 , vor da
-stund der gestalt wie vor angezeigt im̄ mir
-äfft red weß , is bliben uff der spruch für
-der klich, das das nüw testament an nüw
-rech
-bluͦt, ist er ercklich, wil zuͦ ppen, das er
-nitt nitt in nüwen win, gewisssech ouch
-ist, das der klich, das testament, zey
-eyschlich, unnd noch mag vil vil von
-der wort das lüt in minen gedeyß,
-so es ein gedachnüß briße Wir damitt
-nitt abgeschlagen, das wesen, da die gelden
-Mitt allweg der abwesenden
-Sonder ouch der gegenwirtig vertrag sind,
-deß deß mengerli unzüg dergsteyt herfbracht
-bäst, min wirtz, etc. Exo de 12. was abgkomen,
-das lann und
-verdystunder werden.
-der glertminen gehalt, diß so gott in der
-Johann.
+Also verwicklet / mitt siner vnbewerten vß //
+legung / so wirt er sin consientz nit versicheren
+noch keines / Es wirt sich aber erfinden / das
+der spruch klar für vns ist / vnd die apostel
+wol nach vnserm verstand in begriffen hand /
+Pfarrer / Her Vff verantwurtung minß Her Doctors über
+min ingetragne red red / [...] so durch in fürbracht
+verlaß ich den zuͦhörenden vnd lesern sölichs
+ze erkennen / von dem wörtli enim / mitt ver //
+glichung deß spruchs pauli / verstan ich
+durch das wort enim so vertütscht wirt / dann /
+sie ein gnuͦgsame / ercklärung der worten so in einem
+sinn vnd verstand / vmb ein gliche sach verstanden
+werden sol / Von der figur genes: 17. wo da
+stünd der gestalt wie vor angezeigt in miner
+ersten red ließ / ich bliben / Vff den spruch Luce /
+der kelch sig das nüw testament in minem
+bluͦt / ist ein iecklichem iecklichem wol zuͦ verstan / das er
+nitt rett in minem win / gewüßlich ouch
+ist / das der kelch / das testament Christi
+bestätlich / genommen werden mag vnd sol / von
+dem wort das tuͦnd in miner gedechtniß
+so es ein gedechtniß heisset / wirt darmitt
+nitt abgeschlagen das wesen / dann die gedecht //
+niß nitt allweg der abwesenden ding
+sonder ouch der gegenwirtigen / vilmals sind /
+Alß deß / mengerlei inzüg der gschrifft herfür //
+bracht möchten werden alß Exodi 12 was das lamm
+das lamm vnd nüdestminder ward
+die gedechtniß gehalten deß so gott in der

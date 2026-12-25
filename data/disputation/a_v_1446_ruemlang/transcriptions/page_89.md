@@ -1,50 +1,37 @@
 # Seite 89
 
-S.
-wie er der hagw erdiger, joch, so ob er
-den guͦt, es er um gott
-begeben .
-Johannes
-herr doctor Pomeranum
-und die stiftz
-wegen seines bruders
-und
-Das andere vff der Spruch Matth . das
-er krieg in hert un̄ hatt min
-geantwurt das soͤltiger sprug
-starben söll werden von sünden nemlich
-so ein bruͦder zuͦ dem andern stuͦndt.
-S.
-nitt von glauben bey dem dorfür selben
-richtne fundel die schrifft vnd wie wol
-das allein die bloßen wort sind muß
-herr doctor und mitt kemer schafft
-anzoͤgen darne da gisst
-man dartzuͦ zùsagt ✳ unnd der der
-der lud, und
-unverzichungen druken .
-dann ouch in kein ander summ zuͦziehen.
-S.
-S.
-No 7084 .
-einmahl ist , doch so wenn es
-den verstand deß doctores
-der
-erst teil, namlich das er verstanden
-söllt werden, so einer Hanns Meyer
-sinnckt und von dersunder ze frawen
-aber imm gere etc. Welicher hoͤcher
-nechſten menschen
-den
-Christi liebige,
-ze vertrachten, und ermüllert spiefft, in unser
-von befleckten glauben und den 60. febr .
-wider den rechten verstand
-deß wort gottes
-und nüw rotsch und actum stöst er witer
-So zeigte der Tegrethien von und klor
-das der herr rett und er erget,
-darumb sagt der
-der ergernß gitt 8 schines, 10 und
-wirps frater, der
-qui bonus labor est .
+Wie dann der hochwirdig Joes sagt sagt / probieren
+den geist ob er von gott sig / darumb
+billicher min herr Doctor verneinen nitt
+kan / dann das die schrifft geurteilt wie gehört wie ghört
+mög werden
+Zuͦ dem andern vff den spruch Matth: der
+die kirch nitt hört etc. hatt min herr
+D. geantwurt das sölicher spruch ver /
+standen söll werden von sünden namlich
+so ein bruͦder in den andern sündett
+vnd nitt von glouben / dann / darinn söll
+richter sin die schrifft / vnd wie wol
+das allein die blosen wort sind minß
+herr doctors vnd mitt keiner schrifft
+anzöigt darumb dann gnuͦgsamlich wär /
+nein darzuͦ zuͦsagen / sunder so der text
+clar luͦt / vnd nit vßnimpt darüber
+dann ouch in kein andern sinn zuͦziehen
+vnd zuͦ neigen ist / doch so nimm ich
+an den verstand deß doctors / für vor den
+ersten teil / namlich das das das verstanden
+söll werden / so einer inn sin bruͦder
+sündett / vnd von der sünd ich frag
+aber min here D welicher höcher
+sünd in sin nechsten menschen in ein
+christenliche gemeind / dann der / der da
+zwiracht vneinikeit stifft / in vnsern
+vnbefleckten glouben / vnd der do fichtt
+widen den rechten verstand / deß wort gottes
+vnd nüw rotten vnd secten stifften / witer
+so zeigt der text hie luter vnd klar an
+das der herr rett von der ergernüß
+darumb sagt der herr wann ein glid
+dir ergernüß gitt so schnids ab vnd
+wirffs von dir etc. /

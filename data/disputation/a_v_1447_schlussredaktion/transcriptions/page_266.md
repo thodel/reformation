@@ -1,32 +1,27 @@
 # Seite 266
 
-4
-1oh
-die erst schlißrad
-har ich Ing noch erkein / ein zugelilet honet
-sin der kilchenn / von wellichem houpt / von 9
-wellichen heut der kilchen / fliessend / gnad /
-bßhet erlistng vnnd ale volkemenhent /
-vnnd guͦt / Allso nemen / ich den Bapst schoupt
-nit ein houpt sonder ein fuͤrges kil hen
-der klchen / dem bevolen ist Das ampt
-fuͤrnemlich Jehandlen / wie petro fuͤrnemlich
-beuolen sund die schluͤssell / ouch Im die schoffl//
-Insoderhait empfelen hett fuir annder zeweden
-waͤlches noch keiner nit der gschrifft ent /
-leiet hert Derund klar wud Inwas gestllt/
-Christis ouch Inn was gescalt gerus oder
-sin nachkomen / houpter der kilchen geneupt
-werden / allt hin die Jrthumb Da man
-Ist petrus vnnser houpt Sa
-spricht /
-ist er ouch vnser erliser vnnd saligkeit /.
-Allß geredit ist von Marti bucer / ouch
-andern siien beidern / Er spricht outh wo
-zoten oder dij In sinem namen versamlet /
-stend Das sy die kih mogent handlen
-nach dem goͤttlichen wortt / Das ouch die
-gautz kilch antrfft //
-Das Doch nudt
-ist
-wan suͤst paulus vnnd Barutbis
+Die erst schlußred
+har ich Inn noch erkenn / ein Ingelibet houpt
+sin Der kilchenn / von wellichem houpt / von
+wellichem houpt / Der kilchen / fliessend / gnad /
+wyßheitt / erloͤsung vnnd alle volkomenheitt /
+vnnd guͦtt / Allso nemmen / ich Den Bapst
+nit ein houpt / sonnder ein furgesetzt houpt / kilchen
+Der kilchen / Dem beuolen ist Das ampt
+furnemlich zehandlen / wie petro furnemlich
+beuolen sind Die schluͤssell / ouch Im Die schaͤffly
+Insonnderheit empfolen hett fur annder zeweiden
+Weͤlches noch keiner mit Der gschrifft ent //
+lediget hett / Dorumb klar wird / In was gestallt
+Christus / ouch Inn was gestallt / petrus oder
+sin nachkomen / houͤpter Der kilchen genempt
+werden / vallt hin Die Irthumb Da man
+spricht / Ist petrus vnnser houpt So
+ist er ouch vnser / erloͤser vnnd saͤligkeit etc
+Allß geredt ist von Marti bucer / ouch
+andern sinen bruͤdern / Er spricht ouch wo
+zwen oder Dry In sinem namen versamlot /
+siend Das sy Die kilch / mogent handlen /
+nach Dem goͤttlichen wortt / Das ouch Die
+gantz kilch antrifft / Das Doch nudt
+ist / Wann sust paulus vnnd Barnabas

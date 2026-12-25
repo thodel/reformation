@@ -1,40 +1,35 @@
 # Seite 677
 
-haben / das aberur ser rdre Cienst
-s beschwardn der ornde / wuͤrdt
-nitt sin / wo enan leihte gedaͤcht //
-uss und Jazyt der algestorbde
-hatt / dan wir finch / das in kürzen/
-nach der zytt den apposteln / die
-begagnisß der toden allso syen gesin /
-Das bie geistlichen nitt den Prriestern
-zuͦsamen beruͤfft / und denach ge //
-lad sind wordn / die arn / die
-dorfftige die
-ennd wytti
-sind
-vittmen / de weyt
-gespyst woren / In ein gedaͤcht /
-trowen / nuiss der riw / der abgester bue selen /
-Allso und daglychen hatt man ver
-zwölff huͤb atharen / Jarzytt gehapt / Sol//
-lich taczit des nitt ein beschward / der arnen gewäfen
-Mag wol enkeinen, das sinend für
-nitt allen i disem Artikell / Seder
-ouch i vil adren grosß misßbrinf
-erwachsfen sid / das aber die Appt
-vstell / Senlichs nittgelert haben
-das mitt ußgetriben gchrifften / in
-begriffe
-Byblischen Pichen, auzoigt wede /
-eisst nan wol / das lhomas
-Andreas / Matthias / unn die mdren
-Appostell / ouch die e zwen / vnnd Si
-benzig So von Cristo / zuͦ I erwöllt / me
-io / ouch geleit haben/ danum man
-nött hatt, So hab Jch ouc In der
-Schlusßred Jo gefürt, wie die
-atzdae der Apostell/ ouch syen zu /
-halte / dar n outh statt / das gebett
-Jir todt ud labe dige / das arer
-nie
+haben / das aber unser todten dienst
+Syen beschwaͤrden der armen / wuͤrdt
+nitt sin / Wo man rechtte gedaͤcht //
+nusß / und Jarzyt der abgestorbnen
+hatt / dann wir finden / das in kuͤrtzem
+nach der zytt der Apposteln / die
+begaͤngnuͤsß der todten Allso syen gesin /
+Das die geistlichen mitt den Priestern
+zuͦsamen beruͤfft / und demnach ge //
+laden sind worden / die armen / die
+durfftigen die wittwen / und wey //
+sen vnnd wytt // frowen / gespysßt sind worden / In ein gedaͤcht //
+nuͤss der ruw / der abgestorbnen selen /
+Allso und derglychen hatt man vor
+zwoͤlff hundert Jaren Jarzytt gehapt / Sol //
+lich Jarzyt sind das nitt ein beschward / der armen gewaͤsen
+Mag wol erkennen / das fuͤr und fuͤr
+nitt allein in disem Artikell / Sunder
+ouch in vil andren grosß misßbruͤch
+erwachssen sind / das aber die App //
+postell / Semlichs nitt gelert haben /
+das mitt ußgetrukten schrifften / In
+Byblischen Buͤchern begriffen anzoͤigt werde /
+weißt man wol / das Thomas
+Andreas / Matthias / vnn die andren
+Appostell / ouch die zwen / vnnd Si //
+benzig So von Cristo / zuͦ Inen erwoͤllt / Luce
+10 / ouch gelert haben / darumm man
+nuͤtt hatt / So hab Ich ouch in der
+2 Schlusßred Ingefuͤrt / wie die
+satzungen der Apostell / ouch syen zuͦ //
+haltten / darinn ouch statt / das gebett
+fur todt und labendigen / das aber

@@ -1,26 +1,24 @@
 # Seite 215
 
-er Im sonderlich verheissen hatt/ oder Jo/
-hanns xxvj./ Da er ime hett bevolchen die
-herd zeweiden/ der schaffen/ Zum Dritten
-mall t.
+er Im sonnderlich verheissen hatt / oder Jo //
+hannis xxj / Da er Ime hett beuolchen Die
+herd zeweiden / Der schaffen / Zum Dritten
+mall etc . /
 Berchtoldus
-ller hafft stat daruff Das meisen
-Nilus sin erste red/ Da er vermeint peto
-allein die schluͤssell verheissen sin/ Das
-vermag der text nit dan es stat nit
-libi soll dabo sonders fre/ Sy sind im ouch
-nit geleistet/ Ime allein In denen wortenn
-Johannis am lesten cap: weid mine schaͤffli
-dan schaͤffli weiden/ Ist allen verkundern/
-vnd noch
-des wort gotes bevolchen/
-hut by tag Die wyl die leystung der
-schluͤsselln/ allen Apostlen geben ist/ so
-streck sich ouch die verheissung vff sy all//
-Dingli
-21
-Ich beger lieben brider zu erlutrung des
-worts Johannus xvj ͦ cap: Weid mine
-schaͤffly gar wenig zuͦ reden/ vnd bezuͦg mich
-zum ersten / Das ich der lerer spruch nit
+Aller Hafft stat Daruff, Das meister
+Niclus sin erste red / Da er vermeint petro
+allein Die schlussell verheissen sin / Das
+vermag Der text nit Dan es stat nit
+tibi soli dabo. sonders / fry / Sy sind Im ouch
+nit geleistet / Ime allein In Denen wortenn
+Johannis am lesten cap: weid mine schaͤffly
+Dan schaͤffly weiden / Ist allen verkundern /
+Des wort gotes beuolchen / Vnd noch
+hut by tag Die wyl Die leistung Der
+schlusselln / allen Apostlen geben ist / so
+streck sich ouch Die verheissung vff sy all /
+Zwingli
+Ich beger lieben bruͤder zuͦ erlutrung Des
+worts Johannis xxj cap: Weid mine
+schaͤffly gar wenig zuͦreden / Vnd bezug mich
+Zum ersten / Das ich Der lerer spruch nit

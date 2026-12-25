@@ -1,32 +1,29 @@
 # Seite 605
 
-hndir andan
-as
-Dr fuͤnfer Schlissrad
-Mrister Dlrich zungli
-14
-eshalb, die Srt Dimelis El, niet bewaͤren / das die /
-Mosse ffr eir, dum an enden detrn, dir get lon/
-Jost erfult eind, vrraulissend rns oich, vff erchten
-verstand der glaubigen,
-tohns buchstab¬
-aue anz bhrift ziga Sertr iflign ril / nnd e
-lie mist die Schritt dis ilten Listaments, mitt din
-Schriftin die muren Castaments eeklert zollin wer /
-den finden vin an degen deton das die frochatten
-Dammlie iff redrnen lich Damelipj vtit
-ale dais vondem Endchrist vrstanden wirdt, das Er
-idt vfrrchept, nnd gross gemacht nider llisidis / S. den
-gnt sst ta Er virdt oich nunderbaillich wider gitt
-ai gati eden da e enge ei
-dr zeu es est dum der Schluͤ st Schen gemacht
-den Jott gner vcter wirdt Erngt ichten, Der nitt
-Sanei ali, an dem ij In den Chessilonrrußdienen
-Diie haruf vnd gaͤben dlnweten enwistnd
-Soft ifs Spricht, Eo bierch menand en dehean
-nig verfuren, drnn as ar dann Sich, das die Jim¬
-aricht vor bun wure vnd groffenbartt vorde doe
-moͤntsta der Sund dee Sun dir vordrebnr, der Sich
-vdersicht vnd pfeehelen widt, vndnallas, das git vber
-genampt wirdt, der dis hs geeret wirdt, Also
-das Er / In dem tempel gettis dur, vnd Sich erzoͤge/
+Die fuͤnfte Schlusßred
+Meister Vͦlrich zwingli /
+Deßhalb / die Ort Danielis halb / nitt bewaͤren / das die
+Maͤsß ein opfer sye / dann an beiden Orten / die zitt lan//
+gost erfuͤlt sind / veranlassend vns ouch / vff rechten
+verstand der gloͤubigen /
+Johannes buͦchstab /
+Diewil man Schrift mitt Schrift vßlegen sol / vnd al//
+ler meist / die Schrift des alten Testaments / mitt den
+Schriften des nuͤwen Testaments / erklaͤrt soͤllen wer//
+den / finden wir an dryen Orten / das die Prophetien
+Danielis / vff vns dienen / Namlich Danielis .xj. Stat
+also / das von dem Endchrist verstanden wirdt / Das Er
+wirdt vferhept / vnd grosß gemacht / wider alles das / So
+gott Ist / Ja Er wirdt ouch wunderbarlich / wider den gott
+aller goͤtten reden / darumb wirdt Im gelingen / bisß
+der grimm vß Ist / dann der Schlusß Ist Schon gemacht /
+den gott siner vaͤtter wirdt Er nitt achten / Die wort
+Sancti Pauli / an dem .ij. zuͦ den Thessalonern In der andern dienen
+wol haruf / vnd gaͤben disen worten einen verstand /
+So Er also Spricht / Es sol uͤch niemand In deheinen
+waͤg verfuͤren / dann es sye dann Sach / das die zwy//
+tracht vorhin komme / vnd geoffenbarot werde der
+mentsch der Suͤnd / der Sun der verderbnis / der Sich
+widersetzt / vnd vferheben wirdt / wider uͤber alles / das gott
+genempt wirdt / oder das geerot wirdt / Also
+das Er / In dem tempel gottes Sitze / vnd Sich erzoͤige /

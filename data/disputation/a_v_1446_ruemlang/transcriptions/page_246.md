@@ -1,58 +1,35 @@
 # Seite 246
 
-reden .
-vnd
-und
-den
-und
-vor
-und
-da
-ß
-ol
-und
-be
-er
-pera
-den
-S.
-Oßersch, Lorer, Pfarrer, Wolgelten, wyter und liebman
-und uß dem
-herren
-das
-Dr .
-Der anzug sambeten zuͦ gegen anzigen vnd
-lieben bruͦder und hertlich von Appenzell.
-Schärer hand see hütt lang mitt vel anzogen ,
-schripter, darinn gerett, darumb nitt not ist.
-vil mer davon reden, darmit und ir aber
-erkennend, ✳ min meinung, der jetz vor¬
-handen schlüssend, wil ich ein klingnwee
-mung darzuͦ reden. Ich bekenn wol, wie
-Sant Paul rett zum Römen , Das damit
-ſind genuſſam̄ xxx lidunge dieſer zu den
-kunfftigen ziti, die da uns offenbar
-wirt. Darumb wer nitt worden
-langen und von unserm werchen gegangene
-den selig ket weiss, nit herr Berchtold
-der schryben hett ouch anzeiget hett 20
-von uss der schryber wer ein gerichtil, wie
-gant Paulus rett zum galwar. So bret
-gott umb sießen gelitten . Darumb der
-samer halb, ut sine winck und mugenten
-undtlich, ja hie trageker und legnen
-unser herr hette grysamcker.
-kinder
-Uff sin rüggen tag seibt nit, er uns
-gugen gahn , obz nürdiger vermelden wirn
-Daumb nitt hausz, vylger, bos und gott.
-darumb. Aber merckend, die wir usß siner
-g ad₎ tuͦnd, nitt behuͤrn werde. Wie dann
-das hütt onzeygett gott. Nu burger
-1699 den
-spruch angesein, das er werk der wort
-die er in uns verübt werd, denen, das so vil
-daruß woll
-in der schlüssell, witer bruchhain der
-schrifft .
-Bullinger, herr pfarrer, prediger da gruͤnend, wie ir
+Joseph forer pfarrer / Wolgelerten / wisen und lieben
+der anzug so min herren zuͦ gegen ouch guͦten und
+lieben brüder und lantlüten von Appenzell
+die so getan hand ist hütt lang mitt vil anzogner
+schrifft / darvon gerett / darumb nitt not ist
+vil mer darvon zereden / darmitt und ir aber
+ir erkennend / mini meinung der ietz vor //
+handnen schlußred / wil ich ein kleine mei //
+nung dartzuͦ reden / Ich bekenn wol / wie
+sant paul rett zun Römeren / das da nitt
+sind gnuͦgsammege lidung diser zit zuͦ der
+künfftigen glori / die da uns offenbar
+wirt / darumb wir nitt werdend er //
+langen von von unserm werchen gnuͦgsame
+der seligkeit wieß mir herr Berchtold
+in der schlußred hütt ouch anzeigt hett dann /
+wenn vß dem gsatz // und vß den wercken deß gsatz // wer ein gerechtikeit / wie
+sant paulus rett zun galatar / so hett
+gott umb sust gelitten / darumb der gnuͦg //
+same halb / unsere werck von uns nitt
+verdienlichen sind zur seligkeit dann Christus
+unser herr hette gnuͦgsamklich fol unser sünd /
+uff sin ruggen tragen / das am crütz für uns
+gelten hatt / noch nütdesterminder wirt
+darumb nitt heruß volgen das uns gott
+darumb / dero werchen die wir vß sinen
+gnaden tuͦnd / nitt belonen werde / wie dann
+das hütt anzeigett hett M Butzer vß dem
+spruch Augustini / das er werd die werch
+die er in uns würckt / werde belonen darumb wil ich
+nun die schlußred witer bevolhen der
+schrifft /
+Berchtoldus Herr pfarrer predieren da heimend wie ir

@@ -1,37 +1,33 @@
 # Seite 106
 
-Dematz zu voranwun dsz prommids ind
-bezüge mich uff dismel zellen uff sins unpzh
-rifftlich zeg wurff anort geben liet dr
-anfaltig g gotes itt verlapet worde
-und Rach nimmen me wie schriff er une
-doch immen angriffen wirt, do wirer her
-mandes sölichsenstlich wotth hatt
-in zu uissz hatt der punwal gich ele ernstlich
-abe
-berümett alsh ob er bin de rs
-h schriffte abreht hette das onz dee scriffer von
-h schriffte abreht hette das onz dee scriffer von
-drislich sole grishen wecln das iy da heth
-woll unbriben bitt ich lebtfrem grst i
-wellend sölier griffli wil wamann wwor die
-bederffman
-warhur sehtt uth rehr m wurst
-on Et hie zhöre was wir zu oder ab
-redig tand, zu erlerne) sonder was die strifft
-zusht o nt Oos dee schrifft voklichen
-de ganbig grichtett das ist war erkunet worde
-sol sheln wir leugestgstieb und porett wie das
-unhere busher ud z sunderheit dasza
-de gn nach zu arwein zu Pü vn us
-Hans vberfen sege bey ihett, we lih vber diee
-gst
-2 87 und acht und 2x f pposirion och
-wundenden er hin g ennett paradoxa das
-abnr e cküstlich ga de schrifft an
-ass zu viteild has, des fdauber Sig
-eetwas da anzumändoch in vewuffe
-b oss hand wer er ved er premette
-fragprt hatt wer e sölich urtil der
-das aber daruff ern pwal 52
-kiche zugebe habt, sag ig das war
+Demnach zuͦ verantwurten deß prouincials inred
+bezüge mich vff dißmal wellen vff sine vnsch//
+rifftliche gegenwürff antwürt geben / damitt die
+einfeltig gemein gottes nitt verletzett werde
+vnd demnach nimmen me / wie scharff er vns
+joch immer angriffen wirt / dann miner herren
+mandat sölichs ernstlich verbotten hatt /
+Nun zum ersten hatt der prouincial sich eben ernstlich
+berümett alß ob er minem bruͦder Capito / nitt mitt
+h schrifft abtrifft abtrungen hette / das ouch die schrifft von
+christlichen sölte gerichtett werden / das ich dann hette
+wellen verkleiben / bitt üch lieben frommen christen / ir
+wellend sölcher griffli wol warnämen / wer die
+warheit suͦchett / darff bedarff man ir gar nit nit / man ist
+ouch nitt hie zuͦ hören was wir zuͦ oder ab//
+redig siend / zuͦ erlernen / sonder was die schrifft
+zuͦgibt och nitt nitt das die schrifft von menigklichen
+der glöubigen / gerichtett das ist war erkennett werden
+sol / das haben wir lengest gschriben vnd prediett wie das
+vnsere bücher vnd in sunderheit das ich
+dem prouincial zuͦ antwurt im xxiiij jar vß//
+gangen überflüssig bezügett / nämlich über die
+. 5 . 6 . 7 . vnd acht vnd xx gest proposition och
+wunderred / er hats gnennett paradoxa / das
+aber ein christlich gemein die schrifft der
+maß zuͦ vrteilen hab / das si darüber sig
+ettwas da anzuͦnämen och zuͦ verwerffen
+hab ich diß hand wir ie vnd ie verneinett
+das aber daruff der prouincial mich ge//
+fragett hatt / wer ie sölich vrteil der
+kirchen zuͦ geben hab / sag ich das wir

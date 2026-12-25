@@ -1,190 +1,196 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15">
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15 http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15/pagecontent.xsd">
     <Metadata>
         <Creator>agentic_historian ruemlang</Creator>
         <Created>2026-10-16T10:52:53Z</Created>
-        <LastChange>2026-11-17T17:50:37.329+01:00</LastChange>
+        <LastChange>2026-12-19T17:23:20.142+01:00</LastChange>
         <Comments>{"arbiter": "gpt-oss-120b", "geometry_from": "A", "models": {"A": "qwen3vl-medieval-german-v3", "B": "trocr-kurrent-xvi-xvii", "C": "qwen3.5-4b-german-kurrent-xvi-xix-page-v1"}, "models_present": ["A", "B", "C"], "pipeline": "agentic_historian ruemlang", "print_passage_score": 0.76, "summary": {"llm": 31}}</Comments>
     </Metadata>
     <Page imageFilename="Get" imageWidth="2479" imageHeight="3508">
+        <ReadingOrder>
+            <OrderedGroup id="ro_1797697400143" caption="Regions reading order">
+                <RegionRefIndexed index="0" regionRef="r_1"/>
+                <RegionRefIndexed index="1" regionRef="r_2"/>
+            </OrderedGroup>
+        </ReadingOrder>
         <TextRegion id="r_1" custom="readingOrder {index:0;}">
             <Coords points="745,308 2375,308 2375,2813 745,2813"/>
-            <TextLine id="r_1_tl_1" custom="readingOrder {index:0;} atr {basis:llm-A;conf:0.70;}">
+            <TextLine id="r_1_tl_1" custom="atr {conf:0.70; basis:llm-A;} readingOrder {index:0;}">
                 <Coords points="823,314 2287,314 2287,411 823,411"/>
                 <Baseline points="823,374 1683,366 2287,378"/>
                 <TextEquiv>
-                    <Unicode>Seome Christi/ Damitt dies wirts kampff</Unicode>
+                    <Unicode>Fromme Christen/ Damitt der  worte kampff</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_2" custom="readingOrder {index:1;} atr {basis:llm-C;conf:0.75;}">
+            <TextLine id="r_1_tl_2" custom="atr {conf:0.75; basis:llm-C;} readingOrder {index:1;}">
                 <Coords points="799,393 2297,393 2297,494 799,494"/>
                 <Baseline points="801,454 1154,457 1768,444 2297,454"/>
                 <TextEquiv>
-                    <Unicode>vermittet werde, sol ein pfarrer also mercken</Unicode>
+                    <Unicode>vermitten werde / sol ein pfarrer also mercken</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_3" custom="readingOrder {index:2;} atr {basis:llm-A;conf:0.70;}">
+            <TextLine id="r_1_tl_3" custom="atr {conf:0.70; basis:llm-A;} readingOrder {index:2;}">
                 <Coords points="790,481 2328,481 2328,594 790,594"/>
                 <Baseline points="791,553 1407,535 1918,537 2328,551"/>
                 <TextEquiv>
-                    <Unicode>das glich vor den worten, also stat, ich bin das</Unicode>
+                    <Unicode>das glich vor den worten / also stat / ich bin das</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_4" custom="readingOrder {index:3;} atr {basis:llm-A;conf:0.78;}">
+            <TextLine id="r_1_tl_4" custom="atr {conf:0.78; basis:llm-A;} readingOrder {index:3;}">
                 <Coords points="786,572 2341,572 2341,668 786,668"/>
                 <Baseline points="786,634 1035,640 1667,623 2341,636"/>
                 <TextEquiv>
-                    <Unicode>brot das läbendig, das do von himel herabkommen,</Unicode>
+                    <Unicode>brot das läbendig / das do von himel herabkommen,</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_5" custom="readingOrder {index:4;} atr {basis:llm-mixed;conf:0.65;}">
+            <TextLine id="r_1_tl_5" custom="atr {conf:0.65; basis:llm-mixed;} readingOrder {index:4;}">
                 <Coords points="873,663 2308,663 2308,744 873,744"/>
                 <Baseline points="875,715 1947,707 2308,721"/>
                 <TextEquiv>
-                    <Unicode>ist/ Welicher von dem brot essen wirt, der</Unicode>
+                    <Unicode>ist/ Welicher von dem brot essen wirt / der</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_6" custom="readingOrder {index:5;} atr {basis:llm-A;conf:0.75;}">
+            <TextLine id="r_1_tl_6" custom="atr {conf:0.75; basis:llm-A;} readingOrder {index:5;}">
                 <Coords points="774,740 2318,740 2318,842 774,842"/>
                 <Baseline points="776,799 1936,795 2318,805"/>
                 <TextEquiv>
-                    <Unicode>wirt ewenklich leben, das nu hie verstanden</Unicode>
+                    <Unicode>wirt ewenklich leben / das nu hie verstanden</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_7" custom="readingOrder {index:6;} atr {basis:llm-A;conf:0.78;}">
+            <TextLine id="r_1_tl_7" custom="atr {conf:0.78; basis:llm-A;} readingOrder {index:6;}">
                 <Coords points="797,834 2256,834 2256,937 797,937"/>
                 <Baseline points="799,896 1819,888 2256,898"/>
                 <TextEquiv>
-                    <Unicode>werde, was Christus mitt der wort brot</Unicode>
+                    <Unicode>werde / was Christus mitt der wort brot</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_8" custom="readingOrder {index:7;} atr {basis:llm-C;conf:0.70;}">
+            <TextLine id="r_1_tl_8" custom="atr {conf:0.70; basis:llm-C;} readingOrder {index:7;}">
                 <Coords points="793,931 2283,931 2283,1028 793,1028"/>
                 <Baseline points="795,989 2283,982"/>
                 <TextEquiv>
-                    <Unicode>wellen habe, so erklärt er sich selbs, mitt den</Unicode>
+                    <Unicode>wellen habe / so erklärt er sich selbs / mitt den</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_9" custom="readingOrder {index:8;} atr {basis:llm-A;conf:0.60;}">
+            <TextLine id="r_1_tl_9" custom="atr {conf:0.60; basis:llm-A;} readingOrder {index:8;} comment {offset:19; length:19;}">
                 <Coords points="776,1026 2369,1026 2369,1144 776,1144"/>
                 <Baseline points="778,1097 1363,1083 2369,1099"/>
                 <TextEquiv>
                     <Unicode>nachgenden worten: (griechischer Text),</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_10" custom="readingOrder {index:9;} atr {basis:llm-C;conf:0.70;}">
+            <TextLine id="r_1_tl_10" custom="atr {conf:0.70; basis:llm-C;} readingOrder {index:9;}">
                 <Coords points="768,1134 2269,1134 2269,1231 768,1231"/>
                 <Baseline points="768,1202 1364,1185 2269,1196"/>
                 <TextEquiv>
-                    <Unicode>vnd das brot aber, des ich vͤch geben werd/ zc.</Unicode>
+                    <Unicode>vnd das brot aber / des ich vͤch geben werd/ zc.</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_11" custom="readingOrder {index:10;} atr {basis:llm-A;conf:0.65;}">
+            <TextLine id="r_1_tl_11" custom="atr {conf:0.65; basis:llm-A;} readingOrder {index:10;}">
                 <Coords points="768,1224 2260,1224 2260,1317 768,1317"/>
                 <Baseline points="770,1282 1735,1272 2260,1280"/>
                 <TextEquiv>
-                    <Unicode>In welichen wortlinen, man häll vnd</Unicode>
+                    <Unicode>In welichen wortlinen / man häll vnd</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_12" custom="readingOrder {index:11;} atr {basis:llm-B;conf:0.80;}">
+            <TextLine id="r_1_tl_12" custom="atr {conf:0.80; basis:llm-B;} readingOrder {index:11;}">
                 <Coords points="772,1313 2265,1313 2265,1414 772,1414"/>
                 <Baseline points="774,1362 2265,1368"/>
                 <TextEquiv>
-                    <Unicode>merckt , das er per Epanaphoram/ Das ist</Unicode>
+                    <Unicode>merckt / das er per Epanaphoram/ Das ist</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_13" custom="readingOrder {index:12;} atr {basis:llm-B;conf:0.85;}">
+            <TextLine id="r_1_tl_13" custom="atr {conf:0.85; basis:llm-B;} readingOrder {index:12;}">
                 <Coords points="793,1408 2242,1408 2242,1517 793,1517"/>
                 <Baseline points="793,1457 1294,1459 1464,1471 2242,1465"/>
                 <TextEquiv>
                     <Unicode>ein wiederholen hatt wollen ze erſten geben</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_15" custom="readingOrder {index:13;} atr {basis:llm-A;conf:0.75;} add {offset:14;length:5;}">
+            <TextLine id="r_1_tl_15" custom="atr {conf:0.75; basis:llm-A;} readingOrder {index:13;} add {offset:14; length:5;}">
                 <Coords points="795,1508 2326,1508 2326,1617 795,1617"/>
                 <Baseline points="797,1563 2119,1573 2326,1588"/>
                 <TextEquiv>
-                    <Unicode>Was er meinen welle, mitt dem Wörtlis brot, dann</Unicode>
+                    <Unicode>Was er meinen welle / mitt dem Wörtlis brot / dann</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_16" custom="readingOrder {index:14;} atr {basis:llm-A;conf:0.85;}">
+            <TextLine id="r_1_tl_16" custom="atr {conf:0.85; basis:llm-A;} readingOrder {index:14;}">
                 <Coords points="786,1608 2330,1608 2330,1709 786,1709"/>
                 <Baseline points="786,1660 1928,1670 2330,1687"/>
                 <TextEquiv>
                     <Unicode>so er spricht und das brot aber sicht man</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_17" custom="readingOrder {index:15;} atr {basis:llm-A;conf:0.70;}">
+            <TextLine id="r_1_tl_17" custom="atr {conf:0.70; basis:llm-A;} readingOrder {index:15;}">
                 <Coords points="751,1701 2339,1701 2339,1810 751,1810"/>
                 <Baseline points="753,1757 1345,1755 2339,1769"/>
                 <TextEquiv>
-                    <Unicode>wol, das er wiewol hinauff gat, zuͦ dem</Unicode>
+                    <Unicode>wol / das er wiewol hinauff gat / zuͦ dem</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_18" custom="readingOrder {index:16;} atr {basis:llm-A;conf:0.68;}">
+            <TextLine id="r_1_tl_18" custom="atr {conf:0.68; basis:llm-A;} readingOrder {index:16;}">
                 <Coords points="784,1798 2246,1798 2246,1903 784,1903"/>
                 <Baseline points="786,1847 1337,1853 1873,1872 2246,1864"/>
                 <TextEquiv>
-                    <Unicode>syt von dem er vor gerett hatt, vnd</Unicode>
+                    <Unicode>brot von dem er vor gerett hatt / vnd</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_19" custom="readingOrder {index:17;} atr {basis:llm-B;conf:0.70;}">
+            <TextLine id="r_1_tl_19" custom="atr {conf:0.70; basis:llm-B;} readingOrder {index:17;}">
                 <Coords points="756,1894 2193,1894 2193,2001 756,2001"/>
                 <Baseline points="756,1948 1396,1944 1706,1962 2193,1965"/>
                 <TextEquiv>
                     <Unicode>hatt den sinn Sam Christus spräche/</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_20" custom="readingOrder {index:18;} atr {basis:llm-A;conf:0.65;}">
+            <TextLine id="r_1_tl_20" custom="atr {conf:0.65; basis:llm-A;} readingOrder {index:18;}">
                 <Coords points="774,1984 2304,1984 2304,2103 774,2103"/>
                 <Baseline points="776,2040 1392,2046 1669,2062 2304,2070"/>
                 <TextEquiv>
-                    <Unicode>das ir aber wüssend, was das brot sie von</Unicode>
+                    <Unicode>das ir aber wüssend / was das brot sie von</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_21" custom="readingOrder {index:19;} atr {basis:llm-A;conf:0.78;}">
+            <TextLine id="r_1_tl_21" custom="atr {conf:0.78; basis:llm-A;} readingOrder {index:19;}">
                 <Coords points="797,2075 2244,2075 2244,2204 797,2204"/>
                 <Baseline points="799,2126 1485,2136 1827,2159 2244,2161"/>
                 <TextEquiv>
-                    <Unicode>dem ich üch sag, so ist es, das ich min</Unicode>
+                    <Unicode>dem ich üch sag /  so ist es / das ich min</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_22" custom="readingOrder {index:20;} atr {basis:llm-A;conf:0.68;}">
+            <TextLine id="r_1_tl_22" custom="atr {conf:0.68; basis:llm-A;} readingOrder {index:20;}">
                 <Coords points="782,2169 2316,2169 2316,2295 782,2295"/>
                 <Baseline points="784,2217 2316,2256"/>
                 <TextEquiv>
-                    <Unicode>fleisch umb das läben der welt, wird in</Unicode>
+                    <Unicode>fleisch umb das läben der welt / wird in</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_23" custom="readingOrder {index:21;} atr {basis:llm-A;conf:0.70;}">
+            <TextLine id="r_1_tl_23" custom="atr {conf:0.70; basis:llm-A;} readingOrder {index:21;}">
                 <Coords points="784,2262 2219,2262 2219,2373 784,2373"/>
                 <Baseline points="784,2315 1442,2313 1864,2342 2219,2344"/>
                 <TextEquiv>
                     <Unicode>tod geben. Es mag ouch hie nitt ain</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_24" custom="readingOrder {index:22;} atr {basis:llm-A;conf:0.60;}">
+            <TextLine id="r_1_tl_24" custom="atr {conf:0.60; basis:llm-A;} readingOrder {index:22;} comment {offset:16; length:19;}">
                 <Coords points="764,2353 2322,2353 2322,2473 764,2473"/>
                 <Baseline points="766,2410 1378,2406 1675,2434 2322,2424"/>
                 <TextEquiv>
-                    <Unicode>Asinedon sin, (griechischer Text. Sonder dise gantze</Unicode>
+                    <Unicode>$Asinedon sin / (griechischer Text). Sonder dise gantze</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_25" custom="readingOrder {index:23;} atr {basis:llm-A;conf:0.68;}">
+            <TextLine id="r_1_tl_25" custom="atr {conf:0.68; basis:llm-A;} readingOrder {index:23;} heading {offset:19; length:1;}">
                 <Coords points="790,2442 2201,2442 2201,2574 790,2574"/>
                 <Baseline points="791,2492 1353,2496 1690,2524 2201,2531"/>
                 <TextEquiv>
-                    <Unicode>pericopa/ oder sinn, ist nitt ein verheisung</Unicode>
+                    <Unicode>pericopa/ oder sinn / ist nitt ein verheisung</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_26" custom="readingOrder {index:24;} atr {basis:llm-B;conf:0.75;}">
+            <TextLine id="r_1_tl_26" custom="atr {conf:0.75; basis:llm-B;} readingOrder {index:24;}">
                 <Coords points="793,2537 1532,2537 1532,2636 793,2636"/>
                 <Baseline points="795,2597 1289,2592 1532,2599 2262,2638"/>
                 <TextEquiv>
                     <Unicode>sonder ein vßlegung was christus verstanden,</Unicode>
                 </TextEquiv>
             </TextLine>
-            <TextLine id="r_1_tl_29" custom="readingOrder {index:25;} atr {basis:llm-C;conf:0.75;}">
+            <TextLine id="r_1_tl_29" custom="atr {conf:0.75; basis:llm-C;} readingOrder {index:25;} add {offset:46; length:7;}">
                 <Coords points="778,2638 2293,2638 2293,2807 778,2807"/>
                 <Baseline points="780,2689 2293,2724"/>
                 <TextEquiv>
@@ -197,11 +203,11 @@
         </TextRegion>
         <TextRegion id="r_2" custom="readingOrder {index:1;}">
             <Coords points="302,2330 676,2326 669,2528 304,2528"/>
-            <TextLine id="r_2_tl_2" custom="readingOrder {index:0;} atr {basis:llm-A;conf:0.60;}">
+            <TextLine id="r_2_tl_2" custom="atr {conf:0.60; basis:llm-A;} readingOrder {index:0;}">
                 <Coords points="310,2348 663,2348 663,2522 310,2522"/>
                 <Baseline points="312,2413 663,2408"/>
                 <TextEquiv>
-                    <Unicode>Asyntheton/</Unicode>
+                    <Unicode>$Asyntheton/</Unicode>
                 </TextEquiv>
             </TextLine>
             <TextEquiv>

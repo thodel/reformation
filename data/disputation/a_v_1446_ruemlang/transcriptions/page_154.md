@@ -1,51 +1,35 @@
 # Seite 154
 
-16
-8 .
-gen .
-und
-4
-ist .
-den 16ten
-est
-das
-und
-unde
-ruber .
-kirchen
-Peto in sanndtgerer geleistett, sonder die schlißer
-in dem, so er spricht, zum dritttheil, wie
-mine schäffli, das aber insonnderheit des
-geleistett sie xxx und nitt dem andern zeigt an
-das Christus Petrum von dem andern genommen hatt.
-dannenthin heiter ist das, das er inn verhören hett,
-att, so geleistett hatt, des vertruwen.
-Das aber Christus Matthaeus, gnediger herr,
-Ja auch und zuͦ ertrunck in die schlüter
-des hett er inen gelästet.
-des inn 20 guldin sprach, wand er
-heltz gisn etc.
-Bartholdus
-meister
-vnd meister Jacob seche die vrsache ,
-Worumb 2 gulden paro die ſchlüßel verleihen hatt .
-so wurd er verstan, das die selbige schri
-sinem all apostel verwissen, dann über des
-vertrüwung gebuͤbt und erkent hatt, das Christus
-ein sun deß libendigen gottes, das
-hand ouch die ander baken und gloubt, so
-darum habend si a uch die leßg, das
-schlüssel empfangen, der mag wochen gern
-bringen ist als verantwortett vilürtig.
-das er an vermeint, Petre Sener in sunderlichem
-heit, die schlißer geleistett, mitt den worten,
-weid nider schäfften mag nitt besten dan
-werden, in hüt, so gebürt aller
-predieren, dann chins hatt hieffen und
-nitt alle hertz sander vil ingesetzt.
-Eschebus 4. octobr . 20. decembris sich darobhand
-ist ein schriester, weder unser schlüßend, so
-et
-Ich, herr Barthol, ich hör zuͦ wönen
-Thurn nitt allein puto, sonder allen.
-Johans Acher
+petro in sunderheit geleistett siend die schlüßel
+in dem so er spricht zum dritten mal weid
+mine schäffli / das es aber insunderheit im da
+geleistett sie und nitt den andern / zöugt an
+das Christus petrum von den andern genomen hatt /
+dannenhär heiter ist das / das er im verheisen hett
+matt. 16. insunderheit geleistett hatt Jois ultimo /
+Das aber Christus matth. 18. gwalt geben hett
+zuͦ binden und zuͦ entbinden in die schlüßel
+mitt verheisen hatt / das hatt er inen geleistet /
+Jois am 20. do er sprach nemdt den
+helgen geist etc. /
+Berchtoldus Wenn meister Jacob / seche die ursache /
+worumb Christus petro die schlüßel verheisen hatt /
+so wurde er verstan / das dieselbige verhei //
+sung all apostel antrifft dann über das
+petrus gloubt und bekent hatt / das Christus
+sig ein sun deß läbendigen gottes / das
+hend ouch die andern bekent und gloubt Jo. 6.
+darumb habend si auch die leistung der
+schlüßlen empfangen / dernach was er harin
+bringt ist alß verantwurtett vilueltig /
+das er aber vermeint petro siend insunder //
+heit die schlüßel geleistett / mitt den worten
+weid mine schäffli mag nitt bestan dann
+schäffli weiden / ein hirt sin / gebürt allen
+predieren / dann Christus hatt hirten und
+nitt allein hirten sonder vil ingesetzt
+Ephesios 4. Actor. 20. 1 pet. 5. / darumb hand
+ir ein schrifft wider unser schlußred so
+bringends /
+Meister Alß herr Berchtol inhar ziet zuͦ bewären /
+Christum nitt allein petro / sonder allen /

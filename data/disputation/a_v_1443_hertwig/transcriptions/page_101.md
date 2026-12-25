@@ -1,40 +1,32 @@
 # Seite 101
 
-16
-die
-chrifft eurteilott soͤlle unnd meg wardz /
-dili Jr die Schrifft urteiben / heisße
-wit die
-chrifft verwerffen / die unns
-urch die helgCristanlifkilche anzöigt
-alls helig und vom geist
-gottes Harkommen /
-dders es
-Ist eikeen,/ den geist der Schrifft
-unnd ob si vom gerist gottes geschri /
-bo sye woͤrden / wöllichs die wider /
-parthy nitt allen mitt abschlachen kan
-der mag / der Heillgenristanlchekitchen So
-sellich,
-doch/ inen selbs / zuͤgleyt / vnnd für/
-geumen haben / dann si ssettliche buͤcher
-der Heilign Schristt, hoch loben / eren
-unnd prysen / Alls die so gantz voll syen
-des geists / unnd Euangeliuns / Alls
-die Eppistel zu de Römeren / das
-Ifnangelum Johas e ͦ unnd an
-dre schrifft / ob si glych Tusend har/
-von der lhilchen alls
-Heilig geacht
-st worden / verkleinen / vnnd urttin
-lls die Eppistell Sant Jacbt das
-buch der heinlichen offenbarung vnnd
-dergelichnaunders , war
-solt dan
-nitt fug / umnd macht habin die gant
-gemein Cristenlichkilch den geist
-der Schrifft zuͤuͤrteylen / vnn anzu //
-hoigen von wöllichnn si geschriben
-sye wordenn wie dan der
-Hoch/
-wurdeg hohannes ige herobieren den geust
+die Schrifft geurteilott soͤlle vnnd meg werden /
+Dann Je die Schrifft vrteillen / heisst
+nit die Schrifft verwerffen / die vnns
+durch die heiligen Cristanlichen kilchen anzoͤigt
+Ist alls heilig / vnnd vom geist
+gottes harkommen / Sunders es
+Ist erkennen / den geist der Schrifft /
+vnnd ob si vom geist gottes geschri //
+ben sye worden / woͤllichs die wider //
+parthy / nitt allein nitt abschlachen kan /
+oder mag / der heiligen Cristanlichen kilchen So
+si doch / Inen selbs / sollichs zuͦgleyt / vnnd fuͤr //
+genommen haben / Dann si Je ettliche buͤcher
+der heiligen Schrifft / hoch loben / eren
+vnnd prysen / Alls die so gantz voll syen
+des geists / vnnd Euangeliums / Alls
+die Eppistel zuͦ den Roͤmeren / Das
+Euangelium Johannis ec / vnnd an //
+dre schrifft / ob si glych Tusend Jar /
+von der kilchen alls heilig geacht
+Ist worden / verkleinen / vnnd vrteilen
+Alls die Eppistell Sant Jacobs Das
+buͦch der heimlichen offenbarung vnnd
+dergelichen annders / wann solt dann
+nitt fuͦg / vnnd macht haben die gantz
+gemein Cristanlich kilch Den geist
+der Schrifft zuͦurteylen / vnnd anzuͦ //
+zoͤigen / von woͤllichen si geschriben
+sye worden / wie dann der hoch //
+wuͤrdig Johannes sagt / probieren den geist

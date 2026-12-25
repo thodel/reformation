@@ -1,56 +1,29 @@
 # Seite 104
 
-336
-urteilen nieg / Co Je der ichtter den
-wir haben selben in haͤndlen des glouͤbens
-unsträfflich sol sin / vnnd nitt mogen iren
-Bazer /
-Lieben / Fromen Cristen / wir haben
-einen handell / ddas wyrt gottes
-belangend / gegen minel heir Doctorn
-zuͦgegen / darum wil Ich im Jet
-antwint heben / vnd damitt die sach
-tuͤrtzert werd / wil Ich das widerbrn
-der red des doctors lassen anstan
-unnd gab antwurt erstlich / der
-prichshalben der geistlich richt alles
-Die wyr wir wossen das unaser
-iderpaith Vas vrteilen dahen
-ziechen wil / das ein gemein uici-
-lin e macht hab / ettwas nebe der
-hrifft anzuman un / hab eun
-er stlich dee
-aͤchen geben
-Schrifft, das am
-Ist bill//
-de ge eint württ worde / d
-der genstlich mitt
-wtt
-r te
-3
-zuͤricheten /
-achrifft
-6
-c das Ist
-ines geallens die
-Anznamen oder z
-chrifft
-iirwerffen /
-ders Er hatt sio/ allein /
-n
-anammen / dan er Eben / durch
-ni
-u
-Etes
-vch
-nre /
-am
-wes
-alc
-a
-mih
-sesch
-mch
-3
-h
-8
+vrteilen meg / Dann Je der Richtter / Den
+wir haben soͤllen In haͤndlen des gloubens
+vnstraͤfflich sol sin / vnnd nitt mogen Irren /
+M. Buzer /
+Lieben frommen Cristen / Wir haben
+einen handell / das wort gottes
+belangend / gegen minen herrn Doctorn
+zuͦgegen / Darum wil Ich Im Jetz
+antwurt geben / vnnd damitt die sach
+kuͤrtzert werd / wil Ich das widerbringen
+der red des Doctors lassen anstan /
+vnnd gib antwuͤrt erstlich / des
+Spruchshalben / der geistlich richt alles /
+Die wyl wir wussen das vnnser
+widerparth das vrteilen dahin
+ziechen wil / das ein gemein Conci //
+lium macht hab / ettwas neben der
+Schrifft anzunaͤmen / hab ouch
+erstlich der Schrifft / Das an //
+saͤchen geben / So Ist billich /
+die geantwuͤrtt worden / Das
+der geistlich nitt die Schrifft
+nitt zuurteilen zuͦrichtten hab / Das Ist
+sines geuallens die Schrifft
+anzuͦnaͤmen oder zuuerwerffen /
+Sunders Er hatt si allein muͤssen
+annaͤmmen / Dann er Eben / durch

@@ -1,31 +1,31 @@
 # Seite 671
 
-Dir vij Schlusßred¬
-drupt iff degri faigfn Sunders habinden
-vorstand, Aly Christus die tunger gehristen
-hat zu Jrrusilem lliben, biß zu der zufuunft das
-heiligen geists, Jragen Si, Ob diesell zufunft,
-das lich fsrahels, das denn zuͤmal,/ vnd er dem gwalt
-der Roͤmern was, wuͤrde widerbringen, Vff das
-giet Er Inen andtwurt, Es Stat uͤch nitt zu, zr
-wuͤssen dee zitt vnd val oder ougenllich, die der
-vetter Jn eignem gewilt behilten hat, Nimpt
-Christus mitt den worten hin, das wir vns nitt
-froͤmbder funftiger dingen beladen, Sunder vff
-Sin wort vnd vorheistung laͤsen gyllen, nd
-Oprigt aben daruf Ir werden empfachen der
-kraft des korenden geists / v . Sam Er Sprich¬
-vsen was Ich uͤch dag, Ech verhrissch den geist,/
-Sofragen Jr mich vmb das zuͦttlich Nich, das
-laͤsson fallen, vnd rusten uͤch vff die zickunft
-des geiste / nd hat also Christus, nitt allein
-den Jungern, Suͤnders ouch Siner eignen mitt¬
-ter, deheuner fuͤr vin wellen gestatten / vm der
-miter Jst huitt gehoͤrt von den Jungern haben /
-wir, das Er Jetro abschlig das End undtod Ji¬
-hannis zewuͤssen, Jehannig x vnnd
-wirdt mtt disem Ort, dehein fut fur bewaͤrt ,
-Dann wir weissen, das akle dir Jn Christo tr¬
-su Sterben, by Christo Jesulaͤben, vnd ouch
-mitt Im rchnieren, lomamb viie Se¬
-nund Crtherum caritr, uer bat dar
+Die .vij. Schlußred /
+dienot vff dehein faͤgfuͤr / Sunders haben den
+verstand / Als Christus die Junger geheissen
+hat / zuͦ Jerusalem bliben / biß zuͦ der zuͦkunft des
+heiligen geists / fragen Si / Ob dieselb zuͦkunft /
+das Rich Israhels / das dennzuͦmal / vnder dem gwalt
+der Roͤmern was / wurde widerbringen / Vff das
+gibt Er Inen andtwurt / Es Stat uͤch nitt zuͦ / ze//
+wuͤssen die zitt vnd vaͤl / oder ougenblick / die der
+vatter In eignem gewalt / behalten hat / Nimpt
+Christus mitt den worten hin / das wir vns nitt
+froͤmbder kuͤnftiger dingen beladen / Sunder vff
+Sin wort vnd verheissung / lassen soͤllen / Vnd
+Spricht oben daruf / Ir werden empfachen die
+kraft des kommenden geists / etc / Sam Er Spraͤch /
+Losen was Ich uͤch Sag / Ich verheisß uͤch den geist /
+So fragen Ir mich / vmb das zittlich Rich / das
+lassen fallen / vnd ruͤsten uͤch vff die zuͦkunft
+des geists / Vnd hat also Christus / nitt allein
+den Jungern / Sunders ouch Siner eignen muͦt//
+ter / deheiner fuͤrwitz wellen gestatten / von der
+muͦter Ist huͤtt gehoͤrt / von den Jungern haben
+wir / das Er Petro abschluͦg das End vnd tod Jo//
+hannis zewuͤssen / Johannis .xxj°. vnnd
+wirdt mitt disem Ort / dehein faͤgfuͤr bewaͤrt /
+Dann wir wuͤssen / das alle die In Christo Je//
+su Sterben / by Christo Jesu laͤben / vnd ouch
+mitt Im regnieren / Ad Romanos .viij°. Se//
+cunda Corinthiorum .j°. capite / Hieby hat der

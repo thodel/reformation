@@ -2,475 +2,99 @@
   "unit": 11,
   "pages": {
     "druck_1528": [
-      34
+      28
     ],
     "a_v_1446_ruemlang": [
-      39
+      31
     ]
   },
-  "alignment_score": 0.1515,
+  "alignment_score": 0.2222,
   "coarse": {
     "paragraphs": {
-      "a": 4,
+      "a": 2,
       "b": 1
     },
     "counts": {
       "equal": 0,
-      "replace": 4,
+      "replace": 2,
       "delete": 0,
       "insert": 0
     },
     "similarity": 0.0
   },
   "sentences": {
-    "units": 9,
-    "matched": 2,
-    "only_a": 5,
-    "only_b": 2,
-    "similarity": 0.3134,
+    "units": 8,
+    "matched": 7,
+    "only_a": 1,
+    "only_b": 0,
+    "similarity": 0.5089,
     "pairs": [
       {
-        "op": "only_a",
-        "a": "Die erst\n\nAs herr Marthin Buger/hatt ein lange red/ one gschrifft gefurt/vn geben ein exempel/von\neinem Künig/der macht hab in sinem Künig=\nrych gewaltigklich zeregieren/er hatt ouch das\nwüssen der Gesatz/Statuten/vnnd Ordnungen/wie\ners dann genempt hat/das selbig wüssen oder erkennen/",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_a",
-        "a": "der statuten vn gesatz/habind ouch fine Doctores oder\nRhadt/mogend aber nit darumb Künig genempt wer=\nden. Nun sye es hierinn ouch also/das man Belybe by\nsant Peter/mag menger predigen oder leren/das sant\nPeter hat geleret/moge aber darumb nit ein houpt ge=\nnempt werden/mangels halb/das er nit hab den gwalt\nzeregieren.",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "wie er es do\nHrn. hatt\nLangz\nangott\nBieheger, das Bützen und gerausendt\nein exempel gern, von einem kunig der\nmacht hab im sinem einckrist gwaltrucklich\nzu regieren, er hatt auch das weißere der\nund\ngehorg und stammt jordnungen das selbig\nwüssen oder erkent dar Statuitz und gsatz habind\ninn ouch sie datores und rät mögend\naber darumb nitt künig genempt worden\nHerrn\nin gegen es sehen auch also das man\nbelib bi sont peter mög weniger\npredigen och leren deß Sant Peter hab gebracht\nnog aber darumb nitt ein hopt\nman gelshalb das er\ngemacht werden.",
-        "similarity": 0.0
+        "op": "match",
+        "a": "fo zwyfellt der einfaltig nit onbillich/das villicht nit ein\nvntrüw da verborgen sye. Südem ersten/vmb der an=\nderen eygenschafftlichen übungen willen/die das houpt\nhatt über die glider des lybs/das es die andren glider wy\nset vnd regierr/in den ossern wercken.",
+        "b": "willen / die das hopt hatt über die glider\ndeß libs das es die anderen glider wisett vnd\nregiert / in den vsseren wercken /",
+        "similarity": 0.4478
       },
       {
         "op": "match",
-        "a": "Wenn ich geschrifft darthåte/das sant Peter\nden gewallt von Christo empfange hab/hie off erden/ über die Christenlich Kilch/vnd das nit allein für sich/",
-        "b": "mitt hab der gwalt zeriegiern, wenn\nIch geschriffen darauff, das samt Peter\nden gwalt von Christo empfangen hab\nhie uff orden über die cristenlichen\nkirchen und das mitt allen für sich\nSondere Lewikern für sich und sine\nnachkommen, wenn ich das tuon so hopp\nIch danach sich umb ein kleinszwürd\nSigmund auch kein gotzlestreng ob man schon\nde mannem auß Copey, ein söliche\nStatthalter Ghri igi gönnen solle.",
-        "similarity": 0.3191
-      },
-      {
-        "op": "only_a",
-        "a": "fonder in ewigkeit/für sich vnd sine nach komen. Wenn\nich das thůn/so boff ich darnach/syg vmb ein kleines ze-\nthund/sye ouch kein gotslestrung/ob man schon den na\nmen eins houpts/cim sölchen Statthalter Christi gön\nnen fölle.",
-        "b": null,
-        "similarity": 0.0
+        "a": "Südemandren/ das die göttlich gschriffranzeigt/das Christus ouch har\ngesetzet einen Sratthalter der gemeinen kirchen/hie off\nerdenn/des gewalt/ouch in dem himel krafft hat.",
+        "b": "zuͦ dem\nanderen das die göttlich geschrifft / anzeigt\ndas Christus ouch hatt gesetzett einen statthalter\nder gemeinen kilchen hie vff erden /",
+        "similarity": 0.4255
       },
       {
         "op": "match",
-        "a": "Buccrus. As jr geschrifft sollend darthůn/das die regie=\nrung/so Petrus selbs hat thůn mögen/jnnha=\nbe (schrifftlich zereden) mögen zů einem houpt\nder Christenlichen gemeind/machenn:",
-        "b": "Bucerus, zweut, das ir gestrüfft söllend\ndarum, das den regern g so pernis selb\nhatt tum mögen zu habi schrifftlich zereden\nnögend zu einem hopt der Cristanlichen\ngenommen, machen, dann hopen sin ist da kilchen\nist nach.",
-        "similarity": 0.3077
+        "a": "Von\ndem hand wir Johañis am erste capitel/Das Andreas\nfinen brüder Simonem zü dem Herren Jesu fürt/vnd\nfprach:",
+        "b": "deß\ngwalt ouch in dem himel krafft hatt / von\ndem hand wir / Jois primo / da Andreas\nsinen bruͦder Simonem zuͦ dem herrn Jesu fuͦrt\nvnd sprach wir hand Messiam funden /",
+        "similarity": 0.3462
+      },
+      {
+        "op": "match",
+        "a": "Wir hand Messiam funden. Do der Herr Jez\nsus Symonem ansach/do sprach er: Su bist Symo ein\nsun Johannis/du wirst hinfür heyssen Cephas/d3 wirt\nvsgeleyt/Petrus.",
+        "b": "Da der herr Jesus Simonem ansach do\nsprach er duͦ bist Simon ein sun Jois / duͦ wirst / fürhin hein heisen Cephas /",
+        "similarity": 0.48
+      },
+      {
+        "op": "match",
+        "a": "Cephas ist Griechisch/vnd bedüt ein\nhoupt. Item Matthei am vj. capit. Su bist Petrus/ vnd off den velsen wird ich buwen min Kirch:",
+        "b": "das\nwirt vßgelegt Petrus / Cephas ist griechisch\nvnd bedüt ein hopt / Item Matt. 16. duͦ bist Petrus vnd vff den felsen wird\nich buwen min kirch /",
+        "similarity": 0.64
+      },
+      {
+        "op": "match",
+        "a": "Und die\nporten der helle werdend dir nit mogen widerston: Vnd\ndir wird ich geben die Schlüssel des Rychs der himlen/",
+        "b": "kilch / vnd die\nporten der helle werden dir nitt mögen\nwiderstan / vnd dir wird ich geben die\nschlüssel deß richs der himmlen /",
+        "similarity": 0.6512
+      },
+      {
+        "op": "match",
+        "a": "vnd alles das du wirst binden off erden/das wirt gebun\nden sin in den himmlen: vn was du entbindest off erden/",
+        "b": "vnnd\nalleß das du wirst binden vff erden / das\nwirt gebunden sin in den himlen vnnd\nwas duͦ entbindest vff erden / das wirt\nentbunden in den himlen /",
+        "similarity": 0.5714
       },
       {
         "op": "only_a",
-        "a": "dann houpt sin\nder Kirche ist nach Paulo die Kirch geistlich labendig\nmachen/vnd mag sant Peter/vnd aller finer nachkom\nme/welche sind allein die/so sins geists vn gloubés sind/",
+        "a": "das wirt entbunden sin in den himmlen. Berchtoldus. Kommen fürgeliebten Christen/der Bychtuar\nter hat in anfang finer red/zum güten theyl vn=\nser Schlußred/mit vier sprüchen der geschrifft\nBestätiger/des ich im grossen danck weyß/wie Christus\ndes ynfluß halb/syedas houpt der Christenlichenn ge=\nmeynd/doch so manglet jm/das wir sprechend/er sy ein\neynig houpt. Siewylin dheinem spruch durch in an30=\ngen/von",
         "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_a",
-        "a": "sich nit wyter strecken: dann das sy vsserlich das Euan=\ngelium",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "Paulo die kirchen geistlichen lübende\nmachen, und mag sant petris",
         "similarity": 0.0
       }
     ]
   },
   "fine": {
-    "similarity": 0.3581,
+    "similarity": 0.4977,
     "words": {
-      "a": 246,
-      "b": 212
+      "a": 255,
+      "b": 171
     },
     "segments": [
       {
-        "op": "replace",
-        "a": "Die erst As herr Marthin Buger",
-        "b": "wie er es do Hrn"
-      },
-      {
-        "op": "equal",
-        "a": "hatt",
-        "b": "hatt"
-      },
-      {
-        "op": "replace",
-        "a": "ein lange red one gschrifft gefurt vn geben",
-        "b": "Langz angott Bieheger das Bützen und gerausendt"
-      },
-      {
-        "op": "equal",
-        "a": "ein exempel",
-        "b": "ein exempel"
-      },
-      {
-        "op": "insert",
-        "a": "",
-        "b": "gern"
-      },
-      {
-        "op": "equal",
-        "a": "von einem Künig der macht hab",
-        "b": "von einem kunig der macht hab"
-      },
-      {
-        "op": "replace",
-        "a": "in",
-        "b": "im"
-      },
-      {
-        "op": "equal",
-        "a": "sinem",
-        "b": "sinem"
-      },
-      {
-        "op": "replace",
-        "a": "Künig rych gewaltigklich zeregieren",
-        "b": "einckrist gwaltrucklich zu regieren"
-      },
-      {
-        "op": "equal",
-        "a": "er hatt",
-        "b": "er hatt"
-      },
-      {
-        "op": "replace",
-        "a": "ouch",
-        "b": "auch"
-      },
-      {
-        "op": "equal",
-        "a": "das",
-        "b": "das"
-      },
-      {
-        "op": "replace",
-        "a": "wüssen",
-        "b": "weißere"
-      },
-      {
-        "op": "equal",
-        "a": "der",
-        "b": "der"
-      },
-      {
-        "op": "replace",
-        "a": "Gesatz Statuten vnnd Ordnungen wie ers dann genempt hat",
-        "b": "und gehorg und stammt jordnungen"
-      },
-      {
-        "op": "equal",
-        "a": "das selbig wüssen oder",
-        "b": "das selbig wüssen oder"
-      },
-      {
-        "op": "replace",
-        "a": "erkennen der statuten vn gesatz",
-        "b": "erkent dar Statuitz und gsatz"
-      },
-      {
-        "op": "equal",
-        "a": "habind",
-        "b": "habind"
-      },
-      {
-        "op": "insert",
-        "a": "",
-        "b": "inn"
-      },
-      {
-        "op": "equal",
-        "a": "ouch",
-        "b": "ouch"
-      },
-      {
-        "op": "replace",
-        "a": "fine Doctores oder Rhadt",
-        "b": "sie datores und rät"
-      },
-      {
-        "op": "equal",
-        "a": "mogend aber",
-        "b": "mögend aber"
-      },
-      {
         "op": "delete",
-        "a": "nit",
+        "a": "fo zwyfellt der einfaltig nit onbillich das villicht nit ein vntrüw da verborgen sye Südem ersten vmb der an deren eygenschafftlichen übungen",
         "b": ""
       },
       {
         "op": "equal",
-        "a": "darumb",
-        "b": "darumb"
-      },
-      {
-        "op": "insert",
-        "a": "",
-        "b": "nitt"
-      },
-      {
-        "op": "equal",
-        "a": "Künig genempt",
-        "b": "künig genempt"
-      },
-      {
-        "op": "replace",
-        "a": "wer den Nun sye",
-        "b": "worden Herrn in gegen"
-      },
-      {
-        "op": "equal",
-        "a": "es",
-        "b": "es"
-      },
-      {
-        "op": "replace",
-        "a": "hierinn ouch",
-        "b": "sehen auch"
-      },
-      {
-        "op": "equal",
-        "a": "also das man",
-        "b": "also das man"
-      },
-      {
-        "op": "replace",
-        "a": "Belybe by",
-        "b": "belib bi sont peter mög weniger predigen och leren deß"
-      },
-      {
-        "op": "equal",
-        "a": "sant Peter",
-        "b": "Sant Peter"
-      },
-      {
-        "op": "replace",
-        "a": "mag menger predigen oder leren das sant Peter hat geleret moge",
-        "b": "hab gebracht nog"
-      },
-      {
-        "op": "equal",
-        "a": "aber darumb",
-        "b": "aber darumb"
-      },
-      {
-        "op": "replace",
-        "a": "nit",
-        "b": "nitt"
-      },
-      {
-        "op": "equal",
-        "a": "ein",
-        "b": "ein"
-      },
-      {
-        "op": "replace",
-        "a": "houpt ge nempt werden mangels halb",
-        "b": "hopt man gelshalb"
-      },
-      {
-        "op": "equal",
-        "a": "das er",
-        "b": "das er"
-      },
-      {
-        "op": "replace",
-        "a": "nit",
-        "b": "gemacht werden mitt"
-      },
-      {
-        "op": "equal",
-        "a": "hab",
-        "b": "hab"
-      },
-      {
-        "op": "insert",
-        "a": "",
-        "b": "der gwalt zeriegiern wenn Ich geschriffen darauff das samt Peter"
-      },
-      {
-        "op": "equal",
-        "a": "den gwalt",
-        "b": "den gwalt"
-      },
-      {
-        "op": "delete",
-        "a": "zeregieren Wenn ich geschrifft darthåte das sant Peter den gewallt",
-        "b": ""
-      },
-      {
-        "op": "equal",
-        "a": "von Christo",
-        "b": "von Christo"
-      },
-      {
-        "op": "replace",
-        "a": "empfange",
-        "b": "empfangen"
-      },
-      {
-        "op": "equal",
-        "a": "hab hie",
-        "b": "hab hie"
-      },
-      {
-        "op": "replace",
-        "a": "off erden",
-        "b": "uff orden"
-      },
-      {
-        "op": "equal",
-        "a": "über die",
-        "b": "über die"
-      },
-      {
-        "op": "replace",
-        "a": "Christenlich Kilch",
-        "b": "cristenlichen kirchen"
-      },
-      {
-        "op": "equal",
-        "a": "vnd das",
-        "b": "und das"
-      },
-      {
-        "op": "replace",
-        "a": "nit allein",
-        "b": "mitt allen"
-      },
-      {
-        "op": "equal",
-        "a": "für sich",
-        "b": "für sich"
-      },
-      {
-        "op": "replace",
-        "a": "fonder in ewigkeit",
-        "b": "Sondere Lewikern"
-      },
-      {
-        "op": "equal",
-        "a": "für sich vnd sine",
-        "b": "für sich und sine"
-      },
-      {
-        "op": "replace",
-        "a": "nach komen",
-        "b": "nachkommen"
-      },
-      {
-        "op": "equal",
-        "a": "Wenn ich das",
-        "b": "wenn ich das"
-      },
-      {
-        "op": "replace",
-        "a": "thůn",
-        "b": "tuon"
-      },
-      {
-        "op": "equal",
-        "a": "so",
-        "b": "so"
-      },
-      {
-        "op": "replace",
-        "a": "boff",
-        "b": "hopp"
-      },
-      {
-        "op": "equal",
-        "a": "ich",
-        "b": "Ich"
-      },
-      {
-        "op": "replace",
-        "a": "darnach syg",
-        "b": "danach sich"
-      },
-      {
-        "op": "equal",
-        "a": "vmb ein",
-        "b": "umb ein"
-      },
-      {
-        "op": "replace",
-        "a": "kleines ze thund sye ouch",
-        "b": "kleinszwürd Sigmund auch"
-      },
-      {
-        "op": "equal",
-        "a": "kein",
-        "b": "kein"
-      },
-      {
-        "op": "replace",
-        "a": "gotslestrung",
-        "b": "gotzlestreng"
-      },
-      {
-        "op": "equal",
-        "a": "ob man schon",
-        "b": "ob man schon"
-      },
-      {
-        "op": "insert",
-        "a": "",
-        "b": "de mannem auß Copey ein söliche Statthalter Ghri igi gönnen solle Bucerus zweut das ir gestrüfft söllend darum das"
-      },
-      {
-        "op": "equal",
-        "a": "den",
-        "b": "den"
-      },
-      {
-        "op": "replace",
-        "a": "na men eins houpts cim sölchen Statthalter Christi gön nen fölle Buccrus As jr geschrifft sollend darthůn das die regie rung",
-        "b": "regern g"
-      },
-      {
-        "op": "equal",
-        "a": "so",
-        "b": "so"
-      },
-      {
-        "op": "replace",
-        "a": "Petrus selbs hat thůn",
-        "b": "pernis selb hatt tum"
-      },
-      {
-        "op": "equal",
-        "a": "mögen",
-        "b": "mögen"
-      },
-      {
-        "op": "replace",
-        "a": "jnnha be",
-        "b": "zu habi"
-      },
-      {
-        "op": "equal",
-        "a": "schrifftlich zereden",
-        "b": "schrifftlich zereden"
-      },
-      {
-        "op": "replace",
-        "a": "mögen",
-        "b": "nögend"
-      },
-      {
-        "op": "equal",
-        "a": "zů einem",
-        "b": "zu einem"
+        "a": "willen die das",
+        "b": "willen die das"
       },
       {
         "op": "replace",
@@ -479,56 +103,416 @@
       },
       {
         "op": "equal",
+        "a": "hatt über die glider",
+        "b": "hatt über die glider"
+      },
+      {
+        "op": "replace",
+        "a": "des lybs",
+        "b": "deß libs"
+      },
+      {
+        "op": "equal",
+        "a": "das es die",
+        "b": "das es die"
+      },
+      {
+        "op": "replace",
+        "a": "andren",
+        "b": "anderen"
+      },
+      {
+        "op": "equal",
+        "a": "glider",
+        "b": "glider"
+      },
+      {
+        "op": "replace",
+        "a": "wy set",
+        "b": "wisett"
+      },
+      {
+        "op": "equal",
+        "a": "vnd",
+        "b": "vnd"
+      },
+      {
+        "op": "replace",
+        "a": "regierr",
+        "b": "regiert"
+      },
+      {
+        "op": "equal",
+        "a": "in den",
+        "b": "in den"
+      },
+      {
+        "op": "replace",
+        "a": "ossern",
+        "b": "vsseren"
+      },
+      {
+        "op": "equal",
+        "a": "wercken",
+        "b": "wercken"
+      },
+      {
+        "op": "replace",
+        "a": "Südemandren",
+        "b": "zu dem anderen"
+      },
+      {
+        "op": "equal",
+        "a": "das die göttlich",
+        "b": "das die göttlich"
+      },
+      {
+        "op": "replace",
+        "a": "gschriffranzeigt",
+        "b": "geschrifft anzeigt"
+      },
+      {
+        "op": "equal",
+        "a": "das Christus ouch",
+        "b": "das Christus ouch"
+      },
+      {
+        "op": "replace",
+        "a": "har gesetzet",
+        "b": "hatt gesetzett"
+      },
+      {
+        "op": "equal",
+        "a": "einen",
+        "b": "einen"
+      },
+      {
+        "op": "replace",
+        "a": "Sratthalter",
+        "b": "statthalter"
+      },
+      {
+        "op": "equal",
+        "a": "der gemeinen",
+        "b": "der gemeinen"
+      },
+      {
+        "op": "replace",
+        "a": "kirchen",
+        "b": "kilchen"
+      },
+      {
+        "op": "equal",
+        "a": "hie",
+        "b": "hie"
+      },
+      {
+        "op": "replace",
+        "a": "off erdenn des gewalt",
+        "b": "vff erden deß gwalt"
+      },
+      {
+        "op": "equal",
+        "a": "ouch in dem himel krafft",
+        "b": "ouch in dem himel krafft"
+      },
+      {
+        "op": "replace",
+        "a": "hat Von",
+        "b": "hatt von"
+      },
+      {
+        "op": "equal",
+        "a": "dem hand wir",
+        "b": "dem hand wir"
+      },
+      {
+        "op": "replace",
+        "a": "Johañis am erste capitel Das",
+        "b": "Jois primo da"
+      },
+      {
+        "op": "equal",
+        "a": "Andreas",
+        "b": "Andreas"
+      },
+      {
+        "op": "replace",
+        "a": "finen brüder",
+        "b": "sinen bru der"
+      },
+      {
+        "op": "equal",
+        "a": "Simonem zü dem",
+        "b": "Simonem zu dem"
+      },
+      {
+        "op": "replace",
+        "a": "Herren",
+        "b": "herrn"
+      },
+      {
+        "op": "equal",
+        "a": "Jesu",
+        "b": "Jesu"
+      },
+      {
+        "op": "replace",
+        "a": "fürt",
+        "b": "fu rt"
+      },
+      {
+        "op": "equal",
+        "a": "vnd",
+        "b": "vnd"
+      },
+      {
+        "op": "replace",
+        "a": "fprach",
+        "b": "sprach"
+      },
+      {
+        "op": "equal",
+        "a": "Wir hand Messiam funden",
+        "b": "wir hand Messiam funden"
+      },
+      {
+        "op": "replace",
+        "a": "Do",
+        "b": "Da"
+      },
+      {
+        "op": "equal",
+        "a": "der Herr",
+        "b": "der herr"
+      },
+      {
+        "op": "replace",
+        "a": "Jez sus Symonem",
+        "b": "Jesus Simonem"
+      },
+      {
+        "op": "equal",
+        "a": "ansach do sprach er",
+        "b": "ansach do sprach er"
+      },
+      {
+        "op": "replace",
+        "a": "Su",
+        "b": "du"
+      },
+      {
+        "op": "equal",
+        "a": "bist",
+        "b": "bist"
+      },
+      {
+        "op": "replace",
+        "a": "Symo",
+        "b": "Simon"
+      },
+      {
+        "op": "equal",
+        "a": "ein sun",
+        "b": "ein sun"
+      },
+      {
+        "op": "replace",
+        "a": "Johannis",
+        "b": "Jois"
+      },
+      {
+        "op": "equal",
+        "a": "du wirst",
+        "b": "du wirst"
+      },
+      {
+        "op": "replace",
+        "a": "hinfür heyssen",
+        "b": "fürhin hein heisen"
+      },
+      {
+        "op": "equal",
+        "a": "Cephas",
+        "b": "Cephas"
+      },
+      {
+        "op": "replace",
+        "a": "d3",
+        "b": "das"
+      },
+      {
+        "op": "equal",
+        "a": "wirt",
+        "b": "wirt"
+      },
+      {
+        "op": "replace",
+        "a": "vsgeleyt",
+        "b": "vßgelegt"
+      },
+      {
+        "op": "equal",
+        "a": "Petrus Cephas ist Griechisch vnd bedüt ein",
+        "b": "Petrus Cephas ist griechisch vnd bedüt ein"
+      },
+      {
+        "op": "replace",
+        "a": "houpt",
+        "b": "hopt"
+      },
+      {
+        "op": "equal",
+        "a": "Item",
+        "b": "Item"
+      },
+      {
+        "op": "replace",
+        "a": "Matthei am vj capit Su",
+        "b": "Matt 16 du"
+      },
+      {
+        "op": "equal",
+        "a": "bist Petrus vnd",
+        "b": "bist Petrus vnd"
+      },
+      {
+        "op": "replace",
+        "a": "off",
+        "b": "vff"
+      },
+      {
+        "op": "equal",
+        "a": "den",
+        "b": "den"
+      },
+      {
+        "op": "replace",
+        "a": "velsen",
+        "b": "felsen"
+      },
+      {
+        "op": "equal",
+        "a": "wird ich buwen min Kirch",
+        "b": "wird ich buwen min kirch"
+      },
+      {
+        "op": "insert",
+        "a": "",
+        "b": "kilch"
+      },
+      {
+        "op": "equal",
+        "a": "Und die porten der helle",
+        "b": "vnd die porten der helle"
+      },
+      {
+        "op": "replace",
+        "a": "werdend",
+        "b": "werden"
+      },
+      {
+        "op": "equal",
+        "a": "dir",
+        "b": "dir"
+      },
+      {
+        "op": "replace",
+        "a": "nit",
+        "b": "nitt"
+      },
+      {
+        "op": "equal",
+        "a": "mogen",
+        "b": "mögen"
+      },
+      {
+        "op": "replace",
+        "a": "widerston Vnd",
+        "b": "widerstan vnd"
+      },
+      {
+        "op": "equal",
+        "a": "dir wird ich geben die Schlüssel",
+        "b": "dir wird ich geben die schlüssel"
+      },
+      {
+        "op": "replace",
+        "a": "des Rychs",
+        "b": "deß richs"
+      },
+      {
+        "op": "equal",
         "a": "der",
         "b": "der"
       },
       {
         "op": "replace",
-        "a": "Christenlichen gemeind machenn",
-        "b": "Cristanlichen genommen machen"
+        "a": "himlen vnd alles",
+        "b": "himmlen vnnd alleß"
       },
       {
         "op": "equal",
-        "a": "dann",
-        "b": "dann"
+        "a": "das du wirst binden",
+        "b": "das du wirst binden"
       },
       {
         "op": "replace",
-        "a": "houpt",
-        "b": "hopen"
+        "a": "off",
+        "b": "vff"
       },
       {
         "op": "equal",
+        "a": "erden das wirt",
+        "b": "erden das wirt"
+      },
+      {
+        "op": "replace",
+        "a": "gebun den",
+        "b": "gebunden"
+      },
+      {
+        "op": "equal",
+        "a": "sin in den",
+        "b": "sin in den"
+      },
+      {
+        "op": "replace",
+        "a": "himmlen vn",
+        "b": "himlen vnnd"
+      },
+      {
+        "op": "equal",
+        "a": "was du entbindest",
+        "b": "was du entbindest"
+      },
+      {
+        "op": "replace",
+        "a": "off",
+        "b": "vff"
+      },
+      {
+        "op": "equal",
+        "a": "erden das wirt entbunden",
+        "b": "erden das wirt entbunden"
+      },
+      {
+        "op": "delete",
         "a": "sin",
-        "b": "sin"
-      },
-      {
-        "op": "replace",
-        "a": "der Kirche",
-        "b": "ist da kilchen"
+        "b": ""
       },
       {
         "op": "equal",
-        "a": "ist nach Paulo die",
-        "b": "ist nach Paulo die"
+        "a": "in den",
+        "b": "in den"
       },
       {
         "op": "replace",
-        "a": "Kirch geistlich labendig",
-        "b": "kirchen geistlichen lübende"
-      },
-      {
-        "op": "equal",
-        "a": "machen vnd mag sant",
-        "b": "machen und mag sant"
-      },
-      {
-        "op": "replace",
-        "a": "Peter vnd aller finer nachkom me welche sind allein die so sins geists vn gloubés sind sich nit wyter strecken dann das sy vsserlich das Euan gelium",
-        "b": "petris"
+        "a": "himmlen Berchtoldus Kommen fürgeliebten Christen der Bychtuar ter hat in anfang finer red zum güten theyl vn ser Schlußred mit vier sprüchen der geschrifft Bestätiger des ich im grossen danck weyß wie Christus des ynfluß halb syedas houpt der Christenlichenn ge meynd doch so manglet jm das wir sprechend er sy ein eynig houpt Siewylin dheinem spruch durch in an30 gen von",
+        "b": "himlen"
       }
     ],
-    "ops": 44,
+    "ops": 43,
     "truncated": false
   }
 }

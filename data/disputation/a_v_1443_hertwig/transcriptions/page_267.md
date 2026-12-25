@@ -1,38 +1,31 @@
 # Seite 267
 
-ẅllichen wortten der Propher
-anzbigt, er uffsaͤchen zuͦffsen uff
-den ger
-ob/ gottes wie dar
-gester nach den laͤnge / daruo
-volls
-geredt Jst wordn wie
-ersselb
-grist gottes,/ by den gespons vn
-gemaichell Jesu Cristi ist / v/
-belibt / a so min Satz
-nd eroilgen In der Kriste
-lichenkilchen gebrucht / vnangesach
-id / vnd glert , nit undmlich
-dann alls wir habn
-s der/
-2
-n
-ippistellvrn 2ͦ
-Cappittell du
-mother de
-er sptricht allso / ha Eupfilch dise
-ding / de Crrstglouligen möngschen
-ullche werdn sin geschickt, die an //
-dien zuͦleren / oder bevelchen / das si
+woͤllichen wortten der Prophet
+anzoͤigt / ein uffsaͤchen zuͦhaben uff
+das wort den geist gottes wie dann
+gester nach der laͤnge daruon
+geredt Ist worden / wollicher wie derselb
+geist gottes / by dem gespons vnn
+gemaͤchell Jesu Cristi Ist / vnnd
+belibt / vnn so nun Satzungen
+vnnd ordnungen In der Kriste//
+lichen kilchen gebrucht / vnn angesaͤchen
+sind / vnnd glert / nit vnzimlich
+zesinn / dann alls wir haben
+an / der 2n Eppistell vnn 2n
+Cappittell Zuͦ Thimotheo / do
+er spricht allso / Ha Enpfilch dise
+ding / den Cristgloubigen moͤntschen
+welche werden sin geschickt / die an//
+dren zuͦleren / oder bevelchen / das si
 aber haben ein bevelch / Probier Ich
-das durch die geschicht / der zwölff
-botten / an ep tin / haben uch / ein
-uffsaͤchen v de ganrtzen Herd /
-in wollicher uch der Ceilig gaist
-gesatzt hatt Bischoff oder Hirtten /
-huregieren die kilich gottes woͤlcho
-er / uberkonen hatt / mitt sinem bluͤtt
+das durch die geschicht / der Zwoͤlff
+botten / am xxten / haben uch / ein
+uffsaͤchen vnn der gantzen herd /
+In wollicher uch der heilig geist
+gesatzt hatt / Bischoff oder hirtten /
+zuͦregieren die kilchen gottes / woͤlche
+er / uberkomen hatt / mitt sinem bluͦtt etc
 In woͤlchen klarlich anzoͤigt wuͤrdt / das
-zirogieren / der kilchen e
-Mamne Bazer /
+zuͦregieren / der kilchen etc
+Martinus Butzer /

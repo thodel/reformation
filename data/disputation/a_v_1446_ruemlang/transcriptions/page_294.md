@@ -1,34 +1,33 @@
 # Seite 294
 
-noch von üch waiß solche bewunniß.
-Khaner von S. Gallen uff des antwurt,
-süchen, die er gott, und den natüren pfand
-unsere antwurt, das kein besserer verſtand fürbracht
-Werden mag, dann Schrift nicht Schrift zu erklären
-welchem die heiligen Evangelien einmütigklich
-meit sampt dem paulo. Der wort deß nachtmals
-beschriben und keiner bedürtlichen red gedencken
-Die oberſt er Gottes ist, so er sich lut sines worts
-uns mittel, und ist im nitt vnsers verstanden
-vnerlich, so sin lyb im brot genomen
-blut im win getruncken, so er doch sine gebott
-vns tåglich vß gůtigkeit übertretten laſſet, von
-der obgenant aid zuͦ reden, hatt minem gen doctor
-nachmals kein soelich gelichnuß red uff der schrifft
-fürbracht, als wie von dem blast
-von der vereynten Gottheyt zų der menſcheyt. Im
-mögend ouch dargegen zu weiterer erklärung
-wüster, wendt der fürnden zing actum 2. ouch
-Der tag 3. von beger sagt niemant
-anlaist noch gemainem bruch, das ist uffwun
-och weltsch wun, gott aller verstand, das dann
-selber och soltz nitt ist. Das wer aber ruͤsens
-verstands, wiewol er man trost des erst fegirligen
-und in den worten deßen mehr als anräme vr-
-ſachen vns hällt vnd kläre der wortz
-ein müttiker der beschrung, Pauli und der
-evangelicis. Das aber min herr doctor wil
-das der lyb vnd das blůt
-grosen worten
-durch den glouben, bekand wir einmüttklich
-das alle muͤstung und so wer ußbringen, weßt und
+noch von üch warten sölche bewernüß /
+Pfarrer von S. Gallen vff die antwurt / müß herr d si
+süchen die Er gottes / vnd den natürlichen verstand
+ist vnser antwurt / das kein besserer verstand fürbracht
+werden mag / Dann schrifft mitt schrifft zuͦ erklären
+in welchem die heligen Evangelisten / einmütenklich
+mitt sampt dem paulo / Die wort deß nachtmals
+beschriben vnd keiner bedütlichen red nienan gedencken
+Die oberst er gottes ist so er sich lut sines worts
+vns mitteilt / vnd ist im nitt vnsers verstands
+vnerlich . So sin lib im brot genomen vnd sin
+bluͦt im win getruncken / So er doch sine gebott
+vns täglich / vnd gütikeit / übertretten laset / von
+der ard ard zuͦ reden / hatt min herr Doctor
+nachmals kein sölich glichnuß red vß der schrifft
+fürbracht alß wir / von dem blast / vnd von
+der vereinten gottheit / zuͦ der mentschheit / im
+mögend ouch dargegen zuͦ witerer erklärung inge //
+worffen werden die fürenden zungen Actor. 2. Ouch
+Die tub . Math. 3. vom becher sagt niemant
+änderst nach gmeinem bruch Das ist riffwin
+oder welsch win / gibt aller verstand Das darumb
+silber oder holtz nitt ist / das wir aber vnsers
+verstands nachmals keinen tropen das ist figürlich
+red in den worten deß nachtmals annämen / vr //
+sachet vns die hälle vnd kläre der worten vnd
+einmütikeit der beschribung / Pauli vnd der
+Evangelisten . / Das aber min herr Doctor / wel
+das der lib vnd das bluͦt Christi genossen werde /
+durch den glouben / bekennen wir einmütenklich
+das alle nüsung vnd so wir vsserlicher wiß tuͦnd

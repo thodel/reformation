@@ -2,21 +2,21 @@
   "unit": 79,
   "pages": {
     "druck_1528": [
-      206
+      114
     ],
     "a_v_1443_hertwig": [
-      308
+      172
     ]
   },
-  "alignment_score": 0.1271,
+  "alignment_score": 0.1823,
   "coarse": {
     "paragraphs": {
-      "a": 7,
+      "a": 6,
       "b": 1
     },
     "counts": {
       "equal": 0,
-      "replace": 7,
+      "replace": 6,
       "delete": 0,
       "insert": 0
     },
@@ -24,220 +24,410 @@
   },
   "sentences": {
     "units": 11,
-    "matched": 0,
-    "only_a": 5,
-    "only_b": 6,
-    "similarity": 0.0,
+    "matched": 5,
+    "only_a": 3,
+    "only_b": 3,
+    "similarity": 0.47,
     "pairs": [
       {
+        "op": "only_b",
+        "a": null,
+        "b": "vollgott Je daruß / das Si ouch hoͤupter\nmoͤgen sin participatiue / nitt ußgeschlos // sen / das war einig houpt / Jesus Cristus /",
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "**Die erst**\n\nsin Participatiue/nit vßgeschlossen/dz war einig houpt/Jē=\nsus Christus. Darumb so Herr Berchtold die zwo zer=\ntheylung than hat/sol er die wolbetrachten/dann die nit\nwerdend wider mich sin.",
+        "b": "darun So Herr Berchtold / die zwo\nzerteilungen gethan hatt / Sol er die\nwol betrachtten / dann die nitt werden\nwider mich sin /",
+        "similarity": 0.4727
+      },
+      {
+        "op": "match",
+        "a": "**Berchtoldus.**\n\n[S]ist ein eynigs houpt/ wellches da ist ein heyl=\nland der gemeynd Gottes/ Paulus zun Ephe=\nsern am fünfftenn capitel.",
+        "b": "etc\nBerchtoldus / Es Ist ein einigs houpt / woͤllichs\ndo Ist ein heyland der ge // meind gottes / zum Ephesern / am\nvten /",
+        "similarity": 0.4186
+      },
+      {
+        "op": "match",
+        "a": "Es sind vil Empter\noder āplüt/die sind glider des libs Christi/sy sind aber\nnit das houpt/ von dem die gschrifft redt/",
+        "b": "Es sind vil aͤmpter oder ampt luͤtt / die\nsind aber glyder / des lybs Cristi / Si sind aber nitt das houpt\nvonn dem die Schlußred Schrifft redt /",
+        "similarity": 0.5385
+      },
+      {
+        "op": "match",
+        "a": "das die glider\nläbendig macht/ vñnd ein heylannd ist des lybs/ daruß\nmag der Pfarrer aber nit bewären/wider vñser Schluß\nred/ob schon die Apostel liechter sind der welt/",
+        "b": "das\ndie glider laͤbendig macht / vnd\nein heiland Ist des lybs / daruß\nmag der pfarrer / aber nit bewaͤ // ren /",
+        "similarity": 0.56
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "wider vnnser Schlusßred / Ob schon die Appostell / Liechtter\nsind der wellt / nitt waͤsenlich / Sunders die vom houpt Cristo\nerluchttott sind /",
+        "similarity": 0.0
+      },
+      {
+        "op": "match",
+        "a": "nit wesen\nlich/ sonder die vom houpt Christo erlüchtet sind/ wie\nouch alle glöubigen all Christen sind. Daruß volgt aber\nnit/das darumb all Christenn höupter sygend der Kil=\nchen.",
+        "b": "wie ouch all\nglouͤbigen / vnnd all Cristen / daruß\nvollgott aber nitt / das darun\nall Cristen / houpter syen der\nkilchen /",
+        "similarity": 0.36
+      },
+      {
         "op": "only_a",
-        "a": "Die dritte\nMartinus Bucerus\n\nHieuor am\npꝛ.vii.94.blat. Vff die erst / ist die antwurt geben in der erklaͤr=\nung herrn Berchtolden/die ander bringt dz nit/",
+        "a": "Bringend klare geschrifft/das ein ander houpt der\nKilchen sye/ welliches sy läbendig macht/ vñnd ir heyl=\nland sye. **Meister Vlrich Zwingli/**\n\n[I]ch begär ein wenig zů erklärung/wie Christus\ndas liecht syge/",
         "b": null,
         "similarity": 0.0
       },
       {
         "op": "only_a",
-        "a": "das Thabita jr vfferweckung verdienet habe. Bůchstab +\n\nVerklaͤrung vnd beståtung miner vor angezo=\ngnen gschrifften / sag ich / das darby geschriben\nstat /",
+        "a": "vñnd wie die Apostel das liecht\nsyend/zereden: Christus ist das waar wäsenlich\nliecht/Johannis im ersten capitel/ Vnd alles liecht das\ndie Apostel habend/",
         "b": null,
         "similarity": 0.0
       },
       {
         "op": "only_a",
-        "a": "das sy wåre vol gůter wercken / vnd almů\nsen geben / als sy thet / volget schier hernach am v. Capi. Das der Engel zů Cornelio hab gesprochen /",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_a",
-        "a": "din gebått\nvnd allmůsen sind vffgestigen in die gedechtnus / für das\nangesicht gottes / der glichen wirt ouch funden by dem så\nligen man Thobia /",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_a",
-        "a": "so er spricht / mitt dem almůsen vnd\nglouben werden abgereiniget die sůnd. Martinus Butzer. Der Thabita halber / ist 8 reyt klar / da laß ichs\nbliben",
+        "a": "gibt er inen. Nemmend lieber herr\nPfarrer ein Byspil: Die Sonn gibt den tag durch das\nfenster haryn/ vñnd ist aber der tag oder liecht/ nützid\n                                                              für sich",
         "b": null,
         "similarity": 0.0
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "n\nse\nafund / aalls Cüstus spricht Matther / an S\nen\nder da thutt den willen\nmins himalsch vattes der wirdt J\ngan In das ych den Himmellu /",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "sti ann\nsn\nhatt habite\nunn den guͤtten wercken wöllen / die\ngetheen ha\ngehat / verdient von Santto Petro\nharnchertzeklich von dem tod erguflott\nwerd\nBazer\nIff die erst/",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "Jst die antwürt geben\nder erklaͤsn\nHerrn Berchtollden\ndie annder bringett das nitt / das alza // lita ir ufferweckung verlienett habe /",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "Büchstab\nuerclaͤrung unnd bestaͤttung miner voran / gezognen\nSchriff\nhenn Sag Ich das\ndarby geschriben statt / das si waͤre\nunnd allmuuͦsen\nvoll guͦtter werchhier\ngeben si vollgt /",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "harnach amn xx\nappittell /das der eugell zu Cyr-\nnolib hab gesprochen, di gebett und\nAllmuͤsen sind uffgestig in die ge ///",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "dachtnuss fur das an geicht otts\nderglich wurdt ouch fuͤnde by dem\nstligen man Phbia / so er spricht / alls si\nthatte",
+        "b": "Bringen klare schrifft / das ein annder houpt / der kilchen\nsye / wollichs si laͤbendig mach",
         "similarity": 0.0
       }
     ]
   },
   "fine": {
-    "similarity": 0.2908,
+    "similarity": 0.4162,
     "words": {
-      "a": 126,
-      "b": 156
+      "a": 227,
+      "b": 167
     },
     "segments": [
       {
+        "op": "replace",
+        "a": "Die erst",
+        "b": "vollgott Je daruß das Si ouch ho upter mo gen"
+      },
+      {
+        "op": "equal",
+        "a": "sin Participatiue",
+        "b": "sin participatiue"
+      },
+      {
+        "op": "replace",
+        "a": "nit vßgeschlossen dz",
+        "b": "nitt ußgeschlos sen das"
+      },
+      {
+        "op": "equal",
+        "a": "war einig houpt",
+        "b": "war einig houpt"
+      },
+      {
+        "op": "replace",
+        "a": "Je sus Christus Darumb",
+        "b": "Jesus Cristus darun"
+      },
+      {
+        "op": "equal",
+        "a": "so Herr Berchtold die zwo",
+        "b": "So Herr Berchtold die zwo"
+      },
+      {
+        "op": "replace",
+        "a": "zer theylung than hat",
+        "b": "zerteilungen gethan hatt"
+      },
+      {
+        "op": "equal",
+        "a": "sol er die",
+        "b": "Sol er die"
+      },
+      {
+        "op": "replace",
+        "a": "wolbetrachten",
+        "b": "wol betrachtten"
+      },
+      {
+        "op": "equal",
+        "a": "dann die",
+        "b": "dann die"
+      },
+      {
+        "op": "replace",
+        "a": "nit werdend",
+        "b": "nitt werden"
+      },
+      {
+        "op": "equal",
+        "a": "wider mich sin",
+        "b": "wider mich sin"
+      },
+      {
         "op": "insert",
         "a": "",
-        "b": "n se afund aalls Cu stus spricht Matther an S en der da thutt den willen mins himalsch vattes der wirdt J gan In das ych den Himmellu sti ann sn hatt habite unn den gu tten wercken wo llen"
+        "b": "etc"
       },
       {
         "op": "equal",
-        "a": "Die",
-        "b": "die"
+        "a": "Berchtoldus",
+        "b": "Berchtoldus"
       },
       {
         "op": "replace",
-        "a": "dritte Martinus Bucerus Hieuor am pꝛ vii 94 blat Vff",
-        "b": "getheen ha gehat verdient von Santto Petro harnchertzeklich von dem tod erguflott werd Bazer Iff"
+        "a": "S",
+        "b": "Es"
       },
       {
         "op": "equal",
-        "a": "die erst",
-        "b": "die erst"
+        "a": "ist ein",
+        "b": "Ist ein"
       },
       {
         "op": "replace",
-        "a": "ist",
-        "b": "Jst"
+        "a": "eynigs",
+        "b": "einigs"
       },
       {
         "op": "equal",
-        "a": "die",
-        "b": "die"
+        "a": "houpt",
+        "b": "houpt"
       },
       {
         "op": "replace",
-        "a": "antwurt",
-        "b": "antwu rt"
+        "a": "wellches da",
+        "b": "wo llichs do"
       },
       {
         "op": "equal",
-        "a": "geben",
-        "b": "geben"
+        "a": "ist ein",
+        "b": "Ist ein"
+      },
+      {
+        "op": "replace",
+        "a": "heyl land",
+        "b": "heyland"
+      },
+      {
+        "op": "equal",
+        "a": "der",
+        "b": "der"
+      },
+      {
+        "op": "replace",
+        "a": "gemeynd",
+        "b": "ge meind"
+      },
+      {
+        "op": "equal",
+        "a": "Gottes",
+        "b": "gottes"
+      },
+      {
+        "op": "replace",
+        "a": "Paulus zun Ephe sern",
+        "b": "zum Ephesern"
+      },
+      {
+        "op": "equal",
+        "a": "am",
+        "b": "am"
+      },
+      {
+        "op": "replace",
+        "a": "fünfftenn capitel",
+        "b": "vten"
+      },
+      {
+        "op": "equal",
+        "a": "Es sind vil",
+        "b": "Es sind vil"
+      },
+      {
+        "op": "replace",
+        "a": "Empter",
+        "b": "a mpter"
+      },
+      {
+        "op": "equal",
+        "a": "oder",
+        "b": "oder"
+      },
+      {
+        "op": "replace",
+        "a": "a plüt",
+        "b": "ampt lu tt"
+      },
+      {
+        "op": "equal",
+        "a": "die sind",
+        "b": "die sind"
+      },
+      {
+        "op": "replace",
+        "a": "glider",
+        "b": "aber glyder"
+      },
+      {
+        "op": "equal",
+        "a": "des",
+        "b": "des"
+      },
+      {
+        "op": "replace",
+        "a": "libs Christi sy",
+        "b": "lybs Cristi Si"
+      },
+      {
+        "op": "equal",
+        "a": "sind aber",
+        "b": "sind aber"
+      },
+      {
+        "op": "replace",
+        "a": "nit",
+        "b": "nitt"
+      },
+      {
+        "op": "equal",
+        "a": "das houpt",
+        "b": "das houpt"
+      },
+      {
+        "op": "replace",
+        "a": "von",
+        "b": "vonn"
+      },
+      {
+        "op": "equal",
+        "a": "dem die",
+        "b": "dem die"
+      },
+      {
+        "op": "replace",
+        "a": "gschrifft",
+        "b": "Schlußred Schrifft"
+      },
+      {
+        "op": "equal",
+        "a": "redt das die glider",
+        "b": "redt das die glider"
+      },
+      {
+        "op": "replace",
+        "a": "läbendig",
+        "b": "la bendig"
+      },
+      {
+        "op": "equal",
+        "a": "macht",
+        "b": "macht"
+      },
+      {
+        "op": "replace",
+        "a": "vñnd",
+        "b": "vnd"
+      },
+      {
+        "op": "equal",
+        "a": "ein",
+        "b": "ein"
+      },
+      {
+        "op": "replace",
+        "a": "heylannd",
+        "b": "heiland"
+      },
+      {
+        "op": "equal",
+        "a": "ist des lybs daruß mag der Pfarrer aber nit",
+        "b": "Ist des lybs daruß mag der pfarrer aber nit"
+      },
+      {
+        "op": "replace",
+        "a": "bewären",
+        "b": "bewa ren"
+      },
+      {
+        "op": "equal",
+        "a": "wider vñser",
+        "b": "wider vnnser"
+      },
+      {
+        "op": "replace",
+        "a": "Schluß red",
+        "b": "Schlusßred"
+      },
+      {
+        "op": "equal",
+        "a": "ob schon die",
+        "b": "Ob schon die"
+      },
+      {
+        "op": "replace",
+        "a": "Apostel liechter",
+        "b": "Appostell Liechtter"
+      },
+      {
+        "op": "equal",
+        "a": "sind der",
+        "b": "sind der"
+      },
+      {
+        "op": "replace",
+        "a": "welt nit wesen lich sonder",
+        "b": "wellt nitt wa senlich Sunders"
+      },
+      {
+        "op": "equal",
+        "a": "die vom houpt",
+        "b": "die vom houpt"
+      },
+      {
+        "op": "replace",
+        "a": "Christo erlüchtet",
+        "b": "Cristo erluchttott"
+      },
+      {
+        "op": "equal",
+        "a": "sind wie ouch",
+        "b": "sind wie ouch"
       },
       {
         "op": "delete",
-        "a": "in",
+        "a": "alle glöubigen",
         "b": ""
       },
       {
         "op": "equal",
-        "a": "der erkla",
-        "b": "der erkla"
+        "a": "all",
+        "b": "all"
       },
       {
         "op": "replace",
-        "a": "r ung",
-        "b": "sn"
+        "a": "Christen sind",
+        "b": "glou bigen vnnd all Cristen"
       },
       {
         "op": "equal",
-        "a": "herrn",
-        "b": "Herrn"
+        "a": "Daruß",
+        "b": "daruß"
       },
       {
         "op": "replace",
-        "a": "Berchtolden",
-        "b": "Berchtollden"
+        "a": "volgt",
+        "b": "vollgott"
       },
       {
         "op": "equal",
-        "a": "die",
-        "b": "die"
+        "a": "aber",
+        "b": "aber"
       },
       {
         "op": "replace",
-        "a": "ander bringt dz nit",
-        "b": "annder bringett"
-      },
-      {
-        "op": "equal",
-        "a": "das",
-        "b": "das"
-      },
-      {
-        "op": "replace",
-        "a": "Thabita",
-        "b": "nitt das alza lita"
-      },
-      {
-        "op": "equal",
-        "a": "jr vfferweckung",
-        "b": "ir ufferweckung"
-      },
-      {
-        "op": "replace",
-        "a": "verdienet",
-        "b": "verlienett"
-      },
-      {
-        "op": "equal",
-        "a": "habe",
-        "b": "habe"
-      },
-      {
-        "op": "replace",
-        "a": "Bůchstab Verkla",
-        "b": "Bu chstab uercla"
-      },
-      {
-        "op": "equal",
-        "a": "rung",
-        "b": "rung"
-      },
-      {
-        "op": "replace",
-        "a": "vnd beståtung",
-        "b": "unnd besta ttung"
-      },
-      {
-        "op": "equal",
-        "a": "miner",
-        "b": "miner"
-      },
-      {
-        "op": "replace",
-        "a": "vor angezo gnen gschrifften",
-        "b": "voran gezognen Schriff henn"
-      },
-      {
-        "op": "equal",
-        "a": "sag ich das darby geschriben",
-        "b": "Sag Ich das darby geschriben"
-      },
-      {
-        "op": "replace",
-        "a": "stat",
-        "b": "statt"
+        "a": "nit",
+        "b": "nitt"
       },
       {
         "op": "equal",
@@ -246,141 +436,71 @@
       },
       {
         "op": "replace",
-        "a": "sy wåre vol gůter wercken vnd almů",
-        "b": "si wa re unnd allmuu"
+        "a": "darumb",
+        "b": "darun"
       },
       {
         "op": "equal",
-        "a": "sen",
-        "b": "sen"
-      },
-      {
-        "op": "insert",
-        "a": "",
-        "b": "voll gu tter werchhier"
-      },
-      {
-        "op": "equal",
-        "a": "geben",
-        "b": "geben"
+        "a": "all",
+        "b": "all"
       },
       {
         "op": "replace",
-        "a": "als sy thet volget schier hernach am v Capi",
-        "b": "si vollgt harnach amn xx appittell"
+        "a": "Christenn",
+        "b": "Cristen"
       },
       {
         "op": "equal",
-        "a": "Das der",
-        "b": "das der"
+        "a": "höupter",
+        "b": "houpter"
       },
       {
         "op": "replace",
-        "a": "Engel",
-        "b": "eugell"
+        "a": "sygend",
+        "b": "syen"
       },
       {
         "op": "equal",
-        "a": "zů",
-        "b": "zu"
+        "a": "der",
+        "b": "der"
       },
       {
         "op": "replace",
-        "a": "Cornelio",
-        "b": "Cyr nolib"
+        "a": "Kil chen Bringend",
+        "b": "kilchen Bringen"
       },
       {
         "op": "equal",
-        "a": "hab gesprochen",
-        "b": "hab gesprochen"
+        "a": "klare",
+        "b": "klare"
       },
       {
         "op": "replace",
-        "a": "din gebått",
-        "b": "di gebett"
+        "a": "geschrifft",
+        "b": "schrifft"
       },
       {
         "op": "equal",
-        "a": "vnd",
-        "b": "und"
+        "a": "das ein",
+        "b": "das ein"
       },
       {
         "op": "replace",
-        "a": "allmůsen",
-        "b": "Allmu sen"
+        "a": "ander",
+        "b": "annder"
       },
       {
         "op": "equal",
-        "a": "sind",
-        "b": "sind"
+        "a": "houpt der Kilchen sye",
+        "b": "houpt der kilchen sye"
       },
       {
         "op": "replace",
-        "a": "vffgestigen",
-        "b": "uffgestig"
-      },
-      {
-        "op": "equal",
-        "a": "in die",
-        "b": "in die"
-      },
-      {
-        "op": "replace",
-        "a": "gedechtnus",
-        "b": "ge dachtnuss"
-      },
-      {
-        "op": "equal",
-        "a": "für das",
-        "b": "fur das"
-      },
-      {
-        "op": "replace",
-        "a": "angesicht gottes der glichen wirt",
-        "b": "an geicht otts derglich wurdt"
-      },
-      {
-        "op": "equal",
-        "a": "ouch",
-        "b": "ouch"
-      },
-      {
-        "op": "replace",
-        "a": "funden",
-        "b": "fu nde"
-      },
-      {
-        "op": "equal",
-        "a": "by dem",
-        "b": "by dem"
-      },
-      {
-        "op": "replace",
-        "a": "så ligen",
-        "b": "stligen"
-      },
-      {
-        "op": "equal",
-        "a": "man",
-        "b": "man"
-      },
-      {
-        "op": "replace",
-        "a": "Thobia",
-        "b": "Phbia"
-      },
-      {
-        "op": "equal",
-        "a": "so er spricht",
-        "b": "so er spricht"
-      },
-      {
-        "op": "replace",
-        "a": "mitt dem almůsen vnd glouben werden abgereiniget die sůnd Martinus Butzer Der Thabita halber ist 8 reyt klar da laß ichs bliben",
-        "b": "alls si thatte"
+        "a": "welliches sy läbendig macht vñnd ir heyl land sye Meister Vlrich Zwingli I ch begär ein wenig zů erklärung wie Christus das liecht syge vñnd wie die Apostel das liecht syend zereden Christus ist das waar wäsenlich liecht Johannis im ersten capitel Vnd alles liecht das die Apostel habend gibt er inen Nemmend lieber herr Pfarrer ein Byspil Die Sonn gibt den tag durch das fenster haryn vñnd ist aber der tag oder liecht nützid für sich",
+        "b": "wollichs si la bendig mach"
       }
     ],
-    "ops": 28,
+    "ops": 40,
     "truncated": false
   }
 }

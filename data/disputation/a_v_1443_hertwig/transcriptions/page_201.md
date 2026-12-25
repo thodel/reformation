@@ -1,49 +1,38 @@
 # Seite 201
 
-wo si
-Houͦpt genät werdem der kilchen /
-muss Ich ewartten / Aber der Herlig
-Paulus / zu den Ephesiein / an uten
-ibt nir ein anndrer verstand der
+Houpt genant werden der kilchen /
+muͦsß Ich erwartten / Aber der heilig
+Paulus / Zuͦ den Ephesiern / am vten
+Gibt mir ein anndren verstand des
 houpts / allso spraͤchend / die wyber
-söllen sin unnderthaͤnig / Jren neien
-aalls einem Herrn / wen ein man
-houpt den fraen / glych
-wie Cristis mat Jst ei heupt der kilch
-unnd er Jst ein behaltter fuslybs / dem /
-nach / das Ich aber darby / eir gewallen
+soͤllen sin vnnderthaͤnig / Iren mannen
+Alls einem herrns / Wann ein mann
+Ist ein houpt der frawen / glych
+wie Cristus man Ist ein houpt der kilchen /
+vnnd er Ist ein behaltter Irs sins lybs / dem//
+nach / das Ich aber darby / ein geuallen
 habe oder daran sye / das Cristanlich
-kalch / Solle eren heren haben
-der si beschwaͤre / übermesse / Lyran /
-nischern gewallt bruche / da bie Icheuh
-e
-Predicanten meinug / Aber mtt
-destunder/ Obrer unnd Prelaten
-erkeien in der kilchen / die da leren /
-werren / vnnd straffen,/ mein Iches
-ye billich / duch nindre kärsaͤche
-uge
-nottur
-in zyttlicher
-schaffen
-Ittz iren
-des z anzoͤig / Soricht
-thie iun/
-mogen / Paulus proris Cdr " an
-den / zu dde Chornthern was
-begerr ir / Ich wurd z uͤch komen
-nitt der ruͤtten /
-ultino / Sprin
-aber z
-I
-2
-Eforurthern
-lus
-n/ Ich byis drymal
-uch tomten , ko Ich mer /
-wil Ich uchnit ubersaͤchen / MNag
-n jettlicher Crist / wol gedenken
-vo die
-Sgennitt wa
-ren / und Jettlicher an achtt / was er
-woltte / wie es z wuͤrde gan / Spricht
+kilch / Solle einen herren haben /
+der si beschwaͤre / vbermesse / Tyran//
+nischen gewallt bruche / da bin Ich ouch
+des Predicanten meinung / Aber nitt /
+destminder / Obrer vnnd Prelaten
+erkennen / In der kilchen / die da leren /
+werren / vnnd straffen / mein Ich es
+sye billich / Ouch anndre fuͤrsaͤchung
+thuͤgen / In Zyttlicher notturfft Iren
+schaffen / des zuͦ anzoͤig / Spricht
+wo si
+mogen /
+Paulus prioris Chorinthiorum am
+4 den / Zuͦ den Chorinthern / Was
+begeren Ir / Ich wurd zuͦ vch komen
+mitt der ruͦtten / Item 2a Chorinthiorum
+vltimo / Spricht Paulus
+aber zuͦ Inen / Ich bin drymal
+zuͦ vch komen / komm Ich mer / So
+wil Ich vch nuͤt vbersaͤchen / Mag
+ein Jettlicher Crist / wol gedencken
+Wo die Ordnungen nitt waͤ//
+ren / vnnd Jettlicher machtte / was er
+woͤltte / wie es zuͦ wurde gan / Spricht

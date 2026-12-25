@@ -1,40 +1,36 @@
 # Seite 285
 
-bottschafften / oder gesitt erwöllt oberkeitn /
-doch der Oberkeyt / vnnd besunderz
-dem Connlie zuͦstatt / das si / Jre unn /
-derthan / nitt allein mitt lieb / Sin //
-ders ouͤch durch forcht / vnnd straffen
-Eryben mog / zuͦ einem ordenlichen
-leben / vnnd das bewor Ich / durch
-Paulum / Jn der erestem Eppistell
-zu himotheran vbel Cappittell
-Die da sürden, die da vnorderli
-leben die straff vor mencklichen
-damitt die anndrensarcht Hoe
-uo
-dergelich Ist ouchngezogen / durch
-panbum in Eppistolg ad Chornckos /
-nin
-Mend ir das ich uͤch kbon der
-Ruͤtten / 6oder in dem geist der guͦttikeyt
-Pectantem toram
-Ds sin eibus argyest
-Natthei / an gich Cappittell
-der die kilchn nit hortt der sol di
-in / alls ein sioffner sider oder
+bottschafften / oder gesatzt erwoͤllt oberkeyten /
+So doch der oberkeyt / vnnd besunders
+dem Concilio zuͦstatt / das si / ire vnn //
+derthan / nitt allein mitt lieb / Suͤn //
+ders ouch duͤrch forcht / vnnd straffen
+tryben mog / zuͦ einem ordenlichen
+leben / vnnd das bewaͤr Ich / duͤrch
+Paulum / in der ersten Eppistell
+zuͦ Thimotheo am vten / Cappittell
+Peccantem coram omnibus argue / i
+Die da suͤnden / das sind die da vnordenlich
+leben / die straff vor mencklichen
+damitt die anndren ein forcht haben
+dergelichen ist ouch vor angezogen worden / duͤrch
+Paulum in Eppistola ad Chorintios /
+Wend ir das Ich zuͦ uch komm / in mitt der
+Ruͦtten / etc oder in dem geist der guͤttikeyt
+Matthei / am xviij Cappittell
+der die kilchen nit hoͤrtt der sol dir
+sin / alls ein offner Suͤnder oder
+heid / vnnd alls ein
 zollner / usß dem vollgett / das die
-heilig Cristalichkilch, oder ein jeder
-Cristanlicher möntsch gebuͤne Ist
-dee kilchen satzungen zuͦhaltten /
-unnd gebott
-endalle/
-heid / ein
-Büze /
-et Sprüchehalber Johannis am isten
-Ich hab uͤch / noch eil zesagen /
-It vorhin geantwuͤrtt / Refericr mich
-des an die Abta / Nuͤn deren
-atzungen falb aber die er hachn
-bringt / alls kilchen satzuig von
-vnnderscheid der tagn unnd spysen
+heilig Cristanlich kilch / oder ein jeder
+Cristanlicher moͤntsch gebuͤnden ist
+der kilchen satzuͤngen zuͦhaltten /
+vnnd gebott
+Buͤzer /
+Des Spruͤchshalber Johannis am 16ten
+6ten / Ich hab uch / noch vil zesagen etc
+ist vorhin geantwuͤrtt / Referier mich
+des an die Acta / etc Nun deren
+satzungen halb aber die er harin
+bringt / Alls kilchen satzuͤng von
+vnnderscheid der tagen vnnd spysen

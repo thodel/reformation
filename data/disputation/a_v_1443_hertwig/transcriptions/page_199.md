@@ -1,38 +1,33 @@
 # Seite 199
 
-erchtoldus /
-etrur/ gruh Crissiet
-tein in gelibt / hoüst der kilchen, ist ein
-trithen / den die kilch nitt vor Crist
-d
-Arders Cristus vor der kilche
-von ewigkeyt ist / vnn die kilch
-n Igelybett / Syandern
-die er Prelaten huͤrpter vnnd oberr
-naͤmpt der kolchen / ntt Sind nitt
-houpte nach vermog der Schrifft
-a si sid nit der Herland der
-kilchen / vnd die gschrifft/ we
-It
-mitt von geistlich prelaten die
-da herrsche alls hallcherren /
-ers allein von Hortten / ppredi
-gern / vnnd diener des wort get /
-+
-8
-zten / So manglott
-der kllich Cristi dehem ord
-dg / dan er si genuͤgsaren an /
-zuugt hatt / durch dern Appostell
-Pauling in der ersste zu den
-Schornthem xijter / zm Ephe/
-sein / an vierdn , destelen genuͤgsan
-verhöͤrt / zun vierden / die Schrifft
-unn J ufftens Buͦch Mleysi //
-an vij ͦ Cappittel / widerfichtet
-ie
-hitssrd nitt / dan Cristus
-Ist der oberst Priesten / den da
-beduͤtet hatt / das aronisch prie //
-terthinn / darzu / So habe dieselbe
-iester des altten Hestanchfwritt
+Berchtoldus /
+Meister Niclaus / Spricht / Cristus sye
+ein Ingelibt / houpt der kilchen / Ist ein
+Irrthum / denn die kilch nitt vor Cristo
+dann Sunders Cristus vor der kilchen
+von ewigkeyt Ist / vnnd die kilch
+Im Ingelybott / Zum anderen /
+die er prelaten houͤpter / vnnd obern
+naͤmpt / der kilchen / nit Sind nitt
+houͤpter nach vermogen der Schrifft /
+dann si sind nit der heiland der
+kilchen / vnnd die gschrifft / weisßt
+nitt von geistlichen prelaten / die
+da herrschen alls hallsherren /
+Sunders allein von hirtten / predi//
+gern / vnnd dienern des wort got//
+tes / Zum 3ten / So manglott
+der kilchen Cristi dehein Ord//
+nung / dann er si genuͦgsam an//
+zoͤigt hatt / durch den Appostell
+Paulum In der ersten zuͦ den
+Chorinthern / am xij ten / Zum Ephe//
+sern / am vierden / Gestern genuͦgsam
+verhoͤrt / Zum vierden / die Schrifft
+vss dem funfften Buͦch Moysi /
+am xvij Cappittell / widerfichtet
+die Schlusßred nitt / dann Cristus
+Ist der oberst priester / den da
+beduͤtet hatt / das Aaronisch prie//
+sterthuͦm / darzuͦ / So haben dieselben
+priester des altten Testaments / nitt

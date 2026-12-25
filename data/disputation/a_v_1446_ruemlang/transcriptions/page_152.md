@@ -1,51 +1,33 @@
 # Seite 152
 
-würgli.
-namen, das er Gott verlangette, besseren unnd
-abnämen. Das nitt, seins von den jüngern veracht
-wurde, darumb das er inn zum dritthmal verlignet
-hette, also ob er nitt widerig were, deß gerey amptz
-Darumb das er mutlich und uss torchen verlëugnet hatt .
-nitt von herrn, dann er da nitt berschafft
-was, nach dem wort Christum daruß im erlouptt, wer
-dieber meister Niclaus, das hie p eines in weder
-brachten wirt zu den arm undrum des Apostals
-und nitt zuͦ eim hopt gemach, welichs apostolat
-och werden aller zungen, ist als gnuͦg gehoͤrt.
-Niclaus Sager.
-lesß an Ulrich Zwingli meint, diser erst
-so 25 spisz men schäffli nach der meinung angüssen.
-dien, deßen deß Peters drüwel verlangnett hat, habe
-inn da drümal wider verirchen vnd nitt dahin das
-Ehren im, da der schlüssel so thun im ver¬
-heisen hatt Peter geben syend, ich spruch aber, das
-der trost der heiligen gschrifft, wenigern grund
-und verstand habend und sein, darumb ich euch
-augustinum, ouch hie nitt, Widerspruch diewil aber
-Christi petrum, hęc erkenn offenlich für entrichten
-Ist wol zuerstain, das er innach her den gnaden
-deß herren geben hatt, zuͦ werden zuͦ straffen, in bunden.
-und verbunden , dann eine bißen herr zu einem hirten
-strecken, das ist gwalt über die straff.
-S.
-Der herr sol gottes schaff werden, nitt
-harschan, er spricht nitt, werd unns straff, sonder
-münz, die schaff und der herr sind gottes
-Senger
-sein
-und
-lib
-21.
-e
-erben
-Erst
-auch
-2
-und vermeinung >
-en
-lb
-zu neüen
-ihn
-alt
-haben
-und
+namen / das er gott verlougnette besseren vnnd
+abnämmen / das nitt Petrus von den jüngern veracht
+wurde / darumb das er inn zum drittenmal verlougnett
+hette / alß ob er nitt wirdig were / deß predig amptz
+darumb das er muntlich vnd vß forchten verleugnett hatt
+nitt von hertzen / Dann er da nitt bresthafft
+was / Nach dem wort Christi daruß nu erlernett wirt
+lieber Meister Niclaus / das wie hie petrus nu wider //
+bracht wirt zuͦ den eren vnd ruͦm deß Apostalatz
+vnd nitt zuͦ eim hopt gemacht / welichs Apostolat
+och weiden aller jüngern ist alß gnuͦg gehört. /
+M. Niclaus Senger /
+Senger /
+Alß M Uolrich Zwingli meint / diser text
+Jo: 21. Spiß mine schäffli nach der meinung Augustini
+diene dahin / alß petrus drümal verlougnett hatt / habe
+inn da drümal wider veriechen / vnd nitt dahin das
+Christus im / da die schlüssel so Christus im ver /
+heisen hatt / petro geben siend / Ich sprich aber das
+die text der heiligen gschrifft / menigen grund
+vnd verstand habend vnd sinn darumb ich ouch
+Augustinum ouch hie nitt widersprich Diewil aber
+Christus petrum / hie erkennt offenlich für einen hirten
+ist wol zeuerstan das er imm ouch hie den gwalt
+deß hirten geben hatt / zuͦ weiden zuͦ straffen / zuͦ binden
+vnd entbinden / dann eim hirten hört zuͦ ein hirten
+stecken / das ist gwalt über die schaff.
+Zwingli /
+Der hirt sol gottes schaff weiden / nitt
+herrschen / er spricht nitt weid dine schaff sonder
+mine / die schaff vnd der hirt sind sind gottes. /

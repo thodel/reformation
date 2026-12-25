@@ -1,34 +1,29 @@
 # Seite 457
 
-H. Waster. Miner gädigen herr hand mich darzuͦ ruͦrden
-ihr üch nitt zuͦ wissen, an des wüssend
-mine herren wol .
-Meyer. Der gnad, unsers heren Jesu Christi, seyn
-mitt uns allen. diewil ein gantze christenliche
-gemend er und er, gehalten hett, das sy bitt
-der hochgelopten junckfrow Maria und den
-Lieber ußewelten, seligen, verwundert uß nitt
-aweg. Das nun herr der predicanten sampt
-mitt den iren, ein semliche schliss abhand.
-last ußgott, so doch Christus unser aller
-beſter schulmeister uns wol zu verſtan hatt
-Item, das vil herren werden brust, da nitt, ob man
-zuͦ wissen ist, es sy von gott, so ich im dem
-werffen. Wulch hatt 15. Spu spitt er
-ouch pflangung der ermitt kompt,
-von gott min himelsch Vatter des Wirten
-usgeruͤrt, so nu dest ler und meidig der
-S.
-concilium ettwa vor.
-erweibe ist worden durch den
-et
-im jaren auch
-vigilantissimo, st. abbat.
-u͏ßgerütet worden diß langen zit , und ist widerum
-angenommen worden. Die er der hof gehept gebat
-Thoman und der lieber, hochgelert
-Darus.
-billich uns allen das eratß solt sin zuͦ bliben.
-Das gar die conciliat zuͦ dem eysz inhalt
-etwas sei für uns gewesen, das
-all. Da aber witer fürgent, wen also sol ein
+H. Wechter / Mine gnädigen hern hand mich darzuͦ ervordert
+ists üch nitt zuͦ wüssen than das wüssend
+mine herren wol /
+G. Murer Die gnad vnsers hern Jesu Christi sig
+mitt vns allen / Diewil ein gantze christenliche
+gmeind ie vnd ie / gehalten hett das fürbitt
+der hochgelopten junckfrow Marien vnd der
+lieben vßerwelten helgen / verwundert vns nitt
+ä wenig / Das min hern die predicanten sampt
+mitt den iren / ein somliche schlußred hend
+lasen vßgan / So doch Christus vnser aller
+bester schuͦlmeister vns wol zuͦ verstan hatt
+gen / das vil leren werden brucht da nitt iederman
+zuͦ wüssen ist ob si von gott sig oder von dem
+mentschen / Nemlich Matt :15. Spra spricht er
+ein ietliche ler oder pflantzung die da nitt kompt
+von gott minm himelschen vatter die wirt
+vßgerütet / So nu dise ler vnd meinung der
+6ten conclusion / ettwa vor jm jaren ouch
+erweckt ist worden durch den Vigilantium / Ist aber
+vßgerütet worden dise lange zit / vnd ist widerum
+angnommen worden Die er der hochgelopten geba//
+rarin Christi vnd der lieben helgen / Darumb /
+billich vns allen dabi geraten sölt sin zuͦ bliben /
+Das aber die conclusion zuͦ dem ersten inhalt
+Christus sig für vns gstorben / das gloubend wir
+all / da aber witer fürgwent wirt also sol ein
