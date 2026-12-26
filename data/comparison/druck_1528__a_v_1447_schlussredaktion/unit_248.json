@@ -27,7 +27,7 @@
     "matched": 5,
     "only_a": 3,
     "only_b": 4,
-    "similarity": 0.5363,
+    "similarity": 0.546,
     "pairs": [
       {
         "op": "only_b",
@@ -73,9 +73,9 @@
       },
       {
         "op": "match",
-        "a": "Im můgend ouch dargegen zů wyterer erklå\nrung/ fůrgeworffen werden/die fůrenen zungen/in den\nGeſchichten den .vij. Botten/am .ij.",
+        "a": "Im můgend ouch dargegen zů wyterer erklå\nrung/ fůrgeworffen werden/die fůrenen zungen/in den\nGeſchichten den .xij. Botten/am .ij.",
         "b": "Im mogen ouch dar / gegen / zuͦ wyterer erklerung fur geworffenn\nwerdenn / die furen zungen / In den geschichten\nDer xij b:",
-        "similarity": 0.439
+        "similarity": 0.4878
       },
       {
         "op": "only_a",
@@ -104,7 +104,7 @@
     ]
   },
   "fine": {
-    "similarity": 0.4619,
+    "similarity": 0.4662,
     "words": {
       "a": 263,
       "b": 196
@@ -492,8 +492,18 @@
       },
       {
         "op": "replace",
-        "a": "den vij Botten",
-        "b": "Der xij b"
+        "a": "den",
+        "b": "Der"
+      },
+      {
+        "op": "equal",
+        "a": "xij",
+        "b": "xij"
+      },
+      {
+        "op": "replace",
+        "a": "Botten",
+        "b": "b"
       },
       {
         "op": "equal",
@@ -546,7 +556,7 @@
         "b": ""
       }
     ],
-    "ops": 44,
+    "ops": 45,
     "truncated": false
   }
 }

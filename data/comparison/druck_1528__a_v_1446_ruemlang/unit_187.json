@@ -67,7 +67,7 @@
       },
       {
         "op": "match",
-        "a": "Die dritte\nMartinus Bucerus\n\nHieuor am\npꝛ.vii.94.blat. Vff die erst / ist die antwurt geben in der erklaͤr=\nung herrn Berchtolden/die ander bringt dz nit/",
+        "a": "Die dritte\nMartinus Bucerus\n\nHieuor am\n93:vñ.94.blat. Vff die erst / ist die antwurt geben in der erklaͤr=\nung herrn Berchtolden/die ander bringt dz nit/",
         "b": "barmhertzen // klich widerumb / von dem tod erquikett werden / Butzerus\nUff die erst ist die antwurt geben / in der\nerklerung herr berchtolds /",
         "similarity": 0.32
       },
@@ -91,7 +91,7 @@
       },
       {
         "op": "match",
-        "a": "das sy wåre vol gůter wercken / vnd almů\nsen geben / als sy thet / volget schier hernach am v. Capi. Das der Engel zů Cornelio hab gesprochen /",
+        "a": "das sy wåre vol gůter wercken / vnd almů\nsen geben / als sy thet / volget schier hernach am x. Capi. Das der Engel zů Cornelio hab gesprochen /",
         "b": "volgt schier hernach / am 10 capittel / das der\nEngel zuͦ Cornelio hatt gesprochen / Din gebett\nund allmusen sind uffgestigen",
         "similarity": 0.4
       },
@@ -110,7 +110,7 @@
     ]
   },
   "fine": {
-    "similarity": 0.2054,
+    "similarity": 0.2108,
     "words": {
       "a": 126,
       "b": 244
@@ -128,8 +128,18 @@
       },
       {
         "op": "replace",
-        "a": "dritte Martinus Bucerus Hieuor am pꝛ vii 94 blat Vff",
-        "b": "sinen wie paul Ro 8 klärlich sagt verträtten und durch sinen geist si entlich gantz fromm und im selb glich machen Das inen noch ye iren gu ten wercken die doch deß herren sin werden und nitt ir eigen das ewig leben volkomklichen zu gestellet würd Bu chstab Dauerr Das unsere werck so nach empfachung deß touffs vsß dem glouben gschend geschechend verdienstlich siend wirt manigklich in altem und nüwem Testament erfunden alß Christus sprich Matt 6 welicher du t den willen mines himelschen vatters der wirt gan in das rich der himlen Actuum 10 hatt Tabita umb der gu ten wercken willen die si getan hatt verdient von Scto petro barmhertzen klich widerumb von dem tod erquikett werden Butzerus Uff"
+        "a": "dritte Martinus Bucerus Hieuor am 93",
+        "b": "sinen wie paul Ro 8 klärlich sagt verträtten"
+      },
+      {
+        "op": "equal",
+        "a": "vñ",
+        "b": "und"
+      },
+      {
+        "op": "replace",
+        "a": "94 blat Vff",
+        "b": "durch sinen geist si entlich gantz fromm und im selb glich machen Das inen noch ye iren gu ten wercken die doch deß herren sin werden und nitt ir eigen das ewig leben volkomklichen zu gestellet würd Bu chstab Dauerr Das unsere werck so nach empfachung deß touffs vsß dem glouben gschend geschechend verdienstlich siend wirt manigklich in altem und nüwem Testament erfunden alß Christus sprich Matt 6 welicher du t den willen mines himelschen vatters der wirt gan in das rich der himlen Actuum 10 hatt Tabita umb der gu ten wercken willen die si getan hatt verdient von Scto petro barmhertzen klich widerumb von dem tod erquikett werden Butzerus Uff"
       },
       {
         "op": "equal",
@@ -248,7 +258,7 @@
       },
       {
         "op": "replace",
-        "a": "v Capi",
+        "a": "x Capi",
         "b": "10 capittel"
       },
       {
@@ -282,7 +292,7 @@
         "b": ""
       }
     ],
-    "ops": 17,
+    "ops": 18,
     "truncated": false
   }
 }

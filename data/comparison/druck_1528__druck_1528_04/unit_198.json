@@ -8,7 +8,7 @@
       232
     ]
   },
-  "alignment_score": 0.2705,
+  "alignment_score": 0.2869,
   "coarse": {
     "paragraphs": {
       "a": 1,
@@ -27,7 +27,7 @@
     "matched": 2,
     "only_a": 6,
     "only_b": 6,
-    "similarity": 0.4565,
+    "similarity": 0.4641,
     "pairs": [
       {
         "op": "only_a",
@@ -73,9 +73,9 @@
       },
       {
         "op": "match",
-        "a": "Martinus Bützer. Hieuor am\n90. blatt. [D]Er sprüch halb.v.Luce/ouch Matth. v. Jrem\nMatth.xviij. vom Bichtuatter angezogen/re=\nferier ich mich vff gegebne antwurt/vnd die sel=\nbigen ozt selbs/das er aber des spruchs halb zü Thimo=\ntheum ein nüwe gloß ingefürt hatt/ane grund der ge=\nschrifft/das er züuerstan sye von denen/so spyß vnd Ee\nverbiete/der meinung jrthum inzesüren/wellē wir ouch\ngern annemen/allein er lasse vnns by den worten Pauli/",
+        "a": "Martinus Bützer. Hieuor am\n90. blatt. [D]Er sprüch halb.x.Luce/ouch Matth. x. Jrem\nMatth.xxiij. vom Bichtuatter angezogen/re=\nferier ich mich vff gegebne antwurt/vnd die sel=\nbigen ozt selbs/das er aber des spruchs halb zü Thimo=\ntheum ein nüwe gloß ingefürt hatt/ane grund der ge=\nschrifft/das er züuerstan sye von denen/so spyß vnd Ee\nverbiete/der meinung jrthum inzesüren/wellē wir ouch\ngern annemen/allein er lasse vnns by den worten Pauli/",
         "b": "Item Matth. xxiij. vom Bychtuatter angezo-\ngen/referier ich mich vff gegebne antwurt/ vnd\ndie ſelbigen ort ſelbs. Das er aber des ſpruchs\nhalb zuͦ Thimotheum/ein nuͤwe gloß yngefuͤret\nhat/one grund der gſchrifft/dz er zuͦ verſtan ſye\nvon denen/ſo ſpyß vnd Ee verbieten/",
-        "similarity": 0.4462
+        "similarity": 0.4615
       },
       {
         "op": "only_a",
@@ -116,7 +116,7 @@
     ]
   },
   "fine": {
-    "similarity": 0.3553,
+    "similarity": 0.3663,
     "words": {
       "a": 278,
       "b": 268
@@ -298,34 +298,24 @@
         "b": "am"
       },
       {
-        "op": "replace",
-        "a": "90 blatt D Er sprüch halb v",
-        "b": "x"
+        "op": "delete",
+        "a": "90 blatt D Er sprüch halb",
+        "b": ""
       },
       {
         "op": "equal",
-        "a": "Luce ouch Matth",
-        "b": "Luce ouch Matth"
+        "a": "x Luce ouch Matth x",
+        "b": "x Luce ouch Matth x"
       },
       {
         "op": "replace",
-        "a": "v Jrem",
-        "b": "x Item"
+        "a": "Jrem",
+        "b": "Item"
       },
       {
         "op": "equal",
-        "a": "Matth",
-        "b": "Matth"
-      },
-      {
-        "op": "replace",
-        "a": "xviij",
-        "b": "xxiij"
-      },
-      {
-        "op": "equal",
-        "a": "vom",
-        "b": "vom"
+        "a": "Matth xxiij vom",
+        "b": "Matth xxiij vom"
       },
       {
         "op": "replace",
@@ -453,7 +443,7 @@
         "b": "92 blatt"
       }
     ],
-    "ops": 33,
+    "ops": 32,
     "truncated": false
   }
 }

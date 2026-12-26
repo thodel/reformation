@@ -8,7 +8,7 @@
       394
     ]
   },
-  "alignment_score": 0.3333,
+  "alignment_score": 0.3416,
   "coarse": {
     "paragraphs": {
       "a": 4,
@@ -27,7 +27,7 @@
     "matched": 5,
     "only_a": 6,
     "only_b": 5,
-    "similarity": 0.6189,
+    "similarity": 0.6376,
     "pairs": [
       {
         "op": "only_b",
@@ -67,9 +67,9 @@
       },
       {
         "op": "match",
-        "a": "Jtem j. zun Corinthiern am v v. Capi. Paulus ouch an=\nzeygt. Jtem den ſpruch (Darcz am viij. cap. So dañ et=\nwas üch wirdt ſagen/",
+        "a": "Jtem j. zun Corinthiern am xv. Capi. Paulus ouch an=\nzeygt. Jtem den ſpruch (Darcz am xiij. cap. So dañ et=\nwas üch wirdt ſagen/",
         "b": "Jtem j.zun Corinthern am xv. capitel. Paulus ouch anzeygt. Jtem den ſpruch Marci\nam xiij. capi. So dann etwar uͤch wirdt ſagen/",
-        "similarity": 0.56
+        "similarity": 0.6531
       },
       {
         "op": "match",
@@ -128,9 +128,9 @@
     ]
   },
   "fine": {
-    "similarity": 0.3423,
+    "similarity": 0.3502,
     "words": {
-      "a": 261,
+      "a": 260,
       "b": 294
     },
     "segments": [
@@ -216,13 +216,13 @@
       },
       {
         "op": "equal",
-        "a": "am",
-        "b": "am"
+        "a": "am xv",
+        "b": "am xv"
       },
       {
         "op": "replace",
-        "a": "v v Capi",
-        "b": "xv capitel"
+        "a": "Capi",
+        "b": "capitel"
       },
       {
         "op": "equal",
@@ -246,13 +246,13 @@
       },
       {
         "op": "equal",
-        "a": "am",
-        "b": "am"
+        "a": "am xiij",
+        "b": "am xiij"
       },
       {
         "op": "replace",
-        "a": "viij cap",
-        "b": "xiij capi"
+        "a": "cap",
+        "b": "capi"
       },
       {
         "op": "equal",

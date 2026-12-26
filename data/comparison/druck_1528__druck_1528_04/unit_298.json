@@ -8,7 +8,7 @@
       344
     ]
   },
-  "alignment_score": 0.4648,
+  "alignment_score": 0.467,
   "coarse": {
     "paragraphs": {
       "a": 1,
@@ -23,11 +23,11 @@
     "similarity": 0.0
   },
   "sentences": {
-    "units": 11,
-    "matched": 8,
-    "only_a": 2,
-    "only_b": 1,
-    "similarity": 0.5022,
+    "units": 10,
+    "matched": 9,
+    "only_a": 1,
+    "only_b": 0,
+    "similarity": 0.4844,
     "pairs": [
       {
         "op": "only_a",
@@ -84,21 +84,15 @@
         "similarity": 0.4889
       },
       {
-        "op": "only_a",
-        "a": "Petri am ersten cap. vnd zun Römern am am 9. Epitel.",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
+        "op": "match",
+        "a": "Petri am ersten cap. vnd zun Römern am am x. Epitel.",
         "b": "der spruch in der ersten Epistel Petri\nam ersten capitel vnd zun Rhoͤmern am x. capi. Ouch die erst Conclusion/ darum̃ (ob gott wil)\nChristenlich red gehalten worden. Zwingly",
-        "similarity": 0.0
+        "similarity": 0.3415
       }
     ]
   },
   "fine": {
-    "similarity": 0.5984,
+    "similarity": 0.6024,
     "words": {
       "a": 253,
       "b": 255
@@ -551,18 +545,18 @@
       },
       {
         "op": "replace",
-        "a": "Römern",
+        "a": "Römern am",
         "b": "Rho mern"
       },
       {
         "op": "equal",
-        "a": "am",
-        "b": "am"
+        "a": "am x",
+        "b": "am x"
       },
       {
         "op": "replace",
-        "a": "am 9 Epitel",
-        "b": "x capi Ouch die erst Conclusion darum ob gott wil Christenlich red gehalten worden Zwingly"
+        "a": "Epitel",
+        "b": "capi Ouch die erst Conclusion darum ob gott wil Christenlich red gehalten worden Zwingly"
       }
     ],
     "ops": 46,

@@ -8,7 +8,7 @@
       236
     ]
   },
-  "alignment_score": 0.2396,
+  "alignment_score": 0.2304,
   "coarse": {
     "paragraphs": {
       "a": 3,
@@ -27,7 +27,7 @@
     "matched": 6,
     "only_a": 5,
     "only_b": 4,
-    "similarity": 0.4617,
+    "similarity": 0.4552,
     "pairs": [
       {
         "op": "only_a",
@@ -73,9 +73,9 @@
       },
       {
         "op": "match",
-        "a": "entledig din ſůnd mit dem almůſen / ſpricht\nder Prophet Dauid am hundert vnd xviij. Pſalmen. Jch hab geneygt min hertz zů thůn din gerechtigkeit /",
+        "a": "entledig din ſůnd mit dem almůſen / ſpricht\nder Prophet Dauid am hundert vnd xviiij. Pſalmen. Jch hab geneygt min hertz zů thůn din gerechtigkeit /",
         "b": "4. hatt er gsprochen zuͦ dem küng\nerledig din sünd mitt dem allmuͦsen / spricht\nder prophet dauid am 1c und xviij psalmen\nich han gleitt geneigt /",
-        "similarity": 0.4314
+        "similarity": 0.3922
       },
       {
         "op": "match",
@@ -122,7 +122,7 @@
     ]
   },
   "fine": {
-    "similarity": 0.371,
+    "similarity": 0.3669,
     "words": {
       "a": 238,
       "b": 258
@@ -325,8 +325,18 @@
       },
       {
         "op": "equal",
-        "a": "vnd xviij Pſalmen",
-        "b": "und xviij psalmen"
+        "a": "vnd",
+        "b": "und"
+      },
+      {
+        "op": "replace",
+        "a": "xviiij",
+        "b": "xviij"
+      },
+      {
+        "op": "equal",
+        "a": "Pſalmen",
+        "b": "psalmen"
       },
       {
         "op": "replace",
@@ -484,7 +494,7 @@
         "b": "begäben do die hebammen gott geförchtett haben das inen verstand den kindern der Israel hüser gmacht worden sind Das ist ire gschlecht gemert Dann es stat Lahem nitt lahen und להם nitt להן Das ander ort Danielis ist ouch nitt wider uns Dann ie billich ist das der von gott barm hertzikeit erlangett hatt Das er widerumb gegen sinen nechsten ouch barmhertzikeit bewise Damitt ist aber noch nitt bewert das die selbigen werck die göttlich barmhertzikeit verglichen möchten Sonder es blipt alles gloub gnad wie Ro 3 et 4 klärlich anzeigett wirt Das es alleß gnad sig und nitt verdienter lon"
       }
     ],
-    "ops": 36,
+    "ops": 37,
     "truncated": false
   }
 }

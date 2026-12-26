@@ -27,7 +27,7 @@
     "matched": 7,
     "only_a": 2,
     "only_b": 4,
-    "similarity": 0.4778,
+    "similarity": 0.4834,
     "pairs": [
       {
         "op": "match",
@@ -67,9 +67,9 @@
       },
       {
         "op": "match",
-        "a": "Vnnd das diß waar sye/so bezuͤg ichs mit disem\nyezangezognen spruch/Actorum am viij. Capitel. So\nhat mir antwurt geben/Herr Martinus Butzer/Es\nstande nit/Opffren/sunder/Dienen.",
+        "a": "Vnnd das diß waar sye/so bezuͤg ichs mit disem\nyezangezognen spruch/Actorum am xiij. Capitel. So\nhat mir antwurt geben/Herr Martinus Butzer/Es\nstande nit/Opffren/sunder/Dienen.",
         "b": "So bezuͤg Ichs mitt\ndisem Jecz angezognen Spruch Actorum .xiij. Da hat mir andtwurt gaͤben / Herr Martinus\nbuczer /",
-        "similarity": 0.4314
+        "similarity": 0.4706
       },
       {
         "op": "only_a",
@@ -110,7 +110,7 @@
     ]
   },
   "fine": {
-    "similarity": 0.6019,
+    "similarity": 0.6057,
     "words": {
       "a": 280,
       "b": 245
@@ -477,9 +477,19 @@
         "b": "Spruch Actorum"
       },
       {
+        "op": "delete",
+        "a": "am",
+        "b": ""
+      },
+      {
+        "op": "equal",
+        "a": "xiij",
+        "b": "xiij"
+      },
+      {
         "op": "replace",
-        "a": "am viij Capitel So",
-        "b": "xiij Da"
+        "a": "Capitel So",
+        "b": "Da"
       },
       {
         "op": "equal",
@@ -722,7 +732,7 @@
         "b": ""
       }
     ],
-    "ops": 61,
+    "ops": 62,
     "truncated": false
   }
 }

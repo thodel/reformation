@@ -8,7 +8,7 @@
       281
     ]
   },
-  "alignment_score": 0.3122,
+  "alignment_score": 0.322,
   "coarse": {
     "paragraphs": {
       "a": 3,
@@ -27,7 +27,7 @@
     "matched": 7,
     "only_a": 3,
     "only_b": 3,
-    "similarity": 0.4579,
+    "similarity": 0.4644,
     "pairs": [
       {
         "op": "only_a",
@@ -85,13 +85,13 @@
       },
       {
         "op": "match",
-        "a": "wirt an vil orten an=\nzeygt als zun Römern am v. zun Galatern am j. Actu=\num am vj. am.",
+        "a": "wirt an vil orten an=\nzeygt als zun Römern am v. zun Galatern am j. Actu=\num am xj. am.",
         "b": "Als Zun Roͤmern am .v. Zun\ngalathern am .j. Actuum am .xj. am .xiij. vnd durch vß / In den geschichten der Zwoͤlfbotten /",
-        "similarity": 0.4091
+        "similarity": 0.4545
       },
       {
         "op": "match",
-        "a": "viij. vnnd durch vß/ in den geschichten\nder zwölffbotten/ er hatt ouch ettliche ding durch Bot=\nschafft vnnd mund vßgericht/ als er zů den Epheseren\nT ij",
+        "a": "xiij. vnnd durch vß/ in den geschichten\nder zwölffbotten/ er hatt ouch ettliche ding durch Bot=\nschafft vnnd mund vßgericht/ als er zů den Epheseren\nT ij",
         "b": "Er hat ouch ettliche ding / durch bottschaft vnd\nmund vsgericht / Als Er Zuͦ den Ephesiern\nam .vj. Schribt / Also / Das Ir aber wuͤssen /",
         "similarity": 0.3922
       },
@@ -110,7 +110,7 @@
     ]
   },
   "fine": {
-    "similarity": 0.4756,
+    "similarity": 0.4844,
     "words": {
       "a": 226,
       "b": 224
@@ -383,23 +383,13 @@
       },
       {
         "op": "equal",
-        "a": "am",
-        "b": "am"
+        "a": "am xj am xiij",
+        "b": "am xj am xiij"
       },
       {
         "op": "replace",
-        "a": "vj",
-        "b": "xj"
-      },
-      {
-        "op": "equal",
-        "a": "am",
-        "b": "am"
-      },
-      {
-        "op": "replace",
-        "a": "viij vnnd",
-        "b": "xiij vnd"
+        "a": "vnnd",
+        "b": "vnd"
       },
       {
         "op": "equal",
@@ -462,7 +452,7 @@
         "b": "Capittel"
       }
     ],
-    "ops": 35,
+    "ops": 34,
     "truncated": false
   }
 }

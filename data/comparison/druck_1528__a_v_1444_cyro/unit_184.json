@@ -31,7 +31,7 @@
     "pairs": [
       {
         "op": "only_a",
-        "a": "Die dritte\nMartinus Bucerus\n\nHieuor am\npꝛ.vii.94.blat. Vff die erst / ist die antwurt geben in der erklaͤr=\nung herrn Berchtolden/die ander bringt dz nit/",
+        "a": "Die dritte\nMartinus Bucerus\n\nHieuor am\n93:vñ.94.blat. Vff die erst / ist die antwurt geben in der erklaͤr=\nung herrn Berchtolden/die ander bringt dz nit/",
         "b": null,
         "similarity": 0.0
       },
@@ -61,7 +61,7 @@
       },
       {
         "op": "only_a",
-        "a": "das sy wåre vol gůter wercken / vnd almů\nsen geben / als sy thet / volget schier hernach am v. Capi. Das der Engel zů Cornelio hab gesprochen /",
+        "a": "das sy wåre vol gůter wercken / vnd almů\nsen geben / als sy thet / volget schier hernach am x. Capi. Das der Engel zů Cornelio hab gesprochen /",
         "b": null,
         "similarity": 0.0
       },
@@ -86,7 +86,7 @@
     ]
   },
   "fine": {
-    "similarity": 0.3713,
+    "similarity": 0.3779,
     "words": {
       "a": 126,
       "b": 181
@@ -104,7 +104,7 @@
       },
       {
         "op": "replace",
-        "a": "dritte Martinus Bucerus Hieuor am pꝛ vii 94 blat Vff",
+        "a": "dritte Martinus Bucerus Hieuor am 93 vñ 94 blat Vff",
         "b": "sy gethan hatt ver dient von s peo barmhertzigklich wider vmb von den tod erquickett werden Buccer vff"
       },
       {
@@ -234,8 +234,18 @@
       },
       {
         "op": "replace",
-        "a": "hernach am v Capi",
-        "b": "harnach in x ca"
+        "a": "hernach am",
+        "b": "harnach in"
+      },
+      {
+        "op": "equal",
+        "a": "x",
+        "b": "x"
+      },
+      {
+        "op": "replace",
+        "a": "Capi",
+        "b": "ca"
       },
       {
         "op": "equal",
@@ -348,7 +358,7 @@
         "b": ""
       }
     ],
-    "ops": 26,
+    "ops": 27,
     "truncated": false
   }
 }

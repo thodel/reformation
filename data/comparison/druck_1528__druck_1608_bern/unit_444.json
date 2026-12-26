@@ -8,7 +8,7 @@
       512
     ]
   },
-  "alignment_score": 0.5087,
+  "alignment_score": 0.5174,
   "coarse": {
     "paragraphs": {
       "a": 2,
@@ -27,7 +27,7 @@
     "matched": 7,
     "only_a": 4,
     "only_b": 1,
-    "similarity": 0.6285,
+    "similarity": 0.6345,
     "pairs": [
       {
         "op": "only_a",
@@ -67,9 +67,9 @@
       },
       {
         "op": "match",
-        "a": "ſonder von dem\nfür der veruolgung / vmb der leer willen. Vff den rriiij. tag Jenners\nBůchſtab. [D]Ie gloß über den ſpruch Pauli /",
+        "a": "ſonder von dem\nfür der veruolgung / vmb der leer willen. Vff den xxiiij. tag Jenners\nBůchſtab. [D]Ie gloß über den ſpruch Pauli /",
         "b": "ſonder von dem Für der verfolgung/vmb der\nLeer willen. Vff den xxiiij. Tag Jenners. Bůchſtab. DJe gloß über den Spruch Pauli/geſteren yngefürt/",
-        "similarity": 0.8085
+        "similarity": 0.8511
       },
       {
         "op": "match",
@@ -104,7 +104,7 @@
     ]
   },
   "fine": {
-    "similarity": 0.646,
+    "similarity": 0.6501,
     "words": {
       "a": 270,
       "b": 213
@@ -267,18 +267,8 @@
       },
       {
         "op": "equal",
-        "a": "vmb der leer willen Vff den",
-        "b": "vmb der Leer willen Vff den"
-      },
-      {
-        "op": "replace",
-        "a": "rriiij",
-        "b": "xxiiij"
-      },
-      {
-        "op": "equal",
-        "a": "tag Jenners Bůchſtab",
-        "b": "Tag Jenners Bůchſtab"
+        "a": "vmb der leer willen Vff den xxiiij tag Jenners Bůchſtab",
+        "b": "vmb der Leer willen Vff den xxiiij Tag Jenners Bůchſtab"
       },
       {
         "op": "replace",
@@ -436,7 +426,7 @@
         "b": "DEr Schůlmeiſter klagt ſich einer gloß über den Spruch Pauli yngefüret So doch nüt anders weder"
       }
     ],
-    "ops": 33,
+    "ops": 32,
     "truncated": false
   }
 }

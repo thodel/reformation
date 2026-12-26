@@ -8,7 +8,7 @@
       343
     ]
   },
-  "alignment_score": 0.3804,
+  "alignment_score": 0.3877,
   "coarse": {
     "paragraphs": {
       "a": 1,
@@ -27,7 +27,7 @@
     "matched": 5,
     "only_a": 1,
     "only_b": 8,
-    "similarity": 0.4354,
+    "similarity": 0.4429,
     "pairs": [
       {
         "op": "only_a",
@@ -103,9 +103,9 @@
       },
       {
         "op": "match",
-        "a": "Jtem vß dem\nheyligen Euangelio Luce am viij. Der herr Chriſtus\nredt von Maria Magdalena/ſy hatt gewürckt ein güt\nwerck an mir/zc. Jn weliche wortt klarlich anzeigt wirt/",
+        "a": "Jtem vß dem\nheyligen Euangelio Luce am xiiij. Der herr Chriſtus\nredt von Maria Magdalena/ſy hatt gewürckt ein güt\nwerck an mir/zc. Jn weliche wortt klarlich anzeigt wirt/",
         "b": "ligen Euangelio Luce am .xiiij. Der herr Christus\nredt von Maria magdalena / Si hat gewuͤrckt ein\nguͦt werck In mir etc /",
-        "similarity": 0.4906
+        "similarity": 0.5283
       },
       {
         "op": "only_b",
@@ -116,7 +116,7 @@
     ]
   },
   "fine": {
-    "similarity": 0.52,
+    "similarity": 0.5233,
     "words": {
       "a": 300,
       "b": 300
@@ -689,18 +689,8 @@
       },
       {
         "op": "equal",
-        "a": "Euangelio Luce am",
-        "b": "Euangelio Luce am"
-      },
-      {
-        "op": "replace",
-        "a": "viij",
-        "b": "xiiij"
-      },
-      {
-        "op": "equal",
-        "a": "Der herr Chriſtus redt von Maria Magdalena",
-        "b": "Der herr Christus redt von Maria magdalena"
+        "a": "Euangelio Luce am xiiij Der herr Chriſtus redt von Maria Magdalena",
+        "b": "Euangelio Luce am xiiij Der herr Christus redt von Maria magdalena"
       },
       {
         "op": "replace",
@@ -718,7 +708,7 @@
         "b": "vnd"
       }
     ],
-    "ops": 60,
+    "ops": 59,
     "truncated": false
   }
 }

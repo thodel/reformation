@@ -27,7 +27,7 @@
     "matched": 6,
     "only_a": 3,
     "only_b": 5,
-    "similarity": 0.4641,
+    "similarity": 0.4718,
     "pairs": [
       {
         "op": "only_a",
@@ -43,9 +43,9 @@
       },
       {
         "op": "match",
-        "a": "So ist es doch nüt anders/dann ein εκβασις eyn vßgang\ndie Personen zůbeschriben/als Genesis am viiij. Capi. eygentlich erfunden wirdt.",
+        "a": "So ist es doch nüt anders/dann ein εκβασις eyn vßgang\ndie Personen zůbeschriben/als Genesis am xiiij. Capi. eygentlich erfunden wirdt.",
         "b": "Die fuͤnfte Schlußred / ders / dann ein Equasis ἔκβασις / Ein vßgang die personen zuͦ // beschriben / Als Genesis . xiiijͦ . eygenlich erfunden\nwirdt /",
-        "similarity": 0.4651
+        "similarity": 0.5116
       },
       {
         "op": "only_b",
@@ -116,7 +116,7 @@
     ]
   },
   "fine": {
-    "similarity": 0.4681,
+    "similarity": 0.472,
     "words": {
       "a": 274,
       "b": 243
@@ -168,9 +168,19 @@
         "b": "Als Genesis"
       },
       {
+        "op": "delete",
+        "a": "am",
+        "b": ""
+      },
+      {
+        "op": "equal",
+        "a": "xiiij",
+        "b": "xiiij"
+      },
+      {
         "op": "replace",
-        "a": "am viiij Capi eygentlich",
-        "b": "xiiij eygenlich"
+        "a": "Capi eygentlich",
+        "b": "eygenlich"
       },
       {
         "op": "equal",
@@ -593,7 +603,7 @@
         "b": "Das Meister V lrich gesprochen hat das wo rtli Enim Stand nitt Im Griechischen noch Hebreischen"
       }
     ],
-    "ops": 47,
+    "ops": 48,
     "truncated": false
   }
 }

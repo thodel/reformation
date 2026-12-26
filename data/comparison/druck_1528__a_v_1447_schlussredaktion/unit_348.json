@@ -8,7 +8,7 @@
       568
     ]
   },
-  "alignment_score": 0.2333,
+  "alignment_score": 0.2325,
   "coarse": {
     "paragraphs": {
       "a": 1,
@@ -43,7 +43,7 @@
       },
       {
         "op": "only_a",
-        "a": "Gott hatt angesehen den A=\nbel/vnd sine gaben. Siewyl nun die priester Christum\nwellen Gott dem vatter vffopfferen/für läbendig vnd\ntod/so müssen sy ye besser sin dann Christus/ob sy schon\ndie bösten wären/zun Hebreern am v.cap.",
+        "a": "Gott hatt angesehen den A=\nbel/vnd sine gaben. Siewyl nun die priester Christum\nwellen Gott dem vatter vffopfferen/für läbendig vnd\ntod/so müssen sy ye besser sin dann Christus/ob sy schon\ndie bösten wären/zun Hebreern am x.cap.",
         "b": null,
         "similarity": 0.0
       },
@@ -67,7 +67,7 @@
       },
       {
         "op": "only_a",
-        "a": "ewencklichen/die durch in zů Gott kommen/vnnd läbt\njemerdar/vns zůuertretten Capi. iv. Er ist durch sin ey=\ngen blůt ein mal in das heyligthum ingangen/vnnd hat\nein ewige erlösung funden/vß denen schrifften/verstat\nein yeder das Christus nit soll noch mag geopfferet wer=\nden.",
+        "a": "ewencklichen/die durch in zů Gott kommen/vnnd läbt\njemerdar/vns zůuertretten Capi. ix. Er ist durch sin ey=\ngen blůt ein mal in das heyligthum ingangen/vnnd hat\nein ewige erlösung funden/vß denen schrifften/verstat\nein yeder das Christus nit soll noch mag geopfferet wer=\nden.",
         "b": null,
         "similarity": 0.0
       },
@@ -92,7 +92,7 @@
     ]
   },
   "fine": {
-    "similarity": 0.4296,
+    "similarity": 0.4332,
     "words": {
       "a": 305,
       "b": 249
@@ -200,8 +200,18 @@
       },
       {
         "op": "replace",
-        "a": "bösten wären zun Hebreern am v cap",
-        "b": "bo sten wa ren ad Hebreos x"
+        "a": "bösten wären zun Hebreern am",
+        "b": "bo sten wa ren ad Hebreos"
+      },
+      {
+        "op": "equal",
+        "a": "x",
+        "b": "x"
+      },
+      {
+        "op": "delete",
+        "a": "cap",
+        "b": ""
       },
       {
         "op": "equal",
@@ -500,7 +510,7 @@
       },
       {
         "op": "replace",
-        "a": "zůuertretten Capi iv",
+        "a": "zůuertretten Capi ix",
         "b": "zu vertra ttenn capite viiij"
       },
       {
@@ -644,7 +654,7 @@
         "b": ""
       }
     ],
-    "ops": 55,
+    "ops": 56,
     "truncated": false
   }
 }

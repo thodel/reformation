@@ -23,11 +23,11 @@
     "similarity": 0.0
   },
   "sentences": {
-    "units": 9,
-    "matched": 2,
-    "only_a": 3,
-    "only_b": 4,
-    "similarity": 0.4678,
+    "units": 8,
+    "matched": 3,
+    "only_a": 2,
+    "only_b": 3,
+    "similarity": 0.4164,
     "pairs": [
       {
         "op": "only_b",
@@ -43,7 +43,7 @@
       },
       {
         "op": "match",
-        "a": "Die dritte\nMartinus Bucerus\n\nHieuor am\npꝛ.vii.94.blat. Vff die erst / ist die antwurt geben in der erklaͤr=\nung herrn Berchtolden/die ander bringt dz nit/",
+        "a": "Die dritte\nMartinus Bucerus\n\nHieuor am\n93:vñ.94.blat. Vff die erst / ist die antwurt geben in der erklaͤr=\nung herrn Berchtolden/die ander bringt dz nit/",
         "b": "Bucer\nVff die erst Ist die Antwurt geben In der\nErclerung her Berchtolds Die Annder\nbringend dz nit dz Thabita Ir vfferwekung\nverdienet heige /",
         "similarity": 0.4528
       },
@@ -54,22 +54,16 @@
         "similarity": 0.0
       },
       {
-        "op": "only_a",
-        "a": "das sy wåre vol gůter wercken / vnd almů\nsen geben / als sy thet / volget schier hernach am v. Capi. Das der Engel zů Cornelio hab gesprochen /",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
         "op": "only_b",
         "a": null,
         "b": "Buͦchstab\nZuͦ erclerung vnd bestaͤttigung Miner vorgezognen\ngschrifften sag Ich das dabj geschriben statt das\nsi werj voll guͦter werken vnd Allmuͦsen\ngeben /",
         "similarity": 0.0
       },
       {
-        "op": "only_b",
-        "a": null,
+        "op": "match",
+        "a": "das sy wåre vol gůter wercken / vnd almů\nsen geben / als sy thet / volget schier hernach am x. Capi. Das der Engel zů Cornelio hab gesprochen /",
         "b": "als dz si thett / volgt schier harnach Im / x / capitel\ndas der Engell zuͦ Cornelio hatt gesprochen\ndin gepaͤtt vnd Allmuͦsen sind vffgestigen /",
-        "similarity": 0.0
+        "similarity": 0.3137
       },
       {
         "op": "match",
@@ -86,7 +80,7 @@
     ]
   },
   "fine": {
-    "similarity": 0.4096,
+    "similarity": 0.4164,
     "words": {
       "a": 126,
       "b": 167
@@ -104,7 +98,7 @@
       },
       {
         "op": "replace",
-        "a": "dritte Martinus Bucerus Hieuor am pꝛ vii 94 blat",
+        "a": "dritte Martinus Bucerus Hieuor am 93 vñ 94 blat",
         "b": "si gethan hatt verdienet von Sancto petro Barmhertzigcklich widerumb von dem thod erquicket werden Bucer"
       },
       {
@@ -234,8 +228,18 @@
       },
       {
         "op": "replace",
-        "a": "hernach am v Capi",
-        "b": "harnach Im x capitel"
+        "a": "hernach am",
+        "b": "harnach Im"
+      },
+      {
+        "op": "equal",
+        "a": "x",
+        "b": "x"
+      },
+      {
+        "op": "replace",
+        "a": "Capi",
+        "b": "capitel"
       },
       {
         "op": "equal",
@@ -328,7 +332,7 @@
         "b": ""
       }
     ],
-    "ops": 24,
+    "ops": 25,
     "truncated": false
   }
 }

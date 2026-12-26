@@ -27,7 +27,7 @@
     "matched": 5,
     "only_a": 0,
     "only_b": 5,
-    "similarity": 0.4916,
+    "similarity": 0.5003,
     "pairs": [
       {
         "op": "only_b",
@@ -43,7 +43,7 @@
       },
       {
         "op": "match",
-        "a": "Die dritte\nMartinus Bucerus\n\nHieuor am\npꝛ.vii.94.blat. Vff die erst / ist die antwurt geben in der erklaͤr=\nung herrn Berchtolden/die ander bringt dz nit/",
+        "a": "Die dritte\nMartinus Bucerus\n\nHieuor am\n93:vñ.94.blat. Vff die erst / ist die antwurt geben in der erklaͤr=\nung herrn Berchtolden/die ander bringt dz nit/",
         "b": "Marti Butzer. Vff die erſt / iſt die antwurt gebē in der erklaͤ\nrung herrn Berchtolden. Die ander bringt das\nnit /",
         "similarity": 0.6122
       },
@@ -55,9 +55,9 @@
       },
       {
         "op": "match",
-        "a": "das sy wåre vol gůter wercken / vnd almů\nsen geben / als sy thet / volget schier hernach am v. Capi. Das der Engel zů Cornelio hab gesprochen /",
+        "a": "das sy wåre vol gůter wercken / vnd almů\nsen geben / als sy thet / volget schier hernach am x. Capi. Das der Engel zů Cornelio hab gesprochen /",
         "b": "das ſy waͤre voll gůter wercken / vnnd all=\nmůſen geben / als ſy thett / volget ſchier hernach\nam x. cap.",
-        "similarity": 0.4783
+        "similarity": 0.5217
       },
       {
         "op": "only_b",
@@ -92,7 +92,7 @@
     ]
   },
   "fine": {
-    "similarity": 0.4488,
+    "similarity": 0.4543,
     "words": {
       "a": 126,
       "b": 235
@@ -110,7 +110,7 @@
       },
       {
         "op": "replace",
-        "a": "dritte Martinus Bucerus Hieuor am pꝛ vii 94 blat",
+        "a": "dritte Martinus Bucerus Hieuor am 93 vñ 94 blat",
         "b": "ſy gethan hat verdienet vo S Pe tro barmhertzigklich von de tod erquickt werde Marti Butzer"
       },
       {
@@ -225,13 +225,13 @@
       },
       {
         "op": "equal",
-        "a": "volget schier hernach am",
-        "b": "volget ſchier hernach am"
+        "a": "volget schier hernach am x",
+        "b": "volget ſchier hernach am x"
       },
       {
         "op": "replace",
-        "a": "v Capi",
-        "b": "x cap"
+        "a": "Capi",
+        "b": "cap"
       },
       {
         "op": "equal",

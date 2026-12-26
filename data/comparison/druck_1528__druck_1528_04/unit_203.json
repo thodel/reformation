@@ -8,7 +8,7 @@
       238
     ]
   },
-  "alignment_score": 0.5238,
+  "alignment_score": 0.5281,
   "coarse": {
     "paragraphs": {
       "a": 1,
@@ -27,11 +27,11 @@
     "matched": 11,
     "only_a": 1,
     "only_b": 0,
-    "similarity": 0.6418,
+    "similarity": 0.6498,
     "pairs": [
       {
         "op": "only_a",
-        "a": "**Schlußred.** **XCIII**\nChriſten verſtan / daß das wort Gottes allenthalß vns\nermant / zů den wercken vnd früchten des geiſts / vñ die\nvnſern gloub vnd liebe bezůge /",
+        "a": "**Schlußred.** **XCIIII**\nChriſten verſtan / daß das wort Gottes allenthalß vns\nermant / zů den wercken vnd früchten des geiſts / vñ die\nvnſern gloub vnd liebe bezůge /",
         "b": null,
         "similarity": 0.0
       },
@@ -43,9 +43,9 @@
       },
       {
         "op": "match",
-        "a": "Deut. am viiij. Eſaie am v. Zum Tito. ij. vnd iij. cap. vnd der\nHerr mit einer glychnuß vom Phariſeer /",
+        "a": "Deut. am viiij. Eſaie am x. Zum Tito. ij. vnd iij. cap. vnd der\nHerr mit einer glychnuß vom Phariſeer /",
         "b": "Eſaie am x. Zum Ti\nto. ij. vnd iij. cap. Vnd der Herr mit einer glych\nnuß vom Phariſeer/ der da nitt ein Eebrecher/",
-        "similarity": 0.5909
+        "similarity": 0.6364
       },
       {
         "op": "match",
@@ -73,9 +73,9 @@
       },
       {
         "op": "match",
-        "a": "zun Corinth. am. v. Vnnd in der. ij. Corinth. v. cap. vnd liebe / ouch beſſerung vnſers näch=\nſten: dann daby werdē die menſchen kēnen /",
+        "a": "zun Corinth. am. x. Vnnd in der. ij. Corinth. v. cap. vnd liebe / ouch beſſerung vnſers näch=\nſten: dann daby werdē die menſchen kēnen /",
         "b": "am x. vnd in der .ij. Corinth. v. cap. vnd liebe/ ouch beſ\nſerung vnſers nåchſten: dañ daby werdend die\nmenſchen kennen/",
-        "similarity": 0.6383
+        "similarity": 0.6809
       },
       {
         "op": "match",
@@ -104,7 +104,7 @@
     ]
   },
   "fine": {
-    "similarity": 0.6641,
+    "similarity": 0.6717,
     "words": {
       "a": 269,
       "b": 258
@@ -112,7 +112,7 @@
     "segments": [
       {
         "op": "delete",
-        "a": "Schlußred XCIII Chriſten verſtan daß das wort Gottes allenthalß vns ermant zů den wercken vnd früchten des geiſts vñ",
+        "a": "Schlußred XCIIII Chriſten verſtan daß das wort Gottes allenthalß vns ermant zů den wercken vnd früchten des geiſts vñ",
         "b": ""
       },
       {
@@ -157,18 +157,8 @@
       },
       {
         "op": "equal",
-        "a": "Eſaie am",
-        "b": "Eſaie am"
-      },
-      {
-        "op": "replace",
-        "a": "v",
-        "b": "x"
-      },
-      {
-        "op": "equal",
-        "a": "Zum",
-        "b": "Zum"
+        "a": "Eſaie am x Zum",
+        "b": "Eſaie am x Zum"
       },
       {
         "op": "replace",
@@ -367,13 +357,13 @@
       },
       {
         "op": "equal",
-        "a": "zun Corinth am",
-        "b": "zun Corinth am"
+        "a": "zun Corinth am x",
+        "b": "zun Corinth am x"
       },
       {
         "op": "replace",
-        "a": "v Vnnd",
-        "b": "x vnd"
+        "a": "Vnnd",
+        "b": "vnd"
       },
       {
         "op": "equal",
@@ -556,7 +546,7 @@
         "b": "glòubigen jn empfachen Ein vatter verheyſſt ſi nẽ kind ein ròcklin zů lon ſo verr es in der ſchůl redlich"
       }
     ],
-    "ops": 45,
+    "ops": 44,
     "truncated": false
   }
 }

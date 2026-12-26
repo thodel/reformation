@@ -61,7 +61,7 @@
       },
       {
         "op": "only_a",
-        "a": "j. Corinth. vij. ca. dañ die mängel/die da der\nhieygen Kilchen zůgeben werden/gezimen jnẽ nit. Vß\nApocalipſi/nemen wir kein kundſchafft an/dann es nit\nein Bibliſch bůch iſt/wiewol alles/das ſy derglychen ha\nryn möchten zůchen/vns dienet/vnd nit jnen.",
+        "a": "j. Corinth. xij. ca. dañ die mängel/die da der\nhieygen Kilchen zůgeben werden/gezimen jnẽ nit. Vß\nApocalipſi/nemen wir kein kundſchafft an/dann es nit\nein Bibliſch bůch iſt/wiewol alles/das ſy derglychen ha\nryn möchten zůchen/vns dienet/vnd nit jnen.",
         "b": null,
         "similarity": 0.0
       },
@@ -110,7 +110,7 @@
     ]
   },
   "fine": {
-    "similarity": 0.4642,
+    "similarity": 0.4685,
     "words": {
       "a": 239,
       "b": 222
@@ -343,8 +343,18 @@
       },
       {
         "op": "replace",
-        "a": "nit j Corinth vij ca dan",
-        "b": "nitt prima Corinthiorum xij Dann"
+        "a": "nit j Corinth",
+        "b": "nitt prima Corinthiorum"
+      },
+      {
+        "op": "equal",
+        "a": "xij",
+        "b": "xij"
+      },
+      {
+        "op": "replace",
+        "a": "ca dan",
+        "b": "Dann"
       },
       {
         "op": "equal",
@@ -557,7 +567,7 @@
         "b": ""
       }
     ],
-    "ops": 44,
+    "ops": 45,
     "truncated": false
   }
 }

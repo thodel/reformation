@@ -8,7 +8,7 @@
       675
     ]
   },
-  "alignment_score": 0.2318,
+  "alignment_score": 0.2455,
   "coarse": {
     "paragraphs": {
       "a": 1,
@@ -27,7 +27,7 @@
     "matched": 8,
     "only_a": 3,
     "only_b": 2,
-    "similarity": 0.3999,
+    "similarity": 0.4116,
     "pairs": [
       {
         "op": "only_a",
@@ -73,9 +73,9 @@
       },
       {
         "op": "match",
-        "a": "nyd / zanck / haß / zc. anhangen: das ſolche / das rich der himlen nit beſitzẽ wer\nden. So ſpricht Chriſtus. Math. am vij.",
+        "a": "nyd / zanck / haß / zc. anhangen: das ſolche / das rich der himlen nit beſitzẽ wer\nden. So ſpricht Chriſtus. Math. am xij.",
         "b": "Das Solche / das Rich\nder himlen nitt besitzen werden / So Spricht Chri// stus / Mathei .xij°. das man rechnung muͤsse gaͤ//",
-        "similarity": 0.4286
+        "similarity": 0.4762
       },
       {
         "op": "match",
@@ -85,9 +85,9 @@
       },
       {
         "op": "match",
-        "a": "darumb\nouch / ettlich vnnůtze wort / dienit houptſůndẽ ſind / ab=\ngereyniget můſſen werden: dann Eſaias ſpricht. xxv. Der wåg wirt heylig genempt /",
+        "a": "darumb\nouch / ettlich vnnůtze wort / dienit houptſůndẽ ſind / ab=\ngereyniget můſſen werden: dann Eſaias ſpricht. xxxv. Der wåg wirt heylig genempt /",
         "b": "ettlich vnnuͤtze wort / die nitt hoptsuͤnden sind / abgereinigot muͤssen werden / dann Esayas Spricht\n.xxxv°. Der waͤg wirdt heilig genempt /",
-        "similarity": 0.3636
+        "similarity": 0.4091
       },
       {
         "op": "match",
@@ -110,7 +110,7 @@
     ]
   },
   "fine": {
-    "similarity": 0.3406,
+    "similarity": 0.3493,
     "words": {
       "a": 236,
       "b": 222
@@ -298,13 +298,13 @@
       },
       {
         "op": "replace",
-        "a": "Chriſtus Math am vij",
-        "b": "Chri stus Mathei xij"
+        "a": "Chriſtus Math am",
+        "b": "Chri stus Mathei"
       },
       {
         "op": "equal",
-        "a": "Das man",
-        "b": "das man"
+        "a": "xij Das man",
+        "b": "xij das man"
       },
       {
         "op": "replace",
@@ -393,18 +393,8 @@
       },
       {
         "op": "equal",
-        "a": "ſpricht",
-        "b": "Spricht"
-      },
-      {
-        "op": "replace",
-        "a": "xxv",
-        "b": "xxxv"
-      },
-      {
-        "op": "equal",
-        "a": "Der",
-        "b": "Der"
+        "a": "ſpricht xxxv Der",
+        "b": "Spricht xxxv Der"
       },
       {
         "op": "replace",
@@ -482,7 +472,7 @@
         "b": "nitt so krefftig das Er Im glouben volkommen sye"
       }
     ],
-    "ops": 37,
+    "ops": 36,
     "truncated": false
   }
 }

@@ -8,7 +8,7 @@
       337
     ]
   },
-  "alignment_score": 0.2,
+  "alignment_score": 0.2078,
   "coarse": {
     "paragraphs": {
       "a": 2,
@@ -49,7 +49,7 @@
       },
       {
         "op": "match",
-        "a": "**Schlußred.**\nam yvij. Das iſt min lyb welcher für üch gebē wirt/vñ\nnitt wie der ander punct in dißem ſpruch luter/von dem\nertödten lyb/so für das läben der welt geben werden sol/",
+        "a": "**Schlußred.**\nam xxij. Das iſt min lyb welcher für üch gebē wirt/vñ\nnitt wie der ander punct in dißem ſpruch luter/von dem\nertödten lyb/so für das läben der welt geben werden sol/",
         "b": "wellicher\nfuͤr vch gegebenn wirdt / und nit wie der\nAnnder punct in disem Spruch luͤttet\nvon dem  ertoͤdten lyb /",
         "similarity": 0.3509
       },
@@ -122,7 +122,7 @@
     ]
   },
   "fine": {
-    "similarity": 0.3813,
+    "similarity": 0.3849,
     "words": {
       "a": 302,
       "b": 254
@@ -135,18 +135,8 @@
       },
       {
         "op": "equal",
-        "a": "am",
-        "b": "am"
-      },
-      {
-        "op": "replace",
-        "a": "yvij",
-        "b": "xxij"
-      },
-      {
-        "op": "equal",
-        "a": "Das iſt min lyb",
-        "b": "das ist min lyb"
+        "a": "am xxij Das iſt min lyb",
+        "b": "am xxij das ist min lyb"
       },
       {
         "op": "replace",
@@ -524,7 +514,7 @@
         "b": ""
       }
     ],
-    "ops": 40,
+    "ops": 39,
     "truncated": false
   }
 }

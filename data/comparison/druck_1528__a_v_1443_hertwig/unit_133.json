@@ -8,7 +8,7 @@
       260
     ]
   },
-  "alignment_score": 0.1184,
+  "alignment_score": 0.1135,
   "coarse": {
     "paragraphs": {
       "a": 4,
@@ -27,7 +27,7 @@
     "matched": 5,
     "only_a": 5,
     "only_b": 0,
-    "similarity": 0.4787,
+    "similarity": 0.4694,
     "pairs": [
       {
         "op": "only_a",
@@ -67,9 +67,9 @@
       },
       {
         "op": "match",
-        "a": "in Actis am xiij. vnd andren orten mer / dasſelb erkanten wir / von Gott\ngeoffenbaret ſin / warhafftig / erſam. **Am xiij. tag Jenners.**\n**Bůchſtab**\n\nDJe wort ſancti pauli /",
+        "a": "in Actis am xij. vnd andren orten mer / dasſelb erkanten wir / von Gott\ngeoffenbaret ſin / warhafftig / erſam. **Am xiij. tag Jenners.**\n**Bůchſtab**\n\nDJe wort ſancti pauli /",
         "b": "In actis xiii / und andren\nortten mer / dasselb erkandte wir\nvon gott geoffenbaret sin / war// hafftig / Ersam /",
-        "similarity": 0.6047
+        "similarity": 0.5581
       },
       {
         "op": "only_a",
@@ -92,7 +92,7 @@
     ]
   },
   "fine": {
-    "similarity": 0.3155,
+    "similarity": 0.3099,
     "words": {
       "a": 246,
       "b": 109
@@ -339,14 +339,14 @@
         "b": "haben In actis"
       },
       {
-        "op": "delete",
-        "a": "am",
-        "b": ""
+        "op": "replace",
+        "a": "am xij",
+        "b": "xiii"
       },
       {
         "op": "equal",
-        "a": "xiij vnd andren",
-        "b": "xiii und andren"
+        "a": "vnd andren",
+        "b": "und andren"
       },
       {
         "op": "replace",

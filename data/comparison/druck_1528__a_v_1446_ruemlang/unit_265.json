@@ -8,7 +8,7 @@
       323
     ]
   },
-  "alignment_score": 0.2419,
+  "alignment_score": 0.248,
   "coarse": {
     "paragraphs": {
       "a": 1,
@@ -27,7 +27,7 @@
     "matched": 9,
     "only_a": 3,
     "only_b": 1,
-    "similarity": 0.5048,
+    "similarity": 0.5167,
     "pairs": [
       {
         "op": "only_a",
@@ -61,9 +61,9 @@
       },
       {
         "op": "match",
-        "a": "als von Joanne des viij. Capitel biß vff das v vñ ij. Cap. vilfaltigklichen anzeygt\nwirt. Das aber anzogen iſt der danckbarkeyt halb in al=\nlen ſpyſen/",
+        "a": "als von Joanne des xiiij. Capitel biß vff das xviij. Cap. vilfaltigklichen anzeygt\nwirt. Das aber anzogen iſt der danckbarkeyt halb in al=\nlen ſpyſen/",
         "b": "Alß von Jois dem\nxiiij capittel biß vff das xviij vilfälti// klich anzeigt wirt. Das aber anzogen ist\nder danckbarkeit halb /",
-        "similarity": 0.4583
+        "similarity": 0.5652
       },
       {
         "op": "match",
@@ -110,9 +110,9 @@
     ]
   },
   "fine": {
-    "similarity": 0.4933,
+    "similarity": 0.5029,
     "words": {
-      "a": 285,
+      "a": 283,
       "b": 234
     },
     "segments": [
@@ -288,18 +288,28 @@
       },
       {
         "op": "replace",
-        "a": "Joanne des viij Capitel",
-        "b": "Jois dem xiiij capittel"
+        "a": "Joanne des",
+        "b": "Jois dem"
       },
       {
         "op": "equal",
-        "a": "biß vff das",
-        "b": "biß vff das"
+        "a": "xiiij",
+        "b": "xiiij"
       },
       {
         "op": "replace",
-        "a": "v vñ ij Cap vilfaltigklichen anzeygt",
-        "b": "xviij vilfälti klich anzeigt"
+        "a": "Capitel",
+        "b": "capittel"
+      },
+      {
+        "op": "equal",
+        "a": "biß vff das xviij",
+        "b": "biß vff das xviij"
+      },
+      {
+        "op": "replace",
+        "a": "Cap vilfaltigklichen anzeygt",
+        "b": "vilfälti klich anzeigt"
       },
       {
         "op": "equal",
@@ -622,7 +632,7 @@
         "b": ""
       }
     ],
-    "ops": 51,
+    "ops": 52,
     "truncated": false
   }
 }

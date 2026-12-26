@@ -27,7 +27,7 @@
     "matched": 7,
     "only_a": 7,
     "only_b": 4,
-    "similarity": 0.4677,
+    "similarity": 0.4737,
     "pairs": [
       {
         "op": "only_a",
@@ -55,9 +55,9 @@
       },
       {
         "op": "match",
-        "a": "die Epiſtel Jacobi/ Apocalipſin\nJoannis/ nit des werdes gehalten habe/ wie die andern/ als die vier Euangelien/ vnnd viij. Epiſtel Pauli/",
+        "a": "die Epiſtel Jacobi/ Apocalipſin\nJoannis/ nit des werdes gehalten habe/ wie die andern/ als die vier Euangelien/ vnnd xiiij. Epiſtel Pauli/",
         "b": "die ander epistel petri\ndie Epistel Jacob / Apocalip / in Joh nitt\ndeß werds / gehalten haben / wie de andern\nalß die vier euangelien und xiiij Epistlen\npauli /",
-        "similarity": 0.383
+        "similarity": 0.4255
       },
       {
         "op": "match",
@@ -140,7 +140,7 @@
     ]
   },
   "fine": {
-    "similarity": 0.4288,
+    "similarity": 0.4322,
     "words": {
       "a": 326,
       "b": 257
@@ -298,8 +298,18 @@
       },
       {
         "op": "replace",
-        "a": "vnnd viij Epiſtel",
-        "b": "und xiiij Epistlen"
+        "a": "vnnd",
+        "b": "und"
+      },
+      {
+        "op": "equal",
+        "a": "xiiij",
+        "b": "xiiij"
+      },
+      {
+        "op": "replace",
+        "a": "Epiſtel",
+        "b": "Epistlen"
       },
       {
         "op": "equal",
@@ -662,7 +672,7 @@
         "b": ""
       }
     ],
-    "ops": 52,
+    "ops": 53,
     "truncated": false
   }
 }

@@ -8,7 +8,7 @@
       633
     ]
   },
-  "alignment_score": 0.2477,
+  "alignment_score": 0.2523,
   "coarse": {
     "paragraphs": {
       "a": 8,
@@ -23,11 +23,11 @@
     "similarity": 0.0
   },
   "sentences": {
-    "units": 14,
-    "matched": 3,
-    "only_a": 5,
-    "only_b": 6,
-    "similarity": 0.3366,
+    "units": 13,
+    "matched": 4,
+    "only_a": 4,
+    "only_b": 5,
+    "similarity": 0.3304,
     "pairs": [
       {
         "op": "only_a",
@@ -42,16 +42,10 @@
         "similarity": 0.0
       },
       {
-        "op": "only_a",
-        "a": "Der glidern vnd gantzen lychnãs halb/ſicht ein\nyetlicher/das Paulus /j. Corinth. vij. die glider vnnd\nden lychnam Chriſti/alleyn beſchrybt/der noch in diſem\nzyt iſt/laſſend vns des oꝑden Text/der ward geleſen Seß\nhalb diß argument/wol das bewårt/das wir für einan=\ndern bitten ſöllen/diewyl wir in diſer zyt ſind:",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
+        "op": "match",
+        "a": "Der glidern vnd gantzen lychnãs halb/ſicht ein\nyetlicher/das Paulus /j. Corinth. xij. die glider vnnd\nden lychnam Chriſti/alleyn beſchrybt/der noch in diſem\nzyt iſt/laſſend vns des oꝑden Text/der ward geleſen Seß\nhalb diß argument/wol das bewårt/das wir für einan=\ndern bitten ſöllen/diewyl wir in diſer zyt ſind:",
         "b": "Die Saͤchßte Schlußred / Der glidern vnd gantzen lichnams halb / Sicht Ein\nJetlicher / das Paulus prima ad Corin . xijͦ . Die\nglider /",
-        "similarity": 0.0
+        "similarity": 0.3117
       },
       {
         "op": "only_b",
@@ -116,7 +110,7 @@
     ]
   },
   "fine": {
-    "similarity": 0.4413,
+    "similarity": 0.446,
     "words": {
       "a": 237,
       "b": 189
@@ -164,13 +158,13 @@
       },
       {
         "op": "replace",
-        "a": "j Corinth vij",
-        "b": "prima ad Corin xij"
+        "a": "j Corinth",
+        "b": "prima ad Corin"
       },
       {
         "op": "equal",
-        "a": "die glider",
-        "b": "Die glider"
+        "a": "xij die glider",
+        "b": "xij Die glider"
       },
       {
         "op": "replace",

@@ -8,7 +8,7 @@
       52
     ]
   },
-  "alignment_score": 0.168,
+  "alignment_score": 0.1673,
   "coarse": {
     "paragraphs": {
       "a": 1,
@@ -27,7 +27,7 @@
     "matched": 4,
     "only_a": 3,
     "only_b": 5,
-    "similarity": 0.4989,
+    "similarity": 0.5087,
     "pairs": [
       {
         "op": "only_a",
@@ -79,9 +79,9 @@
       },
       {
         "op": "match",
-        "a": "Ist\naber nit gnugsam geantwurt über den spruch Matthei\nam vj Cap. Was du bindest/off ertrich/das ist gebun\nden in den himlen/vnnd was du entbindst/zc.",
+        "a": "Ist\naber nit gnugsam geantwurt über den spruch Matthei\nam xvj Cap. Was du bindest/off ertrich/das ist gebun\nden in den himlen/vnnd was du entbindst/zc.",
         "b": "Iſt aber nit\ngnůgſã geantwurt über den ſpruch/Math.xvj\nWas du bindeſt vff erdtrich/ das iſt gebundē in\nden him̃len:",
-        "similarity": 0.549
+        "similarity": 0.5882
       },
       {
         "op": "match",
@@ -104,7 +104,7 @@
     ]
   },
   "fine": {
-    "similarity": 0.3623,
+    "similarity": 0.366,
     "words": {
       "a": 289,
       "b": 241
@@ -382,8 +382,18 @@
       },
       {
         "op": "replace",
-        "a": "Matthei am vj Cap",
-        "b": "Math xvj"
+        "a": "Matthei am",
+        "b": "Math"
+      },
+      {
+        "op": "equal",
+        "a": "xvj",
+        "b": "xvj"
+      },
+      {
+        "op": "delete",
+        "a": "Cap",
+        "b": ""
       },
       {
         "op": "equal",
@@ -506,7 +516,7 @@
         "b": "mo gend ho upter genempt werden ſo wellen wir wyter lůgen wie wir jm thůyend Butzer Ich hab vorhin geſagt das die angezognenn ſprüch von binden vnd entbinden ouch weyde ſo llend gnůgſam verantwurt werden vnd hab jetzo gſchrifft gefordert das der beuelch Petri jn zum houpt der Kilchen mache die ſelb geſchrifft hat der Bychtuatter noch nit herfür bracht vnd můſt doch mir zů ich gebe on ſchrift zů dz Saul ein"
       }
     ],
-    "ops": 40,
+    "ops": 41,
     "truncated": false
   }
 }

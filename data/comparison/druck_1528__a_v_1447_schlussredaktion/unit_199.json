@@ -8,7 +8,7 @@
       335
     ]
   },
-  "alignment_score": 0.3125,
+  "alignment_score": 0.318,
   "coarse": {
     "paragraphs": {
       "a": 2,
@@ -27,7 +27,7 @@
     "matched": 6,
     "only_a": 2,
     "only_b": 5,
-    "similarity": 0.3766,
+    "similarity": 0.3835,
     "pairs": [
       {
         "op": "only_a",
@@ -43,7 +43,7 @@
       },
       {
         "op": "match",
-        "a": "jro geſchlächt gemeret/dann es ſtat להם. ad ipſos. vnd nit. להם. ad ipſas. Dz ander ort Sātelis iſt ouch nit wider vns\ndann ye billich iſt/das der von gott barmhertzigkeyt er=\nlanget hatt/das er widerumb gegen ſynem nechſten ouch\nbarmhertzigkeit bewiſe/damit iſt aber noch nit bewärt\ndas die ſelbigen werck/die göttlich barmhertzigkeit ver\nglichen möchte/ſonder es belybt alles gnad/wie zun Rö\nmern am iiij.",
+        "a": "jro geſchlächt gemeret/dann es ſtat להם. ad ipſos. vnd nit. להם. ad ipſas. Dz ander ort Sātelis iſt ouch nit wider vns\ndann ye billich iſt/das der von gott barmhertzigkeyt er=\nlanget hatt/das er widerumb gegen ſynem nechſten ouch\nbarmhertzigkeit bewiſe/damit iſt aber noch nit bewärt\ndas die ſelbigen werck/die göttlich barmhertzigkeit ver\nglichen möchte/ſonder es belybt alles gnad/wie zun Rö\nmern am iij.",
         "b": "Ist ouch nitt wider vns / dann Je billich Ist / das / der von\ngott barmherczikeit erlangot hat / das Er widerumb / gegen sinem naͤchsten /",
         "similarity": 0.3191
       },
@@ -61,9 +61,9 @@
       },
       {
         "op": "match",
-        "a": "vñ iiij. klarlich anzeygt wirt/dz alles gnad\nſye/vnd nit verdienter lon/ſunſt were es dhein gnad/dz\nwir ouch am vj.",
+        "a": "vñ iiij. klarlich anzeygt wirt/dz alles gnad\nſye/vnd nit verdienter lon/ſunſt were es dhein gnad/dz\nwir ouch am xj.",
         "b": "vnd nitt verdienter lon / Sunst\nwaͤre es dehein gnad / Das wir ouch . xj . ad Ro // manos haben / Doch waͤre über vs gnuͦg /",
-        "similarity": 0.3333
+        "similarity": 0.375
       },
       {
         "op": "match",
@@ -110,7 +110,7 @@
     ]
   },
   "fine": {
-    "similarity": 0.4921,
+    "similarity": 0.5,
     "words": {
       "a": 265,
       "b": 243
@@ -248,18 +248,8 @@
       },
       {
         "op": "equal",
-        "a": "alles gnad wie zun Rö mern am",
-        "b": "alles gnad wie zun Ro mern am"
-      },
-      {
-        "op": "replace",
-        "a": "iiij",
-        "b": "iij"
-      },
-      {
-        "op": "equal",
-        "a": "vñ iiij",
-        "b": "vnd iiij"
+        "a": "alles gnad wie zun Rö mern am iij vñ iiij",
+        "b": "alles gnad wie zun Ro mern am iij vnd iiij"
       },
       {
         "op": "replace",
@@ -312,9 +302,19 @@
         "b": "wir ouch"
       },
       {
+        "op": "delete",
+        "a": "am",
+        "b": ""
+      },
+      {
+        "op": "equal",
+        "a": "xj",
+        "b": "xj"
+      },
+      {
         "op": "replace",
-        "a": "am vj zun Römern",
-        "b": "xj ad Ro manos"
+        "a": "zun Römern",
+        "b": "ad Ro manos"
       },
       {
         "op": "equal",

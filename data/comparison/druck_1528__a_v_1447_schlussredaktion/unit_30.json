@@ -8,7 +8,7 @@
       50
     ]
   },
-  "alignment_score": 0.1794,
+  "alignment_score": 0.1863,
   "coarse": {
     "paragraphs": {
       "a": 1,
@@ -27,7 +27,7 @@
     "matched": 2,
     "only_a": 5,
     "only_b": 7,
-    "similarity": 0.4814,
+    "similarity": 0.4989,
     "pairs": [
       {
         "op": "only_a",
@@ -103,9 +103,9 @@
       },
       {
         "op": "match",
-        "a": "Ist\naber nit gnugsam geantwurt über den spruch Matthei\nam vj Cap. Was du bindest/off ertrich/das ist gebun\nden in den himlen/vnnd was du entbindst/zc.",
+        "a": "Ist\naber nit gnugsam geantwurt über den spruch Matthei\nam xvj Cap. Was du bindest/off ertrich/das ist gebun\nden in den himlen/vnnd was du entbindst/zc.",
         "b": "am xvj Cap: Was\nDu brieff  \"bindest\" vff ertrich Das ist gebunden Inn\nDem himelln / vnnd was du entbindst (n. wan\ndas gnuͦgsamlich verantwurt wirt / Das der /",
-        "similarity": 0.4211
+        "similarity": 0.4561
       },
       {
         "op": "only_a",
@@ -116,7 +116,7 @@
     ]
   },
   "fine": {
-    "similarity": 0.3683,
+    "similarity": 0.3723,
     "words": {
       "a": 289,
       "b": 216
@@ -479,18 +479,8 @@
       },
       {
         "op": "equal",
-        "a": "am",
-        "b": "am"
-      },
-      {
-        "op": "replace",
-        "a": "vj",
-        "b": "xvj"
-      },
-      {
-        "op": "equal",
-        "a": "Cap Was du",
-        "b": "Cap Was Du"
+        "a": "am xvj Cap Was du",
+        "b": "am xvj Cap Was Du"
       },
       {
         "op": "insert",
@@ -558,7 +548,7 @@
         "b": ""
       }
     ],
-    "ops": 44,
+    "ops": 43,
     "truncated": false
   }
 }
