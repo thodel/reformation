@@ -13,6 +13,10 @@ transcription, looks up the same place in the four protocols and the print of
 miswritten in one witness shows up as a disagreement with the others. Where the
 quotation belongs to another chapter than the one named, the others often name
 the right one (``richtig``); two of them settle the case.
+
+``orte`` says where each of the other witnesses has the citation: the page and
+its wording there, an empty wording if the witness leaves it out, or, where the
+texts run too far apart, only the first and last page of the vote.
 """
 
 from __future__ import annotations
@@ -33,6 +37,7 @@ from build_redaktionen import WITNESSES  # noqa: E402
 ROOT = Path(__file__).resolve().parents[1]
 TABLE = ROOT / "data/register/bible_citations.tsv"
 OUT = ROOT / "data/register/bible_citations.json"
+VOTES = ROOT / "data/comparison/redaktionen/index.json"
 COLUMNS = ("votum these sprecher seite buch kap_text kapitel vers_von vers_bis vers_art "
            "fundstelle zitat sicher bemerkung").split()
 
@@ -205,6 +210,21 @@ def same_place(first: int, last: int, links: dict[int, int], reach: int = 12) ->
     return before, after
 
 
+def wording(first: int, last: int, links: dict[int, int]) -> tuple[int, int] | None:
+    """The citation itself in the other witness, first and last word.
+
+    ``last < first`` if its neighbours follow each other there without it.
+    """
+    inside = [links[i] for i in range(first, last + 1) if i in links]
+    span = same_place(first, last, links)
+    if span is None:
+        return (inside[0], inside[-1]) if inside else None
+    a, b = span[0] + 1, span[1] - 1
+    if inside and b - a > last - first + 4:
+        a, b = max(a, inside[0] - 2), min(b, inside[-1] + 2)
+    return a, b
+
+
 def raw(pages: dict[int, list[str]], a: Word, b: Word) -> str:
     """Transcription between two words, both included."""
     if (a.page, a.line) == (b.page, b.line):
@@ -222,6 +242,7 @@ def build() -> dict[str, Any]:
     texts = {k: words(p) for k, p in pages.items()}
     links = {k: align(texts["S"], texts[k]) for k in texts if k != "S"}
     finder = Finder(pages["S"], texts["S"])
+    votes = {v["n"]: v["seiten"] for v in json.loads(VOTES.read_text(encoding="utf-8"))["voten"]}
     entries, lost = [], []
     for row in read_table():
         entry: dict[str, Any] = {
@@ -272,6 +293,17 @@ def build() -> dict[str, Any]:
                 entry["verlesen"] = "".join(misread)
             if differ:
                 entry["anders"] = differ
+        where: dict[str, list[Any]] = {}
+        for k in links:
+            found = wording(*place, links[k]) if place else None
+            vote = votes.get(entry["v"], {}).get(k)
+            if found:
+                a, b = found
+                text = re.sub(r"\s+", " ", raw(pages[k], texts[k][a], texts[k][b])) if a <= b else ""
+                where[k] = [texts[k][min(a, len(texts[k]) - 1)].page, text]
+            elif vote:
+                where[k] = [vote[0], None, vote[-1]]
+        entry["orte"] = where
         entries.append(entry)
     used = {e["b"] for e in entries}
     return {"quelle": WITNESSES["S"], "buecher": [b for b in BOOKS if b[0] in used],

@@ -1100,7 +1100,20 @@
     .bs-legend { font-size: 0.85rem; margin: 0.3rem 0 0.6rem; }
     .bs-sw { display: inline-block; width: 0.8rem; height: 0.8rem; border-radius: 2px; margin: 0 0.3rem 0 0.8rem; vertical-align: -0.08rem; }
     .bs-sw:first-child { margin-left: 0; }
-    .bs-table { min-width: 860px; } .bs-ref { white-space: nowrap; font-weight: 600; } .bs-ev { font-size: 0.8rem; color: var(--ink-soft); }
+    .bs-table { min-width: 960px; } .bs-ref { white-space: nowrap; font-weight: 600; } .bs-ev { font-size: 0.8rem; }
+    .bs-ev ul { list-style: none; margin: 0; padding: 0; min-width: 19rem; } .bs-ev li { margin: 0 0 0.15rem; overflow-wrap: anywhere; }
+    .bs-ev a { white-space: nowrap; font-variant-numeric: tabular-nums; } .bs-w { display: inline-block; min-width: 4.6rem; }
+    .bs-flag { font-size: 0.72rem; padding: 0 0.3rem; border-radius: 3px; background: #fde3d6; color: #7a2e0c; white-space: nowrap; }
+    .bs-flag.ok { background: #dcebfd; color: #1a3a6b; }
+    .bs-filter { display: flex; flex-wrap: wrap; gap: 0.5rem 0.8rem; margin: 0.8rem 0 0.3rem; font-size: 0.88rem; }
+    .bs-filter fieldset { border: 1px solid rgba(0,0,0,0.15); border-radius: 4px; padding: 0.25rem 0.6rem 0.45rem; margin: 0; min-width: 0;
+      display: flex; flex-wrap: wrap; gap: 0.3rem 0.6rem; align-items: center; }
+    .bs-filter legend { font-size: 0.78rem; font-weight: 600; color: var(--ink-soft); padding: 0 0.25rem; }
+    .bs-filter input, .bs-filter select { font-family: var(--font-body); font-size: 0.88rem; padding: 0.3rem; max-width: 100%; }
+    .bs-filter input[aria-invalid="true"] { outline: 2px solid #b3261e; }
+    #reg-filter { width: 22rem; max-width: 100%; }
+    .bs-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+    .bs-count { font-size: 0.88rem; margin: 0.3rem 0 0.6rem; min-height: 1.9rem; }
     .rd-synopsis { display: grid; gap: 1.2rem; max-height: 75vh; overflow-y: auto; }
     .rd-text { font-size: 0.86rem; line-height: 1.6; overflow-wrap: anywhere; }
     .rd-root .rd-page { font-size: 0.78rem; margin: 0.5rem 0 0.2rem; }
@@ -2668,10 +2681,10 @@ window.addEventListener('hashchange', () => {
       renderVariantSwitcher();
       initDisputationViewer();
     }
-    if (variant.id !== disputationState.variantId) {
-      switchDisputationVariantById(variant.id);
-    }
     const targetPage = disputationParams.pageNum - 1;
+    if (variant.id !== disputationState.variantId) {
+      switchDisputationVariantById(variant.id, targetPage);
+    }
     if (targetPage !== disputationState.currentPageIndex) {
       disputationState.currentPageIndex = targetPage;
       updateDisputation();
@@ -2699,12 +2712,15 @@ window.addEventListener('hashchange', () => {
   applySectionUrl(parseSectionUrl());
 });
 
-function switchDisputationVariantById(variantId) {
+// `pageIndex`: open there at once. Passing by page 1 would put it into the
+// history, and "back" would lead there instead of to where the link was.
+function switchDisputationVariantById(variantId, pageIndex = 0) {
   const variant = DISPUTATION_VARIANTS.find((item) => item.id === variantId);
   if (!variant) return;
   
   disputationState.variantId = variantId;
   resetDisputationVariantState();
+  disputationState.currentPageIndex = pageIndex;
   setActiveDisputationVariantLink(variantId);
   updateDisputationVariantTitle();
   initDisputationViewer();
@@ -5354,7 +5370,7 @@ function setRegisterTab(tab, view) {
   const filter = document.getElementById("reg-filter");
   if (filter) {
     filter.value = "";
-    filter.placeholder = tab === "persons" ? "Namen durchsuchen…" : "Buch oder Stelle durchsuchen…";
+    filter.placeholder = tab === "persons" ? "Namen durchsuchen…" : "Stelle, Person oder Wortlaut, z. B. Mt 16,18";
   }
   const onlyBox = document.querySelector(".reg-only");
   if (onlyBox) onlyBox.style.display = tab === "persons" ? "" : "none";
@@ -5362,7 +5378,10 @@ function setRegisterTab(tab, view) {
     document.getElementById(id).style.display = tab === "bible" ? "" : "none";
   });
   if (tab === "bible") {
-    Bibelstellen.filter("");
+    const query = (view && view.query) || "";
+    if (filter) filter.value = query;
+    Bibelstellen.onchange(renderBibleAll);
+    Bibelstellen.filter(query);
     Bibelstellen.show(view);
     initBible();
   } else {
@@ -5387,15 +5406,24 @@ async function initBible() {
   renderBible();
 }
 
+function bibleQuery() {
+  return (document.getElementById("reg-filter")?.value || "").trim().toLowerCase();
+}
+
 function renderBible() {
+  Bibelstellen.filter(bibleQuery());
+  renderBibleAll();
+}
+
+// The list of all witnesses knows book and chapter only, so of the filters
+// above it follows these two and the search field.
+function renderBibleAll() {
   const host = document.getElementById("reg-body");
-  if (!host || !bibleRows) return;
-  const query = (document.getElementById("reg-filter")?.value || "").trim().toLowerCase();
-  Bibelstellen.filter(query);
+  if (!host || !bibleRows || registerTab !== "bible") return;
+  const query = bibleQuery().replace(/(\d)\s*[,:]\s*\d+$/, "$1");
   const pattern = query ? FuzzySearch.compile(query, "0") : null;
-  const rows = pattern
-    ? bibleRows.filter((r) => FuzzySearch.matchText(`${r.reference} ${r.book} ${r.surfaces}`, pattern))
-    : bibleRows;
+  const rows = bibleRows.filter((r) => Bibelstellen.covers(r.reference)
+    && (!pattern || FuzzySearch.matchText(`${r.reference} ${r.book} ${r.surfaces}`, pattern)));
 
   const total = bibleRows.reduce((n, r) => n + (parseInt(r.count, 10) || 0), 0);
   const uncertain = bibleRows.filter((r) => parseFloat(r.min_confidence) < 0.9).length;

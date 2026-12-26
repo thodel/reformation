@@ -10,13 +10,16 @@
  * 1528 nicht, sie sind aus dem Zitat erschlossen; Nennungen ohne Zitat bleiben
  * auf der Versebene als eigener Posten sichtbar.
  *
- * Adressen: #/ressourcen/bibelstellen[/verse[/<Buch>]]
+ * Filter (Stelle, Votum, Seite, Kapitelzahl) wirken auf Diagramm und Liste und
+ * stehen in der Adresse, damit sich eine Auswahl zitieren lässt.
+ *
+ * Adressen: #/ressourcen/bibelstellen[/verse[/<Buch>]][?kapitel=16&vers=18&votum=13&seite=40&fassung=H&zahl=anders&q=…]
  */
 (function (root) {
   "use strict";
 
   const SOURCE = "data/register/bible_citations.json";
-  const VARIANT = "a-v-1447";
+  const VARIANT = { S: "a-v-1447", H: "a-v-1443", C: "a-v-1444", O: "a-v-1445", R: "a-v-1446", D: "druck-1528" };
   const WITNESS = { H: "Hertwig", C: "Cyro", O: "Schöni", R: "Rümlang", D: "Druck 1528" };
   const PART = { A: "Altes Testament", S: "Spätschriften", N: "Neues Testament" };
   // Kanonische Reihenfolge, die Spätschriften zwischen den Testamenten.
@@ -24,7 +27,10 @@
     + "Ez Dan Hos Joel Am Obd Jona Mi Nah Hab Zef Hag Sach Mal Tob Jdt Weish Sir Bar 1Makk 2Makk Mt Mk Lk Joh Apg Röm 1Kor "
     + "2Kor Gal Eph Phil Kol 1Thess 2Thess 1Tim 2Tim Tit Phlm Hebr Jak 1Petr 2Petr 1Joh 2Joh 3Joh Jud Offb").split(" ");
   const TOP = { speakers: 12, verses: 30, bookMin: 4, rest: 10 };
-  const state = { data: null, level: "buecher", left: "these", book: "", node: null, query: "", shown: 60 };
+  const FILTERS = { kapitel: "", vers: "", votum: "", seite: "", fassung: "S", zahl: "" };
+  const NUMBERS = [["", "alle"], ["gleich", "in allen Fassungen gleich"], ["anders", "in einer Fassung anders"],
+    ["berichtigt", "nach dem Zitat berichtigt"], ["offen", "nicht vergleichbar"]];
+  const state = { data: null, level: "buecher", left: "these", book: "", node: null, query: "", shown: 60, filters: { ...FILTERS }, onchange: null };
 
   const esc = (v) => String(v).replace(/[&<>"']/g, (c) =>
     ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -43,8 +49,76 @@
   }
 
   function parseUrl(extra) {
-    const m = String(extra || "").match(/^bibelstellen(?:\/(verse)(?:\/([0-9]?[A-Za-zö]+))?)?$/);
-    return m ? { level: m[1] || "buecher", book: m[2] || "" } : null;
+    const m = String(extra || "").match(/^bibelstellen(?:\/(verse)(?:\/([0-9]?[A-Za-zö]+))?)?(?:\?(.*))?$/);
+    if (!m) return null;
+    const given = new URLSearchParams(m[3] || ""), filters = { ...FILTERS };
+    Object.keys(FILTERS).forEach((k) => { if (given.get(k)) filters[k] = given.get(k); });
+    if (!(filters.fassung in VARIANT)) filters.fassung = "S";
+    if (!NUMBERS.some((x) => x[0] === filters.zahl)) filters.zahl = "";
+    return { level: m[1] || "buecher", book: m[2] || "", filters, query: given.get("q") || "" };
+  }
+
+  function buildUrl(view) {
+    const f = view.filters, out = [];
+    Object.keys(FILTERS).forEach((k) => {
+      if (k !== "fassung" && k !== "zahl" && parseRange(f[k]) === null) return;
+      if (k === "fassung" ? f.seite && f.fassung !== "S" : f[k]) out.push(`${k}=${encodeURIComponent(f[k])}`);
+    });
+    const q = (view.query || "").replace(/[&#%+]/g, " ").trim();
+    if (q) out.push(`q=${encodeURIComponent(q)}`);
+    return `#/ressourcen/bibelstellen${view.level === "verse" ? `/verse${view.book ? `/${view.book}` : ""}` : ""}${out.length ? `?${out.join("&")}` : ""}`;
+  }
+
+  /* «13» oder «90–120»; leer heisst ohne Einschränkung, null heisst unlesbar. */
+  function parseRange(text) {
+    const t = String(text || "").trim();
+    if (!t) return undefined;
+    const m = t.match(/^(\d+)(?:\s*[-–—]\s*(\d+))?$/);
+    if (!m) return null;
+    const a = Number(m[1]), b = Number(m[2] || m[1]);
+    return [Math.min(a, b), Math.max(a, b)];
+  }
+
+  /* Seiten, auf denen die Nennung in einer Fassung steht. */
+  function pagesIn(e, witness) {
+    if (witness === "S") return [e.s, e.s];
+    const o = (e.orte || {})[witness];
+    return o ? [o[0], o[2] || o[0]] : null;
+  }
+
+  function numberStatus(e) {
+    if (e.richtig || (e.kt && e.b !== "Ps")) return "berichtigt";
+    if (e.anders) return "anders";
+    return e.gleich ? "gleich" : "offen";
+  }
+
+  /* «Mt 16», «1 Kor 10,16», «Matthäus 16» im Suchfeld: genau diese Stelle, nicht jede Zeichenfolge. */
+  function parseReference(query, books) {
+    const m = String(query || "").trim().toLowerCase().match(/^([1-3]?)[\s.]*([a-zäöü]+)\.?\s+(\d+)(?:\s*[,:]\s*(\d+))?$/);
+    if (!m) return null;
+    const plain = (x) => x.toLowerCase().replace(/[\s.]/g, "");
+    const wanted = m[1] + m[2];
+    const hit = books.find((b) => plain(b[0]) === wanted) || (m[2].length > 2 && books.find((b) => plain(b[1]).startsWith(wanted)));
+    return hit ? { b: hit[0], k: Number(m[3]), v: m[4] ? Number(m[4]) : 0 } : null;
+  }
+
+  const reference = (e) => `${e.b}${e.k ? ` ${e.k}` : ""}${e.von ? `,${e.von}${e.bis > e.von ? `–${e.bis}` : ""}` : ""}`;
+
+  function filterEntries(data, filters, query) {
+    const within = (range, from, to) => !range || (from !== undefined && from <= range[1] && to >= range[0]);
+    const [kapitel, vers, votum, seite] = ["kapitel", "vers", "votum", "seite"].map((k) => parseRange(filters[k]));
+    const q = String(query || "").trim().toLowerCase(), place = parseReference(q, data.buecher);
+    const name = Object.fromEntries(data.buecher.map((b) => [b[0], b[1]]));
+    return data.stellen.filter((e) => {
+      if (kapitel && !(within(kapitel, e.k, e.k) || within(kapitel, e.kt, e.kt))) return false;
+      if (!within(vers, e.von, e.bis) || !within(votum, e.v, e.v)) return false;
+      if (seite) { const p = pagesIn(e, filters.fassung); if (!p || !within(seite, p[0], p[1])) return false; }
+      if (filters.zahl && numberStatus(e) !== filters.zahl) return false;
+      if (place) return e.b === place.b && e.k === place.k && (!place.v || (e.von <= place.v && e.bis >= place.v));
+      if (!q) return true;
+      const said = Object.values(e.orte || {}).map((o) => o[1] || "").join(" ");
+      return `${reference(e)} ${name[e.b]} ${e.k || ""} ${e.wer} ${e.wort} ${e.zitat || ""} ${said}`.toLowerCase().includes(q);
+    });
   }
 
   /*
@@ -103,7 +177,8 @@
       : { of: (e) => (speakers.includes(e.wer) ? e.wer : "*"), sort: (k) => (k === "*" ? 99 : speakers.indexOf(k)), text: (k) => (k === "*" ? "übrige" : k) };
 
     const books = count((e) => e.b);
-    const own = (b) => level === "verse" || books.get(b) >= TOP.bookMin;
+    const fewest = entries.length > 200 ? TOP.bookMin : 1;
+    const own = (b) => level === "verse" || books.get(b) >= fewest;
     const bookColumn = {
       of: (e) => (own(e.b) ? e.b : `*${part[e.b]}`),
       sort: (k) => "ASN".indexOf(k[0] === "*" ? k[1] : part[k]) * 1000 + (k[0] === "*" ? 999 : order.get(k)),
@@ -161,7 +236,7 @@
       return [...m.values()].sort((a, b) => c.sort(a.key) - c.sort(b.key));
     });
     const need = (scale) => Math.max(...nodes.map((l) => l.reduce((s, x) => s + Math.max(x.n * scale, minSlot - gap) + gap, 0)));
-    const scale = Math.max(unit, minHeight / Math.max(1, entries.length) * 0.8);
+    const scale = Math.max(unit, Math.min(12, minHeight / Math.max(1, entries.length) * 0.8));
     const height = need(scale);
     nodes.forEach((list, i) => {
       const x = padLeft + (cols.length === 1 ? 0 : (i * (width - padLeft - padRight - bar)) / (cols.length - 1));
@@ -219,17 +294,20 @@
     return `${svg}</svg>`;
   }
 
-  function evidence(e) {
-    if (!e.k) return "";
-    const names = (keys) => (keys || "").split("").filter(Boolean).map((k) => WITNESS[k]);
-    const same = names(e.gleich), right = names(e.richtig);
-    const other = Object.entries(e.anders || {}).map(([k, v]) => `${WITNESS[k]} (${v.join(", ")})`);
-    const out = [];
-    if (right.length) out.push(`Kapitel ${e.k}: ${right.join(", ")}`);
-    if (same.length) out.push(`gleich: ${same.join(", ")}`);
-    if (other.length) out.push(`andere Zahl: ${other.join(", ")}`);
-    if (e.verlesen) out.push("Druck 1528: in unserer Transkription v statt x gelesen");
-    return out.join(". ");
+  /* Dieselbe Nennung in den anderen Fassungen: Seite, Wortlaut dort, abweichende Zahl. */
+  function witnesses(e) {
+    return Object.keys(WITNESS).map((k) => {
+      const o = (e.orte || {})[k];
+      if (!o) return `<li><span class="bs-w">${WITNESS[k]}</span> <span class="bs-n">Votum fehlt</span></li>`;
+      const page = o[2] && o[2] !== o[0] ? `${o[0]}–${o[2]}` : o[0];
+      const link = `<a href="#/disputation/${VARIANT[k]}/${o[0]}" title="${WITNESS[k]}, S. ${page} öffnen"><span class="bs-w">${WITNESS[k]}</span> S. ${page}</a>`;
+      const text = o[1] === null ? '<span class="bs-n">Votum, Stelle nicht genau bestimmbar</span>'
+        : o[1] ? `«${esc(o[1])}»` : '<span class="bs-n">Stelle hier nicht genannt</span>';
+      const flag = (e.anders || {})[k] ? ' <span class="bs-flag">andere Zahl</span>'
+        : (e.richtig || "").includes(k) ? ` <span class="bs-flag ok">Kapitel ${e.k}</span>`
+          : (e.verlesen || "").includes(k) ? ' <span class="bs-flag">v statt x gelesen</span>' : "";
+      return `<li>${link} ${text}${flag}</li>`;
+    }).join("");
   }
 
   function rowsFor(model) {
@@ -238,15 +316,8 @@
       const at = state.node.indexOf("|"), col = Number(state.node.slice(0, at)), key = state.node.slice(at + 1);
       if (model.cols[col]) list = list.filter((e) => model.cols[col].of(e) === key);
     }
-    const q = state.query.trim().toLowerCase();
-    if (q) {
-      const name = Object.fromEntries(state.data.buecher.map((b) => [b[0], b[1]]));
-      list = list.filter((e) => `${e.b} ${e.k || ""} ${name[e.b]} ${e.k || ""} ${e.wer} ${e.wort} ${e.zitat || ""}`.toLowerCase().includes(q));
-    }
     return [...list].sort(byBible);
   }
-
-  const reference = (e) => `${e.b}${e.k ? ` ${e.k}` : ""}${e.von ? `,${e.von}${e.bis > e.von ? `–${e.bis}` : ""}` : ""}`;
 
   function listHtml(model) {
     const rows = rowsFor(model);
@@ -257,23 +328,40 @@
       title = model.cols[col] ? model.cols[col].text(state.node.slice(at + 1)) : title;
     } else if (state.book) title = state.data.buecher.find((b) => b[0] === state.book)[1];
     return `<h3>${esc(title)} <span class="bs-n">${rows.length}</span>${state.node ? ' <button class="vg-toggle" id="bs-clear">Auswahl aufheben</button>' : ""}</h3>
-      <div class="rd-scroll"><table class="rd-table bs-table"><thead><tr><th>Stelle</th><th>Im Text</th><th>Zitat (Anfang)</th><th>Votum</th><th>Seite</th><th>Kapitelzahl in den anderen Fassungen</th></tr></thead><tbody>${
+      <div class="rd-scroll"><table class="rd-table bs-table"><thead><tr><th>Stelle</th><th>Im Text</th><th>Zitat (Anfang)</th><th>Votum</th><th>Seite</th><th>Dieselbe Stelle bei den anderen Schreibern und im Druck</th></tr></thead><tbody>${
       shown.map((e) => `<tr><td class="bs-ref">${esc(reference(e))}${e.art === "inhalt" ? '<span class="rd-note">Vers nach dem Inhalt</span>' : ""}${e.unsicher ? '<span class="rd-note">unsicher</span>' : ""}</td>
         <td>${esc(e.wort)}${e.kt ? `<span class="rd-note">im Text Kapitel ${e.kt}</span>` : e.erschlossen ? '<span class="rd-note">Kapitel erschlossen</span>' : ""}</td><td>${esc(e.zitat || "")}</td>
-        <td><a href="#/vergleich/redaktionen/votum-${e.v}">${esc(e.wer)}</a><span class="rd-note">${thesisName(e.t)}</span></td>
-        <td><a href="#/disputation/${VARIANT}/${e.s}">${e.s}</a></td>
-        <td class="bs-ev">${esc(evidence(e))}${e.bem && !(e.erschlossen && e.bem === "Kapitel erschlossen") ? `<span class="rd-note">${esc(e.bem)}</span>` : ""}</td></tr>`).join("")}</tbody></table></div>
+        <td><a href="#/vergleich/redaktionen/votum-${e.v}">Votum ${e.v}</a><span class="rd-note">${esc(e.wer)}</span><span class="rd-note">${thesisName(e.t)}</span></td>
+        <td><a href="#/disputation/${VARIANT.S}/${e.s}" title="Schlussredaktion, S. ${e.s} öffnen">${e.s}</a></td>
+        <td class="bs-ev"><ul>${witnesses(e)}</ul>${e.bem && !(e.erschlossen && e.bem === "Kapitel erschlossen") ? `<span class="rd-note">${esc(e.bem)}</span>` : ""}</td></tr>`).join("")}</tbody></table></div>
       ${rows.length > shown.length ? `<button class="vg-toggle" id="bs-more">weitere ${Math.min(200, rows.length - shown.length)} zeigen</button>` : ""}`;
   }
 
   function controls() {
     const button = (key, value, label) => `<button class="vg-toggle${state[key] === value ? " active" : ""}" data-set="${key}" data-value="${value}" aria-pressed="${state[key] === value}">${label}</button>`;
-    const options = state.data.buecher.map((b) => `<option value="${b[0]}"${state.book === b[0] ? " selected" : ""}>${esc(b[1])}</option>`).join("");
     return `<div class="rd-filter"><span>Ebene ${button("level", "buecher", "Bücher")} ${button("level", "verse", "Verse")}</span>
       <span>Ausgehend von ${button("left", "these", "Schlussreden")} ${button("left", "wer", "Sprechenden")}</span>
-      ${state.level === "verse" ? `<label>Buch <select id="bs-book"><option value="">alle Bücher</option>${options}</select></label>` : ""}</div>
+      </div>
       <p class="bs-legend"><span class="bs-sw A"></span>Altes Testament und Spätschriften <span class="bs-sw N"></span>Neues Testament</p>`;
   }
+
+  function filterForm() {
+    const f = state.filters;
+    const options = (list, value) => list.map(([k, text]) => `<option value="${k}"${value === k ? " selected" : ""}>${esc(text)}</option>`).join("");
+    const field = (key, label, hint, size) => `<label>${label} <input type="text" data-filter="${key}" value="${esc(f[key])}" placeholder="${hint}" size="${size}" autocomplete="off"></label>`;
+    return `<form class="bs-filter" id="bs-filter" aria-label="Nennungen filtern">
+      <fieldset><legend>Stelle</legend>
+        <label>Buch <select id="bs-book">${options([["", "alle Bücher"], ...state.data.buecher], state.book)}</select></label>
+        ${field("kapitel", "Kapitel", "16", 5)} ${field("vers", "Vers", "18", 5)}</fieldset>
+      <fieldset><legend>Votum</legend>${field("votum", "Nummer", "13 oder 90–120", 12)}</fieldset>
+      <fieldset><legend>Seite</legend>${field("seite", "Nummer", "45 oder 40–60", 12)}
+        <label>in <select data-filter="fassung">${options([["S", "Schlussredaktion"], ...Object.entries(WITNESS)], f.fassung)}</select></label></fieldset>
+      <fieldset><legend>Kapitelzahl im Vergleich</legend>
+        <label><span class="bs-hidden">Kapitelzahl im Vergleich</span> <select data-filter="zahl">${options(NUMBERS, f.zahl)}</select></label></fieldset>
+      </form><p class="bs-count" aria-live="polite"><span id="bs-count"></span> <button class="vg-toggle" type="button" id="bs-reset" hidden>Filter aufheben</button></p>`;
+  }
+
+  const isFiltered = () => Boolean(state.book || state.query.trim() || Object.keys(FILTERS).some((k) => k !== "fassung" && state.filters[k]));
 
   function note() {
     const all = state.data.stellen, chapter = all.filter((e) => e.k).length, verse = all.filter((e) => e.von).length;
@@ -282,24 +370,71 @@
     return `${all.length} Nennungen biblischer Bücher in der Schlussredaktion, ${chapter} mit Kapitel. <strong>Verszahlen gab es 1528 noch nicht:</strong>
       Bei ${verse} Nennungen ist der Vers aus dem Wortlaut oder Inhalt des Zitats erschlossen, nach Luthers Zählung. Die übrigen erscheinen auf der Ebene der Verse
       als «Vers nicht bestimmbar». Bei ${same} von ${checked} Nennungen, die sich vergleichen lassen, steht dieselbe Kapitelzahl in mindestens einer anderen Fassung;
-      ${fixed} falsche Zahlen der Schlussredaktion sind nach dem Zitat berichtigt und durch andere Fassungen gestützt. Die Stellen sind maschinell gelesen und nicht einzeln von Hand geprüft.`;
+      ${fixed} falsche Zahlen der Schlussredaktion sind nach dem Zitat berichtigt und durch andere Fassungen gestützt. Der Filter «Kapitel» findet die heutige Zählung
+      und die Zahl im Text, wichtig bei den Psalmen. Seite und Wortlaut bei den anderen Schreibern stammen aus dem Wort-für-Wort-Abgleich der Fassungen.
+      Die Stellen sind maschinell gelesen und nicht einzeln von Hand geprüft.`;
   }
 
   function writeUrl() {
-    const hash = `#/ressourcen/bibelstellen${state.level === "verse" ? `/verse${state.book ? `/${state.book}` : ""}` : ""}`;
+    const hash = buildUrl(state);
     if (root.location.hash !== hash) root.history.replaceState(null, "", hash);
   }
 
+  /* Filterzeile einmal, Diagramm und Liste bei jeder Eingabe: das Feld behält den Cursor. */
   function render() {
     const host = document.getElementById("bs-root");
     if (!host || !state.data) return;
-    const model = columns(state.data, state.level, state.left, state.level === "verse" ? state.book : "");
-    host.innerHTML = `${controls()}<div class="rd-scroll">${chart(model)}</div>
+    const focus = document.activeElement && document.activeElement.id;
+    host.innerHTML = `${filterForm()}<div id="bs-view"></div>`;
+    wireFilters(host);
+    renderView();
+    if (focus === "bs-book") document.getElementById("bs-book").focus();
+  }
+
+  function renderView() {
+    const host = document.getElementById("bs-view");
+    if (!host || !state.data) return;
+    const picked = filterEntries(state.data, state.filters, state.query);
+    const model = columns({ ...state.data, stellen: picked }, state.level, state.left, state.level === "verse" ? state.book : "");
+    if (state.node) {
+      const at = state.node.indexOf("|"), col = model.cols[Number(state.node.slice(0, at))];
+      if (!col || !model.entries.some((e) => col.of(e) === state.node.slice(at + 1))) state.node = null;
+    }
+    const n = model.entries.length;
+    document.getElementById("bs-count").textContent = isFiltered() ? `${n} von ${state.data.stellen.length} Nennungen` : `${n} Nennungen`;
+    document.getElementById("bs-reset").hidden = !isFiltered();
+    host.innerHTML = !n ? '<p class="ub-empty">Keine Nennung passt zu diesen Filtern.</p>' : `${controls()}<div class="rd-scroll">${chart(model)}</div>
       <p class="rd-caption">Die Breite eines Bandes entspricht der Zahl der Nennungen. ${state.level === "verse"
-        ? "Überlappende Versangaben sind zu einer Stelle zusammengefasst." : `Bücher mit weniger als ${TOP.bookMin} Nennungen sind zusammengefasst. Ein Klick auf ein Buch zeigt seine Kapitel und Verse.`} Ein Klick auf einen Eintrag filtert die Liste, sie folgt der Reihenfolge der Bibel.</p>
+        ? "Überlappende Versangaben sind zu einer Stelle zusammengefasst." : `${n > 200 ? `Bücher mit weniger als ${TOP.bookMin} Nennungen sind zusammengefasst. ` : ""}Ein Klick auf ein Buch zeigt seine Kapitel und Verse.`} Ein Klick auf einen Eintrag filtert die Liste, sie folgt der Reihenfolge der Bibel.</p>
       <div id="bs-list">${listHtml(model)}</div>`;
-    wire(host, model);
+    if (n) wire(host, model);
     writeUrl();
+    if (state.onchange) state.onchange();
+  }
+
+  function wireFilters(host) {
+    const form = document.getElementById("bs-filter");
+    form.addEventListener("submit", (ev) => ev.preventDefault());
+    const check = (input) => {
+      const bad = input.tagName === "INPUT" && parseRange(input.value) === null;
+      input.setAttribute("aria-invalid", String(bad));
+      input.title = bad ? "Eine Zahl oder ein Bereich wie 40–60" : "";
+    };
+    form.querySelectorAll("[data-filter]").forEach((input) => {
+      check(input);
+      input.addEventListener("input", () => { state.filters[input.dataset.filter] = input.value.trim(); state.shown = 60; check(input); renderView(); });
+    });
+    document.getElementById("bs-book").addEventListener("change", (ev) => {
+      Object.assign(state, { book: ev.target.value, level: "verse", node: null, shown: 60 });
+      render();
+    });
+    document.getElementById("bs-reset").addEventListener("click", () => {
+      if (state.book) state.level = "buecher";
+      Object.assign(state, { book: "", node: null, query: "", shown: 60, filters: { ...FILTERS } });
+      const search = document.getElementById("reg-filter");
+      if (search) search.value = "";
+      render();
+    });
   }
 
   function wire(host, model) {
@@ -307,16 +442,13 @@
     const wireList = () => {
       const more = document.getElementById("bs-more"), clear = document.getElementById("bs-clear");
       if (more) more.addEventListener("click", () => { state.shown += 200; redraw(); });
-      if (clear) clear.addEventListener("click", () => { state.node = null; render(); });
+      if (clear) clear.addEventListener("click", () => { state.node = null; renderView(); });
     };
-    state.redraw = redraw;
     host.querySelectorAll("[data-set]").forEach((b) => b.addEventListener("click", () => {
       state[b.dataset.set] = b.dataset.value;
       if (b.dataset.value === "buecher") state.book = "";
       state.node = null; state.shown = 60; render();
     }));
-    const select = document.getElementById("bs-book");
-    if (select) select.addEventListener("change", () => { state.book = select.value; state.node = null; state.shown = 60; render(); });
     const svg = host.querySelector("svg");
     const links = [...svg.querySelectorAll(".bs-link")];
     const mark = (key) => {
@@ -343,7 +475,7 @@
   }
 
   async function show(view) {
-    if (view) { state.level = view.level; state.book = view.book; state.node = null; }
+    if (view) Object.assign(state, { level: view.level, book: view.book, node: null, shown: 60, filters: { ...FILTERS, ...view.filters }, query: view.query || "" });
     const host = document.getElementById("bs-root"), line = document.getElementById("reg-note");
     if (!state.data) {
       host.innerHTML = '<p class="vg-empty">Lade Bibelstellen…</p>';
@@ -361,10 +493,22 @@
     render();
   }
 
+  /* Eingabe im Suchfeld über den Registern. */
   function filter(query) {
+    if (query === state.query) return;
     state.query = query; state.shown = 60;
-    if (state.redraw) state.redraw();
+    renderView();
   }
 
-  root.Bibelstellen = { parseUrl, show, filter, canon, byBible, passages, columns, layout };
+  /* Gilt die Auswahl von Buch und Kapitel auch für eine Zeile der Liste aller Fassungen, «1 Kor 10»? */
+  function covers(place) {
+    const m = String(place).match(/^(.*?)\s*(\d+)$/), range = parseRange(state.filters.kapitel);
+    if (!m) return !state.book && !range;
+    return (!state.book || m[1].replace(/\s/g, "") === state.book) && (!range || (Number(m[2]) >= range[0] && Number(m[2]) <= range[1]));
+  }
+
+  const onchange = (f) => { state.onchange = f; };
+
+  root.Bibelstellen = { parseUrl, buildUrl, parseRange, parseReference, filterEntries, numberStatus, covers, onchange,
+    show, filter, canon, byBible, passages, columns, layout };
 }(typeof window === "undefined" ? globalThis : window));

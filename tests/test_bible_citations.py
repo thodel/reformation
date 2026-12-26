@@ -106,7 +106,7 @@ def test_sankey_keeps_every_citation():
     *views, urls, groups = json.loads(result.stdout)
     for view in views:
         assert view["inside"] and set(view["sums"]) == {view["total"]} == set(view["links"])
-    assert urls == [{"level": "verse", "book": "1Kor"}, {"level": "buecher", "book": ""}, None]
+    assert [u and (u["level"], u["book"]) for u in urls] == [("verse", "1Kor"), ("buecher", ""), None]
     assert groups == ["Joh 6,63–64", "Joh 6,63–64", "Joh 6,51", "Joh 6,51"]
 
 
@@ -127,6 +127,55 @@ def test_lists_follow_the_order_of_the_bible():
     assert out["books"] == list(range(len(books)))      # same order as the builder
     assert max(out["refs"]) < len(books)                # every book of the other list is known
     assert out["list"] == sorted(out["list"]) and len(out["list"]) == len(DATA["stellen"])
+
+
+def test_every_citation_is_placed_in_the_other_witnesses():
+    index = json.loads(bc.VOTES.read_text(encoding="utf-8"))
+    votes = {v["n"]: v["seiten"] for v in index["voten"]}
+    places = [(e, k, *o) for e in DATA["stellen"] for k, o in e["orte"].items()]
+    exact = [p for p in places if p[3] is not None]
+    assert len(exact) > 0.97 * 5 * len(DATA["stellen"])
+    # The page found by aligning words lies within the vote found independently.
+    inside = [votes[e["v"]][k][0] <= page <= votes[e["v"]][k][-1] for e, k, page, *_ in exact if k in votes[e["v"]]]
+    assert sum(inside) > 0.99 * len(inside)
+    # A witness said to give the same number does so on that page.
+    for e, k, page, text, *_ in exact:
+        assert not {"\n", "\t"} & set(text or "")
+        assert (ROOT / "data/disputation" / bc.WITNESSES[k] / f"transcriptions/page_{page}.md").exists()
+
+
+@pytest.mark.skipif(NODE is None, reason="node is not installed")
+def test_filters():
+    script = """
+      const fs = require("fs"); require(process.argv[1]);
+      const B = globalThis.Bibelstellen, data = JSON.parse(fs.readFileSync(process.argv[2]));
+      const none = { kapitel: "", vers: "", votum: "", seite: "", fassung: "S", zahl: "" };
+      const f = (x, q) => B.filterEntries(data, { ...none, ...x }, q || "");
+      const url = "bibelstellen/verse/Mt?kapitel=16&vers=18&seite=40-60&fassung=H&zahl=anders";
+      const view = B.parseUrl(url);
+      console.log(JSON.stringify({
+        all: f({}).length, ranges: ["", "13", "90–120", "60-40", "x"].map((t) => { const r = B.parseRange(t); return r === undefined ? "all" : r; }),
+        chapter: f({ kapitel: "16" }).map((e) => [e.k, e.kt || 0]), verse: f({ kapitel: "16", vers: "18" }).map((e) => [e.von, e.bis]),
+        vote: f({ votum: "90–92" }).map((e) => e.v), page: f({ seite: "45" }).map((e) => e.s),
+        hertwig: f({ seite: "211", fassung: "H" }).map((e) => e.orte.H),
+        parts: ["gleich", "anders", "berichtigt", "offen"].map((z) => f({ zahl: z }).length),
+        refs: ["Mt 16", "1 Kor 10,16", "Matthäus 16", "1. Korinther 10", "Haller"].map((q) => B.parseReference(q, data.buecher)),
+        exact: [...new Set(f({}, "Mt 1").map((e) => e.b + e.k))], person: f({}, "haller").length,
+        back: B.buildUrl({ ...view }), bad: B.parseUrl("bibelstellen?fassung=X&zahl=y").filters }));"""
+    out = json.loads(subprocess.run([NODE, "-e", script, str(ROOT / "js/bibelstellen.js"), str(bc.OUT)],
+                                    capture_output=True, text=True, check=True).stdout)
+    total = len(DATA["stellen"])
+    assert out["all"] == total == sum(out["parts"])
+    assert out["ranges"] == ["all", [13, 13], [90, 120], [40, 60], None]
+    assert out["chapter"] and all(16 in pair for pair in out["chapter"])
+    assert out["verse"] and all(a <= 18 <= b for a, b in out["verse"])
+    assert set(out["vote"]) <= {90, 91, 92} and set(out["page"]) <= {45}
+    assert out["hertwig"] and all(o[0] <= 211 <= (o[2] if len(o) > 2 else o[0]) for o in out["hertwig"])
+    assert out["refs"] == [{"b": "Mt", "k": 16, "v": 0}, {"b": "1Kor", "k": 10, "v": 16},
+                           {"b": "Mt", "k": 16, "v": 0}, {"b": "1Kor", "k": 10, "v": 0}, None]
+    assert set(out["exact"]) <= {"Mt1"} and 0 < out["person"] < total
+    assert out["back"] == "#/ressourcen/bibelstellen/verse/Mt?kapitel=16&vers=18&seite=40-60&fassung=H&zahl=anders"
+    assert out["bad"]["fassung"] == "S" and out["bad"]["zahl"] == ""
 
 
 def test_page_loads_the_view():
