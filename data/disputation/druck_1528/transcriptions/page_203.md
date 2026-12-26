@@ -1,6 +1,6 @@
 # Seite 203
 
-**Schlußred.** **XCIII**
+**Schlußred.** **XCIIII**
 Chriſten verſtan / daß das wort Gottes allenthalß vns
 ermant / zů den wercken vnd früchten des geiſts / vñ die
 vnſern gloub vnd liebe bezůge / zun Römern. j. ca. Aber

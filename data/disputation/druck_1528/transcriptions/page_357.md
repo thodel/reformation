@@ -24,7 +24,7 @@ der sünd ist/da ist keyn opffer mer für die sünd Cap. vij.
 Christus/darumb er blibt ewenklich/hatt eyn vnuer=
 gencklich priesterthum/darum er ouch sälig machē kan/
 ewencklichen/die durch in zů Gott kommen/vnnd läbt
-jemerdar/vns zůuertretten Capi. iv. Er ist durch sin ey=
+jemerdar/vns zůuertretten Capi. ix. Er ist durch sin ey=
 gen blůt ein mal in das heyligthum ingangen/vnnd hat
 ein ewige erlösung funden/vß denen schrifften/verstat
 ein yeder das Christus nit soll noch mag geopfferet wer=

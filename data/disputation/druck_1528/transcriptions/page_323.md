@@ -1,6 +1,6 @@
 # Seite 323
 
-Schluͤßred. CLIII
+Schluͤßred. CLIIII
 ſin mag/ob glych die krafft Gottes allenthalben iſt. Deß=
 halb er lyblich by vns ordenlich nit ſin mag/nach Mar=
 ci wort/am xvj. vnd Lucas Acto. j. Biß an den tag/da

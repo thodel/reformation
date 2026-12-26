@@ -19,7 +19,7 @@ jr yetz gehört habend/vß den Hebreern am x. capitel:
 Daß wir nun ein Opffer/ein Opfferer/vñd ein Altar/
 der Chriſtus iſt/zun Hebreern am. xiij. bekennend. Jr
 werden ouch vergebens ynfüren/die ſprüch vß den Pro
-pheten/Eſaie am xix. lvj. Sophonie am iij. Ma
+pheten/Eſaie am xix. lvj. lxvj. Sophonie am iij. Ma
 lachie am. j. vñd iij. die dann redend von den opffren/al
 len Chriſten gemein/dann die ſelben ſind vnſere lyb/zun
 Römern xij. Opffer des lobs. Pſalmo. l. vñd dienſtbar

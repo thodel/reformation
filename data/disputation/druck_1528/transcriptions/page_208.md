@@ -10,7 +10,7 @@ langet hatt/das er widerumb gegen ſynem nechſten ouch
 barmhertzigkeit bewiſe/damit iſt aber noch nit bewärt
 das die ſelbigen werck/die göttlich barmhertzigkeit ver
 glichen möchte/ſonder es belybt alles gnad/wie zun Rö
-mern am iiij. vñ iiij. klarlich anzeygt wirt/dz alles gnad
+mern am iij. vñ iiij. klarlich anzeygt wirt/dz alles gnad
 ſye/vnd nit verdienter lon/ſunſt were es dhein gnad/dz
 wir ouch am xj. zun Römern haben/doch wäre überuß
 gnüg/der einig ſpruch zun Römern am iij. So haltē wir
