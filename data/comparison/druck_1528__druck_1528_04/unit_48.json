@@ -31,7 +31,7 @@
     "pairs": [
       {
         "op": "only_a",
-        "a": "Die erst\nzal/der Apostel/vnd durch geschrifft bewirt/das es not\nware/ein/an Judas statt zeerwellen. Item in dem er-\nsten Concilio/Actorum.vv.capit.",
+        "a": "Die erst\nzal/der Apostel/vnd durch geschrifft bewirt/das es not\nware/ein/an Judas statt zeerwellen. Item in dem er-\nsten Concilio/Actorum.xv.capit.",
         "b": null,
         "similarity": 0.0
       },
@@ -110,7 +110,7 @@
     ]
   },
   "fine": {
-    "similarity": 0.572,
+    "similarity": 0.5758,
     "words": {
       "a": 258,
       "b": 270
@@ -138,8 +138,18 @@
       },
       {
         "op": "replace",
-        "a": "er sten Concilio Actorum vv capit",
-        "b": "erſten Co cilio Act xv cap"
+        "a": "er sten Concilio Actorum",
+        "b": "erſten Co cilio Act"
+      },
+      {
+        "op": "equal",
+        "a": "xv",
+        "b": "xv"
+      },
+      {
+        "op": "replace",
+        "a": "capit",
+        "b": "cap"
       },
       {
         "op": "equal",
@@ -602,7 +612,7 @@
         "b": "c iij Marginalien Am linken Rand stark beschnitten nur einzelne Buchstabenfragmente sichtbar"
       }
     ],
-    "ops": 49,
+    "ops": 50,
     "truncated": false
   }
 }

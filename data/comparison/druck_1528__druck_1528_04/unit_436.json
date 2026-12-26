@@ -8,7 +8,7 @@
       500
     ]
   },
-  "alignment_score": 0.4192,
+  "alignment_score": 0.4105,
   "coarse": {
     "paragraphs": {
       "a": 4,
@@ -27,7 +27,7 @@
     "matched": 5,
     "only_a": 6,
     "only_b": 5,
-    "similarity": 0.5921,
+    "similarity": 0.5844,
     "pairs": [
       {
         "op": "only_b",
@@ -43,9 +43,9 @@
       },
       {
         "op": "match",
-        "a": "Die ſibette\n\nAlſo j. Petri. iij. cap. Geneſis. xliij. Deducetis canos meos ad infe\nros, ꝛc. das iſt in das grab/Das vß dem Pſalmen iſt ange\nzogen.",
+        "a": "Die ſibette\n\nAlſo j. Petri. iij. cap. Geneſis. xliiij. Deducetis canos meos ad infe\nros, ꝛc. das iſt in das grab/Das vß dem Pſalmen iſt ange\nzogen.",
         "b": "als j.Petri iij.cap. Geneſis xliij : Deducetis canos\nmeos ad inferos/etce. das iſt in das grab. Das vß\ndem Pſalmen iſt angezogen.",
-        "similarity": 0.7692
+        "similarity": 0.7308
       },
       {
         "op": "match",
@@ -128,7 +128,7 @@
     ]
   },
   "fine": {
-    "similarity": 0.49,
+    "similarity": 0.4864,
     "words": {
       "a": 262,
       "b": 289
@@ -146,8 +146,18 @@
       },
       {
         "op": "equal",
-        "a": "j Petri iij cap Geneſis xliij Deducetis canos meos ad",
-        "b": "j Petri iij cap Geneſis xliij Deducetis canos meos ad"
+        "a": "j Petri iij cap Geneſis",
+        "b": "j Petri iij cap Geneſis"
+      },
+      {
+        "op": "replace",
+        "a": "xliiij",
+        "b": "xliij"
+      },
+      {
+        "op": "equal",
+        "a": "Deducetis canos meos ad",
+        "b": "Deducetis canos meos ad"
       },
       {
         "op": "replace",
@@ -545,7 +555,7 @@
         "b": "ga da da ſel gt v ſy n d g v r l ſ"
       }
     ],
-    "ops": 41,
+    "ops": 42,
     "truncated": false
   }
 }

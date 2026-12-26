@@ -61,7 +61,7 @@
       },
       {
         "op": "only_a",
-        "a": "wirt bezůgt in\ndem ylviij. Pſalmen. Aber ntendert ſtadt / das alle ge=\nlůbden hinweg geno̅men ſyen / Es ſtadt aber gſchriben /",
+        "a": "wirt bezůgt in\ndem xlviiij. Pſalmen. Aber ntendert ſtadt / das alle ge=\nlůbden hinweg geno̅men ſyen / Es ſtadt aber gſchriben /",
         "b": null,
         "similarity": 0.0
       },
@@ -104,7 +104,7 @@
     ]
   },
   "fine": {
-    "similarity": 0.5812,
+    "similarity": 0.5855,
     "words": {
       "a": 251,
       "b": 217
@@ -232,8 +232,18 @@
       },
       {
         "op": "replace",
-        "a": "dem ylviij Pſalmen",
-        "b": "dẽ xlviiij Pſal"
+        "a": "dem",
+        "b": "dẽ"
+      },
+      {
+        "op": "equal",
+        "a": "xlviiij",
+        "b": "xlviiij"
+      },
+      {
+        "op": "replace",
+        "a": "Pſalmen",
+        "b": "Pſal"
       },
       {
         "op": "equal",
@@ -486,7 +496,7 @@
         "b": "Wir haben geſtern gnůg anzeygt das die ge Kk v Marginalien abgeschnittene unleserliche Textfragmente am linken Rand"
       }
     ],
-    "ops": 38,
+    "ops": 39,
     "truncated": false
   }
 }

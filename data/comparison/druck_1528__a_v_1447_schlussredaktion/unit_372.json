@@ -61,7 +61,7 @@
       },
       {
         "op": "only_a",
-        "a": "Erhart witer ge=\nfragt / was der dienſt ſye gewäſen / dauon Lu=\ncas Actorum am .viij. meldet / ſag ich: Es iſt ein\nernſtlich gebått geweſen /",
+        "a": "Erhart witer ge=\nfragt / was der dienſt ſye gewäſen / dauon Lu=\ncas Actorum am .xiij. meldet / ſag ich: Es iſt ein\nernſtlich gebått geweſen /",
         "b": null,
         "similarity": 0.0
       },
@@ -128,7 +128,7 @@
     ]
   },
   "fine": {
-    "similarity": 0.3333,
+    "similarity": 0.3377,
     "words": {
       "a": 229,
       "b": 227
@@ -206,8 +206,18 @@
       },
       {
         "op": "replace",
-        "a": "Lu cas Actorum am viij meldet",
-        "b": "Lucas Acto rum xiij meldot"
+        "a": "Lu cas Actorum am",
+        "b": "Lucas Acto rum"
+      },
+      {
+        "op": "equal",
+        "a": "xiij",
+        "b": "xiij"
+      },
+      {
+        "op": "replace",
+        "a": "meldet",
+        "b": "meldot"
       },
       {
         "op": "equal",
@@ -380,7 +390,7 @@
         "b": "wa ltlichen obren"
       }
     ],
-    "ops": 25,
+    "ops": 26,
     "truncated": false
   }
 }

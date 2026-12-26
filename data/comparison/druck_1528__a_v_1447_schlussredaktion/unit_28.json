@@ -8,7 +8,7 @@
       47
     ]
   },
-  "alignment_score": 0.2523,
+  "alignment_score": 0.243,
   "coarse": {
     "paragraphs": {
       "a": 2,
@@ -31,7 +31,7 @@
     "pairs": [
       {
         "op": "only_a",
-        "a": "Die erst\nhimlen/vnnd das du entbindest offerden/das wirt ent=\nbunden sin in den himlen/Johanis am yyj.capitel.",
+        "a": "Die erst\nhimlen/vnnd das du entbindest offerden/das wirt ent=\nbunden sin in den himlen/Johanis am xxj.capitel.",
         "b": null,
         "similarity": 0.0
       },
@@ -67,7 +67,7 @@
       },
       {
         "op": "match",
-        "a": "ist Elar/am ersten Büch der Küngen/im vv.cap.sprach\nSamuel vß oder in dem wort Gottes/zu Saul:So du\nElein warest in dinen ougen/da bist du worden ein houpt\nin den geschlachte Ifrahels.",
+        "a": "ist Elar/am ersten Büch der Küngen/im xv.cap.sprach\nSamuel vß oder in dem wort Gottes/zu Saul:So du\nElein warest in dinen ougen/da bist du worden ein houpt\nin den geschlachte Ifrahels.",
         "b": "zuͦ Saul / so\nDu klein warst In dinen dingen ougen / da bist\nDu worden ein houpt In Den geschlächtē\nIsrahell.",
         "similarity": 0.5614
       },
@@ -98,7 +98,7 @@
     ]
   },
   "fine": {
-    "similarity": 0.4335,
+    "similarity": 0.4286,
     "words": {
       "a": 237,
       "b": 169
@@ -106,7 +106,7 @@
     "segments": [
       {
         "op": "delete",
-        "a": "Die erst himlen vnnd das du entbindest offerden das wirt ent bunden sin in den himlen Johanis am yyj capitel So sprach der Herr zu Petzo Symon Johannis hast du mich liebs Zwey mal ward",
+        "a": "Die erst himlen vnnd das du entbindest offerden das wirt ent bunden sin in den himlen Johanis am xxj capitel So sprach der Herr zu Petzo Symon Johannis hast du mich liebs Zwey mal ward",
         "b": ""
       },
       {
@@ -301,8 +301,18 @@
       },
       {
         "op": "equal",
-        "a": "im vv cap sprach Samuel",
-        "b": "im vv cap sprach Samuel"
+        "a": "im",
+        "b": "im"
+      },
+      {
+        "op": "replace",
+        "a": "xv",
+        "b": "vv"
+      },
+      {
+        "op": "equal",
+        "a": "cap sprach Samuel",
+        "b": "cap sprach Samuel"
       },
       {
         "op": "replace",
@@ -490,7 +500,7 @@
         "b": ""
       }
     ],
-    "ops": 39,
+    "ops": 40,
     "truncated": false
   }
 }

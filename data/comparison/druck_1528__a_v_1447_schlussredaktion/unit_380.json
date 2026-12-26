@@ -73,7 +73,7 @@
       },
       {
         "op": "match",
-        "a": "Volgt\ndemnach im viij.cap.Apocalip. Das ſölichs viertzig vñ\nzween Monat ſol wären. Nun verglyche ſich abermals\ndie zwey anzognen ort vß Daniele/ouch die zwo anzog=\nnē ſchrifftē vß Apocalipſi/vaſt wol zůſamē.",
+        "a": "Volgt\ndemnach im xiij.cap.Apocalip. Das ſölichs viertzig vñ\nzween Monat ſol wären. Nun verglyche ſich abermals\ndie zwey anzognen ort vß Daniele/ouch die zwo anzog=\nnē ſchrifftē vß Apocalipſi/vaſt wol zůſamē.",
         "b": "Nun verglichen Sich\nabermals / die zwoͤy anzognen Ort vsß Daniele / ouch die zwo anzognen Schriften vsß Apocalipsi / fast wol zuͦsamen /",
         "similarity": 0.4211
       },
@@ -116,7 +116,7 @@
     ]
   },
   "fine": {
-    "similarity": 0.5018,
+    "similarity": 0.5054,
     "words": {
       "a": 296,
       "b": 262
@@ -353,9 +353,19 @@
         "b": "demnach Im"
       },
       {
+        "op": "insert",
+        "a": "",
+        "b": "xxxj"
+      },
+      {
+        "op": "equal",
+        "a": "xiij",
+        "b": "xiij"
+      },
+      {
         "op": "replace",
-        "a": "viij cap Apocalip",
-        "b": "xxxj xiij capittel Apocalipsis"
+        "a": "cap Apocalip",
+        "b": "capittel Apocalipsis"
       },
       {
         "op": "equal",
@@ -668,7 +678,7 @@
         "b": "Stat In der heiligen Statt vnd der da list der"
       }
     ],
-    "ops": 55,
+    "ops": 56,
     "truncated": false
   }
 }

@@ -8,7 +8,7 @@
       444
     ]
   },
-  "alignment_score": 0.3589,
+  "alignment_score": 0.3654,
   "coarse": {
     "paragraphs": {
       "a": 3,
@@ -27,7 +27,7 @@
     "matched": 4,
     "only_a": 2,
     "only_b": 5,
-    "similarity": 0.5356,
+    "similarity": 0.5445,
     "pairs": [
       {
         "op": "only_b",
@@ -49,9 +49,9 @@
       },
       {
         "op": "match",
-        "a": "Die fünffte\nnielis am vij. Zeygen wir jnen an/das dasselbig aͤmpßig\nopffer/das liplich Juͤdisch opffer gewaͤsen ist im alten te-\nstament/das erfindt sich erstlich.",
+        "a": "Die fünffte\nnielis am xij. Zeygen wir jnen an/das dasselbig aͤmpßig\nopffer/das liplich Juͤdisch opffer gewaͤsen ist im alten te-\nstament/das erfindt sich erstlich.",
         "b": "Deß spruchßhalb Da-\nnielis am xij.zeygen wir jnen an/ das dasselbig\naͤmßig opfer/ dz lyplich Juͤdisch opfer gewaͤsen\nist im alten Testament /",
-        "similarity": 0.5714
+        "similarity": 0.6071
       },
       {
         "op": "only_b",
@@ -98,7 +98,7 @@
     ]
   },
   "fine": {
-    "similarity": 0.4588,
+    "similarity": 0.4627,
     "words": {
       "a": 265,
       "b": 245
@@ -116,18 +116,8 @@
       },
       {
         "op": "equal",
-        "a": "nielis am",
-        "b": "nielis am"
-      },
-      {
-        "op": "replace",
-        "a": "vij",
-        "b": "xij"
-      },
-      {
-        "op": "equal",
-        "a": "Zeygen wir jnen an das dasselbig a",
-        "b": "zeygen wir jnen an das dasselbig a"
+        "a": "nielis am xij Zeygen wir jnen an das dasselbig a",
+        "b": "nielis am xij zeygen wir jnen an das dasselbig a"
       },
       {
         "op": "replace",
@@ -335,7 +325,7 @@
         "b": ""
       }
     ],
-    "ops": 23,
+    "ops": 22,
     "truncated": false
   }
 }

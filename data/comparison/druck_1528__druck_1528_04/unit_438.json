@@ -8,7 +8,7 @@
       502
     ]
   },
-  "alignment_score": 0.2807,
+  "alignment_score": 0.2895,
   "coarse": {
     "paragraphs": {
       "a": 1,
@@ -27,7 +27,7 @@
     "matched": 5,
     "only_a": 4,
     "only_b": 5,
-    "similarity": 0.484,
+    "similarity": 0.4909,
     "pairs": [
       {
         "op": "only_b",
@@ -49,9 +49,9 @@
       },
       {
         "op": "match",
-        "a": "Die ſibend\nMatth. am viij. an Petro nit einen ganzen volkōmen\nglauben fundē hat. So er zů jm ſprach / O du klein glöu\nbiger /",
+        "a": "Die ſibend\nMatth. am xiiij. an Petro nit einen ganzen volkōmen\nglauben fundē hat. So er zů jm ſprach / O du klein glöu\nbiger /",
         "b": "Wir wuͤſſend ouch/ das der menſch\nmag glouben/ vñ doch etwan nit volkomenlich: dann Chriſtus/Matth.am xiiij. an Petro nit ei\nnen gantzen volkomnen glouben funden hat/do\ner zuͦ jm ſprach:",
-        "similarity": 0.3793
+        "similarity": 0.4138
       },
       {
         "op": "match",
@@ -116,7 +116,7 @@
     ]
   },
   "fine": {
-    "similarity": 0.3788,
+    "similarity": 0.3826,
     "words": {
       "a": 260,
       "b": 268
@@ -134,18 +134,8 @@
       },
       {
         "op": "equal",
-        "a": "Matth am",
-        "b": "Matth am"
-      },
-      {
-        "op": "replace",
-        "a": "viij",
-        "b": "xiiij"
-      },
-      {
-        "op": "equal",
-        "a": "an Petro nit",
-        "b": "an Petro nit"
+        "a": "Matth am xiiij an Petro nit",
+        "b": "Matth am xiiij an Petro nit"
       },
       {
         "op": "replace",
@@ -493,7 +483,7 @@
         "b": ""
       }
     ],
-    "ops": 37,
+    "ops": 36,
     "truncated": false
   }
 }

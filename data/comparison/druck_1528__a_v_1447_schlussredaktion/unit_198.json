@@ -8,7 +8,7 @@
       334
     ]
   },
-  "alignment_score": 0.3919,
+  "alignment_score": 0.3829,
   "coarse": {
     "paragraphs": {
       "a": 3,
@@ -73,7 +73,7 @@
       },
       {
         "op": "match",
-        "a": "entledig din ſůnd mit dem almůſen / ſpricht\nder Prophet Dauid am hundert vnd xviij. Pſalmen. Jch hab geneygt min hertz zů thůn din gerechtigkeit /",
+        "a": "entledig din ſůnd mit dem almůſen / ſpricht\nder Prophet Dauid am hundert vnd xviiij. Pſalmen. Jch hab geneygt min hertz zů thůn din gerechtigkeit /",
         "b": "Danielis . iiij . hat Er gesprochen zuͦ dem künig / Entledig din\nSünd mitt dem Allmuͦsen / Spricht der Prophet\nDauid / am .",
         "similarity": 0.4091
       },
@@ -110,7 +110,7 @@
     ]
   },
   "fine": {
-    "similarity": 0.5582,
+    "similarity": 0.5538,
     "words": {
       "a": 238,
       "b": 217
@@ -353,8 +353,18 @@
       },
       {
         "op": "equal",
-        "a": "vnd xviij Pſalmen",
-        "b": "vnd xviij Psalmen"
+        "a": "vnd",
+        "b": "vnd"
+      },
+      {
+        "op": "replace",
+        "a": "xviiij",
+        "b": "xviij"
+      },
+      {
+        "op": "equal",
+        "a": "Pſalmen",
+        "b": "Psalmen"
       },
       {
         "op": "replace",
@@ -522,7 +532,7 @@
         "b": "bega ben das die hebammen gott gefo rcht haben das Inen verstand den kinden Israel hüser gemacht worden sind das Ist Iro geschla cht gemerot dann"
       }
     ],
-    "ops": 41,
+    "ops": 42,
     "truncated": false
   }
 }

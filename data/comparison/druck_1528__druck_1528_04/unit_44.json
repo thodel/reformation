@@ -8,7 +8,7 @@
       58
     ]
   },
-  "alignment_score": 0.2731,
+  "alignment_score": 0.2808,
   "coarse": {
     "paragraphs": {
       "a": 1,
@@ -61,7 +61,7 @@
       },
       {
         "op": "match",
-        "a": "Dic erst\nlosen/sünd verzychen vnd vorhalten/ein ding ist/so be=\nkennend ir mit vnns/das Marthei yvj Capitel Petzo\ndie schlüssel verbey|sen/vnd Joan.im yy.Cap.geleystet\ndarumb aller span vnnd Erafft hie hanget/was binden\nvnd låsen Petro zugeb/nun gibt es nit zu dz er ein houpt\nsye/dann all Apostel haben gliche dienstbarkeit zebinden\nvnd zelosen.",
+        "a": "Dic erst\nlosen/sünd verzychen vnd vorhalten/ein ding ist/so be=\nkennend ir mit vnns/das Marthei xvj Capitel Petzo\ndie schlüssel verbey|sen/vnd Joan.im xx.Cap.geleystet\ndarumb aller span vnnd Erafft hie hanget/was binden\nvnd låsen Petro zugeb/nun gibt es nit zu dz er ein houpt\nsye/dann all Apostel haben gliche dienstbarkeit zebinden\nvnd zelosen.",
         "b": "geleyſtet/darum̃ al=\nler ſpan vnd krafft hie hanget / was binden vnd\nloͤſen Petro zůgeb: nun gibtes nitt zů das er ein\nhoupt ſye/",
         "similarity": 0.3182
       },
@@ -128,7 +128,7 @@
     ]
   },
   "fine": {
-    "similarity": 0.3761,
+    "similarity": 0.3831,
     "words": {
       "a": 297,
       "b": 272
@@ -176,8 +176,18 @@
       },
       {
         "op": "replace",
-        "a": "Marthei yvj Capitel Petzo",
-        "b": "Matth am xvj cap Petro"
+        "a": "Marthei",
+        "b": "Matth am"
+      },
+      {
+        "op": "equal",
+        "a": "xvj",
+        "b": "xvj"
+      },
+      {
+        "op": "replace",
+        "a": "Capitel Petzo",
+        "b": "cap Petro"
       },
       {
         "op": "equal",
@@ -201,18 +211,8 @@
       },
       {
         "op": "equal",
-        "a": "im",
-        "b": "im"
-      },
-      {
-        "op": "replace",
-        "a": "yy",
-        "b": "xx"
-      },
-      {
-        "op": "equal",
-        "a": "Cap geleystet",
-        "b": "cap geleyſtet"
+        "a": "im xx Cap geleystet",
+        "b": "im xx cap geleyſtet"
       },
       {
         "op": "replace",

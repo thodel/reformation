@@ -27,7 +27,7 @@
     "matched": 10,
     "only_a": 3,
     "only_b": 3,
-    "similarity": 0.4503,
+    "similarity": 0.4546,
     "pairs": [
       {
         "op": "only_b",
@@ -43,9 +43,9 @@
       },
       {
         "op": "match",
-        "a": "**Schlußred.**\n\nlicher / ouch die verſtand gubernierer ſchuldig ſȳn zůhoͤ=\nren / ſo doch geſchriben ſtat zun Hebreern am. xiij. Sůnd\ngehorſam üweren fürgeſetzten /",
+        "a": "**Schlußred.**\n\nlicher / ouch die verſtand gubernierer ſchuldig ſȳn zůhoͤ=\nren / ſo doch geſchriben ſtat zun Hebreern am. xij. Sůnd\ngehorſam üweren fürgeſetzten /",
         "b": "So soͤlle man nochals billich / vnd billicher / ouch die\nvorstanden gubernierer schuldig sin zuͦhoͤren / So doch\ngeschriben stat ad hebreos .xijͦ.",
-        "similarity": 0.383
+        "similarity": 0.4255
       },
       {
         "op": "match",
@@ -128,7 +128,7 @@
     ]
   },
   "fine": {
-    "similarity": 0.4823,
+    "similarity": 0.4857,
     "words": {
       "a": 309,
       "b": 284
@@ -176,8 +176,18 @@
       },
       {
         "op": "replace",
-        "a": "zun Hebreern am xiij Sůnd",
-        "b": "ad hebreos xij Sind"
+        "a": "zun Hebreern am",
+        "b": "ad hebreos"
+      },
+      {
+        "op": "equal",
+        "a": "xij",
+        "b": "xij"
+      },
+      {
+        "op": "replace",
+        "a": "Sůnd",
+        "b": "Sind"
       },
       {
         "op": "equal",
@@ -680,7 +690,7 @@
         "b": "list etc welicher"
       }
     ],
-    "ops": 55,
+    "ops": 56,
     "truncated": false
   }
 }

@@ -8,7 +8,7 @@
       169
     ]
   },
-  "alignment_score": 0.2857,
+  "alignment_score": 0.2906,
   "coarse": {
     "paragraphs": {
       "a": 3,
@@ -27,7 +27,7 @@
     "matched": 9,
     "only_a": 1,
     "only_b": 2,
-    "similarity": 0.4749,
+    "similarity": 0.4803,
     "pairs": [
       {
         "op": "only_b",
@@ -85,13 +85,13 @@
       },
       {
         "op": "match",
-        "a": "wirt an vil orten an=\nzeygt als zun Römern am v. zun Galatern am j. Actu=\num am vj. am.",
+        "a": "wirt an vil orten an=\nzeygt als zun Römern am v. zun Galatern am j. Actu=\num am xj. am.",
         "b": "als zun Rö-\nmern am 5. zun Galat. am I. Actuum xj. am 13. und\ndurchuß in den Geſchichten der Zwölffbotten :",
-        "similarity": 0.3415
+        "similarity": 0.3902
       },
       {
         "op": "only_a",
-        "a": "viij. vnnd durch vß/ in den geschichten\nder zwölffbotten/ er hatt ouch ettliche ding durch Bot=\nschafft vnnd mund vßgericht/ als er zů den Epheseren\nT ij",
+        "a": "xiij. vnnd durch vß/ in den geschichten\nder zwölffbotten/ er hatt ouch ettliche ding durch Bot=\nschafft vnnd mund vßgericht/ als er zů den Epheseren\nT ij",
         "b": null,
         "similarity": 0.0
       },
@@ -104,7 +104,7 @@
     ]
   },
   "fine": {
-    "similarity": 0.5455,
+    "similarity": 0.5498,
     "words": {
       "a": 226,
       "b": 236
@@ -632,17 +632,17 @@
       },
       {
         "op": "replace",
-        "a": "Actu um",
-        "b": "Actuum xj"
+        "a": "Actu um am",
+        "b": "Actuum"
       },
       {
         "op": "equal",
-        "a": "am",
-        "b": "am"
+        "a": "xj am",
+        "b": "xj am"
       },
       {
         "op": "replace",
-        "a": "vj am viij vnnd durch vß",
+        "a": "xiij vnnd durch vß",
         "b": "13 und durchuß"
       },
       {

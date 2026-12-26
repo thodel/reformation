@@ -8,7 +8,7 @@
       516
     ]
   },
-  "alignment_score": 0.5571,
+  "alignment_score": 0.5619,
   "coarse": {
     "paragraphs": {
       "a": 1,
@@ -85,7 +85,7 @@
       },
       {
         "op": "match",
-        "a": "nit welte lassen sin ewig/ wurd er in den Dzige\nnischen jrsal fallen. Wir habend Matthei am xvij. von\ndem/",
+        "a": "nit welte lassen sin ewig/ wurd er in den Dzige\nnischen jrsal fallen. Wir habend Matthei am xxij. von\ndem/",
         "b": "Wo ouch der Schuͦl\nmeyſter den kercker der verdampten / nit woͤlte\nlaſſen ſin ewig/wurd er in den Origeniſchen jr=\nſal fallen.",
         "similarity": 0.4091
       },
@@ -104,7 +104,7 @@
     ]
   },
   "fine": {
-    "similarity": 0.6533,
+    "similarity": 0.6573,
     "words": {
       "a": 236,
       "b": 263
@@ -476,14 +476,14 @@
         "b": "fallen Wir habend Matthei"
       },
       {
-        "op": "replace",
-        "a": "am xvij",
-        "b": "xxij"
+        "op": "delete",
+        "a": "am",
+        "b": ""
       },
       {
         "op": "equal",
-        "a": "von dem",
-        "b": "von dem"
+        "a": "xxij von dem",
+        "b": "xxij von dem"
       },
       {
         "op": "replace",

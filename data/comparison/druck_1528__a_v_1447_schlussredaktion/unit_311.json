@@ -8,7 +8,7 @@
       507
     ]
   },
-  "alignment_score": 0.2018,
+  "alignment_score": 0.2087,
   "coarse": {
     "paragraphs": {
       "a": 5,
@@ -27,7 +27,7 @@
     "matched": 3,
     "only_a": 5,
     "only_b": 5,
-    "similarity": 0.4454,
+    "similarity": 0.462,
     "pairs": [
       {
         "op": "only_b",
@@ -67,9 +67,9 @@
       },
       {
         "op": "match",
-        "a": "Den\nspruch Jheremie am vj. cap. der etwan ein andren sinn\nhat/weder gemeinlich wirt angezeigt/bedarff keins ver\nantwurtens:",
+        "a": "Den\nspruch Jheremie am xj. cap. der etwan ein andren sinn\nhat/weder gemeinlich wirt angezeigt/bedarff keins ver\nantwurtens:",
         "b": "Des korns wie\nvor gnuͦgsam erklaͤrt ist, Den Spruch\nJheremie am xj / Der ettwas ein andern / sinn hatt /",
-        "similarity": 0.35
+        "similarity": 0.4
       },
       {
         "op": "only_a",
@@ -110,7 +110,7 @@
     ]
   },
   "fine": {
-    "similarity": 0.3381,
+    "similarity": 0.3429,
     "words": {
       "a": 245,
       "b": 175
@@ -283,13 +283,13 @@
       },
       {
         "op": "equal",
-        "a": "ist Den spruch Jheremie am",
-        "b": "ist Den Spruch Jheremie am"
+        "a": "ist Den spruch Jheremie am xj",
+        "b": "ist Den Spruch Jheremie am xj"
       },
       {
-        "op": "replace",
-        "a": "vj cap",
-        "b": "xj"
+        "op": "delete",
+        "a": "cap",
+        "b": ""
       },
       {
         "op": "equal",

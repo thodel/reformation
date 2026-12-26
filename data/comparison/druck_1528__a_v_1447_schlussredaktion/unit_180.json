@@ -8,7 +8,7 @@
       310
     ]
   },
-  "alignment_score": 0.2823,
+  "alignment_score": 0.2863,
   "coarse": {
     "paragraphs": {
       "a": 2,
@@ -27,11 +27,11 @@
     "matched": 8,
     "only_a": 5,
     "only_b": 4,
-    "similarity": 0.558,
+    "similarity": 0.5633,
     "pairs": [
       {
         "op": "only_a",
-        "a": "Schlußred. Martinus Bucer. [D]Es spruchs halben/ Joannis am v vj. Jch hab Sůch am. 83. ůch noch vil ze sagen.",
+        "a": "Schlußred. Martinus Bucer. [D]Es spruchs halben/ Joannis am xvj. Jch hab Sůch am. 83. ůch noch vil ze sagen.",
         "b": null,
         "similarity": 0.0
       },
@@ -103,9 +103,9 @@
       },
       {
         "op": "match",
-        "a": "lut 76. 78. 79. vnd\nder Acta. 81. blatt. Bichtuatter\n[D]Als der spruch Joannis am v vj. ca. Jch hab ůch\nnoch vil ze sagen zc.",
+        "a": "lut 76. 78. 79. vnd\nder Acta. 81. blatt. Bichtuatter\n[D]Als der spruch Joannis am xvj. ca. Jch hab ůch\nnoch vil ze sagen zc.",
         "b": "zuͦ\nmeren malen verandtwurt / lut der Acta / Alexius grad / Das der spruch Johannis am .xvj. Ich hab uͤch noch vil\nzuͦsagen etc / gnuͤgsamklich verandtwurt sye / das",
-        "similarity": 0.3571
+        "similarity": 0.4
       },
       {
         "op": "only_a",
@@ -134,9 +134,9 @@
     ]
   },
   "fine": {
-    "similarity": 0.4317,
+    "similarity": 0.4404,
     "words": {
-      "a": 286,
+      "a": 284,
       "b": 270
     },
     "segments": [
@@ -177,23 +177,23 @@
       },
       {
         "op": "equal",
-        "a": "am",
-        "b": "am"
-      },
-      {
-        "op": "insert",
-        "a": "",
-        "b": "xvj Ich hab"
-      },
-      {
-        "op": "equal",
-        "a": "v",
-        "b": "u"
+        "a": "am xvj",
+        "b": "am xvj"
       },
       {
         "op": "replace",
-        "a": "vj Jch hab Sůch am 83 ůch",
-        "b": "ch"
+        "a": "Jch",
+        "b": "Ich"
+      },
+      {
+        "op": "equal",
+        "a": "hab",
+        "b": "hab"
+      },
+      {
+        "op": "replace",
+        "a": "Sůch am 83 ůch",
+        "b": "u ch"
       },
       {
         "op": "equal",
@@ -567,23 +567,23 @@
       },
       {
         "op": "equal",
-        "a": "am",
-        "b": "am"
-      },
-      {
-        "op": "insert",
-        "a": "",
-        "b": "xvj Ich hab"
-      },
-      {
-        "op": "equal",
-        "a": "v",
-        "b": "u"
+        "a": "am xvj",
+        "b": "am xvj"
       },
       {
         "op": "replace",
-        "a": "vj ca Jch hab ůch",
-        "b": "ch"
+        "a": "ca Jch",
+        "b": "Ich"
+      },
+      {
+        "op": "equal",
+        "a": "hab",
+        "b": "hab"
+      },
+      {
+        "op": "replace",
+        "a": "ůch",
+        "b": "u ch"
       },
       {
         "op": "equal",

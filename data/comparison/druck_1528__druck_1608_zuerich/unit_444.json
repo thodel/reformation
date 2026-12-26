@@ -8,7 +8,7 @@
       514
     ]
   },
-  "alignment_score": 0.5043,
+  "alignment_score": 0.5129,
   "coarse": {
     "paragraphs": {
       "a": 2,
@@ -27,7 +27,7 @@
     "matched": 6,
     "only_a": 5,
     "only_b": 2,
-    "similarity": 0.5204,
+    "similarity": 0.528,
     "pairs": [
       {
         "op": "only_a",
@@ -67,9 +67,9 @@
       },
       {
         "op": "match",
-        "a": "ſonder von dem\nfür der veruolgung / vmb der leer willen. Vff den rriiij. tag Jenners\nBůchſtab. [D]Ie gloß über den ſpruch Pauli /",
+        "a": "ſonder von dem\nfür der veruolgung / vmb der leer willen. Vff den xxiiij. tag Jenners\nBůchſtab. [D]Ie gloß über den ſpruch Pauli /",
         "b": "Vff den xxiiij. Tag Jenners. Buͤchſtab. DIe gloß uͤber den Spruch Pauli/geſteren yngefuͤrt/ nim ich nit an /",
-        "similarity": 0.3636
+        "similarity": 0.4091
       },
       {
         "op": "only_a",
@@ -110,7 +110,7 @@
     ]
   },
   "fine": {
-    "similarity": 0.5779,
+    "similarity": 0.5817,
     "words": {
       "a": 270,
       "b": 256
@@ -303,18 +303,8 @@
       },
       {
         "op": "equal",
-        "a": "vmb der leer willen Vff den",
-        "b": "vmb der Leer willen Vff den"
-      },
-      {
-        "op": "replace",
-        "a": "rriiij",
-        "b": "xxiiij"
-      },
-      {
-        "op": "equal",
-        "a": "tag Jenners",
-        "b": "Tag Jenners"
+        "a": "vmb der leer willen Vff den xxiiij tag Jenners",
+        "b": "vmb der Leer willen Vff den xxiiij Tag Jenners"
       },
       {
         "op": "replace",
@@ -482,7 +472,7 @@
         "b": "DEr Schu lmeiſter klagt ſich einer gloß u ber den Spruch Pauli yngefu ret So doch nu t anders weder Marginalien unleserlich wed ſinn ſo lich vom abſchei am 5 ſten deß 5 vnd d abſch er e mit geeh Fa unleserlich unleserlich to g"
       }
     ],
-    "ops": 37,
+    "ops": 36,
     "truncated": false
   }
 }

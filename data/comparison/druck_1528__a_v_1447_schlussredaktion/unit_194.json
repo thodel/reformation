@@ -8,7 +8,7 @@
       329
     ]
   },
-  "alignment_score": 0.3207,
+  "alignment_score": 0.3193,
   "coarse": {
     "paragraphs": {
       "a": 1,
@@ -27,7 +27,7 @@
     "matched": 6,
     "only_a": 6,
     "only_b": 5,
-    "similarity": 0.4432,
+    "similarity": 0.4501,
     "pairs": [
       {
         "op": "only_b",
@@ -37,7 +37,7 @@
       },
       {
         "op": "match",
-        "a": "**Schlußred.** **XCIII**\nChriſten verſtan / daß das wort Gottes allenthalß vns\nermant / zů den wercken vnd früchten des geiſts / vñ die\nvnſern gloub vnd liebe bezůge /",
+        "a": "**Schlußred.** **XCIIII**\nChriſten verſtan / daß das wort Gottes allenthalß vns\nermant / zů den wercken vnd früchten des geiſts / vñ die\nvnſern gloub vnd liebe bezůge /",
         "b": "Hiemitt soͤllen aber all fromm christen verstan / das das\nwort gottes / allenthalb vns ermandt / zuͦ den werc // ken vnd fruͤchten des geists /",
         "similarity": 0.449
       },
@@ -55,9 +55,9 @@
       },
       {
         "op": "match",
-        "a": "Deut. am viiij. Eſaie am v. Zum Tito. ij. vnd iij. cap. vnd der\nHerr mit einer glychnuß vom Phariſeer /",
+        "a": "Deut. am viiij. Eſaie am x. Zum Tito. ij. vnd iij. cap. vnd der\nHerr mit einer glychnuß vom Phariſeer /",
         "b": "warnot vnd bedroͤwt vns alle schrifft / deutronomij . viiij.o Esaye . x.o Ad Titum . ij.o et . iij.o\nvnd der herr mitt einer glichnus vom phariseer /",
-        "similarity": 0.375
+        "similarity": 0.4167
       },
       {
         "op": "match",
@@ -85,7 +85,7 @@
       },
       {
         "op": "only_a",
-        "a": "zun Corinth. am. v. Vnnd in der. ij. Corinth. v. cap. vnd liebe / ouch beſſerung vnſers näch=\nſten: dann daby werdē die menſchen kēnen /",
+        "a": "zun Corinth. am. x. Vnnd in der. ij. Corinth. v. cap. vnd liebe / ouch beſſerung vnſers näch=\nſten: dann daby werdē die menſchen kēnen /",
         "b": null,
         "similarity": 0.0
       },
@@ -134,7 +134,7 @@
     ]
   },
   "fine": {
-    "similarity": 0.4721,
+    "similarity": 0.4796,
     "words": {
       "a": 269,
       "b": 269
@@ -152,7 +152,7 @@
       },
       {
         "op": "replace",
-        "a": "XCIII",
+        "a": "XCIIII",
         "b": "stus allein volbracht hat das werck vnser erlo sung darumb Ist dehein mittverdienst Noch verdienst der dem werck der erlo sung vnd ewiger sa likeit gema ß sye Hiemitt so llen aber all fromm"
       },
       {
@@ -282,8 +282,18 @@
       },
       {
         "op": "replace",
-        "a": "Eſaie am v Zum Tito",
-        "b": "o Esaye x o Ad Titum"
+        "a": "Eſaie am",
+        "b": "o Esaye"
+      },
+      {
+        "op": "equal",
+        "a": "x",
+        "b": "x"
+      },
+      {
+        "op": "replace",
+        "a": "Zum Tito",
+        "b": "o Ad Titum"
       },
       {
         "op": "equal",
@@ -523,7 +533,17 @@
       {
         "op": "replace",
         "a": "ca in der erſten Epiſt zun Corinth am",
-        "b": "o prima ad Corinthios x o Secunda ad Corinthios"
+        "b": "o prima ad Corinthios"
+      },
+      {
+        "op": "equal",
+        "a": "x",
+        "b": "x"
+      },
+      {
+        "op": "replace",
+        "a": "Vnnd in der ij Corinth",
+        "b": "o Secunda ad Corinthios"
       },
       {
         "op": "equal",
@@ -532,7 +552,7 @@
       },
       {
         "op": "replace",
-        "a": "Vnnd in der ij Corinth v cap",
+        "a": "cap",
         "b": "o"
       },
       {
@@ -666,7 +686,7 @@
         "b": "o"
       }
     ],
-    "ops": 53,
+    "ops": 55,
     "truncated": false
   }
 }

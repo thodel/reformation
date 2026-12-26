@@ -8,7 +8,7 @@
       439
     ]
   },
-  "alignment_score": 0.3366,
+  "alignment_score": 0.3463,
   "coarse": {
     "paragraphs": {
       "a": 4,
@@ -27,7 +27,7 @@
     "matched": 8,
     "only_a": 2,
     "only_b": 1,
-    "similarity": 0.4254,
+    "similarity": 0.4309,
     "pairs": [
       {
         "op": "only_b",
@@ -43,9 +43,9 @@
       },
       {
         "op": "match",
-        "a": "Erhart witer ge=\nfragt / was der dienſt ſye gewäſen / dauon Lu=\ncas Actorum am .viij. meldet / ſag ich: Es iſt ein\nernſtlich gebått geweſen /",
+        "a": "Erhart witer ge=\nfragt / was der dienſt ſye gewäſen / dauon Lu=\ncas Actorum am .xiij. meldet / ſag ich: Es iſt ein\nernſtlich gebått geweſen /",
         "b": "Soͤlichs thuͦnd alle Chriſtenn. Er hat wyter\ngefragt/was der dienſt ſye geweſen/dauon Lu\ncas Actorum am xiij.",
-        "similarity": 0.4
+        "similarity": 0.4444
       },
       {
         "op": "match",
@@ -98,7 +98,7 @@
     ]
   },
   "fine": {
-    "similarity": 0.4934,
+    "similarity": 0.4978,
     "words": {
       "a": 229,
       "b": 225
@@ -176,18 +176,8 @@
       },
       {
         "op": "equal",
-        "a": "dauon Lu cas Actorum am",
-        "b": "dauon Lu cas Actorum am"
-      },
-      {
-        "op": "replace",
-        "a": "viij",
-        "b": "xiij"
-      },
-      {
-        "op": "equal",
-        "a": "meldet ſag ich Es iſt ein ernſtlich",
-        "b": "meldet ſag ich Es iſt ein ernſtlich"
+        "a": "dauon Lu cas Actorum am xiij meldet ſag ich Es iſt ein ernſtlich",
+        "b": "dauon Lu cas Actorum am xiij meldet ſag ich Es iſt ein ernſtlich"
       },
       {
         "op": "replace",
@@ -485,7 +475,7 @@
         "b": ""
       }
     ],
-    "ops": 38,
+    "ops": 37,
     "truncated": false
   }
 }

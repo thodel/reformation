@@ -27,7 +27,7 @@
     "matched": 4,
     "only_a": 5,
     "only_b": 6,
-    "similarity": 0.4798,
+    "similarity": 0.4808,
     "pairs": [
       {
         "op": "only_b",
@@ -67,9 +67,9 @@
       },
       {
         "op": "match",
-        "a": "vñ zuͦ gedächt\nnis der heyligen/wolthuͦt. Jtem wir haben ouch iij. Re\ngum v̈iij. cap. Hat Gott im Alten Teſtament ein groß\nwunderzeychen gethon/durch den abgeſtorbnen Heliſe=\num/der noch nit ſälig was/wie vnſer heyligen ſälig ſind\nim Nuͤwen Teſtament/da man hat ein todten coͤrpel ge\nworffen in das grab Heliſei/vnd von anruͤren der bey=\nnen/iſt widerum läbedig wordẽ:",
+        "a": "vñ zuͦ gedächt\nnis der heyligen/wolthuͦt. Jtem wir haben ouch iij. Re\ngum xiij. cap. Hat Gott im Alten Teſtament ein groß\nwunderzeychen gethon/durch den abgeſtorbnen Heliſe=\num/der noch nit ſälig was/wie vnſer heyligen ſälig ſind\nim Nuͤwen Teſtament/da man hat ein todten coͤrpel ge\nworffen in das grab Heliſei/vnd von anruͤren der bey=\nnen/iſt widerum läbedig wordẽ:",
         "b": "da man hat ein todten\ncoͤrpel geworffen In das grab Helisei / vnd von an // ruͤren der beinen / Ist widerumb laͤbendig worden /",
-        "similarity": 0.3404
+        "similarity": 0.3441
       },
       {
         "op": "match",
@@ -122,9 +122,9 @@
     ]
   },
   "fine": {
-    "similarity": 0.357,
+    "similarity": 0.3613,
     "words": {
-      "a": 314,
+      "a": 313,
       "b": 235
     },
     "segments": [
@@ -200,8 +200,18 @@
       },
       {
         "op": "replace",
-        "a": "ouch iij Re gum v iij cap Hat",
-        "b": "auch iiij Regum xiij capite Hatt"
+        "a": "ouch iij Re gum",
+        "b": "auch iiij Regum"
+      },
+      {
+        "op": "equal",
+        "a": "xiij",
+        "b": "xiij"
+      },
+      {
+        "op": "replace",
+        "a": "cap Hat",
+        "b": "capite Hatt"
       },
       {
         "op": "equal",
@@ -454,7 +464,7 @@
         "b": ""
       }
     ],
-    "ops": 33,
+    "ops": 34,
     "truncated": false
   }
 }

@@ -8,7 +8,7 @@
       202
     ]
   },
-  "alignment_score": 0.4664,
+  "alignment_score": 0.4619,
   "coarse": {
     "paragraphs": {
       "a": 4,
@@ -27,7 +27,7 @@
     "matched": 6,
     "only_a": 4,
     "only_b": 3,
-    "similarity": 0.6517,
+    "similarity": 0.6457,
     "pairs": [
       {
         "op": "only_b",
@@ -85,9 +85,9 @@
       },
       {
         "op": "match",
-        "a": "in Actis am xiij. vnd andren orten mer / dasſelb erkanten wir / von Gott\ngeoffenbaret ſin / warhafftig / erſam. **Am xiij. tag Jenners.**\n**Bůchſtab**\n\nDJe wort ſancti pauli /",
+        "a": "in Actis am xij. vnd andren orten mer / dasſelb erkanten wir / von Gott\ngeoffenbaret ſin / warhafftig / erſam. **Am xiij. tag Jenners.**\n**Bůchſtab**\n\nDJe wort ſancti pauli /",
         "b": "wie wir laͤſen/ das die Apoſtel gethon haben / in Actis am xiij. vnd andren orten mer/daſſelb erkanten wir/von\nGott geoffenbaret ſin/warhafftig/erſam. Am xiij tag",
-        "similarity": 0.7273
+        "similarity": 0.6909
       },
       {
         "op": "only_a",
@@ -110,7 +110,7 @@
     ]
   },
   "fine": {
-    "similarity": 0.4829,
+    "similarity": 0.4789,
     "words": {
       "a": 246,
       "b": 251
@@ -343,8 +343,18 @@
       },
       {
         "op": "equal",
-        "a": "das die Apoſtel gethon habē in Actis am xiij vnd andren orten mer dasſelb erkanten wir von Gott geoffenbaret ſin warhafftig erſam Am xiij tag",
-        "b": "das die Apoſtel gethon haben in Actis am xiij vnd andren orten mer daſſelb erkanten wir von Gott geoffenbaret ſin warhafftig erſam Am xiij tag"
+        "a": "das die Apoſtel gethon habē in Actis am",
+        "b": "das die Apoſtel gethon haben in Actis am"
+      },
+      {
+        "op": "replace",
+        "a": "xij",
+        "b": "xiij"
+      },
+      {
+        "op": "equal",
+        "a": "vnd andren orten mer dasſelb erkanten wir von Gott geoffenbaret ſin warhafftig erſam Am xiij tag",
+        "b": "vnd andren orten mer daſſelb erkanten wir von Gott geoffenbaret ſin warhafftig erſam Am xiij tag"
       },
       {
         "op": "delete",
@@ -352,7 +362,7 @@
         "b": ""
       }
     ],
-    "ops": 24,
+    "ops": 25,
     "truncated": false
   }
 }

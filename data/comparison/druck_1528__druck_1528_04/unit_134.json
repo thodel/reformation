@@ -8,7 +8,7 @@
       162
     ]
   },
-  "alignment_score": 0.3447,
+  "alignment_score": 0.3498,
   "coarse": {
     "paragraphs": {
       "a": 3,
@@ -27,7 +27,7 @@
     "matched": 7,
     "only_a": 3,
     "only_b": 1,
-    "similarity": 0.4931,
+    "similarity": 0.4946,
     "pairs": [
       {
         "op": "only_a",
@@ -37,7 +37,7 @@
       },
       {
         "op": "only_a",
-        "a": "wz/darumb gnůg gſeyt iſt. Zů fünffte/bringt er ein ſpruch\nvß der andern Epiſt. zun Corinth. viij. ca. So ich zů an=\ndern mal kom/ſpricht Paul.",
+        "a": "wz/darumb gnůg gſeyt iſt. Zů fünffte/bringt er ein ſpruch\nvß der andern Epiſt. zun Corinth. xiij. ca. So ich zů an=\ndern mal kom/ſpricht Paul.",
         "b": null,
         "similarity": 0.0
       },
@@ -48,16 +48,16 @@
         "similarity": 0.4706
       },
       {
-        "op": "only_a",
-        "a": "Zů ſechſte. Die ſprüch die\ner bringt vß der erſte Epiſt. zun Co. vij. Von den regie\nrunge/betrifft das weltlich Regiment vff oberkeit:",
-        "b": null,
-        "similarity": 0.0
+        "op": "match",
+        "a": "Zů ſechſte. Die ſprüch die\ner bringt vß der erſte Epiſt. zun Co. xij. Von den regie\nrunge/betrifft das weltlich Regiment vff oberkeit:",
+        "b": "Zum ſechſten. Die ſpruͤch die er bringt\nvß der erſten Epiſt. zun Corin. am xij. Von den\nregierungen/betrifft das weltlich Regiment vñ\noberkeyt:dañ das ſelbig notwendig iſt vm̃ deren\nwille/die als valſch Chriſten /den frommen mit\ndͦ that uͤberlaͤgẽ ſind.",
+        "similarity": 0.4286
       },
       {
-        "op": "match",
+        "op": "only_a",
         "a": "dan̄\ndz ſelbig notwēdig iſt vm̃ deren wille/die als valſch Chri\nſte/den from̃en mit der that überlege ſind.",
-        "b": "Zum ſechſten. Die ſpruͤch die er bringt\nvß der erſten Epiſt. zun Corin. am xij. Von den\nregierungen/betrifft das weltlich Regiment vñ\noberkeyt:dañ das ſelbig notwendig iſt vm̃ deren\nwille/die als valſch Chriſten /den frommen mit\ndͦ that uͤberlaͤgẽ ſind.",
-        "similarity": 0.4179
+        "b": null,
+        "similarity": 0.0
       },
       {
         "op": "match",
@@ -98,7 +98,7 @@
     ]
   },
   "fine": {
-    "similarity": 0.5036,
+    "similarity": 0.5072,
     "words": {
       "a": 300,
       "b": 252
@@ -116,7 +116,7 @@
       },
       {
         "op": "replace",
-        "a": "ſye erklärt er am v ca Nachuolgend nālichen dz es ſye der Ban über den offenlichen hůrer der by den Corinth wz darumb gnůg gſeyt iſt Zů fünffte bringt er ein ſpruch vß der andern Epiſt zun Corinth viij ca So ich zů an dern mal kom ſpricht Paul wird ich üch nit überſehen Dz gebürt jm vff ein yegklichē hirten dz",
+        "a": "ſye erklärt er am v ca Nachuolgend nālichen dz es ſye der Ban über den offenlichen hůrer der by den Corinth wz darumb gnůg gſeyt iſt Zů fünffte bringt er ein ſpruch vß der andern Epiſt zun Corinth xiij ca So ich zů an dern mal kom ſpricht Paul wird ich üch nit überſehen Dz gebürt jm vff ein yegklichē hirten dz",
         "b": "Das"
       },
       {
@@ -176,13 +176,13 @@
       },
       {
         "op": "replace",
-        "a": "Co vij",
-        "b": "Corin am xij"
+        "a": "Co",
+        "b": "Corin am"
       },
       {
         "op": "equal",
-        "a": "Von den",
-        "b": "Von den"
+        "a": "xij Von den",
+        "b": "xij Von den"
       },
       {
         "op": "replace",

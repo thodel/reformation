@@ -8,7 +8,7 @@
       468
     ]
   },
-  "alignment_score": 0.4834,
+  "alignment_score": 0.4929,
   "coarse": {
     "paragraphs": {
       "a": 8,
@@ -27,7 +27,7 @@
     "matched": 7,
     "only_a": 1,
     "only_b": 3,
-    "similarity": 0.4704,
+    "similarity": 0.4737,
     "pairs": [
       {
         "op": "only_a",
@@ -43,9 +43,9 @@
       },
       {
         "op": "match",
-        "a": "Der glidern vnd gantzen lychnãs halb/ſicht ein\nyetlicher/das Paulus /j. Corinth. vij. die glider vnnd\nden lychnam Chriſti/alleyn beſchrybt/der noch in diſem\nzyt iſt/laſſend vns des oꝑden Text/der ward geleſen Seß\nhalb diß argument/wol das bewårt/das wir für einan=\ndern bitten ſöllen/diewyl wir in diſer zyt ſind:",
+        "a": "Der glidern vnd gantzen lychnãs halb/ſicht ein\nyetlicher/das Paulus /j. Corinth. xij. die glider vnnd\nden lychnam Chriſti/alleyn beſchrybt/der noch in diſem\nzyt iſt/laſſend vns des oꝑden Text/der ward geleſen Seß\nhalb diß argument/wol das bewårt/das wir für einan=\ndern bitten ſöllen/diewyl wir in diſer zyt ſind:",
         "b": "Corinth.xij. die glider vnd den lychnã Chriſti/allein beſchribt\nder noch in diſem zyt iſt/laſſend vns des vff den\nText/der ward geleſen/Deßhalb diß argument\nwol das bewårt/",
-        "similarity": 0.5287
+        "similarity": 0.5517
       },
       {
         "op": "only_b",
@@ -98,7 +98,7 @@
     ]
   },
   "fine": {
-    "similarity": 0.5885,
+    "similarity": 0.5926,
     "words": {
       "a": 237,
       "b": 249
@@ -161,18 +161,8 @@
       },
       {
         "op": "equal",
-        "a": "Paulus j Corinth",
-        "b": "Paulus j Corinth"
-      },
-      {
-        "op": "replace",
-        "a": "vij",
-        "b": "xij"
-      },
-      {
-        "op": "equal",
-        "a": "die glider",
-        "b": "die glider"
+        "a": "Paulus j Corinth xij die glider",
+        "b": "Paulus j Corinth xij die glider"
       },
       {
         "op": "replace",
@@ -510,7 +500,7 @@
         "b": "Bu ch Apocalipſi v cap Vnnd do das lamb das bu ch nam do vielen die vier thier vn vier vn zwentz ig Elteſten fu r das lamb vnd hatt ein yetlicher harpffen Marginalien Eſa 25 cap"
       }
     ],
-    "ops": 41,
+    "ops": 40,
     "truncated": false
   }
 }

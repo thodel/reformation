@@ -8,7 +8,7 @@
       511
     ]
   },
-  "alignment_score": 0.3908,
+  "alignment_score": 0.4186,
   "coarse": {
     "paragraphs": {
       "a": 1,
@@ -27,7 +27,7 @@
     "matched": 3,
     "only_a": 0,
     "only_b": 6,
-    "similarity": 0.4857,
+    "similarity": 0.5024,
     "pairs": [
       {
         "op": "only_b",
@@ -67,9 +67,9 @@
       },
       {
         "op": "match",
-        "a": "Schluͤßred. CLIII\nſin mag/ob glych die krafft Gottes allenthalben iſt. Deß=\nhalb er lyblich by vns ordenlich nit ſin mag/nach Mar=\nci wort/am v oj.",
+        "a": "Schluͤßred. CLIIII\nſin mag/ob glych die krafft Gottes allenthalben iſt. Deß=\nhalb er lyblich by vns ordenlich nit ſin mag/nach Mar=\nci wort/am xvj.",
         "b": "Deßhalb er lib // lich by vns ordenlich nit sin mag / nach Marcis\nwort / am xvj / vnd Lucas actorum jͦ . cap:",
-        "similarity": 0.4082
+        "similarity": 0.4583
       },
       {
         "op": "match",
@@ -86,15 +86,15 @@
     ]
   },
   "fine": {
-    "similarity": 0.3464,
+    "similarity": 0.3541,
     "words": {
-      "a": 93,
+      "a": 92,
       "b": 213
     },
     "segments": [
       {
         "op": "replace",
-        "a": "Schlu ßred CLIII",
+        "a": "Schlu ßred CLIIII",
         "b": "sin Das die Seele lebendig mache So werden wir Im sacrament mit lyblichem fleisch vnd blu tt Je nitt gespyßt so sy nudt nutzennt Zum vierden Das die artigkell des gloubens Er ist vffgefaren zu den himeln vnd sitzt zu der gerechten gottes vatters almechtigen vnnd Dannen er ku nfftig ist zu richten die lebendi gen vnd todten nit erliden mogen das er von sinent wegen hie lyblich sie wir geschwigen geessen werde Dan wir wu ssen vsß Luca am ij cap Das er nach der mo nscheit wu chs vnd zu nam am alter vnd wyscheitt etc daran wir woll merckend Das sin menscheit nitt nach der gottheitt vnendtlich vnd vnermesß lich sonnder Ingezilet vnnd ermesßlich der mo nstlichen substantz nach gewesen ist Daruß allem volgett Das sin mo nscheit nit mer dan an einem ort ordenlich"
       },
       {
@@ -149,18 +149,8 @@
       },
       {
         "op": "equal",
-        "a": "wort am",
-        "b": "wort am"
-      },
-      {
-        "op": "replace",
-        "a": "v oj",
-        "b": "xvj"
-      },
-      {
-        "op": "equal",
-        "a": "vnd Lucas",
-        "b": "vnd Lucas"
+        "a": "wort am xvj vnd Lucas",
+        "b": "wort am xvj vnd Lucas"
       },
       {
         "op": "replace",
@@ -288,7 +278,7 @@
         "b": "sonnder"
       }
     ],
-    "ops": 20,
+    "ops": 19,
     "truncated": false
   }
 }

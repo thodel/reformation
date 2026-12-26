@@ -27,7 +27,7 @@
     "matched": 9,
     "only_a": 4,
     "only_b": 4,
-    "similarity": 0.5326,
+    "similarity": 0.538,
     "pairs": [
       {
         "op": "only_b",
@@ -97,9 +97,9 @@
       },
       {
         "op": "match",
-        "a": "Thi\nmoth. iij. zů Titum. j. ſůlichs ſo offenbar ſagt/ vnd in Ge\nſchichten am xxvj. cap. gelåſen wirt von Philippo/",
+        "a": "Thi\nmoth. iij. zů Titum. j. ſůlichs ſo offenbar ſagt/ vnd in Ge\nſchichten am xxj. cap. gelåſen wirt von Philippo/",
         "b": "ſo doch\nder heylig Paulus j. Thimoth. iij. zuͤ Titum. j. ſoͤlichs ſo offenbar ſagt/vnd in Gſchichten.xxj.",
-        "similarity": 0.439
+        "similarity": 0.4878
       },
       {
         "op": "only_a",
@@ -134,7 +134,7 @@
     ]
   },
   "fine": {
-    "similarity": 0.5421,
+    "similarity": 0.5455,
     "words": {
       "a": 291,
       "b": 303
@@ -552,8 +552,18 @@
       },
       {
         "op": "replace",
-        "a": "Ge ſchichten am xxvj cap gelåſen",
-        "b": "Gſchichten xxj gela ſen"
+        "a": "Ge ſchichten am",
+        "b": "Gſchichten"
+      },
+      {
+        "op": "equal",
+        "a": "xxj",
+        "b": "xxj"
+      },
+      {
+        "op": "replace",
+        "a": "cap gelåſen",
+        "b": "gela ſen"
       },
       {
         "op": "equal",
@@ -606,7 +616,7 @@
         "b": "ſte ve"
       }
     ],
-    "ops": 47,
+    "ops": 48,
     "truncated": false
   }
 }

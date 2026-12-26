@@ -8,7 +8,7 @@
       167
     ]
   },
-  "alignment_score": 0.3377,
+  "alignment_score": 0.3465,
   "coarse": {
     "paragraphs": {
       "a": 5,
@@ -27,7 +27,7 @@
     "matched": 3,
     "only_a": 5,
     "only_b": 5,
-    "similarity": 0.5879,
+    "similarity": 0.5934,
     "pairs": [
       {
         "op": "only_b",
@@ -61,9 +61,9 @@
       },
       {
         "op": "match",
-        "a": "**Schlußred.**\n\nstadt/das/das sy geredt haben/ist vß der goͤttlich ynge\nblaßnen gschrifft/Vnd harwiderum/alles das von gott\nyngeblasen ist/das hand sy fuͤr goͤtlich gschrifft/doch mit\ndem ynschluß/das in dem Herren Christo Jesu alle pro\npheten gehoͤrt habend/ja ouch biß vff Johansen/Luce\nam vvj.ca.deßhalb sy keine nuͤwe ruͤmer der offenbarun\ngen annemen/die da uͤtzid bringed/dz da widrig sye dem\nDas vor Christo geschriben ist/biß vff jn:",
+        "a": "**Schlußred.**\n\nstadt/das/das sy geredt haben/ist vß der goͤttlich ynge\nblaßnen gschrifft/Vnd harwiderum/alles das von gott\nyngeblasen ist/das hand sy fuͤr goͤtlich gschrifft/doch mit\ndem ynschluß/das in dem Herren Christo Jesu alle pro\npheten gehoͤrt habend/ja ouch biß vff Johansen/Luce\nam xvj.ca.deßhalb sy keine nuͤwe ruͤmer der offenbarun\ngen annemen/die da uͤtzid bringed/dz da widrig sye dem\nDas vor Christo geschriben ist/biß vff jn:",
         "b": "ja ouch\nbiß vff Johanſen/Luce am xvj.ca. Deßhalb ſy\nkeine nüwe růmer der offenbarungen annem̃en/ die da nützid bringen/das da widrig ſye dem/dz\nvor Chriſto geſchriben iſt/biß vff jn:ouch dem/",
-        "similarity": 0.4098
+        "similarity": 0.4262
       },
       {
         "op": "match",
@@ -110,7 +110,7 @@
     ]
   },
   "fine": {
-    "similarity": 0.3896,
+    "similarity": 0.3936,
     "words": {
       "a": 275,
       "b": 223
@@ -188,18 +188,8 @@
       },
       {
         "op": "equal",
-        "a": "habend ja ouch biß vff Johansen Luce am",
-        "b": "habend ja ouch biß vff Johanſen Luce am"
-      },
-      {
-        "op": "replace",
-        "a": "vvj",
-        "b": "xvj"
-      },
-      {
-        "op": "equal",
-        "a": "ca deßhalb sy keine",
-        "b": "ca Deßhalb ſy keine"
+        "a": "habend ja ouch biß vff Johansen Luce am xvj ca deßhalb sy keine",
+        "b": "habend ja ouch biß vff Johanſen Luce am xvj ca Deßhalb ſy keine"
       },
       {
         "op": "replace",
@@ -307,7 +297,7 @@
         "b": "ſpadt"
       }
     ],
-    "ops": 19,
+    "ops": 18,
     "truncated": false
   }
 }

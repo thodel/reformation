@@ -8,7 +8,7 @@
       449
     ]
   },
-  "alignment_score": 0.5062,
+  "alignment_score": 0.5145,
   "coarse": {
     "paragraphs": {
       "a": 1,
@@ -27,7 +27,7 @@
     "matched": 8,
     "only_a": 1,
     "only_b": 4,
-    "similarity": 0.5064,
+    "similarity": 0.5118,
     "pairs": [
       {
         "op": "match",
@@ -43,9 +43,9 @@
       },
       {
         "op": "match",
-        "a": "Wan wir jnnerthalb Bibliſchen ſchrifften/ als Actorum viij. als vorgemeldet/ouch vſſerthalb den\nſelben Bibliſchen ſchrifften/kundtſchafft haben/das die\nApoſtel geopffret/das iſt/Mäß gehept hand.",
+        "a": "Wan wir jnnerthalb Bibliſchen ſchrifften/ als Actorum xiij. als vorgemeldet/ouch vſſerthalb den\nſelben Bibliſchen ſchrifften/kundtſchafft haben/das die\nApoſtel geopffret/das iſt/Mäß gehept hand.",
         "b": "als Actorum xiij. als vorgemel=\ndet/ ouch vſſerthalb den ſelben Bibliſchen ſchriff\nten/ kundtſchafft haben/ das die Apoſtel geopf=\nret/",
-        "similarity": 0.5532
+        "similarity": 0.5957
       },
       {
         "op": "match",
@@ -110,7 +110,7 @@
     ]
   },
   "fine": {
-    "similarity": 0.652,
+    "similarity": 0.6557,
     "words": {
       "a": 272,
       "b": 274
@@ -183,18 +183,8 @@
       },
       {
         "op": "equal",
-        "a": "ſchrifften als Actorum",
-        "b": "ſchrifften als Actorum"
-      },
-      {
-        "op": "replace",
-        "a": "viij",
-        "b": "xiij"
-      },
-      {
-        "op": "equal",
-        "a": "als",
-        "b": "als"
+        "a": "ſchrifften als Actorum xiij als",
+        "b": "ſchrifften als Actorum xiij als"
       },
       {
         "op": "replace",
@@ -492,7 +482,7 @@
         "b": "der r vñ vor wol werd das ſtus en ſt der c t t"
       }
     ],
-    "ops": 38,
+    "ops": 37,
     "truncated": false
   }
 }

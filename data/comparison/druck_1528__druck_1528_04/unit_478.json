@@ -67,7 +67,7 @@
       },
       {
         "op": "only_a",
-        "a": "damit die ſchwachē/ nit\nein groß abſchůchen ab jm hetten/ als Acto. vvj. eygent=\nlich gemerckt wirt. Den ſpruch. j.",
+        "a": "damit die ſchwachē/ nit\nein groß abſchůchen ab jm hetten/ als Acto. xxj. eygent=\nlich gemerckt wirt. Den ſpruch. j.",
         "b": null,
         "similarity": 0.0
       },
@@ -116,7 +116,7 @@
     ]
   },
   "fine": {
-    "similarity": 0.6525,
+    "similarity": 0.6564,
     "words": {
       "a": 280,
       "b": 238
@@ -324,8 +324,18 @@
       },
       {
         "op": "replace",
-        "a": "Acto vvj eygent lich",
-        "b": "Actorum xxj eygentlich"
+        "a": "Acto",
+        "b": "Actorum"
+      },
+      {
+        "op": "equal",
+        "a": "xxj",
+        "b": "xxj"
+      },
+      {
+        "op": "replace",
+        "a": "eygent lich",
+        "b": "eygentlich"
       },
       {
         "op": "equal",
@@ -438,7 +448,7 @@
         "b": "jnn"
       }
     ],
-    "ops": 32,
+    "ops": 33,
     "truncated": false
   }
 }

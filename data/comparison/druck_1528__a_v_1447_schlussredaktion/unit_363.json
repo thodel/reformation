@@ -23,11 +23,11 @@
     "similarity": 0.0
   },
   "sentences": {
-    "units": 13,
-    "matched": 4,
-    "only_a": 4,
-    "only_b": 5,
-    "similarity": 0.424,
+    "units": 12,
+    "matched": 5,
+    "only_a": 3,
+    "only_b": 4,
+    "similarity": 0.4001,
     "pairs": [
       {
         "op": "only_a",
@@ -48,22 +48,16 @@
         "similarity": 0.0
       },
       {
-        "op": "only_a",
-        "a": "Tůnd mir das zů gedächt=\nnuß/Jſt håll/das Thůn/nit opffern heißt/wirt\nouch durch Paulū.j.Corinth.vj.gnůgſam erklä\nret/da er ſpricht:",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
         "op": "only_b",
         "a": null,
         "b": "Die fuͤnfte Schlußred / Martinus butzer / So der herr Spricht / Thuͦnd mir das zuͦ gedaͤchtnis / Ist haͤll /",
         "similarity": 0.0
       },
       {
-        "op": "only_b",
-        "a": null,
+        "op": "match",
+        "a": "Tůnd mir das zů gedächt=\nnuß/Jſt håll/das Thůn/nit opffern heißt/wirt\nouch durch Paulū.j.Corinth.xj.gnůgſam erklä\nret/da er ſpricht:",
         "b": "das thuͦn nitt opfern heist / wirdt ouch durch\nPaulum .j.a Corinthiorum .xj.o ca. gnuͦgsam erklaͤrt /",
-        "similarity": 0.0
+        "similarity": 0.3043
       },
       {
         "op": "match",
@@ -110,7 +104,7 @@
     ]
   },
   "fine": {
-    "similarity": 0.419,
+    "similarity": 0.4239,
     "words": {
       "a": 209,
       "b": 192
@@ -163,8 +157,18 @@
       },
       {
         "op": "replace",
-        "a": "Corinth vj gnůgſam",
-        "b": "a Corinthiorum xj o ca gnu gsam"
+        "a": "Corinth",
+        "b": "a Corinthiorum"
+      },
+      {
+        "op": "equal",
+        "a": "xj",
+        "b": "xj"
+      },
+      {
+        "op": "replace",
+        "a": "gnůgſam",
+        "b": "o ca gnu gsam"
       },
       {
         "op": "equal",
@@ -477,7 +481,7 @@
         "b": "bu chstab Vff die gegenwu rff vsß Paulo zu den Hebreern Andtwurt Ich kurtzlich also Paulus hat den"
       }
     ],
-    "ops": 36,
+    "ops": 37,
     "truncated": false
   }
 }

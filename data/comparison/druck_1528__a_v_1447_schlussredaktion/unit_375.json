@@ -55,7 +55,7 @@
       },
       {
         "op": "match",
-        "a": "Actorum xv. zun Römern vij. **Gilg Durer**\n\nS mag nit verſtanden werden/von der heylig=\nmachung des heyligē geyſts. Sañ daſſelbig opf=\nfer/namlich des wort Gottes/hatt vorhin lan=\ngeſt ſöllen verkündet worden ſin/als ouch beſchehen iſt/",
+        "a": "Actorum xv. zun Römern xij. **Gilg Durer**\n\nS mag nit verſtanden werden/von der heylig=\nmachung des heyligē geyſts. Sañ daſſelbig opf=\nfer/namlich des wort Gottes/hatt vorhin lan=\ngeſt ſöllen verkündet worden ſin/als ouch beſchehen iſt/",
         "b": "dann dasselbig opfer / Namlich des\nwort gottes / hat vorhin langost soͤllen verkuͤndt wor // den sin / Als ouch beschaͤchen Ist /",
         "similarity": 0.3279
       },
@@ -92,7 +92,7 @@
     ]
   },
   "fine": {
-    "similarity": 0.5013,
+    "similarity": 0.5065,
     "words": {
       "a": 191,
       "b": 196
@@ -225,8 +225,18 @@
       },
       {
         "op": "replace",
-        "a": "zun Römern vij Gilg Durer S",
-        "b": "Ad Romanos xij Egidius murer Es"
+        "a": "zun Römern",
+        "b": "Ad Romanos"
+      },
+      {
+        "op": "equal",
+        "a": "xij",
+        "b": "xij"
+      },
+      {
+        "op": "replace",
+        "a": "Gilg Durer S",
+        "b": "Egidius murer Es"
       },
       {
         "op": "equal",
@@ -539,7 +549,7 @@
         "b": ""
       }
     ],
-    "ops": 44,
+    "ops": 45,
     "truncated": false
   }
 }

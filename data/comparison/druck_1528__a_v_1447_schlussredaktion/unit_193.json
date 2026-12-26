@@ -27,7 +27,7 @@
     "matched": 10,
     "only_a": 3,
     "only_b": 2,
-    "similarity": 0.4734,
+    "similarity": 0.4775,
     "pairs": [
       {
         "op": "only_a",
@@ -103,9 +103,9 @@
       },
       {
         "op": "match",
-        "a": "bekennen/ ist Christum verleügnenn: dann er\nspricht durch den Propheten Esaiam lviij. ca. Jch hab\nvmb mich gesehen/ vnd niemand was min gehilff:",
+        "a": "bekennen/ ist Christum verleügnenn: dann er\nspricht durch den Propheten Esaiam lxiij. ca. Jch hab\nvmb mich gesehen/ vnd niemand was min gehilff:",
         "b": "bekennen / Ist Christum verleugnen / Dann Er spricht durch\nden Propheten Esaym . lxiij.o Ich hab vmb mich\ngesaͤchen / vnd niemand was min hilff gehilff /",
-        "similarity": 0.7083
+        "similarity": 0.75
       },
       {
         "op": "match",
@@ -122,7 +122,7 @@
     ]
   },
   "fine": {
-    "similarity": 0.5467,
+    "similarity": 0.5502,
     "words": {
       "a": 297,
       "b": 281
@@ -605,8 +605,18 @@
       },
       {
         "op": "replace",
-        "a": "Esaiam lviij ca Jch",
-        "b": "Esaym lxiij o Ich"
+        "a": "Esaiam",
+        "b": "Esaym"
+      },
+      {
+        "op": "equal",
+        "a": "lxiij",
+        "b": "lxiij"
+      },
+      {
+        "op": "replace",
+        "a": "ca Jch",
+        "b": "o Ich"
       },
       {
         "op": "equal",
@@ -679,7 +689,7 @@
         "b": "Chri"
       }
     ],
-    "ops": 55,
+    "ops": 56,
     "truncated": false
   }
 }

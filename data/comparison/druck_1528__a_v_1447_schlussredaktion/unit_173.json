@@ -8,7 +8,7 @@
       302
     ]
   },
-  "alignment_score": 0.3248,
+  "alignment_score": 0.3333,
   "coarse": {
     "paragraphs": {
       "a": 4,
@@ -27,7 +27,7 @@
     "matched": 6,
     "only_a": 5,
     "only_b": 5,
-    "similarity": 0.5042,
+    "similarity": 0.5119,
     "pairs": [
       {
         "op": "only_b",
@@ -55,9 +55,9 @@
       },
       {
         "op": "match",
-        "a": "Die ander\nBerchtoldus\n\n[I]Romem Christen/ so man besicht den Euange-\nlisten. Johanne am xiiij. vnd xvj. cap. ouch am\nvij.",
+        "a": "Die ander\nBerchtoldus\n\n[I]Romem Christen/ so man besicht den Euange-\nlisten. Johanne am xiiij. vnd xvj. cap. ouch am\nxij.",
         "b": "Berchtoldus haller\nFrommen Christen / So man besicht den Euangelisten\nJohannem / am .xiiij. vnd .xvj. cap. ouch am .xij. So Erfindt Es Sich /",
-        "similarity": 0.6047
+        "similarity": 0.6512
       },
       {
         "op": "match",
@@ -128,7 +128,7 @@
     ]
   },
   "fine": {
-    "similarity": 0.396,
+    "similarity": 0.4,
     "words": {
       "a": 255,
       "b": 250
@@ -166,18 +166,8 @@
       },
       {
         "op": "equal",
-        "a": "am xiiij vnd xvj cap ouch am",
-        "b": "am xiiij vnd xvj cap ouch am"
-      },
-      {
-        "op": "replace",
-        "a": "vij",
-        "b": "xij"
-      },
-      {
-        "op": "equal",
-        "a": "So erfindt es sich das wie wir ein gott",
-        "b": "So Erfindt Es Sich das wie wir ein gott"
+        "a": "am xiiij vnd xvj cap ouch am xij So erfindt es sich das wie wir ein gott",
+        "b": "am xiiij vnd xvj cap ouch am xij So Erfindt Es Sich das wie wir ein gott"
       },
       {
         "op": "insert",
@@ -425,7 +415,7 @@
         "b": ""
       }
     ],
-    "ops": 29,
+    "ops": 28,
     "truncated": false
   }
 }

@@ -8,7 +8,7 @@
       269
     ]
   },
-  "alignment_score": 0.2526,
+  "alignment_score": 0.2594,
   "coarse": {
     "paragraphs": {
       "a": 1,
@@ -27,7 +27,7 @@
     "matched": 5,
     "only_a": 2,
     "only_b": 4,
-    "similarity": 0.4206,
+    "similarity": 0.427,
     "pairs": [
       {
         "op": "match",
@@ -55,9 +55,9 @@
       },
       {
         "op": "match",
-        "a": "Dan\nin der vſſern leer iſt eyner wie der ander/in der j. Epiſt. zun Chorint. am v. cap. Sonder allein mögen wir åben\nSich hieuor daſſelbig bezügen/woz iſts geſagt vß Paulo/der geiſtlich\nam 28.",
+        "a": "Dan\nin der vſſern leer iſt eyner wie der ander/in der j. Epiſt. zun Chorint. am x. cap. Sonder allein mögen wir åben\nSich hieuor daſſelbig bezügen/woz iſts geſagt vß Paulo/der geiſtlich\nam 28.",
         "b": "zun Chorinth: am x cap: sonnder allein mogen wir eben dassel // big bezugen / vor Ists gesagt vß paulo der\nSuͦch hieuor am\nxxviij Blatt /",
-        "similarity": 0.4194
+        "similarity": 0.4516
       },
       {
         "op": "match",
@@ -98,7 +98,7 @@
     ]
   },
   "fine": {
-    "similarity": 0.4715,
+    "similarity": 0.4753,
     "words": {
       "a": 315,
       "b": 211
@@ -311,18 +311,8 @@
       },
       {
         "op": "equal",
-        "a": "am",
-        "b": "am"
-      },
-      {
-        "op": "replace",
-        "a": "v",
-        "b": "x"
-      },
-      {
-        "op": "equal",
-        "a": "cap",
-        "b": "cap"
+        "a": "am x cap",
+        "b": "am x cap"
       },
       {
         "op": "replace",
@@ -570,7 +560,7 @@
         "b": ""
       }
     ],
-    "ops": 47,
+    "ops": 46,
     "truncated": false
   }
 }

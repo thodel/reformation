@@ -8,7 +8,7 @@
       49
     ]
   },
-  "alignment_score": 0.3023,
+  "alignment_score": 0.3163,
   "coarse": {
     "paragraphs": {
       "a": 2,
@@ -27,7 +27,7 @@
     "matched": 5,
     "only_a": 3,
     "only_b": 6,
-    "similarity": 0.5216,
+    "similarity": 0.5378,
     "pairs": [
       {
         "op": "only_b",
@@ -55,9 +55,9 @@
       },
       {
         "op": "match",
-        "a": "Die erst\nhimlen/vnnd das du entbindest offerden/das wirt ent=\nbunden sin in den himlen/Johanis am yyj.capitel.",
+        "a": "Die erst\nhimlen/vnnd das du entbindest offerden/das wirt ent=\nbunden sin in den himlen/Johanis am xxj.capitel.",
         "b": "vnnd das du entbindeſt vff erden/ das wirt\nentbunden ſin inn den himmlen. Johannis am\nxxj. Capitel. Do ſprach der Herr zů Petro:",
-        "similarity": 0.4651
+        "similarity": 0.5116
       },
       {
         "op": "match",
@@ -85,9 +85,9 @@
       },
       {
         "op": "match",
-        "a": "ist Elar/am ersten Büch der Küngen/im vv.cap.sprach\nSamuel vß oder in dem wort Gottes/zu Saul:So du\nElein warest in dinen ougen/da bist du worden ein houpt\nin den geschlachte Ifrahels.",
+        "a": "ist Elar/am ersten Büch der Küngen/im xv.cap.sprach\nSamuel vß oder in dem wort Gottes/zu Saul:So du\nElein warest in dinen ougen/da bist du worden ein houpt\nin den geschlachte Ifrahels.",
         "b": "im xv. capitel ſprach Samuel vß oder in\ndem wort Gottes/zů Saul: Do du kleyn war=\neſt in dinen ougen/",
-        "similarity": 0.5172
+        "similarity": 0.5517
       },
       {
         "op": "only_a",
@@ -116,7 +116,7 @@
     ]
   },
   "fine": {
-    "similarity": 0.393,
+    "similarity": 0.4008,
     "words": {
       "a": 237,
       "b": 277
@@ -179,18 +179,8 @@
       },
       {
         "op": "equal",
-        "a": "am",
-        "b": "am"
-      },
-      {
-        "op": "replace",
-        "a": "yyj",
-        "b": "xxj"
-      },
-      {
-        "op": "equal",
-        "a": "capitel",
-        "b": "Capitel"
+        "a": "am xxj capitel",
+        "b": "am xxj Capitel"
       },
       {
         "op": "replace",
@@ -379,13 +369,13 @@
       },
       {
         "op": "equal",
-        "a": "im",
-        "b": "im"
+        "a": "im xv",
+        "b": "im xv"
       },
       {
         "op": "replace",
-        "a": "vv cap",
-        "b": "xv capitel"
+        "a": "cap",
+        "b": "capitel"
       },
       {
         "op": "equal",
@@ -438,7 +428,7 @@
         "b": "vo lckern ꝛc b iiij Marginalien j Reg 15 Amos 6"
       }
     ],
-    "ops": 32,
+    "ops": 31,
     "truncated": false
   }
 }
