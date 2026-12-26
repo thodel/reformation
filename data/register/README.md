@@ -18,6 +18,11 @@ Verszahlen gab es 1528 nicht. `vers_von` und `vers_bis` sind erschlossen, aus de
 Vulgata Clementina. Nennungen, bei denen nur über die Geltung eines Buchs gestritten wird
 (Voten 48, 49, 501–505, 547, 548), sind keine Belege und fehlen.
 
+`bible_citations.json` nennt zu jeder Zeile unter `orte`, wo die anderen Fassungen die Stelle haben
+(H Hertwig, C Cyro, O Schöni, R Rümlang, D Druck 1528): Seite und Wortlaut, ein leerer Wortlaut, wo
+sie fehlt, oder nur erste und letzte Seite des Votums, wo die Texte zu weit auseinanderliegen. Die
+Orte stammen aus dem Wort-für-Wort-Abgleich, nicht aus der Lesung.
+
 Güte: Zwei von zwölf Stapeln wurden unabhängig ein zweites Mal gelesen. 269 von 277 Nennungen
 stimmen in Buch und Kapitel überein; alle 220 Verse, die beide angeben, überlappen.
 
