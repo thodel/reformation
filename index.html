@@ -1016,7 +1016,7 @@
     .wit-sigil.ms { background: var(--wit-ms); }
     .wit-legend { display: flex; flex-wrap: wrap; gap: 0.5rem 1rem; align-items: center;
       font-size: 0.8rem; color: var(--ink-soft); margin: 0.2rem 0 0.9rem; }
-    .wit-legend-item { display: inline-flex; align-items: center; gap: 0.35rem; }
+    .wit-legend-item { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 0.35rem; }
     .reg-pages a, .conc-item { display: inline-flex; align-items: center; gap: 0.3rem; }
 
     .reg-page-row { display: flex; flex-wrap: wrap; align-items: center; gap: 0.3rem;
@@ -5256,7 +5256,7 @@ function registerPageLinks(pages) {
       links.push(`<a href="${href}" onclick="event.preventDefault(); openRegisterPage('${escapeHtml(key)}',${page});">S.&nbsp;${page}</a>`);
     }
     if (!links.length) continue;
-    rows.push(`<div class="reg-page-row">${witnessSigil(key)}${links.join("")}</div>`);
+    rows.push(`<div class="reg-page-row">${witnessSigil(key, true)}${links.join("")}</div>`);
   }
   return rows.join("");
 }
@@ -5315,7 +5315,7 @@ function renderRegister() {
   const count = document.getElementById("reg-count");
   if (count) count.textContent = `${rows.length} von ${registerRows.length}`;
   const legend = document.getElementById("reg-legend");
-  if (legend) legend.innerHTML = witnessLegend();
+  if (legend) legend.innerHTML = witnessLegend(true);
 
   if (!rows.length) { host.innerHTML = '<p class="ub-empty">Keine Einträge gefunden.</p>'; return; }
 
@@ -5377,7 +5377,9 @@ async function initBible() {
   try {
     const resp = await fetch(BIBLE_TABLE);
     if (!resp.ok) throw new Error(String(resp.status));
-    bibleRows = parseTsv(await resp.text());
+    const book = (r) => Bibelstellen.canon(r.reference.replace(/\s\d+$/, ""));
+    bibleRows = parseTsv(await resp.text())
+      .sort((a, b) => book(a) - book(b) || Number(a.chapter) - Number(b.chapter));
   } catch (e) {
     host.innerHTML = '<p class="vg-warn">Das Bibelstellenregister konnte nicht geladen werden.</p>';
     return;
@@ -5405,6 +5407,7 @@ function renderBible() {
       + `${uncertain} Stellen beruhen auf einer unsicheren Lesung des Buchnamens und sind gekennzeichnet.`;
   }
   document.getElementById("reg-count").textContent = "";
+  document.getElementById("reg-legend").innerHTML = witnessLegend(true);
   document.getElementById("bs-all-title").textContent = `Alle Fassungen und Drucke: ${rows.length === bibleRows.length ? "" : `${rows.length} von `}${bibleRows.length} Stellen`;
   if (!rows.length) { host.innerHTML = '<p class="ub-empty">Keine Stellen gefunden.</p>'; return; }
 
@@ -5619,26 +5622,32 @@ const WITNESS_SIGIL = {
   druck_1608_bern:           { sigil: "D3",  role: "print", label: "Druck 1608 (Bern)" },
   druck_1608_zuerich:        { sigil: "D4",  role: "print", label: "Druck 1608 (Zürich)" },
   druck_1701:                { sigil: "D5",  role: "print", label: "Druck 1701" },
-  a_v_1447_schlussredaktion: { sigil: "H47", role: "ms",    label: "A V 1447: Schlussredaktion" },
-  a_v_1443_hertwig:          { sigil: "H43", role: "ms",    label: "A V 1443: Hertwig" },
-  a_v_1444_cyro:             { sigil: "H44", role: "ms",    label: "A V 1444: Cyro" },
-  a_v_1445_schoeni:          { sigil: "H45", role: "ms",    label: "A V 1445: Schöni" },
-  a_v_1446_ruemlang:         { sigil: "H46", role: "ms",    label: "A V 1446: Rümlang" },
+  a_v_1447_schlussredaktion: { sigil: "H47", role: "ms", name: "Schlussredaktion", label: "A V 1447: Schlussredaktion" },
+  a_v_1443_hertwig:          { sigil: "H43", role: "ms", name: "Hertwig", label: "A V 1443: Hertwig" },
+  a_v_1444_cyro:             { sigil: "H44", role: "ms", name: "Cyro", label: "A V 1444: Cyro" },
+  a_v_1445_schoeni:          { sigil: "H45", role: "ms", name: "Schöni", label: "A V 1445: Schöni" },
+  a_v_1446_ruemlang:         { sigil: "H46", role: "ms", name: "Rümlang", label: "A V 1446: Rümlang" },
 };
 
-function witnessSigil(key) {
+// In the register the manuscripts go by the name of their scribe: a row there
+// has no full name beside it that would explain "H43". A V 1447 has no known
+// scribe and is called the final redaction, as everywhere else.
+function witnessSigil(key, named) {
   const w = WITNESS_SIGIL[key];
   if (!w) return "";
   const cls = w.role === "base" ? "" : ` ${w.role}`;
-  return `<span class="wit-sigil${cls}" title="${escapeHtml(w.label)}">${escapeHtml(w.sigil)}</span>`;
+  return `<span class="wit-sigil${cls}" title="${escapeHtml(w.label)}">${escapeHtml((named && w.name) || w.sigil)}</span>`;
 }
 
-function witnessLegend() {
+function witnessLegend(named) {
+  const manuscripts = named
+    ? ["a_v_1443_hertwig", "a_v_1444_cyro", "a_v_1445_schoeni", "a_v_1446_ruemlang", "a_v_1447_schlussredaktion"]
+    : ["a_v_1447_schlussredaktion"];
   return `<div class="wit-legend">
     <span class="wit-legend-item">${witnessSigil("druck_1528")} Basistext</span>
     <span class="wit-legend-item">${witnessSigil("druck_1528_04")} weitere Drucke</span>
-    <span class="wit-legend-item">${witnessSigil("a_v_1447_schlussredaktion")} Handschriften</span>
-    <span>· Das Sigel benennt die Fassung, die Farbe nur ihre Rolle.</span>
+    <span class="wit-legend-item">${manuscripts.map((k) => witnessSigil(k, named)).join(" ")} Handschriften</span>
+    <span>· ${named ? "Das Schild" : "Das Sigel"} benennt die Fassung, die Farbe nur ihre Rolle.</span>
   </div>`;
 }
 

@@ -19,12 +19,28 @@
   const VARIANT = "a-v-1447";
   const WITNESS = { H: "Hertwig", C: "Cyro", O: "Schöni", R: "Rümlang", D: "Druck 1528" };
   const PART = { A: "Altes Testament", S: "Spätschriften", N: "Neues Testament" };
+  // Kanonische Reihenfolge, die Spätschriften zwischen den Testamenten.
+  const CANON = ("Gen Ex Lev Num Dtn Jos Ri Rut 1Sam 2Sam 1Kön 2Kön 1Chr 2Chr Esra Neh Est Ijob Ps Spr Koh Hld Jes Jer Klgl "
+    + "Ez Dan Hos Joel Am Obd Jona Mi Nah Hab Zef Hag Sach Mal Tob Jdt Weish Sir Bar 1Makk 2Makk Mt Mk Lk Joh Apg Röm 1Kor "
+    + "2Kor Gal Eph Phil Kol 1Thess 2Thess 1Tim 2Tim Tit Phlm Hebr Jak 1Petr 2Petr 1Joh 2Joh 3Joh Jud Offb").split(" ");
   const TOP = { speakers: 12, verses: 30, bookMin: 4, rest: 10 };
   const state = { data: null, level: "buecher", left: "these", book: "", node: null, query: "", shown: 60 };
 
   const esc = (v) => String(v).replace(/[&<>"']/g, (c) =>
     ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const thesisName = (t) => (t === "0" ? "Eröffnung" : t === "Schluss" ? "Beschluss" : `${t}. Schlussrede`);
+
+  /* Platz eines Buchs, auch in der Schreibung «1 Kor»; Unbekanntes steht am Schluss. */
+  function canon(book) {
+    const at = CANON.indexOf(String(book).replace(/\s/g, ""));
+    return at < 0 ? CANON.length : at;
+  }
+
+  /* Nach Buch, Kapitel, Vers; ohne Kapitel oder Vers zuerst, Gleiches im Lauf der Disputation. */
+  function byBible(a, b) {
+    return canon(a.b) - canon(b.b) || (a.k || 0) - (b.k || 0) || (a.von || 0) - (b.von || 0)
+      || (a.bis || 0) - (b.bis || 0) || a.s - b.s || a.v - b.v;
+  }
 
   function parseUrl(extra) {
     const m = String(extra || "").match(/^bibelstellen(?:\/(verse)(?:\/([0-9]?[A-Za-zö]+))?)?$/);
@@ -227,7 +243,7 @@
       const name = Object.fromEntries(state.data.buecher.map((b) => [b[0], b[1]]));
       list = list.filter((e) => `${e.b} ${e.k || ""} ${name[e.b]} ${e.k || ""} ${e.wer} ${e.wort} ${e.zitat || ""}`.toLowerCase().includes(q));
     }
-    return list;
+    return [...list].sort(byBible);
   }
 
   const reference = (e) => `${e.b}${e.k ? ` ${e.k}` : ""}${e.von ? `,${e.von}${e.bis > e.von ? `–${e.bis}` : ""}` : ""}`;
@@ -280,7 +296,7 @@
     const model = columns(state.data, state.level, state.left, state.level === "verse" ? state.book : "");
     host.innerHTML = `${controls()}<div class="rd-scroll">${chart(model)}</div>
       <p class="rd-caption">Die Breite eines Bandes entspricht der Zahl der Nennungen. ${state.level === "verse"
-        ? "Überlappende Versangaben sind zu einer Stelle zusammengefasst." : `Bücher mit weniger als ${TOP.bookMin} Nennungen sind zusammengefasst. Ein Klick auf ein Buch zeigt seine Kapitel und Verse.`} Ein Klick auf einen Eintrag filtert die Liste.</p>
+        ? "Überlappende Versangaben sind zu einer Stelle zusammengefasst." : `Bücher mit weniger als ${TOP.bookMin} Nennungen sind zusammengefasst. Ein Klick auf ein Buch zeigt seine Kapitel und Verse.`} Ein Klick auf einen Eintrag filtert die Liste, sie folgt der Reihenfolge der Bibel.</p>
       <div id="bs-list">${listHtml(model)}</div>`;
     wire(host, model);
     writeUrl();
@@ -350,5 +366,5 @@
     if (state.redraw) state.redraw();
   }
 
-  root.Bibelstellen = { parseUrl, show, filter, passages, columns, layout };
+  root.Bibelstellen = { parseUrl, show, filter, canon, byBible, passages, columns, layout };
 }(typeof window === "undefined" ? globalThis : window));
