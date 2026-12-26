@@ -2,7 +2,7 @@
 
 Die nünte
 den jnneren redt/ als Paulo gar brüchig ist/ vozuß zun
-Hebreern am v. Das argume͂t/ à minori ad maius/ ſölle man
+Hebreern am x. Das argume͂t/ à minori ad maius/ ſölle man
 dem menſchen gelübd halten/ ſo ſölle man es ouch Gott
 halten/ gilt hie nüt: dann ſunſt wurde volgen/ Es ſol nie
 mant in kein menſchen vertruwen/ ſo ſölte man ouch in

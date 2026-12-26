@@ -18,7 +18,7 @@ lus hie rede von den Prieſteren des alten Teſta=
 ments. Wyter / das die gelůbden des alten Teſtaments
 glych wie die opffer / abgangen ſyen / geſtand ich nit: dañ
 das die opffer des gſatzes abgangen ſyen / wirt bezůgt in
-dem ylviij. Pſalmen. Aber ntendert ſtadt / das alle ge=
+dem xlviiij. Pſalmen. Aber ntendert ſtadt / das alle ge=
 lůbden hinweg geno̅men ſyen / Es ſtadt aber gſchriben /
 Eccleſiaſtes. v. So du Gott etwas haſt verlobt / ſolt du
 das nit verhinderen zů leiſten / dañ Gott mißfalt ein vn

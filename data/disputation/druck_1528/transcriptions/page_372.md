@@ -15,7 +15,7 @@ Butzer.+
 
 So der Herr ſpricht: Tůnd mir das zů gedächt=
 nuß/Jſt håll/das Thůn/nit opffern heißt/wirt
-ouch durch Paulū.j.Corinth.vj.gnůgſam erklä
+ouch durch Paulū.j.Corinth.xj.gnůgſam erklä
 ret/da er ſpricht: So offt jr von dem brot eſſen.zc. Vnd
 Aſah. wiewol עשה/by der ſchrifft/etwan für Opfferen genom
 men wirt/ſo ſtadt doch darby/was man opffere/als ein

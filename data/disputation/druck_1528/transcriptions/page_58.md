@@ -1,7 +1,7 @@
 # Seite 58
 
 Die erſt
-Warthei am vviij. cap. welches ouch Paulus zů Corin
+Warthei am xviij. cap. welches ouch Paulus zů Corin
 tho than hat/Als jr habend in der erſten Epiſtel am v.
 capitel. Ich zwar (ſpricht er) als der mit dem lyb nit da
 bin/doch alls mit dem geyſt gegẽwürtig. Hab ſchon ich

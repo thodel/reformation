@@ -26,7 +26,7 @@ vß dem glouben beschehen / verdienstlich syen /
 wirt mencklich im alten vñ nüwen Testament
 erfunden / als Christus spricht Matth. am vj.
 Ser der da thüt den willen myns himelschen vatters / der
-wirt gon in das rich der himlen. Actuum am v. hat Tha
+wirt gon in das rich der himlen. Actuum am x. hat Tha
 bita vmb der güten wercken willen / die sy gethon hatt /
 verdiener von sancto Petro barmhertzenlich von dem
 tod erquickt werden.

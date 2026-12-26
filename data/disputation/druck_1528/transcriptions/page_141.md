@@ -6,7 +6,7 @@ ALle ingefürte geschrifft/ sagen nun von dienern
 der gemeind gottes/ wie vß vil gschrifften/ nun
 offt bewäret/ wie dañ ouch Bischoff/ das ist wä=
 chter sind/ die die kilch mit dem wort gottes regieren sö=
-len/ das ist weyden/ dañ in der geschichten den vij. Vorrē
+len/ das ist weyden/ dañ in der geschichten den xij. Vorrē
 am xx. Capitel stat. ποιμένειν. Darumb volget nit/ Chri
 stus/ wirt ein Bischoff genant/ vñ ouch der Kilchen die=
 ner/ darumb mögent sy ouch höupter genant werden/

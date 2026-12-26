@@ -29,5 +29,5 @@ die ganze nacht arbeitend/habē wir nüt gefangen/indy
 nem wort aber/ wil ich vßspanne das netz: als sy söllichs
 thon haben/habē sy vmschlossen/ ein grosse viled er visch
 en. Also möchte zůgefürt werden/ der spruch in der ersten
-Epist. Petri am ersten cap. vnd zun Römern am am 9.
+Epist. Petri am ersten cap. vnd zun Römern am am x.
 Epitel.

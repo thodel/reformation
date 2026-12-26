@@ -3,7 +3,7 @@
 **Schlußred.**
 
 licher / ouch die verſtand gubernierer ſchuldig ſȳn zůhoͤ=
-ren / ſo doch geſchriben ſtat zun Hebreern am. xiij. Sůnd
+ren / ſo doch geſchriben ſtat zun Hebreern am. xij. Sůnd
 gehorſam üweren fürgeſetzten / zc. Zum andren / ward
 mir antwurt geben / vff den ſpruch Matthei am xxiij.
 Vff dem ſtůl Moyſi / zc. Das daſſelbig ſolt verſtanden

@@ -27,6 +27,6 @@ als da spricht d heylig zwoͤlffbot zun Rhoͤmern am xiij.
 Cap. Was von gott ist / das ist geordnet / nun ist die hey
 lig Christenlich Kilch von Christo Jesu / darumb muͤß
 ouch ein ordnung darin sin / wir finden durch den Prophe
-ten Job am v. Cap. In der versamlung der Kilchen der
+ten Job am x. Cap. In der versamlung der Kilchen der
 hell / da ist alle vnordnu͂g / aber in der Kilchen Jesu Chri
 stiacht

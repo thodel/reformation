@@ -27,7 +27,7 @@ bůch nit begriffen ſyen / ꝛc. Darumb ich wil vff das kürtz
 eſt / etliche ort vnd Capitel anzeygen / in welchen etliche
 wort vnnd reden Chriſti nitt beſchriben ſind / anzeygt
 wården / als Matthei am ix. Marci am iiij vnnd vj.
-Luce am ij. am iiij. am v. am viij. vnd am xix. Johann:
+Luce am ij. am iiij. am v. am xiij. vnd am xix. Johann:
 am iiij. Weliche ort / ſo ich darumb eruorderer / wird an-
 zeygen / Chriſtus hatt ſich ouch erzeygt nach ſiner vffer-
 ſtåntnus / ſynen jüngeren in vil reden durch die viertzig

@@ -5,7 +5,7 @@ Berchtoldus
 
 [I]Romem Christen/ so man besicht den Euange-
 listen. Johanne am xiiij. vnd xvj. cap. ouch am
-vij. So erfindt es sich/ das wie wir ein gott ein
+xij. So erfindt es sich/ das wie wir ein gott ein
 erlöser hand/ also ouch ein einigen leermeyſter vñ ler/ der
 maſſen das der heylig geyſt/ mit ein andere leer/ dan Chri
 ſtus gelert hat/ der Kilche gottes fürtrågt/ des ich mich

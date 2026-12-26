@@ -2,7 +2,7 @@
 
 IX
 Die erst
-Epistel zun Corinthern/am vv.capitel. Zum dritten
+Epistel zun Corinthern/am xv.capitel. Zum dritten
 macht leren ein zu eim houpt/so volger/das Perrus al-
 lein ein houpt syegsin/da er gelert hatt/ vnd die ander
 Apostel/ouch allein da sy gelert bertind. Zum vierden/

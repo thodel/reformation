@@ -13,7 +13,7 @@ nit erkennend/vnnd thůnd das recht vnnd Christenlich:
 Dann wo jm anderst/so wåre nit allein das geschlåcht oß
 sam Abrahams angenomen/sonder ouch das geschlåcht
 oder samen des korns/wie vor gnůgsam erklårt ist. Den
-spruch Jheremie am vj. cap. der etwan ein andren sinn
+spruch Jheremie am xj. cap. der etwan ein andren sinn
 hat/weder gemeinlich wirt angezeigt/bedarff keins ver
 antwurtens: dan̄ nach sinem sinn stryt er nit wider vns
 dz Paulus fůr vñ fůr trůnckgschier/oder tråck nempt/

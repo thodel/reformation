@@ -25,7 +25,7 @@ uon Paulus schribt am xv. zů den Corinthern/der er=
 sten Epistel. Vnd wirr sölichs/des herrn opfer/syn tod
 ouch täglich in allen vsserwelten/biß zů der sünden gar
 absterben geübt. Zů welchem opfer/dann vnns Paulus
-zum Römern am vij ermanet/gedeck sin ouch zů Coloß.
+zum Römern am xij ermanet/gedeck sin ouch zů Coloß.
 am ersten. Also ist ouch geantwurt vff die figur des oster
 lãmlis/vñ des täglichen opfers im gesatz:Christus ist ein
 mal gestorben/vnsers wares osterlãmli/vñ vertrit vns

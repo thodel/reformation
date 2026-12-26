@@ -2,7 +2,7 @@
 
 Die erst
 himlen/vnnd das du entbindest offerden/das wirt ent=
-bunden sin in den himlen/Johanis am yyj.capitel. So
+bunden sin in den himlen/Johanis am xxj.capitel. So
 sprach der Herr zu Petzo: Symon Johannis/hast du
 mich liebs Zwey mal ward jm geantwurtet: Ja/vñ du
 weyst das ich dich lieb han. Und zwey mal ward im ge=
@@ -13,7 +13,7 @@ gewallt off erden/zu binden vnnd entbinden/zu wysen
 vnd leren/das gehdit dem weyden zu/zü pieten vnnd
 verbieten/Sennehan ich vorgeseyt/günnt diegschrifft
 anderen mindern regierendenden namen/des houpts/
-ist Elar/am ersten Büch der Küngen/im vv.cap.sprach
+ist Elar/am ersten Büch der Küngen/im xv.cap.sprach
 Samuel vß oder in dem wort Gottes/zu Saul:So du
 Elein warest in dinen ougen/da bist du worden ein houpt
 in den geschlachte Ifrahels. Amos/am vj.capitel. Sie

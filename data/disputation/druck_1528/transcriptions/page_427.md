@@ -4,7 +4,7 @@ Schlußred.
 wirt bitten. Sie iſt zuͦ mercken/ſo die froͤmen menſchen
 die walfart thuͦnd/gott zuͦ lob vñ zeren/ vñ zuͦ gedächt
 nis der heyligen/wolthuͦt. Jtem wir haben ouch iij. Re
-gum v̈iij. cap. Hat Gott im Alten Teſtament ein groß
+gum xiij. cap. Hat Gott im Alten Teſtament ein groß
 wunderzeychen gethon/durch den abgeſtorbnen Heliſe=
 um/der noch nit ſälig was/wie vnſer heyligen ſälig ſind
 im Nuͤwen Teſtament/da man hat ein todten coͤrpel ge

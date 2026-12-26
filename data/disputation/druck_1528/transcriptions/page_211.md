@@ -8,7 +8,7 @@ nuͤg erklårt in der probatioͤ diſers artickels/ſo her Berch
 told vorhin geben hat. Das wir aber vns/ nit eygen ly=
 den erwellen ſöllend/ ſunders gedultig annemmen was
 vnns Gott zuͦſendt/Bewårdt ouch gnuͤgſam der ſpruch
-von jm ſelbs angezogen/Matthei am x vj. capitel. Das
+von jm ſelbs angezogen/Matthei am xvj. capitel. Das
 wir vns ſelbs ſöllen verleügnen. Jetz koͤnne wir ye nach
 vnſerem eygnen willenn nitt handlen. Die erwelten ca=
 ſtierungen ſind von Paulo verworffenn/zun Coloſſeren

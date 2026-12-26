@@ -31,5 +31,5 @@ Bichtuatter.
 Err Parti Bucer/langt mich an zubewaren/
 das der nam eins houpts Sant Peter/vnd sy=
 nen nach komen mog geben werden/seyt zü dem
-ſpruch am erste Büch & küngeim yv. Cap. Sen ich han
+ſpruch am erste Büch & küngeim xv. Cap. Sen ich han
 C ij

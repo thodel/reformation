@@ -25,7 +25,7 @@ DEr verſtand der gſchrifft/iſt dargethan/daby wir
 es laſſend blyben.
 Theobaldus Hůter Pfarrer
 zů Appenzell.
-V rhabend ij. Regum am vij. Wie der künig
+V rhabend ij. Regum am xij. Wie der künig
 Dauid geſünder hat/Als jm der Prophet Na
 tan anzeigt.zc. hat er růw vñ leid vmb ſine ſůnd
 vnd wurden jm von Gott nachgelaſſen/dann er ſprach:

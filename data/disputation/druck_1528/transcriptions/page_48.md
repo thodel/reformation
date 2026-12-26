@@ -3,7 +3,7 @@
 Die erst
 zal/der Apostel/vnd durch geschrifft bewirt/das es not
 ware/ein/an Judas statt zeerwellen. Item in dem er-
-sten Concilio/Actorum.vv.capit. do gefragt ward/ob
+sten Concilio/Actorum.xv.capit. do gefragt ward/ob
 man die gebott und beschwardung des alten gesatz/sol
 te offlegen/denen die bekert wurdend vß der Heyden=
 schafft/da ist er gewesen/der den erste sententz gebé hat.

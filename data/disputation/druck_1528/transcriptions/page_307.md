@@ -8,7 +8,7 @@ zebewåren/das im span stadt/dann wir bestond jm nit
 Das die wort des jnnhalts vnnd sinns syend/wie er dar=
 uon reder.
 
-**Uff den rviij. tag Jenners.**
+**Uff den xviij. tag Jenners.**
 **Pfarrer von Sant Gallen.**
 
 Vff die erklårung des Kelchs/durch mich ge=

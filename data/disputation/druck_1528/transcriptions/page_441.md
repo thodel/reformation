@@ -30,7 +30,7 @@ würdest gan / so bin ich by dir / vnd die wasser werden dich
 nit bedecken / vnnd so du durch das für wurdest gan / so
 wurdest du nitt verbrent / die hytz wirdt dich nitt ver=
 brennen / dann ich der herr / din heyliger Gott Jsrael / din
-heylmacher / zc. Deßglichen xlviij. Esaie spricht er vonn
+heylmacher / zc. Deßglichen xlvij. Esaie spricht er vonn
 den Caldeeren also. Die glüt des fürs / du wurdest über
 sy sitzen / die werden dir zů eyner hilff sin. Nun ist weder
 Hhh

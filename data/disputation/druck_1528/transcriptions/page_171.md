@@ -14,7 +14,7 @@ geben / als ob er vns nit gnůg gelert habe / was dem vat=
 ter gefellig iſt / wo man aber fry willig etlich tag zůſamē
 kåme / in hözung des gottes worts / vnd vmb etwas an=
 ligende ſachen / ernſtlich gebåt / mit faſtung zů thůn / wie
-wir låſen / das die Apoſtel gethon habē / in Actis am xiij.
+wir låſen / das die Apoſtel gethon habē / in Actis am xij.
 vnd andren orten mer / dasſelb erkanten wir / von Gott
 geoffenbaret ſin / warhafftig / erſam.
 

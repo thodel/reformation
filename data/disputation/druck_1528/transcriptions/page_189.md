@@ -2,7 +2,7 @@
 
 Schlußred.
 Martinus Bucer.
-[D]Es spruchs halben/ Joannis am v vj. Jch hab Sůch am. 83.
+[D]Es spruchs halben/ Joannis am xvj. Jch hab Sůch am. 83.
 ůch noch vil ze sagen. zc. ist vorhin geantwurt/ vnd. 84. blatt.
 referier mich des an die Acta. zc. Nun deren sa=
 tzungen halb aber/ die er haryn bringt/ als Kil
@@ -22,7 +22,7 @@ ist hůtt vnnd gestern zů meren malen verantwurt/ lut 76. 78. 79. vnd
 der Acta. 81. blatt.
 
 Bichtuatter
-[D]Als der spruch Joannis am v vj. ca. Jch hab ůch
+[D]Als der spruch Joannis am xvj. ca. Jch hab ůch
 noch vil ze sagen zc. gnůgsamklich verantwurt
 sye/ das gstan ich nit. Vnd so man sagt/ das die
 vnderscheyd der tagen vñ spysen/ syend des tů

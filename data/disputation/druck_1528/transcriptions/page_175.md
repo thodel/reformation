@@ -27,7 +27,7 @@ ferier ich vns zun Actis.
 **zů Appenzell.**
 
 Vff die meinůg mines ſpruchs/ſo ich hie yngefůrt
-hab/Audiam quid loquatur in me Dominus, Pſal. lxxxv viij.
+hab/Audiam quid loquatur in me Dominus, Pſal. lxxxviij.
 Ich wird loſen was der Herr in mir wirdt re=
 den/in welichen worten der Prophet anzeygt/
 ein vffſehen zehaben/vff den geyſt Gottes. Wie dan ge

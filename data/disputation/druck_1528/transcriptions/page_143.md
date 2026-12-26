@@ -5,7 +5,7 @@
 **Berchtoldus.**
 
 MEyster Vlrich hat den andern spruch zun He
-breeren am vjj. Capitel allein der weltlichen
+breeren am xiij. Capitel allein der weltlichen
 oberkeit zügeben / den Christen aber den dienst
 Göttliches worts. Also findt es sich selbs an
 sprüchen / vom spruch in den geschichten der Apostel am

@@ -11,7 +11,7 @@ glichförmig ſye.
 DEßhalb ſagt paulus/geheyliget durch den hey
 ligen geyſt/in voz angezeygten worten/ſo wer=
 den die herzen von jnen ſälbs vnrein/durch den
-glouben rein. Actorum xv. zun Römern vij.
+glouben rein. Actorum xv. zun Römern xij.
 
 **Gilg Durer**
 

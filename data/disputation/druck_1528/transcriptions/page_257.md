@@ -19,7 +19,7 @@ lich glychnus der red/vß der gſchrifft fůrbracht/als wie
 von dem blaaſt vñ von der vereynten Gottheyt zů der
 menſcheyt. Im můgend ouch dargegen zů wyterer erklå
 rung/ fůrgeworffen werden/die fůrenen zungen/in den
-Geſchichten den .vij. Botten/am .ij. capi. Ouch die Tub/
+Geſchichten den .xij. Botten/am .ij. capi. Ouch die Tub/
 Matthei am .iij. ca. Vom Båcher ſagt niemant anderſt
 nach gemeinem bruch/Das iſt Ryſſwin oder Wålſch=
 wyn/gibt aller verſtand/das darum holtz oder ſilber nit

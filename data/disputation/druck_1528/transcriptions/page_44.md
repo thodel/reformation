@@ -2,8 +2,8 @@
 
 Dic erst
 losen/sünd verzychen vnd vorhalten/ein ding ist/so be=
-kennend ir mit vnns/das Marthei yvj Capitel Petzo
-die schlüssel verbey|sen/vnd Joan.im yy.Cap.geleystet
+kennend ir mit vnns/das Marthei xvj Capitel Petzo
+die schlüssel verbey|sen/vnd Joan.im xx.Cap.geleystet
 darumb aller span vnnd Erafft hie hanget/was binden
 vnd låsen Petro zugeb/nun gibt es nit zu dz er ein houpt
 sye/dann all Apostel haben gliche dienstbarkeit zebinden

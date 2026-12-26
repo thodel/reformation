@@ -13,7 +13,7 @@ das iſt / vff mich vertruwt/ ſol ouch mir nach läbē. Das
 gelůbd Pauli/ ſtritter nit wider vns/ dañ Paulus hatt
 vm der ſchwachen willen/ ſich gelichnet/ ein gelůbd oder
 wallfart zůhabē gen Hieruſalē/ damit die ſchwachē/ nit
-ein groß abſchůchen ab jm hetten/ als Acto. vvj. eygent=
+ein groß abſchůchen ab jm hetten/ als Acto. xxj. eygent=
 lich gemerckt wirt. Den ſpruch. j. Timoth. v. Verlaſſen
 mir ouch/ dem vrteyl der verſtändigen glöubigen.
 Bůchstab.

@@ -1,7 +1,7 @@
 # Seite 227
 
 **Schlußred.**
-am yvij. Das iſt min lyb welcher für üch gebē wirt/vñ
+am xxij. Das iſt min lyb welcher für üch gebē wirt/vñ
 nitt wie der ander punct in dißem ſpruch luter/von dem
 ertödten lyb/so für das läben der welt geben werden sol/
 dañ min verſtand iſt/das das wort Brot(welches ich ge

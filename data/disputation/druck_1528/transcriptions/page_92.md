@@ -10,7 +10,7 @@ Luter nit halte des Sacraments halbenn/den ich doch
 etwan hoch gebrißen habe. Diſe frag ist vorhin gnůg vß
 gschrifftlich verantwurtet/das vnser erkantnus hie als
 ler Christen vnnd geystlichen/noch stuckwerck ist. Wie
-Paulus schrybt/zun Corinthern.j.cap.viij. Dz die Chri
+Paulus schrybt/zun Corinthern.j.cap.xiij. Dz die Chri
 sten/so lang sy hie läben/noch vil mangel vnd yrthumb
 haben. Aber diewyl der geyst Gottes jrem geyst zůgnuß
 gipt/das die kinder Gottes sygend/Dahar sy Gott/als

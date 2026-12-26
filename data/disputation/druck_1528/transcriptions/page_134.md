@@ -8,12 +8,12 @@ Die erſt
 ſye/erklärt er am v. ca. Nachuolgend/nālichen/dz es ſye
 der Ban̄ über den offenlichen hůrer/der by den Corinth.
 wz/darumb gnůg gſeyt iſt. Zů fünffte/bringt er ein ſpruch
-vß der andern Epiſt. zun Corinth. viij. ca. So ich zů an=
+vß der andern Epiſt. zun Corinth. xiij. ca. So ich zů an=
 dern mal kom/ſpricht Paul. wird ich üch nit überſehen.
 Dz gebürt jm vff ein yegklichē hirten/dz er in offnen la
 ſtern/niemants überſehe ze ſtraffen/ſonders ſchrye/vnd
 dem volck jre ſünd anzöug. Zů ſechſte. Die ſprüch die
-er bringt vß der erſte Epiſt. zun Co. vij. Von den regie
+er bringt vß der erſte Epiſt. zun Co. xij. Von den regie
 runge/betrifft das weltlich Regiment vff oberkeit: dan̄
 dz ſelbig notwēdig iſt vm̃ deren wille/die als valſch Chri
 ſte/den from̃en mit der that überlege ſind. Wyter bringt

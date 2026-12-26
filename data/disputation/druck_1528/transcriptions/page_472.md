@@ -24,7 +24,7 @@ genomen. Nun ſol ein yeglich geſatz/ ſo es in der gmeynd
 Nůwen Teſtament nit bewårt werden/ das ein prieſter
 můg ein wyb nemen. So doch der heylig Paulus j. Thi
 moth. iij. zů Titum. j. ſůlichs ſo offenbar ſagt/ vnd in Ge
-ſchichten am xxvj. cap. gelåſen wirt von Philippo/ das
+ſchichten am xxj. cap. gelåſen wirt von Philippo/ das
 er vier tůchtern hette/ die gelert wåren: da wir gwůßlich
 ſehen/ das die tůchtern nit vß hůry můſten geboren ſin
 ſonder Eelichen. Zimpt aber dem der ein wyb hatt/ ein

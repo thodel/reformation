@@ -8,7 +8,7 @@ tag vnd zwoͤlffbotten tag vffgesetzt sin wordē
 von 8 Kilchen/froͤwt mich/wan̄ alles dz/so die
 Kilch haltet/vn̄ mit gestracks wider dz gotts wort sichter
 ist nit zuͦverwaͤrffen/dan̄ S. Paulus zuͦ den philippern
-am iiij. also schribt. So jr etwas anders ersinnend/das
+am iij. also schribt. So jr etwas anders ersinnend/das
 wirt ouch uͦch gott offenbarē/verston ich also/so die Chri
 stenlich Kilch gott dem almechtigen etwas zuͦ Eer vnd
 zuͦ lob/setzt vnd ordnet/das solichs in krafft diser wortē/

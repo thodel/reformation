@@ -7,7 +7,7 @@ tur / ſonders mit hilff der gnad gottes.
 **Martinus Butzer.**
 Glichs thůnd alle Chriſten. Erhart witer ge=
 fragt / was der dienſt ſye gewäſen / dauon Lu=
-cas Actorum am .viij. meldet / ſag ich: Es iſt ein
+cas Actorum am .xiij. meldet / ſag ich: Es iſt ein
 ernſtlich gebått geweſen / dañ das Båtte allweg gemeyn
 lich zum faſten / in der gſchrifft geſatz wirdt. Soch ſo iſt
 ouch die übung der leer mitgangen / darumb meldet Lu=

@@ -11,7 +11,7 @@ durch vns (vñ wen vnſer vier tuſent werendt/vñ all ge
 lerter vñ fromer/dan ſant Paulus) in göttlichen dingen
 möge gelert werde/dan åben durch die predicante. Dan
 in der vſſern leer iſt eyner wie der ander/in der j. Epiſt.
-zun Chorint. am v. cap. Sonder allein mögen wir åben
+zun Chorint. am x. cap. Sonder allein mögen wir åben
 Sich hieuor daſſelbig bezügen/woz iſts geſagt vß Paulo/der geiſtlich
 am 28. blatt. richt alles/er ſye wer er welle/vnd ſye wie vil oder wenig
 jr wellen. Es hat ouch nit die meinung in ſachen des glou

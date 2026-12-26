@@ -2,7 +2,7 @@
 
 **Schlußred.+ CXXV**
 
-ouch die Apoſtel. Vom ſpruch Johan. am vv. cap. Wil
+ouch die Apoſtel. Vom ſpruch Johan. am xx. cap. Wil
 ich damit in glycher wirde/ zů den worteñ des nachtmals
 des Herren/diſere wort nit glych machen/ſonder damit
 den verſtand der worten/des Nachtmals/deſterbaß in
@@ -15,7 +15,7 @@ trincked all daruß/dz iſt min blůt/werde vns mitteylt.
 **Zwingli.+**
 
 A vnſer brůder bekennt/das die wort Joannis
-am vv. cap. Jeſus hat ſy anſuchet.zc. nit glych
+am xx. cap. Jeſus hat ſy anſuchet.zc. nit glych
 ſin denen worten/Das iſt min lychnam: vñ wil
 aber damit bewårt haben/das die wort ſöllen verſtandẽ
 werden/Vnder dem Brot iſt min lychnam/ſo wurde jm

@@ -7,7 +7,7 @@ blaßnen gschrifft/Vnd harwiderum/alles das von gott
 yngeblasen ist/das hand sy fuͤr goͤtlich gschrifft/doch mit
 dem ynschluß/das in dem Herren Christo Jesu alle pro
 pheten gehoͤrt habend/ja ouch biß vff Johansen/Luce
-am vvj.ca.deßhalb sy keine nuͤwe ruͤmer der offenbarun
+am xvj.ca.deßhalb sy keine nuͤwe ruͤmer der offenbarun
 gen annemen/die da uͤtzid bringed/dz da widrig sye dem
 Das vor Christo geschriben ist/biß vff jn: ouch dem/das
 die handlung Christi begryfft: dann nuͤtzid mag mer her

@@ -17,7 +17,7 @@ el von dem fhür: alſo iſt vß dem text Pauli ſelbs / heyter
 vnd klar / das er nitt vom faͤgfůr redt / ſonder von dem
 für der veruolgung / vmb der leer willen.
 
-Vff den rriiij. tag Jenners
+Vff den xxiiij. tag Jenners
 Bůchſtab.
 [D]Ie gloß über den ſpruch Pauli / geſteren vnges
 fürt / nim ich nitt an / wann Paulus hie heyter

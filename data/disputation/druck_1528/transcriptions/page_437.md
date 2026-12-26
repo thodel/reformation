@@ -22,11 +22,11 @@ der erſten Epiſt. zun Corinth. am vj. deß glichẽ zun Ga.
 lathern am v. das die / ſo den ſůnden des fleyſchs / als da
 ſind / hůry / gytigkeyt / vnluterkeyt / nyd / zanck / haß / zc.
 anhangen: das ſolche / das rich der himlen nit beſitzẽ wer
-den. So ſpricht Chriſtus. Math. am vij. Das man rech
+den. So ſpricht Chriſtus. Math. am xij. Das man rech
 nung můſſe geben / von eynẽ yeden vnnůtzen wort. Nun
 iſt nit ein yecklich vnnutz wort / ein houptſůnd / darumb
 ouch / ettlich vnnůtze wort / dienit houptſůndẽ ſind / ab=
-gereyniget můſſen werden: dann Eſaias ſpricht. xxv.
+gereyniget můſſen werden: dann Eſaias ſpricht. xxxv.
 Der wåg wirt heylig genempt / der befleckt wirdt durch
 jn nit gan. Wir wůſſen ouch / das der menſch mag glou
 ben / vnd doch etwan nit volkomenlich: dann Chriſtus

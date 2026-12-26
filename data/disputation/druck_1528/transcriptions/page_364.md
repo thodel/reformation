@@ -16,7 +16,7 @@ des allerhöchsten Gottes/ das ist ouch Christus. Zum
 vierden/ Melchisedech hat geopffret/ aber nit dem Abra
 ham wyn vnd Brot: Christus aber hat sich selbs geopffe:
 ret/ das sollen wir ouch thůn/ wie Paulus lert zun Rö:
-meren am vij. Zum fünfften/ das geschlächt Melchise
+meren am xij. Zum fünfften/ das geschlächt Melchise
 dech/ ist nit Bekannt in der schrifft/ ouch sin tod verbor:
 gen/ Also ist Christi Göttliche geburt/ nit zů ermessen/
 Esaie liij. Daruß ermessen wirt die ewigkeyt der Prie:

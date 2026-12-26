@@ -8,7 +8,7 @@ er jnen diſe wort zů anzeigung geſagt. Wil ich hie mines
 teyls verſtanden haben/das der grüwel der zerſtörung/
 ſye die zerſtötzung vnd hinnemung der Mäß/vnnd aller
 Ceremonien. Wan wir jnnerthalb Bibliſchen ſchrifften/
-als Actorum viij. als vorgemeldet/ouch vſſerthalb den
+als Actorum xiij. als vorgemeldet/ouch vſſerthalb den
 ſelben Bibliſchen ſchrifften/kundtſchafft haben/das die
 Apoſtel geopffret/das iſt/Mäß gehept hand. Begär al
 ſo von vnſer gegenparthy/vns ein jar/oder ein zyt anze
