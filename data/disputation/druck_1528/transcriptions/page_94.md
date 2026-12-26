@@ -2,7 +2,7 @@
 
 vnd ſecten/wir predigent doch man ſölle nur an ein got
 glouben/nur ein houpt/Jeſum Chriſtum erkennen/nur
-nach der heyligē gſchrifft låben/vñ nach den vij. Articke-
+nach der heyligē gſchrifft låben/vñ nach den xij. Articke-
 len/des alten Chriſtenlichē gloubens/hindan geſtelt/al-
 le ſyderwachßne leer/artickel vñ gebrůch. Nun will aber
 vnſer gegenpart/ein nåbend houpt habē den Bapſt nå-

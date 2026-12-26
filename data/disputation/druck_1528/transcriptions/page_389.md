@@ -17,7 +17,7 @@ calipſi/das die Kilch in die wůſte iſt geflochen ein zyt=
 lang/vnder einem Byſpil einer frouwen anzeigt/da ſy
 ernert wirt ein zit/zwo zyt/vnnd ein halbe zyt/vor dem
 angeſicht der Schlangen/das iſt des Endchriſts. Volgt
-demnach im viij.cap.Apocalip. Das ſölichs viertzig vñ
+demnach im xiij.cap.Apocalip. Das ſölichs viertzig vñ
 zween Monat ſol wären. Nun verglyche ſich abermals
 die zwey anzognen ort vß Daniele/ouch die zwo anzog=
 nē ſchrifftē vß Apocalipſi/vaſt wol zůſamē. Es ſpricht

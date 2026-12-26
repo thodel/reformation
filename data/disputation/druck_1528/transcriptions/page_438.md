@@ -1,7 +1,7 @@
 # Seite 438
 
 Die ſibend
-Matth. am viij. an Petro nit einen ganzen volkōmen
+Matth. am xiiij. an Petro nit einen ganzen volkōmen
 glauben fundē hat. So er zů jm ſprach / O du klein glöu
 biger / warumb haſt du gezwiflet : glich als wol/mag der
 menſch glouben/vnd doch nit ſo krefftig/das er im glou=

@@ -12,7 +12,7 @@ der Kilchen vermogend nüt on Chrifto. Dann wie das
 Rabschoß kein frucht treyt/wo es dem wynstock nit yn=
 gelybet Blypt. Also ouch wir/ so nit yngelybet sind dem
 houpt Chrifto/werden wir kein frucht Bringen: dann on
-in vermogend wir nüt/Johan.yv. Sahar ein yeglicher
+in vermogend wir nüt/Johan.xv. Sahar ein yeglicher
 verstadt/das kein creatur mag ein solich houpt der kil=
 chen sin/das die güter vin gaaben Gottes/in vnsere her=
 gen giesse/ vns stercke/tzöste/fire/vñ regiere/ouch sye

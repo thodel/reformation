@@ -10,7 +10,7 @@ das Christi lychnam darumb mer dã an einem ort sye:
 dann Paulus selbs erkennt/dz er vffhin erhept sye/wüß
 se doch nit eygentlich/ob es mit sinem lyb oder on sinen lyb
 beschehen sye. Also allein geystlich ist die erschynung be=
-schehen. Das ort Matthei am xviij. capit. Hie/oder
+schehen. Das ort Matthei am xxiiij. capit. Hie/oder
 döꝛt ist Christus/söllenit von dẽ Sacrament verstã=
 den werden/sonder von den letsten zyten/Sol herr pfar
 rer wüssen/das die letsten zyt Christo/vnd sinen Apost=

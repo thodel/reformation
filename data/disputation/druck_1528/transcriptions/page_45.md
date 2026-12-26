@@ -5,18 +5,18 @@ XV
 das die Apostel die sünd vergebind/bindent vnd losend
 dienet ouch off das leerer ampt/vnd dienstbarkeyt des
 worts / welches ermassen/wirdt vs den vmbstendenn
-des handels vermerckr/anzeygt Matth.yvjCap.vnd
-Joannis.yy.Cap.San Matth.yvj Cap.hat der herr
+des handels vermerckr/anzeygt Matth.xvjCap.vnd
+Joannis.xx.Cap.San Matth.xvj Cap.hat der herr
 fürgesetzt. Su bist Petrus ein velſer gefestiget/gründe
 im glouben vnd wort/darum diewyldu Petre/im wort
 vnd glouben geuestiget/wird ich dir geben die schlüssel/
-die selben hatt er geleister/Joannis vy. Cap. Mit alleyn
+die selben hatt er geleister/Joannis xx. Cap. Mit alleyn
 Petro/sonder allen Apostlen/so er ſpricht/welchen jrdie
 sünd verzüchend/zc. Sz aber die sünd verzychen zu der
 dienstbarkeyt des worts gehore/findt sich vß dem/das
 daruoz stat in Joanne: Nammend den heyligen geyst/
 welches Lucas also erklärt Erhart jnen jr gmåt offge
-thon/das sy verstendig wurdint/ vnnd Joan. yy.Cap.
+thon/das sy verstendig wurdint/ vnnd Joan. xx.Cap.
 Nach dem Christus den friden synen jüngern gewünſt
 hat/sprach er/wie mich der labendig vatter vi gesendt
 hart/also send ich üch. Marcus erklärt es also:Gond vs

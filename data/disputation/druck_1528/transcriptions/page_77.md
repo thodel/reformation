@@ -7,7 +7,7 @@ habend/ dañ Eusebius d vor d zyt Constantini des groſ
 im dritten buͦch im xxvj. Capi. Das ouch die alten/ die
 ander Epiſtel Petri/ die Epiſtel Jacobi/ Apocalipſin
 Joannis/ nit des werdes gehalten habe/ wie die andern/
-als die vier Euangelien/ vnnd viij. Epiſtel Pauli/ die
+als die vier Euangelien/ vnnd xiiij. Epiſtel Pauli/ die
 erſt Petri vnd Joannis/ diewyl dann niemand Chriſti
 iſt. Er hab dann ſin geyſt/ zun Rhoͤmern am viij. Cap.
 Vnd wir Chriſti ſind/ ſin geyſt/ deßhalb haben/ So moͤ

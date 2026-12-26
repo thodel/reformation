@@ -4,7 +4,7 @@ Die dritte
 Martinus Bucerus
 
 Hieuor am
-pꝛ.vii.94.blat.
+93:vñ.94.blat.
 
 Vff die erst / ist die antwurt geben in der erklaͤr=
 ung herrn Berchtolden/die ander bringt dz nit/
@@ -15,7 +15,7 @@ Bůchstab +
 Verklaͤrung vnd beståtung miner vor angezo=
 gnen gschrifften / sag ich / das darby geschriben
 stat / das sy wåre vol gůter wercken / vnd almů
-sen geben / als sy thet / volget schier hernach am v. Capi.
+sen geben / als sy thet / volget schier hernach am x. Capi.
 Das der Engel zů Cornelio hab gesprochen / din gebått
 vnd allmůsen sind vffgestigen in die gedechtnus / für das
 angesicht gottes / der glichen wirt ouch funden by dem så

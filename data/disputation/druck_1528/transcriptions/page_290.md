@@ -16,7 +16,7 @@ düten/zc. Sagen wir alſo/Gott der herꝛ der ſel=
 big hatt ye vnnd all weg / im alten vnd nüwen
 Teſtament/ſo er verheyſſen hatt/oder beuolhen/das er=
 ſtattnet/ſo ſy haben gelutet. Als namlich hat er geredt/
-ein woꝛt vnnd iſt alles gemacht woꝛden im xxxiij. Pſal.
+ein woꝛt vnnd iſt alles gemacht woꝛden im xxxij. Pſal.
 der glichen ouch Geneſis am xviij. capi. by der vnfrucht
 baren Sara. Bracht die verheyſſung mit den verheyſ=
 nen Jſaac: dan̄ by Gott nütz ſchwers iſt: ouch Eſaie am

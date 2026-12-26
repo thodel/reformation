@@ -17,7 +17,7 @@ der Epiſtel zun Romeren geſchribenn iſt. Das ſy aber
 anzeygt das ſich Gott alſo ynlåſſe/ oder zů herberg kom
 me mit allen ſinen gůteren ( wenn man jm gloubt) So
 erlernen wir aber/ das Gott by dem glouben wont/ vnd
-Hieuoram. 1. 18 zů herbrig iſt. Joan. viij cap. vnnd daß das vſſer wort
+Hieuoram. 1. 18 zů herbrig iſt. Joan. xiiij cap. vnnd daß das vſſer wort
 blat. nůgit bringt/ dan̄ wie vor gſeit/ vñ ſitmal vnſer wider=
 part ſich jres verſtands vnd erklårung vff die acta ver=
 Sůch hieucz låßt/ wellen wir vns ouch vff die acta in vnſer erklårūg

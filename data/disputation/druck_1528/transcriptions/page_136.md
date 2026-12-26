@@ -8,7 +8,7 @@ vñd leeret/ als die Apoſtel vñd predicanten/ zů dicker=
 mal reden/ von vnderwiſung vñd leer willen/ ſo nit ge=
 ſchriben ſtat/ wyter findt man in der gſchrifft ein heim=
 lich verkündt wort Gottes/ von gott ingeſprochen vñd
-gelert Pſal. am lxxviij. Jch will loſen/ was gott in mir
+gelert Pſal. am lxxxiiij. Jch will loſen/ was gott in mir
 rede. Jtem Apocalipſis am iij. Cap. Jch ſtand zů diner
 thür vñd kłopffen an/ ſpricht gott/ laſt man mich yn ſo
 kom ich hinyñ/ vñnd nůß das nachtmal mit den ſelben/

@@ -9,7 +9,7 @@ predigen/was mit Goͤttlicher warhafftiger vnd Bibli=
 predige/waͤr ouch das buͦch Machabeorum/joch Bibli=
 ſche gſchrifft. Wil doch der Judas nit anders/dañ das
 man ſoͤlle ruͤffen zuͦ Gott der im himel wone. Als ouch d
-Prophet Dauid thuͤt/im hundert vnd xxiij. Pſalmen/
+Prophet Dauid thuͤt/im hundert vnd xxij. Pſalmen/
 da er ſpricht. Zuͦ dir herr heb ich mine ougen vff/der du
 woneſt in den himlen/ Ouch vnns Chriſtus lert baͤtten.
 Math.am vj. Vatter vnnſer/der du biſt in himlen. So

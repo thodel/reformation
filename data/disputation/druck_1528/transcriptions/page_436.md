@@ -2,7 +2,7 @@
 
 Die ſibette
 
-Alſo j. Petri. iij. cap. Geneſis. xliij. Deducetis canos meos ad infe
+Alſo j. Petri. iij. cap. Geneſis. xliiij. Deducetis canos meos ad infe
 ros, ꝛc. das iſt in das grab/Das vß dem Pſalmen iſt ange
 zogen. Da ſechend wir/das zů den hellen fůren/vnd wi=
 der von den hellen fůren/nützit anders iſt/ weder tœden

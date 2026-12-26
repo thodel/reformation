@@ -2,7 +2,7 @@
 
 Schlußred. LXIX
 gnůg/doch so bezůg ichs wyter vß der ij. Epistel/ zu
-Corinthern/am v. capit. so er spricht: Dann so ich etwas
+Corinthern/am x. capit. so er spricht: Dann so ich etwas
 mer eer solte sůchen/von vnserem gwallt. Hie berůmpt
 sich Paulus von jrem gwalle/das ist ye geredt von dem
 geystlichen gewallt/darumb so sol es nit widersprochenn

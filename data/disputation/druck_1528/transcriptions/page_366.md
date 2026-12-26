@@ -10,7 +10,7 @@ jmerdar darzů. Vnd geopffert/das aber hie diß wörtli
 Enim das ist (Dann) stande/das ist nit/neque Greci neque He-
 bræi habent vnnd ob es aber glich by den Hebreeren wåre.
 So ist es doch nüt anders/dann ein εκβασις eyn vßgang
-die Personen zůbeschriben/als Genesis am viiij. Capi.
+die Personen zůbeschriben/als Genesis am xiiij. Capi.
 eygentlich erfunden wirdt. Das demnach anzeygt wirt/
 er hab nüt vffgeopffert dann win vnnd brot/reden wir
 also. Wellen sy verstan/vonn win vnnd brot/das er hie

@@ -20,7 +20,7 @@ ronis / nitt wolten vmbringen / ſpricht der text daſelbs /
 das gott den hebameñ / vmb ſolicher gůtthåt willen / bat
 hůſer gebuwen. Danielis am iiij. Hatt er geſprochen zů
 dem kůnig / entledig din ſůnd mit dem almůſen / ſpricht
-der Prophet Dauid am hundert vnd xviij. Pſalmen.
+der Prophet Dauid am hundert vnd xviiij. Pſalmen.
 Jch hab geneygt min hertz zů thůn din gerechtigkeit / vm
 der wider geltnus willen / durch diſe dry ſprůch / vnd vor
 angezogen / iſt gnůgſam bybracht / das die gůten werck

@@ -26,7 +26,7 @@ hab gewüßt/ laß ich blibē/ das aber ander leer=
 en/ durch Sanctnm Paulum geleert sind wor=
 den/ die ouch nitt beschriben sind/ wirt an vil orten an=
 zeygt als zun Römern am v. zun Galatern am j. Actu=
-um am vj. am. viij. vnnd durch vß/ in den geschichten
+um am xj. am. xiij. vnnd durch vß/ in den geschichten
 der zwölffbotten/ er hatt ouch ettliche ding durch Bot=
 schafft vnnd mund vßgericht/ als er zů den Epheseren
 T ij

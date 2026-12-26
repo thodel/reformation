@@ -7,7 +7,7 @@ das iſt allein Chriſtus Jeſus/vnd lutet die Schlußred
 ſelb alſo: Wie Chriſtus allein für vns geſtorben iſt/alſo
 ſol er ein eyniger mittler zwüſchen Gott dem vatter/vñ
 vns ſin. Der glidern vnd gantzen lychnãs halb/ſicht ein
-yetlicher/das Paulus /j. Corinth. vij. die glider vnnd
+yetlicher/das Paulus /j. Corinth. xij. die glider vnnd
 den lychnam Chriſti/alleyn beſchrybt/der noch in diſem
 zyt iſt/laſſend vns des oꝑden Text/der ward geleſen Seß
 halb diß argument/wol das bewårt/das wir für einan=

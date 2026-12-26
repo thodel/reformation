@@ -29,6 +29,6 @@ ker dich widerumb/vnnd ſag Ezechie dem fürer mynes
 volcks/Ich hab din gebått erhört/vnnd angeſechen din
 tråhen/vnnd hab dich geſund gemacht/vnnd wird noch
 zůthůn zů dinen tagen/fünffzehen Jar. Jtem vß dem
-heyligen Euangelio Luce am viij. Der herr Chriſtus
+heyligen Euangelio Luce am xiiij. Der herr Chriſtus
 redt von Maria Magdalena/ſy hatt gewürckt ein güt
 werck an mir/zc. Jn weliche wortt klarlich anzeigt wirt/

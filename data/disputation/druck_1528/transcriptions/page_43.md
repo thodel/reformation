@@ -3,7 +3,7 @@
 Schlufzred.
 XIII
 Christum/in finer ersten Epistel/am anderen Capitel.
-Der ander spruch vs Matthei/am xxij.cap.Von
+Der ander spruch vs Matthei/am xvij.cap.Von
 didrachma/gibt Petzo nit zu/das er ein houpt sye/son-
 der mit diser that/hat Christus sich vnnd die Kirchen
 in Petzo anzeigt/in vsserlichen dinge/ so lyb vi gut an
@@ -28,8 +28,8 @@ Petre weyd mine schaffly/ist heyter vnd klar/das es zu
 dienstbarkeit des worts gehost/welches ist die weyd der
 schaffly: dann so weyden ein houpt machte/wurdend all
 diener des worts Gottes/ houpter fin, Das er bringt
-vf Johanne/am yy.capitel: Senen jr die fund verzy=
-chend/zc. Und Mattheiam vvj.cap. Was ir bindend
+vf Johanne/am xx.capitel: Senen jr die fund verzy=
+chend/zc. Und Mattheiam xvj.cap. Was ir bindend
 off erderich/zc.daryn der Bichtiger sin gröste veste se=
 get/vin keyn stercker gründ nit hart. Sagich das Chri
 ſtus in beyden schriffren ein ding leert. San binden vnd

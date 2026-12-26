@@ -16,7 +16,7 @@ geystlich/da Gott dem Vatter/die erste vffopfferung
 wirt widerumb fuͤrgehalte͂/oder representiert/mit dem
 hoch wirdigenn Sacrament/in dem Ampt der heyligen
 Maͤss. Vnnd das diß waar sye/so bezuͤg ichs mit disem
-yezangezognen spruch/Actorum am viij. Capitel. So
+yezangezognen spruch/Actorum am xiij. Capitel. So
 hat mir antwurt geben/Herr Martinus Butzer/Es
 stande nit/Opffren/sunder/Dienen. Antwurt ich/So
 es heyter hie staͤdt/Opfferen/vnnd ist vertolmetschet/

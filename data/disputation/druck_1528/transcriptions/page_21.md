@@ -21,7 +21,7 @@ griffind/alles das vins der Herr vf dem schatz göttli=
 cher gschrifft zeleren/verlichen hat. Samit wir nun ver
 standind was dernamen (kilch) off im trag/wüffend
 all gelerten/das das wort ἐκκλησία, Ecclefia, Griechisch/off
-Tutsch ein versamlung heißt. Als wir habe/Llum.xv.
+Tutsch ein versamlung heißt. Als wir habe/Llum.xx.
 Wo:umb hast vsgefurt die gmeynd des Herren in die
 wüster Bie sechend jr/das nit sunder personen/sonder
 ein gantzegmeynd/der kinder von Ssrabel/ein Kilchen

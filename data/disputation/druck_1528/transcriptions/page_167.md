@@ -3,7 +3,7 @@
 Schlußred. LXXV
 nung gottes. Darum hat aber Gott die ſinen entlich nit
 verlaſſen:dañ nit moͤglich gewaͤſen/dz die erwelten in jr=
-thum beliben/Matthei xxiij. Darzuͤ ſo habend offt et=
+thum beliben/Matthei xxiiij. Darzuͤ ſo habend offt et=
 liche glider der Kilchen nit gewuͤßt/dz doch ander wol ge
 wuͤßt haben/vñ iſt alſo die warheit by der Kilchen all=
 weg blibẽ/ aber nit glychermaß by allen glideren der Kil

@@ -8,7 +8,7 @@ nung/so verkouff alles das du hast. Hie sehen wir/das
 der jüngling nit hatt gloubē gehabt/sonder vertruwen
 vff sine werck/vn̄ die selbē werck/die hat er wellen schetz̄
 en/wie er hat wellen/vnd so jm Gott sagt/was der recht
-gloub eruordert/so gat er dannen. Hieremie am xxvi.
+gloub eruordert/so gat er dannen. Hieremie am xxxj.
 Jst ein verglichende red/vnd dienet nit vff das fägfür/
 sonder vff die straffen/mügē/vnd arbeyten/die Gott
 vns menschen zůfügt. Esaye am xxxv. wirdt geredt/

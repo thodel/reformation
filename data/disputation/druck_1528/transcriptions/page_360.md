@@ -15,9 +15,9 @@ werden annemen:dann jr mit vns bekennen/das ſy nüt
 bewårt. Wir werden ouch nit annemen/das ſo jr harfür
 bringe möchten/von den Opffern des alten Teſtamẽts/
 dann die ſchon in Chriſto volendet vñd erfült ſind/als
-jr yetz gehört habend/vß den Hebreern am v. capitel:
+jr yetz gehört habend/vß den Hebreern am x. capitel:
 Daß wir nun ein Opffer/ein Opfferer/vñd ein Altar/
-der Chriſtus iſt/zun Hebreern am. viij. bekennend. Jr
+der Chriſtus iſt/zun Hebreern am. xiij. bekennend. Jr
 werden ouch vergebens ynfüren/die ſprüch vß den Pro
 pheten/Eſaie am xix. lvj. Sophonie am iij. Ma
 lachie am. j. vñd iij. die dann redend von den opffren/al

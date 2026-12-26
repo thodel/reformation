@@ -13,7 +13,7 @@ Zwingli
 in der ſäligkeit/Chriſti glider ſind/vnd vnſere
 mitglider/Vñ dz ſy vnſere mitglider/des lych
 nams ſo noch hie iſt/ſyen/vermögende die wort
-Pauli nit/ j. Corinth. vij. ca. dañ die mängel/die da der
+Pauli nit/ j. Corinth. xij. ca. dañ die mängel/die da der
 hieygen Kilchen zůgeben werden/gezimen jnẽ nit. Vß
 Apocalipſi/nemen wir kein kundſchafft an/dann es nit
 ein Bibliſch bůch iſt/wiewol alles/das ſy derglychen ha

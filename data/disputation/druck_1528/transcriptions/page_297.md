@@ -27,7 +27,7 @@ stum Jesum als wol prediget/ vnd den Crůtzigeren/als
 Petrus vñ Paulus (ob gott wil) ouch mit gůtē glouben:
 nůt desterminder/hab ich nit gehört/dz er die lamē grad
 hab gemacht/vñ sin schart die krancken gesund. Der ge
-stalt haben wir ouch Oarthei am xvj. Cap. Im sygen
+stalt haben wir ouch Oarthei am xxj. Cap. Im sygen
 boum vnd verendrung des bergs. Dann alle die ding/so
 wir werden begeren/bittend/vnd glöubig / werden wir
 empfahen/vnd beuelhen sollichs abermals den Actis.

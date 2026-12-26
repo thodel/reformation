@@ -13,8 +13,8 @@ das halten/zc.
 Martinus Bützer.
 Hieuor am
 90. blatt.
-[D]Er sprüch halb.v.Luce/ouch Matth. v. Jrem
-Matth.xviij. vom Bichtuatter angezogen/re=
+[D]Er sprüch halb.x.Luce/ouch Matth. x. Jrem
+Matth.xxiij. vom Bichtuatter angezogen/re=
 ferier ich mich vff gegebne antwurt/vnd die sel=
 bigen ozt selbs/das er aber des spruchs halb zü Thimo=
 theum ein nüwe gloß ingefürt hatt/ane grund der ge=

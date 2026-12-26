@@ -1,7 +1,7 @@
 # Seite 330
 
 Die vierdt
-hannis am v. Capitel/ vñnd jm gegeben sin aller gewalt
+hannis am x. Capitel/ vñnd jm gegeben sin aller gewalt
 im himmel vnd vff erden/ sölte der nit wyß vnnd mit=
 tel wüssen / sinen lyb mogen mitreylen inn krafft der offt
 angezognen worten. Sañ als er natürlich gebozen/ vnd
@@ -21,7 +21,7 @@ Martinus Butzer
 Als wir die Artickel des gloubēs voz erzellet an=
 ziehen/ damit zübewåren/ dz der lyb Christi nit
 moge lyplich im brot geessen werden. Hatt vns
-ouch Paulus in der ersten Epyst. zun Corinthbern am vj.
+ouch Paulus in der ersten Epyst. zun Corinthbern am xj.
 Capitel vrsach gegebē. So er åben vom Nachtmal redt
 vnd sagt das wir sin tod verkündigen/ biß das er kome/
 vnnd hatt da glich wol gewisst wie er allenthalben sin

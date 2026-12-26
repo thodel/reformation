@@ -25,7 +25,7 @@ lein vnser wyßheit/ gerechtigkeit/ erlösung/ vnnd begnã
 digung/ für aller welt sünd. Daruß volget/ das ein an=
 deren vdienst der säligkeit/ oder ein ander gnügthůn für
 die sünd/ bekennen/ ist Christum verleügnenn: dann er
-spricht durch den Propheten Esaiam lviij. ca. Jch hab
+spricht durch den Propheten Esaiam lxiij. ca. Jch hab
 vmb mich gesehen/ vnd niemand was min gehilff: Jch
 hab gesücht/ vnd niemand was der mir behülfflich wäre.
 Was ist das anders/ dan das Christus allein volbracht

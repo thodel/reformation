@@ -28,7 +28,7 @@ allein von den läbendigen ſag/oder von den todten:
 
 Berchtoldus.
 [A] Llein võ den läbenden/wie klar ermeſſen wirt/
-Luce am vij. Capitel. So du aber mit dinem
+Luce am xij. Capitel. So du aber mit dinem
 widerſächer/für den fürſten gaaſt.ꝛc. Jr hůch
 ler. ꝛc.
 

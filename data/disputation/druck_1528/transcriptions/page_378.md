@@ -22,7 +22,7 @@ man nit sagẽ/eygenlich daruon zů reden/das die Måß=
 macher opffreten. Das ort xiij. Actorum/angezogen/dz
 lutet also: Alls sy aber dem herren dieneten vnd fastete/
 stadt nit/Opffreten. Sann Grece habe wir/λειτουργούντωρ
-dz heyßt nit/Alls sy opffrete. Wir habẽ zun Hebreern v
+dz heyßt nit/Alls sy opffrete. Wir habẽ zun Hebreern x
 Sind sy nit all dienstbarliche geyst. Da haben wir Gre
 ce λειτουργικὰ πνεύματα Da wurd sich gar übel rymẽ/wölte
 man es vertolmetschen/Opfferliche geyst. Der glychen

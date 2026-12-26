@@ -27,7 +27,7 @@ Also ouch/ so wir bätten disen psalmen/ begären wir/ vō
 vnsern geystlichen syenden vnnd anfechtungen/ erlöst
 werden. Wo ouch der Schůlmeister den kercker der ver
 dampten/ nit welte lassen sin ewig/ wurd er in den Dzige
-nischen jrsal fallen. Wir habend Matthei am xvij. von
+nischen jrsal fallen. Wir habend Matthei am xxij. von
 dem/ der das hochzytlich kleyd nit hatt/ das jn der Ků=
 nig hat geheyssen geworffen werde/ mit gebundnen hän=
 den

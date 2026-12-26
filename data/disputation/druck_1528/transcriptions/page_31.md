@@ -3,7 +3,7 @@
 Schlußred.
 VIII
 an/wer der Stathalter Chriſti ſye/nach ſynem lybliche
-abwesen. Er ſpricht Joann. am yvj.Capitel. Ich ſagen
+abwesen. Er ſpricht Joann. am xvj.Capitel. Ich ſagen
 üch die warheit. Es ist üch nutz dz ich von üch gang/dan
 ſo ich nit võ üch gang/ſo wirt d tröſter nit zuüch kom=
 men/ſoich aber von üch gang/wird ich in zu üch senden.

@@ -10,7 +10,7 @@ vor dem angesicht Gottes. Gott hatt angesehen den A=
 bel/vnd sine gaben. Siewyl nun die priester Christum
 wellen Gott dem vatter vffopfferen/für läbendig vnd
 tod/so müssen sy ye besser sin dann Christus/ob sy schon
-die bösten wären/zun Hebreern am v.cap. Wir sind ge
+die bösten wären/zun Hebreern am x.cap. Wir sind ge
 heyliget vff ein mal durch das opffer des lybs Jesu Chri
 sti/vnd ein yetlicher Priester/ist ingesetzt/das er alltag
 Gottesdienst pfläge/vnd manigmal eynerley opffer tri=

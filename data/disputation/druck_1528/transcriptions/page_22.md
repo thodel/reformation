@@ -27,7 +27,7 @@ land.Als nun der man ist ein fürst vi fårer/ein gebieter/
 ein regierer/vnd schirmer siner husfrowen/vnd hat alle
 güter mit jren gmein: duldet sy ouch in aller schwacheit/
 als die bloden geschopfft. Also ist Christus ein fürst vnd
-fürer/vn gebieter.sa.lv. Ezech. xvij. Ein Regie
+fürer/vn gebieter.sa.lv. Ezech. xxxvij. Ein Regie
 rer vi ſchirmer siner gespons der Kilchen/vñ also allen/
 so in jnn verhoffend/vnd mag ein mitlydehan/mit vns
 in aller vnser schwacheit/Hebre.iiij. Sann diewyl Hote

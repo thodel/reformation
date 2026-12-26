@@ -9,7 +9,7 @@ mals/vnd hat aber er noch nit ſöliche erklärt/
 das sy jm mögind dienen: darumb müſſend wir jm die
 laſſen fürgan/als vergebliche wort. Aber vff den spruch
 in der ersten Epiſt. zun Corinth. am v. ca. vnd vß dem
-vij. ca. Exodi/gib ich ein ſöliche anwurt/Das diß nüt
+xij. ca. Exodi/gib ich ein ſöliche anwurt/Das diß nüt
 Bewårt/dann es nit dütet vff das Sacramentlich brot.
 Siewyl Paulus hie har das volck wellen vnderwysen/
 welches in dem gloubē allweg Chriſtum das war Oſter=

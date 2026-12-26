@@ -31,6 +31,6 @@ gemeinschafft des heyligen geysts / sye mit üch allen: stat
 ouch das wörtly / κοινωνία / vnnd wirt genommen für die
 vßteylung des Heiligen geysts. Wie ers ouch zun Ga=
 lathern am vj. capitel / brucht: derhalben es ouch hie in
-der .j. Ep. zun Corinth. v. cap. also genomen wirt: Soñ
+der .j. Ep. zun Corinth. x. cap. also genomen wirt: Soñ
 was gemeinsame hat der Kelch mit dem blůt Christi:
 Wir

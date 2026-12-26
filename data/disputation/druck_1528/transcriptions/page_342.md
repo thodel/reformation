@@ -7,8 +7,8 @@ er ſprach Herr wår biſt du/ aber er antwurt/ Jch bin Je
 ſus den du durchechtreſt: da ſehend Chriſten/ wie der herr
 Jeſus vor Damaſco by Paulo was/ vnd nüt deſtermins
 der geſeſſen iſt zů der gerechten Gottes ſyns vatters.
-Jtem j. zun Corinthiern am v v. Capi. Paulus ouch an=
-zeygt. Jtem den ſpruch (Darcz am viij. cap. So dañ et=
+Jtem j. zun Corinthiern am xv. Capi. Paulus ouch an=
+zeygt. Jtem den ſpruch (Darcz am xiij. cap. So dañ et=
 was üch wirdt ſagen/ hie iſt Chriſtus dort iſt er/ ſöllend
 jeß nit glouben. Siſe wort wellend nit verſtanden wer=
 den von vnſerm Sacrament ſo wir ſagen/ Chriſtus iſt

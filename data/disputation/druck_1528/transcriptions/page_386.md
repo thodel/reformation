@@ -1,7 +1,7 @@
 # Seite 386
 
 Die fünffte
-nielis am vij. Zeygen wir jnen an/das dasselbig aͤmpßig
+nielis am xij. Zeygen wir jnen an/das dasselbig aͤmpßig
 opffer/das liplich Juͤdisch opffer gewaͤsen ist im alten te-
 stament/das erfindt sich erstlich. Danielis am ix. vñ xj.
 Matthei am xxiiij. vnd Luceam xxj. sol man laͤsen.

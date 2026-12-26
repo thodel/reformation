@@ -11,8 +11,8 @@ wir hie reden von der fruchtbarkeyt ſyns tods/ den er im
 fleyſch erlitten hatt/ die ſeel låbendig zemachē. Darzů be
 darff es gſchrifft/ das der lychnam Chriſti lyblich geſſen/
 die ſeel trõſte/ dann aller troſt in der geſchrifft allein dem
-gõttlichen geyſt zůgeben wirt/ als von Joanne des viij.
-Capitel biß vff das v vñ ij. Cap. vilfaltigklichen anzeygt
+gõttlichen geyſt zůgeben wirt/ als von Joanne des xiiij.
+Capitel biß vff das xviij. Cap. vilfaltigklichen anzeygt
 wirt. Das aber anzogen iſt der danckbarkeyt halb in al=
 len ſpyſen/ dient nit zů der ſach: wir ſagen onzwyffel das
 man nit allein danckbar ſoll ſin / vmb narung vnnd alle

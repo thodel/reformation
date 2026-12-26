@@ -24,7 +24,7 @@ nen. Von dem wörtly Enim / mit verglichung des ſpruchs
 Pauli / verſton ich durch dz wort Enim / ſo vertütſcht wirt /
 (dañ) ſye eingnůgſame erklärung der wortē / ſo in eynen
 ſinn vnd verſtand vmb ein gliche ſach verſtanden wer=
-den ſoll / vonn der figur Geneſis am vvij. Capitel. Wo
+den ſoll / vonn der figur Geneſis am xvij. Capitel. Wo
 da ſtůnd der geſtalt wie vor anzeygt / in myner erſten red
 ließ ichs bliben: Vff den ſpruch Luce. Ser Kelch ſye das
 nüw Teſtament in minem blůt / iſt einem yegklichē wol

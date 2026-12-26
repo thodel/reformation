@@ -26,6 +26,6 @@ Christū/Johannis vj. Dañ
 er ist dem vatter so lieb/das
 er vmb sinentwillen/vns be
 gnadiget. Er hat ouch das werck der erlösung/volkom=
-me vßgericht/one alle mitgehülffen/Esaie.lviij. Er hat
+me vßgericht/one alle mitgehülffen/Esaie.lxiij. Er hat
 vff alle wyß/vff das gnügsamest/für vns bezalt/vnnd
 Du ij

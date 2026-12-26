@@ -27,7 +27,7 @@ beschlossen/seyt/das den selbigen niemant moge gedult/
 liebe vnd ander thugent(weyßnit wie er die thugent all
 erzelt hatt in der gemeind) geben/d3 geſton ich alles. Ist
 aber nit gnugsam geantwurt über den spruch Matthei
-am vj Cap. Was du bindest/off ertrich/das ist gebun
+am xvj Cap. Was du bindest/off ertrich/das ist gebun
 den in den himlen/vnnd was du entbindst/zc. Wann
 das gnügsamlich verantwurt wire/das der spruch nitt
 so vil gewalt gibt/das nit Petro vnnd sinem nachkom-
