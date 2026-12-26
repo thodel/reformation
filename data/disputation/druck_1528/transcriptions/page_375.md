@@ -6,7 +6,7 @@ alles ander opfern müssen vergebē sin: vñ so man meynt
 (als die Mäß opferer fürgeben) es helffe den Christen/so
 müsse ye klarlich volgen/das es Christus opfer nit vol=
 lendet hab. Also ist es ouch mit dem gnüg tůn/wie über=
-flüssig anzeygt ist. Darum durch diß ort Pauli/alles opf Sich am 95. vnd 98. blatt.
+flüssig anzeygt ist. Darum durch diß ort Pauli/alles opf Sich am 96. vnd 98. blatt.
 feren/vnnd deßhalb ouch das Mäßopffer verworffen
 ist. Das er aber vß solchem vnns ingesürt hatt. Habe
 Christus für vnns gnüg gethon/so volge/das wir nit

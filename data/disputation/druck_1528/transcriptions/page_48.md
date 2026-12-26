@@ -23,7 +23,7 @@ vil mocht darbringen/Bewårend/das der heylig sant
 Peter/hat gewallt empfangen/vnd ouch den selbige ge
 brucht. Ser regierung halb/der heyligen Kirchen/dar
 umb er mitsampt/den anderen ist gesetzt/ein fürst über
-alle erd/als am pliiij. Psalmen wysgesagt ist/da Sa-
+alle erd/als am xliiij. Psalmen wysgesagt ist/da Sa-
 uid spricht: Sir sind fün geboren für die våtter: Die
 wirst du fürsten setzen über alle erd. Hat nun Petrus
 das Regiment geübe vnd brucht/ vnd des gewalt em-

@@ -17,7 +17,7 @@ hatt/mit der clausel/wir sind mitthelffer gottes.
 Herr Poley.
 
 Sich hieuoꝛ
-am 91. blatt.
+am 93. blatt.
 
 S herr Pfarrer nit verlougnet Christum/ver
 ston wir/mitt gantzem synem verstand/nach

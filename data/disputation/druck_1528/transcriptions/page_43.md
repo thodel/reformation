@@ -23,7 +23,7 @@ dine Bruder. Wår ist doch so blind/der nit gesicht/d3 03
 zü der dienstbarkeit dienets Nun ist gnügsam anzeigt/
 das die dienstbarkeyt nitt eyn houpt der Kirchenn ma=
 chet.
-Also ouch so er ynfurt/vf Johanne amyxj.capitel/
+Also ouch so er ynfurt/vf Johanne am xxj.capitel/
 Petre weyd mine schaffly/ist heyter vnd klar/das es zu
 dienstbarkeit des worts gehost/welches ist die weyd der
 schaffly: dann so weyden ein houpt machte/wurdend all

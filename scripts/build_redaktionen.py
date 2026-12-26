@@ -23,6 +23,7 @@ that were checked are kept by hand in data/segments/redaktionen_befunde.json.
 Input   data/segments/voten_schlussredaktion.tsv  (votes, by hand and machine)
 Output  data/comparison/redaktionen/index.json    (profile, votes)
         data/comparison/redaktionen/votum_<n>.json (texts and readings)
+        data/comparison/redaktionen/zeilen.json   (lines of each vote per witness)
 
 Rerun when a transcription changes; an unchanged corpus writes nothing.
 
@@ -38,6 +39,7 @@ import hashlib
 import json
 import re
 import sys
+from collections import Counter
 from pathlib import Path
 from typing import Any
 
@@ -73,6 +75,9 @@ WITNESSES = {
 }
 PROTOCOLS = "HCOR"
 STEP = 10
+# Written pages bound in the middle of a vote that belong to no vote: pen trials
+# and drafts of a letter in the final redaction.
+FOREIGN = {"S": {36}}
 
 # The parts of the final redaction, as found: hand and main source change
 # together, at blank pages, and once in the middle of page 751.
@@ -242,6 +247,43 @@ def runs(lines: dict[int, list[str]], ws: list[Word], lo: int, hi: int,
     return out
 
 
+def line_spans(ws: list[Word], spans: list[tuple[int, int, int, bool]]) -> list[list[int]]:
+    """[vote, page, line, last page, last line] for the viewer, lines counted from 0.
+
+    A few words left over before the next vote belong to the vote before; the
+    alignment only lost them. Longer gaps are notes of the scribe between two
+    votes and stay outside.
+    """
+    out = []
+    spans = sorted(spans, key=lambda s: s[1])
+    for i, (number, lo, hi, moved) in enumerate(spans):
+        following = spans[i + 1][1] if i + 1 < len(spans) else len(ws)
+        if 0 < following - hi <= 5 and not moved:
+            hi = following
+        last = ws[hi - 1]
+        end = (last.page, last.line)
+        # A line two votes share goes to the one that begins there.
+        if hi == following and hi < len(ws) and (ws[hi].page, ws[hi].line) == end and hi - 1 > lo:
+            before = [w for w in ws[lo:hi] if (w.page, w.line) < end]
+            if before:
+                end = (before[-1].page, before[-1].line)
+        out.append([number, ws[lo].page, ws[lo].line, *end])
+    return sorted(out)
+
+
+def foreign_pages(ws: list[Word], spans: list[list[int]], known: set[int]) -> list[int]:
+    """Pages inside a vote that are not part of it, for the viewer.
+
+    A leaf left blank gives the recognition a few words of noise, one or two to
+    the line; the shortest written page has three. Pages that hold another text
+    are named in FOREIGN.
+    """
+    count = Counter(w.page for w in ws)
+    lines = Counter(page for page, _ in {(w.page, w.line) for w in ws})
+    inside = {p for _, first, _, last, _ in spans for p in range(first + 1, last)}
+    return sorted(p for p in inside if p in known or (0 < count[p] < 35 and count[p] < 2 * lines[p]))
+
+
 def build(pages: dict[str, dict[int, list[str]]]) -> tuple[dict[str, Any], list[dict[str, Any]]]:
     texts = {k: words(p) for k, p in pages.items()}
     base = texts["S"]
@@ -280,6 +322,7 @@ def build(pages: dict[str, dict[int, list[str]]]) -> tuple[dict[str, Any], list[
         marks[k] = {j: "-" for j in range(len(texts[k])) if j not in reached}
 
     votes, details = [], []
+    spans: dict[str, list[tuple[int, int, int, bool]]] = {k: [] for k in WITNESSES}
     last = {k: -1 for k in links}
     for number, (at, vote) in enumerate(located, 1):
         end = located[number][0] if number < len(located) else len(base)
@@ -311,6 +354,7 @@ def build(pages: dict[str, dict[int, list[str]]]) -> tuple[dict[str, Any], list[
         if vote["herkunft"] == "hand":
             entry["hand"] = 1
         text = {"S": runs(pages["S"], base, at, end, marks["S"])}
+        spans["S"].append((number, at, end, False))
         for k, link in links.items():
             hit = [link[i] for i in range(at, end) if i in link]
             share = len(hit) / len(part)
@@ -327,6 +371,7 @@ def build(pages: dict[str, dict[int, list[str]]]) -> tuple[dict[str, Any], list[
                 last[k] = hi - 1
             entry["seiten"][k] = [texts[k][lo].page, texts[k][hi - 1].page]
             entry["woerter"][k] = hi - lo
+            spans[k].append((number, lo, hi, k in entry.get("umgestellt", {})))
             text[k] = runs(pages[k], texts[k], lo, hi, {} if k in entry.get("umgestellt", {}) else marks[k])
         votes.append(entry)
         readings = []
@@ -345,6 +390,8 @@ def build(pages: dict[str, dict[int, list[str]]]) -> tuple[dict[str, Any], list[
         "voten": votes,
         "ohne_ort": len(read_votes()) - len(located),
     }
+    index["zeilen"] = {k: line_spans(texts[k], spans[k]) for k in WITNESSES}
+    index["zeilen"]["fremd"] = {k: foreign_pages(texts[k], index["zeilen"][k], FOREIGN.get(k, set())) for k in WITNESSES}
     return index, details
 
 
@@ -360,7 +407,7 @@ def main() -> int:
 
     pages = {k: page_lines(key) for k, key in WITNESSES.items()}
     index_path = OUT / "index.json"
-    fresh = index_path.exists() and \
+    fresh = index_path.exists() and (OUT / "zeilen.json").exists() and \
         json.loads(index_path.read_text(encoding="utf-8")).get("stand") == source_state(pages)
     if args.check:
         print("redaktionen: " + ("fresh" if fresh else "STALE"))
@@ -374,6 +421,7 @@ def main() -> int:
         old.unlink()
     for detail in details:
         dump(OUT / f"votum_{detail['n']}.json", detail)
+    dump(OUT / "zeilen.json", index.pop("zeilen"))
     dump(index_path, index)
     print(f"redaktionen: {len(details)} votes written, {index['ohne_ort']} not located")
     for part in index["teile"]:

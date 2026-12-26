@@ -27,7 +27,7 @@ wyns dargereicht. Aber die nachuolgende wort des Her
 ren/ die erklårend das dem gehår der Apostel/ verstent=
 lich/ das jnen vorhin etwas dúnckeler bedůtet ward. Võ
 vßteylung wågen des verdiensts/ des lydẽ vnsers Her
-Hieuo: am 116 ren Jhesu Christi/ ist jm vorhin gesagt/ das wir solichs
+Hieuo: am 126 ren Jhesu Christi/ ist jm vorhin gesagt/ das wir solichs
 vnd 143. blatt. empfachen: nit allein in empfachung der Sacramentẽ/
 sonders ouch wie das Johannes am vj. ca. vßleyt: Weñ
 wir durch den geyst Christi das vertrůwen in Christum
