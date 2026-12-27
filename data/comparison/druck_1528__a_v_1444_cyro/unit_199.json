@@ -8,7 +8,7 @@
       345
     ]
   },
-  "alignment_score": 0.2543,
+  "alignment_score": 0.2629,
   "coarse": {
     "paragraphs": {
       "a": 4,
@@ -27,7 +27,7 @@
     "matched": 5,
     "only_a": 6,
     "only_b": 2,
-    "similarity": 0.4589,
+    "similarity": 0.4657,
     "pairs": [
       {
         "op": "only_a",
@@ -86,8 +86,8 @@
       {
         "op": "match",
         "a": "Nemend hin/ vñd\nessend/ das ist min lyb. Deßglychen ouch vom trinck ge=\nschier/ ein anderen verstand můssen han/ dann wir jnen\nbißhar geben hand/",
-        "b": "24. et 25 / vß dem allem vollgt\ndas dise wort nemmend hin vnd essend\ndas ist min lyb / deßglichen ouch vom\ntrinckschirr ein andern verstand muͤssen han\ndann wir inen bißhar gebenn hannd /",
-        "similarity": 0.5424
+        "b": "24. et 25 / vß dem allem vollgt\ndas dise wort nemend hin vnd essend\ndas ist min lyb / deßglichen ouch vom\ntrinckschirr ein andern verstand muͤssen han\ndann wir inen bißhar gebenn hannd /",
+        "similarity": 0.5763
       },
       {
         "op": "match",
@@ -110,7 +110,7 @@
     ]
   },
   "fine": {
-    "similarity": 0.447,
+    "similarity": 0.4516,
     "words": {
       "a": 254,
       "b": 180
@@ -363,18 +363,8 @@
       },
       {
         "op": "equal",
-        "a": "das dise wort",
-        "b": "das dise wort"
-      },
-      {
-        "op": "replace",
-        "a": "Nemend",
-        "b": "nemmend"
-      },
-      {
-        "op": "equal",
-        "a": "hin vñd essend das ist min lyb",
-        "b": "hin vnd essend das ist min lyb"
+        "a": "das dise wort Nemend hin vñd essend das ist min lyb",
+        "b": "das dise wort nemend hin vnd essend das ist min lyb"
       },
       {
         "op": "replace",
@@ -492,7 +482,7 @@
         "b": ""
       }
     ],
-    "ops": 38,
+    "ops": 37,
     "truncated": false
   }
 }
