@@ -15,7 +15,7 @@ sitzt zu der grechten sins des vatters / ist kunfftig
 zu richten laͤbendig vnd todten / wie wir das
 clarlich hennd acth. 1o virj gallielei etc
 et math. 24. et 25 / vß dem allem vollgt
-das dise wort nemmend hin vnd essend
+das dise wort nemend hin vnd essend
 das ist min lyb / deßglichen ouch vom
 trinckschirr ein andern verstand muͤssen han
 dann wir inen bißhar gebenn hannd / sonders
