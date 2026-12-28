@@ -11,10 +11,10 @@ haben gwarttet / des lamlis
 das da mitt sine blutt Hatt
 soͤllen hinwaͤg "naͤmen" die suͤnd
 der welt / und so wir des
-Herrn nachtmal  alt  halten/ miitt dancki //
+Herrn nachtmal  alt  halten/ mitt danck //
 sagung / das sollichs laͤmli
 fuͤr uns geopfert "worden" ist / so werden
-wir in glychem glouͤbem erfunden / zuͤm
+wir in glychem glouͤben erfuͤnden / zuͤm
 beschluͤss Jetz under / das min
 Herr pfarrer sich lieber wil
 lassen finden/ by Matthies dann
@@ -24,7 +24,7 @@ hand naͤmen / Matthaus spricht
 mit wenig worten / das ist
 min lyb / waͤr sich aber nit / das
 mit klaͤreren wortten gesprochen wirdt
-by Luca / das ist min lyb / der
+by Luͤca / das ist min lyb / der
 fuͤr uch  geben wuͤrdt / der zuͦsatz /
 bym Eangelist gibt einem
 jeden der da gern einen bericht

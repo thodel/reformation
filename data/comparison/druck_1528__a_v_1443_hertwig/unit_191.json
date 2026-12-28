@@ -27,24 +27,24 @@
     "matched": 7,
     "only_a": 3,
     "only_b": 3,
-    "similarity": 0.4345,
+    "similarity": 0.4307,
     "pairs": [
       {
         "op": "only_b",
         "a": null,
-        "b": "erlernen wir das an den nachkommenden\nHaͤllen wortten / sin Cristi / warlich\nwarlich / sag Ich uͤch / welcher uff mich\nvertruwt /",
+        "b": "erlernen wir das an den nachkommenden\nHaͤllen wortten / sin Cristi / warlich\nwarlich / sag Ich vch / welcher vff mich\nvertruwt /",
         "similarity": 0.0
       },
       {
         "op": "match",
         "a": "Schlußred. in mich vertruwt/der hat ewigs läben. Hie ſicht ein ye=\nder/das Chriſtus die ganzen ſum̃ der vordrigen red vff=\nthůt/vnd ſpricht wyter:",
-        "b": "der hatt ewigs leben / Hie\nsicht ein jeder / das Cristus die\ngantze Suͧm / der vordrigen red / uff/ thuͦtt /",
+        "b": "der hatt ewigs leben / Hie\nsicht ein jeder / das Cristus die\ngantze Suͧm / der vordrigen red / vff/ thuͦtt /",
         "similarity": 0.4783
       },
       {
         "op": "match",
         "a": "Jch bin das brot des läbens/in\nwelchem wir wolhözend/das er nit redt von einem vſſe=\nren oder Sacramentlichen brot/dann das ſelb iſt nit ein\nbrot des läbens.",
-        "b": "vnd spricht wytter / Ich bin das\nbrott des lebens / in welchem wir\nwol horen / das er nitt redt / von\neinem usseren /",
+        "b": "vnd spricht wytter / Ich bin das\nbrott des lebens / in welchem wir\nwol horen / das er nitt redt / von\neinem vsseren /",
         "similarity": 0.4314
       },
       {
@@ -62,13 +62,13 @@
       {
         "op": "match",
         "a": "Es iſt war/üwere vätter habend\ndas Mann oder himelbrot in der wüſte geeſſen/ſy ſind a=\nber geſtorben: diß iſt ein brot das vom himmel komen iſt/",
-        "b": "vnnd spricht / Es ist von vweren vaͤttern / haben\ndas Manna$oder Himmelbrott / in der wuͤste geessen\nsi sind aber gestorben /",
-        "similarity": 0.36
+        "b": "vnnd spricht / Es ist von vweren vaͤttern / haben\ndas Manna $ / in der wuͤste geessen\nsi sind aber gestorben /",
+        "similarity": 0.3333
       },
       {
         "op": "match",
         "a": "das welcher von dem eſſe/nümermer ſterbe. Hie erfindt\nſich offenlich/das Chriſtus ſich ſelbs alleyn/deßhalb eyn\nbrot oder ſpyß genennet hat/dz er die eynig narung/ver\ntröſtung vnd ſicherheit der ſeel iſt:",
-        "b": "diss ist ein\nbrott das vom Himmell kommen ist / das welcher von dem esse / nim // mer stirbt / Hie erfindt sich offentlich\ndas Cristus sich selbs allein /",
+        "b": "diss ist ein\nbrott das vom Himmell kommen ist / das welcher von dem esse / nimer // mer stirbt / Hie erfindt sich offentlich\ndas Cristus sich selbs allein /",
         "similarity": 0.3607
       },
       {
@@ -86,7 +86,7 @@
       {
         "op": "match",
         "a": "Hie wüſſend wir wol/das Chriſtus vom him\nmel herab/vſſz krafft des heyligen geyſts/in dem junck=\nfröwlichen lyb Marie empfangenn vnnd erbozen iſt.",
-        "b": "das Hie wuͤssen wir wol / das\nChristus von Himell harab usß\nkrafft / des Heilgen geistes in dem Lyb\n$oder himelle\nbrott",
+        "b": "das Hie wuͤssen wir wol / das\nChristus von Himell harab vsß\nkrafft / des Heilgen geistes in dem Lyb\n$ oder himelle\nbrott",
         "similarity": 0.4255
       },
       {
@@ -110,16 +110,16 @@
     ]
   },
   "fine": {
-    "similarity": 0.4047,
+    "similarity": 0.4031,
     "words": {
       "a": 295,
-      "b": 219
+      "b": 216
     },
     "segments": [
       {
         "op": "replace",
         "a": "Schlußred in",
-        "b": "erlernen wir das an den nachkommenden Ha llen wortten sin Cristi warlich warlich sag Ich u ch welcher uff"
+        "b": "erlernen wir das an den nachkommenden Ha llen wortten sin Cristi warlich warlich sag Ich vch welcher vff"
       },
       {
         "op": "equal",
@@ -174,7 +174,7 @@
       {
         "op": "equal",
         "a": "der vordrigen red vff",
-        "b": "der vordrigen red uff"
+        "b": "der vordrigen red vff"
       },
       {
         "op": "replace",
@@ -239,7 +239,7 @@
       {
         "op": "replace",
         "a": "vſſe ren",
-        "b": "usseren"
+        "b": "vsseren"
       },
       {
         "op": "equal",
@@ -368,18 +368,8 @@
       },
       {
         "op": "replace",
-        "a": "Mann",
+        "a": "Mann oder himelbrot",
         "b": "Manna"
-      },
-      {
-        "op": "equal",
-        "a": "oder",
-        "b": "oder"
-      },
-      {
-        "op": "replace",
-        "a": "himelbrot",
-        "b": "Himmelbrott"
       },
       {
         "op": "equal",
@@ -449,7 +439,7 @@
       {
         "op": "replace",
         "a": "nümermer ſterbe",
-        "b": "nim mer stirbt"
+        "b": "nimer mer stirbt"
       },
       {
         "op": "equal",
@@ -619,7 +609,7 @@
       {
         "op": "replace",
         "a": "vom him mel herab vſſz",
-        "b": "von Himell harab usß"
+        "b": "von Himell harab vsß"
       },
       {
         "op": "equal",
@@ -652,7 +642,7 @@
         "b": "oder himelle brott"
       }
     ],
-    "ops": 54,
+    "ops": 53,
     "truncated": false
   }
 }
