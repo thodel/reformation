@@ -8,7 +8,7 @@
       372
     ]
   },
-  "alignment_score": 0.22,
+  "alignment_score": 0.224,
   "coarse": {
     "paragraphs": {
       "a": 2,
@@ -27,7 +27,7 @@
     "matched": 5,
     "only_a": 4,
     "only_b": 2,
-    "similarity": 0.5578,
+    "similarity": 0.555,
     "pairs": [
       {
         "op": "only_a",
@@ -56,14 +56,14 @@
       {
         "op": "only_b",
         "a": null,
-        "b": "vom wort Sacrament / Erkennen\nalle Cristanliche gelertten / das\nwort Sacramentum / die wort des\nnachtmals / weder sterckern noch schwoͤchern\nklarer oder lutterer dunckler machen /",
+        "b": "vom wort Sacrament / Erkennen\nalle Cristenliche gelertten / das\nwort Sacramentum / die wort des\nnachtmals / weder sterckern noch schwachern\nklarer oder lutterer duͤnckler machen /",
         "similarity": 0.0
       },
       {
         "op": "match",
         "a": "Sacramet/die wort des nachtmals/weder klarer oder\ndůnckler machend. Den rechtē namen aber/wie es ouch\nder Paulus nempt/ſol es heiſſen Communio/das iſt gemein=\nſchafft/wie es ouch etwan die alten geheiſſen habē:",
-        "b": "den rechten\nnamen aber / wie es ouch der Paulus\nheißt / Sol es heissen communio / das\nIst gemeinschafft / wie es ouch ettwen\ndie altten geheissen haben /",
-        "similarity": 0.6885
+        "b": "den rechten\nnamen aber / wie es ouch der Paulus\nheißt / Sol es heissen communio / das\nIst gemeinschafft / wie es ouͤch ettwen\ndie altten geheissen haben /",
+        "similarity": 0.6452
       },
       {
         "op": "match",
@@ -80,8 +80,8 @@
       {
         "op": "match",
         "a": "als ſy lutent/mitbringent: dañ wol erkenn ich/min herr\nDoctor/vñ alle ſin glychuerſtendig/die Sacrament nit\nwellend zů vneeren/welche oberſte eer vnd vererung/ich\nmermal in ſinen vßgangne bůcheren/ſo er jnen gibt/gelä\nſen hab.",
-        "b": "crament nit woͤllen zuͦuneren / woͤlche\noberste er / und vererung / Ich mermals\nIn sinen ußgangen buͤchern / so er Inen\ngibt gelaͤsen hab / das sich aber / min",
-        "similarity": 0.4348
+        "b": "crament nit woͤllen zuͦ uneeren / woͤlche\noberste er / und vererung / Ich mermals\nIn sinen ußgangen buͤchern / so er Inen\ngibt gelaͤsen hab / das sich aber / min",
+        "similarity": 0.4638
       },
       {
         "op": "only_a",
@@ -98,10 +98,10 @@
     ]
   },
   "fine": {
-    "similarity": 0.4677,
+    "similarity": 0.4622,
     "words": {
       "a": 284,
-      "b": 165
+      "b": 166
     },
     "segments": [
       {
@@ -217,7 +217,7 @@
       {
         "op": "replace",
         "a": "Chriſtenliche gelerte",
-        "b": "Cristanliche gelertten"
+        "b": "Cristenliche gelertten"
       },
       {
         "op": "equal",
@@ -237,7 +237,7 @@
       {
         "op": "insert",
         "a": "",
-        "b": "sterckern noch schwo chern"
+        "b": "sterckern noch schwachern"
       },
       {
         "op": "equal",
@@ -245,19 +245,9 @@
         "b": "klarer oder"
       },
       {
-        "op": "insert",
-        "a": "",
-        "b": "lutterer"
-      },
-      {
-        "op": "equal",
-        "a": "důnckler",
-        "b": "dunckler"
-      },
-      {
         "op": "replace",
-        "a": "machend",
-        "b": "machen"
+        "a": "důnckler machend",
+        "b": "lutterer du nckler machen"
       },
       {
         "op": "equal",
@@ -281,13 +271,13 @@
       },
       {
         "op": "equal",
-        "a": "wie es ouch",
-        "b": "wie es ouch"
+        "a": "wie es",
+        "b": "wie es"
       },
       {
         "op": "replace",
-        "a": "etwan",
-        "b": "ettwen"
+        "a": "ouch etwan",
+        "b": "ou ch ettwen"
       },
       {
         "op": "equal",
@@ -421,13 +411,13 @@
       },
       {
         "op": "equal",
-        "a": "zů",
-        "b": "zu"
+        "a": "zů vneeren",
+        "b": "zu uneeren"
       },
       {
         "op": "replace",
-        "a": "vneeren welche",
-        "b": "uneren wo lche"
+        "a": "welche",
+        "b": "wo lche"
       },
       {
         "op": "equal",
@@ -470,7 +460,7 @@
         "b": ""
       }
     ],
-    "ops": 37,
+    "ops": 36,
     "truncated": false
   }
 }
