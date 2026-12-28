@@ -24,7 +24,7 @@ vnser Schlußredenn/des referier ich mich allwegen zun
 Acta.
 
 Sůch hieno:
-am.11.12.18. vñ
+am.11.13.18. vñ
 am . 20. blatt.
 
 Gilg Adurer.

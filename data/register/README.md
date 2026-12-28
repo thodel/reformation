@@ -23,6 +23,14 @@ Vulgata Clementina. Nennungen, bei denen nur über die Geltung eines Buchs gestr
 sie fehlt, oder nur erste und letzte Seite des Votums, wo die Texte zu weit auseinanderliegen. Die
 Orte stammen aus dem Wort-für-Wort-Abgleich, nicht aus der Lesung.
 
+`vote_references.tsv` hält fest, wo in der Schlussredaktion ein Votum ausdrücklich auf ein anderes
+verweist: `von`, `auf` (leer, wenn nicht bestimmbar, dann `ziel`), `art` (antwort, zustimmung, eigen,
+erwaehnung), `sicher`, wörtlicher `beleg` und `was`. `print_margin_references.tsv` sind die gedruckten
+Randverweise des Drucks vom 23. März 1528 («Sůch hieuor am 63. blatt»), Zahlen am Bild geprüft; Blatt n
+ist Bild 2n+15 und 2n+16. Beide Tabellen werden von Hand gepflegt; `scripts/build_vote_references.py`
+sucht die Belege im Text und schreibt `vote_references.json`. Die Nummern der Voten folgen
+`data/segments/voten_schlussredaktion.tsv`: Kommt dort eine Zeile hinzu, verschieben sie sich.
+
 Güte: Zwei von zwölf Stapeln wurden unabhängig ein zweites Mal gelesen. 269 von 277 Nennungen
 stimmen in Buch und Kapitel überein; alle 220 Verse, die beide angeben, überlappen.
 

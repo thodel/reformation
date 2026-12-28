@@ -225,10 +225,23 @@
       stroke-width: 1.5;
       vector-effect: non-scaling-stroke;
     }
+    .vt-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem 1.2rem; font-size: 0.9rem; margin: 0.4rem 0 0.8rem; min-height: 2.2rem; }
+    .vt-bar[hidden] { display: none; }
+    .vt-bar form { display: inline-flex; align-items: center; gap: 0.4rem; } .vt-bar input[type="number"] { width: 4.6rem; padding: 0.25rem; font: inherit; }
+    .vt-bar a { margin-right: 0.8rem; }
+    .vt-a { --vt: 37, 99, 176; } .vt-b { --vt: 20, 128, 92; }
+    .transcription-line.vt-a, .transcription-line.vt-b { background: rgba(var(--vt), 0.08); box-shadow: inset 3px 0 0 rgba(var(--vt), 0.75); padding-left: 0.6rem; }
+    .transcription-line.vt-on { background: rgba(var(--vt), 0.2); }
+    .transcription-line.active.vt-a, .transcription-line.active.vt-b { background: rgba(251, 191, 36, 0.3); }
+    .vt-head { font-family: var(--font-body); font-size: 0.85rem; line-height: 1.4; margin: 0.9rem 0 0; padding: 0.3rem 0.6rem;
+      border-left: 3px solid rgba(var(--vt), 0.75); background: rgba(var(--vt), 0.16); font-style: normal; }
+    .vt-n { font-weight: 700; } .vt-soft { font-size: 0.78rem; color: var(--ink-soft); }
+    .disputation-line-overlay.vt-a polygon, .disputation-line-overlay.vt-b polygon { fill: rgba(var(--vt), 0.12); stroke: rgba(var(--vt), 0.9); }
+    .disputation-line-overlay.vt-on polygon { fill: rgba(var(--vt), 0.28); }
     .disputation-line-overlay.active {
       z-index: 1;
     }
-    .disputation-line-overlay.active polygon {
+    .disputation-line-overlay.disputation-line-overlay.active polygon {
       fill: rgba(251, 191, 36, 0.28);
       stroke: rgba(251, 191, 36, 0.98);
       stroke-width: 2;
@@ -1105,6 +1118,15 @@
     .bs-ev a { white-space: nowrap; font-variant-numeric: tabular-nums; } .bs-w { display: inline-block; min-width: 4.6rem; }
     .bs-flag { font-size: 0.72rem; padding: 0 0.3rem; border-radius: 3px; background: #fde3d6; color: #7a2e0c; white-space: nowrap; }
     .bs-flag.ok { background: #dcebfd; color: #1a3a6b; }
+    .vr-matrix { border-collapse: separate; border-spacing: 2px; font-size: 0.8rem; margin: 0.6rem 0 1rem; } .vr-matrix caption { text-align: left; color: var(--ink-soft); padding-bottom: 0.3rem; }
+    .vr-matrix th { font-weight: 600; text-align: right; padding: 0.15rem 0.4rem; white-space: nowrap; } .vr-matrix thead th { text-align: center; }
+    .vr-matrix td { text-align: center; min-width: 3.4rem; height: 1.7rem; padding: 0; border-radius: 3px; font-variant-numeric: tabular-nums; background: rgba(0,0,0,0.03); }
+    .vr-matrix button { all: unset; box-sizing: border-box; width: 100%; line-height: 1.7rem; cursor: pointer; border-radius: 3px; }
+    .vr-matrix button:hover { text-decoration: underline; } .vr-matrix button:focus-visible { outline: 2px solid var(--accent); }
+    .vr-group { margin: 1.1rem 0; } .vr-group h4 { margin: 0; font-size: 1rem; color: #1a3a6b; } .vr-group h4 a, .vr-places a { color: #1a4f9c; }
+    #vr-root .bs-n { color: var(--ink-soft); font-weight: 400; font-size: 0.8rem; } .vr-places { font-size: 0.82rem; margin: 0.1rem 0 0.2rem; }
+    .vr-table { min-width: 760px; width: 100%; table-layout: fixed; } .vr-table th:nth-child(1) { width: 11rem; } .vr-table th:nth-child(3) { width: 11rem; }
+    .vr-table th:nth-child(4) { width: 21rem; } .vr-margins td { padding-right: 2.5rem; } .vr-views { margin: 0.8rem 0 0; }
     .bs-filter { display: flex; flex-wrap: wrap; gap: 0.5rem 0.8rem; margin: 0.8rem 0 0.3rem; font-size: 0.88rem; }
     .bs-filter fieldset { border: 1px solid rgba(0,0,0,0.15); border-radius: 4px; padding: 0.25rem 0.6rem 0.45rem; margin: 0; min-width: 0;
       display: flex; flex-wrap: wrap; gap: 0.3rem 0.6rem; align-items: center; }
@@ -1262,6 +1284,7 @@
     <h2 class="section-title">Disputation</h2>
     <p class="section-subtitle" id="disputation-variant-title">Disputation</p>
     <div class="variant-switcher" id="disputation-variant-switcher"></div>
+    <div class="vt-bar" id="vt-bar" hidden></div>
     <div class="viewer-container">
       <div class="viewer-col">
         <div class="viewer-col-header">📜 Faksimile</div>
@@ -1310,8 +1333,8 @@
 
   <div id="ressourcen" class="section-page">
     <h2 class="section-title">Register</h2>
-    <p class="section-subtitle">Die zitierten Bibelstellen und die Personen der Disputation, aus den
-      erkannten Texten erschlossen; die Personen sind mit dem <a href="https://hls-dhs-dss.ch/" target="_blank"
+    <p class="section-subtitle">Die Personen, die zitierten Bibelstellen und die Verweise zwischen den Voten der
+      Disputation, aus den erkannten Texten erschlossen; die Personen sind mit dem <a href="https://hls-dhs-dss.ch/" target="_blank"
       rel="noopener">Historischen Lexikon der Schweiz</a> verknüpft.</p>
 
     <p class="src-note">Die gesamte Edition steht auch als
@@ -1322,18 +1345,20 @@
     <span class="vg-granularity" style="margin-bottom:0.8rem;display:inline-flex;">
       <button class="vg-toggle active" id="reg-tab-persons" onclick="setRegisterTab('persons')">Personen</button>
       <button class="vg-toggle" id="reg-tab-bible" onclick="setRegisterTab('bible')">Bibelstellen</button>
+      <button class="vg-toggle" id="reg-tab-votes" onclick="setRegisterTab('votes')">Verweise zwischen Voten</button>
     </span>
 
     <div class="ub-controls">
       <input type="search" id="reg-filter" placeholder="Namen durchsuchen…"
              autocomplete="off" aria-label="Register durchsuchen"
-             oninput="registerTab === 'bible' ? renderBible() : renderRegister()">
+             oninput="registerTab === 'bible' ? renderBible() : registerTab === 'votes' ? Verweise.filter(this.value) : renderRegister()">
       <label class="reg-only"><input type="checkbox" id="reg-linked-only"
              onchange="renderRegister()"> nur mit HLS-Eintrag</label>
       <span class="ub-count" id="reg-count"></span>
     </div>
     <p class="reg-note" id="reg-note"></p>
     <div id="bs-root"></div>
+    <div id="vr-root" style="display:none"></div>
     <h3 id="bs-all-title" style="display:none">Alle Fassungen und Drucke</h3>
     <p class="reg-note" id="bs-all-note" style="display:none"></p>
     <div id="reg-legend"></div>
@@ -1427,6 +1452,8 @@
 <script src="js/fuzzy_search.js"></script>
 <script src="js/redaktionen.js"></script>
 <script src="js/bibelstellen.js"></script>
+<script src="js/voten.js"></script>
+<script src="js/verweise.js"></script>
 <script>
 const OSD_PREFIX_URL = "https://cdnjs.cloudflare.com/ajax/libs/openseadragon/4.1.0/images/";
 
@@ -2290,7 +2317,8 @@ function applyTranscriptionSearch(section) {
   const textNodes = [];
   let node;
   while ((node = walker.nextNode())) {
-    if (node.textContent.trim()) textNodes.push(node);
+    // Die Kopfzeilen der Voten sind Beigabe, nicht Text der Seite.
+    if (node.textContent.trim() && !node.parentElement.closest('.vt-head')) textNodes.push(node);
   }
 
   for (const textNode of textNodes) {
@@ -2350,7 +2378,7 @@ function showSection(event, id) {
     renderGlobalSearchFilters();
     updateSectionUrl('suche');
   } else if (id === 'ressourcen') {
-    if (registerTab === "bible") setRegisterTab("bible"); else { initRegister(); updateSectionUrl(id); }
+    if (registerTab !== "persons") setRegisterTab(registerTab); else { initRegister(); updateSectionUrl(id); }
   } else if (id === 'home') {
     updateSectionUrl(id);
   } else if (id === 'uebersicht') {
@@ -2541,6 +2569,8 @@ function updatePredigten() {
 }
 
 // Disputation viewer.
+Voten.onredraw(() => updateDisputation());
+
 function getCurrentDisputationVariant() {
   return DISPUTATION_VARIANTS.find((variant) => variant.id === disputationState.variantId) || DISPUTATION_VARIANTS[0];
 }
@@ -2554,7 +2584,8 @@ function parseDisputationUrl() {
   if (match) {
     const variantId = match[1];
     const pageNum = parseInt(match[2], 10);
-    return { variantId, pageNum };
+    const vote = Number((hash.match(/[?&]votum=(\d+)/) || [])[1]) || 0;
+    return { variantId, pageNum, vote };
   }
   
   // Check pathname (/disputation/variant/page) - works with _redirects on some hosts
@@ -2576,7 +2607,7 @@ function updateDisputationUrl() {
   const variant = getCurrentDisputationVariant();
   const pageNum = disputationState.currentPageIndex + 1;
   // Prints get their own prefix so the two tabs are distinguishable in a link.
-  const newHash = `#/${disputationUrlPrefix()}/${variant.id}/${pageNum}`;
+  const newHash = `#/${disputationUrlPrefix()}/${variant.id}/${pageNum}${Voten.suffix(variant.id, pageNum)}`;
   if (window.location.hash !== newHash) {
     window.location.hash = newHash;
   }
@@ -2682,10 +2713,11 @@ window.addEventListener('hashchange', () => {
       initDisputationViewer();
     }
     const targetPage = disputationParams.pageNum - 1;
+    const voteChanged = Voten.focus(disputationParams.vote);
     if (variant.id !== disputationState.variantId) {
       switchDisputationVariantById(variant.id, targetPage);
     }
-    if (targetPage !== disputationState.currentPageIndex) {
+    if (targetPage !== disputationState.currentPageIndex || voteChanged) {
       disputationState.currentPageIndex = targetPage;
       updateDisputation();
     }
@@ -3087,6 +3119,7 @@ function applyDisputationLineOverlays() {
       element: overlayElement,
       location
     });
+    Voten.overlay(overlayElement);
     disputationState.overlayElements.push(overlayElement);
   }
 }
@@ -3141,6 +3174,10 @@ function renderDisputationLines(payload, entityRules, pageNr) {
 }
 
 async function loadDisputationTranscription(token) {
+  // A page opened by its address comes before the page list. Without the list
+  // the lines are unknown, and text and facsimile would stay unconnected.
+  await ensureDisputationManifestData().catch(() => {});
+  if (token !== disputationState.contentToken) return;
   const variant = getCurrentDisputationVariant();
   const pageEntry = getCurrentDisputationPageEntry();
   const pageNum = pageEntry ? pageEntry.pageNr : (disputationState.currentPageIndex + 1);
@@ -3167,6 +3204,8 @@ async function loadDisputationTranscription(token) {
     if (lineCoordsPayload && Array.isArray(lineCoordsPayload.lines) && lineCoordsPayload.lines.length > 0) {
       disputationState.currentLineCoords = lineCoordsPayload;
       container.innerHTML = renderDisputationLines(lineCoordsPayload, entityRules, pageNum);
+      await Voten.decorate(container, variant.id, pageNum, () => token === disputationState.contentToken);
+      if (token !== disputationState.contentToken) return;
       applyDisputationLineOverlays();
       applyTranscriptionSearch('disputation');
       return;
@@ -3195,7 +3234,11 @@ async function loadDisputationTranscription(token) {
       if (token !== disputationState.contentToken) return;
       if (hilfe) { container.innerHTML = hilfe; return; }
     }
-    container.innerHTML = renderMarkdown(text, { linkEntities: true, entityRules });
+    container.innerHTML = Voten.active(variant.id)
+      ? renderDisputationLines({ lines: Voten.printLines(text).map((line) => ({ text: line })) }, entityRules, pageNum)
+      : renderMarkdown(text, { linkEntities: true, entityRules });
+    await Voten.decorate(container, variant.id, pageNum, () => token === disputationState.contentToken);
+    if (token !== disputationState.contentToken) return;
     applyTranscriptionSearch('disputation');
   } catch (error) {
     if (token !== disputationState.contentToken) return;
@@ -5194,8 +5237,11 @@ function applySectionUrl(params) {
   if (!params) return false;
   showSectionById(params.id);
   if (params.id === "ressourcen") {
-    const view = Bibelstellen.parseUrl(params.extra);
-    if (view) setRegisterTab("bible", view); else if (registerTab === "bible") setRegisterTab("persons"); else initRegister();
+    const view = Bibelstellen.parseUrl(params.extra), references = Verweise.parseUrl(params.extra);
+    if (view) setRegisterTab("bible", view);
+    else if (references) setRegisterTab("votes", references);
+    else if (registerTab !== "persons") setRegisterTab("persons");
+    else initRegister();
   } else if (params.id === "uebersicht") {
     let extra = params.extra || "";
     let mode = "thesis";
@@ -5367,17 +5413,25 @@ function setRegisterTab(tab, view) {
   registerTab = tab;
   document.getElementById("reg-tab-persons").classList.toggle("active", tab === "persons");
   document.getElementById("reg-tab-bible").classList.toggle("active", tab === "bible");
+  document.getElementById("reg-tab-votes").classList.toggle("active", tab === "votes");
   const filter = document.getElementById("reg-filter");
   if (filter) {
     filter.value = "";
-    filter.placeholder = tab === "persons" ? "Namen durchsuchen…" : "Stelle, Person oder Wortlaut, z. B. Mt 16,18";
+    filter.placeholder = tab === "persons" ? "Namen durchsuchen…" : tab === "votes" ? "Person, Thema oder Wortlaut" : "Stelle, Person oder Wortlaut, z. B. Mt 16,18";
   }
   const onlyBox = document.querySelector(".reg-only");
   if (onlyBox) onlyBox.style.display = tab === "persons" ? "" : "none";
   ["bs-root", "bs-all-title", "bs-all-note"].forEach((id) => {
     document.getElementById(id).style.display = tab === "bible" ? "" : "none";
   });
-  if (tab === "bible") {
+  document.getElementById("vr-root").style.display = tab === "votes" ? "" : "none";
+  if (tab === "votes") {
+    const query = (view && view.query) || "";
+    if (filter) filter.value = query;
+    ["reg-body", "reg-legend", "reg-count"].forEach((id) => { document.getElementById(id).innerHTML = ""; });
+    Verweise.filter(query);
+    Verweise.show(view);
+  } else if (tab === "bible") {
     const query = (view && view.query) || "";
     if (filter) filter.value = query;
     Bibelstellen.onchange(renderBibleAll);
@@ -5826,6 +5880,7 @@ updatePredigten();
   const disputationParams = parseDisputationUrl();
   if (disputationParams && disputationParams.variantId) {
     disputationGroup = groupOfVariant(disputationParams.variantId);
+    Voten.focus(disputationParams.vote);
     showSectionById('disputation');
     highlightDisputationTab();
     navigateToDisputationFromUrl();

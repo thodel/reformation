@@ -6,7 +6,7 @@ vnnd gemachel der Christenlichen Kilchen beuolchen. zc.
 
 **Martinus Butzer.**
 
-ICH referier mich zun Acta/ vonn disem angezognen Zienor an 65
+ICH referier mich zun Acta/ vonn disem angezognen Zienor am 63
 spruch selbs. Actorum im xx. capitel. blatt.
 
 **Theobaldus Huͤter.**

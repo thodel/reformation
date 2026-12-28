@@ -15,7 +15,7 @@ vertrüwtiſt/der ſchetzt das Nachtmal nútzit anders/
 weder ein ander gemein ſpeiß. Er ſchetzt den tod Chri
 ſti nienen hin/welcher tod vnns by dem wörtly/Lych=
 nam/zeuerſtan wirt gebenn/als wir vormals gnůgha=
-Süch am. 110. / vnd. 131. blatt. bend angezeygt: das wenn man vom tod Chriſti redet/
+Süch am. 130. / vnd. 131. blatt. bend angezeygt: das wenn man vom tod Chriſti redet/
 ſo redend die Propheten/Euangeliſten/vnnd Apoſtlen
 daruon/durch das wörtlin/Lychnam. Es erfindt ſich
 ouch in den ſelbs worten Chriſti/Das iſt min lychnam:
@@ -26,7 +26,7 @@ mit rechtem glouben erſchyne/den lychnam/das iſt den
 tod Chriſti nit/das iſt/er ſchetzt jnn nienen hin. Es ſicht
 mich ouch für den natúrlichen ſinn an/das er die Corin=
 thern hie anrűre/darumb das ſy (wie vormals gehört)
-Süch hieuor / am. 140. blatt. ouch in den Götzen ſaalen erſchinen) Vnnd welle alſo
+Süch hieuor / am. 130. blatt. ouch in den Götzen ſaalen erſchinen) Vnnd welle alſo
 ſagen: Welcher nit mit rechtem gloubē zů dem Nacht=
 mal kumpt/der verſchetzt ye/vnd verachtet die Kilchē
 Chriſti (dan die Kilch der lychnā Chriſti ouch genempt
