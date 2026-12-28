@@ -2,7 +2,7 @@
 
 glich alls chrs ist ein houpt der kirchen
 vnd er ist ein behallter sins lybs
-demnach das ich aber daby daby ein gfallen hab oder daran sye / das
+demnach das ich aber daby ein gfallen hab oder daran sye / das
 christenlich kirch sollen ein hrn han der sy
 beschwaͤre / vberniesse / tiranischen Gwallt bruche
 da bin ich ouch mins hrn pdicanten meinig

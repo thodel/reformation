@@ -23,7 +23,7 @@ ches vergossen wurdt / In wolc
 zuͦ vergebung der suͤnd / In wollchen
 wortten / das wort Ist / das waͤsen
 anzoͤigt / Uff das argument von
-dem touff / Ist mencklichen / verstaͤndig /
+dem touͧff / Ist mencklichen / verstaͤndig /
 Wie Paulus das brucht zuͦ den
 Roͤmern / am 6ten / derglychen der
 touff genommen sol werden / zuͦ den
