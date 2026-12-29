@@ -1,0 +1,7 @@
+# Seite 34
+
+Gottes יהוה allein aus hauchenden Buchstaben zusammengesetzt, um damit zu verstehen zu geben, dass Gott das Gute ist, in dem alle Dinge wachsen, atmen, leben und sind, Apg 17. Da nun der Atem das unzweifelhafteste Zeichen des Lebens ist, haben die Hebräer dem Guten, das das Leben und Wesen aller Dinge ist, den Namen gegeben, der aus hauchenden Buchstaben zusammengesetzt ist; er würde lauten: Jehowa. Aber sie halten ihn in solcher Verehrung, dass sie ihn nicht so nennen, weil sie meinen, der heilige, höchste Name Gottes solle nicht mit den Lippen des Menschen ausgesprochen werden.
+
+Die Griechen aber haben den Namen Gottes, wie auch Plato erkennt, ἀπὸ θέεσθαι, das heisst von «helfen» oder «herzulaufen», genommen. Sie erwogen dabei, dass Gott der sei, der überall ist, der alle Dinge durchdringt, sodass man seiner an keinem Ende entbehren muss, und der überall zu Hilfe kommt und herzuläuft. Die Lateiner haben ihren Namen, Deus, mit den Griechen gemeinsam.
+
+Aus diesem allem wollen wir so verstanden werden, dass wir in diesem Bekenntnis des Glaubens so aussagen: Unser Glaube, unsere Zuversicht und unser Vertrauen stehen allein zu dem, der das wahre und höchste Gute ist, das Leben, Wesen und die Kraft aller Dinge; und wir haben unsere Zuversicht zu keinem Guten als zu dem, der das Gute ursprünglich so ist, dass nichts gut sein kann, als was aus ihm ist. Hier fällt aller Trost der Kreaturen dahin; denn sobald wir auf die Kreaturen vertrauen, misstrauen wir Gott. Und es ist nie eine Kreatur

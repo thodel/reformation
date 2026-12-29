@@ -1,0 +1,7 @@
+# Seite 119
+
+Menschen, etwas unter einem guten Schein einführe, damit er den Menschen zu einem Narren mache, kindisch im Verstand, und so den Glauben auf hübsche Art auflöse; dann hätte er schon gesiegt. Denn je reiner die wahre Erkenntnis Christi in den Gottesgelehrten ist, desto grösser ist auch das Vertrauen.
+
+So soll nun das Wort des Glaubens in uns derart gefunden werden: dass der allmächtige Gott uns seinen eigenen Sohn hingegeben und zu unserem Bruder geschenkt hat, dass er als wahrer Mensch ohne Sünde mit seinem Tod unsere Sünde wegnehme und wieder auferstehe und nach seiner Himmelfahrt seinen Geist den Aposteln zusende, er, der künftige Richter der Welt. Die Christus nicht für einen wahren Menschen halten, was haben die für eine Hoffnung? Worin ist ihr Glaube gesichert? Ist Christus nicht wahrer Mensch, so wird auch die Auferstehung nichts; ist er aber nicht Gott, wie könnten wir uns durch seine Menschheit im Glauben so hoher Zusagen annehmen? Für die aber, die das wahrlich glauben, ist nichts so hoch, dass wir es nicht auch von Gott erhoffen dürften.
+
+Die da neben Christus ein anderes Haupt setzen, das die Kirche regieren solle, werden in ihrem Glauben geschwächt. Denn ihnen ist es gerade so, als regiere Christus nicht mit seinem Geist. Dabei ist doch offenbar, dass nach Christus nie ein Mensch allein als ein Haupt der ganzen Welt gedient hat. Das Reich Christi ist zu weit, als dass eine Kreatur es regieren könnte; es geht vom Aufgang der Sonne bis zum Niedergang. Wie wollte ihr denn ein Einziger als ein Haupt

@@ -1,0 +1,7 @@
+# Seite 156
+
+unvermischten Wort Gottes eingerichtet, im Geist und in der Wahrheit, Joh 4. Danach haben falsche Propheten aus Eigennutz der Welt eingeredet, man müsse etwas hinzutun, was nicht im göttlichen Wort stehe oder darin enthalten sein könne. Und wie die Habgier und der Eigennutz zugenommen haben, so hat sich der Zusatz vermehrt, sodass der Gottesdienst ganz und gar nichts als menschlicher Zusatz geworden ist und darin zum grössten Teil überhaupt nichts vom göttlichen Wort in rechtem christlichem Verständnis gefunden wird. Solcher Zusatz aber ist schwer zu beseitigen; er hat zu fest Wurzeln geschlagen. Alle weltliche Pracht hängt an dem gleissenden und spiegelnden Werk, und sie schreien sehr, man wolle ihnen den alten Glauben und die alten christlichen Bräuche nehmen. Dabei ist doch ihr Glaube der neu erfundene Glaube, der nicht über achthundert Jahre gewährt hat und von dem die Lehre Christi nicht ein Wort sagt.
+
+Es ist, wie wenn einer einen kupfernen Kaiserkreuzer verwirft; da schreit der Freund des Kaisers: Ei, wolltest du dem Kaiser seine Münze verwerfen, die so viele tausend Jahre gegolten hat? O wäre die Münze wie vor tausend Jahren, ohne jeden Zusatz, niemand würde sie schelten! So schreien hier die Päpstler mit der Welt: Die Ketzer verwerfen den Gottesdienst, der vor fünfzehnhundert Jahren gewesen ist! Nein: Wäre der Gottesdienst, wie er vor fünfzehnhundert Jahren war, ohne jeden Zusatz menschlicher Lehre, so würde ihn kein Christ verwerfen, wie auch kein Christ die Zusätze annehmen kann.
+
+Hier schreien nun die Gegner:

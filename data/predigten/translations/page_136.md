@@ -1,0 +1,7 @@
+# Seite 136
+
+wie man des Gutes teilhaftig werden müsse, und wollen erst mit Werken erkaufen, was uns Gott in Christus so reichlich geschenkt hat; die anderen mit Messehalten und Messehören, wie neulich einer sagte. Nein, liebe Freunde, durch den Glauben allein erhält man dieses Gut. Gott fordert zu dieser Sache nur den gehorsamen Glauben. Wenn das alles fest und unbezweifelt bei dir ist, wie es das Evangelium von Christus sagt, so wirst du es wahrlich auch so haben. Hierher gehören die tröstlichen Sprüche: «Wer dem Sohn glaubt, hat ewiges Leben» [Rand: Joh 3], «Wer glaubt und getauft wird, der wird selig» [Rand: Mk 16] und dergleichen tröstliche Worte.
+
+Da sagen dann viele aus fleischlichem Unverstand: Richtet es denn allein der Glaube aus, so braucht man nichts Gutes zu tun. Die so reden, die haben nicht erkannt, dass der Glaube eine Kraft Gottes in den Herzen der Auserwählten zu allem Guten ist, der nicht ohne gute Werke sein kann, die der liebe Gott, an den sie glauben, fordert. Die wahrhaft Gläubigen tun den ganzen Willen Gottes. Und auch wenn sie ihnen aus schwacher Menschlichkeit entfallen [?], verharren sie doch nicht in den Sünden, willigen nicht in die Sünde ein, sondern kehren sich täglich durch ein bussfertiges Leben zu Gott.
+
+Es gibt aber dreierlei Werke der Christgläubigen, die sie gegen Gott, gegen sich selbst und gegen den Nächsten üben. Gott geben sie allezeit Lob, Ehre und Preis und danken ihm für alle Wohltat,

@@ -1,0 +1,7 @@
+# Seite 11
+
+dass dies alles, Lieb und Leid, mit der Zeit dahingeht und anfangs am heftigsten empfunden wird, solange es am neusten ist. So ist es auch dem grossen Haufen mit dem Evangelium Christi ergangen, dass sie anfangs dazu als zu einer neuen, anmutigen Sache grosses Herz und Verlangen gehabt und viel Geschrei daraus gemacht haben.
+
+Ferner, da uns das Wort Gottes das schwere Joch menschlicher Satzungen abnimmt, die sich auf Seele und Gewissen erstrecken wollen, und deshalb viele Menschen dahinter nach ihrem Dünken eine fleischliche Freiheit und zeitliche, leibliche Bequemlichkeit gewittert haben, ist ihnen die Sache auch angenehm, und es gefällt ihnen wohl, dass die unerträgliche Bürde abgenommen oder erleichtert wird. Dazu, da das Evangelium so klar die grosse Falschheit und den Betrug der sogenannten Geistlichen aufdeckt, gibt es viele, die sich allein mit diesem befassen, auf allen Gassen, in allen Wirtshäusern und wo sie zusammenkommen nichts anderes singen und sagen können, als wie sie von den Pfaffen und Mönchen um das Ihre betrogen worden seien, und die Verführung aufs Allerklügste ausmalen können. Damit haben sie dann ihr Evangelium wohl ausgerichtet, und davon ist leider alle Welt voll, und wir sind alle nur zu sehr dazu geneigt.
+
+Dagegen hört man nirgends oder nur an gar wenigen Orten, wo man in den Häusern zusammenkommt, dass man einander zu einem christlichen, gottgefälligen Leben ermahne, zu hitzigem Gebet in so grossen Beschwernissen und Nöten, wie sie

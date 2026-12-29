@@ -1,0 +1,7 @@
+# Seite 168
+
+fest und beharrlich zu bleiben, ermahnt er sie. Und so ist dies ein Gegensatz zum Abfall auf die Beschneidung, das heisst zum Vertrauen auf die Werke und das Verdienst, der bei etlichen schon geschehen war.
+
+So kann ich auch am heutigen Tag zu einer ehrsamen Stadt und Gemeinde zu Bern reden: Da ihr die Freiheit der Seelen, das heisst die Vergebung der Sünden, durch das treue Predigen eurer Prädikanten und in diesen Tagen durch das löbliche Gespräch gelernt habt, dass sie nicht in äusserlichen Dingen, sondern allein bei dem gnädigen Gott liegt, zu dem wir aber gewissen Zugang durch den Tod seines Sohnes haben, so lasst euch von dieser Freiheit, Labung und Erquickung eurer Seelen auf keine Weise jemals mehr abführen, sondern bleibt fest dabei. Haltet daran fest gegen den Teufel und seine Gewalt. Denn wenn wir die Gnade Gottes wahrgenommen haben und uns ihr wieder entziehen, uns auf einen anderen Weg begeben, selig zu werden, und darin verharren, sollen wir wissen, dass es ausserhalb von Christus kein anderes Opfer und keine andere Versöhnung mehr gibt. Ja, wer da gefehlt hat, der hat tief und ewig gefehlt und eine Sünde begangen, die ihm weder hier noch dort jemals verziehen wird. Darum sollen wir in der Freiheit, die wir in Christus gefunden haben, verharren und bleiben.
+
+Und lasst euch nicht wieder unter das knechtische Joch spannen, das heisst, lasst euch nie mehr unter die Satzungen eines Menschen oder Gebote der Menschen

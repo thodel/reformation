@@ -1,0 +1,7 @@
+# Seite 155
+
+Wer euch hört, der hört mich, und wer euch verachtet, der verachtet mich, und wer mich verachtet, der verachtet den, der mich gesandt hat.
+
+Dies ist ein köstliches Wort, ist aber lange Zeit durch Unverstand sehr schädlich gewesen. Denn die Päpste haben es beim Heft ergriffen. Es ist ihr Schwert gewesen, mit dem sie ihr Papsttum beschirmt und erhalten haben, wie einer sein Haus mit dem Schwert behauptet. Sie haben immerfort geschrien: Wer euch hört, der hört mich! und haben den Spruch ganz allein auf sich bezogen. Was sie sagten und vorgaben, ohne jedes göttliche Wort, das hat man hören, glauben und halten müssen oder, wie sie vorgaben, verdammt werden, Gott verachten und in seinen Zorn fallen. Damit hat sich der Papst in seinem antichristlichen Reich gehalten und vieles gegen Gott zu halten aufgerichtet, wodurch der rechte Gottesdienst und die Ehre Gottes ganz abgestellt und verdunkelt worden sind.
+
+Es ist mit dem Gottesdienst ebenso zugegangen wie mit der Münze. Anfänglich wurde mit lauterem Silber und Gold gemünzt, wie man noch alte Pfennige ohne jeden Zusatz findet. Danach gaben die eigennützigen Münzmacher vor, Silber oder Gold könne nicht gut ohne Zusatz gemünzt werden. So haben sich nach und nach die Zusätze vermehrt, wie der Eigennutz zunahm, so sehr, bis manche Münze ganz und gar Zusatz geworden ist, ohne alles Silber und Gold, wie vor Augen liegt. Ebenso war der Gottesdienst zur Zeit Christi und der Apostel recht evangelisch, aus nichts als dem lauteren,

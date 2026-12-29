@@ -34,6 +34,7 @@ from normalize_orthography import normalize  # noqa: E402
 ROOT = Path(__file__).resolve().parents[1]
 ENTITIES = ROOT / "data" / "entities" / "named_entities.json"
 OUT_DIR = ROOT / "data" / "register"
+SERMONS = OUT_DIR / "predigten_personen.tsv"
 
 # Books of the Bible read as people by the recogniser, plus the divine names.
 # These belong in a scriptural index, not a register of historical persons.
@@ -162,10 +163,60 @@ def pages_of(occurrences: list[dict[str, Any]], limit: int = 12) -> str:
     return "; ".join(parts)
 
 
+def add_sermons(table: Path) -> int:
+    """Enter who preaches or is named in the sermons, from the hand-kept table.
+
+    The sermons are read by hand, not by the recogniser, so their persons come
+    as decisions: each row of predigten_personen.tsv names the entry it belongs
+    to. Links to the HLS fill an empty field and never replace one.
+    """
+    if not SERMONS.exists():
+        return 0
+    with table.open(encoding="utf-8", newline="") as fh:
+        reader = csv.DictReader(fh, delimiter="\t")
+        header, rows = list(reader.fieldnames or []), list(reader)
+    by_key = {r["key"]: r for r in rows}
+    for r in rows:
+        r["pages"] = "; ".join(p for p in (r["pages"] or "").split("; ")
+                               if p and not p.startswith("predigten:"))
+    with SERMONS.open(encoding="utf-8", newline="") as fh:
+        named = list(csv.DictReader(fh, delimiter="\t", quoting=csv.QUOTE_NONE))
+    pages: dict[str, list[int]] = collections.defaultdict(list)
+    for n in named:
+        row = by_key.get(n["key"])
+        if row is None:
+            row = by_key[n["key"]] = {**dict.fromkeys(header, ""), "key": n["key"], "label": n["label"]}
+            rows.append(row)
+        if n["hls_id"] and not row["hls_id"]:
+            row.update({k: n[k] for k in ("hls_id", "hls_title", "hls_years")}, confirmed="ja")
+        if int(n["seite"]) not in pages[n["key"]]:
+            pages[n["key"]].append(int(n["seite"]))
+    for key, found in pages.items():
+        row = by_key[key]
+        only_here = not row["pages"]
+        row["pages"] = "; ".join(filter(None, [
+            row["pages"], "predigten:" + ",".join(map(str, sorted(found)))]))
+        if only_here:
+            mine = [n for n in named if n["key"] == key]
+            row["mentions"] = str(len(mine))
+            row["forms"] = " | ".join(dict.fromkeys([row["label"]] + [n["form"] for n in mine]))
+    with table.open("w", encoding="utf-8", newline="") as fh:
+        writer = csv.DictWriter(fh, header, delimiter="\t", quoting=csv.QUOTE_MINIMAL)
+        writer.writeheader()
+        writer.writerows(rows)
+    return len(pages)
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="Build the person register")
+    parser.add_argument("--sermons-only", action="store_true",
+                        help="only enter data/register/predigten_personen.tsv into the table")
     parser.add_argument("--min-mentions", type=int, default=MIN_MENTIONS)
     args = parser.parse_args()
+
+    if args.sermons_only:
+        print(f"{add_sermons(OUT_DIR / 'persons.tsv')} person(s) of the sermons entered")
+        return 0
 
     entities = json.loads(ENTITIES.read_text(encoding="utf-8"))
     clusters = cluster(entities)
@@ -218,6 +269,7 @@ def main() -> int:
                 pages_of(c["occurrences"]),
             ])
 
+    add_sermons(table)
     dropped = len([e for e in entities if e.get("type") == "PERSON"]) - sum(
         len(c["forms"]) for c in clusters)
     print(f"{len(clusters)} cluster(s) from person entities; "

@@ -1,0 +1,7 @@
+# Seite 23
+
+könnte, auf sich genommen und den Tod selbst für uns erlitten hat, von dem ihn der Vater mächtig auferweckt und über alle Dinge erhöht hat, damit, wenn wir sähen, dass unsere menschliche Natur in ihm so trefflich wiederum gewürdigt und zu Ehren gebracht ist, wir dann auch wiederum Hoffnung auf die Gunst und die Gnade Gottes hätten – wenn wir uns vertrauensvoll an diesen Grund halten und dessen durch den Geist Gottes in unsern Herzen versiegelt sind, werden wir selig; denn daran ist ja die Hauptsumme unseres Heils gelegen.
+
+Und damit sollen sich alle gutherzigen einfältigen Leute trösten, von denen viele ganz bekümmert und kleinmütig werden, wenn sie von der Entzweiung der Lehre in etlichen Artikeln unter den Evangelischen hören. «Ach Gott», sprechen sie, «nun wissen wir doch nicht, woran wir sind, einer sagt dies, der andere das: Der Luther sagt, es sei wahres Blut und Fleisch im Nachtmahl Christi gegenwärtig; der Zwingli und viele andere sagen das Gegenteil. Wer will uns sagen, wer recht hat? Wir sind doch ganz festgefahren und verwirrt.» Nein, nicht so, liebe fromme Christen! Es wird für euch nicht eine Gefahr für euer Heil und eure Seligkeit darauf stehen, wenn ihr mit demütigem Herzen und christlicher Bescheidenheit, ohne Bitterkeit und Frevel, hierin vorgeht.
+
+So mach es nun so: Bist du nach deinem Dünken in deinem Gewissen versichert, dass diese oder jene Partei recht hat, so sei doch von solch mildem Geist und brüderlichem Herzen, dass

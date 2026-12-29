@@ -1,0 +1,7 @@
+# Seite 4
+
+Gott, unser getreuer Vater, eure Herzen so gnädig erweckt und entzündet hat mit dem Verlangen nach christlicher Wahrheit, um sie in diesen letzten gefährlichen Zeiten, da täglich so viele und mancherlei Irrtümer und Verwirrungen einbrechen, fleissig und mit Ernst zu erkunden, und ihr deshalb diese löbliche Disputation, die jetzt im Gang ist, in ganz christlicher, guter Absicht angesetzt habt, zu der dann viele rechtschaffene, hochgelehrte, in Gottes Sache verständige Männer von überall her gutwillig erschienen sind, so wollte ich viel lieber einen von ihnen hören, als dass ich, als der Unbedeutendste und Geringste, vor ihnen und euch allen reden soll. Nichtsdestoweniger habe ich es, da ich dazu aufgefordert und berufen bin, weder abschlagen können noch sollen; ich tue es auch zum Teil willig und von Herzen gern.
+
+Erstens darum, weil ich mich Christi Jesu, meines Erlösers und Heilands, und des Vertrauens und Glaubens, den ich allein durch ihn zum Vater im Himmel habe, keineswegs schäme, sondern vor aller Welt, wo und wann es Not oder Anlass erfordert, allezeit mit dem Mund bekennen will, wie ich von Herzen glaube. Zweitens, damit auch ihr hier zu Bern die Summe und das Fundament der Lehre vernehmt, die wir zu Konstanz mit aller Treue und Sorgfalt predigen, und derentwegen wir doch Ketzer und Verführer gescholten werden, während wir doch einzig begehren, Christus allen Menschen christlich und herzlich einzuprägen.
+
+Daneben aber bin ich ohne Zweifel, ihr werdet

@@ -1,0 +1,7 @@
+# Seite 112
+
+in den eben genannten Worten. Von ihnen rede ich jetzt gern, damit wir alle, die Paulus als Lehrer nachfolgen sollen, eine Ermahnung und Lehre haben und auch wir, die die Lehre annehmen, als Christen. Es wird auch dem gewöhnlichen Zuhörer nicht ohne Nutzen sein, zu wissen, wie sich ein wahrer Prädikant oder Diener am Wort verhalten soll, damit er sich vor den falschen desto besser zu hüten weiss und den treuen desto lieber folgt und gehorcht. Und so will ich euch, ihr Lieben, in dieser Predigt zwei vornehmliche Stücke sagen, nämlich zum ersten, wie sich die Prädikanten, und zum zweiten, wie sich daneben auch die Gläubigen verhalten sollen.
+
+Darum merkt, ihr Lieben: Christus wird ein Bräutigam genannt und die Gemeinschaft der Gläubigen seine liebe Gemahlin, wie es in Joh 3, Mt 9, Eph 5 und im ganzen Buch der Hohenlieder Salomos, auch in vielen Gleichnissen und Parabeln offenbar ist, die uns in den Evangelien und Propheten vorgehalten werden.
+
+Dieses Ehegemahl ist ihm, Christus, von Ewigkeit an von Gott, dem Vater, als ein Erbvolk und Besitz zu eigen gegeben. Es wird aber doch eigentlich allein durch den Geist Christi dem Bräutigam Christus zugeführt. Denn niemand kommt zu Christus, der Vater ziehe ihn denn, Joh 6, nämlich mit dem Heiligen Geist, der ihm da gibt, Christus zu erkennen, zu glauben und zu lieben, wie er auch mit seinem Geist seine Kirche oder Gemeinde regiert, beschirmt und erhält

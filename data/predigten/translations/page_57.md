@@ -1,0 +1,7 @@
+# Seite 57
+
+Fleisch und Blut da sei. Sind aber die Auserwählten, wo er ist, und ist er im Brot, so müssen auch die Auserwählten da sein. Da wird der lange Christoffel sich eng zusammenschmiegen müssen in so kleinem Brot. Man verzeihe mir den Scherz: Der erdichtete Christoffel ist aus den Fabeln der Poeten gezogen. Würde aber jemand sagen, dass die Auserwählten bei Christus wären nach seiner Gottheit und Menschheit, so ist das für gläubige Ohren zu viel. Denn so müsste auch Sankt Gertrud zur Rechten des Vaters sitzen und im Brot sein, wie sie sagen usw., wie zuvor zur Genüge angezeigt ist. Daraus aber lernen wir, dass die Geschöpfe bei Gott sein können und darum nicht überall sein müssen, sondern da, wo sie sind, haben sie ihre vollkommene Freude in und mit Gott. So ist auch die Menschheit Christi zur Rechten Gottes; und wenn auch die Rechte Gottes überall ist, so ist die menschliche Natur darum nicht überall, denn sie ist ein Geschöpf. Versteh mich immer so, dass ich nur die menschliche Natur Christi, nicht die göttliche, ein Geschöpf nenne. Ich weiss wohl, dass Gottes Sohn und der Mensch Jesus, von Maria geboren, ein Christus ist.
+
+[Rand: Wie Gott, der überall ist, vom Geschöpf genossen wird, das nicht überall ist.]
+
+Wie aber die Auserwählten Gottes Gott vollkommen besitzen und in sich aufnehmen, geniessen und sich an ihm weiden, obwohl er überall ist, die Auserwählten aber nicht, dafür hat uns Gott ein schönes Beispiel gegeben: die Sonne. Die Sonne wird von allen Menschen in der ganzen Welt gesehen, erleuchtet die ganze Welt, macht fruchtbar

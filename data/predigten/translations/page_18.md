@@ -1,0 +1,7 @@
+# Seite 18
+
+betrifft. Dennoch wird die Partei, der Unrecht geschieht, darum nicht glauben, dass der Acker ihrer Gegenpartei gehört, sondern sie glaubt für und für in ihrem Herzen, der Richter habe schlecht geurteilt und ihr sei Unbilliges geschehen. Daran liegt nun nichts, denn manchmal glaubt auch einer, ihm geschehe Unrecht, dem doch Recht geschieht. Und das Recht ist nicht dazu eingesetzt, dass der Richter jede Partei über sein Urteil so lange belehren muss, bis sie glaubt, dass ihr Recht geschehe; denn es ist nicht um den Glauben zu tun, sondern um die äusserliche Sache, derentwegen der Streit besteht. Wenn diese nach dem Wortlaut des Ausspruchs zugeteilt wird, so lässt man jede Partei glauben, was sie mag, ob ihr Recht oder Unrecht geschehe.
+
+So ist es aber in geistlichen Sachen nicht. Denn da es allein um den Glauben zu tun ist und dieser das Herz betrifft, kann ich für meinen Glauben an keinen Menschen gelangen, sodass ich mich verpflichtete zu glauben, was er spricht oder urteilt, dass ich glauben solle; sondern nur wenn er mich dermassen belehren und seine Lehre so kräftig und gewaltig führen kann, dass ihm mein Herz gern zustimmt und sie für die Wahrheit erkennt, so werde ich es selbst glauben. Wo das nicht ist, so ist jede Verpflichtung gegenüber den Richtern vergeblich.
+
+So spricht der heilige Hieronymus beinahe am Ende des dritten Buches gegen die Pelagianer: Es ist eine grosse Torheit, wenn ich meines Glaubens halber an eines andern Urteil hängen wollte. Denn Pelagius sagt zu Hieronymus unter der Person des Kritobulus: «Lieber,

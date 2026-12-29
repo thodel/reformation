@@ -1,0 +1,7 @@
+# Seite 25
+
+ich in der Schrift nicht so geschickt oder geübt, dass ich mit Sicherheit dem einen Teil anhangen könnte. Darum will ich es in gelassener Demut dir anbefehlen und mich mit niemandem darum zanken; ich bitte dich von Herzen, gib Gnade und Geist, damit wir zu einmütigem Verständnis der Wahrheit nach deinem Lob und unserem Heil kommen können.» Und habe keinen Zweifel, es wird dir diese Entzweiung an deiner Seele nicht nachteilig sein.
+
+Man ist, Gott sei Lob, auf unserer Seite der Sache wohl eins in allem, woran Heil und Seligkeit gelegen ist, sodass uns die Gegenpartei deswegen nichts anhaben kann, wie sie es denn versucht. Man hat das endchristliche päpstliche Reich mit grosser Unerschrockenheit und christlichem Eifer einmütig gestürmt, den Glauben und das herzliche Vertrauen auf den einzigen Christus mit höchster Treue und allem Fleiss aufgerichtet.
+
+So sind wir auf beiden Seiten eins im rechten Gebrauch des Nachtmahls Christi: dass wir damit in grosser Dankbarkeit ein Wiedergedächtnis halten seines bitteren Leidens und Sterbens, seines Leibes, der für uns gegeben, und seines Blutes, das für uns vergossen ist zur Abwaschung unserer Sünde, und dort bezeugen, wenn wir uns seines Tisches teilhaftig machen, dass wir uns dessen freuen und trösten, dass uns durch ihn die Sünde verziehen ist, und dass auch wir uns je einer den andern anbefohlen sein lassen und in der Liebe leben wollen, wie Christus gegen uns gelebt und sich uns mit allen seinen

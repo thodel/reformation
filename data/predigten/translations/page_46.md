@@ -1,0 +1,7 @@
+# Seite 46
+
+im Besonderen beigelegt werden, obwohl sie allen drei Personen gemeinsam sind, sind von solcher Art: Dem Vater werden Allmacht und Schöpfung zugeschrieben, und doch sind Sohn und Heiliger Geist gleich mit ihm allmächtig. Dem Sohn wird die Weisheit zugeschrieben, und doch sind Vater und Heiliger Geist eben dieselbe Weisheit. Dem Heiligen Geist werden die Tröstung und das Entzünden der Liebe usw. zugeschrieben, und doch trösten der Vater und der Sohn ebenso. Denn diese Dinge gehören zum göttlichen Wesen. Die Schrift hierfür anzuführen, ist keine Zeit, denn das ganze Neue und Alte Testament sind voll von dem, was hier geredet ist. Ja, man kann in der Schrift, was die Gottheit und die Personen betrifft, ohne diese Unterscheidung nicht recht vorankommen. Es sind also nicht drei, sondern ein Schöpfer Himmels und der Erde, das ist Gott. Unter Himmel und Erde verstehen wir alle Geschöpfe, die im Himmel und auf Erden sind.
+
+**Und an Jesus Christus.**
+
+Jesus ist der Name des Heils; er bedeutet so viel wie Heiland, Gesundmacher oder Arzt, Beschützer oder Retter. Christus ist der Name seiner Herrlichkeit, denn Christus heisst so viel wie der Gesalbte. Da nun «der Gesalbte» bei den Hebräern für den König und Machthaber genommen wurde, weil die Könige gesalbt wurden, und da der Sohn Gottes, der mächtig ist, der mit dem Vater alle Dinge beherrscht und unser, der Menschen, Heiland und König ist, wird er der Gesalbte genannt. Denn alle Wohlgerüche alles Wissens und aller Tugenden sind in ihm.

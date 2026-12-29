@@ -1,0 +1,7 @@
+# Seite 45
+
+Gott, an den wir glauben, so sehr alle Macht und Kraft ist, dass ohne ihn nichts die Kraft hat, etwas zu machen, zu sein oder zu bestehen.
+
+**Der ein Schöpfer ist.**
+
+Dass dem Vater Allmacht zugeschrieben wird, führt dazu, dass wir ihm auch die Schöpfung zuschreiben; nicht dass der Sohn und der Heilige Geist nicht ebenso allmächtig wären, doch mit ihm, wie er; sondern wie jeder Person etwas Besonderes an persönlicher Eigenschaft zugeschrieben wird, so wird auch jeder Person im Besonderen etwas zugeschrieben, was aber zum Wesen und zur Substanz gehört und deshalb allen drei Personen eigen ist. Zum Beispiel, dass der Vater ungeboren ist, der Sohn geboren, der Heilige Geist von ihnen beiden kommt: Das sind persönliche Eigenschaften, so dass sie keiner anderen zukommen als der, der sie zugesprochen werden. Der Sohn ist nicht ungeboren, sondern geboren; der Vater aber ist nicht geboren, sondern ungeboren; der Heilige Geist wird weder geboren noch ungeboren genannt, sondern der, der vom Vater und vom Sohn kommt. Aber hier ist auch zu beachten: Wenn auch die persönlichen Eigenschaften nicht vertauscht werden können, so können doch dieselben Eigenschaften der blossen Gottheit durchaus zugesprochen werden, zum Beispiel: Gott ist ungeboren. Gott ist geboren oder Mensch geworden. Gott kommt von Gott usw. Das geschieht aber darum, weil jede der drei Personen das eine Wesen ist und das eine Wesen der Gottheit Vater, Sohn und Heiliger Geist ist. Aber die Dinge, die zum Wesen gehören und doch den Personen
