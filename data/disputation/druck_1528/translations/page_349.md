@@ -1,19 +1,21 @@
-Seite CLXVII  
-Schlussrede.  
+# Seite 349
 
-Pfarrer von Alpentzell.  
-Verlässt er wohl den Leib, den er uns gegeben hat, der uns das Empfangen ermöglicht hat, spreche ich: Tausend in meiner Erinnerung, den Leib, der gelitten hat, den Leib, der zehntausendmal gelitten ist.  
+**Pfarrer von Appenzell**
 
-Waltherus Klarer.  
-Wenn wir das Licht essen, das für uns geleuchtet hat, dann müssen wir ebenfalls empfindlich essen, weil er empfindlich gelitten hat; dieses Essen ist jedoch kein richtiges Essen.  
+Der wusste wohl, welchen Leib er ihnen gegeben hat, der ihnen das befohlen hat, sprechend: «Tut dies zu meinem Gedächtnis.» Den Leib, der gelitten hat; den Leib, der zum Himmel gefahren ist.
 
-Pfarrer von Alpentzell.  
-Als er uns seinen gewöhnlichen Leib – Blut und Fleisch – in Gestalt von Brot und Wein zum Essen gab, findet man das in meiner eingeleiteten Schrift. Was wir suchen wollen, ist die Ordnung der Natur, an der das Übernatürliche geboren ist, wie unser Glaube klar zeigt. Geboren von der Jungfrau Maria rc. und bleibt daher bei einer eingereichten Kopie.  
+**Walter Klarer**
 
-Waltherus Klarer.  
-Es liegt nicht an unserer Schrift oder Hand, dass wir den Getöteten oder gekreuzigten Gottessohn essen. Nun hat er empfindlich gelitten, daher müssen wir ebenfalls empfindlich essen.  
+Essen wir den Leib, der für uns gelitten hat, so müssen wir ihn auch empfindlich essen, denn er hat empfindlich gelitten. Ein solches Essen aber gibt es nicht.
 
-Pfarrer von Alpentzell.  
-Ich frage mich, ob Christus einen anderen Leib hat, dann in dem er gelitten, gestorben oder zehntausendmal erlitten ist, oder ob er mehr als einen Leib hat.  
+**Pfarrer von Appenzell**
 
-Tt iij
+Dass er ihnen seinen wesentlichen Leib, Blut und Fleisch, unter der Gestalt des Brots und Weins zu essen gegeben hat, findet man dargelegt in meiner eingelegten Schrift. Was wollen wir die Ordnung der Natur suchen an dem, der da übernatürlich geboren ist, wie unser Glaube klar anzeigt: geboren aus der Jungfrau Maria usw. Und ich lasse es also bei der eingelegten Abschrift bleiben.
+
+**Walter Klarer**
+
+Es liegt nicht an Eurer Schrift. Ihr habt bekannt, dass wir den getöteten oder gekreuzigten Leib essen. Nun hat er empfindlich gelitten, so müssen wir ihn auch empfindlich essen.
+
+**Pfarrer von Appenzell**
+
+Ich frage ihn, ob denn Christus einen anderen Leib habe als den, in dem er gelitten hat, gestorben oder zum Himmel gefahren ist, oder ob er mehr als einen Leib habe.

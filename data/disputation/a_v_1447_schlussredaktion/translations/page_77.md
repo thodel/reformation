@@ -1,26 +1,11 @@
 # Seite 77
 
-**Übersetzung:**
+erkennen werden, dass unser Artikel in der göttlichen Schrift gegründet und die ewige Wahrheit ist, dass hingegen die Meinung des Beichtvaters vom Nebenhaupt und Statthalter eine gefährliche Menschenerfindung ist, durch die bei allen (die es anders verstehen) Gott der Allmächtige und sein Gesalbter [?], unser Herr Jesus, gräulich gelästert wird. Das ist erwiesen und soll noch erwiesen werden mit heller göttlicher Schrift, von allen, die Gott kennen.
 
-Erkennen, dass unser Artikel in göttlicher
-Schrift gegründet ist und die ewige Wahrheit.
-Aber die Meinung des Beichtvaters
-ist,
-meiner Meinung nach, neben Haupt und Statthalter
-ein gefährlicher menschlicher Fund. Dadurch
-wird bei allen (die es anders verstehen) der
-Allmächtige und sein Gesandter, unser Herr
-Jesus, grässlich gelästert. Das ist er-
-wiesen und soll noch erwiesen werden mit
-lauterer göttlicher Schrift von allen, die Gott
-kennen.
-Beichtvater,
-Ich will wie zuvor hiermit beschlossen haben
-und befehle es der Schrift, Ende.
-Theobaldus Hutter,
-Pfarrer zu Auw
-hiermit zulässlich.
-Jesus, ein Erhalter der Welt, durch die
-göttliche Gnade und Barmherzigkeit verleih
-uns wahre Erkenntnis und klaren Verstand
-Deines göttlichen Wortes (Amen).
+**Beichtvater**
+
+Ich will wie zuvor hiermit geschlossen haben und stelle es der Schrift anheim. Ende.
+
+**Theobald Huter, Pfarrer zu Appenzell**
+
+Jesus, Heiland der Welt! Durch deine göttliche Gnade und Barmherzigkeit verleihe uns wahre Erkenntnis und klares Verständnis deines göttlichen Wortes, Amen.

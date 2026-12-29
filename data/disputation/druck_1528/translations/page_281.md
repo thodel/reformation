@@ -1,9 +1,9 @@
-Seite CXXXIII  
+# Seite 281
 
-Schlußrede CXXXIII  
-die Wahrheit mit der Figur vereinbar.  
-Ecolampadius.  
+die Wahrheit mit der Figur vereinbare.
 
-[H]err Benedict lässt allweg mit löffeln solche Worte. Nach den Worten des Herrn nachts hat er jedoch noch nicht solche erklärt, das sie ihm möglich dienen: darum müssen wir ihm die lassen vergeben, als vergebliche Worte. Aber vom Spruch in der ersten Epistel an die Korinther, v. ca. und v. ß dem vierten Kapitel, Exod., gebe ich eine solche Antwort: Das ist nicht bewährt, dann würde es nicht gelten für das sakramentale Brot. So will Paulus hier das Volk unterweisen, welches im Glauben allweg Christus das Osterlamm am Kreuz für uns geopfert hat, nämlich: und nicht allein zu der Zeit der Sakramentempfangung. Solches Volk will er, dass es allweg rein sei, und von ihm abgekehrt werden die offenen Sünder, welche verglichen werden dem süßen oder dem geheiligten Brot. So wie die alten ja leblich das Osterlamm aßen mit ungeheiligtem Brot, also will er, dass wir in unserem Glauben in Christus eine Gemeinschaft haben mit denen, die ein ungeheiligtes Brot sind.  
+**Oekolampad**
 
-Aber Herr Benedict sagt, wie die Figur von dem da gefiguriert ist, so gleichmäßig sein; das gefällt mir wohl: Wenn er Zeremonie gegen Zeremonie vergleichen will, so hat denn die Alten das Osterlamm leblich gegessen mit der Danksagung ihrer Erlösung. Also halten wir auch unsere Zeremonien und unseren Dienst in Brechung des sakramentalen Brotes mit Danksagung unserer Erlösung. Sie ist jedoch sicher, dass durch das Lämmlin die Erlösung bedeutet, ist in Christus selbst erfüllt worden am Kreuz und durch unseren Glauben.  
+Herr Benedikt lässt immer solche Worte mitlaufen: «nach Laut der Worte des Nachtmahls des Herrn», und hat sie doch noch nicht so erklärt, dass sie ihm dienen könnten. Darum müssen wir ihm die durchgehen lassen als vergebliche Worte. Aber auf den Spruch in 1 Kor 5 und aus Ex 12 gebe ich diese Antwort: Dies beweist nichts, denn es deutet nicht auf das sakramentliche Brot, da Paulus hier das Volk hat unterweisen wollen, welches in dem Glauben immer Christus, das wahre Osterlamm, am Kreuz für uns geopfert, geniessen soll und nicht nur zu der Zeit des Empfangens der Sakramente. Von diesem Volk will er, dass es immer rein sei und dass von ihm abgesondert werden die offenen Sünder, welche verglichen werden dem Sauerteig oder dem gesäuerten Brot. Denn wie die Alten ihr leibliches Osterlamm assen mit ungesäuertem Brot, so will er, dass wir in unserem Glauben an Christus Gesellschaft haben sollen mit denen, die ein ungesäuertes Brot sind.
+
+Dass aber Herr Benedikt sagt, die Figur und das, was da figuriert ist, solle gleichmässig sein, gefällt mir gut. Wenn er Zeremonie mit Zeremonie vergleichen will, so haben die Alten das Osterlamm leiblich gegessen mit der Danksagung für ihre Erlösung. So halten auch wir unsere Zeremonien und unseren Dienst beim Brechen des sakramentlichen Brotes mit Danksagung für unsere Erlösung. Die Figur aber, dass durch das Lämmlein die Erlösung vorbedeutet wird, ist in Christus selbst erfüllt worden am Kreuz und durch unseren Glauben.

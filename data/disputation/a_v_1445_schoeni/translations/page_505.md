@@ -1,0 +1,5 @@
+# Seite 505
+
+wenn einer ein äusseres Zeichen seiner Herren von Bern trägt, inwendig aber dem Volk von Bern nicht wahre Treue hält: Der würde, gnade Gott, schuldig sein an denen von Bern, obgleich er sie nicht hat umbringen können. Oder wenn einer das Zeichen der Herren von Bern verunehrt, hineinschlägt oder -sticht: Er hat nicht die von Bern geschlagen noch gestochen und ist nichtsdestoweniger schuldig, dass er die von Bern geschlagen und verunehrt habe.
+
+Die letzten Worte des Paulus, «Wer aber unwürdig isst und trinkt, isst und trinkt sich selbst ein Urteil oder eine Verdammnis, weil er des Herrn Leib nicht unterscheidet», haben den Sinn, dass, wer zu dem Nachtmahl oder der Danksagung geht und nicht recht auf den Herrn Christus Jesus vertraut, das Nachtmahl für nichts anderes hält als ein anderes, gewöhnliches Mahl. Er achtet den Tod Christi für nichts, welcher Tod uns durch das Wörtlein «Leib» zu verstehen gegeben wird, wie wir vormals genügend angezeigt haben: Wenn man vom Tod Christi redet, so reden die Propheten, Evangelisten und Apostel davon durch das Wörtlein «Leib». Es findet sich

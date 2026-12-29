@@ -2,33 +2,6 @@
 
 **Vorrede**
 
-Allen und jedem frommen Christen
-sei kund und offenbar, dass uns, Schultheiß,
-heiß Rat und Bürger der Stadt Bern in
-Uechtland, viele und mancherlei Ursachen bewegt
-haben, dieses gegenwärtige Gespräch zu halten, die
-meistens, vorgehenden Mandate der Ausschreibung
-begriffen sind. Den christlichen
-Leser und Zuhörer bittend, diesen Handel nicht zu verärgern
-noch argwöhnisch achten. Weiß Gott, dass
-unser und der unserethalb die unvermeidliche
-Notdurft das Eräuschen hat, wir geschwiegen der
-anderen. Und darum so haben wir
-solchen Handel aus den vier Originalbüchern der
-Notare, so die Akten in die Feder empfangen, gezogen,
-in Druck ausgehen lassen, damit nicht verstanden, jemanden
-zu zwingen, noch zu hintergehen, dies unser Ansehen anzunehmen,
-dann allein als viel die Gnad Gottes einen jeden
-züchtigt und ermahnt. Wir haben auch
-auf solches eine Reformation gemacht, dero wir und die
-unseren hinfür leben werden. Mengiglich bittende
-und vermahnende, diese Akten mit christlichem Gemüt
-und Herzen zu merken und die keinerlei Gestalt
-noch Weg, schmächlich noch verächtlich antasten. Wir
-wollen auch um keine Sache nachlassen noch ver-
-gönnen, dass die in anderen Sprachen, dann in Deutscher,
-ohn unsere Gunst, Wissen und Willen ausgespreit
-werden. Das wolle mengklich christlicher Mei-
-nung (als auch beschehen) von uns aufnehmen.
-Hiermit sei der Fried und die Gnad Gottes mit uns
-Allen.
+Allen und jedem frommen Christen sei kund und offenbar, dass uns, Schultheiss, Räte und Burger der Stadt Bern im Üchtland, viele und mancherlei Ursachen bewegt haben, dieses gegenwärtige Gespräch zu halten. Sie sind grösstenteils im vorausgehenden Mandat der Ausschreibung enthalten. Wir bitten den christlichen Leser und Zuhörer, diese Sache nicht zu verargen noch mit Argwohn zu betrachten. Gott weiss, dass die unvermeidliche Notwendigkeit dies unseretwegen und der Unsrigen wegen erfordert hat; von den anderen schweigen wir.
+
+Und darum haben wir diese Sache aus den vier Originalbüchern der Notare, die die Akten in die Feder aufgenommen haben, ausgezogen und im Druck ausgehen lassen. Damit ist nicht beabsichtigt, jemanden zu zwingen oder zu überlisten, diese unsere Ansicht anzunehmen, sondern nur so weit, als die Gnade Gottes einen jeden zieht und ermahnt. Wir haben daraufhin auch eine Reformation gemacht, nach der wir und die Unsrigen künftig leben werden. Wir bitten und ermahnen jedermann, diese Akten mit christlichem Gemüt und Herzen zur Kenntnis zu nehmen und sie auf keinerlei Art und Weise schmählich oder verächtlich anzutasten. Wir wollen auch um keiner Sache willen zulassen oder gestatten, dass sie in anderen Sprachen als in Deutsch ohne unsere Gunst, unser Wissen und unseren Willen verbreitet werden. Das wolle jedermann in christlicher Meinung (wie es auch geschehen ist) von uns aufnehmen. Hiermit sei der Friede und die Gnade Gottes mit uns allen.

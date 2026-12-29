@@ -1,0 +1,5 @@
+# Seite 168
+
+eine jede christliche Versammlung, hier oder anderswo, bedeuten [?] muss, der dann der angezeigt werden kann, der seine Brüder verletzt, sei es mit falscher Lehre oder sonst mit bösen Werken. Darum wollt die Worte des Herrn selbst noch einmal hören; sie sind Worte des ewigen Lebens. Vom Verzeihen der Übertretung und der Verletzung der Brüder hat der Herr geredet und redet hernach weiter. Bedenkt nun mit Fleiss, was ich jetzt verlesen will: «Sündigt aber dein Bruder an dir» usw.
+
+Aus diesem Text ist sonnenklar, dass der Herr Jesus von einer jeden Versammlung der Gläubigen redet, wenn ihrer auch nur zwei oder drei wären. Wer lehrt die Wahrheit, wer weist und führt anders als der Herr? Will der nun da sein, wo nur zwei oder drei in seinem Namen versammelt sind, was braucht man sich erst nach einem allgemeinen Konzil umzusehen? Denn es ist keine Schrift vorhanden, dass, wenn der Haufe umso grösser sei, der Herr darum umso mehr bei ihnen sein wolle. So muss auch ein jeder Gläubige empfinden

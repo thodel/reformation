@@ -1,82 +1,23 @@
 # Seite 19
 
-Gebäude der  
-neuen mag uns aus‑  
-aus  
-tilgen auf das Buch, das Leben  
-oder bildlich selbst als Abtrog von  
-Habt. gemeinsame  
-morab wyl  
-Gelder schon  
-alle  
-♀  
-wir begraben  
-wäre leben,  
-Eyb. Solotum  
-Chr. angehangen  
-minuands  
-Henrikes langen von Schaffnst  
-bereit  
-ist Eschmo hat Ursprung anzutun seines Habens  
-Gesellen  
-Worte  
-nämlich dass er von seinen, ihren mit dazu verordnet  
-d  
-.  
-Prediger ☉  
-dazu im noch ander der nicht abgeschlagen sei, sich  
-Ausspruch  
-hallt die Erst  
-har ze zügen, deshalb weil er  
-bei seinem Herrn  
-des Freistich  
-Herr Güffel  
-dargegeben werden, als ob er mit Christus  
-als  
-l  
-bergert offen  
-gegangen hat, er hat sich hargenäht, deshalb reden  
-und auffwärts zu geben und nach langen  
-erbaut, dass er in die Schlussrede wie solch  
-abgefertigt  
-Kopschel pelams  
-[Haken]  
-auf diese christliche Versontation, dass sie das Wort so  
-von Iren  
-d2.  
-legt  
-mehr obhor  
-und ob jemals von der Vere von Apengel sonst‑  
-Gottes  
-Pr.  
-den sie härter geworden  
-zu apro  
-Herr hier  
-der anders meinte und mit immer Disputation  
-.  
-Zell ge‑  
-stu  
-weil der besten  
-begehrt  
-Predigt  
-ren welt, macht das tun, und was der Predigenden  
-vß Christl  
-adprobant  
-und oeclampj lita  
-4  
-G zur christlich  
-und Volk  
-Predigenden  
-darauf  
-3. Gallen mit wich von Ersten  
-gewesen  
-Wickell reden besonders den aprobiert  
-und bezogen, dabei sie es beleben lassen  
-dann er stiftet gegenwärtig in h. geschaffen und  
-heilig proklamiert zu S. gollen guttrach  
-und  
-s  
-Christen Bellen Prediger vor mit wie  
-noch  
-Herr und sein Gesell nicht Dein  
-arttkellze wieder
+Verbannung der Menschen uns aus dem Buch der Lebenden austilgen oder billigerweise zu den Abtrünnigen von der christlichen Gemeinschaft zählen kann, zuvorderst da wir begierig sind, allen Gliedern Christi in wahrer Liebe und Christus anzuhangen.
+
+Freiburg, Solothurn: niemand.
+
+vacat (entfällt)
+
+**Heinrich Lincki von Schaffhausen**
+
+Ist erschienen, hat den Grund seines Herkommens angezeigt, nämlich dass er von seinen Herren nicht dazu verordnet, aber weder ihm noch anderen abgeschlagen sei, sich herzufügen. Da er bei seinen Herren so dargestellt werde, als ob er nicht christlich gepredigt habe, habe er sich deshalb hergefügt, Rede und Antwort zu geben, und hat sich erboten, Rechenschaft zu geben über seine Predigten, die er in Schaffhausen getan hat. Hier hält er die erste Schlussrede für christlich, was er öffentlich bezeugt. Und nach langem hat er sich erläutert, dass er der ersten Schlussrede, wie sie durch die Prädikanten von Bern eröffnet worden ist, zustimme [?], bereit, dem, der dawider reden will, Antwort und Bericht zu geben.
+
+**Appenzell**
+
+Herr Pelagius, abgefertigt auf diese christliche Disputation, dass sie das Wort Gottes in Appenzell gepredigt haben aus christlicher Anmutung und das Volk darauf gewiesen haben. Mit […] begehrt er, dass die von ihren Herren hier hervortreten [?]. Und wenn jemand von denen von Appenzell oder sonst wer da wäre, der es anders meinte und mit ihnen disputieren wollte, der möge das tun; ihm werde bei der ersten Schlussrede begegnet. Und was der Prädikant und Oekolampads Erläuterung [enthalten], adprobant (billigen sie) als christlich.
+
+**Prädikanten von St. Gallen**
+
+Reden nicht wider den ersten Artikel, sondern haben ihn gebilligt und bezeugt; dabei lassen sie es bleiben, denn er sei fest gegründet in der Heiligen Schrift und in St. Gallen und im Thurgau einhellig und christlich gepredigt.
+
+**Biel**
+
+Der Prädikant, hier mit Wissen seiner Herren, und sein Mitgeselle hier: den Artikel nicht anzufechten, sondern christlich, bis sie weiter mit biblischer Schrift unterrichtet werden.

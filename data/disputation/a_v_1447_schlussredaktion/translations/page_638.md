@@ -1,32 +1,13 @@
 # Seite 638
 
-**somme**
-**Dd**
-**270**
-**Die. vi. Schlussred.**
-der Heiligen. Ist aus Zweifel nicht, kann er aufrichtig die
-Liebe wird niemals aufhören, und ich meine
-auch nicht, dass Er dürfte sprechen, dass die auserwähl:
-ten Heiligen im Himmel, viel sollten die göttliche
-Liebe haben, ja auch überflüssiger, dann die aller-
-meisten mögen haben, hier in dieser Zeit.
-Meister Ulrich Zwingli
-19
-Wir bekennen, dass die Liebe der auserwählten Heili-
-gen, gar viel anders, unbeständiger und größer ist,
-als die Liebe der Sterbenden. Das streitet aber nicht
-wider uns, denn wir zeigen, dass der Paulus redet,
-von der Liebe, die wir in dieser Zeit haben. Diese be-
-ständige Liebe, mögen wir den Heiligen Gottes,
-nicht zurechnen, wie in den Worten Pauli ange-
-zeigt ist.
-Gidius Murer
-Noch ist vorhanden, mein fürgewandtes Argument
-zum Teil, so Christus für uns bittet im Himmel,
-und unser Widerpart zugibt, das Fürbitte der
-Menschen hier auf Erden, so soll es auch denen
-im Himmel verlangen. Kann warum? Fürwahr
-anders die Heiligen im Himmel, beteten nicht für uns,
-wie hier die Lebendigen auf Erden, darum, dass es
-ihnen nicht ziemte, so würde es auch Christo nicht
-zugeeignet werden. Oder es ist ein solch Ding,
+**Die sechste Schlussrede**
+
+Heiligen, ist ohne Zweifel nicht so. Denn er spricht: «Die Liebe wird niemals mehr aufhören.» Und ich meine auch nicht, dass er sprechen dürfte, die auserwählten Heiligen im Himmel sollten die göttliche Liebe nicht haben, ja auch überreichlicher, als sie irgendein Mensch hier in dieser Zeit haben kann.
+
+**Meister Ulrich Zwingli**
+
+Wir bekennen, dass die Liebe der auserwählten Seligen gar viel anders, makelloser und grösser ist als die Liebe der Sterbenden. Das streitet aber nicht gegen uns. Denn wir zeigen an, dass Paulus da von der Liebe redet, die wir in dieser Zeit haben. Diese mangelhafte Liebe können wir den Seligen Gottes nicht zurechnen, wie an den Worten des Paulus angezeigt ist.
+
+**Egidius Murer**
+
+Noch ist mein vorgebrachtes Argument zum Teil vorhanden: Wenn Christus für uns im Himmel bittet und unsere Gegenpartei die Fürbitte der Menschen hier auf Erden zugibt, so soll es auch denen im Himmel zukommen [?]. Warum? Entweder beten die Heiligen im Himmel nicht für uns, wie hier die Lebendigen auf Erden, darum weil es ihnen nicht geziemte; so würde es auch Christus nicht zugeeignet werden. Oder es ist ein solches Ding,

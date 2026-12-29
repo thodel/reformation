@@ -1,0 +1,5 @@
+# Seite 383
+
+Kein christlich Verständiger kann den ausdrücklichen Text verleugnen, wo er sich als das lebendige Brot vom Himmel anzeigt, was den Juden ganz verdriesslich war. Denn sie hielten ihn für nichts anderes als für einen anderen blossen Menschen; darum nannten sie ihn auch Josephs Sohn. Dass aber durch das ganze Kapitel hinaus überall, wo «essen» steht, «glauben und vertrauen auf Christus» verstanden werden soll, das befehle ich nochmals der Schrift an. Aber betreffend das andere Murren, wo er vom Essen seines leiblichen Fleischs redet, ist es offenkundig, dass die Juden gemeint haben, sie sollten ihn auf die grobe Weise essen, wie einer sonst Fleisch essen würde. Sie haben dabei gemeint, sein Leib, sein Fleisch, werde so gegessen. (Da er ihnen das Heil und die Seligkeit daran gebunden hatte) war ihnen das schwer; denn sein Fleisch nach ihrem fleischlichen Verständnis zu essen, wäre schnell geschehen.
+
+Weiter, wenn mein Herr Meister Ulrich meint, mit dem Wort «Brot» habe er das Glauben und Vertrauen auf ihn gemeint, so lasse ich es bei

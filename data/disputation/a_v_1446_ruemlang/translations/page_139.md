@@ -1,0 +1,7 @@
+# Seite 139
+
+Glieder lebendig macht und ein Heiland des Leibes ist. Daraus kann der Pfarrer aber nichts bewähren gegen unsere Schlussrede, obschon die Apostel Lichter der Welt sind, nicht wesentlich, sondern solche, die vom Haupt Christus erleuchtet sind, wie auch alle Gläubigen, alle Christen. Daraus folgt aber nicht, dass darum alle Christen Häupter der Kirche seien. Bringt klare Schrift, dass ein anderes Haupt der Kirche sei, welches sie lebendig mache und ihr Heiland sei. Ad hoc per fidem adhortamur Christiane ad hoc (Dazu ermahnen wir durch den Glauben christlich, dazu).
+
+**Pfarrer**
+
+Dass Herr Berchtold eingeführt hat, wie die zwölf Apostel nicht wesentlich Lichter der Welt seien, dessen hätte es nicht bedurft; es ist niemand gegen ihn gewesen. Dass er aber daneben eingeführt hat, es sei geredet worden, alle christlich [?]: Wenn wir vom Haupt reden wollen, wie denn Herr Berchtold gesagt hat, Christus sei allein das wesentliche Licht und die zwölf Apostel nicht, das glaubt jedermann. Aber das Exempel und Beispiel, das Meister Ulrich von dem Licht geredet, das mir von der Sonne durch das Fenster gegeben wird: Da erkenne ich eigentlich wohl, dass das ohne alles Mittel das wahre Licht ist und der Anfang des Lichts. Aber der Schein, der da durch das Fenster dringt, hoffe ich, er lasse mir den auch ein Licht sein. So auch zur Einführung meiner Beschlussrede: Ich erkenne Gott den Herrn Jesus Christus, meinen Heiland und den der ganzen Welt, als ein Haupt. Aber dass nicht sei

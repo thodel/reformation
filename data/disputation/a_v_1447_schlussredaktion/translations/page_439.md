@@ -1,30 +1,7 @@
 # Seite 439
 
-an x cap. Die mein lieber Bruder Ökolampad
-im christlichen Sinne und gut erklärt hat. Damit aber
-unsere sicheren und gemeinsamen Kirchen diese
-heilige Erneuerung verstehen, will ich dasselbe auch behandeln, nicht als
-schon behandeltes, sondern besser erklärt und ist erstens: Die Absicht
-Pauli, die so in den Götzen-Diensten Mutmaßungen
-anstellen oder bestellen wollten, das heißt, dass sie mit
-den Götzen-Dienern, die die Opfer aßen
-zusammen
-miteinander aßen, auch aßen, wollte von der
-Gemeinde, das ist, der Kirche, Vorsätzlichkeit und
-Vereinbarung nehmen, um solche Mehrungen zu erzielen,
-da die Fürwitzigen meinten, sie könnten ohne
-Verletzung der Zustimmung des Nächsten von
-Götzenopfern essen. Pambus nimmt die Gemeinde
-für sich und spricht: Wenn einer so spricht, will
-kann einer ein Glied sein an zwei widerwärtigen
-Gemeinden? Ist einer ein Glied Christi und
-seiner Kirche,
-wie kann er ein Glied
-der Kirche des Teufels sein? Das ist meine
-Summe, ob das folgende mehr ist als Worte.
-Darum (spricht Paulus): Ihr meine Ge-
-liebten, flieht von dem Götzen-Dienst.
-Ich will mit Verstand reden, als mit Verstehenden
-und Wissenden. Ja, dass ich mit euch
-rede. Das Trank der Dankgesagten,
-damit wir Dank sagen. Ist das in die
+im 10. Kapitel, die nun der liebe Bruder Oekolampad christlich und gut erklärt hat. Damit aber unseren Widersachern und der allgemeinen Kirche desto heller Genüge geschehe, will ich sie auch behandeln, nicht als zuvor behandelte, sondern als besser erklärte.
+
+Und zum Ersten ist dies die Absicht des Paulus: Die, welche bei den Götzendiensten Mitgenossen oder Gesellen waren, das heisst, dass sie mit den Götzendienern, die die Opfer ihrer Götzen miteinander assen, auch assen, die hat er von der Gemeinde, das ist Kirche, Gesellschaft und Vereinigung, wegziehen wollen. Gegen diese irrige Meinung, da die Vorwitzigen meinten, sie könnten ohne Verletzung des Gewissens und des Nächsten vom Götzenopfer essen, nimmt sich Paulus die Gemeinde vor und spricht, als ob er so spräche: Wie kann einer ein Glied zweier einander entgegengesetzter Gemeinden sein? Ist einer ein Glied Christi und seiner Kirche, wie kann er ein Glied der Kirche des Teufels sein? Das ist nun die Summe.
+
+Darauf folgen nun die Worte: «Darum» (spricht Paulus), «ihr meine Geliebten, flieht vor dem Götzendienst. Ich will mit euch reden als mit Verständigen, und ermesst ihr, was ich mit euch rede. Der Trank der Danksagung, mit dem wir danksagen, ist der nicht die

@@ -1,62 +1,25 @@
 # Seite 838
 
-[Eingebundenes Druckblatt (lateinisch): die Zehn Schlussreden.]
+**Auf die folgenden Axiome oder Schlussreden werden wir, Berchtold Haller und Franz Kolb, Diener des Evangeliums zu Bern, mit anderen Bekennern des Evangeliums jedem, der Rechenschaft fordert, antworten aus der heiligen, das heisst biblischen Schrift Alten und Neuen Testaments, zu Bern am festgesetzten Tag, nämlich am Sonntag, der der nächste nach der Beschneidung des Herrn im Jahr 1528 sein wird.**
 
-Auf die folgenden Sätze — Axiome oder Schlussreden — werden wir, Berchtold
-Haller und Franziskus Kolb, Diener des Evangeliums zu Bern, mit anderen
-Lehrern des Evangeliums jedem, der es mit guten Gründen verlangt, aus der
-heiligen Schrift, das heisst der biblischen, Alten und Neuen Testaments,
-antworten — auf den für Bern festgesetzten Tag, nämlich den Sonntag, der
-auf die Beschneidung [1. Januar] des Jahres 1528 folgt.
+I. Die heilige katholische Kirche, deren einziges Haupt Christus ist, ist aus dem Wort Gottes geboren; in diesem bleibt sie auch und hört nicht die Stimme irgendeines Fremden.
 
-I. Die heilige katholische Kirche, deren einziges Haupt Christus ist, ist
-aus dem Wort Gottes geboren; in ihm bleibt sie und hört nicht die Stimme
-eines Fremden.
+II. Die Kirche Christi erlässt keine Gesetze oder Satzungen ausser dem Wort Gottes. Daher kommt es, dass alle menschlichen Satzungen, die von uns Gebote der Kirche genannt werden, unsere Gewissen nicht anders binden, als soweit sie im Wort Gottes gegründet oder geboten sind.
 
-II. Die Kirche Christi erlässt keine Gesetze oder Satzungen ausser dem Wort
-Gottes. Daher binden alle menschlichen Bestimmungen, die von uns Gebote der
-Kirche genannt werden, unsere Gewissen nur insoweit, als sie im Wort Gottes
-begründet oder geboten sind.
+III. Christus allein ist unsere Weisheit, Gerechtigkeit, Erlösung und der Preis für die Sünden der ganzen Welt. Daher kommt es, dass die, welche entweder ein anderes Verdienst, durch das die Seligkeit erworben werde, oder eine andere Genugtuung für die Sünden anerkennen, Christus verleugnen.
 
-III. Christus allein ist unsere Weisheit, Gerechtigkeit, Erlösung und
-Kaufpreis für die Sünden der ganzen Welt. Wer daher ein anderes Verdienst,
-durch das Seligkeit erlangt würde, oder eine andere Genugtuung für die
-Sünden anerkennt, verleugnet Christus.
+IV. Dass der Leib und das Blut Christi dem Wesen nach leiblich im Brot der Danksagung gegessen werde, kann aus der biblischen Schrift auf keine Weise bewiesen werden.
 
-IIII. Dass Leib und Blut Christi ihrem körperlichen Wesen nach im Brot der
-Danksagung gegessen werden, kann aus der biblischen Schrift auf keine Weise
-erwiesen werden.
+V. Die Messe, wie sie heute gehalten wird, als werde in ihr Christus Gott dem Vater für die Sünden der Lebendigen und der Toten geopfert, streitet mit der heiligen Schrift und ist gegen das heiligste Opfer, nämlich das Leiden und den Tod Christi, eine Lästerung, und wegen derartiger Missbräuche ein Gräuel vor Gott.
 
-V. Die Messe, wie sie heute gehalten wird — als werde in ihr Christus Gott
-dem Vater für die Sünden der Lebenden und Toten geopfert —, streitet mit
-der heiligen Schrift, ist eine Lästerung des allerheiligsten Opfers, nämlich
-des Leidens und Todes Christi, und wegen solcher Missbräuche ein Gräuel vor
-Gott.
+VI. Wie Christus allein für uns gestorben ist, so soll er allein als Mittler und Fürsprecher zwischen Gott dem Vater und uns Gläubigen angerufen werden. Daher kommt es, dass alle anderen Mittler und Fürsprecher, die ausserhalb dieser Zeit ohne Grund der biblischen Schrift angerufen werden, verworfen sind.
 
-VI. Wie Christus allein für uns gestorben ist, so soll er allein als Mittler
-und Fürsprecher zwischen Gott dem Vater und uns Gläubigen angerufen werden.
-Daher sind alle anderen Mittler und Fürsprecher, die ausserhalb dieser
-Weltzeit ohne Grundlage der biblischen Schrift angerufen werden, abzulehnen.
+VII. Ausserhalb dieser Zeit wird in der biblischen Schrift kein läuterndes oder reinigendes Feuer gefunden. Daher kommt es, dass alle Dienste für die Toten, nämlich Vigilien, Messen für die Verstorbenen, Seelgeräte, Siebente, Dreissigste, Jahrzeiten, Lampen, Fackeln und anderes dieser Art, nichtig sind.
 
-*Auch hier ist der Satzfehler („zwischen Gott und dem Vater") von
-zeitgenössischer Hand gestrichen.*
+VIII. Bilder zu machen, dass sie zur Verehrung ausgestellt seien, streitet gegen das Wort Gottes Alten und Neuen Testaments. Daher kommt es, dass sie, wo immer sie so ausgestellt sind, dass Gefahr besteht, dass sie angebetet werden, abzuschaffen sind.
 
-VII. Ausserhalb dieser Weltzeit findet sich in der biblischen Schrift kein
-reinigendes Feuer oder Fegefeuer. Daher sind alle Dienste für die Toten —
-Vigilien, Messen für die Verstorbenen, Seelgeräte, Siebente, Dreissigste,
-Jahrestage, Lampen, Fackeln und dergleichen — nichtig.
+IX. Von der heiligen Ehe ist in der göttlichen Schrift niemand, weder Orden noch Stand, ausgeschlossen, sondern von Hurerei und Unzucht jeder Stand unter allen.
 
-VIII. Bilder anzufertigen, damit sie zur Verehrung ausgestellt werden,
-streitet gegen das Wort Gottes Alten und Neuen Testaments. Daher sind sie,
-wo immer sie so ausgestellt sind, dass Gefahr der Anbetung besteht,
-abzuschaffen.
-
-IX. Von der heiligen Ehe ist in den göttlichen Schriften keinem Stand und
-keinem Orden etwas untersagt; wohl aber sind Hurerei und Unzucht allen
-Ständen verboten.
-
-X. Da also ein öffentlicher Hurer nach der Kraft der Schrift wahrhaft der
-Exkommunikation verfällt, folgt, dass Hurerei und Unzucht keinem Stand
-schädlicher sind als dem priesterlichen — und zwar wegen des Ärgernisses.
+X. Da also ein öffentlicher Hurer kraft der Schrift wahrhaft in den Bann fällt, kommt es, dass Hurerei und Unzucht keinem Stand schädlicher ist als dem priesterlichen, und zwar wegen des Ärgernisses.
 
 Alles zur Ehre Gottes und seines hochheiligen Wortes.

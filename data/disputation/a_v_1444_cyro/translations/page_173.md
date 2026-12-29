@@ -1,0 +1,5 @@
+# Seite 173
+
+in einer den zwei ersten Schlussreden dienlichen Weise getan. Nun hat er freien Raum, mit der Schrift gegen die zwei ersten Schlussreden zu handeln. Kann er das nicht, so liegt sein ganzes Vorhaben danieder; kann er es, so tue er es, so wird er wie in der Hauptsache so auch in allem siegen, was ich gegen ihn geredet habe. Will er es aber nicht tun, wie er es auch nicht vermag, so sieht jedermann hell und klar, dass sein Glaube, seine Lehre und all sein Tun ohne Schrift ist. Da aber die Schrift alles Gute enthält, so erkennt jedermann, was sein Tun und seine Lehre ist, die er mit göttlicher Schrift nicht zu erhalten weiss, und wie göttlich das Unsere ist, das er mit göttlicher Schrift nicht hat bekämpfen können. Ihr Christen, bedenkt es und urteilt!
+
+Wir erbieten uns aber dabei: Er bringe hervor, was ihm beliebt; die Wahrheit ist sich selbst niemals ungleich. Wir wollen ihm genügend Antwort geben. Da aber an diesen Ort, wo allein mit der Schrift gehandelt werden soll, anderer Tand nicht gehört, so schreibe er; es soll ihm überreichlich geantwortet werden. Wir haben auch die ehrwürdigen Herren Präsidenten fleissig

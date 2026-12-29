@@ -1,16 +1,7 @@
-Seite XXIX  
+# Seite 73
 
-Schlußrede XXIX  
+nicht beurteilt werden. Was die Kirche betrifft, das ist die Gemeinde Gottes, die auszuschliessen hat, sagen wir, dass es eine jede einzelne Versammlung der Gläubigen sei, hier oder anderswo. Sie wird darum eine Gemeinde Gottes genannt, weil sie im Fleisch ist und doch nicht nach dem Fleisch lebt. Und sie ist wohl eine äusserliche Versammlung, aber doch eine, die allein durch den Geist Gottes urteilt. Dieses Urteil erstreckt sich allein gegen die Sünder; denn der Herr spricht: Wenn dein Bruder gegen dich sündigt usw. In Fällen aber, die den Glauben betreffen, hat sie nicht zu urteilen, sondern der Schrift nach anzuzeigen, was irrig ist oder nicht, und das nach dem Gleichmass des Glaubens.
 
-Es ist nicht zu beurteilen, dass die Kirche das ist, was die Gemeinde Gottes halb verschlossen hat; wir sagen, dass es jede besondere Versammlung der Gläubigen sei, hier oder anderswo, welche deshalb eine Gemeinde Gottes genannt wird. Diese Versammlung ist im Fleisch, aber nicht dem Fleisch nach lebend, und sie ist wohl eine äußere Versammlung; doch allein durch den Geist Gottes wird sie verteilt, und dieser Geist richtet sich ausschließlich gegen die Sünder. Dann spricht der Herr: »Wenn dein Bruder gegen dich sündigt…«  
+**Doktor Konrad Treger, Provinzial.**
 
-In den Seelen der Gläubigen jedoch ist nicht zu urteilen, sondern die Schrift nachzuweisen, was jährlich gilt oder nicht, und das nach der Gleichmäßigkeit des Glaubens.  
-
-Doctor Conrad Treiger  
-Provincial  
-
-Im Namen des Herrn, Amen. Erhabener, frommer, lieber Christus, zu meinem Vortrag, den ich heute halte, bringe ich zwei Punkte zur Sprache.  
-
-Erstens: Wie der geistliche Mensch alle Dinge beurteilt hat, und ich habe beschlossen, dass er auch die Schrift beurteilen soll. Mein Herr Doktor begegnete mir mit der Antwort, dass ein solcher Text so zu zeigen sei, was beurteilt werden soll, und dass das mögliche Verurteilen des geistlichen Menschen zu prüfen sei. Die Schrift jedoch soll nicht verurteilt werden; sie ist vom Geist Gottes, daher kann sie nicht verurteilt werden.  
-
-Zweitens: Mein Bedauern ist, dass die Gegenpartei notwendigerweise nachzählt, dass durch den geistlichen die Schrift möglich ist und beurteilt werden soll. Dann soll die Schrift nicht verworfen, sondern durch die christliche Kirche bestätigt werden – heilig und vom Geist Gottes.
+Im Namen des Herrn, Amen. Ehrsame, fromme, liebe Christen, auf meinen Vortrag, den ich heute gehalten habe, betreffend zwei Pünktlein, das erste, dass der geistliche Mensch alle Dinge zu beurteilen hat, woraus ich geschlossen habe, dass er auch die Schrift zu beurteilen hat, ist mir mein Herr Doktor mit der Antwort begegnet, dass dieser Text so zu verstehen sei: Was da beurteilt werden soll, das könne der geistliche Mensch beurteilen; die Schrift aber solle nicht beurteilt werden, denn sie sei vom Geist Gottes, darum könne er sie nicht beurteilen. Aber meines Erachtens muss die Gegenpartei notwendig zugeben, dass durch den Geistlichen die Schrift beurteilt werden kann und soll. Denn die Schrift beurteilen heisst ja nicht, die Schrift verwerfen, die uns durch die christliche Kirche angezeigt worden ist als heilig und vom Geist Gottes

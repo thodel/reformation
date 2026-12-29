@@ -1,16 +1,13 @@
 # Seite 8
 
-# Seite [8]
+VI. Wie Christus allein für uns gestorben ist, so soll er als einziger Mittler und Fürsprecher zwischen Gott dem Vater und uns Gläubigen angerufen werden. Deshalb ist, alle anderen Mittler und Fürsprecher ausserhalb dieser Zeit anzurufen, von uns [?] ohne Grund der Schrift aufgeworfen.
 
-VI. Wie Christus allein für uns gestorben ist, so soll er als einziger Mittler und Fürsprecher zwischen Gott dem Vater und uns Gläubigen angerufen werden. Deshalb wird von uns das Anrufen aller anderen Mittler und Fürsprecher ausserhalb dieses Lebens [disem zyt] ohne Grundlage in der Schrift verworfen.
+VII. Dass es nach dieser Zeit ein Fegfeuer gebe, wird in der Schrift nicht gefunden. Deshalb sind alle Totendienste wie Vigilien, Seelenmessen, Seelgeräte, Siebente, Dreissigste, Jahrzeiten, Ampeln, Kerzen und dergleichen vergeblich.
 
-VII. Dass nach diesem Leben kein Fegefeuer in der Schrift gefunden wird. Deshalb sind alle Gottesdienste für die Toten, wie Vigilien (Gebetswachen), Seelenmessen, Seelgerät (Stiftungen für das Seelenheil), der Siebte (Gedenktag am 7. Tag nach dem Tod), der Dreissigste (Gedenktag am 30. Tag nach dem Tod), Jahrzeit (jährlicher Gedenkgottesdienst), Lampen, Kerzen und dergleichen, vergeblich.
+VIII. Bilder zur Verehrung zu machen ist wider Gottes Wort, Neuen und Alten Testaments. Deshalb sind sie, wo sie in Gefahr der Verehrung aufgestellt sind, abzutun.
 
-VIII. Bilder zu machen, um sie zu verehren, ist gegen Gottes Wort des Neuen und Alten Testaments. Deshalb sind sie abzuschaffen, wo sie in der Gefahr der Verehrung aufgestellt sind.
+IX. Die heilige Ehe ist in der Schrift keinem Stand verboten, sondern Hurerei und Unkeuschheit zu vermeiden ist allen Ständen geboten.
 
-IX. Die heilige Ehe ist in der Schrift keinem Stand verboten, sondern ist zur Vermeidung von Hurerei und Unkeuschheit allen Ständen geboten.
+X. Weil ein offenkundiger Hurer nach der Schrift im wahren Bann ist, so folgt, dass Unkeuschheit und Hurerei des Ärgernisses wegen keinem Stand schädlicher ist als dem priesterlichen.
 
-X. Da ein offenkundiger Hurer gemäss der Schrift im wahren Bann ist, so folgt daraus, dass Unkeuschheit und Hurerei wegen des Ärgernisses keinem Stand schädlicher sind als dem priesterlichen.
-
-Alles Gott und seinem
-heiligen Wort zu Ehren.
+Alles Gott und seinem heiligen Wort zu Ehren.

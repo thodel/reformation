@@ -1,11 +1,13 @@
-Schlußrede.  
-X  
-Geliebte predigen, was doch ohne alle Kraft ist. Herr Jesus, das eine Haupt, mache dann folgliche Predigt im Herzen kräftig, dann gibt Gott das Wachstum.  
+# Seite 35
 
-Bichouatter.  
-Erbparte Buzer gab mir schriftlich zu bewahren, dass der heilige S. Peter gewisse Gewalt habe, oder dass die Regierung im Bösen sich weit verstreckt, dass er in oder nach kommen habe; habe man ein Haupt der Kirchen gemacht, hoffe, dass Gott so viel Gnade gibt, das zu bewahren. Lukas im fünften Kapitel sprach Christus zu Petrus: „Für das Schiff in die Tiefe und spreitend uns über Netze zu fangen, wenn die Auslegung Chrisostomi gelten sollte, alles billig sein folgt.“  
+predigen, was doch ohne alle Kraft ist, es sei denn, der Herr Jesus, das einzige Haupt, mache solche Predigt im Herzen kräftig, denn Gott gibt das Wachsen.
 
-Hierauf wurde dem Bischof durch die Präsidenten Widerstand geleistet und er wurde nach Ordnung der Herren von Bern abgeschlagen, deren Lehrer anzuziehen. Deshalb soll derselbe Bischof solches Maß weiter reden.  
+**Beichtvater**
 
-Bicheuatter.  
-Ristus hat klar zu verstehen gegeben, dass Petrus Gewalt erhalten habe, die Tiefe der ... (unleserlich). Lukas im siebzehnten Kapitel sprach Christus zu Petrus: „Ich habe für dich gebeten, und du erwiderst; bestätige deine Brüder.“ Matthäus im sechzehnten Kapitel: „Du bist Petrus, und von den Völkern werde ich meine Kirche bauen, und die Tore des Himmels werden nicht widerstehen; dir will ich die Schlüssel des Reiches der Himmel geben, und alles, was du bindest, wird gebunden sein …“
+Herr Martin Bucer begehrt von mir, schriftgemäss zu beweisen, dass der heilige Sankt Peter eine solche Gewalt habe oder dass die ihm befohlene Regierung sich so weit erstrecke, dass sie ihn oder seine Nachfolger zu einem Haupt der Kirche habe machen können. Ich hoffe, so viel mir Gott Gnade gibt, das zu beweisen. Lk 5 sprach Christus zu Petrus: «Führe das Schiff in die Tiefe und spreitet eure Netze aus, um zu fangen.» Wenn die Auslegung des Chrysostomus gelten sollte, wie sie zu Recht tun sollte usw.
+
+Hierauf wurde dem Beichtvater durch die Präsidenten gewehrt und abgeschlagen, nach der Ordnung der Herren von Bern irgendeinen Lehrer anzuführen. Deshalb redete derselbe Beichtvater in solcher Weise weiter.
+
+**Beichtvater**
+
+Christus hat klar zu verstehen gegeben, dass Petrus Gewalt haben soll, die Tiefe der Disputation aufzuschliessen, Lk 17. Christus sprach zu Petrus: «Ich habe für dich gebeten, und du, wenn du einmal bekehrt bist, stärke deine Brüder», Mt 16: «Du bist Petrus, und auf den Felsen werde ich meine Kirche bauen, und die Pforten der Hölle werden ihr nicht widerstehen können, und dir werde ich geben die Schlüssel des Reiches der Himmel, und alles, was du binden wirst auf Erden, das wird gebunden sein in den

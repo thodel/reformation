@@ -1,0 +1,7 @@
+# Seite 89
+
+dass dieselbe Kirche den Geist Christi nicht hat und durch ihn nicht regiert wird. Daraus wird leicht ermessen, dass die Banngewalt, zu bannen, keine Gewalt des Menschen ist, sondern die Wirkung des einzigen Gottes. Denn wo Gott den Bann nicht mit seinem Geist verwaltet, so ist es eine Tyrannei und Gewalttat [?], nicht eine Besserung oder Zucht.
+
+Dass er aber danach auch den Spruch des Paulus anführt, 1 Tim 1: Hymenäus und Alexander, die ich dem Teufel übergeben habe, damit sie gezüchtigt werden, nicht zu lästern – und meint, damit zu bewähren, Paulus habe allein ohne die Kirche gebannt –, ist aber ein Irrtum und eine Unwissenheit des Brauchs der Schrift, die allenthalben viele Synekdochen gebraucht. Das ist eine Art, da man entweder die Glieder für die Menge oder umgekehrt die Menge für die Glieder nennt; wie wenn man einen Ratsboten der Ehrsamen von Bern die von Bern nennt, und wiederum spricht: Die von Bern redeten oder gaben Antwort; und es redeten aber nicht alle von Bern, sondern der einzige Bote. So spricht auch hier Paulus: Ich habe sie dem Teufel übergeben, nicht dass er sie allein gebannt habe, sondern er will sagen: Sie sind um ihres Abfalls willen gebannt von der Kirche, der ich ihren Abfall vorgetragen habe.
+
+So viel habe ich, liebe Brüder, vom Bann zur Erläuterung sagen wollen, damit der Pfarrer samt anderen sieht, dass sie aus dieser Stelle, 1 Tim 1, keine besondere oder andere Gewalt oder ein anderes Haupt bewähren können etc.

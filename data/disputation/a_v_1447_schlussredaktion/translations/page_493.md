@@ -1,28 +1,15 @@
 # Seite 493
 
-Viertes Kapitel, 21. Absatz: Zustand, Wesen des Nachlassens,
-betreffend die Pfarrer, Verse 8 und 9.
-Ob die Frage beantwortet ist: Das ist nur The-
-stament, also Verzeihung und Nachlassen der
-Sünde im Blut Jesu Christi, wie da steht im 1. Johannesbrief,
-Kapitel 1.
-Das Blut Jesu wäscht uns
-von unseren Sünden
-hinweg.
-Somit: Das Testament ist die freie Nachlassung
-der Sünde, die schon erfochten ist, und unseren Brü-
-dern bekannt gemacht, dass, wie hier steht, das Trank
-ist, das neue Testament, das Trank ist, das
-Testament ist. Daraus sollen sie dann erlernen, dass das
-Wort Testament an dem Äußersten viel ist, alles
-Zeichen des Testaments,
-betreffend die Pfarrer, Verse g (?).
-Dass das Trank ist das neue Testament
-soll dabei verstanden und hinzugefügt werden: In neu-
-em Blut. Denn solch einen Verstand, gar hell und
-klar, gibt uns, so er sagt, das ist mein
-Blut des neuen Testaments, welches ver-
-gossen wird zur Verzeihung der Sünden. Darum
-nochmals: Der Handel ist nicht verdreht oder der Spruch
-vom Macher mit genügsam erklärt, alles was unser Herr
-und Bruder vermeint.
+in Jer 31 steht: ob sie das zugeben.
+
+**Pfarrer von St. Gallen**
+
+Auf die Frage antworte ich, dass das neue Testament Verzeihung und Nachlassung der Sünden ist, im Blut Jesu Christi, wie da steht 1 Joh 1: «Das Blut Jesu reinigt uns von unseren Sünden.»
+
+**Zwingli**
+
+Wenn nun das Testament die freie Nachlassung der Sünden ist, so ist schon erfochten und sind unsere Brüder gewiss gemacht, dass, wenn hier steht: «Der Trank ist das neue Testament», der Trank nicht das Testament ist. Daraus lernen sie dann, dass das Wort «Testament» an dieser Stelle so viel ist wie «Zeichen des Testaments».
+
+**Pfarrer von St. Gallen**
+
+Dass der Trank nicht das neue Testament sei, dabei soll verstanden und hinzugesetzt werden: «in meinem Blut». Denn dieses Verständnis gibt gar hell und klar Matthäus, wenn er sagt: «Das ist mein Blut des neuen Testaments, welches vergossen wird zur Verzeihung der Sünden.» Darum ist nochmals die Sache nicht gewonnen oder der Spruch des Matthäus nicht genügend erklärt, wie unser Herr und Bruder meint.

@@ -1,0 +1,7 @@
+# Seite 539
+
+1 Tim 5 überlassen wir auch dem Urteil der verständigen Gläubigen.
+
+**Buchstab**
+
+Dass wir noch unter dem alten Gesetz seien, sage ich nicht. Es folgt darum nicht, dass wir kein Gelübde tun sollen oder können und dieselben nicht halten. Denn die zwei Sprüche des Propheten David an den angezeigten Stellen dienen auch auf uns. Dafür haben wir Zeugnis aus dem Propheten Jesaja 19, da er so spricht: «Der Herr wird erkannt aus Ägypten, und die Ägypter werden ihn erkennen an diesem Tag. Sie werden ihn ehren mit geistlichen Opfern und mit Gaben, werden dem Herrn Gelübde geloben und dieselben leisten» usw. Dass diese Prophezeiung auf unseren Herrn Jesus Christus diene, dafür haben wir Zeugnis Hos 11 und Mt 2, wo geschrieben steht: «Aus Ägypten habe ich meinen Sohn berufen.» Weiter, wenn wir dem Nächsten schuldig sind, Gelübde zu halten, wird folgen, dass wir solches Gott viel mehr schuldig sind, da Petrus gesprochen hat, Apg 5: «Man muss Gott mehr gehorsam sein als dem Menschen.» Dass der Spruch Koh 5 wider uns sei, gebe ich nicht zu, denn er zeigt klar an, dass Gott eine untreue Verheissung missfällt. Darum spricht er gleich darauf: «Alles, was du gelobst, das leiste.» Die Auslegung von Joh 6, dass das Essen und das Vertrauen ein Ding seien, nehme ich nicht an. Ob aber Paulus sein Gelübde um der Schwachen oder anderer willen getan habe, weiss ich nicht; der Text aber zeigt an, dass er ein Gelübde getan hat.

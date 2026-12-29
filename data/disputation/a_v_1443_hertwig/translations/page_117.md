@@ -1,0 +1,5 @@
+# Seite 117
+
+Martin Bucer das recht bejaht und zugelassen hat. Denn es folgt ja nicht: Er redet von der Sünde, darum redet er nicht vom Glauben oder Missglauben; denn hier wird ja der Missglaube bei ihnen die höchste oder die einzige Sünde genannt.
+
+Dass da aber Martin Bucer diese christliche Versammlung so hoch und trefflich ermahnt hat, darauf zu achten, wer denn die seien, die da Rottungen, Zertrennungen und Sekten in der Christenheit machen, und vorbringt, dass solches bei ihnen nicht gefunden werde, denn sie predigen allein Jesus Christus, und bei ihnen sei weder Frau noch Mann, weder Herr noch Knecht, sondern sie seien alle eins im Herrn; dagegen würden in unserer Kirche viele Rottungen gefunden, nämlich geistliche und weltliche Priester und Laien, mancherlei Orden, Barfüsser, Prediger und Augustiner, die einander auch tödlich hassen: Ich nehme an, er weiss es bei sich selbst. Was aber für Freundschaft und Liebe zwischen ihnen selbst sei, zeigen ihre Schriften an, die sie gegeneinander schreiben, dergleichen doch

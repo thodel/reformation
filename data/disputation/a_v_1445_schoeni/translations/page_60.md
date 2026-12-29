@@ -1,37 +1,7 @@
 # Seite 60
 
-mein  
-Buch, das stilvoll geworden ist, geht das Sonnenlicht gnädig grollen,  
-gekenn und das  
-sie mögen zur Nachkenntnis, weil wir wir  
-ein hüpft…  
-Wischweg Zügen  
-genein und  
-n  
-Hurer  
+Spruch nicht so viel Gewalt gibt, dass er Sankt Peter und seinen Nachfolgern genügend Gewalt gibt und dass sie ein Haupt der Christenheit genannt[?] werden können, so wollen wir weiter sehen.
 
-Ich habe verhin gesagt, dass die angezeigte  
-auch  
-Sprache von Baden und Erben und wenn  
-werden selbst gnädig veräußert werden  
-und hol yeßend Schrift einander des  
-der … pörti Jm zu dem Haupt der …  
-Also mache dieselbe Schrift hat den  
-Miß  
+**Bucer**
 
-Bisher Vater noch in Herzens gebracht, und auf  
-doch mir zu sich gegeben an Schaft zu,  
-mpt zu Yswiel gewesen  
-das habe ich  
-Heus aber nach eigenem Apostel  
-ß  
-
-Wege kommen Haupt der Kirche nach  
-der Schöpfung zu nüt geruht werden, so doch  
-griffen von mir angezeigt ist das s. Tag  
-
-Die  
-auf ein Diener gemapt sei und kennen  
-Hemp sel aber ein Haupt, und bekennen das  
-der geistlichen Gemeld unverglichlich und wie  
-d
+Ich habe vorhin gesagt, dass die angeführten Sprüche vom Binden und Entbinden und […] auch genugsam beantwortet werden sollen, und ich habe jetzt Schrift dafür gefordert, dass der Befehl Petri ihn zum Haupt der Kirche macht. Diese Schrift hat der Beichtvater noch nicht hervorgebracht, und er misst doch mir zu, ich behaupte ohne Schrift, dass Saul ein Haupt in Israel gewesen sei, Petrus aber oder irgendein Apostel, nach der Schrift zu reden, kein Haupt der Kirche genannt werden könne. Dabei ist doch von mir die Schrift angezeigt, dass Petrus ein Diener genannt ist und kein Haupt, Saul aber ein Haupt. Und ich bekenne dabei, dass die geistliche Gewalt unvergleichlich, und wer[?]

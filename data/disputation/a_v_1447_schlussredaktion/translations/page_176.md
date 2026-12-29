@@ -1,37 +1,13 @@
 # Seite 176
 
-Und darüber hinaus zeigt er an,
-Dass er seine angezogene
-Schrift mit Nachdruck
-folgendem anhängen (beifügen)
-erläutert zur Sache
-seines Verstandes, not-
-wendig.
-69
-Die erste Schlussrede
-erlaubt, gegen die Prediger, mit
-heiliger Schrift zu disputieren
-und en weiter umzuschweifen, frei-
-lich
-zu Handen
-Doktor Konrads Tragens
-Protest
-ob solches hat der Pommer protestiert
-und so weit ihm mit Voll-
-(nämlich ob)
-kommer Platz zu erörtern, was zu der Sache die-
-nen vergönnt möge werden, als auf einer
-freien Disputation. Dies, oh je, dem Blicker
-solches tut zugelassen, wolle er nicht di-
-sentieren. Denn die Akta mochten im
-Druck ausgehen und so ihm nicht bewilligt
-nach Notdurft zu reden, mochte geachtet
-werden, dass er dasselbe zu tun ver-
-grüßt, so ihm ein Gesetz gemacht und das
-Maul verschlossen wäre. Hiernach redeten
-die Präsidenten, als. Hiernach folgt
-Kommentar zu
-Meister Konrads Steuer. mie. pro-
-kuss nach, per fident Innamen aller Präsidenten,
-Vier Herren der Präsidenten Meinung ist
-den Handel so mein Herr pronunciat und
+**Die erste Schlussrede**
+
+erlaubt, gegen die Prädikanten mit Heiliger Schrift zu disputieren und ohne weiteres Abschweifen frei zu handeln etc.
+
+**Doktor Konrad Tregers Protestation**
+
+Darauf hat der Provinzial protestiert (wie oben) und dabei angezeigt, dass er seine angeführten Schriften mit nachfolgenden Anhängen erläutert habe, die zu der Sache seines Verständnisses notwendig seien. Und sofern ihm nicht vollkommener Raum vergönnt werden könne, zu reden, was zu der Sache diene, wie auf einer freien Disputation, da dem Bucer solches heute zugelassen worden sei, wolle er nicht disputieren. Denn die Akten könnten im Druck ausgehen, und wenn ihm nicht bewilligt würde, nach Notdurft zu reden, könnte dafür gehalten werden, dass er dies nicht zu tun gewusst habe, während ihm doch ein Gesetz gemacht und das Maul verschlossen gewesen wäre. Hiernach redeten die Präsidenten, wie hernach folgt:
+
+**Meister Konrad Schmid, Komtur zu Küsnacht, Präsident, im Namen aller Präsidenten**
+
+Meiner Herren, der Präsidenten, Meinung ist, die Sache, die mein Herr Provinzial und

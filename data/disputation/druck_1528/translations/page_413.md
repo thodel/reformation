@@ -1,20 +1,17 @@
-Seite 199  
-Schlussrede CXCIX  
+# Seite 413
 
-**Gilg Ädurer.**  
+**Gilg Murer**
 
-Herr Christus, geboren, die Jünger hier gefunden haben, ein Teil seiner Gnade und seines Geistes zu sein: viel mehr sind die außerhalb der Welt stehenden Heiligen im Himmel, ein Teil der Gnade und des Geistes in Christus. Und also können sie auch für uns im Himmel überflüssig bitten, die hier gefunden wurden. Dann schreibt der Prophet Sa… im Psalm xxxj von der Nachlassung der Sünde und danach für die, die in dieser Zeit heilig werden, so wie es passend ist.  
+Hat Christus gebeten, dass die Jünger hier auf Erden eins mit ihm seien, seiner Gnade und seines Geistes halber, so sind viel mehr die auserwählten Heiligen im Himmel eins mit der Gnade und dem Geist in Christus, und so können sie auch im Himmel reichlicher für uns bitten als die, die hier auf Erden sind. Denn der Prophet David schreibt Ps 31 von der Vergebung der Sünde und danach: «Für die wird jeder Heilige bitten in der Zeit, wenn es passend oder geziemend wird.»
 
-**Adeyster Vlrich Zwingly.**  
+**Meister Ulrich Zwingli**
 
-Von der Einheit her spricht hier Christus nicht, sondern er richtet sich an die Menschen, die in dieser Zeit den Psalm nicht widerlegen können; dann heißt der Sanctus ein Heiliger, das ist ein Gläubiger oder ein Gottesfürchtiger, die Gott zu ihrer Zeit bitten werden.  
+Von dieser Einigkeit aber redet Christus hier nicht, sondern von der, die den Menschen hier in dieser Zeit geziemt. Der Psalm ist nicht gegen uns, denn «Sanctus» heisst ein Heiliger, das ist ein Gläubiger oder Gottesfürchtiger; die werden Gott zu ihrer Zeit bitten.
 
-**Gilg Ädurer +**  
+**Gilg Murer**
 
-Dass die außerhalb der Welt stehenden Heiligen im Himmel bitten, will ich aus dem Propheten Jeremia am 15. Tag zitieren, wo er spricht: „Wenn Mose und Samuel vor mir stehen, ist meine Seele nicht gegen das Volk.“ Hier wird offenbar, dass der Prophet Jeremia von den Verstorbenen im Himmel gesprochen hat; zu jener Zeit waren sie lange tot.  
+Die Fürbitte der auserwählten Heiligen im Himmel will ich aus dem Propheten Jeremia beweisen, Jer 15, wo er spricht: «Wenn Mose und Samuel vor mir stünden, so ist meine Seele nicht zu dem Volk geneigt.» Hier ist offenbar, dass der Prophet Jeremia von den Abgestorbenen im Himmel geredet hat, denn zu der Zeit waren sie längst gestorben.
 
-**Zwingly.**  
+**Zwingli**
 
-Ich frage auch, ob Mose und Samuel vor der Ankunft Christi im Himmel gewachsen sind oder nicht.  
-
----  
+Ich frage Euch, ob Mose und Samuel vor der Ankunft Christi im Himmel gewesen sind oder nicht.

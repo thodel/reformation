@@ -1,0 +1,3 @@
+# Seite 293
+
+zu verstehen, ob die Artikel in der göttlichen Schrift Bestand haben oder deren Widerlegung. Ihr seht auch, wie treulich die zusammenhalten, die die Artikel für gut bekennen. Darum bitte und ermahne ich euch abermals um Gottes willen: Ihr, die ihr widersprechen wollt, tut euch auch zusammen, steht einander tröstlich bei mit Hilfe, Rat, Schreiben und Reden. Das wird unsere gnädigen Herren aufs Höchste erfreuen, und sie werden es mit gnädigem Wohlgefallen und grosser Dankbarkeit annehmen; doch so, dass es allezeit nach Ordnung, Inhalt und Anweisung des christlichen Mandats geschehe, das dafür erlassen worden ist.

@@ -1,12 +1,11 @@
-Seite CXCVII  
-**Schlußred.**  
+# Seite 409
 
-Apokalypse ist kein biblisches Buch, wir verneinen das: denn überall, wo die biblischen Bücher in der christlichen Kirche gedruckt werden, ist damit eindeutig das Buch Apokalypse gemeint, das der heilige Evangelist Sankt Johannes selbst geschrieben hat.  
+sei nicht ein biblisches Buch, da meinen wir Nein. Denn allenthalben, wo die biblischen Bücher in der christlichen Kirche gedruckt werden, ist immer damit das Buch der Apokalypse inbegriffen, so dass es der heilige Evangelist Sankt Johannes geschrieben hat.
 
-**Zwingly**  
+**Zwingli**
 
-Sein Silogismus folgt nicht: Christus ist unser Mittler, Fürbitter oder Fürst (Johannes). So sind auch die Heiligen Fürbitter, Mittler und Fürsprecher: denn allein der Sohn Gottes hat den Tod für uns erlitten, also kann nur er allein unser Mittler sein. Die Seligen bei Gott sind nach ihrer Natur und ihrem Wesen keine Götter, sie haben den Tod nicht für uns erlitten und sind deshalb nicht unser Mittler; deshalb reden wir von Mittlern. So spricht er: Warum sollen sie uns nicht gleichartig sein? Antwort: Weil Gott nicht einer ist und sie nicht; und unser Gott hat mit seinem Wort und Geist Christus zu einem Mittler verheißt, den Seligen jedoch keinen. Das Buch Apokalypse, das Johannesevangelist, wird mit keiner Schrift noch ...  
+Aus seinem Syllogismus folgt nicht: Christus ist unser Mittler, Fürbitter oder Fürsprecher, 1 Joh 2, also sind auch die Heiligen Fürbitter, Mittler und Fürsprecher. Denn wie nur der, der Gottes Sohn ist, den Tod für uns erlitten hat, so kann auch nur dieser allein unser Mittler sein. Wenn die Seligen bei Gott nach der Natur und dem Wesen nicht Götter sind, so haben sie den Tod nicht für uns erlitten; so sind sie auch nicht unsere Mittler, in dem Sinn, wie wir von Mittlern reden. Wenn er spricht: Warum sollten sie ihm nicht gleichförmig sein? Antwort: Darum, dass jener Gott ist und sie nicht, und dass uns Gott mit seinem Wort und Geist Christus als einen Mittler verheisst, aber von den Seligen keinen. Dass das Buch der Apokalypse von Johannes dem Evangelisten sei, wird mit keiner Schrift noch Beweis [?] beigebracht.
 
-**Dürer**  
+**Murer**
 
-Der Herr Wilhelm hat zuletzt gesagt: Das Buch Apokalypse möge mit biblischer Schrift belegt werden, wird ihm nicht helfen; dann, gewiss, möchte ich zu ihm sprechen und ihn fragen: wo er mit biblischer Schrift das Evangelium Johannes bringen will, wäre Johannes (das Gleiche) in anderen Büchern ebenfalls zu finden. Das er aber gesprochen hat: ob gleich …
+Dass Meister Ulrich zuletzt gesprochen hat, das Buch der Apokalypse könne nicht mit biblischer Schrift bewiesen werden, wird ihm nicht helfen. Denn gleicherweise wollte ich zu ihm sprechen und ihn fragen, womit er mit biblischer Schrift beibringen wollte, dass das Evangelium des Johannes von Johannes sei, desgleichen bei anderen Büchern auch. Dass er aber gesprochen hat, wenn auch

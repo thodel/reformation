@@ -1,0 +1,7 @@
+# Seite 266
+
+[Rand: Jes 7]
+
+**Buchstab [?] / Zwingli: legte eine Erläuterung ein**
+
+Hier begehre ich, liebe Brüder, etwas weiter von der ewigen Reinheit Marias zu reden, aus der Ursache, dass die Päpstler uns ausgeben, als seien wir die, die Maria verkleinern, während doch sie die allergrösste Schmach und den grössten Argwohn gegen ihre Jungfrauschaft auf die Bahn bringen und sprechen, es werde in der Schrift nicht gefunden, dass sie am Ende eine Jungfrau geblieben sei. Und sie ermessen nicht, dass Jes 7 so steht: «Darum wird euch Gott ein Wunderzeichen geben. Nehmt wahr, eine Tochter wird empfangen und gebären, und sein Name wird Immanuel sein.» Was wäre es für ein Wunderzeichen, dass eine Tochter empfinge und gebäre, da doch alle, die empfangen und gebären, auch Jungfrauen gewesen sind? Aber das ist ein Wunder, dass eine Jungfrau empfange und eine Jungfrau bleibe, dass sie gebäre und Jungfrau bleibe. Wenn dem nun so ist, so folgt, dass sie vor und nach der Geburt eine Jungfrau gewesen ist, denn das ist ein Wunder. Wenn wir nun nichts dagegen in der Schrift haben, warum soll man sagen, ihre ewige Jungfrauschaft könne in der Schrift nicht bewiesen werden, da doch bewiesen wird, dass sie mit unversehrter Jungfrauschaft empfangen und geboren hat, und nichts [davon steht], dass sie geschwächt worden sei? Hierzu dient auch, was sie Lk 1 selbst redet: «Wie wird das zugehen, da ich keinen Mann erkenne?», und Ez 44.

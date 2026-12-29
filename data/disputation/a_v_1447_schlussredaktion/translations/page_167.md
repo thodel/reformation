@@ -1,54 +1,7 @@
 # Seite 167
 
-den gloubben belange, Is sie die sach mij
-durch ein Jede gemeind sonder ein gemein
-commun vss zerichten, Damit nit diese klech¬
-eine meijnung anneme vnd die aundre
-vnd werde also zugerichte
-Das widerspill
-Zertremung vnnd spaltung wie er des exem
-pels wijsz, die kilch zu wittenberg vnnd zurich
-so des sacraments halben, mißhalven sind ange¬
-sogen, Hieruff Ist min antwort, am ersten
-Das sine Inred. an schrifft ist vnnd des
-halb disss erts int zu verantwurten. Der
-telt Ist klar, Das er redt, van der gemeind
-Gellecher der sundig bruder (moge, von enn
-Seden angegeben werden, So will der pro¬
-minciael selber vnder dem namen, Sijnde deses
-orts, auch ketzer vnnd valsthe leer verstanden
-haben. Darns Dan volgen Das er sollichs
-ze vrtheillen, durch einem Jeden Christen/ muß
-zu hebben, dan nach dem gepot Christ
-so soll ein Jeder sin sundigen bruder straffenn
-das kan er/ min int vyfbillich thun, Er hab
-Inn dan vor recht vnd billeck alls. ein sonder
-vnd Irrigen geuptheillet zum andern Die¬
-wijll sin monsthliche Jurid bij Den ein¬
+den Glauben belange, so sei die Sache nicht durch eine jede Gemeinde, sondern durch ein allgemeines Konzil auszurichten, damit nicht diese Kirche eine Meinung annehme und die andere das Gegenteil und so Zertrennung und Spaltung angerichtet werde; wie er denn als Beispiel die Kirchen zu Wittenberg und Zürich, die des Sakraments halber uneinig sind, angeführt hat. Hierauf ist meine Antwort:
 
-Übersetzung:
-Den Glauben betreffend, ist die Sache mir
-durch jede Gemeinde, ohne eine gemeinsame
-allgemeine Weise zu richten, damit nicht diese kleine
-eine Meinung annimmt und die andere,
-und werde also zugerichtet,
-Das Gegenspiel,
-Zertrennung und Spaltung, wie er am Beispiel
-der Kirche zu Wittenberg und Zürich sieht,
-die des Sakraments halben uneins sind.
-Darauf ist meine Antwort, erstens,
-dass seine Rede ohne Schrift ist und deshalb
-diese Art nicht zu verantworten. Der
-Text ist klar, dass er redet, von der Gemeinde,
-welche der sündige Bruder (mag) von denen
-[aus] Jedem angezeigt werden. So will der
-Provinzial selber unter dem Namen, seiendes
-Ortes, auch Ketzer und falsche Lehre verstanden
-haben. Darum dann folgend, dass er solches
-zu urteilen, durch jeden Christen/ muss
-zu haben, dann nach dem Gebot Christi,
-so soll ein jeder seinen sündigen Bruder strafen.
-Das kann er (?), mir nicht verächtlich tun. Er habe
-ihn dann vor Recht und billig als einen Sonder-
-und Irrenden geteilt. Zum anderen: Die-
-weil seine monatliche Juridische [...]
+Zum Ersten, dass seine Einrede ohne Schrift ist und deshalb hier nicht zu beantworten. Der Text ist klar, dass er von der Gemeinde redet, der der sündige Bruder von einem jeden angegeben werden kann. So will der Provinzial selber unter dem Namen Sünde an dieser Stelle auch Ketzerei und falsche Lehre verstanden haben. Daraus folgt dann, dass er auch einem jeden Christen zugeben muss, dies zu beurteilen. Denn nach dem Gebot Christi soll ein jeder seinen sündigen Bruder strafen. Das kann er nun nicht unbillig [?] tun, er habe ihn denn vorher recht und billig als einen Sünder und Irrenden beurteilt.
+
+Zum Zweiten: Weil seine menschliche Einrede bei den

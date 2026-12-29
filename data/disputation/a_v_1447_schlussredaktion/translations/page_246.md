@@ -1,42 +1,5 @@
 # Seite 246
 
-darin
-da
-15 mal
-mit der
-und
-da
-l
-hat
-die
-Haupt
-# Chrnt. (Abkürzung unsicher, evtl. "Chronik" oder "Christus")
-98
-Die erste Schlussrede
-redet, begreift und betrifft auch seine Menschheit, sein
-Leiden, Blutvergießen und Sterben, und also ist
-Christus in ... vor der Kirche gewesen, wann
-da Christus Johannes, im 19. Kapitel: am Kreuz
-sprach: Es ist alles vollbracht, und seinen Geist
-aufgab und ... seiner Seiten Wasser und Blut
-floss. Da ist für die altsündige Eva, eine
-reine unbefleckte geistliche Eva, das ist die
-lebendige christliche Kirche formiert, zum Epheser-
-am 5. Kapitel: Durch Christus unseren Herrn
-durch sein Blutvergießen und Sterben, Als
-gens (vermutlich "Ganz") Christus anzeigt, Johannes am 17. Kapitel:
-10
-So Christus spricht, es sei denn, dass
-das Korn, des Weizens, so es fällt in das
-Erdreich, tot sei, so wird es keine Frucht bringen.
-Innen, wann aber
-Das Korn ist Christus
-Das Korn tot ist, so wird es viel Frucht
-bringen. Das ist das Leben aller Christen gläubigen
-Item beziehe ich das in den Geschichten der Apostel: ex Kapitel
-... hat die Kirche willkommen, mit seinem Blut
-Item zum Kolossern am 1. Kapitel: Dort, der
-da auferweckt hat Jesum von dem Tod, der
-hat auch euch mit ihm lebendig gemacht. Item
-Wir haben unser
-zum Ephesern am 1. Kapitel:
+**Die erste Schlussrede**
+
+redet, umfasst und betrifft auch seine Menschheit, sein Leiden, Blutvergiessen und Sterben, und insofern ist Christus nicht vor der Kirche gewesen. Denn als Christus in Joh 19 am Kreuz sprach: «Es ist alles vollbracht», und seinen Geist aufgab und aus seiner Seite Wasser und Blut floss, da ist anstelle der altsündigen Eva eine reine, unbefleckte, geistliche Eva, das ist die lebendige christliche Kirche, gebildet worden, Eph 5, durch Christus unseren Herrn, durch sein Blutvergiessen und Sterben, wie uns Christus in Joh 12 anzeigt, wo er spricht: Es sei denn, dass das Körnlein des Weizens, wenn es in die Erde fällt, tot sei, so wird es keine Frucht bringen. Das Körnlein ist Christus. Wenn aber das Körnlein tot ist, so wird es viel Frucht bringen. Das ist das Leben aller Christgläubigen. Ebenso bezeuge ich das mit Apg 20: «Er hat die Kirche erworben mit seinem Blut.» Ebenso Kol 2: «Gott, der da Jesus auferweckt hat vom Tod, der hat auch euch mit ihm lebendig gemacht.» Ebenso Eph 1: «Wir haben unsere

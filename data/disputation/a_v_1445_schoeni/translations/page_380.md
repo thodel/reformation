@@ -1,0 +1,5 @@
+# Seite 380
+
+trinkt, der bleibt in mir und ich in ihm.» Hier sehen wir eigentlich, dass er mit dem Essen seines Fleischs nichts anderes zu verstehen gibt, als auf ihn zu vertrauen und versichert zu sein, der doch den Tod im Fleisch für uns gelitten hat. Es macht auch nichts, dass wir in Gott sind und Gott in uns ist, als der einzige Geist Gottes, von dem der heilige Johannes so redet: Gott ist die Liebe (versteht hier Liebe als den vollkommenen Stand und die Verrichtung des menschlichen Gemüts in Gott); wer nun in der Liebe bleibt, der bleibt in Gott, und Gott bleibt in ihm. Hier sehen wir, dass das Ganze in der Verrichtung des menschlichen Gemüts gegen Gott nichts anderes ist als eine Vereinigung des göttlichen Geistes mit unserem durch den festen Glauben, den wir zu Gott haben. Und dann bleiben wir in Gott und Gott in uns.
+
+Es folgt auch weiter: «Wie mich mein lebendiger Vater gesandt hat, so lebe auch ich um des Vaters willen.» Hier ist bekannt, dass Christus seinen Leib nicht selbst gegessen hat. Wenn er aber unser Essen und Gehorsamen

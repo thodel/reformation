@@ -1,58 +1,9 @@
 # Seite 143
 
-Am zechenden Tag ist mir's.
-*Am zehnten Tag ist mir es.*
-Martinus Ducex
-*Martinus Ducex*
-Sei Gnad des Herren, sei mit uns allen.
-*Die Gnade des Herrn sei mit uns allen.*
-Dieweil ich gestern zu
-*Weil ich gestern*
-oder
-*oder*
-einem Beschluss, dem Herren, danken habe,
-*einen Beschluss, dem Herrn, zu danken habe,*
-dass unsere Widerparte so schriftlos gehört
-*dass unsere Widerparte so ohne schriftlichen Beweis gehört*
-ist. Und ermahnt jetzt wiederzukommen, unsere
-*ist. Und ermahnt jetzt, wiederzukommen, unsere*
-Antwort zu vernehmen, und sich aber, der
-*Antwort zu vernehmen, und sich aber, der*
-Doktor beschwert hat, so will ich hier
-*Doktor beschwert hat, so will ich hier*
-dieselbigen Rede in Schrift verfassen, den Notar
-*dieselbe Rede in Schrift verfassen, dem Notar*
-wird nach meiner gnädigen Herrn Ordnung
-*wird nach meiner gnädigen Herrn Ordnung*
-Dem
-*Dem*
-hinlegen, Lutter also. Ende
-*hinlegen, Luther also. Ende*
-allmächtigen Gott sei Lob und Dank frommen
-*allmächtigen Gott sei Lob und Dank frommen*
-Thürsen, dass er seine Wahrheit bei uns so herrlich
-*Thüringern, dass er seine Wahrheit bei uns so herrlich*
-beschirmet und geben hat, dass dieser so hoch-
-*beschützt und gegeben hat, dass dieser so hoch-*
-gelährte Doktor in seiner wider uns so langer
-*gelehrte Doktor in seiner gegen uns so langer*
-Rede einig Schrift mit fürbracht hat, sondern
-*Rede keine Schrift mit vorgebracht hat, sondern*
-allein aus Fälschungen und Mängeln der Mönche
-*allein aus Fälschungen und Mängeln der Mönche*
-wieder immer gnädigen Herrn Feindschaft bekehrt, uns
-*wieder einmal gnädigen Herrn Feindschaft bekehrt, uns*
-dem Einfältigen zuhören verdächtig zu machen,
-*dem Einfältigen zuhören verdächtig zu machen,*
-so mit Ernst vom Gefall der Kleinen hier
-*so mit Ernst vom Fall der Kleinen hier*
-sollte gehandelt werden. Lieben frommen Christen,
-*sollte gehandelt werden. Liebe fromme Christen,*
-lasst euch nicht irren und bekümmern. Hienach
-*lasst euch nicht irren und bekümmern. Danach*
-wieder unsere Antwort und Torheit zu vernehmen,
-*wieder unsere Antwort und Torheit zu vernehmen,*
-werdet ihr hören, wie Schrift und Wahrheit
-*werdet ihr hören, wie Schrift und Wahrheit*
-bloß sei. Der päpstliche Hof und bitte auch,
-*offenbart sei. Der päpstliche Hof und bitte auch.*
+**Am zehnten Tag des Januars**
+
+**Martin Bucer**
+
+Die Gnade des Herrn sei mit uns allen, Amen. Gestern habe ich zum Beschluss Gott dem Herrn gedankt, dass unsere Gegenpartei als so schriftlos gehört worden ist, und habe ermahnt, jetzt wiederzukommen, um unsere Antwort zu vernehmen. Weil sich aber der Doktor darüber beschwert hat, so will ich hier dieselbe Rede in Schrift verfassen und sie den Notaren nach der Ordnung meiner gnädigen Herren einlegen. Sie lautet so:
+
+«Dem allmächtigen Gott sei Lob und Dank, fromme Christen, dass er seine Wahrheit bei uns so herrlich beschirmt und gegeben hat, dass dieser so hochgelehrte Doktor in seiner so langen Rede gegen uns nicht eine einzige Schrift vorgebracht hat, sondern allein aus Fehlern und Mängeln der Menschen, gegen das Mandat meiner gnädigen Herren, begehrt, uns dem einfältigen Zuhörer verdächtig zu machen, wo doch hier mit Schrift von der Gewalt der Kirche gehandelt werden soll. Liebe, fromme Christen, lasst euch nicht irremachen und bekümmern. Wenn ihr hernach wieder da seid, unsere Antwort darauf zu vernehmen, werdet ihr hören, wie bloss von Schrift und Wahrheit der päpstliche Haufen ist. Und ich bitte auch

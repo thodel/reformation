@@ -1,15 +1,5 @@
-Die erste Zahl der Apostel, durch Schrift belegt, dass es nötig wäre, einen Judas zu ersetzen.  
+# Seite 48
 
-Item: Im ersten Konzil der Akte, Kapitel … wurde gefragt, ob man die Gebote und die Bewahrung des alten Gesetzes offenlegen solle, denen die Bekenntnisse von den Heiden zugewiesen wurden; da war er, der die erste Sentenz gab.  
+Zahl der Apostel dargelegt und durch die Schrift bewiesen, dass es nötig sei, einen an Judas’ Statt zu erwählen. Ebenso auf dem ersten Konzil, Apg 15: Als gefragt wurde, ob man die Gebote und die Beschwerung des alten Gesetzes denen auferlegen solle, die aus der Heidenschaft bekehrt wurden, da ist er es gewesen, der das erste Urteil gegeben hat. Ebenso Apg 5: Als Ananias und Saphira einen Acker verkauft und etwas von dem Geld verheimlicht oder zurückbehalten hatten, da hat Sankt Peter sie mit dem jähen Tod gestraft usw. Ebenso hat er, was die innere Regierung und Ordnung betrifft, samt den anderen Aposteln mit Sankt Paulus wohl sagen können: Ich habe euch in Christus Jesus geboren durch das Evangelium. Ebenso hat er Apg 3 dieses Amt auch bewiesen, als er sprach: Tut Busse, und ein jeder von euch werde getauft auf den Namen des Herrn Jesus, so werdet ihr den Heiligen Geist empfangen. All diese Schriftstellen und dergleichen, von denen man noch viele beibringen könnte, beweisen, dass der heilige Sankt Peter Gewalt empfangen und sie auch gebraucht hat, was die Regierung der heiligen Kirche betrifft. Darum ist er samt den anderen als Fürst über alle Erde gesetzt, wie es in Ps 44 geweissagt ist, wo David spricht: Dir sind Söhne geboren anstelle der Väter; die wirst du als Fürsten setzen über alle Erde. Hat nun Petrus das Regiment ausgeübt und gebraucht und die Gewalt dazu empfangen, wie bewiesen ist, so trägt das Amt und das Werk den Namen mit sich.
 
-Item: Im Kapitel … der Akte haben Ananias und Saphira ein Feld verpfändet und etwas des Geltens verheimlicht oder zurückbehalten; darauf hat Sankt Petrus dieselben mit dem gehenden Tod bestraft.  
-
-Item: Die innere Regierung und Ordnung hat er zusammen mit den anderen Aposteln, mit Sankt Paulus, wohl gesagt: „Ich habe euch in Christus Jesus geboren durch das Lügen.“  
-
-Item: Im Kapitel … der Akte hat er dasselbe Amt ebenfalls bewiesen, indem er sprach: „Wirklich Buße, und wird ein jeglicher getauft im Namen des Herrn Jesus, so werden sie empfangen den heiligen Geist, die Schriften alle und dergleichen, der noch viel mehr bringen mag.“ Währenddessen hat der heilige Sankt Petrus Gewalt empfangen und ebenfalls denselben gebraucht.  
-
-Item: Die Regierungshälfte der heiligen Kirche, darum ist er zusammen mit den anderen gesetzt, ein Fürst über alle Erde, wie im 37. Psalm gesagt ist: Da spricht der Herr: „Ihr seid geboren für die Väter; du sollst Fürsten setzen über alle Erde.“  
-
-Hat nun Petrus das Regiment geübt und gebraucht und die Gewalt empfangen, als bewährt ist, so treibt das Amt und das Werk den Namen mit ihm.  
-
-Burger+
+**Bucer.**

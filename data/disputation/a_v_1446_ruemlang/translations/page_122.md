@@ -1,0 +1,7 @@
+# Seite 122
+
+Und das meint er damit zu bewähren, dass wir selbst bekennen, etliche Ketzer seien verdammt, die solches geglaubt haben. Dazu sagen wir Nein. Wer je einmal geglaubt hat, dass unser Herr Jesus Christus ihn erlöst habe, der hat das Siegel des Heiligen Geistes zum ewigen Leben empfangen. Denn welche an Jesus glauben, sind Kinder Gottes, Joh 1, und niemand kann in der Wahrheit sagen: der Herr Jesus, als durch den Heiligen Geist, 1 Kor 12. Deshalb, er habe geirrt, wie schwer das auch sein mag: Wer je von Gott so viel erlangt hat, dass er unseren Herrn Jesus als seinen Erlöser erkannt und geglaubt hat, der ist aus Gott geboren, kann nimmermehr zum Tode sündigen und hat das ewige Leben.
+
+Dass er aber, der Provinzial, weiter versucht hat, seine Konzilien in Sachen des Glaubens, wie sie den Glauben verstanden haben, als einhellig zu bewähren, darauf will ich diesmal nicht mehr sagen, als dass sich das Gegenteil befunden hat allein schon im letzten römischen Konzil, welches es für eine verderbliche Ketzerei erkannt hat, zu halten, dass ein allgemeines Konzil über dem Papst sei, was doch die beiden Konzilien, zu Konstanz und Basel gehalten, als eine heilsame Wahrheit erkannt haben.
+
+Nun zum Beschluss: So hat der Provinzial mit gar ernstlichen Worten eine Gemeinde Gottes von Bern ermahnt, sich von der allgemeinen christlichen Kirche nicht abzusondern. Zu eben demselben, liebe, fromme Christen von Bern, ermahnen auch wir Euch, aber auf ein rechtes Verständnis hin, durch den Herrn und Eure eigene

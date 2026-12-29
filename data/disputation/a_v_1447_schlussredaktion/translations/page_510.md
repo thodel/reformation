@@ -1,48 +1,7 @@
 # Seite 510
 
-Was man
-Euer
-Gut(es).
-Und
-+ Dass
-und dreißig
-nur mittel-
-rechtlich[er]
-schlich[ter]
-als nach
-und mein
-2
-143
-„nützest
-6
-Die 4. Stüber
-sind
-ist. Da ist kein Häuptling noch Fürst, nach
-weiterer Versicherung oder Tröstung, oder aber die
-so im Geist angefangen haben, müssen erst im
-Fleisch (auch leiblich) gegessen Trost suchen und
-[da] vollkommen werden. Welches doch von
-Paulus zum Palathern, am 3. Kapitel: gestolten[?]
-Findet. So er spricht: Wollende in im Fleisch
-erst vollkommen finden/gemacht werden, so ihr
-im Geist habend angehebt, ist halb wir auss.
-Glauben und Sicherung Gottes säen, dass
-uns keine Sachen, sondern Glauben, wir nehmend
-dann essen für Glauben, innere Stücke mit
-denen angezogen, wie dem 6. Johannes ist mit
-Zum Datten
-nicht weiter schaffen
-Dass Christus denen, die Indien durch
-das Wort treffen, mit dem er doch vertrau-
-en zu verstehen gab, darauf fielend, dass er
-meinte, man müsse sein Fleisch leiblich essen)
-ihnen die Antwort gab. Der Geist oft der
-da lebendig macht, das Fleisch ist par kein
-mit
-Binnen wissend wir ungenzweifelt
-Dass das Fleisch Christi viel Nützes gebracht
-übersteht
-Dame so viel uns Gott Juni
-mein Leben und wandle ein christlich Leben
-darin vorgebietet hat, wer leiblich essen
-ist es keme Nutzen mit, dann es muss allein geij
+**Die vierte Schlussrede**
+
+Glaube), da ist kein Hunger noch Durst nach weiterer Versicherung oder Tröstung. Oder aber die, die im Geist angefangen haben, müssten erst im Fleisch, und zwar im leiblich gegessenen, Trost suchen und vollendet werden, was doch von Paulus in Gal 3 gescholten wird, da er spricht: «Wollt ihr erst im Fleisch vollendet und fertig gemacht werden, da ihr im Geist angefangen habt?» Deshalb sehen wir aus dem Glauben und der Versicherung Gottes, dass uns kein Sehen [?] nützt, sondern Glauben, wir nehmen denn «essen» für «glauben». Andere Stücke, die mit diesen aus Joh 6 angezeigt worden sind, ist es nicht nötig, weiter zu wiederholen.
+
+Zum Dritten, dass Christus (nachdem die Juden durch das Wort «essen», mit dem er doch «vertrauen» zu verstehen gab, darauf verfielen, dass er meinte, man müsse sein Fleisch leiblich essen) ihnen die Antwort gibt: «Der Geist ist es, der da lebendig macht; das Fleisch ist gar nichts nütze.» Nun wissen wir unbezweifelt, dass das Fleisch Christi viel Nutzen gebracht hat, aber getötet, und soweit uns Gott in seinem Leben und Wandel ein christliches Leben darin vorgebildet hat. Aber leiblich zu essen ist es nichts nütze. Denn es muss allein Geist

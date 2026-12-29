@@ -1,8 +1,11 @@
-Die erste  
-Wir beginnen jedoch mit der Schrift, die Petzo (die) das innere Haupt der Kirche macht, nämlich ein Bekenntnis der Kirche. Wir geben aber auch die Schrift, auch das Wort, das bleibt, Einigkeit, darum dass wir im iiij. capia tel zum Epheserbrief einen Herrn haben. Und in der ersten Epistel an Timotheus im ij. capitel ein Mittel zwischen Gott und dem Menschen. Christus hat allein die Unsterblichkeit und das Leben; darum wird er auch allein derjenige sein, dessen Begriffe zum Leben und zur Unsterblichkeit gehören, ein einziges Haupt.
+# Seite 50
 
-Bichtuatter.  
-Ich habe einen Text erhalten, der dort anzeigt, dass das Wort „Einzig“ nur im Text gebracht wird, die dort finden. Ein echter Deutscher weiß, dass ein großer Unterschied besteht zwischen „Ein“ und „Einzig“. „Einzig“ schließt alles andere aus, lässt einen anderen beim Leben nicht zu, und wird wahrhaft gesagt, wenn zwei sind, einer ist. Es wird aber nicht wahr gesagt, ein Einziger ist.
+Wir begehren aber Schrift, die Petrus das zugibt, was ihn zu einem Haupt der Kirche macht, nämlich ein Heiland der Kirche zu sein. Wir geben ihm aber auch Schrift wegen des Wörtleins «einzig», weil wir in Eph 4 haben: ein Herr. Und in 1 Tim 2: ein Mittler zwischen Gott und den Menschen. Christus allein hat die Unsterblichkeit und das Leben; darum wird auch er allein ein einziges Haupt derer sein, die zum Leben und zur Unsterblichkeit berufen sind.
 
-Buccrus.  
-Jeder, der überall ist, der das hat, das zu einem Haupt der Kirche gehört, nämlich sie macht fähig, dann allein Christus, so folgt ihr klar, dass man sagen muss, das einzig Haupt. Deshalb kann niemand zwischen Gott und dem Menschen vermitteln, dann allein Christus, so gilt aber das Wort: ein Mittel, als viel als einzig. Also glaube ich an einen Gott. Das ist aber ein und nicht …
+**Beichtvater.**
+
+Ich habe einen Text begehrt, der das Wort «einzig» anzeigt. Es sind nur Texte gebracht worden, die «ein» sagen. Ein jeder Deutsche weiss, dass ein grosser Unterschied ist zwischen «ein» und «einzig». «Einzig» schliesst alle anderen aus, «ein» lässt einen anderen neben sich bestehen. Und es wird wahrheitsgemäss gesagt, wenn zwei da sind: Einer ist da. Es wird aber nicht wahr gesagt: Ein einziger ist da.
+
+**Bucer.**
+
+Weil es überhaupt niemanden gibt, der das hat, was zu einem Haupt der Kirche gehört, nämlich dass er sie selig macht, als allein Christus, so folgt ja klar, dass man sagen muss: das einzige Haupt. Dazu, weil niemand zwischen Gott und den Menschen vermitteln kann als allein Christus, so gilt wiederum das Wörtlein «ein Mittler» so viel wie «einzig». Ebenso: «Ich glaube an einen Gott.» Da steht wiederum «ein» und nicht «einzig», und doch gilt

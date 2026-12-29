@@ -1,44 +1,7 @@
 # Seite 12
 
-Prediger des heiligen Evangeliums, mein Bruder  
-Bengild und ich  
+Burger dieser löblichen Stadt Bern, dazu bewogen worden, euch ehrbare, hochgelehrte, christliche Herren und Brüder freundlich einzuberufen, um sich bei euch nach der gewissen Wahrheit zu erkundigen, damit jedermann allenthalben zur Ruhe in seinem Gewissen gegenüber Gott und zu gutem Frieden untereinander kommen könnte. Um dem nun nachzukommen, sind wir unwürdigen Diener und Prediger des heiligen Evangeliums, mein Bruder Berchtold und ich, aufgefordert worden, über unseren Glauben und unser Predigen Rechenschaft zu geben. Dazu sind wir samt allen denen, die das Evangelium bekennen, erbötig, auch der Ordnung der aufgezeichneten Artikel nach auf alle Reden, die daraus folgen könnten, zu antworten und es mit gewaltiger Schrift zu beweisen.
 
-euer, unseres Glaubens  
-und predigend, Rechnung gegenüber, das Wunsch  
-samt allen denen, die das Evangelium bekennen,  
-urputtig sind, und noch Ordnung auf gezeichnetem Art-  
-tikel, auch allen reden, so dass man folgen möchte  
-zu Antworten und mir  
+[Rand: Dies gehört hier hinein.]
 
-gewaltige Geschäfte bewerben,  
-Wir berichten euch hiermit, dass wir wieder keinen Problem unseres alten wissentlichen Gläubers,  
-auszusetzen handeln wollen, der also Lutter, ich  
-gelebt in Gott, Vater etc. Wir  
-haben wir  
-muss  
-für  
-uns  
-genommen  
-wider  
-der  
-ein  
-vollen  
-tiger  
-Einsatz  
-des  
-Nacht  
-mals  
-unseres  
-Herr  
-Jesus  
-wie  
-das  
-Man  
-bisher  
-die  
-Messe  
-ß  
-gemempt  
-hat  
-Es  
-pitter
+Wir bezeugen euch hiermit, dass wir gegen keinen Artikel unseres alten christlichen Glaubens irgendetwas unternehmen wollen, der so lautet: «Ich glaube an Gott, den Vater» etc. Wir haben uns auch nichts vorgenommen gegen die schlichte Einsetzung des Nachtmahls unseres Herrn Jesus Christus, das man bisher die Messe genannt hat. Es bittet uns auch der heilige Paulus, dass wir nicht zänkisch, sondern vollkommen eines Sinnes und einerlei Meinung seien, und dass jeder, der von Gott eine Gabe oder Kunst verliehen bekommen hat, nicht stolz noch aufgeblasen (quia scientia inflat – denn die Erkenntnis bläht auf) jemanden verachte, sondern dass in christlicher Liebe (que sola edificat – die allein aufbaut) einer des andern Bürde trage, einer dem andern diene. So tröstet uns auch unser lieber Herr Jesus Christus, indem er spricht

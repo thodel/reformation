@@ -1,26 +1,3 @@
 # Seite 219
 
-Dann Petrus, Johannes im [Evangelium] Kapitel [X], spricht:
-In aller Namen, zu wem sollten wir gehen?
-Hier aber redet Christus mit ihm allein recht:
-Wird ich geben die Schlüssel, dass er in Zucht [ist].
-Matthäus, Kapitel 4: Er heige meiner zwei geachtet.
-Ich wäre fünf zu machen, anstatt der
-monströsen und Hoff doch nach anderen
-geleistet, das doch mit zu der Sack Dienst
-den wir erkennen, die christliche Kirch.
-Dass er Johannes ex cap.: Da er sprach
-Ich geb euch den Geist, dass Christus ihnen
-allen Gewalt gegeben hat, die sind zu versuchen.
-Da er spricht: Nehmt hin von heiligen
-Recht
-Wenn ich die Sünde versuchen Ende
-Da niemand abrede ist, dass es zu allen
-Jüngern gestreckt sie. Das er aber
-darum den andern die Schlüssel ver-
-heißen und gelastet einige, das zeigt
-die Schrift im Herter an. Sounders zeigt
-die Perschrift an, dass Johannes am letzten
-Kapitel [des Johannesevangeliums] insbesondere gelastet sind, die
-Schlüssel im Dom, so er spreche zum
-dritten Mal: Weide meine Schäflein, das.
+Denn Petrus spricht in Joh 6 in aller Namen: «Zu wem sollten wir gehen?» Hier aber redet Christus mit ihm allein: «Dir werde ich die Schlüssel geben.» Dass er Mt 4 anführt, er habe nur zweien gesagt: «Ich werde euch zu Fischern der Menschen machen», und habe es doch nachher anderen gewährt, das dient nichts zur Sache. Denn wir und die christliche Kirche erkennen an, dass Christus in Joh 20, als er sprach: «Ich gebe euch den Geist», ihnen allen die Gewalt gegeben hat, die Sünden zu verzeihen, da er spricht: «Nehmt hin den Heiligen Geist; wem ihr die Sünden verzeiht» usw. Da bestreitet niemand, dass es zu allen Jüngern geschehen sei. Dass er aber darum auch den anderen die Schlüssel verheissen und da übergeben habe, das zeigt die Schrift nicht deutlich an. Vielmehr zeigt die Schrift an, dass die Schlüssel in Joh, im letzten Kapitel, Petrus im Besonderen übergeben worden seien, indem er zum dritten Mal spricht: «Weide meine Schäflein.» Dass

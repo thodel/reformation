@@ -1,0 +1,5 @@
+# Seite 511
+
+gegessen, Trost suchen und vollkommen gemacht werden. Das wird doch von Paulus, Gal 3, gescholten, da er spricht: «Wollt ihr erst im Fleisch vervollkommnet und fertig gemacht werden, da ihr im Geist angefangen habt?» Deshalb sehen wir aus dem Glauben und der Versicherung Gottes, dass uns kein Essen nützt, sondern Glauben, es sei denn, wir nehmen Essen für Glauben. Andere Stücke, mit denen aus Joh 6 angezeigt, sind nicht nötig weiter zu wiederholen.
+
+Drittens, dass Christus (nachdem die Juden durch das Wort «essen», mit dem er doch das Vertrauen zu verstehen gab, darauf verfielen, dass er meine, man müsse sein Fleisch leiblich essen) ihnen die Antwort gibt: «Der Geist ist es, der da lebendig macht, das Fleisch ist gar nichts nütze.» Nun wissen wir unbezweifelt, dass das Fleisch Christi viel Nutzen gebracht hat, aber getötet, und sofern uns Gott in seinem Leben und Wandel ein christliches Leben darin vorgebildet hat. Aber leiblich zu essen ist es nichts nütze. Denn es muss allein Geist sein, der die Seele lebendig macht. So wollen wir im Sakrament nicht

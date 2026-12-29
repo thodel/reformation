@@ -1,34 +1,7 @@
 # Seite 567
 
-GV
-Die fünfte Schlussrede
-Unter der Masse, wider klare Schrift, erachten auch
-die Messe unter die besten Werke, wie einige gebrauchen.
-Obtun die Priester, die allerbössten Güter, sie wollen
-auch, Mitpriester, Mitthelfer und Miterlöser in
-demütiger Gottes, der unaussprechlichen Tat des
-Leidens Christi, verstehen und aufs Höchste ver-
-schmächt wird. Das werden wir in Sachen und
-erfahren, aus dem ersten Insag des Herren Abendmahls,
-das sie die Messe nennen, ob Christus da geopfert habe,
-oder sich zu opfern befohlen, dann so wir alle
-Dinge, von Wort zu Wort ermessen, so findet es sich,
-dass Christus, eine gemeine Gedächtnis allen Christen,
-des einst verbrachten Opfers am Kreuz in seinem
-Abendmahl befohlen hat. Er er spricht, nament es:
-sendet, das heißt nicht opfern, Danksagen heißt nicht op-
-fern, Einen Hungrigen gaben zu essen, heißt nicht opfern,
-Solches tun, zu gedenken und verkünden den Tod des
-Herren, heißt nicht opfern. Glauben, dass Christus
-seinen Leib, als Gabe für uns im Tod, und in Blut ver-
-gossen, zu Vergebung der Gründen (nicht im Nachtmahl)
-in dem nicht:
-Unter am Kreuz heißt nicht mit opfern.
-Mal des Herren kommen wir, dass wir unseren Glauben
-bezeugen, und uns brüderlicher Liebe erbieten, als
-Mitglieder des Leibs Christi, das ist aber nicht opfern.
-Also erfindet sich, aus den Worten und der Tat Chri-
-sti im Abendmahl, dass er nicht geopfert, noch uns
-zu opfern befohlen hat, zum anderen, der da
-opfert, soll würdiger sein, dann das er opfert,
-dann des Opfers, ist um des Opfernden willen,
+**Die fünfte Schlussrede**
+
+besonders der Messe, gegen klare Schrift. Sie setzen auch die Messe, wie sie jetzt gebraucht wird, unter die besten Werke, wenn auch die Priester die allerbösesten sind. Sie wollen auch Mitpriester, Mithelfer und Miterlöser sein, wodurch die Ehre Gottes, der unaussprechliche Schatz des Leidens Christi, verstossen und aufs Höchste verschmäht wird. Das werden wir nun sehen und erfahren aus der ersten Einsetzung des Nachtmahls des Herrn, das sie die Messe nennen: ob Christus da geopfert oder sich zu opfern befohlen habe. Denn wenn wir alle Dinge von Wort zu Wort ermessen, so findet es sich, dass Christus in seinem Nachtmahl allen Christen ein gemeinsames Gedächtnis des einst vollbrachten Opfers am Kreuz befohlen hat. Er spricht: «Nehmt, esst.» Das heisst nicht opfern. Danksagen heisst nicht opfern. Den Jüngern zu essen geben heisst nicht opfern. Solches tun zum Gedenken und den Tod des Herrn verkünden heisst nicht opfern. Glauben, dass Christus seinen Leib für uns in den Tod gegeben und sein Blut zur Vergebung der Sünden vergossen hat (nicht im Nachtmahl, sondern am Kreuz), heisst nicht opfern. Zum Nachtmahl des Herrn kommen wir, damit wir unseren Glauben bezeugen und uns zu brüderlicher Liebe erbieten als Mitglieder des Leibes Christi. Das ist aber nicht opfern. So erfindet es sich aus den Worten und der Tat Christi im Nachtmahl, dass er weder geopfert noch uns zu opfern befohlen hat.
+
+Zum Zweiten: Wer da opfert, soll würdiger sein als das, was er opfert. Denn das Opfer ist um des Opfernden willen

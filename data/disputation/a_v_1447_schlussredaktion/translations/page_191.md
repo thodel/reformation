@@ -1,33 +1,3 @@
 # Seite 191
 
-(gegen Herrn Berchweden) meine Angelegenheit und
-meint, er solle nur Antwort geben, so fing
-er an und fragte mich, ich solle ihm Antwort
-geben,
-dass man vorher solle auflösen.
-habe ich allweg geachtet, ob man sollte fragen.
-Da mich fragte Herr Berchtold und mir auf
-meine Frage nicht antwortete. In dem, so ich be-
-hauptet habe, ein Unterschied zwischen dem Hirten
-und Lehren. Aber in dem kein Ver-
-zug zu haben, sondern eine Antwort zu geben auf
-seine Frage. So er nach hat gelassen ein Gewalt,
-geben sein, seinen lieben zwölf Boten, muss
-ihm danach folgen, so ein Lehrer seinen Hirt gespeiset.
-Desselben
-einem, oder habe einem zugebieten.
-Haupt, sei es her oder oben, dann wir wenden ja
-mit ihm Worten stehen, dass ich dennoch nun
-Dinge an Tag bringen, und das nicht mit
-umschweifenden Reden. So bringe ich hervor,
-das heilige Wort. Dasselbe besuche Herr Bericht
-dann.
-Der hätte
-told und gebe mühe, Antwort.
-Jesus hat zu seinen lieben Jüngern gesprochen,
-er sind das Licht der Welt, wie wohl
-ohne
-er das Recht, ein Licht ist.
-Das wiederum bezeugt aus der göttlichen G.
-Ich bin das Licht, der Welle noch jurist.
-Dennoch in die heiligen Zwölfboten Jesu.
+gegen Herrn Berchtold und meinte, er sollte mir Antwort geben. Da fängt er an und fragt mich, ich solle ihm Antwort geben. Dass man zuvor auflösen sollte, ehe man fragen sollte, habe ich allezeit gehört. So fragt mich Herr Berchtold und hat mir auf meine Frage nicht geantwortet, darin ich einen Unterschied zwischen dem Hirten und dem Lehrer begehrt habe. Aber um darin keinen Verzug zu haben, sondern auf seine Frage Antwort zu geben: Da er zugegeben hat, dass seinen lieben Aposteln eine Gewalt gegeben sei, muss ja hernach folgen: Wenn ein Lehrer, ein Hirt einem gebietet oder einem zu gebieten hat, so ist er dessen Haupt oder Oberer. Denn wir wollen ja nicht auf Worten bestehen. Damit ich dennoch meine Sache an den Tag bringe, und das nicht mit abschweifenden Reden, so bringe ich das heilige Wort hervor. Dieses besehe Herr Berchtold und gebe mir dann Antwort. Der Herr Jesus hat zu seinen lieben Jüngern gesprochen: Ihr seid das Licht der Welt; wiewohl er das rechte, einzige Licht ist und das wiederum aus der göttlichen Schrift bezeugt: Ich bin das Licht der Welt. Dennoch hindert es die heiligen Apostel Jesu

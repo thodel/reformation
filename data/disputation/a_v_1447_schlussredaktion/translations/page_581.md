@@ -1,30 +1,13 @@
 # Seite 581
 
-Die fünfte Schlussfolgerung,
-zu dem Text: "Der fragt, wie Christus nach der
-Ordnung Melchisedechs Priester sei." Ist gestern
-und heute genug gesagt worden, dass wie Melchisedech, der
-Priester des höchsten Gottes, äußerlich Opfer dargebracht hat,
-so hat sich Jakobus Christus Jesus dem höchsten Gott
-dargebracht. Und Christus ist Melchisedech
-nicht darum gleich genannt, dass er Wein und Brot geopfert hat,
-oder aber Christus hätte allein müssen
-Wein und Brot oder äußerliche Opfer darbringen, wie
-auch Melchisedech dieselben allein geopfert hat und
-nicht sich selbst. Wem es genug gesagt ist, dass
-Christus mit seinem Opfer erfüllt hat, was
-Melchisedech mit äußeren Opfern bedeutet hat. Des
-Deshalb Sprichwörter 8 anzuziehen, dient hier
-gar nicht. Und es ist mehr für uns und verlässt
-uns darum an dem Text.
-Gidius Muur,
-15
-Es ist notwendig, dass ein anderes Opfer mit Melchise-
-dech und Christus gezeigt wird, dann der Tod Christi
-und seitdem das Öl dasselbe. Mit der Schrift nicht
-herfür bringen mögen, da bleiben wir, wie vormals
-angeordnet ist, und befehlen den Christen den Notar
-und einem jeglichen christlichen Leser.
-Meister Ulrich Zwingli,
-Christo,
-dass es nötig sei, dass wir ein anderes Opfer in
+**Die fünfte Schlussrede**
+
+auf den Text. Der Frage halber, wie Christus nach der Ordnung Melchisedeks ein Priester sei, ist gestern und heute genug gesagt: dass, wie Melchisedek, der Priester des obersten Gottes, äusserlich Opfer aufgeopfert hat, so hat Christus Jesus sich selbst dem höchsten Gott aufgeopfert. Denn Christus ist dem Melchisedek nicht darum gleich genannt, weil er Wein und Brot aufgeopfert habe; oder aber Christus hätte allein Wein und Brot oder äusserliche Opfer aufopfern müssen, wie auch Melchisedek allein dieselben aufgeopfert hat, und nicht sich selbst. Aber es ist genug gesagt, dass Christus mit dem Aufopfern seiner selbst erfüllt hat, was Melchisedek mit äusserlichen Opfern bedeutet hat. Was die angeführte Stelle Spr 9 betrifft, dient sie ihnen gar nicht, sondern ist mehr für uns, und wir verlassen uns darum auf den Text.
+
+**Egidius Murer**
+
+Es ist notwendig, dass ein anderes Opfer mit Melchisedek und Christus angezeigt werde als der Tod Christi. Und da sie dasselbe mit der Schrift nicht hervorbringen können, so bleiben wir, wie früher angezeigt ist, und befehlen es den Schriften der Notare und jedem christlichen Leser.
+
+**Meister Ulrich Zwingli**
+
+Dass es nötig sei, dass wir ein anderes Opfer in Christus

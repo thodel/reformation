@@ -1,21 +1,11 @@
 # Seite 10
 
-1.  
-Anfang der Disputation  
-zu Bern gehalten, begonnen am heiligen Dreikönigstag.  nno 2  
-♀  
-xxviii  
-Beschrieben von Georg Schöni, Gichtschriften nach Bern  
+**Verhandlung der Disputation, zu Bern gehalten, angefangen am Tag der heiligen drei Könige, Anno 2[?] xxviii**
 
-Anfangs ward mencklichem Harfürgerüfft  
-und yederman nach gepür  
-und sinen er gesetzt  
+**Beschrieben durch Georg Schöni, Gerichtsschreiber zu Bern**
 
-Demnach wurden mehrere Ordnungen der Präsidenten  
-geschrieben, geordnet, geschrieben, auch die  
-Überschriften und dispensierenden Teile gelassen  
+Zuerst wurde jedermann hervorgerufen und jeder nach Gebühr und nach seinen Ehren gesetzt.
 
-Und zuletzt legten die beiden Präsidenten  
-sammt den vier bestimmten Schriften zu Minis’  
-Schulthemen ihre Ordnung und ihr ... möglich ...  
-und statthun,
+Danach wurden etliche Ordnungen der Präsidenten verlesen, die Schreiber, die verordneten Schreiber, auch die Überschreiber[?] und die Disputierenden betreffend.
+
+Und zuletzt gelobten die beiden Präsidenten samt den vier bestimmten Schreibern meinem Herrn Schultheiss in die Hand, solcher Ordnung, soweit es ihnen möglich sei, nachzuleben, nachzukommen und stattzutun.

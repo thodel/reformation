@@ -1,28 +1,7 @@
 # Seite 145
 
-pomma
-Im vierundzwanzigsten Jahr ist es zugegangen,
-werflüssig bezeugt, nämlich wer die
-fünfte, sechste, siebte und achte und zwanzigste
-proponieren oder Wunderrede, ihr habt es genannt
-Paradoxa. Dass aber keine christliche Gemeinde
-die Geschrift dermassen zu urteilen habe, da
-sie darüber sitze, etwas anzunehmen oder
-zu verwerfen, das haben wir je und je ver¬
-neint. Dass aber darauf der Promunut
-mich gefragt hat, wer je solches
-Urteil der Kirche zu geben habe, sag
-ich, dass wir solches leider bei allen er-
-finden. Es urteilt der fromme Christ, ob
-Union mit der Prominual solcher Meinung
-sei, nach dem Inhalt seiner vorgezogenen
-Widerreden samt der Exzist. Die ich
-wohl lieber hier verlassen will, die Notarien
-vermerken die Zahl, dass sie hernach
-aus seinen eigenen Taufbüchlein in die
-Akta bringen mögen und lauter also. Die
-verv. xxvj/ xviiii
-Die xxv Wunderrede
-Darum achten wir, dass aus göttlicher Gier
-bestehen sie, dass die Kirche viel einfalle, welche
-er etlich gehalten wurden, und dass sie die
+im Jahr 24 habe ausgehen lassen, überreichlich bezeugen, nämlich über die fünf-, sechs-, sieben- und achtundzwanzigste Proposition oder Wunderrede; er hat sie Paradoxa genannt. Dass aber keine [?] christliche Gemeinde die Schrift dermassen zu beurteilen habe, dass sie darüber sei, etwas daran anzunehmen oder zu verwerfen, das haben wir je und je verneint. Dass mich aber daraufhin der Provinzial gefragt hat, wer je der Kirche ein solches Urteil zugegeben habe, so sage ich, dass wir das leider bei vielen finden. Es urteile der fromme Christ, ob nicht auch der Provinzial dieser Meinung sei, nach dem Inhalt seiner zuvor angeführten Wunderreden samt der 29. [?], die ich euch Lieben hier verlesen will. Die Notare mögen nun die Zahl vermerken, damit sie sie hernach aus seinem eigenen gedruckten Büchlein in die Akten bringen können. Und sie lauten so, die 25., 26. und 29. [?]:
+
+**Die 25. Wunderrede**
+
+Darum achten wir, dass es aus göttlichem Rat geschehen sei, dass die Kirche viele Evangelien, von denen etliche dafür gehalten wurden, dass sie die

@@ -1,31 +1,5 @@
 # Seite 13
 
-und wie das Heil des Lebens steht in  
-Verwaltschaft des Hauptes, also auch das  
-Heil und Leben aller Gläubigen steht in  
-Christus, dann ist er ein Heiland, sein Leben  
-und wie die Glieder kraftlos sind und  
-mit Vermögen ohne Verwaltschaft des Hauptes,  
-also auch die Glieder des Lebens ehren der  
-Kirche, vermögen mit ohne Christus, dann wie  
-der Räbsthoss keine Frucht trägt, wo es dem  
-Winstock nicht eingelebt ist, also auch wir so nicht  
-eingelebt sind dem Haupt, ehren werden wir  
-keine Frucht bringen, dann ohne Vermögen wir  
-mit, Joh. 15. doch ein Setlicher verstat das  
-keine Kreatur mag ein solcher Haupt der  
-Kirche sein, das die Güter und Galt  
-Gottes in unser Herz gießt, uns stärkt,  
-tröstet, führe und regiere auch sei ein Heiland  
-Desselb’s Rhi.  
+Und wie das Heil des Leibes in der Verwaltung des Hauptes steht, so steht auch das Heil und Leben aller Gläubigen in Christus; denn er ist ein Heiland seines Leibes. Und wie die Glieder kraftlos sind und nichts vermögen ohne die Verwaltung des Hauptes, so vermögen auch die Glieder des Leibes Christi, der Kirche, nichts ohne Christus. Denn wie der Rebschoss keine Frucht trägt, wenn er dem Weinstock nicht eingeleibt bleibt, so werden auch wir, wenn wir dem Haupt Christus nicht eingeleibt sind, keine Frucht bringen; denn ohne ihn vermögen wir nichts, Joh 15. Daher versteht ein jeder, dass keine Kreatur ein solches Haupt der Kirche sein kann, das die Güter und Gaben Gottes in unsere Herzen giesst, uns stärkt, tröstet, führt und regiert und auch ein Heiland des Leibes Christi ist.
 
-Dieses Kleehen ist vom Wort Gottes geboren,  
-wie wohl sie gibt von Ewigkeit, es die Welt  
-erschaffen hat, erwählt hat, jedoch ist sie geboren  
-aus dem innerlichen Wort Gottes, aus dem Wort  
-des Glaubens, Rom X, das gottlebendig  
-und tätig macht und in unser Herz redet,  
-welches auch in der Wahrheit kein anderes ist,  
-von dem das irdisch gepredigt oder  
-geschrieben verfasst ist, diese Berufung,  
-Erleuchtung und Erneuerung der Herzen nehme ich an.
+Diese Kirche ist aus dem Wort Gottes geboren. Wiewohl Gott sie von Ewigkeit her, ehe er die Welt erschaffen, erwählt hat, so ist sie doch geboren aus dem innerlichen Wort Gottes, aus dem Wort des Glaubens, Röm 10, das Gott lebendig und tätig macht und in unser Herz redet; welches auch in Wahrheit kein anderes ist als das, das äusserlich gepredigt oder in der Schrift verfasst ist. Diese Berufung, Erleuchtung und Erneuerung der Herzen nenne ich eine

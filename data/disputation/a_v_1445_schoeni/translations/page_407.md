@@ -1,0 +1,5 @@
+# Seite 407
+
+will ich mich in keinen Wortstreit begeben, allein darauf, dass die Worte den Sinn und das Verständnis, wie sie lauten, mitbringen. Denn ich erkenne wohl, dass mein Herr Doktor und alle ihm gleich Verständigen die Sakramente nicht verunehren wollen. Welche höchste Ehre und […] Wirkung er ihnen gibt, habe ich mehrmals in seinen ausgegangenen Büchern gelesen.
+
+Dass sich aber mein Herr Doktor auf die Worte Lk 22 verlässt, wo der Kelch ein neues Testament genannt wird: Der Evangelist sagt nicht, es sei ein Gedenkzeichen des Testaments, sondern er nennt es das Testament im Blut. Ich verstehe: Wer sich nicht gern in einen Wortkampf begeben will, der hat bei Matthäus und Markus genügende Erklärung, die da sagen: «Das ist mein Blut.» Weiter führt mein Herr Doktor ein, das Testament in Verzeihung der Sünden sei allein im Tod und Sterben Christi versichert; dagegen wird ihm niemand sein. Denn wenn man die Worte eigentlich besieht, lauten sie: «Das ist mein Blut, welches vergossen wird zur Vergebung der Sünde.»

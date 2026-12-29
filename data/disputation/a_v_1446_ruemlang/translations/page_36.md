@@ -1,41 +1,21 @@
 # Seite 36
 
-35  
-(um) ein halber, darum, dass er die  
-Petrus ein  
-waren falschen bekannt, aber mit einem hochgnädigen  
-dazu ist das wörtliche *caphas* mit griechisch sonder  
-Syrisch in der Sprech‑Hus das gerettet hat  
-es sich ein oder würde das ein hoch berisst,  
-Kεραλ+  
-und Grund dafür  
-Irrhand  
-Buchriger, und Herr Herr viel Sprechen hab nachgeschrieben  
-Not sehr pellt, die alle bewahrend wohl das Haus  
-die heiligen christlichen Kirchen selbst, Bern und  
-gelt  
-regieren, wann auch zu einem tugendhaften Leben und  
-auf dessen von was er greift, lässt er das er Herren aber wie  
-wollte fragen ob  
-mit bewandt, das thus also das Einflussende  
-er das nachlassen  
-hapt, nicht regt das Hebgen christlichen Bissen Kirchen Dorf  
-Seit er ja ist  
-gesetzt Statthalter, dieser Spruch Ihr bewertet  
-sie  
-das, das Thues mit / regt denn der Statthalter  
-die Kirchen  
-ein eigentliches Lobten,  
-Bescholten, das Ihr Englisch und Also lute, (die heiligen  
-Et scribatur concilio  
-da habe sie nach der Langewiernt das  
-ehns sig das einig hopt P  
-Bittreger, er habe was mit Verhör genug  
-Berg: muss es der Papst erbär so stet es wir  
-wohl  
-Dein zu Kirchen kam eigen spüren, und Bürger  
-es eigentlich blick das einer renvir  
-Lüglichen das aber er verwendet von  
-einem gesetzten Statthalter das Sächliches vor ögg  
-das probiere mit der Götternisse doch es  
-ist Ehr Österin
+Petrus ein Stein, ein Felsiger, darum weil er den wahren Felsen bekannt hat, aber nicht ein Haupt genannt wird. Dazu ist das Wörtlein Kephas nicht griechisch, sondern syrisch; in dieser Sprache hat Christus das geredet. Es ist ein anderes Wörtlein, das ein Haupt heisst: κεφαλή.
+
+**Beichtvater**
+
+Herr H., Ihr habt viele Sprüche vorgebracht und Gründe dargetan, die zu erzählen nicht nötig ist. Sie alle beweisen wohl, dass Christus die heilige christliche Kirche selbst lehrt und regiert und auch zu einem tugendhaften Leben führt; und was er geredet habe, das gestehe er ihm zu.
+
+[Rand: Als darauf Herr Berchtold fragte, ob er das zugestehe, sagte er: Ja.]
+
+Er habe aber noch nicht bewiesen, dass Christus als das einfliessende Haupt die heilige christliche Kirche nicht durch seinen gesetzten Statthalter regiere. Dieser Sprüche beweise keiner, dass Christus die Kirche nicht durch seinen Statthalter in einem tugendhaften Leben regiere.
+
+**Berchtold**
+
+Dass ihre Schlussrede so laute: Die heilige […] (Et scribatur conclusio – und man schreibe die Schlussrede). Da haben sie der Länge nach bewiesen, dass Christus das einzige Haupt sei.
+
+Beichtvater: Er habe es noch nicht genügend gesagt.
+
+Berchtold: Muss es der Papst ersetzen, so steht es nicht gut.
+
+Er ist es, der seine Kirche lehrt, regiert, führt und zu einem tugendhaften Leben bringt, was keinem Geschöpf möglich ist. Dass er aber einen gesetzten Statthalter vorgibt, der solches vermöge, das beweise er mit der Schrift; denn sonst ist Christus geschmäht.

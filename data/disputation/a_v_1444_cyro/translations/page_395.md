@@ -1,0 +1,5 @@
+# Seite 395
+
+**Pfarrer**
+
+Dass mein lieber Herr Doktor meint, das Wort «ist» solle nicht wesentlich ausgelegt werden, weil es erstens der Entsprechung des Glaubens zuwider sei, soll nach meinem Verständnis nicht zugelassen werden. Zwar ist es unserem Verstand, das heisst der Vernunft, ganz zuwider. Wenn man aber die Vergleichung mit dem Alten Testament im Genuss des Lämmleins ansieht, wie sie zuvor angezeigt wurde, und nun in seinen Worten, so soll es (wie ich hoffe) die Gläubigen nicht mit einer anderen Auslegung bekümmern; denn der es redet, dem ist die Gewalt gegeben im Himmel und auf Erden, Mt 28, Eph 1. Denn um hier einen Tropus oder eine bedeutende Auslegung anzunehmen, soll das Gewissen mit deutlicher, heller Schrift versichert werden. Von der menschlichen Natur wird niemand bestreiten, dass sie aus dem Samen Abrahams geworden und wie er ein natürlicher wahrer Mensch gewesen ist. Desgleichen hat er um der vereinten Gottheit und der Vermischung der beiden Naturen willen viel Übernatürliches getan, wie die Verklärung auf dem Berg, Mt 17,

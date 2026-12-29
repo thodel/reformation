@@ -1,0 +1,7 @@
+# Seite 311
+
+Auf die Widerlegung der heute angeführten Sprüche und die jetzige Erklärung des Glaubens: Ich bringe keine Schrift, die da anweist zu glauben, dass Fleisch und Blut leiblich gegessen werde. Ich behelfe mich mit der Einführung des Genusses des Lämmleins, Ex 12, und mit den Angaben der Evangelisten, die uns heissen: «Nehmt und esst, das ist mein Leib»; in welchen Worten nach meinem Verständnis befohlen wird, dass der Leib Christi genossen werde.
+
+Was die Stellen vom geistlichen Genuss betrifft, bekenne ich, dass alles, was äusserlich geschieht, unfruchtbar ist. Wo wir die Worte «welcher Leib für euch gegeben wird» und «welches Blut für euch vergossen» nicht mehr im Glauben geniessen, als uns dargereicht wird, wäre es wenig tröstlich. Da er meint, entledigt zu sein hinsichtlich des Glaubens an ein jedes Wort: Ich habe zuvor bekannt, dass dies mit Vergleichung der Schrift und christlichem Verständnis geschehe.
+
+Auf den Spruch Apg 2: Es ist gewiss, dass die feurigen Zungen nicht der Geist Gottes selbst wesentlich gewesen sind, und ich habe solches als Gleichnis zur Einleitung eines klareren Verständnisses angeführt, denn die Gleichnisse sind nicht immer geradewegs dem gleich, was man damit vergleicht. Ich lasse all das fallen und sage wie heute mehrmals, dass ich mich bei den Worten des Nachtmahls nicht in den Kampf begeben werde, in welcher Form und Gestalt der Leib uns mitgeteilt werde, auf die sichtbare Weise oder grobe Weise, wie eine Hand in einem Handschuh sein könnte. Nur dass die Worte bleiben: «Nehmt

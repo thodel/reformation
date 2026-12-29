@@ -1,37 +1,7 @@
-Seite [X]  
-Die vierte  
-Zwingli.  
+# Seite 284
 
-Damit wir kurz zur Sache kommen,  
-will ich, wie Paulus, in denselben Worten Christi  
-unseres Heilandes von der Figur anzeigen,  
-von der Erinnerung oder Nützlichkeit des Fleisches  
-Christi, das zum Essen bestimmt ist,  
-seine Figur oder Bedeutung halb  
-zeige ich an, dass Paulus in Hebräer, Kapitel 10, schreibt:  
-Das Gesetz hat den Schatten der zukünftigen Güter gefordert  
-und ist nicht das eigentliche Bild der Dinge. In den  
-Worten Paulus merken wir, dass die Dinge, die im Alten Testament  
-bedeutet wurden, nicht dieselben Dinge bedeuten,  
-wie sie gewirkt sind; dann sind sie im Schatten gewirkt.  
-Deshalb, was dort wirklich gewirkt ist, muss hier  
-geistlich sein; so aber ist Christus das Licht, das Leben und die Wahrheit.  
+**Zwingli**
 
-Dass nun das Lamm getötet und wirklich gegessen ist,  
-zeigt uns, dass der Herr Christus Jesus getötet  
-und von uns wirklich gegessen werden muss; das ist  
-aus einem Vertrauen: dann, so sehr das wirklich sein muss,  
-wird das wirklich Geschehene zu einer wirklichen Antwort;  
-es wurden gar viele ungeschickte Dinge nachgelassen, in Christus Jesus,  
-da man hier nicht sagen kann.  
+Damit wir rasch von der Sache kommen könnten, will ich aus Paulus und den Worten Christi, unseres Heilands, selbst von der Figur anzeigen und von der Erinnerung oder dem Nutzen, das Fleisch Christi leiblich zu essen. Wegen der Figur oder Bedeutung zeige ich an, dass Paulus schreibt Hebr 10: Das Gesetz hat den Schatten der künftigen Güter gehabt und nicht ein eigentliches Bild der Dinge. In den Worten des Paulus bemerken wir, dass die Dinge, die im Alten Testament etwas bedeutet haben, nicht solche Dinge bedeutet haben, wie sie selbst gewesen sind; denn sie sind im Schatten gewesen. Deshalb muss, was dort leiblich gewesen ist, hier geistlich sein, da doch Christus das Licht, das Leben und die Wahrheit ist. Dass nun das Lamm getötet und leiblich gegessen worden ist, zeigt uns an, dass der Herr Christus Jesus, getötet, von uns geistlich gegessen werden muss, das heisst, dass auf ihn vertraut wird. Denn sofern dem Leiblichen leiblich entsprochen werden müsste, würden gar viele ungeschickte Dinge zugelassen werden müssen in Christus Jesus, wovon hier nicht zu reden ist.
 
-Seine Würde Christi halb, zeige ich zuerst,  
-wie er sagt im Johannesevangelium, Kapitel 6:  
-„Ich bin das Brot des Lebens; wer zu mir kommt, wird nimmermehr hungern.“  
-Hier ist offenbar, dass Christus durch dieses Wort  
-zu mir kommt, versteht, in mich vertraut und glaubt:  
-wie dem, das von den Stunden her nachfolgt, so spricht er:  
-„Wer in mich vertraut, wird nimmermehr dürsten.“  
-In den Worten, die wir alle, die zu Christus Jesus kommen,  
-in einem Vertrauen (wie das Wort selbst offenlegt) finden,  
-haben wir keinen Hunger mehr, noch Durst, nach Trost oder Speise: deshalb.
+Wegen der Worte Christi zeige ich erstens an, wie er sagt Joh 6: Ich bin das Brot des Lebens; wer zu mir kommt, den wird nimmermehr hungern. Hier ist offenbar, dass Christus unter dem Wort «zu mir kommen» «auf mich vertrauen und glauben» versteht, aus dem, was sofort danach folgt, wo er spricht: Wer auf mich vertraut, den wird nimmermehr dürsten. Es ist hier eine κοινώτιο [?], id est Commixtio (das ist eine Vermischung). In den Worten bemerken wir, dass alle, die zu Christus Jesus kommen, das ist auf ihn vertrauen (wie die Worte selbst offen lauten), keinen Hunger mehr haben noch Durst nach anderer Tröstung oder Speisung [?]. Deshalb

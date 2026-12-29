@@ -1,47 +1,7 @@
 # Seite 316
 
-Frauen
-bewegen sich
-- lerne still zu sein,
-wer mich
-annehmen
-würde
-der andere
-und mich
-an, dass es
-noch mit
-haben teuer
-& his say
-131
-Die andere Ochlusfred
-dass Enthaltung oder Abbruch der Dinge darin bestimmt,
-gut bei ist, und darum zur Ordnung der Kelche, die
-den heiligen Geist hat, und auf das Gotteswort wohl
-Macht zu sitzen ordnen, dass er aber tagt, mir stand
-zu bewahren, dass die christliche Kirche, ein Säule und
-Grund der Wahrheit, solches zu verbieten habe, sage ich,
-dass das längst bewiesen ist, so bewiesen ist, dass die
-Versammlung der Gläubigen, den heiligen Geist hat,
-also kräftig, dass Christus spricht Lukas am. x
-Wer euch hört, der hört mich, und wer euch verachtet,
-der verachtet mich, Item Matthäus am xxiii. auf
-dem Stuhl sitzen, auf dem gesessen die Pharisäer und die
-Schriftgelehrten, die binden zusammen schwere und unträgliche
-Burden, legen die auf die Schultern der Menschen,
-aber mit ihrem kleinsten Finger bewegen sie die
-nicht, was sie sagen, das halten und tun sie, aber nach
-ihren Werken sollt ihr nicht tun, da merke ein jeder:
-licher frommer Christ, dass Christus unser Herr, diese
-Worte hat geredet zu seinen Jüngern, die er doch
-aus dem alten Gefüge genommen hat, zur Erbauung
-der Kirche zu dem neuen gesagt, und sie sind
-doch, die Burden sind teuer und unträglich, und
-die ihr auferlegen, die Peinigungen, und denen nichts
-Er wollte sie aber darum, von der Gehorsam nicht absolvieren:
-ren, sondern er spricht, haltende und tuende, das
-Ist, als mich bedünkt, klarer, heiterer Text, dass die
-Peinigungen und Ordnungen der christlichen Kirchen
-billig in Demut, sollen angenommen werden,
-und nach Vermögen gehalten werden, verhofft auch,
-dass die Behausung Christi, in der heiligen Christenheit:
-890
+**Die zweite Schlussrede**
+
+dass Enthaltung oder Verzicht auf die darin bestimmten Dinge gut sei, und darum zur Ordnung der Kirche, die den Heiligen Geist hat und auf das Gotteswort wohl zuzeiten etwas ordnen kann. Dass er aber sagt, mir stehe zu beweisen an, dass die christliche Kirche, eine Säule und ein Grund der Wahrheit, solches zu verbieten habe, da sage ich, dass das längst bewiesen ist, da bewiesen ist, dass die Versammlung der Gläubigen den Heiligen Geist hat, so kräftig, dass Christus spricht, Lk 10: Wer euch hört, der hört mich, und wer euch verschmäht, der verschmäht mich. Ebenso Mt 23: Auf dem Stuhl des Mose sind die Pharisäer und die Schreiber gesessen. Die binden schwere und unerträgliche Bürden zusammen, legen die auf die Schultern der Menschen, aber mit ihrem kleinsten Finger bewegen sie die nicht. Was sie sagen, das haltet und tut, aber nach ihren Werken sollt ihr nicht tun.
+
+Da merke ein jeder fromme Christ, dass Christus, unser Herr, diese Worte zu seinen Jüngern geredet hat, die er doch aus dem alten Gesetz genommen hat zur Erbauung der Kirche in dem neuen Gesetz, und ihnen doch sagt, die Bürden seien schwer und unerträglich, und die, welche sie auflegen, die sagen es und tun es nicht. Er wollte sie aber darum von dem Gehorsam nicht absolvieren, sondern er sprach: Haltet es und tut es. Da ist, wie mich dünkt, klarer, deutlicher Text, dass die Satzungen und Ordnungen der christlichen Kirche mit Recht in Demut angenommen und nach Vermögen gehalten werden sollen. Ich hoffe auch, dass die Beiwohnung Christi in der heiligen christlichen

@@ -1,31 +1,9 @@
 # Seite 627
 
-Die äußerste Schlussrede
-In allem wollen lästern, rufen und acheln, wie Er
-uns dann ermahnt, Matrixio. Denn Er, der einzig ist
-In dem Gott, der himmlische Vater, hat sein Wohlgefallen,
-Matthäus 17. Darum dürfen andere, angerufen werden,
-zu einem Fürsprecher, von uns Gläubigen,
-denn Er allein, die wir mühe: wider so vielfältige heilige
-Schrift, unser einziger Mittler und Seligmacher Jesus
-Christus, Ihm lange Zeit, abwendig gestellt ist, und
-ohne allen Grund der Schrift, nicht allein vier Zeichen Not-
-helfer erdacht, ja bei einem jeden elenden Bild-
-säulen, hat man Trost und Hilfe gesucht, und ist die
-ganze Welt voll Abgötterei geworden, Des dann Viel-
-thof und Fasten, wenig geachtet haben, ja nicht
-aufgerichtet und bestätigt, Darum wir verursacht
-sind, diese Schlussrede, wie Ihr Sie gehört habt,
-zu predigen.
-Hans Wachter von Ghenckenberg,
-Bürgermeister,
-Liebwürdigen frommen Christen, es hat der Tilcher
-van Brugg, wider diesen Artikel öffentlich gepredigt,
-welches ich dann widersprochen habe, nach Laut meiner
-gnädigen Herren Mandat, welches zuletzt auch an
-Ei gelangt habe, darum ich ihn beordern
-und begehre, wo Er solcher Meinung noch wäre, ohne
-Gründe und Ursachen anzuzougen. Da will Ich Ihm
-freundlich Antwort geben. Also, Der Junchalt
-ginge predigend, drängen auf das Fürbitten und Anrufen
-der Heiligen, ansehnlich aus dem ersten Buch
+**Die sechste Schlussrede**
+
+ihm allein laufen, rufen und schreien, wie er uns denn ermahnt, Mt 11. Denn er ist der Einzige, an dem Gott, der himmlische Vater, sein Wohlgefallen hat, Mt 17. Darum soll kein anderer von uns Gläubigen als Fürsprecher angerufen werden, denn er allein. Weil nun entgegen so vielfältiger klarer Schrift unser einziger Mittler und Seligmacher Jesus Christus jetzt lange Zeit beiseite gestellt ist und man ohne allen Grund der Schrift nicht allein vierzehn Nothelfer erdacht, ja bei einem jeglichen elenden Bildstöcklein Trost und Hilfe gesucht hat, und die ganze Welt voll Abgötterei geworden ist, was dann Bischof und Pfaffen wenig geachtet, ja vielmehr aufgerichtet und bestätigt haben, darum sind wir veranlasst, diese Schlussrede, wie Ihr sie gehört habt, zu predigen.
+
+**Hans Wächter von Schenkenberg, Bauersmann**
+
+Ehrwürdige, fromme Christen! Es hat der Pfarrer von Brugg öffentlich gegen diesen Artikel gepredigt, dem ich dann nach Laut des Mandats meiner gnädigen Herren widersprochen habe; das ist zuletzt auch an sie gelangt. Darum fordere ich ihn auf und begehre, wenn er noch solcher Meinung wäre, seine Gründe und Ursachen anzuzeigen, so will ich ihm freundlich Antwort geben. Und zwar: Der Inhalt seiner Predigten drang auf die Fürbitte und Anrufung der Seligen, anfänglich aus dem ersten Buch

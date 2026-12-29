@@ -1,11 +1,15 @@
-Seite [X]  
-Die fünf Herren, ob sie mit ihrem Maßopfer den erwählten Nutzen zu helfen beabsichtigen oder nicht.  
+# Seite 380
 
-Gilg Murer  
-Wir geben Antwort: Wir sind nicht der Meinung, dass wir das Maß erfüllen und dem leidenden Christus helfen können; sonst würden wir uns allein teilhaftig an seinem Leiden machen. Als Beispiel möchte ich geben: Gott, der Herr, hat die edle Kreatur der Sonne geschaffen, die die ganze Welt erleuchtet. Wenn jedoch jemand unverschämt in ein finsteres Haus käme, wo die Sonne nicht scheint, wäre er schuldig, weil er nicht aufhört, sich zu belustigen. Also meinen wir hier ebenfalls, Christus habe genug getan, ganz und gar. Wir sollen uns jedoch teilhaftig machen am betrachtlichen Opfer des Maßes.  
+Herren, ob sie mit ihrem Messopfer den Auserwählten irgendetwas zu helfen meinen oder nicht.
 
-Butzer  
-Christus sagt: Niemand kommt zu mir, der Vater zieht ihn dann, Johannes V. Deshalb werden die Maßmacher niemanden teilhaftig am Leiden Christi machen und ihn so zum Gnadenlicht führen. Unser Silogismus lautet noch: Hat Christus alles getan und vollendet, so tut er nichts mehr.  
+**Gilg Murer**
 
-Gilg Durer  
-Als er spricht: Es komme niemand zum Sohn, es sage dann, dass er im Vater zieht. Darauf sind wir nicht, und wir bitten Gott, den Herrn, im Amt des heiligen Maß, und halten ihn für das Leiden seines Sohnes, das uns der Vater gütig zu ihm schenken will.
+Wir geben Antwort, dass wir nicht der Meinung sind, dass wir das Leiden Christi erfüllen oder ihm behilflich sein wollten, sondern wir meinen, uns allein seines Leidens teilhaftig zu machen. So möchte ich ein Beispiel geben: Gott der Herr hat das edle Geschöpf der Sonne geschaffen, dass sie die ganze Welt erleuchte. Wenn aber einer in ein finsteres Haus eingeschlossen wäre, wäre die Sonne nicht schuldig, sondern sie hätte ihr Amt, zu dem sie geschaffen ist, vollkommen vollbracht. Der Mensch aber wäre schuldig, weil er nicht auftäte, damit er erleuchtet werden könnte. Also meinen wir auch hier, Christus habe ganz und gar genuggetan. Wir sollen uns aber teilhaftig machen mit dem betrachtenden Opfer der Messe.
+
+**Bucer**
+
+Christus sagt: «Niemand kommt zu mir, der Vater ziehe ihn denn», Joh 6. Darum werden die Messmacher niemanden des Leidens Christi teilhaftig machen und also an das Gnadenlicht führen. Noch steht unser Syllogismus: Hat Christus alles getan und vollendet, so tut Ihr nichts.
+
+**Gilg Murer**
+
+Dass er spricht, es komme niemand zum Sohn, es sei denn, dass ihn der Vater ziehe: Dagegen sind wir nicht, sondern wir bitten Gott den Herrn im Amt der heiligen Messe und halten ihm das Leiden seines Sohnes vor, dass uns der Vater gütig zu sich ziehen wolle, und

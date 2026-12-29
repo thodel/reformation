@@ -1,0 +1,5 @@
+# Seite 264
+
+durch den Tod Christi, der andere durch das leibliche Essen seines Fleisches und Blutes im Sakrament. Zum dritten hätten dann die Apostel samt der Kirche, die mit ihm das Nachtmahl begangen haben, in dem sakramentlichen Essen die Erwerbung des ewigen Lebens schon erlangt, und der Tod Christi wäre für sie überflüssig gewesen.
+
+Dass aber weiter in den Worten Christi folgt: «Mein Fleisch ist wahrlich eine Speise und mein Blut wahrlich ein Trank», soll ebenso wenig auf das sakramentliche Essen bezogen werden wie auch die vorigen Worte. Denn gleich hernach folgt: «Wer mein Fleisch isst und mein Blut trinkt, der bleibt in mir und ich in ihm.» Hier sehen wir genau, dass er durch «sein Fleisch essen» nichts anderes zu verstehen gibt, als auf ihn zu vertrauen und versichert zu sein, dass er aber [?] den Tod im Fleisch für uns gelitten hat. Es macht auch nichts, dass wir in Gott sind und Gott in uns, als allein der Geist Gottes, von dem der heilige Johannes so redet: Gott ist die Liebe (verstehe hier Liebe als den vollkommenen Stand und die Verrichtung des menschlichen Gemüts in Gott).

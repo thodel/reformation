@@ -1,0 +1,5 @@
+# Seite 415
+
+Und so soll die gegenwärtige Stelle verstanden werden, dass wir Christen alle Gemeinschaft haben an dem Leib Christi; denn er gehört uns allen (wenn wir rechte Christen sind) mit allen seinen Verdiensten. Christus aber können wir den Menschen nicht geben, sondern wie Joh 6 steht: Der Sohn des Menschen, das ist Christus, der gibt uns das Brot, das da bleibt ins ewige Leben; und abermals: Der Vater gibt uns das Brot vom Himmel. Wir aber können es nicht austeilen, ausser dass wir allein Diener und Verkünder sind. So wird auch der Name κοινωνία an vielen Orten gebraucht, 1 Joh 1, wo der Name viermal steht usw. Diese Stelle dient kräftig zur Bestätigung unserer Auslegung.
+
+Was aber aus 2 Kor 8 und Röm 15 eingewendet wird, das ist eine Gemeinschaft der Dinge, die wir auszuteilen haben, wie Almosengeben und einander Dienen im Wort. Da zeigt sich, dass es dennoch eine Gemeinschaft ist und man mehr Augenmerk auf das gemeinsame Geben hat als auf die Austeilung an sich selbst. Wollten wir aber daraus schliessen, dass solche Gemeinschaft allezeit eine Austeilung wäre, wie werden wir dann weiterkommen

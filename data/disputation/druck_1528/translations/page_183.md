@@ -1,32 +1,7 @@
-Seite LXXIII  
-**Schlußred. LXXIII**  
+# Seite 183
 
-nicht verkündet oder gesprochen habe / etwas / das mit  
-verdruckten Worten / im Evangelium / oder in den  
-Episteln / oder in den anderen biblischen Schriften / insbesondere nicht begriffen sei / so doch der Herr Jesus selbst  
-spricht. Ich habe euch noch viel zu sagen / 2 c. hätte sie der  
-heilige Geist nicht mehr gelehrt / dann wäre viel in der Schrift  
-und im Evangelium vergriffen / so folgte das Christus  
-diese Vorrede. Ich habe euch noch viel / 2 c. vergebens geredet,  
-hätte / es wäre doch gründlich geschrieben und gesagt / und wäre genug,  
-dass man es geschrieben hätte / und wäre der Lehrer überflüssig,  
-dass er aber das weiter beweist und bestätigt mit der Schrift. Darauf am wenigsten.  
-Lehrend sind alle Dinge / die ich euch habe geboten / bezeugen  
-jemand, dass sein Glaube nicht / dann bleibt noch Stand / ich habe euch  
-noch viel zu sagen.  
+nicht etwas verkündet oder eingesprochen habe, das mit ausgedrückten Worten in dem Evangelium oder in den Episteln oder in den anderen biblischen Schriften im Besonderen nicht begriffen sei, da doch der Herr Jesus selbst spricht: «Ich habe euch noch viel zu sagen» usw. Hätte sie der Heilige Geist nicht mehr gelehrt als so viel, wie in der Schrift und im Evangelium enthalten ist, so folgte, dass Christus diese Vorrede «Ich habe euch noch viel» usw. vergebens geredet hätte; es wäre doch zuvor genügend geschrieben und gesagt, und es wäre genug, dass man es geschrieben hätte, und der Lehrer wäre überflüssig. Dass er aber das weiter befestigt und bestätigt mit der Schrift, Mt, letztes Kapitel: «Lehrt sie alle Dinge, die ich euch geboten habe», das befestigt ihm diese seine Glosse nicht; denn das bleibt noch stehen: «Ich habe euch noch viel zu sagen.»
 
-**Berchtoldus.**  
+**Berchtold Haller**
 
-Der Bichtuatter hat sich nicht bemüht / um die  
-Antwort über den Spruch Johannes im xviii.  
-Ich habe euch noch viel zu sagen / besonders vermute  
-daraus zu erhalten / dass der heilige Geist / die Kirche viel  
-gelehrt hat durch die Väter / das noch nicht in der Schrift  
-gegründet ist / sage ich wiederum / Christus spricht / ich habe  
-euch viel zu sagen / aber nicht anders / dann hat die Schrift  
-alles Gute / und ist genug und vollkommen, den Menschen  
-zu unterweisen zum Heil / zu Timotheus im ii. Kapitel.  
-Darum ist es nicht gut, dass / also von dem Geist, der war,  
-nicht gelehrt werden kann / weil in der Schrift kein Grund  
-vorhanden ist / Bewahrung / dass der Geist Gottes anders gelehrt habe /  
-dann in der Schrift verfasst sei / und das nach …
+Der Beichtvater hat sich nicht begnügt mit der Antwort auf den Spruch Joh 16: «Ich habe euch noch viel zu sagen», sondern meint, daraus zu erhalten, dass der Heilige Geist die Kirche viel gelehrt habe durch die Väter, das schon nicht in der Schrift gegründet ist. Da sage ich wiederum: Christus spricht: «Ich habe euch viel zu sagen», aber nichts anderes; denn die Schrift hat alles Gute und ist genügend und vollkommen, den Menschen zum Heil zu unterweisen, 2 Tim 3. Darum kann nicht gut sein und so von dem Geist der Wahrheit nicht gelehrt werden, was in der Schrift nicht Grund hat. Beweist, dass der Geist Gottes anderes gelehrt habe, als in der Schrift verfasst ist, und das nach dem Wortlaut des Mandats.

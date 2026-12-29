@@ -1,18 +1,15 @@
-Seite CLVII  
-**Schlussrede.**  
+# Seite 329
 
-Hiermit ist die Verlegung, wie er sagt: Der fleischliche Verstand ist kein nützliches, sondern ein gezwungenes Los, und der Herr spricht noch ein Wort, und richtet das Kapitel in ein zusammenfassendes Gespräch. Er will, dass ich zu euch rede, seit der Geist des Lebens – das ist, wie ich euch gesagt habe. Also glauben und vertrauen wir, dass das Leben uns lebhaft macht und den Geist Gottes in uns zeigt, welcher, wie Christus in seinem Herzen versichert, sich gern dem Trost beugen lässt.  
+Darum ist seine Auslegung, da er sagt, das fleischliche Verständnis sei nichts nütze, eine gezwungene Glosse. Und der Herr redet noch ein Wort und zieht das Kapitel in eine Summe und spricht: Die Worte, die ich euch rede, sind der Geist und das Leben, das heisst, wie ich euch gesagt habe. Also macht uns Glauben und Vertrauen lebendig und zeigt den Geist Gottes in uns an. Wenn dessen ein Christ in seinem Herzen versichert ist, wird er sich gern mit diesem Trost begnügen.
 
-**Pfarrer von Sant Gallen**  
+**Pfarrer von St. Gallen**
 
-Ehrlich unsere eingeführte Erklärung über die angezogenen Worte, mit gegebener Antwort, um kurze Willen belegen wir sie den Akten und dem christlichen Leser.  
+Erstens befehlen wir unsere eingeführte Erklärung über die angeführten Worte mit der gegebenen Antwort um der Kürze willen den Akten und dem christlichen Leser.
 
-**Ecolampadius**  
+**Oekolampad**
 
-Wir belegen das auch der Kirche Christi und allen christlichen Lesern.  
+Wir befehlen es auch der Kirche Christi und allen christlichen Lesern.
 
-**Pfarrer von Sant Gallen**  
+**Pfarrer von St. Gallen**
 
-In den drei Artikeln des Glaubens, nämlich dass er sich zum Himmel aufwärts bewegt, sollen alle christlichen Herzen wissen, dass Christus das Abendmahl eingesetzt hat mit den Worten: „Nehmt und esset.“ Das ist mein Leben; es ist bei seinen Jüngern noch zu werden gewesen, und die himmlische Fahrt ist noch nicht vollendet, darum dass er zum Himmel strebt mit göttlicher Kraft; so hat er im sterblichen Leben nicht entgegen seiner Kraft gehandelt. So wird Christus nach unserem Glauben, wie wir bekennen, eins sein mit dem Vater.  
-
-**Johannes**
+Zu den drei Artikeln des Glaubens, nämlich dass er aufgefahren sei in die Himmel, sollen alle christlichen Herzen wissen: Als Christus das Nachtmahl eingesetzt hat mit den Worten: Nehmt und esst, das ist mein Leib, ist er bei seinen Jüngern noch auf Erden gewesen und hatte die Himmelfahrt noch nicht vollführt. Darum kann es dem nicht entgegen sein, dass er aus göttlicher Kraft in den Himmel aufgestiegen ist, da er es zuvor im sterblichen Leben geredet hat. Da nun Christus nach unserem gemeinsamen Glauben, wie wir bekennen, eins ist mit dem Vater, Jo-

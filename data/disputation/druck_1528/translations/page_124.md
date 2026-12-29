@@ -1,13 +1,11 @@
-Seite [X]  
-Die erste  
+# Seite 124
 
-Ich rede dagegen, dass Christus allen Zwölfen die Gewalt der Schlüssel gibt, Matthäus Kapitel XVIII oder Johannes Kapitel XX.  
-Ich rede aber dagegen, dass Petrus nicht besonders verachtet wird, auch dass er gelehrt sei – das bringe ich.  
-Ich glaube, dass Christus Petrus von den Stunden gelehrt hat, dass er ihn besonders verachtet hat.  
-Oder Johannes XXIII, dass er ihn hat befohlen, die Härte beiderseits der Schöpfung zum dritten Mal zu ...
+Ich rede nicht dagegen, dass Christus allen zwölf Boten die Gewalt der Schlüssel gegeben habe, Mt 18 oder Joh 20. Ich rede aber dagegen, dass Petrus seine besondere Verheissung nicht auch da gewährt worden sei; das bringt bei. Ich glaube eher, dass Christus sie Petrus sogleich gewährt habe, als er sie ihm besonders verheissen hat, oder Joh 21, wo er ihm zum dritten Mal befohlen hat, die Herde der Schafe zu weiden usw.
 
-Berchtoldus+  
-Alle haben darauf hingewiesen, dass Meister Nikolaus in seiner ersten Rede behauptet, er verkennt, dass Petrus allein die Schlüssel habe; der Text kann das nicht: dann steht nicht „Tibi soli dabo“, sondern ...? Sie sind jedoch auch nicht gelehrt, allein in diesen Worten, Johannes im letzten Kapitel: „Weid mein Schaf“, dann ist das Schaf weiden für alle Verkünder des Wortes Gottes bei welchen ... Und noch am Feiertag, weil die Leistung der Schlüssel allen Aposteln gegeben ist, so erstreckt sich auch die Verachtung von ihnen allen.
+**Berchtold Haller**
 
-Zwingly+  
-Ich begehe, lieber Bruder, zur Erklärung des Wortes Johannes im Kapitel XXIII: „Weid mein Schaf“ …
+Alles hängt daran, dass Meister Niklaus seine erste Rede beweise, wo er meint, die Schlüssel seien Petrus allein verheissen. Das gibt der Text nicht her, denn es steht nicht: «Tibi soli dabo» (Dir allein werde ich geben), sondern frei. Sie sind ihm auch nicht, ihm allein, gewährt in den Worten Joh, letztes Kapitel: «Weide meine Schäflein»; denn die Schäflein zu weiden ist allen Verkündern des Wortes Gottes anbefohlen. Und noch heute gilt: Weil die Gewährung der Schlüssel allen Aposteln gegeben ist, so erstreckt sich auch die Verheissung auf sie alle.
+
+**Zwingli**
+
+Ich begehre, liebe Brüder, zur Erläuterung des Wortes Joh 21 «Weide meine Schäflein» ganz wenig zu reden, und bezeuge zum ersten, dass ich die Sprüche der Lehrer nicht darum anführen will, um damit die Kraft oder Gewalt der Schrift zu beweisen, sondern damit auch die Gegenpartei, die des Papstes, in ihrer Lehre,

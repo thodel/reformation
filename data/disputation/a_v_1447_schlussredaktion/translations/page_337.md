@@ -1,32 +1,9 @@
 # Seite 337
 
-B.
-Der dritte Schluss,
-genannt, "Oermissen" hat auch der Herr getan. Die Juden
-fragten nach Werken, von denen wollte Er sie zum
-Glauben ziehen und nannte nach ihrer Rede den Glauben
-ein Werk Gottes, das ist ein Werk, das bei Gott
-gelten würde. Als hätte Er gesagt, zu fragen
-nach Werken, damit ihr Gott gefallt, glaubt
-ihr an mich, das war ein rechtes göttliches Werk und
-würde meinem himmlischen Vater gefallen. Das
-andere alles ist in der Erklärung Herrn Berchtel
-überflüssig erläutert.
-Johannes Buchstabe:
-Er bringt mir zu Zitaten Glossen, eine vollkommene Schrift,
-als auch gestern in der anderen "Achtusschreven". Oh, ich
-habe darin fortgeführt: drei aufrichtige (Zeugnisse) finden sich in dieser Erklärung auch
-dienend zu den Philippern am 1. und ist gegeben worden.
-Prima Petri am. 2: Christus hat für
-uns gelitten. Prima Johannes 2: welcher
-spricht, dass er in Christo bleibe, der soll wie
-Christus gewandelt hat, auch wandeln. Durch solche
-Schriften auch gnugsam offenbar, dass der bloße
-einige Glaube nicht gnugsam zur Seligkeit ist.
-Mitwind wirf auf dieselben doch aufrichtig, gestern
-eingeführt, dass Christus Leiden gibt zu verstehen von
-dem Leiden, das uns Gott zuschickt und nicht selbst
-erweckt, doch ohne Schrift, dass hierbei das an
-Christus Glaubende im Stamm halt. Alles das, so im
-Neuen Testament geschrieben steht, zu vollbringen
-und anzunehmen, als Christus spricht Johan-
+**Die dritte Schlussrede**
+
+nannt. Ebenso hat es auch der Herr getan. Die Juden fragten nach Werken; von denen wollte er sie zum Glauben ziehen, und er nennt nach ihrer Redeweise den Glauben ein Werk Gottes, das heisst ein Werk, das bei Gott gelten würde. Als hätte er gesagt: «Ihr fragt nach Werken, mit denen Ihr Gott gefallt. Glaubtet Ihr an mich, das wäre ein recht göttliches Werk, und Ihr würdet meinem himmlischen Vater gefallen.» Das andere alles ist in der Erklärung von Herrn Berchtold reichlich erläutert.
+
+**Johannes Buchstab**
+
+Ihr bringt mir zuzeiten Glossen ohne vollkommene Schrift, wie auch gestern in der zweiten Schlussrede, als ich drei Sprüche anführte, die jetzt auch zu dieser Schlussrede dienen: Phil 1: «Euch ist gegeben zu tun [?]»; 1 Petr 2: «Christus hat für uns gelitten»; 1 Joh 2: «Wer sagt, dass er in Christus bleibe, der soll auch wandeln, wie Christus gewandelt ist.» Durch solche Schriftstellen ist auch genügend offenbar, dass der blosse Glaube allein nicht genügt zur Seligkeit der Seele. Ihr antwortet mir auf dieselben drei Sprüche, die ich gestern angeführt habe, das Leiden Christi sei von dem Leiden zu verstehen, das Gott uns zuschickt, und nicht vom selbst erwählten; doch dies ohne Schrift. Ich sage hierbei, dass an Christus glauben in sich enthält, alles das zu vollbringen und anzunehmen, was im Neuen Testament geschrieben steht, wie Christus spricht in Joh

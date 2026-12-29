@@ -1,27 +1,3 @@
 # Seite 227
 
-C
-Christus, besonders Christus vor der Kirche
-von Ewigkeit ist, und die gleichen ihm
-unterliegen, zum anderen die etc. Prälaten
-Häupter, und Obern, die der Kirche genannt werden, sind
-im Hauptamt / noch vermögend, den straft
-Denn sie nicht der Heiland der Kirche
-und die 9 Schrift weiß mit von
-geistlichen Prälaten, die da herrschen
-Als ob sie Herren wären, sondern allein von Hirten,
-Prediger und Diener des Wortes Gottes.
-Zum Dritten, so mangelt der Kirche
-Christi keine Ordnung, wann er sie
-tatsächlich
-vollkommen ansieht. Durch den Apostel
-Paulus in der ersten Epistel an die Korinther:
-Am [Kapitel] Eij [oder Ei], seine Ephesern, am IV Kapitel,
-gestern genugsam verhört. Zum Vierten
-die Schrift vorhin, dem V. Buch Mose
-am XVII. Kapitel unterrichtet die Schluss-
-rede. Mit dem, dass Christus ist der
-oberste Priester, dann bedarf es nicht, dass
-Darzuso [oder: dazu so]
-Sarazenische (muslimische) Priestertum
-haben. Die ewigen Priester des alten
+Christus, sondern Christus ist vor der Kirche von Ewigkeit her, und die Kirche ist ihm einverleibt. Zum Zweiten: Die er Prälaten, Häupter und Obere der Kirche nennt, sind nach Ausweis der Schrift keine Häupter. Denn sie sind nicht der Heiland der Kirche, und die Schrift weiss nichts von geistlichen Prälaten, die da herrschen wie Herren über Leib und Leben, sondern allein von Hirten, Predigern und Dienern des Wortes Gottes. Zum Dritten mangelt der Kirche Christi keine Ordnung. Denn er hat sie genügend angezeigt durch den Apostel Paulus, 1 Kor 12, Eph 4, gestern genügend gehört. Zum Vierten: Die Schriftstelle aus dem fünften Buch Mose, Kapitel 17, widerspricht der Schlussrede nicht. Denn Christus ist der oberste Priester, den das aaronitische Priestertum da bedeutet hat. Dazu haben dieselben Priester des Alten

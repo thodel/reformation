@@ -1,0 +1,5 @@
+# Seite 514
+
+zu essen geben könnte, der in vielen anderen Sachen viele andere übernatürliche Taten eröffnet hat: beim Durchgang durch das Rote Meer, bei der Speisung mit dem Himmelsbrot und in anderen Wunderwerken, durch Mose verfasst.
+
+Soll nun die Figur oder Bedeutung des Leibs Christi nützlich oder gut sein, wie viel mehr das Wesen an sich selbst, das dadurch bedeutet werden soll. Denn Christus ist nicht nur leiblich genossen, ohne Geist und Glauben, sondern auch gekreuzigt, unsere Sünde bezahlend, unfruchtbar [?]. Desgleichen gibt es auch über diesen Spruch eine Erklärung, die der Schrift also entgegen sein möchte [?]: Durch dessen leibliches Anrühren mit beiwesendem Geist die Aussätzigen gereinigt worden sind, sollte nun dessen Leib oder Fleisch unnütz sein, das aus dem Heiligen Geist empfangen ist, in dem alle Vollkommenheit der Gottheit gewohnt hat, Kol 2? Es trägt sich auf [?] in diesem Verständnis: Tut es der Mensch geistlich, das ist, wenn er es aus seinem Herzen tut, so ist es gut und nützlich. Denn wie

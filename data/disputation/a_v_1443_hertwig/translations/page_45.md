@@ -1,51 +1,9 @@
 # Seite 45
 
-sin-  
-,, vest, und  
-Halte ich genug an, dass Sankt Peter  
-seiner  
-und anderer Nachkommen, statt-  
-Halter  
-risti, haben empfangen-  
-gen vff er den Zubinden, und  
-des  
-Gewalt  
-entbinden, zuwachsen, und lehren,  
-Das gehört dem Weiden zu, zu-  
-Denen  
-hab ich gebeten, und verboten diesen, und  
-vorgesagt  
-anderen, minderer regierenden  
-gönt die  
-gent die Schrift, das Wort  
-Schrift  
-anderen Haupt, ist's klar, an dem ersten  
-mindren fen  
-Buch der König, am x  
-Appell  
-regierenden  
-oder In-  
-sprach Samuel, usw., dem Wort  
-H. Den  
-Namen  
-Gottes zu Sook, wo die klein  
-des  
-war ist in deinen Ohren, bist du  
-Höripts  
-worden ein Haupt in den-  
-thl… Iszrahel, eines  
-8to, die fürnehmlichen  
-Höüpter, der Völker,  
-Martinus Büzr,  
-.  
-Die angezeigte Schrift, da-  
-heilig mit dem Wort Gottes, ernst  
-werde.  
-lich gehandelt, würde durch meine  
-Brüder, nach Ordnung geantwortet,  
-werden, das soll bewährt sein, der  
-Bischofstatter, das Sankt Petters  
-Bevelch, in möge zu einem Haupt  
-der Kirche machen, dazu hat  
-er angezogen, das XV Kapitel, des  
-ersten Buches Samuel, da gemeldet
+halte ich für fest und genügend, dass Sankt Peter und andere, seine Nachfolger, Statthalter Christi, die Gewalt empfangen haben, auf Erden zu binden und zu entbinden, zu weisen und zu lehren. Das gehört zum Weiden: zu gebieten und zu verbieten. Denen, habe ich vorhin gesagt, gönnt die Schrift den Namen des Hauptes; auch anderen, minderen Regierenden gönnt die Schrift das Wort Haupt.
+
+Es ist klar, im ersten Buch der Könige im 20. Kapitel sprach Samuel aus dem oder in dem Wort Gottes zu Saul: «Als du klein warst in deinen Augen, bist du ein Haupt geworden in den Geschlechtern Israels.» Am 6: «Die vornehmsten Häupter der Völker.»
+
+**Martin Bucer**
+
+Auf die angeführte Schrift wird, damit das heilige Wort Gottes ernsthaft behandelt werde, durch meine Brüder der Ordnung nach geantwortet werden. Der Beichtvater sollte bewähren, dass Sankt Peters Auftrag ihn zu einem Haupt der Kirche machen könne. Dazu hat er das 15. Kapitel des ersten Buches Samuel angeführt, wo gemeldet

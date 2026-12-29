@@ -1,0 +1,5 @@
+# Seite 694
+
+könnten. Wir haben ein klares Zeugnis, Lk 23, von dem Schächer am Kreuz, zu dem Christus sprach: «Heute wirst du bei mir sein im Paradies.» Womit wird dieser Schächer gefegt? Wer will ihn Christus abjagen und in das Fegefeuer treiben? Solche und andere Schriftstellen zwingen dazu, dass der Glaube und das Vertrauen auf Christus Jesus, die Kostbarkeit [?] seines Leidens und Sterbens, kein Fegefeuer dulden kann. Denn nichts Verdammliches ist an denen, die in Christus Jesus sind. Ist nun nichts Verdammliches an ihnen, so wird auch nichts Qualvolles oder Strafwürdiges an ihnen sein, Röm 8. Es findet sich auch in keiner Schrift, dass es vor der Menschwerdung Christi ein Fegefeuer gegeben habe; noch viel weniger, nachdem er uns mit seinem Sterben erlöst hat.
+
+Es ist auch christlicher Liebe zuwider. Denn alle Totendienste, seien es Seelenmessen, Vigilien, Kerzen, Ampeln, geschehen ungleich, mit Ansehen der Person, viel reichlicher und üppiger für die Reichen als für die Armen. Es folgte

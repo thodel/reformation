@@ -1,15 +1,15 @@
-Seite LXVII  
+# Seite 149
 
-**Schlußred.                                      LXVII**  
+und dem Heiligen Geist. Das sind nun drei Personen, das ist Gott der Vater, Gott der Sohn, Gott der Heilige Geist. Die drei sind das recht wesentliche Haupt der christlichen Kirche, die diese regieren, lebendig machen, im Leben erhalten und das Heil geben. Darum kann nicht gesagt werden, dass Christus das einzige Haupt sei, aber wohl das Haupt der christlichen Kirche, mit Gott dem Vater und dem Heiligen Geist.
 
-Und der Heilige Geist – das sind nun drei Personen: Gott, der Vater; Gott, der Sohn; Gott, der Heilige Geist. Die drei sind das wesentliche Haupt der christlichen Kirche, die das Selbe regierend, lebendig macht, im Leben bewahrt und das Heil gibt. Darum darf nicht geleugnet werden, dass Christus das einzige Haupt ist, aber wohl das Haupt der christlichen Kirche mit Gott, dem Vater und dem Heiligen Geist.  
+**Zwingli**
 
-**Zwingli.**  
+Der gute Herr erkennt noch nicht, dass, obgleich drei Personen in der Gottheit sind, die drei Personen nichtsdestoweniger ein einziger Gott sind, und dass, was von dem Vater geredet wird oder vom Sohn oder vom Heiligen Geist, nichtsdestoweniger unter der Person eines jeden der einzige Gott verstanden wird. Davon ist nicht nötig länger zu sagen, denn es wäre ganz schimpflich, wenn man in der löblichen Disputation solche verdächtigen Argumente machen liesse, die sich da unterstünden, die einzige Einheit des einzigen Gottes zu teilen oder viel zu machen, darum weil es drei Personen sind usw.
 
-Der Gott, Herr, erkennt noch nicht, dass gleich drei Personen in der Gottheit existieren. Die drei Personen sind nicht ein und derselbe Gott, und das wird sowohl vom Vater, als auch vom Sohn, als auch vom Heiligen Geist gelehrt. Sie sind nicht dieselbe und zugleich gleiche Person, aus der ein einziger Gott verstanden wird. Es ist nicht nötig, länger darüber zu reden; sonst wäre es zu spät, dass man in der lobenswerten Disputation solche argwöhnischen Argumente zulässt, die das einheitliche Wesen des einen Gottes verdeutlichen sollen. Darum sind es drei Personen.  
+Auf solches hin ist sein Argument unkräftig. Solange er uns nicht einen anzeigt, der wahrer Gott und Mensch ist, so bleibt für und für der einzige Christus das einzige Haupt der Kirche, auch wenn wir dieses Wort «einzig» nie aus der Schrift bewiesen hätten, was doch vollkommen in den Akten geschehen ist.
 
-Offensichtlich ist sein Argument unkräftig, all das, was er uns nicht gezeigt hat, nämlich einen, der wahrer Gott und Mensch ist; so bleibt für und für den einen Christus das einzige Haupt der Kirche, ob wir gleich dieses Wort aus der Schrift noch nie bewertet haben, das doch vollkommen in den Akten auf dem 17. Blatt geschehen ist.  
+[Rand: Siehe hiervor auf dem 17. Blatt.]
 
-**Daniel Schatt.**  
+**Daniel Schatt**
 
-Der wohlgezeichnete Meister Ulrich Zwingli hat zu Beginn dieser heutigen Rede gesagt, dass ich noch nicht …
+Der wohlgelehrte Meister Ulrich Zwingli hat geredet und sagt am Anfang dieser jetzigen Rede, dass ich noch nicht

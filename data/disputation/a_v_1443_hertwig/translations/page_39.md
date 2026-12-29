@@ -1,19 +1,11 @@
 # Seite 39
 
-und  
-was er geredet.  
-zwar, lassen wir nachschreiben.  
-Conclusio.  
+Kirche selbst lehrt und regiert, auch zu einem tugendhaften Leben führt. Und was er geredet hat, lasse er zu. Aber Ihr
 
-Sie haben, nach der Länge bewahrt, gleich selbst gelehrt und regiert, führt auch zu einem tugendlichen Leben, aber …  
+[Rand: Sie haben es der Länge nach bewährt.]
 
-2 auf das Herr Berchtold gefragt, ob er das nachlasse, sagt er aber: Ja, er habe noch hiermit nicht bewahrt, dass Christus als das einfließende Haupt nicht regiere, die heiligen christlichen Kirchen, durch seinen gesetzten Statthalter, zuletzt spricht er seiner Bewahrung dagegen, dass Christus nicht die Kirchen regiere, durch seinen Statthalter, in sittlichem einem christlichen Leben,  
+Daraufhin hat Herr Berchtold gefragt, ob er das zulasse. Er sagt: Ja; er habe aber hiermit noch nicht bewährt, dass Christus als das einfliessende Haupt die heilige christliche Kirche nicht durch seinen gesetzten Statthalter regiere. Keiner dieser Sprüche bewähre zuletzt, dass Christus die Kirche nicht durch seinen Statthalter in einem tugendhaften Leben regiere.
 
-Darum hat Herr Berchtold geantwortet, unser Schlüsselwort läßt … etc. ward gelesen –  
+Dazu hat Herr Berchtold geantwortet: Unsere Schlussrede lautet — sie wurde verlesen (scribatur conclusio [die Schlussrede soll geschrieben werden]) —, dass Christus unser einziges Haupt sei, der seine Kirche lehrt, regiert, führt und zu einem tugendreichen Leben bringt, was keiner Kreatur möglich ist. Dass er aber einen gesetzten Statthalter vorwendet, der solches vermöge, das zeige er doch mit der Schrift; denn das heisst Christus geschmäht.
 
-1 das Christus  
-ich sei unser einziger Haupt,  
-der seine Kirchen lehrt, regiert, führt und bringt zu einem tugendhaften Leben, das seiner Gnade möglich ist, das er aber verwirft, von einem gesetzten Statthalter, der solches Vermögen hat, doch ziehe das mit der Schrift, dann das Jst Christus geschmückt,  
-
-Herr Martti  
-auf solches ist dargestellt, „Luzer, bei … und geredet,
+Daraufhin ist Herr Martin Bucer aufgestanden und hat geredet: Liebe Brüder

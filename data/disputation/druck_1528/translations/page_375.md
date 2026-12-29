@@ -1,12 +1,13 @@
-Seite CLXXX  
-Schlußred. CLXXX  
+# Seite 375
 
-Stelle: Sie sind nun vollendet, das ist beschlossen; so würde alles andere opfern müssen, vergeblich sein, wie man meint (wie die Menschen Opfer geben). Es helfe den Christen, so muss man klarlich folgen, dass Christus das Opfer nicht vollendet hat. Also ist es auch mit dem genug tun, wie überflüssig angezeigt ist. Darum durch diesen Ort Pauli, alles auf sich am 95. und 98. Blatt.  
+Sind sie nun vollendet, das ist vollständig gemacht, so muss jedes andere Opfern vergeblich sein. Und wenn man meint (wie die Messopferer vorgeben), es helfe den Christen, so muss ja klar folgen, dass es Christi Opfer nicht vollendet hat. Ebenso ist es auch mit dem Genugtun, wie reichlich angezeigt ist. Darum ist durch diese Stelle des Paulus alles Opfern und deshalb auch das Messopfer verworfen.
 
-Ferner und deshalb ist auch das Menschenopfer verworfen. Das hat er aber über solchem uns eingeschüttet. Christus hat für uns genug getan, so folge, dass wir nicht dürfen tun; das ist bei der dritten Schlussrede genügsam beantwortet. Weiter hat er angezeigt, wir müssen ein ewiges … am 94. Blatt.  
+[Rand: Siehe am 96. und 98. Blatt.]
 
-Opferer und Opfer haben: so sei Christus nun einmal gestorben, darum werde derselbe Tod nicht das ewige Opfer sein, sondern man müsse täglich im Menschen zuerst opfern. Darauf geben wir die Antwort, unser Opfer: das ist der Tod Christi Jesu, der wohl einmal am Kreuz gebracht worden ist. Es gilt aber vor Gott, für und für, bis alle Sünden derer, die erwertet werden, abgetan sind und Christus das Recht dem Vater übergibt, das es jetzt ohne Mittel bedarf, sondern Gott sei alles in allen.  
+Dass er uns aber aus solchem vorgehalten hat, wenn Christus für uns genuggetan habe, so folge, dass wir nichts [?] zu tun brauchten, ist bei der dritten Schlussrede genügend beantwortet.
 
-Darauf schreibt Paulus am XV. zu den Korinthern, der ersten Epistel. Und wir sollen des Herrn Opfer, seinen Tod, auch täglich in allen … bis zu dem völligen Absterben der Sünden üben. Zu welchem Opfer dann uns Paulus zu den Römern am … ermahnt, gedeckt sind auch zu … am ersten.  
+[Rand: Siehe am 94. Blatt.]
 
-Also ist auch geantwortet von der Figur des Osterlammes, von dem täglichen Opfer im Gesetz: Christus ist ein Mal gestorben, unser wahres Osterlamm, und vertritt uns aber täglich vor dem Vater. So sollen wir auch unser ewiges Leben und dank dafür täglich opfern. Welches alles in uns dem Geist Christi Jesu, unser einig(e) und ewiges Opfer, entspricht.
+Weiter hat er angezeigt, wir müssten einen ewigen Opferer und ein ewiges Opfer haben. Da Christus nun einmal gestorben sei, werde dieser Tod nicht das ewige Opfer sein, sondern man müsse täglich in der Messe erst opfern. Darauf geben wir die Antwort: Unser Opfer, das ist der Tod Christi Jesu, ist wohl nur auf einmal am Kreuz vollbracht worden, es gilt aber vor Gott für und für, bis alle Sünden der Auserwählten abgetan sein werden und Christus dem Vater das Reich übergeben hat, dass es jetzt keiner Vermittlung bedarf, sondern Gott alles in allem sei. Davon schreibt Paulus 1 Kor 15. Und dieses Opfer des Herrn, sein Tod, wird auch täglich in allen Auserwählten geübt bis zum gänzlichen Absterben der Sünden. Zu diesem Opfer ermahnt uns dann Paulus Röm 12 und gedenkt seiner auch Kol 1.
+
+Damit ist auch geantwortet auf die Figur des Osterlämmleins und des täglichen Opfers im Gesetz: Christus ist einmal gestorben, unser wahres Osterlämmlein, und vertritt uns aber täglich vor dem Vater. So sollen auch wir unseren eigenen Leib und Dank auch täglich aufopfern. Das alles

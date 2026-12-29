@@ -1,0 +1,7 @@
+# Seite 360
+
+wie früher gehört, auch bei den Götzenmahlen erschienen, und dass er also sagen wolle: Wer nicht mit rechtem Glauben zu dem Nachtmahl kommt, der missachtet ja und verachtet die Kirche Christi (denn die Kirche wird auch der Leib Christi genannt); und dass er desto mehr so sagen wolle: Wer bei einem Götzenmahl erscheine, der dürfe sich des Gewissens wegen an nichts erinnern. Wenn nun unter euch welche sind, die das Nachtmahl Christi mit etwas Ungehörigem beladen, so sieht man wohl, dass sie eben ohne Gewissen und ohne Erinnerung zu dem Mahl kommen, wie sie auch bei den Götzenmahlen erscheinen, und den Tod und die Gemeinde Christi verachten. Und sie haben mit den Worten also nichts bewiesen.
+
+**Pfarrer**
+
+Eine lange Erklärung, die Meister Ulrich angeführt hat über unseren angeführten Spruch, wie vorn angezeigt: Wir lassen das Verständnis laut seiner Worte den Lesenden erkennen, auf dass ein jeglicher seines Sinnes gewiss sei, nach Röm 14. Dass er aber meint, Paulus nenne es Brot, darum sei es Brot und nichts weiter: Es ist gewiss, dass es ein Brauch der Schrift ist, dass oftmals ein Ding den Namen dessen behält, woraus es gemacht wird. Wie der Mensch Erde geheissen wird, weil er aus Erde gestaltet ist, Gen 2. Auch hat die Schlange des Mose den Namen der Rute behalten, da der Text so spricht: «Die Rute Aarons hat die Ruten der Zauberer verschluckt.» Darum ist mit der Benennung, durch Meister Ulrich angeführt, nichts Besonderes bewiesen. Desgleichen haben

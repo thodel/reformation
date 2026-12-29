@@ -1,30 +1,9 @@
 # Seite 721
 
-11
-Die achte Schlussrede
-von Glaubenssachen, Die werden die Feindschaft und Bosheit
-verbieten, Umso mehr die, So die er verbieten vom 28
-Glauben tratten, So folgt, dass alle die sie verbieten,
-aus dem Zweifel offen, Das, aber hier geredt wird, wie
-machen uns selbst die er verbotten, Ist vorangegangener
-Zeigt, dass wir Gott nicht vergessen sollen, dass Er uns
-nicht geben will, und wo aber das geschieht, das ist
-wie vorgesagt, ein Versäumnis ist, nicht irgendein Gehor-
-sam oder Glaube, Denn wo Glaube ist, da ist die
-höchste Pflicht, wo man Gunst gelobt tut, ist ein
-großes Zeichen, dass Glaube da nicht ist,
-Johannes Buchstabe
-8 ist klar, dass Manias nicht gehalten hat, Gunst
-wäre er nicht garstig gestorben, Der Keuschheit
-halb, wird niemand abgeschlagen, So Sankt
-Paulus aufricht, prima ad Korinther. 10. Gott ist
-getreu, der euch nicht lässt versucht werden, über
-euer Vermögen, wann Er macht auch für kommendes
-der Versuchung, dass ihr die mögen erleiden, u. Das
-aber Paulus aufricht, Ist Seie besser auch zu vermach-
-len, dann gebreut werden, Soll ein Jeder vorhin
-solches erfahren, So Er die Priesterschaft an sich nä-
-me. Des Witwes halb sag ich also, Das aus
-dem neuen Testament, nirgend erhalten mag
-werden, dass ein Priester ein Weib mag nehmen,
-und So man den Paulus, auf das hinderste Punktli-
+**Die neunte Schlussrede**
+
+vom Glauben abtreten; die werden die Ehe und Speise verbieten.» Wenn nun die, die die Ehe verbieten, vom Glauben abtreten, so folgt, dass alle, die sie verbieten, aus dem Teufel sind. Dass aber hier gesagt wird, wir machten uns selbst die Ehe verboten: Es ist vorher genug angezeigt worden, dass wir Gott nicht verheissen sollen, was er uns nicht geben will, und dass es, wo das doch geschieht, wie vorher gesagt, eine Vermessenheit ist, nicht ein Gehorsam oder Glaube. Denn wo Glaube ist, da ist die höchste Pflicht. Wo man sonst Gelübde tut, ist es ein gewisses Zeichen, dass da kein Glaube ist.
+
+**Johannes Buchstab**
+
+Es ist klar, dass Hananias nicht gehalten hatte; sonst wäre er nicht plötzlich gestorben. Was die Keuschheit betrifft, wird niemand abgewiesen. So spricht Sankt Paulus, 1 Kor 1: «Gott ist getreu, der euch nicht über euer Vermögen versucht werden lässt; denn er schafft auch einen Ausweg aus der Versuchung, dass ihr sie ertragen könnt» usw. Dass aber Paulus spricht, es sei besser, sich zu vermählen, als gebrannt zu werden: Das soll ein jeder vorher erfahren, ehe er das Priesteramt auf sich nimmt. Was den Bischof betrifft, sage ich so, dass aus dem Neuen Testament nirgends erwiesen werden kann, dass ein Priester eine Frau nehmen darf. Und wenn man den Paulus bis auf das letzte Pünktchen

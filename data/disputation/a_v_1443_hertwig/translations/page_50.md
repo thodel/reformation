@@ -1,59 +1,9 @@
-# Seite 50
+# Seite 50
 
-Darm  
-wenn der Bischof, bewahre  
-der heilige Peter, oder  
-würde, er  
-einige Apostel Gewalt, haben, oder  
-zu anderen und  
-würde  
-geheilt  
-Die Herzen, für ein Zumachen, so hat  
-haben  
-er euch bewahrt, dass er ein Haupt der  
-Kirche sei, Christus ist das Heiligste, dann kann sonst  
-niemand, fremd, und selig machen, dann Christi, und  
-Der Bychtnatter  
-begreift darum Schrift)  
-dass Petrus bezeugt in zu einem Haupt machen,  
-statt Bützer, hat mich mit  
-den  
-Reden gebeten,  
-wie mit vielen würden wäre  
-II.  
-langer ge-  
-wohl mit minder genug gesinnt, wäre um-  
-schweift macht, urteilen das Vernünftige  
-H dem Re-  
-und Petzo am Anfang  
-giment  
-Ich habe von h.  
-seinen Nachkommen geredet (von der äußeren  
-Regierung der Kirche, so kommt hier  
-lichen  
-Martti Bützer Herr, von dem Jüngerlichen  
-Xwár  
-Deshalb ich, vor ein an-  
-mich  
-Regiment,  
-recht ver-  
-fangen, zu geben habe, und will auch zugeben  
-standen  
-hatte,  
-Christus deshalb, sei, das  
-♂  
-haben, das  
-ernst Hoheit der Kirche, ich habe über  
-der äußeren Regierung halb alles ich  
-+ genug  
-oder Dinge  
-Schrift  
-Hoff, in dies und zwei ein  
-gen sprechen  
-und mit diesem dritten dazu  
-die würde ich geben die Schlüssel  
-des Himmels, und weite meine Schaufeln  
-das  
-Auch den, Ew. Christus unser Heiland  
-zu allen seinen Fürsten # gesagt nach  
-seiner verständlichen nützen Johannes am letzten
+Darum, wenn der Beichtvater bewähren würde, dass Sankt Peter oder irgendein Apostel Gewalt gehabt habe, die Herzen zu ändern und fromm zu machen, so würde er auch bewährt haben, dass er ein Haupt der Kirche sei. Christus ist das Haupt; denn es kann sonst niemand fromm und selig machen als Christus. Und er begehrt darum Schrift, dass Petrus' Auftrag ihn zu einem Haupt mache.
+
+**Der Beichtvater**
+
+Herr Martin Bucer hat mich mit langer Rede gebeten; es wäre wohl mit weniger genug gewesen. Wer Umschweife macht, das mögen die Vernünftigen beurteilen.
+
+Ich habe am Anfang von dem Regiment Sankt Peters und seiner Nachfolger geredet — wer mich recht verstanden hat —, von der äusserlichen Regierung der Kirche. So kommt Herr Martin Bucer mit dem innerlichen Regiment daher. Darum habe ich zuvor am Anfang zugegeben und will auch zugegeben haben, dass Christus in dieser Hinsicht das einzige Haupt der Kirche sei. Ich habe aber der äusserlichen Regierung halber, wie ich hoffe, genug Schrift in diesen zwei oder drei Sprüchen. Und mit diesem dritten dazu: «Dir werde ich die Schlüssel der Himmel geben» und «Weide meine Schäflein». Auch den, den Christus unser Heiland zu allen seinen Jüngern gesagt hat nach seiner Auferstehung, im letzten Kapitel von Johannes:

@@ -1,35 +1,5 @@
 # Seite 426
 
-176
-die vierte Schlussrede
-177
-Benedict Jurid mag verstanden haben, dass wir
-lobten unsere Vernunft, bauten (darauf) und Spitzfindigkeit/
-uns bemühen, den Inxeß (gemeint ist "Zugang" oder "Einlass") haben wir aus dem per cap. zum D'form (Dezernatsformular):
-In der Epistel:
-Das (wie gesprochen, handelt) ist,
-soll verwechselt werden (oder: soll verwechselt worden sein), gemeinschaftlich oder gemeinschaft
-konst unser Bruder Allthamer darauf, es soll eine
-Ausschelte verstanden werden, wie sich zu behelfen,
-weniger werden.
-Des geriestenen (gemeinten) Cvortlij Kowcovien
-wir uns auch lassen auf alle Verständigung der Sprachen,
-dass wie es in Latein und Griechisch steht, auf ihm
-wage eine Gemeinschaft und Gesellschaft und nicht
-eine Austeilung. Man sehe das Wörtliche vom Brunwen
-heran, so ist keiner, der nun ins Meer denn ange-
-fangen hat zu lernen. Der wisse das nur, oder der rorippe
-(rotbärtige) ist alles viel als gemein und konkoros (concurrens) ein Mitsoll (gemeinsam)
-so Gemeinschaft mit ihm hat. Die Sprüche aber durch
-Allthamer hinzugezogen, van Gortlij Rowcprien haben auch auf
-ihn/eine Gemeinschaft und lehnen sich nun auf Ge-
-meinsinn, denn auf Austeilen. Man mag in zweierlei
-Weise Gemeinschaft haben, in einem Dienst
-Das Weinper (Weinberg) ist, denn wir, oder über uns ist, also
-mögen wir haben Gemeinschaft im Einnehmen der
-Gnade, so mögen wir auch haben Gemeinschaft im
-Ausgeben. Die Gnade rühmen wir Christen allesamt
-miteinander innen und also sind wir Gesellen, und
-also soll das Gegenwärtige auch verstanden werden, dass
-wir alle Christen Gemeinschaft haben an dem
-Leib Christi, denn er ist unser aller (so wir
+**Die vierte Schlussrede**
+
+Benedikts Einrede verstanden werden kann, dass wir auf unsere Vernunft bauten und uns der Spitzfindigkeit befleissigten. Zur Einrede aus dem 10. Kapitel des ersten Briefes an die Korinther: Wir haben gesprochen, es solle mit «Gemeinsamkeit» oder «Gemeinschaft» verdeutscht werden. Unser Bruder Althamer dringt darauf, es solle als eine Austeilung verstanden werden, und will sich mit dem griechischen Wörtlein κοινωνία behelfen. Nun wollen auch wir uns auf alle Sprachkundigen verlassen: So wie es im Lateinischen und im Griechischen steht, trägt es in sich eine Gemeinschaft und Gesellschaft und nicht eine Austeilung. Man sehe sich das Wörtlein von der Quelle her an. So ist keiner, der auch nur angefangen hat zu lernen, der weiss [?], dass κοινός oder κοινόν so viel ist wie «gemeinsam» und κοινωνός ein Mitgeselle, der Gemeinschaft mit ihm hat. Die Sprüche aber, die Althamer zum Wörtlein κοινωνία angeführt hat, tragen ebenfalls eine Gemeinschaft in sich und neigen mehr zum Gemeinsamsein als zum Austeilen. Man kann auf zweierlei Weise Gemeinschaft haben: an einem Ding, das weniger ist als wir, oder an einem, das über uns ist. So können wir Gemeinschaft haben im Einnehmen der Gnaden, und so können wir auch Gemeinschaft haben im Ausgeben. Die Gnaden nehmen wir Christen allesamt miteinander ein, und so sind wir Gesellen. Und so soll die gegenwärtige Stelle verstanden werden: dass wir Christen alle Gemeinschaft haben an dem Leib Christi. Denn er ist unser aller (wenn wir

@@ -1,32 +1,15 @@
 # Seite 557
 
-Heil!
-Darmus ist hierher gesandt, um des Herrn
-liebe Gnade, sein seliges, einziges und unaussprechliches
-Wort, unsere einzige Tröstung, treulich und aufrichtig
-zu verkünden, auf dass sein Name, hätte er [jemals] gelitten,
-gepriesen werde von jetzt an in Ewigkeit. Amen.
-(Zwingli)
-Von der Transsubstantiation, das ist Verwandlung des
-Brotes in den Leib Christi, ist genugsam angezeigt,
-dass dies neben Gottes Wort nicht bestehen mag. Christus
-hat Abrahams Geschlecht an sich genommen und
-nicht das Geschlecht des Brotes. Das Wort, Johannes
-im 6. Kapitel:
-"Das Brot, das ich euch geben werde,"
-ist auch genugsam gehandelt, wie da vorhin
-angezeigt ist. Ende.
-Buchstabe
-Der Transsubstantio, Hals dienend uns wohl zu,
-dass
-[Summis], ein Wort Johannes 6
-[sei]. "Das Brot, das ich euch geben werde, ist mein Fleisch." Ende.
-Wenn nach meinem Verstand, so mochte das nach
-Auslegung der litterarischen Art, bis hierher diskutiert,
-mit zu dienen. Dergleichen die Worte des
-Nachtmahls, so man dieselbigen an alle Glosse soll
-halten, wird das Brot in mir, ohne die Ge-
-stalt, beseligen.
-Zwingli
-Das aus Johannes am 6. Kapitel ist darinnen
-genug erklärt, dass Christus die Worte da
+warum wir hierher gesandt sind. Der Herr verleihe Gnade, sein heiliges, ewiges und unwidersprechliches Wort, unser einziges Heil und unseren einzigen Trost, treu und tapfer zu verkünden, damit der Name Gottes gepriesen werde von jetzt an und in Ewigkeit. Amen.
+
+**Zwingli**
+
+Von der Transsubstantiation, das heisst der Verwandlung des Brotes in den Leib Christi, ist genügend angezeigt, dass sie neben Gottes Wort nicht bestehen kann. Christus hat Abrahams Geschlecht an sich genommen und nicht das Geschlecht des Brotes. Das Wort Joh 6 «Das Brot, das ich euch geben werde» usw. ist auch genügend behandelt, wie zuvor angezeigt ist usw.
+
+**Buchstab**
+
+Der Transsubstantiation halber dienen uns wohl die Worte Joh 6: «Das Brot, das ich euch geben werde, ist mein Fleisch» usw. Denn nach meinem Verständnis könnte das nach der Auslegung der lutherischen Art, wie bisher disputiert worden ist, nicht dazu dienen. Desgleichen die Worte des Nachtmahls: Wenn man dieselben ohne alle Glosse halten soll, wird nicht mehr das Brot, sondern die Gestalt gesehen usw.
+
+**Zwingli**
+
+Die Stelle Joh 6 ist da oben genug erklärt: dass Christus die Worte, da

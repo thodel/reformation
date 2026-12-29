@@ -1,0 +1,7 @@
+# Seite 491
+
+Wohnungen sind. Aber von dem anderen Haus, das er auf das Fegfeuer zieht, wissen wir nichts. Denn die Schriftstelle Eph 4 dient nicht dahin; er versteht dort diese Welt, dass Christus herabgekommen und wieder zum Himmel gefahren sei. Hierbei soll man auch wissen, dass inferi (die Unteren) bei uns auf Deutsch «die Hölle» genannt wird; Hölle heisst aber nicht nur der Ort der ewig Verdammten, sondern auch der Stand der Seelen nach dieser Zeit im Allgemeinen. Das beweist der Artikel des Glaubens: descendit ad inferos, er ist hinabgefahren zu der Hölle. Nun ist gewiss, dass Christus die Ungläubigen, die in der Hölle waren, das ist in ewiger Verdammnis, weder heimgesucht noch erlöst hat; sondern er hat allein die aus dem Verlangen gewonnen, die da des göttlichen Angesichts beraubt waren und doch gottesfürchtig und gläubig mit Abraham gewesen waren; die hat er heimgesucht und erlöst, wie 1 Petr 3. Und Gen 44: Das deducetis canos meos ad inferos (ihr werdet meine grauen Haare hinabführen zu den Unteren) usw., das ist: in das Grab. Zu dem, was aus dem Psalm angeführt ist, setzen wir, dass zu der Hölle führen und wieder von der Hölle führen nichts anderes ist als töten und lebendig machen. Wo er aber spricht: Du hast meine Seele von der tieferen oder unteren Hölle erlöst, Ps 85, da haben die Hebräer keinen Komparativ.
+
+**Oekolampad**
+
+Es ist aus dem 9. Kapitel Sacharjas ein Spruch angeführt worden mit solchen Worten: Und auch du hast in dem Blut deines Testaments deine Gefangenen herausgelassen

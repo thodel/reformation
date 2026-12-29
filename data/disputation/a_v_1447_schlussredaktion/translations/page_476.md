@@ -1,35 +1,19 @@
 # Seite 476
 
-50
-3.50
-2
-Die vierte Schlussfolgerung
-198
-Pfarrer von F. G.
-Dir wissend wohl, dass das Wort des Meisten
-en/ als eines Menschen mit vermag. Aber so
-wir handeln aus dem Befehl des Wortes Gottes,
-so tut es mit allein natürliche Dinge, sondern
-jede natürliche. Das eröffnet sich in dem
-Wort, so vertraut dem Herrn Antwort, gebietet.
-Durch die ganze Nacht arbeitend haben wir nichts
-gefangen. In deinem Wort aber, will ich unser Spannen
-Als sie solches Schan haben
-Das Neben
-Haben sie umschlossen, eine große Vielfalt der Fische.
-Also mochte zugeführt werden, der Spruch 1. Epistel
-Petri am 1. Kapitel und zum Reinern am per Kapitel auch
-Die erste Schlussfolgerung, darum (ob Gott will) christ-
-lich Reden gehalten worden.
-Zwingli
-Da Petrus sprach: "In deinem Wort will ich
-das Netz ausspreiten", bejahe ich von unserem Bruder
-was äußerlichen Worts Petrus geredet, habe zur des
-Netzes Einlassung.
-Pfarrer von S. G.
-Wie es im Text verfasst, mit allem Inhalt,
-will ich dazu mittun, noch davon nehmen
-und ihm die Worte des Kapitels zur Antwort
-lassen.
-Zwingli
-Ich trage die Person des Einfältigen und bin
+**Die vierte Schlussrede**
+
+**Pfarrer von St. Gallen**
+
+Wir wissen wohl, dass das Wort des Menschen als eines Menschen nichts vermag. Aber wenn wir aus dem Befehl und Wort Gottes handeln, so tut es nicht allein natürliche Dinge, sondern übernatürliche. Das eröffnet sich in dem Wort, da Petrus dem Herrn antwortet: «Gebieter, die ganze Nacht haben wir gearbeitet und nichts gefangen; auf dein Wort aber will ich das Netz ausspannen.» Als sie solches getan hatten, umschlossen sie eine grosse Menge Fische. So könnte auch der Spruch 1 Petr 1 und Röm 10 angeführt werden, auch die erste Schlussrede, die darum (so Gott will) für christlich geredet gehalten worden ist.
+
+**Zwingli**
+
+Da Petrus sprach: «Auf dein Wort will ich das Netz ausbreiten», begehre ich von unserem Bruder zu wissen, was für ein äusserliches Wort Petrus geredet hat, um das Netz auszuwerfen.
+
+**Pfarrer von St. Gallen**
+
+So wie es im Text verfasst ist, mit allem Inhalt, will ich nichts dazutun noch davon nehmen und ihm die Worte des Kapitels zur Antwort lassen.
+
+**Zwingli**
+
+Ich vertrete die Person des Einfältigen und bin

@@ -1,0 +1,7 @@
+# Seite 260
+
+ihn unser einverleibtes Haupt, weil er sich selbst die Kirche einverleibt hat und nicht die Kirche ihn sich. Daher erkenne ich ihn weiterhin als ein einverleibtes Haupt der Kirche an. Von diesem Haupt der Kirche fliessen Gnade, Weisheit, Erlösung und alle Vollkommenheit und alles Gute.
+
+Den Papst nenne ich demnach nicht ein Haupt, sondern ein vorgesetztes Haupt der Kirche, dem es anbefohlen ist, das Amt vornehmlich auszuüben, wie dem Petrus vornehmlich die Schlüssel anbefohlen sind. Er hat ihm auch die Schäflein besonders anbefohlen, sie vor anderen zu weiden, was noch keiner mit der Schrift widerlegt hat. Darum wird klar, in welcher Weise Christus und in welcher Weise Petrus oder seine Nachfolger Häupter der Kirche genannt werden. Damit fällt der Irrtum dahin, da man spricht: «Ist Petrus unser Haupt, so ist er auch unser Erlöser, unsere Seligkeit» etc., wie es von Martin Bucer und auch anderen seiner Brüder geredet worden ist.
+
+Er spricht auch, wo zwei oder drei in seinem Namen versammelt seien, da könne die Kirche nach dem göttlichen Wort handeln, auch in dem, was die ganze Kirche betrifft. Das ist doch nicht so. Denn sonst wären Paulus und Barnabas nicht wegen einer Angelegenheit, die die Kirche betraf, nach Jerusalem geschickt worden; sie hätten es wohl in der Versammlung zu Antiochia erledigt. Paulus war doch ein auserwähltes Gefäss und meinte auch, den Geist Gottes zu haben und das Evangelium nicht von

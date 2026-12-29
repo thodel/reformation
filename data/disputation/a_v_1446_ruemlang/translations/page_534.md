@@ -1,0 +1,7 @@
+# Seite 534
+
+haben tun oder lassen können, da Christus spricht, Lk 9: «Wer seine Hand an den Pflug legt und hinter sich sieht, der ist nicht geschickt zum Reich Gottes.» Nun ist Hinter-sich-Sehen, wie Christus es hier meint, nichts anderes, als von dem abzustehen, was sich einer vorgenommen hat.
+
+**Zwingli**
+
+Paulus schreibt nicht von den Bischöfen oder Priestern des Alten Testaments, sondern von den Bischöfen der christlichen Kirche, der Gelübde wegen, 1 Tim 3 [?], Tit 1. Was die Gelübde betrifft, sagen wir, dass die Gelübde des Alten Testaments zum grösseren Teil äussere, stoffliche Gaben gewesen sind. Wie nun die stofflichen oder leiblichen Opfer aufgehört haben, so haben auch die Gelübde aufgehört, denn das Ende des Gesetzes, das ist Christus. Ferner hat es das Gelübde der Nasiräer gegeben. Die sind auch eine Bedeutung auf Christus hin gewesen, und dennoch ist ihr Gelübde nicht so ein ewiges Gelübde gewesen wie bei uns das der vermeinten Geistlichen, sondern es ist zeitlich gewesen, und es hat einer nach seiner Zeit dieselbe Ordnung verlassen können, Num 6. Demnach ist gewiss: Wie wir nicht mehr unter dem Gesetz sind, sondern unter der Gnade, so soll und kann der Christenmensch kein anderes Gelübde tun als das Gelübde des […] Glaubens, das heisst, da der Mensch durch den Glauben Gott vermählt ist. Wo der Glaube ist, da wird der Mensch keine andere Profession oder keinen anderen Orden bekennen als dessen, an den er glaubt. Denn er weiss, wem er geglaubt hat.

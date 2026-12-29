@@ -1,0 +1,9 @@
+# Seite 690
+
+ist die Schlussrede genügend erläutert und befestigt. Ich hoffe auch, es werden alle Christen geneigt sein, solches Ärgernis, durch das Gott gelästert, eine ganze christliche Gemeinde verärgert und das Wort Gottes in manchem geschwächt wird, […] abzutun. Es gebietet auch Paulus, 1 Kor 7, dass, um Hurerei zu vermeiden, ein jeder (er nimmt niemanden aus) seine Frau und eine jede ihren Mann habe, und wiederum, dass die, welche sich nicht enthalten, sich verehelichen sollen; denn es ist besser, sich zu verehelichen, als Brunst zu leiden. Als ob er spräche: Die Not wird zu der Ehe treiben. Denn wenn Gott nicht die Gabe der Reinheit gibt, sondern den Leib in seiner ersten Schöpfung und Art bleiben lässt, wird ein jeder Gottselige wohl gedrungen, sich zu verehelichen, wenn er recht mit gutem Gewissen leben will.
+
+[Rand: Prediger von Biel]
+
+**Jakob Wurben, Prediger zu Biel**
+
+Ehrsame, liebe Christen! Ich bekenne hier öffentlich vor dieser löblichen Versammlung, dass die 10 Artikel oder Schlussreden christlich, in göttlicher und biblischer Schrift gegründet und mit derselben erhalten und bewiesen sind; ich unterschreibe sie willig und gern. Hiermit will ich auch bezeugt haben, dass ich vor dieser christlichen Versammlung erschienen bin, um für meine Lehre, die den 10 Artikeln (oben genannt) gemäss und gleichförmig ist, jedermann den Grund anzuzeigen und insbesondere denen Antwort zu geben, die mich in meiner Herren Stadt Biel einen Lügenprediger und Gelübdebrüchigen gescholten haben, wie ich mich dazu in Biel öffentlich auf der Kanzel am Sonntag nach der Beschneidung des Herrn erboten und sie hierher auf diese gegenwärtige Disputation geladen habe. Derhalben: Ist jemand hier von Biel oder anderswoher, der mich meiner Lehre und Handlung wegen (und besonders dieser jetzigen Schlussrede wegen) angehen und strafen will, dem will ich hier Antwort geben.

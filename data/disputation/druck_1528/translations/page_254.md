@@ -1,13 +1,9 @@
-Seite [XIXD]
+# Seite 254
 
-Die vierte  
-Also soll das Maß, das Brot, das göttliche Wesen vereinigt, bereitet werden.  
-Er nimmt aber eine bildhafte Rede, die er so viel heißen lässt:  
-Unter dem Brot ist das Leben, unter dem Wein ist das Blut.  
-So folgt nun über die Rede, dass das Brot nicht das Leben ist und der Wein nicht das Blut, sondern unter denen (wie er sagt) ist das Leben und das Blut.  
-Eine solche bildhafte Rede. Er bringt nun bei mit Schriften, dann soll der Spruch auch klar sein, wie er es handhabt.  
+nämlich so, dass das Brot mit göttlichem Wesen vereinigt werde. Ihr nehmt aber eine figürliche Rede an: «ist» soll so viel heissen wie: Unter dem Brot ist der Leib, unter dem Wein ist das Blut. So folgt nun auf Eure Rede, dass das Brot nicht der Leib ist und der Wein nicht das Blut, sondern unter ihnen (wie Ihr sagt) ist der Leib und das Blut. Eine solche figürliche Rede tut nun mit Schriftstellen dar; denn der Spruch will Euch nicht mehr so klar sein, wie Ihr vorgebt.
 
-Am XVI. Tag, Pfarrer von St. Gallen.  
+**Am 16. Tag des Januars**
 
-Auf die nachfolgenden Fragen:  
-Herr Doktor Eco‑Lampadij, nicht nur mit Worten, sondern auch mit Taten, hat mir diese Antwort gegeben: Der Satz des Paulus an die Korinther, Kapitel 5, Vers 14, über das Brot, das wir brechen, ist nicht die Verklärung des Lebens Christi; dann die Weisheit mit den anderen Unfällen oder Accidentibus, die dazu gehören, und darauf sagen wir (doch verwerfen wir völlig unser Verständnis einer christlichen Erklärung), dass die oben genannten Worte, das im Brot und im Leib Christi, mitgefasst werden, und das mit solchem Verständnis, wie es ist, im Johannes‑Kapitel 20. Der Herr hat seinen Jüngern gesagt: Nehmt den heiligen Geist, nicht dass der Segen des heiligen Geistes wäre, sondern dass er mit solchem Mittel ihnen gegeben wurde, wie es für das Essen ist, und dennoch die Substanz des Essens bleibt; auch Gott ist im Menschen und in beiden Naturen, die jetzt erneuert sind. Auch so sagt man mit einem Becher: das ist das Riss‑Wein‑Gefäß, doch der Becher ist nicht die Natur des …
+**Pfarrer von St. Gallen**
+
+Auf die gestrige Abendfrage meines Herrn Doktors Oekolampad, die nicht mit Worten wiederholt werden muss, veranlasst mich zu der ihm gegebenen Antwort der Spruch des Paulus, 1 Kor 10: Und das Brot, das wir brechen, ist das nicht die Austeilung [?] des Leibes Christi? Denn die Weisse mit den anderen Accidentijs oder accidentibus (Akzidenzien) veranlasst uns dazu. Darauf sagen wir (doch unterwerfen wir allezeit unser Verständnis einer christlichen Erklärung): Die oben angeführten Worte vermögen, dass im Brot auch der Leib Christi mitgeteilt werde, und das mit solchem Verständnis, wie da steht, Joh 20: Der Herr hat seine Jünger angehaucht und gesagt: Nehmt hin den Heiligen Geist usw. Nicht dass der Hauch der Heilige Geist wäre, sondern dass er ihnen mit einem solchen Mittel gegeben wurde. So ist auch das Feuer im Eisen, und dennoch bleibt die Substanz des Eisens; auch Gott im Menschen, und beide Naturen unverletzt in ihrem Wesen. Auch wenn man von einem Becher sagt: Das ist Ryfwein, ist doch der Becher nicht die Natur

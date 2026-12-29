@@ -1,28 +1,9 @@
 # Seite 49
 
-[Anlagestrich]  
-Maring Bucerus  
-Liebe Brüder, in ... ich will mir  
-vergütet nehmen, dass ich viel zu dieser  
-rechwalthuon  
-Naring Buerus  
-Nächsten Herrn, liebe Brüder im  
-Herren, demnach die Ordnung ...  
-gnädig Herrn vermag, das wäre ...  
-was zur Erleuchtung der Wahrheit ver-  
-gemeint für ... bringen, das der so nach  
-solle gehend werden, so meiner ich  
-Ein  
-um wenig zu ... Yrz Ingefurter gesen... ,  
-des Bischofsnattes zusagen, nämlich die  
-Er ... Abrund das ... Gnadiger  
-Herren von Bern ausschreiben vermag, das  
-wir mit Geschick gehandelt werden sollen,  
-Er will bewahren das ... im das Einig  
-heut ... der Kirche, dann ... Er  
-will nach dem gnädigen Einfluss in  
-seine Glieder allein der Kirche ...  
-Sie scheinen doch auch andere Eigenschaft  
-des Hauptes, deren er nach Sankt Peter  
-und seine Nachkommen, mögen euch  
-Haupt der Kirche genannt werden
+**Martin Bucer**
+
+Lieber Bruder in Christus, Ihr wollt es mir zugute halten, dass ich viel ein[?] zu dieser rechwalthuon[?].
+
+**Martin Bucer**
+
+Gnädige Herren, liebe Brüder im Herrn! Da die Ordnung meiner gnädigen Herren bestimmt, dass, wer etwas zur Erläuterung der Wahrheit vorzubringen meint, danach gehört werden soll, so gedenke ich, ein wenig zu der jetzt eingeführten Gegenrede des Beichtvaters zu sagen. Nämlich: Da das Ausschreiben meiner gnädigen Herren von Bern bestimmt, dass mit Schrift gehandelt werden soll, will er vendem Abrunt[?] beweisen, dass Christus nicht[?] das einzige Haupt der Kirche ist. Denn ob er wohl nach dem gnadenreichen Einfluss in seine Glieder allein das Haupt der Kirche sei, so seien doch auch andere Eigenschaften des Hauptes, derentwegen nach ihm[?] Sankt Peter und seine Nachfolger auch Häupter der Kirche genannt werden könnten.

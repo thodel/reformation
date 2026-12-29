@@ -1,20 +1,15 @@
-Seite LXIII  
+# Seite 143
 
-**Schlussrede LXIII**  
-***  
-**Berchtoldus.**  
+**Berchtold Haller**
 
-Meister Wilhelm hat den anderen Spruch zum Hebräerbrief am fünften Kapitel allein der weltlichen Oberkeit zugefügt, den Christen aber den Dienst des göttlichen Wortes. So findet man ihn selbst in den Sprüchen; vom Spruch in den Geschichten der Apostel am zwanzigsten Kapitel ist er erst gesagt.  
+Meister Ulrich hat den andern Spruch Hebr 13 allein der weltlichen Obrigkeit zugeteilt, den Christen [?] aber den Dienst des göttlichen Wortes. So findet es sich an den Sprüchen selbst. Vom Spruch Apg 20 ist eben gesprochen worden.
 
-Sich höher  
-am 63. Blatt.  
-***  
-**Senger.**  
+[Rand: Siehe hiervor auf dem 63. Blatt.]
 
-Ich, wie Herr Berchtold meint, beziehe mich auf diesen Spruch zu den Ephesern am fünften Kapitel. Ich habe ihn herangezogen, um zu beweisen, dass geistliche Oberkeit mir entgegensteht; dabei steht jedoch, dass Christus ein Behälter der Kirche ist, ich jedoch das Verlassene bin und nur das Angezeigte habe. Die Frauen sollen ihren Männern gehorsam und untertänig sein, wie einem Herrn; dann ist ein Mann das Haupt der Frauen. So ist auch Christus das Haupt der Kirche.  
+**Sänger**
 
-Ich antworte, dass ich durch diesen Spruch allein zeigen will, dass das Haupt oberhalb ist, ein Herr ist, und dass das eine für das andere genommen werden kann. Damit will ich Christus nicht abbrechen, dass er nicht ein Behälter der Kirche sei; das will ich in die Ewigkeit bekennen.  
-***  
-**Berchtoldus.**  
+Ebenso meint Herr Berchtold, dieser von mir angeführte Spruch Eph 5, um geistliche Obrigkeit zu beweisen, sei gegen mich, weil doch dabei steht, dass Christus ein Erhalter der Kirche sei, ich das aber ausgelassen und nur das angeführt habe: «Die Frauen sollen ihren Männern gehorchen und untertänig sein wie einem Herrn, denn der Mann ist ein Haupt der Frau; so ist auch Christus ein Haupt der Kirche.» Darauf antworte ich, dass ich durch diesen Spruch nur habe anzeigen wollen, dass Haupt sein, Oberer sein und Herr sein eins für das andere genommen werden könne. Ich habe damit Christus nicht absprechen wollen, dass er ein Erhalter der Kirche sei, denn das will ich in Ewigkeit bekennen.
 
-Wir haben nun oft gesagt, dass Christus das Haupt der Kirche sei. Christus ist aber nicht nur Mensch, sondern auch Gott; darum hat uns Beuyl berichtet, dass Meister Niklaus sagte, Christus sei der Kirche eingeweiht worden, als ob die Kirche vor Christus gewesen wäre, der doch der Eingeborene aller Kreaturen ist, zu Kolosser.
+**Berchtold Haller**
+
+Wir haben nun oft [?], dass Christus das Haupt der Kirche sei. Christus ist aber nicht nur Mensch, sondern auch Gott. Darum hat es uns verdrossen [?], dass Meister Niklaus gesagt hat, Christus sei der Kirche einverleibt worden, als ob die Kirche vor Christus gewesen wäre, der doch der Eingeborene [?] aller Kreaturen ist, Kol 1.

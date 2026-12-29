@@ -1,0 +1,3 @@
+# Seite 125
+
+nämlich mit dem Luther und mit der Kirche von Wittenberg. Es muss ja einer in diesem Fall unrecht haben, denn sie rühmen sich ja beide der Schrift, desgleichen des Geistes der Schrift. Nun sagt der Luther, er sei der Sache gewiss und wisse, dass seine Gegenpartei Verführer und Zertrenner der christlichen Einigkeit seien, und wisse, dass bei ihnen kein Geist des Herrn sei. Und was für einen Geist er ihnen zulegt, nämlich Meister Ulrich Zwingli samt den anderen, das unterlasse ich zu melden wegen der christlichen Versammlung hier, der ja die Sache nicht unbekannt ist. Dagegen sagt wiederum Meister Ulrich Zwingli, er sei der Sache gewiss und habe das rechte, wahre Verständnis des rechten Glaubens in diesem Artikel […]. Betrachtet, fromme liebe Christen:

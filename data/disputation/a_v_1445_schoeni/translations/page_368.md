@@ -1,0 +1,5 @@
+# Seite 368
+
+**Zwingli**
+
+Dieser Spruch des Johannes, «Das Brot» usw., soll keineswegs geteilt werden. Es hat auch der Pfarrer in seiner Wiedergabe [?] der Worte das Wörtlein «welches» ausgelassen, das doch den ganzen Sinn bringt. Die Worte lauten so: «Das Brot, das ich euch geben werde, ist mein Fleisch, welches Fleisch ich hingeben werde um das Leben der Welt.» Hier sieht man, dass im zweiten Punkt von eben dem Fleisch geredet wird, von dem auch im ersten geredet ist. Wenn nun der nachfolgende Punkt auch vom Pfarrer so erkannt wird, dass er vom Fleisch Christi lautet, das in den Tod hingegeben wird, und dieses Wörtlein «welches Fleisch» dazwischensteht und das Fleisch anzeigt, das im vorderen Teil steht, so folgt: Wie der zweite Punkt vom getöteten Leib Christi lautet, so hat auch der erste den Sinn, dass die Speise, die er uns geben würde, sein getötetes Fleisch ist. Es ist auch nicht gründlich, sondern gegen den Pfarrer, dass hier zweimal «dabo» (ich werde es geben) steht. Denn es ist eine natürliche Epanaphora.

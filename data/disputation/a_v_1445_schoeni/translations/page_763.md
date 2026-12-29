@@ -1,0 +1,5 @@
+# Seite 763
+
+ganze Herde, unter die euch der Heilige Geist zu Bischöfen gesetzt hat, das heisst zu getreuen Wächtern und Dienern im Wort Gottes, die Gemeinde Gottes zu weiden, die er durch sein eigenes Blut erworben hat, und sie treulich den Weg Gottes zu lehren und zu führen und dem Herrn ein gerüstetes Volk zu bereiten und mit Gottesfurcht das zu predigen, was Christus seinen Jüngern zu predigen befohlen hat: Zeugnis zu geben, dass Christus Jesus, unser einziges Haupt und Heiland, für uns gestorben ist und sich seinem himmlischen Vater am Kreuz aufgeopfert und allen, die auf ihn vertrauen und sich allein an ihn halten, ihn fürchten und lieben, das ewige Leben erworben hat; und dass wir daran als Jünger Christi erkannt werden, wenn wir einander lieb haben, wie Christus uns lieb gehabt hat. Darin bestehen das Gesetz und die Propheten, der rechte, wahre Gottesdienst und die Ehre.
+
+Wollet auch das Volk Gottes weiterhin nicht mit eigennützigen Bürden menschlicher Satzung beladen, sondern in Gottes Wort treulich vorangehen und mit untadeligem Leben nach der Lehre ihnen ein Vorbild der Herde sein. So werdet ihr, wenn der Erzhirt erscheinen

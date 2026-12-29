@@ -1,54 +1,7 @@
-Schlussrede.  
-Off den achten Tag Jenners  
-hat Berchtoldus wyter geoffnet  
-als hernach folgt.  
-XIII  
+# Seite 41
 
-Römer, liebe Christen,  
-offen ist der Herr so weit gebracht,  
-dass der Bischof probieren soll,  
-alles, was Christus bewilligt hat,  
-zu einem Haupt gemacht.  
-So unser Brüder, Bürger, anzeigen,  
-dass Petrus, Paulus und alle Apostel  
-allein Diener, nicht Oberhaupt, nicht Herr,  
-das Bewahrende in der Epistel an die Korinther  
-im vierten Kapitel.  
+**Am achten Tag des Januar hat Berchtold weiter eröffnet, wie hernach folgt.**
 
-Also folgt uns der Mensch achten,  
-als Diener Gottes,  
-und versteht die Geheimnisse.  
-Item in seiner ersten Epistel  
-am dritten Kapitel.  
-Wer ist Paulus,  
-wer ist Apollos,  
-der Diener Gottes,  
-durch die ihr glaubt Hand?  
-Also der Plan ist nichts,  
-der Beginn ist nichts,  
-aber Gott gibt das Wachstum;  
-so macht alles Petrus nicht zu einem Haupt.  
+Fromme, liebe Christen! Gestern ist die Verhandlung so weit gebracht worden, dass der Beichtvater beweisen sollte, dass alles, was Christus dem Petrus befohlen hat, ihn zu einem Haupt gemacht habe. Da hat unser Bruder Bucer angezeigt, dass Petrus, Paulus und alle Apostel allein Diener, nicht Häupter, nicht Herren sind, und hat das bewiesen in der Epistel an die Korinther im vierten Kapitel: «So soll uns der Mensch achten als Diener Gottes und Austeiler der Geheimnisse.» Ferner in seiner ersten Epistel im dritten Kapitel: «Wer ist Paulus, wer ist Apollos, als Diener Gottes, durch die ihr geglaubt habt? So ist, der da pflanzt, nichts, der da begiesst, nichts, sondern Gott gibt das Aufwachsen.» Das alles macht Petrus nicht zu einem Haupt. Wie Petrus selbst spricht, 1 Petr 5: «Weidet die Herde Christi, die unter euch ist, und verseht sie nicht genötigt, sondern freiwillig, nicht aus Sucht nach schändlichem Gewinn, sondern aus geneigtem Gemüt, nicht als Herrschende über das Volk Gottes, sondern werdet Vorbilder der Herde.»
 
-Wie Petrus selbst spricht,  
-in seiner ersten Epistel im vierten Kapitel:  
-Während die harte Schrift  
-die andere euch ist,  
-und verwechselnd ist,  
-nicht gnädig,  
-sondern selbst willig:  
-nicht ein schönes Gewünschtes,  
-sondern ein gerechtes Gesetz,  
-nicht wie die Herrschenden über das Volk Gottes,  
-sondern werdend Vorbild der Härte.  
-
-Ließ sich unser frommer Christen das  
-Dienst und Amt der Apostel,  
-sie nicht zum Oberhaupt noch Herr machen,  
-sondern Diener:  
-dann hat die Gewalt Petrus in ein Haupt gemacht,  
-so folgt das, dass alle Apostel  
-Oberhaupt sein sollen,  
-dann sind sie alle den gleichen Dienst gleich.  
-Somit war Paulus mehr ein Haupt für andere,  
-darum hat er mehr gearbeitet  
-in der ersten S.
+Hier seht ihr, fromme Christen, dass Dienst und Amt der Apostel sie nicht Häupter noch Herren machen kann, sondern Diener. Denn wenn die Gewalt des Petrus ihn zu einem Haupt machte, so folgt, dass alle Apostel Häupter gewesen sind, denn sie haben alle den Befehl und Dienst gleich gehabt. Zum anderen: So wäre Paulus mehr ein Haupt gewesen als andere, darum, dass er mehr gearbeitet hat, in der ersten

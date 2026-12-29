@@ -1,65 +1,11 @@
 # Seite 708
 
-der hand
-gottes
-301
-Die viii. Schlussrede
-Meister Ulrich Zwingli
-Dass die Cherubim, eine Bedeutung der Gnädigen, die Christus
-Jesus ist, gewesen seien, bezeugt Paulus an
-die Hebräer (Hebräer) 9. So nun der wahre Gnädige gekommen ist,
-so hört die Bedeutung auf. Der Grund vom reinen
-Göttlichen ist für uns, denn wir allem wider die
-Bilder reden, die verehrt werden, wie die Schlussrede
-lautet. Es ist auch nicht not, dass man die Heiligen
-leiblich sehe, denn die Form eines christlichen Le-
-bens im Getümmel vorgemalt ist, und in keiner
-Bildern. Denn die äußere Gestalt der Sachen ziemt
-dem Nächsten, aber das Innerliche des Herzens
-und Glaubens, mag der Mensch nicht in einem
-lebendigen Menschen sehen, wie geschweigen in
-einer toten Bildnis, wiewohl das, wegen Veränder-
-ung bedürfte. Die richtbaren Dinge, von denen
-Paulus redet, an die Römer (Römer) 1, ohme nicht die Bild-
-nisse, die von Menschenhand gemacht sind,
-unters die Bildtüasten, die von gemacht sind
-Carbij lass Ichs Jeijmal blibenn
-Johannes brichstab,
-,,witter¬
-Ich weisz Ounders vss der Schrift mitt„ Dirzu zereden,
-Dann allein, das sie anfangklich sind vfgericht wor-
-den, zu vnderwisung der ungesthockten montsthen,
-So die Othriften nitt lasen konnen, denselben waren
-die bilder, fur die bucher anzoigt, Diewil Jromun
+**Die achte Schlussrede**
 
-der Hand
-Gottes
-301
-Die achte Schlussrede
-Meister Ulrich Zwingli
-Dass die Cherubim, eine Bedeutung der Gnädigen, die Christus
-Jesus ist, gewesen sind, bezeugt Paulus an
-die Hebräer (Hebräer 9). So nun der wahre Gnädige gekommen ist,
-so hört die Bedeutung auf. Der Grund vom reinen
-Göttlichen ist für uns, denn wir allem widersprechen
-Bilder reden, die verehrt werden, wie die Schlussrede
-lautet. Es ist auch nicht nötig, dass man die Heiligen
-leiblich sehe, denn die Form eines christlichen Le-
-bens im Gedächtnis vorgemalt ist, und in keiner
-Bildern. Denn die äußere Gestalt der Sachen ziemt
-dem Nächsten, aber das Innerliche des Herzens
-und Glaubens, mag der Mensch nicht in einem
-lebendigen Menschen sehen, geschweige denn in
-einem toten Bildnis, obwohl das wegen Veränder-
-ung bedürfte. Die richtbaren Dinge, von denen
-Paulus redet, an die Römer (Römer 1), nicht die Bild-
-nisse, die von Menschenhand gemacht sind,
-unter die Bildtafeln, die von gemacht sind
-Carbij lasse ich es allemal bleiben
-Johannes brichstab,
-,,weiter¬
-Ich weiss Ounders vss der Schrift mitt„ Dazu zereden,
-Denn allein, das sie anfänglich sind vfgericht wor-
-den, zur Unterweisung der ungestochten Menschen,
-So die Othriften nitt lasen konnen, denselben waren
-die bilder, fur die bucher anzoigt, Diewil Jromun
+**Meister Ulrich Zwingli**
+
+Dass die Cherubim ein Sinnbild der Begnadigung gewesen sind, die Christus Jesus ist, bezeugt Paulus in Hebr 9. Da nun der wahre Begnadiger gekommen ist, so hört das Sinnbild auf. Der Beweis von der ehernen Schlange ist für uns, denn wir reden allein gegen die Bilder, die verehrt werden, wie die Schlussrede lautet. Es ist auch nicht nötig, dass man die Heiligen leiblich sieht. Denn die Form eines christlichen Lebens ist im Wort Gottes vorgezeichnet und in keinem Bildnis. Denn die äussere Gestalt zu sehen, kommt dem Menschen zu. Aber die innerliche des Herzens und des Glaubens kann der Mensch nicht in einem lebendigen Menschen sehen, geschweige denn in einem toten Bildnis; wiewohl das keiner Antwort bedürfte. Die sichtbaren Dinge, von denen Paulus in Röm 1 redet, sind nicht die Bildnisse, die von Menschenhänden gemacht sind, sondern die Bildnisse, die von der Hand Gottes gemacht sind. Dabei lasse ich es jetzt bleiben.
+
+**Johannes Buchstab**
+
+Ich weiss besonders aus der Schrift nichts weiter dazu zu reden als allein, dass sie anfänglich zur Unterweisung der ungebildeten Menschen aufgerichtet worden sind, die die Schriften nicht lesen können; diesen waren die Bilder anstelle der Bücher gegeben. Weil ihrer nun

@@ -1,0 +1,5 @@
+# Seite 206
+
+**Doktor Oekolampad**
+
+Zur Unterweisung: Mich dünkt, Meister Niklaus wolle ein anderes Haupt haben und einen Unterschied machen unter dem einzigen Haupt, nicht dass er die Würde Christi einem Geschöpf geben wolle, aber sonst ein Regiment in dienender Weise für eine einzige Person, wie Petrus und seine Nachfolger, einen Papst. Nun sollte er aber ermessen, dass es einem Haupt zustünde, allen Gliedern zu dienen. Nun ist das Reich Christi weit, es geht vom Aufgang der Sonne bis zum Niedergang, und es gibt kein Geschöpf, das allein diesen Dienst je verwaltet hat oder auch verwalten könnte, schwach wie wir Menschen sind. So würde auch folgen, dass Christus nicht wahrhaftig gewesen wäre, wenn er das einer Person befohlen hätte und wir doch nirgends finden, dass eine Person diesen Dienst geführt hat. Darum hat auch Gott viele Apostel erwählt. Und so schickt es sich auch auf die Weise, wie er davon reden will, die doch die Schrift nicht kennt, nicht, dass wir neben dem einzigen Haupt, dem guten [?] Jesus Christus, eine andere geistliche Monarchie [?] oder ein anderes, untergeordnetes einziges Haupt einführen.

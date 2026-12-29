@@ -1,25 +1,17 @@
-Seite XIXII  
+# Seite 174
 
-Die andere  
+**Bucer**
 
-Butzer.  
+Es ist noch nichts gegen unsere Schlussrede eingebracht. Denn die Satzung der Apostel, von der Apg 15 und 16 gelesen wird, ist nicht dazu gemacht worden, dass sie das Gewissen binden sollte. Darum haben auch die Heiden sie nicht weiter gehalten, als so viel die Liebe, die freie Liebe, solche erfordert hat, um eine Zeitlang den Schwachen im Glauben zu dienen. Soweit ist sie auch im Gebot Gottes gegründet gewesen.
 
-[Initial S] S ist noch nichts zu unserer Schlussrede gebracht,  
-dann die Satzung der Apostel, von denen am 15. und 18. Juli  
-gelassen wird, die ist nicht gemacht worden, dass sie das  
-Gewissen binden soll; darum sollen die Heiden nicht weiter  
-gehalten werden, denn so viel, so liebe, die freie Liebe,  
-eine Zeit lang zu dienen den Schwachen im Glauben,  
-solche erfordert Härte. So war es auch im Gebot Gottes gegründet gewesen.  
+**Buchstab**
 
-Büchstabe.  
+Herr Bucer, Ihr wolltet gern mein Eingeführtes umstürzen, aber ohne vollkommene Schrift. Denn der heilige Paulus, 2 Thess 2, desgleichen im 3. Kapitel, zeigt auch an, dass diese Satzungen zu halten seien, und rühmt sie, dass sie sie halten, zeigt aber solche Satzungen nicht mit ausgedrückten Worten in biblischer Schrift an. Doch diejenigen, die zur Zeit der Apostel gelebt haben und bald darnach, geben Anzeige und Zeugnis, dass dies die Satzungen der Apostel seien, nämlich: gegen den Aufgang der Sonne zu beten; von der Kindertaufe, wie man dabei fragen und antworten solle; den Sonntag nicht nach jüdischer Art auf den Sabbat zu halten; das vierzigtägige Fasten; auch die Gebete für die Toten und dergleichen.
 
-[Initial H] Herr Butzer, wir wollten gern meinen Eingang — um‑b‑stür‑tzen — aber ohne vollständige Schrift: dann die Weise, dass der heilige Paulus an der ersten zu den Thesen der gleichen am zweiten auch anzeigt von diesen Satzungen zu halten; und sie räumt, dass sie halten und solche Satzungen mit ungesagten Worten in biblischer Schrift nicht anzeigt, aber die so in der Zeit der Apostel geläutert hand‑ und bald danach Anzeige und Kundschaft geben, dass dies die Satzungen der Apostel seien, nämlich gegen den Sonnenuntergang gebeten: von dem Kindertod, wie man dabei so fragen und antworten soll: den Sonntag nicht nach dem Sabbat nach jüdischer Art halten; das vierzig‑tägige Fasten; auch das Gebet für die Toten und dergleichen.  
+**Bucer**
 
-Butzer.  
+Merkt: Alle Schrift gegen alles Eingeführte ist Kol 2: «So lasst nun niemand» usw.
 
-*Nun hat hierzu*  
-*solchen Text*  
-*verlassen.*  
+[Rand: Und hat hiermit solchen Text verlesen.]
 
-[Initial M] Merke, alle Schrift, wider alles Eingezogene, ist zu Kolossäer II. So lasst nun …
+Ebenso: Das Ende des Gesetzes ist die Liebe. Was sich auf die

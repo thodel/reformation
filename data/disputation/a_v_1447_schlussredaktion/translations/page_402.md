@@ -1,35 +1,9 @@
 # Seite 402
 
-60
-167
-Die vierte Schlussrede.
-Das ist meine These (wer sieht aber nicht, dass mit klareren
-Worten gesprochen wird bei Luther: Das ist mein Leib,
-Der für euch gegeben wird), den Zusatz bei den Evan-
-gelisten, gönne einem jeden, der da gern einen Bericht
-empfangen will / ein klares Verständnis/ und führe dahin,
-Dass wir das Brot für ein Sakrament erkennen müssen
-Des Leibs Christi, ja zur euretwegen für uns gegeben. Doch will
-Ich hören, auf welchem Wort Matthäus oder Lukas
-nun Herr Pfarrer haften will und sich darauf
-verlassen will.
-Pfarrer von Sankt Gallen:
-Auf den ersten Einwand muss Herrn Doktors, warum
-ich schweigen trage, verwende Wort Sakrament. Erkennende
-alle christlichen Gelehrten, das Wort Sakrament die
-Worte des Nachtmahls weder klarer noch dunkler
-macht. Den rechten Namen aber, wie es auch der
-Paulus nennt, soll es heißen Communio, das ist
-Gemeinschaft, wie es auch seitwann die Alten geheißen
-haben / wer ob den Worten, wie es geheißen wird,
-will ich mich in Eurem Wort Streit geben, allein darauf,
-dass die Worte den Verstand und Sinn, als sie lauten,
-mitbringen. Dann wohl erkenne ich, mein Herr Doktor,
-und alle seine, bildlich verständig, die Sakrament
-zu definieren, welche aber höchste Ehre und worin
-sich mehrmals in seinen ausgegangenen Büchern, so er Ihnen
-je gelesen hat, Das sich aber mein Herr Doktor ver-
-lassen auf die Worte Lukas am 22. Kapitel: Da der
-Kelch ein neues Testament genannt wird, sagt der,
-der
-1 Rat:
+**Die vierte Schlussrede**
+
+«Das ist mein Leib.» Wer sieht aber nicht, dass bei Lukas mit klareren Worten gesprochen wird: «Das ist mein Leib, der für Euch gegeben wird»? Der Zusatz bei dem Evangelisten gibt einem jeden, der da gern eine Belehrung empfangen will, einen klaren Sinn und führt dahin, dass wir das Brot als ein Sakrament des Leibes Christi, für uns in den Tod gegeben, erkennen müssen. Doch will ich hören, auf welchem Wort des Matthäus oder des Lukas mein Herr Pfarrer haften und sich darauf verlassen will.
+
+**Pfarrer von St. Gallen**
+
+Auf den ersten Vortrag meines Herrn Doktors, warum ich Scheu trage vor dem Wort «Sakrament»: Alle christlich Gelehrten erkennen, dass das Wort «Sakrament» die Worte des Nachtmahls weder klarer noch dunkler macht. Mit dem rechten Namen aber, wie es auch Paulus nennt, soll es «Communio» heissen, das ist Gemeinschaft, wie es auch einst die Alten geheissen haben. Aber über die Worte, wie es genannt werde, will ich mich in keinen Wortstreit begeben, nur dass die Worte den Sinn und die Bedeutung, wie sie lauten, mitbringen. Denn ich erkenne wohl, dass mein Herr Doktor und alle, die gleich ihm verständig sind, die Sakramente nicht verunehren wollen; die höchste Ehre und Verehrung, die er ihnen gibt, habe ich mehrmals in seinen ausgegangenen Büchern gelesen. Dass sich aber mein Herr Doktor auf die Worte Lk 22 verlässt, da der Kelch ein Neues Testament genannt wird: Der

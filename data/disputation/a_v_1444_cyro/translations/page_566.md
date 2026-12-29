@@ -1,0 +1,9 @@
+# Seite 566
+
+ihm geschrieben und ihn aufs Höchste und bei christlicher Pflicht aufgefordert, dass er sich hierher verfüge; da wolle ich für meine Lehre Rechnung und Antwort geben. Ich bin auch der Hoffnung gewesen, er werde erscheinen, da doch der Platz sicher und gemeinsam ist und kein Biedermann anders sagen kann, als dass die Disputation (laut dem Ausschreiben meiner gnädigen Herren von Bern) ganz unparteiisch gehalten wird.
+
+Mir ist aber seine eigene Handschrift hierher geschickt worden, in der er sich weigert, herzukommen, und sich hören lässt, als ob ihm die Zeit zu kurz angesetzt sei, er könne nicht fliegen. Und es sind aber jetzt schier drei Wochen vergangen, seit ihm mein Brief überantwortet worden ist, sodass er wohl hätte hergeflogen kommen können. Überdies hat ihn mein lieber Herr und Bruder Meister Ulrich lange vorher zu der Disputation aufgefordert. Deshalb kann er sich der Zeit wegen nicht beklagen.
+
+Danach schändet er in seinem Brief die christliche Disputation, schilt sie ketzerisch und schlägt mir viele Richter vor, vor denen er mit mir disputieren wolle; er will also das Urteil der Schrift von der christlichen Gemeinde auf andere Richter wenden, was doch der Schrift ganz zuwider ist, wie in vergangenen Tagen genügend gehört worden ist. Dazu hat er selbst vormals ohne Richter zu Baden disputiert; jetzt aber will er unverweigert Richter haben, wofür er weder Schrift noch Beispiel der Schrift hat.
+
+Da er nun nicht hier ist und ich gegen ihn nichts verhandeln kann, bezeuge ich öffentlich vor dieser Gemeinde Gottes, dass ich erbötig bin, dem Eck und jedermann für meine Lehre Antwort zu geben. Ich weiss sie auch mit göttlicher Schrift zu erhalten, wo mir ein freier, sicherer Platz bestimmt wird. Ich hoffe also, es werden alle frommen, verständigen Christen erkennen, dass die Sache nicht an mir gefehlt hat, sondern dass ich mehr getan habe, als ich schuldig gewesen wäre.

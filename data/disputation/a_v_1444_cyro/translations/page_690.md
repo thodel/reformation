@@ -1,0 +1,3 @@
+# Seite 690
+
+Gelehrten und vor dieser christlichen Gemeinde Rechenschaft und Antwort über meine Lehre geben und umgekehrt auch ihn seines Irrtums mit Heiliger Schrift weisen und lehren. Ich bin ganz der Hoffnung gewesen, er würde nach seinem hohen Erbieten erschienen sein, und habe deshalb bis auf den heutigen Tag auf ihn gewartet; aber ich sehe ihn noch nicht. Wenn nun er oder jemand seinetwegen mit seiner Schrift hier wäre, der mich meiner Lehre wegen angreifen wollte, so bin ich bereit, ihm vor dieser Gemeinde Gottes Antwort zu geben. Ich will das hier auch öffentlich bezeugt und protestiert haben und hoffe, ich habe vor allen frommen Christen gehandelt, wie es einem christlichen Prediger gebührt, usw.

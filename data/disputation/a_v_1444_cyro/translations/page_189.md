@@ -1,0 +1,3 @@
+# Seite 189
+
+dass er auf den heutigen Tag die frommen Christen zu Bern erhört hat, die ihn in diesen Tagen so oft ängstlich gebeten haben, die finsteren Herzen zu erleuchten, so dass unser lieber Pfarrer und Bruder von Appenzell erkennt, dass Christus der Herr sein Gott sei, sein Retter sei, auch aller Welt Retter sei. Denn sofern solches aus rechtem, wahrem Glauben geredet ist, so wird der Pfarrer nach keinem Haupt, keinem Retter, keinem Licht, keinem anderen Vater noch Tröster je mehr fragen. Denn wer zu dem Brunnen kommt, den dürstet nimmermehr, Joh 4, nach keinem anderen Heil, nach keinem anderen Licht noch nach einem anderen Trost. Dabei kann ich wohl merken, dass bei ihm alle Tröstungen der Kreaturen gering sind. Ja, in Summe: Darum sage ich Gott Lob und Dank.

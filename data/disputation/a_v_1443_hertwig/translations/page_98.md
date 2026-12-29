@@ -1,0 +1,5 @@
+# Seite 98
+
+worden ist, dass eine solche allgemeine Versammlung, im Geist des Herrn versammelt, auch die Schrift zu richten und zu beurteilen hat. Denn es steht ja geschrieben: «Der Geistliche richtet alle Dinge.» Hier nimmt die Schrift nichts aus.
+
+Dass aber mein Herr Doktor weiter zu den Worten des Herrn, da er sagt: «Wer die Kirche nicht hört, der sei dir wie ein Heide» usw., anführt, solches solle vom innerlichen, geistlichen Menschen verstanden werden, der da alle Dinge richtet nach dem Glauben und nach der Liebe, dazu sage ich: Der Herr hat uns hier einen äusserlichen, sichtbaren Richter anzeigen wollen, damit wir in Streit und Zwiespalt zu Frieden und Einigkeit unseres rechten, unbefleckten Glaubens kommen können. Denn der Herr sagt ja: «Wenn er dich nicht hört, so nimm einen oder zwei zu dir. Wenn er auch diese nicht hören will, so sage es der Kirche.» Das muss ja eine äusserliche, sichtbare Kirche sein. Denn es wäre ja lächerlich zu hören, dass uns der Herr einen Richter gesetzt hätte, der unsichtbar und unerkennbar ist. Denn noch heutzutage folgt, dass diese sichtbare Kirche, in einem wahren Glauben und im

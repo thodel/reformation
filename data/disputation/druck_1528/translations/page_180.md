@@ -1,14 +1,7 @@
-Seite IIX  
-Die andern  
+# Seite 180
 
-Bestanden oder ihr widersprechend. Ihr seid auch, wie sich die Artikel für das Gute bekennen, so trügerisch zu sagen, dass ihr euch hält. Darum bitte ich euch erneut um Gottes Willen, dass die Widersprecher wohl ebenfalls zu sagen: einander tröstlich sein mit Hilfe, Rat, Schrift und Rede; das wird unser gnädiger Herr zum höchsten Wohl vergüten, als ein gnädiges Wohlgefallen, mit großer Dankbarkeit annehmen. Doch das alles soll nach Ordnung, Inhalt und Anweisung des christlichen, darum angesetzten Mandats geschehen.  
+Bestand haben oder ihr widersprechen. Ihr seht auch, wie sich die, die die Artikel für gut anerkennen, so treu zusammenhalten. Darum bitte und ermahne ich euch abermals um Gottes willen, ihr, die ihr widersprecht, wollt euch auch zusammentun und einander beistehen mit Hilfe, Rat, Schreiben und Reden. Das werden unsere gnädigen Herren aufs höchste wohl vergüten und als ein gnädiges Wohlgefallen mit grosser Dankbarkeit annehmen; doch dass das allezeit geschehe nach Ordnung, Inhalt und Anweisung des darum erlassenen christlichen Mandats.
 
-Allerius Grad/bychschatter in der Insel/Predigerordens.  
+**Alexius Grat, Beichtvater in der Insel, Predigerordens**
 
-In deinem Namen, Herr Jesu Christ. Ersamē/wy … liebe Herren.  
-
-Die andere Schlussrede  
-
-Jetzt etliche Zeit disputiert; die selbige hat nach meinem Verstand zwei Teile. Der erste: Die Kirche Christi macht nicht gesetzt noch Statuten ohne das Gotteswort. Diesen Teil halte ich für wahr. Den anderen Teil: der da lügt, das daraus folgt und beschächt, das alle menschlichen Satzungen, die von uns, der Kirche, geboten genannt sind, unser Gewissen nicht anders binden, als viel sie im Gotteswort gegründet sind oder geboten; den selben gebe ich auch zu in rechtem, gesundem Verstand, den selben Verstand recht zu suchen; sollen wir ganz in die Schrift. Nun steht Johannes XVIII.  
-
-Ich habe euch noch viel gesagt, euer Mögliches, aber jetzt nicht tragen: wenn aber der Geist der Wahrheit kommen wird, so wird er euch lehren alle Wahrheit; dann wird er nicht reden von sich selbst, aber er wird reden alles, das er hören wird, und wird euch verkünden die Dinge, die künftig sind. Dieser Geist und Lehrer hat Christus unser Herr seiner Kirche nicht.
+In deinem Namen, Herr Jesus Christus. Ehrsame, weise, günstige, liebe Herren! Die zweite Schlussrede, die jetzt etliche Zeit disputiert wird, hat nach meinem Verständnis zwei Teile. Der erste: Die Kirche Christi macht nicht Gesetze noch Statuten ohne das Wort Gottes. Diesen Teil halte ich für wahr. Den zweiten Teil, der da lautet, dass daraus folge und geschehe, dass alle menschlichen Satzungen, die von uns Kirchengebote genannt sind, unser Gewissen nicht anders binden, als soweit sie im Gotteswort gegründet oder geboten sind, den gebe ich auch zu, in rechtem gesundem Verständnis. Um dieses Verständnis recht zu suchen, sollen wir in die Schrift gehen. Nun steht Joh 16: «Ich habe euch noch viel zu sagen, ihr könnt es aber jetzt nicht tragen. Wenn aber der Geist der Wahrheit kommen wird, so wird er euch alle Wahrheit lehren; denn er wird nicht von sich selbst reden, sondern er wird alles reden, was er hören wird, und wird euch die Dinge verkünden, die künftig sind.» Diesen Geist und Lehrer hat Christus, unser Herr, seiner Kirche nicht

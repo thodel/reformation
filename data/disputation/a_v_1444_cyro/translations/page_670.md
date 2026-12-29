@@ -1,0 +1,3 @@
+# Seite 670
+
+selbst wenn sie bäten. Und diese Meinung dient uns und nicht ihnen. Es ist auch eine παραβολή, non res gesta (ein Gleichnis, keine geschehene Sache). Gott hat durch Abraham sich selbst vorgebildet, durch Lazarus einen jeden, der auf Gott vertraut – denn so viel bedeutet לעזריה, cui robur est deus (dessen Stärke Gott ist), Lazaria –, durch den Reichen die Kinder dieser Welt. Und er will anzeigen, dass die, die auf Gott vertrauen, von Stund an, sobald sie aus dieser Zeit verscheiden, in den Schoss und die Freude Gottes kommen; die aber in dieser Zeit nach ihren Gelüsten leben, werden auf ewig verdammt. Und hier wird Abraham nicht für seine eigene Person angeführt, sondern er bedeutet die Person Gottes, wie oben gesagt ist.

@@ -1,31 +1,13 @@
 # Seite 652
 
-Elle
-204
-272
-Die sechste Schlussrede,
-Ermahnungen haben, wenn doch nicht Colicks Ursachen sind,
-wo man vom Glauben handeln will, dass man sich
-solcher Bücher kundschaftlich annehmen soll. Die nennt
-man Apokrypha, und darüber hat sich der Schul-
-meister bitter zu beklagen.
-Johannes' Buchstaben.
-Weil wir Christen sind, sollen wir uns dessen be-
-helfen, ob die schwesterliche Kirche braucht, und so
-wir von derselbigen Würden träten, wüssten wir
-nicht, welche Evangelien wir halten sollen. So doch
-erfunden wird, dass welche Sachen haben Evangelien
-geschrieben, und die, so die Papisten, dass die Apokalypse
-nicht sei Johannes des Evangelisten. Die sagen
-auch, dass die Epistel an die Hebräer nicht Pauli
-sei, aus welcher Epistel, unser Gegenprothij
-nach ihrem Verstand allen Grund hätte wider die
-Messe, dass sie nicht ein Opfer sei.
-Meister Ulrich Zwingli
-Die brauchen gern, dass die christliche Kirche braucht,
-aber jedes in seinem Wert. Es sind Bücher im
-Alten Testament, welche die Kinder Israels in
-der Summe und Zahl der heiligen Schrift nie haben
-angenommen, will ich zu beweisen Ende, wie vor durch
-Oekolampadius geredet ist. Also sind auch in dem
-neuen Testament die Bewährungen der Kirchen,
+**Die sechste Schlussrede**
+
+eine Ermahnung haben, aber doch nicht solchen Ansehens sind, dass man, wo man vom Glauben handeln will, aus solchen Büchern Zeugnis nehmen soll. Die nennt man Apokryphen, und darum hat der Schulmeister weit zu klagen [?].
+
+**Johannes Buchstab**
+
+Weil wir Christen sind, sollen wir uns dessen behelfen, was die christliche Kirche gebraucht. Und wenn wir von derselben abtreten würden, so wüssten wir nicht, welche Evangelien wir halten sollten, da doch gefunden wird, dass wohl zehn Evangelien geschrieben haben. Und die, die da sagen, dass die Apokalypse nicht von Johannes dem Evangelisten sei, die sagen auch, dass der Brief an die Hebräer nicht von Paulus sei, aus welchem Brief unsere Gegenpartei nach ihrem Verständnis allen Grund gegen die Messe hat, dass sie nicht ein Opfer sei.
+
+**Meister Ulrich Zwingli**
+
+Wir gebrauchen gern, was die christliche Kirche gebraucht, aber jedes in seinem Wert. Es gibt Bücher im Alten Testament, welche die Kinder Israels nie in die Summe und Zahl der heiligen Schriften aufgenommen haben, um etwas damit zu beweisen usw., wie zuvor durch Oekolampad geredet ist. Ebenso gibt es sie auch in dem Neuen Testament. Die Bewährung der Kirche

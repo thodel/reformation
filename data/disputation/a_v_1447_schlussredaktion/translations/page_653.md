@@ -1,33 +1,5 @@
 # Seite 653
 
-86
-1
-Die vierte Schlussrede
-Ist nicht die Bewahrung der zusammenkommenden Weisheit,
-Sondern die Bewahrung aller rechtgläubigen,
-Die Bücher, deren Kunde wir nicht nennen, In
-Bewahrung der wahren Hauptlehren des Glaubens
-verwerfen wir nicht, gleichwie auch die wider, In der
-Lehre mit verworfen werden. So man aber ernst-
-lich Daten bezeugen soll, mindert man ihre Kunde
-nicht an. So nun diese Disputation einen zu großen An-
-stoß hat, haben wir nach dem Brauch aller Gelehrten
-und Gottesfürchtigen allein die Kunde
-gelten lassen, die niemand verwerfen mag. Nicht dass in
-den Urschriften, über die sich viele beklagen, steht, dass
-der Prediger Schlussrede möchte abweichen,
-sondern dass man gewisse Ordnung hielte, wie vor-
-gesagt. Der Epistel an die Hebräer halb, lassen wir
-das wir hier einem jeden sein Urteil lassen, wer sie ge-
-schrieben hat. Ich für meine Person, erkenne nicht anders
-als dass sie von Paulus sei, und das von etlicher Hebrais-
-men wegen, auch des Geistes halb und der Festigkeit, so der
-heilige Paulus in anderen Episteln hat. Jedoch wer
-oder wer sie welche [geschrieben hat], so ist sie von den Rechtgläubi-
-gen allweg durch den Geist erkannt, daher dient sie,
-dass man die wahren Sachen des Glaubens aus ihren
-Kunden möge bewahren. Und obgleich das Auf-
-opfernder Messe zu verwerfen großen Grund in der
-Epistel hat, so ist doch in anderen Episteln Pauli
-und Evangelien genügend [Grund] die-selben zu verwer-
-fen, wie genugsam gehört ist, von viel Geschriebenem.
+**Die sechste Schlussrede**
+
+ist nicht die Bewährung durch die zusammenkommenden Bischöfe, sondern die Bewährung durch alle Rechtgläubigen. Die Bücher, deren Zeugnis wir zum Beweis der schweren Sachen des Glaubens nicht nehmen, verwerfen wir nicht, gleich wie auch die Frauen in der Kirche nicht verworfen werden; wenn man aber ernstliche Sachen bezeugen soll, nimmt man ihr Zeugnis nicht an. Da nun diese Disputation ein so grosses Ansehen hat, haben wir nach dem Brauch aller Gelehrten und Gottesfürchtigen allein das Zeugnis gelten lassen, das niemand verwerfen kann. Nicht dass in den Schriften, deretwegen sie sich beklagen, etwas sei, das die Schlussreden der Prädikanten schwächen könnte, sondern dass man eine gewisse Ordnung hielte, wie zuvor gesagt. Was den Brief an die Hebräer betrifft, sagen wir, dass wir hier einem jeden sein Urteil lassen, wer ihn geschrieben hat. Ich für meine Person erkenne nichts anderes, als dass er von Paulus sei, und das wegen etlicher Hebraismen, auch wegen des Geistes und der Festigkeit, die der heilige Paulus in anderen Briefen hat. Jedoch, er sei wessen er wolle, so ist er von den Rechtgläubigen allezeit durch den Geist erkannt worden, dass er es wert sei, dass man die schweren Sachen des Glaubens aus seinen Zeugnissen beweisen könne. Und auch wenn es grossen Grund in dem Brief hat, das Opfer der Messe zu verwerfen, so gibt es doch in anderen Briefen des Paulus und in den Evangelien Gründe genug, dasselbe zu verwerfen, wie genügend gehört ist. Von vielen geschriebenen

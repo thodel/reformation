@@ -1,23 +1,19 @@
-Seite [X]
+# Seite 384
 
-**Die fünfte**
+und auch Jesaja dort bezeugt. Darum ist es notwendig, dass ein anderes reines Opfer angegeben werde, das diesem Text gleichförmig ist.
 
-und auch Ezechiel derselbe Bezug / darum so ist notwendig / dass ein anderes reines Opfer werden geben / das gleichförmig sei.
+**Martin Bucer**
 
-**Martinus Bucerus.**
+Deshalb sagt Paulus: «geheiligt durch den Heiligen Geist», in den zuvor angezeigten Worten. So werden die von sich selbst unreinen Herzen durch den Glauben rein, Apg 15, Röm 12.
 
-Deshalb sagt Paulus / geheiligt durch den heiligen Geist / in den angezeigten Worten / so werden die Herzen von denen selbst unrein / durch den Glauben rein. (Apostelgeschichte XV, Römer V.)
+**Gilg Murer**
 
-**Gilg Durer**
+Es kann nicht von der Heiligung des Heiligen Geistes verstanden werden. Denn dieses Opfer, nämlich des Wortes Gottes, hätte längst vorher verkündet worden sein sollen, wie es auch Abraham, Isaak und den lieben anderen Vätern geschehen ist. Und darum muss man irgendwo ein anderes reines Opfer angeben, das vorher im Alten Testament nie gewesen ist, sondern erst im Neuen Testament anfängt.
 
-Es mag nicht verstanden werden / von der Heiligmachung des heiligen Geistes. So dass dasselbe Opfer / nämlich das Wort Gottes / hatte vorher lange / sollte verkündet worden sein / als auch geschehen ist / Abraham / Isaak / und den lieben andern Vätern / und darum so muss man nun ein anderes reines Opfer geben / das von nie ist gewesen im alten Testament / besonders erst anfangen im neuen Testament.
+**Bucer**
 
-**Buczer.**
+Es folgt nicht, dass das reine Opfer, von dem der Prophet hier redet, darum vorher nie gewesen sein müsse. Der Prophet berichtet hier von einem reinen Opfer unter den Heiden; dergleichen, wie es zur Zeit der Apostel geschehen ist, ist vorher nie gewesen.
 
-Es folgt nicht das reine Opfer, das von dem der Prophet hier redet / darum muss von nie gewesen sein. Der Prophet meldet hier von einem reinen Opfer / unter den Heiden / das gleiche wie zur Zeit der Apostel geschehen worden ist / ist von nie gewesen.
+**Gilg Murer**
 
-**Gilg murer.**
-
-Ich lasse diese Schrift und Auslegung bleiben / wie vormals verantwortlich ist / und ebenfalls den Akten.
-
-**Buczer**
+Ich lasse diese Schrift und Auslegung bleiben, wie es vormals beantwortet ist, und befehle es den Akten.

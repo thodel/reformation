@@ -1,38 +1,5 @@
-# Seite 8  
+# Seite 8
 
-prs  
-dige  
-ge-  
-wen  
-nog  
-der  
-und  
-oder  
-lich  
-Also  
-Hans  
-s  
-gehört  
-hern  
-von den  
-nen  
-Herrn Jesus Christi, dass man bisher die Messe  
-genempt hat 14. Es bittet uns auch der  
-heilige Paulus, dass wir mit …  
-vollkommen, uns …, neue Meinung spenden  
-und dass ein seliger … gab oder Kunst  
-so im Gott verlegen hat, mit Stolz und …  
-geblasen (guia scientia inflat) Jemandes verachtet  
-sondern in christlicher Liebe (gne sola verdificat)  
-einer des andern Bürde trage, einer dem andern  
-diene,  
-Es tröstet uns auch unser lieber Herr  
-Jesus Christus, in dem, wo er spricht: mach 7.  
-da er … bittend, so werdend ihr empfangen  
-suchend, so werdend ihr finden, klopfend an  
-so wird … auf … des Erhabenen Ich  
-Von allen … Gott … Hand die ihr  
-zu werden Herzen vor Gott wollen demütig  
-und mit mir bekennen, sprechende  
-Ich armer sündiger Mensch etc. …  
-unser an Maria etc. Amen, ich sage,
+[Rand: Gehört hinauf vor den Nächsten.]
+
+Herrn Jesus Christus, das man bisher die Messe genannt hat. Es bittet uns auch der heilige Paulus, dass wir nicht zänkisch, sondern vollkommen, eines Sinnes, einerlei Meinung seien, und dass ein jeder, der eine Gabe oder Kunst von Gott verliehen hat, nicht mit Stolz und Aufgeblasenheit (quia scientia inflat – denn das Wissen bläht auf) jemanden verachte, sondern dass in christlicher Liebe (quae sola aedificat – die allein erbaut) einer des anderen Bürde trage, einer dem anderen diene. Es tröstet uns auch unser lieber Herr Jesus Christus damit, dass er spricht, Mt 7, da steht: Bittet, so werdet ihr empfangen; sucht, so werdet ihr finden; klopft an, so wird euch aufgetan. Dazu ermahne ich euch, alle Auserwählten von Gottes Hand [?], dass ihr eure Herzen vor Gott demütigen und mit mir bekennen wollt und sprechen: Ich armer sündiger Mensch etc., Vater unser, Ave Maria etc. Amen. Dixi (Ich habe gesprochen).

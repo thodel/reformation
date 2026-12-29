@@ -1,56 +1,9 @@
 # Seite 17
 
-.
-# Hatte dies seine Meinung in Schrift gelegt,
-so heißt es von den Präsidenten, in die Akten
-kommen.
-sich hat gefügt
-es war Ursache, er sei gewesen
-Deshalb
-gegen den Pfarrer von
-alles er, und etliche andere
-bewirbt, dar
-das Evangelium in Glarus gepredigt, syen Si h.
-auf ihn, dem
-protestiert, dass er, da sie, an zu-
-Pfarrer, tax
-auf die ... bewahren, dass er, nutzt anders
-... mitt
-wüsste sein ... gewöhnlich gepredigt habe,
-ob er ...
-Und würde wider die Schlüsse …
-verkündet,
-solche
-mit disputieren, sondern sich bezü-
-dessen er, bis,
-hat gewart-
-gen), dass er, wolle, die denen
-trotz, sich
-So in, anders beladen mit
-damit be-
-zu Gott,
-reden, und antworten, würdevoll begegnen,
-er will seine Läuterung schriftlich legen,
-+ und ein
-Zwietracht.
-Demnach als Basel, berühmt
-darauf ent-
-celempadinge
-Ist Doktor
-♂
-standen
-auf gestanden), und hatte anfangs
-die erste Schlussrede, wie die, durch die
-Prediger eröffnet, und bewährt ist,
-würde die
-angenommen, und erkannt, für gerecht-
-nicht wider,
-fächten,
-und christlich, er, und seine mitt-
-Hoff habe auch dieselben also zu Basel
-gepredigt, und gelehrt, und demnach
-sich begeben, sofern es, mit der Pre-
-Präsidenten Wille besprechen möchte, gedachte
-Schlussredehalb, etwas zu reden, alles im
-solchen vergönnt, hat er angezeigt,
-+ und kurzzeitig ausrichten
+er habe sich hierher verfügt, und aus welcher Ursache er hier sei: Als nämlich er und etliche andere das Evangelium in Glarus gepredigt hätten, seien sie deshalb in den Pfründen [?], nämlich gegenüber dem Pfarrer von […], bewübet [?], und eine Zwietracht sei daraus entstanden. Darauf habe er dem Pfarrer mit Wissen seiner Obrigkeit einen Tag auf die Disputation angekündigt. Was er bisher geredet, hat er damit bezeugt.
+
+Er protestiert, dass er da sei, um zu bewähren, dass er nichts anderes als christlich gepredigt habe. Und er wolle gegen die Schlussreden nicht disputieren, wolle sie nicht anfechten, sondern sich bezeugen, dass er denen, die ihn anders beschuldigen, mit Rede und Antwort christlich begegnen wolle. Er will seine Erläuterung schriftlich einlegen.
+
+[Rand: Hat diese seine Meinung auf Geheiss der Präsidenten schriftlich eingelegt; in die Akten gekommen.]
+
+Danach, als Basel aufgerufen wurde, ist Doktor Oekolampad aufgestanden und hat zuerst die erste Schlussrede, wie sie durch die Prädikanten eröffnet und bewährt ist, angenommen und für gerecht und christlich erkannt. Er und seine Mithaften hätten sie auch so zu Basel gepredigt und gelehrt. Und danach hat er sich erboten, sofern es mit dem Willen der Präsidenten geschehen könnte, der erwähnten Schlussrede halber etwas zu reden und es kurz auszurichten. Als ihm dies vergönnt wurde, hat er angezeigt:

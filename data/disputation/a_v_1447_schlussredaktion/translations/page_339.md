@@ -1,31 +1,17 @@
 # Seite 339
 
-Die dritte Schlussfolgerung:
-Christus als eine vollkommene Genugtuung für
-die ganze Welt bekannt ist, doch mit der Bedingung, dass wir
-uns derselben Genugtuung Christi auch teilhaftig
-machen, wie ich zum Teil angedeutet habe.
-Martinus Bucer
-23
-Gott sei Lob, denn der Schulmeister Christus Jesus
-bekennt unsere vollkommene Genugtuung. Denn ist
-Er eine vollkommene Genugtuung, so werden wir
-nicht mit unseren Werken weiter etwas hinzufügen
-können. Wenn er aber die Bedingung hinzufügt, wir müssen
-uns eines guten Tuns teilhaftig machen,
-tragen wir das Göttliche in Gott und nicht unser
-Tun an dessen Statt. Glauben wir an unseren Herrn, so ist
-4 Bl. Er unser ganz Eigen und wir haben Teil und Gemeinschaft
-an seiner Genugtuung. Den Glauben muss aber Gott
-geben, der uns zum Guten zieht, Johannes 6.
-Unsere Werke vermögen hier nichts.
-Johannes Buchstab
-Dieweil Christus uns frei und ganz sollte frei
-gesprochen haben, würde vorgegeben sein, dass er uns
-geheißen hat zu beten und zu sprechen (Matthäus am)
-7. Vergib uns unsere Schuld ist.
-Martinus Bucer
-Es ist verantwortet in der Erklärung Herrn Garchs:
-beten um Verzeihung ist nicht genug tun.
-Ich lasse mich auf die Acta.
-16
+**Die dritte Schlussrede**
+
+Christus nicht als vollkommene Genugtuung für die Sünde der ganzen Welt, doch mit der Bedingung, dass wir uns derselben Genugtuung Christi auch teilhaftig machen, wie ich zum Teil angezeigt habe.
+
+**Martin Bucer**
+
+Gott sei Lob, dass der Schulmeister Christus Jesus als unsere vollkommene Genugtuung bekennt. Denn ist er eine vollkommene Genugtuung, so werden wir mit unseren Werken nichts weiter dazutun können. Dass er aber die Bedingung hinzusetzt, wir müssten uns seiner Genugtuung teilhaftig machen: Da sagen wir, dass solches in Gottes und nicht in unserer Hand steht. Glauben wir an unseren Herrn, so ist er ganz unser Eigen, und wir haben Teil und Gemeinschaft an seiner Genugtuung. Den Glauben aber muss Gott geben, der uns zum Sohn zieht, Joh 6. Unsere Werke vermögen hier nichts.
+
+**Johannes Buchstab**
+
+Wenn Christus uns so ganz und gar freigesetzt haben sollte, wäre es vergeblich gewesen, dass er uns geheissen hat zu beten und zu sprechen, Mt 7: «Vergib uns unsere Schuld» etc.
+
+**Martin Bucer**
+
+Es ist beantwortet in der Erklärung von Herrn Berchtold: Um Verzeihung bitten ist nicht Genugtun. Ich verlasse mich auf die Akten.

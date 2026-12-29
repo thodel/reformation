@@ -1,0 +1,5 @@
+# Seite 353
+
+solches mit unserer Vernunft nicht verstehen, wie wir nicht wissen, welches der Weg des Geistes ist, auch in welcher Gestalt die Gebeine im Leib der Mutter zusammengefügt werden, ebenso wissen wir die Werke Gottes nicht, [wie] Ecclesiastes (Prediger) […] sagt. Mein Herr, dass Christus bei der Schrift als seinem Wort bleibe, ist wahrhaftig. Wo wir es aber nicht begreifen, sollen wir all unseren Verstand in die Dienstbarkeit Christi untergeben, 2 Kor 10. Denn viel: Wenn wir nicht glauben werden, werden wir nicht verstehen, Jes 7. Denn wie Himmel und Erde unterschieden sind, so auch unsere Gedanken und die Wege des Herrn, Jes 55.
+
+Nun ist gestern Abend der Spruch Joh 6 angeführt worden: «Das Brot, das ich geben werde, ist mein Fleisch, das ich geben werde für das Leben der Welt», er solle nicht geteilt werden. Ich meine aber, solches geschehe zu Recht, weil das Wörtlein «dabo», das ist «ich werde geben», zweimal da steht. Ich will es so [verstehen], dass das Brot, das er für uns in den Tod gegeben hat

@@ -1,29 +1,7 @@
 # Seite 221
 
-36
-Ich lasse es gelten mit den Worten, da
-Der spricht: Wer nun Schäflein mag im Be-
-stand haben? Dann Schäflein weiden, ein Hirt sein,
-gemeint allen Predigern. Denn Christus heißt
-Hirten und mit allem ein Dichten sonder-
-willig sein. Beispiele mir, Kapitel in
-der Geschichte der Apostel, Beispiel Kapitel in
-der ersten Epistel des Petrus am 5. Kapitel. Da-
-rum, habt ihr eine Schrift wider unsere
-Schlussrede, so bringt sie.
-Werner Jacob Edle-
-bach
-# zu bewähren.
-Als Herr Berchtold in Zucht, Christus in
-allem Petrus, sondern allen die Schlüssel ver-
-heißen haben, und das in solcher Gestalt,
-dass Petrus vorhin solches Versagen und den
-anderen allen verheißen habe, dass Petrus
-im Vergehen den Sinn des
-lebendigen Gottes, dass die anderen mit
-allem Glauben hieß, will das bewahren Johannes
-am 7. Kapitel:
-Da Petrus in der aller-
-Namen sprach: "Wo können wir
-hingehen? Er besitzt die Worte des Lebens."
-Welchen Ort Johannes am 6. Kapitel mehr.
+Schlüssel übergeben worden mit den Worten, da er spricht: «Weide meine Schäflein», kann nicht bestehen. Denn Schäflein zu weiden, ein Hirt zu sein, kommt allen Predigern zu. Denn Christus hat Hirten, und nicht nur einen Hirten, sondern viele eingesetzt, Eph 4, Apg 20, 1 Petr 5. Darum: Habt ihr eine Schriftstelle gegen unsere Schlussrede, so bringt sie.
+
+**Meister Jakob Edlibach**
+
+Herr Berchtold führt an, um es zu beweisen, Christus habe nicht allein Petrus, sondern allen die Schlüssel verheissen, und zwar in der Weise, dass er sie Petrus und den anderen allen aus dem Grund verheissen habe, weil Petrus ihn bekannt habe, der Sohn des lebendigen Gottes zu sein. Dass die anderen das nun alle geglaubt hätten, will er beweisen mit Joh 6, wo Petrus in ihrer aller Namen sprach: «Zu wem werden wir gehen? Du hast die Worte des Lebens.» Diese Stelle Joh 6 kann nicht

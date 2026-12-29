@@ -1,0 +1,7 @@
+# Seite 293
+
+auch nicht da: «in dem Brot, das wir brechen», und es wird ihm ebenso nötig sein, seine Auslegung hier zu beweisen, wie vorhin. Und hier wird von uns aber einmal angemessener geredet, wie es sich gebührt, von Sakramenten zu reden. Das können wir auch aus den nachkommenden Worten wohl verstehen, wo folgt: Denn wir viele sind ein Brot und ein Leib, weil wir alle eines Brotes teilhaftig sind.
+
+Weiter: Wir verleugnen keineswegs, dass wir den Leib Christi essen und sein Blut trinken; aber das tun wir geistlich durch den Glauben. Denn es liegt daran, wer da glaubt, wenn wir glauben, dass wir durch das Leiden Christi mit Gott, dem himmlischen Vater, versöhnt sind, nicht daran, dass wir glauben, dass unter dem Brot wesenhaft oder leiblich der Leib Christi sei.
+
+Dass aber Herr Benedikt weiter den Spruch Joh 20 anführt, dass der Herr sie angeblasen oder angehaucht und zu ihnen gesprochen habe: Nehmt hin den Heiligen Geist: Da gestehen wir aber eines nicht zu, dass der äusserliche Atem Christi die Apostel derart angehaucht habe, dass der Atem wesenhaft der Heilige Geist sei. So hat es auch nicht den Sinn, dass in dem Atem der Heilige Geist den Aposteln wesenhaft und leiblich zugeführt werde. Denn da der Geist Gottes an allen Orten ist, bedarf dieser Heilige Geist keines Zuführens. Es hat aber der Herr Christus mit dem äusserlichen Zeichen zu verstehen gegeben, wie er ihnen aus seiner göttlichen Kraft den Geist in ihre Herzen gebe. Darum dienen Euch die Gleichnisse in keiner Weise, Eure Art zu reden zu schützen. Wir

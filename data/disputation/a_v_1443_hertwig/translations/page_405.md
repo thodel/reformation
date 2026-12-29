@@ -1,0 +1,5 @@
+# Seite 405
+
+Da nun unser Herr Benedikt kein helles Wort hervorbringt, das uns weist zu glauben, dass Fleisch und Blut Christi leiblich im Sakrament gegessen werden müssen, wir aber sonst wohl ausdrückliche Worte haben, dass wir sie geistlich, das ist im Glauben, essen müssen, Joh 6, so hoffe ich, wir seien der Rede entledigt, in der wir mit dem Glauben an ein jedes Wort Gottes beschwert werden, als ob wir diesen Worten nicht glaubten. Und nun greife ich die andere, dritte Schrift an, die Apg 2 angeführt ist: Der Heilige Geist sei nicht die feurige Zunge gewesen, sondern in der feurigen Zunge oder mit den feurigen Zungen. Bei dieser Rede hat mich der eine Teil, «in den feurigen Zungen», heute immer beschwert; denn solche Rede gleicht dem, als ob wir den Geist Gottes in sichtbare Dinge einschlössen. Danach steht dort nirgends: «Die feurigen Zungen sind der Heilige Geist», von welcher Form man ein Beispiel nehmen könnte, die Worte Christi «Das ist mein Leib» als «Unter dem Brot ist mein Leib» zu verglossieren.
+
+**Pfarrer von Sankt Gallen**

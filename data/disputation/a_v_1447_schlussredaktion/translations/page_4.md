@@ -1,34 +1,7 @@
 # Seite 4
 
-ten
-fivar
-fact.
-Doch nützt es nicht, zu urteilen, richten noch erkennen über
-die Schlussreden, ihrem Inhalt, Argument und Schrift,
-so wider oder für die dargelegten und vorgetragenen wurden,
-sondern sich in aller Handlung halten nach
-Vermögen des ausgesandten Mandats, mit Namen der
-heiligen biblischen Schrift, sich selbst urteilen und die
-dunklen [Stellen] mit den helleren erklären lassen,
-und
-sind dies die Herren Präsidenten: Die hoch- und wohl-
-gelehrten, ehrwürdigen, geistlichen Herr Joachim von Watt,
-Bürgermeister zu St. Gallen, Doktor, Herr Propst zu Inder-
-lappen, Meister Niclaus Brieffer, Dekan zu St. Peter
-zu Basel und nach etlichen Sitzungen, als Herr Propst
-von Inderlappen krankheitshalber abgetreten ist, an seine Statt
-zwei andere verordnet:
-Nämlich Herr Abt
-von Gottstatt und Meister Konrad Schmid, Komtur
-zu Küssnacht im Zürcher Gebiet. Die vier haben bis zu
-Ende des Gesprächs das Präsidentenamt verwaltet.
-Die vier verordneten Schreiber, nämlich beide Stadtschreiber
-von Bern und Solothurn, Gerichtsschreiber von Bern
-und Stadtschreiber von Thun, haben auch bei Treuen
-an Eides statt in Herren Schultheißen von Bern Hand
-gelobt, dass sie ungeachtet Parteien, Sekte, Gunst, Feind-
-schaft, Liebe etc.
-alles das, so in die Feder
-geredet, auch in Schrift eingeleitet wurde, getreulich
-aufzuzeichnen, ohne Gefährde, auch zu verwalten,
-was ihnen befohlen wurde.
+doch über die Schlussreden, ihren Inhalt, die Argumente und Schriftstellen, die gegen sie oder für sie dargelegt und vorgetragen würden, nichts zu urteilen, zu richten oder zu erkennen, sondern sich in aller Verhandlung nach dem Wortlaut des ausgesandten Mandats zu halten, nämlich die heilige biblische Schrift sich selbst beurteilen und die dunkle mit der klaren erklären zu lassen.
+
+Und dies sind die Herren Präsidenten, die hoch- und wohlgelehrten, ehrwürdigen, geistlichen: Herr Joachim von Watt, Bürgermeister zu St. Gallen, Doktor; der Herr Propst zu Interlaken; Meister Niklaus Briefer, Dekan zu St. Peter zu Basel. Und nach etlichen Sessionen, als der Herr Propst von Interlaken krankheitshalber abgetreten ist, sind an seiner Stelle zwei andere verordnet worden, nämlich der Herr Abt von Gottstatt und Meister Konrad Schmid, Komtur zu Küsnacht im Zürcher Gebiet. Die vier haben bis zum Ende des Gesprächs das Präsidentenamt versehen.
+
+Die vier verordneten Schreiber, nämlich die beiden Stadtschreiber von Bern und Solothurn, der Gerichtsschreiber von Bern und der Stadtschreiber von Thun, haben auch bei ihrer Treue an Eides statt dem Herrn Schultheissen von Bern in die Hand gelobt, ungeachtet von Parteien, Sekte, Gunst, Feindschaft, Liebe etc. alles, was in die Feder geredet und auch schriftlich eingereicht würde, getreulich und ohne Arglist einzutragen, auch zu besorgen, was ihnen befohlen würde.

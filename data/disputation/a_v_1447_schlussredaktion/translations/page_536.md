@@ -1,51 +1,17 @@
 # Seite 536
 
-xxviii dans
-nal.
-Zuneigung
-Herr
-Hoflin
-weder
-passt eins
-* so zu sein
-alles mit
-tlichen geben
-machten
-unsere haben
-kein opere
-tren alls
-160
-223
-Dno 4. Souschoe
-Auch müssen kommen sein oder auch, dass er durch
-Einen
-beschlossen tun zu Jüngern kommen sie, sondern am
-Abend alles. die tuc beschlossen warend Doch man
-so nimm dies gleich wie mehr wohl, so bringt es doch
-dar mit, dass der wahre Leib Christi drinnen zu
-enn mall, an vill oxvn, lieblich sein mag, darum
-vellen ouch solches die Worte des Herrn im
-Nachtmahl gesprochen, wie auch sonst genug bewährt
-mit anzuzapfen
-Pfarrer v. s. g.
-Über meiner Erklärung des anderen Artikels
-Damit alle Handlungen aus weiter Inwaag möchte mit
-Der Hülfe Gottes auf heutigen Tag geendet überden
-befehl ich meine Rede und Antwort dagegen zu
-Förderung des Handels desgleichen meine Mitschafften
-Owenmaels Dem Christen Leich Läser
-unter das
-Das tun wir auch
-Pfarrer v. s. g.
-Auf den dritten Artikel des Glaubens von
-Dannen erkünftig ist zu richten, wer die
-Als dann wann als
-Lebenden und Toten,
-angezogen ist, der Spruch Pauli, â tx. zum Chormth
-Dass wir die Gedächtnis des
-Ihr sehr davon zu machen
-am xi ca
-und
-Herrn hacken sollen, bis er kommt
-Daraus Zevenstan
-also sein zu verkünden
+**Die vierte Schlussrede**
+
+den Stein herausgekommen sei, oder auch dass er durch verschlossene Türen zu den Jüngern gekommen sei, sondern: am Abend, als die Türen verschlossen waren. Doch man nehme dies, wie man will, so beweist es doch gar nicht, dass der wahre Leib Christi darum auf einmal an vielen Orten leiblich sein könne. Darum wollen auch die Worte des Herrn, im Nachtmahl gesprochen, solches nicht anzeigen, wie auch sonst genug bewiesen ist.
+
+**Pfarrer von St. Gallen**
+
+Was meine Erklärung des anderen Artikels betrifft: Damit die ganze Verhandlung ohne weitere Verzögerung mit der Hilfe Gottes am heutigen Tag beendet werden könne, stelle ich meine Rede und die Antwort dagegen, zur Förderung der Sache, desgleichen für meine Mitbeteiligten, abermals dem christlichen Leser anheim.
+
+**Bucer**
+
+Das tun wir auch.
+
+**Pfarrer von St. Gallen**
+
+Zum dritten Artikel des Glaubens, «von dannen er kommen wird, zu richten über die Lebenden und die Toten» usw.: Wie früher angeführt ist, der Spruch des Paulus 1 Kor 11, dass wir das Gedächtnis des Herrn halten sollen, bis er kommt, und so seinen Tod verkünden, woraus zu verstehen

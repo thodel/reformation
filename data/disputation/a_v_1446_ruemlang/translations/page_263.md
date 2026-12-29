@@ -1,0 +1,5 @@
+# Seite 263
+
+durch das Wort von seinem Fleisch und dessen Hingabe in noch viel [?] grösseren Zweifel geführt werden. Denn sie hatten zuvor verstanden, was er mit «Brot» meinte; da er aber jetzt dasselbe Brot sein Fleisch nennt, werden sie ungeduldiger als zuvor und murren so: Wie kann uns der sein Fleisch zu essen geben? Nun spricht Jesus zu ihnen: «Wahrlich, wahrlich, ich sage euch: Es sei denn, dass ihr das Fleisch des Menschensohnes esst und sein Blut trinkt, so werdet ihr das Leben in euch nicht haben.»
+
+Hier verwundert mich, dass unser genannter Bruder die Worte von dem Fleisch und Blut versteht, das man im Sakrament isst, da doch hernach steht: «Wer mein Fleisch isst und mein Blut trinkt, der hat ewiges Leben; den werde ich am Leben behalten zur letzten Zeit.» Denn wir wissen genau, dass Christus, leiblich gegessen, nicht ewiges Leben gibt, sondern dass man auf ihn vertraut, der wahrer Gottessohn ist, und glaubt, dass er für uns den Tod gelitten hat: Das gibt ewiges Leben. Sonst würde das Heil der Menschen wiederum an äusserlichen, leiblichen Dingen hängen und nicht allein an der lauteren Gnade Gottes. Es würden auch zwei Wege zur Seligkeit sein, einer

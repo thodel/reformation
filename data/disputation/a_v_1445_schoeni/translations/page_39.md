@@ -1,31 +1,3 @@
 # Seite 39
 
-.
-daselbs 4. cap, wird selben thun die  
-warheit, vnnd also in im wachsen  
-durch alle ding der des Hempt Ist uss  
-welchen der gantz Lib Ist, zesamen  
-gehefft, vnnd geknüpfft das er  
-nach  
-Jedes gleich der ussstellung, de  
-würkung in die Massen eines Jerolichs  
-slids, und also mache dz zu¬  
-nemen des Als, zu Erbmung  
-sin selbs In der Liebe Jrem daselben  
-Ain uscaw, Chrym Ist das heupt der kilcher  
-unnd Er Ist der zu land, heilmacher Jres  
-Dibs, dise Spruch vnd derglichen, zeig  
-an dz Sohn Jst d. Heupt der kilchen, von  
-dem Influß des Heupts, In der Lib der  
-kilchenn, Seitt Johannes Baprista, Jehn 1.  
-von Smer fällj hand wir all genommen Smid  
-vmb gnad, wann das gesaz Jst durch  
-Meisen geben, die gned vnnd wochent  
-Ist beschätzen den Ehesu Christen und Paulus  
-Eph. 4o Einem Jettligen vß vmb Ist  
-gnad geben, nach der Mosz den begabung Chri¬  
-uß den Spruchung vnnd wylichen Ist clar  
-das Chry ist das zenpt den kilchs, von  
-von Im Einen Zeitlichen glid Influßt  
-das gnedrich Läbenn, So aber dz wöreli  
-Vincum secunda weder in denen noch
+daselbst im 4. Kap.: Wir sollen die Wahrheit tun und so in ihm in allen Dingen wachsen, der das Haupt ist, aus welchem der ganze Leib zusammengefügt und verknüpft ist, dass er durch jedes Gelenk der Handreichung[?], gemäss der Wirkung nach dem Mass eines jeden Gliedes, das Zunehmen des Leibes[?] bewirkt zur Erbauung seiner selbst in der Liebe. Item daselbst am 5.[?]: Christus ist das Haupt der Kirche, und er ist der Heiland, der Heilmacher seines Leibes. Diese Sprüche und dergleichen zeigen an, dass Christus[?] das Haupt der Kirche ist von dem Einfluss des Hauptes in den Leib der Kirche. Johannes der Täufer sagt, Joh 1: «Von seiner Fülle haben wir alle Gnade um Gnade genommen; denn das Gesetz ist durch Mose gegeben, die Gnade und Wahrheit ist geschehen durch Jesus Christus.» Und Paulus, Eph 4: «Einem jeden von uns ist Gnade gegeben nach dem Mass der Gabe Christi.» Aus diesen Sprüchen und dergleichen ist klar, dass Christus das Haupt der Kirche ist, von dem einem jeden[?] Glied das gnadenreiche Leben einfliesst. Da aber das Wörtlein «unicum» (einzig), secunda[?], weder in diesen noch

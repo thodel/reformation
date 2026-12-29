@@ -1,31 +1,7 @@
 # Seite 44
 
-nur  
-43  
-Statthalter g wollte regieren und weisen  
-in einem ungedrückten christlichen … lassen, dass  
-Er das getan habe, es zeige zum ersten  
-die Verheißung und Verkündigung  
-die geschrieben steht bei Johannes am ersten, da  
-Christus sprach zu … Du bist …  
-Johannes, du wirst für immer geheißen  
-Lephas.  
-Beschuld  
-Lieber Freund Christ, es hat der … gezeigt  
-angezeigt, dass … nicht allein das Leben gibt  
-dem … sende, hab euch andere Eigenschaften  
-in … außen  
-den … zu …  
-Übungen.  
-liche wegen und …  
-ihn … sichtbar … gegenwärtig haben,  
-hab … verlassen zu eigen …  
-hab  
-ein gesetzliches Haupt zu … regieren  
-noch im … zu einem … irgend‑  
-lichen Leben  
-.  
-und erst die … des Hofes  
-ihn ist euch … dass er sein … regiere  
-der ein … und … euer  
-137
+Statthalter regieren und in einem tugendreichen christlichen Leben weisen wollte. Dass er das getan hat, zeigt zum Ersten die Verheissung oder Vorverkündigung an, die geschrieben steht Joh 1, wo Christus zu Petrus sprach: «Du bist Simon, [Sohn] des Johannes; du wirst künftig Kephas heissen.»
+
+**Berchtold**
+
+Liebe Freunde, Christen! Der Beichtvater hat angezeigt, dass das Haupt nicht allein dem Leib das Leben gibt, sondern auch andere Eigenschaften hat, nämlich den Leib in seinen äusserlichen Werken und Übungen zu regieren. Als nun Christus seine sichtbare leibliche Gegenwart aufgenommen habe, habe er seinem einzigen Leib auf Erden ein gesetztes Haupt hinterlassen, um seine Kirche nach ihm auf Erden zu einem tugendhaften Leben zu regieren. Dazu jetzt zuerst[?]: Die Eigenschaft des Hauptes Christus ist auch die, dass er seinen Leib regiert als ein Fürst und Gebieter, Ez 37.

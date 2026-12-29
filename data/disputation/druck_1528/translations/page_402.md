@@ -1,11 +1,9 @@
-Seite XCIII  
+# Seite 402
 
-Die sechste  
+er allein ein Mittler zwischen Gott und den Menschen ist, Christus Jesus, Gott und Mensch, 1 Tim 2. Durch ihn allein können wir zu dem Vater kommen, Joh 14, Eph 2. Darum sollen wir in allen unseren Anfechtungen und Beschwerden allein zu ihm laufen, rufen und schreien, wie er uns dann ermahnt, Mt 11. Denn er ist der Einzige, an dem Gott der himmlische Vater sein Wohlgefallen hat, Mt 17. Darum soll kein anderer als er allein von uns Gläubigen zu einem Fürsprecher angerufen werden.
 
-Halb ist er allein ein Mittler zwischen Gott und dem Menschen: Christus Jesus, Gott und Mensch, zu Timotheus am ij. Durch ihn können wir allein zum Vater kommen. Johannes am xiii. zu den Ephesen am ij. (Sarum) – wir sollen in allen unseren Ansehungen und Beschwörungen zu ihm allein laufen, ihn rufen und schreien, wie er uns dann befiehlt. Matthäus am xj. Dann ist er der Einzige, in dem Gott, der himmlische Vater, sein Wohlgefallen hat. Matthäus am xvii. (Sarum) – kein anderer soll angerufen werden, zu einem Gespräch von uns Gläubigen, denn er allein.  
+Da nun gegen so vielfältige helle Schrift unser einziger Mittler und Seligmacher Jesus Christus jetzt lange Zeit beiseite gestellt ist und man ohne allen Grund der Schrift nicht allein vierzehn Nothelfer erdacht, sondern ja bei jedem elenden Bildstöcklein Trost und Hilfe gesucht hat, und die ganze Welt voll Abgötterei geworden ist, was dann Bischöfe und Pfaffen wenig geachtet, ja noch mehr aufgerichtet und bestätigt haben, darum sind wir veranlasst worden, diese Schlussrede, wie Ihr sie gehört habt, zu predigen.
 
-So wird nun wider die vielfältige Hölle geschrieben, unser einziger Mittler und Heilsbringer, Jesus Christus, der lange Zeit neben uns gesessen hat und an allen Grundsätzen der Schrift nicht allein vierzehn Nothelfer erdacht, ja durch ein jetziges elenden Bildstück hat man Trost und Hilfe erhalten; und die ganze Welt ist voll Götzendienst geworden, das dann Bischof und Pfaffen wenig geachtet haben, ja immer verurteilt und bestätigt; darum sind wir Verursacher. Diese Schlussrede, wie ihr sie gehört habt, zu predigen.  
+**Hans Wächter von Schenkenberg, Bauersmann**
 
-Hanns Wächter von Schenkenberg, Purssmann.  
-
-Ewirdigen fromen Christes hatte der Kilcher von Brügge wieder diesen Artikel öffentlich gepredigt. Dem widersprach ich nach dem Mandat meines gnädigen Herrn, das zuletzt auch zu ihm gelangt ist; darum fordere ich ihn in Erörterung und Bitte. Wo er solcher Meinung noch wäre, seine Gründe und Ursachen anzuzeigen, so will ich ihm freundlich Antwort geben. Also der Inhalt seiner Predigt, die Verurteilung von Anrufen der Seligen, anfänglich aus dem ersten Buch der Makkabäer.
+Ehrwürdige, fromme Christen! Es hat der Kirchherr von Brugg gegen diesen Artikel öffentlich gepredigt. Dem habe ich dann widersprochen nach dem Wortlaut des Mandats meiner gnädigen Herren, was zuletzt auch an sie gelangt ist. Darum fordere ich ihn auf und begehre, wenn er noch solcher Meinung wäre, dass er seine Gründe und Ursachen anzeige; so will ich ihm freundlich Antwort geben. Der Inhalt seiner Predigt drang also auf die Fürbitte und Anrufung der Seligen, anfänglich aus dem ersten Buch

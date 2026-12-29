@@ -1,0 +1,5 @@
+# Seite 149
+
+Demnach, um die Einrede des Provinzials zu beantworten, bezeuge ich, dass ich diesmal auf seine Einwürfe ohne Schrift Antwort geben will, damit die einfältige Gemeinde Gottes nicht verletzt werde und man danach auch vernehme, wie scharf er uns hier angegriffen hat; denn das Mandat meiner Herren hat solches ernstlich verboten.
+
+Nun zum Ersten: Der Provinzial hat sich recht ernstlich gerühmt, als ob er meinem Bruder Capito mit der Schrift abgerungen hätte, dass auch die Schrift von Geistlichen gerichtet werden solle, und dass ich das hätte verkleinern wollen. Ich bitte euch, fromme, liebe Christen, ihr wollet solche Kunstgriffe wohl wahrnehmen. Wer die Wahrheit sucht, bedarf ihrer gar nicht. Man ist auch nicht hier, um zu hören, was wir zugestehen oder bestreiten, sondern um zu lernen, was die Schrift zugibt oder nicht. Dass die Schrift von allen Gläubigen gerichtet, das ist als wahr erkannt werden soll, haben wir längst geschrieben und gepredigt, wie es unsere Bücher und insbesondere das, das ich dem

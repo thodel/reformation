@@ -1,0 +1,5 @@
+# Seite 426
+
+es würde uns mit der verborgenen Rede ein Auge verklebt. Dass er aber, um solches zu beweisen, für und für die Worte hereinzieht: «Das ist mein Leib», von denen aber der Streit ist, damit tut er nichts anderes, als «quod petit principium» (dass er das zu Beweisende voraussetzt). Das ist so viel wie: Was er beweisen soll, das beweist er mit dem, was im Streit steht; wie wenn einer spräche: «Warum hast du den Götzen aus der Kirche getan?», und er gäbe keine andere Antwort als: «Darum, dass ich es getan habe.»
+
+Zu den zwei Stellen Apg 2, da er sagt, er habe sie um des Gleichnisses willen, zu einer Anleitung, hereingezogen: Damit begnügen wir uns. Wir forderten aber damals nicht Anleitungen, sondern helle Worte der Schrift, aus denen wir erlernen könnten, dass diese Worte so verstanden werden sollten: «In dem Brot ist mein Leib.» Das Übrige von der Hand im Handschuh lasse ich stehen. Jedoch haben sie jetzt zugegeben, erstens, dass das Brot nicht wesentlich, leiblich der Leib Christi sei. Danach haben sie mit ihrem eigenen Mund geredet, die Worte sollten so verstanden werden: In oder unter dem Brot

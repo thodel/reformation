@@ -1,0 +1,5 @@
+# Seite 206
+
+Ich unterstehe mich zwar nicht, Entscheid und Erläuterung zu geben über diese schweren Streitigkeiten, die hier vorliegen, denn das will meiner Kunst, die klein ist, zu schwer sein. Vor zwölfhundert Jahren und mehr haben so viele heilige, gelehrte Männer auch darin gehandelt und Entscheid und Erläuterung gegeben, und doch ist die Sache jetzt wieder in Streit gekommen. Da es mir aber schwerfällt, von unserem so lange geübten, werten Glauben abzustehen, den wir in langem Besitz gehabt haben, dünkt es mich nötig, dass ich euch nach der Lehre des heiligen Petrus, 1 Petr 3, Rechenschaft über meine Hoffnung und meinen Glauben gebe, da ich darum aufgefordert bin. Und ich will das freundlich und gütlich tun, mir und anderen zu weiterer Unterweisung, wie der heilige Paulus spricht, Gal 6: «Ihr sollt einander unterweisen im Geist der Gütigkeit.»
+
+Ich bitte aber euch alle, meine Herren und fromme Christen, wie ihr hier versammelt seid, um Gottes willen, von welcher Meinung denn ein jeder sei, mir nicht zu zürnen, wenn ich etwas reden würde, das nicht einem jeden nach seinem Glauben

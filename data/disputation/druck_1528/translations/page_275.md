@@ -1,10 +1,9 @@
-Seite CXXX  
-**Schlussrede.**  
+# Seite 275
 
-Eine Hand im Handschuh mag sein, doch einzig die Worte bleiben: Nehmend und essend, das ist mein Leib, den er uns laut den Worten mitgeteilt hat.  
+eine Hand in dem Handschuh sein kann; nur dass die Worte bleiben: Nehmt und esst, das ist mein Leib, dass er uns laut der Worte mitgeteilt werde.
 
-**Zwingli**  
+**Zwingli**
 
-Unseren Brüdern angezeigt: Wenn wir nicht mehr glauben, wird das Abendmahl nicht mehr für uns gelten; das allein ist nicht genug, wir lassen es nach. So meint er, dass man den wahren Glauben zum Abendmahl bringen müsse, den Glauben an Christus, den Sohn Jesu. Wer jedoch mit dunklen Worten behauptet, man müsse auch an das Fleisch und Blut Christi glauben, das wesentlich und leiblich sei, dem widerspreche ich. Wir dürfen nicht zulassen, dass uns durch verborgene Rede ein Auge verwehrt bleibt. Vielmehr soll das Wort bewahrt werden, für und für die Züchtigkeit der Worte; das ist mein Leib. Wer aber den Sinn verkennt, spricht: Warum hast du Gott aus der Kirche verstoßen? Und er gibt keine andere Antwort, weil ich das so sehe. An anderer Stelle, im Kapitel der Akte, heißt es, er habe es aus Gleichheitswillen getan, um zu einer Einigung zu gelangen. Wir haben jedoch nie Einigungen erzielt; das Wort der Schrift soll allein gelten, damit wir es verstehen können. Im Brot ist mein Leib. Der Rest von der Hand im Handschuh bleibt stehen, doch so habe ich mich jetzt zu euch gewandt, erstlich. Das Brot ist nicht leiblich, sondern der Leib Christi.  
+Was unser Bruder anzeigt: Wenn wir nicht mehr glauben, als uns im Nachtmahl vorgelegt wird, so sei es nicht genug, das gestehen wir zu, sofern er meint, dass man rechten, wahren Glauben zu dem Nachtmahl bringen müsse, welcher Glaube auf Christus Jesus vertröstet sei. Sofern er aber mit der dunklen Rede verstehen wollte, man müsse auch glauben, dass das Fleisch und Blut Christi wesentlich da wäre oder wesentlich, leiblich gegessen würde, gestünden wir es nicht zu, denn es würde uns mit der verborgenen Rede ein Auge verklebt. Dass er aber, um solches zu beweisen, fort und fort die Worte «Das ist mein Leib» herbeizieht, um die aber der Streit geht, damit tut er nichts anderes, quam quod petit principium (als dass er das zu Beweisende voraussetzt). Das ist so viel wie: Was er beweisen sollte, das beweist er mit dem, was im Streit steht. Wie wenn einer spräche: Warum hast du den Götzen aus der Kirche getan?, und er gäbe keine andere Antwort als: Darum, weil ich es getan habe.
 
-Somit K ij
+Zu der anderen Stelle, Apg 2: Dass er sagt, er habe es um des Gleichnisses willen herangezogen als eine Einleitung, damit begnügen wir uns. Wir forderten aber damals nicht Einleitungen, sondern helle Worte der Schrift, aus denen wir lernen könnten, dass die Worte so verstanden werden sollten: «In dem Brot ist mein Leib». Das Übrige von der Hand im Handschuh lasse ich stehen. Jedoch haben sie sich jetzt erstens darein ergeben [?], dass das Brot nicht wesentlich, leiblich der Leib Christi sei. Zweitens

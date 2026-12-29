@@ -1,15 +1,7 @@
-Schlufzred.  
-XI  
-In einem solchen wesentlichen Regime hat man beweisen können,  
-dass man nach Paulus von der christlichen Gemeinde spricht,  
-die alle, die im Geist nun gepredigt werden,  
-ein göttliches Leben führen, das niemand – allein der Herr – verleihen kann und alles tut.  
-Sankt Petrus und alle Apostel – nur ein wesentlicher Dienst durch Paulus wird genannt – ist noch nicht bewertet; nach der Schrift könnte Petrus oder irgendein anderer Apostel ein Haupt der Kirche genannt werden.  
-Sollte der Bischof den Spruch Paulus im vierten Kapitel der ersten Epistel zu Choz (?), verantwortlich machen, so schreibt Paulus von ihm und seinem Gleichnis, man solle sie halten für Diener Christi und Schöpfer; das ist der Prediger der Heimsuchung Gottes.  
-Nämlich das heilige Evangelium, darin steht noch, was die Schrift bringt, was er getan hat, dass es im Innern zum Haupt werden kann. Christus ist allein der geistliche Herr; er kann die anderen nur krampfhaft sein.  
-Sankt Paulus und Petrus lehren nichts; Christus legt sie dann. Niemand kann die Herde danach geben, also Christus die Ehre, das Land zu binden; das ist, zu erkennen, gebunden, die nicht glauben.  
-Denn das sind die Kinder Abrahams, die das Werk Abrahams tun; darum schreibe ich: So könnte Petrus von seiner Amtszeit ein Haupt genannt werden.  
+# Seite 37
 
-Bichtuatter.  
-Er (Parti) Bucer, langt mich an zu bewahren,  
-dass der Name eines Hauptes Sankt Petrus ist und sie nachkommen mögen, geben werden; sei zu dem Spruch im ersten Buch und König im Kapitel …? Ich habe …
+in solchem äusserlichen Regiment hat beweisen können. Wenn man aber nach Paulus von der christlichen Gemeinde redet, welche da sind alle, die im Geist neu geboren ein göttliches Leben führen, was niemand als allein der Herr verleihen kann, und wenn alles Tun Sankt Peters und aller Apostel durch Paulus nur ein äusserlicher Dienst genannt wird, so ist noch nicht bewiesen, dass (um nach der Schrift zu reden) Petrus oder irgendein anderer Apostel Gottes ein Haupt der Kirche genannt werden könne. Und der Beichtvater sollte den Spruch des Paulus, 1 Kor 4, beantworten, wo Paulus von sich und seinesgleichen schreibt, man solle sie für Diener Christi und Schaffner halten, das heisst Prediger der Geheimnisse Gottes, nämlich des heiligen Evangeliums. Daran steht es noch, dass er Schrift bringe, was er getan hat, dass es ihn zum Haupt machen könne. Christus allein ist der geistliche Herr; er kann sie ändern, sodass sie kräftig sind. Sankt Paulus' und Petrus' Lehre bringt nichts, es sei denn, Christus leite sie. Niemand als er kann die Herzen ändern. Und gebt so Christus die Ehre, lasst sie binden, das heisst als gebunden erkennen, die nicht glauben. Denn das sind die Kinder Abrahams, die die Werke Abrahams tun. Darum fordere ich Schrift, dass Petrus von seines Amtes wegen ein Haupt genannt werden könne.
+
+**Beichtvater**
+
+Herr Martin Bucer verlangt von mir zu beweisen, dass der Name eines Hauptes Sankt Peter und seinen Nachfolgern gegeben werden könne, und sagt zu dem Spruch im ersten Buch der Könige, Kapitel 15, denn ich habe

@@ -1,30 +1,5 @@
 # Seite 15
 
-und wie das Heil des Lebens / Stau in Verwaltung  
-des Hoffens also auch das Heil und Lieben aller Gläubigen  
-stirbt in Christus, denn er ist ein Heiland seines Lebens  
-und wie die Glieder kraftlos sind und nichts  
-vermögen / in Verwaltung des Hauptes also auch  
-die Glieder des Lebens … / der Kirche vermögen mit  
-und Christus dann, wie das Rebstöß keine Frucht  
-trenn, wo es dem Weinstock nicht zu geben bleibt  
-Also auch wer … so nicht eingelebt sind dem Haupt Christus  
-werden wir keine Frucht bringen. Dann an in  
-vermeidend wir nichts / ja: 15. daher ein etlicher  
-verstehen, dass keine Kreatur ein seliges Haupt mag  
-der Kirche sind / das die Güter und Gaben Gottes  
-in unsern Herzen gieße und uns Stärke tröst  
-für und regiere auch die ein Heiland aus  
-Liebes Christi.  
-diese Kirche ist aus dem Wort Gottes geboren  
-wie wohl Gott von Ewigkeit / er, der Welt Erschaffer  
-erweckt hat er doch ist sie geboren aus dem  
-innerlichen Wort Gottes aus dem Wort dies  
-Glaubens Rom 10: das Gott lebendig und dank  
-macht und in unser Herz reden / welches auch  
-in der Wahrheit kein anderes ist von dem  
-das äußerlich gepredigt auch in Schrift vermaßen  
-ist / diese Berufung Erleuchtung und Erneuerung  
-der Herzen keinen, ich Geburt der Kirche  
-1. Teil 1. habend einander innig lieb  
-von reinem Herzen all die wiedergeboren sind
+und wie das Heil des Leibes in der Verwaltung durch das Haupt steht, so steht auch das Heil und Leben aller Gläubigen in Christus; denn er ist ein Heiland seines Leibes. Und wie die Glieder kraftlos sind und nichts vermögen in [?] der Verwaltung durch das Haupt, so vermögen auch die Glieder des Leibes Christi, der Kirche, nichts [?] ohne Christus. Denn wie der Rebschoss keine Frucht trägt, wenn er nicht dem Weinstock einverleibt bleibt, so auch wir: Wenn wir nicht dem Haupt Christus einverleibt sind, werden wir keine Frucht bringen, denn ohne ihn vermögen wir nichts, Joh 15. Daher versteht ein jeder, dass kein Geschöpf ein solches Haupt der Kirche sein kann, das die Güter und Gaben Gottes in unsere Herzen giesst und uns stärkt, tröstet, führt und regiert und auch ein Heiland des Leibes Christi ist.
+
+Diese Kirche ist aus dem Wort Gottes geboren. Obwohl Gott sie von Ewigkeit her, ehe die Welt erschaffen war, erwählt hat, ist sie doch geboren aus dem innerlichen Wort Gottes, aus dem Wort dieses Glaubens, Röm 10, das Gott lebendig und tätig [?] macht und in unser Herz redet; dieses ist auch in Wahrheit kein anderes als das, welches äusserlich gepredigt und auch in Schrift verfasst ist. Diese Berufung, Erleuchtung und Erneuerung der Herzen nenne ich die Geburt der Kirche, 1 Petr 1: «Habt einander inbrünstig lieb aus reinem Herzen, als die, die wiedergeboren sind,

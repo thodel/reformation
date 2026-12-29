@@ -1,36 +1,9 @@
 # Seite 488
 
-und
-gedenkt
-10/10
-500
-191
-die vierte Schlussrede 204
-Das Blut des neuen Testaments genannt wurden,
-sie zu verstehen, wie geschrieben steht, Jesus, am
-mit solchen Worten, er soll beschnitten werden,
-Alles männlichen Geschlechts und er soll be-
-schneiden das Fleisch seiner Vorhaut, auf dass
-es sei ein Zeichen des Bundes zwischen mir und
-euch. Hier merkt ein Geschicklicher zu Hörendes und
-noch Lösbares. Dass sich der Text des Bundes
-halb, selber ausleitet, es sei allein eine Zeugenstunde
-mit den Worten des Nachtmahls "es ist ein
-Zeichen des Testaments oder Bluts" so möchte ich
-an diesem Ort versichert sein. So aber steht
-klar und ohne Auslegung: "Das ist mein Blut des
-neuen Testaments" und nicht eine Bedeutung her-
-Doktor, so ist unsere Gewissheit noch nicht versichert
-Einen anderen Verstand zuzulassen, van dem ohne
-auf die Schlussrede
-Hierum petit principia
-das da in sei wesentlich und leiblich das
-Fleisch und Blut Christi. Haben aber dar-
-gegen gestellt, zu einer Bewahrung, Matthäus
-und Paulus mit ihren Worten. Denn je Gott
-abneigend und wahrhaftig, so ist dir doch zum
-Wort des Kelches, das Wörtchen "enim" zugesetzt, welches
-eine Bestätigung und Erklärung ist, bei welcher
-Erklärung des Wörtchens "enim" wohl zu verstehen ist,
-dass man trinket,
-Colampa Dins
+**Die vierte Schlussrede**
+
+das Blut des neuen Testaments genannt werde, sei es so zu verstehen, wie in Gen 17 geschrieben ist mit solchen Worten: «Es soll alles männlichen Geschlechts beschnitten werden, und ihr sollt das Fleisch eurer Vorhaut beschneiden, damit es ein Zeichen des Bundes sei zwischen mir und euch.» Hier merkt ein jeder Zuhörende und auch Leser, dass sich der Text, was den Bund betrifft, selbst auslegt: Es sei allein ein Zeichen. Stünde hier in den Worten des Nachtmahls: «Es ist ein Zeichen des Testaments oder des Blutes», so könnte ich an dieser Stelle versichert sein. Da es aber hell und ohne alle Auslegung heisst: «Das ist mein Blut des neuen Testaments», und nicht: eine Bedeutung, Herr Doktor, so ist unser Gewissen noch nicht versichert, ein anderes Verständnis zuzulassen, wegen der Stelle «Iterum petit principia» (wiederum setzt er das zu Beweisende voraus).
+
+Gegen die Schlussrede, dass da nicht wesenhaft und leiblich das Fleisch und Blut Christi sei, haben wir zu einem Beweis Matthäus und Paulus mit ihren Worten gestellt, da Gott ja allmächtig und wahrhaftig ist. So ist doch zum Wort des Kelchs das Wörtlein enim («denn») hinzugesetzt, welches eine Bekräftigung und Erklärung ist; und durch diese Erklärung des Wörtleins enim ist wohl zu verstehen, was man trinkt.
+
+**Oekolampad**

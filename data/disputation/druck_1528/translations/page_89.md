@@ -1,13 +1,15 @@
-Seite XXXVII  
-Schlußrede XXXVII  
+# Seite 89
 
-Die erste Wunderrede.  
-Darum achten wir darauf, dass wir den göttlichen Rat befolgen, dass die Kirche viele Evangelien besitzt, von denen einige erhalten wurden, und dass die Apostel Thomas, Matthias und Bartholomäus sie geschrieben haben. Sie haben verworfen, uns zum Glauben zu geben, wie Markus und Lukas, die nicht Apostel sind, geschrieben haben.  
+**Die 25. [?] Wunderrede.**
 
-Die provokative Wunderrede.  
-Damit allen offen wird, dass jeder erkennt, wie die überhebliche Kirche alles übertrifft, dass das Gericht über alle Leeren, auch über die apostolischen, stattfindet, und dass das, was sie nicht bewahrt, dennoch Achtung verdient.  
+Darum achten wir, dass es aus göttlichem Rat geschehen sei, dass die Kirche viele Evangelien, von denen etliche in Geltung waren und welche die Apostel wie Thomas, Matthias und Bartholomäus geschrieben haben sollten, verworfen hat und uns zu glauben vorgegeben, was Markus und Lukas, die nicht Apostel gewesen sind, geschrieben haben.
 
-Die prächtige Wunderrede.  
-Darum ist es nicht weniger, als dass das göttliche Recht anerkannt wird, dass die gemeine Kirche den Glauben hat, zum Glauben gehörend, und uns das Mindeste durch Annahme des Glaubens gibt, dass sie uns durch göttliche Schrift leeren Glauben hat.  
+**Die […] Wunderrede.**
 
-In dieser letzten Schlussrede zeige ich … Provincial … und wir nehmen es an.
+Damit jedermann öffentlich kund werde, wie die überheilige Kirche alle übertrifft, so werde auch bei ihr das Gericht über alle Lehren, auch die apostolischen, sein, so dass, was sie nicht bestätige, keine Kraft noch Achtung haben solle.
+
+**Die 29. [?] Wunderrede.**
+
+Darum ist aus göttlichem Recht nicht weniger anzunehmen, was die allgemeine Kirche als zum Glauben gehörend geglaubt und uns zum wenigsten durch ihr Annehmen zu glauben vorgegeben hat, als was sie uns aus göttlicher Schrift hat glauben gelehrt usw.
+
+In dieser letzten Schlussrede zeigt der Provinzial klar an, dass uns anzunehmen sei […]

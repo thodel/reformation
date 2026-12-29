@@ -1,34 +1,3 @@
 # Seite 11
 
-dani wir min pstandnd as der name  
-bilich vff im trag/ wussend all gelerten das das  
-wort erplasia ecliia/ griechisch aff misth ein versam/  
-lung heist/ alls wir haben nune20. worumb  
-hast ufürt dn gemind des Herren in die  
-Husahend i das mi sunde  
-peisene sunder ein gntze gmend der kinder  
-d  e k  
-die geschrifft die ppsamlung gutter vnnd böͤser  
-waniger vnd vilen ein kilchs nempt/ alls zan  
-heibt der kilchs die die eiin locntho ist  
-44  
-1. d Cocp: 1. vnnd deser gebutett den sunder so  
-we    eet de  
-kilche hinzetragt/ alle verglichet er sy dem  
-be d gneten samsnd vnkruts die  
-el wide heist werchse e li zu der zyt der  
-de dlien dem netze das bo vnd  
-gue vich vachet alle brucht ouch die  
-geschifft den name der kilch hin die ge/  
-meine gesamlung aller glaubige in chro  
-vnnd so zugaͤchen sind zuͦ dem laͤben/ welche  
-geuund chis geheist zuͦ bulck/ vnsse vnnd  
-e  de z  ebs est  
-die kich negt die schufft ein  
-Nulin Cant. i. gin gespons zeh. z. din lyb chy  
-d Epze: x. der kein runzlen noch massin hatt  
-d cphe: 5. vnnd in vnnsten allten eloube  
-nn gunn  
-schafft  
-derhel  
-gen welches die vor//
+Damit wir nun verstehen, was der Name Kirche in sich trägt: Alle Gelehrten wissen, dass das Wort ἐκκλησία, ecclesia, griechisch ist und auf Deutsch eine Versammlung heisst, wie wir es haben in Num 20: Warum hast du die Gemeinde des Herrn in die Wüste ausgeführt? Hier seht ihr, dass nicht besondere Personen, sondern eine ganze Gemeinde der Kinder Israel eine Kirche genannt wird. Daher nennt die Schrift die Versammlung von Guten und Bösen, von wenigen und vielen, eine Kirche, wie Paulus der Kirche schreibt, die in Korinth ist, 1 Kor 1. Und dieser [?] Christus gebietet, den Sünder, der zweimal ermahnt ist und sich nicht bessert, der Kirche vorzutragen. Ebenso vergleicht er sie dem Acker des guten Samens und des Unkrauts, die er beide wachsen heisst bis zur Zeit der Ernte; desgleichen dem Netz, das böse und gute Fische fängt. Ebenso gebraucht die Schrift den Namen der Kirche auch für die allgemeine Versammlung aller Gläubigen in Christus, die zum Leben vorgesehen sind; welche Gemeinde Christus zu bauen, zu befestigen und zu gründen verheisst auf den Felsen, der er selbst ist, Mt 16. Diese Kirche nennt die Schrift eine Taube, Hld 2, eine Braut, Joh 3, einen Leib Christi, Eph 4, der keine Runzeln noch Makel hat, Eph 5, und in unserem alten Glauben eine Gemeinschaft der Heiligen, was die

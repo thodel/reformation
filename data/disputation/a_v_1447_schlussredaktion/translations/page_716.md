@@ -1,33 +1,9 @@
 # Seite 716
 
-1827.
-305
-Die achte Schlussrede
-Vor dieser löblichen Versammlung, dass die zehn Artikel,
-oder Schlussreden, christlich, in göttlicher und bib-
-lischer Schrift gegründet, und mit derselben er-
-halten und bewahrt, ehren mit willentlich und gern
-unterschrieben, hiermit will ich mich auch protestiert
-haben, dass ich vor dieser christlichen Versammlung
-erschienen bin, meiner Lehre, die den zehn Artikeln oben
-gemeldet, gemäß und gleichförmig ist, menschlichem Ur-
-sach anzuzeigen, und im Besonderen denen, so mich
-in meiner Herren Stadt Wien, Lügenprediger und
-Gelübde brüchig gescholten, Antwort zu geben, wie
-ich mich dessen zu Wien, öffentlich im Kanzel, am
-Tag nach Circumcisionis, ergeben, und sicher auf
-diese gegenwärtige Disputation, geladen habe. Derohalb
-ist jemand hier von Gieln, oder anderswo her,
-der mich meiner Tat und Handlung, anziehen und
-strafen will, und befunden dieser jetzigen Schluss-
-redehalb, dem will ich hier Antwort geben.
-Johannes Bijchstab
-14
-Im Namen der heiligen Dreifaltigkeit, Amen,
-Die heilige Ehe, wird weder im alten noch neuen
-Testament, dem Ehestand verboten, dann allein
-dem, der die Ehe im Status verbietet, Und dass der, so die
-Ehe selbst verbietet, im Verbieten solle bleiben, will ich
-ein kurzes Exempel, aus der göttlichen Schrift hier-
-in führen, Octorum v. Da ist geschrieben, dass man
-ihn
+**Die neunte Schlussrede**
+
+vor dieser löblichen Versammlung, dass die zehn Artikel oder Schlussreden christlich sind, in göttlicher und biblischer Schrift gegründet und mit dieser aufrechterhalten und bewiesen; und ich unterschreibe sie willig und gern. Hiermit will ich auch erklärt haben, dass ich vor dieser christlichen Versammlung erschienen bin, um für meine Lehre, die den zehn oben genannten Artikeln gemäss und gleichförmig ist, jedermann Gründe anzuzeigen und insbesondere denen Antwort zu geben, die mich in der Stadt meiner Herren von Biel einen Lügenprediger und Gelübdebrüchigen gescholten haben, wie ich mich dazu in Biel öffentlich auf der Kanzel am Sonntag nach Circumcisionis (nach dem Fest der Beschneidung Christi) erboten und sie hierher zu dieser gegenwärtigen Disputation geladen habe. Ist deshalb jemand hier, von Biel oder anderswoher, der mich wegen meiner Lehre und meines Handelns, und besonders wegen dieser jetzigen Schlussrede, beschuldigen und tadeln will, dem will ich hier Antwort geben.
+
+**Johannes Buchstab**
+
+Im Namen der Heiligen Dreifaltigkeit, Amen. Die heilige Ehe wird weder im Alten noch im Neuen Testament irgendeinem Stand verboten, ausser allein dem, der sie sich selbst verbietet. Und dass sie dem, der sie sich selbst verbietet, verboten bleiben soll, dafür will ich ein kurzes Beispiel aus der göttlichen Schrift anführen. In Apg 5 steht geschrieben, dass

@@ -1,0 +1,7 @@
+# Seite 428
+
+**Herr Murer**
+
+Er sagt, der Syllogismus sei nicht aufgelöst. Ich sage, dass er genügend aufgelöst wäre, wenn man die Sache recht verstünde. Aber zu besserer Erkenntnis sagen wir, dass in der Schrift von zweierlei Opferung Christi geredet wird. Erstens von dem Opfer, das durch Christus am Holz des heiligen Kreuzes vollbracht worden ist. Diese Aufopferung ist nicht sakramental, wie wir sagen, und ist nur einmal geschehen und in Ewigkeit vollkommen gemacht. Und so ist es wahr, dass Christus nicht mehr leidend aufgeopfert werden kann, so wenig wie er wieder sterben kann. Die andere Aufopferung ist geistlich, wo Gott dem Vater die erste Aufopferung wiederum vorgehalten oder vergegenwärtigt wird mit dem hochwürdigen Sakrament im Amt der heiligen Messe.
+
+Und dass dies wahr ist, bezeuge ich mit dem eben angeführten Spruch Apg 13. Da hat mir Herr Martin Butzer geantwortet, es stehe nicht «opfern», sondern «dienen». Ich antworte, dass hier klar «opfern» steht; und es ist übersetzt durch den hoch- und wohlgelehrten Erasmus von Rotterdam, der ohne allen Zweifel die Sache gut geprüft hat und noch zu unseren Zeiten lebt und in der griechischen Sprache sehr erfahren ist. Dafür haben wir als Zeugnis sein Exemplar hier gegenwärtig. Da aber Herr Martin Butzer sagt, es stehe «dienen», wie die alte Übersetzung hat, wollten wir zu besserer Erkenntnis der Wahrheit gern wissen, was das für ein eifriger Dienst gewesen sei.

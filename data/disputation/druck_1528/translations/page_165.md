@@ -1,13 +1,11 @@
-Seite LXXV  
+# Seite 165
 
-Schlußrede LXXV  
+**Martin Bucer**
 
-Martinus Butzer.  
-[D] Der Schülmeister fragt: Warum vermeiden wir es, allein an die biblische Schrift zu glauben, wo wir doch begründen wollen und mit gedruckter Schrift belegen können, drei Artikel des heiligen christlichen Glaubens?  
+Der Schulmeister fragt, da wir meinen, es sei allein der biblischen Schrift zu glauben, wo wir drei Artikel des heiligen christlichen Glaubens begründen und mit ausgedrückter Schrift beweisen wollen. Den ersten: «Der Herr ist abgestiegen zu der Hölle»: Den beweisen wir mit dem, was Sankt Petrus angeführt hat, Apg 2: «Denn seine Seele ist nicht in der Hölle gelassen» usw. Ebenso 1 Petr 3: «In demselben ist er auch hingegangen und hat den Geistern im Gefängnis gepredigt.» Sodann teilt er einen Artikel des Glaubens in zwei: «Ich glaube eine christliche Gemeinde, Gemeinschaft der Heiligen.» Es ist aber zu verwundern, warum er für diesen Artikel Schrift begehrt, da doch die Schrift solchen überall anzeigt, wie Mt 16: «Auf den Felsen werde ich meine Kirche bauen» usw.; Mt, letztes Kapitel: «Ich will bei euch sein bis zu dem Ende der Welt»; Eph 1, 4, 5, wo die Kirche als ein Leib des Herrn angezeigt wird. So ist in den vorherigen Antworten genügend angezeigt, dass die christliche Kirche die gewöhnlichen Christen sind, das ist die Heiligen, wie denn Paulus überall Christen und Heilige für eins nimmt. Die haben nun Gemeinschaft an einem Gott, einem Christus, einem Geist usw., wie mein Bruder Berchtold am Anfang der Disputation überreichlich angezeigt hat.
 
-Den ersten: Der Herr ist zu den Heiligen herabgestiegen. Diesen belegen wir damit, dass der heilige Petrus angezogen wurde – Actu. Seine Seele ist nicht im Himmel gelassen. In der ersten Epistel des Petrus, Kapitel III, ist er ebenfalls hingegangen und hat den Geist im Gefängnis gepredigt. Daraus leitet er einen Glaubensartikel ab.  
+[Rand: Siehe hiervor auf dem 3. Blatt.]
 
-Den zweiten: Ich glaube an die christliche Gemeinschaft, die Heilige … (hier wird verwundert), warum er über diesen Artikel Schrift verlangt, damit die Schrift überall angezeigt wird. Wie Matthäus XVI, Kapitel V, vom Felsen spricht: „Ich will meine Kirche bauen …“, so spricht Matthäus am Ende: „Ich will bei euch sein bis ans Ende der Welt.“ In Epheser I, Vers 8, wird gezeigt, dass die Kirche ein Leib des Herrn ist; so wird in den vorangehenden Antworten ausreichend gezeigt, dass die christliche Kirche die gemeinen Christen sind, das ist heilig, wie Paulus überall sagt: Christen und Heilige für einen Gott, die nun Gemeinschaft an einem Gott haben, sich zu einem Christen, einem Geist, wie mein Bruder Berchtold, am 3. Blatt im Anfang der Disputation, überflüssig angezeigt hat.  
+**Johannes Buchstab**
 
-Johannes Büchstab.  
-[J] Ich verneine nicht beide Artikel; er hat mir jedoch noch nicht gezeigt, wo sie uns geboten werden zu glauben. Weiter: die heilige christliche Kirche ist … (Text bricht ab).
+Diese zwei Artikel verneine ich nicht. Er hat mir aber noch nicht angezeigt, wo sie uns zu glauben geboten sind. Weiter: Wenn die heilige christliche Kirche

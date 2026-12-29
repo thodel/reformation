@@ -1,33 +1,3 @@
 # Seite 513
 
-46
-so gewaltiger Exzellenz, der Schrift Gezogenheit wäre,
-sein/ Dies Wort, das ist mein Leib und
-zu verstehen von dem lieblichen, wesentlichen
-Leib Christi, erkennen wir, dass dieses
-Wort einen anderen Sinn, weder wesentlich
-haben müsse und so von manchem
-aller Christen auch mit der Kundschaft
-Pauli / 1 Korinther: Kapitel usw.: Das
-Osterlamm im alten Testament, ein Vor-
-bedeutung gewesen ist, des rechten Lamms
-Christi
-Welches nicht allein die Isra-
-eliter aus Ägypten geführt, sondern die ganze
-Welt aus Gewalt des Teufels und Verdamm-
-nis erlöst hat. So erkennen wir, dass der
-heilige Geist, durch den die Schrift ge-
-schrieben ist, 2. Petrus 1, Kapitel, in dem Mund
-Christi Jesu die Worte gebraucht hat, die
-er auch vormals in der vorbedeutenden Danks-
-agung gebraucht.
-Damit er in allen
-seinen Worten atmen, empfunden werde. Nun
-steht Exodus am 12., also:
-Eine eure
-Passah-
-Speise soll also gegessen,
-gelehnt soll sein vor euren Rücken an euren
-Füßen, und Stecken in euren Händen, in
-Eile auch mit Eile essen. Das ist der
-Wahrheit des Herrn. Hier sehen wir, dass
+durch so gewaltige Stellen der Schrift gezwungen werden, diese Worte «Das ist mein Leib» nicht vom leiblichen, wesentlichen Leib Christi zu verstehen, so erkennen wir, dass diese Worte einen anderen Sinn als einen wesentlichen haben müssen. Und da jedermann, alle Christen, auch durch das Zeugnis des Paulus, 1 Kor 5, [wissen] [?], dass das Osterlamm im Alten Testament eine Vorausdeutung des rechten Lammes Christus gewesen ist, welches nicht allein die Israeliten aus Ägypten geführt, sondern die ganze Welt aus der Gewalt des Teufels und der Verdammnis erlöst hat, so erkennen wir, dass der Heilige Geist, durch den die Schrift geschrieben ist, 2 Petr 1, im Mund Christi Jesu die Worte gebraucht hat, die er auch früher in der vorausdeutenden Danksagung gebraucht hatte, damit man spüre, wie er in allen seinen Worten atmet. Nun steht Ex 12 so: «Und ihr werdet das Osterlamm so essen: Eure Lenden sollen gegürtet sein, eure Schuhe an euren Füssen und Stäbe in euren Händen. Ihr werdet es auch mit Eile essen. Das ist der Vorübergang des Herrn.» Hier sehen wir, dass

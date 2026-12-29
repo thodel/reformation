@@ -1,30 +1,5 @@
 # Seite 14
 
-13  
-Geburt der Kirche, j pet. 10, einander habend  
-inbrünstig lieb von reinen Herzen, alle, die wieder  
-geboren sind, nicht von einem sterblichen Sohn, sondern  
-aus einem Unsterblichen durch das Wort des Lehrens  
-die Gott, der in Ewigkeit belebt, dann muss  
-Die geistliche Geburt der Kirche auch von einer Sonne  
-sein, welcher aber nicht Fleisch und Blut mehr  
-keins Menschen will, ja, auch nicht ein  
-Ewig und ständig das ewige und laubende  
-Wort Gottes, das unser … lebt, …  
-wiedergeboren wird, so der Geist Gottes das in  
-unseren Herzen pflanzt, dann es je … Wort  
-des ewigen … Joh S. und wie sie … dem  
-Wort Gottes erleuchtet, erleuchtet und wiederge‑  
-loren wird, also bleibt sie in ihm, hängt im allein  
-an, und hört nicht die Stimme des Himmels  
-Das ist das Ehrende, bezogen mit der Gleichheit des  
-Hirten und der Schafherde, Joh x die Schafe  
-folgend ihm, dann sie erkennend, lässt das in ein  
-fallen sin Sturm, dann sie versichert sind durch den  
-heiligen Geist 2 Kor 1,5. So werdend auch der  
-Freuden Sturm nicht vollge‑ dann sie seine Stimme nicht er‑  
-kennen, und wiederum müde Schafherde hörend  
-mein Sturm und ich erkenne sie und sie folgend  
-mir, und ich gebe ihm das ewige Leben, Sie  
-wird in Ewigkeit nicht verderben, es wird sie auch  
-niemals von meiner Hand reißen.
+Geburt der Kirche, 1 Petr 10: Habt einander inbrünstig lieb aus reinem Herzen, als die wiedergeboren sind nicht aus einem sterblichen Samen, sondern aus einem unsterblichen, durch das Wort des lebendigen Gottes, das in Ewigkeit bleibt. Denn es muss die geistliche Geburt der Kirche auch von einem Samen [?] sein, der aber nicht Fleisch und Blut noch der Wille eines Menschen ist, Joh 1, auch nicht ein vergänglicher, sondern das ewige und lebendige Wort Gottes, von dem unsere Seele lebt, erneuert und wiedergeboren wird, wenn der Geist Gottes es in unser Herz pflanzt; denn es sind ja Worte des ewigen Lebens, Joh [?].
+
+Und wie sie aus dem Wort Gottes erleuchtet, erneuert und wiedergeboren wird, so bleibt sie in ihm, hängt ihm allein an und hört nicht auf die Stimme des Fremden. Das ist es, was Christus bezeugt mit dem Gleichnis vom Hirten und den Schäflein, Joh 10: Die Schäflein folgen ihm, denn sie erkennen seine Stimme und lassen sie sich gefallen; denn sie sind versichert durch den Heiligen Geist, 2 Kor 1 und 5. So werden sie auch der Stimme der Fremden nicht folgen, denn sie erkennen deren Stimme nicht. Und wiederum: Meine Schäflein hören meine Stimme, und ich erkenne sie, und sie folgen mir, und ich gebe ihnen das ewige Leben. Sie werden in Ewigkeit nicht verderben, und es wird sie auch niemand aus meiner Hand reissen.

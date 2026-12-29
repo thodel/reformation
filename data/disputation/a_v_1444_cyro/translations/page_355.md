@@ -1,0 +1,5 @@
+# Seite 355
+
+**Zwingli**
+
+Damit der Kampf um die Worte vermieden werde, soll der Herr Pfarrer dies merken, dass gleich vor den Worten so steht: «Ich bin das lebendige Brot, das vom Himmel herabgekommen ist. Wer von dem Brot essen wird, der wird ewiglich leben.» Damit nun hier verstanden werde, was Christus mit dem Wort «Brot» gewollt habe, so erklärt er sich selbst mit den nachfolgenden Worten: «καὶ ὁ ἄρτος δὲ ὃν ἐγὼ δώσω» (und das Brot aber, das ich euch geben werde) usw. An diesen Wörtlein merkt man hell, dass er durch eine Epanaphora, das ist eine Wiederholung, hat zu verstehen geben wollen, was er mit dem Wörtlein «Brot» meinen wolle. Denn wenn er spricht «und das Brot aber», sieht man wohl, dass er wiederum hinaufgeht zu dem Brot, von dem er zuvor geredet hat, und es hat den Sinn, als spräche Christus: «Damit ihr aber wisst, was das Brot sei, von dem ich euch sage: Es ist das, dass ich mein Fleisch für das Leben der Welt in den Tod geben werde.» Es kann auch hier «ἣν ἐγὼ δώσω» (das ich geben werde) nicht ein Asyndeton sein, sondern diese ganze Perikope oder dieser Sinn ist nicht eine

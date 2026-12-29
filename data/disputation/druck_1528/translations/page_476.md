@@ -1,10 +1,9 @@
-Seite [20]
+# Seite 476
 
-Die nötige Einigkeit der Gläubigen soll angeregt werden / Deshalb soll dieser Ort nicht die menschlichen Gelübde zu bewahren dienen. Von Hand am Pflug / Luce. IX spricht Christus von denen, die das Evangelium predigen, die die Fürsten nicht hinter sich suchen sollen : und er spricht nicht von den Gelübden, die von Menschen erfunden sind : dann ist in denselben Fürsten alles verloren.
+irgendwelche Gelübde zumuten solle. Darum dient diese Stelle nicht dazu, die menschlichen Gelübde zu beweisen. Von der Hand am Pflug, Lk 9, redet Christus von denen, die das Evangelium predigen, dass die, die fortfahren, nicht hinter sich sehen sollen. Er redet nicht von den Gelübden, die von den Menschen erdacht sind; denn in diesen fortzufahren heisst rückwärtsgehen.
 
-Auf den xxv. Tag Jenners  
-Buchstab.
+**Am 25. Tag des Januars**
 
-Auf die gestrige Rede / Weißer Fürst antworte ich kurz : meine Meinung ist, dass Paulus hier von den Priestern des alten Testaments spricht. Weiter : dass die Gelübde des alten Testaments gleichwertig sind wie die Opfer, die abgegangen sind — das behaupte ich nicht ; dann, dass die Opfer des Gesetzes abgegangen sind, wird im 78. Psalm erwähnt. Aber stattdessen steht, dass alle Gelübde hinweggenommen worden sind ; es steht jedoch geschrieben : Ecclesiastes v. Wenn du Gott etwas versprochen hast, sollst du das nicht verhindern zu lesen ; dann verwehrt Gott eine untreue und törichte Verheißung. Derselbe Psalm xlix : Lobe den Höchsten, dein Gelübde. Und Psalm lxxv : Gelobt und gelobt sei dem Herrn, unserem Gott. Weiter : dass wir Christen in der Gnade kein Gelübde mehr tun sollen ; dann verneine ich das Gelübde des Glaubens : dann spricht S. Paulus, der auch den Glauben ein Volk genannt hat, hat sein Haupt im Kirchenrat beschworen ; dann hatte er ein Gelübde gehabt, sagt der Text, Acturus xviii. Es ist kein Zweifel, dass …  
+**Buchstab**
 
-Zwingly
+Auf die gestrige Rede Meister Ulrichs antworte ich kurz so: Meine Meinung ist nicht, dass Paulus hier von den Priestern des Alten Testaments rede. Weiter, dass die Gelübde des Alten Testaments ebenso wie die Opfer abgeschafft seien, gestehe ich nicht zu. Denn dass die Opfer des Gesetzes abgeschafft sind, wird bezeugt in Ps 49. Aber nirgends steht, dass alle Gelübde hinweggenommen seien. Es steht aber geschrieben, Koh 5: «Wenn du Gott etwas gelobt hast, sollst du dich nicht hindern lassen, es zu leisten; denn Gott missfällt ein untreues und törichtes Versprechen.» Desgleichen Ps 49: «Leiste dem Höchsten dein Gelübde.» Und Ps 75: «Gelobt und leistet dem Herrn, eurem Gott.» Weiter, dass wir Christen in der Gnade kein Gelübde mehr tun sollen noch können als das Gelübde des Glaubens, verneine ich. Denn der heilige Paulus, der auch den Glauben, ja einen vollkommenen gehabt hat, hat sein Haupt in Kenchreä geschoren; denn er hatte ein Gelübde, sagt der Text, Apg 18. Das ist ohne Zweifel nicht gegen Gott gewesen. Den Spruch 1 Tim 5 lasse ich bei meinem Vorbringen bleiben.

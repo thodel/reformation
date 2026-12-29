@@ -1,16 +1,9 @@
-Seite LXII  
+# Seite 139
 
-**Schlussrede**  
+steht, dass das, was sie geredet haben, aus der göttlich eingeblasenen Schrift ist; und hinwiederum: Alles, was von Gott eingeblasen ist, das halten sie für göttliche Schrift, doch mit dem Einschluss, dass in dem Herrn Christus Jesus alle Propheten aufgehört haben, ja auch bis auf Johannes, Lk 16. Deshalb nehmen sie keine neuen Rühmer von Offenbarungen an, die da irgendetwas bringen, das dem widerspricht, was vor Christus geschrieben ist, bis auf ihn, und auch dem, was die Handlung Christi umfasst. Denn nichts kann mehr hervorgebracht werden, das im Herrn Christus Jesus als in dem Licht des Gesetzes und des Geistes nicht eröffnet sei.
 
-Was hier gesprochen worden ist, stammt aus der göttlich inspirierten Schrift; und wiederum alles, was von Gott inspiriert ist, ist für die göttliche Schrift bestimmt. Doch mit dem Abschluss, dass in dem Herrn Christus Jesus alle Propheten gehört haben – ja sogar bis zu Johannes und Lukas – ist es deshalb nicht mehr nötig, weitere Offenbarungen anzunehmen, die dem entgegenstehen, was vor Christus geschrieben steht und das Handeln Christi umfassen. Dann kann man nur noch nützlich sein, wenn man im Herrn Christus Jesus das Licht des Gesetzes und des Geistes nicht offenbart sieht.  
+**Am zwölften Tag des Januars, das war der Sonntag vor dem zwanzigsten Tag**
 
-**Am zwölften Tage des Jahres**  
-(Sonntag vor dem 20. Tag)  
+**Meister Niklaus, Sänger**
 
-**Meister Niclaus Senger**  
-
-Leben frommer Christen, wie ihr gestern am späten Sabbatabend gehört habt, wie Herr Berchtold von meinem Anzug (bzw. meiner Anklage) etwas Schlechtes behauptet hat und doch das, was in die Zerstreuung geriet, zu klären versucht. Ich will hier meine Antwort in Schrift legen.  
-
-Zuerst, als Herr Berchtold sprach: „Lieber frommer Christ, merke hier, welcher und uns die Ehre Gottes suchen soll; so erkenne ich Jesu Christus als einigendes Haupt der christlichen Kirche.“  
-
-Doch D. Niclaus will solche Ehre auch einem andern geben. Auf diese Antwort D. Niclaus: „Ich will dir hier kurz bezeugen, dass ich die Ehre Christi in deinem Weg bewahre, besonders im Gedenken an Paulus bei den Kolossern, im Kapitel über Christus, für das Haupt der heiligen Kirche.“
+Liebe fromme Christen, wie ihr gestern spät, das ist am Samstag zu Abend, gehört habt, wie Herr Berchtold auf meine angeführte Stelle etwas schmählich geantwortet hat, es aber zu spät war, in die Feder zu reden, so will ich meine Antwort hier schriftlich einlegen. Zum ersten: Als Herr Berchtold sprach: «Liebe fromme Christen, merkt hier, welcher unter uns mehr die Ehre Gottes sucht, indem ich Jesus Christus als ein einziges Haupt der christlichen Kirche anerkenne, Meister Niklaus aber solche Ehre auch einem anderen Menschen geben will» – darauf antwortet Meister Niklaus: Ihr tut mir hier Unrecht. Ich begehre die Ehre Christi in keinem Weg zu mindern, sondern zu mehren. Denn mit Paulus, Kol 1, anerkenne ich Christus als das oberste Haupt der heiligen Kirche, denn

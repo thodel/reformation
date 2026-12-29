@@ -1,10 +1,11 @@
-Seite CXXIII  
+# Seite 261
 
-**Schlußrede**  
-Das Nachtmahl wurde angesetzt, darüber geredet und geschrieben; ich lasse keinen Weg offen, bis zum weiteren Bericht.  
+Nachtmahl figürlich anzunehmen, wie davon geredet und geschrieben wird, das lasse ich keineswegs nach bis zu weiterer Belehrung.
 
-**Ecolampadius**  
-Es ist keine sophistische, noch flüchtige Bemerkung über die Worte. Es wäre jedoch eine Sophisterei, wenn man ein anderes Wort für ein anderes einsetzt oder einen anderen Verstand über die Schriften unbewährt. Warum die Worte von Herrn Benedikt (wie gesagt) nicht in einem halten, dass wir unter dem Brot ein gemeinsames Christus‑Verständnis haben sollen. Hier steht das wörtliche „ist“ und nicht unter dem Brot „ist“. Es ist jedem verständlich genug, dass wir Christus sind und unter dem sakramentalen Brot nicht vergraben sind.  
+**Oekolampad**
 
-**Pfarrer von Sant Gallen**  
-Auf den Vortrag des Doktors Ecolampadius begehre ich keine Worte für die andern, die dazu schieben oder einen anderen Verstand ohne Schrift bringen sollen. Ich habe jedoch die Worte des Nachtmahls erklärt mit dem Satz des Paulus in der ersten Epistel an die Korinther, Kapitel X. Das kann nicht schriftlich sein. Solche Sinnbewahrungen oder Auslegungen von jemandem sind noch nicht geschehen. Dann die Worte: „Das ist mein Leib, den Leib Christi zu tragen“, und wir wollen hier keinen Wortkampf führen, wie es von den Schülern oft gedacht wird. Allein der Sinn der Worte soll bleiben; das heißt, „Das ist mein Leib“ soll gelten, das bedeutet mein Leib, oder: Das ist meines Lebens Zeichen. Auf dass die Gewissheit beim Wort Gottes wohl versichert werde.
+Es ist keine Sophisterei, genau und fleissig auf die Worte zu achten. Es wäre aber eine Sophisterei, wenn man einem andere Worte statt der einen unterschiebt oder auch ein anderes Verständnis aus den Schriftstellen, ohne Beweis. Wohlan, die von Herrn Benedikt angeführten Worte (wie oben gesagt) enthalten nicht in sich, dass wir unter dem Brot eine Gemeinschaft Christi verstehen sollen. Es steht hier das Wörtlein «ist», und es steht nicht «unter dem Brot ist». Es ist auch einem jeden genügend verständlich, dass wir, die Christen sind, nicht unter dem sakramentlichen Brot enthalten sind.
+
+**Pfarrer von St. Gallen**
+
+Auf den Vortrag Doktor Oekolampads: Ich begehre nicht, ein Wort für ein anderes unterzuschieben oder ein anderes Verständnis ohne Schrift vorzubringen. Denn da ich die Worte des Nachtmahls mit dem Spruch des Paulus, 1 Kor 10, erklärt habe, kann es nicht unschriftgemäss sein. Desgleichen ist der Beweis oder die Auslegung seines Sinnes von ihm noch nicht geschehen. Denn die Worte: Das ist mein Leib, bringen den Leib Christi mit. Und wir wollen uns hiermit in keinen Wortkampf begeben, wie einst von den Schullehrern viel gezankt worden ist; allein dass der Sinn der Worte bleibe. Denn es müsste ja bewiesen werden, dass (das ist mein Leib) so viel gelten solle wie: Das bedeutet meinen Leib, oder: Das ist meines Leibes Zeichen, damit das Gewissen durch Gottes Wort wohl versichert werde.

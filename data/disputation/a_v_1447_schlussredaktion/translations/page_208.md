@@ -1,33 +1,9 @@
 # Seite 208
 
-**Schlussrede**
-81
-Die erste Schlussrede
-Dir geben Die Schlüssel, was du binden wirst auf
-Erden, das wird gebunden sein im Himmel. Da
-habe ich sieben Punkte in der Antwort verstanden,
-die ich noch nicht annehmen kann. Des ersten, so
-sind da Petro die Schlüssel und Gewalt ver-
-heißen, aber nicht sonderlich gegeben, sondern mit
-Johannes 20. Kapitel: Meinen
-andern allen gegeben.
-Ich noch der Über des heiligen Petri in der
-andern Epistel, 4. Kapitel. Tot ist, obwohl er verzückt
-sein Versprechen nicht, wie er Petro sonderlich
-habe versprochen, den Gewalt, der also habe er ihm
-den auch sonderlich gegeben, ein Weders von Sünden
-De Christus Ini
-oder Johannes 16. Kapitel:
-hatte erkannt für einen Hirten und soll speisen seine
-Dann Matthäus 18. Kapitel: Da hat
-Schafe
-Christus auch allen seinen Jüngern für sein Leiden
-den Gewalt geben, hebenden und entbinden, was
-in Kinder auf dem Erdreich würde binden in
-dem Himmel
-Über Matthäus 16 Da hat
-er Petro verheißen binden in viele Himmel
-Berchtoldus
-Die lange Vorrede lasse ich fallen, und
-in dem Spruch Agathei Ende Kapitel angezogen,
-pub. Ich die Antwort, Frau hat in namen.
+**Die erste Schlussrede**
+
+die Schlüssel geben; was du auf Erden bindest, das wird im Himmel gebunden sein. Da habe ich in der Antwort zwei Punkte vernommen, die ich noch nicht annehmen kann. Der erste: Da seien Petrus die Schlüssel und die Gewalt verheissen, aber nicht besonders gegeben, sondern mit allen anderen gegeben worden, Joh 20. Da meine ich, nach der Lehre des heiligen Petrus, 2 Petr 3: Gott ist treu, er verzieht seine Verheissung nicht: Wie er Petrus besonders die Gewalt der Schlüssel verheissen habe, so habe er sie ihm auch besonders gegeben, entweder von Stund an oder Joh 21, wo Christus ihn als einen Hirten erkannt hat, der seine Schäflein speisen soll. Denn Mt 18, da hat Christus auch allen seinen Jüngern vor seinem Leiden die Gewalt gegeben, zu binden und zu lösen: Was ihr auf Erden bindet, wird im Himmel gebunden. Aber Mt 16, da hat er Petrus verheissen, in vielen Himmeln zu binden.
+
+**Berchtold**
+
+Die lange Vorrede lasse ich fallen, und zu dem angeführten Spruch Mt 16 gebe ich diese Antwort: Petrus hat im Namen

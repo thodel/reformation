@@ -1,33 +1,5 @@
 # Seite 677
 
-3.  50
-4.  12
-Die siebte Schlussrede,
-oder gebessert werden, sagen wir des Glaubens halber
-also, dass dies der recht vollkommene Glaube ist, da man,
-wie die Apostel Johannes [Kapitel] V[ers] und Matthäus [Kapitel] XVI[ers] glaubt,
-dass Jesus Christus, der Sohn des lebendigen Gottes.
-Die, und unser sind, aber in dem Glauben, da gibt
-Gott keinem teureres Werk weder dem anderen, er
-gibt auch teureren Glauben und frei, je nach der Masse der
-Werke und Glaubens, die er vorab gegeben hat, wo aber
-solcher Glaube nicht ist, erkennen wir das nicht für
-einen Glauben, deshalb dem ersten Glauben, selbigen
-begegnet, obgleich einer im selben der kleinste ist,
-Harwiderum Jan, Unglaube, ob er gleich große Werke
-hat, und größere, in Operie, weder der da Glauben hat,
-So wird der verdammt, dann alles, das nicht aus
-Glauben [kommt], ist Sünde oder Unrecht, Ad Romanos [Römerbrief] XIV.
-Da Petrus immer gezweifelt hat, hat er nicht an
-dem gezweifelt, dass Christus Jesus der Sohn Gottes
-wäre, sondern ob das, was er sah, Christus wäre,
-und reicht das nicht, auf die Vollkommenheit des wesentlichen Glaubens:
-Der Rechnung halber eines jeden
-inneren Wortes, glaubende wir den Worten Christi,
-wer das Blut Christi [empfängt], wäscht alles das ab, das wir
-hinter uns haben an der Rechnung. Das Christus zum
-Jüngling geredet hat, "willst du vollkommen sein, ende u, dient"
-uns gar wohl zu unserer Lehre, dann dieser Jüngling
-kam zu Christo ohne Glauben, und hat aber viel Werk,
-doch allein Werk, die er ohne [eigenen] Ende oder Ziel [verrichtet].
-nitt angriften, da nun der erkennen der Herijen.
+**Die siebte Schlussrede**
+
+oder gebessert zu werden. Wir sagen in Bezug auf den Glauben so: Dies ist der recht vollkommene Glaube, wo man wie die Apostel in Joh 6 und Mt 16 glaubt, dass Jesus Christus der Sohn des lebendigen Gottes sei und unser sei. Aber in dem Glauben gibt Gott dem einen kostbarere Werke als dem anderen. Er gibt auch kostbarere Glorie und Ehre, je nach dem Mass der Werke und des Glaubens, die er zuvor gegeben hat. Wo aber solcher Glaube nicht ist, erkennen wir das nicht als einen Glauben an. Deshalb begegnet dem ersten Glauben die Seligkeit, auch wenn einer in demselben der Kleinste ist. Hinwiederum im Unglauben, auch wenn einer grosse Werke hat, und der Art nach («in Specie») grössere als der, der da Glauben hat, so wird der verdammt. Denn alles, was nicht aus Glauben ist, ist Sünde oder Unrecht, Röm 14. Als Petrus im Meer gezweifelt hat, hat er nicht daran gezweifelt, dass Christus Jesus der Sohn Gottes wäre, sondern ob das, was er sah, Christus wäre. Und das reicht nicht an die Vollkommenheit des wesentlichen Glaubens. Was die Rechenschaft über ein jedes unnützes Wort betrifft, glauben wir den Worten Christi. Aber das Blut Christi wäscht alles das ab, was wir an der Rechnung schuldig bleiben. Was Christus zum Jüngling geredet hat: «Willst du vollkommen sein» usw., dient uns gar wohl zu unserer Lehre. Denn dieser Jüngling kam zu Christus ohne Glauben und hatte aber viele Werke, doch allein Werke, die ihn an seiner Bosheit oder Habgier nicht angriffen. Als nun der Erkenner der Herzen

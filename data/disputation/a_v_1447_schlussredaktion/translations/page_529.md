@@ -1,28 +1,3 @@
 # Seite 529
 
-hat die Sache den Verstand, durch den Hügel
-verstehen wir, dass geistlich herrlich Wesen der
-geteilt, alsso wir bitten unser Vater im Himmel
-mit, dass die sichtbaren Hügel bitten den Herrn
-begriffen mögen, so dann mir die Ystchrifft uns
-vorhält, dass unser Herr gen Himmel gefahren sei.
-Verstehen wir, dass er der Menschheit nach von
-uns genommen sie, in die unsichtbare Herrlichkeit
-Gottes, in der er bleiben wird zur Rechten des
-1) ist im
-Vaters, das höchsten Gefallt, bis zum letzten
-Gericht, da wird er all erst leiblich underkomen.
-Aus dem Schluss sich nun offenbar, so es
-die Ordnung Gottes also haltet, dass Christus
-Jesus nach seiner Auffahrt, nicht solle leiblich bei
-uns sein. Dass er noch viel weniger man leib-
-lich im Brot gegessen werden, die Zeit dass
-er leiblich bei uns sei, und von uns gehanden
-die ist [vergangen], durch seinen
-Geist und Kraft uns selig zu machen, wird
-er uns bei uns sein bis zu Ende der Welt, und
-mit diesem Argument beweist das Chri-
-stus leiblich im Sakrament nicht sein kann, seitdem
-er gen Himmel gefahren ist, dass er aber im
-Nachtmahl, nicht im Brot des Sakraments leiblich
-gewesen sei, haben die Jünger gnug gesehen.
+hat die Sache diesen Sinn: Unter dem Himmel verstehen wir das geistliche, herrliche Wesen der Gottheit, wie wenn wir beten «Unser Vater im Himmel», nicht dass die sichtbaren Himmel Gott den Herrn umfassen könnten. Wenn uns nun die Schrift vorhält, dass unser Herr in den Himmel gefahren sei, verstehen wir, dass er der Menschheit nach von uns genommen sei in die unsichtbare Herrlichkeit Gottes, in der er bleiben wird zur Rechten des Vaters, das heisst in der höchsten Gewalt, bis zum Jüngsten Gericht. Da erst wird er leiblich wiederkommen. Daraus schliesse ich nun offenkundig: Wenn die Ordnung Gottes es so hält, dass Christus Jesus nach seiner Auffahrt nicht leiblich bei uns sein soll, dass er noch viel weniger leiblich im Brot gegessen werden kann. Die Zeit, dass er leiblich bei uns sei und von uns berührt werde, die ist längst vorbei. Durch seinen Geist und seine Kraft wird er, um uns selig zu machen, bei uns sein bis zum Ende der Welt. Und mit diesem Argument wird bewiesen, dass Christus nicht leiblich im Sakrament sein kann, seitdem er in den Himmel gefahren ist. Dass er aber im Nachtmahl nicht leiblich im Brot des Sakraments gewesen ist, haben die Jünger genug gesehen:

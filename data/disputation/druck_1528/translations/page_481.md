@@ -1,30 +1,15 @@
-Seite CCXXXIII  
-Schlussrede.  
-Er spricht: Jeder bleibt in der Berufung, in welcher  
-er berufen ist. Da redet Paulus vom irdischen Stand,  
-der so zum Glauben berufen wurde, wie die Knechte  
-und die Beschnittenen. Nun ist der christliche Glaube nicht  
-an solchem Stand gebunden; dann würde der Schulmeister  
-also argumentieren: Es soll jeder in dem Stand bleiben,  
-in dem er berufen ist; so wurde er allen Christen zum Glauben  
-berufen, die Ehre abschlagen. Also ist das Argument ebenfalls nutzlos.  
+# Seite 481
 
-Buchstab.  
-Ich bezeuge die Schrift, über das alles so gehandelt ist.  
+er spricht: «Ein jeder bleibe in der Berufung, in der er berufen ist.» Da redet Paulus vom äusserlichen Stand derer, die zum Glauben berufen wurden, wie von den Knechten und den Beschnittenen. Nun ist der christliche Glaube nicht an solche Stände gebunden. Denn wollte der Schulmeister so argumentieren: «Es soll ein jeder in dem Stand bleiben, wie er berufen ist», so würde er allen Christen, die zum Glauben berufen werden, die Ehe abschlagen. Also schliesst das Argument auch nichts.
 
-Berchtoldus Haller.  
+**Buchstab**
 
-Und wir auch.  
+Ich überlasse alles, was verhandelt ist, der Schrift.
 
-Meister Ambrosius Blarer, Prediger zu Costenz:  
-Ebenso von den Christen: Unser gnädiger Herr von Bern  
-hat einen ersten Rat zu Costenz schriftlich erhalten und gebeten,  
-diesen an die Prediger zu übermitteln, damit sie an dieser lobenswerten christlichen  
-Disputation teilnehmen können; so ist nun die Übung begonnen und wird nach einem glücklichen Ende  
-(Gott sei gelobt) fortgesetzt, geordnet  
-wie unser Herr von Costenz dies zu freundlichem Wohlgefallen getan hat,  
-und damit eine ererbte Rat‑ und Botschaft übermittelt wurde, die ich mit dieser Botschaft erhalten und bestätigt habe,  
-ohne dass jemand anderes eingreifen oder gegen jemanden hier handeln würde.  
+**Berchtold Haller**
 
-Nur dort, wo Doktor Johann Eck, ebenso wie Meister Heinrich Zwingli und Konrad Som, Prediger zu Ulm, meine lieben Brüder,  
-oder Jörg Nüwdorffer, Ordensprediger zu Rottweil, der durch meine gnädigen Herren von Bern sich angeschlossen hat, ernstlich und streng gefordert wurde, wäre ich gekommen; ich hätte beide Schmachschriften verfasst
+Und wir auch.
+
+**Meister Ambrosius Blarer, Prädikant zu Konstanz**
+
+Liebe fromme Christen! Unsere gnädigen Herren von Bern haben einen ehrsamen Rat zu Konstanz schriftlich angegangen und gebeten, einige aus ihren Prädikanten hierher auf diese löbliche christliche Disputation zu verordnen, die jetzt im Gang und beinahe zu glücklichem Ende (Gott sei Lob) gelaufen ist. Das haben meine Herren von Konstanz ihnen zu freundlichem Wohlgefallen getan und also eine ehrbare Ratsbotschaft und mich mit ihr herzukommen abgefertigt, ohne besonderen Auftrag, hier etwas gegen jemanden zu verhandeln. Nur wenn Doktor Johannes Eck, der von Meister Ulrich Zwingli und Konrad Som, Prädikanten zu Ulm, meinen lieben Brüdern, oder Jörg Neudorffer, Predigerordens zu Rottweil, der durch meine gnädigen Herren von Bern ernstlich und dringend aufgefordert worden ist, sich hierher zu begeben, gekommen wären, so wäre ich willens gewesen, die Schmähschriften beider, in denen sie zum Teil meine Herren von Konstanz, zum Teil auch meine Person im Besonderen mit Frevel und Unwahrheit angetastet haben, mündlich und auf das allerkürzeste zu widerlegen. Sie sind sonst wahrlich nicht wert, dass sie schriftlich beantwortet und meine Herren oder ich mit Schreiben und andere mit Lesen deshalb bemüht würden. Wenn nichtsdestoweniger auch sonst jemand, und besonders etwa jemand von Konstanz, hier

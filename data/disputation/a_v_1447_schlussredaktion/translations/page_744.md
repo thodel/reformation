@@ -1,32 +1,5 @@
 # Seite 744
 
-Ja, Seite 19
-Bitten und erwarten, damit ihr erfunden werdet
-getreue Arbeiter, im Weingarten des Herrn.
-Denn der Herr spricht, Lukas 12, wie ein großer
-Durchgang ist, um einen getreuen und fürsichtigen Haushalter,
-den sein Herr setzt über sein Gesinde, dass er ihnen zu
-rechter Zeit ihre Speise gebe. Selig ist der Knecht, welchen
-sein Herr findet also tuend, wann er kommt.
-Wahrlich, das sage ich euch, er wird ihn über alle seine
-Güter setzen. So aber derselbige Knecht in seinem
-Herzen sagen wird: Mein Herr wird nicht kommen,
-und fängt an, zu schlagen die Knechte und Dienstmägde, auch
-zu essen und zu trinken und sich vollzusaufen, so wird
-der Herr desselbigen Knechts kommen an dem Tag,
-da er sich nicht versieht, und zu der Stunde, die er nicht
-weiß, und wird ihn zerschmettern und wird ihm
-seinen Lohn geben mit den Ungläubigen. Hier hört ihr,
-lieben Brüder und Seelsorger, ihr seid die, denen der Herr
-hat gesagt, wer sein Gesinde sei, dass ihr ihnen die wahre Speise,
-das göttliche Wort, den Schatz meines Neuen und Alten (Testaments), hierfür
-tragt zu seiner Zeit. Selig werdet ihr sein, so euch
-der Herr wird finden also tun; da er wird euch
-über alle seine Güter setzen. So aber ihr untreu-
-lich dem Gesinde Gottes vorsteht, und die Schäflein
-Gottes, die ihr weiden solltet, wehrend und bestehen
-lassend, mit den Trunkenen trunken seid, nicht
-den Hungrigen labet und also Mutwillen treibt mit dem
-Gesind Gottes, so seid gewiss, dass der Hirt zu
-eurer Untat zum allergeringsten Versehen kommen
-wird und euch zu beiden richten, zerschmettern.
+erbitten und erwarten, damit Ihr als treue Arbeiter in dem Weingarten des Herrn gefunden werdet. Denn der Herr spricht, Lk 12: «Welch eine grosse Sache ist es um einen treuen und umsichtigen Haushalter, den sein Herr über sein Gesinde setzt, dass er ihnen zur rechten Zeit ihre Speise gebe! Selig ist der Knecht, den sein Herr also tuend findet, wenn er kommt. Wahrlich, ich sage euch, er wird ihn über alle seine Güter setzen. Wenn aber dieser Knecht in seinem Herzen sagen wird: Mein Herr verzieht zu kommen, und anfängt, die Knechte und Dienstleute zu schlagen, auch zu essen und zu trinken und sich vollzusaufen, so wird der Herr dieses Knechts kommen an dem Tag, an dem er sich dessen nicht versieht, und zu der Stunde, die er nicht weiss, und wird ihn zerschmettern und wird ihm seinen Lohn geben mit den Ungläubigen.»
+
+Hier hört Ihr, liebe Brüder und Seelsorger: Ihr seid die, die der Herr über sein Gesinde gesetzt hat, dass Ihr ihm die wahre Speise, das göttliche Wort, den Schatz von Neuem und Altem, zu seiner Zeit vortragt. Selig werdet Ihr sein, wenn Euch der Herr also tuend finden wird; ja, er wird Euch über alle seine Güter setzen. Wenn Ihr aber dem Gesinde Gottes untreu vorsteht und die Schäflein Gottes, die Ihr weiden solltet, schert und beschwert, mit den Trunkenen trunken seid, mit den Hurern lauft und so Mutwillen treibt mit dem Gesinde Gottes, so seid gewiss, dass der Herr, wenn Ihr Euch seiner am allerwenigsten verseht, kommen wird und Euch zu Boden richten, zerschmettern

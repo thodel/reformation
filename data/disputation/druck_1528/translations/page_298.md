@@ -1,8 +1,9 @@
-Seite [X]  
-Die vierte  
+# Seite 298
 
-[Sprecher 1] Adeyster Ulrich zwingy.  
-Wenn es also Unterschiede im Glauben gibt, mehr oder weniger, erkennen wir wohl: aber dieses Argument bzw. dieser Gegenwurf richtet sich allein gegen die Größe des Glaubens und nicht gegen die Kraft des irdischen Wortes. Denn der Glaube vermag, das irdische Wort nicht; das irdische Wort hat keine solche Kraft, wie es von den Wundern, die von Petrus gewirkt wurden, gezeigt wird, die nicht durch meinen Glauben gewirkt sind. Sage ich, dass diese Rede unsere frühere Meinung bestätigt, dann stehen die Wunderwerke weiterhin sowohl meinem Glauben als auch dem irdischen Wort; deshalb kehrt meine Meinung zurück. Dann ist die Kraft der Wunderwerke nicht an unserem Glauben, sondern an der Macht Gottes. Darauf ist nicht Platz, sondern nach Notdurft zu zerlegen; und jetzt reden die Christen vom starken Glauben nicht dagegen.  
+**Meister Ulrich Zwingli**
 
-[Sprecher 2] Pfarrer von Sant Gallen.  
-Ich weiß wohl, dass das Wort des Menschen als ein Mensch nichts bewirkt; aber wenn wir nach dem bösen Wort Gottes handeln, so bewirkt es nicht nur natürliche Dinge, sondern übernatürliche; das offenbart sich im Wort, so antwortet Petrus dem Herrn, Gebieter, durch die ganze Nacht hindurch arbeitend. Wir haben nichts gefangen; ein Wort aber, ich will das Netz ausspannen: wenn sie solches tun, haben sie es geschlossen, ein großes Feld, ein Fisch. Also soll es durchgeführt werden, der Spruch in der ersten Epistel des Petrus im ersten Kapitel und zu den Römern im neunten Kapitel der Epistel.
+Dass die Gabe des Glaubens vielen verschieden, mehr oder minder, gegeben werde, erkennen wir wohl. Aber dieses Argument oder dieser Einwurf würde nur auf die Grösse des Glaubens reichen und nicht auf das Vermögen des äusserlichen Wortes. Denn wenn der Glaube das vermag und nicht das äussere Wort, so haben wir recht, und sie sind von ihrem Spruch abgedrängt, dass das äussere Wort solches Vermögen habe. Was sie anzeigen von Wunderzeichen, die von Petrus gewirkt und durch mich Gläubigen nicht gewirkt sind: Dazu sage ich, dass die Rede unsere vorherige Meinung bestätigt. Denn die Wunderwerke hängen weder an meinem Glauben noch am äusseren Wort, weshalb abermals ihre Meinung darniederliegt. Denn die Kraft der Wunderwerke hängt nicht an unserem Glauben, sondern an der Wahl Gottes, wovon hier nicht der Ort ist, nach Notdurft zu reden. Und die Stellen, in denen Christus vom starken Glauben redet, sind nicht dagegen.
+
+**Pfarrer von St. Gallen**
+
+Ihr wisst wohl, dass das Wort des Menschen als eines Menschen nichts vermag. Aber wenn wir aus dem Befehl und Wort Gottes handeln, so tut es nicht nur natürliche Dinge, sondern übernatürliche. Das eröffnet sich in dem Wort, das Petrus dem Herrn antwortet: Gebieter, die ganze Nacht arbeitend, haben wir nichts gefangen, auf dein Wort aber will ich das Netz ausspannen. Als sie solches getan hatten, umschlossen sie eine grosse Menge der Fische. So könnte auch angeführt werden der Spruch 1 Petr 1 und Röm 10.

@@ -1,0 +1,7 @@
+# Seite 313
+
+leiblich der Leib Christi sei. Danach haben sie mit ihrem eigenen Mund geredet, die Worte sollen so verstanden werden: «In und unter dem Brot ist der Leib Christi.» Und jetzt zum Dritten reden sie, sie wollen sich nicht in den Kampf einlassen, wie der Leib Christi in und unter dem Brot sei. Wie standhaft und gründlich das aus dem Grund der Schrift geredet sei, stelle ich allen Hörenden und Lesenden anheim.
+
+**Zwingli**
+
+Jetzt komme ich wieder auf die Bahn der Worte des Paulus, 1 Kor 10, die mein lieber Bruder Oekolampad christlich und gut erklärt hat. Damit aber unseren Gegnern und der allgemeinen Kirche umso klarer Genüge geschehe, will ich sie auch behandeln, nicht als zuvor Behandeltes, sondern als besser Erklärtes. Und das ist das Erste: Das Vorhaben des Paulus ist, dass er die, die im Götzendienst Tischgenossen oder Gefährten waren, das heisst, die mit den Götzendienern, welche die Opfer ihrer Götzen miteinander assen, auch mitassen, von deren Gemeinde, das ist Kirche, Gesellschaft und Vereinigung, hat wegziehen wollen. Auf die irrige Meinung hin, nach der die Vorwitzigen meinten, sie könnten ohne Verletzung des Gewissens und des Rechten vom Götzenopfer essen, nimmt Paulus die Gemeinde zur Hand und spricht, als ob er so spräche: Wie kann einer ein Glied zweier widerstreitender Gemeinden sein? Ist einer ein Glied Christi und seiner Kirche, wie kann er ein Glied der Kirche des Teufels sein? Das ist nun die Summe. Darauf folgen nun die Worte.

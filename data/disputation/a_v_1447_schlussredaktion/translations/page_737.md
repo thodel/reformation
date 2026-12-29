@@ -1,79 +1,11 @@
 # Seite 737
 
-**Die zuchende Schlussred**
-**Die Suchende Schlussrede**
+**Die zehnte Schlussrede**
 
-Diewil en offenlicher huver, mich der geschrifft, Im
-Weil ein offenkundiger Hurer, mich der Schrift, Im
+**Weil ein öffentlicher Hurer nach der Schrift im wahren Bann ist, so folgt, dass Unkeuschheit und Hurerei des Ärgernisses wegen keinem Stand schädlicher ist als dem priesterlichen.**
 
-waren Mann, Co volgot, Das vnkustheit vnnd
-wahren Mann, so verfolgt, dass Unkeuschheit und
+**Franz Kolb**
 
-húrij, der ergermus halb, keinem stand ghedlicher,
-Hurerei, der Ärgernis halber, keinem Stand schädlicher,
+Ex 20: «Du sollst nicht unkeusch sein.» Paulus tut mit seinem Geist samt den Korinthern den Unkeuschen in den Bann, 1 Kor 5, und spricht weiter, 1 Kor 6: «Wisst ihr nicht, dass eure Leiber Glieder Christi sind? Wenn ich nun die Glieder Christi nehme, mache ich sie zu Gliedern der Hure? Das sei ferne! Wisst ihr nicht, dass der, der der Hure anhängt, ein Leib mit ihr wird, wie geschrieben steht: Es werden zwei in einem Fleisch sein? Flieht die Unkeuschheit!» Weil nun im Alten Testament der fleischlichen Priesterschaft verboten ist, Lev 21, Huren zur Ehe zu nehmen, sondern nur eine Jungfrau, wie viel weniger kann es geduldet werden, dass im Neuen Testament das geistliche Priestertum Hurerei […]. Darum widerstrebt nichts so sehr unserem christlichen Glauben wie die Hurerei der Pfaffen.
 
-dann priesterlichem,
-als dem priesterlichen,
-
-Francistus Kolb.
-Franciscus Kolb.
-
-Crodij nu xx. du golt nitt vnkunsth sin, Tut
-Crodij nu xx. du sollst nicht unkeusch sein, Tut
-
-Paulus mitt sinom geist, Campt den Cornithern,
-Paulus mit seinem Geist, kämpft den Korinthern,
-
-den vnkusthen In binn, prima ad Corinthios. v.
-den Unkeuschen im Inneren, 1. Brief an die Korinther 5.
-
-vnd opricht witter. i. ad Cornithios. vj. wussend
-Und richtet weiter. 1. Brief an die Korinther 6. Wissend
-
-Ie nitt, das vroer lib, sind glider Christi, So Ich
-Ihr nicht, dass euer Leib, sind Glieder Christi, Soll ich
-
-nun min die glider Christi, mach Si glider der
-nun meine die Glieder Christi, mache sie Glieder der
-
-huren, das Oije verr, wijssen Ir mitt, des der de
-Huren, das ihr wisst, des derjenige der
-
-anhangot der huren, wirdt en lib. nitt fro.
-anhängt der Huren, wird ein Leib. Nicht froh.
-
-wie geschriben tat, Es worden zin zwij In eniem
-Wie geschrieben tat, Es werden sein zwei in einem
-
-fleisch, fluchend die vnkustheit, Diewil mun¬
-Fleisch, fliehend die Unkeuschheit, Weil man
-
-Im alten testament, der fleisthlichen priester:
-Im alten Testament, der fleischlichen Priester:
-
-schaft verbotten Ist Leuitin. xxj.e kein huren zu der
-schaft verboten ist Levitikus 21, dass keine Huren zu der
-
-fe zunamen, Ounder ein funckfrowen, wie vil
-Ehe hinzukommen, oder eine Funkenfrau, wie viel
-
-weniger mach erlitten werden, das mij nuwen te
-weniger mag erlitten werden, dass im neuen
-
-Monsieur
-Monsieur
-
-stament, das geistlich priesterthann, Hury¬
-Testament, das geistliche Priestertum, Hurerei
-
-Darumb mit so wider strabt unserm christen¬
-Darum widerspricht so sehr unserem christlichen
-
-lichen glauben, Als huijder plastenn
-Glauben, als Hurerei zu pflastern
-
-Oider dise ende thlusfred, hat niemand wellen
-Oder diese entschlossene Friede, hat niemand wollen
-
-Disputierenn,
-Disputieren.
+Gegen diese Schlussrede hat niemand disputieren wollen.

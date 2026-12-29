@@ -1,15 +1,9 @@
-Seite XXI  
+# Seite 57
 
-<div style="text-align: center; font-size: 1.2em; margin-bottom: 1em;">Schlußred.</div>  
+das Amt seines göttlichen Wortes befohlen, und das Absolvieren von den Sünden heisse nur, den Gläubigen den Erlass der Sünde zu verkünden: Nun hat nie jemand gehört, dass die Apostel oder unser heiligster Vater, der Papst, oder alle Priester je einen Auftrag gehabt hätten, einen zu absolvieren, der den Glauben nicht hat. Vielmehr ist ihm befohlen, in der Gewalt Gottes zu binden und die zu entbinden, die sich im Glauben und in der Hoffnung und in der Treue zum göttlichen Wort Christi bereitet haben, das da befohlen hat zu binden und zu entbinden, wie vorher davon geredet worden ist.
 
-Welches Amt ist das göttliche Wort, das die Sünden zu vergeben vermag?  
-Allein die gläubigen Verkünder erhalten die Ablassung der Sünde.  
-Nun hat niemand gehört, dass weder die Apostel noch unser heiligster Vater der Bischofsstelle bzw. die Priester jemals die Befugnis hatten, zu vergeben; vielmehr empfehlen sie, die, die nicht glauben, an die Gewalt Gottes zu binden und zugleich zu befreien, die sich im Glauben, in Hoffnung und Treue dem göttlichen Wort Christi zuwenden, das eben diese Bindung und Befreiung fordert, wie zuvor gesagt wurde.  
+Aber zu einer besseren Bestätigung der Gewalt beziehe ich mich dafür auf den heiligen Paulus, 1 Tim 1, wo er von denen geredet hat, die am Glauben Schiffbruch erlitten haben; zu ihnen haben Hymenäus und Alexander gehört, «welche ich dem Teufel übergeben habe, damit sie lernen, Gott nicht zu lästern». Nun hat also Paulus als das auserwählte Gefäss Christi hier in dieser Zeit die Gewalt gebraucht und gehabt, und es ist nicht zu bestreiten, dass der ewige Gott Christus Jesus uns klar die Gewalt eröffnet hat, die er dem Paulus gegeben hat. Der Text ist klar, die Worte sind hell und lauter.
 
-Aber zur besseren Bestätigung ziehe ich das Wort des heiligen Paulus, 1. Timotheus, Kapitel …, heran, wo er von den schiffbrüchigen Menschen spricht, die im Glauben verirrte Wege gehen, von denen manche den Himmel und Alexander verkennen. Ich habe ihnen das Wort gegeben, damit sie lernen, Gott nicht zu lästern. So, wie Paulus, der außerhalb der Welt steht, Christus hier in dieser Zeit die Gewalt gebraucht hat und handelt, und nicht das, was der ewige Gott, Christus Jesus, uns klar offenbart hat: die Gewalt, die ihm von Paulus gegeben wurde. Der Text ist klar, das Wort bleibt und läutert.  
+**Berchtold.**
 
-<div style="text-align: center; font-size: 1.2em; margin-bottom: 1em;">Berchtoldus.</div>  
-
-Der Herr hat beschlossen, sein göttliches Wort den Aposteln als seinen Dienern zu verkünden; er hat ihnen den gleichen Glauben zugesprochen, damit sie Vergebung der Sünde verkünden, nicht jedoch die Vergebung der Sünde selbst geben. Der Ausspruch des Timotheus zeigt den Befehl Christi, einer gleichwertigen Gemeinde zu geben, die so unordentlich wandelt; ihr unverschämter Genuss soll verboten und ausgeschlossen werden.  
-
-<div style="text-align: center;">f</div>
+Der Herr hat den Aposteln als seinen Dienern befohlen, sein göttliches Wort zu verkünden. Wer ihnen geglaubt hat, dem haben sie die Vergebung der Sünde zugesprochen und nicht die Vergebung der Sünde selbst gegeben. Der Spruch aus Timotheus zeigt den Befehl Christi an, der einer jeden Kirchgemeinde gegeben ist: dass der, der unordentlich wandelt, in unverschämtem Ärgernis, verbannt und ausgeschlossen werden soll,

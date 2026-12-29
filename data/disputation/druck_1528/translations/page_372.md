@@ -1,19 +1,19 @@
-Seite [X]  
-Die fünfte  
-Buchstab  
+# Seite 372
 
-[Butzer] Und zum Zusatz habe ich vorhin gesagt, dass es mit offener Schrift nicht verworfen werden kann; ich lasse es bestehen. Die Antwort folgt weiter im Zug von Herrn Berchtold: Der Christus hat gesprochen: „Tond“, das in meinem Gedächtnis … zu opfern finde ich, wie es in der hebräischen Sprache berichtet wird; das Wort *facere* bedeutet ebenfalls „etwas opfern“. Doch wenn ich das Hebräische so ansetze, ist mir die eigene Sprache unbekannt.  
+**Buchstab**
 
-Butzer.  
+Von den Zusätzen habe ich vorhin gesagt: Da sie mit offener Schrift nicht umgestossen werden, lasse ich es bleiben. Ich antworte weiter auf Herrn Berchtolds Anführung, dass Christus gesprochen hat: «Tut das zu meinem Gedächtnis», das sei nicht opfern. Ich finde, dass etliche, in der hebräischen Sprache kundig, sagen, dass «facere» (tun) manchmal auch «opfern» heisse. Doch stelle ich dies den im Hebräischen Erfahrenen anheim, denn mir ist diese Sprache unbekannt.
 
-[Herr] So spricht der Herr: „Tond“, das mir zum Gedächtnis nützlich ist. Es heißt, dass das „Tun“ nicht „opfern“ bedeutet, sondern durch Paulus in Korinth ausreichend erklärt wird, wo er sagt: „So oft ihr vom Brot esst …“ und wo die Schrift das hebräische Wort עשה (*asah*) für das Opfern verwendet, steht jedoch dabei, was man opfert, als ein Schaft oder Ähnliches. Hier aber heißt es „Tun“ bzw. „Essen“. Der Zusatz ist bereits angekündigt, dass er mit heiliger Schrift nicht verworfen werden kann; laut Herrn Berchtold ist dies die Erklärung zu dieser Schlussrede.  
+**Bucer**
 
-Buchstab  
+Wenn der Herr spricht: «Tut mir das zum Gedächtnis», ist hell, dass «tun» nicht «opfern» heisst. Es wird auch durch Paulus 1 Kor 11 genügend erklärt, wo er spricht: «Sooft ihr von dem Brot esst» usw. Und wiewohl עשה (tun) in der Schrift manchmal für «opfern» genommen wird, so steht doch dabei, was man opfert, wie ein Schaf oder dergleichen. Hier ist aber hell, dass «tun» «essen» heisst. Der Zusätze halber ist zuvor gesagt, dass sie mit heller Schrift umgestossen sind, laut Herrn Berchtolds Erklärung zu dieser Schlussrede.
 
-[Butzer] Doch das Wort *Facere*, also „etwas opfern“, wird uns hier ebenfalls zugelassen.  
+[Rand: Asah.]
 
-Butzer  
+**Buchstab**
 
-[Unbekannt] Was ist das für eine Konsequenz? *Facere* bedeutet etwas an einem Ort …  
+Da Ihr zulasst, dass «facere» auch manchmal «opfern» heisst, wird es uns hier auch zugelassen.
 
-Johannes
+**Bucer**
+
+Was ist das für eine Folgerung? «Facere» heisst manchmal an einer Stelle wegen eines dazu gesagten Wörtleins «opfern», darum muss es hier auch «opfern» heissen, wo doch klar das Gegenteil ausgedrückt ist!

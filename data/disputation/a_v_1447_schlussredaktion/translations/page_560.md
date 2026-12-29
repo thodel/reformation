@@ -1,43 +1,5 @@
 # Seite 560
 
-Januar mich
-6 fl. 2 x
-Herrn
-gemeldet
-rechten
-aux flarmes (unübersetzbar, möglicherweise "mit Flammen/Feuer")
-dafür
-# Brot
-# nun
-23
-Die 4 Stüber
-Gemeinde zu Vem. gepoedigott (unübersetzbar, möglicherweise ein Spitzname oder eine Anrufung) und insbesondere handelt die vierte
-Schlussrede beinhaltet von Nachtmahl des Herrn gelehrt,
-nämlich, dass der Leib und das Blut Christi im
-auf
-und Wein, mit wesentlich empfangen werden.
-Solche meine Lehre hat mich Doktor Hanns Eck zu Ingolstadt,
-der weit berühmt ist, aller derer die das Evangelium
-Christi freulich verkünden, aufs stüver-
-lichste angetastet und ein Bastard-Büchlein wider mich
-in Druck lassen, ausgehen (Darum er mich erst Lehr-
-feind, ein Gotteslästerer und Ketzer schildert. Ja er ver-
-schütt mich vor aller Oberkeit, mit so viel unwahr-
-haftigen Schmachworten, dass ich acht sein Schreiben
-herte auf zwei Blättchen mögen, begraben werden/ wo er
-die Lästerworte Herrn gelassen hätte, Denn haben
-ich ihm zugeschrieben in auf das Höchst und bei
-christlicher Pflicht, erfordert habe, dass er sich
-hieher verfügt, da wolle ich ihm meiner Lehre nach
-Meinung und Antwort geben, bin euch der Hoff-
-nung gewesen, er würde erscheinen, so doch der
-Platz sicher und gemein ist und kein Biedermann
-anders sagen kann, denn dass die Disputation Ende
-gut meiner geneigten Herren, von denen es zu Schreiben:)
-gänzlich unparteiisch gehalten wird, Aber mir
-ist sein eigen Handschrift hierher geschickt
-worden / darin er sich wider hier zu kommen / lassen
-sich hören, als ob ihm die Zeit zu kurz angesetzt
-sei, er könnte im Fliegen, und sind aber jetzt schier
-drei Wochen verstrichen, dass ihm Brief war
-antwortet ist worden. Darum er wohl aus-
+**Die vierte Schlussrede**
+
+Gemeinde zu Ulm gepredigt und insbesondere, was die vierte Schlussrede enthält, vom Nachtmahl des Herrn gelehrt, nämlich dass der Leib und das Blut Christi im Brot und Wein mit [?] wesentlich empfangen werde. Auf diese meine Lehre hin hat mich Doktor Johannes Eck zu Ingolstadt, der weitberühmte Feind aller derer, die das Evangelium Christi treu verkünden, aufs Schmählichste angetastet und ein Lästerbüchlein gegen mich im Druck ausgehen lassen, worin er mich dieser Lehre halber einen Gotteslästerer und Ketzer schilt. Ja, er überschüttet mich vor aller Welt mit so vielen unwahrhaftigen Schmähworten, dass ich meine, sein Schreiben hätte auf zwei Blättlein gefasst werden können, wenn er die Lästerworte weggelassen hätte. Deshalb habe ich ihm geschrieben und ihn aufs Höchste und bei christlicher Pflicht aufgefordert, dass er sich hierher verfüge; da wolle ich ihm von meiner Lehre Rechenschaft und Antwort geben. Ich bin auch der Hoffnung gewesen, er würde erscheinen, da doch der Platz sicher und allgemein ist und kein Biedermann anderes sagen kann, als dass die Disputation (laut dem Ausschreiben meiner gnädigen Herren von Bern) ganz unparteiisch gehalten wird. Aber mir ist seine eigene Handschrift hierher geschickt worden, worin er sich weigert herzukommen, und er lässt sich hören, als ob ihm die Zeit zu kurz angesetzt sei, er könne nicht fliegen. Und es sind doch jetzt beinahe drei Wochen vergangen, seit ihm mein Brief überantwortet worden ist. Darum hätte er wohl ange-

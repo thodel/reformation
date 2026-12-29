@@ -1,28 +1,15 @@
 # Seite 224
 
-bin ich
-89
-der erste Schlussfolgerer
-M. Jakob Edlwach
-Als Berchtold bin ich gerade gleicher Meinung
-wie er, dass ich mich halten und lassen
-nämlich gnugsamlich
-annehmen, wie es die Akte
-Bürgschaft haben, wie ich hoffe, aus den
-Schriften, dass ein oberster Hut, der
-Kirchen, notwendig sein werde, und sie alles
-gezunt gewert hätte auf die 17 Jahre
-oder um dasselbe von Pedro, von einem
-auf den anderen, dass meine Rede besteht
-und wie mein Herr Songer sich bezogen hat
-Also also tue ich auch, von und damit bezeugt
-Jan
-Berchtoldus
-Ich bin mit Egster Jakob einer Meinung, dass
-zum 15. Jahr her ein einzig vollkommen
-gnugsames Haupt der Kirchen sei. Das ist
-Christus und in der Tat der Papst, nach ihm halt
-einen starken Schlussrat.
-Alsbach
-Ich spreche, Herr Berichtehelde, erkenne sich
-mit nur einem sein. So erkenne ich ein
+**Die erste Schlussrede**
+
+**Meister Jakob Edlibach**
+
+Herr Berchtold, ich bin genau der gleichen Meinung, dass ich mich an die Akten halte und mich auf sie verlasse: dass ich nämlich, wie ich hoffe, aus der Schrift genügend dargetan habe, dass ein oberster Hirt der Kirche notwendig sein werde und sei, wie es jetzt an die 1500 Jahre oder ungefähr so lange gewährt hat, von Petrus an von einem auf den anderen; was meine Rede bestätigt. Und wie mein Herr Senger sich bezeugt hat, so tue ich es auch und will es damit bezeugt haben.
+
+**Berchtold Haller**
+
+Ich bin mit Meister Jakob darin eins, dass nun seit 1500 Jahren ein einziges, vollkommenes, genügendes Haupt der Kirche sei. Das ist Christus und nicht der Papst, nach Inhalt unserer Schlussrede.
+
+**Edlibach**
+
+Ich sage: Bekennt Herr Berchtold, mit mir eins zu sein, so bekenne ich einen

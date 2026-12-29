@@ -1,30 +1,11 @@
 # Seite 69
 
-A
-Wahrlich: & Kapitel: Hat Christus seinen Jüngern,
-gewählt und gegeben, wer die bösen, verdammten Geister
-dass sie diese austreiben und wer die Krankheiten
-dass also dieselbigen alle gesund machen. Petrus hat
-dieses vornehmlicher und trefflicher geübt
-wenn wir von unserem Holland selbst lesen
-Apostelgeschichte 5. Kapitel: Die Kranken wurden auf die
-Gassen gebracht. Jung Jan Botsijn. auf dass so
-Petrus kam, dass sein Schatten, ein wenig davon, ihnen
-beschattete und sie entledigt wurden, ihrer Krank-
-heit, Apostelgeschichte, 1. Kapitel: Ist Petrus aufgestanden
-unter den anderen und hat vorgelegt den
-Mangel der Zahl der Apostel und durch Ge-
-schrift bewährt, dass es notwendig sei, einen, an Judas
-statt zu wählen.
-Item In dem ersten
-Konzil Apostelgeschichte 15. Kapitel: Da gefragt ward
-ob man die Gebote und Beschwerden des
-alten Gesetzes soll auflegen denen die bekennt
-wurden aus der Heerdenschaft. Da ist er gewesen
-der den ersten Standpunkt gegeben hat. Item am
-5. Kapitel, Apostelgeschichte, Da Ananias und Saphira
-hatten ein Acker verkauft und etwas des
-Geldes verhohlen, oder dahinten behalten. Da
-hat Sankt Petrus dieselbigen gestraft mit dem
-Item der Inneren
-Verschenkung zum Ende.
+Mt 10: Christus hat seinen Jüngern Gewalt gegeben über die bösen, unreinen Geister, dass sie sie austreiben, und über die Krankheiten, dass sie sie alle gesund machen. Petrus hat das vornehmlicher und trefflicher ausgeübt, als wir es von unserem Heiland selbst lesen, Apg 5: Die Kranken wurden in ihren Bettlein auf die Gassen gelegt, damit, wenn Petrus käme, sein Schatten etwa einen von ihnen überschattete [?] und sie von ihrer Krankheit befreit würden.
+
+Apg 1 ist Petrus unter den anderen aufgestanden und hat dargelegt, dass die Zahl der Apostel nicht voll war, und durch die Schrift bewiesen, dass es nötig sei, einen an Judas' Stelle zu erwählen.
+
+Ebenso im ersten Konzil, Apg 15: Als gefragt wurde, ob man die Gebote und die Beschwerung des alten Gesetzes denen auferlegen solle, die aus der Heidenschaft bekehrt wurden, da ist er es gewesen, der das erste Urteil abgegeben hat.
+
+Ebenso Apg 5: Als Ananias und Saphira einen Acker verkauft und etwas von dem Geld verhehlt oder zurückbehalten hatten, da hat St. Peter sie mit dem jähen Tod gestraft etc.
+
+Ebenso, was die innere

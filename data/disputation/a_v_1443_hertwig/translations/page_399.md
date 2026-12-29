@@ -1,0 +1,5 @@
+# Seite 399
+
+Denn 2 Kor am letzten, wo Paulus spricht: «Die Gnade unseres Herrn Jesu Christi und die Liebe Gottes und die Gemeinschaft des Heiligen Geistes sei mit euch allen», steht auch das Wörtlein κοινωνία und wird für die Austeilung des Heiligen Geistes genommen. Wie er es auch Gal 6 gebraucht, deshalb wird es auch hier 1 Kor 10 so genommen. Denn was für eine Gemeinschaft hat der Kelch mit dem Blut Christi? Wir sprechen, der Kelch der Danksagung sei eine Austeilung des Blutes Christi; und weil Leib und Blut beieinander stehen, kann es nicht anders verstanden werden als von der Austeilung beider. Der nachfolgende Text: «Denn wir viele sind ein Brot und ein Leib, darum, dass wir von einem Brot und von einem Kelch teilhaftig sind», nimmt jenem Verständnis nichts. Wir bekennen, dass derselbe Text von dem geistlichen Leib zu verstehen ist, welches die Gemeinde Gottes ist. Paulus aber spricht nicht, wir seien das Brot, das gebrochen wird oder das wir brechen, sonst bräche und ässe die Kirche sich selbst. Darum muss der erste Spruch vom Leib Christi, ausgeteilt im Brot, der andere vom geistlichen verstanden werden.
+
+**Oekolampad**

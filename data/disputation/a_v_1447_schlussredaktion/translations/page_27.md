@@ -1,56 +1,9 @@
 # Seite 27
 
-**Text:**
-le
-2m
-mit christen lich oder eius vnbellichen fixne
-mens achtete, sind wir auch bereit, sollich ze¬
-Nun wallte syn get.
-verantwurten.
-Dissin nach sine berufft wordenn
-Alle gelervenn, vnnd vngelerten geistlich
-vnne welltich, heimsten vnne frombe nach der
-ordnung alls die vorree, Das ußtruckt in hie
-von kurtze wegen v/ gelassen, Die Inzesschriben
-so vffgestanden sind vnnd die erste Schlußaed fur
-gut vnnd Christenlich gesthetzt, Auch die so die
-ze wider fechten vnnderstanden ende
-Doctor Johanss, hussthin vsz
-nachlass der presidenten
-Sydtmall vill sine, die vns anzien allß ab¬
-trüningen, von der heiligen Christen lichsen desen
-meinsame. Des wir achten fur das aller grulichost
-laster Das einem christen mas vffgeheft wer¬
-den Hierums mit kurtzem, beger Ichs zever
-antwurten, Es stat ein jeden Christen zu
-sijn laben Dermasz anzerichten, wie ers am Jungsten
-tag vertouwt zu verantwurten, vnd grossers vff
-sechen zehan vff Das vrtheill potes dan der
+mit [?] christlich oder für ein unbilliges Vorhaben halten sollte, sind wir auch bereit, das zu verantworten. Nun walte es Gott.
 
-**Übersetzung:**
+Danach sind zuerst alle Gerechten und Ungerechten, Geistlichen und Weltlichen, Einheimischen und Fremden aufgerufen worden, nach der Ordnung, wie die Vorrede es ausdrückt etc.; hier der Kürze wegen ausgelassen; ebenso die Eingeschriebenen, die aufgestanden sind und die erste Schlussrede für gut und christlich gehalten haben, auch die, die sie anzufechten unternommen haben etc.
 
-le
-2m
-mit christlich oder dessen unbilligen Ansichten
-Menschen achtete, sind wir auch bereit, solches zu
-Nun waltet sein Gebot.
-verantworten.
-Diesem nach sind sie berufen worden,
-Alle Gelehrten und Ungelehrten, geistlich
-und weltlich, Heimischen und Frommen, nach der
-Ordnung, wie die vorherigen, Das ausgedrückt hier
-von Kürze wegen ausgelassen, die Inschrift
-so aufgestanden sind und die erste Schlussaussage für
-gut und christlich gesetzt, auch die, die
-sich unterstanden, diese zu widerlegen. Ende.
-Doktor Johanns, hussthin aus
-Nachlass der Präsidenten.
-Seitdem viele sind, die uns ansehen als Ab-
-trünnige von der heiligen christlichen, dessen
-Gemeinschaft. Das wir achten für das allergräulichste
-Laster, das einem Christen mag angeheftet werden.
-Hierum, mit Kurzem, begehre ich zu
-antworten. Es steht einem jeden Christen zu,
-sein Leben dermaßen auszurichten, wie er es am Jüngsten
-Tag getraut zu verantworten, und größeren Auf-
-sehen zeugen auf das Urteil Gottes, denn der...
+**Doktor Johannes Oekolampad, mit Erlaubnis der Präsidenten**
+
+Da es viele gibt, die uns als Abtrünnige von der heiligen christlichen Gemeinschaft beschuldigen, was wir für das allergräulichste Laster halten, das einem Christen vorgeworfen werden kann, begehre ich, mich in Kürze dagegen zu verantworten. Es steht einem jeden Christen zu, sein Leben so einzurichten, wie er es am Jüngsten Tag zu verantworten sich getraut, und mehr auf das Urteil Gottes zu achten als auf das der

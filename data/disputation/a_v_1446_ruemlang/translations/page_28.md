@@ -1,21 +1,7 @@
 # Seite 28
 
-d  
-weder gemütlich  
-und offenbar  
-urreidgosst  
-und  
-die Predigt  
-vorher  
-Lobmeister Barfuser,  
-Bordian und Cauer  
-Bichinger zu der Isel abwesend, als er verordnet  
-ein Bischof, als er gepredigt glaubte-  
-uncripembitur  
-was  
-das im yemat anzuzu und gottigen  
-darwider zenach da heig er sein grund, gepettet doch  
-well er nitt sedispicieren, und sich darstellen  
-als er ein Gelehrter, und er habe es zu gestritten  
-und so es der Präsident gemütlich wil verlesen,  
-damit dieser Artikel erklärt worden etwas lassen
+Lesemeister der Barfüsser.
+
+Guardian und Konvent.
+
+Der Beichtvater in der Insel: abwesend [?], als er verordnet; ein Beichtvater: wie er gepredigt habe. Er glaube nicht, dass ihm jemand, weder heimlich noch öffentlich in einer Eidgenossenschaft, etwas zur Last lege, das unchristlich sei. Und was er dagegen zu reden habe, dafür habe er seinen Grund in Schrift gesetzt; doch wolle er nicht disputieren und sich als ein Gelehrter darstellen. Und er habe es in Schrift, und wenn es den Präsidenten gefällig sei, will er es verlesen, und die Prädikanten sollen antworten, damit dieser Artikel etwas besser erklärt werde.

@@ -1,85 +1,9 @@
 # Seite 30
 
-hat  
-der  
-gegen  
-Simon  
-wie  
-29  
-doch erstmals  
-Ich habe darüber ein Bekenntnis gegen Gott  
-der das wert Chor  
-und dem von Statzans schwehls  
-gelle  
-moge ohr  
-[Haken]  
-der Zeilen be-  
-Diewe  
-douff  
-in gemein zu schreiben, der statt. Und darauf  
-Hensch v Katzenh  
-von sich klein an einem geben disparatie  
-r  
-er  
-♀  
-Gericht.  
-gesähen, sie sie allen hiemit abgeneinige  
-in  
-zuzogen  
-von Grossburg disen Bewerweger  
-handlung furzeränen  
-Dgesez  
-her  
-damit zu geben, darum ich mein Heu  
-geführt  
-auf  
-begann habe ich  
-Ihr gen Fryberg geschrieben  
-Desgleichen hat  
-.  
-wär Bern  
-Namen  
-in gethufft und wer  
-heilig  
-vermögen  
-merkt lassen. und haben euch durch Ir  
-demselben  
-und geehrte  
-Anwendung mein Herrn geschrieben, und warten  
-und entscheiden  
-es  
-lb  
-Ihren, ob ich …  
-anders, hier war so Ihr fern  
-und Sie  
-verhefft  
-so  
-sie  
-zu  
-Gießenburg  
-wel  
-geachtet  
-Welle  
-euch zu  
-Wein  
-ung  
-zu  
-richtig  
-erpeten  
-in  
-wider  
-fahren  
-den  
-und  
-Antwort  
-absch  
-zegauben  
-vnd wan by s zu  
-724  
-ussgros der die  
-spinazner vehar,  
-Bln  
-Er wolle dießen angkell  
-widerfähren dan er zu in den  
-geschifft gesandt und hab im euch gelenet  
-sich erlütter biss uff den vierden ausgekall
+und er ihnen darüber ein Schmähbüchlein machte, zuerst gegen Gott und das Wort Christi und die von Strassburg schmählich, worin er ihre Lehre böhmisch und ketzerisch genannt hat, wider alle Billigkeit; und weil daraufhin gemeinsam zum Entscheid der Stadt[?] und er darauf auch kein […] gegeben hat: Da nun meine Herren eine christliche Disputation angesetzt haben, seien sie allein deshalb von Strassburg abgefertigt worden, um mit diesem Bettler[?] Dr. Konrad Treger zu handeln, Rede und Antwort zu geben und eine Verhandlung vorzunehmen. Und da sie ihn nicht hier gefunden haben, haben auf ihr Begehren meine Herren von Bern danach auch an ihn nach Freiburg geschrieben. Desgleichen hat sich Dr. Murner mit Schriften und Worten bezichtigend vernehmen lassen; und so haben meine Herren auf ihr Anwenden auch deswegen geschrieben, und da er auch nicht erschienen ist, warten sie auf sie. Und falls auch jemand anders hier wäre, der ihre Lehre, die sie zu Strassburg wohl getan haben, anfechten wollte, dem wollen sie Rede und Antwort geben.
+
+[Rand: Sie hoffen auch, jene werden ihr reichliches Erbieten nicht abschlagen. Sie wollen auch gern bis zum Austrag der Disputation ausharren.]
+
+**Ulm**
+
+Er wolle diesen Artikel nicht anfechten, denn er sei in der Schrift gegründet, und er habe ihn auch gelehrt; und er hat sich erläutert bis auf den vierten Artikel.

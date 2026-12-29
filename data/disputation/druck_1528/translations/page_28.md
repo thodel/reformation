@@ -1,12 +1,7 @@
-Ob die Einfalt nicht unverbindlich ist, das vielleicht nicht ein Vertrauen, das verborgen sei. Südlich zuerst, wegen der anderen eigentlichen Übungen, die das Haupt über die Glieder des Lebens haben, dass es die anderen Glieder weise und regiere in den äußeren Werken. Südlich andererseits, dass die göttliche Schriftanzeige, dass Christus auch einen Statthalter der gemeinen Kirchen gesetzt hat, hier auf Erden, dessen Gewalt auch im Himmel Kraft hat.  
+# Seite 28
 
-Von dem Hand wir Johannes am ersten Kapitel:  
-Das Andreas finden Brüder Simonem zu dem Herren Jesu für und sprach: Wir haben Messias gefunden. Da der Herr Jesus Simonem ansah und sprach: Du bist Simon, ein Sohn Johannes; du wirst künftig heißen Cephas, du wirst gesegnet werden, Petrus. Cephas ist griechisch und bedeutet ein Haupt.  
+so zweifelt der Einfältige nicht zu Unrecht, ob nicht vielleicht da eine Untreue verborgen sei. Zum Ersten um der anderen eigentümlichen Übungen willen, die das Haupt über die Glieder des Leibes hat, dass es die anderen Glieder in den äusseren Werken weist und regiert. Zum anderen, weil die göttliche Schrift anzeigt, dass Christus auch hierher einen Statthalter der allgemeinen Kirche hier auf Erden gesetzt hat, dessen Gewalt auch in dem Himmel Kraft hat. Von dem haben wir im ersten Kapitel des Johannes, dass Andreas seinen Bruder Simon zu dem Herrn Jesus führte und sprach: «Wir haben den Messias gefunden.» Als der Herr Jesus Simon ansah, da sprach er: «Du bist Simon, ein Sohn des Johannes, du wirst hinfort Kephas heissen, das wird ausgelegt: Petrus.» Kephas ist griechisch und bedeutet ein Haupt. Ferner Mt 6 [?]: «Du bist Petrus, und auf den Felsen werde ich meine Kirche bauen, und die Pforten der Hölle werden dir nicht widerstehen können. Und dir werde ich die Schlüssel des Reiches der Himmel geben, und alles, was du binden wirst auf Erden, das wird gebunden sein in den Himmeln, und was du entbindest auf Erden, das wird entbunden sein in den Himmeln.»
 
-Item Matthäus am vierten Kapitel: Du bist Petrus und von den Völkern will ich bauen meine Kirche; und die Pforten der Hölle werden dir nicht widerstehen; und dir will ich geben die Schlüssel des Reiches der Himmel und alles, was du auf Erden bindest, wird im Himmel gebunden sein; was du auf Erden löst, wird im Himmel gelöst sein.  
+**Berchtold**
 
-Berchtoldus.  
-
-Kommt, geliebte Christen, der Bischof hat zu Anfang feine Rede zum guten Teil unser Schlussrede mit vier Sprüchen der Schrift bestätigt; dass ich im großen Dank weise, wie Christus den Einfluss halb, das Haupt der christlichen Gemeinde, doch so mangelt es uns, dass wir sprechend, er sei ein einziger Haupt. So wird dein Spruch durch in einen ...  
-
-(Die Übersetzung folgt dem Originaltext, wobei alle frühneuhochdeutschen Abkürzungen und Schreibweisen in modernes Hochdeutsch überführt wurden; Namen und Zitate bleiben unverändert.)
+Fromme, sehr geliebte Christen! Der Beichtvater hat am Anfang seiner Rede zum guten Teil unsere Schlussrede mit vier Sprüchen der Schrift bestätigt, wofür ich ihm grossen Dank weiss: wie Christus des Einflusses wegen das Haupt der christlichen Gemeinde sei. Doch vermisst er, dass wir sprechen, er sei ein einziges Haupt, weil in keinem von ihm angeführten Spruch

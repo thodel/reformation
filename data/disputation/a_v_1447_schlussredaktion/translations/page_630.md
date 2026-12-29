@@ -1,38 +1,9 @@
 # Seite 630
 
-5 Cr
-99
-# dabij
-Die Ächste Schlussrede
-Die gnädigen Herren haben mich dazu aufgefordert,
-Ist es vielleicht nicht zur Kenntnis gebracht worden, dass es
-meine Herren wohl
-Gidius Muxer,
-28
-Die Gnade unseres Herrn Jesu Christi sei mit uns
-allen, Amen. Weil eine ganze christliche Gemeinde,
-je und je gehalten hat, dass die Fürbitte der hoch-
-gelobten Jungfrau Maria und der lieben auser-
-wählten Heiligen, verwundert es uns nicht ein wenig,
-dass meine Herren Predikanten, mit den Ihren, solche
-Schlussreden haben ausgehen lassen, so doch
-Christus, unser allerbester Schulmeister, uns wohl
-zu verstehen gegeben hat, dass viele Lehren gebraucht werden,
-wo nicht jedermann zu wissen ist, ob die von Gott sind,
-oder den Menschen, nämlich Nather. X. Ein jeg-
-liche Lehre oder Pflanzung, die da nicht kommt von
-Gott meinem höchsten Herrn Vater, die wird vergoren
-tot 1 Co min Diese Lehre oder Meinung der Ächsten
-Conclusion, etwa vor tausend Jahren, auch erweckt worden ist
-durch den Vigilantius, für da er aufgeru-
-tot worden, diese lange Zeit, und ist wiederum ange-
-nommen worden, die Er der hochgelobten Gebärerin
-Christi, und der lieben Heiligen, darumbus billich
-allen # zu bleiben geraten sein soll, Das aber die Conclu-
-sion des ersten Innhaltet, Christus sein für uns ge-
-storben, das glauben wir all, So aber weiter vorge-
-wendt wird, Also „ Soll ein einiger Mittler und
-das da
--
-1m
-266
+**Die sechste Schlussrede**
+
+Meine gnädigen Herren haben mich dazu aufgefordert. Ob es Euch nicht zu wissen getan worden ist, das wissen meine Herren wohl.
+
+**Egidius Murer**
+
+Die Gnade unseres Herrn Jesus Christus sei mit uns allen, Amen. Weil eine ganze christliche Gemeinde die Fürbitte der hochgelobten Jungfrau Maria und der lieben auserwählten Heiligen je und je gehalten hat, verwundert es uns nicht wenig, dass meine Herren Prädikanten mit den Ihren eine solche Schlussrede haben ausgehen lassen. Hat uns doch Christus, unser allerbester Schulmeister, wohl zu verstehen gegeben, dass viele Lehren gebraucht werden, von denen nicht jedermann weiss, ob sie von Gott seien oder von den Menschen, nämlich Mt 15: «Eine jegliche Lehre oder Pflanzung, die nicht von Gott, meinem himmlischen Vater, kommt, die wird ausgereutet.» Nun ist diese Lehre oder Meinung der sechsten Konklusion auch einst vor tausend Jahren durch Vigilantius erweckt worden. Sie ist aber ausgereutet worden, diese lange Zeit, und die Ehre der hochgelobten Gebärerin Christi und der lieben Heiligen ist wiederum angenommen worden. Darum soll uns allen zu Recht geraten sein, dabei zu bleiben. Dass aber die Konklusion zuerst enthält, Christus sei für uns gestorben, das glauben wir alle. Wenn aber weiter vorgebracht wird, dass da ein einziger Mittler und

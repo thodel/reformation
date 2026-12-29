@@ -1,32 +1,9 @@
 # Seite 607
 
-Die fünfte Schlussrede,
-Versteht, dieweil nun Christus solche Worte gesagt hat,
-Seinen Jüngern, als die Jünger fragten, wann
-Seine Zukunft sein würde, hat Er ihnen diese Worte, zu
-Ermahnung gesagt, will ich hier meistenteils verstanden
-haben, dass der Gräuel der Zerstörung sei, die Zerstö-
-rung und Hinwegnahme der Messe und aller Zeremo-
-nien, wann wir anderthalb biblische Schriften, als
-Doctorum. XII. als vorgemeldet, auch außerhalb derselben
-biblischen Christen, Kundschaft haben, dass die Apo-
-stel geopfert, das ist Messe gehabt haben, wird also
-von unserem Gegenpartei, uns eben Farbe, oder eine Zeit, m:
-zuzeigen, seht der Zeiger der Apostel, dass das hoch-
-würdige Sakrament des Leibs Christi, nicht für ein Opfer
-gehalten sei worden, sagt meines Verstandes weiter
-darum, dass es allein um der Günder willen, für eine Zeit lang,
-aufhören werde.
-Doctor Johannes
-Ökolampad
-Die Prophezeiungen des verstorbenen Daniel, wie beider Geschichte nach
-Oft erfüllt werden, in den viereinhalb Jahren, und
-bei der Zerstörung des Tempels, ist oft klar genug
-verantwortet, das aber durch den oft Meister
-Buchstaben, eingeführt wird zur Erklärung der Pro-
-phezeiungen aus der Apokalypse, besteht nicht ohne oft Macht,
-wie Er auch mit Unverstand (Er ist jung, wir
-wollen es ihm verzeihen) in seinem Beschluss getan hat,
-gleichwie ja, wo eine christliche Gemeinde, sich hielte
-auf das aller nächste bei der Aussage unseres Her-
-ren Jesu Christi, seinem Nachtmahl, das Colicks
+**Die fünfte Schlussrede**
+
+verstehe es.» Weil nun Christus diese Worte zu seinen Jüngern gesagt hat, als sie ihn fragten, wann seine Ankunft sein werde, und er ihnen diese Worte zum Anzeichen gesagt hat, will ich hier meinesteils verstanden haben, dass der Gräuel der Zerstörung die Zerstörung und Hinwegnahme der Messe und aller Zeremonien sei. Denn wir haben innerhalb der biblischen Schriften, wie Apg 13, wie vorhin gemeldet, und auch ausserhalb dieser biblischen Schriften Zeugnis, dass die Apostel geopfert, das ist Messe gehalten haben. Ich begehre also von unserer Gegenpartei, uns ein Jahr oder eine Zeit seit der Zeit der Apostel anzuzeigen, in der das hochwürdige Sakrament des Leibes Christi nicht für ein Opfer gehalten worden sei. Ich sage nach meinem Verständnis weiter dazu, dass es allein um der Sünde willen eine Zeit lang aufhören werde.
+
+**Doktor Johannes Oekolampad**
+
+Wie die Prophetien aus Daniel der Geschichte nach erfüllt werden sollen, in den dreieinhalb Jahren und bei der Zerstörung des Tempels, ist schon klar genug beantwortet. Was aber durch den Schulmeister Buchstab zur Erklärung der Prophetien aus der Apokalypse eingeführt wird, geschieht nicht ohne Schmähung, wie er es auch mit Unverstand (er ist jung, wir wollen es ihm verzeihen) in seinem Büchlein getan hat: gleich als ob, wo eine christliche Gemeinde sich beim Nachtmahl aufs allernächste an die Einsetzung unseres Herrn Jesus Christus hielte, solches

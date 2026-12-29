@@ -1,16 +1,15 @@
-Seite CLXVIII  
-Schlußrede  
+# Seite 351
 
-Der Pfarrer persönlich widersetzte sich in allen Artikeln der Schlussreden, die unserem großen Willen entsprechen und im Sinne des gegenwärtigen Glaubens stehen, mit dem heiligen, klaren Wort Gottes, das wir entweder ablehnen oder bestreiten. Unser lieber Herr und Bruder, Prediger dieser lobwürdigen Stadt Bern, samt anderer Gelehrter, hat bis hierher genug und geschickt gehandelt, sodass wir nun das, was wir haben, geben können, damit es bestehen bleibt.  
+dem genannten Pfarrer in allen Artikeln der Schlussreden persönlich Widerstand zu tun, und wir hatten im Sinn, seine vermeinten Gegeneinwürfe mit hellem, klarem Wort Gottes zu widerlegen oder umzustossen. Da aber unsere lieben Herren und Brüder, die Prädikanten dieser löblichen Stadt Bern, samt anderen Gelehrten dies bisher genügender und geschickter getan haben, als wir es gekonnt hätten, geben wir ihnen gern die Ehre und lassen es also gern dabei bleiben. Doch mit dem Zusatz, dass wir hier öffentlich bezeugt und protestiert haben wollen, dass wir die zehn Schlussreden für christlich und in der Schrift gegründet glauben, halten und gepredigt haben, dies auch mit der Hilfe Gottes weiterhin mit Fleiss und Ernst tun werden.
 
-Mit diesem Anhang, dass wir uns hier hoffentlich bezogen und protestiert haben, weil wir die zehn Schlussreden für christlich und in der Schrift begründet halten, glauben wir, dass das Predigen mit der Hilfe Gottes weiter mit Fluss und Ernst vollzogen werden soll.  
+In diesem Bekenntnis steht gleichermassen Herr Matthias Kessler, Pfarrer zu Gais in Appenzell, unser Bruder, der von sich aus, mit Bewilligung seiner Kirchgemeinde, hier zugegen steht und bereit wäre, für seinen Glauben und sein Predigen Rechenschaft zu geben, wenn jemand dies von ihm begehrte. Wir möchten auch gemeinsam gern leiden, dass der Pfarrer sein unschriftgemässes, schlichtes Vorbringen liesse, auf das helle Wort Gottes hörte und sich ihm unterwürfe. Darin sollten wir uns billigerweise vereinigen, was auch der einzige Befehl und das Begehren unserer Herren und Oberen von Appenzell ist und die einzige Ursache, warum wir hierher gesandt sind. Der Herr verleihe Gnade, sein heiliges, ewiges und unwidersprechliches Wort, unser einziges Heil und unseren Trost, treu und tapfer zu verkünden, damit der Name Gottes gepriesen werde, von jetzt an und in Ewigkeit. Amen.
 
-In welcher Bekanntschaft gleichen Maßes steht Herr Mathias Kessler, Pfarrer von Geyß in Apenzell, unser Bruder, der aus eigenem Antrieb bereit wäre, seine Kirche hier zu unterstützen und seine Glaubens‑ und Predigtaufgabe zu übernehmen, sodass jemand Ähnliches von ihm begehrt.  
+**Zwingli**
 
-Wir möchten auch allgemein leiden; der Pfarrer ließ seine Schrift schlecht anfertigen, ließ sie jedoch nicht zurück und übergab sie dem heiligen Wort Gottes. In diesem Sinne vereinbaren wir uns, dass auch der einig‑böse und begehren unseres Herrn von Obern von Apenzell ist, und dass die eine Ursache, warum wir hierher gesandt sind, darin liegt, dass der Herr seine Gnade, sein heiliges, ewiges und unwiderlegbares Wort, unser einig‑heiliges und tröstendes, treues Wort, das wir zu verkünden haben, nicht brechen lässt, jetzt und in Ewigkeit. Amen.  
+Unter der Transsubstantiation, das ist Verwandlung des Brots in den Leib Christi, ist genügend angezeigt, dass daneben Gottes Wort nicht bestehen kann. Christus hat Abrahams Geschlecht an sich genommen und nicht das Geschlecht des Brots. Das Wort Joh 6: «Das Brot, das ich euch geben werde» usw., ist auch genügend behandelt, wie da vorher angezeigt ist.
 
-Zwingli.  
-Unter Transsubstantiation ist die Verwandlung des Brotes in den Leib Christi gemeint (vgl. 118). Dieses ist ausreichend und wird in 152, Blatt 2 angezeigt; das dienende Wort Gottes darf nicht bestehen, Christus hat das Geschlecht Abrahams an sich genommen und nicht das Geschlecht des Brotes. Das Wort Johannes, Kapitel ? Das Brot, das ich euch geben werde, ist ebenfalls ausreichend gehandelt, wie zuvor gezeigt.  
+[Rand: Siehe am 118. und 152. Blatt.]
 
-Buͦchstab.  
-Das Wort Johannes, Kapitel ? Das Brot, das ich euch geben …
+**Buchstab**
+
+Die Worte Joh 6: «Das Brot, das ich euch geben

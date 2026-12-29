@@ -1,27 +1,7 @@
 # Seite 237
 
-"hat
-Zu denen: Nun ist das Vieh Christi weit, von
-Aufgang der Sonne, bis zum Niedergang dessen,
-und ist kein Oberurteil, das allein solche Dienst-
-barkeit verwaltet hat, oder auch verwalten
-mag, wie Obermenschen bloß sind. So wird
-uns folgen, dass Christus im wahrhaftigen Wege
-gewesen, wo er das einer Person befohlen hätte,
-und wir aber mögen erfinden, dass eine Person
-solche Dienstbarkeit geführt hat, darum er
-wohl viele Apostel erwählt hat und also auch
-Joff die Weiss, wie er davon reden will, weil
-ichs doch die List und weiser steckt sich
-in das, wir neben unserem einzigen Haupt
-Christi, eine andere geistliche Monarchie, oder ein
-untergeordnetes einziges Haupt einführen.
-Senger
-Als anderer Artikel der ersten Konzession, lautet
-also: Die Kirche ist aus dem Wort Gottes
-geboren. Da frag ich sie manchmal mancherlei
-# in der Schriftgestaltung, des Wort Gottes gefunden wird. Zum
-ersten: Das ewige Wort, Johannes am 1. Kapitel: Im
-Anfang war das Wort, Item zum anderen
-das geschrieben wird, als meiner gnädigen Herren von
-Bern Mandat, weise, geh in die Bibel"
+zu dienen. Nun geht das Reich Christi weit, vom Aufgang der Sonne bis zum Niedergang der Sonne, und es gibt kein Geschöpf, das allein solche Dienstbarkeit je verwaltet hat oder auch verwalten könnte, schwach, wie wir Menschen sind. So würde auch folgen, dass Christus nicht wahrhaftig gewesen wäre, wenn er das einer Person befohlen hätte und wir doch nirgends finden, dass eine Person solche Dienstbarkeit geführt hat. Darum hat Gott auch viele Apostel erwählt. Und so schickt es sich auch in der Weise, wie er davon reden will, von der doch die Schrift nichts weiss, nicht, dass wir neben unserem einzigen Haupt Christus eine andere geistliche Monarchie oder ein untergeordnetes einziges Haupt einführen.
+
+**Zenger**
+
+Der zweite Artikel der ersten Schlussrede lautet so: Die Kirche ist aus dem Wort Gottes geboren. Da frage ich, weil das Wort Gottes in der Schrift in mancherlei Gestalt gefunden wird. Zum Ersten das ewige Wort, Joh 1: «Im Anfang war das Wort.» Zum Zweiten das geschriebene Wort, wie es das Mandat meiner gnädigen Herren von Bern ausweist, das in der Bibel

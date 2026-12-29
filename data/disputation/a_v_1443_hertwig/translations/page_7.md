@@ -1,28 +1,7 @@
 # Seite 7
 
-K.  
-Dass wir wider keinen Artikel unseres alten christlichen Glaubens handeln wollten, der also … ich glaube  
+dass wir gegen keinen Artikel unseres alten christlichen Glaubens, der so lautet: «Ich glaube an Gott Vater» etc., irgendetwas handeln wollen. Wir haben uns auch nichts vorgenommen gegen die einfache Einsetzung des Nachtmahls unseres Herrn Jesus Christus, das man bisher die Messe genannt hat.
 
-Wir haben auch  
-In Gott, Vater, etc.  
-Nützlich für uns genommen, wider den  
-einfachen Ansatz, des nächtlichen unseres Herrn Jesu Christi, das man bisher  
-die Maß genannt hat, er bittet uns  
-auch, da heiliger Paulus, dass wir nicht  
-zänkisch, Sünder vollkommen, eins sinns  
-einzeln, viele, und dass ein Jüngling  
-der gab oder könnte, so im Gott verliehen.  
-hat, nicht … und aufgeblasen, (quia  
-nentia Inflat) jemandes verachtete,  
-sondern in christlicher Liebe, (que sola edificat  
-einer des andern Burde trage, einer dem  
-anderen diene, 90 Es tröstet uns auch, unser lieber Herr, Jesus Christus, etc. In dem  
-… da er spricht, Bitte Matthäus 7. Bitten  
+Es bittet uns auch der heilige Paulus, dass wir nicht zänkisch sein sollen, sondern vollkommen, eines Sinnes und einerlei Meinung, und dass jeder, der eine Gabe oder Kunst hat, die ihm Gott verliehen hat, nicht stolz und aufgeblasen (quia scientia inflat [denn das Wissen bläht auf]) jemanden verachte, sondern dass in christlicher Liebe (quae sola aedificat [die allein aufbaut]) einer des anderen Bürde trage, einer dem anderen diene.
 
-So werden sie empfangen, Suchen, so werden  
-sie finden, klopfen an, so würde es …  
-getan, des Erbarmens ich … all unser …  
-Gottesfreund, das ihr eure Herzen, vor Gott  
-wollen demütigen, und mit mir bekennen,  
-sprechende, ich armer sündiger Mensch,  
-Vater unser, etc. an Maria,
+Es tröstet uns auch unser lieber Herr Jesus Christus etc., indem er spricht, Mt 7: «Bittet, so werdet ihr empfangen; sucht, so werdet ihr finden; klopft an, so wird euch aufgetan.» Dazu ermahne ich euch, alle auserwählten Gottesfreunde, dass ihr eure Herzen vor Gott demütigen und mit mir bekennen wollt, sprechend: «Ich armer sündiger Mensch» etc., Vaterunser etc., Ave Maria.

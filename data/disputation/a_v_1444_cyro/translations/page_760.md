@@ -1,0 +1,5 @@
+# Seite 760
+
+dienen auch auf uns. Davon haben wir Zeugnis aus dem Propheten Jesaja 19, wo er so spricht: «Der Herr wird aus Ägypten erkannt werden, und die Ägypter werden ihn erkennen. An diesem Tag werden sie ihn ehren mit geistlichen Opfern und mit Gaben und werden dem Herrn Gelübde geloben und sie leisten» usw. Dass diese Prophezeiung auf unseren Herrn Jesus Christus dient, davon haben wir Zeugnis Hos 11 und Mt 2, wo geschrieben steht: «Aus Ägypten habe ich meinen Sohn berufen.»
+
+Weiter: Dass wir dem Nächsten schuldig sind, Gelübde zu halten: Daraus wird folgen, dass wir solches Gott viel mehr schuldig sind, da Petrus Apg 5 gesprochen hat: «Man muss Gott mehr gehorchen als den Menschen.» Dass der Spruch Koh 5 gegen uns sei, gebe ich nicht zu. Denn er zeigt deutlich an, dass Gott eine untreue Verheissung missfällt; darum spricht er gleich darauf: «Alles das, was du gelobst, das leiste.» Das Verständnis von Joh 6, dass Essen und Vertrauen ein Ding seien, nehme ich nicht an. Dass aber Paulus sein Gelübde der Schwachen oder anderer wegen getan habe, weiss ich nicht. Der Text zeigt aber an, dass er ein Gelübde getan habe.

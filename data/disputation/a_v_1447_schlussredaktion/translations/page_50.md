@@ -1,33 +1,7 @@
 # Seite 50
 
-Cf la
-mij
-alle an
-wäre
-Der erste Schlussredner ist, ist
-samt Christi vermeint, damit genug sein
-dass Sankt Peter, oder seine Nachkommen, mit
-höchsten Häuptern benennt werden, so doch ein
-jeder Christ wohl wissend ist, dass das
-geistlich Referieren in beiden Gesetzen
-gestützt ist / hoher an Würdigkeit und Gewalt
-weder das weltliche Zucht an den Spring
-Pauli zum Korinthern, wie er sich und die
-anderen so Diener erkennt. Das ist ohne Zweifel ein
-Gefluchter, gestraffner können auch das sein
-auch Diener Gottes. G ist uns zu verstehen, dass
-niemands gehören zu der Kirche, denn die neu
-geborenen im Pott, bei denen verstehe ich die,
-so in Seine sind, zuerstlich und wohl geschaffen,
-dieselben gelten hart unter für recht Christen und
-sagt dabei, dass dieselben, die christliche Kirche
-sind, die Sünder ausgeschlossen, sagt, dass den Üblen
-niemand möge gedulden Liebe und andere
-Tugenden weiss ins, wie er die Tugend als Exzellent
-hat, in der Gemeinde geben, das gestehe ich
-alles. Ist aber nicht genugsam geantwortet
-über den Spruch Matthäi, am 16. Kapitel: Was
-bindest
-Du Brief auf ewig, das ist gebunden in
-dem Himmel, und was er entbindet. Ende wann
-das gnugsamlich verantwortet wird, dass der
+**Die erste Schlussrede**
+
+schaft Christi. Er meint, damit sei genug getan, dass St. Peter oder seine Nachfolger nicht Häupter genannt werden könnten, wo doch einem jeden Christen wohl bekannt ist, dass das geistliche Regieren, das in beiden Gesetzen eingesetzt ist, an Würde und an Gewalt höher ist als das weltliche. Er führt den Spruch des Paulus an die Korinther an, wie er sich und die anderen als Diener erkennt. Das tut ohne Zweifel auch jeder rechtschaffene König; auch sie sind Diener Gottes.
+
+Er gibt auch zu verstehen, dass niemand zur Kirche gehöre als die in Gott Neugeborenen. Unter denen verstehe ich die, die ohne Sünde sind, die Geistlichen und Wohlgeschaffenen. Diese zählt Martin Bucer als rechte Christen und sagt dabei, dass diese die christliche Kirche sind, die Sünder ausgeschlossen. Er sagt, dass ihnen niemand Geduld, Liebe und andere Tugend (ich weiss nicht, wie er die Tugenden alle aufgezählt hat) in der Gemeinde geben könne. Das gestehe [?] ich alles zu. Es ist aber nicht genügend geantwortet auf den Spruch Mt 16: «Was du auf Erden bindest, das ist in den Himmeln gebunden, und was du löst» etc. Denn wenn das genügend beantwortet wird, dass der

@@ -1,33 +1,7 @@
 # Seite 18
 
-sondern
-oder,
-sechzehn
-geachtet
-werden.
-Ein guter
-Dann
-an
-Meister Frantzen Kombenn
-Prediger zu Bern, Vorrede.
-Gnade und Friede von Gott, dem Vater und
-unserem Herrn Jesu Christo, Amen. Ihr
-auserwählten Diener und Brüder in Christo: Obwohl
-es sich in aller Welt, in mancherlei Fällen ansehen
-lässt, dass Gott fast sehr über uns erzürnt sei, so
-erweist er uns doch besondere große Gnade, welcher
-wir ihm nicht genug dankbar sein mögen, indem
-er jetzt alle Leute bewegt, zu fragen nach der Wahr-
-heit und sich zu bekümmern, den Irrtum darum
-aus allen Zweifeln, nicht eine besondere Wirkung des
-heiligen Geistes. Unserer fürsichtigen, weisen und gnä-
-digen Herren Rat und Bürger, erster löblicher Stadt, deren
-bewusst sind, euch Ehrbaren, hochgelehrten, christlichen
-Herren und Brüder, fruchtbringend zu beschreiben, sich ge-
-wisser Wahrheit, von euch zu erkunden, damit mäng-
-lich allenthalben zu rühren in ihren Gewissen gegen
-Tod und zu gutem Frieden untereinander kommen möch-
-ten.
-Nun, dem also nachzukommen, sondern
-unserer ergebenen Diener und Prediger des heiligen Evan-
-geliums, mein Bruder Dachtole und ich, erordert.
+**Vorrede Meister Franz Kolbs, Prädikant zu Bern**
+
+Gnade und Friede von Gott dem Vater und unserem Herrn Jesus Christus, Amen. Ihr auserwählten Männer und Brüder in Christus! Obwohl es sich in aller Welt in mancherlei Fällen ansehen lässt, dass Gott sehr übel über uns erzürnt sei, so erweist er uns doch besonders grosse Gnade, für die wir ihm nicht genug dankbar sein können, indem er jetzt alle Welt bewegt, nach der Wahrheit zu fragen und sich um den Irrtum zu bekümmern. Darum sind ohne allen Zweifel nicht ohne besondere Wirkung des Heiligen Geistes unsere fürsichtigen, weisen und gnädigen Herren, Räte und Burger unserer löblichen Stadt Bern, bewegt worden, Euch ehrbare, hochgelehrte, christliche Herren und Brüder freundlich herzubitten, um von Euch die gewisse Wahrheit zu erkunden, damit jedermann allenthalben in seinem Gewissen gegenüber Gott zur Ruhe und miteinander zu gutem Frieden kommen könne.
+
+Um dem nun nachzukommen, sind wir unwürdigen Diener und Prediger des heiligen Evangeliums, mein Bruder Berchtold und ich, aufgefordert,

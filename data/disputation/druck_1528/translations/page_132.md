@@ -1,14 +1,5 @@
-Seite IV  
-Die erste  
+# Seite 132
 
-Als mein Herr Prediger spricht, habe ich gerettet, dass ich Christus genannt habe, ein eingeleibter Haupt der Kirche; dass Christus vor der Kirche gesinnt sei, rede ich darauf, dass nach der Gottheit Christus ewiglich gesinnt ist, aber nach der Menschheit hat er uns erlöst mit seinem bitteren Leiden und Sterben und hat uns dadurch selig gemacht. Wenn ein Leib dem Haupt eingeleibt ist, dann ist das Haupt ihm gegenüber ebenfalls eingeleibt.  
+**Sänger**
 
-Weiter so verstehe ich von meinem Herrn Prediger, dass er ein rechtmäßiges Haupt in der Kirche nennt, das uns selig machen kann; unser Heiland sei, dass er noch kein Bischof sein muss. Wenn Herr Berchtold das mit einer heiligen Schrift bringt, dass sonst nicht ein Haupt in der Kirche genannt werden kann, muss ich das erwarten.  
-
-Aber der heilige Paulus, im ersten Epistel an die Korinther, gibt mir ein anderes Verständnis des Hauptes; also spricht er: Die Weiber sollen in der Hinsicht eure Männer sein, als ein Herr, dass ein Mann ein Haupt der Frau ist, gleichwie Christus ein Haupt der Kirche ist; und er ist ein Bewahrer des Sinnes des Lebens.  
-
-Demnach, dass ich dabei gefallen habe, ob daran sei, dass die christliche Kirche ein Herrenhaupt haben soll, das sie beschwere, überweise, tyrannische Gewalt bruche; da bin ich auch meines Herrn Predigers Meinung.  
-
-Aber nötig ist, dass Oberer von Predigten in der Kirche erkennen, die da lehrend werden und strafend; mein ich, es sei billig, auch für Forschung, die zeitlich nötig ist, zu schaffen, wo es möglich ist.  
-
-Dazu spricht Paulus im ersten Epistel an die Korinther, Kapitel ...: Was begehrt ihr? Ich will zu euch kommen mit der ... (Fortsetzung fehlt).
+Mein Herr Prädikant spricht, ich habe geirrt, indem ich Christus ein einverleibtes Haupt der Kirche genannt habe, denn Christus sei vor der Kirche gewesen. Dazu sage ich, dass Christus nach der Gottheit ewig gewesen ist; aber nach der Menschheit hat er uns erlöst mit seinem bitteren Leiden und Sterben und hat uns so selig gemacht und sich einverleibt. Denn ich meine: Wenn ein Leib dem Haupt einverleibt ist, so sei ihm wiederum auch das Haupt einverleibt. Weiter verstehe ich von meinem Herrn Prädikanten, das werde recht ein Haupt in der Kirche genannt, das uns selig machen könne und unser Heiland sei; das könne kein Prälat und kein Bischof sein usw. Dass Herr Berchtold das mit deutlicher Schrift beibringt, dass sonst nichts ein Haupt der Kirche genannt werden könne, muss ich abwarten. Aber der heilige Paulus, Eph 5, gibt mir ein anderes Verständnis des Hauptes, indem er so spricht: «Die Frauen sollen ihren Männern untertänig sein wie einem Herrn, denn ein Mann ist ein Haupt der Frau, gleich wie Christus ein Haupt der Kirche ist, und er ist ein Erhalter seines Leibes» usw. Dass ich aber dabei Gefallen daran hätte oder darauf aus sei, dass die christliche Kirche einen Herrn haben solle, der sie beschwert, ausnützt, tyrannische Gewalt gebraucht: da bin ich auch der Meinung meines Herrn Prädikanten. Aber nichtsdestoweniger Obere und Prälaten in der Kirche anzuerkennen, die da lehren, wehren und strafen, meine ich, sei recht, auch die ihren Schafen andere Fürsorge in zeitlicher Notdurft tun, wo sie können. Als Beleg dafür spricht Paulus 1 Kor 4 [?]: «Was begehrt ihr? Ich will zu euch kommen mit der Rute.» Ebenso 2 Kor,

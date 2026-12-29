@@ -1,13 +1,7 @@
-Seite [X]  
-Die vierte  
+# Seite 276
 
-Sucht hier  
-am .119. Blatt.  
+haben sie mit ihrem eigenen Mund geredet, die Worte sollten so verstanden werden: In oder unter dem Brot ist der Leib Christi. Und sie reden jetzt zum dritten, sie wollten sich nicht in den Kampf einlassen, wie der Leib Christi in oder unter dem Brot sei. Wie standhaft und gründlich das aus dem Grund der Schrift geredet sei, empfehle ich allen Hörenden und Lesenden.
 
-So haben sie mit ihrem eigenen Mund geredet. Die Worte sollen also verstanden werden in oder unter dem Brot Jesu, dem Leib Christi; und reden jetzt zum Dritten, sie wollen sich im Kampf nicht lassen. Wie der Leib Christi in oder unter dem Brot sei – wie Standhaftigkeit und gründlich das sei, über den Grund der Schrift geredet. Empfindlich ich’s allen Hörenden zu lassen. Jetzt komme ich wieder auf die Bahn der Worte Paulus zu Korinther, in der ersten Epistel am X. Kapitel. Die meine Brüder Ecolampadius christlich und wohl erklärt hat, damit aber unser Widerspruch zu gemeiner Kirche des Stellers genug beschieden ist, will ich dieselben auch handeln, nicht als Vorgehandelte, sondern als Basis erklären.  
+[Rand: Siehe hiervor auf Blatt 119.]
 
-Auf ist für das Erst‑Vernehmen Paulus: die, so in den Götzendiensten mitmassen oder gesellen waren, das ist, dass sie mit den Götzen diener, die die Opfer ihrer Götzen miteinander aßen, auch aßen haben wollen von der Gemeinde, das ist Kirche, Gesellschaft und Vereinbarung ziehen; auf solche jährige Meinung, da die fürwitzigen meinen, sie mögen an Verletzung des Gewissens und des Nächsten von Götzenopfer essen.  
-
-Nimmt Paulus die Gemeinde für sich und spricht, sam er also spricht. Wie kann einer ein Glied sein an zweier widerwertiger Gemeinden? Ist einer ein Glied Christi von seiner Kirche? Wie kann er ein Glied der Kirche des Tiefen sein? Das ist nun die Summe, auf das folgend nun die Worte, darum (spricht Paulus) meine Geliebten, fliegend von dem Götzendienst, ich will mit euch reden als mit beständiger, zu ermessen, ja das ich mit euch rede.  
-
-Der Trank der Danksagung, damit wir danken, ist das nicht die Gemeinde des Blutes Christi: die Koinonia, das ist gemein, Communio.
+Jetzt komme ich wieder auf die Bahn der Worte des Paulus, 1 Kor 10, die mein Bruder Oekolampad christlich und gut erklärt hat. Damit aber unseren Widersachern und der allgemeinen Kirche desto heller Genüge geschehe, will ich diese auch behandeln, nicht als vorher behandelte, sondern um sie besser zu erklären. Und es ist als Erstes das Vorhaben des Paulus: Diejenigen, die bei den Götzendiensten Tischgenossen oder Gesellen waren, das heisst, dass sie mit den Götzendienern, die die Opfer ihrer Götzen miteinander assen, auch assen, hat er wieder zur Gesellschaft und Vereinigung der Gemeinde, das ist der Kirche, ziehen wollen, gegen die irrige Meinung, da die Vorwitzigen meinten, sie könnten ohne Verletzung des Gewissens und des Nächsten vom Götzenopfer essen. Da nimmt Paulus die Gemeinde vor sich und redet, als ob er so spräche: Wie kann einer ein Glied sein an zwei einander widerstreitenden Gemeinden? Ist einer ein Glied Christi und seiner Kirche, wie kann er ein Glied der Kirche des Teufels sein? Das ist nun die Summe. Darauf folgen nun die Worte: Darum (spricht Paulus), ihr meine Geliebten, flieht vor dem Götzendienst. Ich will mit euch reden als mit Verständigen, und ermesst ihr, was ich mit euch rede. Der Trank der Danksagung, mit dem wir Dank sagen, ist das nicht die Gemeinde des Blutes Christi? «Die Koinonia» soll [?] mit «Gemeinde», das ist

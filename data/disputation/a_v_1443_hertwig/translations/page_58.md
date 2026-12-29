@@ -1,99 +1,11 @@
 # Seite 58
 
-Bichtnatter zur Insel,  
-lachte solch einen der Bichsnatter, geantwortet,  
-In davon nannte süßer Herr Jesus,  
-er würdigt weise das Günstige,  
-wenn, gestern habe  
-lieben, dass er  
-das  
-Ich,  
-Wynung, wie Herr Berchtoldt  
-der Diemstbarkeythalb geht geredet ge‑  
-Jetzt ist  
-melldott  
-nugsancklich verantwortlich, es …  
-hat  
-ein König auch, ist dann noch ein König,  
-oder  
+**Beichtvater zu der Insel**
 
-Diener  
-Ist nützlich, unzumutbar, noch unmöglich,  
-wie sie sich  
-Ist oder  
-Diener.  
-daher gebracht, ob schon einer genannt  
-nämmen.  
-würde ein Oberer und ein Untertan  
-zu vergleichen mit … gegen ein …  
-Herzog in einem Königskrieg, mag genannt  
-werden, ein Untertan. Er ist auch ein …  
+Nach diesem hat der Beichtvater geantwortet: In deinem Namen, süsser Herr Jesus! Ehrwürdige, weise, günstige, liebe Herren! Gestern habe ich das, was Herr Berchtold jetzt gemeldet hat der Dienstbarkeit halber, oder Diener, wie sie sich nennen, genügend beantwortet: So tut es ein König auch und ist dennoch ein König. Es ist nichts Ungebührliches noch Unmögliches daher gebracht, wenn einer zugleich ein Oberer und ein Untertan ist oder genannt wird, nicht verglichen gegenüber einem einzigen. Ein Herzog in einem Königreich kann ein Untertan genannt werden; er ist auch ein Oberer. Verglichen mit dem König ist er ein Untertan; verglichen mit seinen untertanen Leuten ist er ein Oberer und wird ein Haupt genannt. Das ist eins.
 
-zu vergleichen nötig dem König, so  
-Ist er ein  
-Untertan, verglichen gegen seinen  
-Untertanen lütten, so ist er ein Oberer,  
-und  
+Auf das andere zu antworten, ist ihm nicht möglich. Er glaubt auch, dass wenige das Vermögen hätten, es ordentlich in den Kopf zu fassen und unbedacht zu verantworten. Nun sind der hernach folgenden Gründe und Ursachen so viele, dass er sie nicht wohl behalten kann und ihm dies jetzt zu verantworten nicht möglich ist. Er begehrt aber Zeit von den Prädikanten, sich nach Spezifikation [?] zu bedenken, und dass ihm die Prädikanten dies nochmals eröffnen; danach aber wolle er abermals antworten.
 
-wird genannt ein …  
-pt, das  
-Auf  
+**Darauf Herr Berchtold**
 
-das Land zu …,  
-Ist ein g.  
-Glaub  
-mir  
-auch, das  
-
-wenigen  
-
-mit  
-
-möglich,  
-unbedacht  
-
-Ist  
-
-In  
-
-das  
-
-ver  
-
-möglich, ordentlich zu  
-
-verantwort …  
-
-he  
-
-Gertt hat  
-zuverunt‑  
-Ursachen nachfolgend zu viel, das  
-worten  
-3613  
-möglich, solches zu verantworten,  
-nicht  
-
-Ich die  
-Prediganten, präsi‑  
-nicht wohl  
-Begehren, zeit  
-das im der Prediganten  
-behalten  
-sich zu bekennen  
-kann mag, die  
-die  
-solche nochmals öffnen, danach aber wolle er  
-danach abermals antworten #  
-Herr Berchtold,  
-
-Darauf  
-Es hat  
-von einem kurzen Bescheid  
-die gleichnüss  
-Ein  
-men  
-Christen, die er bringt, das einer ein Herzog  
-
-# danach ermandten den Bichttiger, das er von den  
-Gleichnissen abstand, und bei der Schrift bleibe,
+Danach ermahnten sie [?] den Beichtiger, dass er von den Gleichnissen abstehe und bei der Schrift bleibe. Fromme Christen, es hat einen kurzen Bescheid. Das Gleichnis, das er hervorbringt, dass einer ein Herzog

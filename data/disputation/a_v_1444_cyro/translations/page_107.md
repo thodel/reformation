@@ -1,0 +1,5 @@
+# Seite 107
+
+darauf sage ich, dass vor mehr als tausend Jahren derselbe Unterschied und dasselbe Urteil gemacht worden ist durch die, die eben den Geist Gottes gehabt haben, den alle Gläubigen noch heutzutage haben. Denn Eusebius, der vor der Zeit Konstantins des Grossen geschrieben hat, meldet im Buch, das «Ecclesiastica historia» genannt wird, im dritten Buch, Kapitel 25, dass auch die Alten den zweiten Petrusbrief, den Jakobusbrief und die Offenbarung des Johannes nicht für so wertvoll gehalten haben wie die anderen, etwa die vier Evangelien und die 14 Briefe des Paulus, den ersten Petrusbrief und Johannes.
+
+Weil denn niemand Christi ist, er habe denn seinen Geist, Röm 8, und wir Christi sind und deshalb seinen Geist haben, so können wir ebenso wie die Alten durch denselben einen Geist die Wahrheit erkennen und beurteilen. Wenn meinem Herrn Doktor an diesem Urteil etwas fehlt, so steht ihm die heilige göttliche Schrift entgegen, die alles Gute lehrt, 2 Tim 3. Daraus kann er wohl entnehmen [?], ob wir in diesem Fall menschlich oder geistlich urteilen.

@@ -1,31 +1,5 @@
-Seite CXCV  
+# Seite 405
 
-Schlussrede.  
-der hochgelobten Jungfrau Marie und der lieben  
-äußerweltlichen Heiligen verwundete uns nicht ein wenig,  
-dass mein Herren Prediger mit ihren einigen  
-Schlussreden hat lassen ausgehen; so jedoch Christus,  
-unser aller bester Lehrer, uns wohl zu verstehen gab,  
-das viel Lernen werden gebraucht, da nicht jeder zu wissen ist,  
-ob sie von Gott sei(n) oder von den Menschen, nämlich Matthäus xv.  
-Eine solche Lehre oder Auslegung, die nicht kommt von Gott,  
-meinem himmlischen Vater, wird verworfen. So nun diese Lehre  
-oder Meinung der sechsten Schlussfolgerung, etwa vor tausend Jahren,  
-auch erweckt worden ist durch das Vigilium, ist aber verworfen worden;  
-diese lange Zeit und ist wieder aufgenommen worden; die Lehre  
-der hochgelobten Gebärerin Christi und der lieben Heiligen:  
-darum ist uns billig, allen dabei zu bleiben, geraten sein soll.  
-Das aber die Schlussfolgerung des ersten beinhaltet:  
-Christus sei für uns gestorben, das glauben wir alle.  
-So aber wird weiter gewendet, dass das ein einziger Mittler  
-für Fürsprache zwischen Gott ist. Es bedarf einer Unterscheidung,  
-nämlich dass in der Schrift ein zweierlei Mittler erfunden wird.  
-Zum ersten ist ein einziger Mittler, der uns erlöst hat und sonst niemand,  
-weder Sankt Paulus noch S. Petrus: und also ist es wahr,  
-ein einziger Mittler ist der Herr Jesus Christus, darum dass er uns erlöst hat.  
-Zum anderen Mal wird ein Mittler in der Schrift erfunden,  
-nicht dass er uns erlöst habe, sondern dass er Gott für uns bitten möge.  
-Das ist kundig in allen Briefen des heiligen zwölffbrüders Paulus,  
-dass er sich ergibt zu dem allerersten, für die Menschen zu bitten,  
-zu denen er schreibt. Derselbe Begleiter ist auch das Mittel  
-der Fürbitte von anderen Menschen, in der Ccc iij
+der hochgelobten Jungfrau Maria und der lieben auserwählten Heiligen festgehalten hat, verwundert es uns nicht wenig, dass meine Herren Prädikanten mit den Ihren eine solche Schlussrede haben ausgehen lassen. Denn Christus, unser allerbester Schulmeister, hat uns doch wohl zu verstehen gegeben, dass viele Lehren gebraucht werden, von denen nicht jedermann weiss, ob sie von Gott oder den Menschen seien, nämlich Mt 15: «Jede Lehre oder Pflanzung, die nicht von Gott, meinem himmlischen Vater, kommt, die wird ausgereutet.» Nun ist diese Lehre oder Meinung der sechsten Schlussrede einst vor tausend Jahren auch durch Vigilantius aufgebracht worden, ist aber diese lange Zeit ausgereutet gewesen, und es ist die Lehre von der hochgelobten Gebärerin Christi und den lieben Heiligen wiederum angenommen worden. Darum soll uns allen billigerweise geraten sein, dabei zu bleiben.
+
+Dass aber die Schlussrede zuerst enthält, Christus sei für uns gestorben, das glauben wir alle. Wenn aber weiter vorgebracht wird, dass da ein einziger Mittler und Fürsprecher zwischen Gott usw. sein soll, so bedarf das einer Unterscheidung, nämlich dass in der Schrift zweierlei Mittler gefunden werden. Zum Ersten ist ein einziger Mittler, der uns erlöst hat, und sonst niemand, weder der heilige Paulus noch der heilige Petrus. Und so ist es wahr, dass es einen einzigen Mittler gibt, den Herrn Jesus Christus, darum, dass er uns erlöst hat. Zum anderen wird ein Mittler in der Schrift gefunden, nicht dass er uns erlöst habe, sondern dass er Gott für uns bitten könne. Das ist offenkundig in allen Briefen des heiligen Zwölfboten Paulus, dass er sich zuallererst dazu ergibt, für die Menschen zu bitten, an die er schreibt. Desgleichen begehrt er auch die Vermittlung der Fürbitte von anderen Menschen,

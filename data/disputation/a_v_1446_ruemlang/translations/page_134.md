@@ -1,0 +1,7 @@
+# Seite 134
+
+Bischof nennt. Denn das Wörtlein heisst eigentlich ein Wächter, der den Schäflein vorsteht und sie regiert als ein Hirt und nicht als ein Halsherr, sondern wie der Hirt den Schäflein vorangeht, sie zu weiden. So hat Christus Apostel, Evangelisten, Propheten, Hirten und Lehrer verordnet zur Erbauung des Leibes Christi in das Amt der Dienstbarkeit, wie Paulus Eph 4 selbst sagt. Damit schliesst der Pfarrer auch nichts anderes, als was ihm vorher genügend beantwortet worden ist. Andere Schrift bringe er hervor, die zum Haupt diene. Denn wenn sein Verständnis bestünde, so würden so viele Häupter wie viele Bischöfe, ja in einer einzigen Kirche. Denn Paulus hat in seinem angeführten Spruch zu den Hirten in Ephesus, deren viele waren, solche Worte geredet etc.
+
+**Pfarrer**
+
+Fromme Christen! Da Herr Berchtold anzeigt, dass keine andere Gewalt sei als die Gewalt Christi oder Gottes: Ich habe ihm gestern in der ersten Schlussrede genügend Entscheid gegeben, wenn überhaupt ein Entscheid helfen will. Darin habe ich ihm genügend und klar angezeigt, dass die Gewalt des allmächtigen Gottes, seine Gnade, seine Barmherzigkeit, seine Glorie und Ehre niemandem auf Erden gegeben ist, auch nicht im Himmel. Und es soll auch kein Mensch so reden, und so Gott will, hat, dafür halte ich es, keiner auf dieser Partei je so geredet. Danach habe ich ihm eine verordnete Gewalt angezeigt, die er seinen auserwählten lieben Jüngern gegeben habe.

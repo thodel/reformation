@@ -1,33 +1,7 @@
 # Seite 112
 
-Dies will er
-28
-41
-und auf
-Angeführten Argument, auf das die Worte des
-Herrn
-Doktor Capito
-Amen, liebe Christen, um Überfluss zu vermeiden,
-will ich aus dieser Rede sieben Punkte beantworten.
-Zum ersten spricht Paulus zu den Korinthern in
-Der geistliche Mensch
-Der ersten Epistel, Kapitel 2.
-richtet alle Dinge und wird von niemandem gerichtet
-werden. Welches von jedem Christen ge-
-sagt ist, denn jeder Christ ist geistlich,
-der die Erstlingsgabe des Geistes empfangen hat. Das wider-
-spricht dem natürlichen oder leiblichen Menschen, die Dinge so des
-Geistes Gottes sind, nicht betreffen mag. Darum ist
-das ein halber Spruch, dass die Kirche, das ist die
-Gemeinde der Gläubigen, von niemandem mag
-beurteilt werden, und das weiter anzeigt
-ist, wo der geistliche Mensch alle Dinge richtet,
-so würde er die Schrift auch richten, wie
-diese Antwort. Dass die Schrift geistlich
-ist, wie Paulus sagt, denn das Gesetz
-ist geistlich, und der geistliche Mensch unterteilt
-gelesen. Der Liebe nach aus einem Glauben. Das ist,
-er unterscheidet, was Glaube und Lüge gemäß
-ihr sind.
-Zuletzt, der die Kirche mit
-C
+eingebrachtes Argument und auf die Worte des Herrn.
+
+**Doktor Capito**
+
+Fromme, liebe Christen! Um Überfluss zu vermeiden, will ich aus dieser Rede zwei Punkte beantworten. Zum Ersten: Paulus spricht 1 Kor 2: Der geistliche Mensch richtet alle Dinge und wird von niemandem gerichtet werden. Das ist von einem jeden Christen gesagt. Denn ein jeder Christ ist geistlich, weil er die Erstlinge des Geistes empfangen hat; dagegen kann der natürliche oder leibliche Mensch die Dinge, die des Geistes Gottes sind, nicht begreifen [?]. Darum ist das ein heller Spruch, dass die Kirche, das ist die Gemeinde der Gläubigen, von niemandem beurteilt werden kann. Und auf das, was weiter angezeigt worden ist: wo der geistliche Mensch alle Dinge richte, so würde er auch die Schrift richten, geben wir diese Antwort: Die Schrift ist geistlich, wie Paulus sagt: Denn das Gesetz ist geistlich. Und der geistliche Mensch beurteilt alles der Liebe nach aus einem Glauben, das ist: er unterscheidet, was dem Glauben und der Liebe gemäss sei. Zuletzt, «wer die Kirche nicht

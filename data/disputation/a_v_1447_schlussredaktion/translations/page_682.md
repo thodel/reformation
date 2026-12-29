@@ -1,43 +1,7 @@
 # Seite 682
 
-1841
-Mble Naren
-das Eine Oder
-becuice
-J'Oxelle
-flon of
-foden grt.
-Fisetwas
-Der 7ber 7
-290
-Die VII. Schlusspredigt
-Arbeit, denn wir sind Gottes Gehilfen, Ihr seid
-Gottes Ackerwerk und Gebäude, Ich von Gottes Gnaden,
-die mir gegeben ist, habe den Grund gelegt, als
-ein weiser Baumeister, ein anderer baut darauf, ein
-jeder aber achte zu, wie Er darauf baue, denn
-soviel dieses Fundament anbetrifft, mag niemand da-
-hin ein anderes setzen, weder das gesagt ist, Christus Je-
-sus. So nun jemand der Lehrenden, die Zuhörer also
-gründet auf Christum, da er demnach dies für der
-Verfolgung kommt, so wenig wider Ende vermag,
-als das Elementisten für. In Gold, Silber und Edel-
-gestein, so liegt es am Tag, wie treulich der Lehrer
-das Volk mit dem Wort Gottes erbaut hat, die-
-weil so eher das Leben, dann das Wort Gottes, verliesse.
-So aber jemand das Wort Gottes, Ende Hunn lässig lägete,
-dass aus zufälliger Verfolgung, die Zuhörenden ab-
-fielen, nicht anders, dann wie das Holz, Hau und
-Strohlen, vom Feuer verzehrt wird, so liegt am Tag,
-die Untreue des Bauers, oder des Aufbauenden, wenn
-der Tag des Herren, das ist, so es dem Herren ge-
-fällt, wird solches offenbaren. So aber jemands
-Werk bleibt, und die die er angenommen haben, die mit ver-
-lassen, so wird man abermaln sehen, wie er
-Gold, Silber und Edelgestein aufgebaut hat, und
-wird nach seinem Bau, den Lohn empfangen.
-So aber jemands Werk verbrennt wird, so können
-Holz, Hau und Strohlen gesehen, und wiewohl der
-Prediger, einen Schaden leidet, derer so er gelehrt hat,
-so wird doch Er selig werden, so er durch das
-2
+**Die siebte Schlussrede**
+
+Arbeit. Denn wir sind Gottes Gehilfen, ihr seid Gottes Ackerwerk und Bau. Ich habe durch Gottes Gnade, die mir gegeben ist, den Grund gelegt als ein weiser Baumeister; ein anderer baut darauf. Ein jeder aber sehe zu, wie er darauf baut.» Denn was das Fundament betrifft, kann niemand ein anderes setzen als das, das gesetzt ist: Christus Jesus.
+
+Wenn nun jemand von den Lehrenden die Zuhörer so auf Christus gründet, dass, wenn auch das Feuer der Verfolgung kommt, es so wenig gegen sie vermag wie das elementare Feuer gegen Gold, Silber und Edelstein, so liegt es am Tag, wie treulich der Lehrer das Volk mit dem Wort Gottes erbaut hat, weil es eher das Leben verliesse als das Wort Gottes. Wenn aber jemand das Wort Gottes so nachlässig lehrte, dass die Zuhörenden bei eintretender Verfolgung abfielen, nicht anders, als wie Holz, Heu und Stoppeln vom Feuer verzehrt werden, so liegt die Untreue des Lehrers oder des Aufbauenden am Tag. Aber der Tag des Herrn, das heisst: wenn es dem Herrn gefällt, wird das offenbar machen. Wenn aber jemandes Lehre bleibt und die, die sie angenommen haben, sie nicht verlassen, so wird man abermals sehen, wie er Gold, Silber und Edelstein aufgebaut hat, und er wird nach seinem Bauen den Lohn empfangen. Wenn aber jemandes Werk verbrannt wird, so sind sie Holz, Heu und Stoppeln gewesen; und obwohl der Prediger einen Schaden erleidet an denen, die er gelehrt hat, so wird er doch selig werden, wenn er durch das

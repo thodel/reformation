@@ -1,46 +1,9 @@
 # Seite 52
 
-petro
-Befehl
-mempl
-wir
-in gezogen
-in ein
-werden
-Der
-suchen
-dicht
-d misss.
-Das
-sie, und
-Neff Rem
-Cifft zu
-geschaffen
-Erste
-Sable
-Die erste Schlussrede 7
-Ist wer die Geister über die Gemüter, den
-hat Christus allein, und diene zu solchem
-Gewalt Die Prediger des Evangeliums, welches
-das höchste Amt aller Apostel gewesen, ist
-deswegen unkräftig, wo der Geistes Herr, sein
-Gewalt In den Herzen nicht erzeiget, und
-ereiget hat
-Darum von der Beichte
-Vater bewahrend wird Das Sankt Peter oder
-einiger Apostel Gewalt hat oder gehabt, die
-Herzen zu ändern und fromm zu machen, so
-Wird er auch bewährt haben, dass er ein Haupt
-Der Kirchen sie, Christus ist das Haupt
-denn es kann sonst niemand fromm und selig
-Einen beger Da
-machen, denn Christus
-darum geschieht, dass Petri Befehl in zum
-Haupt mochs
-Vicht natter
-Marti unter, hat mich mit langer
-Rede gebeten/ wer wohl mit minder gnug
-sein. Wer Umschweife macht, das
-urteillende die Vernünftigen, Ich habe von
-Dem Regiment und Petro, anfangs geredt
-(wer mich recht verstanden hat) von Der
+**Die erste Schlussrede**
+
+ist Gewalt über die Geister, über die Gemüter. Die hat Christus allein, und dieser Gewalt dienen die Prediger des Evangeliums. Das ist das höchste Amt aller Apostel gewesen, allezeit unkräftig, wo der geistliche Herr seine Gewalt in den Herzen nicht erzeigt und verwirklicht hat. Wenn darum der Beichtvater beweisen wird, dass St. Peter oder irgendein Apostel Gewalt hat oder gehabt hat, die Herzen zu ändern und fromm zu machen, so wird er auch bewiesen haben, dass er ein Haupt der Kirche ist. Christus ist das Haupt, denn es kann sonst niemand fromm und selig machen als Christus. Und ich verlange darum eine Schriftstelle, dass der Auftrag des Petrus ihn zum Haupt macht.
+
+**Beichtvater**
+
+Martin Bucer hat mich mit langer Rede gebeten; es wäre wohl mit weniger genug gewesen. Wer Umschweife macht, darüber urteilen die Vernünftigen. Ich habe vom Regiment und von Petrus anfangs geredet (wer mich recht verstanden hat), nämlich von der

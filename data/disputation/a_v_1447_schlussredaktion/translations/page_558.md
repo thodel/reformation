@@ -1,118 +1,13 @@
 # Seite 558
 
-ten vor
-Johann
-de la fom.
-wirleren
-&
-die 4 stuijvers
-224
-ter gereet hatt, Ich bin Das beboundig brott, hatt
-welken vflegen wiesen zeverstan weren, vnd also
-gerydt vnd das brott aber, Das ick vth gebenn
-Cripte Ist min fleisten Das ick vmb, das lebenn
-min hatt er sinen
-Der Ovele geben overtt
-lichnam nitt zu essen geben, vmb das leben der
-welle, somder In toe Darnsz wegt, das er
-Dasselben int pedt, vom Zeessenden fleissen. Sonders
-von dem sterbenden oder gekrutzgoten, dauon gnug¬
-wir geben om een worten kein
-ysvitt ist
-gloß sonder die wort gotes v/ gotes werts ver¬
-stan
-Buchstab,
-Diewijl wir Das vij cap: Johannis vff Constag¬
-Johannis versthinen vff bed parchyen gegen
-ein andern erlutertt/ Lasszs wees by mijner ant¬
-wurt Daß blos gegeben, beliben, Sag wijser zu be¬
-schluss Dyser schlussoed Dircwijl Das
-Mandat Diser Disputatien kurtt, Das man
-soll. Die Duncker wortt, mitt halen schrifften,
-Tpwijl min
-voß leggen vnd erklaren
-Die vier En angelisten vnd panens, so eintrechtene
-will ick mich een sijlbigen
-7
-klich schriben
-vnderwurffig machen
-Zovingh
-„ allen
-All unser leer vnnd red ist auch alle derselben
-Darumb lassen, wir alle Christglouwegen erkennen
+**Die vierte Schlussrede**
 
-Übersetzung:
-ten vor (Kann ich nicht sicher übersetzen, da es keinen Sinn ergibt)
-Johann
-de la fom (Kann ich nicht sicher übersetzen, da es keinen Sinn ergibt)
-wir lehren
-&
-die 4 Stüber
-224 (Kann ich nicht sicher übersetzen, da es keinen Sinn ergibt)
-ter gereet hatt, Ich bin Das beboundig brott, hatt
-welken vflegen wiesen zeverstan weren, vnd also
-gerydt vnd das brott aber, Das ick vth gebenn
-Cripte Ist min fleisten Das ick vmb, das lebenn
-min hatt er sinen
-Der Ovele geben overtt
-lichnam nitt zu essen geben, vmb das leben der
-welle, somder In toe Darnsz wegt, das er
-Dasselben int pedt, vom Zeessenden fleissen. Sonders
-von dem sterbenden oder gekrutzgoten, dauon gnug¬
-wir geben om een worten kein
-ysvitt ist
-gloß sonder die wort gotes v/ gotes werts ver¬
-stan
-Buchstab,
-Diewijl wir Das vij cap: Johannis vff Constag¬
-Johannis versthinen vff bed parchyen gegen
-ein andern erlutertt/ Lasszs wees by mijner ant¬
-wurt Daß blos gegeben, beliben, Sag wijser zu be¬
-schluss Dyser schlussoed Dircwijl Das
-Mandat Diser Disputatien kurtt, Das man
-soll. Die Duncker wortt, mitt halen schrifften,
-Tpwijl min
-voß leggen vnd erklaren
-Die vier En angelisten vnd panens, so eintrechtene
-will ick mich een sijlbigen
-7
-klich schriben
-vnderwurffig machen
-Zovingh
-„ allen
-All unser leer vnnd red ist auch alle derselben
-Darumb lassen, wir alle Christglouwegen erkennen
+er geredet hat «Ich bin das lebendige Brot», hat auslegen wollen, wie sie zu verstehen wären, und hat so geredet: «Und das Brot aber, das ich euch geben werde, ist mein Fleisch, das ich um das Leben der Welt geben werde.» Nun hat er seinen Leib nicht zu essen gegeben um das Leben der Welt, sondern in den Tod. Daraus folgt, dass er daselbst nicht vom zu essenden Fleisch redet, sondern vom sterbenden oder gekreuzigten. Davon ist genug gesagt. Wir geben auch den Worten keine Glosse, sondern wir lehren die Worte Gottes aus Gottes Worten verstehen.
 
-Es ist bereit hat, ich bin Das beboundig brott, hatt
-welchen auferlegten wiesen zuverstehen wären, und also
-geredet und das Brot aber, das ich euch gebe.
-Kripte Ist min fleisten Das ick vmb, das lebenn
-min hatt er sinen
-Der Ovele geben overtt
-lichnam nitt zu essen geben, vmb das leben der
-welle, somder In toe Darnsz wegt, das er
-Dasselben int pedt, vom Zeessenden fleissen. Sonders
-von dem sterbenden oder gekreutzgoten, davon gnug¬
-wir geben om een worten kein
-ysvitt ist
-Gloße, sondern die Worte Gottes v/ Gottes Werts ver¬
-stehen
-Buchstabe,
-Dieweil wir Das siebte Kapitel Johannes auf Konstanz
-Johannes versthinen vff bed parchyen gegen
-einander erläutert/ Lasst es uns bei meiner Ant¬
-wort, Das blos gegeben, beliben, Sag wijser zu be¬
-schluss Dyser schlussoed Dircwijl Das
-Mandat Diser Disputatien kurtt, Das man
-soll. Die Duncker wortt, mitt halen schrifften,
-Tpwijl min
-voß leggen vnd erklaren
-Die vier En angelisten vnd panens, so eintrechtene
-will ick mich een sijlbigen
-7
-klich schriben
-unterwürfig machen
-Zovingh
-„ allen
-All unser Lehr und Red ist auch alle derselben
-Darum lassen wir alle Christgläubigen erkennen
+**Buchstab**
+
+Weil wir das 6. Kapitel des Johannes am vergangenen Donnerstag auf beiden Seiten gegeneinander erläutert haben, lasse ich es bei meiner daselbst gegebenen Antwort bleiben. Ich sage weiter zum Beschluss dieser Schlussrede: Weil das Mandat dieser Disputation lautet, dass man die dunklen Worte mit hellen Schriftstellen auslegen und erklären soll, und weil nun die vier Evangelisten und Paulus so einträchtig schreiben, will ich mich denselben unterwerfen.
+
+**Zwingli**
+
+Unsere ganze Lehre und Rede ist auch ganz allein diese. Darum lassen wir alle Christgläubigen erkennen.

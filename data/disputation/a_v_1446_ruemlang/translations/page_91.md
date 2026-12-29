@@ -1,0 +1,7 @@
+# Seite 91
+
+Macht habe, etwas neben der Schrift anzunehmen, auch zuerst der Schrift das Ansehen gegeben habe, so ist mit Recht geantwortet worden, dass der Geistliche die Schrift nicht zu richten hat, das heisst nach seinem Gefallen die Schrift anzunehmen oder zu verwerfen. Sondern er hat sie einfach annehmen müssen, denn er hat seine Erkenntnis eben durch den Geist, durch welchen uns die Bibel gegeben ist.
+
+Wenn aber mein Herr Doktor das Urteilen verstehen will, wie es auch Paulus selbst gebraucht, nämlich für erkennen, dass die Schrift das Wort Gottes vorträgt, so bekennen wir gern, dass der Geistliche auch die Schrift und alles, auch Gott selbst, zu beurteilen, das heisst zu erkennen hat. Ich wollte aber, mein Herr Doktor bedächte wohl, dass Paulus hier sagt, der Geistliche, nicht die Versammlung der Geistlichen im Konzil, habe alles zu richten. Denn wie ein jeder Gerechte seines eigenen Glaubens leben muss, so muss er auch die Schrift und das Wort Gottes für sich selbst beurteilen und erkennen. Er wäre sonst Gott nicht gläubig, dessen Rede er nicht verstünde. Hieraus folgt nun, dass alle Christen, gemeinsam und einzeln, alle Lehren zu beurteilen haben, wie das gar christlich eine Kirche von Bern sich auf dieses Mal vorgenommen hat. Denn alle Christen, das heisst die, die Christi sind, sind auch geistlich, denn sie haben den Geist Christi, Röm 8.
+
+Dass aber mein Herr Doktor gegen uns angeführt hat, als ob wir zu Unrecht einen Unterschied der Bücher machten, die im Neuen

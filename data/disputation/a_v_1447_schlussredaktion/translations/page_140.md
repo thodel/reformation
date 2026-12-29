@@ -1,30 +1,5 @@
 # Seite 140
 
-53
-Die erste Schlussfolgerung ist:
-Aber dass solch ein Spruch, von einer Kirche und
-von einem allgemeinen Konzil verstanden werden soll.
-Es ist aber darum vonnöten, dass da
-allwegen, wo einer seinem Nächsten erzürnt und
-beleidigt, und ob schon gleich derselbe weder
-ihn noch einen Schritt ihm vortreten will, dass darum
-ein allgemeines Zusammenkommen versammelt und
-abgehalten werde. Darum in kleinen Händeln,
-die den Glauben nicht heftig berühren / oder sonst
-jemand anderen kränken, ist es kaum weiter nötig.
-Aber in hohen Stücken des Glaubens und wo
-sich halsstarrige Zertrenner, christlicher Einigkeit
-verweigern, und keine einige Kirche hören will,
-ist vonnöten der gemeinen Christen Bücher
-Kirchen in solchen Händeln und schweren Läufen
-zuhandeln, damit nicht die Einigkeit der
-christlichen Kirche in vielen Sitten und in
-vielen Knoten zerteilt und zerwirrt werden, als
-wir den leider vorhanden sahen. Es hat jetzt
-Martin Luther, seine Wittenberger Kirche beredt,
-er habe den rechten wahren Glauben und Ver-
-stand der [Heiligen] Schrift.
-Desselbigen alle seine
-Anhänger ihm kräftiglich statt und Glauben
-geben.
-Es hat Meister Ulrich Zwingli ...
+**Die erste Schlussrede**
+
+Aber dass dieser Spruch von einer Kirche und von einem allgemeinen Konzil verstanden werden soll [?]: Es ist aber darum nicht vonnöten, dass da allezeit, wo einer seinen Nächsten erzürnt und beleidigt, und wenn auch derselbe weder ihn noch einen mit ihm hören wollte, darum ein allgemeines Konzil versammelt und gehalten werde. Darum bedarf man in kleinen Sachen, die den Glauben nicht heftig berühren, oder sonst weiter keiner anderen Kirche. Aber in hohen Stücken des Glaubens, und wo sich halsstarrige Zertrenner christlicher Einigkeit entzweien und keine einzelne Kirche hören wollen, da ist die allgemeine christliche Kirche vonnöten, um in solchen Sachen und schweren Zeitläufen zu handeln, damit nicht die Einigkeit der christlichen Kirche in viele Sekten und in viele Rotten zerteilt und zertrennt werde, wie wir es jetzt leider vor Augen sehen. Es hat jetzt Martin Luther seine wittenbergische Kirche beredet, er habe den rechten, wahren Glauben und das Verständnis der Schrift; desgleichen geben ihm alle seine Anhänger kräftig Statt und Glauben. Es hat Meister Ulrich Zwingli

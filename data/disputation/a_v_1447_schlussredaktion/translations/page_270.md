@@ -1,38 +1,7 @@
 # Seite 270
 
-the (unübersetzt, da Englisch)
-an (unübersetzt, da Englisch)
-Darauf
-eben
-Keit daer (Bedeutung unklar, vielleicht "kehrt daher" oder eine Verballhornung von "kein Tier")
-unser
-und
-den mehr
-Die brechte (Die brachte)
-so ist sei (so ist sie)
-i G (unklar, Initialen?)
-wir D.
-Paulo
-Ovelles (Name, möglicherweise eine Verballhornung)
-ellen (Ellen/Einheiten oder 'Elenden'?)
-Sachen
-Nepoten (Neffen/Nachkommen)
-in plome (in Blei/schriftlich)
-chirte (kehrt/wendet)
--110 (Seitenzahl oder Nummerierung)
-Die erste Schlussrede
-Erfunde sie, in dem den Willen Gottes so
-ist alles Welt schuldig, denselbigen anzunehmen.
-Die Kirche von geringem (Wert/Ansehen), behütet aber darum
-niemand mit, sondern gett (geht/geht es), die weil aber
-unser Widerpart, dem Wort Gottes durch
-uns vorgetragen, nicht glauben will, so dann
-jemand ein Petrus oder Jakobus wäre, ein wahrer
-Apostel Christi, welchen wir unserer Wider-
-wärtigen zu gut, auch bei solcher Zeugung zu
-hören, zu solchem zu können, wo sind etc.
-Aber dass Herr Daniel sagt, der Papst sei
-dazu erwählt, ist nicht genug, er muss auch
-Sankt Peters Geist haben, denn der natürliche
-Mensch versteht der göttlichen eigenen nichts.
-In Korinthern in der ersten Pistel am 2. Kapitel:
+**Die erste Schlussrede**
+
+Findet sie darin den Willen Gottes, so ist alle Welt schuldig, dasselbe anzunehmen. Die Kirche von Bern gebietet aber darum niemandem etwas, sondern Gott. Weil aber unsere Gegenpartei dem Wort Gottes, durch uns vorgetragen, nicht glauben will: Wenn dann irgendwo ein Petrus oder Jakobus wäre, ein wahrer Apostel Christi, so wollten wir, unseren Gegnern zugut, auch gern zu einem solchen kommen, um solches Zeugnis zu hören. Wo sind sie aber?
+
+Dass Herr Daniel sagt, der Papst sei dazu erwählt, ist nicht genug. Er müsste auch den Geist Sankt Peters haben. Denn der natürliche Mensch versteht von den göttlichen Dingen nichts, im ersten Brief an die Korinther im 2. Kapitel.

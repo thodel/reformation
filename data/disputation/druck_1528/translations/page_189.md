@@ -1,7 +1,19 @@
-Seite LXXXVII  
-Schlußred.  
-Martinus Bucer.  
-[D] Es spricht der halbe Johannes im … Ich habe noch viel zu sagen. Zuvor wurde darauf geantwortet (vgl. Blatt 84). Ich beziehe mich darauf in den Acta. Nun, die von ihm vorgebrachten Satzungen, die er als Kirchensatzungen bezeichnet, unterscheiden sich von den Tagesordnungen. Wir sagen, dass solche Satzungen des Tuffels (vgl. den ganzen Spruch) sind, gemäß dem Spruch zum Timotheus, Kapitel IV. Nun aber hat er weiter den Spruch zum Timotheus, Kapitel IV, aus der Epistel zitiert: „Sie sind sündig, streng vor …“. So ist es auch in den vorherigen Antworten überflüssig erklärt, am 21. und 22., nämlich dass nach der Ordnung Christi (Matthäus XVIII) die Strafen der christlichen Gemeinde ernsthaft gehalten werden sollen. Trotzdem ist noch nicht gesichert, dass das Wort „christliche Gemeinde“ ein einheitliches Gebot bilden kann, das das Gewissen bindet, und doch im göttlichen Wort keinen klaren Grund hat. So ist am 74. noch einmal und gestern mehrfach verantwortet (vgl. Blätter 76, 78, 79) und in den Acta (Blatt 81).  
+# Seite 189
 
-Bichtuatter.  
-[D] Als der Spruch Johannes … ich habe noch viel zu sagen, ist genügsam beantwortet worden, das … ich nicht … Und man sagt, dass der Unterschied der Tage … die Satzung des Tuffels sei … und dass er den Spruch Paulus zu Timotheus, Kapitel IV, bringt. Ich antworte, dass derselbe Spruch nicht …
+**Martin Bucer**
+
+Was den Spruch Joh 16 «Ich habe euch noch viel zu sagen» usw. betrifft, so ist vorhin geantwortet worden, und ich beziehe mich dafür auf die Akten usw.
+
+[Rand: Siehe auf dem 83. und 84. Blatt.]
+
+Was aber nun die Satzungen betrifft, die er als Kirchensatzung hereinbringt, von der Unterscheidung der Tage und Speisen, so sagen wir, dass solche des Teufels Satzung sind, nach dem Wortlaut des hellen Spruchs 1 Tim 4. Dass er aber nun weiter den Spruch 1 Tim 5 angeführt hat: «Die da sündigen, strafe vor jedermann»: Solches ist auch in den vorherigen Antworten überreichlich erklärt, nämlich dass nach der Ordnung Christi, Mt 18, die Strafe der christlichen Gemeinde ernstlich gehalten werden soll.
+
+[Rand: Siehe hiervor auf dem 21. und 22. Blatt.]
+
+Aus dem allem aber ist noch nicht bewiesen, dass die wahre [?] christliche Gemeinde ein einziges Gebötlein machen könne, das die Gewissen binden solle und doch in göttlichem Wort nicht klaren Grund habe. Solches ist heute und gestern mehrmals beantwortet worden, nach dem Wortlaut der Akten.
+
+[Rand: Siehe auf dem 74., 76., 78., 79. und 81. Blatt.]
+
+**Beichtvater**
+
+Dass der Spruch Joh 16 «Ich habe euch noch viel zu sagen» usw. genügend beantwortet sei, das gestehe ich nicht zu. Und wenn man sagt, dass die Unterscheidung der Tage und Speisen des Teufels Satzung gewesen sei, und dazu den Spruch des Paulus 1 Tim 4 bringt: Darauf antworte ich, dass dieser Spruch nicht von der christlichen Kirche sagt, wie da der Text klar anzeigt, der da spricht: «Der Geist sagt aber offen» usw. Das sei weit von der heiligen christlichen Kirche, denn sie wird von dem Heiligen Geist regiert.

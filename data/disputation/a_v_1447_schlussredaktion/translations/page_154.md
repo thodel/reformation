@@ -1,30 +1,5 @@
 # Seite 154
 
-60
-Der erste Schluss noch:
-Mir ein Haupt, Jesum Christum, erkennen, mir,
-nach der heiligen Geisteskraft leben und nach den
-zwölf Artikeln des alten christlichen Glaubens.
-Hintan gestellt alle sektiererische, erwachsene Lehre, Artikel
-und Gebräuche. Wir wollen aber unser Gegen-
-part, ein neues Haupt geben, den Papst, Abend-
-und neue Lehre neben Mutter und Gnade tun,
-und dass ich auf solches unschriftliche Rede eine
-kurze Antwort gebe, zu erkennen geben, wer
-Zertrennus (Unsinn) so getan, alle Papisten. Das
-die Messe das beste, gute Werk sei, und kann
-wir aber solches keinem Leibe vollbringen.
-Aber legen nach der Schrift, dass wir wissen und
-man Jung und Alt alle wahre, guten Werke
-gleich haben mögen und weisen, sie auf die
-einige brüderliche Liebe, ein Meisten aller guten
-Werke, die alles eins macht. Wann weiss er
-auch wohl, wie hoch sie ihren Indelibilem
-Characterem ordinis (Unauslöschliches Zeichen des Ordens)
-Das ist ein verwandtes
-Siegel, Verzeichnis, die sie vor den Laien zeigen
-vermeinen, und darum geistlicher und
-würdiger denn die Laien zu sein gepriesen haben.
-Was soll man sagen, liebe Christen, welcher
-Orden hat in sich ein sondern Abbot gehegt?
-Ich bin selbst (dessen beredt worden) und den...
+**Die erste Schlussrede**
+
+nur ein Haupt, Jesus Christus, erkennen, nur nach der Heiligen Schrift leben und nach den zwölf Artikeln des alten christlichen Glaubens, alle seither erwachsenen Lehrartikel und Gebräuche hintangestellt. Nun will aber unsere Gegenpartei ein Nebenhaupt haben, den Papst, Neben- und neue Lehre, Nebenmittler und Nebengenugtuung. Und damit ich auf solche schriftlose Einrede eine kurze Antwort gebe, um zu erkennen zu geben, wer Zertrennung anrichte: So gestehen alle Päpstler, dass die Messe das beste gute Werk sei, und doch kann solches kein Laie vollbringen. Wir aber lehren nach der Schrift, dass Frau und Mann, Jung und Alt alle wahren guten Werke gleich haben können, und weisen sie auf die einzige brüderliche Liebe, eine Meisterin aller guten Werke, die alles eins macht. Man weiss auch wohl, wie hoch sie ihren «indelebilem characterem ordinis» (unauslöschliches Merkmal der Weihe) gepriesen haben, das ist eine vermeintliche [?] Seelenzeichnung, die sie vor den Laien zu haben meinen und derentwegen sie geistlicher und würdiger als die Laien zu sein meinen. Was soll man sagen, liebe Christen? Welcher Orden hat nicht einen besonderen Abgott gehabt (ich bin selbst dazu beredet worden) und den

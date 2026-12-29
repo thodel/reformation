@@ -1,0 +1,7 @@
+# Seite 123
+
+Wohlfahrt. Allein merkt, dass die die heilige christliche Kirche ist, deren einziges Haupt Christus, nicht der Papst ist, die aus dem Wort Gottes geboren ist, nicht aus dem Beschluss der Konzilien, die in demselben bleibt und auch lebt, ungeachtet dessen, was alle Welt sonst tue. Ihr werdet vor dem Richterstuhl Christi Jesu für Euch und nicht für andere Kirchen Rechenschaft geben müssen, und nicht von der Kirche der Konzilien oder des Papstes.
+
+Darum, wollt Ihr zu göttlicher und allein beständiger Einigkeit kommen, so lasst Euch, liebe Christen, kein scharfes, listiges Geschwätz der Menschen auf die überaus hässliche und besudelte Gemeinde der Päpstler abziehen, sondern gebt Raum und Statt dem Wort dessen, der Euch geschaffen und durch das Blut seines Sohnes teuer erkauft hat. Hört nicht die Stimme der Fremden, die sich selber suchen, wie Ihr es mit Händen greifen müsst, sondern hört die liebliche und lebendigmachende Stimme des einzigen Hirten Eurer Seelen, Jesus Christus, der da spricht: Kommt zu mir – nicht zu meinen Statthaltern oder Konzilien, sondern zu mir – alle, die Ihr beladen seid, ich will Euch erquicken. Zu diesem Euch zu führen, haben sich Eure treuen Diener am Wort befleissigt, unsere lieben Brüder Franz Kolb und Berchtold Haller; dies jedermann durch helle Schrift darzutun und zu beweisen, sind sie und wir hier versammelt.
+
+Weil denn die […] Lehre des Provinzials mit seinen besonderen

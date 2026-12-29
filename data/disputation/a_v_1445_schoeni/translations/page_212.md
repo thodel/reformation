@@ -1,0 +1,5 @@
+# Seite 212
+
+in den Himmeln zu lösen. Wenn ich das beweisen kann, dass ich meine, es bewiesen zu haben, so wird es […] richtig sein gegen Eure Schlussrede. Und dass Ihr viel mit der Schrift angezeigt habt, wie Petrus für sie alle geantwortet habe, dient nicht zu dieser Sache.
+
+Zu dem Spruch Joh 20, von dem Ihr sagt, Christus habe da Petrus und allen anderen Jüngern die Schlüssel übergeben, sage ich, dass dieser zu der besonderen Verheissung an Petrus, Mt 16, nicht dienen kann. Denn die Worte und die Sprüche sind ungleich. Der eben genannte Spruch Mt 16 lautet so: «Ich werde dir die Schlüssel geben; was du auf Erden bindest, das wird in den Himmeln gebunden sein; was du lösest, das wird in den Himmeln gelöst sein.» Aber dieser Spruch Joh 20 lautet so: «Nehmt hin den Heiligen Geist; wem ihr die Sünden erlasst, dem sind sie erlassen, und wem ihr sie behaltet, dem sind sie behalten.» Und es bleibt noch heutzutage dabei: Wenn schon Petrus für alle auf die Frage Christi geantwortet hat, so hat doch bei alledem Christus ihm besonders die Gewalt der Schlüssel verheissen.

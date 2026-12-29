@@ -1,36 +1,11 @@
 # Seite 6
 
-**Name**
+wurde; doch mit der Bedingung, dass alle, die so für sich selbst schreiben, ihre Namen den verordneten Notaren angeben und dabei geloben, dass sie nichts von dem, was sie notieren, drucken lassen, bevor die Akten erschienen sind; auch gegen die Akten nichts zu schreiben, sondern, wo in den Akten etwas geirrt worden wäre, dies alsdann der Obrigkeit zu Bern gütlich anzuzeigen; ebenso, dass sie nicht gedungen noch vorgeschoben noch auf irgendeine Weise in böser Absicht herbeigeführt seien, sondern allein der Wahrheit zugute schreiben wollen.
 
-Das
-soll
-demnach
-geschehen
-Doch mit der Bedingung, dass alle, die so
-für sich selbst schreiben, ihre Namen den ver-
-ordneten Notaren angeben und dabei geloben,
-dass sie nichts von dem, was sie aufzwicken (aufbringen) trunken lassen,
-bevor und die Akten herausgegeben sind.
-Auch wider die Akten nichts zu schreiben. Wo aber
-in den Akten etwas geirrt wäre, alsdann das
-einer Obrigkeit zu Bern gütlich anzeigen.
-Weiter, dass sie nicht gemietet, noch vorgeschoben
-oder in irgendeiner Weise böswillig zugeführt sind, sondern
-allein zum Guten der Wahrheit schreiben wollen.
+**Ordnung der Disputierenden**
 
-**Der Disputierenden**
-**Ordnung**
+Dass die, denen zu disputieren gestattet ist, zahm, sittsam und gesetzt reden, damit die vier Notare die Worte übereinstimmend abfassen könnten.
 
-Dass die, denen nachgelassen ist zu disputieren,
-zahm, sittlich und gesatzlich reden, damit
-die vier Notare die Worte gleichmäßig verfassen
-möchten.
+1. Dass auch keiner reden solle ohne Erlaubnis der Präsidenten, oder wenn sie nach der Ursache, warum [?], fragten und zu reden erlaubten.
 
-1.
-Dass auch keiner reden solle ohne Erlaubnis der Prä-
-sidenten, oder so sie ihn in der Ursache darum fragten, und
-Erlaubnis zu reden.
-
-2.
-Es ist auch zum Guten und zur Förderung der Wahrheit jedermann
-mit Ordnung zu reden, nicht abgeschlagen worden, und
+2. Es ist auch, der Wahrheit zugute und zu ihrer Förderung, niemandem abgeschlagen worden, geordnet zu reden, und

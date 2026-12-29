@@ -1,0 +1,5 @@
+# Seite 38
+
+und sie führt zu einem tugendreichen, rechtschaffenen christlichen Leben. Es erscheint wohl beim heiligen Paulus, Gal 5, welches die Früchte des Geistes sind, die uns keine Kreatur geben kann.
+
+Der Spruch Joh 1, hier angeführt, lautet also: Du bist Simon, ein Sohn des Jona, du wirst Kephas genannt werden; was verdolmetscht wird: ein Felser. Das vermag nicht, dass Petrus ein Haupt sei. Petrus ist auch ein Stein, nicht des Fundaments oder ein Grundstein, auch nicht ein Eckstein, sondern einer, der aufgebaut wird auf das Fundament, welches Christus ist, wie er selbst bezeugt in seiner 1. Epistel, Kapitel 2, dass wir alle erbaut werden sollen zu einem Haus Gottes als lebendige Steine. Daraus wird genügend verstanden, dass Petrus ein Stein, ein Felser genannt wird, darum, dass er den wahren Felsen bekannt hat, aber nicht ein Haupt. Dazu ist das Wörtlein Kephas nicht griechisch, sondern syrisch, in der Sprache, die Christus geredet hat. Es ist aber ein anderes Wörtlein, das heisst κεφαλή, welches in griechischer Sprache ein Haupt heisst.

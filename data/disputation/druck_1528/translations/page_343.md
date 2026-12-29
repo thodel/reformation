@@ -1,42 +1,13 @@
-Seite CLXIII  
-Schlußrede.  
+# Seite 343
 
-Suche hierüber  
-am 156.  
+[…] wegen der Etlichen [?], kein Irrtum daraus entstehen kann.
 
-Halb der Esslichen dein Jahres‑Thun daraus entstehen mag.  
-Dass er entzogen / wider den Spruch („Das Fleisch ist kein Nutzen“)  
-ist erklärt und verantwortlich. Dass er entzogen / das Fleisch  
-und das Blut haben, es dir nicht offenbart / und dergleichen auch  
-der Schrift / Stritte nicht wider uns. Dass er meint, es sei zu  
-befördern / dass wir dem Glauben das Böse zufügen / dass Paulus  
-den Glauben und die Liebe verneint: versteht er noch nicht,  
-dass Paulus’ Glaube nicht gleich ist wie der heilige Jakobus in  
-seiner Epistel / für den Sinn oder die Meinung dessen, was  
-gebeugt wird / welcher Sinn von Meinung viel mit dem Mund  
-vergehend, die aber im Herzen mit Vertrauen nicht haben.  
+[Rand: Siehe hievor am 156. Blatt.]
 
-Da ist gewiss, dass solcher Glaube nützlichen Nutzen hat:  
-dann ist es nicht der Glaube, von dem man spricht, / der die Sünde  
-macht; dann ist derselbe Glaube ein unzweifelhaftes Werk und ein  
-Brand des menschlichen Herzens gegen Gott. So wird er schuldig  
-des Leibes und Blutes Christi / ist also ebenfalls verantwortlich.  
+Was er gegen den Spruch «Das Fleisch ist nichts nütze» angeführt hat, ist erklärt und beantwortet. Dass er angeführt hat: «Fleisch und Blut haben es dir nicht offenbart» und dergleichen Stellen der Schrift, streitet nicht gegen uns.
 
-Wir reden auch nicht so, dass im Sakrament gar Nutzen sei,  
-sondern wir erkennen, dass im Sakrament, das nennend das Brot  
-und den Wein, die Meldung vom Tod Christi nicht allein mit  
-Worten, sondern in unserem Herzen geschieht; das gehört zum  
-Sakrament des Abendmahls.  
+Wenn er meint, es sei zu besorgen, dass wir dem Glauben zu viel zugeben, da Paulus den Glauben ohne die Liebe für nichts achte, so versteht er noch nicht, dass Paulus «Glauben» hier, gleich wie der heilige Jakobus in seinem Brief, für den Sinn oder Inhalt dessen nimmt, was da geglaubt wird. Diesen Sinn und Inhalt bekennen viele mit dem Mund, haben ihn aber nicht mit Vertrauen im Herzen. Da ist gewiss, dass solcher Glaube nichts nütze ist; denn es ist nicht der Glaube, von dem man sagt, dass er selig macht. Dieser Glaube nämlich ist eine unbezweifelte Ausrichtung [?] und Inbrunst des menschlichen Herzens gegen Gott.
 
-Dass unser Herr Jesus Paulus erschienen sei / Acta zum ix. Kapitel  
-und nicht derselbe zu dem gerechten Gott sei gewesen, / wir haben  
-nicht gestanden: dann, wenn er im Himmel gewesen ist, ist die  
-Erscheinung Paulus geschehen, durch engelhafte Zuwendung  
-verordnet.  
+«So wird er schuldig des Leibs und Bluts Christi» ist auch beantwortet. Wir reden auch nicht so, als ob im Sakrament gar nichts sei, sondern wir anerkennen, dass im Sakrament neben dem Brot und Wein die Verkündigung des Todes Christi geschieht, nicht allein mit Worten, sondern in unserem Herzen; das gehört zum Sakrament des Nachtmahls.
 
-Als wir Acta zum vij. Kapitel haben, das Gott das Gesetz gebe,  
-mit Verordnung der Engel, und haben aber in den Büchern Moses,  
-dass Gott das Gesetz gegeben hat.  
-
-Wollte nun jemand streiten, es war wider einander, das stand an  
-einem Ort: Gott hat mit Mose geredet / von Gesetz.
+Dass unser Herr Jesus dem Paulus erschienen sei, Apg 9, und nichtsdestoweniger zur Rechten Gottes gewesen sei, geben wir nicht zu. Denn wenn er im Himmel gewesen ist, so ist die Erscheinung dem Paulus durch angeordneten Dienst der Engel geschehen. So haben wir Apg 7, dass Gott das Gesetz durch Anordnung der Engel gegeben habe, und haben aber in den Büchern Moses, dass Gott das Gesetz gegeben hat. Wollte nun jemand streiten, es wäre gegeneinander, dass da an einer Stelle stünde: Gott hat mit Mose geredet und das Gesetz

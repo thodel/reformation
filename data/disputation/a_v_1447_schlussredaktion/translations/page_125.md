@@ -1,37 +1,7 @@
 # Seite 125
 
-befachme (Kann ich nicht deuten)
-fein
-Die auch einander tödlich sind, sind wie
-Das allem zwischen Prediger und Pfarrer.
-Daximblieven (Kann ich nicht deuten)
-Aller Welt kund ist.
-Christen, lasst euch mit leeren Worten
-Den Brüller aufsetzen und beherzigt den
-Spruch Paulus' zum Römerbrief, Kapitel 16:
-Zum Dritten
-ermahnen aber Ende,
-das von der Ärgernis da anzogen, bis ich
-Das schwerer Ärgernis nicht sein
-gern zu
-mag, dann die Leute vom Nächsten einfangen,
-scheuen, abweisen. Das soll sich aber bei
-uns nimmer mehr aber bei der Wutpartei
-min zum lesten
-vielfältig erfinden.
-Daran auch der ganze Handel statt, was
-durch die Kirche zu verstehen sie, der man nach
-dem Werke Christi, der jährenden Brüder,
-Fall und Mangel, anzogen solle, ist ihm recht
-und billig geantwortet worden, dass solche
-Kirche eine jede Gemeinde und Versammlung
-der Christen ist, die wohl äußerlich im Fleißen
-vor und nach dem Festen lebet, denn sie
-den Geist Christi hat, der selbigen min soll
-man anzogen, den Bruder, der über die Son-
-musschen (Kann ich nicht deuten)
-tre und bezeugte Wahrheit seines Irrthums
-auf dass in ouch
-und hat wollen abstan,
-die Gemeinde strafen und verwarnen und vor
-sie auch verachtet, in für einen Heiden hält.
+die auch einander todfeind [?] sind, wie das allein zwischen Predigern und Barfüssern aller Welt kund ist. Darum, liebe Christen, lasst euch mit leeren Worten keine Brillen aufsetzen und beseht den Spruch des Paulus Röm 16: Ich ermahne aber etc.
+
+Zum Dritten, was da von dem Ärgernis angeführt worden ist: Ich gebe gern zu, dass es kein schwereres Ärgernis geben kann, als die Leute vom rechten, einzigen Glauben abzuweisen. Das soll sich aber bei uns nimmermehr, bei der Gegenpartei aber vielfältig finden.
+
+Nun zum Letzten, woran auch die ganze Sache hängt: was unter der Kirche zu verstehen sei, der man nach dem Wort Christi die Fehler und Mängel der irrenden Brüder anzeigen solle. Darauf ist ihm recht und billig geantwortet worden, dass diese Kirche eine jede Gemeinde und Versammlung der Christen ist, die wohl äusserlich im Fleisch, aber nicht nach dem Fleisch lebt, denn sie hat den Geist Christi. Dieser nun soll man den Bruder anzeigen, der über die besondere und bezeugte Warnung hinaus von seinem Irrtum nicht hat abstehen wollen, damit ihn auch die Gemeinde strafe und verwarne und, wo er auch sie verachtet, ihn für einen Heiden halte,

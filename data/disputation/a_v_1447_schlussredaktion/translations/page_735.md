@@ -1,30 +1,5 @@
 # Seite 735
 
-Die achte Schlussrede
-deutlich mit Trug und der Unwahrheit angetastet ha-
-ben, mündlich, und oft das Allerkürzeste abzuleug-
-nen. Die Gunst wahrlich nicht wert ist Ihm, dass Er schrift-
-lich verantwortet, und meine heben, oder ich mit
-Übeltrieben, und andere mit Lügen, deshalb befruchtet wer-
-den. Nichtsdestotrotz, wo auch Gunst je-
-mand, und insbesondere etwa von Konstanz, hier
-zugegen wäre, der da vermeinte, dass ich, oder die
-anderen meine geliebten Brüder, und Mitarbeiter im
-Wort zu Konstanz, etwas gelehrt oder gepredigt hätten,
-der jetzt hier diskutierten Artikel haben, das
-unchristlich und ein Wort Gottes widerwärtig wäre,
-wie mich dann Peltzam unbillig reden, so etliche
-hier ausgießen, glaublich gelangen. Ein oder diesel-
-bigen bitte ich, um Gottes Frieden und brüderlicher Liebe
-willen, solches hier im Anhören der gelehrten und
-hochverständigen, hierfür vorzutragen, will ich dar-
-um, mit Gottes Hilfe und Verwilligung der fried-
-würdigen Herren Präsidenten, freundliche, brüderliche
-und in allerweg christliche Antwort geben. Dass
-ich mich auch hiermit vor aller Menschlichem ho-
-hen Zugegensein bezeugt und protestiert will haben, damit
-mich nachmals niemand zeihen möge, dass er mich
-zur Rechtfertigung hier erscheinen, und aber der Mangel
-in mir gewesen sei. Denn ich meines Glau-
-bens und Lebens Abwege und einem jeden Rechenschaft
-zu geben bereit und willig bin.
+**Die neunte Schlussrede**
+
+besonders mit Frechheit und mit Unwahrheit angetastet haben, mündlich und auf das Allerkürzeste zu widerlegen. Sie sind sonst wahrlich nicht wert, dass sie schriftlich beantwortet und meine Herren oder ich mit Schreiben und andere mit Lesen deswegen bemüht [?] werden. Nichtsdestoweniger, wenn auch sonst jemand und insbesondere jemand von Konstanz hier zugegen wäre, der meinte, dass ich oder die anderen, meine geliebten Brüder und Mitarbeiter am Wort zu Konstanz, etwas in Bezug auf die jetzt hier disputierten Artikel gelehrt oder gepredigt hätten, das unchristlich und dem Wort Gottes zuwider wäre (wie mir denn seltsame, unbillige Reden, die etliche hier ausgiessen, glaubhaft zukommen), den oder dieselben bitte ich um Gottes Ehre und brüderlicher Liebe willen, solches hier in Anwesenheit der Gelehrten und Hochverständigen vorzutragen. Ich will darauf mit Gottes Hilfe und Bewilligung der ehrwürdigen Herren Präsidenten freundliche, brüderliche und in jeder Hinsicht christliche Antwort geben. Das will ich hiermit auch vor jedermann, der hier zugegen ist, bezeugt und erklärt haben, damit sich später niemand rühmen kann, dass er hier erschienen sei, um mich zur Rechenschaft zu ziehen, dass aber der Mangel an mir gelegen habe. Denn ich bin allezeit und jedem bereit und willig, über meinen Glauben und mein Lehren Rechenschaft zu geben.

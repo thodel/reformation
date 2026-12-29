@@ -1,32 +1,9 @@
 # Seite 344
 
-144
-Der dritte Schlußfolgerung,
-das genannt Gul. auch in angenehm, wie wir
-auch in der Schrift haben, wie Matthäus am. XX.
-beruft die Arbeiter, und gibt früh den Lohn, nun
-wird der, der kein Arbeiter hat, der da
-müßig geht. Er hätte ihn doch den ihm in seinen
-Weinberg bestellen wollen, müßig zugehen, nun:
-anders zuarbeiten, frei haben auch einen klaren Spruch
-bei Corinthiern am iiii. wie der Herr ihn
-herrlichen belohnen wolle, nach seiner Arbeit, und klar-
-lich bestbust, wir seine Gehilfen Gottes, er
-soll das Fleiß und mit Partei, wohl betrachten,
-was der Apostel gemeint hat, mit der Klausel,
-wir seine Mitthelfer Gottes
-Herr Polen
-Der Herr Pfarrer mit verleugnet Christus, verstehen
-wir, mit ganzem, gutem Verstand, nach Art zu reden
-der Schrift, wird uns und den unseren schädlich
-sein, Ist wahr, unsere Werke Ende sind nicht verdienstlich
-für uns, aber auf dem Geist Christi, und so viel
-Anspruch, wie vorhin auch, als doch verantwortet werden
-so ist auf Gnaden, so ist es nicht aus den
-Werken, ad Romanos am xi. Ist kein Wunder,
-dass mein Herr Pfarrer, die Kath nicht merkt,
-dann die Unwissenden der Gerechtigkeit Gottes
-eigene (Sachen) gleichen, und nicht unverwerflich der Gerech-
-tigkeit Gottes, zum Römern am x. und damit
-referieren wir uns an die Schrift der Notare,
-29
+**Die dritte Schlussrede**
+
+es gut genannt hat, ihm auch angenehm. Wie wir auch in der Schrift haben, Mt 20: «Rufe die Arbeiter und gib ihnen den Lohn.» Nun wird keiner ein Arbeiter genannt, der da müssig geht. Der Herr hat auch keinen in seinen Weingarten bestellen wollen, um müssig zu gehen, sondern um zu arbeiten. Wir haben auch einen klaren Spruch in 1 Kor 3, wie der Herr einen jeden belohnen wolle nach seiner Arbeit, und er schliesst klar: «Wir sind Gehilfen Gottes.» Da sollen Herr Poley und seine Mitpartei wohl betrachten, was der Apostel mit der Klausel gemeint hat: «Wir sind Mithelfer Gottes.»
+
+**Herr Poley**
+
+Wenn der Herr Pfarrer Christus nicht verleugnet, verstehen wir es, mit seinem ganzen Verstand, nach der Redeweise der Schrift; es wird uns und den Unseren behilflich sein. Es ist wahr: Unsere Werke sind nicht verdienstlich aus uns, aber aus dem Geist Christi. Und so viele Sprüche, wie vorhin auch, werden jetzt so beantwortet: «Wenn es aus Gnaden ist, so ist es jetzt nicht aus den Werken», Röm 11. Es ist kein Wunder, dass mein Herr Pfarrer die Sache nicht merkt. Denn die Unwissenden, die die Gerechtigkeit Gottes nicht kennen und die eigene suchen, sind der Gerechtigkeit Gottes nicht unterworfen, Röm 10. Und damit berufen wir uns auf die Niederschrift der Notare.

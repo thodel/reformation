@@ -1,21 +1,15 @@
-Seite [X]  
-Die sechste  
+# Seite 404
 
-darauf. Das letzte Mandat meiner gnädigen Herren, das zugleich christlich und göttlich ist, halte ich nicht für gültig, deshalb bin ich nicht beständig. Man soll jedoch predigen, was mit göttlicher, wahrhaftiger und biblischer Schrift begründet werden kann; daraus beweist er, dass er predigt – das war auch das Buch der Makkabäer, also biblische Schrift. Denn der Jude (Judas) ruft nicht anders, als dass man zu Gott, der im Himmel wohnt, rufen soll. Auch der Prophet David tut dies im 121. Psalm, wo er spricht:  
+Das letzte Mandat meiner gnädigen Herren, das dann christlich und göttlich ist, enthält solches nicht; darum gestehe ich ihm das nicht zu. Allein das soll man predigen, was mit göttlicher, wahrhafter und biblischer Schrift vorgebracht werden kann; daraus beweise er seine Predigt! Wäre auch das Buch der Makkabäer tatsächlich biblische Schrift, so will doch Judas nichts anderes, als dass man zu Gott rufen solle, der im Himmel wohnt. Wie es auch der Prophet David im 122. Psalm tut, wo er spricht: «Zu dir, Herr, habe ich meine Augen gehoben, der du in den Himmeln wohnst.» Auch Christus lehrt uns beten, Mt 6: «Vater unser, der du bist in den Himmeln.» Da er es nun seinesteils den Gelehrten seiner Gesellschaft befohlen hat, kann und will ich das meinen christlichen Brüdern und Herren hier auch wohl tun.
 
-„Zu dir, Herr, habe ich meine Augen aufgerichtet, du wohnst im Himmel; auch uns Christus lehrt zu beten.“  
+**Herr Johannes Lottstetter**
 
-Matthäus v.: Vater unser, du bist im Himmel. So nun, wenn sein Teil (sein Teil) die gelehrte Seele geschaffen hat, will ich das auch gut tun für meine christlichen Brüder und Herren hier.  
+Wie ich mich ergeben habe, will ich es auch bleiben lassen; denn ich habe mich nicht darauf versehen, mit ihm zu disputieren, noch viel weniger mit den Hochgelehrten, die da zugegen sind, sondern allezeit meinen Glauben öffentlich zu bekennen, auf Unterweisung eines Besseren hin.
 
----
+**Johannes Wächter**
 
-**Herr Johannes Lottstetter**  
-Da ich mich begeben habe, will ich es auch bleiben lassen, damit ich mich nicht verfehle, mit ihm zu disputieren, geschweige denn mit den Hochgelehrten dagegen; besonders alles wegen meines Glaubens offen zu verwerfen, auf bessere Unterweisung hin.  
+Meine gnädigen Herren haben mich dazu aufgefordert. Ist es Euch nicht zu wissen getan worden, so wissen das meine Herren wohl.
 
-**Johannes Wächter**  
-Meine gnädigen Herren haben mich dazu ermahnt; es ist auch nicht zu wissen, das zu wissen, meine Herren wohl.  
+**Gilg Murer**
 
-**Gila Durer**  
-Durch die Gnade unseres Herrn Jesus Christus sei mit uns allen Amen. Sie will ein ganz christliches Gemüt und hat es gehalten, das für …  
-
----
+Die Gnade unseres Herrn Jesus Christus sei mit uns allen, Amen. Da eine ganze christliche Gemeinde je und je an der Fürbitte

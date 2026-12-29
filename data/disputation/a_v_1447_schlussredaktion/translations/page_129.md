@@ -1,32 +1,5 @@
 # Seite 129
 
-a
-Ich frage Herrn Inn, wo er solches gefunden hat,
-Dass er die christlichen Kisten und Konzile
-angreift, die einst angenommen wurden und
-als heilig durch den Geist des Herrn geschrie-
-ben, wieder hinwerfen und abtun möchte.
-träumt
-Das ich doch achte, die gemeinen Lehren nie taugen
-sein. Ich will gestehen, dass er solches
-für sich selbst fürgenommen und geschrieben hat.
-Unrecht
-Er wähnt auch für [richtig] und nicht vorhergesehen, dass
-die Leute durch einen Geist des Herrn,
-durch welchen zuerst die Schrift geschrieben
-ist worden, alle Dinge urteilen [dürfen]. Wer
-Denn weil ein jeder Christ, der je ein Christ
-ist, auch diesen Geist habe, nämlich den
-Geist des Herrn. So mag auch ein jeglicher
-Christ die Schrift urteilen und dazu
-die Schrift verstehen, durch den Geist des
-und soll niemandem glauben
-Herren,
-von wegen eines anderen [Zeugen], denn
-jeder alles dann [glaubt], so glaubt er nicht dem Herrn, son-
-dern dem, so es ihm angezeigt hat, frucht-
-niemand
-befremdet aber, so jemandem Glauben soll auf
-Anzeigen des anderen, warum sie die, die
-Wiedertäufer, samt anderen, so stets sich
-befleißigen zu predigen, den neuen erst ge-
+gern fragen, wo er solches gefunden hätte, dass die christliche Kirche und die Konzilien die Schrift, die einmal angenommen und als heilig durch den Geist des Herrn geschrieben ist, wieder hinwerfen und abtun könnten. Ich halte doch dafür, dass dies keinem Lehrer je geträumt hat, geschweige denn, dass er solches für sich selbst vorgenommen und geschrieben habe.
+
+Er bringt auch vor, und nicht zu Unrecht, es könne die Kirche durch den Geist des Herrn, durch welchen Geist die Schrift geschrieben worden ist, alle Dinge beurteilen. Aber weil ein jeder Christ, der wirklich ein Christ sei, auch diesen Geist habe, nämlich den Geist des Herrn, so könne auch ein jeglicher Christ die Schrift beurteilen und dazu die Schrift verstehen durch den Geist des Herrn. Und niemand solle glauben um der Anzeige eines anderen willen; denn alsdann glaube er ja nicht dem Herrn, sondern dem, der es ihm angezeigt hat. Mich befremdet aber, wenn niemand glauben soll auf die Anzeige des anderen hin, warum sie, die Gegenpartei, er samt anderen, sich stets befleissigen, zu predigen und den neuen, erst ge-

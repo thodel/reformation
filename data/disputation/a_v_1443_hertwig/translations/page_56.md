@@ -1,37 +1,7 @@
 # Seite 56
 
-Gewalt, und töricht die Sünde verübt, Es aye 43  
-Ich bin es, ich bin es, der da verurteilt, deine Bosheit  
-und deiner Sünden wurde ich, nicht mehr gedenken,  
-um meines Willens, Petrus aber, und die  
-Apostel, vergeben die Sünde, durch Dienstbarkeit  
-des Wortes, und Verkündigung des Evangeliums,  
-so sie den Gläubigen zugesprochen haben, durch  
-Christus' Sünden sind vergeben, und den un-  
-gläubigen Sünden sind gebunden, So aber Christi  
-Sünden zugegeben Petrus, und den Aposteln, die sind  
-vergeben, bin die, lösen, gleich als ob Sie es  
-tügen, ist dem gleich das Jherennie 1 geschrieben  
-bens statt, da Gott spricht, Nun war, ich habe mi-  
-ns Wort, in deinen Mund geben, das du aus-  
-rüttest, zerstörst, und zerstörst, büßt,  
-und pflanzt hier gibt Gott dem Propheten,  
-zu, das er aber allein tut, und in was ge-  
-stellt der Prophet zu dieser Sache tut, wird  
-hieraus vermerkt, so Gott spricht, ich habe mi-  
-ne Wort, in deinen Mund gesetzt, Beduttott  
-dass der Prophet lernen, und strafen soll,  
-Gott aber würde dem Wort, den Nachtrük  
-geben, also auch hier, so Christus spricht,  
-Dass die Apostel, die Sünde vergeben, binden,  
-und lösen, dient auch auf das Lehramt,  
-und Dienstbarkeit des Wortes, welches er-  
-maßen würde aus den Umständen, des Handels,  
-vermerkt, angezeigt Matthäus ist und  
-Johannes 20, darum dann Matthäus 13  
-hat der Herr gesetzt, du bist Petrus ein hell-  
-scher, gegründet, grundet im Glauben, und  
-Wort, darum die will du, Petrus, im Wort  
-und glauben bezeugt Gott, würde ich dir geben  
-die Schlüssel, dieselben hat er geleistet, Johannes  
-20 ✳ nicht allein Petrus, sondern allen Aposteln
+Gewalt und tatsächlich die Sünden verzeiht, Jes 43: «Ich bin es, ich bin es, der deine Bosheit austilgt, und deiner Sünden werde ich nicht mehr gedenken, um meinetwillen.» Petrus aber und die Apostel verzeihen die Sünde durch die Dienstbarkeit des Wortes und die Verkündung des Evangeliums, indem sie den Gläubigen zugesprochen haben, dass ihre Sünden durch Christus verziehen seien, und den Ungläubigen, dass ihre Sünden gebunden seien.
+
+Dass aber Christus Petrus und den Aposteln zugibt, die Sünden zu verzeihen, zu binden und zu lösen, gleich als ob sie es täten, ist dem gleich, was Jer 1 geschrieben steht, wo Gott spricht: «Sieh, ich habe meine Worte in deinen Mund gegeben, dass du ausreissest, zerstörest und zertrennest, bauest und pflanzest.» Hier gibt Gott dem Propheten zu, was er aber allein tut. Und in welcher Weise der Prophet zu dieser Sache tut, wird hieraus vermerkt: Dass Gott spricht «Ich habe meine Worte in deinen Mund gesetzt», bedeutet, dass der Prophet lehren und strafen soll; Gott aber wird dem Wort den Nachdruck geben. So auch hier: Dass Christus spricht, die Apostel vergeben, binden und lösen die Sünden, dient auch dem Lehreramt und der Dienstbarkeit des Wortes, was aus den Umständen der Sache ermessen, vermerkt und angezeigt wird, Mt 16 und Joh 20.
+
+Darum hat denn Mt 16 der Herr vorausgesetzt: «Du bist Petrus, ein Felser», gefestigt, gegründet im Glauben und Wort. Darum, weil du, Petrus, im Wort und Glauben befestigt bist, werde ich dir die Schlüssel geben. Dieselben hat er Joh 20 nicht allein Petrus, sondern allen Aposteln geleistet,

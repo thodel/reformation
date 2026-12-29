@@ -1,0 +1,7 @@
+# Seite 220
+
+die Worte des Paulus beachtet, da er spricht, Phil 1: «Euch ist gegeben, dass ihr nicht allein an Christus glaubt, sondern dass ihr auch für ihn leidet und denselben Kampf habt, den ihr auch an mir gesehen habt.» Ebenso 1 Petr 2: «Christus hat für uns gelitten, hat euch ein Beispiel gelassen, dass ihr seinen Fussstapfen nachfolgt.» Desgleichen 1 Joh 2: «Wer spricht, dass er in Christus bleibe, der soll, wie Christus gewandelt ist, auch wandeln.» Wie spät würden wir Christen um Christi willen etwas leiden und auch seinen Kampf annehmen, wenn wir um seinetwillen nicht vierzig Tage ohne Fleischessen sein und fasten können!
+
+**Bucer**
+
+Aus allem, was angeführt ist, wird nicht bewiesen, dass die Kirche Gebote mache, die im Gotteswort keinen Grund haben und doch die Gewissen binden sollen. Darum ist nichts davon gegen uns. Was aber vom vierzigtägigen Fasten Moses, Elias und Christi angeführt ist, dient hierher nichts. Sie sind nicht bei den Leuten gewesen; darum hat sie Gott der Herr ohne menschliche Speise erhalten müssen. Was vom Leiden hereingezogen ist, wir sollten um Christi willen etwas leiden, das ist zu verstehen von dem Leiden, das uns Gott zuschickt, und nicht von dem, das wir selbst erwählen. Wandeln soll man wie Christus in aller Zucht und Liebe, aber nicht so, dass man darum vierzig Tage und Nächte ohne Speise sein müsse. Es wird es auch der Schulmeister wohl bleiben lassen. Sonst müssten wir auch Tote auferwecken und andere Wunder tun, die der Herr getan hat.

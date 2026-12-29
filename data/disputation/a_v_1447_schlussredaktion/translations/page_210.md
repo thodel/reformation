@@ -1,30 +1,9 @@
 # Seite 210
 
-entbinden
-62
-Die erst schlummernde
-ihm offnen Spruch vs. Dem Evangelio sollen
-Schrift, der das anzeigt, dass, das die mey-
-tinnen Christi sich [gsin] allen Zegeben die Schlüssel
-Dann
-So will ich Abstand des Punktes-
-wir finden des [glicken] souch mex Im Evangelio
-Das Christus die Jünger gefragt hat: Oels
-da, wo [wend] wir Brot kaufen, dass wir
-die [vill] speisen Johannes van cap: Da antwort
-p'[herpens] und int Petrus. Es het auch ein
-gute Gestalt, dass so Petrus der Hitziger ist ge-
-wesen, unter ihnen allen zwelffboten vsz. truw
-und Hitz und [gechi], für sich selbst heiß ge-
-wiewoll es ist. Das die
-antwort
-andern Jünger und zwölfboten, die Antwort
-Petri auch angenommen hend und [lan] beliben
-Berchtoldus
-3 istus hat [peuw] die [scaccussell] ver-
-heißen, Dan er vest Im Glauben und ein
-[welser] was, das aber er in dem Namen
-aller Jünger, geantwortet hab, zeigt der weit
-klar an, an der Frag des Herren, Oven sagend
-In der Ich sy, Da hat Petrus In Ir aller
-Namen geantwortet, wie auch bestechen Johannes
+**Die erste Schlussrede**
+
+einen offenen Spruch aus dem Evangelium oder der Schrift bringt, der das anzeigt, dass es die Meinung Christi gewesen sei, allen die Schlüssel zu geben, so will ich von diesem Punkt abstehen. Denn wir finden dergleichen noch mehr im Evangelium, dass Christus die Jünger gefragt hat, wie da: «Wo wollen wir Brot kaufen, damit wir die vielen speisen?», Joh 6. Da antwortete Philippus und nicht Petrus. Es hätte auch guten Anschein, dass Petrus, weil er unter allen Aposteln der hitzigere gewesen ist, aus Treue, Hitze und Ungestüm für sich selbst geantwortet habe; obwohl es so ist, dass die anderen Jünger und Apostel die Antwort des Petrus auch angenommen haben und haben gelten lassen.
+
+**Berchtold Haller**
+
+Christus hat Petrus die Schlüssel verheissen, denn er war fest im Glauben und ein Fels. Dass er aber im Namen aller Jünger geantwortet hat, zeigt der Text klar an, nämlich an der Frage des Herrn: «Was sagt ihr, wer ich sei?» Da hat Petrus in ihrer aller Namen geantwortet, wie es auch geschehen ist in Joh

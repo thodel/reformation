@@ -1,0 +1,5 @@
+# Seite 279
+
+gegen ihre Jungfrauschaft auf die Bahn und sprechen, es werde in Zwinglis [?] Schrift nicht gefunden, dass sie auf Dauer Jungfrau geblieben sei. Und sie bedenken nicht, dass Jes 7 so steht: «Darum wird euch Gott ein Wunderzeichen geben. Nehmt wahr: Eine Tochter wird empfangen und gebären, und sein Name wird Immanuel sein.» Was wäre das für ein Wunderzeichen, dass eine Tochter empfinge und gebäre, da doch alle, die empfangen und gebären, auch einmal Jungfrauen gewesen sind? Aber das ist ein Wunder, dass eine Jungfrau empfängt und Jungfrau bleibt, dass sie gebärt und Jungfrau bleibt.
+
+Wenn dem nun so ist, dass sie vor und nach der Geburt eine Jungfrau gewesen ist, denn das ist ein Wunder, und wenn wir nun nichts dagegen in der Schrift haben, warum soll man dann sagen, dass ihre ewige Jungfrauschaft nicht aus der Schrift bewiesen werden könne? Es wird doch bewiesen, dass sie mit unversehrter Jungfrauschaft empfangen und geboren hat, und nirgends, dass sie geschwächt worden sei. Hierzu dient auch, was sie Lk 1 selbst redet: «Wie wird das zugehen, da ich keinen Mann erkenne?», und Ez 44.

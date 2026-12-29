@@ -1,0 +1,5 @@
+# Seite 697
+
+niemandem verweigert, da der heilige Paulus spricht, 1 Kor 10: «Gott ist treu, der euch nicht über euer Vermögen versucht werden lässt; denn er schafft auch einen Ausgang aus der Versuchung, sodass ihr sie ertragen könnt» usw. Dass aber Paulus spricht, es sei besser zu heiraten als zu brennen, das soll ein jeder vorher an sich erfahren, ehe er das Priesteramt annimmt.
+
+Was den Bischof betrifft, sage ich so: Aus dem Neuen Testament kann nirgends erwiesen werden, dass ein Priester eine Frau nehmen könne. Und selbst wenn man Paulus bis aufs hinterste Pünktchen beugt und presst, so wird nichts anderes gefunden, als dass die, die jetzt schon Frauen haben und ehrbar und recht leben, dazu bestimmt werden können. Diesen Brauch halten die Griechen noch heutzutage. Es wird auch keiner mit offenbarer Schrift belegen, dass irgendein Apostel, nachdem er Christus erkannt hat, oder irgendein Priester mit Bewilligung der Kirche eine Frau genommen habe. Es ist auch nicht meine Meinung, dass man nur Junge zu Bischöfen bestimmen müsse, wie in meiner vorhin vorgebrachten Rede

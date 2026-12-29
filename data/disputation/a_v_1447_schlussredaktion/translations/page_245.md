@@ -1,32 +1,7 @@
 # Seite 245
 
-**Übersetzung:**
+sie auch Häupter genannt werden. Haupt zu sein erfordert mehr, als ein Wächter oder Hirt zu sein. Die Kirche ist ein Leib; darum hat sie auch nur ein Haupt, Christus. Er wird auch nicht schlechthin ein Bischof, sondern ein Bischof unserer Seelen genannt. Damit wird die innere Sorge und Versorgung der Seelen bezeichnet, die durch den Geist geschieht und Christus allein zusteht. Das bischöfliche Amt der Menschen ist zwar auch um der Seelen willen da; weil es aber im äusseren Wort besteht, so schafft er an der Seele nichts, es wirke denn der Geist Christi.
 
-Christi
-sie auch Häupter genannt werden, Hauptsein-
-erfordert mehr als ein Wächter oder Hirt.
-Die Kirche ist am Leib. Darum
-zu sein
-hat sie auch mehr ein Haupt, erstens. Der
-nicht schlecht ein Disthoff, sondern ein
-Bischof unserer Seelen genannt wird, damit die
-innerliche Sorge und Versorgung der Seelen,
-so durch einen Geist gestärkt und
-Christus allein zusteht, vermerkt wird, da
-manchgen Bischofs Amt ist auch wohl fein.
-Der Seelen Willen, so es aber steht im Äußeren
-wert, so schafft einen an der Seel' und dann
-der Geist Christi winke, denn.
-Senniger
-Unter Sprach Herr Berchtoed, so ich beredt
-Christus sei ein Eingelebtes Haupt der Kirchen
-red ich da, dass kein Apostel geredet hat
-und die weil Christus gewesen sie es die
-Kirchen, wie könnt er dann ein Eingelebtes Haupt
-sein der Kirchen?
-1750
-Antwort
-lassen, wohl nach der Gottheit halb, dass er
-vor der Kirchen und von Ewigkeit sie gewesen.
-Wer nach dann und die Schrift von
-Christo, dem Haupt unserer lebendigen Kirchen.
+**Senger**
+
+Weiter sprach Herr Berchtold: Wenn ich gesagt habe, Christus sei ein einverleibtes Haupt der Kirche, so rede ich da, was kein Apostel geredet hat; und da Christus eher gewesen sei als die Kirche, wie könnte er dann ein einverleibtes Haupt der Kirche sein? Antwort: Ich lasse wohl gelten, was die Gottheit Christi betrifft, dass er vor der Kirche und von Ewigkeit gewesen sei. Aber was die Schrift von Christus, dem Haupt unserer lebendigen Kirche,

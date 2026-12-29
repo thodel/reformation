@@ -1,37 +1,7 @@
 # Seite 484
 
-F.T.
-[Unverständlich]
-sima
-19
-202
-Der vierte Schluss/Abschnitt/Beweis,
-am 5. Kapitel: flehent (weinen/flehen/bitten?). Wann wir durch einen
-Geist Christi das Vertrauen in Christum
-haben. Es wäre sonst manchem wehe gesagt,
-Der solchen Trost beraubt wäre. Das soll
-auch hier vermerkt werden, dass unsere Sünden
-uns vergeben sind, alles das Blut Christi am Kreuz
-vergossen, und dahin soll unser Glaube
-Wir wissen wohl, dass das
-[Unverständlich]
-Blut unseres Herrn Jesu Christi würdig ist.
-Auch da Christus noch ein Kind war und
-beschnitten wurde. Aber das Blutvergießen
-Christi in seiner Kindheit in der Beschneidung
-ist mit dahin verordnet worden, unsere Gewissen
-paarweise zu versichern. Wisse auch in dem Nacht
-mahl, ob schon das Blut da wäre wesentlich
-(Das ich nicht rede), so ist es doch dahin nicht
-verordnet, von Gott, sondern an dem Kreuz. Denn
-wir haben Johannes am dritten Kapitel: Da der
-Herr von dem Glauben redet zu Nikodemus, da
-bringt er in die Figur der erhöhten ehernen Schlangen
-in der Wüste, offenbart uns da deren heim-
-lichen Rat Gottes, wie durch das Wort des
-Trosts wir das Leben und Erlösung erlangen, dar-
-zu viel Schrift geführt mochten werden, als
-zum Kolossern [Brief], im Kapitel: Dass unsere Sünden
-gehofft [werden] sollen an das Kreuz und anderen Orten.
-Und dieweil aber das Testament allein in
-Idem [demselben] zu erfüllt wird, wie es klarlich steht zum
+**Die vierte Schlussrede**
+
+im 6. Kapitel auslegt, wenn wir durch den Geist Christi das Vertrauen auf Christus haben. Sonst wäre es übel um manchen bestellt, der solchen Trostes beraubt wäre. Das soll auch hier gemerkt werden, dass uns unsere Sünden vergeben worden sind, als das Blut Christi am Kreuz vergossen wurde, und dahin soll sich unser Glaube wenden. Wir wissen wohl, dass das Blut unseres Herrn Jesus Christus würdig ist, auch als Christus noch ein Kind war und beschnitten wurde. Aber das Blutvergiessen Christi in seiner Kindheit, bei der Beschneidung, ist nicht dazu verordnet worden, unser Gewissen ganz zu versichern. So auch im Nachtmahl: Wenn schon das Blut wesenhaft da wäre (was ich nicht sage), so ist es doch von Gott nicht dazu verordnet, sondern an dem Kreuz.
+
+Denn wir haben Joh 3, wo der Herr zu Nikodemus vom Glauben redet: Da bringt er die Figur der erhöhten ehernen Schlange in der Wüste und offenbart uns den heimlichen Ratschluss Gottes, wie wir durch das Wort des Kreuzes das Leben und die Erlösung erlangen. Dazu könnte viel Schrift angeführt werden, wie Kol 2, dass unsere Sünden an das Kreuz geheftet sind, und andere Stellen. Und weil aber das Testament allein in dem Tod erfüllt wird, wie es klar steht an die

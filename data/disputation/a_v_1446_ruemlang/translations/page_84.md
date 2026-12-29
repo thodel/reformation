@@ -1,0 +1,7 @@
+# Seite 84
+
+Doch lasse ich das fallen. Da mich mein Herr Doktor ermahnt, ich solle freundlich einen Punkt vornehmen: Mir scheint, ich habe es getan, nämlich von der Gewalt der christlichen Kirche, und dass dieselbe in Entzweiung und Zwietracht, die unseren Glauben betreffen, zu sprechen und zu urteilen habe. Das hat ja Christus gesagt, als er geredet hat: «Wer die heilige christliche Kirche nicht hört, der sei dir wie ein Heide und ein offenkundiger Sünder»; er hat von keiner heimlichen, verborgenen christlichen Kirche geredet, denn dieselbe kann ja nicht in Sachen des Glaubens sprechen und urteilen, noch den Zertrenner der christlichen Einigkeit von der Herde des Herrn absondern. Darum bitte ich Euch, Herr Doktor, Ihr wollet nochmals Antwort geben auf mein angeführtes Argument und auf die Worte des Herrn.
+
+**Capito**
+
+Rechtschaffene, liebe Christen. Um Überfluss zu vermeiden, will ich aus dieser langen Rede zwei Punkte beantworten. Zum ersten spricht Paulus, 1 Kor 2: «Der geistliche Mensch richtet alle Dinge und wird von niemandem gerichtet werden.» Das ist von einem jeden Christen gesagt, denn ein jeder Christ ist geistlich, weil er die Erstlinge des Geistes empfangen hat; dagegen kann der natürliche oder leibliche Mensch die Dinge, die des Geistes Gottes sind, nicht begreifen. Darum ist das ein heller Spruch, dass die Kirche, das ist die Gemeinde der Gläubigen, von niemandem geurteilt werden kann, und dass weiter angezeigt ist, wo der geistliche Mensch alle Dinge richtet,

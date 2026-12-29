@@ -1,31 +1,9 @@
 # Seite 289
 
-Die andere Schlussfolgerung
-ist, nicht zu verwerfen, denn weil Paulus
-an die Philipper am 3. Kapitel so schreibt: „So etwas
-anders zu eurer Beschämung dient, das wird euch Gott offen-
-baren.“ Verstehe ich also: Wenn die Kisten, Lichter, Kelche,
-Gott dem Allmächtigen, etwas zur Freude, zum Lob
-geweiht und geordnet werden, dass solches, in Kraft dieser Wor-
-te, christlich bestehen möge. Auch aus dem,
-dass er im 4. Kapitel derselben Epistel auch so
-schreibt: „Liebe Brüder, was wahrhaftig ist, was
-ehrwürdig ist, was gerecht ist, was heilig oder
-rein ist, was billig ist, was von gutem Ruf
-ist, ist etwas an Tugend, in Kraft dieser
-Aussprüche Pauli, bestehen alle guten christ-
-lichen Ordnungen, als Auferlegung der Fast-
-tage, Feiertage, Gesänge, auch löblicher Kreuzgänge,
-in welchen geschehen ernstliche Gebete, Bitt-
-en, Flehen und Danksagungen, für alle Menschen.
-1. Timotheus 2,17
-Martin Bucer
-Das euch haltet, laut der zweien angezogenen Aus-
-sprüche, nämlich das von Gott erbaut ist, das wahr-
-haftig und ehrsam ist. Zweitens: Dass er aber Exempel
-weise In-Zucht von Fasttagen, Feiertagen und
-Kreuzgängen, sagen wir, dass solches, wie sie bisher
-gebraucht, zuzeiten mit einer Todsünde geboten worden
-sind, dass sie nicht von Gott dem Herrn, sondern
-von dem Antichrist gekommen sind, Ursache, dass das
-Volk dadurch, von Gott dem Herrn, auf die Nichtig-
+**Die zweite Schlussrede**
+
+ficht, ist nicht zu verwerfen. Denn Sankt Paulus schreibt an die Philipper im 3. Kapitel so: Wenn ihr etwas anderes ersinnt, das wird euch auch Gott offenbaren. Das verstehe ich so: Wenn die christliche Kirche Gott dem Allmächtigen etwas zu Ehre und Lob setzt und ordnet, dass solches kraft dieser Worte christlich bestehen könne. Auch daraus, dass er im 4. Kapitel desselben Briefes so schreibt: Liebe Brüder, was wahrhaftig ist, was schamhaft ist, was gerecht ist, was heilig oder rein ist, was angemessen ist, was eines guten Leumunds ist, ist etwa eine Tugend, usw. Kraft dieser zwei Sprüche des Paulus bestehen alle guten christlichen Ordnungen, wie die Einsetzung der Fasttage, Feiertage, Gesang, auch löbliche Bittgänge, in denen ernstliche Gebete, Begehren und Danksagungen für alle Menschen geschehen, 1 Tim 2.
+
+**Martin Bucer**
+
+Was sich nach dem Wortlaut der zwei angeführten Sprüche hält, nämlich, was von Gott offenbart ist, das ist wahrhaftig und ehrsam, usw. Dass er aber beispielsweise Fasttage, Feiertage und Bittgänge heranzieht, dazu sagen wir, dass solche, wie sie bisher gebraucht und eine Zeit lang bei einer Todsünde geboten worden sind, nicht von Gott dem Herrn, sondern von dem Widerchrist aufgekommen sind. Der Grund: Das Volk ist dadurch von Gott dem Herrn auf die nichtigen

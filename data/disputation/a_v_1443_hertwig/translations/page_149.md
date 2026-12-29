@@ -1,0 +1,5 @@
+# Seite 149
+
+versammelt, heissen. Und er hat vorgegeben, dass es in gemeinen Sünden wohl nicht nötig sei, ein allgemeines Konzil abzuwarten, sondern eine jede Gemeinde Gottes könne solche strafen. Wenn es aber den Glauben betreffe, so sei die Sache nicht durch eine jede Gemeinde, sondern durch ein allgemeines Konzil auszurichten, damit nicht diese Kirche eine Meinung annehme und die andere das Gegenteil, und so Zertrennung und Spaltung angerichtet werde. Dafür hat er als Beispiel die Kirchen zu Wittenberg und Zürich angeführt, die des Sakraments wegen uneins sind.
+
+Hierauf ist meine Antwort: Zum Ersten, dass seine Einrede ohne Schrift ist und es deshalb an diesem Ort nicht nötig ist, darauf zu antworten. Der Text ist klar, dass er von der Gemeinde redet, bei der der sündige Bruder von einem jeden angezeigt werden könne. Nun will der Provinzial selbst unter dem Namen Sünde an dieser Stelle auch Ketzerei und falsche Lehre verstanden haben. Daraus folgt dann, dass er auch einem jeden Christen zugeben muss, solche zu beurteilen. Denn nach dem Gebot

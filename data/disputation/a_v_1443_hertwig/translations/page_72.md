@@ -1,0 +1,5 @@
+# Seite 72
+
+Christus Mt 16 dem Petrus gegeben habe. Dazu sage ich nun: Es steht «dabo» (ich werde geben), nicht «do» (ich gebe). Er hat sie ihm verheissen und Joh 20 allen Jüngern geleistet, als er spricht: «Welchen ihr verzeiht etc.» Darum würde nicht ein Haupt sein zum Binden und zum Lösen, sondern so viele Häupter, wie Christus Joh 20 zu binden und zu lösen befohlen hat.
+
+Dazu bedürfte es der Antwort gar nicht; denn der Pfarrer hat selbst eine gute Erläuterung gegeben, dass Christus dem Petrus die Schlüssel, die Gewalt des Wortes Gottes, befohlen und ihn zu einem vornehmen Verkünder seines göttlichen Wortes gesetzt hat. Das lassen wir ihm von Herzen gern zu. Denn mit dem Wort Gottes werden die Gläubigen versichert, dass Gott ihnen durch Christus ihre Sünden verziehen hat. Darum ist Gott es allein, der die Sünden verzeiht; die Apostel verkünden die Verzeihung der Sünden und die Vorbehaltung der Sünden als Diener. Darum ist hier keine besondere Gewalt der Statthalterschaft Christi befohlen. Nun ist es nötig, hier andere Schrift beizubringen.

@@ -1,41 +1,5 @@
 # Seite 366
 
-**Text:**
-Fett, mittel,
-verheißt.
-Umgang, zu sein.
-Lachs
-uns anderen
-Böse Hand
-Äxte, Leinen
-dasselbe
-Die vierte Schlussrede
-153
-Fleisch im Brett, zu essen im Nachmahl verheißen,
-und erklärt es mit den Worten, oder Murren
-Der Juden dient uns mehr, weder seiner Meinung
-Denn vor denselben Worten, da die Juden murrten,
-hat Christus sich mit vielen Worten dafür
-gegeben, dass er das lebendige Brot wäre, das
-vom Himmel herab gekommen wäre, welches viel
-ein ander Brot, weder das, das Moses gegeben
-hätte, Da ihn die Juden nicht verstunden, wie
-er das meinte, das ist wie er ein Brot oder
-Speise war, So tut er sich mit den Worten
-auf, und spricht: Das ist aber der Wille des
-Vaters, der mich gesandt hat, dass alles das,
-er mir gibt, ich davon nichts verliere, sondern
-das bei dem Leben behalte in der letzten Zeit. Jetzt
-tut sich Christus aber klarer auf, was er meine
-mit dem Geben, was ihm der Vater gibt.
-In spricht also das ist der Wille des
-der mich gesandt hatt, dass ein Jeder Der
-Ihn anerkennt und auf ihn vertraut, soviel Leben
-habe, und dass ich den im Leben behalte, zur
-letzten Zeit.
-Als nun Christus in ver-
-gangenen Worten ihm selbst so viel zugestanden hat, dass er
-sich um teurer Brot macht, weder Moses gegeben hatte,
-und ihn so teuer macht, dass wer sich an ihn liesse
-der hätte ewiges Leben, Haben die Juden gemurrt
-nicht allein, dass er sich ein Brot macht sondern auch
+**Die vierte Schlussrede**
+
+verheissen, das Fleisch im Brot im Nachtmahl zu essen, und es mit den Worten oder dem Murren der Juden erklärt, dient mehr uns als seiner Meinung. Denn vor denselben Worten, als die Juden murrten, hat Christus mit vielen Worten dargetan, dass er das lebendige Brot wäre, das vom Himmel herabgekommen wäre, welches ein ganz anderes Brot sei als das, das Mose gegeben hätte. Da nun die Juden nicht verstanden, wie er das meinte, das heisst, wie er ein Brot oder eine Speise wäre, da öffnet er sich mit den Worten und spricht: «Das ist aber der Wille des Vaters, der mich gesandt hat, dass ich von allem, was er mir gibt, nichts verliere, sondern es am Leben erhalte in der letzten Zeit.» Jetzt öffnet sich Christus noch klarer, was er mit dem Geben meine, was ihm der Vater gebe etc., und spricht so: «Das ist der Wille dessen, der mich gesandt hat, dass ein jeder, der den Sohn erkennt und auf ihn vertraut, ewiges Leben habe und dass ich ihn am Leben erhalte zur letzten Zeit.» Da nun Christus in den vorhergehenden Worten sich selbst so viel zugegeben hat, dass er sich zu einem kostbareren Brot macht, als Mose gegeben hatte, auch zu einem so kostbaren, dass, wer sich auf ihn verliesse, ewiges Leben hätte, haben die Juden gemurrt, nicht allein darüber, dass er sich zu einem Brot macht, sondern auch,

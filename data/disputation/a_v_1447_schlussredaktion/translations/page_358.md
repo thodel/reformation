@@ -1,47 +1,5 @@
 # Seite 358
 
-weil die schon
-alles
-ich ja
-auch Dank
-und Schmuck
-meine Liste
-ich gesagt.
-darin
-sonst viel
-hing.
-Das in
-860
-Gulden
-149
-Die vierte Schlussrede
-Kapitel: treibt seinen eigentlichen Verstand auf dem Rücken.
-Nämlich, dass er uns hiermit dem Wort Brot und mit
-dem Wort mein Fleisch, zu verstehen gibt, dass er uns
-im Brot, sein Fleisch leiblich werde essen, geben, sondern
-er versteht durch das Brot, den Trost und Sicherheit, die
-uns Gott in ihm gibt, versichert werden, mit seinem
-Tun. Das bemerkt man, so er spricht, welches Fleisch
-sich ehren wird, um das zu haben, der Welt, sein Fleisch
-im Tun gegeben hat, die Übel lebendig gemacht, leiblich
-gegessen, hat Gott neu gerührt. Das ist Leben, die
-Des anderen bricht den Hals.
-Macht
-erkennen wir, dass Gott hält, was er verheißen hat.
-Dass er aber uns das Fleisch seines Mundes verheißen
-habe leiblich zu essen, zu haben, das mag mit Eifer
-nicht bebracht werden, deshalb das Argument aufhört.
-Wir erkennen in auch den Allmächtigen, seinen Oberen.
-Daraus folget, mit Bot vermag, dass so ist es auch,
-denn er mochte die Steine zu Säulen Helias und Predi-
-genden Johannesen kehren. Ob wir darum
-nicht die predigenden Helias und Johannes, dar-
-eigene
-zu so tut Gott, wider sein heiliges Wort nicht. Es
-wird auch wider sein eigenes Wort tun, mit für
-eine Macht benamsen, sondern für eine Macht.
-Dabei wir auch merken sollen, dass wie wir
-Gott, die Allmächtigkeit und Wahrheit zugeben,
-dass er auch bei der Wahrheit bleibt, die dann
-darwider ist, dass hier Flechten und Blut gegessen
-wird.
+**Die vierte Schlussrede**
+
+trägt seinen eigentlichen Sinn auf dem Rücken, nämlich dass er uns hier mit dem Wort «Brot» und mit dem Wort «mein Fleisch» nicht zu verstehen gibt, dass er uns im Brot sein Fleisch leiblich zu essen geben wolle; sondern er versteht unter dem Brot den Trost und die Sicherheit, die uns Gott in ihm gibt, wie sie uns mit seinem Tod versichert werden. Das merkt man, wenn er spricht: «welches Fleisch ich geben werde um das Leben der Welt». Sein Fleisch, in den Tod gegeben, hat die Welt lebendig gemacht; dass es leiblich gegessen lebendig mache, hat Gott nirgends gesagt. Was den zweiten Punkt betrifft, erkennen wir, dass Gott hält, was er verheissen hat. Dass er aber verheissen habe, uns das Fleisch seines Sohnes leiblich zu essen zu geben, das kann mit der Schrift nicht beigebracht werden; deshalb fällt das Argument dahin. Wir erkennen auch, dass er der Allmächtige ist. Aber daraus folgt nicht: Gott vermag das, also ist es auch so. Denn er könnte die steinernen Säulen in Elija und den predigenden Johannes verwandeln; sie sind aber darum nicht der predigende Elija und Johannes. Dazu tut Gott nichts gegen sein eigenes heiliges Wort. Es wird auch, gegen sein eigenes Wort zu tun, nicht eine Macht genannt, sondern eine Ohnmacht. Dabei sollen wir auch merken, dass, wie wir Gott die Allmacht und die Wahrheit zugeben, er auch bei der Wahrheit bleibt, die dann dagegen ist, dass hier Fleisch und Blut gegessen werde.

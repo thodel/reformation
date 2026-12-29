@@ -1,0 +1,3 @@
+# Seite 113
+
+aufs Genaueste angegriffen wird, wollen wir da zuerst «Die heilige christliche Kirche, deren einziges Haupt Christus ist» vornehmen und erklären, nämlich so: dass diese die Versammlung im Geist aller Gläubigen ist als Glieder eines Leibes, die von ihrem Haupt Christus, unserem Herrn, lebendig gemacht und allein regiert wird. Darum spricht Paulus: «Der geistliche Mensch wird von niemandem gerichtet, er richtet aber alle Dinge.» Da also die Schrift gewiss von dem Geist Gottes ist, kann kein geeigneteres äusserliches Mittel vorgenommen werden, um Irrtum beizulegen, als sie, da der Geist Gottes nicht gegen sich selbst sein kann. Sie zeigt auch gute[?] Früchte des Geistes an, an denen die reissenden Wölfe erkannt werden. Solche schliesst dann die Gemeinde aus

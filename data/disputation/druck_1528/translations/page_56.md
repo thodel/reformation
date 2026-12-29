@@ -1,14 +1,11 @@
-Seite [X]  
-**Die erſt**  
+# Seite 56
 
-Durch seine nachgelassene Gewalt handelt er sowohl zu binden als auch zu entbinden, nach solchen seiner göttlichen Worte.  
+durch seine überlassene Gewalt, so haben sie auch die Macht gehabt zu binden und zu entbinden, nach der Form seines göttlichen Wortes.
 
-**Berchtoldus.**  
+**Berchtold.**
 
-In kurzer Antwort. Die Allmacht Gottes bekennen wir mit dem Pfarrer und dem Spruch, dass er ausführt, dass Gott Gnade und Herrlichkeit für uns gibt; das ist seine Gnade, dass er uns die Sünde vergibt; seine Gnade verkündet er durch seinen Apostel, der dann seines Wortes Diener ist, wie heute von Paulus gehört, in der ersten Epistel des Paulus an die Korinther, Kapitel III.  
+Eine kurze Antwort. Die Allmacht Gottes bekennen wir mit dem Pfarrer, und der Spruch, den er anführt, dass Gott Gnade und Glorie gebe, ist für uns. Denn das ist seine Gnade, dass er uns die Sünde verzeiht und uns diese seine Gnade durch seine Apostel verkündet, die dann Diener seines Wortes sind, wie heute aus Paulus gehört worden ist, 1 Kor 3: Wer ist Paulus, wer ist Apollo? Doch nur Diener dessen, dem ihr geglaubt habt. Der da pflanzt und der da begiesst, ist nichts; Gott aber gibt das Wachsen. Denn wenn auch der Priester spricht: Ich absolviere oder entbinde dich von deinen Sünden, so wird mir damit nicht Genüge getan, es sei denn, ich bin in meinem Herzen durch den Glauben versichert. Gott ist es, der auftut, und niemand wird zuschliessen; er schliesst zu, und niemand tut auf, Jes 22. Darum ist die Gewalt, die Sünde zu vergeben, eigentlich allein Gottes. Aber den Gläubigen die Vergebung der Sünde zu verkünden und den Ungläubigen das Vorbehalten der Sünde zu verkünden, ist das Amt des Dienstes und der Auftrag der Apostel und die Verkündigung des Wortes.
 
-Cap. Wer ist Paulus, wer ist Apollo? Dann allein der Diener, dem das Glauben an das Jahr liegt, der da pflanzt, der da begießt, ist nichts; Gott aber gibt das Aufwachsen; dann, ob schon der Priester spricht, ich absolviere oder entbinde dich von deinen Sünden; wird mir nicht genug, zu beschneiden; ich sehe dann in meinem Herzen durch den Glauben versichert. Gott ist der, der über alles wacht; über niemanden wird beschlossen. Er beschließt und niemand tut es. Esaie xxii. Kapitel. Darum ist die Gewalt eigentlich die Sünde, die allein Gott gibt. Aber verkünden die Vergebung der Sünde den Gläubigen. Verkünden die Vorbehaltung der Sünde den Ungläubigen; das ist das Amt der Dienstbarkeit und das Zeugnis der Apostel und die Verkündigung des Wortes.  
+**Pfarrer.**
 
-**Pfarrer.**  
-
-Als mein Herr Berchtold in der Gewalt, die ich verteilt habe, zum ersten Mal gibt mir Gott allein Ehre und Herrlichkeit. Ich habe aber den Apostel …
+Da mein Herr Berchtold bei der Gewalt, die ich aufgeteilt habe, mir erstens zustimmt, Gott gebe allein Ehre und Glorie, er habe aber den Aposteln

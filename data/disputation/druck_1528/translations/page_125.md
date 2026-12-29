@@ -1,12 +1,7 @@
-Seite LV  
-**Schlußred.**  
+# Seite 125
 
-Diejenigen, die das Evangelium vergleichen und verstehen wollen, finden hier die Darstellung. Ihr wüsstet, mein lieber Herr, mein Meister Niclaus, dass der heilige Augustinus über diese dreimalige Verleugnung des Petrus spricht und Petrus empfiehlt – also in einer Zusammenfassung sagt: Petrus hat Christus dreimal verleugnet; darum hat Gott ihn zum dritten Mal gefragt, ob er ihn liebe; zum dritten Mal haben die Schafe gezweifelt, woran wir erkennen, dass Christus Petrus vor den Jüngern den bösen Lumbden und Namen (‑) verleugnet hätte.  
+die sie dem Evangelium gleichstellen, den Sinn finde, gegen [?] den sie hier fechten, zeige ich es an. Ihr wisst, mein lieber Herr Meister Niklaus, dass der heilige Augustinus über diese dreimal geschehene Frage und diesen Befehl an Petrus in einer Summe so redet: Weil Petrus Christus dreimal verleugnet hatte, darum hat ihn Gott wiederum zum dritten Mal gefragt, ob er ihn lieb habe, und ihm zum dritten Mal anbefohlen, die Schäflein zu weiden. Aus diesen Worten vermerken wir, dass Christus dem Petrus vor den Jüngern den bösen Leumund und Namen, dass er Gott verleugnet hatte, hat bessern und abnehmen wollen, damit Petrus von den Jüngern nicht verachtet würde, weil er ihn dreimal verleugnet hatte, als ob er des Predigtamtes nicht würdig wäre; denn er hat ihn mündlich und aus Furcht verleugnet, mit [?] von Herzen, denn er war damit [?] gebrechlich nach dem Wort Christi. Daraus lernt man nun, lieber Meister Niklaus, dass Petrus hier nun wieder zu den Ehren und dem Ruhm des Apostolats gebracht und nicht zu einem Haupt gemacht wird. Dieses Apostolat oder Weiden ist Sache aller Jünger, wie genug gehört wurde.
 
-Wir merken, dass Gott Petrus von den Jüngeren verachtet wurde; deshalb hat er ihn zum dritten Mal verleugnet, als wäre er nicht würdig, zu predigen. Darum hat er mündlich und im Herzen verleugnet, aus tiefstem Herzen, damit er das Wort Christi erfüllen kann.  
+**Sänger**
 
-Nach dem Wort Christi wird nun der lieber Meister Niclaus wieder zu Petrus sprechen, damit er wieder zu den Ehren und zum Ruf des Apostelamtes zurückkehrt und nicht zu einem Haupt (‑) gemacht wird, welches das Apostelamt aller Jüngeren ist – also genug gehört.  
-
-**Senger+**  
-
-Wie Meister Wilhelm Zwingli meint, bezieht sich dieser Text auf Johannes xx Vers … nach der Lehre Augustinus’ über die dreimalige Verleugnung Petrus’, die er wiederholt verneint, und nicht darauf, dass Christus ihm den Schlüssel verwehrt hat. Ich spreche jedoch davon, dass der Text der heiligen Schrift viele Grundlagen und Verstehen hat; deshalb beziehe ich mich auf Augustinus D ii.
+Wie Meister Ulrich Zwingli meint, diene dieser Text Joh 21 «Speise meine Schäflein» nach der Meinung Augustins dazu: Wie Petrus dreimal verleugnet hat, so habe er ihn da dreimal wieder bekannt, und nicht dazu, dass Petrus da die Schlüssel, die Christus ihm verheissen hat, gegeben seien. Ich sage aber, dass die Texte der Heiligen Schrift mancherlei Grund, Verständnis und Sinn haben, weshalb ich Augustinus

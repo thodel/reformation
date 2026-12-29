@@ -1,16 +1,9 @@
-Seite CCXXI  
-Schlussrede.  
-gezogen und uns kein Glas machen, Siebent und Dreißigsten zusammen.  
-Buchstab.  
+# Seite 457
 
-[D] Da ich nun das von mir eingeführte Wort nicht weiter behalten habe, habe ich es nur von den Siebenten und Dreißigsten aufgenommen, weil ich mich zuvor in den vorigen Reden darauf vorbereitet hatte und genug Schrift dazu vorgelegt habe.  
+uns kein Gesetz [?] machen, Siebten und Dreissigsten zu begehen.
 
-So aber ist unser Dienst für die Toten nicht beschwert; er wird nicht sein, wo man rechte Erinnerung und Gedenken an die Verstorbenen hat. Dann finden wir in Kürze nach den Aposteln die Begängnis der Toten, also sei es Geist, der die geistlichen unter den Priestern zusammenruft; danach sind die Armen, die Bedürftigen, die Weisen und die Witwen in ein Gedenken an die Ruhe der verstorbenen Seelen berufen worden.  
+**Buchstab**
 
-So und ebenso hatte man vor zwölfhundert Jahren ein solches Gedenken gehabt; solche Jahre sind keine Beschwerde der Armen.  
+Die zuletzt von mir angeführten Sprüche habe ich nicht herangezogen, um das Fegfeuer zu beweisen, sondern nur wegen des Siebten und des Dreissigsten. Denn ich hoffe, dass ich zuvor in den vorigen Reden genügend Schrift dargetan habe. Dass aber unsere Totendienste Beschwerungen der Armen seien, wird nicht so sein, wo man rechtes Gedächtnis und Jahrzeit der Verstorbenen hält. Denn wir finden, dass kurz nach den Aposteln die Begängnisse der Toten so gewesen sind, dass die Geistlichen mit den Priestern zusammengerufen und danach die Armen, die Bedürftigen, die Waisen und Witfrauen eingeladen und gespeist worden sind, zum Gedächtnis der Ruhe der verstorbenen Seelen. So und dergleichen hat man vor zwölfhundert Jahren Jahrzeit gehalten; solche Jahrzeiten sind nicht eine Beschwerung der Armen. Ich kann wohl erkennen, dass nach und nach nicht nur in diesem Artikel, sondern auch in vielen anderen grosse Missbräuche erwachsen sind.
 
-Man mag wohl erkennen, dass nicht nur in diesem Artikel, sondern auch in vielen anderen großer Missbrauch entstanden ist. Die Apostel haben das jedoch nicht gelehrt; das wird in den gedruckten Schriften in den biblischen Büchern begriffen und gezeigt. Man weiß wohl, dass Thomas, Andreas, Matthias und die anderen Apostel, auch die beiden und die siebenundzwanzig, von Christus zu uns gekommen sind. Lukas 10 ist ebenfalls gelehrt worden; darum hat man nur …  
-
-So habe ich auch in der anderen Schlussrede eingeführt, wie die Satzungen der Apostel ebenfalls zu halten sind, darin auch das Gebot für Tod und Leben gilt.  
-
-So spricht Paulus zu den Thessaloniern, dass man nicht trauern soll um die Verstorbenen …
+Dass aber mit ausdrücklichen Schriften, in den biblischen Büchern enthalten, angezeigt werde, die Apostel hätten solches nicht gelehrt [?]: Man weiss wohl, dass Thomas, Andreas, Matthias und die anderen Apostel, auch die Zweiundsiebzig, die von Christus zu ihnen erwählt wurden, Lk 10, auch gelehrt haben, wovon man nichts hat. So habe ich auch in der zweiten Schlussrede angeführt, dass die Satzungen der Apostel auch zu halten seien; darin steht auch das Gebet für Tote und Lebendige. Dass aber Paulus zu den Thessalonichern spricht, man solle nicht um die Verstorbenen trauern, wäre

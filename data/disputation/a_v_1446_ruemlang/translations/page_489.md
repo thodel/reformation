@@ -1,0 +1,7 @@
+# Seite 489
+
+Ps 85: Herr, du hast meine Seele erlöst von der unteren Hölle. Ferner finden wir auch eine Stätte der Hölle, Sach 9. Da steht so geschrieben: Herr, du hast deine Gefangenen im Blut deines Testaments herausgeführt aus der Grube, in der kein Wasser war. Von der untersten Stätte der Hölle, in der keine Erlösung ist, schreibt Ijob im 10.: Ich werde hingehen und niemals wieder herumkommen, zu dem finsteren Erdreich, das bedeckt ist mit der Finsternis des Todes usw. Damit will ich bewiesen haben: In gleicher Weise, wie da viele Stätten der Belohnung sind, so sind auch viele Stätten der Bestrafungen. Denn dass niemand befleckt oder mit Makeln zum Himmel kommen kann, bezeugt der Prophet David. Er spricht: Herr, wer wird eingehen in deine Hütte? Und er gibt sich selbst Antwort und spricht: Der da eingeht ohne Makel und die Gerechtigkeit wirkt, Ps 14.
+
+**Zwingli**
+
+Was in der Apostelgeschichte, im ersten Kapitel, angeführt ist, dient auf kein Fegfeuer, sondern hat den Sinn: Als Christus die Jünger geheissen hatte, zu Jerusalem zu bleiben bis zur Ankunft des Heiligen Geistes, fragten sie, ob dieselbe Ankunft das Reich Israels, das damals unter der Gewalt der Römer war, wiederbringen würde. Darauf gab er ihnen Antwort: Es steht euch nicht zu, die Zeit und Fälle oder Augenblicke zu wissen, die der Vater in eigener Gewalt behalten hat. Christus zielte mit den Worten dahin, dass wir uns nicht mit fremden künftigen Dingen beladen,

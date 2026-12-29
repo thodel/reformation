@@ -1,0 +1,3 @@
+# Seite 76
+
+getauft in dem Namen des Herrn Jesus, so werdet ihr den Heiligen Geist empfangen.» All diese Schriftstellen und dergleichen, deren man auch viele beibringen könnte, beweisen, dass der heilige Sankt Petrus Gewalt empfangen und sie auch gebraucht hat, was die Regierung der heiligen Kirche betrifft. Darum ist er mitsamt den anderen als ein Fürst über alles Erdreich gesetzt, wie im 44. Psalm geweissagt ist, wo David spricht: «An deiner Väter Statt sind dir Söhne geboren; die wirst du zu Fürsten setzen über alles Erdreich.» Hat nun Petrus das Regiment geführt und gebraucht und die Gewalt empfangen, wie bewiesen ist, so trägt das Amt und das Werk den Namen mit sich.

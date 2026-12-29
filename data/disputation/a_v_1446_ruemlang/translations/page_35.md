@@ -1,46 +1,5 @@
 # Seite 35
 
-Vogt  
-noch Grundschein  
-und  
-Dass er sie bei Regen ihre so  
-ungütiges Leben, er ist auch … Wissbrief  
-dass wir uns  
-fallen.  
-202.  
-so wir im Folgenden es bis ein Tag  
-Zu was christlicher Leben, um der Rappe  
-gefürt hab, so er seinen Söldnern abdasz gibt  
-christlich Blut zu mehr gesagt, die Schrift  
-um  
-Zeigen gehen an wer der Statthalter  
-Tho. … mag seinen lebligen …  
-et Spriten Jo 16. Ich sehe … die Wochen  
-des ich von uns gang  
-es ist uns  
-den so ich mit von … gang so wäre  
-der eröffnet mit zu … kommen, so … aber  
-von … gang geworden zu … landen  
-sechsten lieber Iro‑Fristi das der Geist  
-Gottes Unwalt… das schrieb … im Buch  
-Kirche und hört sie zu einem Eintritt  
-recht geschaffen christliches Leben, es erschien  
-Lies wohl beim Hediger Paulo … drei Kronen  
-welches die heißt erst Geister sind die uns  
-kein … geben mag der Spruch Joch  
-erschienen Form gezogen, lässt also die  
-beste Summe ein … die wird  
-gemappt Cephas (welches … vermischt)  
-wir, ein … denominatorium  
-perra, das … mit das …  
-Hoffe, seg … ist auch ein Stein, mit  
-des hindern Auch nicht ein …  
-sondern der … wir …  
-dann wohl … Daumen ist, vor  
-in jeder ersten Epistel …  
-et felos  
-Cap. 2. dass wir H. Gölle der …  
-werden so ein Haus Gottes als lebendiges  
-staun, dass …  
-schon verstanden wir das  
-Beiter
+dass er seine Kirche regiert und zu einem tugendreichen Leben führt. Er ist auch unsere Weisheit, 1 Kor 1. Darum wird uns nichts fehlen, wenn wir ihm folgen. Es liegt am Tag, zu was für einem christlichen Leben uns der Papst geführt hat, wenn er seinen Söldnern Ablass gibt, christliches Blut zu vergiessen. Die Schrift zeigt uns genügend an, wer der Statthalter Christi nach seiner leiblichen Abwesenheit ist. Er spricht, Joh 16: «Ich sage euch die Wahrheit, es ist euch nützlich, dass ich von euch gehe. Denn wenn ich nicht von euch gehe, so wird der Tröster nicht zu euch kommen. Wenn ich aber von euch gehe, werde ich ihn zu euch senden.» Seht, liebe rechtschaffene Christen, dass der Geist Gottes das Reich Christi in seiner Kirche verwaltet und sie zu einem tugendreichen, rechtschaffenen christlichen Leben führt. Es zeigt sich gut beim heiligen Paulus, Gal 5, welches die Früchte des Geistes sind, die uns kein Geschöpf geben kann.
+
+Der Spruch aus Joh 1, der hier angeführt wurde, lautet so: «Du bist Simon, ein Sohn des Jona, du wirst Kephas genannt werden», was verdeutscht wird: ein Felsiger; es sei denominativum a petra (abgeleitet von petra, Fels). Das beweist nicht, dass Petrus ein Haupt sei. Petrus ist auch ein Stein, nicht des Fundaments, auch nicht ein Eckstein oder Grundstein, sondern einer, der aufgebaut wird auf das Fundament, welches Christus ist, wie er selbst in seiner ersten Epistel bezeugt, Kap. 2, dass wir alle zu einem Haus Gottes erbaut werden sollen als lebendige Steine. Daraus wird genügend verstanden, dass

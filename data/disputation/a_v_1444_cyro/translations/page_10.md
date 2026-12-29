@@ -1,25 +1,13 @@
 # Seite 10
 
-alles  
-Bern  
-Evn  
-Ere  
-verwäst  
+**Die erste Schlussrede**
 
-Die erste Schlussrede  
+[Rand: verwest [?]]
 
-scheint heute das Volk nicht richtig zu kennen  
+sich solcher Unwissenheit des Volkes nicht recht bedient [?] haben, die die Kirche in mancherlei […] geteilt haben: jetzt eine allgemeine, dann eine Versammlung, die die Kirche anzeigt [?], repräsentiert und verweist [?], und zu besonderen Personen der Kardinäle, Bischöfe und Päpste gelangt sind [?].
 
-gebracht die Kirchen, die in mancherlei Glauben geteilt haben,  
+Zum Dritten, dass durch solches Vorgeben viel ihrer [?] Gebote und Verbote, auch falscher Gottesdienst, eingerissen sind, und das zum grössten Nachteil der göttlichen Wahrheit, des christlichen Glaubens und der Liebe.
 
-jetzt ein allgemeines, dann  
+Zum Vierten [?], dass sie mit alledem unter dem Schein zeitliche Güter, ja die besten, an sich gezogen haben – was doch geduldet werden möchte –, sondern sich auch vermessen haben, über die Seelen und Gewissen der Menschen zu herrschen.
 
-eine Versammlung, die die Kirchen zu singen repräsentieren und verweisen,  
-
-und zu besonderen Personen der  
-
-Kardinäle, Bischöfe und Bapsten getan haben  
-
-zum dritten das durch semlich furgeber vxl ir sol gebott vnnd verbott, ouch falsch geczdiennst sich in gerissen haben, und das zu grossten nachteyll gottlicher warheitt, christenliche bgloules unnd liebÿ zum worden das sy mit allem vnnder dem schin zütlich güts ja die besten̄ inē zuzogrn, welches doch geduldet werde mocht, sunder sich ouc vermisst̄ uber die Seelen unnd constrentz der meschen ze herschen  
-
-zum funfftē das vyl vnnder dem schon titoll vnd name der eilcht sich beschirmbt haben werden das hell gots wort herr wendend Cie possess und gwerd der kilchen, dise vnnd der glichen so taglich in gemeiner stede red sind hand unns bewegt, das wir mitt diser Sluß red begriffind alles das vnns der her uß dem schatz geitlicher gschrifft ze lernen verlichen hatt
+Zum Fünften, dass viele sich unter dem schönen Titel und Namen der Kirche beschirmt haben wider das helle Gotteswort, indem sie Besitz und Gewähr [?] der Kirche einwenden. Diese und dergleichen Dinge, die täglich in gemeiner steter Rede sind, haben uns bewegt, mit dieser Schlussrede alles das zu erfassen, was uns der Herr aus dem Schatz der göttlichen [?] Schrift zu lehren verliehen hat.

@@ -1,15 +1,3 @@
-Seite LXXD  
-Die vierte  
-vierte Schlussrede lautet: dass Leib und Blut Christi wesentlich und lebendig im Brot der Danksagung empfangen werden, nicht nur durch die biblische Schrift vermittelt. Dagegen ich nun und mein ... (hier fehlt ein Teil des Textes) ... besonders mit gesundem Verständnis der Schrift vermittelt werden soll.  
+# Seite 222
 
-Der Wille und unser Heiland Christus, das, was er vom Erdboden herabgelobt hat, und das, was der himmlische Vater ihm zugeteilt hat, Matthäus, Kapitel 17:  
-
-Das ist mein geliebter Sohn, in dem ich mir wohlgefällig höre. Als er die Wellen aufheben wollte, das alte Testament, und ein neues anheben, hat er seine Apostel ausgesandt zu predigen, die Dinge, die so gehört und gesehen wurden, Johannes, im ersten Kapitel der ersten Epistel.  
-
-Keine anderen Prediger anzunehmen, dann hat Christus verordnet: dass niemand sonst den Vater erkennt, denn der Sohn, und wenn er eröffnet hat, hat auch niemand sonst seine Apostel, die er ausgesandt hat zu predigen, das er ihnen durch den Geist eröffnet hat.  
-
-Das er aber ihnen eröffnet hat, ist in der Schrift festgesetzt, nämlich Christus Jesus, den Kreuzigen, den Juden ein Genuss, den Heiden ein Torheit, den Berufenen aber die Kraft Gottes.  
-
-So wir nun aber von Christus Jesus zwei Dinge glauben, nämlich Allmächtigkeit und Wahrheit.  
-
-Dann das Wort des Herrn, Wahrheit ist, Johannes, Kapitel 17. Da er uns verheißen hat, damit und Schrift die andere Schrift erklärt, hat er gesagt: Das Brot, das ich euch geben werde, ist mein Fleisch, welches ich geben werde für das Leben der Welt. So alles hat er erstattet im Nachtmahl, nämlich da er das Brot gab …
+vierte Schlussrede lautet, dass der Leib und das Blut Christi wesentlich und leiblich im Brot der Danksagung empfangen werden, könne mit biblischer Schrift nicht dargetan werden: Dagegen sage nun ich, und mit mir meine Mithaften [?], dass dies der Schrift nicht entgegen ist, sondern mit gesundem Verständnis der Schrift wohl dargetan werden kann. Denn unser Heiland Christus hat die Dinge auf dem Erdreich gelehrt und getan, er, dem der himmlische Vater Zeugnis gegeben hat, Mt 17: Das ist mein geliebter Sohn, an dem ich Wohlgefallen habe, den hört. Als er das Alte Testament aufheben und ein neues beginnen wollte, hat er seine Apostel ausgeschickt, die Dinge zu predigen, die sie gehört und gesehen haben, 1 Joh 1, und keine anderen Prediger anzunehmen als die, die Christus verordnet hat. Denn niemand sonst erkennt den Vater als der Sohn und der, dem er es eröffnet hat; er hat es auch niemandem eröffnet als seinen Aposteln, die er ausgesandt hat zu predigen, was er ihnen durch den Geist eröffnet hat. Was er ihnen aber eröffnet hat, ist in der Schrift gefasst, nämlich Christus Jesus, der Gekreuzigte, den Juden ein Ärgernis, den Heiden eine Torheit, den Berufenen aber die Kraft Gottes. So glauben wir nun von Christus Jesus zwei Dinge, nämlich Allmacht und Wahrheit. Denn die Worte des Herrn sind Wahrheit, Joh 17. Weil er uns denn verheissen hat, damit auch eine Schrift die andere erkläre, hat er gesagt: Das Brot, das ich euch geben werde, ist mein Fleisch, das ich geben werde für das Leben der Welt. Solches alles hat er im Nachtmahl erstattet, nämlich als er das

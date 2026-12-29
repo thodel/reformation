@@ -1,17 +1,15 @@
-Seite [149]
+# Seite 312
 
-Die vierte  
+Neue Testament, der Trank nicht das Testament ist. Daraus lernen sie dann, dass das Wort «Testament» an dieser Stelle so viel ist wie «Zeichen des Testaments».
 
-Das neue Testament – das Stück, nicht das Testament, ist daraus zu erlernen, dass das Wort „Testament“ an diesem Ort sehr viel bedeutet, als Zeichen des Testaments.  
+**Pfarrer von St. Gallen**
 
-Pfarrer von Sant Gallen:  
+Da der Trank nicht das Neue Testament sei, soll dabei verstanden und hinzugesetzt werden: «in meinem Blut». Denn solchen Sinn gibt Matthäus gar hell und klar, wenn er sagt: Das ist mein Blut des Neuen Testaments, welches vergossen wird zur Verzeihung der Sünden. Darum ist nochmals die Sache nicht gewonnen oder der Spruch des Matthäus nicht genügend erklärt, wie unser Herr und Bruder meint.
 
-Wenn das Stück nicht das neue Testament ist, soll daraus verstanden werden, dass es mit den Worten „In meinem Blut“ verbunden ist; dann ist ein solcher Verstand ganz klar und deutlich, wie Mattheus sagt. Das ist mein Blut des neuen Testaments, das zur Vergebung der Sünde vergessen wird. Deshalb ist die Handlung nicht erobert, und der Spruch Mattheus ist nicht vollständig erklärt, wie unser Herr und Bruder es meint.  
+**Meister Ulrich Zwingli**
 
-Meister Vlrich Zwingli:  
+Unser Streit geht darum, ob der Trank das Testament sei, und nicht darum, womit das Testament erlangt sei. Wir bestreiten nicht, dass uns die Vergebung der Sünden mit dem vergossenen Blut Christi erworben sei, sondern solche Worte befestigen unseren Grund, dass das Blut Christi selbst nicht das Testament ist, sondern der Preis, mit dem uns das Testament, welches die Vergebung der Sünden ist, erworben ist. Der Buchstabe lautet, der Trank sei das Testament. Nun ist die Vergebung der Sünden das Testament. So darf das Wort «Testament» hier nicht im eigentlichen Sinn genommen werden.
 
-Unser Sinn ist daher, ob das Stück das Testament sei oder nicht, und worauf das Testament sich bezieht. Wir lehnen nicht ab, dass uns die Nachfolge der Sünde mit dem vergossenen Blut Chriſti erworben sei; vielmehr sind solche Worte, die unseren Grund bezeugen, das Blut Chriſti selbst nicht das Testament, sondern das Wort. Damit ist das Testament, das da ist, die Nachfolge der Sünde erworben. Der Buchstabe lautet, das Stück sei das Testament: so ist die Nachfolge der Sünde das Testament; so muss das Wort Testament hier nicht eigentliche genommen werden.  
+**Pfarrer von St. Gallen**
 
-Pfarrer von Sant Gallen:  
-
-Verlegung von acht Worten – so, Herr Meister Vlrich, überliefert, erklärt Mattheus und Marcus, dass das Testament genannt wird, den … gern hat.  
+Auf die Auslegung der Worte, die Herr Meister Ulrich vorgetragen hat: Matthäus und Markus erklären, dass der Herr das, was er das Testament geheissen hat, den Jün-

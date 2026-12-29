@@ -1,32 +1,9 @@
 # Seite 679
 
-**Text:**
-Dema
-Die sechste Schlussrede
-Wenn der Glaube Petri, in dem genugsam war, dass er
-in Jesus Christus glaubt, dass er der Sohn Gottes
-wäre, würden alle Sünder selig, die solches auch
-glauben. Dass das Blut Christi alles abwäscht, was
-wir an der Rechnung hinder haben, ist mit derjeniger
-Schrift bewahrt. Denn Paulus spricht ad Romanos
-II. Kapitel: Gott wird einem jeden geben nach seinen
-Werken. Die Worte des Propheten Davids und auch
-Jeremias, die will ich mit offenbarer Schrift nicht wi-
-derfechten. Wird ich hinsichtlich meinem Fürgeben
-lassen bestehen.
-Meister Ulrich Zwingli.
-Dass der Glaube auf Jesum Christum alle Sünder
-heil macht, wie auch der Glaube Petri, ist das Wort
-Gottes, Johannes VI: Welcher in mich vertraut, der
-hat ewiges Leben. Es ist aber genug gesagt, wie die
-Gläubigen Sünder seien, und wie die Ungläubigen
-Sünder seien. Die Gläubigen mit Jammer und Armut je-
-den, aber mit ungeschriebener Hoffnung zu Gott. Die
-Ungläubigen aber Scham und Wehe, wer mit Ver-
-zweiflung in Gott. Das Blut Christi reinigt uns von
-aller Sünde, spricht Johannes I. Kapitel 1. Gott
-wird auch einem jeden nach seinen Werken geben,
-wer nach dem Ei, im Glauben oder Unglauben, beschie-
-den seie, und wird Gott in eigener Gabe belohnen. Da-
-von genug gesagt ist, und bewahren diese Orte aber,
-die dem Heil nachfolgen.
+**Die sechste Schlussrede**
+
+Wenn der Glaube des Petrus, bei dem es genügte, dass er an Jesus Christus glaubte, dass er der Sohn Gottes sei: so würden alle Sünder selig, die das auch glauben. Dass das Blut Christi alles abwasche, was wir an der Rechnung noch schuldig sind, ist mit keiner Schrift bewiesen. Denn Paulus spricht in Röm 2, dass Gott einem jeden geben werde nach seinen Werken. Die Worte des Propheten David und auch des Jeremia werde ich, weil sie nicht mit offenkundiger Schrift angefochten werden, so bestehen lassen, wie ich sie vorgebracht habe.
+
+**Meister Ulrich Zwingli**
+
+Dass der Glaube an Jesus Christus alle Sünder heil macht, wie auch der Glaube des Petrus, ist das Wort Gottes, Joh 6: «Wer auf mich vertraut, der hat das ewige Leben.» Es ist aber genug darüber gesagt, wie die Gläubigen Sünder sind und wie die Ungläubigen Sünder sind: die Gläubigen mit Scham und Schmerzen, aber mit unbezweifelter Hoffnung zu Gott; die Ungläubigen ohne Scham und Schmerz, aber mit Verzweiflung an Gott. «Das Blut Christi reinigt uns von aller Sünde», spricht Johannes in 1 Joh 1. Gott wird auch einem jeden nach seinen Werken geben, aber je nachdem, ob sie im Glauben oder im Unglauben geschehen sind; und Gott wird seine eigene Gabe belohnen, wovon genug gesagt ist. Diese Stellen aber beweisen kein Fegefeuer.

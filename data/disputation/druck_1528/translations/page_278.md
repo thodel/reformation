@@ -1,13 +1,7 @@
-Seite IXXX  
+# Seite 278
 
-Die vierte  
-Lichts dem Glauben und der Wahrheit wider ist/Verschlag/  
-Wir werden allein in einem Geist einig/ und in einem  
-Glauben, der von dem Geist kommt. Aber das leibliche Essen des Leichnamens Christi / die Einheit der Kirchen macht / das mag mit keiner Schrift gebracht werden. Sogar grundlegend ermessen wird / das der heilige Paulus aus seinen eigenen Worten / auch aus der Kraft der Wahrheit des Geistes bewahrt wird / hier zerreden / das die / die einley Zeichen miteinander brechend / ein Kirche seiend. z. B. wie obstat. Und deshalb sollend sei sich zu der Gemeinde und Kirchen der Götzen dienenden / niemand fügen noch gesellen. Und wird hier das verteilen des leiblichen Lebens Christi / unter die Kirchen niemand benannt.  
+solches ist gegen den Glauben und die Wahrheit. Ursache: Wir werden allein in einem Geist einig und in einem Glauben, der von dem Geist kommt. Dass aber das leibliche Essen des Leibes Christi die Einigkeit der Kirche mache, das kann mit keiner Schriftstelle beigebracht werden. Daraus wird gründlich ermessen, dass vom heiligen Paulus aus seinen eigenen Worten, auch aus der Kraft der Wahrheit des Geistes, bewiesen wird, dass er hier davon redet, dass die, die ein und dasselbe Zeichen miteinander gebrauchen, eine Kirche seien usw., wie oben steht. Und deshalb sollen sie sich der Gemeinde und Kirche der Götzendiener nirgends anschliessen noch zugesellen. Und es wird hier das Austeilen des leiblichen Leibes Christi unter die Kirche nirgends genannt.
 
-Andreas Allchamer  
-von Nürnberg.  
+**Andreas Althamer von Nürnberg**
 
-Paulus in diesen anzognen Sprüchen / in dem ersten  
-Epistel an die Korinther / im 10. Kapitel redet von  
-zweierlei Brot / von einem geistlichen Brot / das ist die christliche Gemeinde in Christus / dem lebendigen Wort erbaut / die da liebt in Frieden und Einigkeit / und teilhaftig ist aller Güter Christi. Und von dem Brot des Abendmahls des Herrn / das selbig brechen wir / teilend unter den Brüdern: das selbst ist nicht die Kirche oder Gemeinde. Von solchen spricht er: Das Brot / das wir brechen / ist das nicht die Gemeinschaft oder Verteilung des Lebens Christi: Das andere Brot / das die Christlichkeit ist / brechen und essen wir nicht: heißt darum ein Brot / das ist von einem Brot des Abendmahls und Testaments Christi / nährend. Wie Paulus …
+Paulus redet in diesen angeführten Sprüchen, 1 Kor 10, von zweierlei Brot: von einem geistlichen Brot, das ist die christliche Gemeinde, in Christus, dem lebendigen Wort, erbaut, die da lebt in Frieden und Einigkeit und aller Güter Christi teilhaftig ist; und von dem Brot des Nachtmahls des Herrn. Dieses brechen wir und teilen es aus unter den Brüdern. Dasselbe ist nicht die Kirche oder Gemeinde. Von diesem spricht er: Das Brot, das wir brechen, ist das nicht die Gemeinschaft oder Austeilung des Leibes Christi? Das andere Brot, das die Christenheit ist, brechen und essen wir nicht. Sie heisst darum ein Brot, weil sie von einem Brot des Abendmahls und Testaments Christi geniessen. Wie

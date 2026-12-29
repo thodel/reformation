@@ -1,0 +1,6 @@
+# Seite 280
+
+mein Blut des Neuen Testaments, welches für viele vergossen wird zur Vergebung der Sünde. Desgleichen stimmt der heilige Paulus zu, 1 Kor 11, dass der Herr Jesus in der Nacht, als er verraten wurde, die Gestalt des Brotes genommen und Dank gesagt, gebrochen und gesagt habe: Nehmt und esst, das ist mein Leib, welcher für euch gegeben wird; das tut zu meinem Gedächtnis. Desgleichen auch den Kelch; nachdem er zu Nacht gegessen hat, hat er gesagt: Das ist der Kelch des Neuen Testaments in meinem Blut; das sollt ihr tun, sooft ihr trinken werdet, zu meinem Gedächtnis. Aus diesen eingeführten Schriftstellen meinen wir, dass der Leib und das Blut Christi in dem Brot der Danksagung leiblich und wesenhaft empfangen werden.
+
+**Johannes Oekolampad**
+Mein lieber Bruder hat sich wiederum zu den Worten des 5. Kapitels des Johannes gewandt [?], dass sie ihm dienten. Das bestreite ich ihm gar nicht. Wollte Gott, dass sie von jedermann wohl verstanden worden wären; ohne Zweifel würden sie dazu dienen, viel Irrtum hinwegzunehmen. Aber die Verheissung des sakramentlichen Brotes findet er an diesem Ort nicht. Da er aber nun auf die Einsetzung des Nachtmahls des Herrn kommt: Damit wir uns desto geschickter und zuverlässiger daranmachen [?], so versehe ich mich zum ersten,

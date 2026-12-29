@@ -1,46 +1,19 @@
 # Seite 502
 
-unser heiliger Aufruf, hermitt dient der Spruch gann  
-und gar mit zum frappür  
-Büßtab, ich bleibe beim Halten des Textes.  
-dass Gott uns auch  
-Berufen  
-Schächeren  
-des Machers Hälfte Spritt ict also so wer umb unser  
-B = o Jacob  
-^cune  
-und Buße wird, auch straf darum leidend wie er  
-um die Sünden, gelitten hat, mit einem vollkommen  
-Glauben werden wir ohne Zweifel mit immer gleich ebeloung  
-empfangen, auch ein etlicher so vollkommen ... gelomben.  
-Das fängt aber daran, also vorher gemeldet, welcher  
-an Christus Jesu willigen Glauben muss verbringen alles  
-so er gelehrt hat, deren zebesorgen wenig ist, das aber  
-die ... Jartzer begangen und ... den Armen  
-Gel ... licts mit verniogen nitt juͦ Nutzen kommen bestand  
-ich nicht wann kum vigilv uff selmeß gelesen wird  
-Domit für alle gläubigen Seelen in den Kollekt ...  
-Gebete werden.  
-Des Machers Hälfte darf keiner antworten, doch was  
-Bevölgende  
-vom gläubigen Harm ist joꝰ. Dann es  
-Nacht  
-probiert und nach der langen durczen  
-völlig erleuchtet, das aber wir sprechen alle  
-.  
-todt Dienst sein weder  
-der Liebe darum das s' bescheit  
-überflüssig für die Richtigen dann für den Guld ... das  
-ett stifftꝬ, lit am Tag. Dann so der zig nitt  
-Dies  
-es  
-verhofft, das zu ...  
-Dienst fürderlicher  
-dienend, dann der Trieb ... wurde es bald  
-unterlassen, ob schon verfehlt gesprochen wurde  
-Es wird noch sein, dass ihr  
-zum ersten Probieren das  
-ein fogur  
-sie und so das selbe ... beschicht,  
--  
-Gladbeck
+unseres Herzens aufgetan. Hiermit dient der Spruch ganz und gar nichts zum Fegfeuer.
+
+**Buchstab**
+
+Ich bleibe beim klaren Text.
+
+**Berchtold**
+
+Desgleichen wir auch.
+
+**Buchstab**
+
+Wegen des Schächers spreche ich so: Wenn wir für unsere Sünde Busse tun und Strafe dafür leiden, wie er für die seinen gelitten hat, mit einem vollkommenen Glauben, werden wir ohne Zweifel mit ihm gleiche Belohnung empfangen, auch ein jeder, der vollkommen glaubt. Das hängt aber daran, wie vorher auch gemeldet: Wer an Christus Jesus glauben will, muss alles vollbringen, was er gelehrt hat; und solcher sind, wie zu befürchten ist, wenige. Dass aber die Reichen Jahrzeiten begehen und solches den Armen, die solches nicht vermögen, nicht zunutze komme, gestehe ich nicht zu. Denn es wird keine Vigil noch Seelmesse gelesen, bei der nicht in den Kollekten auch für alle gläubigen Seelen gebetet würde.
+
+**Berchtold**
+
+Was den Schächer betrifft, bedarf es keiner Antwort, auch nicht, was vom Glauben hierher gezogen ist. Denn es beweist kein Fegfeuer und ist gestern Abend ausführlich durch M. Ulrich erläutert worden. Dass wir aber sagen, aller Totendienst sei der Liebe zuwider, weil er überfliessender für die Reichen, die ihn stiften, als für die Armen geschieht, das liegt am Tage. Denn wenn der Reiche nicht hoffte, dass ihm solcher Totendienst förderlicher diente als den Armen, würde er es schnell unterlassen, wenn auch «et fidelium» (und der Gläubigen) gesprochen würde. Es wird nötig sein, dass Ihr zum ersten beweist, dass ein Fegfeuer sei. Und wenn dasselbe geschieht,

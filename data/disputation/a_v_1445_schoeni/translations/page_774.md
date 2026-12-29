@@ -1,0 +1,5 @@
+# Seite 774
+
+**Pelagius am Stein, Prädikant zu Trogen, Walther Clarer, Pfarrer zu Hundwil, Matthias Kessler, Pfarrer auf Gais, alle drei von Appenzell: Protestation (Erklärung)**
+
+Ehrwürdige, hoch- und wohlgelehrte, umsichtige, weise Herren, fromme Christen! Da der Pfarrer von Appenzell, unser Mitgenosse, sich bisher gegen alle Schlussreden eingelassen und sie zu bekämpfen unternommen hat, wäre es unser grosser Wille gewesen, dem genannten Pfarrer persönlich in allen Artikeln oder Schlussreden Widerstand zu tun und die Einwürfe, wie er sie in seinem Sinn meinte, mit hellem, klarem Wort Gottes zu widerlegen oder umzustossen. Da aber unsere lieben Herren und Brüder, die Prädikanten der Stadt Bern, samt anderen Gelehrten solches bisher ausreichender und geschickter getan haben, als wir es gekonnt hätten, geben wir ihnen gern die Ehre und lassen es gern dabei bleiben. Dies mit dem Zusatz, dass wir hier öffentlich bezeugt und erklärt haben wollen, dass wir die 10 Schlussreden als christlich und in der Schrift gegründet glauben, halten und gepredigt haben und dies auch mit

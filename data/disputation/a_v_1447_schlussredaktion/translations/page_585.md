@@ -1,33 +1,13 @@
 # Seite 585
 
-4
-Die fünfte Schlussfolgerung,
-Ich achte auch nicht, dass der ein christliches Mahl,
-Christo zu Ehren zu schwächen, Gutes viel mehr zu
-öffnen geneigt sei, wann alles, ende zu dem Insach ves
-Nachmals getan, nicht böse, Gutes gut und löblich
-ist, und alles, so Gott zu Lob und Ehre beschieht, seinem
-Wort geradewegs nicht zuwider, soll man lassen bleiben,
-aus Kraft der Ansprache Sankt Pauli ad Philippenses
-r[ömisch]ij. und iiij. In der mehren Erklärung genügt man:
-zeigt und erläutert,
-Martinus Beyer
-Denn ein anderes sollen wir bitten, das beweist aber nicht,
-dass die Messe, in der durch das vermeinte Wideropfer
-Gott gelästert wird, ein gutes Werk sei. Es sind auch
-die Zusätze zum Nachtmahl, durch die päpstlichen getan
-böse, und der Ehre Gottes zuwider, wie in der Erklärung
-dieser Schlussfolgerung unser Bruder Berchtold, genugsam
-angezeigt hat. Das andere, in Handlung der an-
-deren Schlussfolgerung, auch genügsam erklärt,
-Johannes Buchstab,
-Von den Zusätzen, habe ich vorhin gesagt, dieweil die
-mit ofmer Schrift, nicht wahrhaft umgestoßen, lasse
-ichs bleiben, Antworten weiterhin, auf Herrn Berch-
-tolds Einzug, dass Christus gesprochen habe, lune
-das in meiner Gedächtnis, Ende mit opfern, finde
-ich, dass etliche der Hebraisten Ausspruch berichtet, dae
-facere auch etwa opfern heißt. Doch sei ich solches
-den Hebräischen erfahrenen zu, dann mir dieselb
-Ausspruch unwissend ist.
-10
+**Die fünfte Schlussrede**
+
+Ich glaube auch nicht, dass irgendein christlicher Mensch Christus seine Ehre zu schmälern, sondern vielmehr zu mehren geneigt sei. Denn alles, was zur Einsetzung des Nachtmahls hinzugetan worden ist, ist nicht böse, sondern gut und löblich, und alles, was Gott zu Lob und Ehre geschieht, seinem Wort nicht geradewegs zuwider, soll man bleiben lassen, aus Kraft der Sprüche des heiligen Paulus, Phil 3 und 4, in der zweiten Schlussrede genügend angezeigt und erläutert.
+
+**Martin Bucer**
+
+Füreinander sollen wir bitten; das beweist aber nicht, dass die Messe, in der durch das vermeintliche Wiederopfer Gott gelästert wird, ein gutes Werk sei. Es sind auch die Zusätze zum Nachtmahl, durch die Päpstlichen gemacht, böse und der Ehre Gottes zuwider, wie in der Erklärung dieser Schlussrede unser Bruder Berchtold genügend angezeigt hat. Das andere ist in der Verhandlung der zweiten Schlussrede auch genügend erklärt.
+
+**Johannes Buchstab**
+
+Von den Zusätzen habe ich vorhin gesagt: Weil sie mit offener Schrift nicht umgestossen werden, lasse ich es bleiben. Ich antworte weiter auf Herrn Berchtolds Anführung, dass Christi Wort «Tut das zu meinem Gedächtnis» nicht opfern heisse: Ich finde, dass etliche, der hebräischen Sprache Kundige, [sagen], dass «facere» (tun) zuweilen auch opfern heisst. Doch überlasse ich solches den im Hebräischen Erfahrenen, denn mir ist diese Sprache unbekannt.

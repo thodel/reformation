@@ -1,16 +1,19 @@
-Seite 170  
+# Seite 296
 
-**Die vierte**  
-Redet nicht grundlos, denn sie spricht: Das andere Wort bringt mit ihm, das es lutherischer und verheißt.  
+Rede keinen Grund hat, da sie sprechen: Das äussere Wort bringt mit sich, was es lautet und verheisst.
 
-**Pfarrer von Sant Gallen.**  
-Vorschlag und Verantwortung unser aller Brüder ist menschlich zu verstehen, das (ob Gott will) wir Christen sind und dessen Wesen begreifen, und darum von seinem Wort reden. Wären wir Heiden oder ungläubig, so würden wir von Machameto oder Joue reden. Ich aber bin ein bekennender Christ, der mit dem Herzen an die Gerechtigkeit glaubt und dies auch mit dem Mund bekennt, und zudem aus kurzer Sicht die Akten erwähnt.  
+**Pfarrer von St. Gallen**
 
-**Zwingli.**  
-Auf diese Antwort hin sagen wir also: Das soll klar sein; niemand will wissen, ob er die Lehre Christi kennt oder nicht. Wir können nicht einfach wissen, ob jemand solche Worte spricht, ob er von Herzen an Christus glaubt oder nicht. Deshalb will ich meine lieben Brüder fragen: Hast du einen rechten, unverzweifelten Glauben an den lebendigen Sohn Gottes, Christus Jesus?  
+Auf die Anführung und Verantwortung unserer Mitbrüder: Es ist jedermann bekannt, dass wir (so Gott will) Christi sind und sein zu sein begehren und darum von seinem Wort reden. Wären wir Heiden oder ungläubig, so redeten wir von Mohammed oder Jupiter. Denn ich bekenne, dass die Christen sind, die da mit dem Herzen glauben zu der Gerechtigkeit und solches mit dem Mund bekennen usw. Und wir befehlen es der Kürze wegen den Akten.
 
-**Pfarrer von Sant Gallen.**  
-Ob Gott will, ja.  
+**Zwingli**
 
-**Zwingli.**  
-Für uns ein Blinder oder ein Lahmer, sag mir zu demselben Blinden: „Nun, sieh dich um.“ Das ist ein Wort Christi und ist dabei verheißen.
+Auf diese Antwort sagen wir so: dass auf diese Weise niemand wissen könnte, ob er den Leib Christi geniesse oder nicht. Denn wir Einfältigen können nicht wissen, ob der, der diese Worte spricht, wahren Glauben von Herzen an Christus habe oder nicht. Denn ich will meinen lieben Bruder so fragen: Hast du rechten, unbezweifelten Glauben an den lebendigen Sohn Gottes, Christus Jesus?
+
+**Pfarrer von St. Gallen**
+
+So Gott will, ja.
+
+**Zwingli**
+
+Führt uns einen Blinden oder einen Lahmen her, und er sage mir [?] zu diesem Blinden: Nun respice, sieh auf. Dies ist ein Wort Christi, und dabei ist ver-

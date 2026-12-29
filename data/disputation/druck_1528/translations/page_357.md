@@ -1,21 +1,7 @@
-Seite CLXXI  
+# Seite 357
 
-Schlussrede CLXXI  
-Christus, das ist aber nicht zu opfern: also erfindet man sich von den  
-Worten und der Tat Christi im Nachtmahl, dass er nicht  
-geopfert ist, noch uns zu opfern befohlen hat. Zum anderen. Der, der opfert, soll würdig sein, damit das, was er opfert,  
-das Opfer im Sinne des opfernden Willens vor dem Angesicht Gottes angenommen wird. Gott hat den Ablauf und seine Gaben angesehen. So wollen nun die Priester Christus dem Vater opfern für das Lebendige und  
-den Tod; sie müssen also besser sein als Christus, ob sie schon  
-die Bösen wären – zu Hebräern am … Kap. Wir sind geheiligt von einmal durch das Opfer des Leibes Jesu Christi, und ein irdischer Priester ist eingesetzt, damit er den alltäglichen Gottesdienst leitet und mancherlei Opfer darbringt, die die Sünde nicht abnehmen können; dieser aber hat ein Opfer für die Sünde geopfert, das ewig gilt, ist gesetzt zu dem gerechten Gott und wartet,  
-bis seine Hände/zu dem Scham … seiner Füße gelegt werden, dann hat er mit einem Opfer in Ewigkeit vollendet die Heiligung, und bald danach. Wo Vergebung der Sünde ist, da gibt es keinen weiteren Opfer für die Sünde (Kap. VII).  
-Christus, darum bleibt er ewig, hat ein unvergängliches Priestertum, darum kann er auch selig machen,  
-ewig, die durch ihn zu Gott kommen und leben,  
-jemandem/uns zu retten (Kap. IV). Er ist durch sein  
-eigenes Blut einmal in das Heiligtum eingegangen und hat  
-eine ewige Erlösung gefunden, von den Schriften verordnet,  
-ein jeder, dass Christus nicht noch einmal geopfert werden mag.  
-Zum ersten: Er ist ein einziges Opfer, und die Priester  
-wollen im Alltag opfern. Zum anderen: Er hat sich  
-selbst geopfert zu Hebräern am … (ca.) nicht die Kirche,  
-nicht die Priester. Zum dritten: Er hat ein ewiges Priester‑  
-Do iiij
+Christi; das ist aber nicht opfern. Also findet sich aus den Worten und der Tat Christi im Nachtmahl, dass er weder geopfert noch uns zu opfern befohlen hat.
+
+Zum anderen: Der, der da opfert, soll würdiger sein als das, was er opfert, denn das Opfer ist um des Opfernden willen angenehm vor dem Angesicht Gottes. Gott hat Abel angesehen und seine Gaben. Da nun die Priester Christus Gott dem Vater für Lebendige und Tote aufopfern wollen, so müssen sie ja besser sein als Christus, wenn sie auch die bösesten wären. Hebr 10: «Wir sind auf einmal geheiligt durch das Opfer des Leibs Jesu Christi. Und jeder Priester ist eingesetzt, dass er alle Tage Gottesdienst pflege und oftmals einerlei Opfer darbringe, welche die Sünden nicht wegnehmen können. Dieser aber, da er ein Opfer für die Sünde geopfert hat, das ewig gilt, ist gesessen zur Rechten Gottes und wartet fortan, bis seine Feinde zum Schemel seiner Füsse gelegt werden. Denn mit einem Opfer hat er in Ewigkeit die Geheiligten vollendet.» Und bald danach: «Wo Vergebung der Sünde ist, da ist kein Opfer mehr für die Sünde.» Kapitel 7: Christus hat, weil er ewig bleibt, ein unvergängliches Priestertum; darum kann er auch ewig selig machen, die durch ihn zu Gott kommen, und lebt immerdar, uns zu vertreten. Kapitel 9: Er ist durch sein eigenes Blut einmal in das Heiligtum eingegangen und hat eine ewige Erlösung gefunden.
+
+Aus diesen Schriften versteht jeder, dass Christus nicht geopfert werden soll noch kann. Zum Ersten: Er ist einmal aufgeopfert, und die Priester wollen ihn alle Tage opfern. Zum Zweiten: Er hat sich selbst aufgeopfert, Hebr 5, nicht die Kirche, nicht die Priester. Zum Dritten: Er hat ein ewiges Priestertum,

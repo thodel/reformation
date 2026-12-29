@@ -1,0 +1,5 @@
+# Seite 357
+
+**Zwingli**
+
+Dass mein lieber Bruder meint, es sei hier verheissen, das Fleisch im Brot zu essen im Nachtmahl, und es mit den Worten oder dem Murren der Juden erklärte: Das dient uns mehr als ihm in seiner Meinung. Denn vor denselben Worten, da die Juden murrten, hatte Christus sich mit vielen Worten dargegeben, dass er das lebendige Brot wäre, das vom Himmel herabgekommen wäre, das ein viel anderes Brot sei als das, das Mose gegeben habe. Da nun die Juden nicht verstanden, wie er das meinte, das ist, wie er ein Brot oder eine Speise wäre, so tut er sich mit den Worten auf und spricht: «Das ist aber der Wille des Vaters, der mich gesandt hat, dass ich von allem, was er mir gibt, nichts verliere, sondern es beim Leben behalte in der letzten Zeit.» Jetzt tut sich Christus aber klarer auf, was er meine mit dem «Geben», das ihm hier der Vater gebe usw., und spricht so: «Das ist der Wille dessen, der mich gesandt hat, dass ein jeder, der den Sohn Gottes erkennt und auf ihn vertraut, ewiges Leben habe und dass ich ihn beim Leben behalte zur letzten

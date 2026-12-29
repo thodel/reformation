@@ -1,8 +1,11 @@
-Seite [X]  
-Die hier die Schlussreden, das sie uns mit Schrift bringen, das Wort des Nachtmahls / ein anderes Verständnis zu haben.  
-Es haben sich bisher die Sentenzen sehr beschäftigt / von der Geburt und Empfängnis Christi / wie er vom heiligen Geist empfangen wurde / im Leib der Jungfrau (Maria) / wie er geboren, ungeöffnet, geschlossen / und wie ein Wüter eine Jungfrau sei. Damit alle einreichende Spitzfindigkeit vermieden bleibt / sind wir von den überlieferten Sprüchen nochmals nicht anders berichtet / als die einmaligen Worte einmalig zu zeigen.  
+# Seite 266
 
-Ecolampadius.  
+der Schlussreden), dass sie uns mit der Schrift beibringen, die Worte des Nachtmahls hätten einen anderen Sinn.
 
-Die Schlussrede ist durch meinen Herrn die Respondenten / für sich selbst etwas erleuchtet worden / das mag man wohl anfechten / denn es ist nicht, wie vielleicht Herr Benedict verstanden werden mag, / dass wir von unserer Vernunft bauen / und Spitzfindigkeit uns fließen / der andere Hälfte des x. Kap. zu Korinth in der j. Epistel. Da wir gesprochen haben / es soll Brüderschaft werden / Gemeinschaft oder Gemeinschaft / trinkt unser Bruder Althamer darauf / es soll eine Teilung verstanden werden: will sich behelfendes Griechisches wörtlich / κοινωνία. Nun werden wir uns auch lassen von allen östlichen Dingen der Sprache / das, wie es in Latein und Griechisch steht, / von im trag eine Gemeinschaft und Gesellschaft / und nicht eine Teilung: man sagt das wörtlich vom Brunnen her an / so ist keiner, der nun nicht mehr als angefangen hat zu lernen / der weiß, dass κοινός oder κοινὸν / ist als viel / als gemeint / oder κοινωνός ein Mitgesell / so Gemeinschaft mit ihm hat.  
-Die Sprüche aber durch Althamer eingeführt / vom wörtlich
+Es haben sich bisher die Sententiarier viel den Kopf zerbrochen über die Geburt und Empfängnis Christi: wie er vom Heiligen Geist empfangen worden sei im Leib der Jungfrau Maria, wie er geboren worden sei bei ungeöffneten Schlössern und wie eine Mutter eine Jungfrau sei. Damit alle einreissende Spitzfindigkeit vermieden bleibe, sind wir auf die vorgebrachten Sprüche hin nochmals nicht anders unterrichtet, als dass die einfachen Worte einfach zu verstehen sind.
+
+**Oekolampad**
+
+Die Schlussrede ist durch meine Herren, die Respondenten, für sich selbst etwas erläutert worden. Das mag man wohl anfechten, und es ist nicht so, wie vielleicht aus Herrn Benedikts Einrede verstanden werden kann, dass wir auf unsere Vernunft bauten und uns der Spitzfindigkeit befleissigten. Was die Einrede aus dem 10. Kapitel des ersten Briefs an die Korinther betrifft: Da haben wir gesagt, es solle verdeutscht [?] werden «Gemeinsamkeit» oder «Gemeinschaft». Unser Bruder Althamer dringt darauf, es solle eine Austeilung verstanden werden, und will sich mit dem griechischen Wörtlein κοινωνία behelfen. Nun wollen wir uns auch auf alle Verständigen [?] der Sprachen verlassen, dass es, wie es im Latein und im Griechischen steht, eine Gemeinschaft und Gesellschaft in sich trägt und nicht eine Austeilung. Man sehe das Wörtlein vom Ursprung her an: Da ist keiner, der auch nur eben angefangen hat zu lernen, der nicht weiss, dass κοινός oder κοινόν so viel ist wie «gemeinsam», oder κοινωνός ein Mitgeselle, der Gemeinschaft mit ihm hat.
+
+Die Sprüche aber, durch Althamer angeführt vom Wörtlein

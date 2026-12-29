@@ -1,0 +1,5 @@
+# Seite 101
+
+die Schrift beurteilt werden soll und kann. Denn die Schrift beurteilen heisst ja nicht die Schrift verwerfen, die uns durch die heilige christliche Kirche als heilig und vom Geist Gottes herkommend angezeigt ist, sondern es heisst, den Geist der Schrift zu erkennen und ob sie vom Geist Gottes geschrieben worden sei. Das kann die Gegenpartei der heiligen christlichen Kirche nicht absprechen, da sie es doch sich selbst zugelegt und herausgenommen hat. Denn sie loben, ehren und preisen ja etliche Bücher der Heiligen Schrift hoch als solche, die ganz voll des Geistes und Evangeliums seien, wie den Brief an die Römer, das Evangelium des Johannes usw. Und andere Schriften, obgleich sie tausend Jahre von der Kirche als heilig geachtet worden sind, verkleinern und verurteilen sie, wie den Brief des heiligen Jakobus, das Buch der geheimen Offenbarung und dergleichen andere.
+
+Warum [?] sollte dann nicht die ganze allgemeine christliche Kirche Fug und Macht haben, den Geist der Schrift zu beurteilen und anzuzeigen, von welchem sie geschrieben worden sei? Wie denn der hochwürdige Johannes sagt: «Prüft den Geist,

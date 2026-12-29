@@ -1,13 +1,19 @@
-Seite 99  
-Die sechste verurteilt und wird hier Abraham nicht für seine Person angezogen, sondern, wie gesagt, bedeutet die Person Gottes.  
-Am XXII. Tag ward nicht disputiert.  
-Auf den XXIII. Tag Jenners.  
-Johannes Büchstab.  
+# Seite 416
 
-[D] Den Spruch Luce am XIV. von Herrn Gilgen für getragen, lasse ich also belassen. Hat weiter im selben Kapitel Christus gesprochen. Machen euch Freund, aus dem Gut der Bosheit, auf das so sehr mangelt, werden sie euch in die ewigen Tabernakel nehmen. Nun mögen uns keine Kräfte unserer eigenen Kraft in die ewigen Tabernakel nehmen, dann allein mit Fürbitte, für das, was wir bewiesen haben, auf dem Ertrag, mit Allmut und barmherziger Herzlichkeit.  
-Berchtoldus.  
+verdammt werden. Und hier wird Abraham nicht für seine Person angeführt, sondern, wie gesagt ist, bedeutet er die Person Gottes.
 
-[C] Christus redet von den lebendigen Heiligen, die arm und gebrechlich sind, denen wir teilen sollen, unser zeitliches Gut, damit wir durch den Tod von der Verwaltung des zeitlichen Gutes abgestoßen werden und sie uns aufnehmen in die ewigen Tabernakel: nicht sie, sondern Gott, um des Willens, dass wir etwas in seinem Namen getan haben; dann werden sie Zeugnis geben unserem Glauben, den wir durch das Werk der Liebe an einem geübt haben, und wie Christus Jesus beschen ist, alles, was wir den Armen beweisen; also wird auch die Wiederkehr uns zugelegt, die doch allein Gott tut. Matth. XXV.  
-Johannes Büchstab.  
+**Am 22. Tag wurde nicht disputiert.**
 
-[V] Von kurzen Wegen …
+**Am 23. Tag Januar**
+
+**Johannes Buchstab**
+
+Den Spruch Lk 16, von Herrn Gilg vorgetragen, lasse ich also bleiben. Christus hat weiter in demselben Kapitel gesprochen: «Macht euch Freunde aus dem Gut der Bosheit, damit, wenn ihr Mangel habt, sie euch in die ewigen Hütten nehmen.» Nun kann uns keiner aus seiner eigenen Kraft in die ewigen Hütten nehmen, als allein mit Fürbitte für das, was wir ihnen auf Erden mit Almosen und Barmherzigkeit erwiesen haben.
+
+**Berchtold**
+
+Christus redet von den lebendigen Heiligen, die Armut und Gebrechen leiden, denen wir unsere zeitliche Habe austeilen sollen, damit, wenn wir durch den Tod von der Verwaltung des zeitlichen Guts abgestossen werden, sie uns in die ewigen Hütten aufnehmen; nicht sie, sondern Gott, um dessen willen, was wir ihnen in seinem Namen getan haben. Denn sie werden unserem Glauben Zeugnis geben, den wir durch die Werke der Liebe an ihnen geübt haben. Und wie alles Christus Jesus geschehen ist, was wir den Armen erwiesen haben, so wird auch ihnen die Vergeltung zugeschrieben, die doch allein Gott tut, Mt 25.
+
+**Johannes Buchstab**
+
+Der Kürze wegen bleibe ich dabei, wie ich es dargetan habe, und sage weiter: Die Apostel haben auf Erden

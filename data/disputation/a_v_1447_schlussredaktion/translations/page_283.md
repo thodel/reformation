@@ -1,32 +1,9 @@
 # Seite 283
 
-Die andere Artikel Schlussrede
-Martinus Bucer
-Der Schulmeister fragt, wie viel wir vermeinen,
-Allein der Wittenberger Schrift zu glauben,
-Wo wir gründen wollen, und mit ausgedruckter
-Schrift bewahren, drei Artikel des heiligen christ-
-lichen Glaubens: Erstens, Der Herr ist auf-
-gestiegen zu den Himmeln, denselben bewahren wir
-mit dem, das Sankt Peter angezogen hat, Apostelgeschichte 2.
-Denn seine Seele ist nicht in der Hölle gelassen.
-Item in der ersten Epistel Sankt Peters am 3.
-In derselben ist er auch hingegangen und hat
-gepredigt den Geistern in der Gefangenschaft. Komm
-schreibt er einen Artikel des Glaubens. In zwei
-Ich glaube eine christliche Gemeinde, Gemeinschaft der
-Heiligen. Ist sich aber zu verwundern, warum sie
-um diesen Artikel Schrift begehrt, wo doch die
-Schrift, solche allenthalben bezeugt. Als Matthäus
-am 16., auf den Felsen, wird Ich meine Kirche
-bauen, usw. Matthäus am letzten, Ich will bei euch sein
-bis zum Ende der Welt. An die Epheser 1, 4, 5.
-Da die Kirche sein Leib des Herrn angezeichent wird.
-So ist in vorangegangenen Antworten genugsam an-
-gezeigt, dass die christliche Kirche, die Gemeinde Chris-
-ti und das ist Heilige, wie von Paulus
-allenthalben, Christen und Heilige für sich einnimmt,
-die haben meine Gemeinschaft in einem Gott, einem
-Christus, einem Geist, usw. wie mein Bruder Gerch
-gesagt, im Anfang der Disputation, überflüssig an-
-gezeigt hat.
+**Die zweite Schlussrede**
+
+**Martin Bucer**
+
+Der Schulmeister fragt, weil wir meinen, es sei allein der biblischen Schrift zu glauben, wo wir drei Artikel des heiligen christlichen Glaubens gründen und mit ausgedrückter Schrift beweisen wollen. Den ersten: Der Herr ist abgestiegen zu der Hölle, denselben beweisen wir mit dem, was Sankt Peter angeführt hat, Apg 2: Denn seine Seele ist nicht in der Hölle gelassen, usw. Ebenso im ersten Brief Sankt Peters im 3. Kapitel: In demselben ist er auch hingegangen und hat den Geistern im Gefängnis gepredigt.
+
+Danach teilt er einen Artikel des Glaubens in zwei: Ich glaube eine christliche Gemeinde, Gemeinschaft der Heiligen. Es ist aber zu verwundern, warum er zu diesem Artikel Schrift begehrt, da doch die Schrift solchen allenthalben anzeigt, wie Mt 16: Auf den Felsen werde ich meine Kirche bauen, usw.; Mt im letzten Kapitel: Ich will bei euch sein bis zum Ende der Welt; Eph 1, 4, 5, wo die Kirche als ein Leib des Herrn angezeigt wird. So ist in vorangehenden Antworten genügend angezeigt worden, dass die christliche Kirche die Christen insgemein sind, das ist die Heiligen, wie denn Paulus allenthalben Christen und Heilige für eins nimmt. Die haben nun Gemeinschaft an einem Gott, einem Christus, einem Geist, usw., wie mein Bruder Berchtold am Anfang der Disputation reichlich angezeigt hat.

@@ -1,0 +1,3 @@
+# Seite 204
+
+sich nach den Akten nicht finden. Wenn ich Gott als meinen Erlöser und den der Welt erkenne, wie alle frommen Christen tun sollen, so habe ich das getan und gelehrt, ehe ich Meister Ulrich Zwingli je gekannt habe. Dabei gibt es nichtsdestoweniger eine geistliche Gewalt, von Gott auf Erden hinterlassen, wie ich das denn klar angezeigt habe mit göttlicher Schrift; das soll sich bei den Notaren finden. Und ich protestiere hier vor ihnen und einer ganzen ehrsamen Gemeinde, dass ich dem Glauben Meister Ulrich Zwinglis und seiner Lehre nicht anhänge noch anhängen will, sondern bei der Einigkeit der christlichen Kirche und beim löblichen Herkommen bleiben und, wenn es die Not erfordern würde, dabei sterben will.

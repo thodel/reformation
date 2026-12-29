@@ -1,25 +1,7 @@
-# Seite 4
+# Seite 4
 
-Bürgermeister von Watt von St. Gallen, Anfang der Disputation im Namen des Präsidenten  
-Erwidrig hoch und wohlgeachtet, streng,  
-edel, fest, fromm, fürsorglich, weiß gnädig,  
-und günstig, mein Herr, liebe und gut Freund, weil wir am heutigen Tag  
-zum Eingang der lobwürdigen und christlichen Disputation, so mein gnädiger Herr Schultheiß  
-und Rat dieser lobwürdigen Stadt Bern, geschrieben von Hand, Anfang  
+**Bürgermeister von Watt von St. Gallen, zu Beginn der Disputation, im Namen der Präsidenten**
 
-im Namen Gottes zu Tun versammelt sind; so ist vornehmlich meine Herren  
-mit Präsidenten freundlich beger, an allen Fremden und Heimischen,  
-dass sie um der Ehr Gottes willen und um die Liebe seines Wortes handeln  
-(zu welchen Bildern alle gutmütigen Herzen geneigt sein sollen).  
+Ehrwürdige, hoch- und wohlgelehrte, gestrenge, edle, feste, fromme, vorsichtige, weise, gnädige und günstige meine Herren, liebe und gute Freunde! Da wir am heutigen Tag zum Eingang der löblichen und christlichen Disputation, die meine gnädigen Herren Schultheiss und Rat dieser löblichen Stadt Bern ausgeschrieben haben, versammelt sind, um im Namen Gottes den Anfang zu machen, so ist es vornehmlich das freundliche Begehren meiner Herren Mitpräsidenten an alle Fremden und Heimischen, dass sie um der Ehre Gottes willen und aus Liebe zu seinem Wort (zu dem billigerweise alle gutmütigen Herzen geneigt sein sollen) sich friedlich, freundlich und mit ernstlichem Aufmerken herzutun und darein schicken wollen, in Ansehung dessen, dass die Sache nicht scherzhaft, sondern gross ist und das Heil unserer Seelen betrifft. Besonders aber begehren meine Herren, die Präsidenten, dass alle, die zu disputieren willens und gerüstet sind, zuvor das ausgegangene Mandat und die ganze Ordnung, die dem Gespräch zugute am gestrigen Tag vom Herrn Stadtschreiber auf Geheiss [?] der Herren verlesen worden sind, treu, mit Fleiss und Sorgfalt halten wollen.
 
-Sich friedlich, freundlich und mit Ernst vermerkend Herzens‑Tun,  
-und schicken Wellen in Ansehen, dass der Handel nicht schimpflich,  
-sondern groß und unser Seelenheil betreffen ist;  
-besonders aber begehren mein Herr die Präsidenten, dass alle  
-
-zu disputieren wollen und verfasst sind, sie zuvor des ausgehenden Mandats  
-und aller Ordnung so dem Gespräch zu gut, vom gestrigen Tag von Herrn  
-Stattschreiber. Aussehen die Herren, verlassen, treulich,  
-mit Fleiß und Sorge, halten wollen …  
-
-verte
+[Rand: Wende um.]

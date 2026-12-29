@@ -1,8 +1,11 @@
-Seite CVI  
-Die sechste Apokalypse, Kapitel V, und dort das Lamm, das Buch, das den vielen vier Tieren und vierundzwanzig Ältesten übergeben wird; für das Lamm hatte ein echter Harpfen goldene Schalen voll Geruch, welche die Gebete der Heiligen sind. Hier beschreibt der heilige Johannes die Gebete der irdischen Heiligen im Himmel.  
+# Seite 408
 
-Zwingli  
-[E] Es ist genug gesagt, wie die irdischen Glieder Gottes in der Seligkeit Christi sind und unsere Mitglieder. Und dass sie noch hier sind, die Worte des Paulus (1 Kor 5) betreffen die Mängel, die der heiligen Kirche zugefügt werden. Wir nehmen keine Kenntnis von der Apokalypse; dann ist es kein biblisches Buch, weil alles, was …  
+der Apokalypse, Offb 5: «Und als das Lamm das Buch nahm, da fielen die vier Tiere und vierundzwanzig Ältesten vor dem Lamm nieder, und jeder hatte Harfen und goldene Schalen voll Räucherwerk, welches die Gebete der Heiligen sind.» Hier beschreibt der heilige Johannes das Gebet der auserwählten Heiligen im Himmel.
 
-Gilg Durer  
-[S] Der Meister Wilhelm spricht und berichtet von den irdischen Heiligen im Himmel, seinen Gliedern Christi, jedoch nicht, wie wir Glieder Christi genannt werden. Und dem Volk, das die irdischen Heiligen, Gott, für uns bitten möge, haben wir geschrieben. Johannes … So jemand sündigt, so haben wir ein Gespräch vor Gott, dem Vater, Jesus Christus. So nun sind die lieben Heiligen im Himmel Glieder Christi und das Haupt Christus bittet für uns, warum wollten dann seine Glieder nicht gleichförmig im Gebet sein. Das aber spricht das Buch Apokalypse.
+**Zwingli**
+
+Es ist genug gesagt, wie die Auserwählten Gottes in der Seligkeit Christi Glieder sind und unsere Mitglieder. Und dass sie unsere Mitglieder des Leibs seien, der noch hier ist, geben die Worte des Paulus 1 Kor 12 nicht her. Denn die Mängel, die da der hiesigen Kirche zugeschrieben werden, kommen ihnen nicht zu. Aus der Apokalypse nehmen wir kein Zeugnis an, denn es ist nicht ein biblisches Buch, wiewohl alles, was sie dergleichen hereinziehen könnten, uns dient und nicht ihnen.
+
+**Gilg Murer**
+
+Meister Ulrich spricht und gibt zu, die auserwählten Heiligen im Himmel seien Glieder Christi, aber nicht so, wie wir Glieder Christi genannt werden. Aus dem folgt aber, dass die auserwählten Heiligen Gott für uns bitten können. Denn wir haben geschrieben 1 Joh 2: «Wenn jemand sündigt, so haben wir einen Fürsprecher vor Gott dem Vater, Jesus Christus.» Da nun die lieben Heiligen im Himmel Glieder Christi sind und das Haupt Christus für uns bittet, warum sollten sich dann seine Glieder ihm nicht gleichförmig machen im Gebet? Dass er aber spricht, das Buch der Apokalypse

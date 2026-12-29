@@ -1,32 +1,5 @@
 # Seite 168
 
-mehr
-85
-Die ersten Schlussreden
-täuschen, einen Schein erwecken, als ob
-man Einigkeit im Glauben zu hoffen wäre,
-wenn die Sachen des Glaubens durch ein ge-
-meinsames Konzil entschieden würden. So er-
-mahne ich euch, lieben Christen, ihr solltet inne-
-denkend sein. Das sollt ihr, habe es aufgedeckt,
-verschriftlicht, hell und klar dargelegt. Näm-
-lich, dass rechter Verstand des Wortes Gottes
-und Einigkeit des Glaubens durch keinen
-Haufen der Mönche, die doch von ihnen
-selbst Lügner sind, gefördert werden mag, sondern
-wir müssen durch den Geist Gottes im Herzen
-ein jeder für sich selbst versichert werden. Dies
-begegnet nun endlich allen, die Gott zum ewi-
-gen Leben verordnet hat. Denn er beruft solche,
-macht sie fromm und selig zum Reinigen am
-Da neben wir aber heut ge-
-viii. Kap.
-sagt, mag eine Kirche etliche Orte der Schrift
-anders verstehen, als die andere, wie dann ge-
-schieht von diesem Spruch: "Das ist mein
-Leib," nicht allein zwischen der Kirche zu Witten-
-berg und der zu Zürich, sondern auch vielen anderen.
-f
-men
-Wo aber das Vertrauen auf den
-einzigen Heiland Jesus gesetzt würde, da hat man
+**Die erste Schlussrede**
+
+Einfältigen einen Schein haben könnte, als ob mehr Einigkeit im Glauben zu hoffen wäre, wo die Sachen des Glaubens durch ein allgemeines Konzil entschieden würden, so ermahne ich euch, liebe Christen, ihr wollet dessen eingedenk sein, was ich euch heute aus göttlicher Schrift hell und klar dargetan habe, nämlich dass rechtes Verständnis des Wortes Gottes und Einigkeit des Glaubens durch keinen Haufen von Menschen, die von sich selbst aus Lügner sind, gefördert werden kann, sondern wir müssen durch den Geist Gottes im Herzen, ein jeder für sich selbst, versichert werden. Dies widerfährt nun schliesslich allen, die Gott zum ewigen Leben verordnet hat. Denn er beruft solche, macht sie gerecht und selig, Röm 8. Daneben aber, wie heute gesagt, kann eine Kirche etliche Stellen der Schrift anders verstehen als die andere, wie es denn mit diesem Spruch «Das ist mein Leib» geschieht, nicht allein zwischen der Kirche zu Wittenberg und der zu Zürich, sondern auch zwischen vielen anderen mehr. Wo aber das Vertrauen auf den einzigen Heiland Jesus gesetzt wird, da hat man

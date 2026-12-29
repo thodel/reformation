@@ -1,0 +1,5 @@
+# Seite 256
+
+**Buchstab**
+
+Im Namen der heiligen Dreifaltigkeit und alles himmlischen Heeres. Da ich in hochgeblümten, glatten Worten, vor welchen uns Sankt Paulus, Kol 2, gewarnt hat, damit [wir] nicht verführt werden sollen, nicht unterrichtet noch geübt bin, will ich kurz die Schrift angreifen. Und dass wir auch andere Schriften als die biblische zu halten schuldig sind, ist zu glauben, da Sankt Johannes 20 und 21 spricht, dass Christus viele Dinge getan hat, die in diesem Buch nicht begriffen sind. Darum will ich aufs Kürzeste etliche Orte und Kapitel anzeigen, in welchen angezeigt wird, dass etliche Worte und Reden Christi nicht beschrieben sind, nämlich Mt 9, Mk 4 und 6, Lk 2, 4, 5, 13 und 19, Joh 4. Diese Orte wollte ich, wenn es nötig würde, anzeigen. Christus hat sich auch nach seiner Auferstehung seinen Jüngern in vielen Reden gezeigt durch die 40 Tage, da er ihnen erschienen ist, Apg 1, 2, und hat mit ihnen vom Reich Gottes geredet und von anderen göttlichen Dingen. Was er ihnen aber und wie er es ihnen davon gesagt hat, wird mit den besonderen Worten nicht angezeigt.

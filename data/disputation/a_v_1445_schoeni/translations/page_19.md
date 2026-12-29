@@ -1,28 +1,3 @@
 # Seite 19
 
-wert geworden, dass unser Selbst lebt, erörtert  
-und widergeren wurde, dass der Geist geworden  
-das in unsern Zeugen gepflanzt, dann es ihr  
-sind Worte des reinen Lebens, Johannes Schreiben  
-und wie Sie aus dem weiten Gottes erleuchtet, er-  
-mühen, und widergeprüft würde, Ilse be-  
-lebt sie im Hang allein an, und  
-heute in die Sonne des Fremden, das ist  
-das ihm zugehörig mit der Glorie des Himmels und  
-den Schöflin, Johannes 10. Die Schaffli  
-folgten im dann Sie erkennen, lassend Ihren  
-gefüllt sind Sun, dann Sie versichert sind  
-durch den Heiligen Geist, 12a Werung 1.o 12.  
-Ihr werdet, auch nie die fremden Sängen in  
-verlangen, dann Sie sind im Erkennen,  
-und wiederum Mme Schöffli Herr und  
-Sum, und ich erkenne, und Sie wählen nichts  
-und ich gebe Ihnen das ewige Leben, Sie wegen  
-in Ewigkeit im Verderben. Es wird sich niemals  
-von meiner Hand wenden, also ist  
-offenbar, wor die Kirche Schrift, was  
-der geschichtet die Kirche nennig, nämlich  
-die Versammlung nun der Kardinäle, bis  
-Schäffel und geistlich heffe sind, seit der  
-denen die Gott traut, und gläubende durch Christen  
-damit wird der Papst noch kein Schöpfer
+Wort Gottes, durch das unsere Seele lebt, erneuert und wiedergeboren wird, wenn der Geist Gottes es in unsere Herzen pflanzt; denn es sind ja Worte des ewigen Lebens, Joh 6. Und wie sie aus dem Wort Gottes erleuchtet, erneuert und wiedergeboren wird, so bleibt sie in ihm, hängt ihm allein an und hört nicht die Stimme des Fremden. Das ist es, was Christus bezeugt mit dem Gleichnis vom Hirten und den Schäflein, Joh 10: Die Schäflein folgen ihm, denn sie erkennen seine Stimme und lassen sie sich gefallen, denn sie sind versichert durch den Heiligen Geist, 2 Kor 1 und 5. Sie werden auch den fremden Stimmen nicht folgen, denn deren Stimme erkennen sie nicht. Und wiederum: «Meine Schäflein hören meine Stimme, und ich erkenne sie, und sie folgen mir, und ich gebe ihnen das ewige Leben. Sie werden in Ewigkeit nicht verderben, es wird sie auch niemand aus meiner Hand reissen.» So ist offenbar, was die Schrift Kirche nennt: nämlich die Versammlung nicht der Kardinäle, Bischöfe und des geistlichen Hofgesindes, sondern derer, die Gott vertrauen und glauben durch Christus. Item, dass weder der Papst noch irgendein Geschöpf

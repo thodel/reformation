@@ -1,24 +1,21 @@
-Seite CCII  
+# Seite 419
 
-**Schlußrede**  
-**Erklärung des Herrn Johannes Ecolampadij/des Ortes Danielis am iv.**  
+**Erklärung Doktor Johannes Oekolampads zur Stelle Dan 4**
 
-So man aber die Schrift gründlich ersucht, so hat es den Verstand: Sie ist in der Verschaffung der Wächter gesprochen und im Gespräch der Heiligen erfragt. Sie ist offenbar, doch keine Meldung des Gebets geschächtet; und dieses Argument dient hier im Grunde nicht: dann will der Prophet allein sagen, dass das Verteilte schon über den König Nabuchodonosor ergangen sei.  
+Wenn man aber die Schrift gründlich untersucht, so hat es den Sinn: Dies ist in der Verordnung der Wächter gesprochen und im Gespräch der Heiligen erfragt. Hier ist offenbar, dass doch keine Meldung des Gebets geschehen ist, und dieses Argument dient ihnen hierher im Grunde nicht. Denn der Prophet will nur sagen, dass das Urteil über den König Nebukadnezar schon ergangen sei.
 
-**Büchstab**  
+**Buchstab**
 
-Da Christus unser aller Mittler ist und uns lebendig lehrt, füreinander zu bitten, ist der Tod nicht das Ende der Toten, und ihr habt darüber keine heitere Schrift. Der Spruch Daniels zeigt uns, dass er vom Himmel herabgestiegen ist: er kann nicht wohl für einen Lebenden dienen. Auch S. Petrus hat gesprochen. Ich, Petrus, will jedoch beständig betonen, dass ich euch ewiglich nach meinem Tod erhalten will, dass ihr aller dieser Dinge Gedächtnis bewahrt. Hier …  
+Dass Christus unser einziger Mittler ist und uns Lebendige lehrt, füreinander zu bitten: Damit ist solches den Toten nicht abgeschlagen, da Ihr dafür auch keine klare Schrift habt. Der Spruch Daniels zeigt uns an, dass er vom Himmel herabgestiegen sei; das kann nicht wohl auf einen Lebendigen dienen. Der heilige Petrus hat auch gesprochen, 2 Petr 1: «Ich werde aber Fleiss anwenden, dass ich euch beständig habe nach meinem Tod, dass ihr aller dieser Dinge gedenkt.» Hier hat sich der heilige Petrus verpflichtet, nach seinem Tod etwas mit ihnen zu handeln.
 
-**Berchtoldus**  
+**Berchtold**
 
-Ich frage: Bekennen Sie, dass Christus ein genügsamer Mittler sei?  
+Ich frage, ob Ihr bekennt, dass Christus ein genügender Mittler sei.
 
-**Büchstab**  
+**Buchstab**
 
-Ja, ich bekenne es.  
+Ja, ich bekenne es.
 
-**Berchtoldus**  
+**Berchtold**
 
-Es ist deutlich gezeigt, dass Christus unser aller Mittler ist; deshalb benötigen wir keinen anderen Mittler.  
-
-Ecc ij
+Es ist genügend angezeigt, dass Christus unser einziger Mittler ist; deshalb bedürfen wir keines anderen Mittlers.

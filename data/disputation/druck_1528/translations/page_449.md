@@ -1,8 +1,9 @@
-Seite CCXVII  
-Schlussrede CCXVII  
+# Seite 449
 
-Johannes Büchstab.  
-Die Worte Christi sind ein Gleichnis, darum gelten sie nicht allein für die Lebenden, sondern auch für die Verstorbenen. Wie er hier von der Strafe spricht, wird sie also auch für die Toten gelten. Und die Strafe des Klerus ist nicht ewig, wie die Hölle. Wir haben Jesaja 22 Vers 4; sie werden unbeschlossen in den Kirchen bleiben und nach vielen Tagen heimkehren, aber nicht mehr gefunden werden. Das würde wörtlich bedeuten, dass die Kirche eine ewige Verweigerung erfährt.  
+**Johannes Buchstab**
 
-Ecolampadius.  
-Dieser Spruch des Propheten Jesaja dient dem Schülmeister ebenfalls nicht: An diesem Ort, heimisch, gibt es keine tröstliche Heimsuchung, sondern eine strafende; dieser Spruch gilt vielmehr für die Verirrten und die, die ewig verdammt sind, weil sie es verdient haben. Und für die Gläubigen, die die Allegorie annehmen wollen, lautet der Text also: Und an dem Tag wird der Herr heimzahlen über die Ritterschaft des Himmels, in der Höhe, und über den König der Erde. Auf der Erde wird er sagen, dass Gott die Kinder Israels und der Gläubigen bestrafen wird. Nun ist wohl zu wissen, dass das süße Kind der Erlösung nicht wartet, sondern gesagt wird, dass sie also bestraft werden sollen; und sie werden versammelt wie ein Büschel im Graben, werden in den Kirchen beschlossen und nach vielen Tagen werden die Kinder Gottes, die zuvor durch die Heiligkeit gelitten haben, heimkehren und bestraft werden. Und so das Urteil Gottes, das an seinem Haus angeklagt ist, wird nachher die Gottlosen gar mit einer harten …
+Die Worte Christi sind ein Gleichnis. Darum dienen sie nicht allein auf die Lebenden, sondern auch auf die Verstorbenen. Denn wie er hier von der Strafe sagt, so wird sie auch dort sein. Und die Strafe des Kerkers ist nicht ewig wie die Hölle. So haben wir Jes 24: «Sie werden eingeschlossen in den Kerker und werden nach vielen Tagen heimgesucht.» Und es wird nirgends gefunden, dass das Wörtlein «Kerker» einen ewigen Aufenthaltsort bedeute.
+
+**Oekolampad**
+
+Dieser Spruch beim Propheten Jesaja dient dem Schulmeister auch nicht. Denn an dieser Stelle ist «heimsuchen» nicht eine tröstliche Heimsuchung, sondern eine strafende. Und dieser Spruch geht, wenn man die Allegorie annehmen wollte, viel mehr auf die Verworfenen und auf die, die ewige Verdammnis verdient haben, als auf die Gläubigen. Denn der Text lautet so: «Und an dem Tag wird der Herr heimsuchen die Ritterschaft des Himmels in der Höhe und die Könige des Erdreichs auf dem Erdreich.» Da will er ja sagen, dass Gott die Feinde der Kinder Israels und der Gläubigen strafen werde. Nun ist wohl bekannt, dass solche Feinde keine Erlösung zu erwarten haben. Und er sagt, dass sie so gestraft werden sollen: «Und sie werden versammelt wie ein Bündel in der Grube und werden eingeschlossen in den Kerker.» Und so, nach vielen Tagen, wenn die Kinder Gottes zuvor von ihnen Bedrängnis erlitten haben, werden auch sie heimgesucht und gestraft. Und wenn das Urteil Gottes zuvor an seinem Haus anhebt, so werden hernach die Gottlosen mit einer gar harten

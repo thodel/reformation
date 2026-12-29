@@ -1,0 +1,7 @@
+# Seite 384
+
+So ist auch auf das geantwortet, und es wird vielleicht weiter erklärt werden, was aus dem fünften Kapitel von 2 Kor angeführt ist.
+
+**Pfarrer**
+
+[…] es anlegen [?]. Hochgelehrte und wohlgelehrte, fürsichtige, weise, gnädige Herren und christliche Brüder, wie Ihr hier versammelt seid! Zum Beschluss, den ich mich gestern in die Feder zu diktieren erboten habe, trage ich mit kurzen Worten über die vierte Schlussrede Folgendes vor, so wie mein Gewissen jetzt steht. Darum ist mein Begehren, dass mir niemand etwas verarge (Gott wolle allezeit seine Gnade geben): Ich bekenne nämlich, dass ich aus den vorgehaltenen Gegenschriften und der Erklärung meiner geliebten Herren und Brüder Zwingli, Oekolampad und Butzer so unterrichtet bin, dass ich (soweit ich mich zu dieser Stunde besinne) auch willens bin, mich gegen diese Schlussrede nicht mehr in der Weise, wie es geschehen ist, einzulassen und sie nicht weiter anzufechten. Dabei bin ich guter Hoffnung, die Gnade Gottes, durch die sich das Licht der Wahrheit seit etlichen Jahren so augenscheinlich eröffnet hat, werde in der gegenwärtigen Verhandlung mir und anderen auch aufdecken, was als unbezweifelt daran anzunehmen sei. Und so will ich mir jederzeit weitere Unterweisung mit Gottes Wort vorbehalten und hiermit meinen Mitstreitern, die an diesem Tisch gesessen haben, nichts auferlegt und nichts abgenommen haben. Ich stelle dies alles insgesamt der göttlichen Erleuchtung und dem christlichen Leser anheim.

@@ -1,27 +1,15 @@
 # Seite 146
 
-Meinung
-A-
-56
-Die erste Schlussrede
-feststellt,
-Was Thomas, Vyachias, Bartholomäus,
-sollten gestorben haben, verworfen hat
-und uns zu glauben vorgeben, wie Markus
-und Lukas, die nicht Apostel sind gewesen, geschrieben haben,
-Die xx
-Damit offenkundig wird, jedermann, wie
-die Welt heilige Kirche alles vertrifft, dass
-also auch würde bei ihr sein das Gericht aller
-Lehrer, auch der apostolischen, also
-dass sie nicht bewerte, käm es stärker noch achtsamer.
-sein sollen
-p. xxii
-Darum ist nicht weniger, aus göttlichem
-Rechte anzunehmen, dass sie die Gemeinde (Kirche)
-glaubt hat, zum Glauben gehörend und uns das
-selbige zum wenigsten, durch ihr Annehmen, zu
-glauben vorgeben, dann dass sie uns aus göttlicher
-Ende getafft hat, lehren glauben/ Ende
-In dieser letzten Schlussrede zeigt den Prominenz
-klar an, dass uns angenehm sei, auch aus
+**Die erste Schlussrede**
+
+Apostel wie Thomas, Matthias, Bartholomäus geschrieben haben sollten, verworfen hat und uns zu glauben vorgegeben hat, wie Markus und Lukas, die nicht Apostel gewesen sind, geschrieben haben.
+
+**Die 26.**
+
+Damit offen jedermann kundwerde, wie die überheilige Kirche alle übertrifft, dass so auch bei ihr das Gericht über alle Lehren sein werde, auch über die apostolischen, so dass, was sie nicht bewährte, keine Kraft noch Achtung haben solle.
+
+**Die 29.**
+
+Darum ist nicht weniger aus göttlichem Recht anzunehmen, was die allgemeine Kirche als zum Glauben gehörend geglaubt hat und uns dasselbe zumindest durch ihr Annehmen zu glauben vorgegeben hat, als was sie uns aus göttlicher Schrift zu glauben gelehrt hat etc.
+
+In dieser letzten Schlussrede zeigt der Provinzial klar an, dass uns auch ohne

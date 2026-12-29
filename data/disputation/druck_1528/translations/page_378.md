@@ -1,8 +1,9 @@
-Seite LXXI  
-Die fünfte liturgische Opfer: Da, weil es nicht steht, dass im heiligen Evangelium oder in anderen Schriften Christus als Opfer dargestellt wird, haben wir jedoch das Gute in den Geschichten der Apostel im 12. Kapitel gefunden: Es gibt etliche Götter in der Kirche zu Antiochia. Und so haben dieselben Gott dem Herrn geopfert und gefastet; der Heilige Geist hat gesprochen: „Sendet mir Barnabas und Saulus in das Werk, zu dem ich sie berufen habe.“ Hier darf nicht anders formell nach der Schrift dargeboten werden, als wir hoffen, dann allein das Opfer des Maßes.  
+# Seite 378
 
-[Butzer]  
-Ich behaupte, dass der Syllogismus nicht geopfert werden kann. Deshalb, wenn man bereits die Schrift auslegen möchte, die zugleich die Widererinnerung als Opfer bezeichnet, das jedoch überhaupt kein Opfer ist, und deshalb man nicht darüber sprechen möchte, dass die Maßmacher auftreten. Der Ort 12 Acta besagt: Wenn sie aber dem Herrn dienten und fasteten, dann steht kein Opfer an. Die Griechen nennen das nicht „λειτουργούντωρ“ (Leitourgon), das heißt nicht, dass sie opferten. Wir haben bei den Hebräern: Sind sie nicht alle dienenden Geister? Dort haben wir die Griechen mit „λειτουργικὰ πνεύματα“ (liturgische Geister); das wurde gar schlecht übersetzt, man wollte es als opferliche Geister verstehen. Ähnliches finden wir bei den Römern, wo von weltlicher Gewalt die Rede ist, dass er ein Diener des Herrn sei. Auch bei den Römern, Kapitel 12, finden wir „λειτουργοί“.  
+tägliches Opfer genannt werden. Denn wiewohl es nicht mit ausdrücklichen Worten im heiligen Evangelium oder in anderen Schriften steht: «Ihr sollt Christus in der Messe aufopfern», so haben wir doch dafür gutes Zeugnis in der Apostelgeschichte, Apg 13. Es steht so: «Es sind etliche in der Kirche zu Antiochia gewesen» usw. «Und als diese Gott dem Herrn geopfert und gefastet haben, hat der Heilige Geist gesprochen: Sondert mir Barnabas und Saulus aus zu dem Werk, zu dem ich sie berufen habe.» Hier kann, wie wir hoffen, nach der Schrift nichts anderes förmlich angegeben werden als allein das Opfer der Messe.
 
-Gilg Wurer  
-Das
+**Bucer**
+
+Noch steht der Syllogismus, dass nichts geopfert werden kann. Darum, wenn auch Schrift beigebracht werden könnte, die gleich das Wiedergedächtnis ein Opfer nennte (was doch gar nicht ist), so könnte man dennoch nicht sagen, eigentlich davon geredet, dass die Messmacher opferten. Die angeführte Stelle Apg 13 lautet so: «Als sie aber dem Herrn dienten und fasteten»; es steht nicht: «opferten». Denn griechisch haben wir λειτουργούντων; das heisst nicht: «als sie opferten». Wir haben Hebr 10: «Sind sie nicht alle dienstbare Geister?» Da haben wir griechisch λειτουργικὰ πνεύματα. Da würde es sich gar schlecht reimen, wollte man es übersetzen: «opfernde Geister». Dergleichen haben wir im Römerbrief von der weltlichen Gewalt, dass sie eine Dienerin des Herrn sei, Röm 13; da haben wir auch λειτουργοί.
+
+**Gilg Murer**

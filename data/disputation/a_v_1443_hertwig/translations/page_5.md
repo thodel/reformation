@@ -1,15 +1,7 @@
 # Seite 5
 
-Der  
-Dienstag nach Epiphanie, die Septima  
-Antemeridiana, vor meinen Herren  
-von Räten und Bürgern und anderen Botschaften, ist die Dispu-  
-Vemd  
-tation aufgenommen,  
-Wir haben begonnen, zunächst die  
-Prediger von Bern, vor diese nach-  
-folgende Vorrede gehalten,  
-Gnade und Frieden von Gott  
-protestiert, den gelieben, der zwölf Artikel  
-nicht dagegen zu reden, noch  
-zu disputieren,
+Am Dienstag nach dem Tag Epiphanias um sieben Uhr vormittags ist vor meinen Herren von Räten und Burgern und anderen Gesandten die Disputation vorgenommen worden. Angefangen haben zuerst die Prädikanten von Bern, die folgende Vorrede gehalten haben:
+
+Gnade und Friede von Gott.
+
+Protestiert, gegen den Glauben der zwölf Artikel weder zu reden noch zu disputieren.

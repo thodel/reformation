@@ -1,34 +1,9 @@
 # Seite 678
 
-3.
-288
-Die siebte Blutrede
-Ach, dass er derer wiss, die allen ihren Trost und Vertrauen
-haben,
-wenn [oder: da] er Rechttum gesprochen hat, so rührt er sein innerliches
-Krankheit an, die er meint allen Menschen
-verborgen sein, und spricht, "willst vollkommen sein," etholo-
-gice, nicht dass irgendjemand [oder: etwas] muss vollkommen machen, weder der
-einige Gott, sondern dass der Jüngling sich vermeint
-vorhergesagt [oder: zuvor] in seinen Werken, auf dem Weg der Vollkommenheit, in
-welchem doch nur eine Gleichstuerei [Heuchelei] war. Darum sprach Christus:
-"Du rechnest dein Gutes nach deinen Werken,
-und tust aber nun Werke, die die Liebe der Richtagen
-nicht verlegen [behindern/verhindern]." Willst du mein vollkommen sein, nach deiner
-Meinung, so verkaufe alles, was du hast. Hier gehen
-wir, dass der Jüngling nicht hat Glauben gehabt, son-
-dern Vertrauen auf seine Werke, und dieselben Werke,
-die hat er wetten [wagen] reizen [herausfordern], wie er hat gewählten,
-und so tut Gott Tage, was der rechte Glaube einfordert.
-So geht er dannen. Ihere [Jeremia] Kap. 31. [o. = Ort/Vers] Auf eine ver-
-gleichende Rede, und dienst [zielt] nicht auf das Joch, son-
-dern auf die Strafen, Mühen, und Arbeiten, die
-Gott uns Menschen zufügt. Ist Aija [Jesaja] Kap. 35.
-wird geredt, van dem Weg des Evangeliums, das alle die
-darum wohnen, die werden nicht verein sein. Also
-wird auch in dem Psalmen, für [statt] und Wasser, für
-Angst und Trübsal genommen, mit denen uns Gott
-anfechtet in dieser Zeit, nicht für einigerlei Joch.
-Es meint sonst auch ein Tagwasser [Morgentau]. Deshalb
-diese Orte alle, die kein Tagfuhr [keine Tagesreise] bewahren.
-Johannes Buchstabe
+**Die siebte Schlussrede**
+
+sah, dass er einer von denen war, die all ihren Trost und ihr Vertrauen in ihren Reichtum gesetzt haben. So rührt er ihm seine innerliche Krankheit an, von der er meint, sie sei allen Menschen verborgen, und spricht: «Willst du vollkommen sein» – «ethologice» (in der Redeweise des anderen [?]) gesprochen; nicht dass irgendetwas vollkommen machen könnte ausser dem einen Gott, sondern weil der Jüngling meint, er sei aufgrund seiner Werke auf dem Weg der Vollkommenheit, was doch nur eine Heuchelei war. Es ist, als spräche Christus: Du berechnest deine Güte nach deinen Werken und tust doch nur Werke, die deine Liebe zum Reichtum nicht verletzen. Willst du nun nach deiner Meinung vollkommen sein, so verkaufe alles, was du hast. Hier sehen wir, dass der Jüngling keinen Glauben gehabt hat, sondern Vertrauen auf seine Werke; und eben diese Werke hat er einschätzen wollen, wie es ihm beliebte. Und als Gott ihm sagt, was der rechte Glaube erfordert, da geht er davon.
+
+Jer 31 ist eine vergleichende Rede und dient nicht für das Fegefeuer, sondern bezieht sich auf die Strafen, Mühen und Beschwernisse, die Gott uns Menschen zufügt. In Jes 35 wird von dem Weg des Evangeliums geredet: dass alle, die darin wohnen, nicht unrein sein werden. Ebenso werden auch in dem Psalm Feuer und Wasser für Angst und Trübsal genommen, mit denen uns Gott in dieser Zeit anficht, nicht für irgendein Fegefeuer; es müsste sonst auch ein Fegewasser geben. Deshalb beweisen alle diese Stellen kein Fegefeuer.
+
+**Johannes Buchstab**

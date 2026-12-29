@@ -1,31 +1,7 @@
 # Seite 243
 
-# vermindert
-geben will, worauf Meister Niclas antwortet:
-"Ihr tut mir hier zu kurz. Ich bitte um
-die Ehre Christi, Euren Weg zu ergründen,
-sondern zu mehren. Denn ich mit Paulus
-an die Kolosser, im 1. Kapitel: Christum er-
-kenne als das oberste Haupt der Heiligen
-Kirche,
-weil er [ihn] allen Christen
-zur Seite steht hat. Und ob ich schon, ein anderes Haupt
-unter ihm erkenne, oder andere Häupter aus geführter
-[Grund] ende strafft, dann vieler Pfarreien, als zwingen
-öffentlich bekannt und gestanden hat,
-dass Meister Frantz und Berchsoldus Haller wohl
-hier zu Bern, für sieben Bischöfe genannt
-werden
-Diewijl min Christus / auch
-ein Haupt genannt wird wird dovumb
-#)
-Seine Ehre nicht gemindert, ob schon Meister Frantz und
-Berchtoldus Bischöfe heißen / Genauso meine
-ich auch der Häupter halb, nach meinem
-Verstand soll es auch so sein
-Berchtoldens
-Es ist mir so oft gesagt, dass ein Haupt der
-Kirche sein, sie selig und heil machen soll, so
-dass nun Christus allein vermag und Kinder
-kein Kreatur, und doch unser Gegenteil
-alles versucht, dass sie neben Christo, ein
+geben will.» Darauf antwortet Meister Niklaus: Ihr tut mir hier unrecht. Ich begehre die Ehre Christi in keiner Weise zu mindern, sondern zu mehren. Denn ich erkenne mit Paulus, Kol 1, Christus als das oberste Haupt der heiligen Kirche an, da er in allem den obersten Rang hat, auch wenn ich ein anderes Haupt unter ihm bekenne oder andere Häupter aus der angeführten Schrift. Denn eure Partei, nämlich Zwingli, hat gestern öffentlich bekannt und zugestanden, dass Meister Franz und Berchtold Haller hier zu Bern wohl zwei Bischöfe genannt werden können. Da nun Christus auch ein Haupt genannt wird, wird darum seine Ehre nicht gemindert, wenn auch Meister Franz und Berchtold Bischöfe heissen. So meine ich, nach meinem Verständnis sei es auch mit den Häuptern so.
+
+**Berchtold Haller**
+
+Es ist nun so oft gesagt worden, dass ein Haupt der Kirche zu sein heisst, sie lebendig und heil zu machen. Weil das nun Christus allein vermag und doch kein Geschöpf, und unsere Gegenseite doch alles versucht, um neben Christus der Kirche ein

@@ -1,0 +1,5 @@
+# Seite 398
+
+**St. Gallen**
+
+Gott verleihe uns abermals Erkenntnis der Wahrheit, Amen. Vorgebracht worden sind, förderlich zu einem gesunden Verständnis, etliche Sprüche und Erklärungen aus dem 6. Kapitel Johannes, die nach unserem Verständnis zu den Worten der Einsetzung des Nachtmahls des Herrn dienen, wie sie in den Akten [?] verfasst sind. Nun umfasst die vierte Schlussrede meiner Herren und Brüder, der Prädikanten, die sie in Ordnung aufgestellt haben: Der Leib und das Blut Christi könne nicht wesentlich und leiblich in dem Brot der Danksagung empfangen werden. Dagegen meine ich wie vormals, dass solches mit biblischer Schrift beider Testamente wohl bewiesen werden kann. Und zu einem Beweis dafür nehme ich erstens für mich die Worte Mt 26, die so lauten: «Als sie das Abendmahl miteinander einnahmen, hat Jesus das Brot genommen und gesegnet, auch gebrochen und seinen Jüngern gegeben und gesagt: Nehmt und esst, das ist mein Leib. Desgleichen auch den Kelch genommen und Dank gesagt und ihnen gegeben und gesprochen:

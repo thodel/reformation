@@ -1,0 +1,7 @@
+# Seite 145
+
+den wir so in langer Gewere und langem Besitz gehabt haben, dünkt es mich nötig zu sein, nach der Lehre des heiligen Petrus, 1 Petr 3, dass ich auch Rechnung gebe von meiner Hoffnung und meinem Glauben, da ich darum aufgefordert worden bin. Und ich will das freundlich und gütlich tun, mir und anderen zu weiterer Unterweisung, wie der heilige Paulus Gal 6 spricht: Ihr sollt einander unterweisen in dem Geist der Gütigkeit.
+
+Ich bitte aber Euch alle, meine Herren und fromme Christen, wie Ihr hier versammelt seid, durch Gottes willen: Welcher Meinung ein jeder auch sei, zürnt mir nichts, wenn ich etwas reden würde, das gleich nicht jedem nach seinem Glauben gefiele. Denn ich protestiere und bezeuge hier öffentlich vor Gott und den frommen Christen, dass ich mit Wissen und Willen oder aus Streitsucht und Frevel nichts vornehmen will oder begehre gegen den rechten, wahren christlichen Glauben, gegen das rechte Verständnis des heiligen Gotteswortes. Und wenn mir das begegnete, wovor Gott sei, so will ich es jetzt widerrufen haben. Weiter protestiere ich auch, dass durch mein Disputieren dem allgemeinen heiligen christlichen Glauben kein Nachteil erwachsen soll. Ich will auch für niemanden disputieren als für mich selbst.
+
+Es hat sich in etlichen Antworten derer begeben, die disputiert haben, von dem Spruch Mt 16, da Christus zu Petrus gesprochen hat: Ich werde Dir die Schlüssel geben; was Du bindest auf

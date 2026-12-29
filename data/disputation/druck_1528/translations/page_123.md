@@ -1,13 +1,9 @@
-Seite LIIII  
+# Seite 123
 
-**Schlußrede LIIII**  
+dem sind sie behalten.» Und ich bleibe noch heute dabei: Obschon Petrus für alle auf die Frage Christi geantwortet hat, so hat nach dem allem Christus ihm besonders die Gewalt der Schlüssel verheissen. Und wenn mein Herr Berchtold anführt, Christus habe manchmal etwas besonders verheissen, das er nachher anderen auch gegeben hat, so bringt er dabei nicht das Zeugnis offener Schrift, dass Christus das auch hier getan und die Schlüssel allen verheissen habe. Denn es folgt nicht: Christus hat das an einem anderen Ort getan, darum hat er es hier auch getan. Denn der Text ist hier deutlicher, dass er etwas Besonderes getan und geredet hat.
 
-Dann sind sie behalten worden. Und bleibe noch heute darauf, ob schon Petrus für alle, die die Fragen Christi gestellt haben, gewirkt hat. So hat nach alledem Christus besonders die Macht der Schlüssel verheißen. Und als mein Herr Berchtold einsetzte, hat Christus ebenfalls etwas besonders verheißen, das er später auch anderen geben wird. Dabei bringt er jedoch nicht die offene Schrift herbei, dass Christus das hier ebenfalls getan hat, die Schlüssel allen verheißen hat: dann folgt daraus nicht, dass Christus das an einem anderen Ort getan hat; deshalb hat er es hier ebenfalls getan; dann ist der Text hier höher, dass er besonders getan und geredet hat.  
+**Berchtold Haller**
 
-**Berchtoldus+**  
+Meister Niklaus führt an, dass Petrus die Schlüssel besonders verheissen und gegeben seien. Versteht er «besonders» als: allein verheissen und gegeben, so hat er die klaren Worte Christi Joh 20 gegen sich. Denn die Worte sind so klar: Mt 16, dass die Verheissung daselbst angezeigt ist; aber Joh 20 ist die Gewährung allen gegeben. So erstreckt sich zu Recht auch die Verheissung auf sie alle. Sodann habe ich ihm eine ähnliche Rede aus der Schrift angezeigt, wo der Herr wenigen verheisst und doch vielen gewährt. Das muss darum nicht in aller Schrift so sein, sondern ich habe nur ein Gleichnis gegeben nach Art der Schrift, und ich hätte dessen wohl gar nicht bedurft, denn die gegenwärtigen Worte sind für sich selbst deutlich und klar genug.
 
-Meister Niclaus führt herbei, dass Petrus besonders die Schlüssel verheißen hat, indem er sie gibt und versteht, dass das allein verheißen und geben ist. So hat er wieder die klaren Worte Christi Johannes im zwanzigsten Kapitel, dann sind die Worte so klar, Matthäus im XVI. Kapitel, das die Verheißung selbst zeigt. Aber Johannes im XX. Kapitel, die Leistung allen zu geben, ist so, dass sich auch künftig die Verheißung über alle erstreckt. Demnach habe ich in einer gleichen Rede der Schrift gezeigt, dass der Herr wenigen verheißen hat und vielen leistet; man muss deshalb nicht in allen Schriften so sein, sondern habe allein ein Gleichnis nach Art der Schrift, und das hätte wohl nichts bedürfen; dann sind die gegenwärtigen Worte für sich selbst höher und klar genug.  
-
-**Senger**  
-
-D ij
+**Sänger**

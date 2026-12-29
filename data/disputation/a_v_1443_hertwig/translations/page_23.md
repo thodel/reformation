@@ -1,65 +1,7 @@
 # Seite 23
 
-22  
-Alle Constantz berühmt, ist der  
-Blarer Prediger erschienen,  
-Hatte sich er-  
-laut gebrochen, dass er, und seine Mitbrüder  
-sollen, den Artikel gehalten,  
-und gepredigt haben, wollte den  
-erhalten, als christlich, und gerecht  
-wollte auch seiner Lehre nach zu Constantz getan  
-reden und Antwort geben,  
-Itlich von  
-Sühspurg, hatten sich erleuchtet  
-wie sie von deren Oberkeit,  
-zu lösen,  
-+ aber sun-  
-wollten zu lösen,  
-den Tri- Abgenerttipott,  
-stanlichen  
-und haben die erste Schlussrede, be-  
-Personen  
-stättigott,  
-Straßburg wegen, ist erschienen  
-von  
-Doctor Capito, und Doctor Bücerus  
-Prediger desselben, haben Doctor  
-Capito geredet  
-Diesen Artikel wie der erklärt  
-Hält ein Gemeinde  
-Kirchen zu Straßburg  
-der  
-durch die  
-"Si die-  
-alls dies haben die etliche zur här-  
-Prediganten  
-Prediganten gepredigt  
-etwas, jedoch aber Ihre Herren und  
-# vnnd alls  
-Obern von Straßburg, haben,  
-sie diese Cri-  
-inn, und seine Brüder  
-abgeüertigt  
-stanliche dis-  
-von Freiburg  
-Putation er-  
-Doctor Conradt Trayer, „Promunial“, und  
-langott  
-Ob  
-der  
-♂  
-Doctor Mützer  
-in vier  
-Artikeln, mit innen  
-zu disputieren, und nämlich, habe  
-Peter  
-8 Harkämen  
-Conradt  
-trâÿer, von Freiburg  
-vor darin  
-.  
-Schluss  
-Nämlich im xxiiii Jare  
-X alles er zu Straßburg,  
-gewesen,
+Als Konstanz aufgerufen wurde, ist der Prädikant Blarer erschienen. Er hat sich erläutert, dass er und seine Mitbrüder den Artikel so gehalten und gepredigt haben. Er wolle ihn als christlich und gerecht erhalten und wolle auch seiner Lehre halber, die er zu Konstanz getan habe, Rede und Antwort geben.
+
+Etliche von Augsburg haben sich erläutert, wie sie von keiner Obrigkeit, sondern von besonderen christlichen Personen abgefertigt seien zuzuhören, und haben die erste Schlussrede bestätigt.
+
+Von wegen Strassburg sind Doktor Capito und Doktor Bucer, die Prädikanten dort, erschienen. Doktor Capito hat geredet: Diesen Artikel, wie er durch die Prädikanten erklärt sei, halte die Gemeinde der Kirche zu Strassburg; sie als deren Diener haben ihn etliche Zeit her gepredigt. Und als sie von dieser christlichen Disputation vernommen, haben ihre Herren und Oberen von Strassburg ihn und seinen Bruder abgefertigt, falls Doktor Konrad Treger von Freiburg, der Provinzial, und Doktor Murner herkämen, um in vier Artikeln mit ihnen zu disputieren. Und nämlich habe Doktor Konrad Treger vor Jahren, nämlich im Jahr 24, als er zu Strassburg gewesen sei, Schluss-

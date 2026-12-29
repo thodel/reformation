@@ -1,31 +1,11 @@
 # Seite 591
 
-2
-Die fünfte Schlussrede,
-Martinus Bucer
-Alles, was durch Christus vollendet ist in Ewigkeit,
-dem mag der kein Mensch etwas zusagen. Christus
-hat mit jenem die Geheiligten in Ewigkeit voll-
-endet, darum mag der kein Mensch etwas mit
-seinem Opfern hinzufügen, darum so muss das Miss-
-opfern vergebens sein. Und so man vermeint, den
-Geheiligten damit etwas zu helfen, ist's Ver-
-leugnung des Todes Christi,
-Gidius Muur
-Dieweil Christus genug getan hat in Ewigkeit voll-
-kommenlich, wie eingeführt ist durch Herrn Martin Bucer,
-ist nichtsdestominder uns befohlen von Christo, dass wir
-uns teilhaftig machen mit dem täglichen Opfer der
-Danksagung und der Widergedächtnis der Messe,
-nicht darum, dass wir Christo zu Ehren mindern wollen,
-sondern dies begann mit Widergedächtnis des vor-
-einmal verbrachten Opfers. Will ich beweisen mit
-dem Spruch und denen Worten, die Christus hat ge-
-redet, dass zwei in meiner Gedächtnis. Dann Paulus
-zu den Korinthern hat uns ausgelegt die Gedächtnis,
-dieselbige ist Verkündung des Sterbens Christi.
-Das ist aber kundtlich, dann die Evangelisten klar
-anzeigen, wie da geändert worden das Osterlamm
-des alten [Bundes] gesagt, und eingesetzt das Osterlamm der Kirche
-denn es war nötig aufgrund des Textes, dass das Oster-
-lamm getötet wurde. Nun halt die Schrift Juny, Exodi.
+**Die fünfte Schlussrede**
+
+**Martin Bucer**
+
+Allem, was durch Christus in Ewigkeit vollendet ist, kann kein Mensch einen Zusatz tun. Christus hat mit seinem Tod die Geheiligten in Ewigkeit vollendet. Darum kann kein Mensch mit seinem Opfern etwas hinzutun. Darum muss das Messopfern vergebens sein und, wenn man meint, den Geheiligten damit etwas zu helfen, eine Verlästerung des Todes Christi.
+
+**Egidius Murer**
+
+Obwohl Christus vollkommen in Ewigkeit genug getan hat, wie durch Herrn Martin Bucer angeführt ist, ist uns nichtsdestoweniger von Christus befohlen, dass wir uns teilhaftig machen mit dem täglichen Opfer der Danksagung und dem Wiedergedächtnis der Messe, nicht darum, dass wir Christus sein Leiden mindern wollen, sondern um das Begehen mit dem Wiedergedächtnis des zuvor einst vollbrachten Opfers. Das will ich beweisen mit dem Spruch und den Worten, die Christus geredet hat: «Das tut zu meinem Gedächtnis.» Denn Paulus hat uns im Brief an die Korinther das Gedächtnis ausgelegt: Es besteht in der Verkündigung des Sterbens Christi. Das ist aber offenkundig, denn die Evangelisten zeigen klar an, wie da das Osterlamm des alten Gesetzes beendet und das Osterlamm der Kirche eingesetzt worden sei. Denn es war nötig, spricht der Text, dass das Osterlamm getötet würde. Nun enthält die Schrift, Ex

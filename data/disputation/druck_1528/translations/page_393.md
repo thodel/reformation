@@ -1,14 +1,17 @@
-Seite CLXXXIX  
-Schlußred. + CLXXXIX  
+# Seite 393
 
-derzeit – So dass das Recht verstanden wird, genügsam an den Tag gebracht, das Opfer der Messe gemäß Gottes, als ich vertraue und mich in der gemeinen christlichen Kirche unterrief, wo ich nicht gleichförmig dem Gotteswort gewesen wäre.  
+usw., ist, wenn sie recht verstanden werden, das Opfer der Messe genügend an den Tag gebracht als dem Wort Gottes gemäss, wie ich vertraue. Und ich unterwerfe mich der allgemeinen christlichen Kirche, wo ich dem Gotteswort nicht gleichförmig gewesen wäre.
 
-**Zwingli**  
-Wir haben an diesem Tag alles gehört, was sich selbst zu einem Zug darbot; dem sollte man nicht vertrauen. So aber mein Herr Pfarrer, der sich auch gar zu einem Richter macht, wäre das eine Lüge, wenn er jemandem etwas vorwerfen oder jemandes Urteil annehmen würde. Das Halbe würde bei dem gemeinen Unterschied bleiben. Wir bezogen uns auf die, die den gläubigen Verstand der Schrift besitzen.  
+**Zwingli**
 
-**Theobaldus Hůter**  
-Ich setze meine Sache, wie ich gesprochen habe, in die Hoffnung, dass sie unverzüglich vernommen wird.  
+Wir haben all unsere Tage gehört: Wer sich selbst zu einem Zeugen anbietet, dessen Zeugnis soll man nicht trauen. Da aber mein Herr Pfarrer sich auch gar zu einem Richter macht, soll er zusehen, wer es ihm befohlen hat oder wer ihm sein Urteil zugestehen wird. Deshalb wäre er wohl bei der gemeinsamen Unterschrift geblieben. Wir berufen uns auf die Gläubigen, die Verständnis der Schrift haben.
 
-Am xx. Tag Jenners. + Meister Johannes Dannberg  
+**Theobald Huter**
 
-IN nomine Domini, Amen. Hochgeehrte, ehrwürdige Herren. Wie diese Materie, die die Messe betrifft, ob sie ein Opfer sei oder nicht, wie auch immer zu einem genügsamen Teil darüber disputiert werden könnte: so begegnet mir ein Spruch des Paulus in meinem Bemühen, dienend für diese Materie, welcher Spruch Paulus zu den Hebräern schreibt, also: Ein  …  Bischof oder hoher Priester, der den Menschen aufgenommen hat …
+Ich stelle meine Sache, wie ich geredet habe, dahin und hoffe, damit nichts verdorben zu haben.
+
+**Am 21. Tag Januar**
+
+**Meister Johannes Dannberg**
+
+«In nomine Domini, Amen» (Im Namen des Herrn, Amen). Hochgelehrte, ehrwürdige Herren! Wiewohl über diese Materie, betreffend die Messe, ob sie ein Opfer sei oder nicht, zum Teil genügend disputiert worden wäre, so begegnet mir doch ein Spruch des Paulus, der nach meinem Bedünken auf diese Materie dient. Diesen Spruch schreibt Paulus Hebr 5; er lautet so: «Jeder Bischof oder Hohepriester, aus den Menschen aufgenommen, wird den Menschen

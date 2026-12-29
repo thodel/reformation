@@ -1,13 +1,17 @@
-Seite [X]  
-Die fünfte  
-Dann schreibt Daniel, dass es allein vier einhalb Jahre dauern würde, zu hören. Hier will ich das Schriftwort und den christlichen Lehrer beleuchten.  
+# Seite 388
 
-Ecolampadius.  
-[Initial D] Daniel schreibt in zweierlei Weise von der Aufforderung des Opfers. Einmal vier einhalb Jahre, wie im siebenten Kapitel. So ist es erfüllt unter Antiochos vor der Zeit Christi. Zum anderen, bei der Zerstörung Jerusalems, solche Aufforderung des Opfers, die Suche hier war für und für, wie Meister Wilhelm gesagt hat.  
-am nächsten Blatt.  
+Denn Daniel schreibt, dass es nur dreieinhalb Jahre aufhören werde. Hier will ich es der Schrift befohlen haben und dem christlichen Leser.
 
-Meister Wilhelm zwinglich  
-[Initial D] Deshalb bewahrt der Ort Daniel nicht, dass das Maß ein Opfer sei; dann an beiden Orten, die Zeit längst erfüllt ist, veranlassend, uns auch im rechten Verständnis der Gläubigen zu verstehen.  
+**Oekolampad**
 
-Johannes Büchstab.  
-[Initial D] Man will Schrift mit Schrift gegenüberlegen, und zwar allermeist die Schrift des alten Testaments mit den Schriften des neuen Testaments, damit sie klar werden. Wir finden an drei Orten, dass die Prophezeiungen Danieles uns dienen, nämlich Danieles im 16. Kapitel. So wird das vom Endchristen verstanden, dass er erhöht und groß gemacht wird, weil alles so Gott ist. Ja, er wird auch wunderbar wider den Gott aller Götter reden; darum wird ihm geraten, bis der Grimm ist; dann ist der Schluss schon gemacht; der Gott seiner Väter wird er nicht achten. Die Worte des heiligen Paulus an die Thessalonicher im ersten Brief dienen voll Kraft und geben diesen Worten einen Verstand.
+Daniel schreibt auf zweierlei Weise vom Aufhören der Opfer. Einmal auf dreieinhalb Jahre, wie im 7. Kapitel. Das ist unter Antiochus vor der Zeit Christi erfüllt worden. Zum anderen zur Zeit [?] der Zerstörung Jerusalems: Dieses Aufhören des Opfers währt für und für, wie Meister Ulrich gesagt hat.
+
+[Rand: Siehe hievor am nächsten Blatt.]
+
+**Meister Ulrich Zwingli**
+
+Deshalb beweisen die Stellen bei Daniel nicht, dass die Messe ein Opfer sei, denn an beiden Stellen sind die Zeiten längst erfüllt. Wir verlassen uns auch auf das rechte Verständnis der Gläubigen.
+
+**Johannes Buchstab**
+
+Da man Schrift mit Schrift auslegen soll und vor allem die Schriften des Alten Testaments mit den Schriften des Neuen Testaments erklärt werden sollen, finden wir an drei Stellen, dass die Prophetien Daniels auf uns dienen. Nämlich Dan 11 steht so, dass es vom Antichrist verstanden wird: Er wird erhoben und gross gemacht werden gegen alles das, was Gott ist. Ja, er wird auch wunderbarlich gegen den Gott aller Götter reden. Darum wird ihm gelingen, bis der Grimm aus ist, denn der Beschluss ist schon gemacht. Den Gott seiner Väter wird er nicht achten. Die Worte des heiligen Paulus 2 Thess 2 dienen wohl hierauf und geben diesen Worten ein

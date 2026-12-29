@@ -1,12 +1,7 @@
-Seite CCXXIII  
-Schlußrede. CCXXIII  
-Rung fürkomme. Die wollen nun wider das heilige Wort Gottes und wider die Lehre Christi und der Apostel, so mit großem Kosten, allenthalben aufgeführt sind Götzen, von welchen man Gott und die verstorbenen Heiligen hat verehrt; darum hat man die lebendigen Heiligen hier nicht geachtet, und wir haben die vorgenannte Schlussrede gepredigt.  
+# Seite 461
 
-Buchstab.  
-Die Bilder sollen angeboten werden oder zum Lernen mit göttlicher Ehr dienen; die Meinung wird nach Gottes Willen der Christen sein. Wir haben im Alten Testament, Exodus 25, dass Mose zwei Cherubim über die Arche anfertigen ließ; das Gleiche findet sich im dritten Buch des Königs, Kapitel 5.  
+zuvorkommen. Weil nun gegen das klare Wort Gottes und gegen die Lehre Christi und der Apostel mit so grossen Kosten allenthalben Götzen aufgerichtet sind, in denen man Gott und die verstorbenen Heiligen verehrt hat, während man die lebendigen Heiligen hier auf Erden nicht geachtet hat, haben wir die vorangestellte Schlussrede gepredigt.
 
-Kapitel. Sie selbst sind allein für die Bildnutzung geachtet worden und nicht für den Götzendienst; darum sind sie nicht verboten: ebenso die Schlange Erins, weil sie ein Bild und Zeichen ist, bleibt sie bestehen. Aber nachdem er angebetet worden war, hat König Ezechias von Juda sie zerbrochen (4 Könige, Kapitel 8).  
+**Buchstab**
 
-Darum, wir christlichen Menschen, die wir die Erkenntnis von Gottes Hand und seiner Heiligen besitzen, aber nicht die sichtbare Hand sehen, können wir auch ihre Bildnutzung haben; so spricht Paulus zu den Römern, Kapitel 1. Das unsichtbare Wesen Gottes wird offenbar; es wird in der Geschichte der Schöpfung der Welt dargestellt: Wie wir den Schöpfer nicht sehen, aber die Geschöpften sehen, so sehen wir die Dinge nicht, aber durch die Bilder werden sie uns verständlich; daher sollen wir das Gedächtnis an die Bilder bewahren.  
-
-Kkē iij
+Was die Bilder betrifft, dass sie anzubeten oder mit göttlicher Ehre zu ehren [?] seien: Dieser Meinung wird, so Gott will, kein Christ sein. Wir haben im Alten Testament Ex 25, dass Mose zwei Cherubim auf die Lade machen liess, desgleichen 1 Kön 7. Diese sind nur für Bildnisse und nicht für Abgötter gehalten worden; darum sind sie nicht verboten gewesen. Desgleichen die eherne Schlange: Solange sie ein Vorbild und Zeichen gewesen ist, ist sie geblieben. Aber nachdem sie angebetet worden ist, hat sie Hiskia, der König von Juda, zerbrochen, 2 Kön 8. Darum können wir Christenmenschen, weil wir die Erkenntnis Gottes und seiner Heiligen haben, sie aber nicht gesehen haben, auch ihre Bildnisse haben, wie Paulus Röm 1 spricht: «Das unsichtbare Wesen Gottes wird ersehen, wenn man es wahrnimmt an den Geschichten der Schöpfung der Welt.» Wie wir also den Schöpfer nicht gesehen haben, aber die Geschöpfe sehen, gleicherweise können wir, wenn wir die Dinge nicht sehen, die durch die Bilder bedeutet werden, zu ihrem Gedächtnis die Bilder haben.

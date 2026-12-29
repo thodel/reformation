@@ -1,40 +1,7 @@
 # Seite 7
 
-gehört  
-lemab  
-am Ende  
-bei Clein  
-Zeichen  
-allen Zweifeln, mit einer beständigen Wirkung  
-des heiligen Geistes, unser vorsichtiges, weises,  
-und gnädig hat Rat und Bürger  
-dieser lobenswerten Stadt Bern bewegt  
-sind, von Erben, hochgelehrten christlichen  
-lichen Herren und Brüder freundlich zu  
-beschreiben, Euch gewisser Wahrheit von  
-um zu erkunden, damit möglicherweise  
-allenthalben zu rufen  
+[Rand: Gehört hinab ans Ende beim kleinen Zeichen.]
 
-in ihrer Gewissen  
-gegen Gott und zu gutem Frieden unter  
-einander kommen mögen, nun dem  
-also nachzukommen, sind wir unwürdigen  
-Diener und Prediger, des heiligen Buangel  
-Linns, nun Bruder Berchtold und Johan  
-fordern unseres Glaubens und Predigt  
-Gehalt zu geben, dass wir,  
-mit samt allen dem so das Mangelien  
-bekennen unbittig sind, und nach Ordnung  
-ausgezeichneter Artikel / auch allen Reden so dar  
-aus möchten vollgnädig zu antworten und  
-mit gewaltiger Schrift zu bewahren  
+allen Zweifel, nicht ohne besondere [?] Wirkung des Heiligen Geistes, unsere vorsichtigen, weisen und gnädigen Herren Räte und Burger dieser löblichen Stadt Bern bewegt worden, euch ehrbare, hochgelehrte, christliche Herren und Brüder freundlich herzuberufen, um von euch die gewisse Wahrheit zu erkunden, damit männiglich allenthalben zur Ruhe in seinem Gewissen gegen Gott und zu gutem Frieden untereinander kommen könne. Um dem nun nachzukommen, sind wir unwürdigen Diener und Prediger des heiligen Evangeliums, mein Bruder Berchtold und ich, aufgefordert worden, über unseren Glauben und unser Predigen Rechenschaft zu geben. Dazu sind wir samt allen denen, die das Evangelium bekennen, erbötig, und zwar, nach der Ordnung der aufgezeichneten Artikel und auch auf alle Reden, die daraus folgen könnten, zu antworten und es mit gewaltiger Schrift zu bewähren.
 
----  
-
-Wir beziehen auch hiermit, dass wir wieder  
-kommen Artikel unseres alten christlichen  
-Glaubens nutzen handeln wollen, der also  
-lütet Ich glaube in Gott Vater per wir Hand-  
-auch nützlich  
-hin uns gnomen wider den  
-einfältigen Einsatz des Nachteils unseres
+Wir bezeugen auch hiermit, dass wir wider keinen Artikel unseres alten christlichen Glaubens etwas handeln wollen, der also lautet: Ich glaube an Gott Vater etc. Und wir haben uns auch nichts vorgenommen wider die einfältige Einsetzung des Nachtmahls unseres

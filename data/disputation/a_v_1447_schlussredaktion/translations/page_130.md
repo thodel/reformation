@@ -1,33 +1,3 @@
 # Seite 130
 
-Luther
-50.1
-dem gemeinen Mann einen wächsernen Glauben
-gleichsam
-einzubilden. Ich befürchte, er werde erzürnt, darum,
-dass ihnen Glauben gegeben werden wird und dass er
-weiter fortfährt, wie das ein Jeglicher, der
-den Geist des Herren hat, die Schrift stets
-wissen mag und soll. Will ich ihn verste-
-hen, woher es kommt, dieweil er doch mit
-wenig
-zugewandt, sondern trefflich in der Schrift
-geübt ist und großen Verstand der Schrift hat,
-dass er sich so trefflich entzweit in den
-höchsten Stücken des Glaubens mit seinen Mit-
-Dieweil er doch verzehrt, so
-brüdern.
-hoch perimiert und brüskiert hat.
-Nämlich
-mit dem guten und mit der kleinen von
-Wittenberg. Es muss ja einer in diesem
-Fall Unrecht haben, dass sie sich je beider
-der Schrift berühmen. Offensichtlich des Geistes
-der Schrift. Nun sagt Luther, er sei der
-Sachen gewusst und grüßt, dass seine Wider-
-Partei Verführer, Sinner und Zertrenner chri-
-stlicher Einigkeit seien und wissen, dass bei ihnen
-der Geist des Herren sei und was Geistes
-er ihnen zulegt. Nämlich Meister Ulrich
-Zwingli, samt einigen anderen, unterlasse ich
-zu melden von wegen der christlichen
+wachsenen Glauben dem gemeinen Mann einzuprägen. Ich erachte, er werde sagen: darum, dass ihnen Glauben gegeben werde. Und da er weiter vorbringt, dass ein jeglicher, der den Geist des Herrn hat, die Schrift selbst wissen kann und soll, will ich ihn fragen [?], woher es kommt, da er doch nicht ein wenig, sondern trefflich in der Schrift geübt ist und grosses Verständnis der Schrift hat, dass er sich so gewaltig in den höchsten Stücken des Glaubens mit seinen Mitbrüdern entzweit, die er doch vor Zeiten so hoch gerühmt und gepriesen hat, nämlich mit dem Luther und mit der Kirche von Wittenberg. Es muss ja einer in diesem Fall unrecht haben, da sie sich ja beide der Schrift rühmen, desgleichen des Geistes der Schrift. Nun sagt der Luther, er sei der Sache gewiss und wisse, dass seine Gegenpartei Verführer sind und Zertrenner christlicher Einigkeit, und er wisse, dass bei ihnen kein Geist des Herrn sei. Und was für einen Geist er ihnen zulegt, nämlich Meister Ulrich Zwingli samt den anderen, das unterlasse ich zu melden, wegen der christlichen

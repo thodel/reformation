@@ -1,36 +1,13 @@
 # Seite 727
 
-Oamestr
-# also
-Wm
-47
-Die vierte Schlussrede,
-denn Sie haben Juni, einen Bruch, wie erst gesagt ist,
-dass Ihr Eid gebrochen mit Mutwillen, und wollen
-Euch dann verehelichen, und haben aber den ersten Glauben
-gebrochen, das ist, Ihr habt ungerechtfertigt oder
-verbrecherisch gelästert, ehe Ihr einander nachgefragt
-habt, ehe Ihr wegen des Ansehens zur Kirche gekommen,
-damit Ihr der ganzen verlassenen Witwen gewesen,
-was doch Euer nie gewesen ist, und haben also Betrug
-getan, das ist falsch, den ersten Glauben gebrochen,
-und wird hier des Gelübdes mit Bedacht gedacht, denn
-In der Aufnahme der Witwen werden alle Gelegen-
-heiten angezeigt, die zur selben Ordnung dienen.
+**Die neunte Schlussrede**
 
-Aber Paulus erlaubt dabei nicht, dass man ihnen
-irgendein Gelübde zumuten solle, daraus zu
-schließen, dass es nicht dazu dient, die menschlichen Gelübde zu be-
-wahren. Von der Hand am Pflug, Lukas 9, redet
-Christus von denen, die das Evangelium predigen,
-dass die Vorfahrer nicht hinter sich schauen sollen,
-und redet nicht von den Gelübden, die von den Men-
-schen erdacht sind, denn in denselben Vorfahren
-ist Hinter-sich-gehen.
-25. Jans Jonners
-Xm
-Johannes Buchstab
-Oft die gestrigen Rede Meister Ulrichs. Antwort:
-Ich kurzlich also, meine Meinung ist nicht,
-dass Paulus hier rede von den Priestern des alten
-Testaments, weiter, dass die Gelübde des alten
+Denn sie haben einen Brauch an sich, wie eben gesagt, dass sie sich mit Mutwillen vergehen und sich dann verheiraten wollen. Und sie haben doch den ersten Glauben gebrochen, das heisst, sie haben Unkeuschheit getrieben oder unehrbar gelebt, ehe sie nach der Ehe gefragt haben. Sie sind auch unter dem Anschein zur Kirche gekommen, als gehörten sie zu den ganz verlassenen Witwen, was sie doch nicht gewesen sind, und haben so Betrug begangen. Das heisst also für Paulus den ersten Glauben brechen, und hier wird des Gelübdes nicht gedacht. Denn bei dem Aufnehmen der Witwen werden alle Umstände angezeigt, die zu dieser Ordnung dienen; aber Paulus lehrt dabei nicht, dass man ihnen irgendwelche Gelübde zumuten solle. Darum dient diese Stelle nicht dazu, die menschlichen Gelübde zu beweisen.
+
+Von der Hand am Pflug, Lk 9: Da redet Christus von denen, die das Evangelium predigen, dass sie fortfahren und nicht hinter sich sehen sollen, und redet nicht von den Gelübden, die von den Menschen erdacht sind. Denn in diesen fortzufahren, heisst rückwärts zu gehen.
+
+**Samstag, am 25. Tag des Januars**
+
+**Johannes Buchstab**
+
+Auf die gestrige Rede von Meister Ulrich antworte ich kurz so: Meine Meinung ist nicht, dass Paulus hier von den Priestern des Alten Testaments redet. Weiter: Dass die Gelübde des Alten

@@ -1,11 +1,9 @@
-Seite CLXXIII  
+# Seite 361
 
-**Schlußred. CLXXIII**  
+**Johannes Buchstab**
 
-**Johannes Buchstab.**  
+Im Namen der Heiligen Dreifaltigkeit und des ganzen himmlischen Heeres, Amen. Wir finden bei dem Propheten David, Ps 109, desgleichen Hebr 7, dass Christus in Ewigkeit ein Priester nach der Ordnung Melchisedeks ist. Dieser Melchisedek, ein König zu Salem, hat Abraham Brot und Wein hervorgetragen, ihn gesegnet und gesprochen: «Gesegnet sei Abraham dem höchsten Gott, der Himmelreich und Erdreich geschaffen hat», Gen 14. Da nun das hervorgetragene Brot und der Wein eine Figur Christi gewesen ist, wie da oben angezeigt ist, so muss auch folgen, dass Christus auch etwas gebraucht habe, das sich dem Melchisedek gleichförmig gemacht hat. Und wie Melchisedek dem Abraham Brot und Wein als ein Opfer hervorgetragen hat, so ist bisher der Leib Christi in der Gestalt des Brots aufgeopfert worden.
 
-Im Namen der heiligen Dreifaltigkeit und alles himmlischen Heeres, Amen. Wir finden bei dem Propheten David, Psalm 99, das Gleiche zu den Hebräern, Kapitel 7. Christus ist in Ewigkeit ein Priester nach der Ordnung Melchisedechs. Der selbe Melchisedech, ein König zu Salem, hat Abraham Brot und Wein gebracht und gesagt: Gesegnet sei Abraham, dem höchsten Gott, der Himmel und Erde geschaffen hat (Genesis 12). Da nun das von Abraham getragene Brot und der Wein eine Figur Christi sind, wie oben gezeigt, muss auch das, was Christus gebraucht hat, ihm gleichförmig gemacht worden sein. Und wie Melchisedech Abraham Brot und Wein als Opfer brachte, so ist bis hierher der Leib Christi in Gestalt des Brotes geopfert worden.  
+**Berchtold Haller**
 
-**Berchtoldus Haller.**  
-
-Weil Melchisedech eine Figur Christi und Christus ein Priester nach der Ordnung Melchisedechs ist, lehrt Paulus zu den Hebräern, Kapitel 7. Aber Melchisedech habe Brot und Wein für Abraham zu einem Opfer getragen; das steht im Text von Genesis 12 nicht. Es hat auch Abraham nicht erlaubt, dass der übrige Priester Gottes ihm als einer Kreatur opfert. Darum ist die Schrift zugefügt, dass Melchisedech Brot und Wein zu einem Opfer getragen hat, und ein solches Argument dient gar nicht der Schlussrede.
+Wie Melchisedek eine Figur Christi sei und Christus ein Priester nach der Ordnung Melchisedeks, lehrt Paulus Hebr 7. Dass aber Melchisedek dem Abraham Brot und Wein zu einem Opfer hervorgetragen habe, gibt der Text nicht her, Gen 14. Es hätte es auch Abraham nicht gestattet, dass der oberste Priester Gottes ihm als einem Geschöpf opferte. Darum ist es der Schrift hinzugetan, dass Melchisedek Brot und Wein zu einem Opfer hervorgetragen habe, und dieses Argument dient gar nicht gegen die Schlussrede.

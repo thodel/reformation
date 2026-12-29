@@ -1,45 +1,7 @@
 # Seite 42
 
-das  
-ist  
-lib  
-u  
-41  
-und weiß ein Sankt Peter und aller  
-6  
-Ihr St‑Brief, um einen auf erleuchteten Dienst durch  
-pomē geept wirt so ist wz mitt bewert  
-das da Schrift nachzureden Panis oder  
-einiger anderer Apostel Gottes mich ein hopen  
-der Kirchen gegangen worden und sollte den  
-bishermatter der sprechen Pauli 🜁 4 dn. exsy  
-Cor‑Vorantwürger, dort Paulus von  
-und aus geliehenen Schriften soll man sie halten  
-fir diemer thuß und schaffner das ist  
-Prediger der gehemmissen Gottes württ  
-das heiligen Evangelien, darvon pat es wy  
-das er geschlossen kungen, was er gna das es  
-zum jen. Hapt mager mög, gebürs ipz Ihr  
-der geistliche Herr, er kann sie enden, das  
-sie kräftig sind, Sankt Paulus Pernienler  
-Bungen mit Ihns Churösli da, schienen kann  
-also  
-die Herren, andere, da er und geben, ihr die er  
-und s: buden, in erkenn gebunden die mitt glaubt  
-Dann dass sie Sie und Kinder Grafen, die das Werk Abraham, und  
-rcꝰ  
-darum so ein Orden er gestrichen, das kann von Ime  
-Ist ein Haupt mögen genäht werden)  
-Bischafter, Herr Marti Butter, Lang nicht  
-bewären, das da nam eins hopt, sam  
-Z  
-Petern und seine Machkommen möge geben  
-werden, sein zu dem Spruch in ersten kurz: cap. 15.  
-den ich habe beim Gehörten von dem Königsauge  
-und zu der selben, die ich verstoß, so sei er  
-in alle Geschäfte, das sonne der König  
-Bemüht ein göttlich zu haben, zu gehören und möge zu leiten  
-werden wenn Sankt Peter auch einem anderen Abt  
-sind Nachkommen erzählt allen die Ursache  
-seiner äußeren Rehnung und für gewachsen als  
-war die Weltlicht Gewalt, der auch von gewiesen
+und alles Tun Sankt Peters und aller Apostel durch Paulus nur ein äusserlicher Dienst genannt wird, so ist noch nicht bewiesen, dass der Schrift nach zu reden Petrus oder irgendein anderer Apostel Gottes ein Haupt der Kirche genannt werden könne. Und der Beichtvater sollte den Spruch von Paulus, 1 Kor 4, beantworten, wo Paulus von sich und seinesgleichen schreibt, man solle sie für Diener Christi und Verwalter halten, das ist Prediger der Geheimnisse Gottes, nämlich des heiligen Evangeliums. Darum steht es noch aus, dass er Schrift zeige, was er nehme, das ihn zum Haupt machen könne. Christus ist allein der geistliche Herr; er kann sie ändern, dass sie kräftig sind. Die Lehre von Sankt Paul und Petrus bringt nichts, Christus leite sie denn. Niemand kann die Herzen ändern als er; und sie geben so Christus die Ehre, und sie binden, das heisst, sie erkennen als gebunden die, die nicht glauben. Denn die sind Kinder Abrahams, die die Werke Abrahams tun. Darum fordere ich Schrift von ihm, dass Petrus wegen seines Amtes ein Haupt genannt werden könne.
+
+**Beichtvater**
+
+Herr Martin Bucer verlangt von mir zu beweisen, dass der Name eines Hauptes Sankt Peter und seinen Nachfolgern gegeben werden könne. Er redet zu dem Spruch im ersten Buch, Kap. 15, den ich vom König Saul hier angeführt habe, und wie dieser zu verstehen sei; so sagt er ohne alle Schrift, dass dem König Saul der Name eines Hauptes eigentlicher zugehört habe und zugelegt werden könne als Sankt Peter oder einem oder allen seinen Nachfolgern. Er nennt allein die Ursache seiner äusserlichen Regierung und seiner Gewalt, als wäre die weltliche Gewalt, die auch von Gott ist,

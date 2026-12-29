@@ -1,0 +1,5 @@
+# Seite 715
+
+verbrannt wird, so sind sie Holz, Heu und Stoppeln gewesen. Und obwohl der Prediger einen Schaden erleidet an denen, die er gelehrt hat, so wird er doch selig werden, wenn er durch das Feuer aller Anfechtung unverrückt im Glauben hindurchdringt.
+
+Darum heisst «bauen» hier lehren und predigen. Das Fundament ist Christus. Das Werk, das da gebaut wird, sind die, welche das Wort hören und annehmen, 1 Kor 9: «Seid ihr nicht mein Werk in Gott dem Herrn?» Das Feuer ist Anfechtung, Verfolgung und Bedrängnis, die allen Gläubigen heilsam ist, Sach 13: «Ich werde den dritten Teil durch das Feuer führen und werde sie brennen, wie das Silber gebrannt wird; ich werde sie prüfen, wie das Gold geprüft wird.» Das Gold aber, Silber und Edelstein sind die, welche das Wort Gottes angenommen haben und eher den Tod litten, ehe sie davon abstünden. Holz, Heu und Stoppeln sind die, welche eine Zeit lang glauben; wenn aber die Anfechtung kommt und sich das Feuer der Trübsal und Verfolgung erhebt, so fallen sie dahin wie

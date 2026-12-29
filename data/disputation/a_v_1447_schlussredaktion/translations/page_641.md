@@ -1,24 +1,21 @@
 # Seite 641
 
-Die fünf Einreden,
-Das Fürbitten der auserwählten Heiligen im Himmel,
-will ich beweisen aus dem Propheten Jeremia, im
-Kapitel 15, da er spricht: Wenn Mose und Samuel vor
-mir stünden, so ist mein Ohr nicht dem Volk zugeneigt.
-Hier ist offenbar, dass der Prophet Jeremia geredet hat
-von den Abgestorbenen im Himmel, denn zu der
-Zeit sind sie längst gestorben gewesen.
-Meister Ulrich Zwingli,
-Ich frage: Ob Mose und Samuel vor der Zu-
-kunft Christi im Himmel gewesen seien, oder nicht.
-Egidius Murer
-spricht: Nein.
-Meister Ulrich Zwingli:
-So ist euer Argument nichtig!
-Egidius Murer:
-Gott hätte angezeigt in diesem Ausspruch, dass die Abge-
-storbenen wohl für uns bitten mögen, warum was
-wollte er hervorrufen, wenn Mose und Samuel vor
-mir stünden, wenn es ihnen nicht hätte mögen zuge-
-legt werden, zu bitten? Als das wäre eine unge-
-schickte Rede, wenn man spräche, von wem auch immer.
+**Die sechste Schlussrede**
+
+Die Fürbitte der auserwählten Heiligen im Himmel will ich aus dem Propheten Jeremia beweisen, im 15. Kapitel, wo er spricht: «Wenn Mose und Samuel vor mir stünden, so ist meine Seele nicht diesem Volk zugewandt.» Hier ist offenbar, dass der Prophet Jeremia von den Verstorbenen im Himmel geredet hat, denn zu der Zeit waren sie längst gestorben.
+
+**Meister Ulrich Zwingli**
+
+Ich frage Euch, ob Mose und Samuel vor der Ankunft Christi im Himmel gewesen seien oder nicht.
+
+**Egidius Murer**
+
+Ich spreche: Nein.
+
+**Meister Ulrich Zwingli**
+
+So ist Euer Argument nichts.
+
+**Egidius Murer**
+
+Gott hat in diesem Spruch angezeigt, dass die Verstorbenen wohl für uns bitten können. Denn wozu wollte er sprechen: «Wenn Mose und Samuel vor mir stünden», wenn es ihnen nicht hätte zugeschrieben werden können zu bitten? Das wäre eine ebenso ungeschickte Rede, wie wenn man spräche: Wenn Sonne und

@@ -1,0 +1,5 @@
+# Seite 161
+
+Hierauf ist ihm geantwortet: Erstens, dass seine Einrede ohne Schrift ist und deshalb hier nicht zu beantworten. Der Text ist klar, dass er von der Gemeinde redet, bei welcher der sündige Bruder von einem jeden angegeben werden kann. So will der Provinzial selber unter dem Namen Sünde an dieser Stelle auch Ketzerei und falsche Lehre verstanden haben. Daraus folgt dann, dass er auch einem jeden Christen zugeben muss, solche zu beurteilen. Denn nach dem Gebot Christi soll ein jeder seinen sündigenden Bruder strafen; das kann er nun nicht mit Recht tun, er habe ihn denn zuvor recht und billig als einen Sünder und Irrenden beurteilt.
+
+Zum anderen: Weil seine menschliche Einrede bei den Einfachen einen Schein haben könnte, als ob mehr Einigkeit im Glauben zu hoffen wäre, wo die Sachen des Glaubens durch ein allgemeines Konzil entschieden würden, so ermahne ich euch, liebe Christen: Wollt dessen eingedenk sein, was ich euch heute aus göttlicher Schrift hell und klar dargetan habe, nämlich dass rechtes Verständnis des Wortes Gottes und Einigkeit des

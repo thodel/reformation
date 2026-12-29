@@ -1,28 +1,21 @@
 # Seite 37
 
-Marx, wir der Priester  
-Ime Er vernein sine bruder gevalle dise  
-Jungkell wie euch im sullen arment  
-zu Schrift zu bringen, so warnt er im Präsens,  
-Vihrnärge In der Ynsell Alexens borg.  
-60  
-Er hat weder über den heiligen Prediger  
-hier auf  
-gehoben, darum hofft er gar nicht.  
-das anzuerkennen. Er hat aber etwas  
-dieses handelt beweffed zu Schrift  
-gestellt, und wollte also die Predigten  
-dan anweder zu Witte Erlerung stilhs  
-artigkelt, und und so er den Präsidenten  
-grüellig welle er es verläst bf  
-Also haben in die presideren hauff heisst  
-setzen!  
-Viehtuetter  
-Nach dem Uwegend ässenn  
-der Rudestals  
-M. Frantz dar und begänt  
-vermengklegen von disemals der Bichnatter In der Unsell herfurge-  
-erst zehaben, verruffe durch die presidenen  
-hatt die verred  
-widerzgut  
-gepött.
+**Herr Marx**
+
+Wie der Prior.
+
+**Herr Prior**
+
+Er meine, diese Artikel gefielen seinen Brüdern wie auch ihm. Die, die nicht anwesend waren, sollen ihre Antwort schriftlich bringen.
+
+**Herr Beichtvater in der Insel, Alexius Grat[?]**
+
+Er habe in seiner […] weder öffentlich noch heimlich Predigten gehalten; darum hoffe er, er habe[?] niemandem darüber zu antworten. Er habe aber etwas, was diese Sache betrifft, in Schrift verfasst und wolle also die Prädikanten damit anreden zu weiterer Erläuterung dieses Artikels; und falls es den Präsidenten gefällig sei, wolle er es verlesen […].
+
+Also haben ihn die Präsidenten sich hier oben setzen heissen.
+
+**Beichtvater. Nach dem Morgenessen**
+
+Unterdessen stand zuerst Meister Franz da und begehrte von jedermann Ruhe und hat die Vorrede wieder angeführt mit Gebet etc.
+
+Zuerst wurde der Beichtvater in der Insel durch die Präsidenten hervorgerufen.

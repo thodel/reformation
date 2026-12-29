@@ -1,31 +1,5 @@
 # Seite 405
 
-(B)
-Als Paulus den Rheinländern lehrte, der da weise sagt, der
-soll weissagen secundum Analogiam fidei. Das ist:
-Alles, was die Auslegung dem Glauben gemäß sei.
-Wo wir nun annehmen solche Auslegung Her-
-opferers oder andere, auch dann, dass uns solch
-namentlich Brot, uns Wesen des Leibes Christi (wäre),
-so würde solches dem Glauben zuwider sein, denn
-unser Glaube hält inne, dass der römische Gottes (Sohn) die
-menschliche Natur an sich genommen hat aus dem
-Samen Wrahs [des Weibes] und noch ungelöscht noch kein
-ander Gräuel. So aber der Leib Christi wesentlich
-Brot wäre, aus Kraft des Wortes wesentlich,
-so wird auch das darauf folgen, dass Christus
-denn also getan hätte, das Brot in Seine Natur
-genommen, welches christliche Ohren scheuchen zu
-hören, und also würde also seine Auslegung nicht
-gemäß sein christlichem Glauben. Wollte aber
-er ein anderes Tropus oder Figur zu Wege, in führen
-in diese Worte, so muss er auch solche bestätigen
-und wird sich und desto weniger auch erfinden,
-dass sich andere figürliche Reden wider die Ein-
-fältigkeit des Glaubens setzen. Merke, alles,
-durch meinen Herrn, die Predikanten, gesagt ist wider
-die Argkehle. Er ist aufgefahren zu den Himmeln, und
-ist zukünftig zu richten, wer die Lebendigen
-und die Toten.
+wie Paulus zu den Römern lehrt: Wer da weissagt, der soll weissagen «secundum analogiam fidei» (gemäss der Analogie des Glaubens), das heisst so, dass die Auslegung dem Glauben gemäss sei. Wenn wir nun die Auslegung des Herrn Pfarrers annähmen, oder auch eine andere als die, dass uns solches sakramentliche Brot den Leib Christi bedeute, so würde solches dem Glauben zuwider sein. Denn unser Glaube enthält, dass der Sohn Gottes die menschliche Natur aus dem Samen Abrahams an sich genommen habe, und weder die Engel noch irgendeine andere Kreatur. Wenn aber der Leib Christi aus Kraft des Wortes wesentlich Brot sein wird, so wird auch das daraus folgen, dass Christus und somit Gott das Brot in seine Natur genommen hätte, was christliche Ohren zu hören scheuen; und so würde diese seine Auslegung dem christlichen Glauben nicht gemäss sein. Wollte er aber einen anderen Tropus oder eine Redefigur in diese Worte einführen, so müsste er auch solche bestätigen; und es wird sich nichtsdestoweniger auch finden, dass sich andere figürliche Reden gegen die Einfachheit des Glaubens setzen, nämlich, wie durch meine Herren, die Prädikanten, gesagt ist, gegen die Artikel «Er ist aufgefahren zu den Himmeln, und ist zukünftig, zu richten über die Lebendigen und Toten».
 
-Pfarrer von Sanigat:
+**Pfarrer von St. Gallen**

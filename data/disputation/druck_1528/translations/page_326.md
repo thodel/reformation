@@ -1,17 +1,11 @@
-Seite [X]  
-*Analogia fidei.* **Die vierte**  
+# Seite 326
 
-Ansehen) So berufen wir die Ähnlichkeit des Glaubens mit dem Instrument oder Brief der Schriftzeit; ich möchte noch viel mehr Gründe anführen, die wir jedoch aus Gründen der Kürze weglassen.  
+sehen), so berufen wir die Ähnlichkeit des Glaubens mit dem Instrument oder Brief der Schrift zum Urteil. Wir könnten wohl noch viel mehr Gründe anzeigen, die wir aber der Kürze wegen ersparen.
 
-### Pfarrer von sanct Gallen.  
-[V]ingeleitete Probe zu volkstümlicher Erklärung des Fürnehmens, betreffend die vierte Conclusio; sind eingeführt etliche Sprüche aus dem v. Cap. Johannes, vormals erklärt.  
+[Rand: Analogia fidei (Entsprechung des Glaubens).]
 
-Wir erläutern, wie zuvor unter welchem einer ist: nämlich das Fleisch ist nicht nützlich, der Geist ist das, was uns lebendig macht. Aus diesem Grund verstehen wir, dass wir solches nicht verachten oder ihm entgegenstehen dürfen, insbesondere nicht die leibliche Nähe des Leibes Christi, sondern nur das, was vom fleischlichen Verderb oder Missverständnis stammt. Dann wird das Fleischlich‑Verweisende, ein Sohn des Joseph, wie er ihnen sein Fleisch zum Essen geben kann, in vielen anderen Dingen offenbart; viele andere übernatürliche Taten werden gezeigt: im Durchgang des roten Moors, in der Sprengung des himmlischen Brotes, in anderen Wunderwerken, die durch Mose verfasst sind.  
+**Pfarrer von St. Gallen**
 
-So soll nun die Figur oder Bedeutung des Leibes Christi nützlich und gut sein – je mehr wir das erkennen, desto mehr soll es an jedem Einzelnen wirksam werden. Christus ist nicht allein leiblich im Geist des Glaubens genossen, sondern auch gekreuzigt für unser aller Heil, das unerschütterlich ist.  
+Auf die eingelegten Beweise zu vollkommener Erklärung des Vorhabens, die vierte Conclusio betreffend, sind etliche Sprüche aus Joh 6 eingeführt, zuvor erklärt; die befehlen wir wie zuvor. Unter diesen ist einer, nämlich: Das Fleisch ist nichts nütze, der Geist ist es, der uns lebendig macht. Aus all dem verstehen wir, dass solches dem leiblichen Genuss des Leibes Christi nicht Abbruch tue oder zuwider sei, sondern dass solches vom fleischlichen Urteil oder Verstand gesagt sei. Denn fleischlich war es zu zweifeln [?], er sei ein Sohn Josephs, wie er ihnen sein Fleisch zu essen geben könnte, er, der in vielen anderen Sachen viele andere übernatürliche Taten eröffnet hat: im Durchgang durch das Rote Meer, in der Speisung mit dem Himmelsbrot und in anderen Wunderwerken, durch Mose verfasst.
 
-Der gleiche Gedanke gilt über diesen Spruch: Es ist eine Erklärung, die die Schrift zugegen haben möchte, durch die das Leibliche berührt wird, mit reinigendem Geist, sodass das Wesentliche gereinigt wird.  
-
-Soll nun der Leib oder das Fleisch keinen Nutzen haben, so wird er doch vom heiligen Geist empfangen; in ihm wohnt die Vollkommenheit der Gottheit, die zur Gemeinschaft gehört.  
-
-Am I. Kapitel: Es trägt zu diesem Verständnis bei, dass der Mensch …
+Soll nun die Figur oder Bedeutung des Leibes Christi nützlich oder gut sein, wie viel mehr das Wesen an sich selbst, das dadurch bedeutet werden soll! Denn Christus ist nicht nur, leiblich genossen ohne Geist und Glauben, sondern auch gekreuzigt, unsere Sünden bezahlend, unfruchtbar. Desgleichen ist es auch über diesen Spruch eine Erklärung, die der Schrift so entgegen sein könnte [?], durch welches leibliche Anrühren mit beiwesendem Geist die Aussätzigen gereinigt wurden. Sollte nun der Leib oder das Fleisch ohne Nutzen sein, der aus dem Heiligen Geist empfangen ist, in dem alle Vollkommenheit der Gottheit gewohnt hat, Kol 2? Es trägt diesen Sinn in sich: Tut es der

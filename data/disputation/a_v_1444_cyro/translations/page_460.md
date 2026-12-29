@@ -1,0 +1,5 @@
+# Seite 460
+
+‹Wir beschwören euch bei Jesus, den der Paulus predigt.› Da gab ihnen der böse Geist aus einem Besessenen Antwort: ‹Ich kenne Jesus, ich kenne Paulus; wer seid aber ihr?› Und der Mensch, in dem der böse Geist war, fiel über sie her und überwältigte sie und ward stärker als sie, so, dass sie nackt und verwundet aus diesem Haus entrannen.» Hier sieht man, fromme Christen, wie viel das äussere Wort vermag, wo das innere nicht ist.
+
+Dass danach angezeigt ist, wie Gott zu Abraham geredet habe: «Ich bin dein Gott», da hätten die Worte Abraham Gott mit allen seinen Gütern gebracht: Wir sagen, dass das ein gesuchtes Ding ist. Dass Gott sich Abraham freundlich und zu einem Vater ergeben und gemacht hat, das ist die Güte und Erwägung seiner Gnade gewesen, ehe er je ein äusseres Wort mit ihm redete. Denn es ist aus Gnade und nicht aus Verdienst; darüber ist ein grosser Teil der Epistel an die Römer geschrieben. Was sie aber anzeigen, dass Gott sich so einlasse oder zur Herberge komme mit allen seinen Gütern (wenn man ihm glaubt): Daraus erlernen wir aber, dass Gott bei den Gläubigen wohnt und zur Herberge ist, Joh 14,

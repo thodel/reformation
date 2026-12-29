@@ -1,31 +1,5 @@
 # Seite 160
 
-61
-Dienst, Schlussrede
-Recht geschaffene Liebe lässt Verdacht machen/ Er¬
-mahnt ihren Verstand, von frommen Christen zu bedenken, dass
-Ich bin nicht gekommen
-Boten des Herrn
-Frieden zu senden, sondern das Schwert, dass der
-Sohn wider den Vater, der Vater wider ihn
-sind usw. Auch das Wort Pauli zum 60.
-einzukehren in der ersten Existenz, Ende Kapitel: Es müssen
-Zertrennungen kommen, damit die Bewährten offenbar
-werden. Denn so der stark gewappnete
-Fürst, der seine Habe in seinem Reiche behütet,
-verwahrt hat, so ist's ein schädlicher Friede und lügt.
-Er, dass die Irrtümer mir stärker werden und
-zur Zertrennung kämen, so aber der Herr
-Jesus seine Wahrheit, die ihm unleugbar ist, hervor
-glänzen lässt, so beweist der Fürst, der seine
-ungläubigen Werke, die er beherrscht, dass
-dieser das, jener ein anderes erdenckt und aufbringt,
-damit das einfältige Volk veräppelt und von der
-Schrift geführt werden möchte. Also ist
-geschehen, als die Apostel noch selbst gepredigt
-haben, wie das bezeugen ihre Briefe, die Acta
-der Apostel, Tertullian, Irenäus, Eusebius und
-alle alten Lehren. Da aber der Widerchrist bei den
-Orientalischen durch den Machumet, und bei den
-Abendländern durch das päpstliche Regiment
-Überhand genommen, das ist kein Wunder.
+**Die erste Schlussrede**
+
+rechtschaffene Liebe lehrt, verdächtig machen wollte: Da ermahne ich euch, fromme Christen, das Wort des Herrn zu bedenken: Ich bin nicht gekommen, Frieden zu senden, sondern das Schwert, dass der Sohn gegen den Vater, der Vater gegen den Sohn sei etc. Auch das Wort des Paulus 1 Kor 11: Es müssen Zertrennungen kommen, damit die Bewährten offenbar werden. Denn wenn der starke gewappnete Fürst der Welt seinen Hof im Irrtum bewahrt hat, so ist das ein schädlicher Friede, und er schaut darauf, dass die Irrtümer nur stärker werden und keine Zertrennung komme. Sobald aber der Herr Jesus seine Wahrheit, die jenem unerträglich ist, hervorleuchten lässt, so bewegt der Fürst der Welt seine Ungläubigen, über die er herrscht, dass dieser das, jener ein anderes erdenke und aufbringe, damit das einfältige Volk verwirrt und von der Schrift weggeführt werden könnte. So ist es geschehen, als die Apostel noch selbst gepredigt haben, wie das ihre Briefe, die Apostelgeschichte, Tertullian, Irenäus, Eusebius und alle alten Lehrer bezeugen. Da aber der Antichrist bei den Morgenländern durch den Mohammed und bei den Abendländern durch das päpstliche Regiment überhandgenommen hat, ist es kein Wunder,

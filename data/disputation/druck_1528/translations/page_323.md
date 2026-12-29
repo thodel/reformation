@@ -1,8 +1,5 @@
-Seite CLIII  
+# Seite 323
 
-Schlußred. CLIII  
-Seine Macht, gleich welcher, ist die Kraft Gottes überall.  
-Deshalb ist er bei uns nicht ordentlich lebendig, nach Markus Wort am … und Lukas (nach) Akt.  
-Bis an den Tag, da er zu Gericht sitzen wird, gemäß den Artikeln des Glaubens.  
-Zum fünften spricht Paulus zu den Hebräern, Kapitel ij:  
-Er hat die engelische Natur nicht an sich genommen (in welcher aller höchsten und niedersten Kreaturen/Natur verstanden wird), sondern des Geschlechts oder Samens Abrahams hat er an …
+sein kann, obschon die Kraft Gottes allenthalben ist. Deshalb kann er leiblich nach der Ordnung nicht bei uns sein, nach den Worten Mk 16 und Lukas Apg 1, bis an den Tag, da er zu Gericht sitzen wird usw., nach den Artikeln des Glaubens.
+
+Zum fünften spricht Paulus Hebr 2: Er hat die Natur der Engel nicht an sich genommen (worin die Natur aller höchsten und niedersten Kreaturen verstanden wird), sondern des Geschlechts oder Samens Abrahams hat er an s[…]

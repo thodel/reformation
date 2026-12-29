@@ -1,11 +1,3 @@
 # Seite 51
 
-Die Kirche wird genannt werden  
-nach der Schaft zu reden, die  
-das Schiff lasse es ein Dienst sein, … wütend  
-und erkennend zu Peter  
-ein Diener der Kirche, Macher in  
-deshalb zu keinem Haupt, dann  
-nach Paulus ist die Kirche das Haupt, ist  
-ihr Heiland sein, wie aus … jauchzend angezeigt  
-ph: 5,
+das Haupt der Kirche genannt werde, nach der Schrift zu reden. Die Schrift lässt es einen Dienst sein, 1 â wüth[?], und erkennend dahin[?] Petrus als einen Diener der Kirche, macht ihn deshalb zu keinem Haupt. Denn nach Paulus ist «der Kirche Haupt sein» gleich «ihr Heiland sein», wie aus 1 Jauw[?] angezeigt, Eph[?] 5.

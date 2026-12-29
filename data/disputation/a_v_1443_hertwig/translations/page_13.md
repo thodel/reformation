@@ -1,39 +1,9 @@
 # Seite 13
 
-828  
-Und Ermunterung der Herzen, namentlich ich ein  
-Gebiet der Kirche nach Petrus 1. Capite, haben  
-einander innig lieb, von reinem  
-Herzen, alle die wiedergeboren sind,  
-Nicht aus einem sterblichen Samens Sohn-  
-sondern aus einem unsterblichen durch die  
-Wort des lebendigen Gottes, der in ewig  
-bleibt, dann es muss die geistliche Gnade  
-sein, die Kirche, auch von einem Samen  
-sein, welcher aber nicht Fleisch und Blut  
-noch des Menschen Willen, zu haben  
-Auch nicht ausschließlich, son.  
-der das ewige und labendige Wort gibt.  
-des unsern Seel lebt, ernährt, und  
-wiedergeboren wird, so der Geist Gottes,  
-das in unsern Herzen pflanzt, dann  
-es je sind Worte des ewigen Lebens, Johannes  
-Und wie sie aus dem Wort Gottes er  
-leuchtet, ernährt und wieder geboren  
-wird, also bleibt sie in ihm, Gott ihm  
-Allein an, und hört nicht die Stimme des  
-Frommen, das ist das Christus bei Gott mit  
-der Gleichnis, des Hirten und der Schaf-  
-hin, Johannes 10 d.  
-Die Schafe, voll genannt  
-im, dann sie erkennen lassen in den Gefallenen  
-sein Stein, dann sie versichern rot sind durch den  
-heiligen Geist, 2. Korinther 1. Capite  
-et 5to, Sie werden auch, der frommen Stimmen  
-mit vollgen, dann sie sind nicht erkennend,  
-und wiederum meine Schafe, hören  
-min §tim-1n und ich rechnen .i / und .i voll=  
-gen mir, und ich gebe ihnen das ewige Leben  
-Sie werden neu gekeimt nicht verderben, Es  
-wird sie euch niemand von meiner Hain  
-risen, also ist offenbar, dass die Kirche
+und Erneuerung der Herzen nenne ich eine Geburt der Kirche, 1 Petr 1: «Habt einander inbrünstig lieb aus reinem Herzen als die Wiedergeborenen, nicht aus einem sterblichen Samen, sondern aus einem unsterblichen, durch die Worte des lebendigen Gottes, der in Ewigkeit bleibt.»
+
+Denn die geistliche Geburt der Kirche muss auch von einem Samen sein, der aber nicht Fleisch und Blut noch der Wille eines Menschen ist, Joh 1, auch nicht ein vergänglicher, sondern das ewige und lebendige Wort Gottes, aus dem unsere Seele lebt, erneuert und wiedergeboren wird, wenn der Geist Gottes es in unsere Herzen pflanzt. Denn es sind ja Worte des ewigen Lebens, Joh 5.
+
+Und wie sie aus dem Wort Gottes erleuchtet, erneuert und wiedergeboren wird, so bleibt sie in ihm, hängt ihm allein an und hört nicht die Stimme des Fremden. Das ist es, was Christus mit dem Gleichnis vom Hirten und von den Schäflein bezeugt, Joh 10: Die Schäflein folgen ihm, denn sie erkennen seine Stimme und lassen sie sich gefallen; denn sie sind versichert durch den Heiligen Geist, 2 Kor 1 und 5. Sie werden auch der Stimme des Fremden nicht folgen, denn sie erkennen seine Stimme nicht. Und wiederum: «Meine Schäflein hören meine Stimme, und ich erkenne sie, und sie folgen mir, und ich gebe ihnen das ewige Leben. Sie werden in Ewigkeit nicht verderben, und niemand wird sie aus meiner Hand reissen.»
+
+So ist offenbar, was die Kirche ist,

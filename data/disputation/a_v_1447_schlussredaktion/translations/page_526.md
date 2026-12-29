@@ -1,31 +1,5 @@
 # Seite 526
 
-Die Aussage (oder Entscheidung) des Souveräns (oder Gerichts) 218
-bestätigt, dass er das edle Fleisch zu solchem leib-
-lichen Essen mit Hattr Ovellum verordnen (anordnen) soll. Hierum
-tut seine Behauptung hier nichts wider die Ord-
-nung des gemeinen Topfes (Gemeinschaft).
-Ist auch nichts daran ge-
-legen, dass schon das Wörtlein "min" nicht dabei
-steht, ein griechischer Artikel daneben, der hat
-in seiner Kraft, dass er dringt, etwas weiter wissen
-wir es euch haben im Anfang des Evangeliums
-Johannis. Im Anfang war das Wort, siehe.
-Da ist ein Artikel ο
-Gott ut πρός τον θεόμ (bei Gott).
-Der tut uns noch so viel, dass wir erkennen,
-dass aber das Wort war bei Gott, und wie
-es damit steht, bei dem Namen Geist, mein Geist
-und ist doch der Geist Christi, der da lebendig
-macht, so ist es denke ich vonnöten, dass bei dem
-Wirt-Fleisch steht: mein Fleisch, die Regierung seines
-Wesens. So sagt er, der fleischliche Verstand sei
-kein Nutzen, eine gezwungene Glosse (Auslegung) und redet der
-Herr noch ein Wort und zieht das Kapitel
-in einer Summe sprechend, die Worte, die ich
-rede, sind der Geist und das Leben. Das
-ist, wie ich oft gesagt habe. Also Glauben
-und Vertrauen macht uns lebhaftig und
-zeigt an den Geist Gottes in uns, welcher so ein
-Christ in seinem Herzen versichert ist, wird
-sich dessen Trost genügend lassen.
+**Die vierte Schlussrede**
+
+gewissert, dass er das edle Fleisch nicht zu solchem leiblichen Essen hat verordnen wollen. Darum richtet sein Beweis hier nichts aus gegen die Ordnung Gottes. Es ist auch nichts daran gelegen, dass das Wörtlein «mein» nicht dabei steht: Es ist ein griechischer Artikel dabei, ἡ; der hat die Kraft in sich, dass er auf etwas Weiteres dringt, wie wir es auch am Anfang des Evangeliums des Johannes haben: «Im Anfang war das Wort, καὶ ὁ λόγος ἦν πρὸς τὸν θεὸν» (und das Wort war bei Gott). Da ist ein Artikel, ὁ; der leistet uns noch so viel, dass wir erkennen, dass eben das Wort bei Gott war. Und wie da beim Namen «Geist» nicht steht «mein Geist», und es doch der Geist Christi ist, der da lebendig macht, so ist es auch nicht nötig, dass beim Wörtlein «Fleisch» stehe «mein Fleisch». Darum ist seine Auslegung, wenn er sagt, das fleischliche Verständnis sei nichts nütze, eine erzwungene Glosse. Und der Herr redet noch ein Wort und fasst das Kapitel in eine Summe zusammen, indem er spricht: «Die Worte, die ich zu euch rede, sind der Geist und das Leben.» Das heisst: Wie ich euch gesagt habe, so macht Glauben und Vertrauen uns lebendig und zeigt den Geist Gottes in uns an. Wenn ein Christ dessen in seinem Herzen versichert ist, wird er sich an diesem Trost gern genügen lassen.

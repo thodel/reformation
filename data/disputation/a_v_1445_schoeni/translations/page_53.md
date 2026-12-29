@@ -1,20 +1,7 @@
 # Seite 53
 
--
-Ich hoffe, dass sie danach … un  
-ein kleines … zu tun, sie euch … khei  
-Getzlest… , ob man … schen.  
-den Namen eines Hauptes, ein südlicher  
-Statthalter … Churzengännen sigm  
-Nota Bur  
-Dorf angetreten, ich 3 Jahre geschrieben  
-Ulli darauf, dass die Regierung so  
-Der selbst hat tun wollen, in hebi  
-geschichtlich zuordnen, mögen zuo Enen  
-Haupt der christlichen Gemeinde  
-machen, das Haupt sind der  
-Kirche ist nach … die Kirche  
-geistlich lebendig mehr und nach  
-Hans Peters und aller seiner  
-Nachkommen, welche sind allen  
-die so seines Geistes und Gleiches
+will[?], wie ich hoffe, so ist dennoch nur um ein Kleines zu tun. Es ist auch keine Gotteslästerung, wenn man schon den Namen eines Hauptes einem solchen Statthalter Christi gönnt.
+
+**Martin Bucer**
+
+Darauf antworte ich, dass Ihr mit Schrift dartun sollt, dass die Regierung, die Petrus selbst hat ausüben können, ihn, schriftgemäss zu reden, zu einem Haupt der christlichen Gemeinde machen kann. Denn das Haupt der Kirche sein ist nach Paulus: die Kirche geistlich lebendig machen. Und es kann das Amt[?] Sankt Peters und aller seiner Nachfolger, welche allein die sind, die seines Geistes und Glaubens

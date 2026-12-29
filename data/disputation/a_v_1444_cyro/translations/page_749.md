@@ -1,0 +1,5 @@
+# Seite 749
+
+der euch nicht über euer Vermögen versucht werden lässt; denn er schafft auch ein Mittel gegen die Versuchung, dass ihr sie ertragen könnt» usw. Dass aber Paulus spricht, es sei besser, zu heiraten, als gebrannt zu werden: Das soll ein jeder vorher erfahren, ehe er die Priesterschaft auf sich nimmt.
+
+Des Bischofs halber sage ich so, dass aus dem Neuen Testament nirgends erhalten werden kann, dass ein Priester eine Frau nehmen könne. Und wenn man den Paulus bis auf das hinterste Pünktlein biegt und drängt, so wird nichts anderes gefunden, als dass die, welche jetzt schon Frauen haben, ehrbar und wohl leben, hierzu geordnet werden können; diesen Brauch halten die Griechen noch heutzutage. Es wird auch keiner mit offenbarer Schrift vorbringen, dass irgendein Apostel, nachdem er Christus erkannt hatte, auch irgendein Priester mit Bewilligung der Kirche, eine Frau genommen habe. Das ist auch nicht meine Meinung, dass man allein Junge zu Bischöfen berufen müsse, wie in meiner vorher eingebrachten Schrift und Rede zum Teil angezeigt wird usw. Beim andern bleibe ich, wie ich es vorher vorgebracht habe. Und dass die Gelübde zu halten seien, wird uns an-

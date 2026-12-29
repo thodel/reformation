@@ -1,0 +1,5 @@
+# Seite 404
+
+dass das Testament und Bündnis in der Verzeihung der Sünden steht. Solches Testament oder auch Bündnis ist aber allein in dem Tod und Sterben unseres Herrn Jesus Christus versichert und versiegelt worden, wie denn auch die Herzen der Gläubigen allein so vollkommen versichert werden.
+
+Dabei können wir auch nicht verneinen, dass die Sakramente im neuen Gesetz auch Bedeutungen und Figuren sind. Wir müssen ja sagen, dass die Taufe, die ein Sakrament im neuen Gesetz ist, eine Figur der Wiedergeburt des Menschen aus dem Geist ist. Dadurch wird unser Herr Jesus Christus nicht verleugnet, als wäre er noch nicht gekommen. Wie die Alten ein Aufsehen auf den zukünftigen Christus gehabt haben, so sagen wir Dank bei unseren Sakramenten, dass Christus […] vorher gekommen ist. Es ist ein anderer Unterschied, wenn man die Figur geradezu mit Christus vergleicht oder die Zeremonien des alten Gesetzes, als da sind Beschneidung und Osterlamm usw., mit den Zeremonien und Sakramenten […] des neuen Gesetzes, als da sind die Taufe und des Herrn Nachtmahl. Wo man Mose mit

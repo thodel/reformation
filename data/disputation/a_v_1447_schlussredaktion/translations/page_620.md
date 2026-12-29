@@ -1,12 +1,9 @@
 # Seite 620
 
-Die fünfte Schlussfolgerung/These/Aussage
-für [die] Eifersucht, und viele sind der Menschen, [der] spricht
-auch danach: Wenn dich [etwas] dazu treibt, das zu tun, so tue es
-in meiner Erinnerung/Gedächtnis. Ist es heiß, dass die Nässe/das Wasser
-einhältig mit Christus ist, und wider die
-Schlussfolgerung/These/Aussage
-Verchtoldus hat gehasst.
-Ist alles vorhin verantwortet/gerechtfertigt.
-DATEN DER AKTE
-262
+**Die fünfte Schlussrede**
+
+für eure und vieler Menschen Sünde.» Er spricht auch danach: «Sooft ihr das tut, so tut es zu meinem Gedächtnis.» Es ist deutlich, dass die Messe mit der Schrift übereinstimmt und gegen die Schlussrede steht.
+
+**Berchtold Haller**
+
+Ist alles vorhin beantwortet.

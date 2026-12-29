@@ -1,32 +1,5 @@
 # Seite 668
 
-28
-28½
-Die siebte Schlussrede
-Bürgschaft erlitten mag, dann nichts verdämliches ist,
-an denen, die in Christo befestigt sind, ist kein Baum mit
-Verdämlichem an ihnen, so wird auch nichts peinliches,
-oder strafwürdiges an ihnen sein, Ad Romanos 8.
-Es erfindet sich auch mit keiner Schrift, dass
-vornehmste Beschwerdung Christi, eine Bürgschaft gewesen,
-noch viel weniger, so, dass sie mit einem Sterben,
-^ auch
-uns erlöst hätte. Es ist christlicher Liebe wider-
-wärtig, dann aller Totendienst, es seien Delmassen,
-Vigilien, Choräle, Messen, Beerdigungen von:
-gleich, mit Annahme der Personen, viel richtiger er-
-und überflüssiger den Reichen, weder den Armen.
-Es folgte auch, dass die Armen ein Hindernis
-hatten, in das Reich Gottes zu kommen, durch solche
-Totendienste, um ihrer Armut willen. Dazu macht
-das feilfür verdächtig, dass die Werke, so die lösen
-sollen, alle mit Geld erkauft müssen werden
-und namentlich von den Fasten, damit manchem
-Armen das Brot vor dem Mund abgeschnitten wird.
-Wir wollen aber hiermit nicht abgesteckt haben,
-dass ein Christ von dieser Zeit berührt wird,
-christlich und ziemlich bestattet werde, wie auch
-Abraham, seine Hausfrau Sarah, Joseph seinen
-Vater Jakob, und dergleichen. Auch vermieden allen
-Pracht und Unkosten. Also haben wir bei dieser
-Schlussrede gelehrt, dass den Gläubigen, nach fremdem
+**Die siebte Schlussrede**
+
+Fegefeuer dulden kann. Denn nichts Verdammliches ist an denen, die in Christus Jesus sind. Ist dann nichts Verdammliches an ihnen, so wird auch nichts Qualvolles oder Strafwürdiges an ihnen sein, Röm 8. Es findet sich auch mit keiner Schrift, dass es vor der Menschwerdung Christi ein Fegefeuer gegeben habe, noch viel weniger, da er uns mit seinem Sterben erlöst hat. Es ist auch der christlichen Liebe zuwider. Denn alle Totendienste, es seien Seelmessen, Vigilien, Kerzen, Ampeln, geschehen ungleich, mit Ansehen der Person, viel reichlicher und üppiger für die Reichen als für die Armen. Es folgte auch, dass die Armen um ihrer Armut willen durch solche Totendienste ein Hindernis hätten, in das Reich Gottes zu kommen. Dazu macht das Fegefeuer verdächtig, dass die Werke, die es löschen sollen, alle mit Geld erkauft werden müssen, und namentlich von den Pfaffen; damit wird manchem Armen das Brot vor dem Mund weggeschnitten. Wir wollen aber hiermit nicht abgelehnt haben, dass ein Christ, wenn er aus dieser Zeit berufen wird, christlich und geziemend bestattet werde, wie auch Abraham seine Ehefrau Sara, Josef seinen Vater Jakob und dergleichen; doch unter Vermeidung allen Prachts und aller Unkosten. Also haben wir bei dieser Schlussrede gelehrt, dass es den Gläubigen nach ihrem

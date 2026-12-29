@@ -1,0 +1,5 @@
+# Seite 295
+
+1 Tim, Kapitel 3, wo er spricht: «Diese Dinge schreibe ich dir, mein Sohn Timotheus, in der Hoffnung, bald zu dir zu kommen; falls ich mich aber verspäte, damit du weisst, wie du wandeln sollst oder musst im Haus des lebendigen Gottes, das da ist die allgemeine Kirche des lebendigen Gottes, eine Säule und Befestigung der Wahrheit.» Daraus versteht jeder Christenmensch, dass die heilige christliche Kirche vom Heiligen Geist gelehrt und regiert worden ist bis jetzt und in Ewigkeit werden wird. Da nun dieser Geist und Lehrer der Geist der Wahrheit ist, so lehrt er die Kirche die Wahrheit. Darum sollen die Aussprüche der Kirche billigerweise als die Wahrheit angenommen werden.
+
+So schreibt doch der heilige Paulus in seinem ersten Brief an die Thessalonicher, Kapitel 2: «Als ihr von mir das gehörte Wort Gottes empfangen habt, da habt ihr es nicht als Wort der Menschen empfangen, sondern, wie es wahrlich ist, als Wort Gottes.» Die Thessalonicher werden von Paulus gelobt, dass sie seine Worte, die er ihnen aus Gott gesagt hat, angenommen haben, nicht als Wort der

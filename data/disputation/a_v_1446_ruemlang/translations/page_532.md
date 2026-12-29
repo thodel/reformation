@@ -1,0 +1,7 @@
+# Seite 532
+
+Brunst zu viel versucht werde. Dass einer sich selbst zuvor prüfen solle, lassen wir gelten in der Sache des Evangeliums und in allen anfechtenden Dingen. Dass aber dieses Prüfen darum die Freiheit der Ehe verschliesse, das ist nicht so. Denn wir haben zuvor gehört, 1 Kor 7, dass denen, die brennen, erlaubt ist, zu freien oder zu ehelichen, und hier ist kein Geschlecht der Menschen ausgenommen. Nun soll ein jegliches Gesetz, wenn es allgemein dasteht, auch allgemein verstanden werden. Demnach verwundert es uns sehr, dass angeführt wird, es könne im Neuen Testament nicht bewiesen werden, dass ein Priester eine Frau nehmen könne, da doch der heilige Paulus, 1 Tim 3 und Tit 1, solches so offenkundig sagt, und Apg 21 von Philippus gelesen wird, dass er vier Töchter hatte, die gelehrt waren. Da sehen wir gewiss, dass die Töchter nicht aus Hurerei geboren sein mussten, sondern ehelich.
+
+[Rand: Obiectio (Einwand)]
+
+Ist es aber dem, der eine Frau hat, erlaubt, ein Bischof zu sein, so ist es auch dem, der eine Frau hat, erlaubt, ein Bischof zu werden. Ist es auch umgekehrt einem erlaubt, ein Bischof zu sein, der eine Frau hat, so ist es auch dem Bischof, der keine Frau hat, erlaubt, eine Frau zu nehmen. Dass angezeigt wird, dass keiner der Apostel, nachdem er Christus erkannt hat, eine Frau genommen habe, bekümmert uns nicht. Sie haben aber Frauen gehabt; daraus lernen wir, dass eine Frau zu haben nicht im Weg steht, dass einer ein Bischof sein kann. Es kann auch der Schulmeister das Nein nicht beweisen,

@@ -1,36 +1,7 @@
-Seite [XCV]
+# Seite 274
 
-Die vierte  
-schließend. Danach steht da selbst keine / die fünfzehn Zungen  
-sind o. heilig geäußert / ab welcher Form man das Bibelwort  
-nimmt / das Wort Christi: Das ist mein Leben / zeugend  
-glänzend unter dem Brot ist mein Leben.  
+schlössen. Sodann steht dort nirgends: «Die feurigen Zungen sind der Heilige Geist», von welcher Form man ein Beispiel nehmen könnte, um die Worte Christi «Das ist mein Leib» zu glossieren: «Unter dem Brot ist mein Leib».
 
-Pfarrer von St. Gallen.  
+**Pfarrer von St. Gallen**
 
-J die Ablehnung der heutigen eingeschlossenen Sprachen  
-und jüngere Erklärung des Glaubens bringe  
-ich keine Schrift, die da weise / zu glauben / dass  
-Fleisch und Blut leiblich gegessen werden / Hilf mir  
-der Einleitung der Nahrung des Lammes. Exodus am xii.  
-Kapitel. Und die Anzeigungen der Evangelisten / so uns  
-heißen: Nehmend und essend / das ist mein Leben / In welchen  
-Worten der Leib Christi gegessen / oder genossen / meines  
-Verstandes Bewölkung wird. Von den Orten der geistlichen  
-Nahrung bekenne ich / dass alles so unverzüglich beschieden  
-unfruchtbar / zc. So ist das Wort / Welcher Leib für euch  
-gegeben wird / und: Welches Blut für euch vergossen wird /  
-nicht mehr essend im Glauben / dann so uns dargebracht /  
-wäre wenig tröstlich. Wenn das so er meinte, entladen sein /  
-des Glaubens halb / jedes Wortes / habe ich zuvor bekannt,  
-dass mit Vergleich der Schrift / und christlichem Verstand /  
-wenn den Spruch Acta am ij. Kap. ist gewusst, dass  
-die fünfzehn Zungen / nicht der Geist Gottes selbst wesentlich  
-gewesen / und habe solches in Gleichnissen zur Einleitung eines  
-klaren Verstandes eingeführt: dann die Gleichnisse nicht alle  
-wegen Strafe gleich sind / dass man dabei verglichen /  
-und lasse solches alles fallen / und sag, wie oft mehrmals  
-das in den Worten / des Abendmahls ich mich nicht dem Kampf  
-geben werde / mit welcher Form und Gestalt des Leibes uns  
-mitgeteilt wird / auf die sichtbar oder grob weiße / wie  
-eine Hand
+Zur Widerlegung der heute angeführten Sprüche und der jetzigen Erklärung des Glaubens bringe ich keine Schriftstelle, die da anweise zu glauben, dass das Fleisch und Blut leiblich gegessen werde. Ich behelfe mich mit der Einleitung vom Genuss des Lämmleins, Ex 12, und mit den Anzeigungen der Evangelisten, die uns heissen: Nehmt und esst, das ist mein Leib. In diesen Worten wird nach meinem Verständnis befohlen, den Leib Christi zu essen oder zu geniessen. Zu den Stellen vom geistlichen Genuss bekenne ich, dass alles, was auswendig geschieht, unfruchtbar ist usw. Wenn wir die Worte «welcher Leib für euch gegeben wird» und «welches Blut für euch vergossen wird» nicht mehr im Glauben genössen, als uns dargereicht wird, wäre das wenig tröstlich. Zu dem, dass er meint, entladen zu sein wegen des Glaubens an ein jedes Wort, habe ich zuvor bekannt, dass dies mit Vergleichung der Schrift und christlichem Verständnis geschehe. Zu dem Spruch Apg 2: Es ist gewiss, dass die feurigen Zungen nicht der Geist Gottes selbst wesentlich gewesen sind, und ich habe solches als Gleichnis eingeführt zur Einleitung eines klaren Verständnisses. Denn die Gleichnisse sind nicht immer geradewegs dem gleich, was man damit vergleicht. Und ich lasse solches alles fallen und sage wie heute mehrmals, dass ich mich bei den Worten des Nachtmahls nicht in den Kampf begeben werde, in was für einer Form und Gestalt der Leib uns mitgeteilt werde, auf die sichtbare oder grobe Weise, wie

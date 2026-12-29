@@ -1,0 +1,5 @@
+# Seite 218
+
+und habe es doch hernach anderen geleistet, das dient doch nichts zur Sache. Denn wir, die christliche Kirche, erkennen, dass Christus ihnen allen insbesondere Joh 20 Gewalt gegeben hat, die Sünde zu verzeihen, da er spricht: «Nehmt den Heiligen Geist; wem ihr die Sünden» usw. Da bestreitet niemand, dass es zu allen Jüngern geschehen ist. Dass er aber darum da den anderen die verheissenen Schlüssel geleistet habe, das zeigt die Schrift nicht klar an. Sondern die Schrift zeigt an, dass Petrus im letzten Kapitel des Johannes die Schlüssel insbesondere geleistet worden sind, da er zum dritten Mal spricht: «Weide meine Schäflein.» Dass es aber insbesondere ihm da geleistet worden ist und nicht den anderen, zeigt an, dass Christus Petrus von den anderen weggenommen hat.
+
+Daher ist klar, dass er ihm das, was er ihm Mt 16 insbesondere verheissen hatte, im letzten Kapitel des Johannes geleistet hat; dass aber Christus Mt 18 Gewalt gegeben hat, zu binden und zu lösen, ihnen die Schlüssel nicht verheissen hat. Das hat er ihnen geleistet Joh 20,

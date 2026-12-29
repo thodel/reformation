@@ -1,14 +1,11 @@
 # Seite 492
 
-# Seite [492]
+Ein jeder gute Baum bringt gute Frucht.
 
-Jeder gute Baum bringt gute Frucht.
+**Christoph Froschauer zu Zürich**
 
-CHRISTOF OVER ZU
-FROS
+Jede Pflanzung, die mein himmlischer Vater nicht gepflanzt hat, wird ausgewurzelt.
 
-Jede Pflanze, die mein himmlischer Vater nicht gepflanzt hat, wird entwurzelt [vßgewurtzlet].
+Das Senfkörnlein wird ein Baum und wächst so gross, dass die Vögel auf seinen Ästen nisten.
 
-Das Senfkörnlein [fenffkdenli] wird ein Baum und wächst so groß, dass die Vögel auf seinen Ästen nisten.
-
-Jeder Baum, der keine gute Frucht bringt, wird umgehauen [vßgebouwen].
+Ein jeder Baum, der nicht gute Frucht bringt, wird ausgehauen.

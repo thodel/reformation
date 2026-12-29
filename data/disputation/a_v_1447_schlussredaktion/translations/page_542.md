@@ -1,57 +1,7 @@
 # Seite 542
 
-**Übersetzung:**
+**Die vierte Schlussrede**
 
-nierung des
-Hexen
-Den 3.
-nen. Das
-que leur
-Socken sind
-Affe dann
-Lüge ob offen
-nell Xster
-ihm
-Ich bin Sir
-bewähren,
-Männer in
-Hanns
-4
-226
-Die 4 Schleusen-Röhre
-Dreien Keiner auf Duingen ausgelenkt, Desgleichen
-Das auserwählte Fassen Pauens stimmt auch mir ihnen zu
-Da wohl zu verstehen ist, ein jeglichen Christen Menschen
-Wenn die Meinung des Herrn wäre auf Dienen
-gewesen, es wäre heiter angezeigt worden, Etlicher
-unter Ihnen hätte es auf Deutsch angezeigt, oder ausgelegt
-Dann sollte man das örtliche ist, hier auf Deutsch neh¬
-men, wie sie sagen, mochte uns wohl schaden daraus
-entspringen, an unserem ungezähmten Glauben / an
-anderen Orten, so man es auch also nehmen wollte
-Nanckien Johannes 1 ca. Das Wort ist fleißlich
-werden. Item Lukas ii cap: Gut ist uns
-geboren. Der Behälter der weder sollte min an dispi¬
-beiden Ästen Das Wort bei ist für bedeuten genommen
-was uns daraus mochte, entstehen In
-werden
-Item von dem Spruch so ist
-künftiger Zeit
-am vj capn. Flehen ist kein Nutzen, gestern mach der
-Länge Durch Benedictn. Pfarrer von Sankt-Gallen
-will Meister Ulrich mit seiner De¬
-Dar getan
-Alaranen und Verstand Zeichen, auf das Flehen
-Christi Welchen seinen Verstand ich nicht
-Dann der Herr Jesus Christus Schlech¬
-Annahme
-unglücklich redt, flehen, ist kein Nichts, lassen heraus
-So er doch vor allem Weg
-Das Worten min
-und deo mehrteil wo er von seinem Flehen redt
-gesprochen min flehen Ende
-Dabei voll zu
-eher stan ist
-Das Der Herr aus von seinem
-Flehen geredt hart, Sonder von dem fleischlichen Verstand
-Ses der Herr auch angezeigt Petro Machers: g vs cop:
+dreien keiner es auf «bedeuten» ausgelegt hat, desgleichen auch das auserwählte Gefäss Paulus mit ihnen übereinstimmt. Da ist für jeden Christenmenschen wohl zu verstehen: Wenn die Meinung des Herrn auf Deutung gegangen wäre, wäre es klar angezeigt worden; etliche unter ihnen hätten es auf «bedeuten» angezeigt oder ausgelegt. Denn sollte man das Wörtlein «ist» hier als «bedeuten» nehmen, wie sie sagen, könnte uns wohl Schaden daraus entspringen an unserem unzweifelhaften Glauben an anderen Stellen, wenn man es dort auch so nehmen wollte, nämlich Joh 1: «Das Wort ist Fleisch geworden.» Ferner Lk 2: «Heute ist uns geboren der Heiland der Welt.» Sollte nun an diesen beiden Stellen das Wörtlein «ist» für «bedeuten» genommen werden, was könnte uns daraus in künftiger Zeit entstehen?
+
+Ferner von dem Spruch Joh 6 «Fleisch ist nichts nütze», gestern der Länge nach durch Benedikt, Pfarrer von St. Gallen, dargetan: Den will Meister Ulrich mit seiner Deklaration und seinem Verständnis auf das Fleisch Christi ziehen. Dieses sein Verständnis nehme ich nicht an. Denn der Herr Jesus Christus redet schlechthin: «Fleisch ist nichts nütze», und lässt das Wörtlein «mein» weg, während er doch zuvor immer und meistenteils, wo er von seinem Fleisch redet, gesagt hat «mein Fleisch» usw. Dabei ist wohl zu verstehen, dass der Herr nicht von seinem Fleisch geredet hat, sondern vom fleischlichen Verständnis, wie der Herr es auch Petrus angezeigt hat, Mt 16:

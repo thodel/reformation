@@ -1,0 +1,5 @@
+# Seite 482
+
+Austeilung und Besprengung einem jeden verliehen worden und wird verliehen, wenn er mit der Gnade des Heiligen Geistes bewegt und geheiligt wird, wie man auch den Gruss des Petrus in seinem Brief versteht: In aspersionem (zur Besprengung), und im Brief an die Hebräer 9 reichlich davon gesagt wird. Darum passt diese Figur, von Herrn Benedikt angeführt, nicht hierher. Aber das ist wahr: Diese Gnade Gottes und Austeilung wird uns hier verkündigt; darum sagt man auch Gott Dank. Ich meine auch, Herr Benedikt wird mir das nicht leugnen, dass keiner dieses Sakrament empfangen soll, er habe denn vorher den Glauben, dass ihm seine Sünde durch das Leiden Christi verziehen ist. Denn das gehört dazu, dass sich der Mensch selbst prüfe, 1 Kor 11. Wenn nun der Mensch erkennt, dass ihm das Blut schon ausgeteilt ist, so wird es sich nicht wohl schicken, als sollte es ihm erst ausgeteilt werden. So wird sein Beweis, dass der Wein oder das in dem Wein wesentlich Blut sei, abermals [?] nicht bestehen.
+
+**Pfarrer von St. Gallen**

@@ -1,0 +1,5 @@
+# Seite 154
+
+sollten. Diese Ordnung Gottes ist gar klar durch Paulus im 3. Kapitel des 1. Korintherbriefes beschrieben. Die Stelle will ich euch lesen: «Wer ist nun Paulus, wer ist Apollos» usw. Da habt ihr, liebe Christen, die helle Schrift, dass Gott allein durch seinen Geist lehrt, dass der Glaube im Herzen aufgehe, und dass er nichtsdestoweniger will, dass wir ihm mit fleissigem Predigen des äusserlichen Wortes dazu dienen. Und so habe ich ihm mit der Schrift geantwortet auf seine Frage ohne Schrift.
+
+Dass er aber dabei unseren einzigen, alten, unbefleckten Glauben einen neu erwachsenen, zehnjährigen Glauben gescholten hat, müssen wir leiden wie seine anderen vergeblichen Schmähreden. Wer aber Gott kennt, weiss wohl, dass von Anfang der Welt bei allen Kindern Gottes nie ein anderer Glaube gewesen ist als eben der, den wir predigen, nämlich dass sich der Mensch allein auf die Güte Gottes durch Jesus Christus vertröstet, sicher und gewiss ist, dass ihn Gott am Ende ewig gerecht und selig machen will, und er daher willig und geneigt ist, aller Welt Liebes und Gutes zu tun. Der Glaube ist es, in dem alle Gerechten

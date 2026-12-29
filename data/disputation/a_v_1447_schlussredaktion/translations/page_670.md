@@ -1,32 +1,9 @@
 # Seite 670
 
-284
-Die siebte Schlussrede:
-Paulus, an die Richter, er ist abgestiegen zu den un-
-teren Teilen der Erde. Finden wir einen oberen Teil der
-Hölle, einen mittleren Teil und den aller niedrigsten Teil.
-Von dem oberen Teil haben wir 1. Könige, Kapitel 2.
-Der Herr tötet und macht lebendig. Er tut
-in seine Hütte und führt wieder heraus, von dem mitt-
-leren Teil der Hölle. Das schreibt der Prophet David
-in Psalm 85: Herr, du hast meine Seele erlöst von der
-unteren Hütte. Ebenso finden wir auch eine Stätte
-der Hölle. Sacharja 8. Kapitel steht also geschrieben:
-Herr, du hast deine Gefangenen herausgeführt in dem
-Blut deines Testaments, aus der Grube, darum
-kein Wasser war, vor der vermissten Stätte
-der Hölle. Dass von daher Erlösung ist, schreibt Hiob
-10: Ich werde hingehen und nicht mehr wieder herumb
-kommen zu dem finsteren Erdreich, das da bedeckt
-ist mit der Finsternis des Todes. Aus dem
-will ich bewirt haben, zu gleicher Weis, als da geben
-viel Stätten der Belohnung, also geben auch viel Stätten
-der Strafen, wann niemand zum Himmel mag kom-
-men, befleckt oder Gemäss Gott. Bezeugt der Prophet
-David: Herr, wer wird eingehen in die Faber-
-Nickel? Und gibt Antwort im Selbst, spricht:
-Der da eingeht aue Maßen und würkt die Gerech-
-tigkeit, Psalm 14.
-Meister Ulrich Zwingli
-hat in Geschichten im ersten Kapitel angezogen,
-Monsieur
+**Die siebte Schlussrede**
+
+an die Epheser spricht: «Er ist hinabgestiegen zu den unteren Teilen der Erde.» Wir finden einen oberen Teil der Hölle, einen mittleren Teil und den alleruntersten Teil. Von dem oberen Teil haben wir in 1 Sam 2 (1 Reg 2): «Der Herr, der tötet und lebendig macht, er führt zur Hölle und führt wieder heraus.» Von dem mittleren Teil der Hölle schreibt der Prophet David, Ps 85: «Herr, du hast meine Seele erlöst von der unteren Hölle.» Ebenso finden wir auch eine Stätte der Hölle in Sach 9. Da steht so geschrieben: «Herr, du hast deine Gefangenen in dem Blut deines Testaments herausgeführt aus der Grube, in der kein Wasser war.» Von der untersten Stätte der Hölle, in der keine Erlösung ist, schreibt Ijob 10: «Ich werde hingehen und nicht mehr wiederkommen, zu dem finsteren Erdreich, das da bedeckt ist mit der Finsternis des Todes» usw. Daraus will ich bewiesen haben: Wie da viele Stätten der Belohnung seien, so seien auch viele Stätten der Bestrafung. Denn niemand kann befleckt oder mit Makel behaftet zum Himmel kommen. Das bezeugt der Prophet David: «Herr, wer wird eingehen in dein Zelt?» Und er gibt sich selbst Antwort und spricht: «Wer da ohne Makel eingeht und die Gerechtigkeit wirkt», Ps 14.
+
+**Meister Ulrich Zwingli**
+
+Was aus der Apostelgeschichte im 1. Kapitel angeführt ist,

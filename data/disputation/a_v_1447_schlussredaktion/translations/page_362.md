@@ -1,43 +1,5 @@
 # Seite 362
 
-**Übersetzung:**
+**Die vierte Schlussrede**
 
-German
-Wechsel
-In die Ge-
-gett Pfund
-Vormundschaft
-Jakob Vo-
-Armis die
-fünf
-106
-welcher
-151
-die vierte Steinsrede
-Die Beine in dem Leib der Mutter zusammen gefügt
-werden. Der Klugen Wissen wir mit der Werk-
-pottes Prediger, am 11. Kapitel: sagt, mein Herr
-Dabei Christus bleibe bei der Schrift, als seinem
-Wort ist wahrhaft, so wir es aber inbegriffen
-sollten wir allen unsern Verstand, in die Dienst-
-barkeit Christi untergeben zum Korinthern in
-Der andern Epistel: am 10. Kapitel: Dann viel so 10
-wir nicht glauben würden, werden wir mit Ver-
-Dann als schnell
-stand Jesaja am 7. Kapitel:
-und Erden sind unterschieden, also auch unser
-Gelangen und die Wesen des Herren Jesaja: 54. Kapitel:
-An ist mächtig angezogen der Spruch Johannes
-am 6. Kapitel: Das Brot, welches ich heben wind, ist
-mein Fleisch, welches ich geben wird für das
-Leben der Welt, solle in Geheißelt werden, vermein-
-aber ich, solches recht beschehen. Dieweil das
-Wortly dabo. Das ist, ich werde haben zweimal
-da stand, will ich also, dass das Brot, so er für
-uns hat gegeben in Tue für das Leben der Wellen
-Wen dasselbigen hab er uns zu essen eingesetzt
-und befehlen mit des Worts Lukas am
-deij Kap.
-Das ist mein Leib, der für dich
-gegeben wordert und nicht wie der aunder Punkt
-In diesem Spruch lautet, von dem ertodten Leib.
+die Gebeine im Leib der Mutter zusammengefügt werden, so wissen wir auch nicht die Werke Gottes, Koh 11. Mein Herr sagt dabei, Christus bleibe bei der Schrift als seinem Wort; das ist wahrhaftig. Wenn wir es aber nicht begreifen, sollen wir allen unseren Verstand in die Dienstbarkeit Christi untergeben, 2 Kor 10. Denn vieles, wenn wir es nicht glauben, werden wir nicht verstehen, Jes 7. Denn wie Himmel und Erde unterschieden sind, so auch unsere Gedanken und die Wege des Herrn, Jes 55. Nun ist gestern angeführt worden, der Spruch Joh 6, «Das Brot, welches ich geben werde, ist mein Fleisch, welches ich geben werde für das Leben der Welt», solle nicht geteilt werden. Ich meine aber, solches sei recht geschehen, weil das Wörtlein «dabo», das heisst «ich werde geben», zweimal da steht. Ich will es so: dass das Brot, das er für uns in den Tod gegeben hat für das Leben der Welt, eben dasselbe habe er uns zu essen eingesetzt und befohlen, laut des Wortes Lk 22: «Das ist mein Leib, der für Euch gegeben wird», und nicht, wie der zweite Punkt in diesem Spruch lautet, von dem getöteten Leib,

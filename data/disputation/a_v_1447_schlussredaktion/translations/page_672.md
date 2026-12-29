@@ -1,39 +1,9 @@
 # Seite 672
 
-Monsieur
-Rentier
-65
-40
-# Über Aau:
-hundert.
-285
-Die siebte Schlussrede
-Dekan, Restituere regnum Israel oder dei, ver-
-ursacht, wiedergeben, verursachen
-wir, wieder aufrichten, An welchem Wort aber
-bemerkt wird, dass Prädikten von dem Wieder-
-bringen des Jüdischen Reichs Prima ad Korinther
-Kapitel. 2. Es hat kein Auge je gesehen, und kein
-Ohr je gehört, Da redet Paulus von den göttlichen
-Geheimnissen eines Onus, den Er hat lassen
-Mensch werden, und von der wunderbaren Er-
-leuchtung, die uns durch Christus Jesus an-
-gezeigt ist, das Örtliche Licht, in der Welt nie ge-
-wesen sei, als aber durch Christus eröffnet.
-Und sind die Worte frei 64. Und will
-Paulus nicht sagen, wo man nicht wisse, war
-der Mensch komme nach dieser Zeit, dass Er
-Johannes 14. anzeigt, zu kennen wir, dass in
-dem Haus Gottes, viel Wohnungen sind. Wer
-von dem anderen Haus, das Er auf das Sarg führt,
-wissen wir nicht, Dann die Schrift,
-Epheser 3. dient nicht dahin, Er versteht
-daselbst diese Welt, dass Christus herabgekommen sei
-und wieder zu Himmel gefahren, nicht soll man
-auch wissen, dass Inscribij uns verursacht wird
-die Heben, und Geist aber die Hölle, mit dem Ort
-der ewig Verdammten allein, Sonder auch den
-Stand der Seelen nach dieser Zeit, In der Gemeinde.
-Das bewahrt der Artikel des Glaubens, destendit
-ad Inferos, Er ist ins Gefahren sei den Heben.
-.4
+**Die siebte Schlussrede**
+
+Dekan «Restituere regnum Israhel oder dei» (das Reich Israel, oder Gottes, wiederherstellen) verdeutscht […] mit «wiederum geben». Wir verdeutschen: «wieder aufrichten». An diesem Wort aber wird gemerkt, dass sie von der Wiederherstellung des irdischen Reichs redeten.
+
+[Rand: Über Paulus]
+
+1 Kor, Kapitel 2: «Es hat es kein Auge je gesehen und kein Ohr je gehört» usw. Da redet Paulus von den göttlichen Geheimnissen seines Sohnes, den er hat Mensch werden lassen, und von der wunderbaren Erleuchtung, die uns durch Christus Jesus angezeigt ist: dass solches Licht nie in der Welt gewesen sei, wie es aber durch Christus eröffnet ist. Und es sind die Worte Jes 64. Und Paulus will nicht sagen, dass man nicht wisse, wohin der Mensch nach dieser Zeit komme. Was er aus Joh 14 anzeigt: Wir erkennen an, dass in dem Haus Gottes viele Wohnungen sind. Aber von dem anderen Haus, das er auf das Fegefeuer bezieht, wissen wir nichts. Denn die Schriftstelle Eph 4 dient nicht dazu. Er versteht dort diese Welt, dass Christus herabgekommen und wieder zum Himmel gefahren sei. Hierbei soll man auch wissen, dass «Inferi» bei uns mit «die Hölle» verdeutscht wird. Hölle heisst aber nicht allein der Ort der ewig Verdammten, sondern auch der Stand der Seelen nach dieser Zeit im Allgemeinen. Das beweist der Artikel des Glaubens «descendit ad Inferos»: Er ist hinabgefahren zu der Hölle.

@@ -1,12 +1,11 @@
-Seite 129  
-Die vierte Pfarrer von Sant Gallen.  
+# Seite 282
 
-Antwort Doctor Ecolampadi an allen Beitrag zu verantworten, mit Erklärung der Danksagung, so soll durch das Nachtmahl des Herrn gebraucht werden; ich weiß nicht viel weiter. Allein das bitte ich zur Bestätigung unseres Glaubens, das mit Schrift erklärt werden soll, das Glauben sei Essen. So nun (als Erstes) das sakramentale Brot uns des Leids und des Todes Christi erinnert, wie viel mehr uns das Wesen selbst erinnern sollte, damit uns alle Liebe sei, dieser vollkommen in uns erklärt: dann die Alten unter dem Mose haben Zeichen der Verheißung genannt, welche uns mit Wesen und Wahrheit zugesprochen sind; und wie das bedeutet, wird über seine Gestalt hinausgehen. Also auch der Leib Christi ist durch das Lamm uns vorgezeichnet und angezeigt.  
+**Pfarrer von St. Gallen**
 
-Ecolampadius.  
+Auf die Antwort Doktor Oekolampads, um alle Einwände zu verantworten, mit Erklärung der Danksagung, die bei dem Nachtmahl des Herrn gebraucht werden soll, weiss ich nicht viel dagegen. Nur das begehre ich, zur Versicherung unseres Glaubens, dass mit der Schrift erklärt werde, dass Glauben Essen sei. Wenn nun (wie er es nennt) das sakramentliche Brot uns an das Leiden und den Tod Christi erinnert, wie viel mehr sollte uns das Wesen selbst erinnern, damit auch alle seine Liebe desto vollkommener in uns erklärt werde. Denn die Alten unter Mose haben Zeichen der Verheissung gehabt, die uns mit Wesen und Tat wahrhaft mitgereicht sind. Und wie das, was bedeutet wird, seine Figur übertrifft, so auch der Leib Christi, durch das Lamm uns präfiguriert und angezeigt.
 
-S. 107.  
-108. und 109.  
-Blatt.  
+**Oekolampad**
 
-Der Glaube sei geistliches Essen, ist ausreichend bewährt, nach dem 5. Kapitel Johannes; jetzt soll noch mehr Bewährung eingeführt werden. Herr Benedikt spricht: Weil das sakramentale Brot uns zum Gedächtnis führt, soll uns die Gegenwart des Leibes Christi selbst immer erinnern; man soll vermerken, was das Wort erinnert, was er hat, und wie der Mensch erinnert werden kann. So erfindet sich das verschiedenste Ding zur Erinnerung dienend; es muss mit den Sinnen begriffen werden, etwa durch Gehör oder Sicht. So nun aber der Leib Christi hat uns nicht mehr sichtbar geheiligt werden sollen.
+[Rand: Siehe auf den Blättern 107, 108 und 109.]
+
+Dass Glauben geistlich Essen sei, ist genügend bewiesen worden aus Joh 6; es ist jetzt unnötig, mehr Beweise einzuführen. Dass aber Herr Benedikt spricht: Weil das sakramentliche Brot uns zu dem Gedächtnis führt, so solle uns die Gegenwärtigkeit des Leibes Christi selbst viel mehr erinnern: Da soll man beachten, was das Wort «erinnern» in sich hat und wie der Mensch erinnert werden kann. Da findet sich, dass äusserliche Dinge, die zu der Erinnerung dienen, mit den Sinnen begriffen werden müssen, wie durch das Gehör oder Gesicht. Da nun aber der Leib Christi uns nicht mehr sichtbar hat vorgehalten werden sollen

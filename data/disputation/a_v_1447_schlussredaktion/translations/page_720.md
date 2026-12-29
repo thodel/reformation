@@ -1,34 +1,7 @@
 # Seite 720
 
-307
-Die achte Schlussrede:
-Belassen wir es beim alten Stand, obwohl man das
-Alte versteht, den Ernst, Treue und Reife der Gottes-
-furcht und Sitten. Weil das Wissen nicht
-an das Alter gebunden ist, wollen wir hierbei gar nicht vor-
-mündlich sein. Freche Jugend, die zu den sel-
-ben Zeiten nicht gelernt junge gewesen zu sein, zeigt
-uns an, ob der Schulmeister vermeint, man
-müsse mehr Junge zu Bischöfen machen, wie
-bisher mit den Stäben gebraucht. Es ist aber
-zu derselben Zeit, als man in allen Geschichten findet
-größere Lehre und Wissen gewesen, bei jungen Bischöfen und
-halten Bischöfen, wieder vorher. Dies der neue
-Bischof leicht leuchten solle vor den Menschen.
-Erkennen wir, dass die Jungen des Lichts geringer
-verfallen weder die Alten, lassen wir aber nach, dass
-dient aber nicht, dass der Bischof darum mit Volle
-Einheit will haben, ohne er ziehe Frucht oder Öl,
-so für die bischöflichen Bitten oder Gaben hätte, noch
-er dazu erwählt werden, hierum aber bestimmt
-den Bischof, er sei jung oder alt, vor allem Arg-
-wohn, einen eigenen Willen zu haben. So lassen wir uns nicht winn-
-ter sein weder Gott, und oder die Rechte den Bischöfen
-erlaubt, bindet die niemand an, zu verbie-
-ten, sie seien aus dem Gewalt des Teufels, doch allein als
-die Marcioniten und Tananiten verboten haben
-streitet wider den Spruch Pauli, prima ad Timotheum, 4.
-Denn Paulus daselbst ausdrücklich
-redet, es werden in nachkommenden Zeiten etliche
-... (Rest des Textes ist unklar)
-Euer sehr viel
+**Die neunte Schlussrede**
+
+Wir lassen das Alter wohl gelten, sofern man unter dem Alter den Ernst, die Treue und die Reife der Gottesfurcht und der Sitten versteht. Sonst ist das Bischofsamt nicht an das Alter gebunden. Wir wollen damit keineswegs einer frechen Jugend das Wort geredet haben. Dass es zu jenen Zeiten keine gelehrten Jungen gegeben habe, zeigt uns an, als meine der Schulmeister, man müsse nur Junge zu Bischöfen machen, wie es bisher bei den Pfaffen gebräuchlich war. Es ist aber zu jener Zeit, wie man in allen Geschichten findet, bei jungen und alten Bischöfen grössere Lehre und grösseres Wissen gewesen als je seither. Dass das Licht der Bischöfe vor den Menschen leuchten soll, erkennen wir an; dass die Jungen das Licht leichter verfehlen als die Alten, geben wir auch zu. Das dient aber nicht dafür, dass der Bischof darum keine Frau haben solle. Vielmehr, er sei jung oder alt, wenn er die bischöflichen Sitten oder Gaben hat, kann er dazu gewählt werden. Darin aber schützt den Bischof, er sei jung oder alt, vor allem Argwohn, eine eigene Frau zu haben. So lasst uns nicht klüger sein als Gott; und da der die Ehe den Bischöfen erlaubt, binde sie niemand an [?].
+
+Dass die Ehe zu verbieten aus der Gewalt der Teufel sei, doch allein so, wie es die Marcioniten und Tatianiten verboten haben, streitet gegen den Spruch des Paulus, 1 Tim 4. Denn Paulus sagt dort ausdrücklich: «Es werden in künftigen Zeiten etliche

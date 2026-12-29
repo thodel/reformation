@@ -1,34 +1,7 @@
 # Seite 57
 
-e  
-So spricht er: welche ihr die Sünde verzeihen, das aber  
-die Sünde verziehen, zu der Dienstbarkeit des Wortes  
-gehört, findet sich, aus dem, das dauernd statt in Jo-  
-Hanne, nennen den Heiligen Geist, welches Lucas  
-Also erklärt, er hat in euch das Gemüt geöffnet,  
-dass sie verständig wurden, und Johannes 20, nach  
-dem Christus, seinen Jüngern, den Frieden gewünscht  
-Hat, sprach er, wie mich der lebendige Vater,  
-ausgesandt hat, also sandte ich euch, Manus erklärt  
-es also, geht aus in alle Welt, und predige das  
-Evangelium allen Kreaturen, Lucas, es muss gepr-  
-dig werden in seinem Namen, die Buße und ver-  
-gebung der Sünde, und das ist das Evangelium, wel-  
-ches Markus also dargebracht, war gläubig und  
-tauft wird, der wird selig, wäre nicht gläubig  
-der wird verdammt, also wegen den Umständen  
-des Handelns, die die Evangelisten schreiben, ist  
-offenbar, dass die Schlüssel des Reiches der Himmel,  
-sind die Predigt des Evangeliums, die sind auflösen,  
-und verzeihen, ist verkünden den Gläubigen, das  
-in denen ihr Sünden verziehen sind, durch Christus, Bin-  
-den und vorbehalten die Sünde, ist verkünden  
-dem Ungläubigen, dass in seiner Sünde verüben  
-und vorbehalten sind, darum hier, liegt es, dicht-  
-Vater, das ihr bewahrt, durch andere Schrift,  
-dass Christus nicht ein einziger Haupt sei, dann  
-ob schon ein tausend Spruch, einführen, von dem  
-Lehreramt, oder Dienstbarkeit des Wortes, werden  
-ihr doch, nicht probieren, dass Petrus oder jemand  
-anders, ein Haupt sei, also sind alle in geführt  
-Spruch verantwortlich,
+als er spricht: «Welchen ihr die Sünden verzeiht.» Dass aber die Sünden zu verzeihen zur Dienstbarkeit des Wortes gehört, findet sich aus dem, was davor bei Johannes steht: «Nehmt den Heiligen Geist.» Dies erklärt Lukas so: «Er hat ihnen ihr Gemüt aufgetan, dass sie verständig wurden.» Und Joh 20, nachdem Christus seinen Jüngern den Frieden gewünscht hat, sprach er: «Wie mich der lebendige Vater ausgesandt hat, so sende ich euch.» Markus erklärt es so: «Geht aus in alle Welt und predigt das Evangelium allen Kreaturen.» Lukas: «Es muss in seinem Namen Busse und Vergebung der Sünden gepredigt werden»; und das ist das Evangelium, was Markus so dartut: «Wer glaubt und getauft wird, der wird selig; wer nicht glaubt, der wird verdammt.»
+
+So ist aus den Umständen der Sache, die die Evangelisten beschreiben, offenbar, dass die Schlüssel des Reichs der Himmel die Predigt des Evangeliums sind. Auflösen und Verzeihen ist, den Gläubigen zu verkünden, dass ihnen ihre Sünden durch Christus verziehen sind. Binden und Vorbehalten der Sünden ist, dem Ungläubigen zu verkünden, dass ihm seine Sünden unverziehen und vorbehalten sind.
+
+Darum liegt es hier daran, Beichtvater, dass Ihr durch andere Schrift bewährt, dass Christus nicht ein einziges Haupt sei. Denn wenn Ihr auch tausend Sprüche vom Lehreramt oder von der Dienstbarkeit des Wortes anführt, werdet Ihr doch nicht beweisen, dass Petrus oder jemand anderes ein Haupt sei. So sind alle eingeführten Sprüche beantwortet.

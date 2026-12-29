@@ -1,16 +1,15 @@
-Seite [X]  
-Die vierte  
+# Seite 302
 
-Lung/Wirt verkündet uns hier, darum soll man auch Gott danken. Ich vermute, Herr Benedikt, dass Sie mir das nicht verschweigen, dass niemand das heilige Sakrament empfangen soll; er habe vorher einen Glauben, dass jemand seine Sünde durch das Leiden Christi vergibt, denn dazu gehört, dass sich der Mensch selbst bewährt, prüft, im ersten Brief an die Korinther, Kapitel 1. So erkennt nun der Mensch, dass jemand das Blut bereits vergoren ist; dann wird sein Reden nicht weiter gesendet, als sollte es zuerst vergoren werden. So wird seine Bewährung, dass der Wein oder im Wein sinnlich Blut ist, aber eines nicht gestand.  
+lung wird uns hier verkündet; darum sagt man auch Gott Dank. Ich meine auch, Herr Benedikt werde mir das nicht leugnen, dass keiner solches Sakrament empfangen soll, er habe denn vorher den Glauben, dass ihm seine Sünden durch das Leiden Christi verziehen seien. Denn das gehört dazu, dass sich der Mensch selbst prüfe, probiere, 1 Kor 11. Wenn nun der Mensch erkennt, dass ihm das Blut schon ausgeteilt ist, so wird sich seine Rede nicht schicken, als solle es ihm erst jetzt ausgeteilt werden. So wird sein Beweis, dass der Wein wesentlich Blut sei oder in dem Wein wesentlich Blut sei, abermals nicht bestehen.
 
-Pfarrer von Sant Gallen.  
+**Pfarrer von St. Gallen**
 
-Und die Ablehnung, so mein Herr Doktor, meint, das Wort des Kelches nicht so zu verstehen; ich will demütig auch eines von ihm fragen, zur Entscheidung, da der Herr gesagt hat: „Trinkend alle daraus“, sprechend: „Das ist mein Blut, was der Herr seinen Jüngern dargebracht hat oder was sie trinken.“  
+Und auf die Widerlegung, da mein Herr Doktor meint, die Worte des Kelchs seien nicht so zu verstehen, wollte ich gern demütig auch eins von ihm fragen zur Entscheidung: Da der Herr gesagt hat: Trinkt alle daraus, und sprach: Das ist mein Blut, was der Herr seinen Jüngern dargereicht habe oder was sie getrunken haben.
 
-Ecolampadius.  
+**Oekolampad**
 
-Ist euch lieb, dass ihr euch willig von der gezogenen Figur abwendet, so will ich euch von den Stunden an über die Frage antworten: wo das nicht sein soll, wollen wir das vordringlich ausrichten.  
+Ist es Euch lieb, dass Ihr auf die eingezogene Figur verzichten wollt, so will ich Euch sofort auf Eure Frage antworten. Wenn nicht, wollen wir das Vorige erledigen.
 
-Pfarrer von Sant Gallen.  
+**Pfarrer von St. Gallen**
 
-Gebe ich Antwort meinem Herrn Doktor wegen der gezogenen Figur: Ich habe dieselbe in die Akten gegeben und bin mir daher recht bewusst, sie erklärt zu haben; darum ist es nicht nötig, weiter zu wiederholen.
+Ich gebe meinem Herrn Doktor Antwort wegen der eingezogenen Figur: Ich habe sie in die Akten gegeben und, wenn ich mich recht erinnere, sie erklärt. Darum ist nicht nötig, sie weiter zu wiederholen in weite-

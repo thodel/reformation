@@ -1,0 +1,5 @@
+# Seite 691
+
+**Buchstab**
+
+In dem Namen der Heiligen Dreifaltigkeit, Amen. Die heilige Ehe wird weder im Alten noch im Neuen Testament einem Stand verboten als allein dem, der sie sich selbst verbietet. Und dass sie dem, der sie sich selbst verbietet, dabei verboten bleiben solle, dafür will ich ein kurzes Beispiel aus der göttlichen Schrift anführen. Apg 5 steht geschrieben, dass Hananias und Saphira zeitliches Gut hatten. Mit demselben konnten sie tun, was sie wollten, ehe sie es den Aposteln übergaben. Aber nachdem sie solches hingegeben und den Aposteln gelobt hatten, behielten sie einen Teil heimlich gegen das Gelübde; deshalb starb Hananias jählings. So macht ein jeder, dem ein Ding vor dem Gelübde geziemt, es sich selbst durch das Gelübde unziemlich. Denn Christus spricht im Evangelium: «Eure Rede soll sein: Ja, ja, nein, nein.» Den Spruch des Paulus an Timotheus verantworte ich so, dass es nicht seine Meinung gewesen ist, dass ein jeder Bischof eine Frau haben müsste. Denn dergestalt hätten auch Christus, der oberste Priester, auch Johannes der Evangelist, auch Timotheus und Titus Frauen haben müssen. Es ist aber die Meinung des Paulus,

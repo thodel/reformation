@@ -1,29 +1,19 @@
 # Seite 583
 
-1
-278
-Die fünfte Schlussrede
-Gidius Muur,
-Wir leugnen nicht, dass Christus und Melchisedech in allen
-Dingen gleichförmig sein sollen, wie man uns gern
-zuschreiben will. Anders: So der Tod mit Melchisedech
-nicht verglichen werden mag, haben wir ein anderes Opfer
-begert/erbeten [zu wissen], aus der Schrift, des nicht [richtig]
-beschaffen ist. Und damit befehlen wir es der Schrift.
-Meister Ulrich Zwingli
-Wir lassen uns auf die Erklärung vorhin gehört, und
-Gründe der Schrift angezogen, ein.
-Gidius Murer,
-C
-Das Meister Ulrich uns geantwortet hat, zu dem
-Spruch (Sprüche) 8. [Vers], so wir nicht für uns
-und gelt. eine Auslegung aus Schrift, werden wir ihm
-nicht glauben, denn es [damit] ist (wörtlich: hat) offenbar nach jemand anderem
-begriffen [gemeint], die Weisheit hat aufgeopfert ihre Opfer, und
-hat vermischt den Wein, usw. In keinem euren Opfer
-beschicht die Vermischung des Weins, dann allein in
-der Wasch (Abwaschung), darum muss die Wasch ein Opfer sein.
-Meister Ulrich Zwingli,
-Wir haben den Herren anderen Verstand (Verständnis) [von] Sprüche
-8. angefügt, denn wie der Buchstabe selbst lautet
-und der Sinn vermag, und obgleich derselbe Ort,
+**Die fünfte Schlussrede**
+
+**Egidius Murer**
+
+Wir sagen nicht, dass Christus und Melchisedek in allen Dingen gleichförmig sein sollen, wie man uns gern zuschreiben wollte, sondern da der Tod mit Melchisedek nicht verglichen werden kann, haben wir begehrt, aus der Schrift ein anderes Opfer zu wissen. Das ist nicht geschehen, und damit befehlen wir es der Schrift.
+
+**Meister Ulrich Zwingli**
+
+Wir verlassen uns auf die zuvor gehörte Erklärung und die angezeigten Gründe der Schrift.
+
+**Egidius Murer**
+
+Dass Meister Ulrich uns auf den Spruch Spr 9 geantwortet hat, er sei nicht für uns, und eine Auslegung ohne Schrift gibt, das werden wir ihm nicht glauben. Denn es steht klar nacheinander begriffen: «Die Weisheit hat ihre Opfer aufgeopfert und hat den Wein vermischt» usw. In keinem anderen Opfer geschieht die Vermischung des Weins als allein in der Messe. Darum muss die Messe ein Opfer sein.
+
+**Meister Ulrich Zwingli**
+
+Wir haben kein anderes Verständnis von Spr 9 angezeigt, als wie der Buchstabe selbst lautet und der Sinn hergibt. Und wenn auch dieselbe Stelle

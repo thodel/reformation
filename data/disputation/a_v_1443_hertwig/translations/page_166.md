@@ -1,0 +1,5 @@
+# Seite 166
+
+Gewalt Christi oder Gottes, so habe ich ihm gestern in der ersten Schlussrede genügend Bescheid gegeben, wenn denn Bescheid gelten will. Darin habe ich ihm klar die Gewalt des allmächtigen Gottes angezeigt, dass er seine Gewalt und Barmherzigkeit, seinen Ruhm und seine Ehre niemandem gibt, weder auf Erden noch im Himmel. Und es soll auch, so Gott will, kein Mensch anders reden; auch hat, wie ich dafürhalte, keiner auf dieser Seite, noch ich, je so geredet.
+
+Danach habe ich ihm eine verordnete Gewalt angezeigt, die er seinen auserwählten lieben Jüngern gegeben hat. Und nachdem er die Gewalt gestern vormals genügend bestätigt hat, will er mir einen Auftrag daraus machen. Dass sie aber eine Gewalt gehabt haben und es einen Unterschied gegeben hat, das vernehmt vom heiligen Evangelisten: «Wie mich mein himmlischer Vater gesandt hat, so sende ich euch auch.» Ebenso aus der Erklärung, die ich zuvor dargetan habe, wie er gesetzt hat, seine göttliche Kirche zu regieren, wie es denn der vorige Spruch angezeigt hat: «etliche als Hirten, etliche als Lehrer» usw. Darin wird klar angezeigt eine befohlene

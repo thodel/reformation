@@ -1,0 +1,5 @@
+# Seite 207
+
+hätten längst den Gegenwurf mit der Schrift beantwortet, da spreche ich Nein; sondern die Schrift habe ich klar und deutlich angeführt; Himmel und Erde können nichts dagegen. Dass Ihr aber sprecht, wenn er die Schlüssel allein hätte, so müsste er allein ein Hirt sein, das gibt die Schrift nicht her. Das will ich zeigen: Hirten, Joh 16, wohl [?]; und Christus hat dem Petrus die Schlüssel im Besonderen verheissen, das bedeutet uns eine besondere Obrigkeit und Gewalt unter den Hirten. Nun, 18 [?], hat er ihnen allen nicht die Schlüssel, sondern das Binden und Entbinden verheissen.
+
+Daher muss er nicht darum allein ein Hirt sein, weil er der Vornehmste ist. Wie in einem Krieg: Dass einer oberster Hauptmann ist, hindert nicht, dass auch andere Hauptleute sind; wie denn im Evangelium der Centurio ein Hauptmann unter einem anderen Hauptmann gewesen ist und nichtsdestoweniger ein Hauptmann war. Daher ist aus der Schrift genügend dargetan, dass dem Petrus als dem Vornehmsten im Besonderen die Schlüssel verheissen sind

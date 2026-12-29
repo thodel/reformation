@@ -1,0 +1,5 @@
+# Seite 532
+
+bei dir, ehe die Welt wurde.» So auch Hebr 2: «Du hast ihn ein wenig unter die Engel erniedrigt.» Desgleichen auch, dass er bei verschlossenen Türen hineingegangen ist und aus dem Grab [ging]: Das alles erzeigt und beweist die unaussprechliche Vereinigung der göttlichen Natur mit dem menschlichen Wesen.
+
+Wenn nun vorhin durch meinen Herrn Bucer eingeführt worden ist, er sei der Menschheit nach von uns genommen in die unsichtbare Herrlichkeit Gottes, welche Herrlichkeit Gottes Himmel und Erde erfüllt, so ist die Rechte Gottes kein besonderer Ort. Aus diesem allem: Wenn der Leib Christi so an einem besonderen Ort sein müsste, könnte er θεοφόρος, theophorus, genannt werden, das ist, dass er Gott allein durch die Gnade in sich habe. Das ist also endlich unser Verständnis, doch immer vorbehalten, wo wir mit [?] recht glaubten oder hielten, christliche Belehrung; dass daraus, dass nun Christus leiblich im Brot der Danksagung genossen werde, nicht verstanden werden soll, dass damit dem anderen Artikel etwas angetan werde [?].

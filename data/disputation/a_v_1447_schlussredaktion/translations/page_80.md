@@ -1,36 +1,7 @@
 # Seite 80
 
-ist st
-tell v
-Kosten
-Preis
-20
-75
-Die ersten Schlussreden, 219
-lösen, weil ich Christus Mathei [Matthäus] 16. Kapitel
-Petro [Petrus] gegeben hat, spreche ich mein dazu. Er
-hat ihm ja versprochen, gesagt: "Dabo", ich gebe es dir,
-und Johannes, im 20. Kapitel: allen Jüngern
-geleistet, so er spricht, dass ihr verzichten könnt,
-Darin wird nicht ein Haupt sein zum Lösen, und
-gelöst werden, sondern so viele Häupter, wie Christus
-befohlen hat, Johannes 20. Kapitel: zu binden und
-zu lösen.
-Dazu so bedarf es der Antwort ganz
-und dann der Pfarrer selbst eine gute
-klare Meinung geben hat, dass Christus Petro be-
-fohlen hat, eine Gewalt des Wortes [poeis/pouis?]
-vom
-Ingesetzt zu einem fürnehmlichen Gewalt-
-haber, seines göttlichen Amtes. Das lassen wir
-ihm von Herzen gern. Denn mit dem
-Wort Gottes werden die Gläubigen, so es ihnen
-verkündet wird, versichert, dass ihnen Gott ihre
-Sünden verziehen hat durch Christus. Da-
-rum ist gegeben allen denen, die Sünde verzichten,
-die Botschaft verkünden, die Verzeihung der
-Sünde, und die Beibehaltung der Sünden, als
-Diener.
-Darum ist ein besonderer Ge-
-walt der Stadt auch in Christi Befehl hier enthalten.
-Darum ist es notwendig, andere Vorschriften beizubringen.
+**Die erste Schlussrede**
+
+lösen, die Christus Mt 16 dem Petrus gegeben habe. Dazu sage ich nein: Er hat sie ihm verheissen; es steht «dabo» (ich werde geben), nicht «do» (ich gebe), und Joh 20 hat er sie allen Jüngern übergeben, da er spricht: «Wenn ihr verzeiht», Ende. Darum wird nicht ein Haupt sein, um zu binden und zu lösen, sondern so viele Häupter, als Christus Joh 20 beauftragt hat, zu binden und zu lösen.
+
+Dazu bedürfte es der Antwort gar nicht; denn der Pfarrer hat selbst eine gute Erläuterung gegeben, dass Christus dem Petrus die Gewalt des Wortes Gottes anvertraut und ihn zu einem vornehmlichen Gewalthaber seines göttlichen Wortes eingesetzt habe. Das gestehen wir ihm von Herzen gern zu. Denn mit dem Wort Gottes werden die Gläubigen, wenn es ihnen verkündet wird, versichert, dass ihnen Gott ihre Sünde durch Christus verziehen hat. Darum ist Gott allein der, der die Sünde verzeiht. Die Apostel verkünden die Verzeihung der Sünde und das Vorbehalten der Sünde als Diener. Darum ist hier keine besondere Gewalt der Statthalterschaft Christi übertragen. Deshalb ist es nötig, andere Schriftstellen zu bringen.

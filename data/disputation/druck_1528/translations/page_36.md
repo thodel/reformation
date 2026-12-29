@@ -1,9 +1,7 @@
-Die erste Himmels‑ und das du entbindest Opfer, das wird entbunden sein in den Himmeln, Johannes am Kapitel yyj. So sprach der Herr zu Petzo: Simon Johannes, hast du mich lieb? Zweimal wurde ihm geantwortet: Ja, du weißt, dass ich dich lieb habe. Und zweimal wurde ihm gesagt: Weide meine Lämmer oder Schafe. Diese Schrift halte ich fest und gnädig; das ist Petrus, ein anderer, nachkommender Statthalter Christi, der die Gewalt von Erden empfangen hat, zu binden und zu entbinden, zu weisen und zu lehren; das gilt dem Weiden zu, zu pieten und zu verbieten. Sennehan, ich habe vorgesetzt, die Schrift anderen minder regierenden Namen des Hauptes zu geben; es ist Elar im ersten Buch der Könige im Kapitel vv.
+# Seite 36
 
-Samuel vs oder im Wort Gottes zu Saul: So du, Elein, warst in deinen Augen; da bist du geworden ein Haupt in den Schlachten Ifras. Amos am Kapitel vj. Sie führten zuerst das Haupt der Völker.
+Himmeln, und was du entbindest auf Erden, das wird entbunden sein in den Himmeln.» Im 21. Kapitel des Johannes sprach der Herr zu Petrus: «Simon, des Johannes Sohn, hast du mich lieb?» Zweimal wurde ihm geantwortet: «Ja, und du weisst, dass ich dich lieb habe.» Und zweimal wurde ihm gesagt: «Weide meine Lämmer» oder «Schäflein». Diese Schrift halte ich für fest und genügend, dass Petrus und andere nachkommende Statthalter Christi die Gewalt empfangen haben, auf Erden zu binden und zu entbinden, zu weisen und zu lehren, was dem Weiden zugehört, zu gebieten und zu verbieten. Sodann habe ich zuvor gesagt: Die Schrift gönnt anderen, geringeren Regierenden den Namen des Hauptes. Das ist klar im ersten Buch der Könige, Kapitel 15. Da sprach Samuel aus dem oder in dem Wort Gottes zu Saul: «Als du klein warst in deinen Augen, da bist du ein Haupt geworden in den Geschlechtern Israels.» Am 6: «Die vornehmsten Häupter der Völker» usw.
 
-Butzer.  
-Für die anzunehmende Schrift, damit das heilige Wort Gottes ernstlich gehandelt werde, wird durch meine Brüder nach Ordnung beantwortet.  
-Sas Folge bewahren die Bischöfe, das heilige Petrus‑Beutel‑Jnn möge zu einem Haupt der Kirche werden.  
-Sarzu hat er anzunehmen das fünfzehnte Kapitel des ersten Buches Samuelis, da gemalt wird, dass Gott den Saul zu einem Haupt des Volkes gesetzt hat.  
-Sa folgt er aber zu merken, dass das Saulen aller Regenten von Gott gesetzt gewesen ist und des Hauptes Art in sächlichem …
+**Bucer**
+
+Auf die angeführte Schrift wird, damit das heilige Wort Gottes ernstlich verhandelt werde, durch meine Brüder nach der Ordnung geantwortet werden. Der Beichtvater sollte beweisen, dass Sankt Peters Befehl ihn zu einem Haupt der Kirche machen könne. Dazu hat er das fünfzehnte Kapitel des ersten Buches Samuel angeführt, wo gemeldet wird, dass Gott Saul zu einem Haupt des Volkes gesetzt hat. Da sollte er aber merken, dass Saul ein äusserlicher Regent gewesen ist, von Gott gesetzt, und die Art des Hauptes

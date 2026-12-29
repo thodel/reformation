@@ -1,33 +1,5 @@
 # Seite 656
 
-279
-Die sechste Schlussrede.
-Ezechiel, am 18. Ich will nicht den Tod des Sünders,
-Sondern dass er sich bekehre und lasse [davon ab], so der Wille Got-
-tes ist, dass wir von Sünden entledigt würden,
-So sind die Heiligen nicht wider den Willen Gottes,
-Sondern in ihrem Willen beständig bis zum Tod. Warum sollten
-dann die Glieder sich nicht dem Haupt vergleichen, mit
-Bitten, wie wir haben Lukas am 20. ist, Die Männer
-nicht und Weiber nicht, und mögen fürderhin nicht sterben,
-Sie sind wie die Engel und sind bei Gott.
-Und so nun der Engel dienstbar ist und bittet,
-So bitten auch die Heiligen, so den Engeln gleich sind.
-Weiter: So wir zu den Heiligen gehen und die Zeichen
-heimsuchen, dasselbe unser Gebet zu verführen,
-Ist nicht eine Ursache, denn wir haben dessen ein Zeug-
-nis. Genesis 28: Da verwundert sich Jakob
-von seiner Lagerstätte und sprach: Wie furchtsam
-ist diese Stätte! Hier ist nichts anderes als das Haus
-Gottes und die Pforte des Himmels. Christus ist auch in
-den Tempel gekommen und die heiligen Apostel Pe-
-trus und Johannes sind in den Tempel gegangen zu
-der Stunde Anne des Gebets und hat Chri-
-stus an einem Ort mehr Wunderwerke gewirkt
-denn am andren. I. Könige 8. Kapitel, haben
-wir, wie der Salomon seine Hände vor dem Altar des
-Herrn ausstreckte oder gespannte Hände
-und sprach: O Herr, mein Gott, sieh an das Gebet
-deines Knechts und erhöre das Lobgesang und Gebet,
-welches dein Knecht hier vor dir bittet, auf dass deine
-Augen offen seien, Tag und Nacht, wer dieses Hauses
+**Die sechste Schlussrede**
+
+Ezechiel, Kapitel 18: «Ich will nicht den Tod des Sünders, sondern dass er sich bekehre und lebe.» Da es der Wille Gottes ist, dass wir von Sünden befreit werden, so sind die Seligen nicht gegen den Willen Gottes, sondern in seinem Willen bestätigt. Warum wollten dann die Glieder sich nicht dem Haupt angleichen mit dem Bitten? Wie wir haben in Lk 20 usw.: «Sie heiraten nicht und werden nicht geheiratet und können fortan nicht sterben. Sie sind den Engeln gleich und sind Söhne Gottes.» Und da nun der Engel dienstbar ist und bittet, so bitten auch die Seligen, da sie den Engeln gleich sind. Ebenso, dass wir zu den Heiligen gehen und die Kirchen aufsuchen, um dort unser Gebet zu verrichten, ist nicht ohne Grund. Denn wir haben davon ein Zeugnis in Gen 28, als sich Jakob über seine Lagerstätte verwunderte und sprach: «O wie furchterregend ist diese Stätte! Hier ist nichts anderes als das Haus Gottes und das Tor des Himmels.» Christus ist auch in den Tempel gekommen usw. Und die heiligen Apostel Petrus und Johannes sind in den Tempel gegangen zu der neunten Stunde des Gebets usw. Und Christus hat an einem Ort mehr Wunderwerke gewirkt als am anderen. Ebenso haben wir in 1 Kön 8 (3 Reg 8), wie Salomo vor dem Altar des Herrn stand mit ausgestreckten oder ausgebreiteten Händen und sprach: «O Herr, mein Gott, sieh an das Gebet deines Knechtes und erhöre den Lobgesang und das Gebet, das dein Knecht hier vor dir bittet, damit deine Augen Tag und Nacht offen seien über diesem Haus.»

@@ -1,0 +1,5 @@
+# Seite 232
+
+Nächsten. Denn daran werden die Menschen erkennen, dass wir Jünger Christi sind, wenn wir einander lieb haben; und alle Werke, die nicht darauf abzielen, sind vor Gott eitel.
+
+Dass aber an vielen Orten der Schrift den Werken der Lohn verheissen wird, wie Mt 5, Gen 15, Jer 31, Jes 40 und an anderen unzählbaren Orten, daraus sollen wir nicht meinen, dass unser Werk dem Lohn gleichkomme und ihn verdiene; sondern weil Gott ihn aus Gnaden verheissen hat, werden ihn die Gläubigen empfangen. Ein Vater verheisst seinem Kind ein Röcklein zum Lohn, sofern es in der Schule redlich lerne. Nun ist das Kind nichtsdestoweniger schuldig, dem Vater zu gehorchen, und verdient das Kleidlein nicht. Dennoch nennt man es einen Lohn, nicht weil es verdient ist, sondern weil es aus Gnaden des Vaters verheissen und gegeben ist. Hiermit lasse sich niemand irremachen, wo er den Lohn für unsere Werke, die doch nicht unsere, sondern Gottes sind, verheissen findet. Damit bitte ich alle frommen Christen: Wenn uns jemand unterrichten möchte oder könnte, wolle er es nicht unterlassen.

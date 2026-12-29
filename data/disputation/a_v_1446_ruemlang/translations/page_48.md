@@ -1,23 +1,11 @@
 # Seite 48
 
-per  
-tor  
-47  
+wo er gelehrt hat, und die anderen Apostel auch nur, wo sie gelehrt hätten.
 
-Da er gelegt hat und die anderen Apostel auch  
+Zum vierten: Da weder der Papst noch irgendein Mensch ein Land, noch weniger die ganze Welt lehren kann, so folgt, dass nicht einer ein Haupt sein kann.
 
-Zum Vierten  
+Zum fünften: Wenn Petrus in Rom gelehrt hat, wäre er doch nur ein Hirt und Diener dieser Kirche. Wenn er uns eine Epistel schriebe zu unserer Unterweisung, würde er auch unser Diener sein.
 
-allem, da sie gelehrt hatten  
+Danach hat Bucer genügend angezeigt, dass das Haupt der Kirche solche Dinge gibt, die keinem Geschöpf möglich sind, wie lebendig, fromm, gerecht und selig machen und die Seelen erneuern, wie Paulus, Eph 5, klar anzeigt, dass Christus das Haupt der Kirche sei, darum weil er der Heiland seines Leibes gewesen ist. Und wenn das Haupt hinweggenommen wird, so wird auch alles Leben und Wirken des Leibes stillstehen. Und so vermag kein Fleisch, kein sterbliches Geschöpf ein Haupt der Kirche zu sein; und das hat der Beichtvater alles selbst bestätigt.
 
-Da weil der Kap... noch kein Mensch ... ein Land, nach Namen der ganzen Welt, lernen, so folgt, dass einer nicht mag ein Haupt sein, zum fünften  
-
-Petrus nach Rom gereist, wer er doch allein ein Bischof und Diener derselben Kirche war, schrieb er uns eine Epistel zu unserer Unterweisung, und wurde auch unser Diener. Demnach hatte Petrus genügsam angezeigt (dass das Haupt der Kirche) solche Dinge gäbe, die keiner ersetzen könne, möglich, also lebendig fromm recht, und selig machen und die Seelen ermuntern,  
-
-Also Paulus’ Epistel 5 zeigt klar, Christus sei das Haupt des Erbteils, darum, dass er der Heiland ist, lebendig gesinnt, und so das Haupt hinweg gewinnen wird. So vor wem auch immer, alles Leben, und wurden des Liebes‑Stellens, und also vermag das kein Fleiß, keine sterbliche Kreatur ein Haupt der Kirche, und das hat der Bruchvater alles selbst bestimmt, alle Schriften, die der Vater herfür‑  
-
-8cto  
-
-bracht geben nett anderst zu pctro Romadann dinstbarkeit  
-
-Solches erscheint aus diesem unsern Verantworten, der erste Spruch aus dem ersten Kapitel Jakobus … du … wirß gut Tophas das Vorurteil des Bischofvaters, ein Haupt, und so er den Evangelisten beschennt hätte, er findet das selbst ausgeleitet. Es heißt Petrus, das ist ein Fels, der erbaut und befestigt ist im Glauben und in den Worten, um dessen willen Petrus weder ein Eckstein noch ein Grundstein noch ein Feld, sondern er mit anderen lebendigem Stein, eine Aufbaug des Lebendigen.
+Alle Schriften, die der Vater vorgebracht hat, geben Sankt Peter nichts anderes als Dienst. Das wird aus dieser unserer Antwort ersichtlich werden. Der erste Spruch aus dem ersten Kapitel von Johannes, «Du wirst Kephas genannt», den verdeutschte der Beichtvater als: ein Haupt. Und wenn er den Evangelisten angesehen hätte, hätte er gefunden, dass er es selbst auslegt: Es heisse Petrus, das ist ein Felsiger, der erbaut und gefestigt ist in Glauben und Wort. Deswegen ist Petrus weder ein Eckstein noch ein Grundstein noch ein Fels, sondern mit anderen lebendigen Steinen ein Aufbau der lebendigen

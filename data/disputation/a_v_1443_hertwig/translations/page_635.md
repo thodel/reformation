@@ -1,0 +1,3 @@
+# Seite 635
+
+den Gelehrten und vor dieser christlichen Gemeinde Rechenschaft und Antwort über meine Lehre geben und ihn hinwiederum auch seines Irrtums mit heiliger Schrift überweisen und belehren. Ich bin gänzlich der Hoffnung gewesen, er würde seinem hohen Anerbieten gemäss erschienen sein, und habe deshalb auf ihn gewartet bis auf den heutigen Tag. Aber ich sehe ihn noch nicht. Wenn nun er oder jemand seinetwegen mit seiner Schrift hier wäre, der mich meiner Lehre wegen angehen wollte, bin ich bereit, ihm vor dieser Gemeinde Gottes Antwort zu geben. Ich will mich auch dessen hier öffentlich verwahrt und es bezeugt haben, und ich hoffe, ich habe vor allen frommen Christen gehandelt, wie es einem christlichen Prediger gebührt.

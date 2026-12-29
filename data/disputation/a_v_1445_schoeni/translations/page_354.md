@@ -1,0 +1,5 @@
+# Seite 354
+
+und sag Hiskia, dem Führer meines Volks usw.: Ich habe dein Gebet erhört und habe deine Tränen gesehen und habe dich gesund gemacht und werde noch fünfzehn Jahre zu deinen Tagen hinzutun.»
+
+Ebenso aus dem heiligen Evangelium Lk 14: bonum opus (ein gutes Werk) usw., wo der Herr Jesus Christus von Maria Magdalena sagt, sie habe ein gutes Werk an ihm gewirkt. Mit diesen Worten wird klar angezeigt, dass Gott, der Herr, das Werk gelobt hat, das etliche der Jünger verworfen hätten, und es gut und ihm angenehm genannt hat. Solches haben wir auch viel aus der Schrift, wie Mt 20: «Ruf die Arbeiter und gib ihnen den Lohn.» Nun wird keiner ein Arbeiter genannt, der müssig geht. Der Herr hat auch keinen in seinen Weingarten stellen wollen, um müssig zu gehen, sondern um zu arbeiten. Wir haben auch in 1 Kor 3 einen klaren Spruch, wie der Herr einen jeden nach seiner Arbeit belohnen will usw., und klar schliesst er: Wir sind Gehilfen Gottes. Da soll Herr Boley und seine Partei wohl wahrnehmen, was der Apostel mit der Klausel gemeint hat: Wir sind die Mithelfer Gottes usw.

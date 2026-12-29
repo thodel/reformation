@@ -1,13 +1,11 @@
-Seite XXVI  
-**Schlussrede XXVI**  
+# Seite 67
 
-Tirn, besonders für sich selbst und sonst für niemanden, und auch dasselbe allein zu Ehren meines gnädigen Herrn von Bern in dieser Disputation gegen die zehn Schlussreden, den Rat, die Verurteilung und das, was die Protestierenden in Bezug auf das, was sie disputieren, vorgetragen haben, und alles, was in unformgemäßer Weise gehandelt wurde, soll solches geprüft, oberste christliche Kirche und allgemeines Konzil unterworfen werden, und die selben sollen sich weise zeigen.  
+sondern für sich selbst und sonst für niemanden, und auch dies allein zu Ehren meiner gnädigen Herren von Bern und dieser Disputation, bereit, gegen die zehn Schlussreden zu fechten und etwas vorzubringen. Er protestiere und bezeuge, dass er, was er disputieren und allda etwa an Unförmlichem [?] handeln werde, der gebührenden Obrigkeit der christlichen Kirche und dem allgemeinen Konzil unterworfen habe und sich von diesen weisen lassen wolle.
 
-**Doctor Conrad Treiger**  
-**Provincial**  
+**Doktor Konrad Treger, Provinzial.**
 
-Und ich sage also das Erste der beiden Schlussreden, den halben, also das, was die heilige christliche Kirche betrifft. Denn die selben nach Laut und Form und nach dem Buchstaben nach nicht christlich sind, aber ihr Verstand, der dadurch wird aufgenommen, ist ihr eigentlicher und unentbehrlicher Grund; darum will ich zur Erläuterung der beiden Schlussreden, die hiergegen gesetzt werden, das Folgende darlegen, und das ist nämlich das Erste.  
+Und ich sage also erstens wegen der zwei Schlussreden, die die heilige christliche Kirche usw. betreffen, dass sie nach Wortlaut und Form und dem Buchstaben nach nicht unchristlich sind; aber der Sinn, der mit ihnen beabsichtigt wird, ist irrig und unwahrhaftig. Darum will ich zur Erläuterung der genannten Schlussreden diese zwei Schlussreden dagegensetzen, und zwar ist dies die erste:
 
-Die heilige christliche Kirche, die durch das ewige Gemach und das Spons (Patronat) völlig erhalten und regiert wird. Wenn sie jedoch die Stimme des Frühbeters nicht hört, dann ist ihr Spons und das gemachte Christum‑Frühbeter, dessen Stimme nicht gehört wird.  
+Die heilige christliche Kirche, die durch den Geist ihres Gemahls und Bräutigams ewig erhalten und regiert wird: Wie sie die Stimme des Fremden nicht hört, so ist ihr und ihrem Bräutigam und Gemahl Christus fremd, wer ihre Stimme nicht hört.
 
-Die andere, darum ist sie dann von der christlichen Härte als Zerstörer der christlichen Einheit und als kurzer Abstand getrennt, und bei ihr ist ein solcher und grundlegender Grund die Wahrheit, die höchste Gewalt in den Dingen des Glaubens, die gefunden wird; und diese wird aber beide, die beiden Schlussreden genannt, verneinen, und allein das eine Wort Gottes im Handeln des Glaubens soll Richter sein; so will ich das Kürzlich‑Wider‑G… (Text unvollständig).
+Die andere: Darum werden diese dann von der christlichen Herde als Zertrenner christlicher Einigkeit und Ketzer abgesondert, und bei ihr, die eine Säule und Grundfeste der Wahrheit ist, wird die höchste Gewalt gefunden, in Sachen des Glaubens zu handeln. Und weil aber beide jetzt genannten Schlussreden dies verneinen und allein das einzige Wort Gottes in Glaubenssachen Richter sein lassen wollen, so will ich dies kurz gegen die

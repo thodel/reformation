@@ -1,19 +1,13 @@
-Seite [X]  
-Die fünfte  
+# Seite 396
 
-Johannes Büchstab  
-Abel hat geopfert von den Erstgeborenen seiner Scharen.  
-Berchtoldus Haller.  
+**Johannes Buchstab**
 
-Der Schülmeister hat geantwortet, dass Abel geopfert habe. — Bedrückt mich ja, Abel sei besser als seine Schafe.  
-Dass er dann vom Tauf spricht, der sei besser als der Täufer, wird aber nicht aus der Schrift erfunden, weil der Tauf ein wesentliches Element ist. Somit hat Maria Christus nicht geopfert, sondern, wie gesagt, im Tempel überantwortet, und haben wohl ein paar Taufen geopfert, aber nicht Christus, wie hier darüber geredet wird.  
+Abel hat von den Erstgeborenen seiner Scharen geopfert.
 
-Johannes Büchstab  
-Schon ist Abel besser geworden als das Opfer; das selbst ist deshalb nicht überall nötig.  
-Sag weiter vom Anfang, von Herrn Berchtold, dass die Messe ein Gräuel vor Gott sei, wegen des Zusatzzes, der Zeremonien, Kreuze, Kleidungen, Personen.  
-Also bin ich mit der Schrift noch nicht genug vertraut im Unterricht. Der kostlichen Messgewand, das halb … haben wir gleichförmige Vorbedürfnisse im Glauben, wie Exodus 28, 35, 39.  
-Und wie Maria Magdalena den Glauben an Christus mit wesentlichen sichtbaren Werken bestärkt hat.  
-Luce am viii. Kapitel.  
+**Berchtold Haller**
 
-Also mag auch ein zeitgenössischer Christ nach seinem Willen Gott mit wesentlichen Dingen, Gaben und Zeremonien dienen: weil hier zu Zeiten großer Missbräuche geübt werden.  
-Der
+Der Schulmeister hat geantwortet, Abel habe geopfert usw. Mich dünkt ja, Abel sei besser als seine Schafe. Dass er dann von der Taufe anführt, sie sei besser als der Täufer, wird nicht aus der Schrift gefunden, da die Taufe ein äusserliches Element ist. Danach hat Maria Christus nicht geopfert, sondern nach dem Gesetz in den Tempel überbracht; und sie haben wohl ein Paar Tauben geopfert, aber nicht Christus, wie hier davon geredet wird.
+
+**Johannes Buchstab**
+
+Wenn auch Abel besser gewesen ist als das Opfer, wird das darum nicht allenthalben so sein müssen. Ich sage weiter zu dem Anfang, von Herrn Berchtold eingeführt, dass die Messe ein Greuel vor Gott sei wegen des Zusatzes, der Zeremonien, Kreuze, Kleidungen, Personen usw.: Darüber bin ich von ihm mit Schrift noch nicht genügend unterrichtet. Für die kostbaren Messgewänder haben wir ein gleichförmiges Vorbild im Gesetz, wie Ex 28 und 35, 39. Und wie Maria Magdalena den Glauben an Christus mit äusseren, sichtbaren Werken bestätigt hat, Lk 7, so kann auch jeder Christ nach seinem Willen Gott mit äusseren Dingen, Gaben und Zeremonien dienen, wiewohl hierin zuzeiten grosse Missbräuche geübt werden.

@@ -1,31 +1,9 @@
 # Seite 435
 
-Hier ist eine Übersetzung des frühneuhochdeutschen Textes ins moderne Deutsch, wobei die Zeilenstruktur beibehalten wurde und jede Zeile einzeln übersetzt wurde:
+**Zwingli**
 
-(vingli)
-Ödmal, unser Bruder, der die Gemeinde hat, hat Worte her-
-fürgebracht, die uns weisen zu glossieren, dass
-Fleisch und Blut Christi im Sakrament
-gegessen werden müssten. Da wir aber sonst
-voll aufgedruckte Worte haben, dass wir sie geist-
-lich, das ist im Glauben, essen müssten, hoe
-am 5. Kapitel. So hoffe ich, wir sind der Ra-
-te entladen. Da wir mit dem Glauben ein-
-jedes Wort Gottes besitzen werden, so wie
-wir diesen Worten im Glauben und Griff
-jetzt die dritte Schrift an, die in
-den Geschichten 12b am 2. Kapitel angezogen ist
-worden. Der heilige Geist spreche: sind die Flammen-
-zungen gewesen, sondern in den flammenden Zungen
-oder mit den Flammenzungen. Welche Rede
-mich der eine Teufel in den Flammenzungen
-heute je beschwert hat. Denn solche nähren sich dem,
-vergleicht, so wie wir den Geist ganz ins Sichtbare
-Deniss einfliesst
-Danach so
-statt desselben meinen. Die Flammenzungen
-sind der heilige Geist, von welcher Form man
-ein Beispiel möchte nehmen. Die Worte Christi,
-das ist mein Leib, zu verglosieren, unter dem
-Brot ist mein Leib.
-Pfarrer von Sankt G[all]
+Da unser Bruder kein helles Wort hervorbringt, das uns zu glauben weist, das Fleisch und Blut Christi müsse leiblich im Sakrament gegessen werden, wir aber sonst sehr ausdrückliche Worte haben, dass wir sie geistlich, das heisst im Glauben, essen müssen, Joh 6, so hoffe ich, wir seien der Rede entledigt, mit der wir wegen des Glaubens an jedes Wort Gottes beschwert werden, als ob wir diesen Worten nicht glaubten.
+
+Und ich greife jetzt die dritte Schriftstelle an, die aus der Apostelgeschichte, Kapitel 2, angeführt worden ist: Der Heilige Geist sei nicht die feurigen Zungen gewesen, sondern in den feurigen Zungen oder mit den feurigen Zungen. Von dieser Rede hat mich heute der eine Teil, «in den feurigen Zungen», immer beschwert. Denn solche Rede gleicht dem, als ob wir den Geist Gottes in sichtbare Dinge einschlössen. Sodann steht dort nirgends: Die feurigen Zungen sind der Heilige Geist. Von dieser Form könnte man sonst ein Beispiel nehmen, um die Worte Christi «Das ist mein Leib» so zu glossieren: Unter dem Brot ist mein Leib.
+
+**Pfarrer von St. Gallen**

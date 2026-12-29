@@ -1,0 +1,7 @@
+# Seite 136
+
+darin, dass ich einen Unterschied begehrt habe zwischen dem Lehrer und einem Hirten. Aber um darin nicht zu verziehen, sondern ihm eine Antwort auf seine Frage zu geben: Da er zugestanden hat, dass seinen lieben Aposteln eine Gewalt gegeben sei, muss ja daraus folgen: Wenn ein Lehrer, ein Hirt einem gebietet oder einem zu gebieten hat, so ist er dessen Haupt oder Oberer – denn wir wollen ja nicht bei den Worten stehen. Damit ich dennoch meine Sache an den Tag bringe, und das nicht mit umschweifenden Reden, so bringe ich das göttliche Wort hervor; dasselbe besehe Herr Berchtold und gebe mir dann Antwort. Der Herr Christus Jesus hat zu seinen lieben Jüngern gesprochen: Ihr seid das Licht der Welt, wiewohl er das rechte einzige Licht ist und das wiederum aus der göttlichen Schrift bezeugt: Ich bin das Licht der Welt. Dennoch hindert die heiligen Apostel Jesu Christi das Wort, das er zu ihnen gesagt hat: Ich bin das Licht der Welt, nicht daran, dass sie auch Lichter der Welt seien; denn das göttliche Wort kann niemals fehlen. Gleicherweise auch: Wenn einer ein Hirt genannt wird, hindert es daran nicht, wenn schon andere auch so genannt werden, und doch ist nicht mehr als ein einziger ewiger Hirt, der Herr Jesus Christus, in Ewigkeit.
+
+**Berchtold**
+
+Hört, fromme Christen, den Befehl Gottes der Ämter seiner Kirche halben, aus 1 Kor 12: Es sind mancherlei Gaben, aber es ist ein Geist, von dem die Gaben fliessen; und es sind mancherlei Ämter, aber es ist ein Herr;

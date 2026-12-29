@@ -1,11 +1,13 @@
-Seite [X]  
-Die erste  
-Zwingy  
-Meister Niclaus, was wollte er mit diesen Worten alles einführen?  
+# Seite 138
 
-Senger.  
-Meiner Meinung nach ist die Anklage nur halb begründet, weil über die Schlussreden das Wort Gottes geschrieben und ausgesprochen wurde. Aber mein Herr hat die Disputation halb verschlossen, sodass hier nichts in dieser Disputation eingeführt werden kann. Dann ist das Wort in der biblischen Schrift verstanden; ich denke, man sollte auch versuchen, in Bezug auf die Brüche in der heiligen christlichen Kirche und deren Praxis etwas zu schreiben, das zu uns kommt.  
+**Zwingli**
 
-Zwingy.  
-Dieses Wort im ersten Epistel an Timotheus, Kapitel 2.  
-Eine gleichartige Schrift, wie Meister Niclaus sie später erwähnt hat, ist nicht richtig ausgelegt. Er hat sie also ausgelegt: Eine gleichartige Schrift ist zum Lernen nützlich, aber der Sinn des Paulus ist damit nicht gleichzusetzen. Dann möchte man mit dem Verständnis einführen, dass jede Schrift zum Lernen nützlich wäre, was jedoch keinen Weg zulässt, außer der Sinn des Paulus ist der: Jede Schrift, die von Gott eingegeben ist. So ist auch der Text nutzbar für die Lehre. Hierbei merken fromme Christen über die Liebe, dass das Verständnis unserer Brüder, der Prediger, noch immer nicht recht ist.
+Meister Niklaus, was wollt Ihr mit diesen Worten alles einführen?
+
+**Sänger**
+
+Das ist meine Meinung wegen der angeführten Stellen: Weil Eure Schlussreden auf das Wort Gottes dringen, geschrieben und ungesprochen [?], meine gnädigen Herren aber für ihre Disputation beschlossen haben, hier in dieser Disputation nichts einzuführen, als was in biblischer Schrift begriffen ist, meinte ich, man könnte auch etwas beweisen und bezeugen aus den Gebräuchen in der heiligen christlichen Kirche und den Übungen, die nicht geschrieben und an uns gekommen sind.
+
+**Zwingli**
+
+Dieses Wort 2 Tim 3 «Eine jegliche Schrift», wie es denn Meister Niklaus erwähnt hat, ist nicht recht verdeutscht. Er hat es so verdeutscht: «Eine jegliche Schrift ist nützlich zu lehren», was aber gar nicht der Sinn des Paulus ist. Denn mit diesem Verständnis könnte man einführen, dass eine jede Schrift nützlich wäre zu lehren, was doch in keiner Weise zugelassen werden kann. Vielmehr ist der Sinn des Paulus der: eine jede Schrift, die von Gott eingeblasen ist. So gibt es auch der Text her: Die ist auch nützlich zu der Lehre. Hierbei, fromme Christen, merke eure Liebe, dass das Verständnis unserer Brüder, der Prädikanten, noch immer aufrecht

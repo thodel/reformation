@@ -1,33 +1,3 @@
 # Seite 147
 
-" Immerhin,
-Was die christlichen Kirchen
-schriftlich
-und verstehbar
-angenommen haben.
-Hierdurch die Kleriker. Das allgemeine Kon-
-zil, auch die gemeinen Haufen, der
-Getauften, welche oft stracks wider das
-Wort Gottes gehandelt haben, schwere Irr-
-tümer und Abgöttereien angenommen, wie
-das im nachfolgenden Artikel dieser
-Disputation, mit dem heiligen Wort Gottes
-Was auch das
-beigebracht werden soll.
-Konzil zu Konstanz jüngst gehalten, als
-ketzerisch verdammt, dass die christ-
-liche Gemeinde, sie sind nun die Verordneten
-zum ewigen Leben. So doch Sankt Paulus
-Nun aller Schrift, zum Reinigen, am 7.
-Kapitel geschrieben hat: Welcher den Herrn
-verordnet hat, der hat er auch berufen,
-frömmig und heilig gemacht. Da ist nun
-klar, dass der Provinziale Klerus sich
-vermessen hat, die heiligen Worte Gottes alse-
-thin. Darum ist von vorneherein solches
-Urteil mänglich abzustrecken/
-Aber
-auf solches Geschwätz von Oomken will ich
-Antwort geben, man bringe her, in was
-man will. Es sei denn Geschrift, die ge-
-achtet werden möchten, solchen Jochum be-."
+Schrift anzunehmen sei, was die christliche Kirche angenommen habe. Er versteht aber hier unter der Kirche das allgemeine Konzil und den gemeinen Haufen der Getauften, die oft stracks gegen das Wort Gottes gehandelt und schwere Irrtümer und Abgöttereien angenommen haben, wie das im nachfolgenden Artikel dieser Disputation mit dem hellen Wort Gottes beigebracht werden soll. So hat auch das Konzil zu Konstanz, jüngst gehalten, als ketzerisch verdammt, dass die christliche Gemeinde nur [?] die zum ewigen Leben Verordneten seien, während doch Sankt Paulus mit der ganzen Schrift Röm 8 geschrieben hat: Welche der Herr verordnet hat, die hat er auch berufen, gerecht und heilig gemacht. Da ist nun klar, dass des Provinzials Kirche sich vermessen hat, das helle Wort Gottes abzutun. Darum ist es nicht vonnöten, dieses Urteil jedermann zu entziehen. Aber auf solche Einrede von Konzilien will ich keine Antwort mehr geben, man bringe herein, was man wolle, es sei denn Schrift, die dafür geachtet werden könnte, solchen Irrtum zu be-

@@ -1,29 +1,7 @@
-Schlussrede.  
-VIII  
-an/wer der Statthalter Christi sein nach seinem leiblichen  
-Abwesen. Er spricht Johannes am … Kapitel. Ich sage  
-euch die Wahrheit. Es ist euch nützlich, dass ich von euch  
-gehe; denn wenn ich nicht von euch gehe, wird der Trost nicht  
-zu euch kommen; aber wenn ich von euch gehe, werde ich zu  
-euch senden.  
+# Seite 31
 
-Seht, ihr lieben frommen Christen, die der Geist Gottes  
-verwalten, das Reich Christi in seiner Kirche und führen  
-sie zu einem tugendhaften, rechtschaffenen, christlichen  
-Leben.  
+wer der Statthalter Christi nach seiner leiblichen Abwesenheit sei. Er spricht im 16. Kapitel des Johannes: «Ich sage euch die Wahrheit: Es ist euch nützlich, dass ich von euch gehe. Denn wenn ich nicht von euch gehe, so wird der Tröster nicht zu euch kommen; wenn ich aber von euch gehe, werde ich ihn zu euch senden.» Seht, liebe fromme Christen, dass der Geist Gottes das Reich Christi in seiner Kirche verwaltet und sie zu einem tugendreichen, rechtschaffenen, christlichen Leben führt. Es zeigt sich wohl beim heiligen Paulus, Gal 5, welches die Früchte des Geistes sind, die uns kein Geschöpf geben kann. Der hereingezogene Spruch im ersten Kapitel des Johannes lautet so: «Du bist Simon, ein Sohn Jonas, du wirst Kephas genannt werden, was verdolmetscht wird: ein Felsmann.» Das beweist nicht, dass Petrus ein Haupt sei. Petrus ist auch ein Stein, nicht des Fundaments oder ein Grundstein, auch nicht ein Eckstein, sondern einer, der aufgebaut wird auf das Fundament, welches Christus ist, wie er selbst bezeugt in seiner ersten Epistel, im zweiten Kapitel, dass wir alle erbaut werden sollen zu einem Haus Gottes als lebendige Steine. Daraus wird genügend verstanden, dass Petrus ein Stein, ein Felsmann ist, darum, dass er den wahren Felsen bekannt hat, aber nicht ein Haupt genannt wird. Dazu ist das Wörtlein Kephas nicht griechisch, sondern syrisch, in der Sprache, in der Christus das geredet hat. Es ist aber ein anderes Wörtlein, das heisst κεφαλή in griechischer Sprache, das ein Haupt bedeutet.
 
-Es erscheint wohl beim heiligen Paulus zu den Galatern,  
-im … Kapitel, welches die Frucht des Geistes ist, die uns  
-die Schöpfung geben mag; der Spruch Johannes im ersten  
-Kapitel …  
+**Beichtvater**
 
-Du bist Simon, ein Sohn Jona; du wirst Cephas genannt,  
-welches … ein … ist, das vermag, dass Petrus ein Haupt sei;  
-Petrus ist ebenfalls ein Stein, nicht des Fundaments, noch  
-großer Stein, noch ein Eckstein, sondern der obere wird …  
-
-Bischof.  
-
-Eine Hand voll Geschriebene hat er gebracht und gründlich  
-dargelegt, die nicht nur zu zerstreuen, sondern alle zu bewahren  
-wollen, das Christus die heilige christliche Kirche …
+Da habt Ihr viel Schrift hergebracht und Gründe dargetan, die nicht nötig sind zu erzählen; die beweisen alle wohl, dass Christus die heilige christliche Kirche

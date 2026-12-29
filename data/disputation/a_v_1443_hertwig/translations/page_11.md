@@ -1,40 +1,7 @@
 # Seite 11
 
-8  
-Ein Gespenst, Johannes zc.  
-Ein lebender Christus,  
-an Ephäßen Christus, der kein rüntzelln noch  
-masen, hatte an Ephäßen sancto, und in  
-unseren alten Glauben, ein gemein-  
-schaft der Heiligen, welches die Vorgänge  
-wortet erläutert, da verstand alle frem-  
-den Christen, dass die Gemeinschaft der Gläubigen  
-ist die Kirche. Nun hat eine irdische Gemeinschaft,  
-etwas darin sie gemeinsam hat, wie  
-dann eine gemeine Bürgerschaft, in ihren  
-Rechten, Freiheiten, und derselben, gemeinsam  
-hat, also auch die heilig christlich Kirche  
-ihr Gemeinschaft hat, also Paulus,  
-und Ephäßen 4to, ein Leben, und ein  
-Geist, ein Herr, ein klarer Glaube ein  
-Tauf, ein Gott, und Vater unser aller,  
-Soll mir, in der ganzen Welt, zer-  
-strotzt, in diesem Gemeinschaftshand  
-Diesen  
-machen sie eine Kirche Gottes,  
-Kirche Haupt ist Christus, Ephäßen  
-5to, ihr Weib sollen gehorsam, wenn  
-Männer, alles dem haben, dann der Mann  
-ist ein Haupt, seiner Hausfrau, wie  
-Christus ist ein Haupt, seiner Kirche und  
-er ist seines Lebens Heiland, also nun der  
-Mann ist ein Fürst, und Führer, ein ge-  
-bitter im Regierer und Schirmherr seiner Haus-  
-frauen, und hat alle Güter, mit ihr  
-gemein, duldet auch sie in aller Schwäche  
-Als die böleren geschaffen, also ist Cu-  
-stus ein Fürst, ein und Führer, und gebirt,  
-Esaye, 55, Ezechiel 37, ein be-  
-Operer, und Schirner, unser Gespons, der  
-klichen, und also allen, so in ein ver-  
-hoffen / und mag ein Mittel haben /
+eine Braut, Joh 3, einen Leib Christi, Eph 4, der weder Runzeln noch Flecken hat, Eph 5, und in unserem alten Glauben eine Gemeinschaft der Heiligen, was die vorangehenden Worte erläutert. Da verstehen alle frommen Christen, dass die Gemeinschaft der Gläubigen die Kirche ist.
+
+Nun hat jede Gemeinschaft etwas, das sie gemeinsam hat, wie eine allgemeine Bürgerschaft an ihren Rechten, Freiheiten und dergleichen gemeinsam Anteil hat. So hat auch die heilige christliche Kirche ihre Gemeinschaft, wie Paulus Eph 4: ein Leib und ein Geist, ein Herr, ein Glaube, eine Taufe, ein Gott und Vater unser aller. So viele ihrer [?], in der ganzen Welt zerstreut, an dieser Gemeinschaft teilhaben, die machen eine Kirche Gottes aus.
+
+Das Haupt dieser Kirche ist Christus, Eph 5: «Ihr Frauen sollt euren Männern gehorchen wie dem Herrn; denn der Mann ist ein Haupt seiner Hausfrau, wie Christus ein Haupt seiner Kirche ist, und er ist der Heiland seines Leibes.» Wie nun der Mann ein Fürst und Führer, ein Gebieter, ein Regierer und Beschirmer seiner Hausfrau ist und alle Güter mit ihr gemeinsam hat, sie auch in aller Schwachheit als das schwächere Geschöpf duldet, so ist Christus ein Fürst und Führer und Gebieter, Jes 55, Ez 37, ein Regierer und Beschirmer seiner Braut, der Kirche, und also aller, die auf ihn hoffen. Und er kann Mitleiden haben

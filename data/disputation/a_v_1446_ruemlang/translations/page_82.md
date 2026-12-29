@@ -1,0 +1,7 @@
+# Seite 82
+
+zuträgt in unserem wahren, unbefleckten Glauben, ist es nötig, dass da ein Richter gefunden werde, der den reissenden Wolf durch seine Gewalt hinwegtreibt und von der Herde des Herrn absondert und anzeigt, wer ein Hirt oder ein reissender Wolf ist. Das ist aber die Kirche, wie da Mt 18 geschrieben steht: «Wer die Kirche nicht hört, der soll dir sein wie ein Heide und ein offenkundiger Sünder» etc.
+
+**Capito**
+
+Rechtschaffene, liebe Christen. Der Länge nach hat Dr. C. T. [Konrad Treger], Provinzial, Inhalt und Absicht seines Vornehmens angezeigt und darin den Namen der Kirche zweideutig genommen und aus weltlicher Mutmassung die Ursache angezeigt, warum die äusserliche allgemeine Versammlung in strittigen Artikeln des Glaubens sprechen soll, denn es müsse ja ein Richter sein. Damit nun am schnellsten zur Sache gegriffen werde, wollen wir das erste, die heilige christliche Kirche, deren einziges Haupt Christus ist, vornehmen und erklären, nämlich so, dass dieselbe die Versammlung aller Gläubigen im Geist ist als Glieder eines Leibes, die von ihrem Haupt Christus, unserem Herrn, lebendig gemacht und allein regiert wird. Darum spricht denn Paulus: «Der geistliche Mensch wird von niemandem gerichtet, er richtet aber alle Dinge.» Deshalb, weil die Schrift gewiss vom Geist Gottes ist, kann kein geeigneteres äusserliches Mittel vorgenommen werden, um Irrtum beizulegen, als dieselbe, da der Geist Gottes nicht gegen sich selbst sein kann,

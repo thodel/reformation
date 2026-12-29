@@ -1,31 +1,7 @@
 # Seite 395
 
-mit
-mit Figuren und Bedeutungen. Ist es aber im Neuen so,
-Soll Moses und Christus sich unterstehen,
-auf den Eintrag
-beachtet werden sollen.
-Die alten Sakramente sollen in Gestaltung dessen sein,
-dass der Leib Christi in den Worten des Nachtmahls
-verfasst werde, dann gleiche Gestalt, wie sich
-mein Herr Doktor einlässt auf Lucain, gleicher
-Maßen gründen wir uns auf jene hellen Sprüche
-und Beschreibung, ergathei und etjarci, welche
-allen ungleichen Verstand ihrer Klärung abzulehnen
-stark genug ist.
-Ecolampadius
-Es stimmt mich fromm, warum mein
-Herr Pfannen, einen abschreckenden Tritt von dem
-würdigen Sakrament. Das da so zu klaren Ver-
-stand dieser Materien dient, aber wir gebrauchen
-uns der nicht ungern, dann wir nicht wissen,
-ob die da begehren, die Sakramente zu verführen.
-Über, wir wüssten fast gern, dass man den natürlichen
-göttlichen Verstand in ihrem Bruch hielte und
-verwerfe, daneben, nicht die Namen des Testaments
-Christi, oder des Herren Nachtmahls. Dann
-sie uns auch dienen zur Offenbarung solch
-Wahrheit und. Nämlich so Lucas den
-Kelch nimmt, das neue Testament, haben wir
-eine gewaltige Anzeige, dass solches Getränk ein
-20
+für Figuren und Bedeutungen, jetzt aber im Neuen so verschieden, wie Mose und Christus sich unterscheiden, geachtet werden sollen. Auf die Einrede von den alten Sakramenten soll nicht geschlossen werden, dass der Leib Christi in den Worten des Nachtmahls verfasst werde [?]. Denn in gleicher Gestalt, wie mein Herr Doktor sich auf Lukas einlässt, gründen wir uns auf den hellen Spruch und die Beschreibung des Matthäus und des Markus, welche stark genug sind, allen ungleichen Sinn mit ihrer Klarheit abzulehnen.
+
+**Oekolampad**
+
+Es nimmt mich wunder, warum mein Herr Pfarrer eine Abscheu trägt vor dem Wörtlein «Sakrament», das da doch zum klaren Verständnis dieser Materie dient. Wir aber gebrauchen es nicht ungern. Denn wir wollen nicht die sein, die da begehren, die Sakramente zu verunehren, sondern wollten sehr gern, dass man den natürlichen göttlichen Sinn in ihrem Gebrauch hielte. Und wir verwerfen daneben nicht die Namen «Testament Christi» oder «Nachtmahl des Herrn»; denn sie dienen uns auch zur Offenbarung solcher Wahrheit. Und namentlich wenn Lukas den Kelch «das Neue Testament» nennt, haben wir eine gewaltige Anzeige, dass solcher Trank ein

@@ -1,0 +1,5 @@
+# Seite 343
+
+dort auch die Meinung ergeben: Es hat sich begeben, als die Hebammen Gott gefürchtet haben, dass ihnen – versteht: den Kindern Israel – Häuser gemacht worden sind, das heisst, ihr Geschlecht ist gemehrt worden. Denn es steht «Lachem», nicht «Lachen».
+
+Die andere Stelle, bei Daniel, ist auch nicht gegen uns. Denn es ist ja recht, dass der, der von Gott Barmherzigkeit erlangt hat, seinerseits auch seinem Nächsten Barmherzigkeit erweist. Damit ist aber noch nicht bewiesen, dass diese Werke der göttlichen Barmherzigkeit gleichkommen könnten, sondern es bleibt alles Gnade, wie in Röm 3 und 4 klar angezeigt wird: dass es alles Gnade ist und nicht verdienter Lohn. Sonst wäre es keine Gnade, wie wir auch in Röm 11 haben. Doch wäre der einzige Spruch in Röm 3 mehr als genug: «So halten wir es nun, dass der Mensch gerechtfertigt wird, auch ohne Zutun der Werke des Gesetzes, allein durch den Glauben.» Was aber aus Ps 119 angeführt ist, steht im Hebräischen nicht so, wie es angeführt ist,

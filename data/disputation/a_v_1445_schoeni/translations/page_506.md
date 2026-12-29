@@ -1,0 +1,5 @@
+# Seite 506
+
+auch in denselben Worten Christi: «Das ist mein Leib, tut das zu meinem Gedächtnis.» Wir werden nicht geheissen, dem Leib zu danken, sondern für den Tod, am Leib erlitten. So unterscheidet der, welcher hier im Nachtmahl nicht mit rechtem Glauben erscheint, den Leib, das heisst den Tod Christi, nicht; das heisst: Er achtet ihn für nichts.
+
+Es scheint mir auch der natürliche Sinn zu sein, dass er die Korinther hier anrührt, weil sie, wie vorhin gehört, auch in den Götzenmählern erschienen, und dass er also sagen will: Wer nicht mit rechtem Glauben zu dem Nachtmahl kommt, der verschätzt ja und verachtet die Kirche Christi; denn die Kirche wird auch der Leib Christi genannt. Und er will ihnen also sagen: Wer in einem Götzenmahl erscheint, der braucht sich, was das Gewissen betrifft, an nichts zu erinnern. Da nun unter euch solche sind, die das Nachtmahl Christi mit etwas Ungeschicktem beladen, so sieht man wohl, dass sie eben ohne Gewissen und ohne Erinnerung zu dem Mahl kommen, wie sie auch in den Götzenmählern erscheinen, und den Tod und die Gemeinde Christi verachten. Und sie haben also mit diesen Worten nichts bewiesen.

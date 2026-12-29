@@ -1,76 +1,9 @@
 # Seite 43
 
-.
-Martinus Bütrer,
-ner.
-Darauf antworte ich, dass die Schrift
-sollte darob, dass die Regierung
-so Petrus selbst zu tun mögen,
-ich habe schriftlich zu reden,
-möchte zu einem Haupt der
-christlichen Gemeinde machen,
-dann Haupt sein
+**Martin Bucer**
 
-der kilchen, Jst
-nach Paulo,
-die kilch, geistlich
-lebendig zu machen,
-und mag
-dann Petrus und aller seiner
-die
-Nachkommen, welche,
-sind, allein die
-so seines Geistes,
-und lebendig
-sind, sich nicht weiter strecken
-Dann
-dass sie äußerlich das Evangelium
-predigen,
-welches doch an alle
-Kraft ist
-der Herr Jesus,
-das
-dan-
-einich
+Darauf antworte ich, dass Ihr die Schrift dartun sollt, dass die Regierung, die Petrus selbst hat ausüben können, ihn, schriftgemäss zu reden, zu einem Haupt der christlichen Gemeinde habe machen können. Denn Haupt der Kirche sein ist nach Paulus, die Kirche geistlich lebendig zu machen. Und was Sankt Peter und alle seine Nachfolger — das sind allein die, die seines Geistes und Glaubens sind — vermögen, kann sich nicht weiter erstrecken, als dass sie äusserlich das Evangelium predigen, was doch ohne alle Kraft ist, es sei denn, der Herr Jesus, das einzige Haupt, mache solche Predigt im Herzen kräftig; denn Gott ist es, der das Wachsen gibt.
 
-Haupt, mache,
-solche
-dann,
-de prodig
-Im Herzen kräftig,
-Gott ist gibt
-das Wachstum und,
-Er hat
-Bychtüatter
-Zu solchem der Tissmeister,
-weiter
-gesagt,
-Herr Marti Büzer,
-Ich hoffe
-es wird
-Beg
+**Beichtvater**
 
-ertt an mich,
-schriftlich zu bewä-
-mit rütt
-ren,
-dass der heilig
-Sant Petrus,
-schwär
-zu verant einen
-sollichen gewallt habe,
-oder das
-würden
-die Regierung Jm beürkhen,
-Sich
-also weit
-erstrecke,
-dass er Inn
-oder
-seinen Nachkommen,
-haben mögen
-machen,
-ein Haupt,
-der kilchen,
-die etc.
-81
+Dazu hat der Lesemeister weiter gesagt: Ich hoffe, es werde mir nicht schwer werden, zu antworten. Herr Martin Bucer begehrt von mir, schriftlich zu bewähren, dass der heilige Sankt Petrus eine solche Gewalt habe oder dass die Regierung, ihm befohlen, sich so weit erstrecke, dass sie ihn oder seine Nachfolger habe zu einem Haupt der Kirche machen können, die etc. Er

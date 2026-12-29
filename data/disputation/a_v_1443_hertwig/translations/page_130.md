@@ -1,0 +1,5 @@
+# Seite 130
+
+das jüngst zu Konstanz gehalten wurde, als ketzerisch verdammt, dass die christliche Gemeinde nur die zum ewigen Leben Verordneten seien. Und doch hat der heilige Paulus mit der ganzen Schrift Röm 8 geschrieben: «Welche der Herr verordnet hat, die hat er auch berufen, fromm und heilig gemacht.» Da ist nun klar, dass die Kirche des Provinzials sich vermessen hat, das helle Wort Gottes abzutun. Darum ist es nicht unnötig, allen solches Urteil zu entziehen. Aber auf solche Einrede von Konzilien will ich nicht mehr Antwort geben, man bringe herein, was man wolle, man bringe denn Schriftstellen, von denen man meinen könnte, sie schützten solchen Irrtum.
+
+Zum andern, liebe Christen: Der Provinzial wird gar ernstlich bedrängt von dem unüberwindlichen Spruch «Der Geistliche richtet alles», 1 Kor 2, der von einem jeden Christen verstanden werden muss, weil niemand Christi ist, der nicht seinen Geist hat, Röm 8. Darum hat der Provinzial ohne Schrift solchen herrlichen Spruch zu verdunkeln unternommen, und das mit zwei Fragen. Die erste:

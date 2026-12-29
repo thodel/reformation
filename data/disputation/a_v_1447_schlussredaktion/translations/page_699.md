@@ -1,31 +1,7 @@
 # Seite 699
 
-Die siebte Schlussrede.
-finden, dass in Kurzem, nach der Zeit der Apostel,
-der Brauch der Toten, also gewesen sein, dass die
-Geistlichen mit den Priestern zusammen berufen, und
-demnach geladen sind worden, die Armen, die Dürf-
-tigen, die Waisen und Witwen, gespeist sind wor-
-den für ein Gedächtnis der Ruhe der abgestorbenen
-Seelen. Also und dergleichen, hat man vor zwölf
-hundert Jahren, Jahrzeit gehabt. Solche Jahrzeiten sind
-nicht eine Beschwerde der Armen. Niemand weiß er zu be-
-kennen, dass für und für, mit allein in diesem Artikel,
-und auch in vielen anderen, großer Missbrauch erwach-
-sen sind. Das aber die Apostel solches nicht
-gelehrt haben, das mit ausgedrückten Schriften, in
-geistlichen Büchern begriffen, am Augenschein werde, weiß
-man wohl, dass Thomas, Andreas, Matthias,
-und die anderen Apostel, durch die zwei und sieben-
-zig, so von Christo zu ihnen erwählt, Luce etc.
-auch gelehrt haben, darum man Mitleid hat, so habe
-ich auch in der anderen Schlussrede, eingeführt, wie
-die Äußerungen der Apostel, auch Eide zu halten,
-darum auch steht, das Gebet für Tote und Lebendi-
-ge. Das aber Paulus zu den Thessalonichern
-spricht, dass man nicht solle trauern um die
-Abgestorbenen, wäre nach eingeführtem Verstand
-wider die Christi, von Abraham, von Jakob, von
-Josephum, wie dann dem Herrn Jesu, die Frauen
-und andere, ein Mitleiden gehabt haben. Das sind
-aber die Worte Pauli, ihr Brüder, wir sollen euch,
+**Die siebte Schlussrede**
+
+finden, dass kurz nach der Zeit der Apostel die Begängnisse der Toten so gewesen sind, dass die Geistlichen mit den Priestern zusammengerufen und danach die Armen, die Bedürftigen, die Waisen und Witwen eingeladen und gespeist worden sind, zum Gedächtnis der Ruhe der verstorbenen Seelen. So und dergleichen hat man vor zwölfhundert Jahren Jahrzeit gehalten. Solche Jahrzeiten sind keine Beschwerung der Armen. Ich kann wohl erkennen, dass nach und nach nicht allein in diesem Artikel, sondern auch in vielen anderen grosse Missbräuche erwachsen sind.
+
+Dass aber die Apostel dies nicht gelehrt hätten, so dass es mit ausdrücklichen, in den biblischen Büchern enthaltenen Schriften angezeigt würde: Man weiss wohl, dass Thomas, Andreas, Matthias und die anderen Apostel, auch die zweiundsiebzig, die von Christus zu ihnen hinzu erwählt wurden, Lk 10, ebenfalls gelehrt haben, wovon man nichts hat. So habe ich auch bei der zweiten Schlussrede angeführt, dass auch die Satzungen der Apostel zu halten seien, unter denen auch das Gebet für Tote und Lebendige steht. Dass aber Paulus zu den Thessalonichern spricht, man solle nicht um die Verstorbenen trauern, wäre nach dem angeführten Verständnis gegen die Schrift von Abraham, von Jakob, von Josef usw.; wie denn auch die Frauen und andere mit dem Herrn Jesus Mitleid gehabt haben. Dies aber sind die Worte des Paulus: «Ihr Brüder, wir wollen euch

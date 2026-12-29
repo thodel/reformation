@@ -1,0 +1,3 @@
+# Seite 237
+
+merke Euer Lieb, dass das Verständnis unserer Brüder, der Prädikanten, noch immer aufrecht steht, dass das, was sie geredet haben, aus der göttlich eingeblasenen Schrift ist. Und umgekehrt: Alles, was von Gott eingeblasen ist, das halten sie für göttliche Schrift, doch mit dem Vorbehalt, dass im Herrn Christus Jesus alle Prophezeiungen aufgehört haben, ja auch «bis auf Johannes», Luk 16. Deshalb nehmen sie keine neuen Rühmer von Offenbarungen an, die da etwas über Christus bringen, das dem widerspricht, was vor Christus bis auf ihn geschrieben ist, und auch dem, was die Heilige Schrift Christi begreift. Denn es kann nichts mehr hervorgebracht werden, das nicht im Herrn Christus Jesus als in dem Licht des Gesetzes und des Geistes eröffnet ist.

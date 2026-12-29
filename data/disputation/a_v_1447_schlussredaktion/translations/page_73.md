@@ -1,28 +1,7 @@
 # Seite 73
 
-**Text:**
-tinscher
-Worte eintägig, sind mir jetzt gebracht, die
-Täuscher
-da sagen, ein einziges, gewichtiges Kunststück weist das,
-dass großer Unterschied ist unter einem und
-einzig, Einzig schließt all andere aus.
-Einer lässt einen anderen bei ihm begeben, und wird
-Wahrlich gespottet, wann sieben seine, einer ist: es
-Wird aber in Wahrheit gesagt, ein Einziger ist.
-Binzer
-Dieweil niemand so ist, der das Sub
-das zu einem Haupt der Kirche gehört,
-nämlich sie sollen Macht haben, dann allem Christus,
-so folgt es klarlich, dass man sagen muss,
-das einzig Haupt dazu, dieweil niemand
-vermitteln kann zwischen Gott und den Menschen
-dann allein Christus, so gilt aber das Wörtlein
-ein Mittler, alles viel als einzig, also
-Ich glaube an einen Gott. Da ist aber ein
-und nicht einzig, und gilt aber dienst,
-das Wörtlein ein, alles viel als einzig. Dann
-niemand wird ihn ein Abendbrot nennen,
-als so ist auch hier niemand, neben Christo
-darin er von
-Der Das tun mögen.
+Wort «einzig» anzeigt; es sind mir Texte gebracht worden, die «ein» sagen. Ein jeder verständige [?] Deutsche weiss, dass ein grosser Unterschied ist zwischen «ein» und «einzig». «Einzig» schliesst alle anderen aus; «ein» lässt einen anderen bei sich bleiben. Und es wird wahrheitsgemäss gesagt, wenn zwei da sind: «Einer ist da»; es wird aber nicht wahrheitsgemäss gesagt: «Ein einziger ist da.»
+
+**Bucer**
+
+Da es überhaupt niemanden gibt, der das hat, was zu einem Haupt der Kirche gehört, nämlich sie selig zu machen, als allein Christus, so folgt ja klar, dass man sagen muss: das einzige Haupt. Dazu, da niemand zwischen Gott und den Menschen vermitteln kann als allein Christus, so gilt wiederum das Wörtlein «ein Mittler» so viel wie «einzig». Wie: «Ich glaube an einen Gott.» Da steht auch «ein» und nicht «einzig», und doch gilt das Wörtlein «ein» so viel wie «einzig»; denn niemand wird neben ihm einen Nebengott bekennen. So ist auch hier niemand neben Christus, der das tun kann, weshalb er von

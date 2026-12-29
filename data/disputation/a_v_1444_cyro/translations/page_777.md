@@ -1,0 +1,5 @@
+# Seite 777
+
+redet Ez 3: «O Menschensohn, ich habe dich dem Haus Israel zu einem Wächter bestellt. Und was du aus meinem Mund hörst, damit sollst du sie von meinetwegen warnen. Wenn ich zu dem Gottlosen spreche: ‹Du musst des Todes sterben›, und du ihn nicht warnst, dass du es ihm sagst und ihn vor seinem gottlosen Wesen warnst, damit du ihn am Leben erhältst, so wird der Gottlose in seiner eigenen Missetat sterben; sein Blut aber werde ich von deiner Hand fordern.»
+
+Das sind teure Worte Gottes; ihrer wollet euch viel erinnern und nicht fahrlässig, liederlich oder ruchlos eures Amtes pflegen, auch nicht weinsüchtig, streitsüchtig, nach schändlichem Gewinn begierig, sondern gottesfürchtig, züchtig und lehrhaft sein, früh und spät mit ernstlichem Gebet der göttlichen Schrift obliegen und die wahre Weisheit und das Verständnis göttlichen Wortes von Gott erbitten und erwarten, damit ihr als getreue Arbeiter im Weingarten des Herrn erfunden werdet. Denn der Herr spricht Lk 12, was für ein grosses Ding es um einen treuen und umsichtigen Haushalter ist, den sein Herr über sein Gesinde setzt,

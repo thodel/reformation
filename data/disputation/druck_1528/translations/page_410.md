@@ -1,16 +1,11 @@
-Seite 112  
-Die Sechs  
-die außerhalb der Welt Heiligen im Himmel, Glieder Christi sendet,  
-folgte darum nicht danach, dass sie Gott für uns bitten; ich will bewahren, dass solches wohl zu glauben ist,  
-dann, dass ein Mensch hier auf Erden für den anderen bittet; Beschriftung von brüderlicher Liebe, welche Liebe von den Heiligen im Himmel niemand mehr genommen wird.  
-Johannes Korinth xiii Kapitel.  
+# Seite 410
 
-Zwingli  
-[Initial E] Er nennt und überschreibt **Apokalypse**, zeigt uns genug an, dass es nicht Johannes des Evangeliums ist, sondern lautet: **Apokalypse des heiligen Johannes**, Theologie; ich schweige den Lehrern. Aber die selige Fürbitte aus der Johannes‑Epistel zu Korinth am xiii Kapitel: Darum soll es in der Liebe sein, die von den Heiligen nicht genommen wird; streitet gleich wie viel, wie zuvor das Argument vom Lydnam und den Gliedern:  
-Dann wird hier nicht die Liebe beschrieben, die die Seligen im Himmel haben, die ein ewiges Wohnen und Freude ist, ohne alles Leid und Bekümmernis; sondern es wird hier die Liebe beschrieben, die wir Menschen in dieser Zeit haben, und heißt das Wort (die Liebe wird nicht von jemandem genommen) nicht also bei Paulus; sondern die Liebe fällt nicht, und lässt uns zurück auf das Wort Paulus.  
-Johannes Korinth xiii.  
+die auserwählten Heiligen im Himmel Glieder Christi seien, folge darum nicht danach, dass sie Gott für uns bitten, da will ich beweisen, dass solches wohl zu glauben ist. Denn dass ein Mensch hier auf Erden für den anderen bittet, geschieht aus brüderlicher Liebe, und diese Liebe wird von den Heiligen im Himmel niemals genommen, 1 Kor 13.
 
-Gilg ADurer  
-[Initial V] Ich bleibe bei dem und hoffe, dass das Buch **Apokalypse** biblisch sein soll und beleuchte es dabei einer christlichen Gemeinde.  
+**Zwingli**
 
-Meister
+Der Name und die Überschrift der Apokalypse zeigt uns genug an, dass sie nicht von Johannes dem Evangelisten ist. Sie lautet so: Apokalypse des heiligen Johannes des Theologen. Ich schweige von den Lehrern. Aber die Fürbitte der Seligen aus 1 Kor 13: darum, dass sie in der Liebe seien, die von den Heiligen nicht genommen werde, das streitet gleich viel wie vormals das Argument vom Leib und den Gliedern. Denn hier wird nicht die Liebe beschrieben, die die Seligen im Himmel haben, die eine ewige Wonne und Freude ist ohne alles Leid und alle Kümmernis, sondern hier wird die Liebe beschrieben, die wir Menschen in dieser Zeit haben. Und das Wort «die Liebe wird nicht von ihnen genommen» heisst bei Paulus nicht so, sondern: «Die Liebe fällt nicht.» Und wir verlassen uns auf die Worte des Paulus 1 Kor 13.
+
+**Gilg Murer**
+
+Wir bleiben bei dem und hoffen, das Buch der Apokalypse solle biblisch sein, und befehlen es dabei einer christlichen Gemeinde.

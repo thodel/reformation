@@ -1,0 +1,5 @@
+# Seite 261
+
+des Leibes und Blutes Christi, das Opfer der Messe, das Gebet für Tote und Lebendige und […], wie durch genügendes Zeugnis bewiesen, bei 1500 Jahren gewährt hat, und das unrecht sein sollte, so würde folgen, dass jetzt die heilige christliche Kirche entgegen den angezeigten Punkten und Artikeln des Glaubens nicht heilig gewesen wäre. Denn wie Christus spricht, Joh 8, sind die Lügen und Irrungen vom Teufel, der da lügenhaftig ist und ein Vater derselben; aber die Wahrheit ist von Christus, Joh 14, der da ist der Weg, die Wahrheit und das Leben.
+
+Und dass Herr Bucer gesprochen und die Worte Christi angeführt hat: «Ich werde bei euch bleiben bis zum Ende der Welt», ist für mich: in welcher Wahrheit wir bisher gelebt haben. So hat er auch an einem anderen Ort gesprochen: «Ich werde euch den Geist der Wahrheit schicken, der wird euch alle Wahrheit lehren», Joh 16. Wenn nun Christus sein Volk bisher des Lichts seiner göttlichen Wahrheit beraubt und es so lange Zeit unter ein Geschirr gestellt hätte, was doch

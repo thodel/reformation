@@ -1,28 +1,5 @@
 # Seite 52
 
-darauf  
-geraten  
-51  
-hatte, sprach er, wie mich der lebendige Vater  
-ausgesandt hat. Also sende ich, ich, Marcus, erklärt es  
-Also, geht aus in alle Welt, und predigt das  
-Evangelium, predigt das Evangelium allen Kreaturen,  
-Lukas, es muss gepredigt werden in seinem Namen, die  
-Buße und Vergebung der Sünde, und das ist das  
-Evangelium, welches Marcus also darstellt, wer  
-glaubt und tut, wird der Wirt selig, wor  
-mit Glauben der Wirt verdammt, als unvers dem  
-umstehenden, des Handels, den die Evangelisten  
-schreibend, ist offenbar, dass die Schlüssel vesz richts  
-der Himmel, sind die Predigt des Evangeliums  
-die sind aufgelöst, und verziehen, ist verkauft  
-den Gläubigen, dass man ihre Sünden verzeihen sind,  
-durch Christ, binden und vorbehalten die Smid  
-Ist verkündet dem Ungläubigen das im sine fund  
-unverzagt und vorbehalten sind, darum hier, lit es  
-bisch Vater das ihr bewahrend, durch andere Schriften  
-das Christus nicht ein einziges hapt sig, dann ob  
-schon ihr tausend Spruch, in führend von dem Lehrer  
-Amt oder Dienstbarkeit des Wortes werdend ihr doch  
-nicht probieren, das Petrus auch jemand anders, Emmhopt,  
-sich, also sind alle zugeführte Spruch verantwortlich,
+hatte, sprach er: «Wie mich der lebendige Vater ausgesandt hat, so sende ich euch.» Markus erklärt es so: «Geht aus in alle Welt und predigt das Evangelium allen Geschöpfen.» Lukas: «Es muss in seinem Namen gepredigt werden die Busse und Vergebung der Sünden.» Und das ist das Evangelium, das Markus so darlegt: «Wer glaubt und getauft wird, der wird selig; wer nicht glaubt, der wird verdammt.» So ist aus den Umständen der Sache, die die Evangelisten beschreiben, offenbar, dass die Schlüssel des Himmelreichs die Predigt des Evangeliums sind. Die Sünden auflösen und verzeihen ist: den Gläubigen verkünden, dass ihnen ihre Sünden durch Christus verziehen sind. Die Sünden binden und vorbehalten ist: dem Ungläubigen verkünden, dass ihm seine Sünden unverziehen und vorbehalten sind.
+
+Darum liegt es hier, Beichtvater, daran, dass Ihr durch andere Schriften beweist, dass Christus nicht ein einziges Haupt sei. Denn wenn Ihr auch tausend Sprüche vom Lehramt oder Dienst des Wortes anführt, werdet Ihr doch nicht beweisen, dass Petrus oder jemand anderes ein Haupt sei. So sind alle angeführten Sprüche beantwortet.

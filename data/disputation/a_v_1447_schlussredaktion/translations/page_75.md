@@ -1,31 +1,7 @@
 # Seite 75
 
-Im von Christus gegebenen (Amt), über die Schaf(e) mit
-gebrochen, wenn machte die Dienst-
-barkeit. Dass einer Darinnen in ein geweihter
-mochte
-Regent oder Haupt genannt mochte werden.
-Denn
-wie geschehe, dann
-so wurde der Spruch sein Römern über Kap(itel):
-Da Pareus spricht: Dass Jesus Christus
-9
-ist gesehen, ein Diener der Beschneidung um
-der Wahrheit willen Gottes, zur Bestätigung der
-die
-Verheißungen, der Väter, ich in meuwel.
-Glossen und Auslegungen in an und damit
-beschlossen haben, dass kein Schrift hervor-
-gebracht, damit das Amt des Haupts-
-tums abgestellt. Acht aber das andere
-weiter dazu reden / werden. /
-Bucx
-Der Buchtvatter bringt wieder herfür den
-Spruch, werden minne schäfly, der ist ver-
-bunden verantwort(lich). Dass er eine Dienstbar-
-keit pero zu gibt und keine Herrschaft wie
-durch die anderen, von Ihm anzogen. Das
-er aber dabei den Spruch in Römern
-op v o cap(itel):
-Da Christus ein Diener
-der Beschneidung genannt wird, anzucht der
+ihm von Christus über die Schafe gegeben ist, nichts abgebrochen. Denn wenn die Dienstbarkeit bewirkte, dass einer darin nicht ein Oberer, Regierender oder Haupt genannt werden könnte, wie erginge es dann dem Spruch an die Römer im 15. Kapitel: «um der Wahrheit Gottes willen, zur Bestätigung der Verheissungen der Väter»? Ich nehme die neuen [?] Glossen und Auslegungen nicht an und will damit geschlossen haben, dass keine Schrift hervorgebracht worden ist, womit das Amt des Hauptes [?] […] weiter dazu reden werden.
+
+**Bucer**
+
+Der Beichtvater bringt wieder den Spruch vor: «Weide meine Schäflein.» Der ist vorher genug beantwortet worden, nämlich dass er dem Petrus eine Dienstbarkeit zuschreibt und keine Herrschaft, wie auch durch die anderen von ihm angeführten. Dass er aber dabei den Spruch an die Römer anführt, wo Christus ein Diener der Beschneidung genannt wird, […] abgestellt [?]. Ich erachte aber das andere [?], die

@@ -1,0 +1,5 @@
+# Seite 512
+
+Worte «bedeuten» oder «Figur sein» nicht weiter auslegen, als das Wort Christi «Tut dies zu meinem Gedenken» es vermag. Zudem hat Ambrosius das Wort «bedeuten» gebraucht, Hieronymus desgleichen das Wort «repraesentandi» (des Vergegenwärtigens), Tertullian «figura existendi» (Figur des Seins). Das alles lassen wir doch fallen und zeigen allein an, dass wir weder eine neue Meinung noch neue Worte auf die Bahn bringen.
+
+Zuletzt haben auch die Apostel (Apg 2) den Brauch des Abendmahls nicht anders gehalten, als wir anzeigen, da so steht: «Sie hingen aber gänzlich an der Lehre der Apostel und der Gemeinschaft und dem Brechen des Brots und dem Gebet.» Hier sehen wir die Einfachheit des Beschreibers Lukas, da er es nicht das Austeilen des Leibs und Bluts Christi nennt, sondern das Brechen des Brots (und das ist eine Alloiosis, ubi e duobus comparibus alterum nomenclaturam obtinet: wo von zwei gleichgestellten Dingen das eine die Benennung erhält). Dies zeigen wir an als die Gründe und den Zwang der Schrift, die uns zu

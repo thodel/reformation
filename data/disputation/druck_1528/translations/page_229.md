@@ -1,14 +1,5 @@
-Seite 107  
-**Schlußrede. Zwingli**  
+# Seite 229
 
-Als mein lieber Bruder sagt, hier sei das Fleisch im Brot, das beim Abendmahl verheißen sei, und erklärt es mit den Worten, die die Juden murmeln, die uns dienen, nicht nach seiner Meinung:  
-dann, mit denselben Worten, da die Juden murmeln, hat Christus sich mit vielen Worten dargeboten, dass er das lebendige Brot sei, das vom Himmel herabgekommen sei, ein Brot, das ein anderes Brot sei, das Moses gegeben hätte.  
+**Zwingli**
 
-Nun verstehen die Juden nicht, was er meint; sie denken, es sei ein Brot oder ein Trank. Darauf spricht er mit den Worten: „Das ist aber der Wille des Vaters, der mich gesandt hat; das alles, was er mir gibt, ich werde es nicht verlieren, sondern es bis zum Ende behalten.“ Jetzt spricht Christus jedoch klarer: „Was ich meine, ist das, was der Vater gibt.“ Und er spricht weiter: „Das ist der Wille dessen, der mich gesandt hat; jeder, der den Sohn erkennt, wird ewig leben, und ich werde das Leben bis zum letzten Augenblick bewahren.“  
-
-Als Christus in den vorherigen Worten so viel hinzufügte, dass er sich selbst zu einem wahren Brot machte, das Moses nicht geben konnte, machte er sich ebenfalls zu einem wahren Brot; das war für ihn ein ewiges Leben. Die Juden haben nicht nur gemurmelt, dass er sich selbst zu einem Brot macht, sondern auch, dass er sich selbst zu einer Tröstung macht.  
-
-Er fuhr fort mit den nachfolgenden Worten, die er sagte:  
-„Da murmeln die Juden um ihren Willen, dass er gesprochen hat: Ich bin das Brot, das vom Himmel gekommen ist.“ Und er sprach weiter: „Ist nicht Jesus, der Sohn Josephs, des Vaters und der Mutter, den wir erkennen in den Worten, die wir …“  
-
-**So iij**
+Dass mein lieber Bruder meint, es sei hier verheissen, das Fleisch im Brot, im Nachtmahl zu essen, und es mit den Worten oder dem Murren der Juden erklärt, dient mehr uns als seiner Meinung. Denn vor diesen Worten, bei denen die Juden murrten, hat Christus mit vielen Worten dargelegt, dass er das lebendige Brot sei, das vom Himmel herabgekommen sei, was ein ganz anderes Brot ist als das, das Mose gegeben hatte. Da nun die Juden nicht verstanden, wie er das meinte, das heisst, wie er ein Brot oder eine Speise wäre, erklärt er sich mit den Worten und spricht: Das ist aber der Wille des Vaters, der mich gesandt hat, dass ich von allem, was er mir gibt, nichts verliere, sondern es am Leben erhalte in der letzten Zeit. Jetzt erklärt sich Christus noch klarer, was er mit dem Geben meine, mit dem, was ihm der Vater gebe usw., und spricht so: Das ist der Wille dessen, der mich gesandt hat, dass ein jeder, der den Sohn erkennt und auf ihn vertraut, ewiges Leben habe und dass ich ihn am Leben erhalte zur letzten Zeit. Als nun Christus in den vorangehenden Worten sich selbst so viel zugesprochen hat, dass er sich zu einem teureren Brot macht, als Mose gegeben hatte, sich auch so teuer macht, dass, wer sich auf ihn verlässt, ewiges Leben hätte, haben die Juden gemurrt, nicht allein, dass er sich zu einem Brot macht, sondern auch, dass er sich zu einem Trost macht. Das findet sich in den nachfolgenden Worten, wo es so steht: Da murmelten die Juden seinetwegen, dass er geredet hatte: Ich bin das Brot, das vom Himmel gekommen ist, und sprachen: Ist das nicht Jesus, der Sohn Josephs, dessen Vater und Mutter wir kennen? In diesen Worten

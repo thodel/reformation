@@ -1,14 +1,7 @@
-Seite [X]  
-Die vierte  
-zu Galathern am ii. Kapitel gescholten wird, so er spricht:  
+# Seite 322
 
-Weil wir im Fleisch zuerst vollkommen und ungemacht werden,  
-so wir im Geist habend angeheftet. Deshalb glauben wir und sichern Gottes,  
-dass uns kein Essen nützt, sondern Glauben: wir meinen dann Essen für Glauben.  
-Andere Stücke mit denen angezeigt, nach dem Kapitel Johannes, ist nicht nötig weiter zu erläutern.  
+Gal 3 gescholten wird, wo er spricht: Wollt ihr erst im Fleisch vervollkommnet und vollendet werden, da ihr im Geist angefangen habt? Deshalb sehen wir aus dem Glauben und der Versicherung Gottes, dass uns kein Essen nützt, sondern Glauben, es sei denn, wir nähmen «Essen» für «Glauben». Andere Stücke, mit diesen aus Joh 6 angezeigt, ist nicht nötig weiter zu wiederholen.
 
-Zum Dritten: das Christus (nach dem die Juden durch das Wort „Essen“ mit dem er doch vertrieben zeugen gab, darauf sielend, das er meinte, man müsse sein Fleisch lieblich essen) jene die Antwort gibt: Der Geist ist der, der das Leben macht; das Fleisch ist gar kein Nutzen. Nun wissen wir unzweifelt, dass das Fleisch Christi viel Nutzen gebracht, aber getötet. Und so viel uns Gott in seinem Leben und Wandel ein christliches Leben darin vorgemalt hat: aber leiblich zu sehen, ist es kein Nutzen; dann muss allein Geist sein, das die Seele lebendig mache. So werden wir im Sakrament mit leiblichem Fleisch und Blut nicht gespendet, so ist es nutzlos.  
+Zum dritten, dass Christus (nachdem die Juden durch das Wort «Essen», mit dem er doch Vertrauen zu verstehen gab, darauf verfielen, dass er meinte, man müsste sein Fleisch leiblich essen) ihnen die Antwort gibt: Der Geist ist es, der da lebendig macht, das Fleisch ist gar nichts nütze. Nun wissen wir unbezweifelt, dass das Fleisch Christi viel Nutzen gebracht hat, aber getötet, und insoweit uns Gott in seinem Leben und Wandel ein christliches Leben darin vorgebildet hat. Aber leiblich zu essen ist es nichts nütze. Denn es muss allein Geist sein, was die Seele lebendig macht. So werden wir im Sakrament ja nicht mit leiblichem Fleisch und Blut gespeist, da sie nichts nützen.
 
-Zum Vierten: dass die Artikel des Glaubens (Er ist aufgefahren zu den Himmeln und sitzt zu dem gerechten Gott, Vaters Allmächtigen; und dann ist er künftig zu richten die Lebendigen und Toten) nicht erleiden können, dass er von seiner Art hier leiblich sei, wir gescheit, gesegnet werden: dann wir wissen aus Lukas, am anderen Kapitel, dass er nach der Menschheit wuchs und zunahm am Alter und an Weisheit.  
-
-z. B. Darauf achten wir wohl merkend, dass seine Menschheit nicht nach der Gottheit unendlich und unermesslich, sondern eingeschränkt und messbar, der menschlichen Substanz nach, gewesen ist. Daraus folgt, dass seine Menschheit nicht mehr dann an einem Ort ordentlich sein.
+Zum vierten, dass die Artikel des Glaubens (Er ist aufgefahren zu den Himmeln und sitzt zu der Rechten Gottes, des allmächtigen Vaters, und von dannen wird er kommen, zu richten die Lebendigen und die Toten) es nicht zulassen können, dass er seinetwegen [?] hier leiblich sei, geschweige denn, gegessen werde. Denn wir wissen aus Lk 2, dass er nach der Menschheit wuchs und zunahm an Alter und Weisheit usw. Daran merken wir wohl, dass seine Menschheit nicht nach der Gottheit unendlich und unermesslich, sondern begrenzt und messbar nach der menschlichen Substanz gewesen ist. Aus all dem folgt, dass seine Menschheit nach der Ordnung nicht mehr als an einem Ort

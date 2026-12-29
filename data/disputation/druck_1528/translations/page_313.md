@@ -1,32 +1,31 @@
-Seite CXLIX  
-Schlußred. CXLIX  
+# Seite 313
 
-Gern hat er dargebracht, was er danach am Kreuz nicht vergossen hat; sein Blut hat vollendet.  
+gern dargereicht hat, welches er danach am Kreuz nicht [?] mit Vergiessung seines Blutes vollendet hat.
 
-Ältester Ulrich Zwingli.  
+**Meister Ulrich Zwingli**
 
-Dies ist keine Antwort darauf, dass wir erörtern; wir wissen wohl, was Matthäus und Markus sagen: wir begehren von ihnen, ob sie erkennen, dass die vergebliche Nachlässigkeit der Sünde das Testament sei.  
+Das ist nicht eine Antwort auf das, was wir erfragen. Wir wissen wohl, was Matthäus und Markus sagen. Wir begehren von ihnen zu wissen, ob sie anerkennen, dass die unentgeltliche Vergebung der Sünden das Testament sei.
 
-Pfarrer von Sant Gallen.  
+**Pfarrer von St. Gallen**
 
-Meines Verständnisses nach ist bereits genug beantwortet, dass das neue Testament die Vergebung der Sünde sei.  
+Nach meinem Verständnis ist zuvor genug geantwortet, dass das Neue Testament die Verzeihung der Sünden sei.
 
-Zwingli.  
+**Zwingli**
 
-Nun frage ich sie, ob zwei neue Testamente sein sollen oder nur eins.  
+Nun frage ich sie, ob es zwei Neue Testamente gebe oder nur eins.
 
-Pfarrer.  
+**Pfarrer**
 
-Antwort: Es ist allein ein neues Testament.  
+Ich antworte: Es ist nur ein Neues Testament.
 
-Zwingli.  
+**Zwingli**
 
-So folgt, dass kein Teil das neue Testament sein kann.  
+So folgt, dass kein Trank das Neue Testament sein kann.
 
-Pfarrer von Sant Gallen.  
+**Pfarrer von St. Gallen**
 
-Antwort: Kein Teil kann das neue Testament sein, aber das Blut Christi, wie es durch Matthäus verkündet wurde. Das ist mein Blut des neuen Testaments, und Lukas sagt ebenfalls in meinem Blut …  
+Ich antworte: Kein Trank vermag das Neue Testament zu sein, aber das Blut Christi, wie er geredet hat durch Matthäus: Das ist mein Blut des Neuen Testaments. Und Lukas sagt auch: in meinem Blut usw.
 
-Zwingli.  
+**Zwingli**
 
-Das sind nur einige Worte; kein Teil kann das neue Testament sein; das Blut Christi ist ein Teil (als …).
+Das sind ihre eigenen Worte: Kein Trank kann das Neue Testament sein. Das Blut Christi ist ein Trank (wie

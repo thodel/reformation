@@ -1,37 +1,5 @@
 # Seite 123
 
-jander
-die alten, Jan Dije, Epistel Petri, Die
-oder qualipsis Johannis
-Kpistell Jacobi
-Wert
-von
-In des Kurorts Verfallten haben
-als die vier Engel
-die anderen Jan Vierden Evangelis und
-14 Epistel Pauli, die erste Peri
-Während dann
-Johannes
-niemand Christ ist, er habe dann sein
-Geist zum Römer 8. Kapitel: und wie
-Christi sind, sein Gut, deshalb haben,
-So mögen wir aber die Werke wie
-die alten durch denselben einigen Geist
-erkennen und urteilen, an welcher
-Verteilung, so mein Herr Doktor, het
-potkck
-Ist entgegen. Die heimlichen Geschäfte
-Die alles Gutes lehret In der anderen
-Epistel Paul zu Timotheus 4. Kapitel:
-daraus mag er wohl dartun, ob
-Crix Mönch alle geistlich in dem
-Den anderen Spruch
-fall vathallenn
-betreffend, dass mein Bruder Captio gesagt
-hat, er läute vom Urteil, wer die Stunde, hat
-Er in der Schrift geredet, dass es mit schlechtem
-Werden
-Meine Antwort möchte, wie in des mein
-Herr Doktor angezogen hat; Von es hat Daruor
-Sünde über deinen Bruder ende
-2
+Alten den zweiten Brief des Petrus, den Brief des Jakobus und die Apokalypse des Johannes nicht des Wertes gehalten haben wie die anderen, als die vier Evangelien und vierzehn Briefe des Paulus, den ersten des Petrus und des Johannes. Weil denn niemand Christi ist, er habe denn seinen Geist, Röm 8, und wir Christi sind und deshalb seinen Geist haben, so können wir eben die Wahrheit wie die Alten durch denselben einen Geist erkennen und beurteilen. Hat mein Herr Doktor an diesem Urteil etwas auszusetzen, so ist entgegen [?] die heilige göttliche Schrift, die alles Gute lehrt, 2 Tim 4. Daraus mag er wohl etc. dartun, ob wir menschlich oder geistlich in diesem Fall urteilen.
+
+Den anderen Spruch betreffend, dass mein Bruder Capito gesagt hat, er laute vom Urteil über die Sünde, so hat er nicht ohne Schrift geredet, dass es mit einem schlichten Nein beantwortet werden könnte, wie ihn dessen mein Herr Doktor bezichtigt hat. Denn es geht voraus: Sündigt aber dein Bruder etc.

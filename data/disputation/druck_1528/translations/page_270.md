@@ -1,2 +1,5 @@
-Seite [lVXXD]  
-Die vierte des Geistes. Zur Erklärung dieses Textes ist anzumerken, dass Paulus im gesamten Brief an die Korinther die Streitigkeiten der Korinther in ihrer Zersplitterung beschreibt, aber zugleich nach Einheit strebt. Er weist darauf hin, dass sie trotz ihrer vielen gemeinsamen Aktivitäten und trotz der Abgeklärten (Abgeklärten) doch zur Einheit ihrer Diener berufen sind; das soll zu christlicher Einigkeit führen. Er zeigt ihnen, wie sie Gemeinschaft am Leib und Blut Christi haben, weshalb sie untrennbar verbunden sein sollen. Und wenn sie sich selbst nicht mehr zuwenden, so soll diese Gemeinschaft im Sakrament bestehen. Ich spreche mit euch also wie mit den Verständigen: das ist, wie ...
+# Seite 270
+
+des Geistes usw.
+
+Zur Erklärung dieses Textes ist zu merken, dass Paulus im ganzen Brief die Korinther, die aus vielen Ursachen uneinig waren, zur Einigkeit zu bringen begehrt. Und weil etliche von ihnen auch noch Gemeinschaft hatten mit den Götzendienern, was dann auch zur Uneinigkeit diente, so führt er sie zu christlicher Einigkeit und zeigt ihnen an, wie sie Gemeinschaft haben an dem Leib und Blut Christi, weshalb sie zu Recht ungetrennt sein sollen. Und er hält ihnen vor, wie sie sich doch selbst diese Gemeinschaft in den Sakramenten bezeugen, und sagt: Ich rede mit euch als mit den Verständigen, das ist als mit denen, die da […]

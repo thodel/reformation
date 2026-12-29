@@ -1,0 +1,7 @@
+# Seite 168
+
+[Rand: Conclusiones Tregarii hic scribantur (Hier sollen Tregers Thesen eingeschrieben werden).]
+
+besonders angeführt worden sind, als ob sie durch mich verführt seien, so ziemt es sich, wiewohl solches zu Recht unterblieben wäre, doch nicht, einen so löblichen Ort, und zwar den vordersten der Eidgenossenschaft, unverantwortet zu lassen. Darauf sage ich, dass die genannten meine Herren durch mich gänzlich nicht verführt sind, auch nicht mir geglaubt haben. Vielmehr haben sie, nachdem sie meine Lehre, die nicht meine, sondern Gottes ist, gleich wie die Israeliten in Beröa, Apg 17, gegen das göttliche Wort gehalten und als wahrhaft und göttlich befunden haben, nicht meine, sondern Gottes Wort und Meinung angenommen, diesem ernstlich angehangen (Gott sei Lob) und sich, so viel Gott gegeben hat, nach den Sitten und der Ordnung der anfänglichen Kirche reformiert und gestaltet, ungeachtet aller menschlichen Lehre.
+
+Dass ich aber von ihm beschuldigt werde, als ob ich mich des Geistes der Schrift rühmte, damit geschieht mir wahrlich Unrecht, und ich berufe mich dafür auf alle meine Schriften und auf die, die meine Predigten gehört haben. Ich bitte hiermit den Herrn Provinzial, sich vor frevelhaften, unwahren Reden zu hüten und sich allein an das göttliche Wort zu halten, damit die Zeit nicht unnütz verzehrt werde. Oekolampads und meiner Lehre Rechenschaft wird jedermann gegeben,

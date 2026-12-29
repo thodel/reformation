@@ -1,20 +1,25 @@
-Seite CLXXXIII  
-Schlußrede CLXXXIII  
+# Seite 383
 
-Butzer  
-Es ist vorausgesagt, dass die Messe dein Opfer sein soll, wie über Paulus überflüssig bewährt ist; so mag dieses Wort von der Messe nicht verstanden werden, es lege fest, dass es von der Messe gleich sei, wer das wolle.  
+**Bucer**
 
-Gilg Murer  
-Wir haben es bewährt mit unserer Unterscheidung.  
+Es ist zuvor gesagt: Da die Messe kein Opfer sein kann, wie aus Paulus reichlich bewiesen ist, so kann diese Stelle nicht von der Messe verstanden werden, es lege sie von der Messe aus, wer da wolle.
 
-Butzer  
-Die gleiche Unterscheidung ist eine Schrift: des anderen Teils halb, nämlich des erwähnten Messeopfers halb; das ist geistlich zu verstehen, und doch lächerlich ist es.  
+**Gilg Murer**
 
-Gilg Murer  
-Wir fragen hier, zur weiteren Erkenntnis, was das reine Opfer sei, von dem der Prophet Maleachi schreibt.  
+Wir haben es bewiesen mit unserer Unterscheidung.
 
-Butzer  
-Antwort: Es sind die rechtgläubigen Herzen, ihr Gebet, ganz die Begabung, im Willen Gottes; sie werden dem Herrn zugebracht durch die Prediger des Evangeliums, das Wort des Paulus an die Römer, Kapitel 15. Ich bin ein Diener Christi zu den Heiden, das Reich … das Evangelium Gottes, das das Opfer der Heiden genannt wird, geheiligt durch den heiligen Geist.  
+**Bucer**
 
-Gilg Murer  
-Als uns geantwortet wurde, dass das reine Opfer die Gläubigen mit ihrem Gebet und dem Gleichen darbringen, mag hier nicht verstanden werden; dann ist all unsere Gerechtigkeit uns vor Gott, als wären sie selbst anwesend.
+Diese Unterscheidung ist ohne Schrift, was den zweiten Teil betrifft, nämlich das vermeinte Messopfer, von dem sie sagen, es sei geistlich, und das doch leiblich ist.
+
+**Gilg Murer**
+
+Wir fragen hier zu mehrerer Erkenntnis, was das reine Opfer sei, von dem Maleachi schreibt.
+
+**Bucer**
+
+Antwort: Es sind die rechtgläubigen Herzen, ihr Gebet und ihre gänzliche Ergebung in den Willen Gottes; diese werden dem Herrn zubereitet durch die Prediger des Evangeliums. Davon Paulus Röm 15: «Ich bin ein Diener Christi an den Heiden, reiche ihnen das Evangelium Gottes dar, damit das Opfer der Heiden angenehm sei, geheiligt durch den Heiligen Geist.»
+
+**Gilg Murer**
+
+Was uns geantwortet worden ist, das reine Opfer seien die Gläubigen mit ihrem Beten und dergleichen, kann hier nicht verstanden werden. Denn alle unsere Gerechtigkeit ist unrein vor Gott, wie sie selbst zugeben

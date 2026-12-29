@@ -1,34 +1,7 @@
 # Seite 138
 
-rechten
-52
-Die erste Schlussfolgerung ist, dass
-nicht Ordensleute und andere Personen sein sollen,
-solche Stände und Städte in der Christenheit uns
-gänzlich des Weges von der Einigkeit des Herrn trennen.
-Wir, wegen solcher Uneinigkeit der
-Christen, uns des Friedens mit Gott des Weges vom Herrn tren-
-nen, auch im Hinblick auf das Sinken des Glaubens. Deins.
-Ich erinnere euch aber, frommen
-Wesens, zu teilen.
-Christen, ihr wollt ein hohes Aufsehen erregen, haben
-auf die verdrehten Sekten und auf die rechten,
-und die
-Zertrenner christlicher Einigkeit,
-die sich in den höchsten Stücken des Glaubens
-anfangen, zu zertrennen. Ihr habt gehört,
-in solchen Jahren, hier, dass einer ein Quertreiber, der
-andere ein Zwinglianer, der dritte ein Carolostadter,
-der vierte ein Scholastiker, der fünfte ein Wider-
-täufer
-und dergleichen seltsamer Namen
-sich nennen, oder zum wenigsten genannt werden,
-die allein Uneinigkeit haben in Kleidern, denn
-derselbe Unterschied niemandem Nachteil oder Schaden
-bringen mag, sondern sich in den trefflichen
-Stücken unseres unbefleckten Glaubens befinden, und da ist
-der große Schaden und das höchste Aufsehen
-zu haben. Es zeigt uns auch an Martin Bucer,
-wie dass alle Konzilien bisher wider sich selbst
-gesinnt und wider einander gehandelt, dass ich
-ihm, so er es verstehen will, in Stücken des Glaubens
+**Die erste Schlussrede**
+
+nicht Ordensleute und andere Personen gebe. Denn solche Stände in der Christenheit trennen uns ganz und gar nicht von der Einigkeit des Herrn. Auch trennen wir uns wegen solchen Unterschieds der Christen gar keineswegs vom Herrn, noch teilen wir uns in Stücken des Glaubens irgendwie. Ich ermahne euch aber, fromme Christen, ihr wollet ein hohes Aufsehen haben auf die rechten Sekten und auf die rechten Zertrenner christlicher Einigkeit und die, die sich in den höchsten Stücken des Glaubens zu zertrennen anfangen. Ihr habt nun seit zehn Jahren gehört, dass sich einer lutherisch, der andere zwinglisch, der dritte karlstadtisch, der vierte oekolampadisch, der fünfte wiedertäuferisch und mit dergleichen seltsamen Namen nennt, oder dass sie wenigstens so genannt werden. Diese haben nicht allein Unterschied in Kleidern, denn dieser Unterschied kann niemandem Nachteil oder Schaden bringen, sondern sie trennen sich in wichtigen Stücken unseres unbefleckten Glaubens. Und da ist der grösste Schaden, und da ist das höchste Aufsehen zu haben.
+
+Es zeigt uns auch Martin Bucer an, dass alle Konzilien bisher gegen sich selbst gewesen seien und gegeneinander gehandelt hätten. Das stelle ich ihm, wenn er es in Stücken des Glaubens verstehen will,

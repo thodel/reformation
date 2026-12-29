@@ -1,9 +1,7 @@
-Schlußrede.  
-XVIII  
-Das Wort ist viel mehr als einziges: dann wird niemand ein nächtliches Wort bekennen. Also ist hier auch kein nächtlicher Christ, der das tun könnte. Deshalb wird er von Paulus ein Haupt genannt, darum ist er ein einziges Haupt. Weiteres: Die halbe Schrift … wenn offen ein Wort … wider unseren gnädigen Herrn von Bern ein Mandat einführen … das gebe ich unseren würdigen Herren, den Präsidenten zu erkennen, und der ganzen Gemeinde Gottes hier versammelt.  
+# Seite 51
 
-Buchhalter.  
-Herr Martin sagt zum Letzten: Ich kämpfe mit Worten; deshalb sage ich, es ist ein anderer Kampf mit Worten und ein anderer Kampf mit dem Wort Gottes. Der Text, den Herr Marti vorgetragen hat, spricht von einem Mittler; ich rede jedoch nicht von einem Mittler; die Schlussfolgerung leitet auch nicht darauf, sie leitet von einem Haupt zwischen dem Leben, nicht vom Mittler. Ich habe gestern zugelassen und lasse noch zu, dass Christus unser Heilland sei, ein Haupt der ganzen Christenheit, aber die Regierung hat einen Statthalter eingesetzt mit den kräftigen Worten. Weg meine Schafflichkeit. Ich habe zuletzt gesagt, ich will damit beschlossen …  
+das Wörtlein «ein» so viel wie «einzig»; denn niemand wird neben ihm einen Gott bekennen. So ist auch hier niemand neben Christus, der das tun kann, weswegen er von Paulus ein Haupt genannt wird; darum ist er ein einziges Haupt. Weiter wegen des Wörtleins nach Schrift zu forschen heisst, offenkundig ein Wortgezänk einführen zu wollen gegen das Mandat unserer gnädigen Herren von Bern. Das gebe ich unseren würdigen Herren, den Präsidenten, zu erkennen und der ganzen Gemeinde Gottes, die hier versammelt ist.
 
-Kapitel.  
-Der Apostel Paulus spricht: Jesus Christus ist ein Diener der … (Eintritt).
+**Beichtvater.**
+
+Herr Martin sagt zuletzt, ich kämpfe mit Worten. Dazu sage ich: Es ist etwas anderes, mit Worten zu kämpfen, und etwas anderes, mit dem Wort Gottes zu kämpfen. Die Texte, die Herr Martin beigebracht hat, reden alle von einem Mittler; ich rede doch nicht von einem Mittler. Die Conclusio (Schlussrede) lautet auch nicht davon; sie lautet von einem Haupt zwischen dem Leib [?], nicht von einem Mittler. Ich habe gestern zugestanden und gestehe noch zu, dass Christus, unser Heiland, ein Haupt der ganzen Christenheit ist. Er hat aber für die Regierung einen Statthalter gesetzt mit den kräftigen Worten: Weide meine Schäflein. Ich habe gestern Abend gesagt, ich wolle damit beschlossen haben; denn mit allen Sprüchen, die wegen des Dienstes beigebracht worden sind, wird ja der Gewalt, die ihm von Christus über die Schafe gegeben ist, nichts abgebrochen. Denn würde der Dienst bewirken, dass einer deswegen nicht ein Oberer, Regierer oder Haupt genannt werden könnte, wie stünde es dann um den Spruch Röm 15, wo Paulus spricht: Dass Jesus Christus ein Diener der Beschneidung gewesen ist

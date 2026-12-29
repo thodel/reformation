@@ -1,18 +1,23 @@
-Seite 142  
-Schlußred. CXLII  
-Capitel. Auch die erste Conclusio / darum (ob Gott will) christlich gehalten worden.  
+# Seite 299
 
-Zwingli.  
-Daß Petrus sprach: In deinem Wort will ich das Netz nicht verbreiten, weil ich von unserem Bruder gehört habe, welches Wort Petrus geredet hat, zu dessen nächster Einlassung.  
+Auch die erste Conclusio, über die (so Gott will) christlich geredet worden ist.
 
-Pfarrer von Sant Gallen.  
-Wie es im Text geschlossen ist mit allem Inhalt, will ich dazu nichts tun, noch darauf eingehen, und dem Wort des Capitels zu antworten lassen.  
+**Zwingli**
 
-Zwingli.  
-Ich trage die Person des Einfältigen und bin es auch. Sage mir, Herr Pfarrer, was heißt das Wort, das er spricht? In deinem Wort will ich das Netz nicht verbreiten.  
+Dass Petrus sprach: Auf dein Wort will ich das Netz ausbreiten: Da begehre ich von unserem Bruder zu wissen, welches äusserliche Wort Petrus geredet habe zum Einlassen des Netzes.
 
-Pfarrer von Sant Gallen.  
-Das Wort ist das Gebot des Herrn.  
+**Pfarrer von St. Gallen**
 
-Zwingli.  
-Des Verständnisses wegen soll es nicht angenommen werden, dass Petrus mit einem gewissen Wort den Bogen der Vision gebracht hat; dann ist es nützlich, anders zu vermögen, dann spricht Petrus. Herr, so du mich heißt, so will ich es tun. Wo ist aber hier das weitere Wort? Deshalb das Wort. Das ist mein Lichtnamen, durch den und andere Gründe noch nie bewertet sind, dass es möglich sei, den Lichtnamen Christi in das Brot zu setzen.
+Wie es im Text beschlossen ist mit allem Inhalt: Dazu will ich nichts tun noch davon nehmen und will ihm die Worte des Kapitels zur Antwort lassen.
+
+**Zwingli**
+
+Ich trage die Person des Einfältigen und bin es auch. Sagt mir, Herr Pfarrer, was heisst hier «Wort», da er spricht: Auf dein Wort will ich das Netz ausbreiten?
+
+**Pfarrer von St. Gallen**
+
+Das Wort ist der Befehl des Herrn.
+
+**Zwingli**
+
+Den Sinn können sie sich nicht aneignen, dass Petrus mit irgendeinem äusserlichen Wort den Haufen der Fische zusammengebracht habe. Denn sie vermögen nichts anderes, als ob Petrus spräche: Herr, wenn du es mich heissest, so will ich es tun. Wo ist aber hier das äussere Wort? Deshalb sind die Worte «Das ist mein Leib» durch diesen und andere Gründe noch nie bewiesen, dass sie vermöchten, den Leib Christi wesentlich in das Brot

@@ -1,28 +1,9 @@
 # Seite 234
 
-92
-Dieser erste Schluss nicht
-Hebräer, am letzten Kapitel: Spricht der heilige Paulus
-Seid eingedenk eurer Führer, die vorangegangen sind, so dass ihr achtet auf das,
-Und ihrem Leben folgend, auch ihrem Beispiel nach.
-Seid gehorsam euren Prälaten und Vorgesetzten,
-Und seid ihnen untertan, denn sie wachen
-für eure Seelen und müssen Rechenschaft für euch
-geben.
-Bexchtoldus
-In dem was Meister Niklaus anführt, vom Einverleiben
-sieht man öffentlich, dass er bekennt, dass Christus
-und
-das eine Haupt, Leben und Kraft ist.
-Will doch nicht verneinen, dass Christus unser Haupt,
-Leben und Kraft sei, sondern nennt das eine
-Einverleibung, so doch kein Apostel so redet, Christus
-ist uns einverleibt, sondern, will mehr, wir sind Christo
-einverleibt, und zum anderen, den Spruch zum Epheser-
-am 5. Kapitel: Hat er ihm selbst aufgelöst, mit nach-
-folgenden Worten, wie wohl er dieselben hat
-fallenlassen, zum dritten, dieweil
-er Prälaten will tun in der Kirche und Obere,
-so bringe herfür aus der Schrift, was doch
-seien die Namen solcher Prälaten, zum vierten
-Der Spruch aus der ersten Epistel an die Korinther.
+**Die erste Schlussrede**
+
+der heilige Paulus in Hebr, im letzten Kapitel: «Seid eurer Vorgesetzten eingedenk; achtet auf das Ende ihres Lebens und folgt auch ihrem Glauben nach. Seid euren Prälaten und Vorgesetzten gehorsam und seid ihnen unterworfen. Denn sie wachen für euch und müssen Gott für euch Rechnung geben.»
+
+**Berchtold Haller**
+
+An dem, was Meister Niklaus vom Einverleiben anführt, sieht man offenkundig, dass er bekennt, dass Christus das einzige Haupt, Leben und Kraft ist, und doch nicht gestehen will, dass Christus unser Haupt, Leben und Kraft sei, sondern das eine Einverleibung nennt. Dabei redet doch kein Apostel so: «Christus ist uns einverleibt», sondern vielmehr: Wir sind Christus einverleibt usw. Zum Zweiten: Den Spruch Eph 5 hat er sich selbst aufgelöst mit den nachfolgenden Worten, obwohl er dieselben hat auslassen wollen. Zum Dritten: Weil er Prälaten und Obere in der Kirche haben will, so bringe er aus der Schrift hervor, was denn die Namen solcher Prälaten seien. Zum Vierten: Den Spruch aus 1 Kor

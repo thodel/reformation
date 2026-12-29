@@ -1,0 +1,7 @@
+# Seite 328
+
+innerlichen Meister zu erkennen, und empfänglich werde für die Wahrheit. Es muss ja zuvor im Menschen etwas Erkenntnis sein, soll er gelehrt werden können. Wenn man einem ein Jahr lang unbekannte Worte vorhielte, so wird doch einer um nichts gelehrter, er verstehe denn auch die Worte. Und wenn aber die Worte verständlich sind, wird der Mensch inwendig bewegt, dass er das erkennt, wovon da geredet wird. Dazu sind die Worte verordnet worden, und es ist ihnen keine besondere Kraft gegeben, etwas auszurichten, was weiter ginge als gesagt. Aber der Geist Gottes, der da erleuchtet, der gibt solche Erkenntnis. Es wäre ja ungehörig, dass wir den äusserlichen Worten mehr zuschrieben als der Person, die solche äusserlichen Worte redet. Sankt Paulus spricht, er sei nichts, Apollos sei auch nichts. Wie sollte dann das äusserliche Wort solch hohe Kraft haben? Und sollten die Worte das machen und bringen, was sie lauten, so würden die Apostel und alle Prediger alle ihre Zuhörer gläubig machen. Denn sie reden die Worte des Glaubens, und der Glaube würde denen zugehören [?], was allesamt ganz abwegig ist. Also ist die Wirkung des Herrn, wie wir es haben im letzten Kapitel des Markus. Die Worte aber und Sakramente tragen nur das in sich, was sie bedeuten: die Bedeutung.
+
+**Pfarrer**
+
+Auf den Einwand, dass die Worte verheissen oder bedeuten usw., sagen wir so: Gott der Herr hat stets und immer im Alten und Neuen Testament, wenn er etwas verheissen oder befohlen hat, das erfüllt,

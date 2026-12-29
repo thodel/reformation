@@ -1,32 +1,9 @@
 # Seite 676
 
-287
-Die siebte Schlussrede,
-wenn Matthäus 18, von dem Jüngling gesagt
-wird, der alle Gebote gehalten hat, sprach dennoch
-Christus zu ihm: Willst du vollkommen sein,
-geh und verkaufe alles, was du hast, und gib es
-den Armen. Hierbei ist zu glauben, wenn der Jüng-
-ling, also auch alle Hauptsünden gestorben, dass er nicht
-verdammt wäre worden, und dennoch nicht vollkom-
-men gewesen, und ob er gleich nicht verdammt wäre
-gewesen, hätte er dennoch für das Übrige gereinigt
-werden mögen, und darnach behalten. Das wir
-ermessen mögen, aus dem 65. Psalm, wo
-Er spricht, wir sind durchgegangen das Wasser,
-und das Feuer, und du hast uns geführt in die Ruhe.
-Jeremia 31: Sie werden in dem
-Weinen kommen, und ich werde sie in Barm-
-herzigkeit wiederumb führen, und werde sie hierzu füh-
-ren, durch die Ungestümigkeit der Wasser, in
-den rechten Weg, der da führt zu dem ewigen Leben.
-Sind ich minder, dass sie eher durch die Pein, ist
-es Wasser oder Feuer, in die Ruhe, und in das ewige
-Leben geführt werden, dann durch das Fegefeuer.
-Meister Ulrich Zwingli.
+**Die siebte Schlussrede**
 
-26
-Weil wir verstanden, langt die ganze sinnen Gries
-Arguments, oder Fuvet, dahin, dass etlichern
-Glauben, unvollkommende Ende Gije, deshalb Ir unvollkommende
-heit, bedorffe durch das Fag für, gevoltoum et.
+Denn in Mt 19 wird von dem Jüngling gesagt, der alle Gebote gehalten hatte; dennoch sprach Christus zu ihm: «Willst du vollkommen sein, so geh und verkaufe alles, was du hast, und gib es den Armen.» Hierbei ist zu glauben: Wenn der Jüngling so ohne alle Todsünde gestorben wäre, so wäre er nicht verdammt worden und wäre dennoch nicht vollkommen gewesen. Und wenn er auch nicht verdammt worden wäre, hätte er dennoch für das Übrige gereinigt und danach behalten werden können. Das können wir ermessen aus Ps 65, da er spricht: «Wir sind durch das Wasser und das Feuer hindurchgegangen, und du hast uns in die Ruhe geführt.» Desgleichen Jer 31: «Sie werden mit Weinen kommen, und ich werde sie in der Barmherzigkeit wiederum führen, und ich werde sie herzuführen durch das Ungestüm der Wasser auf den rechten Weg, der da zu dem ewigen Leben führt.» Ich finde nirgends, dass einer durch die Pein, es sei Wasser oder Feuer, in die Ruhe und in das ewige Leben geführt werde als durch das Fegefeuer.
+
+**Meister Ulrich Zwingli**
+
+Soweit wir verstehen, zielt die ganze Summe seines Arguments oder seiner Einrede dahin, dass der Glaube etlicher unvollkommen sei; deshalb bedürfe ihre Unvollkommenheit, durch das Fegefeuer vervollkommnet

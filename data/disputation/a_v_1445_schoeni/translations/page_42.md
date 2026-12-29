@@ -1,39 +1,9 @@
 # Seite 42
 
-von den Heften  
-klein,  
-E Sekellei  
-Gewand  
-41  
-Vihrnatter  
-Anfangs, als er das Chor unser Haupt verwilligte  
-sie begott, die wohl und nehmen einig zu den Stücken  
-Vogetten erlangt der  
-Wert  
-von Schriften vorgemeldeter begriffen zu  
-bis den  
-geschaffen zeig, das  
-Custos, das eigentliche Haupt  
-sein  
-Beschuld  
-Den bisherigen hat zu fangen  
-sein Erd  
-zu güttern  
-aus  
-Jeder Teil, beschlussreich, bestätigt mit vier Sprüchen  
-gewisse,  
-der geschaffen, das Ich zu 1 wank weis, wie  
-Geistes des Inflisholts sei das Haupt der  
-christlichen Gemeinde, doch so mangel im  
-das wir sprechend Er sie ein Eing haupt,  
-dieweil in keinen Spruch durch zu anzogen  
-Wentlj Enng gemeldet wird, gebe ich  
-Im Zeitalter das nach eigenem Ermessen  
-der Schrift und des Eigenstoffs des Haupts  
-ein ewig gläubiger ist verständig  
-der Christus sei der Eine hept pulg Ephe  
-Christus ist selbst ein Heiland, stur als  
-darum mag Seulichs keine. wärner  
-zugemessen werden die Petrus, der Papst  
-in unser Heil, darum mag es zu  
-zugemessen werden, und ab schon
+**Beichtvater**
+
+Nachdem er anfangs zugestanden hat, dass Christus unser Haupt sei, begehrt er, da «unicum», «einzig», in den Sprüchen und vorher gemeldeten Schriften nicht enthalten ist, eine Erklärung dieses Wortes und dass man ihm aus der Schrift zeige, dass Christus das einzige Haupt sei.
+
+**Berchtold**
+
+Der Beichtiger hat am Anfang seiner Rede zu einem guten Teil […] unsere Schlussrede mit vier Sprüchen der Schrift bestätigt, wofür ich ihm grossen Dank weiss: wie Christus des Einflusses halber das Haupt der christlichen Gemeinde ist. Doch er vermisst etwas daran, dass wir sagen, er sei ein einziges Haupt, da in keinem der durch ihn angeführten Sprüche von dem Haupt der Kirche das Wörtlein «einzig» vorkomme. Darauf gebe ich ihm zur Antwort: Nach richtigem Ermessen der Schrift und der Eigenschaft des Hauptes ist es einem jeden Gläubigen verständlich, dass Christus das einzige Haupt ist. Paulus, Eph 5: Christus sei selbst ein Heiland seines Leibes. Darum kann solches keinem Geschöpf zugemessen werden. Petrus oder der Papst ist nicht unser Heiland; darum kann es nicht ihnen, sondern allein Christus zugemessen werden. Und wenn schon

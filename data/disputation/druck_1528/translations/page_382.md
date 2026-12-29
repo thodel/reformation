@@ -1,16 +1,13 @@
-Seite [X]  
-Die fünfte  
-Gilg Murer  
+# Seite 382
 
-[D] Aber das, was weiter gebracht werden soll, das tägliche Opfer des Maßes. Ich nehme für mich Malachi, den Propheten im ersten Kapitel, so spricht er.  
-Mir ist der Wille nicht in euch, spricht der Herr der Heere: Opfer oder Gaben will ich nicht nehmen von euren Händen, denn vom Aufgang der Sonne bis zum Untergang ist mein Name groß in den Völkern und überall wird mein Name geopfert, ein reines Opfer. Warum ist mein Name groß in den Völkern? Hier kann nichts anderes nach der Auslegung der göttlichen Lehre verstanden werden, dann das reine Opfer, der zart‑freundliche Name unseres Herrn Jesu Christi im Amt des heiligen Maßes.  
+**Gilg Murer**
 
-Butzer  
+Dass aber das tägliche Opfer der Messe weiter beigebracht werden kann, dafür nehme ich den Propheten Maleachi vor mich, Mal 1, wo er spricht: «Ich habe keinen Willen an euch, spricht der Herr der Heere. Opfer oder Gaben will ich nicht nehmen von euren Händen. Denn vom Aufgang der Sonne bis zum Niedergang ist mein Name gross unter den Völkern, und an jeder Stätte wird meinem Namen ein reines Opfer geopfert, denn mein Name ist gross unter den Völkern.» Hier kann nach der Auslegung der göttlichen Lehrer nichts anderes verstanden werden als das reine Opfer, der zarte Fronleichnam unseres Herrn Jesus Christus im Amt der heiligen Messe.
 
-[D] Durch die Schrift wird unser Gegenpart überwunden, das ist bewahrt, dass das Maß dein Opfer sein mag. Darum wird dieser Ort Malachias, so von einem reinen und angenommenen Opfer Gottes, in deine Wege verstanden.  
+**Bucer**
 
-Gilg Murer  
+Durch helle Schrift ist, für unsere Gegenpartei unüberwindlich, bewiesen, dass die Messe kein Opfer sein kann. Darum kann diese Stelle bei Maleachi, da sie von einem reinen und angenehmen Opfer Gottes redet, in keiner Weise davon verstanden werden.
 
-[M] Malachias, der Prophet, spricht hier nicht von innerlichem Opfer, sondern warum er zuvor vom irdischen Opfer der Juden redete, danach setzt er ein Opfer an die Stelle, das kommen soll, das Opfer der Juden. Das ist nichts anderes, als bis hierher ist dieser Prophet ausgelegt worden, dann das reine Opfer, wie zuvor gesagt.  
+**Gilg Murer**
 
-Butzer
+Der Prophet Maleachi redet hier nicht von innerlichem Opfer, denn er hat vormals von dem äusserlichen Opfer der Juden geredet. Danach setzt er ein Opfer, das an die Stelle des Opfers der Juden kommen soll. Das ist nichts anderes gewesen, wie dieser Prophet bisher ausgelegt worden ist, als das reine Opfer, wie vormals gesagt ist.

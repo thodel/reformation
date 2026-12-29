@@ -1,88 +1,11 @@
 # Seite 103
 
-Ende
-*Ende*
+**Doktor Konrad Treger**
 
-ich
-*ich*
+Und ich sage zum Ersten wegen der zwei Schlussreden, die da belangen und betreffen «Die heilige christliche Kirche etc.», dass dieselben nach Laut und Form und dem Buchstaben nach nicht unchristlich sind. Aber ihr Verständnis, das da durch sie vorgebracht wird, dieses ist irrig und unwahrhaftig. Darum will ich denn zur Erläuterung der genannten Schlussrede diese zwei Schlussreden dagegensetzen. Und das ist nämlich die erste:
 
-Doctor Cunrae treiger
-*Doktor Cunrae Treiger*
+Wie die heilige christliche Kirche, die durch den Geist ihres Gemahls und Bräutigams ewig erhalten und regiert wird, die Stimme des Fremden nicht hört, so ist ihr und ihrem Bräutigam und Gemahl Christus fremd, wer ihre Stimme nicht hört.
 
-also
-*also*
+Die andere: Darum sondert sie denn von der christlichen Herde die Zertrenner christlicher Einigkeit und die Ketzer ab, und bei ihr, die eine Säule und Grundfeste der Wahrheit ist, wird die höchste Gewalt gefunden, in Sachen des Glaubens zu handeln.
 
-Sagt Des Erstenn der zweyen Schlußreden
-*Sagt bezüglich der ersten der zwei Schlussreden*
-
-halben, so da belangene vnd betreffend. Die
-*bezüglich derer, die belangt und betrifft: Die*
-
-Das
-*Das*
-
-heillig Christenlich kulch etc.
-*heilig christliche Kirche etc.*
-
-dieselben nach lutt vnnd fernn, unnd dem
-*dieselbe nach Laut und Ferne, und dem*
-
-burchstaben nach, int vnchristenlick sind, we¬
-*Buchstaben nach, unchristlich sind, we-*
-
-Ir verstannd, der da Durch sy wirt furgeno¬
-*Ihr Verstand, der da durch sie wird vorgenommen*
-
-men, derselbigen ist Juristen vnnd vnworhafftig
-*men, derselbe ist juristisch und unwahrhaftig*
-
-Darmus ich den zu erlutrung benampter schens¬
-*Darum muss ich den zur Erläuterung benannten*
-
-ree Diss zwo sthußred dargegen sitzen vill
-*diese zwei Schlussreden dagegen setzen,*
-
-vnnd ist das nemlich die erst
-*und zwar ist das nämlich die erste:*
-
-Die Heilig Christenlich Klen die Durch¬
-*Die heilig christliche Kirche, die durch*
-
-Den geist Ins gemachetes vnnd Spons ewengklich
-*den Geist ins gemachtes und Ewigkeits Bund*
-
-erhaelten vnnd regiert wirt. Alß sij die
-*erhalten und regiert wird. Als sie die*
-
-stimm. Des fronsden int hort Also ist
-*Stimme des Bräutigams im Hort hört, also ist*
-
-Ir vnnd Irem Spous vnne gemachell Christo
-*ihr und ihrem Gemahl in einem Bund gemachet mit Christo*
-
-frouwe welcher Ir stimm int gehoirt
-*Frau, welcher ihre Stimme im Hort gehört,*
-
-Die minder darumb sy dann von der
-*Die sich weniger darum von der*
-
-Christeneicher hend, Als Zertrenner christen¬
-*Christenheit trennen, als Zertrenner christen-*
-
-licher einigket vnnd ketzer absundert vnd
-*licher Einigkeit und Ketzer absondern und*
-
-by Iren die ein Suel vnnd grundvesti ist
-*bei ihren, die ein Säule und Grundfeste ist*
-
-Der wanheit Der höchst geweldt In sachenn
-*der Wahrheit, der höchsten Gewalt in Sachen*
-
-Des glaubens zeh annelen funden wirt vnnd
-*des Glaubens zehn Annelen gefunden wird und*
-
-Die will aber beid getz genant Schlußred sollichs
-*Die will aber beides, die genannten Schlussreden, solches*
-
-vernemen vnnd allein Das eenig wort gotts
-*vernehmen und allein das ewige Wort Gottes.*
+Und weil aber die beiden jetzt genannten Schlussreden solches verneinen [?] und allein das einzige Wort Gottes

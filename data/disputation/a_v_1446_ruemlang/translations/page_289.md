@@ -1,0 +1,6 @@
+# Seite 289
+
+diese seine Auslegung dem christlichen Glauben nicht gemäss sein. Wollte er aber einen anderen Tropus oder eine andere Redefigur in diese Worte einführen, so müsste er auch solche bestätigen, und ich werde nichtsdestoweniger auch finden, dass andere figürliche Rede sich gegen die Einfachheit des Glaubens setzt, nämlich, wie durch meine Herren, die Prädikanten, gesagt ist, gegen die Artikel: Er ist aufgefahren gen Himmel und wird kommen, zu richten die Lebendigen und die Toten.
+
+**Pfarrer von St. Gallen**
+Dass mein lieber Herr Doktor meint, das Wort «ist» solle nicht wesenhaft ausgelegt werden, da es erstens der Analogie des Glaubens zuwider sei, soll nach meinem Verständnis nicht zugelassen werden. Denn obwohl es unserem Verstand, nämlich der Vernunft, ganz widerstrebt: Wenn man aber die Vergleichung des Alten Testaments in der Niessung des Lämmleins ansieht, wie vorher angezeigt, und jetzt in seinen Worten, so soll es (wie ich meine) die Gläubigen nicht um eine andere Auslegung bekümmern, da der es redet, dem Gewalt gegeben ist im Himmel und auf Erden, Mt 28, Eph 1. Denn um hier einen Tropus oder eine bedeutungshafte Auslegung anzunehmen, soll das Gewissen mit klarer, lauterer, heller Schrift versichert werden. Was die menschliche Natur betrifft, so wird niemand in Abrede stellen, dass es aus dem Samen Abrahams geschehen ist, und

@@ -1,41 +1,11 @@
 # Seite 157
 
-Ich spreche  
-In Meister Jacob … Untald er kann …  
-bald und  
-322  
-sie so erkenne ich …  
-redet der … und … als er vor …  
-hopfen den …  
-Nachmittag  
-kommt  
-Jmgr  
-odr dr uhrr zuzohe en de  
-Ass mi her der Ediratz im ze schlusrih  
-igond hand, e einng hopf Johobise  
-licher hirchn, dan ich noch frnemlich chros  
-desu Alss dem oeristen hept … ingelibet der  
-Etdey Thnistgke vis nensche ich mei  
-1208 p  
-aber die striffe …, das durch seine Erdung  
-und Geist sin … Gott … und …  
-andere oberer planz … und hoper in der  
-Eilh mn sollend sin den 17 da Eipurg  
-wil han unb das wort hopt als elich auss  
-wirdas ander hopt plat och oberer alss dagf  
-spricht der heilig … vo 17 …  
-von Gott ist das … geordnet, wie … der helb …  
-agenb a  
-criste list kibz vol Ehro jah dee  
-org darin 2 wer fuch dich … pphen  
-Job den gg sechenden in der versambnngg der  
-Eilch der hell da it alle unofdnuff aber  
-in der Kirche …  
-fallenner sih dann die … der inden ber  
-shan  
-bett sk hopter oberer richtet den 17  
-und ann XX VII, Was da ist gese fister  
-und irri das man daselbshi hatt min …  
-gals fi deroben zu einen enscheid kommens also mennt …  
-16 sig 6 unser büisslich kergen auch …  
-billice.
+**Meister Jakob**
+
+Ich sage: Herr Berchtold erkennt, mit mir eins zu sein; so erkenne ich einen obersten Hirten und ein Haupt der Kirche an, und Christus als ein wahres, einverleibtes Haupt der Kirche.
+
+**Nachmittag**
+
+**Sänger**
+
+In dem Namen unseres lieben Herrn Jesus Christus, Amen. Dass meine Herren, die Prädikanten, in ihrer Schlussrede sich ein einziges Haupt, Jesus, der christlichen Kirche vorgenommen haben, gebe ich vornehmlich Christus Jesus zu als dem obersten Haupt, einverleibt der Kirche, das heisst allen christgläubigen Menschen. Ich meine aber, die Schrift gebe zu, dass durch seine Ordnung und das Geheiss seines Gotteswortes und seiner zwölf Apostel andere Obere, Prälaten, Regenten und Häupter in der Kirche auch sein sollen. Denn ich will da kein Gezänk haben um das Wort Haupt; es ist gleich, eins wie das andere: Haupt, Prälat oder Oberer. Wie denn der heilige Apostel der Zwölf, Röm 13, spricht: Was von Gott ist, das ist geordnet. Nun ist die heilige christliche Kirche von Christus Jesus, darum muss auch eine Ordnung darin sein. Wir finden durch den Propheten Ijob 10: In der Versammlung der Kirche der Hölle, da ist alle Unordnung. Aber in der Kirche Jesu Christi, achte ich, dass sie nicht unvollkommener sei als die Synagoge der Juden. Die hat keine [?] Häupter gehabt, obere Richter, Dtn 17 und 28. Was da finster und irrig gewesen ist, damit hat man dahin zu einem Entscheid kommen müssen, vor die Oberen. So meine ich auch, es sei bei unserer christlichen Kirche auch recht.

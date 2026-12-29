@@ -1,0 +1,5 @@
+# Seite 94
+
+Fromme, liebe Christen, auf meine Einrede, die ich gesamthaft gegen die beiden ersten Schlussreden der Gegenpartei vorgebracht habe, gibt Doktor Fabricius Capito Antwort und führt an, es gebe eine zweifache christliche Kirche, nämlich eine geistliche, die im Geist sei, das sei der Leib des Herrn, die auch allein durch den Geist des Herrn regiert werde. Diese Kirche habe niemand zu richten noch zu beurteilen als der Herr, wie Paulus anzeigt, wenn er sagt: «Den Gerechten richtet niemand, er richtet aber alle Dinge.»
+
+Nun müsste der Herr Doktor daraus geschlossen haben, dass der Gerechte, wenn er alle Dinge richten kann, auch die Schrift zu richten habe, was doch bisher von ihnen verneint worden ist, nämlich: Die Schrift leide keinen Richter. Paulus will aber hier sagen, der Gerechte werde nicht gerichtet, was ohne Zweifel wahr ist, wie er an einer anderen Stelle sagt: «Dem Gerechten ist kein Gesetz gesetzt.» Und Paulus redet hier nicht von der christlichen Kirche, die der geistliche Leib des Herrn ist. Doch lasse ich das fallen, da mich mein Herr Doktor ermahnt, ich solle freundlich

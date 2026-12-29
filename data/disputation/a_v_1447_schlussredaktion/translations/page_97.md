@@ -1,32 +1,3 @@
 # Seite 97
 
-V.V.
-29
-In der er gesagt hat, vs. Dem Bruder
-Osea, ein Verderben oder Umkommen ist
-vorhergesagt, dies selbst & Israel dann gleich wie
-die Priester im Alten Testament. Den Aus-
-sätzigen in der Macht erkannten sie besonders allein
-Ihn bestreuten sie, der vorher aussätzig
-war, also verdammt oder ausgeschlossen
-kannten.
-Die Kleriker kannten weder den, der sich
-mit frevelhaftem ungezügelten Leben vorher
-dazu gegeben hat, das man wohl sieht, dass
-er ein Feind Gottes ist. Denselben
-hatte man aber bei der Gemeinde oder
-weltlichen gelassen, bis zum Aussatz.
-Deshalb er nach dem äußeren An-
-sehen, gleich als wohl der ein Glied der
-Kleriker gerechnet ward. Obwohl der aller
-frommste über bei Gott war, er nicht
-frommer, er trug dann Reue
-Reue und Glauben im Herzen, welcher
-nicht wohl sein mag neben so frevelhaftem
-unschamhaftem [Büßer-]Osten (Hinwendung), der
-zu Korinth von Stunde an, nach dem
-Bann sich tatsächlich gebessert und bereut
-hat, ist ein Zeichen, dass als die göttliche
-Gnade, die ihn hat fallen lassen, widerumb
-deshalb das Widersacher-
-Gericht hat.
+in der er aus dem Propheten Hosea gesagt hat: «Sein [?] Verderben oder Umkommen ist aus dir selbst, o Israel.» Denn gleich wie die Priester im Alten Testament den Aussätzigen nicht aussätzig machten, sondern allein den erkannten und beschauten, der vorher aussätzig war, so verdammt oder schliesst die Kirche keinen aus als den, der sich mit frevelhaftem, ungöttlichem Leben vorher so dargegeben hat, dass man wohl sieht, dass er nicht ein Freund Gottes ist. Diesen hat man aber bei der Gemeinde oder Kirche gelassen bis zur Aussetzung. Deshalb wurde er nach dem äusseren Ansehen ebenso gut als ein Glied der Kirche gerechnet wie der Allerfrömmste; aber bei Gott war er nicht fromm, es sei denn, er trug rechte, wahre Reue und Glauben im Herzen, was neben so frevelhaftem, unverschämtem Wesen nicht wohl sein kann. Dass jedoch der zu Korinth sich sogleich nach dem Bann trefflich gebessert und bereut hat, ist ein Zeichen, dass die göttliche Gnade, die ihn hat fallen lassen, ihn wieder aufgerichtet hat. Deshalb ist das Wieder-

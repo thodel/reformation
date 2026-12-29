@@ -1,29 +1,7 @@
-Seite [X]  
-Die erste  
+# Seite 58
 
-Wahrheit im VIII. Kapitel, das auch Paulus an die Korinther richtet:  
-„Als ich in dem ersten Brief an das VIII. Kapitel schrieb, sagte ich:  
-Ich bin zwar nicht mit dem Leib hier, doch ich bin mit dem Geist
-gewiss. Ich habe das, was ich im Geist beschlossen habe, bereits
-über den, der das im Namen unseres Herrn Jesus Christus getan hat,
-in unserer Versammlung mit meinem Geist und im Bunde mit der Kraft
-unseres Herrn Jesus Christus übergeben, dem Teufel zum Verderben
-des Fleisches, damit der Geist selig werde am Tag des Herrn.  
-Hier sagt Paulus, dass er nicht über eigene Kraft handelt,
-sondern im Namen und in der Kraft unseres Herrn Jesus Christus
-versammelt ist, mit den öffentlichen Hörern, die er verbannt hat;
-darauf jedoch kann der Pfarrer nicht mehr erhalten, was er
-eigenständig, mit besonderer Kraft, dem Bischof und den Bischöfen
-zu vermitteln versucht hat.“
+Mt 18. Das hat auch Paulus zu Korinth getan, wie ihr in 1 Kor 5 habt: Ich zwar (spricht er), der ich mit dem Leib nicht da bin, doch mit dem Geist gegenwärtig, habe schon im Geist über den, der solches getan hat, beschlossen, ihn im Namen unseres Herrn Jesus Christus, in eurer Versammlung mit meinem Geist und in der Kraft unseres Herrn Jesus Christus, dem Teufel zu übergeben zur Verderbung des Fleisches, damit der Geist selig werde am Tag des Herrn. Hier seht ihr, dass Paulus nicht aus eigener Gewalt, sondern im Namen, ja in der Kraft unseres Herrn Jesus Christus, miteinander versammelt, den öffentlichen Hurer verbannt hat. Daraus kann der Pfarrer abermals nicht erhärten, dass Petrus, dem Papst und den Bischöfen eine besondere eigene Gewalt befohlen sei.
 
-Pfarrer.  
-Als Herr Berchtold antrat, wurde er ebenfalls gerufen, zu reden,
-wie Christus Jesus seine Apostel berufen hat, das Wort Gottes zu
-verkünden und die Sünden zu sühnen. Und er zog dabei dieselbe
-Gleichheit einer Pfarr‑ oder Kirchenhörerschaft an, so dass er von
-der Kraft einer eigentlichen Kirche sprach, in welcher ihm wohl
-gefiel, dass er dieselbe Kraft, die Paulus gebraucht hat,
-weitergibt an die Gemeinde: denn Paulus hat dieselbe große Kraft
-gebraucht; er ist nicht allein, und Christus hat diese Kraft
-nicht allein, sondern sie wird durch die Gemeinde weitergegeben
-und gebunden, damit sie nicht verloren geht.
+**Pfarrer.**
+
+Wenn Herr Berchtold anführt, wie auch vorher geredet worden ist, dass Christus Jesus seinen Aposteln befohlen habe, das Wort Gottes zum Erlass der Sünde zu verkünden, und dabei ein Gleichnis von einer Pfarrei oder Kirchgemeinde herangezogen hat, indem er von der Gewalt redet, die einer jeden Kirche gegeben ist: Darin gefällt er mir sehr gut, wenn er die Gewalt, die Paulus gebraucht hat und die ich angezeigt habe, der Kirche zugesteht. Denn Paulus hat diese grosse Gewalt gebraucht, und ich bestreite nicht, dass Christus ihm diese Gewalt anbefohlen hat. Ich hoffe auch, da werde nicht erhärtet werden, dass die Gewalt, die anbefohlen ist, zu entbinden und zu binden, von der Kirche aufgehoben werde.

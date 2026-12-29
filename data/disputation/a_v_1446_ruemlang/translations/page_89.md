@@ -1,0 +1,7 @@
+# Seite 89
+
+Wie denn der hochwürdige Johannes sagt: Prüfet den Geist, ob er von Gott sei. Darum kann mein Herr Doktor mit Recht nicht verneinen, dass die Schrift, wie gehört, beurteilt werden könne.
+
+Zum anderen, auf den Spruch bei Matthäus: Wer die Kirche nicht hört etc., hat mein Herr Doktor geantwortet, dass dieser Spruch von Sünden verstanden werden solle, nämlich wenn ein Bruder gegen den anderen sündigt, und nicht vom Glauben, denn darin solle die Schrift Richter sein. Und obwohl das allein die blossen Worte meines Herrn Doktors sind und mit keiner Schrift angezeigt, weshalb es denn genug wäre, Nein dazu zu sagen, zumal der Text klar lautet und darüber hinaus nichts ausnimmt und auch in keinen anderen Sinn zu ziehen und zu wenden ist, so nehme ich doch den Verstand des Doktors für den ersten Teil an, nämlich dass das verstanden werden solle, wenn einer gegen seinen Bruder sündigt, und von der Sünde. Ich frage aber meinen Herrn Doktor: Wer sündigt schwerer gegen seinen nächsten Menschen, gegen eine christliche Gemeinde, als der, der da Zwietracht und Uneinigkeit in unserem unbefleckten Glauben stiftet und der da gegen das rechte Verständnis des Wortes Gottes ficht und neue Rotten und Sekten stiftet?
+
+Weiter zeigt der Text hier lauter und klar an, dass der Herr vom Ärgernis redet. Darum sagt der Herr: Wenn ein Glied dir Ärgernis gibt, so schneide es ab und wirf es von dir etc.

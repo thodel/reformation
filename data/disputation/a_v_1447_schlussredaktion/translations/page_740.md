@@ -1,32 +1,5 @@
 # Seite 740
 
-une
-317
-Westgruß Herrn Berchtolden Haffens,
-Ersamen, frommen Christen, als dann wie ernannt
-sind, von unsern gnädigen Herren einer Stadt Bern,
-Rechnung aller Menschlichkeit hier in offener Disputation
-zuzugeben, die Schrift von hören, und mit Hilfe
-und Güld Gottes, erfunden, ob doch wir derselben,
-die dann von Gott ist, und die selb göttliche Wahrheit
-allein, gemäß und Einhell gepredigtot haben, wel-
-ches min, durch die vorgetragenen Zeichen Schluss:
-reden, nach aller Länge, und des Handels Notdurft
-bestätigen, in Hoffnung, es werde sich bei allen
-christlichen Herzen, in der Wahrheit, mit gelasse-
-nem Gemüt begierig, er finden, dass wir nicht aus
-hochgepriesener Torheit, als ob wir vor anderen gelehrt,
-etwas neues, der Lehre Gottes widersprüchlich, und göttlich:
-ein Wort ungewiss, zu unserm Nutzen und eigener
-Ehre, solche Wahrheit zu predigen, verursacht seiende,
-sondern allein die Lehre Gottes, und Heil aller frommen
-Gläubigen, besonders einer loblichen Stadt und
-Landwirtschaft Bern, zu fördern, durch vermessen,
-dass Ottmar [Anmerkung: "Oas Othwar" ist vermutlich ein Schreibfehler] generelles Amt, darum wir ge-
-gen Gott, einer großen Rechnung erfordert werden
-und wir genötigt, also dringend und ernst-
-lich, mit Fugen und Unfugen, mit Ruhe und
-Anmütigkeit, das Evangelium Jesu Christi
-nach dem wir von Gott begnadet, hierfür zu tragen,
-und namentlich zu dem ersten, dass wir aus großer
-Erbarmung und Gnade Gottes, erfunden haben,
+**Beschluss von Herrn Berchtold Haller**
+
+Ehrsame, fromme Christen! Wir sind von unseren gnädigen Herren einer Stadt Bern aufgefordert worden, hier in offener Disputation jedermann Rechenschaft zu geben, die Schrift zu verhören und mit Hilfe und Gnade Gottes zu erkunden, ob wir denn ihr, die von Gott und die göttliche Wahrheit selbst ist, allein gemäss und einhellig gepredigt haben. Das ist nun durch die vorgetragenen zehn Schlussreden in aller Länge und nach Bedürfnis der Sache geschehen. Wir hoffen, es werde sich bei allen christlichen Herzen, die mit gelassenem Gemüt nach der Wahrheit begierig sind, herausstellen, dass wir nicht aus hochaufgeblasenem Vorwitz, als ob wir, gelehrter als andere, etwas Neues, der Ehre Gottes zuwider und dem göttlichen Wort nicht gemäss, zu unserem Nutzen und eigener Ehre suchten, veranlasst worden sind, diese Wahrheit zu predigen, sondern allein, um die Ehre Gottes und das Heil aller frommen Gläubigen, besonders einer löblichen Stadt und Landschaft von Bern, zu fördern. Auch in Erwägung des schweren, gefährlichen Amtes, um dessentwillen von uns gegenüber Gott eine grosse Rechenschaft gefordert wird, sind wir genötigt, so dringend und ernstlich, zur Zeit und zur Unzeit, mit Rauheit und Sanftmut das Evangelium Jesu Christi vorzutragen, je nachdem wir von Gott begnadet sind. Und zwar zuerst, weil wir aus grosser Erbarmung und Gnade Gottes gefunden haben,

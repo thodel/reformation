@@ -1,35 +1,9 @@
-# Seite 49
+# Seite 49
 
-(er wies)  
-szemen uff Chrin 1 Petr: 2.  
-Die  
-Kinder‑Spruch voss Mattheo de 17 von Di‑  
-drachma, gitt Petro nitt zu das er ein hopt Sy,  
-sonder mitt diser dat, hatt Chrns sich unnd alles  
-kilchn) in Petro anzeigen, in usserlichen Dingen so  
-lib und guot antrifft der weltlichen Oberkeit  
-underwürffig. Da Machen Ir Petrum zu  
-einem höpt da Chrns zim und uns zu den  
-usserlichen Dingen der Oberkeit underworffen  
-das sein                      Ruca  
+Steine auf Christus, 1 Petr 2.
 
-uff im 5 capettel an zuett für  
-das Schütz in bistüfft, weißt er selbs wohl, das  
-es am Wunderzeiten ist, und so ersten uff Ge‑  
-allegorig tringt, so ist das allein, ein Bedürnuß,  
-das er emmisch in seinem apt were dahin dient,  
-das vischen sin Netz usszwerffen, sinn Schiff intref‑  
-fen führen, wie er nur am Hieror: 16 anzoügt, dem  
-Demnach bringt er wer uss luce am 22. Petre.  
-Ich hab für dich gebettet, das nitt aufhöre den  
-Glauben, das bekennen wir mitt üch, das aber  
-volgett sterck dün Brüder, wer ist doch so beind,  
-der nitt gsicht das das zu der Dienstbarkeit Cien,  
-nu ist gnuogsam anzangt, das die Dienstbarkeit, nitt  
-ein hopt der kilchen machet, also er auch so,  
-er dafüre ussz jois. 21 Petrus Weid mine Schäffli, ist  
-heiter und klar das es zu Dienstbarkeit, des Wortes gehört,  
-welches ist die Weid der Schäfflin, dann so weiden  
-ein hopt machte, möglich, all Diener des Wortes,  
-Gottes Höupter sin,  
-das er bringt ussz.
+Der zweite Spruch, aus Mt 17, von der Doppeldrachme, gibt Petrus nicht zu, dass er ein Haupt sei, sondern mit dieser Tat hat Christus sich und die Kirche in Petrus als der weltlichen Obrigkeit unterworfen angezeigt, in äusserlichen Dingen, die Leib und Gut betreffen. Da macht Ihr Petrus zu einem Haupt, wo Christus ihn und uns in den äusserlichen Dingen der Obrigkeit unterwirft.
+
+Was er aus Lk 5 anführt, «Führ das Schiff in die Tiefe», weiss er selbst wohl, dass es ein Wunderzeichen ist. Und wenn er schon auf die Allegorie drängt, so ist das nur eine Bedeutung, dass er emsig in seinem Amt sei. Dahin dient das Fischen, sein Netz auswerfen, sein Schiff in die Tiefe führen, wie er […] bei Jer 16 anzeigt, dem […].
+
+Danach bringt er aber aus Lk 22: «Petrus, ich habe für dich gebeten, dass dein Glaube nicht aufhöre.» Das bekennen wir mit Euch. Was aber folgt, «Stärke deine Brüder»: Wer ist doch so blind, der nicht sieht, dass das zum Dienst gehört? Nun ist genügend angezeigt, dass der Dienst nicht ein Haupt der Kirche macht. So auch, wenn er aus Joh 21 anführt: «Petrus, weide meine Schäflein», ist heiter und klar, dass es zum Dienst des Wortes gehört, welches die Weide der Schäflein ist. Denn wenn Weiden ein Haupt machte, könnten alle Diener des Wortes Gottes Häupter sein. Was er bringt aus

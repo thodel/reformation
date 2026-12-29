@@ -1,0 +1,5 @@
+# Seite 248
+
+dein Mund sein, du aber wirst sein Mund sein in den Dingen, die Gott zugehören.» Diese Figur wird in Christus und Petrus erfüllt. Das will ich aus dem heiligen Evangelium Lk 22 beweisen, wo Gott der Herr gesprochen hat: «Simon, Simon, nimm wahr, Satan hat euch herausgefordert, dass er euch rüttle wie den Weizen. Aber ich habe für dich gebeten, dass dein Glaube nicht fehle. Und wenn du einst bekehrt bist» etc.
+
+Hier haben wir es offenbar: Wie Mose ein Oberster der Synagoge gegenüber Gott dem Allmächtigen gewesen ist, so ist auch Christus das oberste Haupt der ganzen Christenheit in den Dingen, die gegenüber Gott verhandelt werden, nämlich da er gesprochen hat, er wolle für ihn bitten, dass sein Glaube nicht aufhöre. Petrus aber wird verglichen und verstanden durch den Priester Aaron. Denn wie diesem das israelitische Volk anbefohlen war, während Mose auf den Berg Sinai ging, um mit Gott dem Allmächtigen zu reden, so hat Christus es auch dem heiligen Sankt Petrus vor anderen anbefohlen, dass er ein Verweser des Volkes sein und das Amt Gottes des Herrn vollbringen sollte, da er gesprochen hat: «So bestärke denn deine Brüder.»

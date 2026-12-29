@@ -1,31 +1,3 @@
 # Seite 187
 
-In deinem Namen, Herr Jesu Christe, Amen.
-Alles das, Herr Berchtold, Prediger meines Herrn
-von Bern, wegen des Bannes, über lange
-umherschweifende Rede, des Bruchs, in welcher
-langer Rede, er doch bekennt, hat einen Bann zuzuziehen,
-sei es ein Pfarrer oder im Pfarrbezirk. Welches ich
-gerne von ihm verstanden habe. Denn der
-Bann ist ein Ausschließen der christlichen
-Gemeinde, welches im gestrichenen Mai, ohne Gewähr,
-oder er dann anzuchtlichen Missbrauch, so
-gehalten, sein worden, mit dem Bann, oder nicht
-den Kirchenmissbrauch zu versprechen, bin ich.
-Über loblichen, christlichen Schwaff,
-nicht hier
-s
-mögen einem christlichen Regiment gegeben
-lobe ich, und dasselbe so zu leben versucht uns.
-Das an diese heilige Schrift, Actorum ex capite:
-welche also lautet: Habt acht auf euch selbst und die
-ganze Herde, das ist der christlichen
-Versammlung, in welcher euch der Heilige Geist
-hat gesetzt, Bischöfe zu regieren die Kirche
-Gottes (welche er hat erworben mit seinem
-teuren farbigen Blut). Es hat auch Paulus dorthin
-zu den Ephesern im 4. Kapitel gesagt: Dass Jesus hat
-gesetzt etliche Apostel, etliche Propheten,
-etliche Evangelisten, etliche Hirten und auch Lehrer
-zur Erbauung des göttlichen Dienstes und
-des Leibes Christi. Ende in welchen Worten
+In deinem Namen, Herr Jesus Christus, Amen. Da denn Herr Berchtold, Prädikant meiner Herren von Bern, wegen des Banns eine lange, abschweifende Rede gebraucht hat, in welcher langen Rede er doch bekannt hat, dass es einen Bann gebe, sei es durch einen Pfarrer oder eine Pfarrei, so habe ich das gern von ihm vernommen. Denn der Bann ist eine Ausschliessung aus der christlichen Gemeinde, die nicht ohne Gewalt geschehen kann. Wenn er dann etliche Missbräuche anführt, die mit dem Bann gehalten worden seien oder nicht: Den Missbrauch der Kirche zu verteidigen, bin ich nicht hier. Aber löbliche christliche Strafen, einem christlichen Regiment gegeben, lobe ich, und dass dies zu loben sei, bezeugt uns dann die Heilige Schrift, Apg 20, die so lautet: Habt acht auf euch und die ganze Herde (das ist die christliche Versammlung), in der euch der Heilige Geist als Bischöfe gesetzt hat, die Kirche Gottes zu regieren, die er mit seinem rosenfarbenen Blut erworben hat. Es hat auch Paulus gesagt, Eph 4, dass Christus etliche als Apostel gesetzt habe, etliche als Propheten, etliche als Evangelisten, etliche als Hirten und auch Lehrer, zur Erbauung des göttlichen Dienstes und des Leibes Christi etc. In diesen Worten

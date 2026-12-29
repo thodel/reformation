@@ -1,0 +1,5 @@
+# Seite 428
+
+des Nächsten vom Götzenopfer essen, nimmt Paulus die Gemeinde vor sich und spricht, als ob er so spräche: Wie kann einer ein Glied an zwei einander widerstreitenden Gemeinden sein? Ist einer ein Glied Christi und seiner Kirche, wie kann er ein Glied der Kirche des Teufels sein? Das ist nun die Summe. Darauf folgen nun die Worte: «Darum (spricht Paulus), ihr meine Geliebten, flieht von dem Götzendienst. Ich will mit euch reden als mit Verständigen, und ermesst ihr, was ich mit euch rede. Der Trank der Danksagung, mit dem wir Dank sagen, ist das nicht die Gemeinde des Blutes Christi?» Hier soll κοινωνία, das ist Gemeinde, communio, verdeutscht werden und nicht communicatio, Austeilung. Dies beweise ich mit dem Artikel des Glaubens «sanctorum communionem», das ist: Gemeinde der Heiligen. Da heisst es bei den Lateinern communio, bei den Griechen κοινωνία. Dies wird aber hernach noch klarer.
+
+Es folgt weiter in den Worten: «Das Brot, das wir brechen, ist das nicht die Gemeinde des Leibes Christi?» Hier sehen wir, dass Paulus auf die Bedeutung der Zeichen anspielt, dass die, die einerlei Sakrament miteinander gebrauchen, eine Kirche miteinander

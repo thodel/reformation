@@ -1,0 +1,5 @@
+# Seite 511
+
+Zu Paulus, Apg 9, wie Christus dem Paulus erschienen ist und mit ihm geredet hat: «Ich bin Jesus» etc., hat Meister Ulrich kurz geantwortet, wie ich es verstehe: Sei Christus leiblich hier unten gewesen, so sei er nicht leiblich im Himmel gewesen zur Rechten des Vaters. Auf das Kürzeste: Der Spruch des Paulus, den ich dargetan habe, wird sich, hoffe ich, selbst erklären, wie ich ihn dargetan habe. Von der letzten Zeit sagt Meister Ulrich, sie sei jedermann wohl bekannt. So beziehe ich mich ad acta (auf die Akten), wie ich gesagt habe, und will also hiermit mit meiner dargetanen Schrift beschlossen haben. Und wo ich dem Wort Gottes nicht gleichförmig gewesen wäre, will ich mich allezeit der allgemeinen christlichen Kirche unterwerfen, mich nach ihrem Gefallen unterrichten zu lassen.
+
+Der Transsubstantiation halber, von der Verwandlung des Brotes, ist wohl zu vermerken: Indem der Herr, Mt 26, als er das Brot in seine Hände genommen hatte etc. und danach gesprochen: «Das ist mein Leib», es zum Ersten Brot nennt und danach spricht: «Das ist mein Leib», dass dadurch die Allmacht und Kraft

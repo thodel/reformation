@@ -1,0 +1,5 @@
+# Seite 684
+
+aus Gottes Wort reden soll. Dass man aber die Bilder, weil sie in Brauch gekommen sind und wenn man nur wisse, dass sie nicht zu verehren seien, wohl behalten könne, um Ärgernis zu vermeiden, erkennen wir als eine Rede menschlichen Gutdünkens. Denn der Gott, der alle Dinge weiss, ehe sie geschehen, hat wohl gewusst, wenn man Bilder an vortrefflichen Orten aufrichtete, dass sie mit der Zeit verehrt würden. Darum hat er sie auch verboten. Wenn wir nun aus Vorwitz sagen wollen: Wir können sie wohl behalten, wenn man sie nicht verehre, und wollen sie damit an genannten Orten behalten, so tun wir gleich wie der, der seine Tochter zu jeder Leichtfertigkeit zulässt und dazu spricht: Sie weiss wohl, dass sie recht tun soll. Wer gern bei Gefahr ist, der kommt in der Gefahr um, Sir 3. Deshalb wissen wir wohl, wohin die Bilder gehören: an keinen Ort, wo sie zur Verehrung irgendeinen Anreiz geben. Dazu ist die Klarheit von Gottes Wort so an allen Orten erschienen, dass sich an deren Abtun wenige mehr ärgern.
+
+**Pfarrer von Appenzell**

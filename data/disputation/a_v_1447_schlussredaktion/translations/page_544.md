@@ -1,54 +1,7 @@
 # Seite 544
 
-M4
-verstorben
-Nr. 1
-Ich nicht
-wäre für.
-Der
-und alle
-Das wir
-er zu
-Schusswaffe
-von folgen
-im Blut
-serundes
-inbegriffen bei
-acht und
-Meister
-oder sechzehn
-¬
-27
-So 4. Schluproden
-Gottes des Vaters allmächtigen Vermeint damit
-er möge im Meer/ bei uns auf Erden leiblich sein argumentiert,
-Darum möge er im im Sakrament sein, also hat Martin
-Bucer, er gesagt, Christus möge im Zemae an
-zwei Ochsen, leiblich sein, wenn, ich im Das
-Er mit wohl betrachtet hat, die Allmächtigkeit
-Gottes, als durch den heiligen Evangelisten Lukas
-angezeigt, wie der Engel zu Maria sprach: Es wird
-Im unmöglich sein bei Gott alles Wort. So er
-t'une
-Eingeführt er sitze zur Rechten Gottes, sagen
-wer Das er sitz bei uns nicht
-wix ouch
-möge sein leiblich, Lasst uns nicht nach, dann
-wir haben aufgeweckte Schrift, Apg. 9. Kapitel: wisst
-Paulus von Jerusalem in Damaskus wollte
-und da er nahte Damaskus, hat ihn umgeben
-sein Glanz vom Himmel, und so er fiel auf das
-Entzückte, hört er eine Stimme zu ihm sprechend: Paulus
-warum verfolgst du mich? Welcher sprach
-Als er antwortet ich
-Herr, wer bist du?
-bin Jesus, den ich durchsuche. Da sehen
-Christen, wie der Herr Jesus vor Damaskus
-bei Paulo war und mitdestminder gesessen ist
-zur Rechten Gottes seines Vaters. Item
-zum Korinther: am 10. Kapitel: Parceus auch anzeigt
-So dann
-Item den Spruch Matthiä am 13.
-etwa euch wird sagen: Hier ist Christus, dort
-ist er, sollende sein im Glauben. Dieses Wort will
-im verstanden werden, von unserem Sakrament
+**Die vierte Schlussrede**
+
+Gottes des allmächtigen Vaters»: Man meint, damit könne er nicht mehr leiblich bei uns auf Erden sein, und argumentiert, darum könne er nicht im Sakrament sein. So hat Herr Martin Bucer klar gesagt, Christus könne nicht zugleich an zwei Orten leiblich sein. Ich antworte ihm, dass er die Allmacht Gottes nicht wohl bedacht hat, wie sie durch den heiligen Evangelisten Lukas angezeigt ist, als der Engel zu Maria sprach: «Es wird bei Gott kein Wort unmöglich sein.» Was er vorgebracht hat, wie er zur Rechten Gottes sitze, das sagen wir auch; aber dass er jetzt nicht leiblich bei uns sein könne, das lassen wir nicht gelten. Denn wir haben ausdrückliche Schrift, Apg 9, wie Paulus von Jerusalem nach Damaskus wollte, und als er sich Damaskus näherte, hat ihn ein Glanz vom Himmel umgeben, und als er auf die Erde fiel, hörte er eine Stimme zu ihm sprechen: «Saul, Saul, was verfolgst du mich?» Der sprach: «Herr, wer bist du?» Er aber antwortete: «Ich bin Jesus, den du verfolgst.» Da seht, Christen, wie der Herr Jesus vor Damaskus bei Paulus war und nichtsdestoweniger zur Rechten Gottes, seines Vaters, gesessen ist. Ferner zeigt es Paulus auch 1 Kor 15 an.
+
+Ferner der Spruch Mk 13: «Wenn euch dann jemand sagen wird: Hier ist Christus, dort ist er, sollt ihr es nicht glauben.» Diese Worte wollen nicht von unserem Sakrament verstanden werden,

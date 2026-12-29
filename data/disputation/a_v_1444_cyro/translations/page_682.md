@@ -1,0 +1,5 @@
+# Seite 682
+
+dass wir hier einem jeden sein Urteil lassen, wer sie geschrieben habe. Und ich für meine Person erkenne nichts anderes, als dass sie von Paulus sei, und zwar wegen etlicher Hebraismen, auch wegen des Geistes und der Festigkeit, die der heilige Paulus in anderen Episteln hat. Doch sie sei, von wem sie wolle: Sie ist von den Rechtgläubigen allezeit durch den Geist erkannt worden, dass sie es wert sei, dass man die schweren Sachen des Glaubens aus ihrem Zeugnis beweisen könne. Und wenn auch die Verwerfung des Messopfers in der Epistel grossen Grund hat, so gibt es doch in anderen Episteln des Paulus und in den Evangelien Gründe genug, es zu verwerfen, wie genügend gehört ist.
+
+Was die vielen geschriebenen Evangelien betrifft: Es werden wohl viele Namen derer angegeben, die Evangelien geschrieben haben. Aber deren Schrift ist so kindisch gewesen und dem wahren Gotteswort so unähnlich, dass die Jünger Christi einer so unbegründeten Lehre nicht verdächtig sein können. Darum sind sie vom christlichen Volk nie angenommen worden.

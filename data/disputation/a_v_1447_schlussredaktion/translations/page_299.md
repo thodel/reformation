@@ -1,31 +1,9 @@
 # Seite 299
 
-**Die andere Schlussrede**
-Prediger, in Stadt und Land, auch die Co-Ordinatoren,
-auf die gegenwärtige Disputation beschrieben sind, sollen
-alle anderen, die auf dieser Disputation zu disputieren vor-
-genommen haben, sich in den Chor verfügen und
-sich alda, einer, oder der anderen Partei, unter schreiben
-lassen. Und somit auf der Prediger Partei,
-weil gelehrter Männer genug, mag der Gegen-Teil sich
-beraten, und zwei drei vier oder mehr, erkiesen, die
-in ihrer aller Namen, wider die Schlussreden disputieren.
-Hienieden so mag auch ein Feder auf beiden Parteien
-die Anliegen jüren, denen Christlich bald mündlich,
-beraten und beholfen genug, und herfür bringen, was
-zur Erkundung göttlicher Wahrheit, dienlich ist.
-Alles nach Vermögen vorgeschriebenen Mandats der Dispu-
-tation. Sie sollen auch alle Priester, Prediger, Fahr-
-rer und Seelsorger, von Stadt und Land, bis zur Für-
-diser Disputation, hier verharren, und nicht verrücken.
-22
-Demnach hat Niklaus Manuel, Vogt zu
-Erlach, nachfolgende Rede getan:
-24
-Ehrwürdige Gelehrte, es soll niemand erachten, dass
-unsere Gnädigen allein begierig seien, dass
-die vorgetragenen Artikel durch freie Prediger
-samt der Lehre, so daraus fließt, erhalten werden.
-Sondern allein ist in Vornamen, die Wahrheit von
-göttlichem Wort zu erforschen, ob die Artikel, in
-göttlicher Schrift bestanden, oder ihr widersprochen.
+**Die zweite Schlussrede**
+
+Prädikanten in Stadt und Land, auch die, welche besonders zu gegenwärtiger Disputation einberufen sind, desgleichen alle anderen, die auf dieser Disputation zu disputieren vorhaben, sich in den Chor verfügen und sich allda bei der einen oder der anderen Partei einschreiben lassen. Und weil auf der Partei der Prädikanten viele gelehrte Männer sind, kann der Gegenteil sich beraten und zwei, drei, vier oder mehr auswählen, die in ihrer aller Namen gegen die Schlussreden disputieren. Daneben kann auch ein jeder auf beiden Parteien die Seinen unterstützen, ihnen schriftlich oder mündlich beraten und behilflich sein und vorbringen, was zur Erkundung göttlicher Wahrheit dienlich ist, alles gemäss dem ausgeschriebenen Mandat der Disputation. Es sollen auch alle Priester, Prädikanten, Pfarrer und Seelsorger von Stadt und Land bis zum Ende dieser Disputation hier verharren und nicht wegziehen.
+
+**Danach hat Niklaus Manuel, Vogt zu Erlach, nachfolgende Rede getan.**
+
+Ehrwürdige Gelehrte! Es soll niemand meinen, dass unsere gnädigen Herren allein begierig seien, dass die vorgetragenen Artikel durch ihre Prädikanten samt der Lehre, die daraus fliesst, erhalten werden. Sondern ihr Vorhaben ist allein, die Wahrheit aus göttlichem Wort zu erforschen, ob die Artikel in göttlicher Schrift bestehen oder ihr

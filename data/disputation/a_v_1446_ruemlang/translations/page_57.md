@@ -1,43 +1,13 @@
 # Seite 57
 
-dass er  
-56  
-gew: sagt, ist da David Spritz, der sin  
-Sohn geboren, für die Väter, die wüst  
-du bist, Fürsten über alles Erd' hat nun  
-Petrus das Regieren gesät, grübelt und  
-brechen, und dessen Gewalt empfangen als  
-bewertet ist so mit dem Rest und dem  
-Werk den Namen mit ihm.  
-Bürger, der Herr ja uns Lohn gibt in welcher  
-Lünn wegen Herrn Herzog  
-und Wahrheit  
-die wohl der Bichtigen mich ansagt und Böses  
-also im Wald fast uns aber anzogen  
-Spruch, so hat der Bichtmätter keinen Witz  
-bewerben dann das Sanctus‑Paar ein für  
-trefflicher Diener das Ergebnis und  
-gar kein Haupt gewesen ist, darum begärten  
-wir mögen heute bei Tag das Geschäft der Petrus zu  
-Jogh Machett, die Kirche leiten (mehr hat ein  
-Ich ostel nie könnt) ist der Kirchen‑Dienst  
-gesinnt und nicht hofft  
-Bischöfer zu Wiennen Bär hatte 1/2 Pfund erst äpogen  
-ein  
-Ich habe den Spruch des ersten Baus der kü  
-gestanden vor Antwort, jetzt wieder anzogen  
-dazu sage ich, dass ich denselben Spruch mit anzog  
-gemeldet, dass gestorben 20 lesen  
-e  
-1631  
-Ja  
-Sein Antwort geboren zu bevoren Ench-  
-dig zu geschehen im Ieg zum ander  
-vom heiteren Spruch  
-das er begehrt und nichts einige ein Brem  
-Reys darum zu bewerten, das Petrus  
-einem hohen der Kirchen sich, da wenn setzen  
-zum sich gnädigen geschehen so ich beworn hin  
-das Sanctus Panis hat die Reihenungen dar  
-Heiliger christlichen Kirchenhaus bemerkt Thei  
-wie will er aber das ich
+geweissagt ist, wo David spricht: «Dir sind Söhne geboren anstelle deiner Väter; die wirst du zu Fürsten setzen über die ganze Erde.» Hat nun Petrus das Regiment geführt, geübt und gebraucht und die Gewalt dazu empfangen, wie bewiesen ist, so trägt das Amt und das Werk den Namen mit sich.
+
+**M. Bucer**
+
+Der Herr lehre uns mit seinem Geist seinen Willen und seine Wahrheit suchen. Liebe Herren und […]. Da der Beichtvater mich angeführt hat und es so in die Feder fassen hiess: Aus allen angeführten Sprüchen hat der Beichtvater nichts weiter bewiesen, als dass Sankt Peter ein vortrefflicher Diener des Evangeliums und gar kein Haupt gewesen ist. Darum begehren wir noch am heutigen Tag Schrift, die Petrus zum Haupt macht. Die Kirche lehren (mehr hat kein Apostel je gekonnt) heisst der Kirche Diener sein und nicht Haupt.
+
+**Beichtvater**
+
+Herr M. Bucer hat zuallererst angeführt, ich habe den Spruch aus dem ersten Buch der Könige, Kap. 15, gestern beantwortet und heute wieder angeführt. Dazu sage ich, dass ich denselben Spruch nicht angeführt habe; ich habe aber gemeldet, das Gestrige zu lesen, was ihm geschehen [?], eine Antwort gegeben zu beweisen durch einen klaren Spruch.
+
+Nun zum zweiten: dass er begehrt und mich drängt, einen klaren Text darzubringen, um zu beweisen, dass Petrus ein Haupt der Kirche sei. Da meine ich, ihm sei Genüge geschehen, wenn ich bewiesen habe, dass Sankt Petrus die Regierung der heiligen christlichen Kirche im Auftrag Christi ausgeübt hat. Will er aber, dass ich einen

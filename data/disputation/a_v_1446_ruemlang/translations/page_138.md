@@ -1,0 +1,7 @@
+# Seite 138
+
+Allmächtige mancherlei Gaben seinen lieben Jüngern gegeben habe: Das bestreitet ihm doch niemand. Allen christgläubigen Menschen ist wohl bekannt, dass Gott der Allmächtige den Menschen mit mancherlei Gaben begabt und dass demnach ein jeder Christenmensch ihm mit Recht Lob und Dank schuldig ist, mit was für Gaben er ihn auch begabt hat. Aber darin, dass er mir vorhält, es sei ein Herr, darum könne kein anderer Herr sein, und den Text vorgewendet hat, den ich ihm vorgebracht habe, wie der Herr Jesus sprach: Ich bin das Licht der Welt, desgleichen auch zu seinen Jüngern: Ihr seid das Licht der Welt etc., aber ein Herr und viele Ämter: Die seien wohl; Gott sei ein Herr wesentlich und ein Licht wesentlich, aber seine Jünger seien ein Licht participative (durch Teilhabe), teilhaftig oder von ihm empfangend. Wenn nun Herr Berchtold zugestanden hat, dass die Jünger des Herrn Jesus Christus die empfangene Gewalt haben, so folgt ja daraus, dass sie auch Häupter sein können participative (durch Teilhabe), nicht ausgeschlossen das wahre einzige Haupt, Jesus Christus. Darum, wenn Herr Berchtold die zwei Teilungen gemacht hat, soll er sie wohl betrachten, denn sie werden nicht gegen mich sein etc.
+
+**Berchtold**
+
+Es ist ein einziges Haupt, welches da ein Heiland der Gemeinde Gottes ist, Eph 5. Es sind viele Ämter, auch Amtleute; die sind aber Glieder des Leibes Christi. Sie sind aber nicht das Haupt, von dem die Schrift redet, das die

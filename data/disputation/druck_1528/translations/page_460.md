@@ -1,30 +1,9 @@
-Seite [X]  
-Die achtende  
-Bilder machen zur Verherrlichung / ist wider  
-Gottes Wort / nichts von altem Testament:  
-Deshalb, wo sie in Gefahr der Verherrlichung  
-für gestellt / abgeordnet sind.  
+# Seite 460
 
-Franciscus Kolb  
-Eodem am I. Du sollst  
-dir keine Bilder machen / noch  
-einen Glanz / weder  
-das, was oben im Himmel / noch  
-das, was unten auf Erden / noch  
-das, was im Wasser / unter der  
-Erde ist. Bette sie nicht an / und  
-deine Jenen nicht. … Deuteronomium  
-am IV. Kapitel. Bewahrend  
-über Seelen / ihr habt keinen  
-Glanz gesehen an dem Tag, da Gott der Herr mit euch  
-geredet hat / auf dem Berg Oreb. 1. Korinth V. Sie den  
-Abgöttern dienen / werden das Reich Gottes nicht besitzen.  
-in der 1. Korinth X. Fliegend von dem Dienst der Ab‑  
-götter. Christus Jesus hat uns auch gelehrt / was wir  
-im Guten tun wollen / dass wir das tun in unserem nächsten  
-Stunden / Matthäus 25. Gott kann uns Menschen kein Bildnis  
-machen. Sie Menschen Christi / soll in unserem nächsten  
-angezeigt und verehrt werden / Matthäus 25. ca. hier  
-nächstes angezogen. Und Paulus ermahnt uns auch / zu  
-Römer XII. Dass wir / einer den anderen / mit ihrer  
-Erbietung.
+**Die achte Schlussrede**
+
+**Bilder zu machen zur Verehrung ist gegen Gottes Wort des Neuen und Alten Testaments. Deshalb sind sie, wo sie mit der Gefahr der Verehrung aufgestellt sind, abzuschaffen.**
+
+**Franz Kolb**
+
+Ex 2: «Du sollst dir kein Bild machen noch irgendein Gleichnis, weder dessen, was oben im Himmel, noch dessen, was unten auf der Erde, noch dessen, was im Wasser unter der Erde ist. Bete sie nicht an und diene ihnen nicht» etc. Dtn 4: «Bewahrt eure Seelen! Ihr habt kein Gleichnis gesehen an dem Tag, als Gott der Herr mit euch auf dem Berg Horeb geredet hat.» 1 Kor 6: Die den Abgöttern dienen, werden das Reich Gottes nicht besitzen. 1 Kor 10: «Flieht vor dem Dienst der Abgötter.» Christus Jesus hat uns auch gelehrt, dass wir, was wir ihm Gutes tun wollen, unserem Nächsten tun sollen, Mt 25. Von Gott kann und vermag man kein Bildnis zu machen. Die Menschheit Christi soll in unserem Nächsten angeschaut und verehrt werden, Mt 25, eben zuvor angeführt. Und Paulus ermahnt uns auch, Röm 12, dass wir einer dem anderen mit Ehrerbietung

@@ -1,0 +1,7 @@
+# Seite 314
+
+Zum Anderen: Wer will die Auserwählten beschuldigen, da Gott der ist, der sie um Christi willen rechtfertigt? In ihm hat Gott der Vater ein Wohlgefallen. Es ist auch kein Name unter dem Himmel, in dem uns Heil widerfährt, als der Name unseres Herrn Jesus Christus, Apg 4. Denn er hat sich selbst für uns gegeben, damit er uns von aller Bosheit erlöse, Tit 2. Er spricht auch ausdrücklich: von aller Bosheit. Denn er ist die Begnadigung für unsere Sünden, und nicht für unsere Sünden allein, sondern für die Sünden der ganzen Welt, 1 Joh 2.
+
+Solche und dergleichen Worte Gottes haben uns bewegt, mit unserer Schlussrede zu bekennen, dass Christus allein unsere Weisheit, Gerechtigkeit, Erlösung und Begnadigung für die Sünden der ganzen Welt ist. Daraus folgt, dass ein anderes Verdienst der Seligkeit oder eine andere Genugtuung für die Sünden zu bekennen heisst, Christus zu verleugnen. Denn er spricht durch den Propheten Jesaja 63: «Ich habe um mich gesehen, und niemand war mein Gehilfe. Ich habe gesucht, und niemand war, der mir behilflich wäre.» Was ist das anderes, als dass Christus allein das Werk unserer Erlösung vollbracht hat? Darum gibt es kein Mitverdienst noch Verdienst, das dem Werk der Erlösung und der ewigen Seligkeit gemäss wäre.
+
+Hiermit sollen aber alle frommen Christen verstehen, dass das Wort Gottes uns allenthalben zu den Werken und Früchten des Geistes ermahnt und die

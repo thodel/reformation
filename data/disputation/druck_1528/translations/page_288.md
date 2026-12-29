@@ -1,18 +1,17 @@
-Seite IVXXX  
+# Seite 288
 
-**Die vierte**  
-**Meister Ulrich Zwingli.**  
+**Meister Ulrich Zwingli**
 
-Wir lassen uns auch von der Erklärung des offenen Gotteswortes leiten, das uns gebracht wurde, und von den Akten, die es enthalten. Der andere redet, dass im Abendmahl mit dem Mund des Leuchens Christi gegessen werden soll. Wir erkennen, dass ein ungebundenes Wort ist: dann ist unser Mund lebendig und nützlich, dann wollen wir lebliches Essen, und wir empfinden, dass wir das Leuchten Christi empfindlich essen müssten. Der Geist ist der, der das Leben bewirkt; daher empfehle ich, dass jeder, der den gläubigen Verstand hat, dem folgt.  
+Wir verlassen uns auch auf die Erklärung, aus offenem Gotteswort von uns hervorgebracht, wie auch die Akten enthalten. Die andere Rede, dass im Nachtmahl mit dem Mund der Leib Christi gegessen werde, erkennen wir als eine gar unpassende Rede. Denn da unser Mund leiblich ist und nichts als Leibliches essen kann, und zwar empfindlich, würde folgen, dass wir den Leib Christi empfindlich essen müssten. Der Geist ist es, der da lebendig macht usw. Wir empfehlen das auch einem jeden, der da glaubensmässigen Verstand hat.
 
-**Pfarrer von St. Gallen**  
+**Pfarrer von St. Gallen**
 
-So beleuchten wir nun die Handlung und die Gestalt der Akten und tragen sie in die Erklärung ein, nämlich jetzt in der letzten Rede. Wir wollen alle so von Gott gelehrt werden, was das offene Wort der Schrift vermag und was sein Verstand versteht.  
+Da wir nun die Verhandlung über die Figur den Akten befohlen haben und sie mit der Erklärung eingetragen ist, und zwar jetzt in der letzten Rede, befehlen wir allen, die von Gott gelehrt werden sollen, was das offene Wort der Schrift vermag und seinen Sinn.
 
-**Meister Ulrich Zwingli**  
+**Meister Ulrich Zwingli**
 
-Wir empfehlen auch denen, die von Gott gelehrt sind.  
+Wir empfehlen es auch denen, die von Gott gelehrt sind.
 
-**Ecolampadius**  
+**Oekolampad**
 
-Unter anderem ist gestern und heute geredet worden, wie das offene Wort, das nicht allein ... bedeutet, sondern auch ... (der Text bricht hier ab).
+Unter anderem ist gestern und auch heute geredet worden, dass die äusserlichen Worte nicht nur das mit sich tragen, was sie bedeuten, sondern auch das, was sie verheissen. Das gebührt sich auch zu verantworten, und ich sage so viel dazu: Man soll die Natur und Art der

@@ -1,0 +1,5 @@
+# Seite 753
+
+Opfern redet. Es sind vielmehr bildliche Reden, wo man mit den Worten, die man im Alten Testament für die äusseren Opfer gebraucht hat, im Neuen Testament von den inneren redet, wie es bei Paulus sehr gebräuchlich ist, besonders Hebr 10.
+
+Das Argument a minori ad maius (vom Kleineren auf das Grössere): Solle man dem Menschen Gelübde halten, so solle man sie auch Gott halten, gilt hier nicht. Denn sonst würde folgen: Es soll niemand auf irgendeinen Menschen vertrauen, also sollte man auch auf Gott nicht vertrauen. Deshalb, da der Glaube, der auf dem alleinigen Gott steht, die Gelübde aufhebt, von denen wir hier reden, da aber eben derselbe Glaube die Gelübde, die wir dem Nächsten tun, befestigt – denn das gibt ja der Glaube vor, dass der Mensch treu und wahrhaftig gegen seinen Nächsten sei –, so folgt nicht, dass man so argumentieren könne, wie oben steht usw. Was die anderen Stellen betrifft, verlassen wir uns auf die Schrift selbst und empfehlen sie dem christlichen Leser.

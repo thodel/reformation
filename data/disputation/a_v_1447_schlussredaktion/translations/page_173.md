@@ -1,25 +1,7 @@
 # Seite 173
 
-gnädigen Herren von Bern, Mandat gehandelt
-werden soll, so bring er dasselbige herfür.
-Soll ihm von meinem lieben Bruder genugsam
-Antwort widerfahren.
-Das wtl.
-Lasst lieben Christen im besten verstehen und
-der Wahrheit nach urteilen.
-1. Ulrich Zwingli
-Zum Herren, von Zürich, der so alten
-herrlichen Stadt, die sich so freimütig, weise
-und getreulich je und je gehalten.
-Ist sie zu Friedens- oder Kriegszeiten, besonders an
-gezogen sind/ Samt Sr. Durch mich verführt.
-Wie wohl solches billig erspürt, ziemt
-sich doch in ein so löblich Alt und des
-vorderst einer Eid Großhaft unversehrt antwurren
-lassen.
-Auf das sag ich, dass die
-genannten meines gnädigen Herren, durch mich
-gänzlich nicht verführt, auch nun nicht glaubt,
-sondern nach dem sie meine Lehre, die nicht
-mein, sondern Gottes ist, gleich wie die Israeliten
-im Apostelgeschichte Kapitel 18 gegen dem Bot-
+gnädigen Herren von Bern, gehandelt werden soll, so bringe er dasselbe hervor; es soll ihm von meinen lieben Brüdern genügend Antwort widerfahren. Das wollet, liebe Christen, im Besten verstehen und der Wahrheit nach urteilen.
+
+**Meister Ulrich Zwingli**
+
+Da meine Herren von Zürich, der so alten, herrlichen Stadt, die sich so redlich, weise und treu je und je gehalten haben, sei es zu Friedens- oder Kriegszeiten, besonders angezogen worden sind, als wären sie durch mich verführt, wiewohl solches zu Recht erspart geblieben wäre, so ziemt es sich doch nicht, einen so löblichen Ort, und zwar den vordersten einer Eidgenossenschaft, unverteidigt zu lassen. Darauf sage ich, dass die genannten meine gnädigen Herren durch mich gänzlich nicht verführt worden sind, auch nicht mir geglaubt haben. Sondern nachdem sie meine Lehre, die nicht mein, sondern Gottes ist, gleich wie die Israeliten in Beröa, Apg 17, an das göttliche

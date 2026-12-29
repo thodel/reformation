@@ -1,18 +1,9 @@
-Seite XII  
-Sich danach  
-am 21., 22., 23. von  
-24. Blatt.  
+# Seite 134
 
-Der erste Sprecher erklärt, dass das Verbot über die offene Anbetung bei den Korinthern ausreichend begründet sei. Zu fünft führt er ein Zitat aus dem zweiten Brief an die Korinther, Kapitel 8, an. So, wenn ich an anderer Stelle zitiere, wird ich euch nicht übersehen.  
+sei, erklärt er nachfolgend in Kapitel 5, nämlich dass es der Bann sei über den offenkundigen Hurer, der bei den Korinthern war; davon ist genug gesagt. Zum fünften bringt er einen Spruch 2 Kor 13: «Wenn ich zum andern Mal komme», spricht Paulus, «werde ich euch nichts nachsehen.» Das gebührt ihm und einem jeglichen Hirten, dass er in offenen Lastern niemandem nachsehe, ohne zu strafen, sondern rufe und dem Volk seine Sünde anzeige. Zum sechsten: Der Spruch, den er bringt, 1 Kor 12 von den Regierungen, betrifft das weltliche Regiment und die Obrigkeit; denn dieses ist notwendig um derer willen, die als falsche Christen den Rechtschaffenen mit der Tat beschwerlich sind. Weiter bringt er einen Spruch Hebr 13: «Gehorcht denen, die euch vorstehen, denn sie wachen für eure Seelen als solche, die Rechenschaft werden geben müssen.» Da ist aber einerseits [?] von der Dienstbarkeit der weltlichen Obrigkeit geredet, denn auch sie werden Rechenschaft geben über ihren christlichen Auftrag. Aber der Spruch, der davor steht, auch Hebr 13, lautet so: «Seid derer eingedenk, die euch vorstehen.» Was dieses Vorstehen sei, folgt sogleich darauf: «Die euch das Wort Gottes verkündet haben.» Aus diesem allem zusammen ist noch keine Schrift von Häuptern, Oberen, Prälaten hervorgebracht, die sie bestätigen und unsere Schlussrede umstossen würde.
 
-Er spricht von einem ewigen Hirten, der in der Öffentlichkeit niemanden übersehen soll, um zu strafen, zu schreiben und das Volk zu seiner Sünde zu führen. Zu sechste fügt er das Zitat aus dem ersten Brief an die Korinther, Kapitel 5, ein.  
+[Rand: Siehe hernach auf dem 21., 22., 23. und 24. Blatt.]
 
-Von den weltlichen Regimen, die die Oberherrschaft betreffen, sagt er, dass dieselbe Notwendigkeit im Willen derer liegt, die als falsche Christen gelten und deren Frommheit über die Tat nachgedacht wird. Weiterhin führt er ein Zitat aus dem Hebräerbrief, Kapitel 12, an: „Gehorsam sind denen, die euch vorausgehen; dann seid ihr wachsam für eure Seelen, damit die Rechnung gegeben wird.“  
+**Sänger**
 
-Es wird jedoch zuerst über die Dienstbarkeit der weltlichen Oberherrschaft geredet; dann ist auch die Rechnung, die den Christen auferlegt wird, in dem Zitat aus der Stadt und ebenfalls aus Hebräer 12 zu finden. Dort heißt es: „Sind sie nicht bedacht, dass ihr vorausgeht? Was das Verständnis betrifft, folgt daraus: Sie verkünden das Wort Gottes.“  
-
-Von all dem ist noch keine Schrift von den Oberhäuptern, den Prälaten, die es bestätigen, und unser Schlusswort ist verständlich.  
-
-Senger  
-
-[Er] Berchtold hat mich zu allererst angesprochen, als ich die liebenden Christen hörte, die lügen, welche die Ehre Gottes suchen, wegen der Sache, dass ich Jesus Christus bekenne für ein Haupt, von dem ich jedoch nicht erkenne, dass er unser Leben von Seligkeit ist; dass ich mich zu allererst entschuldige vor allen verwelkten Christen hier: dann ich …
+Herr Berchtold hat mich zuallererst da angegriffen, indem er sprach: «Fromme, liebe Christen, schaut, welcher die Ehre Gottes sucht», aus dem Grund, dass ich Jesus Christus als ein Haupt bekenne und doch nicht anerkennen wolle, dass er unser Leben und unsere Seligkeit sei. Dagegen verwahre ich mich zuallererst vor allen biederen Christen hier, denn

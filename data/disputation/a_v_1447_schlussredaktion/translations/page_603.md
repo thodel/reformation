@@ -1,31 +1,11 @@
 # Seite 603
 
-δροσοπιοώοιια (Bleibt im Original, da es kein Deutsch ist)
-199 (Bleibt im Original, eine Seitenzahl)
-Die fünfte Schlussrede
-Meister Ulrich Zwingli,
-Die gesamte Zeit innerhalb Daniels, so euch recht gefällt:
-Zeigt wohl an, wann die gräuliche Zerstörung
-kommen wird. Denn häretische Prophezeiung, die
-Zeitangabe, wann Christus kommen soll, oder die gräu-
-liche Zerstörung, ist in den geheimen Propheten. Das
-aber anzeigt ist, der verharrende Hals des Gräuels
-der Zerstörung, ist wider euch, denn der Prophet
-sagt, die grusamliche Zerstörung werde im Tempel
-geschehen, das ist euch gesagt. Euer Tempel wird so
-gräulich zerstört bleiben. Es ist nämlich Prosopopöie
-und will sagen, dass der Tempel so gräulich zer-
-stört werde, bis zu Ende der Welt, was Gott aber
-dass ihn erbeben lässt, dass dies ein Opfer sei.
-Der Vermahnung also, soll dich auch Zweifel mensch-
-lich hüten, dass wir Gott nicht so schwerlich erzür-
-nen, als das jüdische Volk sich an Christus beschul-
-digt hat. Das würde aber uns begegnen, nicht so
-man abbricht, das so wider Gott fest aufgerichtet,
-sondern so wir andere Trost, Heil und Götter
-suchen, weder den lebendigen Gott.
-Tidius Mauer
-Dieses Opfer, davon Daniel schreibt, mag nicht sein
-der Juden Opfer, dann dasselbig bei ihnen noch währt:
-Besonders es muss ein anderes Opfer sein, das
-werde aufhören zu Ende der Welt, viereinhalb Jahr.
+**Die fünfte Schlussrede**
+
+**Meister Ulrich Zwingli**
+
+Die bei Daniel gesetzte Zeit zeigt, wenn sie recht ausgerechnet wird, wohl an, wann die gräuliche Zerstörung kommen werde. Denn eine deutlichere Prophetie in Bezug auf die Zeit, wann Christus kommen solle, oder auf die gräuliche Zerstörung gibt es bei keinem Propheten. Was aber über das Andauern des Gräuels der Zerstörung angezeigt ist, das ist gegen sie. Denn der Prophet sagt, die grausame Zerstörung werde im Tempel sein. Das ist so viel gesagt wie: Der Tempel wird so grausam zerstört bleiben. «Est enim Prosopopeya» (denn es ist eine Prosopopöie, eine Personifikation), προσοπωποιία, und will sagen, dass der so grausam zerstörte Tempel bis zum Ende der Welt so sein werde. Was soll ihnen das aber dazu helfen, dass die Messe ein Opfer sei? Was die Ermahnung betrifft, so soll sich ohne Zweifel jedermann hüten, dass wir Gott nicht so schwer erzürnen, wie sich das jüdische Volk an Christus verschuldet hat. Das würde uns aber nicht begegnen, wenn man abbricht, was gegen Gott aufgerichtet ist, sondern wenn wir andere Tröster, Heilande und Götter suchen als den lebendigen Gott.
+
+**Egidius Murer**
+
+Dieses Opfer, von dem Daniel schreibt, kann nicht das Opfer der Juden sein, denn dieses währte bei ihnen noch, sondern es muss ein anderes Opfer sein. Das werde am Ende der Welt aufhören, dreieinhalb Jahre lang.

@@ -1,9 +1,11 @@
-Seite XXII  
-Schlussrede.  
-Er erklärte also, dass im ersten Brief an die Korinther, im … Kapitel, er mir (wie ich hoffte) zusätzliche Worte hinzufügte, und zwar warum, wie Paulus gesagt hat, er nicht im Widerspruch zu seinem Leben stehe, besonders in dem, was bestraft werden soll, der also in Unreinheit lebte wie die Heiden, die denselben … geben … oder … welcher Text den vorherigen Text erklärt und erläutert, und dass dieser nicht erneut erfunden wird, wie ich hoffte.  
+# Seite 59
 
-Berchtoldus.  
-Herr Pfarrer, ihr seid uns nicht zu …, sondern die Schrift lehrt uns, dass Christus ein Bekenntnis gegeben hat, um einer gleichen Kirchgemeinde oder Pfarrgemeinde die unverachteten Sünder zu bannen. Welche Verschwörung mit ihm bringt ein Kreuz und Bitterkeit, damit das Leben geboren und gemildert wird, und der Sünder trunken zur Erkenntnis seiner Sünde und seines Geistes selig wird; darum hat er noch nicht probiert, die Kirche nach ihrem Gewissen zu gebrauchen, besonders ein Bekenntnis mit den redlichen Schafen zu handeln, und bittet euch um Schrift, damit ihr anzeigt, dass ein anderes Haupt dann Christus ist, der auch die Gewalt hat, die Kirchen zu verwalten.  
+Wenn er dann 1 Kor 5 anzeigt, so stimmt er mir in diesen Worten (wie ich hoffe) wiederum zu. Denn warum? Paulus hat gesprochen, als er nicht mit seinem Leib, sondern im Geist gegenwärtig gewesen ist, dass der zu strafen sei, der so in der Unlauterkeit lebte wie die Heiden, und dass er denselben auch dem Feind oder Teufel übergeben habe. Dieser Text erklärt und erläutert den vorher angeführten Text und wird nicht im Widerspruch zu ihm befunden, wie ich hoffe.
 
-Pfarrer.  
-Als mein Herr Prediger spricht, ich habe es nicht allein mit ihm, sondern mit dem Wort Gottes. Sprich, ich mit dem einen bin ich wohl …
+**Berchtold.**
+
+Herr Pfarrer, Ihr steht uns bei, doch nicht uns, sondern der Schrift, die uns lehrt, dass Christus einer jeden Kirchgemeinde oder Pfarrei einen Befehl gegeben hat, den unverschämten Sünder zu bannen. Diese Ausschliessung bringt ein Kreuz und Bitterkeit mit sich, womit die Begierde und der Mutwille des Leibes gedämpft und der Sünder zur Erkenntnis seiner Sünde gedrängt wird und sein Geist selig wird. Darum habt Ihr noch nicht bewiesen, dass die Kirche irgendeine Gewalt habe, die sie nach ihrem Gefallen gebrauchen könne, sondern nur einen Befehl, mit den räudigen Schäflein zu verfahren. Und ich bitte Euch um Schrift, mit der Ihr anzeigt, dass es ein anderes Haupt gebe als Christus, das auch Gewalt habe, die Kirche zu verwalten.
+
+**Pfarrer.**
+
+Wenn mein Herr Prädikant spricht, ich halte es mit ihm, nicht allein mit ihm, sondern mit dem Wort Gottes, so sage ich: Mit dem einen bin ich wohl mit

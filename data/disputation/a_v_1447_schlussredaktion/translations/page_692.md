@@ -1,34 +1,11 @@
 # Seite 692
 
-4 In
-295
-Die siebte Schlussrede.
-Doktor Johannes Oekolampad
-Der Verstand des Christen ist dargelegt, dabei wir es
-lassen bleiben.
-Theobald Huter, Pfarrer
-zu Appenzell,
+**Die siebte Schlussrede**
 
-Wir haben im zweiten Buch der Könige, Kapitel 12, wie König
-David gesündigt hat, als Jünger prophezeit, Nathan
-ihm anzeigt ist, hat er Reue und Leid um [gld.] [gld.] 8 Monate
-und wurden ihm von Gott nachgelassen. Dann er
-sprach: "Ich habe gesündigt dem Herren." ist, und [er] be-
-kannt seine Sünde. Nichtsdestoweniger muss die Gei-
-ßel behalten und gestraft werden, dann sie Junge
-muss darum sterben, um die Schuld des Vaters,
-Als der Prophet sprach: "Der Herr hat deine Sünde
-auf einen anderen gelegt." Da sahen wir, dass Gott
-zwar will, die Schuld nachlässt, und dennoch eine Strafe
-danach folgt ist. Wie wohl Christus genug für uns
-getan hat, für die und der ganzen Welt, noch
-werden etliche verdammt. Er hat auch die
-Erbsünde hingenommen, noch muss man die Kinder
-taufen, oder sie wurden nicht selig, so sie keinen
-Tauf empfingen, der hat alle Krankheit und
-andere Übel hingenommen. Nichtsdestoweniger wer-
-den wir krank, und müssen den Tod leiden, und
-wie wohl er genug getan hat, durch seine Barmherzig-
-keit, so erfordert doch seine Gerechtigkeit, dass wir
-tun, was so viel an uns ist. Bezog sich auf den Pro-
-pheten Joel, Kapitel 2, kehret euch zu mir von ganzen
+**Doktor Johannes Oekolampad**
+
+Der Sinn der Schrift ist dargetan; dabei lassen wir es bleiben.
+
+**Theobald Huter, Pfarrer zu Appenzell**
+
+Wir haben in 2 Sam 12, wie der König David gesündigt hatte. Als es ihm der Prophet Natan anzeigte usw., hatte er Reue und Leid über seine Sünden, und sie wurden ihm von Gott erlassen. Denn er sprach: «Ich habe gegen den Herrn gesündigt» usw. und erkannte seine Sünde. Nichtsdestoweniger musste seine Sünde bezahlt und bestraft werden, denn sein Sohn musste deshalb sterben, um der Sünde des Vaters willen, wie der Prophet sprach: «Der Herr hat deine Sünde auf einen anderen gelegt.» Da seht Ihr, dass Gott zwar die Schuld erlässt und dennoch eine Strafe hernach folgt usw. Obwohl Christus für uns genug getan hat, für die Sünde der ganzen Welt, werden dennoch etliche verdammt usw. Er hat auch die Erbsünde hinweggenommen, dennoch muss man die Kinder taufen, oder sie würden nicht selig, wenn sie keine Taufe empfingen. Er hat alle Krankheit und Schmerzen hinweggenommen, nichtsdestoweniger werden wir krank und müssen den Tod erleiden. Und obwohl er durch seine Barmherzigkeit genug getan hat, so erfordert doch seine Gerechtigkeit, dass wir tun, so viel an uns liegt. Das bezeugt der Prophet, Joel 2: «Kehrt euch zu mir mit eurem ganzen

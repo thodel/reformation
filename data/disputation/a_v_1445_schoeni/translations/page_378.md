@@ -1,0 +1,5 @@
+# Seite 378
+
+das ist mein Fleisch, welches Fleisch ich geben werde um das Leben der Welt.» Hier merken wir – denn der Pfarrer hat die nachfolgenden Worte zu kurz […] –, dass die Juden mit dem Wort «sein Fleisch» und «hingegeben werden» in noch grösseren Zweifel geführt werden. Denn zuvor hatten sie verstanden, was er mit «Brot» meint. Da er aber jetzt unten ebendieses Brot sein Fleisch nennt, werden sie unruhiger als zuvor und murren so: «Wie kann uns der sein Fleisch zu essen geben?» Darum spricht nun Jesus zu ihnen: «Wahrlich, wahrlich, ich sage euch: Es sei denn, dass ihr das Fleisch des Menschensohns esst und sein Blut trinkt, so werdet ihr das Leben in euch nicht haben.»
+
+Hier verwundert mich, dass unser gelehrter Bruder die Worte davon versteht, Fleisch und Blut im Sakrament zu essen, während doch […] [?] danach geht: «Wer mein Fleisch isst und mein Blut trinkt, der hat das ewige Leben, den werde ich beim Leben behalten zur letzten Zeit.» Denn wir wissen eigentlich, dass Christus, leiblich gegessen, nicht ewiges Leben gibt.

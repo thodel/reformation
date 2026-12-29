@@ -1,68 +1,11 @@
 # Seite 58
 
-Lohn  
-sie  
-57  
-Ich habe für den Diener Chripser und Schaffner, das ist Prediger der Geheimnisse Gottes  
--  
-welcher der heiligen Engel, daran  
-stattdessen, dass er die Schrift bringe  
-was er getan hat, dass es in das Haupt  
-machen möge,  
-Schruatte  
-VII  
-Jesus ist allein  
-der geistlich h  
-er kann sich  
-Martii Bürger Langenich zu bewähren  
-In  
-finden  
-dass der Name eines Haupts, Sankt Peter und  
-das Sie Kraft  
-tig sind Sam  
-seinen nachkenden mehr gegeben worden  
-1. eegnin  
-naulus perrg  
-zu dem Spruch an erster Stelle, an 1) Kapitel: den  
-lehrt bringt  
-Ich habe hier von dem König so viel geführt, und  
-mit xpq  
-legte sie dann  
-In denselben, die zuversetzt sind, so sagt er  
-niemand  
-ein  
-dann die Herzen  
-in alle Schrift, die nachzitiert  
-den kun  
-hab zugehört und  
-in dem  
-Saul eigentlichen, muss zugeteilt werden.  
-domini Rv  
-geben also  
-Wann Hans Peter vld alld ged nachke  
-Person, die er  
-(uld sy wie da woll) erzelt allein die  
-land Sy  
-Ursache seiner üblichen Regelung und Zins  
-buch 1 et  
-khennen ge-  
-gewalts. Als wer  
-der weliich gewol  
-benach die nit  
-der auch von Gott ist etwas geschehen und  
-glaubenin  
-dann das  
-sind  
-wür diger eines sölichen namens wann dz  
-die Kinder  
-Vikariat und Statthalteramt Christen, vermeint  
-Abrohe die  
-die Werke  
-darum genügsam das Sankt Peter oder  
-Abrahe thind.  
-sue nachkend in weg  
-heüser genompt werden  
-darinng so  
-erfordern jh  
-Geschrift des perg  
-von binnen opt ein haupt moge genemps werch
+sie für Diener Christi und Schaffner halten, das ist Prediger der Geheimnisse Gottes, das ist des heiligen Evangeliums. Es steht noch daran, dass er die Schrift bringe, was er getan hat, das ihn zum Haupt machen könnte.
+
+[Rand: Christus ist allein der geistliche Herr. Er kann sie fördern[?], dass sie kräftig sind. Die Lehre von Sankt Paulus und Petrus bringt nichts, Christus leite sie denn. Niemand kann die Herzen ändern als er und gebiert[?] also Christus die Er lannd[?] sie gebunden, das heisst: als gebunden erkennen die, die nicht glauben. Denn das sind die Kinder Abrahams, die die Werke Abrahams tun.]
+
+Darum fordere ich Schrift, dass Petrus von seinem Amt her ein Haupt genannt werden kann.
+
+**Beichtvater**
+
+Herr Martin Bucer verlangt von mir weiter zu beweisen, dass der Name eines Hauptes Sankt Peter und seinen Nachfolgern gegeben werden kann, zuerst zu dem Spruch 1 Sam 15 (1 Reg 15), den ich von dem König Saul hereingeführt habe. Und um denselben umzustossen, sagt er ohne alle Schrift, dass der Name eines Hauptes dem König Saul eigentlich zugehört habe und zugelegt werden könne, als[?] Sankt Peter oder allen seinen Nachfolgern (oder es sei, wie es wolle). Er nennt allein den Grund seiner äusserlichen Regierung und seiner Gewalt, als wäre die weltliche Gewalt, die auch von Gott ist, etwas grösser und eines solchen Namens würdiger als das Vikariat oder Statthalteramt Christi. Er meint, damit sei es genug, dass Sankt Peter oder seine Nachfolger nicht Häupter genannt werden könnten,

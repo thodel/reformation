@@ -1,32 +1,5 @@
 # Seite 489
 
-9
-Das Herr Benedikt oft anführt, wie das geht.
-Wahrlich sicher hier ohne Not,
-niemand ist ihm dieser Abbruch ein Ärgernis.
-Vom Verständnis der Worte, da hat er eine
-Vermutung, dass der Wein das Blut
-Christi sei, wie Christus solche
-Worte geredet hat:
-"Das ist mein Blut."
-Er würde sonst die Worte ausgelassen und
-schlecht dazu gesagt haben: "Das tut zu meinem
-Gedenken." Es beweist aber eins nicht, denn
-im vollen Wissen ist, dass das Wort zum
-Element gehen soll, soll ein Sakrament werden, und
-wäre vonnöten, das aufgezeigt würde, warum
-Gedächtnis gehalten werden soll und warum
-man Dank sagen soll. Solches ist aber erklärt in
-den Worten:
-"Das ist mein Leib, der
-für euch gegeben wird." Und wäre darum nicht
-angezeigt, dass das Brot wesentlich
-der Leib sei, oder der Wein Blut, wie er
-auch das vorhin bekannt hatten. Und daneben
-auch nicht bedacht, dass die Worte,
-"Das ist mein Leib", alles wohl be-
-deuten, alles unter dem, oder in dem habe ich meinen
-Leib. Darum es noch am Anfang hängt. Es
-hilft auch nicht, das Wort "in" ist
-viel mehr wider "in", dann es in seiner Art
-hart, Ursache der vorigen Rede oder Handlung.
+Dass Herr Benedikt oft anführt, dass Gott wahrhaftig sei, wäre hier nicht nötig; niemand stellt ihm das in Abrede. Man handelt vom Sinn der Worte. Da hat er eine Mutmassung, dass der Wein das Blut Christi sein solle, weil Christus solche Worte geredet hat: «Das ist mein Blut»; er hätte sonst die Worte ausgelassen und schlicht dazu gesagt: «Das tut nur zum Gedenken.» Es beweist aber abermals nichts. Denn ihm ist wohl bekannt, dass das Wort zum Element kommen soll, soll es ein Sakrament werden, und es war nötig, dass angezeigt wurde, warum Gedächtnis gehalten werden soll und warum man Dank sagen soll. Solches ist aber erklärt in den Worten: «Das ist mein Leib, der für euch gegeben wird.» Und darin wurde deshalb nicht angezeigt, dass das Brot wesenhaft der Leib sei oder der Wein das Blut, wie er das auch zuvor bekannt hat. Und daneben hat er auch seine Synekdoche nicht bewiesen, dass die Worte «Das ist mein Leib» so viel bedeuten sollen wie: Unter dem oder in dem ist mein Leib. Darum hängt er noch am Anfang.
+
+Es hilft ihm auch das Wörtlein enim nicht, sondern es ist viel mehr gegen ihn. Denn es hat die Art, die Ursache der vorigen Rede oder Handlung

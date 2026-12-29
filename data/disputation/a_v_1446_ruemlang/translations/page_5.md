@@ -1,28 +1,23 @@
 # Seite 5
 
-Die Sünden, erstens  
-Erseele habend dies predigen, ein Bote in Schrift  
-Sie sollen hier noch erhalten werden.  
-Durch dieses Psalm entsteht auch eine Öffnung, sodass jeder sich freundlich  
+[…] ersten [?]
 
-shikh und bsgetane er Bidb   fs  
+Zuerst haben die Prädikanten eine Vorrede [?], in Schrift gefasst; sie werden sie hiernach […]
 
-da Psalmen mit ihr verredet und falsch  
+Danach [?] die Präsidenten auch eine Eröffnung, dass jeder sich freundlich verhalte [?] und […]
 
-Berholns posfrane gc hib v mtg zfrat  
+[…] die Präsidenten mit ihrer Vorrede [?] […]
 
-tach o rss gtit geh  
+Berchtold […]
 
-e  
+[…]
 
-scher und die Schlussur war p 68 onerdeg ed  
+[…] und die Schlussrede war […]
 
-Afer a at anidel  oa  
+[…]
 
-e da uragnen d vot  
+[…]
 
-wase was de d Elt  latz wis  
+was […]
 
-sobin gstriffe  
-
-ie
+[…]

@@ -1,44 +1,11 @@
 # Seite 47
 
-1.  
-sollichs Bychbnatter  
-Herr Marti Lützer, reicht mir  
-zu bewahren, dass der Name eines Hauptes,  
-Sankt Peter, und seine Nach-  
-kommen werden geben können, sagt  
-zu dem Spruch, im ersten Buch, am  
-ein Kapitel, das ich habe In-  
-xv  
-gefürt, von dem König Sanl  
-den zu überstoßen  
-und in denselben dachte er, ich habe  
-sagt er  
-„ ein„  
-verstoßen, das der neuen, Haupt  
-An alle  
-dem König, weil eigentlich Macht  
-Schrift  
-zugelegt werden, wenn, Sankt Peter  
-[Anlagestrich]  
-oder allen seinen Nachkommen,  
-Ich habe zuge  
-gehört.  
-Erzählt allein, die Ursache, seiner äußeren  
-und  
-lichen Regierung und seines  
-Gewalt, also wäre der weltlichen  
-Gewalt, so auch von Gott ist rett-  
-was größer, und würdiger  
-eines solchen Namens, wenn  
-das Vikariat, oder Statthalter muss  
-Christi, verhindert, damit, genügend,  
-Der Sankt Peter „Peder seine Nach-  
-kommen, nicht mögen höher  
-genannt werden. So doch einem  
-Jeden Christen, wohl wissend ist, das  
-das geistlich regieren in beiden Gesetzen  
-gescheitert ist, höher in Würde, an  
-und Gewalt, weder das weltlich, zücht an  
-den Spruch Pauli in der Epistel  
-zu den Chorinter, wie er sich,  
-und die Länder, diener erkannt,
+**Daraufhin der Beichtvater**
+
+Herr Martin Bucer verlangt von mir, zu bewähren, dass der Name eines Hauptes Sankt Peter und seinen Nachfolgern gegeben werden könne. Er sagt zu dem Spruch im ersten Buch, im 15. Kapitel, den ich von dem König Saul eingeführt habe — und in demselben gedachte er, mich zu verstossen [?], sagt er, gegen alle Schrift [?] —, dass Saul «ein Haupt», dem König der Name «ein Haupt» eher zugelegt werde als Sankt Peter oder allen seinen Nachfolgern.
+
+[Rand: Habe zugehört.]
+
+Er zählt allein die Ursache seiner äusserlichen Regierung und seiner Gewalt auf, als wäre die weltliche Gewalt, die auch von Gott ist, etwas Grösseres und eines solchen Namens Würdigeres als das Vikariat oder Statthalteramt Christi. Er meint, damit sei es genug, dass Sankt Peter oder seine Nachfolger nicht Häupter genannt werden können. Es ist doch einem jeden Christen wohl bekannt, dass das geistliche Regieren, in beiden Gesetzen eingesetzt, höher ist an Würdigkeit und Gewalt als das weltliche.
+
+Er führt den Spruch des Paulus im Brief an die Korinther an, wie dieser sich und die anderen als Diener erkennt,

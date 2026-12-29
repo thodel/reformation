@@ -1,14 +1,3 @@
-Die erste Schlussrede, die an besondere Personen der Kardinäle, Bischöfe und Bischöfe gerichtet ist.  
-III  
+# Seite 21
 
-**Zum Dritten:** das, was durch so viel Vergebung, viele Jahre, Gott und das Böse, auch falscher Gottesdienst, sich vermehrt hat und das zu einem großen nächtlichen göttlichen Kampf bei den Christen des Glaubens und der Liebe führt.  
-
-**Zum Vierten:** dass es nicht allein unter dem Schein zeitlichen Guten die Besten zu sich zieht, was jedoch geduldet werden möchte, sondern dass man sich auch über die Seelen und das Gewissen der Menschen erheben soll.  
-
-**Zum Fünften:** das viel unter dem Schein, das die Kirche sich zum Schutz gegen das helle Gotteswort bewahrt, indem sie Besitz und Würde der Kirche verteidigt. Diese und ähnliche, täglich in gemeiner Rede gefundene Dinge bewegen uns, dass wir mit dieser Schlussrede alles erfassen, was der Herr im Schatz der göttlichen Schrift verborgen hat.  
-
-Damit wir nun verstehen, was die Kirche im Wort bedeutet, das Wort ἐκκλησία (Ecclesia, griechisch) auf Deutsch „Versammlung“ heißt.  
-
-Worum hast du die Gemeinde des Herrn in die Wüste getrieben, das nicht nur einzelne Personen, sondern ein ganzes Volk, die Kinder von … ein Kirche genannt wird? So sagt die Schrift, die Versammlung sei gut und böse, weniger und vieler, eine Kirche genannt.  
-
-Als Paulus schreibt, die Kirche, die in Korinth ist, … Christus hat den Sünder zweimal ermahnt, und die Kirche trägt es weiter. Er vergleicht sie mit dem Acker des guten Samens und des Unkrauts, das beide zu wachsen beginnen bis zur Erntezeit. Ebenso das Neue, das böse und gute Fisch‑Fach‑Ergebnis hervorbringt.  
+und es zu einzelnen Personen der Kardinäle, Bischöfe und Päpste gedrungen haben. Zum dritten, dass durch solches Vorgeben viel Irrsal, Gebote und Verbote, auch falscher Gottesdienst eingerissen sind, und das zu grossem Nachteil göttlicher Wahrheit, christlichen Glaubens und christlicher Liebe. Zum vierten, dass sie nicht allein unter dem Schein zeitliches Gut, ja das beste, an sich gezogen haben, was doch geduldet werden könnte, sondern sich auch vermessen haben, über die Seelen und Gewissen der Menschen zu herrschen. Zum fünften, dass sich viele unter dem Schein, Titel und Namen der Kirche wider das helle Gotteswort beschirmt haben, indem sie Besitz und Gewere der Kirche vorwandten. Diese und dergleichen Dinge, die täglich in gemeiner Rede sind, haben uns bewegt, dass wir mit dieser Schlussrede alles das umfassen, was uns der Herr aus dem Schatz göttlicher Schrift zu lehren verliehen hat. Damit wir nun verstehen, was der Name «Kirche» in sich trägt, wissen alle Gelehrten, dass das griechische Wort ἐκκλησία, Ecclesia, auf Deutsch eine Versammlung heisst, wie wir haben Num 20: «Warum hast du die Gemeinde des Herrn in die Wüste geführt?» Hier seht ihr, dass nicht einzelne Personen, sondern eine ganze Gemeinde der Kinder Israels eine Kirche genannt wird. Daher nennt die Schrift die Versammlung von Guten und Bösen, von wenigen und vielen eine Kirche, wie Paulus der Kirche schreibt, die in Korinth ist, 1 Kor 1, und Christus gebietet, den Sünder, der zweimal ermahnt ist und sich nicht bessert, der Kirche vorzutragen. Ebenso vergleicht er sie dem Acker des guten Samens und des Unkrauts, die er beide wachsen heisst bis zu der Zeit der Ernte. Desgleichen dem Netz, das böse und gute Fische fängt. Ebenso

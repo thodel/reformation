@@ -1,50 +1,29 @@
 # Seite 25
 
-4. Abt von Freinsberg, Abt  
-Abt von Gottsatt, wegen der Disputation  
-so angesehen habe er gehört, dass das Haus  
-der Kirche das habe  
-das Höchste und er will im Halten  
+Abt von Frienisberg: abwesend.
 
-und er geben  
-von Impat auf  
-gern und gehört,  
-war gerecht und will und rücksichtsvoll und  
-will darauf sterben  
+Abt von Gottstatt: Was die Disputation betrifft, die angesetzt ist, so habe er gern gehört, dass Christus das Haupt sei, und er wolle ihn dafür halten, und er gebe ihn der Kirche; das habe er von Jugend auf gelehrt und gehört, es sei [?] gerecht und gut und christlich, und er wolle darauf sterben.
 
-Abt von Trub, dass er nicht will widerfahren,  
-und er kam zu Gerechtigkeit und Gnade  
-er noch  
-das kann guter Christi  
-Probst von Wiltz und Jachs,  
-noch  
-darauf sollte reden  
+Abt von Trub: dass er sie nicht anfechten wolle und sie als gerecht und gut anerkenne.
 
-Probst von Ettiswil, wohl  
-Probst von Wangen, approbiert  
-Probst von Buchs, approbiert in Kraft zu erkennen  
-Probst und Chorherr von Nüwenburg und  
-war da wäre und darauf ein Welts  
-möchte das tun  
-so wurd’ zwei und mein Beruf  
+Propst von Wiler: dass weder er noch irgendein guter Christ dagegen reden und fechten solle noch könne.
 
-Copio Sie, Magen, dass sie hierher standen  
-Crobst und Stift her zu Wien, dass sie Platz hergehend  
-Probst will dabei bleiben, und dabei, wie Herr  
-Besch  
+Propst von Ettiswil [?], welsch.
 
-gerettet und gegeben zu gönnen und gewesen  
-Schutz in um Gott  
-senger) weiß nicht und approbiert zu  
-vollendet  
-Herr Jörg von Kennipal, christlich und  
-gewehr  
-Herr Jost, Herr Hans Jansenmid, Herr Hans  
-Schirmeyer, Herr Urba Baungen,  
-von Ulrich  
-Am Heinrich Pfister,  
-Kaplan Herr Hans Täschermayer approbiert,  
-den  
-Weber  
-O Frau  
-Spaße
+Propst von Wangen: Approbavit (hat gebilligt).
+
+Propst von Buchsee: Approbavit (hat gebilligt), als kräftig anerkannt.
+
+Propst und Chorherren von Neuenburg, und wer da wäre und etwas dagegen tun wollte, könnte das tun: nemo (niemand).
+
+Da wurden Treger und Murner aufgerufen, da Capito sie ansprach, dass sie hervortreten sollten.
+
+Propst und Stiftsherren zu Bern: dass sie Platz hergeben [?]. Der Propst will dabei bleiben, und Dübi: wie Herr Berchtold geredet habe; und er lässt ihn als gut und gerecht gelten.
+
+Der Sänger: weiss nichts [dagegen] und billigt ihn; hat ihn um Gottes willen ermordet [?].
+
+Herr Jörg von Rennispach: dass er christlich und gerecht sei.
+
+Herr Jost, Herr Hans Isenschmid, Herr Hans Schürmeyer, Herr Urban Bamg., Herr Ulrich, Herr Heinrich Pfister.
+
+Kapläne: Herr Hans Täschenmacher. Sie billigen ihn.

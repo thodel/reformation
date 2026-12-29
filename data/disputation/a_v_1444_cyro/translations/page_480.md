@@ -1,0 +1,3 @@
+# Seite 480
+
+sondern: «Trinkt aus dem Kelch.» Das ist per synecdochen (durch Synekdoche) gut zu verstehen, wenn man auch nur vom Kelch redet, dass man damit verstehen kann, was dadurch verstanden wird, wie Paulus sagt: «Der Kelch ist das Neue Testament» usw. Darum trügen [?] seine Worte nicht. Und dass er sagt: «Was hat er ihnen anderes gegeben als das, was die Worte darbringen?»: «Iterum petit principium» (Er setzt wiederum das zu Beweisende voraus). Er begehrt eben mit dem zu beweisen, was im Streit steht. Denn wir gestehen ihm nicht zu, dass die Worte des Inhalts und Sinnes seien, wie er davon redet.

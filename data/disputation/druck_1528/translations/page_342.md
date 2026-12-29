@@ -1,12 +1,9 @@
-Seite [X]  
-**Die vierdt**  
+# Seite 342
 
-Sprechende: Saule, Saule, du prüfst mich. Was sprach der Herr: „Wo bist du?“ Aber er antwortete: „Ich bin Jesus, den du prüfst; dann sehen Christen, wie der Herr Jesus vor Damaskus durch Paulus wirkte, und nicht bestimmt, dass das Geschehene zum gerechten Gott, dem Vater des Sohnes, gehört.“  
+sprechen: «Saul, Saul, warum verfolgst du mich?» Er sprach: «Herr, wer bist du?» Der aber antwortete: «Ich bin Jesus, den du verfolgst.» Da seht, ihr Christen, wie der Herr Jesus vor Damaskus bei Paulus war und nichtsdestoweniger der ist, der zur Rechten Gottes, seines Vaters, sitzt. Ebenso zeigt es Paulus auch 1 Kor 15 an.
 
-Ich habe es den Korinthern im ersten Kapitel des Paulus gezeigt. Ich habe den Spruch (Daraus am vierten Kapitel: So denn, was euch gesagt wird, hier ist Christus, dort ist er, sollt ihr nicht glauben.) Dieses Wort wird nicht verstanden werden von unserem Sakrament, so wie wir sagen: Christus ist im Sakrament, unter dem geformten Wein und Brot, solange wir unzweifelhaft glauben, sein Fleisch und sein Blut sind, bis zum letzten Zeitpunkt, in welchem der Herr uns warnt.  
+Ferner den Spruch Mk 13: «Wenn dann jemand euch sagen wird: Hier ist Christus, dort ist er, so sollt ihr es nicht glauben.» Diese Worte wollen nicht von unserem Sakrament verstanden werden, wenn wir sagen, Christus sei im Sakrament unter der Gestalt des Weins und Brots, wie wir ja unbezweifelt glauben, dass sein Fleisch und Blut da sei, sondern ganz auf die letzte Zeit, vor welcher der Herr sie warnt: Es werden schwere Kümmernis und Trübsal auferstehen, wie sie noch nie gewesen sind von Anfang der Welt an. So zeigt denn der Text vorher und nachher klar an, dass dieser Spruch nicht so verstanden werden soll, als sei er von diesem Sakrament des Leibs und Bluts Christi geredet.
 
-Es werden schwere Kummer und Trübsal überstehen, die noch nie gewesen sind seit Anfang der Welt, wie dann der Text vor und nach klarlich angezeigt, dass dieser Spruch nicht verstanden werden soll, wird geredet von diesem Sakrament, des Leibes und Blutes Christi.  
+**Zwingli**
 
-**Zwingli +**  
-
-Alles, was hier angeführt ist, ist völlig vorher beantwortet, jedoch nur wenig aufgenommen. Als er ursprünglich spricht, wie ich dargegeben habe, soll man es verkennen, in Bedüft, ist nicht so gesagt, sondern es wird genommen für Bedüft, bezeichnet, oder wird gebraucht zur Erinnerung. Es muss auch hier nicht an allen Orten, ja, für Bedüft genommen werden, sondern da uns die Schrift von ähnlichen des Glaubens dazu zwingt. Die Apostel und Evangelisten nennen Bedüft, geschrieben haben, ist kein Wunder; wir haben von der Art ja gesprochen völlig.
+Alles, was hier angeführt wurde, ist vorhin genügend beantwortet, sehr weniges ausgenommen. Wenn er erstens sagt, ich hätte vorgegeben, man solle «ist» in «bedeutet» verkehren, so ist nicht so geredet worden, sondern «ist» wird genommen für «bedeutet», «bezeichnet», oder es wird gebraucht im Sinn von «zum Gedächtnis». Es muss darum auch nicht an allen Stellen «ist» für «bedeutet» genommen werden, sondern da, wo uns die Schrift und die Entsprechung des Glaubens dazu zwingt. Dass die Apostel und Evangelisten nirgends «bedeutet» geschrieben haben, ist kein Wunder. Wir haben aus der Art ihrer Sprache genügend

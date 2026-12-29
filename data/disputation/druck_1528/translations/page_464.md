@@ -1,18 +1,17 @@
-Seite IIX  
-Die achte Anschrift gehört allein Gott zu. Zu merken ist bei den Bildern, dass man ein Bild anbetet, wie die Heiden es getan haben, die das für ihre Götter gehegt haben, Rat und Hilfe von ihm erhalten, als ob das Holz oder Stein ihnen helfen möchten, oder Kreaturen, die dadurch dargestellt werden, wie Jupiter und Herkules. Also soll man keine haben, dass es Götzendienst wäre. Es hat auch keinen Christus, so ich hoffe, das Bild nie so gehegt. etc.  
+# Seite 464
 
-Den Spruch hat eingeführt Deuteronomium 8. Ihr sollt fleißig über die Seelen wachen. Nun habt ihr nichts gesagt, etliche Gleichnisse in dem Tag, an welchem der Herr mit euch geredet hat in Oreb, in der Mitte, in dem … etc.  
+Anbeten gehört allein Gott zu. Bei den Bildern ist zu merken: Wenn man ein Bild anbetet, wie die Heiden getan haben, die es für ihre Götter gehalten und Rat und Hilfe von ihm begehrt haben, als ob das Holz oder der Stein ihnen helfen könnten oder die Kreaturen, die dadurch bedeutet werden, wie Jupiter und Herkules – so soll man keine haben, denn es wäre Abgötterei. Es hat auch, wie ich hoffe, kein Christ die Bilder je so gehabt etc.
 
-Da ist klar zu merken, dass Gott nicht geredet hat von der Figur Christi, wie wir jetzt haben, sondern allein von seiner Gottheit, die dort nicht abgebildet ist, in dem … so er gesprochen hat: Ihr habt kein Gleichnis gesagt, was doch das … und der Weg …  
+Zum Spruch, heute angeführt, Dtn 4: «Ihr sollt eure Seelen fleissig hüten. Nun habt ihr keinerlei Gleichnis gesehen an dem Tag, an dem der Herr mit euch geredet hat am Horeb, mitten in dem Feuer» etc. Da ist klar zu merken, dass Gott nicht von der Gestalt Christi geredet hat, wie wir sie jetzt haben, sondern allein von seiner Gottheit, die da nicht abgebildet ist, indem er gesprochen hat: «Ihr habt kein Gleichnis gesehen» – was doch das Feuer und der Rauch da klar zu verstehen gaben von seiner Gottheit.
 
-Mister Wilhelm Zwingli.  
+**Meister Ulrich Zwingli**
 
-Wollt diese Lehre, die von den Fabriken mit biblischer Schrift hergebracht ist, deshalb sein, weder angezeigt noch verantwortet werden soll, lassen wir doch bei der Antwort bleiben, die ein ergebener Rat von Zürich, Bischof von Konstanz, in der Materie gegeben hat. Das andere Deuteronomium 8. dient uns, dass Gott will also reden: Ihr habt mein Bild nicht gesehen, nun also sollt ihr mich auch nicht verabsolutieren; viel weniger soll man irgendeine Kreatur zur Verehrung verabsolutieren. Hic valet locus à maiore: Dann soll man den nicht verabsolutieren, der allein Gott ist, und zu verehren ist; viel weniger soll man die verabsolutieren, die nicht zu verehren sind als Gott. Es soll hier auch gewusst sein, dass wir zuerst Bilder haben geschaffen, nachdem wir die für Gott und Helfer haben ausgeworfen, denen wir Bild gemacht haben. Das Tarmbaspiel Erasmi hat man zuerst gemacht, wo man Erasmi dafür ausgeworfen hat, dass er die Werke des inneren Lebens hiermit, weil er so nötig ist. Sein solcher Gegenwurf, die nicht aus der Schrift beschaut werden.  
+Obwohl diese Lehre aus Fabers Schriften mit [?] biblischer Schrift hergebracht ist, weshalb sie weder aufgezeichnet noch beantwortet werden sollte, lassen wir es doch bei der Antwort bleiben, die ein ehrsamer Rat von Zürich dem Bischof von Konstanz in dieser Sache gegeben hat. Die Stelle Dtn 4 dient uns. Denn Gott will so sagen: «Ihr habt nie ein Bildnis von mir gesehen; darum sollt ihr mich auch nicht abbilden.» Viel weniger soll man irgendeine Kreatur zur Verehrung abbilden. «Hic valet locus a maiore» (hier gilt der Beweisgrund vom Grösseren her). Denn wenn man den nicht abbilden soll, der allein Gott und zu verehren ist, soll man viel weniger die abbilden, die nicht wie Gott zu verehren sind. Es soll auch hier gewiss sein, dass wir erst Bilder aufgerichtet haben, nachdem wir die, denen wir Bilder gemacht haben, zu Göttern und Helfern aufgeworfen haben. Die Darmhaspel des Erasmus hat man erst gemacht, als man Erasmus als den aufgeworfen hat, der die Schmerzen des inneren Leibes wegnehme. Wir wollen es also bei solchen Einwürfen bewenden lassen, die nicht aus der Schrift geschehen.
 
-Theobaldus Huter.  
+**Theobald Huter**
 
-Mein dagegen gesprochen, beulich und unterwirft mich, gemeiner christlicher Kirche, wo ich gerettet hätte, mich wissen zu lassen und zu folgen.  
+Ich befehle meine vorgebrachten Sprüche der allgemeinen christlichen Kirche und unterwerfe mich ihr, mich weisen zu lassen und zu folgen, wo ich geirrt hätte.
 
-Zwingli.  
+**Zwingli**
 
-Wo sich gemeine christliche Kirche unterwirft, das unterwirft sich Gottes Wort. So nun der Pfarrer von Appenzell, die Bilder …
+Wer sich der allgemeinen christlichen Kirche unterwirft, der unterwirft sich Gottes Wort. Wenn nun der Pfarrer von Appenzell die Bilder

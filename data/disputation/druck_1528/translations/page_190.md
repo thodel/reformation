@@ -1,9 +1,9 @@
-Seite 81  
-Die ander  
-Butzer+  
+# Seite 190
 
-Darum folgt, dass es nicht sein kann, was solches geboren hat; und ich will ein klares Syllogismus aus den Worten Paulus’ setzen. Welches die Lehre und den Spieß verbietet, sind vom Glauben abgetreten und bringen Tadel. Die Konzilien und Prälaten, die für die christliche Kirche gelten, haben den Spieß und die Lehre verboten; darum sind sie vom Glauben abgetreten und die christliche Kirche gewässert.  
+**Bucer**
 
-Bichtuatter+  
+Darum folgt, dass es nicht sie sein kann, die solches geboten hat, und ich will einen klaren Syllogismus aus den Worten des Paulus setzen: Diejenigen, die Ehe und Speise verbieten, sind vom Glauben abgetreten und bringen Teufelslehre. Die Konzilien und Prälaten, die Ihr für die christliche Kirche zählt, haben Speise und Ehe verboten; darum sind sie vom Glauben abgetreten und keine christliche Kirche gewesen.
 
-So man, wenn die Kürze der Rede beginnt, in acht so schwere Sache, so will ich kürzlich auf die Rede Martines Butzers also Antwort geben: dass die Sätze des heiligen christlichen Kirchens, die dort von dem Abbruch des Spieß, der Lehre, des Festes und anderer gleicher Dinge von der heiligen christlichen Kirche gesetzt sind, nicht Sätze der Ungläubigen noch des Teufels sind, sondern in der Schrift gemeint sind, für das Gute gehalten und durch die christliche Kirche, von Zeiten, Personen, vernünftig und rechtlich geordnet. Das aber dieses Stück und was dergleichen möchte sein, ist in der Schrift begründet; das haben wir an vielen Orten. Das in Besonderheit zu bewahren von allen Stücken, das wurde zu lang. Ich will aber danach einige bestimmen und die Orte anzeigen, da dieselben für das Gute geachtet sind, in Hoffnung, ein irdischer frommer gehorsamer Christ wird sich solcher Ordnung der Christenheit nicht beschweren, in dem wahren, dass der Regierer des heiligen Geistes, die heilige christliche Kirche, zu seiner Beschwerde oder unbeschränkten Satz leitet oder weise. Des Fleischessens halb hat die heilige Schrift.
+**Beichtvater**
+
+Da man ja die Kürze der Rede begehrt in der so schweren Sache, so will ich kurz auf die Rede Martin Bucers so Antwort geben, dass die Satzungen der heiligen christlichen Kirche, die da sind vom Verzicht auf Speise, von der Ehe, den Festen und anderem dergleichen, von der heiligen christlichen Kirche gesetzt, nicht Satzungen der Ungläubigen noch der Teufel sind, sondern in der Schrift insgemein für gut gehalten und durch die christliche Kirche auf Zeiten und Personen vernünftig und rechtmässig geordnet. Dass aber diese Stücke, und was dergleichen sein möchte, in der Schrift gegründet sind, das haben wir an vielen Orten. Das im Besonderen von allen Stücken zu beweisen, das würde zu lang. Ich will aber dennoch etliche benennen und die Stellen anzeigen, wo diese für gut geachtet sind, in der Hoffnung, ein jeder fromme gehorsame Christ werde sich solcher Ordnung der Christenheit nicht beschweren, in dem Vertrauen, dass der Regierer, der Heilige Geist, die heilige christliche Kirche zu seiner [?] beschwerlichen oder unbilligen Satzung leite oder weise. Was das Fleischessen betrifft, hat die Heilige

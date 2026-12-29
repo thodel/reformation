@@ -1,34 +1,5 @@
-Seite [IIII]  
-Der erste  
-Actus. xvii. Kapitel gegen das göttliche Wort geheißen  
-und die wahrhaft und göttlich erfundene, haben sie nicht  
-mein besonderes Gotteswort und meine Meinung angenommen, dem  
-ernstlich angehangen (Gott habe Lob) und sich so sehr Gott  
-gegeben, nach der anfänglichen Kirche, Sitten und Ordnung  
-reformiert und gestaltet, und alle menschliche Leere abgelegt. Das aber  
-ich von ihnen angezogen, samt ich des Geistes, der Schrift berühmt,  
-beschütze mir wirklich nützlich und beziehe das auf alle meine Schriften  
-und die, so meine Predigten gehört habend. Bitte hier mein Herr  
-Prouincial, von frechen unwahren Reden, sich zu besinnen  
-und allein des göttlichen Wortes zu halten, damit die Zeit nicht unnütz  
-verzerrt werde. Ecolampadius und mit seiner leeren Rechnung wird  
-möglichlich gegeben, ob Gott will mit Ernst und Zucht in fortführender  
-Disputation, so werden die mit Liebe Gottes und der Wahrheit voll  
-ausgesprochen. zc.  
+# Seite 104
 
-Auf solche Rede, als der Prouincial anfing zu reden:  
-Erst einmal, fromme liebe Christen, es hat heute den ganzen Tag Martin  
-Buzer sehr häufig Reden eingeführt und eine lange Predigt lassen hören. zc.  
+Apg 17, gegen das göttliche Wort gehalten und sie wahrhaftig und göttlich befunden haben, haben sie nicht mein, sondern Gottes Wort und Meinung angenommen, diesem ernstlich angehangen (Gott sei Lob) und sich, so viel Gott gegeben hat, nach den Sitten und der Ordnung der anfänglichen Kirche reformiert und gestaltet, ungeachtet aller menschlichen Lehre. Dass aber ich von ihm angeführt werde, als rühmte ich mich des Geistes der Schrift, da geschieht mir wahrlich unrecht, und ich berufe mich dafür auf alle meine Schriften und auf die, die meine Predigten gehört haben. Ich bitte hier meinen Herrn Provinzial, sich vor frevelhaften, unwahren Reden zu hüten und sich allein an das göttliche Wort zu halten, damit die Zeit nicht unnütz verzehrt werde. Über Oekolampads und meine Lehre wird, so Gott will, jedermann mit Ernst und Zucht in der fortlaufenden Disputation Rechenschaft gegeben, sofern man sie mit Liebe zu Gott und zur Wahrheit vollstrecken wird usw.
 
-Und als die Präsidenten wollten bedrücken, der erwähnte  
-Herr Prouincial wollte die Predicanten von Straßburg, ihres Handels halb,  
-so sei gegen einander Hand, weitere Anstöße und lange Reden brauchen zu  
-gegenwärtiger Disputation, nichts dient, haben meine Herren die Präsidenten,  
-Herren Rhåten und Burger zu Bern Ordnung zu Abstellung von  
-schwerwiegenden und unnötigen Reden angesprochen, eröffnet.  
-
-Nämlich dass man bei der Schrift beleben sollte und nach Inhalt meines  
-Herrn Mandat disputieren sollte und aller Schmutzworte und Anklagen der Personen ganz ab  
-sein. Und wie der Prouincial und die Predicanten von Straßburg miteinander gehandelt haben,  
-so soll diese Zeit angesetzt werden und demnach geeignete Zeit einander darum ersuchen.  
-Wo
+Als auf diese Rede der Provinzial anfing zu reden: Ehrsame, fromme, liebe Christen, es hat heute den ganzen Tag Martin Bucer viele seltsame Reden angeführt und eine lange Predigt hören lassen usw., und als es die Präsidenten bedünken wollte, dass der genannte Herr Provinzial die Prädikanten von Strassburg wegen ihrer Sache, die sie gegeneinander haben, weiter antasten und lange Reden gebrauchen wolle, die zu der gegenwärtigen Disputation nichts dienten, haben meine Herren, die Präsidenten, die Ordnung der Herren Räte und Burger zu Bern eröffnet, die zur Abstellung umschweifender und unnötiger Reden angesetzt ist: nämlich, dass man bei der Schrift bleiben und nach Inhalt des Mandats meiner Herren disputieren solle und alle Schmähworte und das Antasten der Personen ganz unterbleiben sollen. Und was der Provinzial und die Prädikanten von Strassburg miteinander zu verhandeln haben, das solle für diese Zeit eingestellt werden, und sie sollten einander danach zu gelegener Zeit deswegen angehen.

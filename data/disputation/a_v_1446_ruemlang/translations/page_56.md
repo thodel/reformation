@@ -1,42 +1,5 @@
 # Seite 56
 
-aus  
-Actum 15.  
-Das zu schatt ettwan ein ussz inen beschettigette,  
-und si ertledigett wurdend irr kranckhart  
-Actum, priorem, ist primo uffgestanden, under  
-oder andern und hat den Mangel verlegt  
-da zal der apostel und durch gschafft.  
-bewernt, das es mit weis ein ein an  
-zudes statt zerzollen, zy zu dem ersten  
-Concilio alß da geschriemßet, da gfragt  
-ward, ob man die Gebote und Beschwerdung  
-des Willens Satz ... auflegen, wenn die  
-bekern wurden, aus der heidischen Schaffen, da ist  
-er gewesen, der den ersten Sentenz geben hatte  
-Ich am fünften Kapitel Actum de Quanias und  
-Zophara, hätten einen Acker gekauft und etwas  
-dessen geben verholen ... dahin behalten hat  
-Sant Peter ... selbst ... gestraft mit dem  
-gähen tod etc.  
-Ich der inneren Regierung und sind gefallen  
-mit samt der anderen Aposteln  
-hat er  
-mit Sant Paul wohl möchten sagen 19 halb euch  
-in Christus Jesus geboten durch das Evangelium  
-Actum 2 cap. hat er dasselbe Amt  
-die  
-bewiesen, dass er sprach, wirksam Buße und  
-wird über ein ... gerichtet, in der  
-namens des Herrn Jesu so werden ... empfangen  
-und die  
-der Heilige Geist die Schriften alle darbringen,  
-a  
-von Vören ... König  
-gelesen die  
-bewerten, dass der heilig ...  
-hat Gewalt empfangen, und auch den Selbigen  
-gebruchn, der Regierung halb der heiligen Kirchen  
-darum er mit samt den anderen das Geschehen  
-ein Fürst von allem und 19 & Ort  
-XX iiii phate
+sein Schatten etwa einen von ihnen beschatte», und sie wurden von ihrer Krankheit erlöst. Apg 1: Petrus ist unter den anderen aufgestanden und hat den Mangel in der Zahl der Apostel vorgelegt und durch Schrift bewiesen, dass es nötig sei, einen an Judas’ Statt zu erwählen. Ebenso im ersten Konzil, Apg 15, wie da geschrieben steht, als gefragt wurde, ob man die Gebote und Beschwerung des alten Gesetzes denen auferlegen sollte, die aus der Heidenschaft bekehrt wurden: Da ist er es gewesen, der das erste Urteil gegeben hat. Ebenso Apg 5, als Hananias und Saphira einen Acker verkauft und etwas von dem Geld verhohlen und zurückbehalten hatten, da hat Sankt Peter dieselben mit dem jähen Tod gestraft etc.
+
+Ebenso der inneren Regierung und Ordnung wegen hat er samt den anderen Aposteln mit Sankt Paul wohl sagen können: «Ich habe euch in Christus Jesus geboren durch das Evangelium.» Ebenso hat er Apg 2 dasselbe Amt auch bewiesen, als er sprach: «Wirkt Busse, und ein jeder werde getauft in dem Namen des Herrn Jesus, so werdet ihr den Heiligen Geist empfangen.» Diese Schriften alle und dergleichen, deren man noch viele darbringen könnte, beweisen, dass der heilige Sankt Petrus Gewalt empfangen und dieselbe auch gebraucht hat, die Regierung der heiligen Kirche betreffend. Darum ist er samt den anderen als ein Fürst über die ganze Erde gesetzt, wie es im 44. Psalm

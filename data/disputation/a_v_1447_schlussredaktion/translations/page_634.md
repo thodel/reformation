@@ -1,30 +1,13 @@
 # Seite 634
 
-(C
-268
-Die Buches, der Schlussrede.
-Ein Leib, so mögen auch eure für uns bitten, es be-
-wahre ihn zu einem Überfluss, usw. dann blicke Apoka-
-lypse Kapitel fünf und sechs. Und da das Lamm das Buch nahm, da
-fielen die vier Tiere und vierundzwanzig Ältesten
-vor das Lamm und hatte ein jeglicher Harfen und
-goldene Schalen voll Geruchs, welches sind die Gebete
-der Heiligen, beschreibt der heilige Johannes, das
-Gebet der auserwählten Heiligen im Himmel.
-Meister Ulrich Zwingli,
-ist genug gesagt, wie die auserwählten Gottes in der
-Einheit Christi Glieder sind und unsere Mit-
-glieder und dass unsere Mitglieder, des Achtnams,
-so noch hier ist, euer, vermögen die Worte Pauli nicht
-[aus] 1. Korinther Kapitel zwölf. Denn die Mängel,
-die da der hiesigen Kirche zu geben werden, geziemen
-ihnen nicht. Usw. Offenbarung, nahmen wir die
-ihm Kundschaft um, denn es nicht ein Bibelstelle
-blickt ist, wie wohl alles, das sie dergleichen Harm möchte
-suchen, uns dient und nicht ihm.
-Gidius Mauer
-So Meister Ulrich aufrichtet und gibt nach, die
-auserwählten Heiligen im Himmel, seien Glieder Chri-
-sti, aber nicht, wie wir Glieder Christi genannt wer-
-den. Usw. dem Volgot aber, dass die auserwählten Hei-
-ligen, Gott für uns bitten mögen, [denken] wir
+**Die sechste Schlussrede**
+
+ein Leib. So können sie auch für uns bitten. Das beweise ich zum Überfluss aus dem Buch der Apokalypse, Kap. 5: «Und als das Lamm das Buch nahm, da fielen die vier Tiere und vierundzwanzig Ältesten vor dem Lamm nieder, und ein jeglicher hatte Harfen und goldene Schalen voll Räucherwerk, welches die Gebete der Heiligen sind.» Hier beschreibt der heilige Johannes das Gebet der auserwählten Heiligen im Himmel.
+
+**Meister Ulrich Zwingli**
+
+Es ist genug gesagt, wie die Auserwählten Gottes in der Seligkeit Glieder Christi und unsere Mitglieder sind. Dass sie aber unsere Mitglieder des Leibes seien, der noch hier ist, das geben die Worte des Paulus in 1 Kor 12 nicht her. Denn die Mängel, die da der hiesigen Kirche zugeschrieben werden, geziemen ihnen nicht. Aus der Apokalypse nehmen wir kein Zeugnis an, denn sie ist kein biblisches Buch, wiewohl alles, was sie dergleichen hierher ziehen könnten, uns diente und nicht ihnen.
+
+**Egidius Murer**
+
+Wenn Meister Ulrich spricht und zugibt, die auserwählten Heiligen im Himmel seien Glieder Christi, aber nicht so, wie wir Glieder Christi genannt werden, so folgt aber daraus, dass die auserwählten Heiligen Gott für uns bitten können. Denn wir

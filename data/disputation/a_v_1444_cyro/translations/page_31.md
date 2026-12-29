@@ -1,0 +1,3 @@
+# Seite 31
+
+das Wörtlein unicum, einzig, weder in diesen noch in dergleichen Sprüchen irgendwo steht, so zweifelt der Einfältige nicht unbillig, ob nicht vielleicht eine Untreue da verborgen sei. Zum Ersten wegen der anderen eigentümlichen Verrichtungen, die das Haupt über die Glieder des Leibes hat, dass es die anderen Glieder weist und regiert in den äusseren Werken. Zum Zweiten, dass die göttliche Schrift anzeigt, dass Christus auch einen Statthalter der gemeinen Kirche hier auf Erden gesetzt hat, dessen Gewalt auch im Himmel Kraft hat. Davon haben wir Joh 1: Als Andreas seinen Bruder Simon zu dem Herrn Jesus führte und sprach: Wir haben den Messias gefunden, da der Herr Jesus den Simon ansah, da sprach er: Du bist Simon, ein Sohn des Johannes; du wirst

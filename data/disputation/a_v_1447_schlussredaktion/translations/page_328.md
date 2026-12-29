@@ -1,56 +1,9 @@
 # Seite 328
 
-molt
-d'Arthall
-[unleserlich] und dies
-fünf Nordost
-ein Schiffe
-gefördert
-und meist
-P. der Vater
-Er ist
-r, mit ren
-in unser
-+ von uns
-Tatsache,
-Gericht
-zeigt, dass
-nad, buij
-Losgott
-Eifer Tugend
-Fuß
-mit Willen
-emaind
-ins Verste
-mitt
-136
-Die dritte Schlussrede
-Gott ist hier, der da rechtfertigt, wer will verdam-
-men, Christus ist hier, der gestorben ist, ja viel
-mehr, der auferweckt ist, welcher ist zur Rechten
-Gottes, und vertritt uns, hier vernehmen [ihr] from-
-men Christen, dass Gott sein gnädiges Verheissen, und
-seine Liebe gegen uns, mit seinem eignen Sohn bezeugt,
-so er im Tod für uns gegeben ist, zum an-
-deren, wer will die Auserwählten beschuldigen, so Gott
-der ist, der sie rechtfertigt, um Christus willen,
-In Ihm. hat Gott der Vater ein Wohlgefallen, Es
-ist auch kein Namen unter dem Himmel, in dem
-uns Heil widerfahre, dann der Name unsers Herren
-Jesu Christi, Actorum. mij. Dann er hat sich
-selbst für uns gegeben, auf dass Er uns erlöste von
-aller Bosheit, ad Titum. ij. Er erlöst auch mit
-Namen von aller Bosheit, dann Er ist die Begnadi-
-gung für unsere Sünden, und nicht für unsere goldenen
-allem, sondern für der ganzen Welt, prima Johan:
-nis. ij. So solche und dergleichen Gottes Wort, ha-
-ben uns bewegt, mit dieser Schlussrede zu bekennen,
-dass Christus sei allem unser Weisheit, gerechtfertigt,
-Erlösung, und Begnadigung, für aller Welt und
-Carus volgot, dass ein [unser] Verdienst der Pati-
-keit, oder ein ander Genugtun für die Sünd, bekennen,
-ist Christum verleugnen, dann Er spricht durch
-den Propheten Esaias. lxiijo. Ich hab um mich
-gesucht, und niemand war mein Helfer geholfen,
-Ich habe gesucht, und niemand war, der mir behilf-
-lich wäre, was ist das anders, dann das Chri-
+**Die dritte Schlussrede**
+
+Gott ist hier, der da rechtfertigt. Wer will verdammen? Christus ist hier, der gestorben ist, ja viel mehr, der auferweckt ist, welcher zur Rechten Gottes ist und uns vertritt.
+
+Hier vernehmt Ihr frommen Christen, dass Gott seine gnädige Verheissung und seine Liebe gegen uns mit seinem eigenen Sohn bezeugt, da er für uns in den Tod gegeben ist. Zum Zweiten: Wer will die Auserwählten beschuldigen, da Gott der ist, der sie um Christi willen rechtfertigt? An ihm hat Gott der Vater ein Wohlgefallen. Es ist auch kein Name unter dem Himmel, in dem uns Heil widerfahre, als der Name unseres Herrn Jesus Christus, Apg 4. Denn er hat sich selbst für uns gegeben, auf dass er uns von aller Bosheit erlöste, Tit 2. Er spricht auch ausdrücklich: von aller Bosheit. Denn er ist die Begnadigung für unsere Sünden, und nicht für unsere Sünden allein, sondern für die der ganzen Welt, 1 Joh 2.
+
+Solche und dergleichen Gottesworte haben uns bewegt, mit dieser Schlussrede zu bekennen, dass Christus allein unsere Weisheit, Gerechtigkeit, Erlösung und Begnadigung für die Sünde aller Welt sei. Daraus folgt, dass ein anderes Verdienst der Seligkeit oder ein anderes Genugtun für die Sünde zu bekennen heisst, Christus zu verleugnen. Denn er spricht durch den Propheten Jesaja, Jes 63: Ich habe um mich gesehen, und niemand war mein Gehilfe. Ich habe gesucht, und niemand war, der mir behilflich wäre. Was ist das anderes, als dass Christus

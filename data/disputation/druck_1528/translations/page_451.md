@@ -1,17 +1,15 @@
-Seite 218  
-Schlußrede CCXVIII  
+# Seite 451
 
-den und fügen in die verschiedene Finsternis. Wo solche Finsternis ist und solche Banden zusammen weinen und klagen, kann ein Kerker rechtfertigt werden.  
+und Füssen in die äusserste Finsternis zu werfen. Wo solche Finsternis ist und solches Binden samt Weinen und Zähneklappern, kann das zu Recht ein Kerker genannt werden.
 
-Buchstab  
-Und der Titel des angezeigten Psalms ist mir nicht bekannt; ich halte mich an den Psalm. In Esaias heißt es: David hat von Saul gesegnet worden, und doch ist seine Anfechtung nicht gegen mich gerichtet. Ich möchte jedoch sagen, dass ein Kerker genommen werden sollte für die Verdammten nach origenischer Art; das ist nicht mein Wille, denn ich glaube nach dem Inhalt aller Schrift, dass die Verdammnis ewig ist. Dann ist allein meine Meinung und mein Urteil, dass das Wort‑Kerker‑Verhältnis nicht ewig ist und wie vieles durch mich eingeführt wurde, bleibe ich dabei. Dass die notwendige Finsternis ebenfalls ein Kerker genannt werden kann, lehne ich nicht ab; das Wort‑Kerker ist jedoch nicht das eigentliche Ziel.  
+**Buchstab**
 
-S. Ecolampadius  
+Von dem Titel des angezeigten Psalms weiss ich nichts. Ich behelfe mich mit dem Psalm und mit Jesaja. Dass David begehrt hat, von Saul befreit zu werden, und diese seine Anfechtung einen Kerker genannt hat, ist nicht gegen mich. Dass ich aber sagen wollte, ein Kerker solle nach der Art des Origenes für die Verdammnis genommen werden, ist nicht mein Wille; denn auch ich glaube nach dem Inhalt der ganzen Schrift, dass die Verdammnis ewig ist. Vielmehr ist allein das mein Vorhaben und meine Absicht, dass das Wörtlein «Kerker» einen Aufenthaltsort bezeichne, der nicht ewig ist. Und wie dies durch mich angeführt ist, dabei bleibe ich. Dass die äusserste Finsternis auch ein Kerker genannt werden kann, lehne ich nicht ab; das Wörtlein «Kerker» aber steht nicht dabei.
 
-Der Verstand der Schrift ist dargelegt, damit wir sie lesend bewahren.  
+**D. Oekolampad**
 
-Theobaldus Hüter, Pfarrer zu Appenzell.  
+Der Sinn der Schrift ist dargetan; dabei lassen wir es bleiben.
 
-Im zweiten Jahr des Königs, im fünften Monat: Wie König David gesündigt hat, so zeigte der Prophet Nathan, dass er wegen seiner Sünde leidete und von Gott vergeben wurde. Dann sprach er: „Ich habe dem Herrn gesündigt und erkenne meine Sünde.“  
+**Theobald Huter, Pfarrer zu Appenzell**
 
-Jü ij
+Ihr habt 2 Sam 12, wie der König David gesündigt hat. Als es ihm der Prophet Natan anzeigte etc., hat er Reue und Leid über seine Sünde gehabt, und sie wurde ihm von Gott vergeben; denn er sprach: «Ich habe gegen den Herrn gesündigt» etc. und bekannte seine Sünde.

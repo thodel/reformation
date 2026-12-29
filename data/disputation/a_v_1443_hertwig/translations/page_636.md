@@ -1,0 +1,5 @@
+# Seite 636
+
+**Der siebte Artikel oder die siebte Schlussrede, vom Fegfeuer**
+
+Diese Schlussrede ist zum Teil genügend bewiesen in der dritten, da wir Christus bekennen als unsere einzige Weisheit, Gerechtigkeit, Erlösung und Bezahlung für die Sünde der ganzen Welt. So folgt notwendig, dass kein anderes Genugtun und Bezahlen für die Sünde den Verstorbenen nachzutun sein kann als das Leiden Christi. Zum anderen, Joh 3, spricht der Herr: «So hat Gott die Welt lieb gehabt, dass er seinen einzigen Sohn gab, auf dass alle, die an ihn glauben, nicht verloren werden, sondern das ewige Leben haben. Denn Gott hat seinen Sohn nicht in die Welt gesandt, dass er die Welt richte, sondern dass die Welt durch ihn selig werde. Wer an ihn glaubt, der wird nicht gerichtet; wer aber nicht glaubt, der ist schon gerichtet.» Hier ist offenbar, dass den Gläubigen das ewige Leben folgt nach ihrem Abschied aus dieser Zeit. Nun wäre aber das Leben nicht ewig, wenn die arme Seele erst eine lange Zeit im Fegfeuer nicht [?] brennen und braten, erst genugtun müsste. Und wer

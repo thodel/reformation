@@ -1,0 +1,5 @@
+# Seite 545
+
+geboren der Heiland der Welt.» Sollte nun an diesen beiden Orten das Wörtlein «ist» für «bedeuten» genommen werden – was könnte uns daraus in künftiger Zeit entstehen?
+
+Ferner von dem Spruch Joh 6, «Das Fleisch ist nichts nütze», gestern der Länge nach durch Benedikt, Pfarrer zu St. Gallen, dargetan: Den will Meister Ulrich mit seiner Erklärung und seinem Verständnis auf das Fleisch Christi ziehen. Dieses sein Verständnis nehme ich nicht an. Denn der Herr Jesus Christus redet schlicht und trocken: «Das Fleisch ist nichts nütze», und lässt das Wörtlein «mein» weg, da er doch vorher immer und meistenteils, wo er von seinem Fleisch redet, «mein Fleisch» usw. gesprochen hat. Dabei ist wohl zu verstehen, dass der Herr nicht von seinem Fleisch geredet hat, sondern von dem fleischlichen Verständnis; wie der Herr auch Petrus anzeigt, Mt 16: «Fleisch und Blut haben dir das nicht geoffenbart, sondern mein Vater, der im Himmel ist.» Desgleichen auch Paulus, 1 Kor 15, wo er sagt: «Fleisch und Blut können das Reich Gottes nicht besitzen» usw.; Röm 8: «Die Weisheit des Fleischs ist Gott verhasst» usw.

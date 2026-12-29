@@ -1,14 +1,13 @@
-Seite CLXXXI  
-Schlussrede  
+# Seite 377
 
-täglichen Opfer der Dankesagung und des Widergedächtnisses der Maß nicht darum, dass wir Christus sein Leiden anderen unterlegen, das begann mit dem Widergedächtnis, das vor allererstem Opfer verbrachte; ich will es bewahren mit dem Spruch und den Worten, die Christus gesprochen hat: das klingt in meiner Erinnerung.  
+täglichen Opfer der Danksagung und des Wiedergedächtnisses der Messe. Nicht darum, dass wir Christus sein Leiden mindern wollten, sondern das Begehen im Wiedergedächtnis des vorher einmal vollbrachten Opfers will ich beweisen mit dem Spruch und den Worten, die Christus geredet hat: «Das tut zu meinem Gedächtnis.» Denn Paulus hat uns an die Korinther das Gedächtnis ausgelegt; dieses steht in der Verkündigung des Sterbens Christi. Das ist aber offenkundig, denn die Evangelisten zeigen klar an, wie da das Osterlamm des alten Gesetzes beendet und das Osterlamm der Kirche eingesetzt worden ist. «Denn es war nötig», spricht der Text, «dass das Osterlamm getötet wurde.» Nun hält die Schrift Ex 12 fest, dass das Osterlamm geopfert und danach gegessen wurde. Wenn nun Christus, der das rechte Osterlamm ist, wie Paulus spricht, nach dem alten das neue eingesetzt hat und sagt: «Das tut zu meinem Gedächtnis», was hat er ihnen anderes befohlen als das, was die Alten getan hatten? Das ist opfern und geniessen, wie es dann auch Christus nach der Ordnung Melchisedeks ohne Zweifel in seinem Nachtmahl erfüllt hat.
 
-Der Apostel Paulus zu den Korinthern hat uns die Erinnerung auferlegt, die selbe Stadt in Verkündigung des Sterbens Christi. Das ist jedoch gewiss; dann zeigen die Evangelisten klar, wie das Osterlamm des alten Gesetzes und des neuen Gesetzes das Osterlamm der Kirche ist: dass es nötig ist, spricht der Text, dass das Osterlamm gerettet wurde. Nun hält die Schrift in Exodus XII, dass das Osterlamm geopfert und danach gegessen wurde. So nun Christus, der das wahre Osterlamm ist, spricht Paulus nach dem alten Gesetz: das klingt in meiner Erinnerung.  
+**Bucer**
 
-Was hat er sonst noch bewirkt, als dass die Alten das bereits getan hatten? Das ist opfern und essen, wie dann auch nach der Ordnung Melchisedechs, ohne Zweifel: Christus hat in seinem Nachtmahl erfüllt.  
+Des Brots [?] Christi gedenken und ihm danksagen heisst nicht, ihn wieder aufopfern, und auf unseren Syllogismus haben wir noch keine Antwort. Wie man des Leidens Christi durch den Glauben und nicht die Messe teilhaftig werden muss, ist bei dem dritten Artikel genügend erklärt.
 
-**Butzer**  
-Des Brods Christi gedenken und ihm danken heißt nicht, dass wir Wideraufopfern; und von unserem Silogismus haben wir noch keine Antwort. Wie man des Leids Christi durch den Glauben und nicht durch das Maß sich vorher teilhaftig werden muss, nach dem dritten Artikel genug am 98. Blatt erklärt.  
+[Rand: Siehe hievor am 98. Blatt.]
 
-**Gilg Murer**  
-Das Widergedächtnis Christi, seines Leidens und Sterbens, mag genannt werden nach der Schrift ein Tag 33.
+**Gilg Murer**
+
+Das Wiedergedächtnis Christi, seines Leidens und Sterbens, kann nach der Schrift ein

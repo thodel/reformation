@@ -1,0 +1,5 @@
+# Seite 335
+
+Welt. Daraus folgt, dass ein anderes Verdienst der Seligkeit oder eine andere Genugtuung für die Sünde zu bekennen heisst, Christus zu verleugnen. Denn er spricht durch den Propheten Jesaja, 63: «Ich habe um mich gesehen, und niemand war mein Gehilfe; ich habe gesucht, und niemand war, der mir behilflich gewesen wäre.» Was ist das anderes, als dass Christus allein das Werk unserer Erlösung vollbracht hat? Darum gibt es kein Mitverdienst noch Verdienst, das dem Werk der Erlösung und der ewigen Seligkeit angemessen wäre.
+
+Hiermit sollen aber alle frommen Christen verstehen, dass uns das Wort Gottes überall zu den Werken und Früchten des Geistes ermahnt, die unseren Glauben und unsere Liebe bezeugen, Röm 1. Aber vor dem Vertrauen auf die Werke und davor, sie sich eigennützig anzurechnen, warnt uns drohend alle Schrift, Dtn 9, Jes 10, Tit 2 und 3, und der Herr mit einem Gleichnis vom Pharisäer, der da nicht ein Ehebrecher und nicht ein Räuber war, sondern darum Gott lobte, fastete und all sein Gut verzehntete, der also von sich aus gerecht und fromm [?] war, und von dem Zöllner, der an seine Brust

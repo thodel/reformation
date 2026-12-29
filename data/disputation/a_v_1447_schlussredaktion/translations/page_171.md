@@ -1,34 +1,3 @@
 # Seite 171
 
-**Text:**
-# Einigkeit
-
-Abendlich
-Das dies die heilige christliche Kirche ist, deren
-einziges Haupt Christus und der Papst ist.
-Die
-Vorhergesagten, dem Wort Gottes geboren, sind im Wesentlichen beschlossen
-Der Familien, die im Selbigen bleiben. Danach
-lebt, ungeachtet dessen, was die Welt sonst tut.
-Sie werden vor dem Richterstuhl Christi Jesu
-und mit Feuer und in anderen Kirchen
-Rechenschaft geben müssen und in den
-Konzilien oder päpstlichen Kirchen. Darum
-wollt in zu brüchiger und allem beständiger
-Kirche kommen. So lasst euch, liebe Christen,
-nicht scharf, listig täuschen, der Menschen
-auf die verwahrloste und beschmutzte Ge-
-meinde der Päpstlichen abziehen, sondern gebt
-Raum und statt dem Wort des, der euch einst ge-
-schaffen und durch das Blut seines Sohnes euch
-erkauft hat. Hört nicht die Stimme
-Fremder, die sich selber suchen, wie ihr's
-begreifen müsst, sondern hört die lebende
-Macht
-jene Stimm des einzigen Hirten eurer
-Seelen Jesu Christi, der da spricht "Kommt
-zu mir, nicht zu meinem Statthalter oder
-Komitees, sondern zu mir: Alle, die ihr
-Mühe
-beladen seid, ich will euch erquicken."
-Zu diesem geführt, haben sich gewissen
+dass dies die heilige christliche Kirche ist, deren einziges Haupt Christus, nicht der Papst ist, die aus dem Wort Gottes geboren ist, nicht aus dem Beschluss der Konzilien, die in demselben bleibt und danach lebt, ungeachtet dessen, was alle Welt sonst tue. Ihr werdet vor dem Richterstuhl Christi Jesu, und nicht [?] für euch und nicht für andere Kirchen, Rechenschaft geben müssen, und nicht vor den Konzilien oder der päpstlichen Kirche. Darum: Wollt ihr zu göttlicher und allein beständiger Einigkeit der Kirche kommen, so lasst euch, liebe Christen, ja kein scharfes, listiges Geschwätz der Menschen auf die überaus hässliche und besudelte Gemeinde der Päpstler abziehen, sondern gebt Raum und Statt dem Wort dessen, der euch geschaffen und durch das Blut seines Sohnes teuer erkauft hat. Hört nicht die Stimme der Fremden, die sich selber suchen, wie ihr es mit Händen greifen müsst, sondern hört die lebendig machende Stimme des einzigen Hirten eurer Seelen, Jesus Christus, der da spricht: Kommt zu mir (nicht zu meinem Statthalter oder den Konzilien, sondern zu mir), all ihr Beladenen, ich will euch erquicken. Zu diesem euch zu führen, haben sich beflissen

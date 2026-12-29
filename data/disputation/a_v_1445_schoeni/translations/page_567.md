@@ -1,0 +1,7 @@
+# Seite 567
+
+Christus Gott dem Vater aufzuopfern, der Schrift zuwider ist und eine Lästerung für das Priestertum, Opfer, Leiden und Sterben Christi?
+
+Dass sie aber der Missbräuche halben ein Gräuel vor Gott sei, findet sich so: Alles, was ausserhalb der Einsetzung Christi in der Messe jetzt gebraucht gefunden wird, das der Ehre Gottes nachteilig, dem Glauben und der Liebe zuwider ist, das ist ein Gräuel vor Gott.
+
+Erstens, dass der Priester die Sakramente allein empfängt und denen, welchen er sie mitteilen sollte, über die Achsel bietet, gegen die Tat Christi. Zweitens, dass christliche Freiheit gebrochen wird mit dem Salböl, den Kleidern, Kreuzen, Zeremonien, Personen und Zeiten der Priester, nach Stiftung und Inhalt ihrer Pfründen. Drittens, dass ohne Glauben und Liebe, so viel an auswendigen Früchten erkannt werden kann, von Priestern, die ein ärgerliches Leben führen, die Messe alle Tage gehalten wird. Heisst das nicht die Sakramente, von Gott eingesetzt, verlästern? Viertens, dass den Laien jährlich die Sakramente verboten werden, wenn sie in Ärgernis leben, und die Pfaffen, obschon sie die Bösesten sind, alle Tage die Sakramente handeln. Fünftens, dass die Messe, Gott gebe wie der Pfaffe ist, allezeit gut sei, den Lebendigen und den Toten heilsam; während doch das Gericht Gottes nicht über die Einsetzung Christi kommt, sondern über den, der es unwürdig gebraucht. Sechstens: die Pracht und die Unkosten der Messkleidung in Gold, Silber, Seide, Samt, was dem Glauben zuwider ist, weil das Verdienst

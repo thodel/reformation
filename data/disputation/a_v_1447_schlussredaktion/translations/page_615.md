@@ -1,33 +1,9 @@
 # Seite 615
 
-Maas
-C
-der Diebstahl
-Die fünfte Schlussrede
-Gott, oh je, wegen der Zusagen, Zeremonien, Krügen,
-Kleidungen, Personen usw., von ihm mit Christo,
-noch nicht genügsam von ihm unterrichtet. Der kost:
-baren Messgewänder halben, haben wir gleichförmige
-zur Bedeutung in Gestalt, als Exodus xxviii. xxxv.
-xxxviiijo. Und wie Maria Magdalena den Glau-
-ben in Christum mit aufwendigen sichtbaren
-Werken bestätigt hat, Lukas vii o. Also mag auch
-ein jeglicher Christ nach seinem Willen Gott mit
-äusserlichen, unnötigen Gaben und Zeremonien dienen,
-wie wohl darum zuzeiten grosser Missbrauch geübt
-werden der Orden halben. Und Missbräuche, so von
-ihm weiter eingeführt, begänne ich nicht zu beschreiben,
-Sondern sage ich, dass wir viel Unfrieden davon haben,
-denn Jeremia v. geschrieben steht, unsere Sünde
-haben verhindert die guten Dinge von uns. Eben-
-gleichen Hosea vije. Es ist kein Wahrheit, kein Barm-
-herzigkeit, kein Wissen Gottes in dem Erdreich.
-Der Fluch, die Lügen, der Totschlag, der Ehebruch
-sind hineingeflossen und hat ein Blut das andere
-erreicht, und von deswegen wird weinen das
-Erdreich und wird bekümmert ein jeglicher, der darin
-wohnt. Daraus weiter folget, dass wir von Sünden
-und Missgeschicken wegen Unruhe haben.
-Berchtold Haller,
-Paulus zu den Galatern am v. ermahnt uns, dass
-wir beständig bleiben in der Freiheit, damit uns
+**Die fünfte Schlussrede**
+
+Gott sei wegen des Zusatzes, der Zeremonien, Kreuze, Kleidungen, Personen usw.: Darüber bin ich von ihm mit Schrift noch nicht genügend unterrichtet. Was die kostbaren Messgewänder betrifft, haben wir ein entsprechendes Vorbild im Gesetz, wie Ex 28, 35, 39, und wie Maria Magdalena den Glauben an Christus mit äusserlichen, sichtbaren Werken bestätigt hat, Lk 7. Ebenso kann auch ein jeglicher Christ nach seinem Willen Gott mit äusserlichen Dingen, Gaben und Zeremonien dienen, wiewohl hierin zuweilen grosse Missbräuche geübt werden. Was die Sünden und Missbräuche betrifft, die von ihm weiter eingeführt sind, so begehre ich sie nicht zu beschirmen, sondern ich sage, dass wir viel Unheil davon haben. Denn Jer 5 steht geschrieben: «Unsere Sünden haben die guten Dinge von uns abgehalten.» Desgleichen Hos 4: «Es ist keine Wahrheit, keine Barmherzigkeit, kein Wissen von Gott auf der Erde. Der Fluch, die Lügen, der Totschlag, der Ehebruch, der Diebstahl sind hereingeflossen, und ein Blut hat das andere erreicht. Und deswegen wird die Erde weinen, und ein jeglicher, der darin wohnt, wird geschwächt.» Daraus folgt deutlich, dass wir wegen der Sünden und Missbräuche Unruhe haben.
+
+**Berchtold Haller**
+
+Paulus ermahnt uns in Gal 5, dass wir beständig in der Freiheit bleiben, mit der uns

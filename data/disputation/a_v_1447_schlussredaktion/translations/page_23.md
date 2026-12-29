@@ -1,74 +1,7 @@
 # Seite 23
 
-**Text:**
-de mesme
-die vergenden wort erlutert, Da verstan all
-fromm christen Das die gemeinstrafft den
-min hatt om
-wenligen Ist die Kilch.
-gettliche gemeinstchafft etwas darin so gemein
-Wie dann ein gemeine burger schafft In Iren
-rechten freyenen vnnd dergengen gemein
-Allso omen die heillich Christen,
-bratt
-lich kilch Ir gemeinsthafft hatt, Alß pant¬
-ad Exche. 4o, ein lijb vnnd ein geist ein ha
-ein glauben/ ein touff, ein pot, omme vattet
-vnnser aeler, So viel min In der gantzen
-weeld zerstreuwt, In disem gemeinschafft
-hende machen so ein kirchen pottes. Diser
-klechen houpt ist Christus, Ephe: 5 Ir wider
-sollend gehorsamen, vwern mannen Als
-Dem hern, denn der man ist sein, haupt sine
-hußfrouwen, wie Christus ist ein haut siner
-klechenn vnnd er Ist sins lyes heillanne
-Alß nun der ist ein furst vnnd fuer om
-gepieter, ein regierer vnnd schwmer siner thus¬
-fouwen vnnd hatt alle guter mit Iren ge¬
-mein. Duldet sy ouch Inn alles schwachen
-Als die blödern gesthöpfft. Also Ist christus
-„ fürst
-ein„ vnnd funxer vund gepieter, Esaye: 55
-Ezechi: zu/ Ein Regierer vnnd schwmer, siner
-gespons der kleegen, vnne allso aebenn
-Monsieur
-3.
-Monsieur de
-Monsieur les
+die vorangehenden Worte erläutert. Da verstehen alle frommen Christen, dass die Gemeinschaft der Gläubigen die Kirche ist.
 
-**Übersetzung:**
+Nun hat jede Gemeinschaft etwas, worin sie gemeinsam ist, wie eine allgemeine Bürgerschaft in ihren Rechten, Freiheiten und dergleichen Gemeinsames hat. So hat auch die heilige christliche Kirche ihre Gemeinschaft, wie Paulus sagt, Eph 31 [?]: «Ein Leib und ein Geist, ein Herr, ein Glaube, eine Taufe, ein Gott und Vater unser aller.» So viele nun, in der ganzen Welt zerstreut, diese Gemeinschaft haben, die bilden eine Kirche Gottes.
 
-Ebenso
-werden die vorangegangenen Worte erläutert. Da verstehen alle
-frommen Christen, dass die Gemeinschaft, die
-am
-wenigsten ist, die Kirche.
-Göttliche Gemeinschaft ist etwas, das so gemein ist,
-Wie dann eine bürgerliche Gemeinschaft in ihren
-Rechten, Freiheiten und dem gemeinsamen Umgang.
-Also haben die heiligen Christen,
-(unverständlich)
-wirklich die Kirche, ihre Gemeinschaft. Als ob (Psalm)
-ad Exche. 40, ein Leib und ein Geist, ein
-ein Glaube, eine Taufe, ein Gebet, umfasst
-uns alle, so viele auch in der ganzen
-Welt zerstreut sind. In dieser Gemeinschaft
-werden so Kirchen Gottes gemacht. Dieser
-Kirche Haupt ist Christus, Epheser 5. Ihr sollt
-euren Männern gehorsam sein, als
-dem Herrn. Denn der Mann ist sein Haupt, seine
-Hausfrau, wie Christus ist ein Haupt seiner
-Kirche, und er ist seines Leibes Heiland.
-Als nun der ein Fürst und Führer,
-Gebieter, ein Regierer und Beschützer seiner Haus-
-frauen ist und alle Güter mit ihnen
-gemein hat. Er duldet sie auch in aller Schwäche,
-als die schwächeren Geschöpfe. Also ist Christus
-"ein Fürst"
-"und" Führer und Gebieter, Jesaja 55,
-Ezechiel: Ein Regierer und Beschützer seiner
-Braut, der Kirche, und ebenso (unverständlich).
-Monsieur
-3.
-Monsieur de
-Monsieur les
+Das Haupt dieser Kirche ist Christus, Eph 5: «Ihr Frauen sollt euren Männern gehorchen wie dem Herrn, denn der Mann ist ein Haupt seiner Hausfrau, wie Christus ein Haupt seiner Kirche ist, und er ist der Heiland seines Leibes.» Wie nun der Mann ein Fürst und Führer, ein Gebieter, ein Regierer und Beschirmer seiner Hausfrau ist und alle Güter mit ihr gemeinsam hat, sie auch in aller Schwachheit als das schwache Geschöpf duldet, so ist Christus ein Fürst und Führer und Gebieter, Jes 55, Ez 37, ein Regierer und Beschirmer seiner Braut, der Kirche, und so allen,

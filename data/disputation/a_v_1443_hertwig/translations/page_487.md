@@ -1,0 +1,5 @@
+# Seite 487
+
+sagt, dass wir seinen Tod verkündigen, bis dass er komme. Und er hat doch gleichwohl gewusst, wie er überall sein kann, auch wie er im Nachtmahl gegenwärtig gehabt wird. Aber in Kürze hat die Sache diesen Sinn: Durch den Himmel verstehen wir das geistliche, herrliche Wesen der Gottheit, wie wenn wir beten: «Unser Vater im Himmel», nicht dass die sichtbaren Himmel Gott den Herrn umfassen könnten. Wenn uns nun die Schrift vorhält, dass unser Herr gen Himmel gefahren sei, verstehen wir, dass er der Menschheit nach von uns genommen sei in die unsichtbare Herrlichkeit Gottes, in der er bleiben wird zur Rechten des Vaters, das ist in der höchsten Gewalt, bis zum letzten Gericht; da wird er erst leiblich wiederkommen.
+
+Aus diesem Schluss ist nun offenbar: Wenn es die Ordnung Gottes so hält, dass Christus Jesus nach seiner Auffahrt nicht leiblich bei uns sein soll, dass er noch viel weniger leiblich im Brot gegessen werden kann. Die Zeit, dass er leiblich bei uns sei und von uns berührt werde, die ist längst aus. Durch seinen Geist und seine Kraft, uns selig

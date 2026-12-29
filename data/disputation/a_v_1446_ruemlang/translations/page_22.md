@@ -1,59 +1,21 @@
 # Seite 22
 
-/ hargewigett  
-und  
-625  
-.  
-+  
-8  
-Stat  
-# vier komps  
-zeho re  
-20  
-friburg  
-ob  
-21  
-hatt sin  
-Die Ori punct, malter  
-Zillman  
-Im Errettigow, Protestation schriftlich in gewin  
-das gepradet, vnd ettlich priestor hand zum dr.  
-Doruckel fürghalten, und da hatt er der an in mann  
-und zum hantzen geprit, so es sie erhalten sich  
-deß Erichts führen wer vnd wil es verarwry vd er belib  
-darin vnd well es verantworten, da das sey bericht  
-da ettlich sich berüwt hochgekommen und werde zu sp.  
-disputieren,  
-Coßenn  
-Flarer das Si sig daß erst anickels bringen und  
-den geprediett, und er und zu bütt bruder  
-wer darwida wed gutwrn ge, do er  
-Cristen biz und der wort gottes gemäß.  
-Augsburg Wolfgang bickinger  
-Sind mitt von der aberkeit hargertigett  
-oder von Sande personen, und halt der vorschl. Schlißner  
-approbien, doch zu Abd anvergriffen  
-snassung,  
-Caperos gnädig herr Cristi L. F. und Bien  
-wie der grickel erklärt, habe ein kilch und  
-gemeind zu straß und wy  
-* alß der haben  
-Hl. Gn. diße Küster ließe.  
-der gepredirt und  
-dispirariae & langet, sind sie perschir  
-in hier erstatt das  
-Ob wir und  
-Sis Anspraeg der E. wier, zu xxiiij  
-in syl sich recht hatt lassen ussgan, das er menick  
-licht wo er sicher g habt mögen uff der schein, etc.  
-Zeartung, weilig er auch primordial und  
-ze straffburg zum gemachten zu übrig da wan  
-keit gebräßen hat, haben zu gebetten und Edel  
-bitten laßen, so der Disputation zwar  
-ist  
-Alß er uss flüttig hab Sie zu herzog  
-do habe er ein ja verkün.  
-diewol er sich beambt de geringkel gehabt.  
-ein  
-do se j si  
-disphine
+**Die drei Bünde**
+
+Melchior Dillmann hat seine Protestation schriftlich eingelegt. Er habe das im Prättigau gepredigt, und etliche Priester haben ihm den Artikel vorgehalten, und da hat er Antwort gegeben; und seine Herren haben ihn hierher abgefertigt und ihm gesagt, sofern es hier behauptet werde, [solle er es] hin im Namen […] besser um des Friedens willen [?]; und er will es verantworten und dabei bleiben und ist bereit, denn etliche haben sich gerühmt, herzukommen und gegen ihn zu disputieren.
+
+**Konstanz**
+
+Blarer: dass sie sich mit dem ersten Artikel begnügen und den gepredigt haben, und er und seine Mitbrüder werden, wenn jemand dagegen ist, Antwort geben; denn er sei christlich und dem Wort Gottes gemäss.
+
+**Augsburg, Wolfgang Bickinger**
+
+Sie sind nicht von der Obrigkeit hergesandt, sondern von einzelnen Personen, und haben die erste Schlussrede gebilligt, doch ihren Oberen unvorgreiflich.
+
+**Strassburg**
+
+Wolfgang Capito: Gnädige Herren, Christi Liebe [?], und Brüder. Wie der Artikel erklärt, haben sie eine Kirche und Gemeinde zu Strassburg, und sie als Diener haben ihn gepredigt. Und was diese christliche Disputation angeht, sind sie hier, um zu erscheinen.
+
+[Rand: anstatt [?], wenn Treger kommt, zu hören.]
+
+Falls Treger und Murner hier erschienen, so sprächen sie den Dr. Treger an: Dieser hat im 24. Jahr Schlussreden ausgehen lassen, dass er jedermann, auch zu Freiburg und wo er Sicherheit haben könne, auf die Schlussreden antworten wolle. Diese hat er als Provinzial und zu Strassburg allgemein zum Schaden der Wahrheit gebraucht. Sie haben ihn gebeten und auch durch Edle [?] bitten lassen, zur Disputation zu kommen. Und als er Ausflüchte machte, haben sie ihn weiter ersucht; da haben ihre Herren ihm verkündet, weil er sich gerühmt habe, die Artikel zu halten, sagten sie ihm Sicherheit zu und begehrten zu disputieren.

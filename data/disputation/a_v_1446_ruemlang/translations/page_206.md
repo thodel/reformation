@@ -1,0 +1,3 @@
+# Seite 206
+
+ergibt und fliesst, erhalten werden; sondern ihr Vorhaben ist allein, die Wahrheit aus dem göttlichen Wort zu erforschen, ob die Artikel in göttlicher Schrift bestehen oder ihre Widerlegung. Ihr seht auch, wie die, die die Artikel für gut anerkennen, so treulich zusammenhalten. Darum bitte und ermahne ich Euch abermals um Gottes willen: Ihr, die Ihr widersprechen wollt, wollet Euch auch zusammentun, einander beistehen mit Hilfe, Rat, Schreiben und Reden. Das werden unsere gnädigen Herren zum Höchsten für gut und mit gnädigem Wohlgefallen und grosser Dankbarkeit annehmen; doch dass das allezeit geschehe nach Ordnung, Inhalt und Anweisung des christlichen Mandats, das darum erlassen worden ist.

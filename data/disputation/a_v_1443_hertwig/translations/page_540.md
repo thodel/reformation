@@ -1,0 +1,7 @@
+# Seite 540
+
+ein Ausgang [?], um die Person zu beschreiben, wie Gen 14 eigentlich gefunden wird [?]. Wenn danach angezeigt wird, er habe nichts als Wein und Brot aufgeopfert [?], so reden wir so: Wollen sie es von dem Wein und Brot verstehen, das er hier Abraham gebracht hat, so sagen wir, dass er das nicht aufgeopfert hat, und es ist nur eine petitio principii (Voraussetzung dessen, was zu beweisen ist), dass sie auch nicht [?] aufgeopfert worden sind. Sofern sie es aber von allen anderen Opfermalen verstehen wollen: Womit wollen sie beweisen, dass er zu allen anderen Zeiten dem obersten Gott Wein und Brot nicht [?] aufgeopfert habe? Denn die Verneinung können sie nicht beweisen. Er habe Wein und Brot aufgeopfert oder nicht, das ficht aber nicht gegen uns. Denn wie sie selbst bekennen, hat Melchisedek sich selbst nie in den Tod aufgeopfert und ist doch ein Vorbild Christi. Daraus folgt, dass Melchisedek mit dem, was er aufgeopfert hat, es sei, was es wolle, das Opfer bedeutet hat, in dem Christus sich selbst aufgeopfert hat. Melchisedek ist nicht eine Figur unserer Pfaffen, sondern eine Figur Christi. Deshalb beweist die Figur nicht, dass unsere Pfaffen etwas aufopfern. Und die Schlussrede lautet dahin, dass die Messe nicht ein Opfer sei. Da haben sie das doch noch nie in irgendeinen Schluss einführen können.
+
+**Egidius**
+
+Dass Meister Ulrich gesprochen hat, das Wörtlein «enim» stehe weder im Griechischen

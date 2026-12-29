@@ -1,17 +1,17 @@
-Seite LXXXI  
+# Seite 177
 
-**Schlußrede LXXXI**  
+und Gemahlin, der christlichen Kirche, befohlen hat usw.
 
-und gemach der christlichen Kirchen bevollmächtigen. z. c.  
+**Martin Bucer**
 
-**Martinus Butzer.**  
+Ich beziehe mich auf die Akten zu diesem angeführten Spruch selbst, Apg 20.
 
-Ich beziehe mich auf die Akten von diesem angezogenen Zensor an 65 Spruch selbst. Akten im XV. Kapitel, Blatt.  
+[Rand: Siehe hiervor auf dem 63. Blatt.]
 
-**Theobaldus Hüter.**  
+**Theobald Huter**
 
-Es ist mir wohlgemacht und gebe das zu einem milderen Laster, ob das die Satzungen der Kirchen nicht vom Geist gewesen sind. Damit will ich beschließen von kurzer und bittender Weise meiner Herren der Präsidenten. Aber gestern in der langen Anklage ein Beispiel von der unvermaßten Jungfrau Maria, als ob man ihr etwas zugelegt hätte. Nach dem und ich verstehe, so sage ich dazu, dass ich samt meinen Diskutanten erkenne, Maria, die Mutter Gottes, die ist ein Jungfrau vor der Geburt, nach der Geburt und in der Geburt rein und unbefleckt.  
+Mir ist wohl Genüge getan, und ich gebe das einem milden Leser anheim, ob die Satzungen der Kirche nicht aus dem Geist gewesen seien. Damit will ich schliessen, der Kürze wegen und auf Bitte meiner Herren, der Präsidenten. Aber gestern ist ausführlich ein Beispiel von der unbefleckten Jungfrau Maria angeführt worden, als ob man ihr Unehre zugelegt hätte. Soweit ich verstehe, sage ich dazu so: dass ich samt meinen Disputanten Maria, die Mutter Gottes, anerkenne, dass sie eine Jungfrau sei vor der Geburt, nach der Geburt und in der Geburt, rein und unbefleckt.
 
-**Zwingli.**  
+**Zwingli**
 
-Lieber Herr Pfarrer, damit die Sache gekürzt wird, so verstehe uns also. Die andere Schlussrede hat zwei Punkte, von denen der nachfolgende den vorderen erklärt und liegt aber nur allein vom ersten. Wer also sagt: Man ist nicht dagegen, dass jede Kirchenhaus sich mögen in anfallenden Sachen nach Geltung vereinbaren, zu beten, fasten, Almosen geben und andere göttliche Werke. Beispiel: Wo Hunger, Tod, Krieg (darauf uns Gott behüte) anfallen, so mag die Kirche zu Bâlp und Bollingen von jedem zusammenkommen, sich [symbol]
+Lieber Herr Pfarrer, damit die Sache gekürzt werde, versteht uns so: Die zweite Schlussrede hat zwei Punkte, und der nachfolgende erklärt den vorderen; Ihr liegt aber allein auf dem ersten. Merkt so: Man ist nicht dagegen, dass eine jede Kirchgemeinde sich bei vorfallenden Sachen nach Gelegenheit vereinbaren könne zu beten, zu fasten, Almosen zu geben und zu anderen göttlichen Werken. Beispiel: Wo Hunger, Tod, Krieg (wovor uns Gott behüte) einfallen, so kann die Kirche zu Belp und Bolligen, auf eine jede [?], zusammenkommen, sich

@@ -1,26 +1,11 @@
 # Seite 215
 
-er ihm sonderlich verheißen hat / oder Johannes
-Johannes etc. Da er ihm befohlen hatte, die
-Herde zu weiden, die Schafe, zum Dritten
-Mal.
-Bertholdus
-Herr, haftet darauf, dass Meister
-Nikolaus' erste Rede, da er vermeint, persönlich
-allein die Schlüssel verheißen sind, dass
-vermag der [Text fehlt] nicht von es steht in
-"tibi soli dabo" (Ich werde es nur dir geben). Sondern, frs. Sie sind ihm auch
-mit geleistet, ihm allen in denen Worten
-Johannes am letzten Kapitel: weide inne Schafe,
-denn Schäflein weiden ist allen Verkündern
-und noch
-des Wort Gottes holen,
-Hut bei Tag, die Weile die Leistung der
-Schlüssel allen Aposteln gegeben ist, so
-streckt sich uns die Verheißung auf sie als
-Wein.
+er sie ihm in besonderer Weise verheissen hatte, oder in Joh 21, als er ihm zum dritten Mal befohlen hatte, die Herde der Schafe zu weiden, usw.
 
-Ich bitte, lieber Bruder, zur Erörterung des
-Worts, Johannes, 16. Kapitel: werd mine
-schafftij gar wenig zu roden, vnd bezug mich
-zum ersten, dass ich der lieber Spruch in
+**Berchtold Haller**
+
+Alles hängt daran, dass Meister Niklaus bei seiner ersten Rede bleibt, in der er meint, Petrus allein seien die Schlüssel verheissen. Das gibt der Text nicht her. Denn es steht nicht: «tibi soli dabo» (dir allein werde ich geben), sondern frei. Sie sind auch nicht ihm allein übergeben worden mit den Worten in Joh, im letzten Kapitel: «Weide meine Schäflein.» Denn Schäflein zu weiden ist allen Verkündern des Wortes Gottes befohlen, noch heutzutage. Weil die Übergabe der Schlüssel allen Aposteln zuteil geworden ist, so erstreckt sich auch die Verheissung auf sie alle.
+
+**Zwingli**
+
+Ich begehre, liebe Brüder, zur Erläuterung des Wortes in Joh 21, «Weide meine Schäflein», nur ganz wenig zu reden, und bezeuge zum Ersten, dass ich den Spruch der Lehrer nicht

@@ -1,45 +1,13 @@
 # Seite 416
 
-wie in
-Göllichs Abhandlung,
-nicht rein
-und Kostbares.
-geneigt
-auf sechs
-zum
-Urteil
-Das soll bedeuten
-hör mich
-Die vierte.
-174
-Schlussfolgerung des Doktors
-zu einem gesunden Verstand, desselbigen, damit man
-mit auf Sophien Art in Worten kämpfe, solches
-Wort des Nachtmahls mit dem Paulus, erklärt,
-Des Cropis halben
-Aber das da ist, wie Gesser
-angezogen, solle der auflegend[e] Tropus sein, die Worte
-figürlich im Nachtmahl anzunehmen. Als darum
-verstanden und geschrieben, lasse ich keineswegs nach
-bis zu weiterem Bericht.
-Ocolampadius
-"und
-Es ist keine Sophisterei genau auf fleißig auf die
-Worte [zu] wirken. Es wäre hier ein Sophister, wo man
-ein anderes Wort für andere dar[an]schiebt, oder auch
-einen anderen Verstand aus den Schriften unverwerflich.
-Wohlan! Die Worte von Herrn Benedicht angezogen,
-(wie oben gesagt ist) haben mit in ihnen, dass wir unter
-dem Brot sollen ein gemeinsames Christi verstehen. Es
-steht hier, dass wortwörtlich ist und steht nicht unter dem
-Brot ist. Es ist auch ein jedem verständlich genug,
-dass wir die Christen sind unter dem sakra-
-mentlichen Brot nicht vergriffen sind.
-Pfarrer von St. Gallen:
-Auf Vortrag Doktor Ecolampadij, begehre ich
-keine Worte vor[zu]bringen, die andere darzustellen, oder einen
-anderen Verstand an Schrift vorzubringen. Denn
-so ich habe die Worte des Nachtmahls erklärt
-mit dem Spruch Pauli in 1. Korinther Exi: zum Chorm: & cap:
-kann es nicht unschriftlich sein. Dergleichen seines
-Sinnes Bewahrung oder Auslegung von ihm noch einmal.
+**Die vierte Schlussrede**
+
+zu einem gesunden Verständnis derselben, damit man nicht auf Sophistenart in Worten kämpfe, solche Worte des Nachtmahls mit Paulus erklärt. Was aber den Tropus betrifft, nämlich dass es, wie gestern angeführt, der auslegende Tropus sein solle, die Worte im Nachtmahl figürlich anzunehmen, wie davon geredet und geschrieben worden ist: Das gestehe ich keineswegs zu, bis zu weiterer Belehrung.
+
+**Oekolampad**
+
+Es ist keine Sophisterei, genau und fleissig auf die Worte zu merken. Es wäre aber eine Sophisterei, wenn man einem andere Worte für andere unterschöbe oder auch einen anderen Sinn aus den Schriftstellen, ohne Beweis. Wohlan, die von Herrn Benedikt angeführten Worte (wie oben gesagt ist) enthalten nicht, dass wir unter dem Brot eine Gemeinschaft Christi verstehen sollen. Es steht hier das Wörtlein «ist» und steht nicht «unter dem Brot ist». Es ist auch einem jeden genügend verständlich, dass wir, die wir Christen sind, nicht unter dem sakramentlichen Brot inbegriffen sind.
+
+**Pfarrer von St. Gallen**
+
+Auf den Vortrag Doktor Oekolampads: Ich begehre nicht, Worte für andere unterzuschieben oder einen anderen Sinn ohne Schrift vorzubringen. Denn da ich die Worte des Nachtmahls mit dem Spruch des Paulus in 1 Kor 10 erklärt habe, kann es nicht schriftwidrig sein. Ein gleicher Beweis oder eine Auslegung seines Sinnes ist von ihm noch

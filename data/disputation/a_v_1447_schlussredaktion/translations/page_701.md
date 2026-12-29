@@ -1,17 +1,15 @@
 # Seite 701
 
-k
-lij
-Die siebte Schlussfolgerung,
-Verchtoldus Hatter,
-3.
-Ist hinreichend erklärt, und der Anfang dieser Schlussfolgerung:
-Wisse, dass wer an Christus Jesus glaubt,
-nicht in das Gericht kommen wird, sondern vom Tod zum
-Leben hindurchdringen wird, Johannes Kapitel. Bei den
-klaren Worten Pauli, lassen wir es bleiben,
-Johannes Buchstabe,
-Die ich dies vormals verantwortet habe, dabei bleibe ich
-und befehle es der Schrift,
-Verchtoldus Halder,
-So verweisen wir uns auf die Akten.
+**Die siebte Schlussrede**
+
+**Berchtold Haller**
+
+Es ist am Anfang dieser Schlussrede genügend erklärt worden, dass, wer an Christus Jesus glaubt, nicht in das Gericht kommen, sondern vom Tod zum Leben hindurchdringen werde, Joh 5. Bei den klaren Worten des Paulus lassen wir es bleiben.
+
+**Johannes Buchstab**
+
+Wie ich das früher beantwortet habe, dabei bleibe ich und überlasse es der Schrift.
+
+**Berchtold Haller**
+
+So berufen wir uns auf die Akten.

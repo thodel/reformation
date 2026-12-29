@@ -1,0 +1,5 @@
+# Seite 227
+
+ich auch der Meinung meines Herrn Prädikanten. Aber nichtsdestoweniger Obere und Prälaten in der Kirche zu erkennen, die da lehren, wehren und strafen, meine ich, sei recht, auch dass sie andere Fürsorge tun in zeitlichen Dingen und den Ihren [?] die Notdurft schaffen, wo sie können. Um das anzuzeigen, spricht Paulus, 1 Kor 4: «Was begehrt ihr? Ich werde zu euch kommen mit der Rute.» Ebenso spricht Paulus zu ihnen, 2 Kor im letzten Kapitel: «Ich bin dreimal zu euch gekommen; komme ich wieder, so will ich euch nicht verschonen.» Ein jeder Christ kann sich wohl denken, wie es zugehen würde, wo die Ordnungen nicht wären und jeder machte, was er wollte.
+
+Paulus spricht auch weiter, 1 Kor 12: In der Kirche sind «gubernationes» (Leitungen). Wo nun Regierungen sind, da muss ein Oberer sein und einer, der regiert wird. Ebenso spricht der heilige Paulus zu den Hebräern im letzten Kapitel: «Seid eingedenk eurer Vorgesetzten; und wenn ihr das Ende ihres Lebens betrachtet, so folgt auch ihrem Glauben nach.» «Seid gehorsam euren Prälaten und Vorgesetzten und seid ihnen unterworfen, denn sie wachen für euch

@@ -1,30 +1,5 @@
 # Seite 119
 
-verstanden, soll werden, wenn jemand in seinem
-Bruder sucht und findet, Ich
-frage aber meinen Herrn Doktor: Welcher
-höher sündigt, im Nächsten zu monieren,
-als die christliche Gemeinde. Denn der
-ungekehrt
+so verstanden werden soll: wenn einer an seinem Bruder sündigt, und von der Sünde. Ich frage aber meinen Herrn Doktor, wer schwerer an seinem Nächsten, an einer christlichen Gemeinde sündigt als der, der da Zwietracht und Uneinigkeit in unserem unbefleckten Glauben stiftet und der da gegen das rechte Verständnis des Wortes Gottes ficht und neue Rotten und Sekten stiftet. Weiter zeigt der Text hier lauter und klar an, dass der Herr von Ärgernis redet. Darum sagt der Herr: Wenn ein Glied dir Ärgernis gibt, so schneide es ab und wirf es von dir etc. Das ist ohne Zweifel von geistlichen Gliedern des Herrn zu verstehen, wenn ein Mensch dem anderen oder einer ganzen Christengemeinde Ärgernis gibt. Denn es gibt ja kein grösseres Ärgernis als Zertrennung in unserem unbefleckten Glauben. Darum folgt hernach, dass dieser Text zuvorderst und vor allem in diesem Fall zu verstehen ist.
 
-das Zwietracht, Uneinigkeit stiftet in unserem
-Licht,
-den befleckten Glauben und der da fechtet
-wider den rechten Verstand des Wortes
-Gottes und neue Noten und neue Sitten stiftet.
-Weiter so zeigt der Text hier lauter und
-klar an, dass der Herr, nicht von Enberung
-darum sagt, der Herr, wenn dir jemand ein
-Ärgernis gibt, so scheide dich und wirf es
-so dass ohne Zweifel von
-falschen Glauben. Des Herrn zu verstehen ist:
-Wenn ein Mensch den anderen oder eine
-ganze christliche Gemeinde Ärgernis gibt.
-Denn je kein größeres Ärgernis ist, als
-Zerstörung in unserem unbefleckten Glauben.
-Darum hernach folgt, dass
-dieser Teil vorab und voran im ersten
-voll zu verstehen ist.
-Zum Dritten hat mein Herr Doktor
-Antwort gegeben, wie dieser Teil
-verstanden soll werden, nicht von der Ge-
+Zum Dritten hat mein Herr Doktor Antwort gegeben, dass dieser Text verstanden werden solle nicht von der

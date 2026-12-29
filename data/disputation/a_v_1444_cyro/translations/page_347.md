@@ -1,0 +1,5 @@
+# Seite 347
+
+1 Joh 1, und keine anderen Prediger anzunehmen als die, die Christus verordnet hat. Denn niemand anderer hat den Vater erkannt als der Sohn und wem er es hat eröffnen wollen; er hat es auch niemandem eröffnet als seinen Aposteln, die er ausgesandt hat, zu predigen, was er ihnen durch den Geist eröffnet hat. Was er ihnen aber eröffnet hat, ist in der Schrift verfasst, nämlich Christus Jesus, der Gekreuzigte, den Juden ein Ärgernis, den Heiden eine Torheit, den Berufenen aber die Kraft Gottes.
+
+Nun glauben wir aber von Christus Jesus zwei Dinge, nämlich Allmächtigkeit und Wahrheit, denn die Worte des Herrn sind Wahrheit, Joh 3. Weil er uns denn verheissen hat – damit eine Schrift die andere Schrift erkläre –, so hat er gesagt: «Das Brot, das ich euch geben werde, ist mein Fleisch, das ich geben werde für das Leben der Welt.» Solches alles hat er im Nachtmahl erstattet, nämlich da er das Brot in die Hände genommen, Dank gesagt, es auch gebrochen und seinen Jüngern gegeben und dabei gesagt hat: «Nehmt und esst, das ist mein Leib.» Desgleichen

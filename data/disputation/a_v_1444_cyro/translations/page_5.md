@@ -1,36 +1,7 @@
-# Seite 5
+# Seite 5
 
-Hieroben  
-Montag im Regime war es der 6. Januar  
-gemeint für jedermann durch Ehre  
-1528 Morgen,  
+[Rand: Hier oben: Am Montag, Dreikönigstag, das war der 6. Januar 1528, am Morgen, wurde insgemein jedermann durch den durchlauchten Schultheissen empfangen und begrüsst, danach das Mandat verlesen und die Ordnung der Disputation etc.]
 
-Schulden empfangen und grüßen, damit  
-das Mandat gelesen, und die  
-Ordnung der Disputation usw.  
+Denn wo solches nicht geschähe, würden sie (was sie doch gern unterlassen wollten) veranlasst, dareinzureden und die Übertretenden zu weisen und zu ermahnen; guter Hoffnung, es werde niemand anders verfahren, als dass der Sache dieser löblichen Disputation und den Mandaten, Ordnungen und Abschieden der gedachten meiner Herren von Bern (wie sie sich mit der Schrift verglichen haben) nachgelebt werde und gemäss sei. Daraufhin könnt ihr, meine Herren die Prädikanten, eurem Erbieten nach die erste Schlussrede in des Herrn Namen an die Hand nehmen und sie mit der Schrift befestigen, damit den Herren, Geistlichen oder Weltlichen, die dagegen etwas zu haben meinen, Anlass zum Disputieren gegeben werden kann.
 
-Dann, wo solche Dinge nicht beschlossen, wurde  
-sie (da sie doch gern abseits werden wollten)  
-dazu zerlegt, und die Übertreter zu weisen,  
-und zu ermahnen verursacht.  
-
-Guter Hoffnung, es werde niemandes  
-anders führen, dann dem Handel,  
-dieser lobwürdigen Disputation, und gedacht  
-mein Herr von Bern, man  
-
-Datum, Ordnungen und Abschieden (wie  
-sie sich mit Schrift verglichen) gelegen  
-und gemäß sei, auf solche  
-
-so möge ihr nun das Predigende  
-über­bieten nach die erste Schlussrede  
-im Namen des Herrn, an die Hand nehmen  
-und die mit Schrift be‑  
-
-nötigte, **Clanntt** den haben geistlich oder weltlich,  
-so dargegen zu holen, vermeinend, zu disputieren,  
-Anlass geben werden mögen.  
-
-/  
-Füns
+Finis (Ende)

@@ -1,34 +1,5 @@
 # Seite 660
 
-Cator
-28
-Die vierte Schlussrede
-nämlich von Ihnen befohlen, daselbst das heilige göttliche
-Wort, unvermischt mit menschlicher Lehre, rein und
-lauter, dem Volk vorzutragen und zu verkünden.
-Solches habe ich, nach meinem Vermögen, mit ganz
-großem, höchstem Fleiß getan. Nun ist aber ein Pfarrer
-in der gemeldeten Stadt Geislingen, mit Namen
-Georg Ofwald, das zum dicksten Mal, mit den geringsten,
-mit anderen frommen christlichen Predikanten,
-Ohnmacht, Ketzerei, verführischen Lehren, vor dem einfälti-
-gen Volk verruft und mit vielen anderen Lästerungen
-angegriffen. Auch diese Sache hat er zum öfteren Mal
-angetastet, er hat sich zum dicksten Mal öffentlich
-erboten, vor den hohen Teilen und allen
-Gelehrten Rechenschaft zu geben, in eigener
-Person oder schriftlich. Weil nun hier eine
-Versammlung vieler trefflicher gelehrter Männer
-versammelt ist, habe ich auf solches sein
-hohes Erbieten schriftlich aufs allerhöchste ernst-
-lich gedrängt, dass er sich hierher auf diesen freien Plan
-verfügen wolle, um vor den Gelehrten und
-vor dieser christlichen Gemeinde Rechnung und
-Antwort meiner Taten zu geben, und widerum euch
-in eurem Irrtum mit heiliger Schrift zu weisen
-und zu lehren. Bin genügend der Hoffnung gewesen,
-er würde seinem hohen Erbieten nach hier erscheinen sein.
-Habe deshalb seinetwegen gewartet bis auf den heutigen Tag,
-aber ich sehe ihn noch nicht. Ob nun er, oder jemand
-von denen wagen möchte, mit eurer Schrift hier wider mich,
-meiner Beschlüsse halber, auftreten wollte, hinein…
+**Die sechste Schlussrede**
+
+von ihnen befohlen, dort das heilige göttliche Wort, unvermischt mit menschlicher Lehre, rein und lauter dem Volk vorzutragen und zu verkünden. Solches habe ich nach meinem Vermögen mit ganzem, höchstem Fleiss getan. Nun ist aber ein Pfarrer in der genannten Stadt Geislingen, mit Namen Doktor Jörg Osswald, der zu mehreren Malen mich, den Geringsten, mit anderen frommen christlichen Prädikanten schmäht, verketzert, vor dem einfältigen Volk als verführerische Lehrer ausruft und mit vielen anderen Lästerungen angreift. Er hat auch diese zehn Artikel zu öfteren Malen angetastet. Dazu hat er sich zu mehreren Malen öffentlich erboten, vor den hohen Schulen und allen Gelehrten in eigener Person oder schriftlich Rechenschaft über seine Lehre zu geben. Weil nun jetzt eine Versammlung vieler trefflicher gelehrter Männer hier versammelt ist, habe ich ihn auf solches sein hohes Erbieten hin schriftlich aufs allerhöchste aufgefordert, dass er sich hierher auf diesen freien Platz verfüge. Ich wolle ihm vor den Gelehrten und vor dieser christlichen Gemeinde Rechenschaft und Antwort über meine Lehre geben, hinwiederum auch ihn seines Irrtums mit heiliger Schrift weisen und belehren. Ich bin gänzlich der Hoffnung gewesen, er würde seinem hohen Erbieten nach erschienen sein, und habe deshalb auf ihn gewartet bis auf den heutigen Tag. Aber ich sehe ihn noch nicht. Ob nun er oder jemand von seinetwegen mit seiner Schrift hier wäre, der mich wegen meiner Lehre belangen wollte, so bin

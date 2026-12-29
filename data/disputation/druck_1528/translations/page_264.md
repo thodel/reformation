@@ -1,11 +1,13 @@
-Seite CXXII  
+# Seite 264
 
-Die vierte  
-Pfarrer von Sant gallen  
-Ich lasse bleiben, wie vormals geantwortet und erwartet, weitere Schrift.  
+**Pfarrer von St. Gallen**
 
-Ecolampadius  
-Und ich komme auf einige Sprüche, die zuvor durch Herrn Benedict eingeführt wurden und die ebenfalls nicht dienlich sind, und zum ersten den Spruch Johannes am xx. Cap. Den er für etwas gewichtiger hält, sagt der Text: Er hat in sich geblasen und zu ihnen gesprochen: „Nämlich den heiligen Geist“, aber derselbe wird nicht in den Worten des Herrn nachts erwähnt, wo es steht. Er hat das Brot genommen und nicht, er hat sein Leben genommen, das sich geboren setzt gegen das, was dort steht. Johannes am xx. Cap. Er hat in sich geblasen. Und doch steht an einer Stelle im Johannes am xx. Cap.: „Nämlich den heiligen Geist“, so steht in den Worten des Herrn nachts nicht: „Nämlich mein Leben“, und so steht in des Herrn Nachtwort: „Das ist mein Leben“, das steht nicht in Johannes am xx. Cap. Der Atem ist der heilige Geist. Deshalb sind die Worte nicht gleich, und wir können seinen Trost daraus nicht erzwingen.  
+Ich lasse es bleiben, wie vormals geantwortet, und erwarte weitere Schrift.
 
-Pfarrer von Sant gallen  
-Ich antworte kurz: Christus hat mehrfach die göttlichen geistlichen Dinge mit verschiedenen Anzeichen versehen, als dass er das Evangelium laut seiner göttlichen Weisung eröffnet hat. Ist Christus ein Mittel seines göttlichen Vaters, dazu gewiesen: dergleichen auch
+**Oekolampad**
+
+Jetzt komme ich auf etliche Sprüche, vorhin durch Herrn Benedikt eingeführt, die auch nicht dienlich sind, und zum ersten auf den Spruch Joh 20, von dem er meint, dass er auch etwas gewaltiger sei. Da sagt der Text: Er hat in sie geblasen und zu ihnen gesprochen: Nehmt den Heiligen Geist. Aber dergleichen wird nicht geredet in den Worten von des Herrn Nachtmahl, wo es steht: Er hat das Brot genommen; und es steht nicht: Er hat seinen Leib genommen, was sich gebührte gegen das zu setzen, was da steht, Joh 20: Er hat in sie geblasen. Und abermals eines: Wenn Joh 20 steht: Nehmt hin den Heiligen Geist, so steht in den Worten von des Herrn Nachtmahl nicht: Nehmt hin meinen Leib. Und wenn da steht in des Herrn Nachtmahl: Das ist mein Leib, so steht nicht Joh 20: Der Atem ist der Heilige Geist. Darum sind auch die Worte nicht gleich, und er wird seinen Tropus nicht daraus erzwingen können.
+
+**Pfarrer von St. Gallen**
+
+Ich antworte kurz: Christus hat mehrmals die göttlichen, geistlichen Dinge mit Äusserlichem angezeigt. So, als er das Evangelium laut seiner göttlichen Verheissung eröffnet hat, ist Christus ein Mittel seines göttlichen Vaters dazu gewesen, desgleichen

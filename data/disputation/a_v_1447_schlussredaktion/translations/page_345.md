@@ -1,64 +1,19 @@
 # Seite 345
 
-**Text:**
-<INS>
-Demma
-Cr
-Die dritte Schlussrede
-Theobaldus Hutter,
-Als Delagius vorgebracht hat, den Spruch zu den Rö:
-mern am. xi. So ist vs. gnaden is, wussen wir
-wohl, dass all unsere Werk, gijen vsz. den gnaden Gottes
-Er spricht aber wider, ad Romanos an dem ii. capn.
-Mitt die da horen das gesagt, Guid geracht vor Gott,
-Ounder die thuijer, werden geracht gemacht, In we¬
-lichen worten fr wol spuren mag, das wir zu der
-gnad Gottes, vns sollen Othicken, zij den werckenn,
-Hann als Jacobi Stat, das der gloub ane die werck
-toe Ist, der da ouch ein gnad, vnd ein Jngosijne gab
-Ist is,
-Herr Polen,
-Alles So heur ffarrer geredt hat, Ist alles vfgelost
-vnd erfliert, durch der predicanten vnd andere
-andtwurt, darumb referieren wirs ad acta,
-Eheobcldus gutter
-Ich hoff her Polcij, so fr mich amnicht, das min
-angezognen Spruch, nitt gnugsam sinderklart
-gegen zuier Jurid, Hoff Ich gnugsamblich wider:
-stand thuijen derselben Jured, vnd referier mich
-ad acta
-Her Josephus forrer, ffar:
-rer zu Herisouw,
-Wolgelarten wijsen und lieben, der Anzug. Co
+**Die dritte Schlussrede**
 
-**Übersetzung:**
+**Theobald Huter**
 
-<INS>
-Demma
-Cr
-Die dritte Schlussrede
-Theobald Hutter,
-Wie Pelagius vorgebracht hat, den Spruch an die Rö:
-mer am. xi. So ist vs. Gnaden ist, wissen wir
-wohl, dass all unsere Werke ausgehen von der Gnade Gottes.
-Er spricht aber wieder, an die Römer im zweiten Kapitel.
-Mit denen, die das Gesagte hören, [wird] gut [ge]geracht vor Gott,
-Unter den Tätern werden [sie] gerecht gemacht. In wel-
-chen Worten man wohl spüren mag, dass wir zur
-Gnade Gottes uns sollen neigen, zu den Werken.
-Denn wie Jakobus sagt, dass der Glaube ohne die Werke
-tot ist, der da auch eine Gnade und ein Geschenk der Unschuld
-ist.
-Herr Polen,
-Alles, was Herr Pfarrer geredet hat, ist alles aufgelöst
-und verflüchtigt durch die Prediger und andere
-Antworten, darum referieren wir es ad acta.
-Theobald Hutter
-Ich hoffe Herr Polcij, wenn Ihr mich nicht täuscht, dass mein
-angezogener Spruch nicht genügend erklärt
-gegen die Zürcher Juristen, hoffe ich genügend Wider-
-stand gegen deren Recht zu leisten, und referiere mich
-ad acta
-Herr Josephus Forrer, Pfarrer
-zu Herisau,
-Wohlgelahrte, weise und liebe, der Ansatz... Co
+Als Pelagius den Spruch Röm 11 vorgebracht hat, «Wenn es aus Gnaden ist» etc.: Wir wissen wohl, dass alle unsere Werke aus den Gnaden Gottes sind. Er spricht aber weiter, Röm 2: «Nicht die das Gesetz hören, sind gerecht vor Gott, sondern die Täter werden gerecht gemacht.» An diesen Worten kann er wohl spüren, dass wir uns zur Gnade Gottes schicken sollen, zu den Werken. Denn wie bei Jakobus steht, ist der Glaube ohne die Werke tot, der da auch eine Gnade und eine eingegossene Gabe ist etc.
+
+**Herr Poley**
+
+Alles, was der Herr Pfarrer geredet hat, ist aufgelöst und erklärt durch die Antwort der Prädikanten und anderer; darum berufen wir uns auf die Akten.
+
+**Theobald Huter**
+
+Ich hoffe, Herr Poley: Wenn er mich beschuldigt, dass meine angeführten Sprüche nicht genügend erklärt seien gegen seine Einrede, so hoffe ich, derselben Einrede genügend Widerstand getan zu haben, und berufe mich auf die Akten.
+
+**Herr Josef Forrer, Pfarrer zu Herisau**
+
+Wohlgelehrte, weise und liebe Herren, über das Anliegen, das

@@ -1,0 +1,7 @@
+# Seite 321
+
+Dabei sollen wir aber eigentlich auf die Worte des Geistes achten, die mit sich tragen oder bringen, was sie lauten. Darum kann ich das Wesen von der äusserlichen Erinnerung nochmals nicht scheiden. Dass aber mein Herr Doktor eingeführt hat, wir sollten uns bei diesem sakramentlichen Brot, wie er es nennt, der Wohltat Christi erinnern: Ich ermahne alle Christgläubigen, dass dies nicht nur bei diesem Brot, B. [?] Paulus nennt [?] […] nach seiner Benennung zu tun sei, sondern unablässig, wie wir täglich und unablässig die Wohltat Christi geniessen. Denn bei allem Essen soll Gott Dank gesagt werden, und alle Dinge sollen zur Ehre Gottes geschehen, nach 1 Kor 10: «Ob ihr esst oder trinkt, so sollt ihr alles zur Ehre Gottes tun»; auch Kol 3, dass in unseren Worten und Werken Gott Dank gesagt werden soll. Von den Reden «unsichtbar», «unempfindbar» wollen wir absehen bis auf ihre weitere Erklärung.
+
+**Zwingli**
+
+Damit wir kurz von der Sache kommen können, will ich aus Paulus und den Worten Christi selbst, unseres Heilands, von der Figur anzeigen und von der Erinnerung oder dem Nutzen, das Fleisch Christi leiblich zu essen. Der Figur oder Bedeutung wegen zeige ich an, dass Paulus schreibt, Hebr 10: «Das Gesetz hat den Schatten der künftigen Güter gehabt und nicht ein eigentliches Bild der Dinge.» In den Worten des Paulus bemerken wir, dass die Dinge, die im Alten Testament etwas bedeutet haben, nicht solche Dinge bedeutet haben,

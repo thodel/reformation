@@ -1,46 +1,9 @@
 # Seite 360
 
-am 3.
-am lieblichsten
-den Bestand
-In dieser
-werden soll
-raffen, dass
-als in Brett
-bestand
-verheiden
-und Diebe
-Nacht
-in hart
-Bretso
-Wixtt
-uns führen
-150
-Die vierte Schlussrede
-Anzucht, Denn er die laut des ersten Sinnes kleinsten
-Zum anderen, be¬
-lieblich essen verheißt
-kennt er die Allmächtigkeit Darum aber mit
-folge, Gott vermag das Darum ist es, gestand
-Denn der Prophet sagt
-ich Ihm nicht ab
-alle einge die er hat wollen, (und statt nicht mögen.)
-hat er getan im Himmel und auf Erden. Weil
-uns aber sein Wort halt läutet und (:ob Gott will:)
-allweg der christlich Verstand also gewesen, wird
-er niemand von den auferweckten Importen, anders zu
-verstehen einleiten. Er hat uns vergessen,
-und das er verheißen hat, hat er im Nacht-
-mahl erstattet, damit und ein Ystchrifft die
-17
-andere auslege
-Winglij
-Lieser Spruch Johannes am vi. Cap: Das,
-Brot Ende soll der Geins Weis geschellt werden, es
-hat auch der Pfarrer in seinem Theilen der oberen
-ten Yss. Worten, welches ausgelassen. Das doch
-den ganzen Verstand bringt, Die Worte lauten
-also Das Brot das ich euch heben omin ist mein
-Fleisch, welches fleißten, ich hingeben wird um
-das Leben der Welt Lgie sieht man. Das in einem
-anderen Punkten, eben von dem Fleißen geredet
+**Die vierte Schlussrede**
+
+an; denn er verheisst ja dem Wortlaut nach zuerst, dass sein Fleisch leiblich gegessen werde. Zum zweiten bekennt er die Allmacht, daraus folge aber nicht: Gott vermag das, darum ist es so. Das streite ich ihm nicht ab [?]. Denn der Prophet sagt: «Alle Dinge, die er gewollt hat» (und da steht nicht: gekonnt), «hat er getan, im Himmel und auf Erden.» Weil aber sein Wort hell lautet und (so Gott will) der christliche Sinn allezeit so gewesen ist, würde er niemanden dazu anleiten, es anders zu verstehen als nach den ausgedrückten Worten. Er hat auch verheissen, und was er verheissen hat, hat er im Nachtmahl erfüllt, damit eine Schrift die andere auslege.
+
+**Zwingli**
+
+Dieser Spruch Joh 6, «Das Brot» etc., soll keineswegs geteilt werden. Der Pfarrer hat auch bei seinem Teilen der Worte dieses Wörtlein «welches» ausgelassen, das doch den ganzen Sinn bringt. Die Worte lauten so: «Das Brot, das ich Euch geben werde, ist mein Fleisch, welches Fleisch ich hingeben werde um das Leben der Welt.» Hier sieht man, dass im zweiten Punkt eben von dem Fleisch geredet

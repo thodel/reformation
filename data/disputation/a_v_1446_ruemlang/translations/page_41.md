@@ -1,52 +1,9 @@
 # Seite 41
 
-wie er  
-und weise wohl wird  
-gesagt wird, dass ich komme  
-oder schaffen  
-bemal ich zwischen zewich zu erstoffen  
-1. Dieses Geschöpf holt  
-und seiner da er getzha  
-ich weiß und gesagt  
-bewern, des und verschiklichen gg  
-das  
-Peter und Edt wegkommen  
-s  
-Statthalter Thri haben empfangen den  
-Gewalt auf beiden zu bauen und entbunden  
-zu weisen und lehren, das gehört der Weiden  
-1.0 zu befreien und verbergen  
-Daran haben etc.  
-diesen und  
-vorgesert, gut der gstifft zedelten mu  
-ist klein  
-regen (die man des hopii 11 rog 15 de)  
-dem kleinen warenst, spracz Samuel zu Sanis  
-im Wort Gottes, so die Elen wort zu  
-aus oder  
-g do bist die worden 2 höpt  
-disa  
-in dem geschlechten prael, ~ 066  
-Die hürmärtsch kopen da vatter,  
-geschrifft  
-Busserus uff die mög gegen damitt das  
-heilig wären Gottes ernstlich gehandelt, ward wir  
-mein Binder nach Ordnung ge‑  
-die  
-antwurm werden  
-das sollte bewährt sein, da  
-bichtmatter, das Samen Petrus bemelten  
-in moge zu enn hopen der Kirchen vermachen  
-das hat er angezogen das 15 capittel dass  
-ersten ... Samelis, dort gemeldet wird  
-das Gott den Saul zu einem ... des Volks  
-gesät habe, dort soll er aber merken das  
-Samen ein äußerlicher Regent von Gott  
-gehegt, gewesen ... und dessen ... Art  
-Solches äußerlich regenerierte hat beweisen können, so man aber rettet nach Paulus  
-von der Christweitzer Gemeinde, welches da  
-und Hl. de Im Gericht mühegeboren ein  
-göttlich Lob für  
-welches nie ...  
-dem ... den Herr verurteilen mag  
-B.
+Und zweimal wurde ihm gesagt: «Weide meine Lämmer oder Schafe»; er befahl ihm zweimal, seine Schafe und Lämmer zu weiden. Da meine er, das sei genügend bewiesen und fest genug.
+
+Diese Schrift halte ich für fest und genügend, dass Sankt Peter und andere Nachfolger als Statthalter Christi die Gewalt empfangen haben, auf Erden zu binden und zu entbinden. Weisen und Lehren, das gehört zum Weiden; gebieten und verbieten: davon habe ich zuvor gesprochen. Gibt die Schrift diesen und andern, und regieren [?], den Namen des Hauptes, ist klar, 1 Sam 15: «Als du klein warst», sprach Samuel zu Saul im Wort Gottes, «als du klein warst in deinen Augen, da bist du ein Haupt geworden in den Geschlechtern Israels.» Amos 6: «Die vornehmsten Häupter der Völker.»
+
+**Bucer**
+
+Auf die angeführten Schriftsprüche wird, damit das heilige Wort Gottes ernsthaft behandelt werde, durch meine Brüder der Ordnung nach geantwortet werden. Der Beichtvater sollte das beweisen, dass Sankt Peters Auftrag ihn zu einem Haupt der Kirche machen könne. Dazu hat er das 15. Kapitel des ersten Buchs Samuel angeführt, wo gemeldet wird, dass Gott den Saul zu einem Haupt des Volks gesetzt habe. Da sollte er aber merken, dass Saul ein äusserlicher, von Gott gesetzter Regent gewesen ist und die Art des Hauptes in solchem äusserlichen Regiment hat beweisen können. Wenn man aber nach Paulus von der christlichen Gemeinde redet, welches alle sind, die, im Geist neu geboren, ein göttliches Leben führen, welches niemand als allein der Herr verleihen kann,

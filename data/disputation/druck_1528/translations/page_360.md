@@ -1,35 +1,5 @@
-Seite [X]
+# Seite 360
 
-Die fünfte  
-Hochzeit / Freude / oder Leid: Tür  
-Trübsal / Krankheit / das  
-haben sie alles mit der Wassermenge durch in Richtung.  
-Sodass und dergleichen Mißbrauch war, kann nicht sehen,  
-dass sie erschrecklich gräulich sind vor Gott; und das  
-eben erfüllt wird, das Christus‑Licht. Matthäus xvj. spricht:  
-Wie hoch ist vor den Menschen; ist ein Gräuel vor Gott.  
+Hochzeit, Freude oder Leid, Teuerung, Trübsal, Krankheit: Das alles wollen sie mit der Messe durch ihn [?] ausrichten. Wer kann nicht sehen, dass solche und dergleichen Missbräuche erschreckliche Greuel vor Gott sind? Und eben das wird erfüllt, was Christus Lk 16 spricht: «Was hoch ist vor den Menschen, ist ein Greuel vor Gott.» Also meinen wir, diese Schlussrede sei genügend bewiesen und erklärt.
 
-Also meinen wir, diese Schlussrede ist genug bewährt und klar.  
-Und damit die Wahrheit des Sterbens an Tag komme,  
-und unnutze Rede verachtet; so wüssten alle, die  
-diese Schlussrede ansehen wollen, dass wir dein Bild  
-werden annehmen; dann ja mit uns bekennen, dass es nicht  
-wert ist. Wir werden auch nicht annehmen, dass ja  
-harte Dinge bringen möchten von den Opfern des alten  
-Testaments; dann die schon in Christus vollendet und  
-erfüllt sind; als ja jetzt gehört habend; über die Hebräer  
-am v. Kapitel: dass wir nun ein Opfer / ein Opferer / und ein Altar  
-der Christus ist / zu Hebräer am viii. bekennend. Ja  
-werden auch vergeblich einführen die Sprüche von den Propheten  
-Esaias am xix., Sophonie am ii., Malachi am j. und ii., die dann redend von den Opfern aller Christen gemeint; dann dieselben sind unsere  
-Leben / zu Römer xii. Opfer des Lobes. Psalm l. und  
-Dienste der brüderlichen Liebe / zu Hebräer xiii. Wir werden  
-auch nicht mehr hören von der Gewalt der Kirche. Dann  
-bei der ersten und anderen Schlussrede genug darauf gesagt  
-ist. Darauf lehrt Paulus, dass das Nachtmahl allen Christen  
-gemein in der Gemeinde gehalten werden soll. Darum  
-wird diese Schlussrede widersprechen wollen, bringe klare  
-Schrift, damit die Gemeinde Gottes mit uns Nutzen  
-Worte nicht beladen werde.  
-
-Johannes
+Und damit die Wahrheit desto besser an den Tag komme und unnütze Rede vermieden werde, so sollen alle die, die diese Schlussrede anfechten wollen, wissen, dass wir keine Figur annehmen werden, denn Ihr bekennt mit uns, dass sie nichts beweist. Wir werden auch nicht annehmen, was Ihr von den Opfern des Alten Testaments hervorbringen könntet, denn die sind schon in Christus vollendet und erfüllt, wie Ihr jetzt aus Hebr 10 gehört habt, so dass wir nun ein Opfer, einen Opferer und einen Altar, der Christus ist, bekennen, Hebr 13. Ihr werdet auch vergeblich die Sprüche aus den Propheten einführen, Jes 19, 56, 66, Zef 3, Mal 1 und 3, die von den Opfern reden, die allen Christen gemeinsam sind. Denn diese sind unsere Leiber, Röm 12, das Opfer des Lobs, Ps 50, und die Dienstbarkeit brüderlicher Liebe, Hebr 13. Wir werden auch nicht mehr von der Gewalt der Kirche hören, denn bei der ersten und zweiten Schlussrede ist genug davon gesagt. Dazu lehrt Paulus, dass das Nachtmahl allen Christen gemeinsam in der Gemeinde gehalten werden soll. Darum bringe, wer dieser Schlussrede widersprechen will, klare Schrift, damit die Gemeinde Gottes mit unnützen Worten nicht beladen werde.

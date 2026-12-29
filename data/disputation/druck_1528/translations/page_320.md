@@ -1,19 +1,13 @@
-Seite CLII  
+# Seite 320
 
-Die vierte  
-Zwingy  
+**Zwingli**
 
-Ihr erkennt wohl, dass oft ein Ding einen Namen hat, der bezeichnet, dass es gemacht ist.  
-Das dient hier jedoch nicht, wenn der leuchtende Name Christi aus dem Brot gemacht wäre; dann wäre hier die Verwandlung der Substanz des Brotes in die Substanz des leuchtenden Namens Christi, die wir nicht erkennen und die das Recht und das Christliche verkennt.  
+Wir erkennen wohl, dass oft ein Ding den Namen dessen behält, woraus es gemacht ist. Das dient aber nicht hierher. Denn wenn der Leib Christi aus dem Brot gemacht wäre, so wäre hier die Verwandlung der Substanz des Brotes in die Substanz des Leibes Christi, welche Transsubstantiation sie mit uns nicht anerkennen, und daran tun sie recht und christlich. Denn wenn es anders wäre, so wäre nicht nur das Geschlecht oder der Same Abrahams angenommen worden, sondern auch das Geschlecht oder der Same des Korns, wie zuvor genügend erklärt ist. Der Spruch Jer 11, der wohl einen anderen Sinn hat, als gewöhnlich angezeigt wird, bedarf keiner Verantwortung. Denn nach seinem Sinn streitet er nicht gegen uns. Dass Paulus fort und fort Trinkgeschirr oder Trank nennt und nicht Wein, kann nichts helfen. Denn solches wird genug ausgerichtet mit dem ausgedrückten Wort «Brot». Denn Aequipollentia, das sind gleichgeltende Reden, erhalten einander in gleichem Sinn. Wir empfehlen solches auch allen christgläubigen Menschen nach dem Grund der angezeigten Schrift.
 
-Dann, wo es anders wäre, wäre nicht allein das Geschlecht, das von Abraham angenommen wurde, sondern auch das Geschlecht bzw. der Same des Korns, wie zuvor ausreichend erklärt ist.  
+[Rand: Hiervor auf Blatt 118.]
 
-Der Spruch Jeremia im 5. Kapitel, der einen anderen Sinn hat, wird weder allgemein dargelegt noch bedarf es einer Antwort. Nach seinem Sinn richtet er sich nicht gegen uns, wie Paulus für uns, für Trank oder Trauer nichts hat und nicht weint, kann jedoch nützlich helfen. Dann wird ein solches gerechtes Urteil mit den ausgestrickten Worten „Brot“ ergehen; dann „Equipollentia“, das ist gleichwertige Rede, die einander im gleichen Verständnis erhalten, und das wird auch allen christlichen gläubigen Menschen nach dem Grund der angezeigten Schrift empfohlen.  
+**Zwingli weiter**
 
-Hinweis: am 118. Blatt.  
+Auf die Anforderung, unsere Gründe hervorzubringen, geben wir im Namen Gottes diese Antwort und bitten ihn zuvor, dass er uns aus göttlicher Gnade verleihe, nirgends gegen sein heiliges Wort zu denken, damit weder Lehrende noch Hörende irgendetwas aus eigenem Rat vornehmen.
 
-Zwingy weiter:  
-
-Lff‑Antwort, unsere Grundlage dafür zu tragen, beenden wir im Namen Gottes diese Antwort: im Vorfeld bittend, dass er aus göttlicher Gnade uns vergelte, damit wir nicht gegen sein heiliges Wort verstoßen, damit weder Lernende noch Hörende uns mit eigenem Rat fürchten.  
-
-Erstlich: Christus Jesus, unser Heiland, Johannes im 5. Kapitel hat selbst so gesprochen: Das Brot Gottes ist das, das vom Himmel kommt und der Welt das Leben gibt, an welchen …
+Erstens, dass Christus Jesus, unser Heiland, Joh 6 selbst so geredet hat: Das Brot Gottes ist das, das vom Himmel kommt und der Welt das Leben gibt. An

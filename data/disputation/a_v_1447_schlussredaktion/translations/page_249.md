@@ -1,30 +1,3 @@
 # Seite 249
 
-und seinem Leiden, und vor der kleinen Ge-
-wesen, und sagt auch, sie sei geformt worden,
-ein unermesslich großes Gut, als Christus
-am Kreuz alles erfüllt und den Geist aufgegeben
-hat, und aus seiner Seite Blut und Wasser ge-
-flossen ist, da hat mein Christus die Kirche
-überkommen, durch sein Sterben und Blut ver-
-gossen. Wie ist sie dann vor ihm gewesen?
-Diese Worte zeigen einen großen Unverstand
-dieser gleichen Dinge, der ihm billigerweise überlegen sein sollte,
-unser ja mehr göttlicher Wahrheit zuwiderfechten.
-Wo ist Christus nach der Menschheit? Ist
-erst erhört worden, nachdem er sich in
-den Tod begeben hat, zu Philippern
-im 2. Kapitel: bot seine aber alle zukünftigen Dinge
-unberg. omme wie er die seinen alle
-eröffnet hat, er der Welle Grüne getegt wäre
-Also ist ihm
-sein Echssern, im 1. Kapitel:
-Der Tod seines Sinnes auch allweg gegen Würden
-gewesen. Deshalb er Adam, Eva und
-alle Heiligen, so von Anfang gewesen, ihre Sünden
-verziehen und seinen guten Geist verliehen hat
-und durch den Glauben gleich wie uns le-
-bendig gemacht, ob er ihnen schon nicht so weit
-die Geheimnisse seiner Güte geoffenbart hat.
-zu Ephesern, im 3. Kapitel: darum der
-geringe an Geschirr redet, dass die Kirche
+und seinem Leiden nicht vor der Kirche gewesen, und auch sagt, sie sei als eine unbefleckte Eva gebildet worden, als Christus am Kreuz alles erfüllt und den Geist aufgegeben hat und aus seiner Seite Blut und Wasser geflossen ist. Hat nun Christus die Kirche erworben durch sein Sterben und Blutvergiessen, wie ist sie dann vor ihm gewesen? Diese Worte zeigen ein grosses Unverständnis dieser göttlichen Dinge an, das ihm billigerweise verwehren sollte, unsere, ja vielmehr die göttliche Wahrheit zu bekämpfen. Wahr ist: Christus ist nach der Menschheit erst erhöht worden, nachdem er sich in den Tod gedemütigt hat, Phil 2. Gott sind aber alle künftigen Dinge gegenwärtig. Und wie er die Seinen alle erwählt hat, ehe der Grund der Welt gelegt wurde, Eph 1, so ist ihm auch der Tod seines Sohnes allezeit gegenwärtig gewesen. Deshalb hat er Adam, Eva, Abel und allen Heiligen, die von Anfang an gewesen sind, ihre Sünde verziehen und seinen guten Geist verliehen und sie durch den Glauben gleich wie uns lebendig gemacht, wenn er ihnen auch die Geheimnisse seiner Güter nicht so weit offenbart hat, Eph 3. Darum redet der Senger ohne Schrift, dass die Kirche

@@ -1,0 +1,7 @@
+# Seite 85
+
+ihr seid Götzendiener oder dergleichen. Dann wird der, der die Wahrheit geredet hat, verbannt. Warum? Weil diese Kirche den Geist Christi nicht hat und nicht durch ihn regiert wird. Daraus lässt sich leicht ermessen, dass die Gewalt zu bannen keine Gewalt des Menschen ist, sondern die Wirkung des einen Gottes. Denn wo Gott im Bann nicht mit seinem Geist waltet, da ist es eine Tyrannei und Gewaltanmassung, nicht eine Besserung oder Zucht.
+
+Dass er aber danach auch den Spruch des Paulus 1 Tim 1 anführt: «Hymenäus und Alexander, die ich dem Teufel übergeben habe, damit sie gezüchtigt werden, nicht zu lästern», und damit zu beweisen meint, Paulus habe allein, ohne die Kirche, gebannt, ist ein Irrtum und eine Unkenntnis des Sprachgebrauchs der Schrift, die allenthalben viele Synekdochen gebraucht. Das ist eine Redeweise, bei der man entweder die Glieder für die Menge oder umgekehrt die Menge für die Glieder nennt. So wenn man einen Ratsboten der ehrsamen Berner «die von Bern» nennt und wiederum sagt: Die von Bern redeten oder gaben Antwort, und es redeten doch nicht alle von Bern, sondern der eine Bote. So spricht auch hier Paulus: «Ich habe sie dem Teufel übergeben», nicht dass er sie allein gebannt habe, sondern er will sagen: Sie sind um ihres Abfalls willen gebannt von der Kirche, der ich ihren Abfall vorgetragen habe.
+
+So viel, liebe Brüder, habe ich zur Erläuterung vom Bann sagen wollen, damit der Pfarrer samt anderen sehe, dass sie aus dieser Stelle 1 Tim 1 keine besondere oder andere Gewalt noch ein anderes Haupt beweisen können.

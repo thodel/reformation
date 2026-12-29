@@ -1,69 +1,7 @@
 # Seite 723
 
-**Dear**
-**Die viii. Chlussredi**
+**Die neunte Schlussrede**
 
-Dinge, aber dass dies Freunde, darum die Freiheit
-der Ehe verschliesse, das ist nicht, dann wir vor
-gehört haben, prima ad Corinthios. vijo. dass denen
-die gebrannt werden, erlaubt ist, zu freien, oder zu
-ehelichen, und hier ist der Ehe gestiftet der Mensch:
-stehen vorgenommen, Nun soll ehrlich gesagt, ende
-Es in der Gemeinde Staaten, auch in der Gemeinde verstan-
-den werden. Demnach etc. ende verwundert uns gern
-das angezogen wird, Es möge im neuen Testament,
-nicht bewährt werden, dass ein Priester möge ein Weib
-nehmen. Da doch der heilige Paulus, prima ad Thi:
-motheum. iijr. ad Titum. j. solches so offenbar sagt,
-und in Geschichten am xxj. Kapitel, gelesen wird
-von Philippus, dass er vier Töchter hatte, die gelehrt
-waren, da wir gewisslich sagen, dass die Töchter
-nicht aus Hurerei mussten geboren sein, sondern ehr-
-en. Impliziert aber dann, dass der ein Weib hat, ein Bischof
-zu sein, So ziemt auch dem, der ein Weib hat, ein
-Bischof zu werden, So ziemt auch hierwiederum einem
-Monsieur,
-als Bischof zu sein, der ein Weib hat, ende ziemt auch
-dem Bischof so, der ein Weib hat, ein Weib zu nehmen.
-Das anzeigt wird, wie die Diener der Apostel, ein
-Weib haben genommen, nachdem sie Christum erkannt,
-bekümmert uns nicht, Sie haben aber Weiber gehabt,
-daraus wir erfahren, dass ein Weib haben, nicht davor
-ist, dass einer möge ein Bischof sein, Es mag auch
-Der Schulmeister, nicht beweisen das nein, dass
-keiner der Apostel, ein Weib genommen habe, nach
-dem Apostolat, Dann solche negatiua oder nein,
-***
-**Dear**
-**Die achte Schlussrede**
+Dass aber dieses Prüfen darum die Freiheit der Ehe verschliesse, das ist nicht so. Denn wir haben vorher gehört, 1 Kor 7, dass denen, die gebrannt werden, erlaubt ist, zu freien oder zu heiraten, und hier ist kein Geschlecht der Menschen ausgenommen. Nun soll ein jedes Gesetz, wenn es im Allgemeinen steht, auch im Allgemeinen verstanden werden.
 
-Dinge, aber dass dies Freunde, darum die Freiheit
-der Ehe verschließe, das ist nicht, denn wir vor
-gehört haben, 1. Korinther 7, dass denen
-die brennen (vor Verlangen), erlaubt ist, zu heiraten, oder zu
-ehelichen, und hier ist die Ehe gestiftet der Mensch:
-stehen vorgenommen, Nun soll ehrlich gesagt, und
-Es in der Gemeinde Staaten, auch in der Gemeinde verstan-
-den werden. Demnach etc. und verwundert uns gern
-das angezogen wird, Es möge im neuen Testament,
-nicht bewiesen werden, dass ein Priester möge ein Weib
-nehmen. Da doch der heilige Paulus, 1. Timotheus 3,
-Titus 1, solches so offenbar sagt,
-und in der Apostelgeschichte im 21. Kapitel, gelesen wird
-von Philippus, dass er vier Töchter hatte, die gelehrt
-waren, da wir gewisslich sagen, dass die Töchter
-nicht aus Hurerei mussten geboren sein, sondern ehr-
-lich. Impliziert aber dann, dass der ein Weib hat, ein Bischof
-zu sein, so ziemt auch dem, der ein Weib hat, ein
-Bischof zu werden, so ziemt auch hierwiederum einem
-Monsieur,
-als Bischof zu sein, der ein Weib hat, und ziemt auch
-dem Bischof so, der ein Weib hat, ein Weib zu nehmen.
-Das anzeigt wird, wie die Diener der Apostel, ein
-Weib haben genommen, nachdem sie Christum erkannt,
-bekümmert uns nicht, Sie haben aber Weiber gehabt,
-daraus wir erfahren, dass ein Weib haben, nicht davor
-ist, dass einer möge ein Bischof sein, Es mag auch
-Der Schulmeister, nicht beweisen das Gegenteil, dass
-keiner der Apostel, ein Weib genommen habe, nach
-dem Apostolat, Denn solche Verneinungen oder nein,
+Sodann verwundert uns sehr, dass angeführt wird, es könne im Neuen Testament nicht bewiesen werden, dass ein Priester eine Frau nehmen dürfe, wo doch der heilige Paulus in 1 Tim 3 und Tit 1 das so offenkundig sagt und in Apg 21 von Philippus gelesen wird, dass er vier Töchter hatte, die gelehrt waren. Da sehen wir gewiss, dass die Töchter nicht aus Hurerei geboren sein mussten, sondern ehelich. Ziemt es aber dem, der eine Frau hat, ein Bischof zu sein, so ziemt es auch dem, der eine Frau hat, ein Bischof zu werden. Ziemt es wiederum einem, ein Bischof zu sein, der eine Frau hat, so ziemt es auch dem Bischof, der keine Frau hat, eine Frau zu nehmen. Dass angezeigt wird, wie keiner der Apostel eine Frau genommen habe, nachdem er Christus erkannt hatte, bekümmert uns nicht. Sie haben aber Frauen gehabt; daraus lernen wir, dass eine Frau zu haben nicht im Weg steht, dass einer ein Bischof sein kann. Es kann auch der Schulmeister das Nein nicht beweisen, dass keiner der Apostel nach dem Apostolat eine Frau genommen habe. Denn eine solche «negativa» oder ein solches Nein
