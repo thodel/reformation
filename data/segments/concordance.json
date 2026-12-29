@@ -20,23 +20,23 @@
       "witnesses": {
         "a_v_1443_hertwig": {
           "status": "missing",
-          "coverage": 0.0
+          "note": "nicht enthalten: nur erwähnt, S. 4: Das Mandat wurde verlesen"
         },
         "a_v_1444_cyro": {
           "status": "missing",
-          "coverage": 0.0
+          "note": "nicht enthalten: Ausschreiben fehlt"
         },
         "a_v_1445_schoeni": {
           "status": "missing",
-          "coverage": 0.0
+          "note": "nicht enthalten: Ausschreiben fehlt"
         },
         "a_v_1446_ruemlang": {
           "status": "missing",
-          "coverage": 0.0
+          "note": "nicht enthalten: nur erwähnt, S. 8: Das Mandat wurde verlesen"
         },
         "a_v_1447_schlussredaktion": {
           "status": "missing",
-          "coverage": 0.0
+          "note": "nicht enthalten: Die Vorrede (S. 2) setzt das Mandat voraus, der Text selbst fehlt"
         },
         "druck_1528_04": {
           "status": "ok",
@@ -83,28 +83,29 @@
       "witnesses": {
         "a_v_1443_hertwig": {
           "status": "missing",
-          "coverage": 0.0
+          "note": "nicht enthalten: Schlussreden nur erwähnt, S. 4"
         },
         "a_v_1444_cyro": {
-          "status": "missing",
-          "coverage": 0.0
+          "status": "ok",
+          "first_page": 834,
+          "last_page": 838,
+          "source": "hand",
+          "note": "Schlussreden am Ende des Bandes, deutsch S. 834–836, lateinisch S. 838"
         },
         "a_v_1445_schoeni": {
           "status": "missing",
-          "coverage": 0.0
+          "note": "nicht enthalten: Schlussreden nur einzeln im Verlauf"
         },
         "a_v_1446_ruemlang": {
           "status": "missing",
-          "coverage": 0.0
+          "note": "nicht enthalten: Schlussreden nur erwähnt, S. 8"
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
           "first_page": 2,
           "last_page": 5,
-          "coverage": 0.6,
-          "aligned": 3,
-          "of": 5,
-          "erara": null
+          "source": "hand",
+          "note": "Vorrede und Ordnung; die Liste der zehn Schlussreden fehlt"
         },
         "druck_1528_04": {
           "status": "ok",
@@ -150,49 +151,42 @@
       "last_page": 19,
       "witnesses": {
         "a_v_1443_hertwig": {
-          "status": "partial",
+          "status": "ok",
           "first_page": 3,
-          "last_page": 7,
-          "coverage": 0.25,
-          "aligned": 2,
-          "of": 8,
-          "erara": null
+          "last_page": 8,
+          "source": "hand",
+          "note": "Eröffnungsreden"
         },
         "a_v_1444_cyro": {
-          "status": "partial",
-          "first_page": 4,
-          "last_page": 7,
-          "coverage": 0.38,
-          "aligned": 3,
-          "of": 8,
-          "erara": null
+          "status": "ok",
+          "first_page": 2,
+          "last_page": 9,
+          "source": "hand",
+          "note": "Eröffnungsreden; Ablauf und Teilnehmer S. 826–832",
+          "also": [
+            826,
+            832
+          ]
         },
         "a_v_1445_schoeni": {
-          "status": "partial",
+          "status": "ok",
           "first_page": 8,
-          "last_page": 8,
-          "coverage": 0.12,
-          "aligned": 1,
-          "of": 8,
-          "erara": null
+          "last_page": 14,
+          "source": "hand",
+          "note": "Eröffnungsreden"
         },
         "a_v_1446_ruemlang": {
-          "status": "partial",
-          "first_page": 9,
-          "last_page": 10,
-          "coverage": 0.38,
-          "aligned": 3,
-          "of": 8,
-          "erara": null
+          "status": "ok",
+          "first_page": 4,
+          "last_page": 12,
+          "source": "hand",
+          "note": "Teilnehmer S. 4–5, Eröffnungsreden ab S. 8"
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
-          "first_page": 6,
-          "last_page": 19,
-          "coverage": 1.0,
-          "aligned": 8,
-          "of": 8,
-          "erara": null
+          "first_page": 5,
+          "last_page": 20,
+          "source": "hand"
         },
         "druck_1528_04": {
           "status": "ok",
@@ -238,49 +232,39 @@
       "last_page": 29,
       "witnesses": {
         "a_v_1443_hertwig": {
-          "status": "partial",
-          "first_page": 11,
-          "last_page": 33,
-          "coverage": 0.4,
-          "aligned": 4,
-          "of": 10,
-          "erara": null
+          "status": "ok",
+          "first_page": 8,
+          "last_page": 36,
+          "source": "auto",
+          "similarity": 0.71
         },
         "a_v_1444_cyro": {
           "status": "ok",
           "first_page": 9,
           "last_page": 35,
-          "coverage": 0.9,
-          "aligned": 9,
-          "of": 10,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.72
         },
         "a_v_1445_schoeni": {
-          "status": "partial",
-          "first_page": 16,
-          "last_page": 25,
-          "coverage": 0.3,
-          "aligned": 3,
-          "of": 10,
-          "erara": null
+          "status": "ok",
+          "first_page": 14,
+          "last_page": 44,
+          "source": "hand",
+          "note": "Haller eröffnet die erste Schlussrede"
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
           "first_page": 12,
-          "last_page": 31,
-          "coverage": 0.8,
-          "aligned": 8,
-          "of": 10,
-          "erara": null
+          "last_page": 34,
+          "source": "auto",
+          "similarity": 0.75
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
           "first_page": 20,
-          "last_page": 33,
-          "coverage": 1.0,
-          "aligned": 10,
-          "of": 10,
-          "erara": null
+          "last_page": 34,
+          "source": "auto",
+          "similarity": 0.8
         },
         "druck_1528_04": {
           "status": "ok",
@@ -327,43 +311,38 @@
       "witnesses": {
         "a_v_1443_hertwig": {
           "status": "ok",
-          "first_page": 38,
-          "last_page": 45,
-          "coverage": 0.86,
-          "aligned": 6,
-          "of": 7,
-          "erara": null
+          "first_page": 36,
+          "last_page": 46,
+          "source": "auto",
+          "similarity": 0.84
         },
         "a_v_1444_cyro": {
           "status": "ok",
-          "first_page": 36,
-          "last_page": 47,
-          "coverage": 1.0,
-          "aligned": 7,
-          "of": 7,
-          "erara": null
+          "first_page": 35,
+          "last_page": 48,
+          "source": "auto",
+          "similarity": 0.84
         },
         "a_v_1445_schoeni": {
-          "status": "missing",
-          "coverage": 0.0
+          "status": "ok",
+          "first_page": 44,
+          "last_page": 57,
+          "source": "auto",
+          "similarity": 0.81
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
           "first_page": 34,
           "last_page": 41,
-          "coverage": 1.0,
-          "aligned": 7,
-          "of": 7,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.87
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
           "first_page": 34,
-          "last_page": 47,
-          "coverage": 1.0,
-          "aligned": 7,
-          "of": 7,
-          "erara": null
+          "last_page": 48,
+          "source": "auto",
+          "similarity": 0.91
         },
         "druck_1528_04": {
           "status": "ok",
@@ -411,47 +390,37 @@
         "a_v_1443_hertwig": {
           "status": "ok",
           "first_page": 46,
-          "last_page": 50,
-          "coverage": 0.75,
-          "aligned": 3,
-          "of": 4,
-          "erara": null
+          "last_page": 52,
+          "source": "auto",
+          "similarity": 0.88
         },
         "a_v_1444_cyro": {
           "status": "ok",
-          "first_page": 49,
-          "last_page": 53,
-          "coverage": 1.0,
-          "aligned": 4,
-          "of": 4,
-          "erara": null
+          "first_page": 48,
+          "last_page": 55,
+          "source": "auto",
+          "similarity": 0.93
         },
         "a_v_1445_schoeni": {
           "status": "ok",
-          "first_page": 61,
-          "last_page": 62,
-          "coverage": 0.5,
-          "aligned": 2,
-          "of": 4,
-          "erara": null
+          "first_page": 57,
+          "last_page": 64,
+          "source": "auto",
+          "similarity": 0.85
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
-          "first_page": 42,
-          "last_page": 45,
-          "coverage": 1.0,
-          "aligned": 4,
-          "of": 4,
-          "erara": null
+          "first_page": 41,
+          "last_page": 47,
+          "source": "auto",
+          "similarity": 0.94
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
           "first_page": 48,
-          "last_page": 53,
-          "coverage": 1.0,
-          "aligned": 4,
-          "of": 4,
-          "erara": null
+          "last_page": 54,
+          "source": "auto",
+          "similarity": 0.96
         },
         "druck_1528_04": {
           "status": "ok",
@@ -499,47 +468,37 @@
         "a_v_1443_hertwig": {
           "status": "ok",
           "first_page": 52,
-          "last_page": 59,
-          "coverage": 1.0,
-          "aligned": 7,
-          "of": 7,
-          "erara": null
+          "last_page": 60,
+          "source": "auto",
+          "similarity": 0.85
         },
         "a_v_1444_cyro": {
           "status": "ok",
           "first_page": 55,
-          "last_page": 63,
-          "coverage": 1.0,
-          "aligned": 7,
-          "of": 7,
-          "erara": null
+          "last_page": 64,
+          "source": "auto",
+          "similarity": 0.85
         },
         "a_v_1445_schoeni": {
           "status": "ok",
-          "first_page": 65,
-          "last_page": 73,
-          "coverage": 1.0,
-          "aligned": 7,
-          "of": 7,
-          "erara": null
+          "first_page": 64,
+          "last_page": 75,
+          "source": "auto",
+          "similarity": 0.85
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
           "first_page": 47,
-          "last_page": 55,
-          "coverage": 1.0,
-          "aligned": 7,
-          "of": 7,
-          "erara": null
+          "last_page": 56,
+          "source": "auto",
+          "similarity": 0.87
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
-          "first_page": 55,
-          "last_page": 68,
-          "coverage": 1.0,
-          "aligned": 7,
-          "of": 7,
-          "erara": null
+          "first_page": 54,
+          "last_page": 69,
+          "source": "auto",
+          "similarity": 0.94
         },
         "druck_1528_04": {
           "status": "ok",
@@ -586,48 +545,38 @@
       "witnesses": {
         "a_v_1443_hertwig": {
           "status": "ok",
-          "first_page": 61,
-          "last_page": 75,
-          "coverage": 0.9,
-          "aligned": 9,
-          "of": 10,
-          "erara": null
+          "first_page": 60,
+          "last_page": 76,
+          "source": "auto",
+          "similarity": 0.9
         },
         "a_v_1444_cyro": {
           "status": "ok",
-          "first_page": 65,
-          "last_page": 78,
-          "coverage": 1.0,
-          "aligned": 10,
-          "of": 10,
-          "erara": null
+          "first_page": 64,
+          "last_page": 79,
+          "source": "auto",
+          "similarity": 0.88
         },
         "a_v_1445_schoeni": {
           "status": "ok",
           "first_page": 75,
-          "last_page": 91,
-          "coverage": 0.9,
-          "aligned": 9,
-          "of": 10,
-          "erara": null
+          "last_page": 92,
+          "source": "auto",
+          "similarity": 0.9
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
           "first_page": 56,
-          "last_page": 66,
-          "coverage": 1.0,
-          "aligned": 10,
-          "of": 10,
-          "erara": null
+          "last_page": 67,
+          "source": "auto",
+          "similarity": 0.87
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
-          "first_page": 70,
-          "last_page": 83,
-          "coverage": 1.0,
-          "aligned": 10,
-          "of": 10,
-          "erara": null
+          "first_page": 69,
+          "last_page": 88,
+          "source": "auto",
+          "similarity": 0.94
         },
         "druck_1528_04": {
           "status": "ok",
@@ -674,48 +623,38 @@
       "witnesses": {
         "a_v_1443_hertwig": {
           "status": "ok",
-          "first_page": 79,
-          "last_page": 82,
-          "coverage": 0.8,
-          "aligned": 4,
-          "of": 5,
-          "erara": null
+          "first_page": 76,
+          "last_page": 83,
+          "source": "auto",
+          "similarity": 0.89
         },
         "a_v_1444_cyro": {
           "status": "ok",
-          "first_page": 80,
-          "last_page": 86,
-          "coverage": 1.0,
-          "aligned": 5,
-          "of": 5,
-          "erara": null
+          "first_page": 79,
+          "last_page": 87,
+          "source": "auto",
+          "similarity": 0.91
         },
         "a_v_1445_schoeni": {
           "status": "ok",
-          "first_page": 93,
-          "last_page": 100,
-          "coverage": 1.0,
-          "aligned": 5,
-          "of": 5,
-          "erara": null
+          "first_page": 92,
+          "last_page": 101,
+          "source": "auto",
+          "similarity": 0.89
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
           "first_page": 67,
-          "last_page": 72,
-          "coverage": 1.0,
-          "aligned": 5,
-          "of": 5,
-          "erara": null
+          "last_page": 73,
+          "source": "auto",
+          "similarity": 0.9
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
-          "first_page": 89,
-          "last_page": 94,
-          "coverage": 1.0,
-          "aligned": 5,
-          "of": 5,
-          "erara": null
+          "first_page": 88,
+          "last_page": 95,
+          "source": "auto",
+          "similarity": 0.97
         },
         "druck_1528_04": {
           "status": "ok",
@@ -763,47 +702,37 @@
         "a_v_1443_hertwig": {
           "status": "ok",
           "first_page": 83,
-          "last_page": 94,
-          "coverage": 0.71,
-          "aligned": 5,
-          "of": 7,
-          "erara": null
+          "last_page": 98,
+          "source": "auto",
+          "similarity": 0.95
         },
         "a_v_1444_cyro": {
           "status": "ok",
           "first_page": 87,
-          "last_page": 94,
-          "coverage": 0.86,
-          "aligned": 6,
-          "of": 7,
-          "erara": null
+          "last_page": 98,
+          "source": "auto",
+          "similarity": 0.93
         },
         "a_v_1445_schoeni": {
           "status": "ok",
-          "first_page": 102,
-          "last_page": 114,
-          "coverage": 1.0,
-          "aligned": 7,
-          "of": 7,
-          "erara": null
+          "first_page": 101,
+          "last_page": 118,
+          "source": "auto",
+          "similarity": 0.93
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
           "first_page": 73,
-          "last_page": 83,
-          "coverage": 1.0,
-          "aligned": 7,
-          "of": 7,
-          "erara": null
+          "last_page": 86,
+          "source": "auto",
+          "similarity": 0.96
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
-          "first_page": 96,
-          "last_page": 106,
-          "coverage": 1.0,
-          "aligned": 7,
-          "of": 7,
-          "erara": null
+          "first_page": 95,
+          "last_page": 114,
+          "source": "auto",
+          "similarity": 0.94
         },
         "druck_1528_04": {
           "status": "ok",
@@ -851,47 +780,37 @@
         "a_v_1443_hertwig": {
           "status": "ok",
           "first_page": 98,
-          "last_page": 104,
-          "coverage": 0.86,
-          "aligned": 6,
-          "of": 7,
-          "erara": null
+          "last_page": 106,
+          "source": "auto",
+          "similarity": 0.92
         },
         "a_v_1444_cyro": {
           "status": "ok",
-          "first_page": 99,
-          "last_page": 105,
-          "coverage": 0.86,
-          "aligned": 6,
-          "of": 7,
-          "erara": null
+          "first_page": 98,
+          "last_page": 107,
+          "source": "auto",
+          "similarity": 0.92
         },
         "a_v_1445_schoeni": {
           "status": "ok",
-          "first_page": 117,
-          "last_page": 125,
-          "coverage": 0.86,
-          "aligned": 6,
-          "of": 7,
-          "erara": null
+          "first_page": 118,
+          "last_page": 127,
+          "source": "auto",
+          "similarity": 0.94
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
           "first_page": 86,
-          "last_page": 91,
-          "coverage": 0.86,
-          "aligned": 6,
-          "of": 7,
-          "erara": null
+          "last_page": 92,
+          "source": "auto",
+          "similarity": 0.89
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
-          "first_page": 113,
-          "last_page": 121,
-          "coverage": 0.86,
-          "aligned": 6,
-          "of": 7,
-          "erara": null
+          "first_page": 114,
+          "last_page": 122,
+          "source": "auto",
+          "similarity": 0.94
         },
         "druck_1528_04": {
           "status": "ok",
@@ -938,48 +857,38 @@
       "witnesses": {
         "a_v_1443_hertwig": {
           "status": "ok",
-          "first_page": 107,
-          "last_page": 119,
-          "coverage": 0.88,
-          "aligned": 7,
-          "of": 8,
-          "erara": null
+          "first_page": 106,
+          "last_page": 120,
+          "source": "auto",
+          "similarity": 0.89
         },
         "a_v_1444_cyro": {
           "status": "ok",
-          "first_page": 116,
-          "last_page": 130,
-          "coverage": 1.0,
-          "aligned": 8,
-          "of": 8,
-          "erara": null
+          "first_page": 107,
+          "last_page": 132,
+          "source": "auto",
+          "similarity": 0.84
         },
         "a_v_1445_schoeni": {
           "status": "ok",
-          "first_page": 128,
-          "last_page": 141,
-          "coverage": 1.0,
-          "aligned": 8,
-          "of": 8,
-          "erara": null
+          "first_page": 127,
+          "last_page": 143,
+          "source": "auto",
+          "similarity": 0.9
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
           "first_page": 92,
-          "last_page": 101,
-          "coverage": 1.0,
-          "aligned": 8,
-          "of": 8,
-          "erara": null
+          "last_page": 102,
+          "source": "auto",
+          "similarity": 0.92
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
-          "first_page": 123,
-          "last_page": 138,
-          "coverage": 1.0,
-          "aligned": 8,
-          "of": 8,
-          "erara": null
+          "first_page": 122,
+          "last_page": 139,
+          "source": "auto",
+          "similarity": 0.93
         },
         "druck_1528_04": {
           "status": "ok",
@@ -1026,48 +935,38 @@
       "witnesses": {
         "a_v_1443_hertwig": {
           "status": "ok",
-          "first_page": 123,
-          "last_page": 127,
-          "coverage": 0.5,
-          "aligned": 2,
-          "of": 4,
-          "erara": null
+          "first_page": 120,
+          "last_page": 128,
+          "source": "auto",
+          "similarity": 0.95
         },
         "a_v_1444_cyro": {
           "status": "ok",
           "first_page": 132,
-          "last_page": 138,
-          "coverage": 1.0,
-          "aligned": 4,
-          "of": 4,
-          "erara": null
+          "last_page": 140,
+          "source": "auto",
+          "similarity": 0.92
         },
         "a_v_1445_schoeni": {
           "status": "ok",
-          "first_page": 146,
-          "last_page": 149,
-          "coverage": 0.75,
-          "aligned": 3,
-          "of": 4,
-          "erara": null
+          "first_page": 143,
+          "last_page": 151,
+          "source": "auto",
+          "similarity": 0.9
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
           "first_page": 102,
-          "last_page": 106,
-          "coverage": 1.0,
-          "aligned": 4,
-          "of": 4,
-          "erara": null
+          "last_page": 107,
+          "source": "auto",
+          "similarity": 0.91
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
-          "first_page": 140,
-          "last_page": 144,
-          "coverage": 1.0,
-          "aligned": 4,
-          "of": 4,
-          "erara": null
+          "first_page": 139,
+          "last_page": 145,
+          "source": "auto",
+          "similarity": 0.94
         },
         "druck_1528_04": {
           "status": "ok",
@@ -1115,47 +1014,37 @@
         "a_v_1443_hertwig": {
           "status": "ok",
           "first_page": 128,
-          "last_page": 140,
-          "coverage": 1.0,
-          "aligned": 6,
-          "of": 6,
-          "erara": null
+          "last_page": 141,
+          "source": "auto",
+          "similarity": 0.93
         },
         "a_v_1444_cyro": {
           "status": "ok",
           "first_page": 140,
-          "last_page": 150,
-          "coverage": 1.0,
-          "aligned": 6,
-          "of": 6,
-          "erara": null
+          "last_page": 152,
+          "source": "auto",
+          "similarity": 0.96
         },
         "a_v_1445_schoeni": {
           "status": "ok",
           "first_page": 151,
-          "last_page": 160,
-          "coverage": 0.83,
-          "aligned": 5,
-          "of": 6,
-          "erara": null
+          "last_page": 161,
+          "source": "auto",
+          "similarity": 0.91
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
           "first_page": 107,
-          "last_page": 113,
-          "coverage": 1.0,
-          "aligned": 6,
-          "of": 6,
-          "erara": null
+          "last_page": 114,
+          "source": "auto",
+          "similarity": 0.93
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
-          "first_page": 146,
-          "last_page": 154,
-          "coverage": 1.0,
-          "aligned": 6,
-          "of": 6,
-          "erara": null
+          "first_page": 145,
+          "last_page": 155,
+          "source": "auto",
+          "similarity": 0.95
         },
         "druck_1528_04": {
           "status": "ok",
@@ -1203,47 +1092,37 @@
         "a_v_1443_hertwig": {
           "status": "ok",
           "first_page": 141,
-          "last_page": 155,
-          "coverage": 1.0,
-          "aligned": 9,
-          "of": 9,
-          "erara": null
+          "last_page": 156,
+          "source": "auto",
+          "similarity": 0.91
         },
         "a_v_1444_cyro": {
           "status": "ok",
-          "first_page": 153,
-          "last_page": 167,
-          "coverage": 1.0,
-          "aligned": 9,
-          "of": 9,
-          "erara": null
+          "first_page": 152,
+          "last_page": 168,
+          "source": "auto",
+          "similarity": 0.92
         },
         "a_v_1445_schoeni": {
           "status": "ok",
-          "first_page": 162,
-          "last_page": 176,
-          "coverage": 1.0,
-          "aligned": 9,
-          "of": 9,
-          "erara": null
+          "first_page": 161,
+          "last_page": 177,
+          "source": "auto",
+          "similarity": 0.9
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
           "first_page": 114,
-          "last_page": 124,
-          "coverage": 1.0,
-          "aligned": 9,
-          "of": 9,
-          "erara": null
+          "last_page": 125,
+          "source": "auto",
+          "similarity": 0.96
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
-          "first_page": 160,
-          "last_page": 173,
-          "coverage": 1.0,
-          "aligned": 9,
-          "of": 9,
-          "erara": null
+          "first_page": 155,
+          "last_page": 174,
+          "source": "auto",
+          "similarity": 0.95
         },
         "druck_1528_04": {
           "status": "ok",
@@ -1291,47 +1170,37 @@
         "a_v_1443_hertwig": {
           "status": "ok",
           "first_page": 156,
-          "last_page": 159,
-          "coverage": 0.75,
-          "aligned": 3,
-          "of": 4,
-          "erara": null
+          "last_page": 162,
+          "source": "hand",
+          "note": "Blattfolge gestört: Der Abschnitt beginnt auf S. 162 und läuft auf S. 156 weiter"
         },
         "a_v_1444_cyro": {
           "status": "ok",
           "first_page": 168,
-          "last_page": 173,
-          "coverage": 1.0,
-          "aligned": 4,
-          "of": 4,
-          "erara": null
+          "last_page": 174,
+          "source": "auto",
+          "similarity": 0.97
         },
         "a_v_1445_schoeni": {
           "status": "ok",
-          "first_page": 178,
-          "last_page": 183,
-          "coverage": 1.0,
-          "aligned": 4,
-          "of": 4,
-          "erara": null
+          "first_page": 177,
+          "last_page": 184,
+          "source": "auto",
+          "similarity": 0.96
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
           "first_page": 125,
-          "last_page": 130,
-          "coverage": 1.0,
-          "aligned": 4,
-          "of": 4,
-          "erara": null
+          "last_page": 131,
+          "source": "auto",
+          "similarity": 0.96
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
           "first_page": 174,
-          "last_page": 184,
-          "coverage": 1.0,
-          "aligned": 4,
-          "of": 4,
-          "erara": null
+          "last_page": 186,
+          "source": "auto",
+          "similarity": 0.97
         },
         "druck_1528_04": {
           "status": "ok",
@@ -1378,48 +1247,38 @@
       "witnesses": {
         "a_v_1443_hertwig": {
           "status": "ok",
-          "first_page": 163,
-          "last_page": 172,
-          "coverage": 0.86,
-          "aligned": 6,
-          "of": 7,
-          "erara": null
+          "first_page": 160,
+          "last_page": 174,
+          "source": "auto",
+          "similarity": 0.91
         },
         "a_v_1444_cyro": {
           "status": "ok",
-          "first_page": 176,
-          "last_page": 184,
-          "coverage": 1.0,
-          "aligned": 7,
-          "of": 7,
-          "erara": null
+          "first_page": 174,
+          "last_page": 186,
+          "source": "auto",
+          "similarity": 0.95
         },
         "a_v_1445_schoeni": {
           "status": "ok",
           "first_page": 184,
-          "last_page": 200,
-          "coverage": 1.0,
-          "aligned": 7,
-          "of": 7,
-          "erara": null
+          "last_page": 198,
+          "source": "auto",
+          "similarity": 0.94
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
           "first_page": 131,
-          "last_page": 139,
-          "coverage": 1.0,
-          "aligned": 7,
-          "of": 7,
-          "erara": null
+          "last_page": 140,
+          "source": "auto",
+          "similarity": 0.92
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
           "first_page": 186,
-          "last_page": 195,
-          "coverage": 1.0,
-          "aligned": 7,
-          "of": 7,
-          "erara": null
+          "last_page": 196,
+          "source": "auto",
+          "similarity": 0.96
         },
         "druck_1528_04": {
           "status": "ok",
@@ -1466,48 +1325,38 @@
       "witnesses": {
         "a_v_1443_hertwig": {
           "status": "ok",
-          "first_page": 173,
+          "first_page": 174,
           "last_page": 180,
-          "coverage": 1.0,
-          "aligned": 4,
-          "of": 4,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.87
         },
         "a_v_1444_cyro": {
           "status": "ok",
           "first_page": 186,
           "last_page": 192,
-          "coverage": 1.0,
-          "aligned": 4,
-          "of": 4,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.9
         },
         "a_v_1445_schoeni": {
           "status": "ok",
-          "first_page": 201,
+          "first_page": 198,
           "last_page": 206,
-          "coverage": 1.0,
-          "aligned": 4,
-          "of": 4,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.87
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
-          "first_page": 139,
-          "last_page": 144,
-          "coverage": 1.0,
-          "aligned": 4,
-          "of": 4,
-          "erara": null
+          "first_page": 140,
+          "last_page": 145,
+          "source": "auto",
+          "similarity": 0.92
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
-          "first_page": 197,
+          "first_page": 196,
           "last_page": 202,
-          "coverage": 1.0,
-          "aligned": 4,
-          "of": 4,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.95
         },
         "druck_1528_04": {
           "status": "ok",
@@ -1554,48 +1403,38 @@
       "witnesses": {
         "a_v_1443_hertwig": {
           "status": "ok",
-          "first_page": 181,
-          "last_page": 191,
-          "coverage": 1.0,
-          "aligned": 8,
-          "of": 8,
-          "erara": null
+          "first_page": 180,
+          "last_page": 192,
+          "source": "auto",
+          "similarity": 0.92
         },
         "a_v_1444_cyro": {
           "status": "ok",
-          "first_page": 193,
-          "last_page": 203,
-          "coverage": 1.0,
-          "aligned": 8,
-          "of": 8,
-          "erara": null
+          "first_page": 192,
+          "last_page": 204,
+          "source": "auto",
+          "similarity": 0.95
         },
         "a_v_1445_schoeni": {
           "status": "ok",
-          "first_page": 207,
-          "last_page": 217,
-          "coverage": 1.0,
-          "aligned": 8,
-          "of": 8,
-          "erara": null
+          "first_page": 206,
+          "last_page": 218,
+          "source": "auto",
+          "similarity": 0.93
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
           "first_page": 145,
           "last_page": 153,
-          "coverage": 1.0,
-          "aligned": 8,
-          "of": 8,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.95
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
-          "first_page": 203,
-          "last_page": 218,
-          "coverage": 1.0,
-          "aligned": 8,
-          "of": 8,
-          "erara": null
+          "first_page": 202,
+          "last_page": 219,
+          "source": "auto",
+          "similarity": 0.98
         },
         "druck_1528_04": {
           "status": "ok",
@@ -1642,48 +1481,38 @@
       "witnesses": {
         "a_v_1443_hertwig": {
           "status": "ok",
-          "first_page": 193,
+          "first_page": 192,
           "last_page": 193,
-          "coverage": 1.0,
-          "aligned": 1,
-          "of": 1,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.89
         },
         "a_v_1444_cyro": {
           "status": "ok",
-          "first_page": 205,
+          "first_page": 204,
           "last_page": 205,
-          "coverage": 1.0,
-          "aligned": 1,
-          "of": 1,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.89
         },
         "a_v_1445_schoeni": {
           "status": "ok",
           "first_page": 218,
-          "last_page": 218,
-          "coverage": 1.0,
-          "aligned": 1,
-          "of": 1,
-          "erara": null
+          "last_page": 219,
+          "source": "auto",
+          "similarity": 0.88
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
-          "first_page": 154,
+          "first_page": 153,
           "last_page": 154,
-          "coverage": 1.0,
-          "aligned": 1,
-          "of": 1,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.85
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
-          "first_page": 220,
-          "last_page": 220,
-          "coverage": 1.0,
-          "aligned": 1,
-          "of": 1,
-          "erara": null
+          "first_page": 219,
+          "last_page": 221,
+          "source": "auto",
+          "similarity": 0.91
         },
         "druck_1528_04": {
           "status": "ok",
@@ -1730,48 +1559,38 @@
       "witnesses": {
         "a_v_1443_hertwig": {
           "status": "ok",
-          "first_page": 194,
-          "last_page": 209,
-          "coverage": 0.8,
-          "aligned": 8,
-          "of": 10,
-          "erara": null
+          "first_page": 193,
+          "last_page": 210,
+          "source": "auto",
+          "similarity": 0.8
         },
         "a_v_1444_cyro": {
           "status": "ok",
-          "first_page": 206,
-          "last_page": 226,
-          "coverage": 1.0,
-          "aligned": 10,
-          "of": 10,
-          "erara": null
+          "first_page": 205,
+          "last_page": 227,
+          "source": "auto",
+          "similarity": 0.79
         },
         "a_v_1445_schoeni": {
           "status": "ok",
-          "first_page": 220,
-          "last_page": 234,
-          "coverage": 1.0,
-          "aligned": 10,
-          "of": 10,
-          "erara": null
+          "first_page": 219,
+          "last_page": 235,
+          "source": "auto",
+          "similarity": 0.82
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
-          "first_page": 155,
+          "first_page": 154,
           "last_page": 164,
-          "coverage": 1.0,
-          "aligned": 10,
-          "of": 10,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.82
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
-          "first_page": 222,
+          "first_page": 221,
           "last_page": 240,
-          "coverage": 1.0,
-          "aligned": 10,
-          "of": 10,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.94
         },
         "druck_1528_04": {
           "status": "ok",
@@ -1818,48 +1637,38 @@
       "witnesses": {
         "a_v_1443_hertwig": {
           "status": "ok",
-          "first_page": 211,
-          "last_page": 220,
-          "coverage": 0.9,
-          "aligned": 9,
-          "of": 10,
-          "erara": null
+          "first_page": 210,
+          "last_page": 223,
+          "source": "auto",
+          "similarity": 0.92
         },
         "a_v_1444_cyro": {
           "status": "ok",
           "first_page": 227,
-          "last_page": 239,
-          "coverage": 1.0,
-          "aligned": 10,
-          "of": 10,
-          "erara": null
+          "last_page": 229,
+          "source": "auto",
+          "similarity": 0.95
         },
         "a_v_1445_schoeni": {
           "status": "ok",
-          "first_page": 236,
-          "last_page": 247,
-          "coverage": 1.0,
-          "aligned": 10,
-          "of": 10,
-          "erara": null
+          "first_page": 235,
+          "last_page": 250,
+          "source": "auto",
+          "similarity": 0.9
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
-          "first_page": 165,
-          "last_page": 172,
-          "coverage": 1.0,
-          "aligned": 10,
-          "of": 10,
-          "erara": null
+          "first_page": 164,
+          "last_page": 174,
+          "source": "auto",
+          "similarity": 0.91
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
-          "first_page": 241,
+          "first_page": 240,
           "last_page": 254,
-          "coverage": 1.0,
-          "aligned": 10,
-          "of": 10,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.95
         },
         "druck_1528_04": {
           "status": "ok",
@@ -1908,46 +1717,36 @@
           "status": "ok",
           "first_page": 223,
           "last_page": 235,
-          "coverage": 1.0,
-          "aligned": 8,
-          "of": 8,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.87
         },
         "a_v_1444_cyro": {
           "status": "ok",
-          "first_page": 242,
+          "first_page": 229,
           "last_page": 249,
-          "coverage": 0.88,
-          "aligned": 7,
-          "of": 8,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.88
         },
         "a_v_1445_schoeni": {
           "status": "ok",
           "first_page": 250,
-          "last_page": 259,
-          "coverage": 1.0,
-          "aligned": 8,
-          "of": 8,
-          "erara": null
+          "last_page": 260,
+          "source": "auto",
+          "similarity": 0.92
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
           "first_page": 174,
           "last_page": 180,
-          "coverage": 1.0,
-          "aligned": 8,
-          "of": 8,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.94
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
-          "first_page": 255,
-          "last_page": 265,
-          "coverage": 1.0,
-          "aligned": 8,
-          "of": 8,
-          "erara": null
+          "first_page": 254,
+          "last_page": 266,
+          "source": "auto",
+          "similarity": 0.94
         },
         "druck_1528_04": {
           "status": "ok",
@@ -1994,48 +1793,38 @@
       "witnesses": {
         "a_v_1443_hertwig": {
           "status": "ok",
-          "first_page": 236,
-          "last_page": 238,
-          "coverage": 1.0,
-          "aligned": 3,
-          "of": 3,
-          "erara": null
+          "first_page": 235,
+          "last_page": 240,
+          "source": "auto",
+          "similarity": 0.9
         },
         "a_v_1444_cyro": {
           "status": "ok",
           "first_page": 249,
-          "last_page": 251,
-          "coverage": 1.0,
-          "aligned": 3,
-          "of": 3,
-          "erara": null
+          "last_page": 252,
+          "source": "auto",
+          "similarity": 0.94
         },
         "a_v_1445_schoeni": {
           "status": "ok",
           "first_page": 260,
-          "last_page": 263,
-          "coverage": 1.0,
-          "aligned": 3,
-          "of": 3,
-          "erara": null
+          "last_page": 264,
+          "source": "auto",
+          "similarity": 0.94
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
-          "first_page": 181,
+          "first_page": 180,
           "last_page": 183,
-          "coverage": 1.0,
-          "aligned": 3,
-          "of": 3,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.92
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
           "first_page": 266,
-          "last_page": 269,
-          "coverage": 1.0,
-          "aligned": 3,
-          "of": 3,
-          "erara": null
+          "last_page": 276,
+          "source": "auto",
+          "similarity": 0.95
         },
         "druck_1528_04": {
           "status": "ok",
@@ -2083,47 +1872,37 @@
         "a_v_1443_hertwig": {
           "status": "ok",
           "first_page": 240,
-          "last_page": 245,
-          "coverage": 1.0,
-          "aligned": 5,
-          "of": 5,
-          "erara": null
+          "last_page": 246,
+          "source": "hand",
+          "note": "Überschrift: zweite Schlussrede"
         },
         "a_v_1444_cyro": {
           "status": "ok",
           "first_page": 252,
-          "last_page": 257,
-          "coverage": 1.0,
-          "aligned": 5,
-          "of": 5,
-          "erara": null
+          "last_page": 258,
+          "source": "hand",
+          "note": "Überschrift: zweite Schlussrede"
         },
         "a_v_1445_schoeni": {
           "status": "ok",
           "first_page": 264,
-          "last_page": 269,
-          "coverage": 1.0,
-          "aligned": 5,
-          "of": 5,
-          "erara": null
+          "last_page": 270,
+          "source": "hand",
+          "note": "Überschrift: zweite Schlussrede"
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
-          "first_page": 184,
+          "first_page": 183,
           "last_page": 189,
-          "coverage": 1.0,
-          "aligned": 5,
-          "of": 5,
-          "erara": null
+          "source": "hand",
+          "note": "Überschrift: zweite Schlussrede"
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
           "first_page": 276,
           "last_page": 281,
-          "coverage": 1.0,
-          "aligned": 5,
-          "of": 5,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.92
         },
         "druck_1528_04": {
           "status": "ok",
@@ -2170,48 +1949,38 @@
       "witnesses": {
         "a_v_1443_hertwig": {
           "status": "ok",
-          "first_page": 247,
-          "last_page": 258,
-          "coverage": 1.0,
-          "aligned": 7,
-          "of": 7,
-          "erara": null
+          "first_page": 246,
+          "last_page": 259,
+          "source": "auto",
+          "similarity": 0.86
         },
         "a_v_1444_cyro": {
           "status": "ok",
           "first_page": 258,
-          "last_page": 267,
-          "coverage": 1.0,
-          "aligned": 7,
-          "of": 7,
-          "erara": null
+          "last_page": 268,
+          "source": "auto",
+          "similarity": 0.8
         },
         "a_v_1445_schoeni": {
           "status": "ok",
-          "first_page": 271,
-          "last_page": 280,
-          "coverage": 0.86,
-          "aligned": 6,
-          "of": 7,
-          "erara": null
+          "first_page": 270,
+          "last_page": 281,
+          "source": "auto",
+          "similarity": 0.79
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
           "first_page": 189,
-          "last_page": 195,
-          "coverage": 1.0,
-          "aligned": 7,
-          "of": 7,
-          "erara": null
+          "last_page": 198,
+          "source": "auto",
+          "similarity": 0.82
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
-          "first_page": 282,
-          "last_page": 289,
-          "coverage": 1.0,
-          "aligned": 7,
-          "of": 7,
-          "erara": null
+          "first_page": 281,
+          "last_page": 290,
+          "source": "auto",
+          "similarity": 0.89
         },
         "druck_1528_04": {
           "status": "ok",
@@ -2258,48 +2027,38 @@
       "witnesses": {
         "a_v_1443_hertwig": {
           "status": "ok",
-          "first_page": 260,
+          "first_page": 259,
           "last_page": 270,
-          "coverage": 0.86,
-          "aligned": 6,
-          "of": 7,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.91
         },
         "a_v_1444_cyro": {
           "status": "ok",
-          "first_page": 269,
+          "first_page": 268,
           "last_page": 278,
-          "coverage": 1.0,
-          "aligned": 7,
-          "of": 7,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.88
         },
         "a_v_1445_schoeni": {
           "status": "ok",
-          "first_page": 282,
+          "first_page": 281,
           "last_page": 290,
-          "coverage": 1.0,
-          "aligned": 7,
-          "of": 7,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.88
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
           "first_page": 198,
           "last_page": 204,
-          "coverage": 1.0,
-          "aligned": 7,
-          "of": 7,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.89
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
           "first_page": 290,
           "last_page": 297,
-          "coverage": 1.0,
-          "aligned": 7,
-          "of": 7,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.92
         },
         "druck_1528_04": {
           "status": "ok",
@@ -2347,47 +2106,37 @@
         "a_v_1443_hertwig": {
           "status": "ok",
           "first_page": 270,
-          "last_page": 279,
-          "coverage": 1.0,
-          "aligned": 7,
-          "of": 7,
-          "erara": null
+          "last_page": 280,
+          "source": "auto",
+          "similarity": 0.9
         },
         "a_v_1444_cyro": {
           "status": "ok",
           "first_page": 278,
           "last_page": 287,
-          "coverage": 0.86,
-          "aligned": 6,
-          "of": 7,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.87
         },
         "a_v_1445_schoeni": {
           "status": "ok",
-          "first_page": 291,
-          "last_page": 300,
-          "coverage": 1.0,
-          "aligned": 7,
-          "of": 7,
-          "erara": null
+          "first_page": 290,
+          "last_page": 301,
+          "source": "auto",
+          "similarity": 0.83
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
           "first_page": 204,
-          "last_page": 211,
-          "coverage": 1.0,
-          "aligned": 7,
-          "of": 7,
-          "erara": null
+          "last_page": 212,
+          "source": "auto",
+          "similarity": 0.86
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
-          "first_page": 298,
+          "first_page": 297,
           "last_page": 305,
-          "coverage": 1.0,
-          "aligned": 7,
-          "of": 7,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.91
         },
         "druck_1528_04": {
           "status": "ok",
@@ -2435,47 +2184,37 @@
         "a_v_1443_hertwig": {
           "status": "ok",
           "first_page": 280,
-          "last_page": 286,
-          "coverage": 1.0,
-          "aligned": 5,
-          "of": 5,
-          "erara": null
+          "last_page": 287,
+          "source": "auto",
+          "similarity": 0.93
         },
         "a_v_1444_cyro": {
           "status": "ok",
-          "first_page": 288,
+          "first_page": 287,
           "last_page": 294,
-          "coverage": 1.0,
-          "aligned": 5,
-          "of": 5,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.9
         },
         "a_v_1445_schoeni": {
           "status": "ok",
-          "first_page": 302,
-          "last_page": 310,
-          "coverage": 0.8,
-          "aligned": 4,
-          "of": 5,
-          "erara": null
+          "first_page": 301,
+          "last_page": 311,
+          "source": "auto",
+          "similarity": 0.94
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
           "first_page": 212,
-          "last_page": 216,
-          "coverage": 1.0,
-          "aligned": 5,
-          "of": 5,
-          "erara": null
+          "last_page": 217,
+          "source": "auto",
+          "similarity": 0.88
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
-          "first_page": 306,
-          "last_page": 310,
-          "coverage": 1.0,
-          "aligned": 5,
-          "of": 5,
-          "erara": null
+          "first_page": 305,
+          "last_page": 311,
+          "source": "auto",
+          "similarity": 0.93
         },
         "druck_1528_04": {
           "status": "ok",
@@ -2524,46 +2263,36 @@
           "status": "ok",
           "first_page": 287,
           "last_page": 301,
-          "coverage": 1.0,
-          "aligned": 10,
-          "of": 10,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.92
         },
         "a_v_1444_cyro": {
           "status": "ok",
-          "first_page": 295,
-          "last_page": 310,
-          "coverage": 0.9,
-          "aligned": 9,
-          "of": 10,
-          "erara": null
+          "first_page": 294,
+          "last_page": 311,
+          "source": "auto",
+          "similarity": 0.89
         },
         "a_v_1445_schoeni": {
           "status": "ok",
-          "first_page": 312,
+          "first_page": 311,
           "last_page": 331,
-          "coverage": 1.0,
-          "aligned": 10,
-          "of": 10,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.82
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
           "first_page": 217,
-          "last_page": 227,
-          "coverage": 1.0,
-          "aligned": 10,
-          "of": 10,
-          "erara": null
+          "last_page": 228,
+          "source": "auto",
+          "similarity": 0.91
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
           "first_page": 311,
-          "last_page": 321,
-          "coverage": 1.0,
-          "aligned": 10,
-          "of": 10,
-          "erara": null
+          "last_page": 326,
+          "source": "auto",
+          "similarity": 0.94
         },
         "druck_1528_04": {
           "status": "ok",
@@ -2610,48 +2339,38 @@
       "witnesses": {
         "a_v_1443_hertwig": {
           "status": "ok",
-          "first_page": 302,
-          "last_page": 311,
-          "coverage": 1.0,
-          "aligned": 9,
-          "of": 9,
-          "erara": null
+          "first_page": 301,
+          "last_page": 312,
+          "source": "auto",
+          "similarity": 0.8
         },
         "a_v_1444_cyro": {
           "status": "ok",
           "first_page": 311,
-          "last_page": 321,
-          "coverage": 1.0,
-          "aligned": 9,
-          "of": 9,
-          "erara": null
+          "last_page": 322,
+          "source": "auto",
+          "similarity": 0.8
         },
         "a_v_1445_schoeni": {
           "status": "ok",
-          "first_page": 333,
-          "last_page": 343,
-          "coverage": 0.89,
-          "aligned": 8,
-          "of": 9,
-          "erara": null
+          "first_page": 331,
+          "last_page": 344,
+          "source": "auto",
+          "similarity": 0.81
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
-          "first_page": 229,
+          "first_page": 228,
           "last_page": 237,
-          "coverage": 1.0,
-          "aligned": 9,
-          "of": 9,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.83
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
           "first_page": 326,
-          "last_page": 335,
-          "coverage": 1.0,
-          "aligned": 9,
-          "of": 9,
-          "erara": null
+          "last_page": 336,
+          "source": "auto",
+          "similarity": 0.94
         },
         "druck_1528_04": {
           "status": "ok",
@@ -2698,48 +2417,38 @@
       "witnesses": {
         "a_v_1443_hertwig": {
           "status": "ok",
-          "first_page": 313,
-          "last_page": 318,
-          "coverage": 1.0,
-          "aligned": 5,
-          "of": 5,
-          "erara": null
+          "first_page": 312,
+          "last_page": 320,
+          "source": "auto",
+          "similarity": 0.92
         },
         "a_v_1444_cyro": {
           "status": "ok",
-          "first_page": 323,
-          "last_page": 335,
-          "coverage": 1.0,
-          "aligned": 5,
-          "of": 5,
-          "erara": null
+          "first_page": 322,
+          "last_page": 336,
+          "source": "auto",
+          "similarity": 0.9
         },
         "a_v_1445_schoeni": {
           "status": "ok",
-          "first_page": 345,
-          "last_page": 350,
-          "coverage": 1.0,
-          "aligned": 5,
-          "of": 5,
-          "erara": null
+          "first_page": 344,
+          "last_page": 351,
+          "source": "auto",
+          "similarity": 0.9
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
-          "first_page": 238,
-          "last_page": 241,
-          "coverage": 1.0,
-          "aligned": 5,
-          "of": 5,
-          "erara": null
+          "first_page": 237,
+          "last_page": 242,
+          "source": "auto",
+          "similarity": 0.91
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
           "first_page": 336,
-          "last_page": 340,
-          "coverage": 1.0,
-          "aligned": 5,
-          "of": 5,
-          "erara": null
+          "last_page": 341,
+          "source": "auto",
+          "similarity": 0.96
         },
         "druck_1528_04": {
           "status": "ok",
@@ -2788,46 +2497,36 @@
           "status": "ok",
           "first_page": 320,
           "last_page": 327,
-          "coverage": 1.0,
-          "aligned": 6,
-          "of": 6,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.89
         },
         "a_v_1444_cyro": {
           "status": "ok",
           "first_page": 336,
-          "last_page": 343,
-          "coverage": 1.0,
-          "aligned": 6,
-          "of": 6,
-          "erara": null
+          "last_page": 344,
+          "source": "auto",
+          "similarity": 0.86
         },
         "a_v_1445_schoeni": {
           "status": "ok",
-          "first_page": 352,
+          "first_page": 351,
           "last_page": 359,
-          "coverage": 1.0,
-          "aligned": 6,
-          "of": 6,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.83
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
           "first_page": 242,
-          "last_page": 247,
-          "coverage": 1.0,
-          "aligned": 6,
-          "of": 6,
-          "erara": null
+          "last_page": 248,
+          "source": "auto",
+          "similarity": 0.87
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
-          "first_page": 342,
-          "last_page": 347,
-          "coverage": 1.0,
-          "aligned": 6,
-          "of": 6,
-          "erara": null
+          "first_page": 341,
+          "last_page": 354,
+          "source": "auto",
+          "similarity": 0.92
         },
         "druck_1528_04": {
           "status": "ok",
@@ -2874,48 +2573,38 @@
       "witnesses": {
         "a_v_1443_hertwig": {
           "status": "ok",
-          "first_page": 328,
+          "first_page": 327,
           "last_page": 332,
-          "coverage": 0.75,
-          "aligned": 3,
-          "of": 4,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.87
         },
         "a_v_1444_cyro": {
           "status": "ok",
           "first_page": 344,
-          "last_page": 348,
-          "coverage": 1.0,
-          "aligned": 4,
-          "of": 4,
-          "erara": null
+          "last_page": 349,
+          "source": "auto",
+          "similarity": 0.89
         },
         "a_v_1445_schoeni": {
           "status": "ok",
-          "first_page": 360,
-          "last_page": 364,
-          "coverage": 1.0,
-          "aligned": 4,
-          "of": 4,
-          "erara": null
+          "first_page": 359,
+          "last_page": 365,
+          "source": "hand",
+          "note": "Überschrift am Seitenende: «Die vierte Schlussrede»"
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
           "first_page": 248,
-          "last_page": 251,
-          "coverage": 1.0,
-          "aligned": 4,
-          "of": 4,
-          "erara": null
+          "last_page": 252,
+          "source": "auto",
+          "similarity": 0.9
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
           "first_page": 354,
-          "last_page": 357,
-          "coverage": 1.0,
-          "aligned": 4,
-          "of": 4,
-          "erara": null
+          "last_page": 358,
+          "source": "auto",
+          "similarity": 0.93
         },
         "druck_1528_04": {
           "status": "ok",
@@ -2964,46 +2653,36 @@
           "status": "ok",
           "first_page": 332,
           "last_page": 345,
-          "coverage": 1.0,
-          "aligned": 9,
-          "of": 9,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.9
         },
         "a_v_1444_cyro": {
           "status": "ok",
           "first_page": 349,
-          "last_page": 363,
-          "coverage": 1.0,
-          "aligned": 9,
-          "of": 9,
-          "erara": null
+          "last_page": 364,
+          "source": "auto",
+          "similarity": 0.91
         },
         "a_v_1445_schoeni": {
           "status": "ok",
           "first_page": 365,
           "last_page": 379,
-          "coverage": 1.0,
-          "aligned": 9,
-          "of": 9,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.92
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
           "first_page": 252,
-          "last_page": 263,
-          "coverage": 1.0,
-          "aligned": 9,
-          "of": 9,
-          "erara": null
+          "last_page": 264,
+          "source": "auto",
+          "similarity": 0.94
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
           "first_page": 358,
           "last_page": 371,
-          "coverage": 1.0,
-          "aligned": 9,
-          "of": 9,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.94
         },
         "druck_1528_04": {
           "status": "ok",
@@ -3050,48 +2729,38 @@
       "witnesses": {
         "a_v_1443_hertwig": {
           "status": "ok",
-          "first_page": 346,
-          "last_page": 360,
-          "coverage": 1.0,
-          "aligned": 10,
-          "of": 10,
-          "erara": null
+          "first_page": 345,
+          "last_page": 361,
+          "source": "auto",
+          "similarity": 0.91
         },
         "a_v_1444_cyro": {
           "status": "ok",
           "first_page": 364,
-          "last_page": 379,
-          "coverage": 1.0,
-          "aligned": 10,
-          "of": 10,
-          "erara": null
+          "last_page": 380,
+          "source": "auto",
+          "similarity": 0.96
         },
         "a_v_1445_schoeni": {
           "status": "ok",
-          "first_page": 380,
+          "first_page": 379,
           "last_page": 395,
-          "coverage": 1.0,
-          "aligned": 10,
-          "of": 10,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.94
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
-          "first_page": 265,
+          "first_page": 264,
           "last_page": 277,
-          "coverage": 1.0,
-          "aligned": 10,
-          "of": 10,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.95
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
-          "first_page": 372,
-          "last_page": 388,
-          "coverage": 1.0,
-          "aligned": 10,
-          "of": 10,
-          "erara": null
+          "first_page": 371,
+          "last_page": 389,
+          "source": "auto",
+          "similarity": 0.96
         },
         "druck_1528_04": {
           "status": "ok",
@@ -3139,47 +2808,37 @@
         "a_v_1443_hertwig": {
           "status": "ok",
           "first_page": 361,
-          "last_page": 364,
-          "coverage": 0.67,
-          "aligned": 2,
-          "of": 3,
-          "erara": null
+          "last_page": 365,
+          "source": "auto",
+          "similarity": 0.86
         },
         "a_v_1444_cyro": {
           "status": "ok",
           "first_page": 380,
-          "last_page": 382,
-          "coverage": 1.0,
-          "aligned": 3,
-          "of": 3,
-          "erara": null
+          "last_page": 383,
+          "source": "auto",
+          "similarity": 0.85
         },
         "a_v_1445_schoeni": {
           "status": "ok",
-          "first_page": 396,
-          "last_page": 398,
-          "coverage": 1.0,
-          "aligned": 3,
-          "of": 3,
-          "erara": null
+          "first_page": 395,
+          "last_page": 399,
+          "source": "auto",
+          "similarity": 0.88
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
-          "first_page": 278,
-          "last_page": 279,
-          "coverage": 1.0,
-          "aligned": 3,
-          "of": 3,
-          "erara": null
+          "first_page": 277,
+          "last_page": 280,
+          "source": "auto",
+          "similarity": 0.89
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
           "first_page": 389,
-          "last_page": 391,
-          "coverage": 1.0,
-          "aligned": 3,
-          "of": 3,
-          "erara": null
+          "last_page": 392,
+          "source": "auto",
+          "similarity": 0.89
         },
         "druck_1528_04": {
           "status": "ok",
@@ -3226,48 +2885,38 @@
       "witnesses": {
         "a_v_1443_hertwig": {
           "status": "ok",
-          "first_page": 366,
-          "last_page": 377,
-          "coverage": 1.0,
-          "aligned": 8,
-          "of": 8,
-          "erara": null
+          "first_page": 365,
+          "last_page": 378,
+          "source": "auto",
+          "similarity": 0.89
         },
         "a_v_1444_cyro": {
           "status": "ok",
-          "first_page": 384,
-          "last_page": 395,
-          "coverage": 1.0,
-          "aligned": 8,
-          "of": 8,
-          "erara": null
+          "first_page": 383,
+          "last_page": 396,
+          "source": "auto",
+          "similarity": 0.9
         },
         "a_v_1445_schoeni": {
           "status": "ok",
-          "first_page": 400,
-          "last_page": 412,
-          "coverage": 1.0,
-          "aligned": 8,
-          "of": 8,
-          "erara": null
+          "first_page": 399,
+          "last_page": 413,
+          "source": "auto",
+          "similarity": 0.9
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
-          "first_page": 281,
-          "last_page": 289,
-          "coverage": 1.0,
-          "aligned": 8,
-          "of": 8,
-          "erara": null
+          "first_page": 280,
+          "last_page": 290,
+          "source": "auto",
+          "similarity": 0.88
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
-          "first_page": 393,
-          "last_page": 406,
-          "coverage": 1.0,
-          "aligned": 8,
-          "of": 8,
-          "erara": null
+          "first_page": 392,
+          "last_page": 407,
+          "source": "auto",
+          "similarity": 0.94
         },
         "druck_1528_04": {
           "status": "ok",
@@ -3314,48 +2963,38 @@
       "witnesses": {
         "a_v_1443_hertwig": {
           "status": "ok",
-          "first_page": 379,
-          "last_page": 379,
-          "coverage": 1.0,
-          "aligned": 1,
-          "of": 1,
-          "erara": null
+          "first_page": 378,
+          "last_page": 380,
+          "source": "auto",
+          "similarity": 0.95
         },
         "a_v_1444_cyro": {
           "status": "ok",
-          "first_page": 397,
-          "last_page": 397,
-          "coverage": 1.0,
-          "aligned": 1,
-          "of": 1,
-          "erara": null
+          "first_page": 396,
+          "last_page": 398,
+          "source": "auto",
+          "similarity": 0.95
         },
         "a_v_1445_schoeni": {
           "status": "ok",
-          "first_page": 414,
+          "first_page": 413,
           "last_page": 414,
-          "coverage": 1.0,
-          "aligned": 1,
-          "of": 1,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.9
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
-          "first_page": 291,
+          "first_page": 290,
           "last_page": 291,
-          "coverage": 1.0,
-          "aligned": 1,
-          "of": 1,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.96
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
           "first_page": 407,
-          "last_page": 407,
-          "coverage": 1.0,
-          "aligned": 1,
-          "of": 1,
-          "erara": null
+          "last_page": 408,
+          "source": "auto",
+          "similarity": 0.96
         },
         "druck_1528_04": {
           "status": "ok",
@@ -3403,47 +3042,37 @@
         "a_v_1443_hertwig": {
           "status": "ok",
           "first_page": 380,
-          "last_page": 382,
-          "coverage": 1.0,
-          "aligned": 2,
-          "of": 2,
-          "erara": null
+          "last_page": 383,
+          "source": "auto",
+          "similarity": 0.91
         },
         "a_v_1444_cyro": {
           "status": "ok",
           "first_page": 398,
-          "last_page": 400,
-          "coverage": 1.0,
-          "aligned": 2,
-          "of": 2,
-          "erara": null
+          "last_page": 401,
+          "source": "auto",
+          "similarity": 0.94
         },
         "a_v_1445_schoeni": {
           "status": "ok",
-          "first_page": 415,
-          "last_page": 416,
-          "coverage": 1.0,
-          "aligned": 2,
-          "of": 2,
-          "erara": null
+          "first_page": 414,
+          "last_page": 418,
+          "source": "auto",
+          "similarity": 0.91
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
-          "first_page": 292,
-          "last_page": 293,
-          "coverage": 1.0,
-          "aligned": 2,
-          "of": 2,
-          "erara": null
+          "first_page": 291,
+          "last_page": 294,
+          "source": "auto",
+          "similarity": 0.91
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
-          "first_page": 409,
-          "last_page": 410,
-          "coverage": 1.0,
-          "aligned": 2,
-          "of": 2,
-          "erara": null
+          "first_page": 408,
+          "last_page": 411,
+          "source": "auto",
+          "similarity": 0.96
         },
         "druck_1528_04": {
           "status": "ok",
@@ -3491,47 +3120,37 @@
         "a_v_1443_hertwig": {
           "status": "ok",
           "first_page": 383,
-          "last_page": 392,
-          "coverage": 0.89,
-          "aligned": 8,
-          "of": 9,
-          "erara": null
+          "last_page": 395,
+          "source": "auto",
+          "similarity": 0.92
         },
         "a_v_1444_cyro": {
           "status": "ok",
           "first_page": 401,
-          "last_page": 412,
-          "coverage": 1.0,
-          "aligned": 9,
-          "of": 9,
-          "erara": null
+          "last_page": 413,
+          "source": "auto",
+          "similarity": 0.94
         },
         "a_v_1445_schoeni": {
           "status": "ok",
           "first_page": 418,
-          "last_page": 429,
-          "coverage": 1.0,
-          "aligned": 9,
-          "of": 9,
-          "erara": null
+          "last_page": 430,
+          "source": "auto",
+          "similarity": 0.92
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
           "first_page": 294,
           "last_page": 302,
-          "coverage": 1.0,
-          "aligned": 9,
-          "of": 9,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.93
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
           "first_page": 411,
-          "last_page": 420,
-          "coverage": 1.0,
-          "aligned": 9,
-          "of": 9,
-          "erara": null
+          "last_page": 421,
+          "source": "auto",
+          "similarity": 0.96
         },
         "druck_1528_04": {
           "status": "ok",
@@ -3578,48 +3197,38 @@
       "witnesses": {
         "a_v_1443_hertwig": {
           "status": "ok",
-          "first_page": 396,
-          "last_page": 398,
-          "coverage": 1.0,
-          "aligned": 3,
-          "of": 3,
-          "erara": null
+          "first_page": 395,
+          "last_page": 399,
+          "source": "auto",
+          "similarity": 0.9
         },
         "a_v_1444_cyro": {
           "status": "ok",
-          "first_page": 414,
-          "last_page": 416,
-          "coverage": 1.0,
-          "aligned": 3,
-          "of": 3,
-          "erara": null
+          "first_page": 413,
+          "last_page": 417,
+          "source": "auto",
+          "similarity": 0.9
         },
         "a_v_1445_schoeni": {
           "status": "ok",
           "first_page": 430,
           "last_page": 434,
-          "coverage": 1.0,
-          "aligned": 3,
-          "of": 3,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.87
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
-          "first_page": 303,
+          "first_page": 302,
           "last_page": 305,
-          "coverage": 1.0,
-          "aligned": 3,
-          "of": 3,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.89
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
-          "first_page": 426,
-          "last_page": 428,
-          "coverage": 1.0,
-          "aligned": 3,
-          "of": 3,
-          "erara": null
+          "first_page": 421,
+          "last_page": 429,
+          "source": "auto",
+          "similarity": 0.95
         },
         "druck_1528_04": {
           "status": "ok",
@@ -3668,46 +3277,36 @@
           "status": "ok",
           "first_page": 399,
           "last_page": 411,
-          "coverage": 1.0,
-          "aligned": 9,
-          "of": 9,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.91
         },
         "a_v_1444_cyro": {
           "status": "ok",
           "first_page": 417,
-          "last_page": 429,
-          "coverage": 1.0,
-          "aligned": 9,
-          "of": 9,
-          "erara": null
+          "last_page": 430,
+          "source": "auto",
+          "similarity": 0.91
         },
         "a_v_1445_schoeni": {
           "status": "ok",
-          "first_page": 435,
-          "last_page": 446,
-          "coverage": 1.0,
-          "aligned": 9,
-          "of": 9,
-          "erara": null
+          "first_page": 434,
+          "last_page": 447,
+          "source": "auto",
+          "similarity": 0.91
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
-          "first_page": 306,
-          "last_page": 314,
-          "coverage": 0.89,
-          "aligned": 8,
-          "of": 9,
-          "erara": null
+          "first_page": 305,
+          "last_page": 315,
+          "source": "auto",
+          "similarity": 0.83
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
           "first_page": 429,
-          "last_page": 440,
-          "coverage": 1.0,
-          "aligned": 9,
-          "of": 9,
-          "erara": null
+          "last_page": 441,
+          "source": "auto",
+          "similarity": 0.95
         },
         "druck_1528_04": {
           "status": "ok",
@@ -3754,48 +3353,38 @@
       "witnesses": {
         "a_v_1443_hertwig": {
           "status": "ok",
-          "first_page": 412,
-          "last_page": 421,
-          "coverage": 1.0,
-          "aligned": 7,
-          "of": 7,
-          "erara": null
+          "first_page": 411,
+          "last_page": 422,
+          "source": "auto",
+          "similarity": 0.95
         },
         "a_v_1444_cyro": {
           "status": "ok",
           "first_page": 430,
-          "last_page": 443,
-          "coverage": 1.0,
-          "aligned": 7,
-          "of": 7,
-          "erara": null
+          "last_page": 444,
+          "source": "auto",
+          "similarity": 0.96
         },
         "a_v_1445_schoeni": {
           "status": "ok",
           "first_page": 447,
-          "last_page": 456,
-          "coverage": 1.0,
-          "aligned": 7,
-          "of": 7,
-          "erara": null
+          "last_page": 457,
+          "source": "auto",
+          "similarity": 0.95
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
-          "first_page": 316,
+          "first_page": 315,
           "last_page": 322,
-          "coverage": 1.0,
-          "aligned": 7,
-          "of": 7,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.97
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
-          "first_page": 442,
-          "last_page": 453,
-          "coverage": 1.0,
-          "aligned": 7,
-          "of": 7,
-          "erara": null
+          "first_page": 441,
+          "last_page": 454,
+          "source": "auto",
+          "similarity": 0.98
         },
         "druck_1528_04": {
           "status": "ok",
@@ -3843,47 +3432,37 @@
         "a_v_1443_hertwig": {
           "status": "ok",
           "first_page": 422,
-          "last_page": 428,
-          "coverage": 1.0,
-          "aligned": 5,
-          "of": 5,
-          "erara": null
+          "last_page": 429,
+          "source": "auto",
+          "similarity": 0.89
         },
         "a_v_1444_cyro": {
           "status": "ok",
-          "first_page": 445,
-          "last_page": 451,
-          "coverage": 1.0,
-          "aligned": 5,
-          "of": 5,
-          "erara": null
+          "first_page": 444,
+          "last_page": 452,
+          "source": "auto",
+          "similarity": 0.89
         },
         "a_v_1445_schoeni": {
           "status": "ok",
           "first_page": 457,
-          "last_page": 463,
-          "coverage": 1.0,
-          "aligned": 5,
-          "of": 5,
-          "erara": null
+          "last_page": 464,
+          "source": "auto",
+          "similarity": 0.89
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
-          "first_page": 323,
-          "last_page": 327,
-          "coverage": 1.0,
-          "aligned": 5,
-          "of": 5,
-          "erara": null
+          "first_page": 322,
+          "last_page": 328,
+          "source": "auto",
+          "similarity": 0.89
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
           "first_page": 454,
-          "last_page": 459,
-          "coverage": 1.0,
-          "aligned": 5,
-          "of": 5,
-          "erara": null
+          "last_page": 460,
+          "source": "auto",
+          "similarity": 0.91
         },
         "druck_1528_04": {
           "status": "ok",
@@ -3930,48 +3509,38 @@
       "witnesses": {
         "a_v_1443_hertwig": {
           "status": "ok",
-          "first_page": 430,
-          "last_page": 436,
-          "coverage": 1.0,
-          "aligned": 5,
-          "of": 5,
-          "erara": null
+          "first_page": 429,
+          "last_page": 437,
+          "source": "auto",
+          "similarity": 0.91
         },
         "a_v_1444_cyro": {
           "status": "ok",
-          "first_page": 453,
-          "last_page": 460,
-          "coverage": 1.0,
-          "aligned": 5,
-          "of": 5,
-          "erara": null
+          "first_page": 452,
+          "last_page": 461,
+          "source": "auto",
+          "similarity": 0.94
         },
         "a_v_1445_schoeni": {
           "status": "ok",
-          "first_page": 465,
-          "last_page": 471,
-          "coverage": 1.0,
-          "aligned": 5,
-          "of": 5,
-          "erara": null
+          "first_page": 464,
+          "last_page": 472,
+          "source": "auto",
+          "similarity": 0.9
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
           "first_page": 328,
           "last_page": 334,
-          "coverage": 1.0,
-          "aligned": 5,
-          "of": 5,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.91
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
-          "first_page": 461,
-          "last_page": 466,
-          "coverage": 1.0,
-          "aligned": 5,
-          "of": 5,
-          "erara": null
+          "first_page": 460,
+          "last_page": 467,
+          "source": "auto",
+          "similarity": 0.96
         },
         "druck_1528_04": {
           "status": "ok",
@@ -4019,47 +3588,37 @@
         "a_v_1443_hertwig": {
           "status": "ok",
           "first_page": 437,
-          "last_page": 450,
-          "coverage": 1.0,
-          "aligned": 10,
-          "of": 10,
-          "erara": null
+          "last_page": 451,
+          "source": "auto",
+          "similarity": 0.86
         },
         "a_v_1444_cyro": {
           "status": "ok",
-          "first_page": 462,
-          "last_page": 475,
-          "coverage": 1.0,
-          "aligned": 10,
-          "of": 10,
-          "erara": null
+          "first_page": 461,
+          "last_page": 476,
+          "source": "auto",
+          "similarity": 0.88
         },
         "a_v_1445_schoeni": {
           "status": "ok",
-          "first_page": 473,
+          "first_page": 472,
           "last_page": 486,
-          "coverage": 1.0,
-          "aligned": 10,
-          "of": 10,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.9
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
-          "first_page": 335,
-          "last_page": 344,
-          "coverage": 1.0,
-          "aligned": 10,
-          "of": 10,
-          "erara": null
+          "first_page": 334,
+          "last_page": 345,
+          "source": "auto",
+          "similarity": 0.93
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
           "first_page": 467,
-          "last_page": 483,
-          "coverage": 1.0,
-          "aligned": 10,
-          "of": 10,
-          "erara": null
+          "last_page": 484,
+          "source": "auto",
+          "similarity": 0.94
         },
         "druck_1528_04": {
           "status": "ok",
@@ -4106,48 +3665,38 @@
       "witnesses": {
         "a_v_1443_hertwig": {
           "status": "ok",
-          "first_page": 452,
-          "last_page": 452,
-          "coverage": 1.0,
-          "aligned": 1,
-          "of": 1,
-          "erara": null
+          "first_page": 451,
+          "last_page": 453,
+          "source": "auto",
+          "similarity": 0.92
         },
         "a_v_1444_cyro": {
           "status": "ok",
-          "first_page": 477,
-          "last_page": 477,
-          "coverage": 1.0,
-          "aligned": 1,
-          "of": 1,
-          "erara": null
+          "first_page": 476,
+          "last_page": 478,
+          "source": "auto",
+          "similarity": 0.9
         },
         "a_v_1445_schoeni": {
           "status": "ok",
-          "first_page": 487,
-          "last_page": 487,
-          "coverage": 1.0,
-          "aligned": 1,
-          "of": 1,
-          "erara": null
+          "first_page": 486,
+          "last_page": 488,
+          "source": "auto",
+          "similarity": 0.86
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
           "first_page": 345,
-          "last_page": 345,
-          "coverage": 1.0,
-          "aligned": 1,
-          "of": 1,
-          "erara": null
+          "last_page": 346,
+          "source": "auto",
+          "similarity": 0.95
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
           "first_page": 484,
-          "last_page": 484,
-          "coverage": 1.0,
-          "aligned": 1,
-          "of": 1,
-          "erara": null
+          "last_page": 485,
+          "source": "auto",
+          "similarity": 0.95
         },
         "druck_1528_04": {
           "status": "ok",
@@ -4195,47 +3744,37 @@
         "a_v_1443_hertwig": {
           "status": "ok",
           "first_page": 453,
-          "last_page": 465,
-          "coverage": 1.0,
-          "aligned": 10,
-          "of": 10,
-          "erara": null
+          "last_page": 466,
+          "source": "auto",
+          "similarity": 0.96
         },
         "a_v_1444_cyro": {
           "status": "ok",
-          "first_page": 479,
-          "last_page": 494,
-          "coverage": 1.0,
-          "aligned": 10,
-          "of": 10,
-          "erara": null
+          "first_page": 478,
+          "last_page": 495,
+          "source": "auto",
+          "similarity": 0.95
         },
         "a_v_1445_schoeni": {
           "status": "ok",
-          "first_page": 489,
-          "last_page": 501,
-          "coverage": 1.0,
-          "aligned": 10,
-          "of": 10,
-          "erara": null
+          "first_page": 488,
+          "last_page": 502,
+          "source": "auto",
+          "similarity": 0.91
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
           "first_page": 346,
           "last_page": 356,
-          "coverage": 1.0,
-          "aligned": 10,
-          "of": 10,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.94
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
-          "first_page": 486,
-          "last_page": 501,
-          "coverage": 1.0,
-          "aligned": 10,
-          "of": 10,
-          "erara": null
+          "first_page": 485,
+          "last_page": 502,
+          "source": "auto",
+          "similarity": 0.96
         },
         "druck_1528_04": {
           "status": "ok",
@@ -4282,48 +3821,38 @@
       "witnesses": {
         "a_v_1443_hertwig": {
           "status": "ok",
-          "first_page": 467,
-          "last_page": 468,
-          "coverage": 1.0,
-          "aligned": 2,
-          "of": 2,
-          "erara": null
+          "first_page": 466,
+          "last_page": 469,
+          "source": "auto",
+          "similarity": 0.86
         },
         "a_v_1444_cyro": {
           "status": "ok",
-          "first_page": 496,
-          "last_page": 497,
-          "coverage": 1.0,
-          "aligned": 2,
-          "of": 2,
-          "erara": null
+          "first_page": 495,
+          "last_page": 499,
+          "source": "auto",
+          "similarity": 0.86
         },
         "a_v_1445_schoeni": {
           "status": "ok",
           "first_page": 502,
-          "last_page": 504,
-          "coverage": 1.0,
-          "aligned": 2,
-          "of": 2,
-          "erara": null
+          "last_page": 505,
+          "source": "auto",
+          "similarity": 0.86
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
-          "first_page": 357,
+          "first_page": 356,
           "last_page": 358,
-          "coverage": 1.0,
-          "aligned": 2,
-          "of": 2,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.85
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
           "first_page": 502,
-          "last_page": 503,
-          "coverage": 1.0,
-          "aligned": 2,
-          "of": 2,
-          "erara": null
+          "last_page": 504,
+          "source": "auto",
+          "similarity": 0.88
         },
         "druck_1528_04": {
           "status": "ok",
@@ -4370,48 +3899,38 @@
       "witnesses": {
         "a_v_1443_hertwig": {
           "status": "ok",
-          "first_page": 470,
+          "first_page": 469,
           "last_page": 470,
-          "coverage": 1.0,
-          "aligned": 1,
-          "of": 1,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.93
         },
         "a_v_1444_cyro": {
           "status": "ok",
-          "first_page": 500,
+          "first_page": 499,
           "last_page": 500,
-          "coverage": 1.0,
-          "aligned": 1,
-          "of": 1,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.89
         },
         "a_v_1445_schoeni": {
           "status": "ok",
           "first_page": 505,
-          "last_page": 505,
-          "coverage": 1.0,
-          "aligned": 1,
-          "of": 1,
-          "erara": null
+          "last_page": 506,
+          "source": "auto",
+          "similarity": 0.93
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
-          "first_page": 359,
-          "last_page": 359,
-          "coverage": 1.0,
-          "aligned": 1,
-          "of": 1,
-          "erara": null
+          "first_page": 358,
+          "last_page": 360,
+          "source": "auto",
+          "similarity": 0.9
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
-          "first_page": 505,
-          "last_page": 505,
-          "coverage": 1.0,
-          "aligned": 1,
-          "of": 1,
-          "erara": null
+          "first_page": 504,
+          "last_page": 506,
+          "source": "auto",
+          "similarity": 0.97
         },
         "druck_1528_04": {
           "status": "ok",
@@ -4458,48 +3977,38 @@
       "witnesses": {
         "a_v_1443_hertwig": {
           "status": "ok",
-          "first_page": 471,
-          "last_page": 480,
-          "coverage": 1.0,
-          "aligned": 8,
-          "of": 8,
-          "erara": null
+          "first_page": 470,
+          "last_page": 481,
+          "source": "auto",
+          "similarity": 0.93
         },
         "a_v_1444_cyro": {
           "status": "ok",
-          "first_page": 501,
+          "first_page": 500,
           "last_page": 514,
-          "coverage": 1.0,
-          "aligned": 8,
-          "of": 8,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.94
         },
         "a_v_1445_schoeni": {
           "status": "ok",
-          "first_page": 507,
-          "last_page": 517,
-          "coverage": 1.0,
-          "aligned": 8,
-          "of": 8,
-          "erara": null
+          "first_page": 506,
+          "last_page": 518,
+          "source": "auto",
+          "similarity": 0.93
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
           "first_page": 360,
           "last_page": 369,
-          "coverage": 1.0,
-          "aligned": 8,
-          "of": 8,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.95
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
           "first_page": 506,
-          "last_page": 516,
-          "coverage": 1.0,
-          "aligned": 8,
-          "of": 8,
-          "erara": null
+          "last_page": 517,
+          "source": "auto",
+          "similarity": 0.95
         },
         "druck_1528_04": {
           "status": "ok",
@@ -4546,48 +4055,38 @@
       "witnesses": {
         "a_v_1443_hertwig": {
           "status": "ok",
-          "first_page": 482,
+          "first_page": 481,
           "last_page": 485,
-          "coverage": 1.0,
-          "aligned": 3,
-          "of": 3,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.9
         },
         "a_v_1444_cyro": {
           "status": "ok",
-          "first_page": 520,
-          "last_page": 523,
-          "coverage": 1.0,
-          "aligned": 3,
-          "of": 3,
-          "erara": null
+          "first_page": 514,
+          "last_page": 524,
+          "source": "auto",
+          "similarity": 0.9
         },
         "a_v_1445_schoeni": {
           "status": "ok",
-          "first_page": 519,
-          "last_page": 522,
-          "coverage": 1.0,
-          "aligned": 3,
-          "of": 3,
-          "erara": null
+          "first_page": 518,
+          "last_page": 523,
+          "source": "auto",
+          "similarity": 0.91
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
-          "first_page": 370,
-          "last_page": 372,
-          "coverage": 1.0,
-          "aligned": 3,
-          "of": 3,
-          "erara": null
+          "first_page": 369,
+          "last_page": 373,
+          "source": "auto",
+          "similarity": 0.91
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
-          "first_page": 518,
+          "first_page": 517,
           "last_page": 527,
-          "coverage": 1.0,
-          "aligned": 3,
-          "of": 3,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.93
         },
         "druck_1528_04": {
           "status": "ok",
@@ -4634,48 +4133,38 @@
       "witnesses": {
         "a_v_1443_hertwig": {
           "status": "ok",
-          "first_page": 486,
-          "last_page": 486,
-          "coverage": 1.0,
-          "aligned": 1,
-          "of": 1,
-          "erara": null
+          "first_page": 485,
+          "last_page": 487,
+          "source": "auto",
+          "similarity": 0.9
         },
         "a_v_1444_cyro": {
           "status": "ok",
-          "first_page": 525,
-          "last_page": 525,
-          "coverage": 1.0,
-          "aligned": 1,
-          "of": 1,
-          "erara": null
+          "first_page": 524,
+          "last_page": 526,
+          "source": "auto",
+          "similarity": 0.9
         },
         "a_v_1445_schoeni": {
           "status": "ok",
           "first_page": 523,
-          "last_page": 523,
-          "coverage": 1.0,
-          "aligned": 1,
-          "of": 1,
-          "erara": null
+          "last_page": 524,
+          "source": "auto",
+          "similarity": 0.9
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
-          "first_page": 374,
+          "first_page": 373,
           "last_page": 374,
-          "coverage": 1.0,
-          "aligned": 1,
-          "of": 1,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.92
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
-          "first_page": 528,
-          "last_page": 528,
-          "coverage": 1.0,
-          "aligned": 1,
-          "of": 1,
-          "erara": null
+          "first_page": 527,
+          "last_page": 529,
+          "source": "auto",
+          "similarity": 0.94
         },
         "druck_1528_04": {
           "status": "ok",
@@ -4722,48 +4211,38 @@
       "witnesses": {
         "a_v_1443_hertwig": {
           "status": "ok",
-          "first_page": 488,
-          "last_page": 488,
-          "coverage": 1.0,
-          "aligned": 1,
-          "of": 1,
-          "erara": null
+          "first_page": 487,
+          "last_page": 489,
+          "source": "auto",
+          "similarity": 0.95
         },
         "a_v_1444_cyro": {
           "status": "ok",
-          "first_page": 527,
-          "last_page": 527,
-          "coverage": 1.0,
-          "aligned": 1,
-          "of": 1,
-          "erara": null
+          "first_page": 526,
+          "last_page": 528,
+          "source": "auto",
+          "similarity": 0.91
         },
         "a_v_1445_schoeni": {
           "status": "ok",
-          "first_page": 525,
-          "last_page": 525,
-          "coverage": 1.0,
-          "aligned": 1,
-          "of": 1,
-          "erara": null
+          "first_page": 524,
+          "last_page": 526,
+          "source": "auto",
+          "similarity": 0.92
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
-          "first_page": 375,
-          "last_page": 375,
-          "coverage": 1.0,
-          "aligned": 1,
-          "of": 1,
-          "erara": null
+          "first_page": 374,
+          "last_page": 376,
+          "source": "auto",
+          "similarity": 0.94
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
           "first_page": 529,
-          "last_page": 529,
-          "coverage": 1.0,
-          "aligned": 1,
-          "of": 1,
-          "erara": null
+          "last_page": 530,
+          "source": "auto",
+          "similarity": 0.97
         },
         "druck_1528_04": {
           "status": "ok",
@@ -4811,47 +4290,37 @@
         "a_v_1443_hertwig": {
           "status": "ok",
           "first_page": 489,
-          "last_page": 489,
-          "coverage": 1.0,
-          "aligned": 1,
-          "of": 1,
-          "erara": null
+          "last_page": 490,
+          "source": "auto",
+          "similarity": 0.93
         },
         "a_v_1444_cyro": {
           "status": "ok",
-          "first_page": 530,
+          "first_page": 528,
           "last_page": 530,
-          "coverage": 1.0,
-          "aligned": 1,
-          "of": 1,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.95
         },
         "a_v_1445_schoeni": {
           "status": "ok",
           "first_page": 526,
-          "last_page": 526,
-          "coverage": 1.0,
-          "aligned": 1,
-          "of": 1,
-          "erara": null
+          "last_page": 527,
+          "source": "auto",
+          "similarity": 0.96
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
           "first_page": 376,
-          "last_page": 376,
-          "coverage": 1.0,
-          "aligned": 1,
-          "of": 1,
-          "erara": null
+          "last_page": 377,
+          "source": "auto",
+          "similarity": 0.94
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
-          "first_page": 531,
-          "last_page": 531,
-          "coverage": 1.0,
-          "aligned": 1,
-          "of": 1,
-          "erara": null
+          "first_page": 530,
+          "last_page": 532,
+          "source": "auto",
+          "similarity": 0.96
         },
         "druck_1528_04": {
           "status": "ok",
@@ -4898,48 +4367,38 @@
       "witnesses": {
         "a_v_1443_hertwig": {
           "status": "ok",
-          "first_page": 491,
-          "last_page": 504,
-          "coverage": 0.9,
-          "aligned": 9,
-          "of": 10,
-          "erara": null
+          "first_page": 490,
+          "last_page": 506,
+          "source": "auto",
+          "similarity": 0.91
         },
         "a_v_1444_cyro": {
           "status": "ok",
-          "first_page": 531,
-          "last_page": 547,
-          "coverage": 1.0,
-          "aligned": 10,
-          "of": 10,
-          "erara": null
+          "first_page": 530,
+          "last_page": 548,
+          "source": "auto",
+          "similarity": 0.91
         },
         "a_v_1445_schoeni": {
           "status": "ok",
-          "first_page": 528,
-          "last_page": 544,
-          "coverage": 1.0,
-          "aligned": 10,
-          "of": 10,
-          "erara": null
+          "first_page": 527,
+          "last_page": 546,
+          "source": "auto",
+          "similarity": 0.9
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
-          "first_page": 378,
-          "last_page": 388,
-          "coverage": 1.0,
-          "aligned": 10,
-          "of": 10,
-          "erara": null
+          "first_page": 377,
+          "last_page": 390,
+          "source": "auto",
+          "similarity": 0.9
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
-          "first_page": 533,
+          "first_page": 532,
           "last_page": 545,
-          "coverage": 1.0,
-          "aligned": 10,
-          "of": 10,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.94
         },
         "druck_1528_04": {
           "status": "ok",
@@ -4986,48 +4445,38 @@
       "witnesses": {
         "a_v_1443_hertwig": {
           "status": "ok",
-          "first_page": 507,
-          "last_page": 507,
-          "coverage": 1.0,
-          "aligned": 1,
-          "of": 1,
-          "erara": null
+          "first_page": 506,
+          "last_page": 508,
+          "source": "auto",
+          "similarity": 0.88
         },
         "a_v_1444_cyro": {
           "status": "ok",
-          "first_page": 549,
-          "last_page": 549,
-          "coverage": 1.0,
-          "aligned": 1,
-          "of": 1,
-          "erara": null
+          "first_page": 548,
+          "last_page": 550,
+          "source": "auto",
+          "similarity": 0.87
         },
         "a_v_1445_schoeni": {
           "status": "ok",
-          "first_page": 547,
-          "last_page": 547,
-          "coverage": 1.0,
-          "aligned": 1,
-          "of": 1,
-          "erara": null
+          "first_page": 546,
+          "last_page": 548,
+          "source": "auto",
+          "similarity": 0.89
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
           "first_page": 390,
-          "last_page": 390,
-          "coverage": 1.0,
-          "aligned": 1,
-          "of": 1,
-          "erara": null
+          "last_page": 391,
+          "source": "auto",
+          "similarity": 0.87
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
-          "first_page": 546,
-          "last_page": 546,
-          "coverage": 1.0,
-          "aligned": 1,
-          "of": 1,
-          "erara": null
+          "first_page": 545,
+          "last_page": 547,
+          "source": "auto",
+          "similarity": 0.92
         },
         "druck_1528_04": {
           "status": "ok",
@@ -5075,47 +4524,37 @@
         "a_v_1443_hertwig": {
           "status": "ok",
           "first_page": 508,
-          "last_page": 518,
-          "coverage": 0.75,
-          "aligned": 6,
-          "of": 8,
-          "erara": null
+          "last_page": 519,
+          "source": "auto",
+          "similarity": 0.93
         },
         "a_v_1444_cyro": {
           "status": "ok",
-          "first_page": 551,
-          "last_page": 561,
-          "coverage": 0.88,
-          "aligned": 7,
-          "of": 8,
-          "erara": null
+          "first_page": 550,
+          "last_page": 562,
+          "source": "auto",
+          "similarity": 0.96
         },
         "a_v_1445_schoeni": {
           "status": "ok",
           "first_page": 548,
-          "last_page": 557,
-          "coverage": 0.88,
-          "aligned": 7,
-          "of": 8,
-          "erara": null
+          "last_page": 558,
+          "source": "auto",
+          "similarity": 0.91
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
-          "first_page": 392,
-          "last_page": 398,
-          "coverage": 0.88,
-          "aligned": 7,
-          "of": 8,
-          "erara": null
+          "first_page": 391,
+          "last_page": 399,
+          "source": "auto",
+          "similarity": 0.95
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
           "first_page": 547,
-          "last_page": 556,
-          "coverage": 1.0,
-          "aligned": 8,
-          "of": 8,
-          "erara": null
+          "last_page": 557,
+          "source": "auto",
+          "similarity": 0.96
         },
         "druck_1528_04": {
           "status": "ok",
@@ -5162,48 +4601,38 @@
       "witnesses": {
         "a_v_1443_hertwig": {
           "status": "ok",
-          "first_page": 520,
-          "last_page": 523,
-          "coverage": 1.0,
-          "aligned": 3,
-          "of": 3,
-          "erara": null
+          "first_page": 519,
+          "last_page": 524,
+          "source": "auto",
+          "similarity": 0.88
         },
         "a_v_1444_cyro": {
           "status": "ok",
-          "first_page": 563,
-          "last_page": 566,
-          "coverage": 1.0,
-          "aligned": 3,
-          "of": 3,
-          "erara": null
+          "first_page": 562,
+          "last_page": 567,
+          "source": "auto",
+          "similarity": 0.91
         },
         "a_v_1445_schoeni": {
           "status": "ok",
-          "first_page": 559,
-          "last_page": 562,
-          "coverage": 1.0,
-          "aligned": 3,
-          "of": 3,
-          "erara": null
+          "first_page": 558,
+          "last_page": 563,
+          "source": "auto",
+          "similarity": 0.88
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
           "first_page": 399,
-          "last_page": 402,
-          "coverage": 1.0,
-          "aligned": 3,
-          "of": 3,
-          "erara": null
+          "last_page": 403,
+          "source": "auto",
+          "similarity": 0.91
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
-          "first_page": 558,
-          "last_page": 561,
-          "coverage": 1.0,
-          "aligned": 3,
-          "of": 3,
-          "erara": null
+          "first_page": 557,
+          "last_page": 566,
+          "source": "auto",
+          "similarity": 0.94
         },
         "druck_1528_04": {
           "status": "ok",
@@ -5251,47 +4680,37 @@
         "a_v_1443_hertwig": {
           "status": "ok",
           "first_page": 524,
-          "last_page": 537,
-          "coverage": 1.0,
-          "aligned": 10,
-          "of": 10,
-          "erara": null
+          "last_page": 538,
+          "source": "hand",
+          "note": "Überschrift: fünfte Schlussrede"
         },
         "a_v_1444_cyro": {
           "status": "ok",
           "first_page": 567,
           "last_page": 579,
-          "coverage": 1.0,
-          "aligned": 10,
-          "of": 10,
-          "erara": null
+          "source": "hand",
+          "note": "Überschrift: fünfte Schlussrede"
         },
         "a_v_1445_schoeni": {
           "status": "ok",
           "first_page": 563,
-          "last_page": 575,
-          "coverage": 1.0,
-          "aligned": 10,
-          "of": 10,
-          "erara": null
+          "last_page": 576,
+          "source": "hand",
+          "note": "Überschrift: fünfte Schlussrede"
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
           "first_page": 403,
           "last_page": 412,
-          "coverage": 1.0,
-          "aligned": 10,
-          "of": 10,
-          "erara": null
+          "source": "hand",
+          "note": "Überschrift: fünfte Schlussrede"
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
           "first_page": 566,
-          "last_page": 576,
-          "coverage": 1.0,
-          "aligned": 10,
-          "of": 10,
-          "erara": null
+          "last_page": 577,
+          "source": "auto",
+          "similarity": 0.96
         },
         "druck_1528_04": {
           "status": "ok",
@@ -5338,48 +4757,38 @@
       "witnesses": {
         "a_v_1443_hertwig": {
           "status": "ok",
-          "first_page": 539,
-          "last_page": 549,
-          "coverage": 1.0,
-          "aligned": 9,
-          "of": 9,
-          "erara": null
+          "first_page": 538,
+          "last_page": 550,
+          "source": "auto",
+          "similarity": 0.95
         },
         "a_v_1444_cyro": {
           "status": "ok",
-          "first_page": 580,
+          "first_page": 579,
           "last_page": 593,
-          "coverage": 1.0,
-          "aligned": 9,
-          "of": 9,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.88
         },
         "a_v_1445_schoeni": {
           "status": "ok",
           "first_page": 576,
-          "last_page": 588,
-          "coverage": 1.0,
-          "aligned": 9,
-          "of": 9,
-          "erara": null
+          "last_page": 589,
+          "source": "auto",
+          "similarity": 0.88
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
-          "first_page": 413,
-          "last_page": 421,
-          "coverage": 1.0,
-          "aligned": 9,
-          "of": 9,
-          "erara": null
+          "first_page": 412,
+          "last_page": 422,
+          "source": "auto",
+          "similarity": 0.88
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
-          "first_page": 578,
-          "last_page": 587,
-          "coverage": 1.0,
-          "aligned": 9,
-          "of": 9,
-          "erara": null
+          "first_page": 577,
+          "last_page": 588,
+          "source": "auto",
+          "similarity": 0.93
         },
         "druck_1528_04": {
           "status": "ok",
@@ -5427,47 +4836,37 @@
         "a_v_1443_hertwig": {
           "status": "ok",
           "first_page": 550,
-          "last_page": 550,
-          "coverage": 1.0,
-          "aligned": 1,
-          "of": 1,
-          "erara": null
+          "last_page": 551,
+          "source": "auto",
+          "similarity": 0.96
         },
         "a_v_1444_cyro": {
           "status": "ok",
-          "first_page": 594,
-          "last_page": 594,
-          "coverage": 1.0,
-          "aligned": 1,
-          "of": 1,
-          "erara": null
+          "first_page": 593,
+          "last_page": 595,
+          "source": "auto",
+          "similarity": 0.96
         },
         "a_v_1445_schoeni": {
           "status": "ok",
           "first_page": 589,
-          "last_page": 589,
-          "coverage": 1.0,
-          "aligned": 1,
-          "of": 1,
-          "erara": null
+          "last_page": 591,
+          "source": "auto",
+          "similarity": 0.96
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
           "first_page": 422,
-          "last_page": 422,
-          "coverage": 1.0,
-          "aligned": 1,
-          "of": 1,
-          "erara": null
+          "last_page": 423,
+          "source": "auto",
+          "similarity": 0.96
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
           "first_page": 588,
-          "last_page": 588,
-          "coverage": 1.0,
-          "aligned": 1,
-          "of": 1,
-          "erara": null
+          "last_page": 589,
+          "source": "auto",
+          "similarity": 0.95
         },
         "druck_1528_04": {
           "status": "ok",
@@ -5514,48 +4913,38 @@
       "witnesses": {
         "a_v_1443_hertwig": {
           "status": "ok",
-          "first_page": 552,
-          "last_page": 562,
-          "coverage": 1.0,
-          "aligned": 8,
-          "of": 8,
-          "erara": null
+          "first_page": 551,
+          "last_page": 563,
+          "source": "auto",
+          "similarity": 0.93
         },
         "a_v_1444_cyro": {
           "status": "ok",
-          "first_page": 596,
-          "last_page": 613,
-          "coverage": 1.0,
-          "aligned": 8,
-          "of": 8,
-          "erara": null
+          "first_page": 595,
+          "last_page": 614,
+          "source": "auto",
+          "similarity": 0.92
         },
         "a_v_1445_schoeni": {
           "status": "ok",
-          "first_page": 592,
-          "last_page": 602,
-          "coverage": 1.0,
-          "aligned": 8,
-          "of": 8,
-          "erara": null
+          "first_page": 591,
+          "last_page": 603,
+          "source": "auto",
+          "similarity": 0.93
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
-          "first_page": 424,
-          "last_page": 431,
-          "coverage": 1.0,
-          "aligned": 8,
-          "of": 8,
-          "erara": null
+          "first_page": 423,
+          "last_page": 432,
+          "source": "auto",
+          "similarity": 0.93
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
           "first_page": 589,
           "last_page": 598,
-          "coverage": 1.0,
-          "aligned": 8,
-          "of": 8,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.93
         },
         "druck_1528_04": {
           "status": "ok",
@@ -5603,47 +4992,37 @@
         "a_v_1443_hertwig": {
           "status": "ok",
           "first_page": 563,
-          "last_page": 570,
-          "coverage": 1.0,
-          "aligned": 6,
-          "of": 6,
-          "erara": null
+          "last_page": 571,
+          "source": "auto",
+          "similarity": 0.93
         },
         "a_v_1444_cyro": {
           "status": "ok",
           "first_page": 614,
-          "last_page": 622,
-          "coverage": 1.0,
-          "aligned": 6,
-          "of": 6,
-          "erara": null
+          "last_page": 623,
+          "source": "auto",
+          "similarity": 0.87
         },
         "a_v_1445_schoeni": {
           "status": "ok",
-          "first_page": 604,
-          "last_page": 611,
-          "coverage": 1.0,
-          "aligned": 6,
-          "of": 6,
-          "erara": null
+          "first_page": 603,
+          "last_page": 612,
+          "source": "auto",
+          "similarity": 0.92
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
           "first_page": 432,
-          "last_page": 437,
-          "coverage": 1.0,
-          "aligned": 6,
-          "of": 6,
-          "erara": null
+          "last_page": 438,
+          "source": "auto",
+          "similarity": 0.87
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
-          "first_page": 599,
+          "first_page": 598,
           "last_page": 605,
-          "coverage": 1.0,
-          "aligned": 6,
-          "of": 6,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.93
         },
         "druck_1528_04": {
           "status": "ok",
@@ -5690,48 +5069,38 @@
       "witnesses": {
         "a_v_1443_hertwig": {
           "status": "ok",
-          "first_page": 572,
+          "first_page": 571,
           "last_page": 579,
-          "coverage": 1.0,
-          "aligned": 6,
-          "of": 6,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.92
         },
         "a_v_1444_cyro": {
           "status": "ok",
           "first_page": 623,
-          "last_page": 632,
-          "coverage": 1.0,
-          "aligned": 6,
-          "of": 6,
-          "erara": null
+          "last_page": 633,
+          "source": "auto",
+          "similarity": 0.94
         },
         "a_v_1445_schoeni": {
           "status": "ok",
           "first_page": 612,
-          "last_page": 620,
-          "coverage": 1.0,
-          "aligned": 6,
-          "of": 6,
-          "erara": null
+          "last_page": 621,
+          "source": "auto",
+          "similarity": 0.91
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
           "first_page": 438,
-          "last_page": 444,
-          "coverage": 1.0,
-          "aligned": 6,
-          "of": 6,
-          "erara": null
+          "last_page": 445,
+          "source": "auto",
+          "similarity": 0.95
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
-          "first_page": 606,
+          "first_page": 605,
           "last_page": 612,
-          "coverage": 1.0,
-          "aligned": 6,
-          "of": 6,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.94
         },
         "druck_1528_04": {
           "status": "ok",
@@ -5778,48 +5147,38 @@
       "witnesses": {
         "a_v_1443_hertwig": {
           "status": "ok",
-          "first_page": 580,
-          "last_page": 591,
-          "coverage": 1.0,
-          "aligned": 6,
-          "of": 6,
-          "erara": null
+          "first_page": 579,
+          "last_page": 592,
+          "source": "auto",
+          "similarity": 0.9
         },
         "a_v_1444_cyro": {
           "status": "ok",
           "first_page": 633,
-          "last_page": 642,
-          "coverage": 1.0,
-          "aligned": 6,
-          "of": 6,
-          "erara": null
+          "last_page": 643,
+          "source": "auto",
+          "similarity": 0.8
         },
         "a_v_1445_schoeni": {
           "status": "ok",
-          "first_page": 622,
-          "last_page": 631,
-          "coverage": 1.0,
-          "aligned": 6,
-          "of": 6,
-          "erara": null
+          "first_page": 621,
+          "last_page": 632,
+          "source": "auto",
+          "similarity": 0.87
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
           "first_page": 445,
-          "last_page": 452,
-          "coverage": 1.0,
-          "aligned": 6,
-          "of": 6,
-          "erara": null
+          "last_page": 453,
+          "source": "auto",
+          "similarity": 0.9
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
-          "first_page": 613,
-          "last_page": 619,
-          "coverage": 1.0,
-          "aligned": 6,
-          "of": 6,
-          "erara": null
+          "first_page": 612,
+          "last_page": 626,
+          "source": "auto",
+          "similarity": 0.95
         },
         "druck_1528_04": {
           "status": "ok",
@@ -5867,47 +5226,37 @@
         "a_v_1443_hertwig": {
           "status": "ok",
           "first_page": 592,
-          "last_page": 593,
-          "coverage": 1.0,
-          "aligned": 2,
-          "of": 2,
-          "erara": null
+          "last_page": 594,
+          "source": "auto",
+          "similarity": 0.89
         },
         "a_v_1444_cyro": {
           "status": "ok",
           "first_page": 643,
-          "last_page": 644,
-          "coverage": 1.0,
-          "aligned": 2,
-          "of": 2,
-          "erara": null
+          "last_page": 645,
+          "source": "auto",
+          "similarity": 0.89
         },
         "a_v_1445_schoeni": {
           "status": "ok",
           "first_page": 632,
-          "last_page": 632,
-          "coverage": 1.0,
-          "aligned": 2,
-          "of": 2,
-          "erara": null
+          "last_page": 634,
+          "source": "auto",
+          "similarity": 0.91
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
           "first_page": 453,
-          "last_page": 454,
-          "coverage": 1.0,
-          "aligned": 2,
-          "of": 2,
-          "erara": null
+          "last_page": 455,
+          "source": "auto",
+          "similarity": 0.91
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
           "first_page": 626,
-          "last_page": 627,
-          "coverage": 1.0,
-          "aligned": 2,
-          "of": 2,
-          "erara": null
+          "last_page": 628,
+          "source": "auto",
+          "similarity": 0.91
         },
         "druck_1528_04": {
           "status": "ok",
@@ -5954,48 +5303,38 @@
       "witnesses": {
         "a_v_1443_hertwig": {
           "status": "ok",
-          "first_page": 595,
+          "first_page": 594,
           "last_page": 607,
-          "coverage": 1.0,
-          "aligned": 9,
-          "of": 9,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.9
         },
         "a_v_1444_cyro": {
           "status": "ok",
           "first_page": 645,
           "last_page": 665,
-          "coverage": 1.0,
-          "aligned": 9,
-          "of": 9,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.9
         },
         "a_v_1445_schoeni": {
           "status": "ok",
-          "first_page": 635,
-          "last_page": 646,
-          "coverage": 1.0,
-          "aligned": 9,
-          "of": 9,
-          "erara": null
+          "first_page": 634,
+          "last_page": 647,
+          "source": "auto",
+          "similarity": 0.87
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
           "first_page": 455,
-          "last_page": 463,
-          "coverage": 1.0,
-          "aligned": 9,
-          "of": 9,
-          "erara": null
+          "last_page": 464,
+          "source": "auto",
+          "similarity": 0.91
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
           "first_page": 628,
-          "last_page": 638,
-          "coverage": 1.0,
-          "aligned": 9,
-          "of": 9,
-          "erara": null
+          "last_page": 639,
+          "source": "auto",
+          "similarity": 0.92
         },
         "druck_1528_04": {
           "status": "ok",
@@ -6042,48 +5381,38 @@
       "witnesses": {
         "a_v_1443_hertwig": {
           "status": "ok",
-          "first_page": 608,
-          "last_page": 617,
-          "coverage": 1.0,
-          "aligned": 7,
-          "of": 7,
-          "erara": null
+          "first_page": 607,
+          "last_page": 618,
+          "source": "auto",
+          "similarity": 0.96
         },
         "a_v_1444_cyro": {
           "status": "ok",
-          "first_page": 666,
-          "last_page": 674,
-          "coverage": 1.0,
-          "aligned": 7,
-          "of": 7,
-          "erara": null
+          "first_page": 665,
+          "last_page": 675,
+          "source": "auto",
+          "similarity": 0.91
         },
         "a_v_1445_schoeni": {
           "status": "ok",
-          "first_page": 648,
-          "last_page": 656,
-          "coverage": 1.0,
-          "aligned": 7,
-          "of": 7,
-          "erara": null
+          "first_page": 647,
+          "last_page": 658,
+          "source": "auto",
+          "similarity": 0.9
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
           "first_page": 464,
-          "last_page": 472,
-          "coverage": 1.0,
-          "aligned": 7,
-          "of": 7,
-          "erara": null
+          "last_page": 471,
+          "source": "auto",
+          "similarity": 0.92
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
           "first_page": 639,
-          "last_page": 646,
-          "coverage": 1.0,
-          "aligned": 7,
-          "of": 7,
-          "erara": null
+          "last_page": 647,
+          "source": "auto",
+          "similarity": 0.94
         },
         "druck_1528_04": {
           "status": "ok",
@@ -6130,48 +5459,38 @@
       "witnesses": {
         "a_v_1443_hertwig": {
           "status": "ok",
-          "first_page": 620,
+          "first_page": 618,
           "last_page": 629,
-          "coverage": 1.0,
-          "aligned": 7,
-          "of": 7,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.92
         },
         "a_v_1444_cyro": {
           "status": "ok",
           "first_page": 675,
-          "last_page": 684,
-          "coverage": 1.0,
-          "aligned": 7,
-          "of": 7,
-          "erara": null
+          "last_page": 685,
+          "source": "auto",
+          "similarity": 0.89
         },
         "a_v_1445_schoeni": {
           "status": "ok",
           "first_page": 658,
-          "last_page": 669,
-          "coverage": 1.0,
-          "aligned": 7,
-          "of": 7,
-          "erara": null
+          "last_page": 670,
+          "source": "auto",
+          "similarity": 0.91
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
-          "first_page": 472,
+          "first_page": 471,
           "last_page": 479,
-          "coverage": 1.0,
-          "aligned": 7,
-          "of": 7,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.89
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
           "first_page": 647,
-          "last_page": 655,
-          "coverage": 1.0,
-          "aligned": 7,
-          "of": 7,
-          "erara": null
+          "last_page": 656,
+          "source": "auto",
+          "similarity": 0.91
         },
         "druck_1528_04": {
           "status": "ok",
@@ -6218,48 +5537,38 @@
       "witnesses": {
         "a_v_1443_hertwig": {
           "status": "ok",
-          "first_page": 630,
-          "last_page": 634,
-          "coverage": 1.0,
-          "aligned": 4,
-          "of": 4,
-          "erara": null
+          "first_page": 629,
+          "last_page": 636,
+          "source": "auto",
+          "similarity": 0.98
         },
         "a_v_1444_cyro": {
           "status": "ok",
           "first_page": 685,
-          "last_page": 689,
-          "coverage": 1.0,
-          "aligned": 4,
-          "of": 4,
-          "erara": null
+          "last_page": 692,
+          "source": "auto",
+          "similarity": 0.94
         },
         "a_v_1445_schoeni": {
           "status": "ok",
-          "first_page": 671,
-          "last_page": 675,
-          "coverage": 1.0,
-          "aligned": 4,
-          "of": 4,
-          "erara": null
+          "first_page": 670,
+          "last_page": 676,
+          "source": "auto",
+          "similarity": 0.96
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
-          "first_page": 480,
-          "last_page": 483,
-          "coverage": 1.0,
-          "aligned": 4,
-          "of": 4,
-          "erara": null
+          "first_page": 479,
+          "last_page": 485,
+          "source": "auto",
+          "similarity": 0.95
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
           "first_page": 656,
-          "last_page": 660,
-          "coverage": 1.0,
-          "aligned": 4,
-          "of": 4,
-          "erara": null
+          "last_page": 666,
+          "source": "auto",
+          "similarity": 0.98
         },
         "druck_1528_04": {
           "status": "ok",
@@ -6307,47 +5616,37 @@
         "a_v_1443_hertwig": {
           "status": "ok",
           "first_page": 636,
-          "last_page": 651,
-          "coverage": 1.0,
-          "aligned": 11,
-          "of": 11,
-          "erara": null
+          "last_page": 652,
+          "source": "hand",
+          "note": "Überschrift: siebte Schlussrede"
         },
         "a_v_1444_cyro": {
           "status": "ok",
           "first_page": 692,
-          "last_page": 709,
-          "coverage": 1.0,
-          "aligned": 11,
-          "of": 11,
-          "erara": null
+          "last_page": 710,
+          "source": "hand",
+          "note": "Überschrift: siebte Schlussrede"
         },
         "a_v_1445_schoeni": {
           "status": "ok",
           "first_page": 676,
-          "last_page": 692,
-          "coverage": 0.91,
-          "aligned": 10,
-          "of": 11,
-          "erara": null
+          "last_page": 693,
+          "source": "hand",
+          "note": "Überschrift: siebte Schlussrede"
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
           "first_page": 485,
-          "last_page": 496,
-          "coverage": 1.0,
-          "aligned": 11,
-          "of": 11,
-          "erara": null
+          "last_page": 497,
+          "source": "hand",
+          "note": "Überschrift: siebte Schlussrede"
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
           "first_page": 666,
-          "last_page": 678,
-          "coverage": 1.0,
-          "aligned": 11,
-          "of": 11,
-          "erara": null
+          "last_page": 679,
+          "source": "auto",
+          "similarity": 0.9
         },
         "druck_1528_04": {
           "status": "ok",
@@ -6395,47 +5694,37 @@
         "a_v_1443_hertwig": {
           "status": "ok",
           "first_page": 652,
-          "last_page": 655,
-          "coverage": 1.0,
-          "aligned": 3,
-          "of": 3,
-          "erara": null
+          "last_page": 656,
+          "source": "auto",
+          "similarity": 0.95
         },
         "a_v_1444_cyro": {
           "status": "ok",
-          "first_page": 711,
-          "last_page": 714,
-          "coverage": 1.0,
-          "aligned": 3,
-          "of": 3,
-          "erara": null
+          "first_page": 710,
+          "last_page": 715,
+          "source": "auto",
+          "similarity": 0.93
         },
         "a_v_1445_schoeni": {
           "status": "ok",
-          "first_page": 694,
-          "last_page": 697,
-          "coverage": 1.0,
-          "aligned": 3,
-          "of": 3,
-          "erara": null
+          "first_page": 693,
+          "last_page": 699,
+          "source": "auto",
+          "similarity": 0.91
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
           "first_page": 497,
-          "last_page": 499,
-          "coverage": 1.0,
-          "aligned": 3,
-          "of": 3,
-          "erara": null
+          "last_page": 500,
+          "source": "auto",
+          "similarity": 0.94
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
-          "first_page": 680,
-          "last_page": 682,
-          "coverage": 1.0,
-          "aligned": 3,
-          "of": 3,
-          "erara": null
+          "first_page": 679,
+          "last_page": 683,
+          "source": "auto",
+          "similarity": 0.97
         },
         "druck_1528_04": {
           "status": "ok",
@@ -6482,48 +5771,38 @@
       "witnesses": {
         "a_v_1443_hertwig": {
           "status": "ok",
-          "first_page": 657,
-          "last_page": 658,
-          "coverage": 1.0,
-          "aligned": 2,
-          "of": 2,
-          "erara": null
+          "first_page": 656,
+          "last_page": 659,
+          "source": "auto",
+          "similarity": 0.88
         },
         "a_v_1444_cyro": {
           "status": "ok",
-          "first_page": 716,
+          "first_page": 715,
           "last_page": 717,
-          "coverage": 1.0,
-          "aligned": 2,
-          "of": 2,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.93
         },
         "a_v_1445_schoeni": {
           "status": "ok",
           "first_page": 699,
-          "last_page": 701,
-          "coverage": 1.0,
-          "aligned": 2,
-          "of": 2,
-          "erara": null
+          "last_page": 702,
+          "source": "auto",
+          "similarity": 0.79
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
           "first_page": 500,
-          "last_page": 501,
-          "coverage": 1.0,
-          "aligned": 2,
-          "of": 2,
-          "erara": null
+          "last_page": 502,
+          "source": "auto",
+          "similarity": 0.94
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
           "first_page": 683,
-          "last_page": 684,
-          "coverage": 1.0,
-          "aligned": 2,
-          "of": 2,
-          "erara": null
+          "last_page": 685,
+          "source": "auto",
+          "similarity": 0.95
         },
         "druck_1528_04": {
           "status": "ok",
@@ -6570,48 +5849,38 @@
       "witnesses": {
         "a_v_1443_hertwig": {
           "status": "ok",
-          "first_page": 660,
-          "last_page": 674,
-          "coverage": 1.0,
-          "aligned": 10,
-          "of": 10,
-          "erara": null
+          "first_page": 659,
+          "last_page": 675,
+          "source": "auto",
+          "similarity": 0.94
         },
         "a_v_1444_cyro": {
           "status": "ok",
-          "first_page": 718,
+          "first_page": 717,
           "last_page": 728,
-          "coverage": 1.0,
-          "aligned": 10,
-          "of": 10,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.91
         },
         "a_v_1445_schoeni": {
           "status": "ok",
           "first_page": 702,
-          "last_page": 716,
-          "coverage": 1.0,
-          "aligned": 10,
-          "of": 10,
-          "erara": null
+          "last_page": 717,
+          "source": "auto",
+          "similarity": 0.91
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
           "first_page": 502,
           "last_page": 512,
-          "coverage": 1.0,
-          "aligned": 10,
-          "of": 10,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.93
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
           "first_page": 685,
-          "last_page": 696,
-          "coverage": 1.0,
-          "aligned": 10,
-          "of": 10,
-          "erara": null
+          "last_page": 697,
+          "source": "auto",
+          "similarity": 0.96
         },
         "druck_1528_04": {
           "status": "ok",
@@ -6659,47 +5928,37 @@
         "a_v_1443_hertwig": {
           "status": "ok",
           "first_page": 675,
-          "last_page": 679,
-          "coverage": 1.0,
-          "aligned": 4,
-          "of": 4,
-          "erara": null
+          "last_page": 680,
+          "source": "auto",
+          "similarity": 0.95
         },
         "a_v_1444_cyro": {
           "status": "ok",
-          "first_page": 729,
+          "first_page": 728,
           "last_page": 732,
-          "coverage": 1.0,
-          "aligned": 4,
-          "of": 4,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.94
         },
         "a_v_1445_schoeni": {
           "status": "ok",
-          "first_page": 718,
-          "last_page": 720,
-          "coverage": 0.75,
-          "aligned": 3,
-          "of": 4,
-          "erara": null
+          "first_page": 717,
+          "last_page": 722,
+          "source": "auto",
+          "similarity": 0.94
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
-          "first_page": 513,
-          "last_page": 516,
-          "coverage": 1.0,
-          "aligned": 4,
-          "of": 4,
-          "erara": null
+          "first_page": 512,
+          "last_page": 517,
+          "source": "auto",
+          "similarity": 0.92
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
-          "first_page": 698,
-          "last_page": 701,
-          "coverage": 1.0,
-          "aligned": 4,
-          "of": 4,
-          "erara": null
+          "first_page": 697,
+          "last_page": 706,
+          "source": "auto",
+          "similarity": 0.96
         },
         "druck_1528_04": {
           "status": "ok",
@@ -6747,47 +6006,37 @@
         "a_v_1443_hertwig": {
           "status": "ok",
           "first_page": 680,
-          "last_page": 684,
-          "coverage": 1.0,
-          "aligned": 4,
-          "of": 4,
-          "erara": null
+          "last_page": 685,
+          "source": "auto",
+          "similarity": 0.9
         },
         "a_v_1444_cyro": {
           "status": "ok",
           "first_page": 732,
-          "last_page": 737,
-          "coverage": 1.0,
-          "aligned": 4,
-          "of": 4,
-          "erara": null
+          "last_page": 738,
+          "source": "auto",
+          "similarity": 0.9
         },
         "a_v_1445_schoeni": {
           "status": "ok",
           "first_page": 722,
-          "last_page": 727,
-          "coverage": 1.0,
-          "aligned": 4,
-          "of": 4,
-          "erara": null
+          "last_page": 728,
+          "source": "auto",
+          "similarity": 0.87
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
           "first_page": 517,
           "last_page": 521,
-          "coverage": 1.0,
-          "aligned": 4,
-          "of": 4,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.89
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
           "first_page": 706,
           "last_page": 710,
-          "coverage": 1.0,
-          "aligned": 4,
-          "of": 4,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.93
         },
         "druck_1528_04": {
           "status": "ok",
@@ -6834,48 +6083,38 @@
       "witnesses": {
         "a_v_1443_hertwig": {
           "status": "ok",
-          "first_page": 686,
-          "last_page": 686,
-          "coverage": 1.0,
-          "aligned": 1,
-          "of": 1,
-          "erara": null
+          "first_page": 685,
+          "last_page": 687,
+          "source": "auto",
+          "similarity": 0.93
         },
         "a_v_1444_cyro": {
           "status": "ok",
-          "first_page": 739,
-          "last_page": 739,
-          "coverage": 1.0,
-          "aligned": 1,
-          "of": 1,
-          "erara": null
+          "first_page": 738,
+          "last_page": 740,
+          "source": "auto",
+          "similarity": 0.92
         },
         "a_v_1445_schoeni": {
           "status": "ok",
-          "first_page": 730,
+          "first_page": 728,
           "last_page": 730,
-          "coverage": 1.0,
-          "aligned": 1,
-          "of": 1,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.88
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
-          "first_page": 522,
-          "last_page": 522,
-          "coverage": 1.0,
-          "aligned": 1,
-          "of": 1,
-          "erara": null
+          "first_page": 521,
+          "last_page": 523,
+          "source": "auto",
+          "similarity": 0.88
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
-          "first_page": 711,
-          "last_page": 711,
-          "coverage": 1.0,
-          "aligned": 1,
-          "of": 1,
-          "erara": null
+          "first_page": 710,
+          "last_page": 712,
+          "source": "auto",
+          "similarity": 0.93
         },
         "druck_1528_04": {
           "status": "ok",
@@ -6922,48 +6161,38 @@
       "witnesses": {
         "a_v_1443_hertwig": {
           "status": "ok",
-          "first_page": 688,
+          "first_page": 687,
           "last_page": 702,
-          "coverage": 1.0,
-          "aligned": 10,
-          "of": 10,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.86
         },
         "a_v_1444_cyro": {
           "status": "ok",
           "first_page": 740,
           "last_page": 754,
-          "coverage": 1.0,
-          "aligned": 10,
-          "of": 10,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.86
         },
         "a_v_1445_schoeni": {
           "status": "ok",
-          "first_page": 731,
-          "last_page": 744,
-          "coverage": 1.0,
-          "aligned": 10,
-          "of": 10,
-          "erara": null
+          "first_page": 730,
+          "last_page": 745,
+          "source": "auto",
+          "similarity": 0.82
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
-          "first_page": 524,
-          "last_page": 534,
-          "coverage": 1.0,
-          "aligned": 10,
-          "of": 10,
-          "erara": null
+          "first_page": 523,
+          "last_page": 535,
+          "source": "auto",
+          "similarity": 0.83
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
-          "first_page": 714,
-          "last_page": 725,
-          "coverage": 1.0,
-          "aligned": 10,
-          "of": 10,
-          "erara": null
+          "first_page": 712,
+          "last_page": 726,
+          "source": "auto",
+          "similarity": 0.95
         },
         "druck_1528_04": {
           "status": "ok",
@@ -7010,48 +6239,38 @@
       "witnesses": {
         "a_v_1443_hertwig": {
           "status": "ok",
-          "first_page": 703,
-          "last_page": 712,
-          "coverage": 1.0,
-          "aligned": 7,
-          "of": 7,
-          "erara": null
+          "first_page": 702,
+          "last_page": 713,
+          "source": "auto",
+          "similarity": 0.92
         },
         "a_v_1444_cyro": {
           "status": "ok",
-          "first_page": 755,
-          "last_page": 764,
-          "coverage": 1.0,
-          "aligned": 7,
-          "of": 7,
-          "erara": null
+          "first_page": 754,
+          "last_page": 765,
+          "source": "auto",
+          "similarity": 0.92
         },
         "a_v_1445_schoeni": {
           "status": "ok",
-          "first_page": 746,
-          "last_page": 755,
-          "coverage": 1.0,
-          "aligned": 7,
-          "of": 7,
-          "erara": null
+          "first_page": 745,
+          "last_page": 756,
+          "source": "auto",
+          "similarity": 0.9
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
           "first_page": 535,
-          "last_page": 544,
-          "coverage": 1.0,
-          "aligned": 7,
-          "of": 7,
-          "erara": null
+          "last_page": 542,
+          "source": "auto",
+          "similarity": 0.89
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
           "first_page": 726,
-          "last_page": 734,
-          "coverage": 1.0,
-          "aligned": 7,
-          "of": 7,
-          "erara": null
+          "last_page": 735,
+          "source": "auto",
+          "similarity": 0.93
         },
         "druck_1528_04": {
           "status": "ok",
@@ -7099,47 +6318,37 @@
         "a_v_1443_hertwig": {
           "status": "ok",
           "first_page": 713,
-          "last_page": 715,
-          "coverage": 1.0,
-          "aligned": 2,
-          "of": 2,
-          "erara": null
+          "last_page": 717,
+          "source": "auto",
+          "similarity": 0.96
         },
         "a_v_1444_cyro": {
           "status": "ok",
           "first_page": 765,
-          "last_page": 767,
-          "coverage": 1.0,
-          "aligned": 2,
-          "of": 2,
-          "erara": null
+          "last_page": 769,
+          "source": "auto",
+          "similarity": 0.95
         },
         "a_v_1445_schoeni": {
           "status": "ok",
           "first_page": 756,
-          "last_page": 758,
-          "coverage": 1.0,
-          "aligned": 2,
-          "of": 2,
-          "erara": null
+          "last_page": 760,
+          "source": "auto",
+          "similarity": 0.93
         },
         "a_v_1446_ruemlang": {
           "status": "ok",
-          "first_page": 546,
-          "last_page": 546,
-          "coverage": 0.5,
-          "aligned": 1,
-          "of": 2,
-          "erara": null
+          "first_page": 542,
+          "last_page": 547,
+          "source": "auto",
+          "similarity": 0.92
         },
         "a_v_1447_schlussredaktion": {
           "status": "ok",
           "first_page": 735,
-          "last_page": 738,
-          "coverage": 1.0,
-          "aligned": 2,
-          "of": 2,
-          "erara": null
+          "last_page": 739,
+          "source": "auto",
+          "similarity": 0.97
         },
         "druck_1528_04": {
           "status": "ok",
@@ -7185,49 +6394,39 @@
       "last_page": 496,
       "witnesses": {
         "a_v_1443_hertwig": {
-          "status": "partial",
-          "first_page": 718,
-          "last_page": 728,
-          "coverage": 0.46,
-          "aligned": 6,
-          "of": 13,
-          "erara": null
+          "status": "ok",
+          "first_page": 717,
+          "last_page": 731,
+          "source": "auto",
+          "similarity": 0.93
         },
         "a_v_1444_cyro": {
-          "status": "partial",
-          "first_page": 770,
+          "status": "ok",
+          "first_page": 769,
           "last_page": 790,
-          "coverage": 0.46,
-          "aligned": 6,
-          "of": 13,
-          "erara": null
+          "source": "auto",
+          "similarity": 0.92
         },
         "a_v_1445_schoeni": {
-          "status": "partial",
+          "status": "ok",
           "first_page": 760,
-          "last_page": 770,
-          "coverage": 0.31,
-          "aligned": 4,
-          "of": 13,
-          "erara": null
+          "last_page": 775,
+          "source": "auto",
+          "similarity": 0.91
         },
         "a_v_1446_ruemlang": {
-          "status": "partial",
-          "first_page": 548,
-          "last_page": 557,
-          "coverage": 0.46,
-          "aligned": 6,
-          "of": 13,
-          "erara": null
+          "status": "ok",
+          "first_page": 547,
+          "last_page": 560,
+          "source": "auto",
+          "similarity": 0.89
         },
         "a_v_1447_schlussredaktion": {
-          "status": "partial",
-          "first_page": 741,
-          "last_page": 750,
-          "coverage": 0.46,
-          "aligned": 6,
-          "of": 13,
-          "erara": null
+          "status": "ok",
+          "first_page": 739,
+          "last_page": 752,
+          "source": "hand",
+          "note": "Tagesvermerk: «Am 26. Tag des Januars»"
         },
         "druck_1528_04": {
           "status": "ok",

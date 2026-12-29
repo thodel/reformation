@@ -159,6 +159,10 @@ jobs:
       # Sparse-Checkout.
       - name: Refresh print anchors
         run: python3 scripts/build_print_anchors.py
+      # Die Abschnitte der Übersicht in den Handschriften neu suchen; von Hand
+      # berichtigte Zeilen bleiben stehen.
+      - name: Refresh manuscript places
+        run: python3 scripts/locate_segments.py
       # The concordance places each segment of the base text in the other
       # witnesses by looking up the page alignment refreshed above. Left out
       # of this job, it kept the state of August while the HTR runs of
@@ -173,7 +177,7 @@ jobs:
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/comparison/ data/register/bible_citations.json data/register/vote_references.json docs/tei/ data/disputation/*/print_anchors.json data/segments/concordance.json
+          git add data/comparison/ data/register/bible_citations.json data/register/vote_references.json docs/tei/ data/disputation/*/print_anchors.json data/segments/concordance.json data/segments/handschriften_stellen.tsv data/segments/handschriften_sitzungen.tsv
           if git diff --staged --quiet; then
             echo "No changes to commit."
             echo "changed=false" >> "$GITHUB_OUTPUT"

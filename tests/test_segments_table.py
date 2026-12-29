@@ -78,3 +78,27 @@ def test_thesen_laufen_aufsteigend():
             continue
         assert int(t) >= hoechste, f"These {t} nach These {hoechste}"
         hoechste = int(t)
+
+
+def test_neulauf_der_einteilung_behaelt_alle_textspalten(tmp_path, monkeypatch):
+    """segment_print.py schrieb früher nur Titel und Zusammenfassung zurück."""
+    import csv as _csv
+    import sys as _sys
+
+    _sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+    import segment_print
+
+    head = ["segment", "thesis", "first_page", "last_page", "pages",
+            "title", "summary", "speakers", "bible"]
+    row = ["1", "4", "10", "12", "3", "Titel", "Text", "Ulrich Zwingli", "Joh 6"]
+    table = tmp_path / "druck_1528_segments.tsv"
+    table.write_text("\t".join(head) + "\n" + "\t".join(row) + "\n", encoding="utf-8")
+    monkeypatch.setattr(segment_print, "OUT_DIR", tmp_path)
+    monkeypatch.setattr(segment_print, "ROOT", tmp_path)
+    monkeypatch.setattr(segment_print, "build", lambda *a, **k: {"segments": [
+        {"segment": 1, "thesis": 4, "first_page": 10, "last_page": 12, "pages": 3,
+         "title": "", "summary": ""}]})
+    monkeypatch.setattr("sys.argv", ["segment_print.py"])
+    segment_print.main()
+    with table.open(encoding="utf-8") as fh:
+        assert list(_csv.reader(fh, delimiter="\t")) == [head, row]
