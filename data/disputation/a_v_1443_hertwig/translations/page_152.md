@@ -1,0 +1,5 @@
+# Seite 152
+
+je einmal geglaubt hat, dass unser Herr Jesus Christus ihn erlöst hat, der hat das Siegel des Heiligen Geistes zum ewigen Leben empfangen. Denn die an Jesus glauben, sind Kinder Gottes, Joh 1, und niemand kann in der Wahrheit sagen «der Herr Jesus» als durch den Heiligen Geist, 1 Kor 12. Deshalb, mag einer geirrt haben, wie schwer das auch sein mag: Wer je von Gott so viel erlangt hat, dass er unseren Herrn Jesus als seinen Erlöser erkannt und geglaubt hat, der ist aus Gott geboren, kann nimmermehr zum Tod sündigen und hat das ewige Leben.
+
+Dass aber weiter der Provinzial unternommen hat, seine Konzilien in Sachen des Glaubens, wie sie den Glauben verstehen, als einhellig zu erweisen, dazu will ich diesmal nicht mehr sagen, als dass sich das Gegenteil nur schon in dem letzten Römischen Konzil gefunden hat. Das hat es für eine verderbliche Ketzerei erkannt, zu halten, dass ein allgemeines Konzil über dem Papst sei, was doch die beiden Konzilien, die zu Konstanz und Basel gehalten wurden, als eine heilsame Wahrheit erkannt

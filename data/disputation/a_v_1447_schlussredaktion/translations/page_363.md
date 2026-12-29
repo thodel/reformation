@@ -1,29 +1,7 @@
 # Seite 363
 
-Nicht für das Leben der Welt, gegeben werden
-soll. Denn mein Verstand ist, dass das Brot
-(welches ich geben werde) lauter zu
-verstehen [ist]: Dass er uns zu essen befohlen und
-eingesetzt oder sie sein Fleisch. Denn er
-schuster meinen Brot hat, gegeben außer. welchem
-Dann in dem
-er seinem Leib gemacht
-Nachtmahl, da er das Brot in die Hände
-nahm und sagte: Nehmt und esst, das
-ist mein Leib. Denn er nicht sagt: Das Brot,
-welches ich geben wird ist eine Bedeutung
-meines Fleisches, sondern: Das Brot, so ich geben
-werde, ist mein Fleisch. Und hernach das
-andere, so er verheißt für uns gegeben werden
-verschafft den Trost, so er sein Leben für uns
-durch den Tod geben würde, als die
-Schrift vermutlich bezeugt zum Römer-
-am 5. Kapitel zum Korinther in der ersten
-Denn er Je außer
-Eerst: ausgecap:
-Dem Brot, seinen Leib gemacht und den
-seinen Jüngern geboten, welcher darnach
-am letzten Nachtmahl für uns gegeben
-sollt werden.
-Wingli
-Damit der Wortkampf vermieden.
+wo er für das Leben der Welt gegeben werden soll. Denn mein Verständnis ist, dass das Wort «Brot» («welches ich geben werde») so zu verstehen ist: Was er uns zu essen befehlen und einsetzen werde, das sei sein Fleisch. Denn er hat ja sonst nirgends Brot gegeben, aus welchem er seinen Leib gemacht hat, als in dem Nachtmahl, da er das Brot in die Hände nahm und sagte: «Nehmt und esst, das ist mein Leib.» Denn er sagt nicht: «Das Brot, welches ich geben werde, ist eine Bedeutung meines Fleisches», sondern: «Das Brot, das ich geben werde, ist mein Fleisch.» Und hernach das andere, von dem er verheisst, dass es für uns gegeben werde, umfasst den Trost, dass er sein Leben für uns durch den Tod geben werde, wie die Schrift reichlich bezeugt, Röm 5 und 1 Kor 15. Denn er hat ja aus dem Brot seinen Leib gemacht und ihn seinen Jüngern geboten, welcher danach am letzten Nachtmahl [?] für uns gegeben werden sollte.
+
+**Zwingli**
+
+Damit der Kampf um Worte vermieden

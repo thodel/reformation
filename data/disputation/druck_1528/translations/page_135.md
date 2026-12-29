@@ -1,9 +1,11 @@
-Seite LX  
-**Schlußred. LX**  
-Ich bin kein Seligmacher, kein Erlöser, sondern Christus, Jesus, mein Herr und Bewahrer.  
+# Seite 135
 
-**Ecolampadius.**  
-Zwei Unterweisungen: So bedrückt mich M. Nikolaus, weil ein anderer Lehrsatz existiert und dem einen Lehrsatz die Würde Christi einer Kreatur geben will; aber sonst ein Regiment in diensterlicher Weise von einer einzigen Person, als Petrus oder seine Nachkommen, einem Bischof. Nun soll er aber ermessen, dass ein Haupt zu jeder Zeit allen Gliedern zu dienen ist. Nun ist das Reich Christi weit, gut vom Aufgang der Sonne bis zum Untergang der Sonne, und es gibt keine Kreatur, die allein diese dienende Würde hat oder haben könnte. Wie wir Menschen töricht sind, so wurde auch das Volk nicht wahrhaftig, wenn es einer Person befohlen hätte; wir aber finden nicht, dass eine Person solche dienende Würde geführt hat, darum hat Gott viele Apostel erwählt und also auch die Weisheit, wie er darauf reden will, welche doch die Schrift nicht weiß, sich nicht offenbart, dass wir neben unserem einen Haupt Christus einen anderen geistlichen Monarchen oder einen anderweitig einzigen Haupt einführen.  
+ich weiss keinen Seligmacher, keinen Erlöser als Christus Jesus, meinen Herrn und Heiland.
 
-**Senger**  
-Der andere Artikel der ersten Conclusio lautet also: Die Kirche ist aus dem Wort Gottes geboren. Da frage ich, zunächst maßlich gestaltet das Wort Gottes in der Schrift gefunden wird. Zu erst das ewige Wort, Johannes 1, Kapitel 1, Anfang, was das Wort ist; zu zweit das geschriebene Wort, als unser Herr von Bern, Mandat weiß, so in der Bibel‑Stadt, auch Paulus an die Römer 15, ca. spricht: „Alles, das da geschrieben…“
+**Oekolampad**
+
+Zur Unterweisung: Mich dünkt, Meister Niklaus wolle ein anderes Haupt haben und [?] dem einzigen Haupt, mit [?] dem, dass er die Würde Christi einer Kreatur geben wolle, aber sonst ein Regiment in dienender Weise, auf eine einzelne Person, wie Petrus oder dessen Nachkommen, einen Papst. Nun soll er aber ermessen, dass es einem Haupt zustünde, allen Gliedern zu dienen. Nun ist das Reich Christi weit, es geht vom Aufgang der Sonne bis zum Niedergang der Sonne, und es gibt keine Kreatur, die allein einen solchen Dienst je verwaltet hat oder auch verwalten könnte. Wie wir Menschen schwach sind, so würde auch folgen, dass Christus nicht wahrhaftig gewesen wäre, wenn er das einer einzelnen Person befohlen hätte. Da wir aber nirgends finden, dass eine einzelne Person einen solchen Dienst geführt hat, weshalb Gott auch viele Apostel erwählt hat, so schickt es sich auch auf diese Weise, wie er davon reden will, die doch die Schrift nicht kennt, nicht, dass wir neben unserem einzigen Haupt Christus eine andere geistliche Monarchie oder ein untergeordnetes einzelnes Haupt einführen.
+
+**Sänger**
+
+Der andere Artikel der ersten Schlussrede lautet so: «Die Kirche ist aus dem Wort Gottes geboren.» Da frage ich, da mancherlei Gestalt des Wortes Gottes in der Schrift gefunden wird: Zum ersten das ewige Wort, Joh 1: «Im Anfang war das Wort.» Ebenso zum anderen das geschriebene Wort, wie das Mandat meiner gnädigen Herren von Bern weist, das in der Bibel steht; auch Paulus, Röm 15, spricht: «Alles, was da geschrieben

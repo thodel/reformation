@@ -1,60 +1,17 @@
 # Seite 27
 
-Ippenzell.  
-Anselbe  
-in sige abgewittige uff söliche, disemann  
-dz Itz das wort Gottes zu Oexeczell  
-von Irs  
-wegen digen  
+**Appenzell**
 
-seß cristenlicher anmittung und  
-So haben wir gepredigt, gleich wie die Prälaten,  
-das Feld darauf wies  
-und begine das Ir  
-widerscher herfürstag  
-und wäre eben gewesen und bekennen, dass die Predigt und  
+Sie seien zu dieser christlichen Disputation von denen abgefertigt worden, die das Wort Gottes zu Appenzell aus christlichem Antrieb gepredigt und das Volk darauf gewiesen haben. Und falls jemand da wäre, von Appenzell oder sonst, der anderer Meinung sei und mit ihnen disputieren wolle, möge er das tun. Und was die Prädikanten und […]: So hätten sie gleich gepredigt wie die Prädikanten, und sie begehrten, dass ihre Widersacher hervorträten; und sie bekennen, dass sie diese Rede der Prädikanten […] und Oekolampads für christlich und recht geredet erachten.
 
-von Appezell oder  
+**St. Gallen**
 
-sonst dess anderst vener Herr Lamp  
-digem eodem Cristeelch f und recht sein  
-und nur inen disenen georher  
-welche möchte das tun,  
-wie Gallen  
+Der Artikel sei ihnen so klar und hart fest gegründet, dass sie nichts dagegen könnten. Sie haben auch aus Kraft der heiligen biblischen Schrift gleich gepredigt.
 
-der  
+**Biel**
 
-und was der verdrän.  
-und per  
+Sie wollen die Artikel nicht anfechten und glauben, dass sie christlich sind, sie könnten denn aus göttlicher Schrift anders unterrichtet werden.
 
-Der Artikel  
-sich in einem so klar  
-hart  
-steht gegen das g  
-in darwider kommen  
+**Mülhausen**
 
-x  
-
-sie haben auch aus Kraft heiliger biblischer  
-Schrift gleich gepredigt,  
-viel  
-
-Si welhs in die Angkel verfächt.  
-und bleiben die Wege, sie seien weg  
-dann oder aus göttlicher Schrift  
-und erachtet werden.  
-
-Malhusser  
-
-Bekennen diese ersten Schlussrede wie zu  
-die predicaten und Cerlompy erbüttle  
-gred geecht, vnter  
-haben sie gepredigt und  
-wurde  
-ob venans der St hatt heim predigen  
-zu  
-und sonst wollen  
-zu anweisen  
-gäl.  
-
-*
+Sie bekennen, dass diese erste Schlussrede, wie sie die Prädikanten und Oekolampad erläutert und geredet haben, gerecht ist, und haben sie gepredigt. Und falls jemand hier, der sie predigen gehört hätte, sich unterstünde, sie anzutasten, wollen sie Antwort geben.

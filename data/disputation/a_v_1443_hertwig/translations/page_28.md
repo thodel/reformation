@@ -1,40 +1,23 @@
 # Seite 28
 
-Sind betroffen  
-und wäre darauf  
-tun wollen,  
-der  
-Der  
-Er hat gesagt,  
-Der Probst von Wiler, Kt., noch  
-konnte noch  
-den guten  
-Christ, sollte darauf  
-reden, oder fächten,  
-Probst zu Ettiswil, der auch bekannt  
-ist welsch,  
-Probst von Wönigen, hat den Artikel approbiert, und für christlich  
-erkannt.  
-Probst von Buchs, hat in euch  
-belieben lassen, in Kraft erkannt,  
-Probst von oder Cocher von Nürnberg, ✳ hat niemand beantwortet  
-Doctor Conradt Trayer, und Doctor Mur‑  
-ner, sind auf ein Muss berufen, die‑  
-weil auf vorgestellten aus  
-der von Straßburg  
-Probst, und Cappittell zu Sant  
-Vincentzen, sind berufen, haben sich  
-entschlossen nachfolgender gestaltet  
-Probst verwilligt in den ersten Artikel  
-M. Hanns tübi ⁊  
-Dechan bekannt den ersten auch, für‑  
-gütig, und gerecht  
-Ex macht Wilhelm, der Sänger,  
-Herr auch  
-probiert, erfordert, durch Herr  
-Hat den  
-berchtolden? durch Gottes Willen  
-Herr vorgen von Reinstock  
-Herr Cocher auch  
-Herr Ulrich,  
-Approbieren
+Der Propst von Wyler hat gesagt, er noch irgendein guter Christ solle dagegen reden oder fechten [?], und wer dagegen tun wollte, der […].
+
+Der Propst zu Ettiswil hat ihn auch bekannt. Ist welsch.
+
+Der Propst von Wangen hat den Artikel approbiert und für christlich erkannt.
+
+Der Propst von Buchsee hat ihn auch bleiben lassen und für kräftig erkannt.
+
+Der Propst oder die Chorherren von Neuenburg sind aufgerufen worden; es hat niemand geantwortet.
+
+Doktor Konrad Treger und Doktor Murner sind aufs Neue aufgerufen worden wegen des zuvor getanen Vorbringens derer von Strassburg.
+
+Propst und Kapitel zu St. Vinzenz sind aufgerufen worden; sie haben sich in folgender Weise entschlossen:
+
+Der Propst willigt in den ersten Artikel ein.
+
+Meister Hans Tübi, Dekan, bekennt den ersten auch als gut und gerecht.
+
+Herr Konrad Willame, der Sänger, hat ihn auch approbiert, aufgefordert durch Herrn Berchtold, um Gottes willen.
+
+Herr Georg von Rennenstal und Herr Ulrich […], Chorherren, approbieren ihn auch.

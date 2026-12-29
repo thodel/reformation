@@ -1,5 +1,3 @@
-Seite CXII  
+# Seite 239
 
-Schlußrede CXII  
-
-Mentales Brot und das an dem Ort, wo sie das Nachtmal beschreiben: dann ist das nichts anderes, weder zu bewahren noch jedes durch sich selbst (idem per seipsum probieren). Unser Span ist, ob das Wort … Das ist mein Lychnam, muss wesentlich und substantivisch verstanden werden. Und so unser Gegenpart bei denselben Worten (wie ich wohl denke) nicht bestehen kann, so sucht er ein Wort der Verheißung, da aber keine Verheißung des Sakraments ist, von dem der Span ist. Und so sei derselbe Ort zu bewahren, ein Verheißung sein, während er bewahrt wird mit den Worten, denen sie dieses Ziel.
+Brot verheissen werde, und zwar an den Stellen, wo sie das Nachtmahl beschreiben. Denn dies ist nichts anderes, als ein jedes durch sich selbst zu beweisen (idem per seipsum probare). Unser Streit ist, ob die Worte: Das ist mein Leib, wesentlich und substanzlich verstanden werden müssen. Und weil unsere Gegenpartei mit diesen Worten (wie ich wohl denke) nicht bestehen kann, sucht sie ein Wort der Verheissung, wo aber keine Verheissung des Sakraments ist, um das der Streit geht. Und wenn sie beweisen sollen, dass diese Stelle eine Verheissung sei, so wollen sie es beweisen mit den Worten, denen sie diese zu Hilfe […]

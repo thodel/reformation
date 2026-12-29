@@ -1,32 +1,5 @@
 # Seite 729
 
-ym
-Den 8. Inlusbredt
-dann Matthäus 2 sagt von Christus, Er wird ein
-Nazarener genannt werden. 1 Stiam dicitur Wyweus,
-Oh Stadt Nazareth. Deshalb dasselbe Gelübde auch
-aufgehört hat zu Christus, wir gehen noch des Verses,
-dass wir unter dem Gesagten nicht mehr sind, sondern
-unter der Gnade, denn das Gesagte ist mir ein Schul-
-führer gewesen zu Christus, oh mein Christus gekommen
-ist, so bedürfen wir des Schulführers nimmer,
-sondern wir benötigen uns, der eigenen Gnade Gottes,
-der wir versichert werden durch den Glauben.
-Und wo der Glaube, allein von Gottes Geist kommt,
-Johannes 6, und wo der Geist Gottes ist, da
-ist Freiheit. 2. Korinther 3. Da folgt, dass
-der Geist und das Gewissen frei ist, die da sind in
-Christus Jesus. Wir wollen hier allweg verstanden
-werden, dass wir nicht reden von dem Gelübde und Treue,
-die der Mensch seinem Nächsten schuldig ist.
-Wir reden allein von den Gelübden, die man fälschlich,
-ausserhalb dem Glauben, dem Gewissen zu helfen,
-oder Seligkeit zu erlangen, getan hat. Siehe her
-dienst, das an die Galater 3 geschrieben ist. Erklär-
-ung. 5. ist mehr für uns, weder für sie, dann er
-erzählt daselbst, die törichten Verheißungen. Nun
-sind denn unsere Gelübde oder Verheißungen, die wir
-außerhalb dem Glauben getan haben, unrechter dann
-die Gelübde von denen Salomon redet, das aus
-den Psalmen, hören wird genügen, hat bei den Al-
-ten, auf allerlei Gelübde gedienet. Bei uns aber
+**Die neunte Schlussrede**
+
+Denn in Mt 2 steht von Christus: «Er wird ein Nazaräer genannt werden.» «Etiam dicitur Nazareus a civitate Nazareth» (Er wird auch Nazaräer genannt nach der Stadt Nazaret). Deshalb hat auch dieses Gelübde in Christus aufgehört. Wir sind noch immer des Sinnes, dass wir nicht mehr unter dem Gesetz sind, sondern unter der Gnade. Denn das Gesetz ist nur ein Schulführer zu Christus gewesen. Da nun Christus gekommen ist, bedürfen wir des Schulführers nicht mehr, sondern wir begnügen uns mit der alleinigen Gnade Gottes, deren wir durch den Glauben versichert werden. Und da der Glaube allein von Gottes Geist kommt, Joh 6, und wo der Geist Gottes ist, da Freiheit ist, 2 Kor 3, so folgt, dass Geist und Gewissen derer frei sind, die in Christus Jesus sind. Wir wollen hier stets so verstanden werden, dass wir nicht von dem Gelübde und der Treue reden, die der Mensch seinem Nächsten schuldig ist. Wir reden allein von den Gelübden, die man irrig, ausserhalb des Glaubens getan hat, um dem Gewissen zu helfen oder Seligkeit zu erlangen. Hierher gehört, was in Gal 3 geschrieben ist. Koh 5 ist mehr für uns als für ihn. Denn er schilt dort die törichten Verheissungen. Nun sind ja unsere Gelübde oder Verheissungen, die wir ausserhalb des Glaubens getan haben, törichter als die Gelübde, von denen Salomo redet. Was aus dem Psalm herbeigezogen wird, hat bei den Alten für ihre Art von Gelübden gegolten. Bei uns aber,

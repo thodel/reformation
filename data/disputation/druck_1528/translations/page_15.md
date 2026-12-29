@@ -1,17 +1,7 @@
 # Seite 15
 
-# Seite [15]
+Bern Kosten herzubewegen, ist er doch ausgeblieben usw. Von den drei Grauen Bünden: Melchior Tilmann von Luzern, Prädikant und Vorsteher der Pfarrei Jenaz im Prättigau, hat sich auf Geheiss seiner Kirchgemeinde hierher verfügt. Der hat sich öffentlich erboten, über seine Lehre und Predigt jedermann Antwort zu geben, und vornehmlich denen, die ihn und seine Lehre gescholten haben, denen er zum Teil sein Herkommen hat zu wissen tun usw., und protestierte, seine Lehre mit heiliger Schrift zu erhalten usw. Danach sind aufgerufen worden die von äusseren Städten, und es sind zugegen gewesen: von Konstanz eine Ratsbotschaft und zwei Prädikanten; von Strassburg die, welche in den Akten genannt sind; von Augsburg etliche einzelne Personen; von Ulm, von Memmingen, von Lindau, von Isny etliche. Nach dem allem ist ein allgemeines Ausrufen geschehen: Wenn jemand von anderen Städten und Ländern zugegen wäre, könnte er hervortreten; ihm würde Statt und Platz gegeben. Zuletzt sind aufgefordert worden die Prälaten, Pfarrer und alle Geistlichen der Stadt und Landschaft Bern, nach Ordnung, und die, welche besonders geladen waren. Diese haben auch alle gegenwärtig sein und bis zum Ende der Disputation verharren müssen.
 
-Berns Kosten zu tragen vermag, ist er doch aus eigenem Willen hier, etc.
+Es ist auch zu wissen, dass am Anfang einer jeden Session ein gemeinsames Gebet geschehen ist, dass Gott der Allmächtige das rechte, wahre Verständnis seines heiligen Wortes verleihen wolle usw.
 
-Von den Drei Bünden (Graubünden) hat sich Melchior Thilman von Luzern, Prediger und Vorsteher der Pfarrei Jenaz im Prättigau, auf Geheiß seiner Kirchgemeinde hierher begeben. Dieser hat sich öffentlich angeboten, jedermann auf seine Lehre und Predigt Antwort zu geben, und insbesondere denen, die ihn und seine Lehre gescholten haben, denen er zum Teil seine Ankunft hatte wissen lassen, etc. Dabei beteuerte er, seine Lehre mit der Heiligen Schrift zu verteidigen, etc.
-
-Danach sind die Vertreter der auswärtigen Städte aufgerufen worden, und es waren anwesend: von Konstanz eine Gesandtschaft des Rates und zwei Prediger, von Straßburg die in den Akten [Actis] Genannten, von Augsburg einige Einzelpersonen, von Ulm, von Memmingen, von Lindau, von Isny ebenfalls einige.
-
-Nach alledem erfolgte ein öffentlicher Aufruf, dass, falls jemand von anderen Städten und Ländern anwesend sei, er hervortreten möge; es würde ihm Raum und Platz gegeben.
-
-Zuletzt wurden die Prälaten, Pfarrer und alle Geistlichen der Stadt und Landschaft Bern aufgerufen, und zwar nach ihrer Rangordnung sowie diejenigen, die gesondert angeschrieben worden waren. Auch sie alle mussten anwesend sein und bis zum Ende der Disputation bleiben.
-
-Es ist auch zu wissen, dass am Anfang jeder Sitzung ein gemeinsames Gebet gesprochen wurde, dass Gott der Allmächtige den rechten, wahren Verstand seines heiligen Wortes verleihen möge, etc.
-
-Sodann ist zu bemerken, dass diese Disputation vielen Anfeindungen ausgesetzt war und dass von vielen versucht wurde, sie zu verhindern, wie zum Beispiel durch einige Orte (Kantone) der Eidgenossenschaft, die dagegen ein Schreiben [Missive] haben veröffentlichen lassen, worauf aber ausreichend geantwortet worden ist.
+Sodann ist zu merken, dass diese Disputation viel Anrennen erlitten hat und dass von vielen unternommen worden ist, sie zu verhindern, wie durch etliche Orte der Eidgenossenschaft, die dann ein Sendschreiben dagegen haben ausgehen lassen, worauf aber genügend geantwortet worden ist.

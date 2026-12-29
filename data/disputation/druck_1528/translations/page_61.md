@@ -1,27 +1,7 @@
-Seite XXIII  
-**Schlußrede.**  
+# Seite 61
 
-Kommt, dann muss das mit großem Aufwand geschehen,  
-den offenen Sünder zu bannen, nicht nur den Prälaten  
-oder Bischöfen allein, denn er ist eine einzelne Person,  
-sondern die Kirche, die Christus zugehörig ist, in der  
-Hörung seines Wortes und Nachfolge desselben,  
-in welcher der offene Sünder wandelt und sündigt.  
-Also hat die römische Kirche – das ist die Versammlung  
-der Gläubigen – denselben Bösen, den Papst zu bannen,  
-so dass er ein unheiliges Sünder wäre.  
-Der böse Bischof hatte eine Kirche von Bern  
-und von Appenzell, wo man Christus bekennt.  
-Wir sollen darüber nachdenken, warum der Bann von Christus  
-aufgehoben werden soll, nicht wegen Geldschulden  
-oder wegen anderer zeitlicher Handlungen,  
-wie er dann in gewerblichen Verstößen ist,  
-nur allein wegen des offenen Sündens und des erbitterten Willens.  
-Nun liegt es am Tag, dass alles so mit dem Bann  
-bis hierher vergangen ist.  
+denn das müsste mit grossen Kosten geschehen, um den offenen Sünder zu verbannen; auch nicht dem Prälaten oder Bischof allein, denn er ist eine einzelne Person; sondern der Kirche, die Christus bezeugt im Hören seines Wortes und in dessen Befolgung, in welcher der offene Sünder wohnt und sündigt. Also hat die römische Kirche, das ist die Versammlung der Gläubigen daselbst, einen Befehl, den Papst zu verbannen, wenn er ein unverschämter Sünder wäre. Denselben Befehl hat eine Kirche von Bern, von Appenzell und überall, wo man Christus bekennt. Wir sollen auch dabei ermessen, weswegen der Bann von Christus befohlen ist: nicht um Geldschulden einzuziehen oder wegen anderer weltlicher Geschäfte, wie er denn bisher in gefährlichem Missbrauch gewesen ist, sondern allein um der offenen Sünde und des Ärgernisses willen. Nun liegt es am Tag, dass alle, die bisher mit dem Bann umgegangen sind, alle Säufer, Spieler, Hurer, Blutvergiesser in offenen, unverschämten Sünden haben liegen lassen, und zu einer Schmach dieses edlen göttlichen Bannes, der von Gott um der Sünden willen befohlen ist, verbannt sei [?], gebrauchen sie ihn wegen Geldschulden oder um ihre Freiheit und Gewalt zu schirmen. Das ist der Befehl Gottes, der einer jeden Kirche und Pfarrei gegeben ist. Darum hat der Pfarrer noch nichts gegen die erste Schlussrede vorgebracht.
 
-**Meister Ulrich Zwingli, Prediger zu Zürich.**  
+**Meister Ulrich Zwingli, Prädikant zu Zürich.**
 
-Er ruft, liebe Herren und Brüder in Christus Jesus,  
-seitdem der Pfarrer von Appenzell die Sache von der Gewalt des Bannes geführt hat,  
-will ich zum Kürzesten etwas von dem Bann sagen. Erst…
+Getreue, liebe Herren und Brüder in Christus Jesus, da der Pfarrer von Appenzell die Sache auf die Gewalt des Bannes gelenkt hat, will ich aufs Kürzeste etwas vom Bann sagen. Erstens

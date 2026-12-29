@@ -1,0 +1,5 @@
+# Seite 295
+
+**Buchstab**
+
+Da man doch so sehr die Kürze der Rede begehrt, so will ich kurz auf die Rede M. Bucers so Antwort geben: dass die Satzungen der heiligen christlichen Kirche, die da von der Enthaltung von der Speise, der Ehe, den Festen und anderem dergleichen von der heiligen christlichen Kirche gesetzt sind, nicht Satzungen der Ungläubigen noch der Teufel sind, sondern in der Schrift im Allgemeinen für gut gehalten und durch die christliche Kirche für Zeiten und Personen vernünftig und rechtmässig geordnet sind. Dass aber diese Stücke und was dergleichen sein mag in der Schrift gegründet sind, das haben wir an vielen Orten. Das im Einzelnen von allen Stücken zu beweisen, wäre zu lang. Ich will aber demnach etliches bestimmen und die Orte anzeigen, wo dieselben für gut geachtet sind, in der Hoffnung, jeder fromme, gehorsame Christ werde sich an solcher Ordnung der Christenheit nicht stossen, im Vertrauen, dass der Regierer, der Heilige Geist, die heilige christliche Kirche zu keiner beschwerlichen und unbilligen Satzung leite

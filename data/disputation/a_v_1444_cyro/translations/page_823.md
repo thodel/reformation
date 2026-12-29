@@ -1,0 +1,3 @@
+# Seite 823
+
+Da er Christus und Jesus predigt, weil mehr Missbrauch der Güter der Gemeinde darin usw., dass man nicht geizig sei usw. Weiter haben sie keinen Zwang [?] angenommen. Leihen und nichts davon erhoffen; dass aber Paulus der Güter halber ein Besonderes; es finde sich nicht, dass sie es angenommen haben [?]; nicht in Winkeln usw. Er berufe sich auf sie, wie treu sie gelehrt haben. Der Zinsen halber: Eigene Frucht und jährlicher [?] Nutzen ist in der Schrift nicht abgesagt; Abraham; Christus verwirft nirgends, der sich begibt [?] usw. usw. Hurerei, Ehebruch usw. reden auch so: Sie erkennen, wen sie wollen, ohne Ordnung der Kirche, haben sich abgesondert, taugen nicht usw.

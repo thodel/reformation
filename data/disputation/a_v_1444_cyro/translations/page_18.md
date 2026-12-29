@@ -1,0 +1,5 @@
+# Seite 18
+
+**Die erste Schlussrede**
+
+wegen der Einwohner und wiederum geistlich Sodom und Ägypten. Die sind nun nicht von Jerusalem, der heiligen Stadt Gottes, abtrünnig gewesen, die sich nicht in die Abgöttereien hineinbegeben und mit Ungerechtigkeit befleckt haben. Ebenso sollen auch wir nun nicht als Abtrünnige von […] der christlichen Gemeinde gezählt werden, die wir uns befleissigen, im Glauben an Christus zu verharren und um Christi willen Liebe zu tragen gegen jedermann. Unmöglich ist es, dass solche nicht Bürger in der christlichen Gemeinde sind. Glauben aber nenne ich hier nicht die Erkenntnis aller einzelnen Stücke in der Schrift, sondern das Vertrauen auf Gott und auf Jesus Christus, seinen Gesandten; durch diesen Glauben ist jemand bereit, das Wort Gottes zu hören, und zwar mit solcher Begierde, dass man eher die ganze Welt als diesen Glauben an Christus zu verlassen begehrt. Da wir nun solchen Glauben zu bekennen und auszubreiten begehren und dem Wort Gottes an allen Orten Glauben schenken, sind wir gewiss, dass keine

@@ -1,0 +1,3 @@
+# Seite 260
+
+zu Lob und Ehre angerichtet, so gestehen wir das nicht zu. Vielmehr ist Gott damit geschmäht worden, weil vorgegeben worden ist, man könne ihm mit solchem etwas abverdienen. Man hat auch Christus Jesus damit als einen unvollkommenen Meister hingestellt, als ob er uns nicht genug gelehrt habe, was dem Vater gefällig ist. Wenn man aber freiwillig jeden Tag zusammenkäme, um das Gotteswort zu hören und wegen einer anliegenden Sache ernstliche Gebete mit Fasten zu tun, wie wir lesen, dass es die Apostel getan haben, Apg 13 und an anderen Stellen mehr, das würden wir als von Gott geoffenbart, wahrhaftig und ehrbar anerkennen.

@@ -1,30 +1,3 @@
-# Seite 504
+# Seite 504
 
-Bleibt fort beständig und unverrückbar, ewig.  
-Aber Matth. 3: So der Schulreister auf das Reich für das Wirken will, hat den Sinn, dem auch, die …  
-Wort Christi, zum Teil anzeigend, er hat …  
-Wir sollen uns mit dem Bruder versöhnen, …  
-Sie, dass man die Opfer, nach Bruch dessen Gesagtes, auf den wahren … in diesen Worten aber gibt der  
-Herr ein Beispiel, damit er uns triebe zu versöhnen.  
-Die mit unserem Nächsten, und ist das seine Meinung, so …  
-gelten dich für Gericht, bezeugt und du jetzt unter‑  
-wegen mit inn werest, zum Richter, wie möchtest  
-besser handelt, dann dass du dies gütlich nicht den  
-Vertragst rechten erwartest.  
-Dann so die strenge, dies gilt, weltlich erwarten und möchtet aber die Schuld nicht  
-lügen, was folgte anders daraus, werden das dich  
-der Richter, wirft in Gefängnis, bis du die  
-Schuld bezahlst, bis auf das mindeste örtlich, das ist  
-nun das Beispiel, damit Christus uns lehrt, so jemand  
-seinen Bruder beleidigt, so verschuldet er ihn  
-darum soll er fließen ankern, dass er sich mit ihm  
-versöhnen, damit die Beleidigung nicht werden  
-brauchen für den obersten Richter Gott, und der selbst dann  
-sprichst, du schalkhafte Knechte, doch habe der alle  
-Schuld nachlassen, wenn du mich barst, solltest  
-den, nicht dich uns erben über die Mittknecht  
-Wie ich mich deinen Erbarmen habe? Und demnach  
-der Richter, dich wirft in das ewige Kerker, also  
-mit der Gerechtigkeit dessen rechten da der  
-Milder er sorgt – ewige Gefängnis, ermordet uns  
-der Herr, dass wir uns peinbaut unserem Nächsten.
+bleibt noch beständig und unverrückt. Der Spruch aber, Mt 5, den der Schulmeister auf das Fegfeuer beziehen will, hat den Sinn, den auch die vorangehenden Worte Christi zum Teil anzeigen. Er hatte geredet, wie man sich mit dem Bruder versöhnen soll, ehe man die Opfer nach Brauch des Gesetzes auf den Altar legt. In diesen Worten aber gibt der Herr ein Beispiel, mit dem er uns dazu treibt, uns mit unserem Nächsten zu versöhnen, und das ist der Sinn: Wenn deine Gläubiger dich vor Gericht riefen und du jetzt mit ihnen unterwegs zum Richter wärst, wie könntest du besser handeln, als dass du dich gütlich mit ihnen vertrügest? Denn wenn du die Strenge des gerichtlichen Rechts abwarten wolltest und könntest aber die Schuld nicht leugnen, was folgte anderes daraus, als dass dich der Richter ins Gefängnis würfe, bis du die Schuld bezahltest bis auf das geringste Örtlein? Das ist nun das Beispiel, mit dem Christus uns lehrt: Wenn jemand seinen Bruder beleidigt, so verschuldet er sich gegen ihn. Darum soll er Fleiss ankehren, dass er sich mit ihm versöhne, damit die Beleidigung nicht vor den obersten Richter, Gott, gebracht werde und derselbe dann spreche: Du arglistiger Knecht, ich habe dir deine ganze Schuld erlassen, weil du mich batest; solltest denn nicht auch du dich über deinen Mitknecht erbarmen, wie ich mich deiner erbarmt habe? Und danach werfe der Richter dich in den ewigen Kerker. So ermahnt uns der Herr mit dem Gleichnis des weltlichen Rechts, wo der Schuldner ewiges Gefängnis befürchten muss, dass wir uns mit unserem Nächsten einigen,

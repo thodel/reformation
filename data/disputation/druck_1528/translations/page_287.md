@@ -1,8 +1,11 @@
-Seite CXXXVI  
-Schlußrede CXXXVI  
+# Seite 287
 
-Wir belegen es einem mit Schrift: das leibliche Essen tröstet die Seele und ist mit ihrem Verstand verbunden, so das Wort. Das Fleisch ist nicht nützlich; wir haben nicht allein genug für eine Einleitung, besonders nicht für eine Bewährung. Danach gesagt, es sollte eine Verbreitung des Leichnams Christi nicht als Verstoß gelten; was trotzdem haben wir dann im sakramentarischen Brot: geben wir die Antwort; das ist aber ein Prinzip, das sie aber … (unverständlich). Wir haben gestern öffentlich gezeigt, dass der Leichnam Christi nicht im Abendmahl verzehrt wird, und wir haben seine Gegenmeinung in der Schrift auf dem Blatt. Leser, beachtet das; und wollt ihr aber heute wieder die selbige Verbreitung versuchen, so ist das öffentlich zu bestreiten. Aber nichts weiter sagen wir also, dass wir kein Wort Gottes haben, das uns besonderen Trost gibt; es soll in dem leiblichen Essen oder im sakramentarischen ...
+das zeigen wir ihnen mit der Schrift an. Dass aber das leibliche Essen die Seele tröste, zeigen sie mit ihrem Verständnis an. Das Wort «Das Fleisch ist nichts nütze» haben wir nicht nur als eine Einleitung herangezogen, sondern als einen Beweis.
 
-Pfarrer von Sant Gallen.  
+Was danach geredet ist: Sollte eine Austeilung des Leibes Christi nicht Vertröstung sein, was für Trost hätten wir dann im sakramentlichen Brot? Darauf geben wir die Antwort, dass sie abermals principium petunt, das heisst, dass sie abermals das, was wir ihnen nicht zugestanden haben und was sie nicht mit der Schrift erringen können, für bewiesen rechnen. Wir haben gestern offen angezeigt, dass der Leib Christi nicht ausgeteilt werde im Nachtmahl, und sie haben ihre Meinung dagegen der Schrift und dem Leser befohlen. Und nun wollen sie heute abermals auf dieselbe leibliche Austeilung dringen, die so offen widerfochten ist. Aber nichtsdestoweniger sagen wir so, dass wir kein Wort Gottes haben, das uns verheisse, dass uns besonderer Trost gegeben werde, es sei in dem leiblichen Essen oder in dem sakramentlichen.
 
-Wir verlassen uns auf die zuvor angezeigte Erklärung von uns, dass Christus im Abendmahl beide Dinge zusammen gesetzt – Wort und Leib – geistlich mit dem Herzen und leiblich durch den Mund genossen werden soll. Wer solches empfängt, soll billig darauf vertrauen (das tun wir, Gott will alle), dann dem Gott oder seinem Wort bzw. sogar zu Gott glauben und vertrauen; siehe Hebräer 10, Kapitel. Dass der Leib nicht verzehrt wird, wie Meister Wilhelm zu sagen pflegte, verlassen wir uns auf die Akten.
+[Rand: Siehe hiervor auf den Blättern 131 und 132.]
+
+**Pfarrer von St. Gallen**
+
+Wir verlassen uns auf die zuvor angezeigte Erklärung, die von uns geschehen ist. Denn Christus hat im Abendmahl beide Dinge zusammengesetzt, Wort und Leib, sodass er geistlich mit dem Herzen und leiblich durch den Mund genossen werden soll. Denn wer solches empfängt, sollte zu Recht auf ihn vertrauen (das tun wir, so Gott will, alle). Denn wer zu Gott oder zu seinem Wort oder Zeichen hinzugeht, soll Gott glauben und vertrauen, Hebr 11. Dass der Leib nicht ausgeteilt werde, wie Meister Ulrich gezeigt haben soll: Da verlassen wir uns auf die Akten.

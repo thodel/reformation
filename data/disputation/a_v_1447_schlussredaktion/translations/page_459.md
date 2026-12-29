@@ -1,34 +1,5 @@
 # Seite 459
 
-137
-Dema
-M
-allein. Das, was sie bedeuteten – sondern auch, was sie ver-
-heißen. Das gehört sich auch zu verantworten.
-Und sah also viel, dann soll man ansehen
-die Natur und Art der Worte, wie will ihnen
-wen[ig] [Ge]bott geben, sich, dann den äußerlichen Worten
-als Elementen ist nicht [mehr] verliehen, denn zu
-bedeuten. Die innerlichen Worte, so vorhin in
-dem Herzen des Menschen sind, und wo den
-äußerlichen Worten mehr gegeben wird, als ein
-solches Bedeuten und Erinnern, so mag es ge-
-achtet werden für eine Zauberei, denn was ist
-Zauberei anders, denn dass man vermeint,
-dass
-mit Kraft der Worte etwas zu verrichten,
-doch das Wort an sich [allein] nicht vermag, also
-sagt der Weise die Worte der [Weisheit], Ecclesia-
-stes am letzten Kapitel: Das sind alles Stachel oder
-Nägel. Es ist die menschliche Natur der ersten Ge-
-burt halben, in der Bildnis, als er gegen Gott er-
-schaffen ist, fast verdunkelt und verfinstert,
-also dass er den rechten Lehrmeister Christus
-langsam hört und den [Widerspruch], göttlicher Wahr-
-heit, bald annimmt. Durch Bewegung und
-Hindernis des Fleisches, sind dem törichten Mensch-
-en etliche Hilfen gegeben worden, nämlich die
-äußerlichen Worte, durch welche der Mensch [jeweils]
-durch Stachel und Nägel, als in ihm selbst,
-erinnert wird und also lernen, seinen inne-
-rlichen Meister und empfänglich werde der Wahrheit.
+allein das, was sie bedeuten, sondern auch das, was sie verheissen. Darauf gebührt es sich auch zu antworten. Und ich sage so viel dazu: Man soll die Natur und Art der Worte ansehen, wie viel ihnen von Gott gegeben sei. Denn den äusserlichen Worten als Elementen ist nicht mehr verliehen, als die innerlichen Worte zu bedeuten, die zuvor im Herzen des Menschen sind. Und wo den äusserlichen Worten mehr zugeschrieben wird als ein solches Bedeuten und Erinnern, so kann es für eine Zauberei geachtet werden. Denn was ist Zauberei anderes, als dass man meint, mit der Kraft der Worte auszurichten, was doch die Worte an sich selbst nicht vermögen? So sagt der Weise von den Worten der Weisen, im letzten Kapitel des Predigers: Das sind gleichsam stimuli (Stacheln) oder Nägel.
+
+Die menschliche Natur ist wegen der ersten Geburt in dem Bild, wie er auf Gott hin erschaffen ist, stark verdunkelt und verfinstert, so dass er den rechten Lehrmeister Christus langsam hört und den Glanz der göttlichen Wahrheit nicht bald annimmt, durch Bewegung und Hindernis des Fleisches. Darum sind dem törichten Menschen etliche Hilfen gegeben worden, nämlich die äusserlichen Worte, durch welche der Mensch wie durch stimulos (Stacheln) und Nägel in sich selbst erinnert werde und so seinen innerlichen Meister erkennen lerne und für die Wahrheit empfänglich werde.

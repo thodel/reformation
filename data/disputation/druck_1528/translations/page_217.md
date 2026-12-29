@@ -1,13 +1,19 @@
-Seite CI  
-**Schlussrede.** CI  
-Gott spricht jedoch weiter zu den Römern im genannten Kapitel. Nicht die, die das Gesetz hören, sind vor Gott gerecht, sondern die, die durch den Glauben gerecht gemacht werden. In welcher Weise er das wohl spüren mag, dass wir zur Gnade Gottes gesandt werden sollen, um die Werke zu tun: dann, wie Jakob sagt, ist der Glaube an die Werke tot, und doch ist die Gnade ein unendliches Gut usw.  
+# Seite 217
 
-**Herr Poley.**  
-Alles, was Herr Pfarrer gesagt hat, ist bereits ausgeführt. Der Herr löst und erklärt durch den Prediger die Antworten in den Kapiteln 94 und 96. Darum verweisen wir darauf im Aktenblatt.  
+Gottes sind. Er spricht aber weiter, Röm 2: Nicht die, die das Gesetz hören, sind gerecht vor Gott, sondern die es tun, werden gerecht gemacht. An diesen Worten kann er wohl spüren, dass wir uns bei der Gnade Gottes zu den Werken schicken sollen. Denn so steht bei Jakobus, dass der Glaube ohne die Werke tot ist, der da auch eine Gnade und eine eingegossene [?] Gabe ist usw.
 
-**Theobaldus Hütter**  
-Ich hoffe, Herr Poley, dass er mich ermutigt, dass meine vorgebrachten Worte nicht unverständlich bleiben, sondern erklärt werden. Ich bitte den Herrn, in seiner Rede gnädig zu sein; ich hoffe, am 100. Blatt wieder darauf zurückzukommen. Die gleichen Punkte werden im Akt vermerkt:  
+**Herr Poley**
 
-**Herr Josephus Forrer, Pfarrer**  
-**zu Herisau.**  
-Gelernte und liebe Menschen, der Anzug, so mein Herr zugegen, auch gute und liebe Brüder im Land Appenzell, ist heute lange mit vielen angefertigten Schriften darüber geredet worden; darum ist es nicht nötig, weiter darüber zu reden, damit ihr meine Meinung kennt. Die bereits vorhandene Schlussrede möchte ich kurz ergänzen. Ich bekenne, wie Paulus zu den Römern spricht, dass das nicht genug ist.
+[Rand: Siehe hiervor auf Blatt 94 und 96.]
+
+Alles, was der Herr Pfarrer geredet hat, ist aufgelöst und erklärt durch die Antwort der Prädikanten und anderer. Darum verweisen wir es auf die Akten.
+
+**Theobald Huter**
+
+[Rand: Siehe hiervor auf Blatt 100.]
+
+Ich hoffe, Herr Poley, wenn er mir vorhält, meine angeführten Sprüche seien nicht genügend erklärt: Gegen seine Einrede hoffe ich genügend Widerstand zu tun, und ich beziehe mich auf die Akten.
+
+**Herr Joseph Forrer, Pfarrer zu Herisau**
+
+Wohlgelehrte [?], Weise und Liebe! Über den Einwand, den meine anwesenden Herren, auch die guten und lieben Brüder und Landleute von Appenzell, getan haben, ist heute lange mit viel angeführter Schrift geredet worden; darum ist es nicht nötig, viel mehr davon zu reden. Damit ihr aber meine Meinung zu der jetzt vorliegenden Schlussrede erkennt, will ich in Kürze meine Meinung dazu sagen. Ich bekenne wohl, wie der heilige Paulus zu den Römern redet, dass da nicht genügend sind

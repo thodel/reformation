@@ -1,11 +1,9 @@
-Seite CXII  
+# Seite 440
 
-Die Sünde  
-Christus sprach: Du rechnest deine Güte nach deinen Werken, und doch nun das Werk, das deine Liebe zur Gerechtigkeit nicht vernachlässigt: Willst du nun vollkommen sein nach deiner Meinung, so verkaufe alles, was du hast. Hier sehen wir, dass der Jüngling keinen Glauben gehabt hat, sondern von seinen Werken abgelenkt ist; die selben Werke, die er schätzt, und wie er zu Gott spricht, was der wahre Glaube erfordert, so geht er dahin. Hieremia, Kapitel xxvi.  
+spräche Christus: «Du berechnest deine Güte nach deinen Werken und tust doch nur Werke, die deine Liebe zu den Reichtümern nicht verletzen. Willst du nun nach deiner Meinung vollkommen sein, so verkaufe alles, was du hast.» Hier sehen wir, dass der Jüngling nicht Glauben gehabt hat, sondern Vertrauen auf seine Werke. Und diese Werke hat er schätzen wollen, wie er wollte; und als ihm Gott sagt, was der rechte Glaube erfordert, geht er davon.
 
-Ist ein vergleichender Redner, der nicht dem Fachgebiet dient, sondern den Strafen, Mühen und Arbeiten, die Gott den Menschen auferlegt. In der Abhandlung bei xxxv. wird vom Weg des Evangeliums geredet, dass alle, die darin wohnen, nicht unrein sein werden. Auch im Psalm wird von Wasser, von Angst und Trübsal gesprochen; mit diesen Dingen sieht Gott in dieser Zeit nicht ein leeres Fachgebiet – es muss also ein wahres Fach sein, deshalb sind alle diese Orte, deren Fachgebiet bewährt ist.  
+Jer 31 ist eine vergleichende Rede und dient nicht auf das Fegfeuer, sondern auf die Strafen, Mühen und Beschwernisse, die Gott uns Menschen zufügt. Jes 35 wird von dem Weg des Evangeliums geredet, dass alle, die darin wohnen, nicht unrein sein werden. Ebenso werden auch in dem Psalm Feuer und Wasser für Angst und Trübsal genommen, mit denen uns Gott in dieser Zeit anficht, nicht für irgendein Fegfeuer; es müsste sonst auch ein Fegwasser geben. Deshalb beweisen alle diese Stellen kein Fegfeuer.
 
-Johannes Büchstab.  
-Wenn der Glaube des Petrus in der Gnade war, dass er an Jesus Christus glaubt, dass er der Sohn Gottes ist, würden alle Sünder selig, die solchen Glauben: das Blut Christi wäscht alles ab, das wir in der Rechnung hinter uns haben, ist mit deiner Schrift belegt. Dann spricht Paulus zu den Römern: Gott wird jedem nach seinen Werken geben. Das ist das Wort des Propheten David und auch des Hieremia, die mit offener Schrift nicht widerlegt werden können. Ich will nach meinem Gewissen vergeben lassen.  
+**Johannes Buchstab**
 
-Zwingli
+Wenn der Glaube des Petrus darin genügend war, dass er an Jesus Christus glaubte, dass er der Sohn Gottes sei, so würden alle Sünder selig, die dies auch glauben. Dass das Blut Christi alles abwasche, was wir bei der Rechnung im Rückstand sind, ist mit keiner Schrift bewiesen. Denn Paulus spricht Röm 2, dass Gott einem jeden geben werde nach seinen Werken. Die Worte des Propheten David und auch Jeremias werde ich, weil sie nicht mit offenbarer Schrift angefochten werden, so bestehen lassen, wie ich sie vorgebracht habe.

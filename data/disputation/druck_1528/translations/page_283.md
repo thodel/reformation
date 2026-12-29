@@ -1,11 +1,7 @@
-Seite CXXXIII  
+# Seite 283
 
-Schlussrede CXXXIII  
-Denn so soll nach seiner Rede das Unsichtbare, das Empfindliche,  
-so wird er daher keine Erinnerung geben.  
-Will man aber ansehen, wie der Mensch innerlich erinnert wird,  
-und wäre das Werk, so soll das unserem einzigen Meister,  
-der da im Himmel ist, Christus selbst, der so leicht mit seinem Geist wirkt, zugegeben werden. Und ich würde auch gern einen anderen Weg der Erinnerung von unserer Gegenpartei hören.  
+und nach seiner Rede unsichtbar und unempfindlich da sein soll, so wird er auf diese Weise keine Erinnerung geben. Will man aber ansehen, wie der Mensch innerlich erinnert werde und wer das wirke, so soll das unserem einigen Meister, der da im Himmel ist, Christus selbst, der solches mit seinem Geist wirkt, zugeschrieben werden. Und ich wollte auch gern einen anderen Weg der Erinnerung von unserer Gegenpartei hören.
 
-Pfarrer von Sant Gallen.  
-[Antwort] Ich kurz: Das Erinnern beschränkt sich nicht auf verschiedene Dinge, das kann ich nicht verneinen; dabei aber sollten wir eigentlich die Worte des Geistes merken, also mittragen oder bringen, das sei Luther.
+**Pfarrer von St. Gallen**
+
+Ich antworte kurz: Dass Erinnerung durch äusserliche Dinge geschehe, kann ich nicht verneinen. Dabei aber soll man eigentlich auf die Worte des Geistes achten, die mittragen oder bringen, was sie lauten; darum ich das Wesen bei […]

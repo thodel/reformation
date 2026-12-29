@@ -1,29 +1,7 @@
 # Seite 437
 
-In den Worten des Abendmahls, ich mich
-In den Kampf begeben wird, mit
-welcher Form und Gestalt, der Leib uns werde
-mitgeteilt, auf die sichtbare oder grobe Weise
-Wie eine Hand in dem Henkel sein mag
-allein dass die [Gefäße] bleiben [werden] nehmend und essend
-das ist cum [mit] Leib. Dass er uns lauter wachsen,
-mitgeteilt werde
-Lobenswert
-So unser Bruder anzeigt: Wenn wir nicht
-mehr glauben weder uns vorgelegt wird, im
-Abendmahl, so sich es nicht genug lassen wir nach,
-So verzeih er [es], er meint, dass man rechten wahren
-Glauben muss zu dem Abendmahl bringen
-Welcher Glaube verweist sie, auf Christus Jesus
-Sofern er aber mit der dunklen Rede ver-
-fangen will, man müsse auch glauben. Das das
-Fleisch und Blut Christi, käserlich da wäre oder
-wesenlich, leiblich gegessen wird, lesende wie-
-dann ist wurde uns mit
-in [das] nach
-Der verborgenen Not ein Auge verklebt. Das
-er aber solches, bewahren [mag], für und für [hin] Juni
-zeigt die Worte, Das ist mein Leib
-So dass so
-von Denen aber der Spann ist
-nutzt anders, [als] dass [es] fordert das Prinzip
+ich mich bei den Worten des Nachtmahls nicht in den Kampf begeben werde, in was für einer Form und Gestalt der Leib uns mitgeteilt werde, auf die sichtbare oder grobe Weise, wie eine Hand im Handschuh sein kann; allein, dass die Worte bleiben: «Nehmt und esst, das ist mein Leib», dass er uns laut der Worte mitgeteilt werde.
+
+**Zwingli**
+
+Wenn unser Bruder anzeigt, wenn wir nicht mehr glaubten, als uns im Nachtmahl vorgelegt wird, so sei es nicht genug, so lassen wir das zu, sofern er meint, dass man rechten, wahren Glauben zu dem Nachtmahl bringen müsse, einen Glauben, der auf Christus Jesus vertröstet ist. Sofern er aber mit der dunklen Rede verstanden haben wollte, man müsse auch glauben, dass das Fleisch und Blut Christi wesenhaft da wäre oder wesenhaft, leiblich gegessen würde, liessen wir es nicht zu; denn es würde uns mit der verborgenen Rede ein Auge verklebt. Dass er aber, um solches zu beweisen, fort und fort die Worte hereinzieht «Das ist mein Leib», um die doch gerade der Streit geht, damit tut er nichts anderes, quam quod petit principium (als dass er das zu Beweisende voraussetzt).

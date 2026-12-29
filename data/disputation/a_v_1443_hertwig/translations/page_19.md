@@ -1,45 +1,5 @@
 # Seite 19
 
-22.3.45  
-1 Smiders  
-das  
-Dass die Stadt Gottes Jerusalem,  
-ein heiliger Stadt genannt  
-meyenern  
-wird, wegen geistlicher  
-Domäne  
-und Hindernisse  
-nun  
-und Ägyptus, die sind  
-zu von  
-nicht abgetan gewesen, Jerusalem  
-der heilige Stadt Gottes, die  
-sich nicht haben begeben  
-In Ab-  
-potterien, oder mitt vngerechtt  
-Also auch nun  
-keine befleckt.  
-sollen nicht gezählt werden, als  
-Erbtragung von christlicher  
-Gemeinde, die da im Glauben  
-in Christus sich befleißen etc.  
-um  
-beharren, und und risti  
-fallen, liebe 4 tragen gegen,  
-menschlichem,  
-unvollständig ist  
-nicht  
-es, das sollte, in christlicher  
-nicht  
-Gemeinde „Bürger sein den  
-gelobt) nenne ich aber hier-  
-mit Erkenntnis aller  
-... 8.  
-Stücken  
-der  
-in der  
-Schrift, in des ver-  
-Träumen statt in Gott, und  
-Jesus Christus, seinen ge-  
-sandten durch wohlige ge-  
-Loben, man beregt Jst, Caswertt
+besonders [?], dass die Stadt Gottes Jerusalem eine heilige Stadt genannt wird wegen der […] und umgekehrt geistlich Sodom [?] und Ägypten. Nun sind die nicht abtrünnig von Jerusalem, der heiligen Stadt Gottes, gewesen, die sich nicht in Abgöttereien begeben oder mit Ungerechtigkeit befleckt haben. So sollen auch jetzt nicht als Abtrünnige [?] von der christlichen Gemeinde gezählt werden, die sich befleissigen, im Glauben an Christus zu beharren und nach Christi Gefallen Liebe zu tragen gegen jedermann. Es ist unmöglich [?], dass solche in der christlichen Gemeinde nicht Bürger seien.
+
+Den Glauben aber nenne ich hiermit a [?] Erkenntnis aller besonderen acht [?] Stücke in der Schrift, sondern dass das Vertrauen auf Gott und Jesus Christus, seinen Gesandten, steht. Durch diesen Glauben ist denen bezeugt, das Wort

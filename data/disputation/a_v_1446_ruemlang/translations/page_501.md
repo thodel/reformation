@@ -1,37 +1,11 @@
 # Seite 501
 
-Freitag nach Vinschmy vor Mittag  
-pesten  
-Buchstaben, die groß über den Spruch Paulus gesetzt eingeführt  
-Nehme ich nicht an, wenn Paulus bei dem Herrn spricht, der  
-Tag, des Herrn wird das erklären, nun ist der Tag des  
-Herrn, mit anders dann die Allheit von dieser Seite  
-von dem Paulus auch sagt 1. Tess. 5. Das der  
-Tag, des Herrn wird kommen, wie ein Dieb in der  
-Nacht usw. Darum ich hier, bei dem bloßen ersten bleibe.  
-ob mir aber ein Großes würde zutreffend sein, würde  
-ich bleiben, die in drei Teilen der Welt  
-also in das Afrika und Europa über das eine Jahr  
-gebraucht ist worden, weil  
-wer antworten uff  
-den Einzug des Schach Erb halb  
-Er schulreisten klagt sich euer groß über dem  
-Bruldg  
-Spruch pardi Eingefügt So doch nichts anders  
-werden die eigentlichen Worte Paulus mit Ihrem Witter  
-lichen Sinn, allen Schriften gemäß hierfür nach sind  
-Wird Solisten erkennen ein etlicher christlicher  
-Leser, dass er von dem Tag erst Herrn herfürbungen  
-es sein, ein erlicher absterben und probieren etc  
-Paulo. 1. Tess. 5. verirrt er sich selbst dann Paulus  
-von der düsteren Tag dasselbe rett, wer aber  
-verpand  
-durch das Tag dies Herrn den Tag. Darum  
-und Gott bewertet, heim  
-sucht und offenbar nach etc,  
-wie wir erbauen sind, dann du dem Abschied  
-auch absterben ein erlichten, wann nicht jeder anfehlbar  
-nur ein  
-wie er Werk Gottes ist, so aber der Herr  
-uns besinnt.  
-mit dem Kuss so wirkt die Gedanken
+**Freitag nach Vinzenz, vor Mittag**
+
+**Buchstab**
+
+Die Glosse über den Spruch des Paulus, gestern eingeführt, nehme ich nicht an, denn Paulus spricht hier klar: Der Tag des Herrn wird es erklären. Nun ist der Tag des Herrn nichts anderes als der Abschied von dieser Zeit, von dem Paulus auch sagt, 1 Thess 5, dass der Tag des Herrn kommen werde wie ein Dieb in der Nacht usw. Darum bleibe ich hier bei dem blossen Text. Wenn mir aber eine Glosse nötig sein würde, würde ich bei derjenigen bleiben, die in drei Teilen der Welt, wie in Asien, Afrika und Europa, über 1000 Jahre gebraucht worden ist. Ich will weiter antworten auf den Einwand wegen des Schächers.
+
+**Berchtold**
+
+Der Schulmeister beklagt sich über eine Glosse, zum Spruch des Paulus eingeführt, da doch nichts anderes als die eigentlichen Worte des Paulus mit ihrem natürlichen Sinn, allen Schriften gemäss, vorgetragen worden sind. Das wird ein jeder christliche Leser erkennen. Dass er vom Tag des Herrn vorbringt, es sei eines jeden Sterben, und es mit Paulus, 1 Thess 5, beweist, darin verirrt er sich selbst. Denn Paulus redet dort vom Jüngsten Tag. Wir aber verstehen unter dem Tag des Herrn den Tag, an dem uns Gott bewährt, heimsucht und offenbar macht, wie wir erbaut sind. Denn bei dem Abschied oder Sterben eines jeden wird nicht jedermann offenbar, wie er ein Werk Gottes sei. Wenn aber der Herr uns mit dem Kreuz besucht, so werden die Gedanken

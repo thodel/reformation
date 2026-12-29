@@ -1,30 +1,7 @@
 # Seite 120
 
-4
-45
-Von den gemeinen christlichen Kirchen, besonders von
-einer jeglichen Kirche, für sich selbst
-dass eine jegliche einzelne Kirche in Sachen des
-Glaubens handeln und sprechen mag und es nicht
-vonnöten ist, zu erwarten, eines gemeinsamen Spruches
-von der gemeinen christlichen Kirche, wider
-diesen seinen Verstand, argumentiere ich also: Eine
-jede christliche einzelne Kirche mag in Sachen des
-Glaubens ihren eigenen [Verstand] haben. Darum darf keine
-in Sachen des Glaubens urteilen,
-denn der Richter, den wir haben,
-soll in Handlungen des Glaubens unsträf-
-lich sein und nicht lügen dürfen. /
-3
-Martinus Bucer
-Wir haben
-Liebe fromme Christen,
-eine Handlung, die das Wort Gottes betrifft,
-gegen meinen Herrn Doktor gegenüber. Darum
-will ich ihm geziemend Antwort geben
-und
-und
-Damit die Sache verkürzt werde, will ich das
-Widerbringen der Rede des Doktors außer Acht lassen
-und gebe Antwort, erstlich des Spruches halben,
-der geistlich richtet alles, während zwei
+allgemeinen christlichen Kirche, sondern von einer jeglichen Kirche für sich selbst, so dass eine jegliche einzelne Kirche in Stücken des Glaubens handeln und sprechen könne und es nicht vonnöten sei, einen allgemeinen Spruch der allgemeinen christlichen Kirche zu erwarten. Gegen dieses sein Verständnis argumentiere ich so: Eine jegliche einzelne Kirche kann in Stücken des Glaubens irregehen. Darum kann denn keine in Stücken des Glaubens urteilen. Denn der Richter, den wir in Sachen des Glaubens haben sollen, soll unsträflich sein und nicht irren können.
+
+**Martin Bucer**
+
+Liebe, fromme Christen! Wir haben eine Sache, das Wort Gottes belangend, gegen meinen Herrn Doktor, der hier zugegen ist. Darum will ich ihm jetzt Antwort geben, und damit die Sache gekürzt werde, will ich das Wiederholen der Rede des Doktors anstehen lassen. Und ich gebe Antwort erstens wegen des Spruchs: Der Geistliche richtet alles etc. Weil wir

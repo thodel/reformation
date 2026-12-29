@@ -1,37 +1,9 @@
 # Seite 3
 
-Bürgermeister von Watt von St. Gallen, Anfang der Disputation, zu Namen der Präsidenten,  
-ehrwürdig, hoch und wohlgeboren, Gestreng, Edell …  
-fromm, fürsorglich, weise, gnädig und günstig mein  
-Herr, lieb und guter Freund, deshalb wir auf Hutti‑  
-gem Tag, der loblichen und christlichen Disputation,  
-so mein gnädiger Herr, Schultheiß und Rat, dieser  
-loblichen Stadt Bern, ausgeschrieben Hand, Anfang im  
-dem Namen Gottes zu hundert versammelt sind, so ist  
-fürnamlich meiner Herren Mitpräsidenten, freundlich  
-Beger, an allen fremden, und Hennsch, dass Sie  
-um des Er‑Gottes Willen ✳ und Liebe seines Wertes  
-zu wohlmeinender Billigkeit, alle gutmütigen Herzen  
-geneigt sein sollen, sich friedlich, freundlich und  
-mit ernstlichem Bemerken, Herzens‑tun und  
-schicken wollen, in Ansätzen, dass der Handel nicht  
-schimpflich, sondern groß und unser Seelen‑  
-Heil betreffend ist sündlich, aber begehren, mein  
-Herr die Präsidenten, dass alle die, so diskutieren‑  
-tieren willens und verfasst sind, Sie zuvor, des  
-ausgangenen Mandats und aller Ordnung, so  
-dem Gespräch zu gut, auf gestrigen Tag, von Herrn  
-Stadtschreiber, aus Ansätzen der Herren verlassen  
-sind, trüglich mit Fluss und Sorge, halten  
-wollen, dann wo solches nicht beschieden, wurden  
-sie (daß sie doch gern absichtlich wollten) darin ze‑  
-reden, und die Übertretenden zu weisen, und  
-Zürcher, verursacht, gute Hoffnung, es  
-werde niemand anders fahren, denn dem Handel  
-dieser loblichen Disputation, und gedacht meiner  
-Herrn von Bern Mandaten, Ordnungen und  
-abschieden, wie sie sich mit der Schrift vergleichen  
-gelegen, und gemäß sie, auf solches so mögen …  
-Herrn die Prediganten, darüber erbieten nach, die erst  
-Schlussrede im Namen des Herrn, an die Hand  
-genommen, und die mit Schrift befestigen, da mit
+**Bürgermeister von Watt von St. Gallen zu Beginn der Disputation im Namen der Präsidenten**
+
+Ehrwürdige, hochgelehrte und wohlgelehrte, gestrenge, edle, feste, fromme, fürsichtige, weise, gnädige und günstige Herren, liebe und gute Freunde! Da wir auf den heutigen Tag der löblichen und christlichen Disputation, die meine gnädigen Herren, Schultheiss und Rat dieser löblichen Stadt Bern, ausgeschrieben haben, versammelt sind, um den Anfang im Namen Gottes zu machen, so ist es vor allem das freundliche Begehren meiner Herren Mitpräsidenten an alle Fremden und Einheimischen, dass sie sich um der Ehre Gottes willen und aus Liebe zu seinem Wort (dem billigerweise alle gutwilligen Herzen geneigt sein sollen) friedlich, freundlich und mit ernsthafter Aufmerksamkeit dazu einfinden und schicken wollen, in Anbetracht dessen, dass die Sache nicht scherzhaft, sondern gross ist und das Heil unserer Seelen betrifft.
+
+Besonders aber begehren meine Herren Präsidenten, dass alle, die zu disputieren willens und gerüstet sind, das zuvor ausgegangene Mandat und die ganze Ordnung, die dem Gespräch zugute am gestrigen Tag vom Herrn Stadtschreiber auf Geheiss der Herren verlesen worden sind, getreulich, mit Fleiss und Sorgfalt halten wollen. Denn wo dies nicht geschähe, würden sie veranlasst (was sie doch gern vermeiden möchten), dareinzureden und die Übertretenden zurechtzuweisen und zu ermahnen. Sie sind guter Hoffnung, es werde niemand anders verfahren, als es der Sache dieser löblichen Disputation und den Mandaten, Ordnungen und Abschieden meiner erwähnten Herren von Bern, wie sie mit der Schrift übereinstimmen, angemessen und gemäss sei.
+
+Daraufhin könnt Ihr, meine Herren Prädikanten, Eurem Erbieten nach die erste Schlussrede im Namen des Herrn an die Hand nehmen und sie mit der Schrift befestigen, damit

@@ -1,11 +1,9 @@
-Seite [LXXXII]
-
-**Schlußred. LXXXII**
+# Seite 179
 
 **Ordnung meiner Herren**
 
-Abend, unser gnädiger Herr Schultheiß und Rat dieser lobwürdigen Stadt Bern, zur Vermeidung aller Unruhe von allen Parteien, Klage, jedoch einmal geräte und geordnet, dass alle ihre Pfarrer, Seelsorger und Prediger in der Stadt, auch die so wunderbar gegenwärtig in den Disputen beschrieben sind. Ebenso sollen alle anderen, die an dieser Disputation teilnehmen, sich im Chor versammeln und einander die Parteien schriftlich festhalten lassen. Und diesmal ist die Predigantenpartei von vielen gelehrten Männern besetzt; der Gegenstand soll von zwei, drei, vier oder mehr Personen erörtert werden, die im Namen aller gegen die Schlussreden disputieren. Außerdem kann jeder von beiden Parteien seine Vertreter schriftlich oder mündlich beraten und unterstützen, um die göttliche Wahrheit zu erkennen; alles nach dem schriftlich festgelegten Mandat der Disputation. Es sollen auch alle Priester, Prediger, Pfarrer und Seelsorger von Stadt und Land bis zum Ende dieser Disputation hier verbleiben und nicht weichen.
+Es haben unsere gnädigen Herren, Schultheiss und Räte dieser löblichen Stadt Bern, zur Vermeidung aller Unruhe und der Klage aller Parteien abermals beraten und geordnet, dass alle ihre Pfarrer, Seelsorger und Prädikanten in Stadt und Land, auch die, die eigens auf die gegenwärtige Disputation hierher beschrieben sind, desgleichen alle anderen, die auf dieser Disputation zu disputieren vorhaben, sich in den Chor verfügen und sich allda der einen oder der anderen Partei unterschreiben lassen. Und da auf der Partei der Prädikanten viele gelehrte Männer sind, kann der Gegenteil sich beraten und zwei, drei, vier oder mehr auswählen, die in ihrer aller Namen gegen die Schlussreden disputieren. Daneben kann auch ein jeder auf beiden Parteien die Seinen unterstützen, ihnen schriftlich oder mündlich beraten und behilflich sein und hervorbringen, was zur Erkundung göttlicher Wahrheit dienlich ist, alles nach dem Inhalt des ausgeschriebenen Mandats der Disputation. Es sollen auch alle Priester, Prädikanten, Pfarrer und Seelsorger von Stadt und Land bis zum Ende dieser Disputation hier verharren und nicht wegziehen.
 
-**Demnach hat Niclaus Manuel, Vogt zu Erlach, nachgeholfen.**
+**Darnach hat Niklaus Manuel, Vogt zu Erlach, nachfolgende Rede getan**
 
-Ewürdigter Gelehrter, es soll niemand annehmen, dass unser gnädiger Herr allein begierig sei, dass die vorgetragenen Artikel durch ihre Predigten samt Lehre daraus fließen und erhalten werden, sofern er allein ist …
+Ehrwürdige Gelehrte, es soll niemand meinen, dass unsere gnädigen Herren nur begierig seien, dass die vorgetragenen Artikel durch ihre Prädikanten samt der Lehre, die daraus fliesst, erhalten werden; sondern ihr Vornehmen ist allein, die Wahrheit aus dem göttlichen Wort zu erforschen, ob die Artikel in göttlicher Schrift

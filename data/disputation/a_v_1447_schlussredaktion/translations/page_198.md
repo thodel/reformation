@@ -1,30 +1,9 @@
 # Seite 198
 
-4
-40
-78
-Die erste Schlussfolgerung wider
-=wendet niemand
-lichem Wort, so ich Zeugen wider mich
-bewahren und empfehle mich also den
-Böckchen Worten. So ich Zeugen habe, von der
-heiligen Schrift: "Um einen jeglichen christ-
-lichen Leser für meine Person."
-Zwingli
-G. H. habe. Das Beispiel nicht angezogen,
-dass ich darauf das Böckchen Wort
-gründen werde, sondern dem einfältigen
-durch wohl erkannte Dinge, wie auch dem
-heiligen Paulus gefallen zum Römer am
-Kapitel in Leitung geben, das göttliche Wort
-desto heiler zu verstehen. Demnach so erkennt
-der Pfarrer dort den Herren Jesus Christus
-seinen Behalter und aller Welt, auch ein
-Haupt sein. Dies sind alle Worte des Pfarrers,
-als sie hier verstand. Ende bei lobe ich den
-Gott, der da verheißen hat, wenn
-man ihn bittet, so will er erhören, dass
-er auf den heutigen Tag erhört hat, die
-frommen Obersten zu Bern, die in jener der
-Tage so oft ängstlich gebeten haben, die
-verfinsterten Herzen zu erleuchten, dass der
+**Die erste Schlussrede**
+
+göttlichen Wort, das ich angeführt habe, wird niemand gegen mich beweisen. Und so befehle ich mich den göttlichen Worten, die ich aus der Heiligen Schrift angeführt habe, an einen jeglichen christlichen Leser, für meine Person.
+
+**Zwingli**
+
+Ich habe das Beispiel nicht angeführt, um darauf das göttliche Wort zu gründen, sondern um dem Einfältigen durch wohlbekannte Dinge, wie es auch dem heiligen Paulus gefällt, Röm 1, Anleitung zu geben, das göttliche Wort desto klarer zu verstehen. Demnach erkennt der Pfarrer, dass Gott der Herr Jesus Christus, sein Erretter und der aller Welt, auch ein Haupt ist. Dies sind alles Worte des Pfarrers, wie sie hier vorstehen. Hierbei lobe ich den Gott, der da verheissen hat, wenn man ihn bitte, so wolle er erhören, dass er auf den heutigen Tag die frommen Christen zu Bern erhört hat, die ihn in diesen Tagen so oft inständig gebeten haben, die finsteren Herzen zu erleuchten; dass

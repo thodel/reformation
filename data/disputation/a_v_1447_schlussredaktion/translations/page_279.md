@@ -1,36 +1,11 @@
 # Seite 279
 
-Die andere Schlussfolgerung,
-die man in ihrer Züchtigung (Züchtigung, Aufzucht), Achtung hält, mehr als Gottes Gebet,
-Ja, dass man sie in allen Dingen, mehr als die Furcht vor
-Gott, was mag dieser mit schnöden Haufen anders sein,
-als der Gräuel, der euch gesagt hat, um die Hütte
-Gottes, das ist in der Christgläubigen Herzen, Matthäus
-24 und Daniel 8 und dies zerstreut mit
-den Zeremonien, damit desto minder gewarnt werde:
-Denn, was da redete innerlich das ewige Wort mit ihnen,
-es nähme lange Weil zu erretten, die tödlichen Miss-
-bräuche, und grusligen Abgöttereien, so alle Welt
-allenthalben erfüllt ist, durch menschlichen Unfug,
-Und darum ermahnen und bitten ich euch als
-christliche Brüder, die ihr diesen Artikel versteht,
-zu widerfechten, dass sich ein jeder in einem
-Herzen erkunde, ob er sich der lauten Wahrheit zu
-erfahren, und uns derselben in christlicher Liebe
-zu berichten, geneigt bei, damit dass niemand
-leichtlich
+**Die zweite Schlussrede**
 
-in die grusamlichen unvergebnen Bande falle, und
-der bekannten Wahrheit widerstrebe, da uns alle Gott
-vor behüte.
-Johannes Buchstaben, Schul-
-meister Zofingen.
-12
-Im Namen der heiligen Dreifaltigkeit, und alles
-himmlischen Heeres, denn weil ich, in
-hochgeblümten, glatten Worten, vor welchen
-dre,
-uns davor Paulus, zu den Kolossern am 2. gewarnt
-hat, damit nicht verführt sollen werden,
-nicht bericht noch gebrauchet bin, will ich kürzlich
-die Schrift angreifen, und dass wir auch an:
+dass man ihre Satzungen steifer halte als Gottes Gebote, ja, dass man sie in allen Dingen mehr fürchte als Gott. Wer kann dieser mit seinem Haufen anders sein als der Gräuel, der sich an die Stelle Gottes gesetzt hat, das ist in die Herzen der Christgläubigen, Mt 24 und Dan 8, und sie mit den Zeremonien zerstreut hat, damit sie desto weniger wahrnähmen, was da innerlich das ewige Wort mit ihnen redete? Es nähme lange Zeit, die schädlichen Missbräuche und gräulichen Abgöttereien aufzuzählen, mit denen alle Welt allenthalben durch Menschensatzungen erfüllt ist.
+
+Und darum ermahne und bitte ich euch alle, christliche Brüder, die ihr diesen Artikel anzufechten untersteht, dass sich ein jeder in seinem Herzen erkunde, ob er geneigt sei, die lautere Wahrheit zu erfahren und uns derselben in christlicher Liebe zu berichten, damit niemand in die gräuliche, unvergebbare Sünde falle und der bekannten Wahrheit widerstrebe, wovor uns alle Gott behüte.
+
+**Johannes Buchstab, Schulmeister zu Zofingen**
+
+Im Namen der Heiligen Dreifaltigkeit und alles himmlischen Heeres, Amen. Weil ich in hochgeblümten, glatten Worten, vor denen uns Sankt Paulus im Brief an die Kolosser im 2. Kapitel gewarnt hat, damit wir nicht verführt werden sollen, nicht unterrichtet noch geübt bin, will ich kurz die Schrift angreifen. Und dass wir auch

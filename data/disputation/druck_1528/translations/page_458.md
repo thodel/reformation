@@ -1,21 +1,11 @@
-Seite [X]  
-Die sieben  
-nach eingeführtem Verständnis wider die Schrift/von Abraham  
-von Jakob/von Joseph/usw. Wie dann dem Herrn Jesus/  
-die Frauen und andere ein Mitleiden geheilt haben/das  
-sind aber die Worte Paulus. Ihr Brüder/wir sollen euch von  
-den Verstorbenen weisen/da dass ihr nicht trauert usw. Paulus  
-legt hier die erste Lehre/dass wir nicht so sollen trauern  
-um die Toten/als die Heiden es tun/die nicht glauben/  
-die erste des Lebens: und nicht verurteilen/dass man  
-für die Verstorbenen/nicht beten soll.  
+# Seite 458
 
-Berchtoldus+  
-In langer Rede/einer Schrift habe ich geführt/Bedarf  
-einer Antwort. Paulus verbietet zu den Thessalonichern/ein ungläubiges Trauern/deren die deine Hoffnung haben des künftigen Lebens. Sie wollen aber wir glauben/dass Christus vom Tod auferstanden ist/und wir in Christus werden erstens/und also bei dem Herrn sein allezeit/so sollen wir uns mit diesen Worten/und andern trösten/wie christliche Liebe fordert/so sehr, dass wir nicht in Unglauben fallen/und ist darum nicht wie die Beispiele/durch den Schulmeister angezogen.  
+nach dem vorgebrachten Verständnis gegen die Schrift von Abraham, von Jakob, von Joseph etc., wie denn auch mit dem Herrn Jesus die Frauen und andere ein Mitleiden gehabt haben. Es sind aber die Worte des Paulus: «Ihr Brüder, wir wollen euch über die Verstorbenen unterweisen, damit ihr nicht trauert» etc. Paulus legt hier die Auferstehung aus: dass wir nicht so um die Toten trauern sollen, wie es die Heiden täten, die nicht an die Auferstehung des Leibes glauben. Und er verbietet nicht, dass man für die Verstorbenen bete.
 
-Büchstab  
-Die Hoffnung/von dem Paulus hier sagt/ist denn so im/  
-Fagfür nicht abgeschlagen/und ist/Herr Berchtoldens eingeführte Rede gar nichts wider mich/dann  
-wir Hoffnung haben/darum wir für sie bitten/sie seien der Verstorbenen.  
-Berchtoldus
+**Berchtold Haller**
+
+Eine lange Rede, ohne Schrift hereingeführt, bedarf keiner Antwort. Paulus verbietet an die Thessalonicher ein ungläubiges Trauern derer, die keine Hoffnung auf das künftige Leben haben. Weil wir aber glauben, dass Christus vom Tod auferstanden ist und wir in Christus auferstehen werden und so allezeit bei dem Herrn sein werden, sollen wir uns mit diesen Worten untereinander trösten, wie es christliche Liebe fordert, sofern wir nicht in Unglauben fallen. Und es ist darum nicht gegen die Beispiele, die durch den Schulmeister angeführt sind.
+
+**Buchstab**
+
+Die Hoffnung, von der Paulus hier redet, ist denen, die im Fegfeuer sind, nicht abgesprochen. Und die von Herrn Berchtold vorgebrachte Rede ist gar nichts gegen mich; denn wir haben Hoffnung, sie seien von den Auserwählten, und darum bitten wir für sie.

@@ -1,0 +1,5 @@
+# Seite 312
+
+mit umfasst Paulus die ganze Summe unseres Lebens, die im Wissen und im Wirken besteht, und wo es unterlassen wird, darin, dasselbe zu versöhnen und zu bezahlen. Christus ist unsere Weisheit, von Gott gesandt, dass er uns mit Wort und Tat die himmlische Weisheit lehre und dass, was er lehrt, unsere Weisheit sei. Denn Kol 2: In ihm sind alle Schätze der Weisheit Gottes, das heisst, alles, was uns nützlich und nötig ist zu wissen zum Heil unserer Seelen, finden wir in Christus, dermassen, dass alles, was ausserhalb der Weisheit Christi ist, es sei so scheinbar und für heilig geachtet, wie es immer wolle, uns nicht weise noch gottselig machen kann, und dass alle die, die den Schäflein Christi eine andere Weisheit aufdrängen wollen, die sie zu Gott fördern soll, von Christus Diebe und Mörder genannt werden, Joh 10. Darum hat auch der Vater geboten, ihn zu hören, Mt 17.
+
+Er ist auch unsere Gerechtigkeit. Denn da wir nichts Rechtschaffenes ausrichten können wegen unserer verderbten Natur, auch nicht halten, was Gott von uns fordert,

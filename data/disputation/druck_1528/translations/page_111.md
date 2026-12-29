@@ -1,12 +1,9 @@
-Seite XLVIII  
-Schlußred. XLVIII  
+# Seite 111
 
-Berchtoldus.  
+**Berchtold.**
 
-Ich frage den Pfarrer, ob er zu den beiden Sprüchen, die besagen, dass Christus sein Amt und seine Dienstbarkeit in der Kirche verlassen habe, etwas sagen kann, ob er daraus etwas einführen wolle, das ein solches Amt in der Eile innehat; er sei ein Lehrer, ein gelobter Euan, ein Hirte und Wächter, und er sei das Haupt der Kirche. Darauf bitte ich um Antwort.  
+Ich frage den Pfarrer ein Stück: ob er aus den zwei Sprüchen, die das Amt und den Dienst melden, die Christus seiner Kirche hinterlassen hat, folgern will, dass, wer ein solches Amt in der Kirche hat, er sei ein Lehrer, ein Evangelist, ein Hirt und Wächter, darum ein Haupt der Kirche sei. Darauf gebe er Antwort.
 
-Theobaldus, Pfarrer von Appenzell.  
+**Theobald, Pfarrer von Appenzell.**
 
-Kommt, liebe Christen, ich habe vernommen, dass Herr Berchtold mir ein Anliegen vorgetragen hat und er meint, ich solle ihm Antwort geben. Er beginnt, mich zu befragen, und verlangt, dass ich ihm antworte, damit wir das Problem vorher lösen können. Ich habe jedoch noch keine klare Antwort erhalten. Ich habe um Klärung gebeten, insbesondere um den Unterschied zwischen dem Hirten und dem Lehrer. In diesem Zusammenhang bitte ich um ein eindeutiges Urteil.  
-
-Er spricht von einer Gewalt, die den lieben Zwölf Geboten entgegensteht. Wisst ihr, wie man danach handeln soll? Ein Lehrer, ein Hirte, gibt einem Menschen Führung, oder er hat einem Menschen das Haupt (die Leitung) übertragen, sagt er. Oder ein Oberster: Dann sollen wir nicht wanken, sondern fest stehen, damit ich meine Sache klar darlegen kann, ohne verwirrende Worte, und das Heilige verkünden, wie es Herr Berchtold verlangt.  
+Fromme, liebe Christen, ich habe gegen Herrn Berchtold mein Anliegen eingelegt und meinte, er sollte mir Antwort geben. Da fängt er an und fragt mich, ich solle ihm Antwort geben. Man soll zuerst auflösen, habe ich immer gehört, ehe man fragen soll. So fragt mich Herr Berchtold und hat mir auf meine Frage nicht geantwortet, in der ich eine Unterscheidung zwischen dem Hirten und den Lehrern begehrt habe. Um aber damit keinen Verzug zu machen, sondern auf seine Frage eine Antwort zu geben: Da er zugestanden hat, dass seinen lieben Zwölfboten eine Gewalt gegeben sei, so muss ja daraus folgen: Wenn ein Lehrer, ein Hirt einem gebietet oder einem zu gebieten hat, so sei er dessen Haupt oder Oberer. Denn wir wollen ja nicht bei Worten stehen bleiben. Damit ich dennoch meine Sache an den Tag bringe, und das nicht mit umschweifenden Reden, so bringe ich das heilige Wort hervor; das sehe sich Herr Berchtold an und gebe mir dann Antwort. Der Herr Jesus hat zu seinen lieben Jüngern gesprochen:

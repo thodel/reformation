@@ -1,18 +1,9 @@
-Seite CLXXXII  
-Schlußred. CLXXXII  
+# Seite 379
 
-Als er spricht, der Syllogismus sei nicht verfolgt; ich sage, dass er genügsam verfolgt werden soll, damit die Sache richtig verstanden wird. Aber zu uns erkannt nützt, so sprechen wir, dass in der Schrift das Wort von zweierlei Opfer Christi vorkommt.  
+Dass er spricht, der Syllogismus sei nicht aufgelöst, dazu sage ich, dass er genügend aufgelöst ist, wenn man die Sache recht verstünde. Aber zu mehrerer Erkenntnis sprechen wir so, dass in der Schrift von zweierlei Opferung Christi geredet wird. Zum Ersten von dem Opfer, das da durch Christus am Holz des heiligen Kreuzes vollbracht ist. Diese Aufopferung ist nicht sakramental, wie wir sagen, und ist nur einmal geschehen, vollkommen gemacht in Ewigkeit. Und so ist es wahr, dass Christus nicht mehr auf leidende Weise aufgeopfert werden kann, ebenso wenig wie wieder sterben. Die andere Aufopferung ist geistlich, da Gott dem Vater die erste Aufopferung wiederum vorgehalten oder dargestellt wird mit dem hochwürdigen Sakrament im Amt der heiligen Messe.
 
-Zum ersten Opfer, das durch Christus am Holz des heiligen Kreuzes vollbracht ist: Dieses Opfer ist nicht sakramental, wie wir sagen, sondern ist allein ein einmalig vollendetes, für die Ewigkeit vollbrachtes Opfer. Und so ist es wahr, dass Christus nicht mehr als wenig, als wieder sterben, geopfert werden kann.  
+Und dass dies wahr sei, bezeuge ich mit diesem jetzt angeführten Spruch, Apg 13. Da hat mir Herr Martin Bucer Antwort gegeben, es stehe nicht «opfern», sondern «dienen». Ich antworte: Hier steht es klar, «opfern», und es ist übersetzt durch den hoch- und wohlgelehrten Erasmus von Rotterdam, der ohne allen Zweifel die Sache gut besichtigt hat, noch in dieser Zeit lebt und der griechischen Sprache wohl kundig ist. Dafür haben wir zu einem Zeugnis sein Exemplar hier gegenwärtig. Dass aber Herr Martin Bucer spricht, es stehe «dienen», wie die alte Übersetzung hat, so möchten wir gern wissen, was das für ein Amt oder Dienst gewesen wäre, zu mehrerer Erkenntnis der Wahrheit.
 
-Das andere Opfer ist geistlich; da Gott dem Vater die erste Opfer wieder aufgehoben bzw. repräsentiert, mit dem hochwürdigsten Sakrament im Amt der heiligen Messe. Und das ist wahr, so beziehe ich es mit diesem gezogenen Spruch aus dem Akt des Kapitels VIII.  
+**Bucer**
 
-So hat mir geantwortet Herr Martinus Butzer: „Es stand nicht, Opfer zu geben ohne zu dienen.“  
-
-Ich antworte: „So steht hier oben, Opfer, und ist übersetzt durch den hoch- und wohlgelehrten Erasmus Rotam, der ohne alle Zweifel die Sache wohl betrachtet hat, noch zu dieser Zeit lebt und die griechische Sprache wohl erfahren ist; das haben wir zu einem Zugegen, sein Beispiel hier gegenwärtig.“  
-
-Aber Herr Martinus Butzer spricht: „Es stand, zu dienen, wie die alte Übersetzung hat; würden wir gern wissen, was das selbst für ein Amt des Dienstes gewesen wäre, zu unserer Erkenntnis der Wahrheit.“  
-
-Butzer  
-
-Damit wir von der Bahn bleiben, so wollend wir, von dieser Zeit eingeführt, nachher antworte ich auf die Frage die gute …
+Damit wir auf der Bahn bleiben, so wollen wir auf das jetzt Eingeführte nachher antworten und fragen die guten

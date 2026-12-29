@@ -1,18 +1,3 @@
-Seite [X]  
-Der andere  
+# Seite 194
 
-Römer xiii. Bedürfen von den Schwachen und nehmen die für stark im Glauben, die alles essend, das Gott erschaffen hat: hat aber mit dem noch nicht bewährt, das ich angezeigt habe. Er soll haben bewährt, dass diese Dinge nicht gut wären.  
-
-Dann habe ich sie nicht mehr angezogen in den Führungen dieses Spruchs, dann die Enthaltung oder den Abbruch der Dinge: sie bestimmt, gut sei, und darum zu Ordnung der Kirche, die den Heiligen Geist hat, und von dem Gotteswort will man zu Zeiten ordnen.  
-
-So er aber sagt, mir stand zu Bewahrung, dass die christliche Kirche ein soll und Grund der Wahrheit, also zu verbieten habe. Sage ich, dass das längst bewährt ist, so bewährt ist, dass die Versammlung der Gläubigen, den heiligen Geist hat, also kraftlich, dass Christus spricht.  
-
-Lukas x. Der euch hört, der hört mich: und der euch verschmäht, der verschmäht mich.  
-
-Jtem Matthäus am xxii. Von dem Stuhl Moses sind gesessen die Pharisäer und die Schriftgelehrten, die bindend zusammen schwer und unträglich Burden/Legende, die von den Schultern der Menschen aber mit ihrem kleinsten Finger bewegen sie nicht, dass sie sagen, das halten und tun, aber nach ihren Werken sollen sie nicht tun.  
-
-Da merkt ein ehrlicher frommer Christ, dass Christus unser Herr dieses Wort zu seinen Jüngern geredet hat, die er doch von dem alten Satz genommen hat, zu Erbauung der Kirche im neuen Satz und sagt: jene doch: Die Burden sind schwer und unträglich und die, die sie auflegen, die Sagens und tun es nicht.  
-
-Er will aber darum von der Gerechtigkeit nicht absolutieren, sondern er sprach: Haltend und tun.  
-
-Da ist, als mich bedunket, klarer heiterer Text, dass die Satzungen von Ordnung der christlichen Kirche bildlich in Demut angenommen werden und nach Vermögen gehalten werden.
+Römer, Kapitel 14, auf die Schwachen deute und die für stark im Glauben nehme, die da alles essen, was Gott erschaffen hat. Er hat aber damit noch nicht erwiesen, was ich angezeigt habe. Er hätte beweisen sollen, dass diese Dinge nicht gut wären. Denn ich habe mit dem Einführen dieser Sprüche ja nicht mehr angeführt, als dass die Enthaltung oder der Verzicht auf die Dinge, die darin bestimmt sind, gut sei und darum zur Ordnung der Kirche gehöre, die den Heiligen Geist hat und auf das Gotteswort hin wohl zu Zeiten etwas anordnen kann. Dass er aber sagt, mir stehe zu, zu beweisen, dass die christliche Kirche, eine Säule und ein Grund der Wahrheit, solches zu verbieten habe, darauf sage ich, dass das längst bewiesen ist. So ist bewiesen, dass die Versammlung der Gläubigen den Heiligen Geist so kräftig hat, dass Christus spricht, Lk 10: Wer euch hört, der hört mich, und wer euch verschmäht, der verschmäht mich. Ebenso Mt 23: Auf dem Stuhl des Mose sind die Pharisäer und die Schreiber gesessen; die binden schwere und unerträgliche Bürden zusammen und legen sie auf die Schultern der Menschen, aber mit ihrem kleinsten Finger bewegen sie diese nicht. Was sie sagen, das haltet und tut; aber nach ihren Werken sollt ihr nicht tun. Da merke ein jeder fromme Christ, dass Christus, unser Herr, diese Worte zu seinen Jüngern geredet hat, die er doch aus dem alten Gesetz genommen hat, zur Erbauung der Kirche im neuen Gesetz; und er sagt ihnen doch: Die Bürden sind schwer und unerträglich, und die sie auferlegen, die sagen es und tun es nicht. Er wollte sie aber darum nicht vom Gehorsam lossprechen, sondern er sprach: Haltet und tut es. Da ist, wie mich dünkt, ein klarer, deutlicher Text, dass die Satzungen und Ordnungen der christlichen Kirche zu Recht in Demut angenommen und nach Vermögen gehalten

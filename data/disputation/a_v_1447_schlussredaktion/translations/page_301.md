@@ -1,36 +1,9 @@
 # Seite 301
 
-**Übersetzung:**
+**Die zweite Schlussrede**
 
-Denn
-der andere Beistand,
-die Wahrheit kommen wird, und er wird euch lehren alle
-Wahrheit, denn er wird mit Reden von ihm selbst (von oben), ver-
-Er wird reden alles, was er hören wird, und er wird euch
-verkünden die Dinge, die zukünftig sind. Dieser Geist und
-Lehrer, ob Christus unser Herr (…), nicht
-zehn oder zwanzig Jahre, sondern in Ewigkeit bleiben wird.
-Johannes am 14. Kapitel: Ich werde meinen Vater bitten, und
-er wird euch geben den anderen Tröster, dass er bei euch
-bleibe in Ewigkeit. Auf den Sprüchen und dergleichen,
-wie es dann in dem 14., 15. und 16. Kapitel
-Johannes angeordnet sind. Auch der heilige Paulus
-hält allen Christen vor, dass ihnen die christliche Kirche nicht
-fehlen werde, und dass in der 1. Epistel an Timotheus,
-4. Kapitel er spricht: Diese Dinge schreibe ich dir,
-mein Sohn Timotheus, in der Hoffnung, bald zu dir
-zu kommen. Ob ich aber verlangsame, damit du wissest,
-wie du dich verhalten sollst in dem Hause Gottes,
-des Lebendigen, das ist die Gemeinde (Kirche) des
-lebendigen Gottes, eine Säule und Befestigung der
-Wahrheit. Auf diesem versteht ein jeder christlicher
-Mensch, dass die heilige christliche Kirche gelehrt und
-regiert ist von dem Heiligen Geist, besessen, und
-in Ewigkeit wird. Sofern derselbe Geist und eben
-ist der Geist der Wahrheit, so lehrt er die Kirche die
-Wahrheit. Darum die Sprüche der Kirche billig von
-uns angenommen sollen werden als die Wahrheit, und
-doch der heilige Paulus, in der 1. Epistel an die
-Thessalonicher, an dem 2. Kapitel, den Thessalonicher
-versichert: Da ihr von mir empfangen habt
-die Predigt des Gotteswortes, habt ihr das nicht empfan-
+der Wahrheit kommen wird, so wird er euch alle Wahrheit lehren. Denn er wird nicht von sich selbst reden, sondern er wird alles das reden, was er hören wird, und wird euch die Dinge verkünden, die künftig sind. Diesen Geist und Lehrer hat Christus, unser Herr, seiner Kirche nicht zehn oder zwanzig Jahre, sondern in Ewigkeit gegeben, Joh 14: Ich werde meinen Vater bitten, und er wird euch den anderen Tröster geben, dass er bei euch bleibe in Ewigkeit.
+
+Aus den Sprüchen und dergleichen, wie sie denn in dem 14., 15. und 16. Kapitel des Johannes angezeigt sind, versichert der heilige Paulus alle frommen Christen, dass ihnen die christliche Kirche nicht fehlen werde, und das im ersten Brief an Timotheus im 3. Kapitel, wo er spricht: Diese Dinge schreibe ich dir, mein Sohn Timotheus, in der Hoffnung, bald zu dir zu kommen. Wenn ich mich aber verspätete, dass du wissest, wie du wandeln sollst oder musst in dem Haus des lebendigen Gottes, das da ist die allgemeine Kirche des lebendigen Gottes, eine Säule und Befestigung der Wahrheit.
+
+Aus diesem versteht ein jeder Christenmensch, dass die heilige christliche Kirche von dem Heiligen Geist gelehrt und regiert worden ist bis jetzt und es in Ewigkeit wird. Wenn nun dieser Geist und Lehrer der Geist der Wahrheit ist, so lehrt er die Kirche die Wahrheit. Darum sollen die Sprüche der Kirche mit Recht von uns angenommen werden als die Wahrheit. So schreibt doch der heilige Paulus in seinem ersten Brief an die Thessalonicher im 2. Kapitel den Thessalonichern: Als ihr von mir das Gehör des Gotteswortes empfangen habt, habt ihr das nicht empfangen

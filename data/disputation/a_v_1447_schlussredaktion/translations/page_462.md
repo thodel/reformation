@@ -1,32 +1,9 @@
 # Seite 462
 
-27
-die Freundschlüsse endend 193 24
-eines Jeglichen Glück zum Romern am 1. Kapitel:
-gewiss ist. Das unser Plan zune und Besserung
-nützlich ist. Aber Gott, der da sitzt, das Wachsen
-und die Kraft. Nun werden durch die Predigten
-und Verkündung des Wortes, in allen Zuhörer selig,
-wer die sind, denen das Wert geschickt ist, Jesaja
-am 55. Kapitel. bei denen wird es Frucht bringen,
-wie der weit dasselbige mit mehr Worten erklärt.
-denen, die verordnet sind zu dem ewigen Leben,
-haben, das Wort Gottes glaubt, in den Geschichten der
-Apostel am 13. Kapitel. andere Intrage lasse ich derzmal
-bleiben.
-A. Wingli
-Dass Gott alles halte, das ihn Verheißung bedarf,
-bei uns keiner Kundschaft, der Span ist auch nicht
-darum, sondern dass sie gesagt haben, das äußer-
-liche Wort bringe mit ihm das, was es bedeutet oder wahr-
-heißet. Da sich aber das widerspiegelt, finden wir,
-Gott spricht zu Abraham selbst: Opfere mir deinen
-Nun auf, auf dem Berg, den ich dir anzeigen
-werde. Also lautet, das äußere Wort Gottes sollte
-mir bei dem äußeren Wort das geschehen, Das
-es bedürfte, so wäre der Knabe Abrahams aufgeopfert
-von Stunden, und die Worte geredet worden, das aber
-nicht ist. Unser Herr Christus Jesus begehrt,
-wer
-dass er enthebt wurde von dem Leiden
-bei dem äußeren Wort ist die Tat nicht gewesen
+**Die vierte Schlussrede**
+
+eines jeden Gläubigen, Röm 1. Gewiss ist, dass unser Pflanzen und Wässern nichts ist, sondern Gott, der da das Wachsen und die Kraft gibt. Nun werden durch die Predigten und die Verkündigung des Wortes nicht alle Zuhörer selig, aber die, zu denen das Wort geschickt ist, Jes 55: Bei denen wird es Frucht bringen, wie der Text dort mit mehr Worten erklärt. Denn allein die zum ewigen Leben Verordneten haben dem Wort Gottes geglaubt, Apg 13. Den anderen Einwand lasse ich jetzt bleiben.
+
+**Zwingli**
+
+Dass Gott alles halte, was er verheisst, bedarf bei uns keines Zeugnisses. Der Streit geht auch nicht darum, sondern darum, dass sie gesagt haben, das äusserliche Wort bringe mit sich, was es bedeutet oder verheisst. Da wird sich aber das Gegenteil finden. Gott spricht zu Abraham selbst: «Opfere nur [?] deinen Sohn auf dem Berg, den ich dir anzeigen werde.» So lautet das äussere Wort Gottes. Sollte nun bei dem äusseren Wort das geschehen, was es bedeutet, so wäre der Sohn Abrahams sogleich geopfert worden, als die Worte geredet wurden; das aber ist nicht so. Unser Herr Christus Jesus begehrte, dass er des Leidens enthoben würde. Aber bei dem äusseren Wort ist die Tat nicht gewesen,

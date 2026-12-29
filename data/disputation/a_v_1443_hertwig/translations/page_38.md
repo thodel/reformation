@@ -1,23 +1,13 @@
 # Seite 38
 
-37  
-Es erzieht sich wohl, zu den ... wohl die Frucht des Geistes,  
-die uns dem Schöpfer geben mag, der Spruch Jo 1,6 leitet …  
-1 Harzn gezogen  
-allso  
+Es erweist sich wohl, Gal 5, welches die Früchte des Geistes seien, die uns keine Kreatur geben kann.
 
-du bist Simon, ein Sohn Jona,  
-du bist genannt Cephas, welcher … wird, ein Fels, der nicht vermag,  
-dass Petrus ein Haupt sei,  
-Petrus ist auch ein Stein, nicht des Fundaments,  
-oder Grundstein, auch nicht ein Eckstein, sondern der obenauf gebaut wird  
-auf das Fundament, welches Christus ist, wie er selbst bezeugt,  
-in seiner ersten Epistel, Kap. 20, dass wir  
+Der herangezogene Spruch Joh 1 lautet so: «Du bist Simon, ein Sohn des Jona; du bist genannt Kephas», was verdolmetscht wird ein Felser. Das vermag nicht zu beweisen, dass Petrus ein Haupt sei. Petrus ist auch ein Stein, nicht des Fundaments oder ein Grundstein, auch nicht ein Eckstein, sondern einer, der auf das Fundament aufgebaut wird, welches Christus ist, wie er selbst in seiner ersten Epistel, Kapitel […], bezeugt, dass wir alle zu einem Haus Gottes gebaut werden sollen als lebendige Steine. Daraus wird genügend verstanden, dass Petrus ein Stein, ein Felser ist, darum weil er den wahren Felsen bekannt hat, aber nicht, dass er ein Haupt genannt wird.
 
-sollen gelobt werden, zu einem Haus Gottes,  
-alles lebendig Stein, darauf ausreichend verstanden wird, dass Petrus  
-+ Es ist ein Stein, ein Fels, darum dass er ein …,  
-die waren Felsen bekannt, aber das Wort …,  
-dass er nicht ein Haupt genannt würde, das Wort …  
-Cephas, Haupt dazu ist Griechisch‑ … sein Geist,  
-in Grün, nicht, …
+Das Wörtlein «Kephas» ist nicht griechisch, sondern syrisch, in welcher Sprache Christus das geredet hat. Es ist ein anderes Wörtlein, es heisst [?] Haupt, das auf Griechisch «kephale» ist.
+
+Wollt Ihr weiter dazu reden, so könnt Ihr es.
+
+**Beichtvater**
+
+Daraufhin hat der Lesemeister geantwortet: Ihr habt viel Schrift dargebracht und Grund dargetan, nicht nötig aufzuzählen, die alle wohl bewähren, dass Christus die heilige christliche

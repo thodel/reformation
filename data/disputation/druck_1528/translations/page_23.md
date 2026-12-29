@@ -1,20 +1,5 @@
-Schlußred.  
-IIII  
-das er uns nicht alle Dinge mit ihm gebe / Ro. viij. Vn  
-wie das Heil der Liebesstadt in Verwaltung des Hauptes /  
-also auch das Heil und Leben aller gläubigen Stadt in Christus: dann ist er ein Heiland für das Leben. Und wie  
-Glieder kraftlos sind und nichts vermögen in Verwaltung des Hauptes / also auch die Glieder des Lebens Christi /  
-der Kirche vermögen nichts ohne Christus. Dann wie das  
-Räucherschiff keine Frucht trägt / wo es dem Weinstock nicht gleichbedeutend bleibt. Also auch wir / so nicht gleichbedeutend  
-sind dem Haupt Christus / werden wir keine Frucht bringen: dann ohne Vermögen wir nichts / Johann. yv. sah einen ewigen  
-Verstand / dass kein Geschöpf ein solcher Haupt der Kirche sein mag / das die Güter von Gott geben / in unsere Herzen gießen /  
-uns stärken / töten / Feuer / und regieren / auch sei ein Heiland des Lebens Christi.  
+# Seite 23
 
-Sise Kirche ist uns dem Wort Gottes geboren / weil sie Gott von Ewigkeit, die Welt erschaffen, die Welt hat:  
-jedoch ist sie geboren dem innerlichen Wort Gottes / dem Wort des Glaubens / Rom. y. Das Gott liebend  
-und tätig machend, in unser Herz redet, welches auch / in der Wahrheit nichts anderes ist / von dem das äußerlich  
-gepredigt wird / oder in Schrift verfasst ist. Diese Berufung /  
-Erleuchtung und Ernte der Herzen nenne ich Geburt der Kirche. Petrus 1. Habend einander innig lieb  
-von reinem Herzen / als die wieder geboren sind, nicht aus einem sterblichen Samen / sondern aus einem unsterblichen /  
-durch das Wort des lebendigen Gottes, der in Ewigkeit gelobt wird:  
-dann muss die geistliche Geburt der Kirche auch von einem Samen kommen. Welcher aber nicht Fleisch und Blut / noch keinen Menschenwillen hat / Johannes 1. auch nicht ein zergängliches, sondern das ewige und lebendige Wort Gottes / dessen unser.
+dass er uns nicht alle Dinge mit ihm schenkte, Röm 8? Und wie das Heil des Leibes in der Verwaltung des Hauptes steht, so auch steht das Heil und Leben aller Gläubigen in Christus, denn er ist ein Heiland seines Leibes. Und wie die Glieder kraftlos sind und nichts vermögen ohne die Verwaltung des Hauptes, so auch vermögen die Glieder des Leibes Christi, der Kirche, nichts ohne Christus. Denn wie der Rebschoss keine Frucht trägt, wo er dem Weinstock nicht einverleibt bleibt, so auch werden wir, wenn wir dem Haupt Christus nicht einverleibt sind, keine Frucht bringen, denn ohne ihn vermögen wir nichts, Joh 15. Daher versteht ein jeglicher, dass kein Geschöpf ein solches Haupt der Kirche sein kann, das die Güter und Gaben Gottes in unsere Herzen giesse, uns stärke, tröste, führe und regiere und auch ein Heiland des Leibes Christi sei.
+
+Diese Kirche ist aus dem Wort Gottes geboren. Obwohl sie Gott von Ewigkeit, ehe die Welt erschaffen war, erwählt hat, ist sie doch geboren aus dem innerlichen Wort Gottes, aus dem Wort des Glaubens, Röm 10, das Gott lebendig und tätig macht und in unser Herz redet, was auch in der Wahrheit kein anderes ist als das, welches äusserlich gepredigt oder in Schrift verfasst ist. Diese Berufung, Erleuchtung und Erneuerung der Herzen nenne ich Geburt der Kirche, 1 Petr 1: «Habt einander inbrünstig lieb von reinem Herzen als die, die wiedergeboren sind, nicht aus einem sterblichen Samen, sondern aus einem unsterblichen, durch die Worte des lebendigen Gottes, der in Ewigkeit bleibt.» Denn es muss die geistliche Geburt der Kirche auch von einem Samen sein. Der ist aber nicht Fleisch und Blut noch irgendeines Menschen Wille, Joh 1, auch nicht ein vergänglicher, sondern das ewige und lebendige Wort Gottes, durch das unsere

@@ -1,33 +1,11 @@
 # Seite 466
 
-195
-Die vier Schlusszeilen
-man frommer Christen, wie will das Essen
-Das
-Wort vermag, da das Innere nicht ist
-Demnach ist angezeigt, wie Gott zu Abraham geredet
-haben: Ich bin ein Gott. Da haben die Worte
-Abrahamen zubrachte, geht mit allen seinen Gütern.
-Das
-sagen wir, dass das ein Gesuch ist
-sich hätte wahren Freunden und zu einem
-Paten ergeben und gemacht hat. Das ist seiner
-Gnade Zuweisung und Erwägung gewesen. Je fund
-er außer Wort, je mit Ihm redete. Dann
-es ist aus Gnade und nicht Verdienst. Darauf ein
-großer Teil der Epistel an die Römer am
-xx. Kapitel geschrieben ist, das sie aber anzeigt, das
-sich hätte also eingelassen, oder zu Herberge kommen mit
-allen seinen Gütern (wenn man Ihm glaubt). So
-erkennen wir aber, dass Gott bei dem Glauben
-wohnt und zu Herberge ist, Johannes am huij. Kapitel
-Und das das äußere Wort mehr hat bringt, dann
-wir vor versieht, und siehtmal unser Widerpart
-sich ihres Verstands und Erklärung auf die Acta
-verlässt, wollen wir uns auch auf die
-Acta in unserer Erklärung gründen lassen.
-Pfarrer U.S.g.
-auf Diese Antwort eijestr Ulrichs alle Worte
-in wie sie von uns geredet, verlassen wir uns
-auf die Acta, auf den Spruch, den Geschichten
-der xii 6: am xx. Kapitel, wie derselbe ist insgesamt
+**Die vierte Schlussrede**
+
+man, fromme Christen, wie viel das äussere Wort vermag, wo das innere nicht da ist. Was danach angezeigt worden ist, wie Gott zu Abraham geredet habe: «Ich bin dein Gott», da hätten die Worte dem Abraham Gott mit allen seinen Gütern zugebracht: Dazu sagen wir, dass das gesucht ist. Dass sich Gott dem Abraham freundlich ergeben und zu einem Vater gemacht hat, das ist die Güte und der Ratschluss seiner Gnade gewesen, ehe er je ein äusseres Wort mit ihm redete. Denn es ist aus Gnade und nicht aus Verdienst; darüber ist ein grosser Teil des Briefes an die Römer, Röm 20, geschrieben.
+
+Dass sie aber anzeigen, dass sich Gott so einlasse oder zur Herberge komme mit allen seinen Gütern (wenn man ihm glaubt): Da lernen wir doch, dass Gott bei dem Glauben wohnt und zur Herberge ist, Joh 14, und dass das äussere Wort nichts bringt, als was wir zuvor gesagt haben. Und da unsere Gegenpartei sich mit ihrem Verständnis und ihrer Erklärung auf die Akten verlässt, wollen wir uns mit unserer Erklärung auch auf die Akten gründen lassen.
+
+**Pfarrer von St. Gallen**
+
+Auf die Antwort Meister Ulrichs «alle Worte» usw., wie sie von uns geredet sind, verlassen wir uns auf die Akten. Was den Spruch in Apg 19 betrifft, wie er angeführt worden ist, so ist es

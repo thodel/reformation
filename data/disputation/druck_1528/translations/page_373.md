@@ -1,12 +1,9 @@
-Seite 179  
+# Seite 373
 
-Schlußrede CLXXIX  
-Johannes Bůchstab.  
+**Johannes Buchstab**
 
-Auf die Gegenargumente des Paulus an die Hebräer antworte ich kurz: Paulus hat den Hebräern, also denen, die noch nicht vollständig vom christlichen Glauben berichtet sind, geschrieben, dass unser Christus das Opfer gnädig sei, weil er nicht weiter nötig sei, ein weiteres Opfer zu bringen. Stattdessen haben wir an die Stelle der alten Opfer das höchste Opfer: Christus, der sich freiwillig in einem tödlichen, leidvollen Leib einmal für das ganze menschliche Geschlecht am Kreuz geopfert hat.  
+Auf die Gegeneinwürfe aus Paulus an die Hebräer antworte ich kurz so: Paulus hat den Hebräern als solchen, die im christlichen Glauben noch nicht vollkommen unterrichtet waren, geschrieben, dass uns Christen dieses Opfer Christi genügt, weil uns weiter nicht nötig ist, Böcke, Kälber usw. zu opfern. Sondern wir haben an der Stelle der alten Opfer Christus als das oberste Opfer, der sich offensichtlich in einem sterblichen, leidensfähigen Leib ein für alle Mal für das ganze menschliche Geschlecht am Kreuz aufgeopfert hat. Davon Hebr 9 und 10: Christus sei einmal durch sein eigenes Blut in das Heiligtum eingegangen usw. Er sei einmal geopfert; er habe mit einem Opfer in Ewigkeit die Geheiligten vollendet. Diese Worte heben aber die jetzt gehörte Gestalt des Opfers nicht auf, das täglich in der Messe geschieht. Denn Paulus schreibt hier, wie Christus einmal um unserer Sünden willen gestorben sei und am Kreuz sein Blut vergossen, sich selbst Gott, seinem himmlischen Vater, aufgeopfert habe, wie Röm 6: «Christus ist einmal der Sünde wegen gestorben» usw.
 
-Darauf, zu den Hebräern im ix. und x., ist Christus einmal eingegangen durch sein eigenes Blut in das Heiligtum. Er ist einmal geopfert, er hat mit einem Opfer die Ewigkeit vollendet, die Heiligung vollendet, welches Wort jedoch nicht abgetan wird; die heutige Gestalt des Opfers wird täglich im Messopfer beschrieben.  
+Auch das, was entgegengehalten worden ist, Christus habe genuggetan für die Sünden der ganzen Welt, ist darum nicht genug, dass wir nichts tun sollten oder ganz frei seien; sonst würde niemand verdammt. Das Leiden Christi ist vollkommen genug für die Sünden der ganzen Welt, ja, für den, der sich dessen teilhaftig macht, wie in der dritten Schlussrede genügend angezeigt ist. Das andere Opfer aber ist geistlich: Denn wie Christus nach der Ordnung Melchisedeks ein Priester in Ewigkeit ist, so ist es auch nötig, dass er auch in Ewigkeit ein Opfer hat, wovon heute und gestern viel
 
-Dann schreibt Paulus hier, dass Christus einmal wegen unserer Sünde gestorben ist, am Kreuz sein Blut vergossen hat, sich selbst geopfert hat, Gott, seinem himmlischen Vater, wie im Römerbrief, Kapitel v, Christus ist einmal gestorben, um die Sünde zu überwinden. Das ist ebenfalls bewiesen; Christus hat genug getan für die ganze Welt, doch das ist nicht genug, weil wir noch etwas tun sollen, oder gar frei sein sollen; niemand wird verdammt. Das leidende Christus ist vollkommen genug für die ganze Welt; ja, er macht sich teilhaftig, wie in der dritten Schlussrede gnädig gezeigt wird.  
-
-Das andere Opfer aber ist geistlich, so wie Christus nach der Ordnung Melchisedeks ein Priester ist (vgl. Blatt 98) in die Ewigkeit. Also ist es auch nötig, dass er auch in die Ewigkeit ein Opfer hat.
+[Rand: Siehe hievor am 98. Blatt.]

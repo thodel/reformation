@@ -1,37 +1,7 @@
 # Seite 482
 
-machen
-aus
-N
-149
-9
-201
-Die vierte Schlussrede
-sei, niemand soll nun wenig der Worte, selbst Verneinendes
-sie melden; das ist mein Blut, welches am Kreuz
-vergossen worden ist, siehe in welchen Worten so der Herr
-gesagt hat: trinkt alle daraus, das ist mein
-Blut, hätte er, als er ihnen dar-
-bot und zu trinken befohlen hat, darum
-dass diese Worte einen Sinn und Verstand
-in sich haben, möchten wir begehren, wir geben schrift-
-liche Unterrichtung, die uns von solchem Ver-
-stand in unserer Gewissheit versichern möge. Denn
-der Herr hat mit solchen Worten trinkend, das was ge-
-teilt hat, so er darnach am Kreuz vergossen
-hat, von der Auserwählung wüsste, aus der Person von
-der Epistel an die Hebräer, kann niemand ver-
-nehmen. Er probiert aber damit, dass die
-Worte "Das ist mein Blut" aus dem Blut Christi
-gewesen seien, dass ein Kleiner im Glauben, dieses Sakra-
-ments (falls sie es benennen) anzweifeln der,
-der in Christum durch den Glauben richtig einge-
-pflanzt ist, der wird sich weder des Glaubens
-noch der Gaben, so aus dem Glauben Christi fließ-
-end, auch der Taufe und des Abendmahls Chri-
-sti, nicht annehmen. Dann, so mein Herr Doktor
-wird es, dass der Herr geheißen
-weiter redet
-hat, sein Blut ein sonderlicher Trost unserer Gewissen
-sei, getrunken werden muss, samt, so es in gleicher Weise,
-wenig der Worte verflossen ist zur Verzeihung unserer
+**Die vierte Schlussrede**
+
+ist, wird niemand laut der Worte selbst verneinen, da sie melden: «Das ist mein Blut», dass es am Kreuz vergossen worden sei. Mit diesen Worten, da der Herr gesagt hat: «Trinkt alle daraus, das ist mein Blut», hat er ihnen das gegeben, was er ihnen dargeboten und zu trinken geheissen und befohlen hat. Dass diese Worte den Sinn und das Verständnis nicht haben können, darüber begehren wir dagegen schriftliche Unterrichtung, die uns von solchem Verständnis in unserem Gewissen versichern kann. Denn der Herr hat mit den Worten «Trinkt» das ausgeteilt, was er danach am Kreuz vergossen hat.
+
+Was über die Austeilung aus Petrus und dem Hebräerbrief gesagt ist, kann niemand verneinen; es beweist aber nicht, dass mit den Worten «Das ist mein Blut» nicht das Blut Christi gemeint gewesen sei. Dass keiner ohne Glauben an dieses Sakrament (wie sie es nennen) gehe [?], ist ohne Zweifel: Wer in Christus durch den Glauben nicht eingepflanzt ist, der wird sich weder des Glaubens noch der Werke, die aus dem Glauben an Christus fliessen, noch der Taufe und des Nachtmahls Christi annehmen. Denn wenn mein Herr Doktor weiter redet, wird es, das, was der Herr sein Blut geheissen hat, ein besonderer Trost für unser Gewissen sein, wenn es getrunken wird, mitsamt dem, dass es gleicherweise, laut der Worte, vergossen ist zur Verzeihung unserer

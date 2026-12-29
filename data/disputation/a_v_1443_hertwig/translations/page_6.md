@@ -1,39 +1,9 @@
 # Seite 6
 
-itien  
-Meister Franz Kolb,  
-Gnade und Friede, von Gott dem Herren,  
-Vater, und unserem Herrn Jesus Christus,  
-Amen, ihr ausgesandten Männer, und Brü-  
-der in Cristo, wie es sich in aller Welt,  
-in mancherlei, soll an Sachen lässt, das  
-Gott fast fäll, über uns erzürnt sei, so  
-bewies er uns doch, seine große Gnade,  
-welcher wir, im Nichts genug mögen dank-  
-bar sein, in dem das er jetzt allenthalben, alle  
-Welt bewegt, zu fragen nach der Wahrheit,  
-und sich bekümmern der Jorthümm, darin  
-“nitt-  
-an allen zwyfell, statt an besondere Wirkung,  
-des heiligen Geistes, unser fürsorglichen  
-weisen, und gnädigen Herren, Rat und  
-Bürger, dieser loblichen Stadt Bern, bewegt  
-sind, mit erben hochgelehrten, wissenden  
-Herren und Brüder, freundlich zu beschreiben,  
-sich gewisser Wahrheit, von Gott zu erkunden,  
-damit menschlich, allenthalben zu ruhen,  
-in ihren Gewissen, gegen Gott, und zu  
-gütigem Frieden, untereinander, kommen  
-möchten, nun dem also nachzukommen,  
-sind wir unwürdigen, Diener und Predi-  
-ger, desselben Evangeliums, mein Bruder  
-Berchtold, und ich, er vor Gott, unseres  
-Glaubens, und Predigens, Rechnung zu geben,  
-dass wir, mit samt allen denen, so das  
-Knan gelium bekennen, urbüttig sein, und  
-nach Ordnung ausgesonderter Ortschaften, auch aller  
-Reden, so daraus mögen folgen, zu ant-  
-wurtten, und mit gewaltiger Schrift  
-bewahren, wir beziehen auch hiermit  
-X dies gehört hinab zuletzt der Reden  
-bei diesem Zeichen
+**Meister Franz Kolb**
+
+Gnade und Friede von Gott dem Herrn, dem Vater, und unserem Herrn Jesus Christus, Amen. Ihr auserwählten Männer und Brüder in Christus! Obwohl es sich in aller Welt in mancherlei Fällen ansehen lässt, dass Gott sehr übel über uns erzürnt sei, so erweist er uns doch besonders grosse Gnade, für die wir ihm nicht genug dankbar sein können, indem er jetzt allenthalben alle Welt bewegt, nach der Wahrheit zu fragen und sich um die Irrtümer zu bekümmern. Darum steht es ohne allen Zweifel nicht ohne besondere Wirkung des Heiligen Geistes, dass unsere fürsichtigen, weisen und gnädigen Herren, Räte und Burger dieser löblichen Stadt Bern, bewegt worden sind, Euch ehrbare, hochgelehrte, christliche Herren und Brüder freundlich einzuladen, um von Euch die gewisse Wahrheit zu erkunden, damit jedermann allenthalben in seinem Gewissen vor Gott zur Ruhe und miteinander zu gutem Frieden kommen könne.
+
+Um dem nun nachzukommen, sind wir unwürdigen Diener und Prediger dieses Evangeliums, mein Bruder Berchtold und ich, aufgefordert, über unseren Glauben und unser Predigen Rechnung abzulegen. Dazu sind wir samt allen, die das Evangelium bekennen, erbötig, nach der Ordnung der aufgezeichneten Artikel, auch auf alle Reden zu antworten, die daraus folgen könnten, und sie mit gewaltiger Schrift zu bewähren. Wir bezeugen auch hiermit,
+
+[Rand: Dies gehört hinunter ans Ende der Rede bei diesem Zeichen.]

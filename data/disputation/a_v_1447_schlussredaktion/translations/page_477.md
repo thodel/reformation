@@ -1,30 +1,19 @@
 # Seite 477
 
-# dann
-Auch dies. Sagt mir, Herr Pfarrer,
-wie ihr heißt,
-hier ein Wort. Da er spricht, in einem Wort
-will ich das notwendig. Aufsprechen.
-Pfarrer V. F. G. [Vielleicht Abkürzung für "von feinen Gnaden"]
-Das Wort ist der Befehl des Herrn,
-Zwingli.
-Als Verstand mögen sie sich nicht annehmen,
-dass Petrus mit keinem äußerlichen Wort die
-Schiffe der Fischer zusammengebracht habe. Denn
-sie müssen anders vermögen, sam Petrus: Spreche,
-Herr, so du mich heißt, so will ich es tun.
-Wo ist aber hier das Äußerwort? Deshalb
-Die Worte, das ist nun Leichnam, durch den
-und andere Gründe noch nie bewährt sind, dass
-sie vermögend den Leichnam Christi in das Brot
-und bezeug mich das auf einmal
-Herbringen.
-welches Christen Wissens Verstand.
-Pfarrer V. S. G. [Vielleicht Abkürzung für "von seinen Gnaden"]
-Desgleichen, so wir geredet und geantwortet,
-von Kraft des Wortes Gottes wird, ob Gott will,
-die hörende Kirche und christliche Läse
-wohl erkennen.
-Pfarrer V. S. G. [Vielleicht Abkürzung für "von seinen Gnaden"]
-Amen.
-Notiz. Gnade sei immer mit uns.
+es auch. Sagt mir, Herr Pfarrer: Was heisst hier «Wort», da er spricht: «Auf dein Wort will ich das Netz ausbreiten»?
+
+**Pfarrer von St. Gallen**
+
+Das Wort, das ist der Befehl des Herrn.
+
+**Zwingli**
+
+Dieses Verständnisses können sie sich nicht annehmen [?], dass Petrus mit keinem äusserlichen Wort den Haufen der Fische zusammengebracht hat. Denn die Worte vermögen nichts anderes, als wie wenn Petrus spräche: «Herr, wenn du es mich heissest, so will ich es tun.» Wo ist aber hier das äussere Wort? Deshalb ist von den Worten «Das ist mein Leib» durch diesen und andere Gründe noch nie bewiesen worden, dass sie vermögen, den Leib Christi in das Brot zu bringen; und ich berufe mich dafür auf das Verständnis eines jeden christlichen Lesers.
+
+**Pfarrer von St. Gallen**
+
+Ebenso werden, was wir von der Kraft des Wortes Gottes geredet und geantwortet haben, so Gott will, die hörende Kirche und der christliche Leser wohl erkennen.
+
+**Pfarrer von St. Gallen**
+
+Gottes Gnade sei weiter mit uns. Amen.

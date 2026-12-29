@@ -1,0 +1,5 @@
+# Seite 115
+
+kein Geist des Herrn sei. Und was für einen Geist er ihnen zulegt, nämlich Meister Ulrich Zwingli samt den anderen, unterlasse ich zu melden wegen der christlichen Versammlung hier, denn ihnen ist ja die Sache nicht unbekannt. Umgekehrt sagt Meister Ulrich Zwingli, er sei der Sache gewiss und habe das rechte, wahre Verständnis des rechten, wahren Glaubens in diesem Artikel.
+
+Nun bedenkt, fromme, liebe Christen: Da so Hochgelehrte sich so heftig im Glauben entzweien, der da erst in zehn Jahren gewachsen ist, und einer, nämlich Luther, sagt, wer ihm nicht Glauben schenke, könne nicht selig werden, und Meister Ulrich Zwingli nichts Geringeres sagt, nämlich in dem Stück vom hochwürdigen Sakrament, wo ist dann der Geist, dessen sie sich rühmen, durch den sie die Schrift zu verstehen meinen? Oder was soll ein frommer, einfältiger Christ in dieser Sache vornehmen? Wenn sie sagen wollten, er solle zur Schrift gehen und darin erforschen, was er zu glauben schuldig sei, wie kann er davon Wissen haben,

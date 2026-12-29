@@ -1,0 +1,7 @@
+# Seite 724
+
+hervorzutreten und solche Widersacher zu bestreiten und die verhandelte Wahrheit, die so ehrenvoll und klar auf der ehrenvollen göttlichen Disputation hervorgebracht worden ist, mit Gottes Wort zu verteidigen.
+
+Es soll auch eure ehrsame Weisheit nicht bekümmern, dass wenige der hochberühmten Doktoren, die für das Papsttum fechten, zugegen sind. Denn wenn sie auch nicht persönlich da waren, sind sie doch mit ihrer Lehre, ihren Argumenten und Gründen gegenwärtig gewesen, was alle bekennen, die in ihren Schriften belesen sind. Wir zeigen hiermit eurer ehrsamen Weisheit an, dass sonstige andere Schelt- und Schmähworte (wie Ecks unanständige Herabsetzung) unseres Bedünkens nicht zu beantworten sind. Wir sollen es gern leiden, wenn man uns um Gottes willen schmäht, sofern die Wahrheit damit nicht geschmäht, sondern befestigt wird. Denn was sollen die, die in ihrem eigenen Gewissen überwunden sind, anderes tun, als ihren Schmerz mit weibischem Schelten auszuwerfen? Und umgekehrt: Wer ist so unweise, dass er nicht merkt, dass so ungebührliche Reden nicht aus vertrauendem, sondern aus verzweifeltem Herzen kommen?
+
+Darum, fromme, weise Herren und Brüder, gebe euch der Gott alles Friedens und Trostes wahren, festen Glauben und Standhaftigkeit, in allem Guten zuzunehmen in einem christlichen Leben, samt euren Untertanen und Anbefohlenen, dass ihr eure Obrigkeit so nach Gottes Willen verwaltet, dass ihr samt den Euren und allen Gläubigen fröhlich

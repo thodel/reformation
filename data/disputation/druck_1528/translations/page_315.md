@@ -1,34 +1,9 @@
-Seite 150  
-Schlußred. CL  
-Zwingli.  
+# Seite 315
 
-Und also lassen wir bei unserer Erklärung bleiben,  
-dass das Osterlamm nur halb angezeigt ist,  
-dass das Osterlamm gegenwärtig war und nichts  
-von der ägyptischen Erlösung mindert, sondern das Lamm  
-bedeutet. Wir sagen, dass das Lamm sich selbst  
-nichts bedeuten kann. Auch das jährliche Fest war nicht  
-zur Erinnerung an ein Lamm eingesetzt, sondern zur Erinnerung  
-an die ägyptische Erlösung (Exodus Kapitel 12). Darauf  
-möchten wir hinweisen, dass das Lamm selbst wenig bedeutet,  
-sondern die ägyptische Erlösung: das Lamm Christi ist also  
-nur ein Gedenken an das Lamm Christi, nicht ein eigenständiges  
-Zeichen, sondern ein Zeichen im Gedenken an die Danksagung  
-der ägyptischen Erlösung, ein bedeutendes Zeichen, in dem  
-die Kirche – das Volk Israel – sich öffentlich gegeneinander  
-offenbart, also auch in der Kirche Christi. So wird die  
-Danksagung der heiligen Erlösung begangen: das Brot und der  
-Wein werden darin harmlos getragen; das bedeutet unsere  
-innere Vereinbarung des Glaubens, durch die wir den Tod  
-Christi Jesu verlassen haben, und das ist also noch ein  
-Gegenstand, nicht ein Gedenken oder eine Bedeutung an sich  
-selbst.  
+**Zwingli**
 
-Pfarrer von Sant gallen.  
+Und so lassen wir es bei unserer Erklärung bleiben. Was aber wegen des Osterlamms angezeigt ist, das Osterlamm sei gegenwärtig gewesen und habe nichtsdestoweniger die ägyptische Erlösung bedeutet, auch das Lämmlein bedeutet: Da sagen wir, dass das Lamm nicht sich selbst bedeuten kann. Es war auch das jährliche Fest nicht eingesetzt zum Gedächtnis eines Lammes, sondern zum Gedächtnis der ägyptischen Erlösung, Ex 12. Daran können wir wohl merken: So wenig das Lamm die Bedeutung seiner selbst war, sondern der ägyptischen Erlösung, so wenig ist der Leib Christi ein Gedächtnis des Leibes Christi. Sondern wie das Lamm ein äusseres Zeichen, im Gedächtnis und in der Danksagung für die ägyptische Erlösung ein bedeutendes Zeichen war, bei welchem sich die Kirche, das ist das Volk Israel, einander offen auftat, so auch in der Kirche Christi: Wenn die Danksagung für die Erlösung aus der Hölle begangen wird, werden das Brot und der Wein darin herumgetragen, um äusserlich unsere innere Vereinigung des Glaubens zu bedeuten, durch den wir uns auf den Tod Christi Jesu verlassen. Und so steht noch fest, dass ein gegenwärtiges Ding nicht ein Gedächtnis oder eine Bedeutung seiner selbst sein kann.
 
-Dass das Brot und der Wein allein sind, bekennen wir,  
-nicht zu verlassen, also auf unserer eingetragenen  
-Erklärung, so wir vielleicht weiter in Anzeichen eurer  
-Gründung mit der Gnade Gottes entschlossen werden.  
+**Pfarrer von St. Gallen**
 
-pp ij
+Dass das Brot und der Wein nur solches seien, bekennen wir nochmals nicht. Wir verlassen uns also auf unsere eingetragene Erklärung, die wir vielleicht weiter bei der Anzeigung ihrer Gründe mit der Gnade Gottes ausführen werden.

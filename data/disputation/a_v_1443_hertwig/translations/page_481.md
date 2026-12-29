@@ -1,0 +1,5 @@
+# Seite 481
+
+des Leibes Christi nützlich oder gut sein, wie viel mehr das Wesen selbst, das dadurch bedeutet werden soll! Denn ohne Geist und Glauben ist Christus nicht allein leiblich genossen, sondern auch gekreuzigt, unsere Sünde bezahlend, unfruchtbar. Desgleichen ist auch über diesen Spruch eine Erklärung, die der Schrift so zugegen [?] sein könnte, durch dessen leibliches Anrühren mit beiwohnendem Geist die Aussätzigen gereinigt werden. Sollte nun dessen Leib und Fleisch unnütz sein, der aus dem Heiligen Geist empfangen ist, in dem alle Vollkommenheit der Gottheit gewohnt hat, Kol 2? Es trägt zu diesem Verständnis auf [?]: Tut es der Mensch geistlich, das ist, wenn er es in seinem Herzen tut, so ist es gut und nützlich. Denn wie das Wissen für sich selbst aufgeblasen macht, aber mit der Liebe nützlich ist, so kann auch der Leib Christi, nicht allein gekreuzigt, sondern auch leiblich genossen, mit dem Geist nicht unnütz sein. So viel ist unser Verständnis bei diesem Spruch. Denn wenn dabei das Wörtlein stünde: «Mein Fleisch ist nichts nütze», wären wir wohl entschlossen.
+
+**Oekolampad**

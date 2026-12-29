@@ -1,10 +1,7 @@
-V  
-Die Erst‑ und wiederum geistlich / Sodom und Ägypten.  
-Sie sind nun nicht von Jerusalem, der heiligen Stadt Gottes, abgefallen, die sich nicht der Götzenanbetung hingibt, die mit Ungerechtigkeit befleckt ist. Also sollen sie nun nicht als Abtrünnige von der christlichen Gemeinde gezählt werden, die im Glauben an Christus entschlossen sind und um Christi willen Liebe tragen gegen das Unmögliche; das Sündige ist nicht in christlicher Gemeinde Bürger. Den Glauben nenne ich hier jedoch nicht das Erkennen aller besonderen Stücke in der Schrift, sondern das Vertrauen in Gott und in Jesus Christus, den Gesandten, durch welchen Glauben man bereit ist, wo Gott zu sehen ist, und also mit solcher Begierde die ganze Welt zu erfassen / zu erhellen, dann diesen Glauben in der Schrift. So wollen wir nun solchen Glauben begehen, bekennen, verbreiten und dem Wort Gottes an allen Orten Glauben geben; wir sind gewiss, dass die Verbannung der Menschen uns nicht verurteilen kann, uns dem Buch der Lebenden / oder billig zelle als Abtrünnige von christlicher Gemeinschaft, solange wir Begierde allen Gliedern Christi in wahrer Liebe anstreben.  
+# Seite 26
 
-Alexius Grat / Prediger des Ordens / Bischof in der Jsel zu Bern.  
-Die heiligen gemeinen Schriften …  
-ro einig houle Christus ist / die ist geboren  
-für dem Werk Gottes in dem fy lebt / und  
-besser kein frommer Stamm.  
-Sise
+und wiederum geistlich Sodom und Ägypten. Nun sind die nicht abtrünnig gewesen von Jerusalem, der heiligen Stadt Gottes, die sich nicht in die Abgöttereien begeben oder mit Ungerechtigkeit befleckt haben. Ebenso sollen nun auch die nicht als Abtrünnige von der christlichen Gemeinde gezählt werden, die sich in dem Glauben an Christus zu verharren befleissigen und um Christi willen eine Liebe zu jedermann tragen. Unmöglich ist es, dass solche nicht Bürger in der christlichen Gemeinde sind. Glauben nenne ich hier aber nicht Kenntnis aller einzelnen Stücke in der Schrift, sondern das Vertrauen in Gott und in Jesus Christus, seinen Gesandten, durch welchen Glauben man bereit ist, das Wort Gottes zu hören, und das mit solcher Begierde, dass man eher die ganze Welt zu verlassen begehrt als diesen Glauben an Christus. Da wir nun solchen Glauben zu bekennen und auszubreiten und dem Wort Gottes an allen Orten Glauben zu geben begehren, sind wir gewiss, dass keine Verbannung der Menschen uns austilgen kann aus dem Buch der Lebenden oder zu Recht als abtrünnig von christlicher Gemeinschaft zählen kann, voran weil wir begierig sind, allen Gliedern Christi in wahrer Liebe anzuhangen.
+
+**Alexius Grat, Predigerordens, Beichtvater in der Insel zu Bern**
+
+**Die heilige allgemeine christliche Kirche, deren einziges Haupt Christus ist, die ist geboren aus dem Wort Gottes, in dem sie bleibt, und hört keines Fremden Stimme.**

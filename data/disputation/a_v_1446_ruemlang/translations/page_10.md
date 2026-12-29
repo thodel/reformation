@@ -1,20 +1,7 @@
 # Seite 10
 
-Meister, Frau,  
-Vater,  
-Irad und Friede von Gott dem Gnädigen und unserem  
-Herrn Jesu Christus, Amen, ... Männer und Brüder  
-Wie es sich in aller Welt in Missetat verfallen lässt, dass Gott das Übel über uns richtet, so beweist er uns doch ohne große Gnade, wofür wir im Nichts genug dankbar sein können, indem er jetzt überall die ganze Welt bewegt, nach der Wahrheit zu fragen und sich um das Nichts zu kümmern.  
+**Meister Franz [Kolb]**
 
-Ortum. Darum, ohne jeden Zweifel, mit einer besonderen Wirkung des heiligen Geistes, unser fürsorgliches Wissen und dem gnädigen Rat der Herren und Bürger dieser lobenswerten Stadt Bern, sind euch ererbte hochgelehrte christliche Herren und Brüder freundlich zu beschreiben, die sich einer wahren Erkenntnis von euch bedienen, damit menschlich überall zu rufen, in ihrem Gewissen gegen ... und zu gutem Frieden.  
+Gnade und Friede von Gott dem Vater, dem Herrn, und unserem Herrn Jesus Christus, Amen. Ihr auserwählten Männer und Brüder, obwohl es sich in aller Welt an mancherlei Vorfällen ansehen lässt, dass Gott sehr übel über uns erzürnt sei, so erweist er uns doch besonders grosse Gnade, für die wir ihm nicht genug dankbar sein können, darin, dass er jetzt allenthalben alle Welt bewegt, nach der Wahrheit zu fragen und sich um die Irrtümer zu bekümmern. Darum sind ohne allen Zweifel nicht ohne besondere Wirkung des Heiligen Geistes unsere fürsichtigen, weisen und gnädigen Herren, Rat und Burger dieser löblichen Stadt Bern, bewegt worden, Euch ehrbaren, hochgelehrten, christlichen Herren und Brüdern freundlich zu schreiben, um die gewisse Wahrheit von Euch zu erkunden, damit jedermann allenthalben zur Ruhe in seinem Gewissen gegen Gott und zu gutem Frieden untereinander kommen könne.
 
-und miteinander kommen möchten,  
-Nun dem also nachzukommen, sind wir unwürdige Diener und Prediger des heiligen Evangeliums, mein Bruder Berchtold und ...  
-
-erfordert, dass wir für unseren Glauben und unser Predigen Rechenschaft geben.  
-Dass wir mit allen, die das Evangelium bekennen, verpflichtet sind, und nach Ordnung ausgezeichnete Stücke auch allen reden, daraus folgen wollen, zu antworten und mit gewaltiger Schrift zu bewahren, wir bezeugen hiermit.  
-Dass wir gegen keinen Artikel unseres alten christlichen ...  
-
-des Glaubens, nichts ... handeln wollen, der also Luther, ich glaube an Gott, den Vater usw.  
-Wir haben auch nötig, für uns genommen, wider den einfältigen Einsatz des Abendmahls unseres Herrn Jesu Christi, das man bisher des Mess...  
-Es bittet uns auch der heilige Paulus, dass wir nicht ...
+Um dem nun nachzukommen, sind wir unwürdigen Diener und Prediger des heiligen Evangeliums, mein Bruder Berchtold und ich [?], aufgefordert, Rechenschaft über unseren Glauben und unser Predigen zu geben. Dazu sind wir samt allen denen, die das Evangelium bekennen, erbötig, und nach der Ordnung der aufgezeichneten Artikel auch auf alle Reden, die daraus folgen könnten, zu antworten und sie mit gewaltiger Schrift zu beweisen. Wir bezeugen auch hiermit, dass wir gegen keinen Artikel unseres alten christlichen Glaubens irgendetwas verhandeln wollen, der so lautet: «Ich glaube an Gott, den Vater» etc. Wir haben auch nichts gegen die einfache Einsetzung des Nachtmahls unseres Herrn Jesus Christus vorgenommen, das man bisher die Messe genannt [?] hat. Es bittet uns auch der heilige Paulus, dass wir nicht zänkisch, sondern vollkommen, eines Sinnes, einerlei Meinung seien, und dass ein jeder, der eine Gabe oder Kunst [hat], die ihm Gott verliehen hat, nicht stolziere und aufgeblasen

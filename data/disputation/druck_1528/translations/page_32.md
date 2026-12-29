@@ -1,5 +1,11 @@
-Berchtoldus.  
-Ihr habt nach langer Zeit bewahrt, dass Christus das einzige Haupt seiner Kirche ist, sie lehrt, regiert und zu einem tugendlichen Leben führt, das keiner Kreatur möglich ist; doch er verwendet einen gesetzten Statthalter, der folglich befugt ist, das mit der Schrift zu prüfen; dann ist das Christum geschmeckt.  
+# Seite 32
 
-Wartinus Bucerus.  
-Nötige Herren, liebe Brüder im Herrn, demnach die Ordnung meiner gnädigen Herren vermag. Wer etwas zur Erleuchtung der Wahrheit meint, verkennt die Bezeugung, dass der selbe Faule gehört werden soll; so meine ich ein wenig zu etwas eingeführter Gegenrede des Bischofs zu sagen. Nämlich, dass er von der Abtretung, die mein gnädiger Herr von Bern verschrieben vermag, dass nur mit Schrift gehandelt werden soll. Er will bewahren, dass Christus nicht das einzige Haupt der Kirche sei; dann, ob er nach dem gnädigen Einfluss in feinem Glanz allein das Haupt der Kirche sei, so finde doch auch andere Eigenschaft des Hauptes, deren noch Sankt Peter …
+selbst lehrt und regiert, auch zu einem tugendlichen Leben führt. Und was er geredet habe, lasse er ihm also gelten. Er habe aber noch nicht bewiesen, dass Christus als das einfliessende Haupt die heilige christliche Kirche nicht durch seinen gesetzten Statthalter regiert. Keiner dieser Sprüche beweist, dass Christus die Kirche nicht durch seinen Statthalter, den er gesetzt hat, in ein tugendliches Leben regiere.
+
+**Berchtold**
+
+Wir haben nach der Länge bewiesen, dass Christus das einzige Haupt ist, das seine Kirche lehrt, regiert, führt und zu einem tugendlichen Leben bringt, was keinem Geschöpf möglich ist. Was er aber vorwendet von einem gesetzten Statthalter, der solches vermöge, das beweise er mit der Schrift, denn das heisst Christus geschmäht.
+
+**Martin Bucer**
+
+Gnädige Herren, liebe Brüder im Herrn! Weil die Ordnung meiner gnädigen Herren vermag, dass, wer etwas zur Erläuterung der Wahrheit vorzubringen meint, gehört werden soll, so meinte ich, zu der jetzt angeführten Gegenrede des Beichtvaters ein wenig zu sagen, nämlich dass er von dem abtritt, was meiner gnädigen Herren von Bern Ausschreiben vermag, dass nur mit Schrift gehandelt werden soll. Er will beweisen, dass Christus nicht das einzige Haupt der Kirche sei. Denn wenn er wohl nach dem gnadenreichen Einfluss in seine Glieder allein der Kirche Haupt sei, so seien doch auch andere Eigenschaften des Hauptes, derentwegen auch Sankt Peter und

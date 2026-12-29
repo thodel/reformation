@@ -1,33 +1,17 @@
 # Seite 611
 
-Gustag
-21
-56
-Die fünfte Schlusswede
-Theobald Hüter,
-Ich bei meinem Cache, wie ich geredet habe, verhoffen,
-damit man mich findet.
-verhutet haben
-Am 21. Tag
-Januar
-Meister Johannes Mauwberger,
-25
-Im Namen des Herrn Amen, hochgelehrte und ehrwürdige
-Herren, dieweil diese Materie, betreffend die Messe,
-ob sie ein Opfer sei oder nicht, wiewohl zum Teil
-gründlich darüber disputiert wurde, so begegnet mir ein
-Ausspruch des Paulus, scheint meinem Bedünken, dienend auf
-diese Materie, welchen Ausspruch Paulus an Othribt oder
-Hebräer 5. laut also: Ein jeglicher Bischof oder hoch-
-ex-Priester, vom Menschen aufgenommen, wird
-den Menschen gegenüber Gott vorgeordnet, darum dass
-er opfert, Gaben und Opfer für die (Menschen), und welche
-Schrift auch, durch vorlaufende Historie des Alten Te-
-staments, angezeigt wird, nämlich Numeri 16.
-Steht also: Wohin war Aaron zwischen den Lebendi-
-gen und den Toten, und er hatte gebetet, und die Plage
-hatte aufgehört. In welchen beiden Historien Pauli
-und Numeri, will bedeutet haben und bewährt,
-dass die Messe ein Opfer sei.
-Verchtoldus Haller
-Paulus zu den Hebräern am. 5. vergleicht das.
+**Die fünfte Schlussrede**
+
+**Theobald Huter**
+
+Ich stelle meine Sache anheim, wie ich geredet habe, und hoffe, damit nichts verdorben zu haben.
+
+**Am 21. Tag des Januars, Dienstag**
+
+**Meister Johannes Mannberger**
+
+«In nomine domini amen» (Im Namen des Herrn, Amen). Hochgelehrte, ehrwürdige Herren! Weil diese Materie die Messe betrifft, ob sie ein Opfer sei oder nicht, wiewohl darüber zum Teil genügend disputiert wäre, so begegnet mir ein Spruch des Paulus, der meines Erachtens zu dieser Materie dient. Diesen Spruch schreibt Paulus in Hebr 5; er lautet so: «Ein jeglicher Bischof oder Hohepriester, aus den Menschen genommen, wird für die Menschen vor Gott gesetzt, damit er Gaben und Opfer für die Sünde opfere.» Diese Schriftstelle wird auch durch die vorauslaufende Geschichte des Alten Testaments angezeigt, nämlich Num 16. Da steht so: «Aaron stand zwischen den Lebendigen und den Toten und hat gebetet, und die Plage hat aufgehört.» Mit diesen beiden Geschichten, des Paulus und aus Numeri, will ich angedeutet und bewiesen haben, dass die Messe ein Opfer sei.
+
+**Berchtold Haller**
+
+Paulus vergleicht in Hebr 5 das

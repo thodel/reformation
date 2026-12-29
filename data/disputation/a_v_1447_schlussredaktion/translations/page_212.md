@@ -1,38 +1,9 @@
 # Seite 212
 
-Jesus
-Tretter
-1.°
-bist,
-Riffs.
-es sei
-und
-einem Herrn:
-Jaxum
-83
-die erste Schlussrede
-bringt Schrift wider die Schlüsse, denn
-die so ihr zugeführt habt, bewahrende Mitte.
-Deinger,
-10
-euer Vornehmen ist gewesen, anzuzeigen, dass
-Petrus sonderlich Gewähr sei gegeben der Schlüssel
-zu binden und entbinden im Himmel. Wenn
-ich das mag verzeugen, dass ich mein zum
-Teil erzeigt habe, so wird es wichtig sein wider
-und dass ihr viel anzeigt
-wider Schlussrede
-mit Geschrift, wie Petrus für sie alle geantwortet
-heil dient nicht zu dieser Sache, zu dem Spruch
-Johannes, etc., so ihr sprecht, Christus habe
-da geleistet Petro und allen anderen Jüngern
-Die Schlüssel Spruch ich also, dass der
-selbe zu der sandtagen Verheißung Capetri 24
-agathei xvi cap: Int denen mag. Dann
-Der
-Die Worte und Sprüche sind wichtig
-Spruch dessen genannt, Blathei xvi cap: wisst
-also. Ich werde Dir geben die Schlüssel
-was du bindest auf der Erden, das
-wird gebunden im dem Himmel. Ober
-dieser Spruch Johanus etc. cap: wisst, also
+**Die erste Schlussrede**
+
+Bringt Schriftstellen gegen die Schlussrede vor! Denn die, welche ihr angeführt habt, beweisen nichts.
+
+**Zengger**
+
+Mein Vorhaben ist gewesen anzuzeigen, dass Petrus in besonderer Weise die Gewalt der Schlüssel gegeben sei, zu binden und zu entbinden im Himmel. Wenn ich das zeigen kann, was ich meiner Meinung nach zum Teil gezeigt habe, so wird es als ausgemacht gegen eure Schlussrede stehen. Und dass ihr mit der Schrift vielfach anzeigt, wie Petrus für sie alle geantwortet habe, dient nicht zu dieser Sache. Zu dem Spruch Joh 20, von dem ihr sagt, Christus habe da Petrus und allen anderen Jüngern die Schlüssel übergeben, sage ich so: Dieser kann zu der besonderen Verheissung an Petrus in Mt 16 nicht dienen, denn die Worte und Sprüche sind ungleich. Der eben genannte Spruch Mt 16 lautet so: «Ich werde dir die Schlüssel geben. Was du bindest auf Erden, das wird gebunden im Himmel.» Aber dieser Spruch Joh 20 lautet so:

@@ -1,33 +1,9 @@
 # Seite 266
 
-B
-108
-Die erste Schlussrede:
-Hab ich in Nöten erkannt, ein ein geliebtes Haupt
-ist der Kirchen, von welchem Haupt, ein
-welchem Haupt der Kirchen fließend, Gnad,
-Weisheit, Erlösung und alle Vollkommenheit.
-Einige Güter. Also nehme ich den Papst.
-„Summe“
-und im Haupt, ohne einen Vorgesetzten, als den
-der Kirchen, dem befohlen ist, das Amt
-vornehmlich zu behandeln, wie Petro (Petrus) vornehmlich
-befohlen sind die Schlüssel, auch ihm die Sachen
-in Sonderheit empfohlen hat, vor anderen Gewändern.
-Welches noch keiner mit der Herrschaft ent-
-ledigt hat. Darum klar wird in was Gestalt
-Christus, auch in was Gestalt, Petrus oder
-seine Nachkommen Häupter der Kirchen genannt
-werden, verfällt hin die Jochumb, da man
-spricht:
-Ist Petrus unser Haupt, so
-ist er auch unser Erlöser und solcher Ende.
-Als geredet ist von Agari, Bucer, Encken
-und anderen seinen Brüdern. Er spricht auch wo
-Sieben oder drei in seinem Namen versammelt
-seien, dass sie die Kelch mögen handeln
-nach dem jetzigen Wort, das auch die
-ganze Kirche antrifft.
-Das doch nicht
-ist.
-Wann seid Paulus und Barnabas
+**Die erste Schlussrede**
+
+Daher erkenne ich ihn noch als ein einverleibtes Haupt der Kirche, von welchem Haupt der Kirche Gnade, Weisheit, Erlösung und alle Vollkommenheit und alles Gut fliessen. So nenne ich den Papst nicht ein Haupt, sondern ein vorgesetztes Haupt der Kirche, dem befohlen ist, das Amt vornehmlich zu versehen, wie Petrus vornehmlich die Schlüssel befohlen sind und er ihm auch die Schäflein insbesondere anbefohlen hat, sie vor anderen zu weiden. Das hat noch keiner mit der Schrift widerlegt.
+
+Darum wird klar, in welcher Gestalt Christus und in welcher Gestalt Petrus oder seine Nachkommen Häupter der Kirche genannt werden. Es fällt der Irrtum hin, da man spricht: Ist Petrus unser Haupt, so ist er auch unser Erlöser und unsere Seligkeit, usw., wie von Martin Bucer, auch von anderen seiner Brüder geredet worden ist.
+
+Er spricht auch, wo zwei oder drei in seinem Namen versammelt seien, dass sie die Kirche seien und nach dem göttlichen Wort verhandeln können, was auch die ganze Kirche betrifft. Das ist doch nichts. Denn sonst wären Paulus und Barnabas

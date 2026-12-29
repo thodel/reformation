@@ -1,81 +1,11 @@
 # Seite 68
 
-**Text:**
-deßen
-referm
-from
-in zunge
-men
-anderts
-under
-vnser
-für wurdig
-by
-23
-Die Erst Schlußred
-ein hertzog vnnd ein diener sij mit ein andern,
-sel Inn een rych vnnd so man die gleichnus halwt
-gegen unserm hanuell so will er damit bewuren
-Das perens ein Diener vnnd em houpt etc. Das
-Cönnen
-er om diener sig, ovintt der bicht vatter int becomen
-das es gnugsam ietz mit dergsthrifft bewert ist:
-vnne In allen smen spruchen, sich annders nitt
-Warmus aber petrus
-erfunden hatt/
-ein houpt sy Da begeren, ovie yschrifft vmb Da
-mijssend
-lijt der hafft, das mußt Ir brovaren, Zum
-anndern Das er sich beklagt, er mog vnnser ver¬
-antworten int fassen, beenuckt vns vmbstelich
-dan sijn lannge red gester gethan, haben wir
-mussen vassen vnne verantwurten,
-Zu Ht Vatter
-Als der heillig samt peter, moge geheissen werden
-Mein houpt, Ist gnug klar, pester hat mir Marti¬
-buer das nachgeben Das Saul mag recht genempt
-werden ein houpt In der geschrifft von retierung
-vnnd gewaelt wegen, sines kijngkruchs Das min
-sant porter den gewaelt empfangen, hab, solliche
-regierung wer die schaff Christi, zu wen, Dassel¬
-binnen mag bewert werden, voorss. Olaren, texten, Namlich
+**Die erste Schlussrede**
 
-**Übersetzung:**
-Dessen
-Referiert
-Fromm
-In Zunge
-Man
-Anders
-Unter
-Unser
-Für würdig
-Bei
-23
-Die erste Schlussrede
-Ein Herzog und ein Diener seien miteinander,
-soll in einem Reich und so man den Vergleich hält
-gegen unserem Hanuel, so will er damit beweisen
-Das Perens ein Diener und ihm Haupt etc. Das
-Können
-er ihm Diener sei, findet der Beichtvater im Bekommen,
-dass es genugsam jetzt mit der Schrift bewährt ist:
-Und in allen seinen Sprüchen, sich anders nicht
-Warmus aber Petrus
-erfunden hat/
-ein Haupt sei. Da begehren, obwohl Schrift um Da
-Mißend
-liegt der Haft, das müsst Ihr beweisen. Zum
-anderen, dass er sich beklagt, er mag unserer
-Antworten nicht fassen, beenuckt uns umständlich
-da seine lange Rede gestern getan, haben wir
-müssen fassen und verantworten,
-Zu Ht. Vater
-Als der heilige Sankt Peter, möge geheißen werden
-Mein Haupt, ist genug klar, Pester hat mir Marti-
-buer das nachgegeben, dass Saul mag recht genannt
-werden ein Haupt in der Schrift von Regierung
-und Gewalt wegen seines Königtums. Dass mein
-Sankt Porter die Gewalt empfangen habe, solche
-Regierung wäre die Schafe Christi, zu wem, dassel-
-binnen mag bewährt werden, vorss. Olaren, Texten, nämlich
+in einem Reich zugleich ein Herzog und ein Diener sein soll: Hält man dieses Gleichnis gegen unsere Sache, so will er damit beweisen, dass Petrus ein Diener und ein Haupt ist. Dass er ein Diener ist, wird der Beichtvater nicht leugnen können, da es jetzt genügend mit der Schrift bewiesen ist und sich auch in allen seinen Sprüchen nicht anders befunden hat. Warum aber Petrus ein Haupt sein soll, dafür verlangen wir eine Schriftstelle; da liegt der Haken, das müsst Ihr beweisen.
+
+Zum andern, dass er sich beklagt, er könne unsere Antworten nicht fassen, das scheint uns unbillig; denn seine lange Rede, die er gestern gehalten hat, haben wir auch fassen und beantworten müssen.
+
+**Beichtvater**
+
+Dass der heilige St. Peter ein Haupt geheissen werden kann, ist klar genug. Gestern hat mir Martin Bucer zugestanden, dass Saul in der Schrift zu Recht ein Haupt genannt werden kann, wegen der Regierung und Gewalt seines Königreichs. Dass nun St. Peter die Gewalt empfangen hat, eine solche Regierung über die Schafe Christi auszuüben, das kann aus klaren Texten bewiesen werden, nämlich

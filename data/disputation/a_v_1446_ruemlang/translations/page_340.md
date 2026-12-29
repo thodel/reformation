@@ -1,0 +1,7 @@
+# Seite 340
+
+die so lauten: «Und er hat genommen den Kelch, hat Dank gesagt und ihnen gegeben und gesprochen: Trinkt alle davon. Das ist mein Blut des Neuen Testaments, welches für viele vergossen wird zur Verzeihung der Sünde.» In diesen Worten glauben wir, dass das mit ausgeteilt sei, was die Worte anzeigen, und dass das wesentlich sei, wie es der Herr genannt hat. Denn wie das Blut Christi ausgegossen worden ist zur Verzeihung der Sünde und das, was sie getrunken haben, das Blut des Neuen Testaments genannt worden ist, in gleicher Weise haben wir, um Mose und Christus zu vergleichen, Ex 24, wo er das Buch des Bundes genommen und es gelesen hat vor den Ohren des Volkes, die da gesagt haben: «Alle Dinge, die der Herr geredet hat, wollen wir tun und werden gehorsam.» Da hat er das Blut genommen und in das Volk ausgesprengt und gesagt: «Das ist das Blut des Bundes, welchen Gott mit euch getroffen hat über alle diese Worte.» Aus welchem allem, damit auch die Figur dem gleich sei, was sie bedeutet hat: Wie da wesentliches Blut gewesen ist, so hat Christus im Licht und in der Wahrheit geredet: «Das ist mein Blut.» Deshalb, wie die Worte lauten, aus der Allmacht und Wahrheit Christi, verstehen wir, dass solches nach dem Wortlaut wesentlich sei.
+
+**Oekolampad**
+
+Aus der Antwort, die gegeben worden ist über die Worte «Das ist mein Leib», wo auch Figuren des alten Gesetzes angeführt worden sind, hätte man auch hier Antwort empfangen haben können, und es wäre recht und billig,

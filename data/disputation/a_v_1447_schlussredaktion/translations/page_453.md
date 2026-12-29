@@ -1,37 +1,5 @@
 # Seite 453
 
-# in solchen
-Dinge benötigt
-haben,
-will ich auf Paulus und dessen Wert, Christi
-Händen
-besonders,
-von der Figur anzeigen und
-von der Erinnerung oder Nützlichkeit des Fleisches
-Christi leiblichen Wesens und der Figur oder Be-
-Das Paulus sagt,
-dieses halb, zeige ich an
-zum Hebräer am 10. Kapitel: Das Gesetz hat den
-Schatten gehabt der zukünftigen Güter und nicht
-ein eigentliches Bild, der Dinge. In den
-Worten Pauli vermerken wir, dass die Dinge,
-die im alten Testament bedeutet haben, anders
-gewesen sind, denn sie sind nur Schatten gewesen.
-Deshalb, was dort leiblich gewesen ist, muss
-hier geistlich sein, so doch Christus das Licht,
-das Leben und die Wahrheit ist. Das nun das
-Lamm getötet und leiblich gegessen wird, zeigt uns
-an, dass der Herr Christus Jesus getötet, von uns geist-
-lich, gegessen muss werden. Das ist, auf Ihn ver-
-traut, und so wer dem Leiblichen müsse Leiblichen
-geantwortet werden, würden gar viel ungestillter
-Dinge müssen nachgelassen werden in Christo.
-Dess
-geschehen, davon hier mit zu sagen ist.
-Worten Christi halte ich erstlich an, wie er
-Ich bin das Brot
-sagt Johannes, am 6. Kapitel:
-des Lebens. Welcher zu mir kommt, den wird
-nimmermehr hungern. Hier ist offenbar, dass
-Christus durch das Wort zu mir kommen, ver-
-statt, in mich vertrauen und glauben, auf den.
+will ich aus Paulus und den Worten Christi selbst, unseres Heilands, von der Figur etwas anzeigen und von der Erinnerung oder dem Nutzen, das Fleisch Christi leiblich zu essen. Und was die Figur oder Bedeutung betrifft, zeige ich an, dass Paulus in Hebr 10 schreibt: «Das Gesetz hat den Schatten der künftigen Güter gehabt und nicht ein eigentliches Bild der Dinge.» In den Worten des Paulus merken wir, dass die Dinge, die im Alten Testament etwas bedeutet haben, nicht solche Dinge bedeutet haben, wie sie selbst gewesen sind; denn sie sind nur Schatten gewesen. Deshalb muss, was dort leiblich gewesen ist, hier geistlich sein, da doch Christus das Licht, das Leben und die Wahrheit ist. Dass nun das Lamm getötet und leiblich gegessen worden ist, zeigt uns an, dass der getötete Herr Christus Jesus von uns geistlich gegessen werden muss, das heisst, dass auf ihn vertraut wird. Denn sofern dem Leiblichen leiblich entsprochen werden müsste, würden gar viele ungeschickte Dinge in Christus Jesus zugelassen werden müssen, von denen hier nicht zu reden ist.
+
+Was die Worte Christi betrifft, zeige ich zuerst an, wie er in Joh 6 sagt: «Ich bin das Brot des Lebens; wer zu mir kommt, den wird nimmermehr hungern.» Hier ist offenbar, dass Christus unter dem Wort «zu mir kommen» versteht: auf mich vertrauen und an mich glauben,

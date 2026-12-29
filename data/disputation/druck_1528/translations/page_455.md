@@ -1,13 +1,11 @@
-Seite CCXX  
+# Seite 455
 
-**Schlußrede.**  
+und der dortigen Welt und spricht: Sie werde weder hier noch dort vergeben, für «niemals»; und es ist «periphrasis ipsius nunquam» (eine Umschreibung von «niemals»). Wir überlassen unsere Lehre und unser Verständnis auch allen Christgläubigen und nicht der päpstlichen Kirche zum Urteil.
 
-Und dort spricht die Welt. Sie wird weder hier noch dort nach Belieben für niemanden sein; es gibt keine Peripherie mehr. Unser Lehr‑ und Verständnisschatz wird allen christlichen Gläubigen empfohlen und nicht der baptistischen Kirche zur Verurteilung vorgelegt.  
+**Buchstab**
 
-**Buchstab.**  
+Die Ämter, die für die Toten nachträglich geschehen, haben auch zum Teil einen Grund in den Büchern Moses, von Herrn Berchtold ein wenig erwähnt. Gen 49 wird angezeigt, wie Joseph das Begräbnis seines Vaters im Land Kanaan mit grosser Klage sieben Tage begangen hat. Darum ist es der Schrift nicht zuwider, den Toten auch den Siebten nachzuhalten. Als Mose und Aaron gestorben sind, ist jeder von ihnen dreissig Tage von den Kindern Israels beweint worden, Num 20 und Dtn 34. Es ist ihr daher nicht zuwider, auch den Dreissigsten zu halten. Dass aber die heiligen Apostel nicht Jahrzeiten begangen haben, darüber muss man sich nicht wundern. Denn sie mussten in alle Welt ausgehen, um das Evangelium zu verkünden, damit auch die Prophezeiung erfüllt würde, die der Prophet David gesprochen hat: «In alles Erdreich ist ihr Schall ausgegangen», Ps 18. Es ist aber solches bald nach ihren Zeiten angefangen worden. Dieses Zeugnis lasse ich weg, denn es gilt jetzt nichts; Lukas hat ja nicht beschreiben können, was hundert oder zweihundert Jahre nach ihm geschehen ist.
 
-Die Ämter so die Toten nach Beschluss und auch zum Teil Grund in den Büchern Moses von Herrn Berchtold ein wenig gemeldet. Genesis 49 wird angezeigt, wie Joseph die Begierde seines Vaters im Kanaan ertrank, mit großer Klage; sieben Tage begangen, darum ist die Schrift nicht widersprüchlich, die Toten nach und auch Sippen zu halten. So Moses und Aaron sind gestorben, jedoch weder dreißig Tage von den Kindern Israel beklagt worden. Numeri 20, Deuteronomium 34. Welche nicht widersprüchlich ist, auch die Dreißigsten zu halten. Das aber die heiligen Apostel nicht haben, Jargit begangen, ist sich nicht zu verwundern; dann müssen sie in alle Welt hinausgehen, das Evangelium zu verkünden, damit es erfüllt wird, die Prophezeiung, die der Prophet David gesprochen hat. In allem Ertrinken ist hinausgegangen, getönt. Psalm 18. Es ist aber so bald nach euren Zeiten angefangen, die selbe Kunst ich verließ, dann war es einmal nicht gilt: dann Lucas hat nicht können beschreiben, was in hundert oder zweihundert Jahren nach ihm geschehen ist.  
+**Berchtold Haller**
 
-**Berchtoldus**  
-
-Alles das der Schülmeister hervorbringt, bewahrt dein Sagstuer. Das Bekenntnis von Klage, so er es aus dem Alten Testament hervorbringt, ist nicht …
+Alles, was der Schulmeister vorbringt, beweist kein Fegfeuer. Das Bestatten und Klagen, das er aus dem Alten Testament vorbringt, ist nicht geschehen,

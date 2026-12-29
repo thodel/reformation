@@ -1,11 +1,13 @@
-Seite 178  
-Schlußred. CLXXVIII  
-Buchstab.  
+# Seite 371
 
-[V]ff den Anfang hern Berchtolden, gestern angezogen, will ich von dem Kürzesten, ohne alles widerzuantworten. Sag also: Sie sprich am Anfang gemalt, sind ein Teil in der dritten und ein Teil in der sechsten Schlußrede begriffen, darum ich sie weiß, will ich lassen zu verantworten. Das aber das Maß für ein gutes Werk geachtet wird, beschließt gleich wie auch mit anderen Sakramenten. Die bösen Priester will ich auch nicht beantworten. Das aber die Priester mit Helfern sind, ist der Schrift nicht zu widersprechen, so auch alle Menschen schuldig sind, füreinander zu bitten, Jakob v. und allenthalben. Ich achte auch nicht, dass kein christlicher Mensch Christus’ Lehre zu schwächen, sondern viel mehr zu öffnen, geneigt zu sein. Wenn alles, so zum Einsatz des Nachtmahls gegangen, nicht böse, sondern gut und loblich ist, und alles, so Gott zu loben und Ehr zu beschließen, seinem Wort entgegen nicht zu widersprechen, soll man bleiben. Durch Kraft der Sprüche S. Paulus zu den Philippern, am III und IV. In der andern Suche am 77. Schlußrede genügsam angezeigt und erläutert.  
+**Buchstab**
 
-Butzer  
+Auf den Anfang von Herrn Berchtold, gestern angeführt, will ich aufs Kürzeste ohne alles Widerreden antworten. Ich sage so: Die am Anfang gemeldeten Sprüche sind zu einem Teil in der dritten und zu einem Teil in der sechsten Schlussrede begriffen, darum unterlasse ich es diesmal, sie zu beantworten. Dass aber die Messe für ein gutes Werk geachtet wird, geschieht gleich wie auch bei anderen Sakramenten. Die bösen Priester will ich auch nicht verantworten. Dass aber die Priester Mithelfer seien, ist der Schrift nicht zuwider, da auch alle Menschen schuldig sind, füreinander zu bitten, Jak 5 und allenthalben. Ich meine auch nicht, dass irgendein christlicher Mensch geneigt sei, Christus seine Lehre zu schwächen, sondern vielmehr, sie zu mehren. Denn alles, was zu der Einsetzung des Nachtmahls hinzugetan worden ist, ist nicht böse, sondern gut und löblich, und alles, was Gott zu Lob und Ehre geschieht, seinem Wort nicht geradewegs zuwider, soll man bleiben lassen, kraft der Sprüche des heiligen Paulus Phil 3 und 4, in der zweiten Schlussrede genügend angezeigt und erläutert.
 
-[F]ür einen andern sollen wir bitten, das jedoch nicht, dass das Maß in dem durch das vermeintliche Wiederopfer Gott lästert, ein gutes Werk sei. Es sind auch die Zusätze zum Nachtmahl, durch die bischöflichen Getan, böse und der Ehre Gottes zuwider, wie in der Erklärung dieser Schlußrede, unser Bruder Berchtold, genügsam angezeigt hat. Das andere ist in Handlung der Suche am 78., andern Schlußrede, auch genügsam erklärt, und 79. Blatt.  
+[Rand: Siehe am 77. Blatt.]
 
-Yy ij
+**Bucer**
+
+Füreinander sollen wir bitten; das beweist aber nicht, dass die Messe, in der durch das vermeinte Wiederopfern Gott gelästert wird, ein gutes Werk sei. Es sind auch die Zusätze zum Nachtmahl, durch die Päpstlichen gemacht, böse und der Ehre Gottes zuwider, wie in der Erklärung dieser Schlussrede unser Bruder Berchtold genügend angezeigt hat. Das andere ist in der Verhandlung der zweiten Schlussrede auch genügend erklärt.
+
+[Rand: Siehe am 78. und 79. Blatt.]

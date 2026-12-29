@@ -1,15 +1,3 @@
-Seite [71]  
+# Seite 160
 
-Der andere, fernab von unseren Bischöfen und Lehrmeistern, und von deinen anderen, weder im Himmel noch auf Erden, bekennen wir: In diesem bleiben wir, deinem anderen Stand. Wir hören, dass dieser Artikel gewissenhaft und mit gewichtiger Schrift erläutert ist und völlig unverzerrt von denen, die von Gott gelehrt sind. Durch welchen nun der andere Artikel – Luther also – die Kirche Christi nicht Gesetz noch Gebot an Gottes Wort macht, soll man zuerst verstehen, in welchen Dingen unsere eigene Seligkeit antritt.  
-
-Zum anderen reden wir hier nicht von Satzungen, Landesrechten oder Verordnungen, die das Leben und das Gut anregen, wo solche nicht gegen Gott sind.  
-
-Zum dritten reden wir hier von Satzungen, die den göttlichen Willen offenbaren und das göttliche Gesetz, das dein bloß natürlicher Mensch erkennen kann.  
-
-j. zun Corinth. am ij. – besonders solche Gedanken sind wie vier von den Gedanken Gottes, wie Himmel und Erde.  
-
-Esaie am lv. – darum der eine Sohn, der da ist im Schoß des Vaters, Johannes am j. Hatt allein uns den Müßig offenbaren, welchen die Stimm v. der Wolken‑Zugnis gegeben hat.  
-
-Matth. am xvii. – das ist mein geliebter Sohn, in welchem ich ein Wohlgefallen habe; den sollen wir hören, welcher einiger Sohn, den seinen hat verboten, das sich nicht lassen soll, Meister nennen von Erde, auch keinen anderen Meister bekennen; dann allein — Matth. am xxii. – er hat auch den Sünden‑Beulen, das sie nicht anders predigen und lehren sollen; dann dass er ihnen Gebote hat — Matth. am letzten.  
-
-Darum halten wir im nachfolgenden Teil diesen anderen Artikel fest: das aller Menschen Satzungen, so man nennt das Kirchengesetz, uns nicht weiter bindet; denn sie sind im göttlichen Wort gegründet und von Geboten sind; ja solche Satzungen …
+unseren Erhalter, unseren einzigen Bischof und Lehrmeister: den und keinen anderen, weder im Himmel noch auf Erden, bekennen wir, in diesem bleiben wir, keines anderen Stimme hören wir, wie denn dieser Artikel genügend mit gewaltiger Schrift erläutert ist, und ganz unbezweifelt bei denen, die von Gott gelehrt sind. Daraus folgt nun der zweite Artikel, der so lautet: Die Kirche Christi macht nicht Gesetz noch Gebot ohne Gottes Wort. Das soll man erstens verstehen von den Dingen, die die Seligkeit unserer Seele betreffen. Zum zweiten reden wir hier auch nicht von Stadtsatzungen, Landrechten oder Verordnungen, die Leib und Gut betreffen, wo solche nicht gegen Gott sind. Zum dritten: Wir reden hier von Satzungen, die uns den göttlichen Willen und das göttliche Gefallen eröffnen, das kein bloss natürlicher Mensch erkennen kann, 1 Kor 2, sondern die Gedanken eines solchen sind so fern von den Gedanken Gottes wie Himmel und Erde, Jes 55. Darum hat allein der einzige Sohn, der da im Schoss des Vaters ist, Joh 1, uns das offenbaren müssen, dem die Stimme aus der Wolke Zeugnis gegeben hat, Mt 17: «Dies ist mein geliebter Sohn, an dem ich Wohlgefallen habe; den sollt ihr hören.» Dieser einzige Sohn hat den Seinen verboten, sich auf Erden Meister nennen zu lassen und auch einen anderen Meister anzuerkennen als ihn allein, Mt 23. Er hat auch den Seinen befohlen, dass sie nichts anderes predigen und lehren sollen, als was er ihnen geboten hat, Mt, letztes Kapitel. Darum halten wir im nachfolgenden Teil dieses zweiten Artikels, dass alle Menschensatzungen, die man Kirchengebote nennt, uns nicht weiter binden, als sie im göttlichen Wort gegründet und geboten sind. Ja, solche Satzungen

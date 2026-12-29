@@ -1,9 +1,11 @@
-Seite [X]  
-**Die erste**  
-Er besitzt in allem den höchsten Rang. Wenn ich jedoch bereits einen anderen „Haupt‑“ unter ihm bekenne oder andere Hauptsätze aus eingeführten Schriften anführe, dann wird die Partei – wie Zwingli es gestern öffentlich bekennt und verachtet – dass die Herren Franz und Berchtoldus Haller hier zu Bern für zwei Bischöfe eingesetzt werden sollen. Deshalb ist Christus ebenfalls ein Haupt, das eingesetzt wird; dadurch wird seine Ehre nicht gemindert, auch wenn die Herren Franz und Berchtoldus bereits Bischöfe heißen. So meine ich auch, dass die übrigen Hauptsätze nach meinem Verständnis ebenfalls gelten.  
+# Seite 140
 
-**Berchtoldus**  
-Es ist nun oft gesagt worden, dass ein Haupt der Kirche sein soll, das lebendig und heilig macht. Christus allein vermag das; keine Kreatur kann es, und doch verachtet unser Gegenüber alles, was neben Christus ein weiteres Haupt der Kirche geben will, das geschenkt werden soll, wie die, die die Ehre Gottes suchen. Ich habe darüber nicht mit dem Sänger zu tun, besonders nicht mit der Wahrheit; das Wort ist an die Christen gerichtet.  
+er hat in allem den obersten Stand. Und wenn ich schon ein anderes Haupt unter ihm bekenne oder andere Häupter aus der eingeführten Schrift – denn Eure Partei, nämlich Zwingli, hat gestern öffentlich bekannt und zugestanden, dass Meister Franz und Berchtold Haller hier zu Bern wohl zwei Bischöfe genannt werden können. Wenn nun Christus auch ein Haupt [?] genannt wird, so wird darum seine Ehre nicht gemindert, obschon Meister Franz und Berchtold Bischöfe heissen. So meine ich, nach meinem Verständnis sei es auch mit den Häuptern.
 
-**Senger**  
-Der spricht halb von mir angezogen, ist die Schrift, die halb die Ober‑, hat Herr Berchtold mir geantwortet. Sie dienen allein der weltlichen Ober‑; das meine ich nicht: dann Paulus zu den Hebräern. Im letzten Kapitel, höher von den Fürsten gesprochen, die das Wort Gottes verkünden durch den Spruch in den Geschichten der Propheten. Im xx. Kapitel durch mich angezogen: darum lasse ich mich von den christlichen Lesern leiten. Berch.
+**Berchtold Haller**
+
+Es ist nun so oft gesagt worden, dass ein Haupt der Kirche zu sein heisst, sie lebendig und heil zu machen. Da das nun Christus allein vermag und keine Kreatur, und doch unsere Gegenpartei alles versucht, um der Kirche neben Christus ein anderes Haupt zu geben, und doch angesehen sein will als solche, die auch die Ehre Gottes suchen, so habe ich hierüber nicht dem Sänger zur Schmach, sondern der Wahrheit zugute das Urteil der Christen angerufen.
+
+**Sänger**
+
+Was die Sprüche betrifft, die ich aus der Schrift wegen der Obrigkeit angeführt habe, hat mir Herr Berchtold geantwortet, sie dienten allein auf die weltliche Obrigkeit. Ich meine nein; denn Paulus redet Hebr, letztes Kapitel, ganz deutlich von den Vorgesetzten, die das Wort Gottes verkünden, durch den Spruch Apg 20, den ich angeführt habe. Darum verlasse ich mich auf den christlichen Leser.

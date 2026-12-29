@@ -1,19 +1,5 @@
 # Seite 348
 
-146
-Die dritte Schlussrede
-sein, durch den Glauben, und gehe nicht aus den Wirken
-Zum Euren, will Gott daraus nicht, dass wir
-kann,
-müssig gehen, und alles Gutes zu tun unterlassend,
-Sondern wo wir glauben, und Gott herzlich vertrau-
-en, werden die Werke Gottes nicht ausbleiben. Darum
-fromme Christen, so trösten euch allein der Gnade Got-
-tes, der Gerechtigkeit und vollkommenen Erlösung unseres
-Herrn Jesu Christi, und erkennen, dass alles das, da-
-mit ihr belegt sind, für die Sünde genug tun, und
-das Reich Gottes verdienen, es sei Ablass, wie Was-
-ser, kargen Brennen, f(a) In einer num, was dergleichen
-geschehen mag, stell vergeblich, und dem Tag des Leidens
-Christi, eine Lästerung, hiermit sei Gott Lob und Fr(iede),
-In Ewigkeit, Amen.
+**Die dritte Schlussrede**
+
+durch den Glauben, und ganz und gar nicht aus den Werken. Zum andern will Gott darum nicht, dass wir müssig gehen und unterlassen, irgendetwas Gutes zu tun; sondern wenn wir glauben und Gott herzlich vertrauen, werden die Werke Gottes nicht ausbleiben. Darum, fromme Christen, tröstet Euch allein der Gnade Gottes, der Gerechtigkeit und vollkommenen Erlösung unseres Herrn Jesus Christus, und erkennt, dass alles das, womit man Euch gelehrt hat, für die Sünde genugzutun und das Reich Gottes zu verdienen, es sei Ablass, Weihwasser, Kerzenbrennen, ja, in einer Summe, was dergleichen sein mag, ganz vergeblich und für den Schatz des Leidens Christi eine Lästerung ist. Hiermit sei Gott Lob und Ehre in Ewigkeit. Amen.

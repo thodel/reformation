@@ -1,0 +1,5 @@
+# Seite 258
+
+Christus und Petrus. Das beweise ich durch den Text Ex 4, wo Gott zu Mose spricht: «Aaron, der wird für dich zu dem Volk reden und wird dein Mund sein, du aber wirst sein Mund sein in den Dingen, die Gott betreffen.» Diese Figur wird in Christus und Petrus erfüllt. Das will ich aus dem heiligen Evangelium des Lukas, 22, beweisen, wo Gott der Herr gesprochen hat: «Simon, Simon, nimm wahr: Der Satan hat euch gefordert, dass er euch siebe wie den Weizen. Aber ich habe für dich gebeten, dass dein Glaube nicht aufhöre» etc.
+
+Hier haben wir offenkundig: Wie Mose ein Oberster der Synagoge gewesen ist […] gegenüber Gott dem Allmächtigen, so ist auch Christus das oberste Haupt der ganzen Christenheit in den Dingen, die Gott gegenüber verhandelt werden, wie er nämlich gesprochen hat, er wolle für ihn bitten, dass sein Glaube nicht aufhöre. Petrus aber wird mit dem Priester Aaron verglichen und durch ihn verstanden. Denn diesem war ja das israelitische Volk anbefohlen, während Mose auf den Berg Sinai ging,

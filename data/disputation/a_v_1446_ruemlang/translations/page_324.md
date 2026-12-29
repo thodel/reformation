@@ -1,0 +1,7 @@
+# Seite 324
+
+in Christus, stellen wir, um Verlängerung zu verhüten, den Akten und dem christlichen Leser anheim. Was dergleichen viel angeführt worden ist, als ob wir in Äusserlichem, ausserhalb des Vertrauens auf Christus, Trost suchen wollten: Dass wir ein Wort haben, das uns im äusserlichen Genuss versichere, wie dann Joh 6 steht, zuvor angeführt, darauf geben wir solche Antwort: Da in den Worten des Nachtmahls steht «welcher für euch gegeben wird» und «welches Blut für euch vergossen wird», in solchen seinen Worten verstehen wir, dass die Verheissung sei. So erwächst mit den Worten Christi und mit dem Äusserlichen, wenn es im rechten Geist und Glauben genossen wird, der Trost der Seelen. Die Einführung von Joh 6, «das Fleisch ist nicht nütze», wollen wir bis zu ihrer Zeit unbeantwortet lassen. Denn sollte uns in der Austeilung des Leibes Christi nicht Trost erwachsen oder zukommen, was für Trost hätten wir dann in dem sakramentlichen Brot, wie sie es nennen? Das andere aber, was angeführt wird, stellen wir um der Kürze willen dem christlichen Leser anheim.
+
+**Zwingli**
+
+Die angezeigten Worte «welcher für euch gegeben wird» und «welches für euch vergossen wird» beweisen so ganz und gar nicht, dass hier dem leiblichen Essen Vertröstung oder Ermahnung verheissen werde, dass sie sogar dagegen sind. Denn sie zeigen an, dass der Leib Christi und sein Blut für unsere Sünde in den Tod gegeben worden ist. Nun nimmt sein Tod niemandem die Sünde ab, ausser wenn auf ihn vertraut wird.

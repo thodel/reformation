@@ -1,30 +1,11 @@
-Seite LVII  
+# Seite 129
 
-**Schlußrede**  
-Herr Christus Petro, die Schlüssel in besonderer Weise verheißen,  
-bedeutet uns eine besondere Oberheit und Gewalt unter den Hirten.  
-Im 17. Kapitel hätte er jenem allen verheißen, nicht die Schlüssel,  
-sondern zu binden und zu entbinden.  
-Denn er muss nicht deshalb allein ein Hirte sein,  
-deshalb ist er ein Fürst, wie in einem Krieg ein oberster Hauptmann ist,  
-nicht das andere Hauptamt ebenfalls sein,  
-wie dann im *Centurio* ein Hauptmann gewesen ist,  
-und unter einem anderen Hauptmann nun ein bestimmter Hauptmann ist,  
-danach genugdarum ist, wie die Schrift dem Petro als einem Fürst besonders verheißen hat, die Schlüssel,  
-und die andere bestimmte Gewalt zu binden und zu entbinden.  
+Herr Christus dem Petrus die Schlüssel im Besonderen verheissen hat, bedeutet uns das eine besondere Obrigkeit und Gewalt unter den Hirten. In Kapitel 18 hat er ihnen allen verheissen, nicht die Schlüssel, sondern zu binden und zu entbinden. Daher muss er nicht darum allein ein Hirt sein, weil er ein vornehmerer ist; wie in einem Krieg ein oberster Hauptmann ist, nicht dass nicht andere auch Hauptleute seien; wie denn im Evangelium der Centurio ein Hauptmann gewesen ist unter einem anderen Hauptmann und nichtsdestoweniger ein Hauptmann war. Damit ist genügend aus der Schrift dargetan, dass dem Petrus als einem Vornehmeren im Besonderen die Schlüssel verheissen sind, und den anderen nichtsdestoweniger die Gewalt zu binden und zu entbinden.
 
-**Berchtoldus.**  
-[Initial M] Eyster Jacob überredet ist so unverständlich, dass  
-es keiner Antwort bedarf; die Schrift steht unrecht,  
-unsere Schlussrede steht unrecht, und das alles ist verantwortlich.  
-Das lasse ich mich an die Akten hier oben.  
+**Berchtold Haller**
 
-**Meyster Jacob Edlebach.**  
-[Initial H] Herr Berchtold, ich bin gerade gleicher Meinung, dass  
-ich mich halten und an die Akten lassen soll.  
-Nämlich habe ich genügsam dargelegt, dass ich hoffte, dass aus der  
-Schrift ein oberster Hirte hervorgeht, die Kirche notwendig wäre,  
-und dass alles jetzt gewährt hat für das 16. Jahrhundert,  
-oder von demselben Petro, von einer und von den anderen.  
-Dass meine Rede besteht, und wie mein Herr Genger sich  
-bezogen hat, also tue ich auch und will damit Bezug nehmen.
+Meister Jakob, Eure Rede ist so unausgetragen [?], dass sie keiner Antwort bedarf. Die Schrift steht aufrecht, unsere Schlussrede steht aufrecht, und es ist das alles beantwortet; dafür verlasse ich mich auf die obigen Akten.
+
+**Meister Jakob Edlibach**
+
+Herr Berchtold, ich bin gerade gleicher Meinung, dass ich mich an die Akten halten und auf sie verlassen will, nämlich dass ich, wie ich hoffe, genügend aus der Schrift dargetan habe, dass ein oberster Hirt für die Kirche notwendig ist und sei, wie es jetzt gewährt hat gegen fünfzehnhundert Jahre oder um diesen Zeitraum, von Petrus, von einem auf den anderen, was meine Rede bestätigt. Und wie mein Herr Sänger bezeugt hat, so tue ich es auch und will es damit bezeugt haben.

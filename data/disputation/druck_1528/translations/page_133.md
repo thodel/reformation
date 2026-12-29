@@ -1,23 +1,7 @@
-Seite LIX  
+# Seite 133
 
-Schlussrede.  
+letztes Kapitel, spricht Paulus wiederum zu ihnen: «Ich bin dreimal zu euch gekommen; komme ich wieder, so will ich euch nichts nachsehen.» Ein jeder Christ kann wohl bedenken, wie es ginge, wo die Ordnungen nicht wären und jeder machte, was er wollte. Auch spricht Paulus weiter, 1 Kor 12: In der Kirche sind «Gubernationes» (Regierungen). Wo nun Regierungen sind, da muss ein Oberer sein und einer, der regiert wird. Ebenso spricht der heilige Paulus Hebr, letztes Kapitel: «Seid eurer Vorgesetzten eingedenk, betrachtet das Ende ihres Lebens, folgt auch ihrem Glauben nach; seid euren Prälaten und Vorgesetzten gehorsam und seid ihnen unterwürfig, denn sie wachen für euch und müssen Gott Rechenschaft für euch geben.»
 
-Im ersten Kapitel spricht Paulus jedoch zu euch:  
-„Ich bin dreimal zu euch gekommen; ich komme noch; so will ich euch nun nicht mehr sehen.“  
+**Berchtold Haller**
 
-Möge jeder Christ wohl bedenken, wo die Ordnung nicht wäre; jeder würde tun, was er wolle, wie es geworden wäre.  
-
-Paulus spricht weiter, 2 Kor. XII, Kapitel. In der Kirche gibt es Regierungen; wo Regierungen sind, muss ein Oberster sein, von dem alles geregelt wird.  
-
-Zum Ende des Hebräerbriefes spricht der heilige Paulus:  
-„Sind euch Gedanken über das Gesetz gegeben, so achtet das Ende eures Lebens, folgt eurem Glauben: Seid gehorsam gegenüber den Prälaten und Gesetzgebern, seid unterwürfig; dann seid wachsam für euch selbst und müsst Gott für euch Rechnung geben.“  
-
-Berchtoldus.  
-
-Indem also Meister Niclaus anzieht, dass man offen sieht, dass er bekennt, Christus sei das einzige Haupt, das Leben und die Kraft, und er wolle das nicht verkennen, dass Christus unser Haupt, das Leben und die Kraft sei; er nehme jedoch nicht irgendeine Einladung, so spricht er nicht wie ein Apostel. Christus ist uns nicht ungleich geliebt, sondern vielmehr sind wir Christus gleich geliebt.  
-
-Zum anderen: Der Spruch zu Epheser, Kapitel 5, hat er im Selbst­gefällten mit nachfolgenden Worten, wie er dieselben haben will, verlassen.  
-
-Zu dritt: weil er Prälaten haben will in der Kirche und Oberste, so bringe hierfür die Schrift, was doch die Namen solcher Prälaten sind.  
-
-Zum vierten: Der Spruch aus dem ersten Brief an die Korinther, zu welchem er in beständiger Weise bekennt, ist es doch eine Frage des Apostels Paulus: Was wollt ihr? Soll ich mit der Rute zu euch kommen oder mit Liebe und sanftmütigem Geist? Was die Rute …
+In dem, was Meister Niklaus vom Einverleiben anführt, sieht man offen, dass er bekennt, dass Christus das einzige Haupt, Leben und Kraft ist, und doch nicht eingestehen will, dass Christus unser Haupt, Leben und Kraft sei, sondern er nennt das eine Einverleibung, während doch kein Apostel so redet, Christus sei uns einverleibt, sondern vielmehr: Wir sind Christus einverleibt usw. Zum andern: Den Spruch Eph 5 hat er sich selbst aufgelöst mit den nachfolgenden Worten, wiewohl er diese hat auslassen wollen. Zum dritten: Weil er Prälaten und Obere in der Kirche haben will, so bringe er aus der Schrift hervor, was denn die Namen solcher Prälaten seien. Zum vierten: Den Spruch 1 Kor zieht er in bestätigender Weise heran, während es doch eine Frage des Apostels Paulus ist: «Was wollt ihr? Soll ich mit der Rute zu euch kommen oder mit Liebe und sanftmütigem Geist?» Was die Rute

@@ -1,30 +1,9 @@
 # Seite 707
 
-Die achte Schlussfolgerung:
-Beten, vor welchen man Gott und die verstorbenen
-Heiligen hat verehrt, [obwohl] der lebendigen
-Heiligen hier auf Erden nicht geachtet [wurden], eben wir
-vorgesagte Schlussrede gepredigt.
-Johannes Buchstab.
-Der Bilder [wegen], dass die angebetet seien, oder zu fremd
-mit göttlicher Ehr' der Meinung wird, ob Gott will.
-Doktor Hein Christen Sin, wir haben im Alten Testament
-Exodus, Kapitel 25, als Moses zwei Cherubim ließ
-machen auf die Arche. Verglichen im Buch Segni
-Kapitel 7. Diese sind allemal für Bildnisse
-geachtet worden und nicht für Abgott, darum sind sie
-nicht verboten gewesen. Bezüglich der freien Schlange,
-die [weil] er ist gewesen als eine Figur und Zeichen, ist
-er [so] geblieben. Wer nach dem Ehr' angeboten ist worden,
-der hat ihn [die Schlange] Rechias, der König Juda, zerbrochen. 4.
-Könige, Kapitel 18. Darum wir christliche Leute
-stehen, dieweil wir die Erkenntnis Gottes haben und sei-
-ner Heiligen und aber sie nicht gesehen haben, mögen
-wir auch ihre Bildnisse haben, so Paulus spricht
-An die Römer, Kapitel 1, das unsichtbare Wesen Gottes wird
-ersehen, ende man [es] wahrnimmt bei den Geschichten
-der Schöpfung der Welt. Also wie wir den Töpfer
-nicht gesehen haben und aber die Geschöpfe sehen,
-zugleicherweis', so wir die Dinge nicht sehen, so durch
-die Bilder bedeutet werden, mögen wir derer zu Ge-
-dächtnis haben die Bilder.
+**Die achte Schlussrede**
+
+Götzen aufgerichtet sind, vor denen man Gott und die verstorbenen Heiligen verehrt hat, weshalb man die lebendigen Heiligen hier auf Erden nicht geachtet hat, haben wir die vorgenannte Schlussrede gepredigt.
+
+**Johannes Buchstab**
+
+Was die Bilder betrifft, dass sie anzubeten oder mit göttlicher Ehre zu ehren seien: Dieser Meinung wird, so Gott will, kein Christ sein. Wir haben im Alten Testament, Ex 25, dass Mose zwei Cherubim auf der Lade machen liess, desgleichen in 1 Kön 7. Diese sind allein als Bildnisse angesehen worden und nicht als Abgötter; darum sind sie nicht verboten gewesen. Ebenso die eherne Schlange: Solange sie eine Figur und ein Zeichen gewesen ist, ist sie geblieben; aber nachdem sie angebetet worden ist, hat Hiskija, der König von Juda, sie zerbrochen, 2 Kön 8. Darum können wir Christenmenschen, weil wir die Erkenntnis Gottes und seiner Heiligen haben, sie aber nicht gesehen haben, auch ihre Bildnisse haben. So spricht Paulus in Röm 1: «Das unsichtbare Wesen Gottes wird ersehen, wenn man es wahrnimmt an den Geschichten der Schöpfung der Welt.» Wie wir also den Schöpfer nicht gesehen haben, aber die Geschöpfe sehen, in gleicher Weise können wir, da wir die Dinge nicht sehen, die durch die Bilder bezeichnet werden, zu deren Gedächtnis die Bilder haben.

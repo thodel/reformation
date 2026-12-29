@@ -1,0 +1,7 @@
+# Seite 298
+
+**Dienstag vor Antonius, vor dem Imbiss**
+
+**Beichtvater, Bruder Alexius Grat**
+
+Im Namen Jesu, Amen. Ehrsame, ehrwürdige, weise und ihr alle versammelten frommen Christen! Gestern habe ich etliche Sprüche vorgehalten, um zu beweisen, dass die Christenmenschen schuldig wären, die Gebote der heiligen allgemeinen christlichen Kirche zu hören, nämlich Lk 10: «Wer euch hört, der hört mich» usw. Darauf wurde mir mit einer einschränkenden Rede geantwortet, als wäre das allein den Predigern gesagt. Diese Auslegung nehme ich nicht an. Denn mich dünkt, soll man die Prediger hören, so solle man mit gleichem und noch grösserem Recht schuldig sein, auch die Vorsteher und Regierenden zu hören, da doch geschrieben steht Apg 20, Hebr 12: «Seid gehorsam euren Vorgesetzten» usw. Zum andern wurde mir Antwort gegeben auf den Spruch, der geschrieben steht Mt 23, «Auf dem Stuhl Moses» usw., dass dieser verstanden werden sollte von der Beschwernis des alten Gesetzes. Ich meine, er solle zu Recht auch von dem verstanden werden, was aus der Schrift des Alten oder Neuen Testaments genommen ist, auch wenn es allein denselben Sinn hat und nicht die gleichen Worte, da doch der Herr seinen Jüngern gesagt hat, sie sollten es halten und tun. Es wurde mir auch ein Syllogismus gemacht, dass ein jeder, der gegen den Spruch Pauli, 1 Tim 4, Speisen verbiete, die Gott zum Genuss geschaffen hat, und ehelich zu werden, die Lehre der Teufel hätte usw. Darauf antworte ich so, zur Erklärung dessen, was gestern geredet worden ist: Wenn man spricht, ein jeder,

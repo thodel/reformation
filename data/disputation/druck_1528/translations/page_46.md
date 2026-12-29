@@ -1,10 +1,13 @@
-Bichauatter.  
-Die erste andere Schrift: dass Christus nicht ein einziger Haupt sei; dann, ob ihr bereits tausend Sprüche einführend von der leeren Amts‑ oder Dienstbarkeit des Wortes vorbringt, ihr aber das nicht probieren wollt; das Petrus oder jemand anderes ein Haupt […] so finde alle einführenden Sprüche verantwortet.  
+# Seite 46
 
-Udine name, sießer Herr Jesu, erwürdige, gütige, weise Herren; gefährt hat ich das erst, das Herr Berchtold mir gemeldet hat, der Dienstbarkeit halb oder Diener, wie sie sich dienend nehmen, genügsam verantwortet; ein König tut auch; ist denn noch ein König. Ist nichts unmöglich, das er gebracht hat; ob schon einer ist und genannt wird ein Oberer, und unter­tonlich zu­gehörig, gegen einen. Ein Herzog in einem königlichen Reich mag ebenfalls ein Unterton sein. Er ist auch ein Oberer, zu­gehörig dem König; so ist er ein Unterton:  
-sorgfältig gegen seine Untertonen lügen; so ist er ein Oberer und wird ein Haupt genannt; das ist eins.  
+andere Schriftstellen beweist, dass Christus nicht ein einziges Haupt sei. Denn wenn Ihr auch tausend Sprüche über das Lehramt oder den Dienst am Wort anführt, werdet Ihr doch nicht beweisen, dass Petrus oder jemand anders ein Haupt sei. Damit sind alle angeführten Sprüche beantwortet.
 
-Off das andere Zeichen wird; bezieh ich mich, ist mir nicht möglich, glaube ich, dass das wenige möglich ordentlich in dem Bilde zu fassen wäre; nun sind und gründlich von den Sachen nachfolgenden, so dass ich das nicht wohl behalten mag; aber der Herr Berchtold hat mir nochmals eröffnet, ich will darauf antworten.  
+**Beichtvater.**
 
-Berchtoldus.  
-Römische Christen, es hat einen kurzen Bescheid, die Gleichnisse, so er bringt; dass einer ein Herzog und ein Diener sei miteinander in einem Reich …
+In deinem Namen, süsser Herr Jesus. Ehrwürdige, günstige, weise Herren, gestern habe ich das Erste, was Herr Berchtold jetzt gesagt hat wegen des Dienstes oder der Diener, wie sie sich Diener nennen, genügend beantwortet: Das tut ein König auch und ist dennoch ein König. Es ist nichts Ungehöriges oder Unmögliches vorgebracht, wenn einer ein Oberer und ein Untertan ist und genannt wird, im Vergleich, nicht gegenüber ein und demselben. Ein Herzog in einem Königreich kann ein Untertan genannt werden. Er ist auch ein Oberer. Verglichen mit dem König ist er ein Untertan; verglichen mit seinen untertänigen Leuten ist er ein Oberer und wird ein Haupt genannt. Das ist das eine.
+
+Um auf das andere zu antworten, bezeuge ich: Es ist mir nicht möglich, ich glaube auch, dass es wenigen möglich ist, es geordnet im Kopf zu behalten, um es zu beantworten. Nun sind der Gründe und Ursachen, die hernach folgen, so viele, dass ich sie nicht gut behalten kann. Ich begehre aber, dass mir Herr Berchtold sie nochmals eröffne; dann will ich danach wieder antworten.
+
+**Berchtold.**
+
+Fromme Christen, das Gleichnis, das er vorbringt, dass einer ein Herzog und zugleich ein Diener in einem Reich sei, hat einen kurzen Bescheid,

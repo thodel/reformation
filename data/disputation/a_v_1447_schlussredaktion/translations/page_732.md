@@ -1,34 +1,9 @@
 # Seite 732
 
-8
-Leute
-Die. viiii. Schlussrede
-Ägypter werden nun mit Schlichtopfern und Gaben
-verehren, und werden Gott geloben, so ist mir bewusst,
-dass die Christen (die wir hier zu erkennen geben, unter
-den Ägyptern verstanden werden) nicht Vieh geschlachtet
-oder geopfert haben. Besonders habe sie sich selbst
-Gott geopfert, wie ad Romanos xii. [Kapitel]. So folgt
-auch, dass er [Paulus], gerade so wenig von Gelübden, die außerhalb
-des Glaubens sind, redet, als wenig er von
-viehischen Opfern redet. Er könnte aber figürlich reden,
-indem man mit den Worten, die man im alten Testament
-zu den äußeren Opfern gebraucht hat, im neuen Testament
-von den inneren redet, wie Paulus gar
-bräuchlich ist, voraus ad Hebräer etc. Das Argument
-a minori ad maius [vom Kleineren zum Größeren]: Sollte man dem Mensch-
-lichen Gelöbnis halten, so sollte man es auch Gott hal-
-ten, gilt hier nicht, denn sonst würde folgen,
-es soll niemand in dem Menschlichen vertrauen, und
-sollte man auch in Gott nicht vertrauen. Deshalb
-so der Glaube, der in einem einzigen Gott ist, die Gelübde
-erklärt, von denen wir hier reden, und aber wenn der-
-selbe Glaube, die Gelübde, die wir dann nächstens tun,
-beweist, denn je das gibt der Glaube an, dass
-das menschliche Getue und wahre Züge gegen den Nächst-
-en, so folgt nicht zu argumentieren, wie oben steht.
-Der anderen Orte halber verlassen wir uns auf
-die Schrift gläubig, und empfehlen dieselbe
-dem christlichen Leser.
-Johannes Bückstab,
-11
+**Die neunte Schlussrede**
+
+Ägypter werden ihn mit Schlachtopfern und Gaben verehren und werden Gott geloben» usw. Da nun gewiss ist, dass die Christen (die, wie wir hier gern anerkennen, unter den Ägyptern verstanden werden) kein Vieh geschlachtet und geopfert, sondern sich selbst Gott aufgeopfert haben, wie in Röm 12 steht, so folgt auch, dass Jesaja gerade so wenig von Gelübden redet, die ausserhalb des Glaubens sind, wie er von viehischen Opfern redet. Es sind aber bildliche Reden, wo man mit den Worten, die man im Alten Testament für die äusseren Opfer gebraucht hat, im Neuen Testament von den inneren redet, wie es bei Paulus sehr gebräuchlich ist, besonders in Hebr 10.
+
+Das Argument «a minori ad maius» (vom Kleineren zum Grösseren), wenn man dem Menschen Gelübde halten solle, so solle man sie auch Gott halten, gilt hier nichts. Denn sonst würde folgen: Es soll niemand auf einen Menschen vertrauen, also sollte man auch auf Gott nicht vertrauen. Da also der Glaube, der allein auf dem einen Gott steht, die Gelübde aufhebt, von denen wir hier reden, aber eben dieser Glaube die Gelübde, die wir dem Nächsten tun, befestigt – denn der Glaube gibt ja ein, dass der Mensch treu und wahrhaftig gegen seinen Nächsten sei –, so folgt nicht, dass man so argumentieren kann, wie oben steht. Was die anderen Stellen betrifft, verlassen wir uns auf die Schrift selbst und empfehlen sie dem christlichen Leser.
+
+**Johannes Buchstab**

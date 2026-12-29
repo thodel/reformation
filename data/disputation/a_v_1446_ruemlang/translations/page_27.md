@@ -1,54 +1,31 @@
 # Seite 27
 
-Kresidenz, die mir Herr Gloßheid mitgeteilt hat  
-Hans, das soll man glauben, vor ... zuvor disputieren  
-darauf will er bestehen,  
-NB. er hat zu gestatten, was die Christi Eöllen  
-dixit, alle hat der gebügen von ob an greifen  
-das von Gott  
-diesen haben  
-B. Weiß Fisch  
-rajus dixim zu Wien, Gottes  
-Berch: das, das das Inhalt und ...  
-Schrift dargelegt, die Sölle er umstoßen,  
-Hans, er will ihn mit Widerfechten und  
-will dabei bleiben, wie es des Kristelian  
-Kirche hält, und er hegt seinen Gläubiger dabei  
-will er bleiben, und er beim kaum geschrieben-  
-und hetz kun, und weiß keine, und  
-will das glauben, das Concilia genannten.  
-Hans von Murz appelliert,  
-Volkrich, der beläfft, approbiert  
-ma  
-Leonhard Mertt approbiert  
-Prior und Konvent zum Predigen der Stadt  
-Bern, von vermessend sich hundertig Zeptell  
-und will der für zu pflegen haben und will hoffen  
-Firma Gott zu und Gott zu gelegen,  
-erben auch Gericht Beschmeisser H. auch ein eigener Person erkennen und erst  
-für seinen ...  
-habe, dasselbe hoch allenigerichteten gesetzt Bestätigung der gestreiften und  
-gepredigt und was  
-hofft an allda geschickt glaubt mit das ein  
-lassen dagegen wetten  
-haben gemeint, die er bringen aber mit gemeinen  
-andererseits aber kein so kurz  
-Nun das Recht sein  
-das andere  
-hofft, weil  
-geremm, scripta-  
-geregen wenn.  
-Moryen wie pior  
-das er uns also,  
-Conal rett  
-der Prior, dass er mit anders  
-mit Bruder  
-wüsste doch das  
-sind  
-ge habe also er  
-Sryend aber nicht  
-allhier und will  
-Ihr Arr  
-Wirt  
-Geschrift  
-herlegen.
+Präsident: dass er mir Bescheid gebe [?] mit Schrift.
+
+Herr Hans: dass sein Glaube vor 1000 [?] Jahren disputiert worden sei; dabei wolle er bleiben.
+
+Berchtold: Er habe ihn gefragt, was die christliche Kirche sei.
+
+Er sagte: Alle Herzen der Gläubigen.
+
+Berchtold: ob er das Wort Gottes annehme. Er sagte: Ja.
+
+Berchtold: Wessen er sich tröste? Er sagte: Des Wortes Gottes.
+
+Berchtold: Den Inhalt und die genügende Schrift, die dargelegt sei, die solle er umstossen.
+
+Herr Hans: Er wolle ihn nicht anfechten und wolle dabei bleiben, wie es die christliche Kirche hält; und er habe seinen Glauben, dabei wolle er bleiben; und er habe keine Schrift, habe keine und wisse keine, und wolle das glauben, was das Konzil gemacht habe.
+
+Herr Hans von Murten: Approbavit (hat gebilligt).
+
+Herr Ulrich, der Helfer, billigt.
+
+Lienhart Mäder […]: Approbavit (hat gebilligt).
+
+Prior und Konvent zu den Predigern in der Stadt Bern: Sie seien nicht vermessen, sich dahinter zu stellen [?]; und er will ihn für seine Person halten und will sonst für niemanden geredet haben und gesteht ihn als gerecht zu.
+
+Der Lesemeister anerkennt den ersten Artikel für seine Person als christlich; er habe dasselbe Haupt immer gepredigt, und wenn er ein anderes Haupt gepredigt habe, so habe er die Obrigkeit gemeint, die durch Christus, das rechte Haupt, regiert wird. Auch eine eigene [?] Person anerkannte den ersten Artikel in Anbetracht der Bestätigung durch die Schrift und glaubt nicht, dass ein Christ dagegen geredet hat; er habe aber nichts anderes gemeint, als dass das andere Haupt wolle [?] proferieren […] (vorbringen).
+
+Herr Marx: wie der Prior, dass er auch so [denke].
+
+Prior: Damals redete der Prior, dass er nichts anderes wisse, als dass seine Mitbrüder ihn alle halten wie er. Sie seien aber nicht alle hier und wollen ihre Antwort schriftlich einlegen.

@@ -1,40 +1,9 @@
 # Seite 414
 
-**Text:**
+**Die vierte Schlussrede**
 
-sollen
-dass ihm
-Salles
-Lacheers
-antwint
-setzen
-Korceria
-Die wir schlussendlich
-173
-das alles weiß den Spruch nicht verfälschen wird, er steht
-für uns und lautet also: Der Kelch oder das Trance der
-Benediung, den wir benedeien, ist er nicht die Gemein-
-schaft des Bluts Christi und das Brot, das wir
-brechen, ist das nicht die Gemeinschaft des Leibes Christi?
-Ist wissend alle, so einen kleinen Verstand haben. Des gul-
-ischen, was notaria heißt, nämlich eine Gemeinschaft
-enturteilen. Alles sein Vornehmer, XV Cap. Paulus
-In gleicher Form das Wort gebraucht, so er spricht:
-Es hat Ers von Mazedonien und Achaia für gut an-
-gesehen, eine Gemeinschaft Zechend in die armen
-Heiligen, die da sind zu Jerusalem. Was ist Gemein-
-schaft, da anders dann eine Einteilung, dass sie
-den Armen hiefür wäten sind und in der II Ex.
-zum Thormthern am VIII Cap. (wird wärmend)
-rezipieren für eine Einteilung genommen, also auch hier:
-Der Kelch der Danksagung oder Benediktion ist
-eine Gemeinschaft, das ist eine Einteilung des Bluts,
-und das Brot, das wir brechen, ist eine Einteilung
-des Leibes Christi. Kann mir mein Herr Doktor mit
-Schriften erzwingen einen andern Verstand, so
-wollen wir ihn hören.
-Oecolampadius
-24
-Damit man auf der Bahn bleibt, so will ich sittlich
-Inrede sparen, bis auf seine Zeit. Wellet gerim das
-die Wiedertäufer, das auch dort, es will her-
+dass alle Welt den Spruch nicht fällen wird. Er steht für uns und lautet so: «Der Kelch oder Trank der Segnung, den wir segnen, ist er nicht die Gemeinschaft des Blutes Christi? Und das Brot, das wir brechen, ist das nicht die Gemeinschaft des Leibes Christi?» Alle, die ein wenig Verstand des Griechischen haben, wissen, was κοινωνία heisst, nämlich eine Gemeinschaft, eine Austeilung, wie Paulus Röm 15 in gleicher Form das Wort gebraucht hat, wo er spricht: «Es hat die von Mazedonien und Achaia für gut angesehen, eine Gemeinschaft zu tun an die armen Heiligen, die da zu Jerusalem sind.» Was ist «Gemeinschaft» da anderes als eine Austeilung, dass sie den Armen behilflich sein wollten? Und in 2 Kor 8 wird wiederum κοινωνία für eine Austeilung genommen. So auch hier: «Der Kelch der Danksagung oder Segnung ist eine Gemeinschaft», das heisst eine Austeilung des Blutes, und das Brot, das wir brechen, ist eine Austeilung des Leibes Christi. Kann nun mein Herr Doktor mit Schriftstellen einen anderen Sinn erzwingen, so wollen wir ihn hören.
+
+**Oekolampad**
+
+Damit man auf der Bahn bleibe, will ich etliche Einreden aufsparen bis auf ihre Zeit und wollte gern, dass die Gegenpartei das auch täte. Herr

@@ -1,0 +1,5 @@
+# Seite 151
+
+mein Leib», nicht [?] allein zwischen der Kirche zu Wittenberg und der von Zürich, sondern vielen anderen mehr. Wo aber das Vertrauen auf den einen Heiland Jesus gesetzt wird, da hat man das ewige Leben, Joh 6, und solche Entzweiungen können am Ende nicht schaden. Das Vertrauen auf Gott, welches das Leben der Erwählten ist, wird fortfahren und durch Gottes Geist noch vollkommen werden und niemals ein Ende nehmen.
+
+Gegen solches, das doch die schriftgemässe Wahrheit ist nach dem Wort: «Wer an mich glaubt, der hat das ewige Leben», hat der Provinzial aber ohne alle Schrift eine Einrede getan: Es sei nicht genug, dass einer glaube, dass ihn Christus erlöst habe. Er müsse dabei auch alles das glauben, was die allgemeine christliche Kirche geglaubt und angenommen hat, unter der er doch alle Getauften versteht, unter denen viele Verworfene sind, die nie einen Glauben geschmeckt haben. Er meint das damit zu beweisen, dass wir selbst bekennen, etliche Ketzer seien verdammt, die solches geglaubt haben. Dazu sagen wir Nein. Wer

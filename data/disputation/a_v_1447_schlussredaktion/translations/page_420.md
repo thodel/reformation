@@ -1,48 +1,13 @@
 # Seite 420
 
-haben
-Rechenschaft
-et vous (und euch)
-zwei
-of the (von dem/der)
-verhindern
-indem damit
-Ohamis r (unbekannt, evtl. Name oder Abkürzung)
-war
-und in dem
-nichts hilft
-Denn
-Sie
-1/2
-die vierte Schlussrede
-176
-Kapitel: Der Atem ist der Heilige Geist, darum
-auch die Orte nicht gleich sind, und wird sein Thron.
-Daraus kann man nichts erzwingen.
-Pfarrer von St. G.:
-Ich antworte kurz: Christus hat mehrmals die
-persönlichen geistlichen Dinge mit äußerlichem angezeigt.
-Als er das Evangelium, Lied seiner göttlichen
-Verheißung, eröffnet hat, ist Christus ein Mittler
-seines göttlichen Vaters dazu gewesen. Dergleichen
-doch die Opesbell (unbekannt, evtl. Name/Bezug) vom Spruch Johannes am XX. Kapitel.
-will ich damit in gleicher Würde zu den Worten
-Des Nathanael des Herrn dies ersetzen, in gleiche
-machen, sondern damit das Verständnis der Worte des
-Nachtmahls desto besser in Gleichmut "greiflich machen"
-und erklären und damit die Werte Johannes in
-gleiches Wesen neben diesen Wert des Nachtmahls
-einsetzen. Wollen wir also, dass in den
-Worten "nehmet und esset, das ist mein Leib" und
-"trinket alle daraus, das ist mein Blut" uns
-mitgeteilt werde?
-Bovinger:
-O, ihr Lieben Brüder, bekennt, dass diese Worte Johannis
-am XX. Kapitel "Jesus hat so angehaucht" und im gleichen sind
-Diesen Werten "Das ist mein Leib", und will
-aber damit bewiesen haben, dass die Werte sollen ver-
-standen werden, unter dem erst ist mein Leib
-so würde Ihm besser dienen, dass das Wasser in diesem
-Krug gefasst ist und zu Wein gemacht weder dies
-wollen hierher von dem Anblasen und
-Ort.
+**Die vierte Schlussrede**
+
+20: «Der Atem ist der Heilige Geist.» Darum sind auch die Stellen nicht gleich, und er wird seinen Tropus nicht daraus erzwingen können.
+
+**Pfarrer von St. Gallen**
+
+Ich antworte kurz: Christus hat mehrmals die göttlichen, geistlichen Dinge mit Äusserlichem angezeigt. Wie da er das Evangelium laut seiner göttlichen Verheissung eröffnet hat, ist Christus dazu ein Mittel seines göttlichen Vaters gewesen, desgleichen auch die Apostel. Vom Spruch Joh 20: Ich will damit diese Worte nicht in gleicher Würde den Worten des Nachtmahls des Herrn gleichmachen, sondern damit den Sinn der Worte des Nachtmahls desto besser im Gleichnis begreiflich machen und erklären, und damit die Worte des Johannes nicht als von gleichem Wesen neben die Worte des Nachtmahls einsetzen. Wir wollen es so, dass uns in den Worten «Nehmt und esst, das ist mein Leib, und trinkt alle daraus, das ist mein Blut» dies mitgeteilt werde.
+
+**Zwingli**
+
+Wenn unser Bruder bekennt, dass die Worte Joh 20, «Jesus hat sie angehaucht» etc., nicht gleich sind mit den Worten «Das ist mein Leib», und er damit aber bewiesen haben will, dass die Worte verstanden werden sollen als «Unter dem Brot ist mein Leib», so würde ihm besser dienen, dass das Wasser in die Krüge gefasst und zu Wein gemacht worden ist, als diese Stelle. Wir wollen hierbei von dem Anblasen und

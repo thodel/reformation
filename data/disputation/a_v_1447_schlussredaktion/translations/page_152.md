@@ -1,30 +1,5 @@
 # Seite 152
 
-Wie erstens beschlossen,
-59
-so Gott allein zu bestätigen gebe, wurde, in dem Be-
-harren, wolle, dass man die geistlichen Wort
-Christi fleißig wider die Einigkeit des Glaubens
-verstehen solle und lehre Trost bei den Sakramenten.
-Item verneusthet die wahre Miet-
-Setzungen
-scheidung Christi mit der Gottheit. Darnen
-hartnäckig gehandelt wird, so zwingt mich die
-Ehr Gottes und andere fromme Christen mit mir,
-dass wir des Teufels Orts dem Luther abstehen
-wie wir auch Gott und mit-
-müssen.
-tiefer gläubig sein sollen. Daneben aber, so
-lang er Prediger, dass Christus Jesus unser
-Zimmer Heiland sich, wollen wir ihn für unsern
-Bruder halten und ihm diesen Getumb ver-
-tragen. Denn Gott allein und nicht wir ihn
-des entledigen mögen. Will er aber und
-sein Haufen uns hier verwerfen, so freuen wir
-uns dessen, dass der Vater seinem Sohn Christo
-und nicht dem Luther, wie auch nicht dem
-Papst, das endliche Urteil zu gestellt hat.
-Unsre lieben Brüder genügt wohl, wo man
-des Sinns des Glaubens mit uns eins ist,
-denn freilich, dass wir alle nichts sind, und
-nicht durch Christum allem Fremd von
+**Die erste Schlussrede**
+
+die Gott allein zusteht, gegeben würde, darin beharren will, dass man die geistlichen Worte Christi fleischlich, gegen die Einigkeit des Glaubens, verstehen solle, und lehrt, Trost bei den Sakramenten zu suchen, ferner die wahre Menschheit Jesu Christi mit der Gottheit vermischt, wovon hernach gehandelt wird, so zwingt mich, und andere fromme Christen mit mir, die Ehre Gottes, dass wir an diesem Ort von Luther abstehen müssen, wie wir auch Gott und nicht Luther gläubig sein sollen. Daneben aber, solange er predigt, dass Christus Jesus unser einziger Heiland sei, wollen wir ihn für unseren Bruder halten und ihm diesen Irrtum nachsehen. Denn Gott allein, und nicht wir, kann ihn davon befreien. Will er aber und sein Haufen uns gar verwerfen, so freuen wir uns dessen, dass der Vater seinem Sohn Christus, und nicht dem Luther, wie auch nicht dem Papst, das endliche Urteil anheimgestellt hat. Unseren lieben Brüdern [?] genügt es wohl, wo man in der Summe des Glaubens mit uns eins ist, nämlich dass wir alle nichts sind und uns Gott durch Christus allein gerecht und

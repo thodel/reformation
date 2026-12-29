@@ -1,0 +1,5 @@
+# Seite 593
+
+und niemand anders für uns gestorben. Deshalb ist er allein ein Mittler: Zwischen Gott und dem Menschen ist Christus Jesus, Gott und Mensch, 1 Tim 2, durch welchen allein wir zum Vater kommen können, Joh 14, Eph 2. Darum sollen wir in allen unseren Anfechtungen und Beschwerden allein zu ihm laufen, rufen und schreien, wie er uns dann ermahnt, Mt 2 [?]. Denn er ist der einzige, an dem Gott, der himmlische Vater, sein Wohlgefallen hat, Mt 17. Darum soll kein anderer von uns Gläubigen als Fürsprecher angerufen werden als er allein.
+
+Da nun gegen so vielfältige helle Schrift unser einziger seliger Mittler und Seligmacher Jesus Christus jetzt lange Zeit nebenaus gestellt ist und ohne allen Grund der Schrift nicht allein vierzehn Nothelfer erdacht sind, ja man bei einem jeden elenden Bildstöcklein Trost und Hilfe gesucht hat, und die ganze Welt voll Abgötterei geworden ist, worauf dann Bischöfe und Pfaffen wenig geachtet, ja es mehr aufgerichtet und bestätigt haben, darum sind wir verursacht, diese Schlussrede, wie Ihr sie gehört habt, zu predigen.

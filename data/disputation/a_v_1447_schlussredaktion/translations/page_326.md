@@ -1,30 +1,11 @@
 # Seite 326
 
-135
-Die dritte Schlussfolgerung,
-Voochtoldus betreffend,
-Der allmächtige, ewige Gott, erweise uns durch seine Gnade,
-Der uns Not hat, die Wichtigkeit der ersten zweier Schlüsse:
-Reden, der wette uns führen, durch inneren Geist, zu wahren
-Verstand und Licht der dritten [Schlussfolgerung], welche also lautet:
-Christus ist unsere einzige Weisheit, Gerechtigkeit,
-Erlösung und Bezahlung für alle Welt und. Erst:
-hat ein anderer Verdienst, der verkennt, und Neigung tun
-vor die Rund' bekennen, ist Christum verleugnen.
-Die wohl diese Schlusswede co etar, und in göttlicher
-Schrift gegründet, das dich wohl zu verwundern,
-wie sie doch, von manchem gezweifelt möge werden.
-Weil aber Konil eigener Gerechtigkeit und eigenen
-Werken vertrauen, oder vertrauen lehren, an ihren
-Verdienst so hoch achten, dass freudiger Seligkeit gemaende
-oye, find wie verursacht, diese Schlussrede zustellen,
-welche Paulus.i. ad Corinthios. i.r also bezeugt:
-Christus Jesus ist uns geworden die Weisheit von
-prima 40
-Gott, die Gerechtigkeit, Heilmachung und Erlösung,
-auf dass, was euch rühmt, dem Herrn sich rühme.
-Hiermit begreift Paulus die ganze Summe unseres Le:
-bens, welches das in wüssen Werken, und so
-unter Lasten wird, dasselbe versöhnen und bezahlen
-Christus ist unsere Weisheit von Gott gesandt, dass
-er uns lehre mit Wort und Tat, die himmlische
+**Die dritte Schlussrede**
+
+**Berchtold Haller**
+
+Der allmächtige ewige Gott, der uns durch seine Gnade die Wahrheit der ersten zwei Schlussreden eröffnet hat, der wolle uns durch seinen Geist zu wahrem Verständnis und Licht der dritten führen, welche so lautet: Christus ist unsere einzige Weisheit, Gerechtigkeit, Erlösung und Bezahlung für die Sünde aller Welt. Deshalb heisst, ein anderes Verdienst der Seligkeit und Genugtun für die Sünde zu bekennen, Christus zu verleugnen.
+
+Wiewohl diese Schlussrede so klar und in göttlicher Schrift gegründet ist, dass es wohl zu verwundern ist, wie sie doch von manchem bezweifelt werden könne: Weil aber so viele der eigenen Gerechtigkeit und den eigenen Werken vertrauen oder vertrauen lehren oder ihr Verdienst so hoch achten, dass es der ewigen Seligkeit angemessen sei, sind wir veranlasst worden, diese Schlussrede aufzustellen, welche Paulus 1 Kor 1 so befestigt: Christus Jesus ist uns die Weisheit von Gott geworden, die Gerechtigkeit, Heilmachung und Erlösung, auf dass, wer sich rühmt, sich im Herrn rühme.
+
+Hiermit begreift Paulus die ganze Summe unseres Lebens, welches in Wissen und Werken besteht und darin, dasselbe, wenn es unterlassen wird, zu versöhnen und zu bezahlen. Christus ist unsere Weisheit, von Gott gesandt, dass er uns mit Wort und Tat lehre die himmlische

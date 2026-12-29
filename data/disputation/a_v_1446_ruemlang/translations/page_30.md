@@ -1,35 +1,5 @@
 # Seite 30
 
-30 bz  
-der  
-wie  
-vermi  
-29  
-Allen hat erfüllt, idem (derselbe) dort am  
-vierden, Kapitel, wir sollen die Wahrheit tun  
-und also in ihm wachsen durch alle Dinge  
-Der das Haupt aus welchem der ganze  
-Liebe zusammen geheftet und geknüpft durch  
-nach  
-einem jedes gleich, die Austreibung, die Wirkung  
-in, das Maß eines etlichen Glieds und also macht  
-das, zu nennen der Liebe, zur Erbauung seiner selbst  
-in der Liebe, idem dort am fünften Kapitel  
-Christus ist das Haupt vor den Kirchen und er ist der  
-Heralden Heilmacher ihrer Liebe, dieser Spruch und  
-dergleichen zeigend, dass Christus das Haupt ist  
-der Kirchen vom Einfluss des Hauptes zu den  
-Liebe der Kirchen, seit doch Baptista Dois .1. von  
-seiner vollen Hand war alle Gnade, Gnade um Gnade  
-Wenn das Gesetz ist durch Weisen geben (die  
-Gnade und Wahrheit, ist beschenkt durch Jesu Christus  
-und Paulus Sp.: 4. Einem etlichen aus uns, v. s.  
-Gnade geben nach dem Maß der Gabe Christi  
-aus den Sprüchen) und dergleichen ist klar, dass  
-zu bergen ist das Haupt der Kirchen und von ihm  
-einem ferneren Glied, beeinflusst das gnädig  
-leben, so aber, das Wortlich Vnicum weder in  
-denen noch der glatteren Sprüchen, nicht art stärker, so  
-zwiffelt der einfältig nicht unbedeutend, das fällt  
-das nicht ein untreu da verborgen ist, zu dem  
-ersten um der andern eigenschaftlichen Übungen
+allen erfüllt hat.» Ebenso daselbst im vierten Kapitel: «Wir sollen die Wahrheit tun und so in allen Dingen in ihm wachsen, der das Haupt ist, aus welchem der ganze Leib zusammengeheftet und geknüpft ist durch ein jedes Gelenk, nach der Austeilung, gemäss der Wirkung im Mass eines jeden Gliedes, und so macht er das Zunehmen des Leibes zur Erbauung seiner selbst in der Liebe.» Ebenso daselbst im fünften Kapitel: «Christus ist das Haupt der Kirche, und er ist der Heiland, der Heilmacher ihres Leibes.» Diese Sprüche und dergleichen zeigen an, dass Christus das Haupt der Kirche ist vom Einfluss des Hauptes in den Leib der Kirche. Es sagt Johannes der Täufer, Joh 1: «Von seiner Fülle haben wir alle Gnade um Gnade genommen; denn das Gesetz ist durch Mose gegeben, die Gnade und Wahrheit ist durch Jesus Christus geschehen.» Und Paulus, Eph 4: «Einem jeden von uns ist Gnade gegeben nach dem Mass der Begabung Christi.» Aus diesen Sprüchen und dergleichen ist klar, dass Christus das Haupt der Kirche ist und von ihm einem jeden Glied das gnadenreiche Leben einfliesst.
+
+Da aber das Wörtlein «unicum» (einzig) weder in diesen noch in dergleichen Sprüchen irgendwo steht, so zweifelt der Einfältige nicht zu Unrecht, ob da nicht vielleicht eine Untreue verborgen sei. Zum ersten um der anderen eigentümlichen Tätigkeiten

@@ -1,0 +1,7 @@
+# Seite 497
+
+mache, wie auch der Glaube des Petrus, ist das Wort Gottes, Joh 6: Wer auf mich vertraut, der hat ewiges Leben. Es ist aber genug gesagt, wie die Gläubigen Sünder seien und wie die Ungläubigen Sünder seien: die Gläubigen mit Scham und Schmerzen, aber mit unbezweifelter Hoffnung zu Gott, die Ungläubigen ohne Scham und Weh, aber mit Verzweiflung an Gott usw. Das Blut Christi reinigt uns von aller Sünde, spricht Johannes, 1 Joh 1. Gott wird auch einem jeden nach seinen Werken geben, aber je nachdem sie im Glauben oder Unglauben geschehen sind; und Gott wird seine eigene Gabe belohnen. Davon ist genug gesagt, und diese Stellen beweisen aber kein Fegfeuer.
+
+**Buchstab**
+
+Was den Glauben betrifft, lasse ich es bleiben, wie es früher auch in der dritten Schlussrede davon gesagt ist. Um die vorigen von mir eingeführten Sprüche zu bestätigen, finde ich bei dem Propheten Jesaja, Jes 43, secundum Septuaginta interpretes (nach den siebzig Übersetzern), spricht er so: Du sollst dich nicht fürchten, denn ich habe dich erlöst, ich habe dich mit deinem Namen berufen, du bist mein. Und wenn du durch das Wasser gehen wirst, so bin ich bei dir, und die Wasser werden dich nicht bedecken. Und wenn du durch das Feuer gehen wirst, so wirst du nicht verbrannt, und die Hitze wird dich nicht verbrennen. Denn ich bin der Herr, dein heiliger Gott Israel, dein Heilmacher usw. Desgleichen Jes 47 spricht er von den Chaldäern so: Die Glut des Feuers,

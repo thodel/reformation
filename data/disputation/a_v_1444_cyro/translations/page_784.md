@@ -1,0 +1,5 @@
+# Seite 784
+
+nach dem Inhalt der Worte, die gebraucht worden sind, eigentlich in die Schrift käme; und daraufhin sind die Schreiber mit Ernst aufgefordert worden, anzuzeigen, ob ihnen in der Sache etwas mangle. Bei ihnen hat man nichts anderes als gleichen Sinn und einhelligen Begriff erkundet und gefunden (wie sie denn von einer Sitzung zur andern ohne Verzug kollationiert und gegeneinandergehalten haben).
+
+Demnach haben meine gedachten Herren Präsidenten alle Akten, wie sie nach der Länge gestellt sind, den frommen, umsichtigen und weisen, meinen gnädigen Herren Schultheiss und Rat dieser Stadt Bern, zu ihren Händen hingegeben und überantworten wollen, um weiter mit ihnen nach ihrem guten Bedünken zu handeln. Und sie wollen so diese löbliche Disputation beschlossen und vollendet haben, doch mit dem Anhang: Wenn jemand aus der Zahl derer wäre, die disputiert haben, die meinten, ihre getanen Reden oder Argumente seien nicht genügend, wie sie sie geredet, in die Federn gekommen, und darin Mangel fänden, dass es diesen nochmals

@@ -1,0 +1,5 @@
+# Seite 683
+
+**Buchstab**
+
+Der Kürze wegen lasse ich es bei meiner vorigen Rede bleiben. Ich sage so: Christus hat uns geboten, Vater und Mutter zu ehren, Mk 7. Daraus folgt, dass er solches auch getan hat. Darum sollen auch wir Christen billigerweise die hochgelobte, keusche und ewige Jungfrau Maria ehren, damit sie auch uns ihrer Gnade teilhaftig mache, deren sie voll ist, Lk 1. Dafür haben wir eine Figur im Alten Testament: Batseba, die Mutter Salomos, ging zu ihrem Sohn Salomo, um etwas von ihm zu begehren. Salomo antwortete ihr und sprach: «Bitte, meine Mutter; denn es ist nicht recht, dass ich mein Angesicht von dir wende», 1 Kön 2 (3 Reg 2). Ja, vollkommen wird die Jungfrau Maria zu ihrem Sohn sprechen: «O König, wenn ich Gnade gefunden habe in deinen Augen und wenn es dir gefällt, so schenke mir die Seele, für die ich bitte, und mein Volk, für das ich ernstlich bitte.» Diese Figur wird Est 7 angezeigt. Hiermit will ich die Schlussrede von der Fürbitte der Heiligen beschlossen haben.

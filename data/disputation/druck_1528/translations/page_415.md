@@ -1,12 +1,17 @@
-Seite CC  
-Schlussrede.  
-Wort, mit allem, haben wir Menschen von Ertrich in der Vorsehung gewusst: viel mehr möge es sein, dass es im Himmel geschieht. Dann, wie Johannes im heiligen Evangelium schreibt, das ist das ewige Leben, dass ihr Gott erkennen sollt; so sollt ihr nun Gott im Himmel erkennen, wie ihr nicht andere Dinge in Christus erkennen wollt.  
+# Seite 415
 
-Zwingli.  
-Das Wort Johannes hat den Sinn, das führt zu dem ewigen Leben, zu Gott erkennen und zu Jesus Christus. Was dient aber das von der Schlussrede?  
+nicht alle Dinge von uns Menschen auf Erden gewusst haben in der Vorhölle, so können sie es doch viel mehr im Himmel wissen. Denn wie Johannes im heiligen Evangelium schreibt: «Das ist das ewige Leben, dass sie dich, den einigen Gott, erkennen.» Wenn sie nun Gott im Himmel erkennen, wie sollten sie nicht auch etliche andere Dinge in Christus erkennen?
 
-Gilg Durer  
-Der weidliche reiche Mann. Luz XV. gebeten hart in der Hölle für die von Ertrich; viel mehr sollen wir glauben, dass die überwelt im Himmel Gott für uns bitten möge.  
+**Zwingli**
 
-Zwingli.  
-Das Luz am XV. der Maß geschrieben ist ein leeres Wort; die abgesonderten, vergeblichen Bitten werden nicht erhört, ob sie gleich Bitten sind. Und das dient nur unserer Meinung, nicht jener; es ist ein Gleichnis. Gott hat sich selbst durch Abraham und durch den Lazarus vorgespiegelt; ein jeder, der Gott vertraut, soll dadurch vermögen, Gerechtigkeit zu erlangen. Durch den reichen Lazarus und die Kinder dieser Welt will ich zeigen, dass die von Gott Vertrauten, seit dieser Zeit in den Schoß und die Freude Gottes kommen; die aber nach ihrem Glück in dieser Zeit leben, werden ewiglich.
+Das Wort des Johannes hat den Sinn, dass dies zum ewigen Leben führe: Gott zu erkennen und Jesus Christus. Was dient das aber auf die Schlussrede?
+
+**Gilg Murer**
+
+Da der reiche Mann, Lk 16, in der Hölle für die auf Erden gebeten hat, sollen wir viel mehr glauben, dass die Auserwählten im Himmel Gott für uns bitten können.
+
+**Zwingli**
+
+Was Lk 16 in dieser Weise geschrieben ist, ist eine Anleitung und Lehre, dass die Abgeschiedenen vergeblich bitten und auch nicht erhört werden, auch wenn sie bitten. Und die Meinung dient uns und nicht ihnen, und es ist eine παραβολή (Gleichnis). Gott hat sich selbst durch Abraham vorgebildet, durch den Lazarus jeden, der auf Gott vertraut; denn so viel vermag צדקתו [?], «Cui robur est deus» (dem Gott die Stärke ist); durch den Reichen die Kinder dieser Welt. Und er will anzeigen, dass die, die auf Gott vertraut haben, von Stund an, wenn sie aus dieser Zeit scheiden, in den Schoss und die Freude Gottes kommen, die aber, die in dieser Zeit nach ihren Gelüsten leben, ewig
+
+[Rand: Lazuriah [?].]

@@ -1,0 +1,5 @@
+# Seite 345
+
+Ebenso: «Wer da mein Fleisch isst und mein Blut trinkt, der bleibt in mir und ich in ihm.» Ebenso: «Wer mich isst, der lebt auch um meinetwillen.» Hier wird ein notwendiges Essen angezeigt, das niemals schädlich, sondern allezeit nützlich und gut ist, während aber das Essen im Nachtmahl des Herrn frei ist, nicht erzwungen, nicht allezeit nützlich, sondern bisweilen schädlich. Es ist auch gegen unseren uralten, erlernten Glauben, der da spricht: «Er ist aufgefahren zu den Himmeln, sitzt zu der Rechten seines Vaters, ist zukünftig, zu richten Lebendige und Tote», wie wir das klar haben Apg 1: «Viri Galilaei» (Ihr Männer von Galiläa) usw. und Mt 24 und 25.
+
+Aus dem allem folgt, dass diese Worte: «Nehmt hin und esst, das ist mein Leib», desgleichen auch vom Trinkgeschirr, ein anderes Verständnis haben müssen, als wir ihnen bisher gegeben haben, nämlich dass solches nichts anderes als ein Lob und eine Danksagung für den Tod und die Erlösung Christi sei, wie denn klar durch Paulus 1 Kor 10 und 11 erhalten wird.

@@ -1,9 +1,11 @@
-# Seite 2  
+# Seite 2
 
-Akt der gehaltenen Disputation zu Bern, begonnen am sechsten Januar und 18 (xviij)  
-durch Eberhard Romiliger zu …  
-Der Vater gewährt …  
-Domeny v d …  
-Eberhard Romiliger, Stadt­schreiber zu Thun,  
-geben 3 …  
-oben
+Akten der gehaltenen Disputation zu Bern, angefangen am sechsten Tag Januar im Jahr 18 [?], durch Eberhard von Rümlang mit der Feder bewahrt [?].
+
+Domeny [?] […]
+
+Eberhard von Rümlang, Stadtschreiber zu Thun.
+
+Gegeben [?] 3 […]
+
+[…]

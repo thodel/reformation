@@ -1,0 +1,7 @@
+# Seite 299
+
+der dasselbe verbietet, hat die Lehre der Teufel, so gebe ich das in rechtem Verständnis zu: wer es nämlich in der Meinung tut, Verführung einzuführen, wie denn der heilige Paulus das anzeigt von den Ketzereien, die sich in künftiger Zeit erheben würden. Solche waren da die Manichäer, die die Speisen verboten und meinten, es wäre etwa ein Teil Gottes darin und dergleichen, wie man davon liest usw. Wer euch solches lehrt, lehrt nicht recht. Weiter, wenn man spricht «eure Kirche» und dadurch die christliche Gemeinde samt ihren Vorstehern meint, die nun seit so langer Zeit für die christliche Kirche gehalten worden ist, so ist es, so Gott will, nicht wahr. Denn wenn diese christliche Kirche auch an etlichen Tagen oder zur Zeit der Busse oder hoher Feste solche Speise verbietet, so geschieht auch das in einer göttlichen Meinung, die Christgläubigen bei den althergekommenen, angenommenen guten Übungen zu behalten. Dafür ist es ein gutes Zeichen, dass sie solche Speisen nicht allezeit verbietet, sondern für etliche Zeit. Was die Ehe betrifft, sage ich dazu, dass die christliche Kirche diese nicht geradewegs verbietet. Es könnte aber etwas dafür gehalten werden, weil sie die, die da geweiht werden sollen, nicht annimmt, wenn sie den Willen haben, ehelich zu werden, und die, die das gelobt haben, dazu drängt, dass sie das halten usw.
+
+**Martin Bucer**
+
+Was die Sprüche Lk 10, auch Mt 10, ebenso Mt 23 betrifft, die vom Beichtvater angeführt sind, verweise ich auf die gegebene

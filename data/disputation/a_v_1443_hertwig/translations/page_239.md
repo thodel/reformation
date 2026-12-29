@@ -1,0 +1,3 @@
+# Seite 239
+
+der Wille Gottes, so ist die ganze Welt schuldig, dasselbe anzunehmen. Die Kirche von Bern gebietet aber darum niemandem etwas, sondern Gott. Unsere Gegenpartei aber will dem Wort Gottes, das durch uns vorgetragen wird, nicht glauben. Wenn es daher irgendwo einen Petrus oder Jakobus gäbe, einen wahren Apostel Christi, so wollten wir unseren Gegnern zuliebe auch gern zu einem solchen kommen, um sein Zeugnis zu hören. Wo sind sie aber? Dass Herr Daniel sagt, der Papst sei dazu erwählt, ist nicht genug; er müsste auch Sankt Petrus' Geist haben. Denn der natürliche Mensch versteht von den göttlichen Dingen nichts, 1 Kor 2.

@@ -1,0 +1,3 @@
+# Seite 735
+
+nach dem Geist zu leben geneigt sind. Denn es steht geschrieben, Pred 12: «Die Jugend und der Wille sind nichtig.» Darum war es nötig, dass die, die einen solchen unerhörten, wahren evangelischen Glauben verkünden, sich ihren Lehren entsprechend verhalten. Was aber angeführt worden ist, die Ehe zu verbieten sei des Teufels Lehre, das gebe ich zu, in der Weise, wie die irrenden Marcioniten und Tatianiten es getan haben. Solches geschieht aber zu unseren Zeiten nicht, wie vorhin gesagt. Denn ich für meine Person kann nicht klagen, dass mir die Ehe so verboten gewesen sei; ich hätte sie mir aber selbst durch ein Gelübde verbieten können.

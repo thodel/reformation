@@ -1,30 +1,13 @@
 # Seite 90
 
-32
-Die erste Schlussrede
-behauptet, dass er den Heiden
-auch gegeben habe, einen Fünftel oder Zehnten
-welcher Text den vorherigen angezogenen Text
-erklärt und erläutert, und dann da nichts
-Widersprüchliches gefunden wird, wie ich hoffe.
-Berchtoldus
-Alexander, Pfarrer. Ihr stamt uns Gulden. Doch in uns,
-welche uns leiten
-ohne die Schrift,
-dass Christus einen Befehl gegeben hat, jeden
-Kirchhof oder Pfarrei, den Unverschämten
-welche Ausschließung
-Sünder zu verbannen
-mit ihr bringt eine kurze und bittere Kenntnis, damit
-des Lebens Beginen und Mutwillen getempt wird
-und der Sünder getrieben zu Erkenntnis schmer-
-zens der Sünde und seinen Geist sollen überwenden. Darum hemd
-Ihr noch nicht probiert irgendeine Gewalt, den die
-Kirche hart, nach ihrem Gefallen zu kränken, sondern
-ein Befehl mit den ruhigen Schäflein zu handeln /
-und bitte dich um Schrift, damit ihr anzeige
-dass ein anderer Haupt sich dann Christus, das auch
-Gewalt hat, die Kirchen zu verwalten.
-Pfarrer
-Als mein Herr Prediger spricht, ich höre
-mit ihm, mit allem mit ihm, sonders mit Dom
+**Die erste Schlussrede**
+
+keit lebte wie die Heiden, dass er diesen auch dem Feind oder Teufel übergeben habe. Dieser Text erklärt und erläutert den vorigen angeführten Text, und da wird dann nichts Widersprechendes gefunden, wie ich hoffe.
+
+**Berchtold**
+
+Herr Pfarrer, Ihr stimmt uns zu, doch nicht uns, sondern der Schrift, die uns lehrt, dass Christus einer jeden Kirchgemeinde oder Pfarrei den Auftrag gegeben hat, den unverschämten Sünder zu bannen. Diese Ausschliessung bringt ein Kreuz und Bitterkeit mit sich, damit die Begierde und der Mutwille des Leibes gedämpft wird und der Sünder zur Erkenntnis seiner Sünde gedrängt und sein Geist selig werde. Darum habt Ihr noch keine Gewalt bewiesen, die die Kirche hätte, um sie nach ihrem Gefallen zu gebrauchen, sondern einen Auftrag, wie mit den räudigen Schäflein zu verfahren ist. Und ich bitte Euch um eine Schriftstelle, mit der Ihr anzeigt, dass es ein anderes Haupt gibt als Christus, das auch Gewalt hat, die Kirche zu verwalten.
+
+**Pfarrer**
+
+Wenn mein Herr Prädikant sagt, ich halte es mit ihm: nicht allein mit ihm, sondern mit dem

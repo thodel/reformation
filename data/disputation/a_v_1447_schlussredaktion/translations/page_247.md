@@ -1,27 +1,9 @@
 # Seite 247
 
-Erlösung in Christus durch sein Blut. Weiterhin:
-In der ersten Epistel Petri, im ersten Kapitel: Christus
-hat uns erlöst in seinem Blut. Hiermit ist,
-meine ich, genug angezeigt, dass unsere
-lebendige christliche Kirche nicht allein nach
-der Gottheit, sondern auch nach der Mensch-
-heit und durch sein Unterleiden, Blutvergießen,
-Tod, sie formiert und aufgerichtet
-ist. Denn die Kirche, so vor der Zukunft Christi
-gestaltet
-gewesen ist,
-war nicht so lebendig,
-denn alle Glieder derselbigen Kirche waren
-noch im Zorn Gottes und noch nicht
-begnadet zur Seligkeit, sondern die, die
-starben, fuhren alle in den Kerker der Vorhölle.
-Berchtoldus.
-Meister Ulrich hat den anderen Spruch
-gegeben, im dreizehnten Kapitel, allein der
-weltlichen Obrigkeit zu geben, den Christen
-aber den Dienst göttlichen Worts. Also findet
-es sich selbst an Sprüchen, von Spruch in
-den Geschichten der Apostel, im zwanzigsten Kapitel.
-Ist erst gesagt.
-Stimper.
+Erlösung in Christus durch sein Blut.» Ebenso 1 Petr 1: «Christus hat uns erlöst in seinem Blut.» Hiermit meine ich, genug angezeigt zu haben, dass unsere lebendige christliche Kirche nicht allein nach der Gottheit, sondern auch nach der Menschheit und durch sein bitteres Leiden, Blutvergiessen und Sterben gebildet und aufgerichtet sei. Denn die Kirche, die vor der Ankunft Christi gewesen ist, war nicht in solcher Weise lebendig. Denn alle Glieder derselben Kirche waren noch im Zorn Gottes und noch nicht zur Seligkeit begnadet, sondern die da starben, fuhren alle in den Kerker der Vorhölle.
+
+**Berchtold Haller**
+
+Meister Ulrich hat den zweiten Spruch in Hebr 13 allein der weltlichen Obrigkeit zugeteilt, den ersten [?] aber dem Dienst des göttlichen Wortes. So findet es sich an den Sprüchen selbst. Von dem Spruch in Apg 20 ist eben erst gesprochen worden.
+
+**Senger**

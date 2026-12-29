@@ -1,39 +1,13 @@
-# Seite 48  
+# Seite 48
 
-bint  
-47  
+die heilige christliche Kirche selbst lehrt und regiert, auch zu einem tugendhaften Leben führt.
 
-Die heilige christliche Kirchenlehre und regt, für euch zu einem Eigentum,  
-lichen Läben,  
+Und was er geredet habe, gebe er zu.
 
-loffen er nach, er habe hier … wz in  
-auf das hin  
+[Rand: Als darauf Herr Berchtold fragte, ob er das zugebe, sagte er ja.]
 
-Behalt gefragt beweist, dass Christus als das Einfließen,  
-ob er das nachlasse,  
+Er habe aber hiermit noch nicht bewiesen, dass Christus als das einfliessende Haupt die heilige christliche Kirche nicht durch seinen gesetzten Statthalter regiert. Von diesen Sprüchen beweist keiner, dass Christus die Kirche nicht durch seinen Statthalter in einem tugendhaften Leben regiert.
 
-heut im Regieren die heilige christliche  
-Sagt ein Ja.  
+**Berchtold**
 
-Kirchen durch seinen gesetzlichen Statthalter.  
-
-Dieser Spruch keiner bewerber. G. Chry 2  
-
-die ich regiere, durch sie Statthalter  
-und ungelehrt und  
-Beschuld  
-
-Scribatum Conclusio,  
-wir der Schlüssele … hab sie  
-
-der Länge ich beweist das … Chry er  
-
-Ein Haupt ist der Kirchenleitweg,  
-führt, und bringt zu allem ungeduldigen …   
-
-dz khome Wochen wesentlich ist, dz aber  
-
-Er verwehrt von eurem gesetzten Statthalter,  
-die solches Vermögen das … mit der  
-
-auf … das es ist wüst geschwächt.
+Scribatur conclusio (Man schreibe den Schluss auf). Wie die Schlussrede lautet, habe ich[?] der Länge nach bewiesen, dass Christus ein einziges Haupt ist, der seine Kirche lehrt, regiert, führt und zu einem tugendhaften Leben bringt, was keinem Geschöpf möglich ist. Was er aber von einem gesetzten Statthalter vorschützt, der solches vermöge, das beweise er mit der Schrift; denn damit ist Christus geschmäht.

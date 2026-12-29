@@ -1,80 +1,9 @@
 # Seite 43
 
-Herrn  
-etwas Größeres und Würdigeres, eines solchen  
-Namens, wenn das Vikariat auch statt  
-haben & müssen, vermeint damit  
-gut zu sein (das  
+etwas grösser und eines solchen Namens würdiger als das Vikariat oder Statthalteramt Christi. Er meint, damit sei es genug, dass Sankt Peter oder seine Nachfolger nicht Häupter genannt werden könnten, wo doch einem jeden Christen wohl bekannt ist, dass das geistliche Regieren in beiden Gesetzen höher an Würde und Gewalt geschätzt ist als das weltliche. Er führt den Spruch von Paulus in der Epistel an die Korinther an, wie er sich und die anderen als Diener erkennt; das tut ohne Zweifel auch ein jeder rechtschaffene König: Auch sie sind Diener Gottes. Er gibt auch zu verstehen, dass niemand zur Kirche gehöre als die Neugeborenen in Gott; unter diesen verstehe ich die, die ohne Sünde sind, geistliche und wohlgeschaffene Christen. Diese hält Bucer für rechte Christen und sagt dabei, dass dieselben zur rechten christlichen Kirche gehören; er sagt, dass die niemand regieren könne, wie es auch die Wahrheit ist; die Sünder ausgeschlossen. Er sagt, dass ohne dieselben [?] niemand Geduld, Liebe und andere Tugend haben könne. Das gestehe ich für jetzt zu; ich weiss aber nicht, wie er die Tugend aufgezählt hat, in der Gemeinde gegeben [?].
 
-oder seine  
-Nachkommen nicht möglich, hoffentlich ganz  
-geprüft werden, so doch ein irdisches Ding, wohl  
-wissend ist, dass das geistliche Regieren  
-geschworen  
+Er hat nicht genügend geantwortet auf den Spruch Mt 16: «Was du auf Erden bindest, das ist in den Himmeln gebunden» etc. Und wenn das nicht genug ist, dass sie auch ein Haupt nach Christus genannt werden können, und der Spruch nicht so viel Gewalt gibt – wenn darauf genügend geantwortet wird, dass Petrus und seinen Nachfolgern nicht genügend Gewalt zu einem Haupt gegeben sei und dass sie Häupter genannt werden können [?], so werden wir weiter schauen, wie wir es damit halten.
 
-in diesen Gesetzen, gesetzt ist höher zu werden  
-Kraft und Gewalt werden das weltlich  
+**Bucer**
 
-Züge in der Spur Paulus in der Epistel an  
-202. wie er sich und die vor die ...  
-erkennen, dass ohne Zweifel ein irdisches Recht  
-gestoßen König auf dem Gedankengang  
-
-die er Gottes, das auch ...  
-
-ppt das  
-nicas gehör zu der Kirche, der da  
-einweg geboren zu Gott, bei denn Pfand er  
-die an  
-
-sind, geschlagen und woltgestrafft  
-in tempore  
-
-dieselben jeder von hier Regel stützt  
-und  
-
-Thiſii  
-habe die wie christlich Kirchen und  
-sagt dabei das  
-
-de  
-Tag regen,  
-Kopf  
-
-also auf die Wahrheit ist die Sünde  
-abgeschlossen, seit das an Selbiger niemand  
-sog gedient, geduldet lieb, und ander  
-Weiß nicht wer  
-
-den  
-gegeben das Geste ich als ihrs aber  
-nicht stüge das ergeben  
-hat in der ...  
-
-ett gnädigen Gesam ... geantwortet über den Spruch  
-geboren  
-und das Buch mit so viel Gewalt ...  
-hat: 16. was ein Buß ... uff erwitt doch  
-wann das Gegenlicht ist gebunden zu der Himmel etc. und so das  
-
-Pawett wird, das nicht  
-wert ist und sie wollen sich gut, das sei ein ganzer Weg  
-
-Item gleiche Gewalt in Christus mötend gerecht werden, so werde wie  
-
-mu  
-trotz Geld und weiter Lügen, wie wir im Land  
-
-das Si öffnet  
-
-hoffen gnädigen Herren  
-
-Bryer Itz hab vorhin gesagt das die Mager zwei  
-Spruch von Buch und Einbruch auch vor  
-Weiden sollen ... veranwortig worden  
-und hab dagegen und Schrift gewordert das der  
-
-Cer  
-bruuelch verleih im zu  
-Haupt der Kirche  
-pani
+Ich habe vorhin gesagt, dass die angeführten Sprüche vom Binden und Entbinden, auch vom Weiden, genügend beantwortet werden sollen, und habe jetzt Schrift gefordert, dass der Auftrag Christi an Petrus ihn zum Haupt der Kirche

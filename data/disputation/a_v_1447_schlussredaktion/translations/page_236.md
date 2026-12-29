@@ -1,43 +1,13 @@
 # Seite 236
 
-**Text:**
+**Die erste Schlussrede**
 
-Der mit
-Aufzug
-in specie
-[xem rap. – Bedeutung unklar, evtl. Schreibfehler]
-Anliegende Konsequenzen
-und ein
-in niemand
-im vollständigen
-Spruch
-bringt an:
-11
+lauten die Worte so: «Seid derer eingedenk, die euch vorstehen.» Was dieses Vorstehen sei, folgt gleich darauf: «die euch das Wort Gottes verkündet haben». Nach alledem zusammen ist noch keine Schriftstelle vorgebracht von Häuptern, Oberen und Prälaten, die sie bestätigte und unsere Schlussrede umstiesse.
 
-Wie erst Schlussrede
-kund all sein Eingedenk, deren so verso Verstand
-Was das Verstand, sie folgt von Stunden an darauf,
-die ihr verkündet habt das Wort Gottes aus diesem
-alleinigen, ist noch keine Vorschrift hervor gebracht
-von Häuptern, Werden, Prälaten, die sie bestätigen, und
-unser Schluss umstoßend
-Seuger
+**Zenger**
 
-Als Berchele, hat mich zum aller ersten, da
-angezogen sprechende fromme habe Christen, Lugent
-welcher die Ehre Gottes suche, aus der Ursache, dass
-ich Jesu Christa für ein Haupt und doch mit Woll
-erkenne, dass er unser Leben und Seligkeit, des
-ich mich zum aller ersten, aus schuldigen vor
-allen derben Christen Höhe, Dann ich kein Seligmacher
-kein Erlöser weiß. Dann Christum Jesum, nun Herrn
-und behalte
+Herr Berchtold hat mich da zuallererst angegriffen und gesagt: «Fromme, liebe Christen, schaut, wer die Ehre Gottes suche», aus dem Grund, dass ich Jesus Christus als ein Haupt bekenne und doch nicht anerkennen wolle, dass er unser Leben und unsere Seligkeit sei. Davon entschuldige ich mich zuallererst vor allen rechtschaffenen Christen hier. Denn ich weiss keinen Seligmacher und keinen Erlöser als Christus Jesus, meinen Herrn und Heiland.
 
-Ecolampadius
-In Unterweisung, so bedünkt mich, Meister
-[Inclans – Name unklar] well ein andere Haupt, haben unter dem
-einigen Haupt, in dem, dass er die Würdigkeit Christi
-einer Kreatur will geben, Aber sonst ein Regiment
-in dienstbarer Weise auf eine einzige Person
-Als [peno oder smen – Bedeutung unklar], nachkommen, ein Papst minder soll
-aber er ermesse, dass ein Haupt zu Stunde, allen Gliedern
+**Oekolampad**
+
+Zur Belehrung: Mir scheint, Meister Niklaus wolle ein anderes Haupt haben unter dem einzigen Haupt; nicht, dass er die Würde Christi einem Geschöpf geben wolle, aber doch ein Regiment in dienender Weise auf eine einzige Person hin, wie Petrus oder seine Nachfolger, einen Papst. Nun soll er aber ermessen, dass es einem Haupt zustünde, allen Gliedern

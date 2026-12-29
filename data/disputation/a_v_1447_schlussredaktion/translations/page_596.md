@@ -1,32 +1,13 @@
 # Seite 596
 
-189
-251
-Die fünfte Schlussrede
-Christi, und also an das Gnadenlicht führen. Noch dass
-unser Cilegißmus, hat Christus alles getan und voll-
-endet, So tinne Is mits
-gidius muver
-26
-Dass er spricht: "Es komme niemand zum Sohn, es ziehe
-denn, dass ihn der Vater ziehe." Dagegen sind wir
-nicht, sondern wir bitten Gott, den Herrn, im Amt
-der heiligen Messe, und halten ihm vor, dass er uns
-dies Onus, das uns der Vater gütlich, zustehen
-ziehen wolle, und wollen das nicht in unseren
-Gewalt, oder eigener Natur tun, sondern mit Hilfe der
-Gnade Gottes.
-Martinus Buger.
-Solches tun alle Christen. Er hat weiter gefragt,
-was der Dienst bei gewesen, davon Lukas Acta:
-rum. 13 meldet. Sag ich, so ist ein ernstliches Ge-
-biet gewesen, denn dies Bitten allweg gemeinlich
-zum Fasten in der Schrift gesagt wird. Auch fastet
-auch die Obrigkeit der Lernmitgegangen. Darum merkt
-Lukas Propheten und Lehrer, mit aber Priestern, das
-ist Opferer. Dass er werfur geworfen hat Erasmun
-Roterodamum, ist billich zu verwundern, dann Bischöfe
-haben Eile, bei der alten Verdolmetschung, die St. Jeronimo
-zuschreiben, welchen blieben, wir haben zwei Heller ob-
-an gezängt, da man Acht, dass im Dienst hier voll verstan-
-den werden, Paulus nennet die weltlichen Oberen.
+**Die fünfte Schlussrede**
+
+Christi, und also an das Licht der Gnade führen. Noch steht unser Syllogismus: Hat Christus alles getan und vollendet, so tut Ihr nichts.
+
+**Egidius Murer**
+
+Dass er spricht, es komme niemand zum Sohn, es sei denn, dass ihn der Vater ziehe: dagegen sind wir nicht, sondern wir bitten Gott den Herrn im Amt der heiligen Messe und halten ihm das Leiden seines Sohnes vor, dass uns der Vater gütig zu ihm ziehen wolle. Und wir wollen das nicht aus unserer Gewalt oder eigenen Natur tun, sondern mit Hilfe der Gnade Gottes.
+
+**Martin Bucer**
+
+Solches tun alle Christen. Er hat weiter gefragt, was der Dienst gewesen sei, von dem Lukas in Apg 13 berichtet. Ich sage: Es ist ein ernstliches Gebet gewesen, denn das Beten wird in der Schrift gewöhnlich immer zum Fasten gesetzt. Doch ist auch die Übung der Lehre damit einhergegangen. Darum nennt Lukas Propheten und Lehrer, nicht aber «Sacerdotes», das ist Opferer. Dass er aber Erasmus von Rotterdam eingeworfen hat, ist zu verwundern, denn bisher haben sie bei der alten Übersetzung bleiben wollen, die sie Hieronymus zuschreiben. Wir haben zwei klare Stellen angezeigt, an denen man sieht, dass hier ein Dienst verstanden werden soll. Paulus nennt die weltlichen Oberen

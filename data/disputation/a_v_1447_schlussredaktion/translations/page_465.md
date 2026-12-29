@@ -1,32 +1,7 @@
 # Seite 465
 
-da sind
+seinen Gütern, wenn man ihm demütig glaubt. Das Übrige überlasse ich dem christlichen Leser usw.
 
-Ein Gehör, so man ihm die Meinung täglich
-glaubt, dass weil das bewilligen ich dem
-Christenlichen Leser und
-Jüngling.
-Alle Wort, unser widerischer Dienender Dachar
-Das alles so besteht aus Gottes Wink (Anweisung)
-geschehe und nicht aus Kraft, oder Gesellschaft des
-Selben
-dieserlichen Worts. Derumb so die Unsern oft
-Mittel oder Instrument genannt werden, dessen
-so Gott will, verstehen wir das mit, dass sie voll-
-bringende Instrumente sind, Sonder das die
-Wortt, sie seien von Stimm, oder Buchstaben, allein
-Den göttlichen Willen anzeigen. Und haben
-In den Geschichten der Apo: am XIX Cap: also
-Es waren etliche Söhne Sceue, eines Juden, eines
-obersten Priesters, dero waren, wenn die unter-
-stunden sich bei dem Namen des Herrn Jesu
-zu bestellen (entfernen), die von den bösen Geistern besessen
-Waren, und sprachen: Wir beschwören euch bei
-Jesu, den der Paulus predigt. Also hat
-Ihm der böse Geist aus einem Besessenen geantwortet:
-Ich kenne Jesum, ich kenne Paulum, wer sind aber
-ihr? Und fiel der Menschen in sie, in dem
-der böse Geist war und gefallen, bot sie waren
-Stärker weder sie
-als das sie nackend und
-verwundet aus dem Haus enttrannen, hier sicherlich
+**Zwingli**
+
+Alle Worte unserer Widersacher laufen darauf hinaus, dass alles, was geschieht, aus Gottes Wirkung geschehe und nicht aus der Kraft oder Gesellschaft des äusserlichen Wortes. Darum, wenn die äusseren Worte Mittel oder Instrumente dessen genannt werden, was Gott will, verstehen wir das nicht so, dass sie vollbringende Instrumente seien, sondern dass die Worte, sie seien Stimme oder Buchstaben, allein den göttlichen Willen anzeigen. Wir haben in Apg 19 Folgendes: Es waren etliche Söhne des Skevas, eines Juden, eines obersten Priesters; deren waren sieben. Die unterstanden sich, bei dem Namen des Herrn Jesus die zu beschwören, die von den bösen Geistern besessen waren, und sprachen: «Wir beschwören euch bei Jesus, den Paulus predigt.» Da gab ihnen der böse Geist aus einem Besessenen Antwort: «Ich kenne Jesus, ich kenne Paulus; wer aber seid ihr?» Und der Mensch, in dem der böse Geist war, fiel über sie her und überwältigte sie und wurde stärker als sie, so dass sie nackt und verwundet aus dem Haus entrannen. Hier sieht

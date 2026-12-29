@@ -1,0 +1,5 @@
+# Seite 391
+
+ausgelegt. Dabei haben wir doch dort unter dem Brot Christus Jesus verstanden, im Geist und Glauben genossen. Wir haben auch das ganze Kapitel mit allen einzelnen Stücken angezeigt, die dazu dienen, dass diese Worte nichts vom leiblichen oder sakramentlichen Essen verheissen, sondern uns den Tod Christi, die Sicherheit unseres Lebens, verheissen. Und unser lieber Bruder sollte diese Gründe unseres Beweises umkehren mit Grund der Schrift, voraus an dem Ort. Denn auch der offene Buchstabe, «und das Brot aber, das ich euch geben werde» usw., dient uns. Denn ein jeder merkt an den beiden Wörtlein «und» und «aber», dass es eine auslegende Rede ist und nicht eine, die das leibliche Essen verheisst.
+
+Will aber unser lieber Bruder dieses Wort so bleiben lassen, dass es kein verheissendes Wort des leiblichen Essens ist, so werden wir wohl zufrieden sein. Wo nicht, wird es ihm nicht nachgelassen, dass er redet, es sei ein verheissender Ort des leiblichen Essens, und das doch nicht mit Schrift

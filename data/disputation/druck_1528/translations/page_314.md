@@ -1,15 +1,15 @@
-Seite [LXXV]  
-Sie reden) So muss das Blut Christi nicht das Neue Testament sein.  
+# Seite 314
 
-Der vierte Pfarrer von Sant Gallen  
-Möge der Prozess nicht ins Unendliche gehen, und aus dem aristotelischen Theologen soll ich dem Lesenden in den Akten zurückkehren.  
+sie reden). So muss das Blut Christi nicht das Neue Testament sein.
 
-Zwingli  
-So folgt nun das, was gesagt wurde. Das Stück ist das Neue Testament, das nicht schädlich oder wesentlich missverstanden werden darf, sondern durch eine Methode, die ich Methonomia nenne, also durch ein nachträgliches Aufnehmen des Stückes des Nachtmahls, ein Testament genommen wird: und es ist kein echtes Testament, sondern allein ein Name, den es empfängt, weil es ein Zeichen ist.  
+**Pfarrer von St. Gallen**
 
-Das Blut Christi ist jedoch nicht das Testament; das lehrt das Wort des Paulus selbst, das er sagt: „In meinem Blut …“, worauf Matthäus und Markus mit den Worten reagieren, dass dieses Blut für die Menge vergessen wird, um nachzuholen, was die Hoffnung ist, also unsere Brüder erkennend, dass mir mit dem Spruch aus Genesis, Kapitel 17, Vers 5, die Beschneidung als ein Testament genommen wird, nicht erzwungen werden kann, weil deshalb dieses Wort ebenfalls verstanden werden muss als ein Zeichen des Testaments, und so wir hier in den Worten selbst, mit dem grundlegenden Verstehen des Testaments gezwungen haben, dass das Stück nicht wirklich das Testament ist; so werden wir gleichsam das Gleiche in der Schrift erhalten, an welcher man die Art der Rede des göttlichen Wortes lernt.  
+Ne fiat processus in infinitum, et ex Theologo Aristotelicus (Damit kein Fortgang ins Unendliche entstehe und aus einem Theologen ein Aristoteliker werde), befehle ich solches den Lesenden, in den Akten zu erkennen.
 
-Pfarrer von Sant Gallen  
-Wir lassen uns von unserer vorgetragenen Antwort beleben.  
+**Zwingli**
 
-Zwingli
+So folgt nun, dass die Worte: Der Trank ist das Neue Testament, nicht schlechthin noch wesentlich verstanden werden dürfen, sondern dass per metonymiam (durch Metonymie), das ist durch eine Nachbenennung, der Trank des Nachtmahls ein Testament genannt wird, aber nicht ein Testament ist, sondern nur den Namen von dem empfängt, dessen Zeichen er ist. Dass aber das Blut Christi nicht das Testament ist, lehren die Worte des Paulus selbst, da er sofort darauf spricht: in meinem Blut. Diesen Sinn drücken Matthäus und Markus mit den Worten aus: welches Blut für die Menge vergossen wird zur Vergebung der Sünden. Ich hoffe also, unsere Brüder erkennen, dass wir mit dem Spruch Gen 17, wo die Beschneidung ein Testament genannt wird, nicht erzwingen wollen, dass darum auch diese Worte als ein Zeichen des Testaments verstanden werden müssen. Sondern nachdem wir hier in den Worten selbst und mit der gründlichen Verheissung des Testaments erzwungen haben, dass der Trank nicht wesentlich das Testament sei, so ziehen wir dann ähnliche Stellen der Schrift heran, an denen man die Art der Reden des göttlichen Wortes lerne.
+
+**Pfarrer von St. Gallen**
+
+Wir lassen es bei unserer zuvor getanen Antwort bleiben.

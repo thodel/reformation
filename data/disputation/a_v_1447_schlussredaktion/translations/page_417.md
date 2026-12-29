@@ -1,68 +1,19 @@
 # Seite 417
 
-**Text:**
-Int besthechenn Dan die wortt das ist min lijb
-Den lijb Christi mitttragen, vnd wellend vns hiemit
-In kennen wortt kampff geben Sills ett was, van
-den schulerern vill, gesanckht ist Allein das der
-Dan es Is bewertt sollt
-Sinn der worten, belieb
-werden. Das ist min lijb so viel solle gelltenn
-Als das bedut min lye, oder das ist mus
-lebs Zeichen
-vff das die gewusschen
-binn wortt gottes woll versichert werde,
-Eccolampadius
-Vnser voorss. legung wellen wir hernach gnugsamlich
-bbringen, Her Benedicht zoigt, In desen ange¬
-Das
-zognen worten pauen, sin sijnech doche, san¬
-sind wir von Im erwarten,
-Pfarrex von santij:
-off die frag ich zouff ein mechdoche an
-verlas ich mich gantz vnnd gar vff die
-furgebrachten erklärung vnnd mijne verstend will
-sich voorss. dem paulo erklart haben/ Siner uslegung
-aber halb/ mussen wir nochmallsz erwarten
-Ecolampadius
-Es sollt das das Dinckell durch ein klarers ge¬
-lertt werden, das beschicht hie uit, vnnd wir
-erwarten, dorwie er doch das vss den worten
-pauli ex klaren well,
-verfarrer van Santg:
-Doruff ick antwurt Damit vnnd aller ganck
-abgeleuwt, wer die wort des nachtmalls, Das
+nicht geschehen. Denn die Worte «Das ist mein Leib» bringen den Leib Christi mit. Und wir wollen uns hiermit in keinen Wortkampf begeben, wie einst von den Schullehrern viel gezankt worden ist, nur dass der Sinn der Worte bleibe. Denn es sollte ja bewiesen werden, dass «Das ist mein Leib» so viel gelten solle wie «Das bedeutet meinen Leib» oder «Das ist meines Leibes Zeichen», damit das Gewissen beim Wort Gottes wohl versichert werde.
 
-**Übersetzung:**
+**Oekolampad**
 
-Das Bestechen dann die Worte "Das ist mein Leib"
-Den Leib Christi mittragen, und wollen uns hiermit
-In einen Wortkampf geben, Sills [wer auch] immer, von
-den Schülern viel, gesenkt ist. Allein dass der
-Dann es ist bewertet sein sollte.
-Sinn der Worte, beliebt
-werden. "Das ist mein Leib" so viel soll gelten,
-Als das bedeutet mein Leib, oder das ist muss
-Leibes Zeichen,
-auf dass die Gewissen
-in Wort Gottes wohl versichert werden.
-Ecolampadius
-Unsere vorangehende Legung wollen wir hernach gnugsamlich
-bringen. Herr Benedikt zeigt, in diesen ange-
-Das
-zogenen Worten Pausen, sein [ein] Zeichen doch, sind
-sind wir von ihm erwarten.
-Pfarrer von St. [Name des Ortes, abgekürzt]:
-Auf die Frage ich auf ein "mechdoche" an-
-verlasse ich mich ganz und gar auf die
-vorgetragenen Erklärung und mein Verstand will
-sich vorangehend dem Paulus erklärt haben/ Seiner Auslegung
-aber halb/ müssen wir nochmals erwarten.
-Ecolampadius
-Es sollte das das Ding durch ein klareres Ge-
-lehrt werden, das geschieht hier mit, und wir
-erwarten, dorwie er doch das aus den Worten
-Pauli erklären will.
-Pfarrer von St. [Name des Ortes, abgekürzt]:
-Darauf ich antworte, damit und aller Gang
-abgeleugnet, wer die Worte des Nachtmahls, das
+Unsere Auslegung wollen wir hernach genügend beibringen. Herr Benedikt zeige in diesen angeführten Worten des Paulus seine Synekdoche an; das erwarten wir von ihm.
+
+**Pfarrer von St. Gallen**
+
+Auf die Frage, ich solle eine Synekdoche anzeigen, verlasse ich mich ganz und gar auf die vorgebrachte Erklärung, und mein Verständnis will ich aus Paulus erklärt haben. Auf seine Auslegung aber müssen wir noch warten.
+
+**Oekolampad**
+
+Es sollte das, was dunkel ist, durch ein Klareres gelehrt werden. Das geschieht hier nicht, und wir erwarten da, wie er das doch aus den Worten des Paulus erklären wolle.
+
+**Pfarrer von St. Gallen**
+
+Darauf antworte ich, damit aller Zank abgelehnt werde: Über die Worte des Nachtmahls «Das

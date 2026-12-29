@@ -1,0 +1,5 @@
+# Seite 598
+
+wir sagen, und ist allein ein Mal geschehen, vollkommen gemacht in Ewigkeit. Und also ist es wahr, dass Christus nicht mehr leidend aufgeopfert werden kann, so wenig wie wieder sterben. Die andere Aufopferung ist geistlich, da dem Vater die erste Aufopferung wiederum vorgehalten oder repräsentiert wird mit dem hochwürdigen Sakrament in dem Amt der heiligen Messe. Und dass dies wahr sei, bezeuge ich mit diesem jetzt angeführten Spruch, Apg 13. Da hat mir Herr Martin Bucer Antwort gegeben, es stehe nicht «opfern», sondern «dienen». Ich antworte, dass hier deutlich «opfern» steht, und es ist übersetzt durch den hoch- und wohlgelehrten Erasmus von Rotterdam, der ohne allen Zweifel die Sache wohl besichtigt hat und noch zu unserer Zeit lebt und der griechischen Sprache wohl erfahren ist. Dafür haben wir zu einem Zeugnis sein Exemplar hier gegenwärtig. Dass aber Herr Martin Bucer spricht, es stehe «dienen», wie es die alte Übersetzung hat: Da wollten wir gern wissen, was dasselbe für ein ernstlicher Dienst gewesen wäre, zu grösserer Erkenntnis der Wahrheit.
+
+**Bucer**

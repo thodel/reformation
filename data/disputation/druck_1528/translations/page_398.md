@@ -1,13 +1,15 @@
-Seite [X]  
-Die fünfte  
+# Seite 398
 
-Ich weiß nicht, dass das Brot angebetet werden soll, aber das ist nicht unter der Gestalt des Brotes, welches deine Schrift verbürgt. Die Verneinung wiegt unter beiden Gestalten des Sakraments; ich sage nichts, dann was die gemeine christliche Kirche annimmt, will ich auch halten.  
-Berchtoldus.+  
+davon weiss ich nichts, dass das Brot angebetet werden soll, sondern das, was unter der Gestalt des Brots ist; das verbietet keine Schrift. Wegen des Genusses unter beiden Gestalten des Sakraments sage ich nichts als: Was die allgemeine christliche Kirche annimmt, will ich auch halten.
 
-Stat geschrieben. So soll Gott deinen Herrn anbeten und ihm allein dienen: weil nun mit deiner Schrift wider die vierte Schlussrede gebracht ist, dass der Leib und das Blut Christi wesentlich in dem Brot des Danksagungs sein sollen; so soll es nicht angebetet werden: dann würde man sonst nichts anbeten, dann das sakramentale Brot, wollen wir hier nicht verachten oder das Sakrament verunehren, besonders nach der Beuelch Christi, sie halten und handeln.  
-Buchstab.+  
+**Berchtold**
 
-Ich will den Leib Christi unter der Gestalt des Brotes und nicht im Brot, sondern den Seligen anbeten. Habe ich wider das erste Gebot nicht gehandelt, sondern getan, das damit geboten wird. Weiter, dass die Messe ein Gräuel sei vor Gott, darum dass sie groß geachtet wird, ich gestehe nicht: dann die Gestalt auch das Nachtmal Christi nach eurem Brauch, auch das aufgeführte Christus am Kreuz beschieden, ein Gräuel genannt werden könnte. Sie auch hoch vor den Menschen geachtet werden und billig, das aber dein Gräuel ist, und nie sein wird.  
-Berchtoldus  
+Es steht geschrieben: «Du sollst Gott deinen Herrn anbeten und ihm allein dienen.» Da nun mit keiner Schrift gegen die vierte Schlussrede beigebracht ist, dass der Leib und das Blut Christi wesentlich in dem Brot der Danksagung sei, so soll es ja nicht angebetet werden; denn man würde sonst nichts anbeten als das sakramentale Brot. Wir wollen hiermit die Sakramente nicht verachtet oder verunehrt haben, sondern sie nach dem Befehl Christi halten und behandeln.
 
-Darum, dass die Messe für das beste Werk geachtet ist worden vor den Menschen und doch mit so viel …
+**Buchstab**
+
+Da ich den Leib Christi unter der Gestalt des Brots, und nicht im Brot, festhalte und ihn anbete, habe ich nicht gegen das erste Gebot gehandelt, sondern getan, was mir darin geboten wird. Weiter, dass die Messe ein Greuel vor Gott sei, weil sie gross geachtet wird, das gebe ich nicht zu. Denn in dieser Weise könnte auch das Nachtmahl Christi nach ihrem Brauch und auch das Aufopfern Christi, das am Kreuz geschehen ist, ein Greuel genannt werden, die auch hoch vor den Menschen geachtet werden, und zu Recht. Das ist aber kein Greuel und wird es niemals sein.
+
+**Berchtold**
+
+Darum, dass die Messe vor den Menschen für das beste Werk geachtet worden ist und doch mit

@@ -1,33 +1,11 @@
 # Seite 659
 
-200
-Die sechste Schlussrede
-Ist ein Argumentieren aus Nicht-Zugelassenem. Wir lassen nicht
-nach, dass die Engel für uns bitten, welcher Art, sie
-es meinen. Wie können wir wohl erkennen, dass sie dienstbare Geister
-sind? Und lieber und besser mag doch ein gewusster, unbezweifel-
-ter Fürsprecher sein, als Christus? Das sagt
-Dionysius im 28. Kapitel. Und dass Christus an einem Ort
-mehr Wunderwerke gewirkt hat als am anderen.
-Und dass Salomo im 3. Buch der Könige, Kapitel 8, gebeten
-hat, wer in den Tempel käme, alles ablehnt,
-Da Christus Johannes 4 spricht: Es kommt die
-Zeit, dass die wahren Anbeter, weder auf dem Berg
-noch in Jerusalem, anbeten werden. Und Matthäus
-24: Wenn man euch sagt, Christus ist
-im Feld, geht nicht hinaus. Und ein toter Leichnam
-welche sei, hat also keine Kraft, lebendig zu machen,
-dass er auch lebendig solches nicht gehabt (hätte). Sondern
-alle Wunderwerke sind göttlicher, nicht menschlicher
-Kraft, denn auch Christus spricht: Der Vater, der
-in mir ist, tut die Werke.
-Paulus Beck, Prediger zu
-Herr Curtius
-Gisslingen,
-und
-hochgelehrte, weise, vorsichtige Herren und fromme
-Christen, Meine Meinung ist nicht, wider diese
-Schlussreden zu fechten, denn ich, O: Kalb, der mehr-
-teil gepredigt habe, die aber von einem ersonnen weißen
-hat die Stadt Olm, verordnet und gesagt in
-die Stadt Gisslingen, Ihrer Herrschaft und wir ernst.
+**Die sechste Schlussrede**
+
+ist ein Argumentieren «ex non concessis» (aus nicht Zugestandenem). Wir geben nicht zu, dass die Engel auf solche Weise für uns bitten, wie sie es meinen. Wir erkennen wohl an, dass sie dienstbare Geister sind usw. Lieber usw. Aber ein gewisser, unbezweifelter Fürsteher kann keiner sein als Christus. Die Stelle Gen 28, und dass Christus an einem Ort mehr Wunderwerke gewirkt hat als am anderen, und dass Salomo in 1 Kön 8 (3 Reg 8), für den gebeten hat, der in den Tempel käme usw., ist alles aberkannt, wo Christus in Joh 4 spricht: «Es kommt die Zeit, dass die wahren Anbeter weder auf dem Berg noch zu Jerusalem anbeten werden», und Mt 24: «Wenn man euch sagen wird: Christus ist im Feld, so geht nicht hinaus» usw. Der tote Leichnam Elisas hat nicht in der Weise Kraft gehabt, lebendig zu machen, wie auch er selbst lebendig solches nicht gehabt hat, sondern alle Wunderwerke sind göttlicher, nicht menschlicher Kraft. Denn auch Christus spricht: «Der Vater, der in mir ist, tut die Werke.»
+
+**Paulus Beck, Prädikant zu Geislingen**
+
+[Rand: «Cum cursiuo» (mit Kursivschrift)]
+
+Hochgelehrte, weise, umsichtige Herren und fromme Christen! Meine Meinung ist nicht, gegen diese Schlussreden zu fechten, denn ich habe sie selbst zum grösseren Teil gepredigt. Ich bin aber von einem ehrsamen, weisen Rat der Stadt Ulm verordnet und in die Stadt Geislingen ihrer Herrschaft gesetzt, und mir ist ernstlich

@@ -1,0 +1,5 @@
+# Seite 717
+
+**Berchtold**
+
+Alles, was der Schulmeister vorbringt, beweist kein Fegfeuer. Das Bestatten und Klagen, das er aus dem Alten Testament vorbringt, ist nicht geschehen, um die Seelen damit aus dem Fegfeuer zu erlösen, wie das aber von unseren Totendiensten vorgegeben wird. Vielmehr sind sie ehrenvoll bestattet worden, damit ihren Nachkommen die Verheissung, die den Vätern geschehen ist, in desto beständigerem Gedächtnis bliebe. Denn diese Dinge sind viel mehr um der Lebenden willen geschehen als um der Toten willen. Unsere Totendienste aber sind nichts anderes als Beschwerden der Armen und Zeugnis eines Unglaubens. Wir verwerfen aber hiermit nicht, dass man einen jeden christlichen Menschen christlich und angemessen, ohne alle Pracht, begrabe. Was er von den Aposteln vorbringt, sie hätten keine Jahrzeit begangen, darum weil sie in der ganzen Welt umhergezogen seien, das Evangelium zu predigen, dazu sagen wir: Wenn es ein Fegfeuer gäbe und den Seelen von uns daraus geholfen werden könnte, so hätten es die Apostel ohne Zweifel gelehrt und gepredigt, wenn sie es auch nicht selbst hätten bezahlen können. Das

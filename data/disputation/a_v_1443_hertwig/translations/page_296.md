@@ -1,0 +1,5 @@
+# Seite 296
+
+derung der Tage usw., sofern damit die Gewissen gebunden werden sollen? So ist es offenbar: Als Christus die Schriftgelehrten auf dem Stuhl Moses hören hiess, hat er nicht gemeint, dass sie alles annehmen sollten, was jene lehrten. Er hätte sie sonst nicht vor ihrer Lehre gewarnt, Mt 16. Sondern er hat von dem geredet, was sie aus dem Gesetz Moses lehrten. Das waren solche Bürden, von denen der heilige Petrus selbst sagt, weder sie noch ihre Väter hätten sie tragen können, Apg 15. Zuletzt, dass der Beichtvater nun so oft vorhält, der Herr verlasse seine Kirche nicht, der Heilige Geist lehre sie auch: Das geben wir alles zu, mit dem Zusatz, dass die Kirche uns die Gläubigen heisst, nicht die, die vom Glauben abgetreten sind und irrigen Gewissen und Lehren der Teufel anhangen, wie die es sind, die Speise und Ehe verbieten; das sagt der heilige Paulus, nicht wir. Doch wie weit die christliche Kirche irren könne, ist vorher gesagt. Hierauf sage der Beichtvater Nein, so oft er will: Die Schrift liegt am Tag. Ihr werden die Schäflein Christi folgen, was immer er und seine Partei tun mögen.
+
+[Rand: die Sprüche, die ich angeführt habe [?]]

@@ -1,0 +1,7 @@
+# Seite 305
+
+Gesellschaft und sind auch eine Gesellschaft in unserem Haupt Jesus Christus. Ich will damit daneben nicht bestritten haben, dass die Diener der Kirchen gemeinschaftlich miteinander oder einzeln die Sakramente austeilen. Aber dies ist an alle geschrieben, und die nachfolgenden Worte erklären es, wenn er spricht: «Denn wir viele sind ein Brot und ein Leib, weil wir alle eines Brotes teilhaftig sind.» Denn wir sind zuerst miteinander teilhaftig des himmlischen Brotes Christus Jesus, und danach bezeugen wir uns das wahrhaft Gesagte im Sakrament durch das sakramentliche Brot.
+
+**Althamer**
+
+Es bringt nun der Herr Doktor vor, das griechische Wort Κοινωνία heisse eine Gesellschaft. Das bestreite ich ihm nicht, dass es an vielen Orten diesen Sinn oder diese Bedeutung habe. Aber daraus wird nicht folgen, dass es sie auch hier haben müsse. Denn 2 Kor 13, wo Paulus spricht: «Die Gnade unseres Herrn Jesus Christus und die Liebe Gottes und die Gemeinschaft des Heiligen Geistes sei mit euch allen», steht auch das Wörtlein Κοινωνία und wird genommen für die Austeilung des Heiligen Geistes, wie er es auch Gal [?] gebraucht. Deshalb wird es auch hier 1 Kor 10 so genommen. Denn was hätten wir für eine Gemeinschaft mit dem Blut Christi? Wir sprechen, der Kelch der Danksagung sei eine Austeilung des Blutes Christi; und weil Leib und Blut beieinander stehen, kann es nicht anders verstanden werden als von beider Austeilung. Der nachfolgende Text: «Denn wir viele sind ein Brot und ein Leib», weil wir von einem Brot und von einem Kelch

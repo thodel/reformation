@@ -1,30 +1,7 @@
 # Seite 8
 
-Zinger, Meister von Watt von  
-Sam Gollz, Gefangener der Di‑  
-Spuraner zu Nam der persideren  
-ehrwürdiger Heyl  
-Wolgeler, gewog Edel … Freund  
-fernfähig, weiß  
-gnädig und gütig ist Herr Liebn  
-und gut finden, während wir am aufheftigen Tag zu  
-Jurg, der Lobenswerte, und Cister, Herr der Dispositionen, Sr Nün  
-gnädig Herrn Schillches verkaufte diese Leplher statt  
-Brunn ausgeschrieben haben. Zufall im Namen Gottes  
-zu tun versammelt sind, so ist vornehmlich mein Herr  
-Nurpräsidenten friedlich begann an allen Fremden und  
-heidisch, das ihr um des Er guten Willens, und  
-Liebe seines Wesens (sie zu welcher billig alle gut  
-(mutige Herzen, geneigt sein selbst) sich endlich füllen  
-und im ersten verwurden Herz tun, und schickst  
-wett in Ansehen, dass der Handel im Schimpf‑  
-Seider groß und unserer Solen heil betreffend ist, Seiner  
-gehoben begaren mein Hand die, Insidenzen das  
-alle die zu Dispuneren willens und verfassen  
-sind, zuzuoren des usszogenen Mandars und allen  
-Ordnung, so den Gesprochen zu gut uff gestriger Tag  
-Herrn Stattschreiber aus Ansehen der Herren verlasen  
-sind, welche im Flies und Sorgen haben wollen  
-erstang ein  
-Johannes Balthasar von Rinfel  
-das Summer prædirem zu Terrere
+**Bürgermeister von Watt von St. Gallen, am Anfang der Disputation, im Namen der Präsidenten**
+
+Ehrwürdige, hoch- und wohlgelehrte, gestrenge, edle, feste, fromme, fürsichtige, weise, gnädige und günstige, meine lieben Herren und guten Freunde! Da wir am heutigen Tag zum Eingang der löblichen und christlichen Disputation, die meine gnädigen Herren Schultheiss und Rat dieser löblichen Stadt Bern ausgeschrieben haben, versammelt sind, um im Namen Gottes den Anfang zu machen, so ist es vor allem das freundliche Begehren meiner Herren Mitpräsidenten an alle Fremden und Einheimischen, dass sie um der Ehre Gottes willen und aus Liebe zu seinem Wort (dem billigerweise alle gutwilligen Herzen zugeneigt sein sollen) sich freundlich und mit ernstlichem Aufmerken dazu tun und schicken wollen, in Anbetracht dessen, dass die Sache nicht spasshaft, sondern gross ist und das Heil unserer Seelen betrifft. Insbesondere aber begehren meine Herren, die Präsidenten, dass alle, die zu disputieren willens und gefasst[?] sind, zuvor das ausgegangene Mandat und die ganze Ordnung, die dem Gespräch zugute am gestrigen Tag von dem Herrn Stadtschreiber auf Anordnung der Herren verlesen worden sind, mit Fleiss und Sorgfalt beachten wollen.
+
+[Rand: erstang[?] ein Johannes Balthasar von Rinfel[?], das Sumer[?] prædirem[?] zu Terrere[?]]

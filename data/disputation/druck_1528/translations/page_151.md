@@ -1,11 +1,13 @@
-Seite LXVIII  
-**Schlußrede.**  
+# Seite 151
 
-**Zwingli.**  
-[Initial V] Sämtlich das Wort Christi. Der Vater ist mein größer / größer weder ich / weiß man wohl / wie Gott ein Haupt Christus ist / dann wie der Vater ein mehrer Christus allein der Menschheit Christus halb genannt wird / Also wird er auch allein der Menschheit halb / sein Haupt genannt. Nisi uelit hic inducere prioritatem originis, de qua apud Theologos. Das aber hier nicht dient / dazu dienen die Worte / die ich zum ersten zu Timotheus, dem Evangelisten, v. Kapitel erst habe gezogen / das Christus allein der heilig / allein der gewaltig oder für (für welches wir hier das Wort Haupt brauchen) genannt wird.  
+**Zwingli**
 
-**Daniel.**  
-[Initial N] Auf alle Dinge unterwegen gläubig / so denke ich, ich habe verstanden von euchigen Worten / Meister Olrich Zwingli / das die Fürsten werden gehalten / für Höheres und damit abgestanden.  
+Aus dem Wort Christi: «Der Vater ist mein Grösserer» oder «grösser als ich», weiss man wohl, wie Gott ein Haupt Christi ist. Denn wie der Vater ein Grösserer als Christus genannt wird allein der Menschheit Christi wegen, so wird er auch allein der Menschheit wegen sein Haupt genannt. «Nisi velit hic inducere prioritatem originis, de qua apud Theologos» (Es sei denn, er wolle hier den Vorrang des Ursprungs einführen, von dem bei den Theologen die Rede ist). Das dient aber nicht hierher. Dazu dienen die Worte, die ich eben erst 1 Tim 6 angeführt habe: dass Christus allein der Heilige, allein der Gewaltige oder Fürst genannt wird (wofür wir hier das Wort Haupt gebrauchen).
 
-**Herr Gilg Dürer, Pfarrer zu Rapfenschwil.**  
-[Initial D] Die Gnade unseres Herrn Jesus Christi / siege mit uns allen / Amen. Der Christus sei unser einziger Haupt, der uns lebendig macht, seine Gnade und Barmherzigkeit uns mitteilt / ist wahr; das aber dabei nicht sein soll, ein geistlicher Gewalt oder Regiment, mag mit der Schrift nicht gezeigt werden. Dann spricht Paulus zu den Römern im 12. Kapitel, dass alle Gewalt von Gott sei, der geistlich …
+**Daniel**
+
+Nun, alle Dinge beiseitegelassen, dünkt mich, ich habe aus den jetzigen Worten Meister Ulrich Zwinglis verstanden, dass die Fürsten für Häupter gehalten werden, und damit stehe ich ab.
+
+**Herr Gilg Durer, Pfarrer zu Rapfenschwil**
+
+Die Gnade unseres Herrn Jesus Christus sei mit uns allen, Amen. Dass Christus unser einziges Haupt sei, der uns lebendig macht und seine Gnade und Barmherzigkeit uns mitteilt, ist wahr. Dass aber dabei nicht eine geistliche Gewalt oder ein Regiment sein solle, kann mit der Schrift nicht erzeigt werden. Denn Paulus, Röm 13, spricht, dass alle Gewalt von Gott sei. Die geistliche

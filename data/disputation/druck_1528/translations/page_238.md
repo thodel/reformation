@@ -1,15 +1,11 @@
-Seite IXD  
+# Seite 238
 
-**Die vierte**  
+dem Tod in den Worten eine Verheissung gibt und vom Essen für Vertrauen auf sich redet usw.
 
-dem Tod in den Worten verheißen und vom Essen für das Vertrauen in sich.  
+**Pfarrer von St. Gallen**
 
-**Pfarrer von Sant Gallen.**  
-Freunde Christen, damit und alle weitscheidenden Reden verborgen bleiben, und so allein zum Handeln der Diener hergebracht, bin ich verpflichtet worden, durch meinen Herrn und meine Brüder, Meister Ulrich, mit vertrauensvollen Worten zu bezeugen, ob der Spruch Johannes im 5. Kapitel: „Das Brot, welches ich geben werde“, den Tod Christi allein einschließt oder auch das leibliche Essen des Fleisches Christi.  
+Fromme Christen, damit alle weitschweifige Rede vermieden bleibe und allein vorgebracht werde, was zur Sache dient, bin ich von meinem Herrn und Mitbruder Meister Ulrich aufgefordert worden, mit ausdrücklichen Worten zu antworten, ob der Spruch Joh 6: Das Brot, das ich geben werde usw. den Tod Christi allein einschliesse oder auch das leibliche Essen des Fleisches Christi. Antwort: Das Brot, das da angeführt wird, ist die Verheissung dessen, was Christus nach den anderen drei Evangelisten und dem heiligen Paulus, die das Nachtmahl beschreiben, in die Hände genommen und zu seinem Leib gemacht hat. Das setzen wir als Beweis des ersten Punktes. Danach wird der zweite Punkt: welches ich geben werde für das Leben der Welt, erklärt in den Worten des Lukas: Welcher für euch gegeben wird. Denn Johannes hat sich beflissen, das, was die anderen Evangelisten unterlassen haben, in seinem Schreiben zu ergänzen, wie die in der Schrift Geübten erfahren. Und zur Förderung der Sache befehlen wir das, was wegen des 6. Kapitels des Johannes eingewandt worden ist, der Schrift und allen christlichen Lesern.
 
-Antwort: Das Brot, das hier genannt wird, ist die Verheißung dessen, dass Christus durch die anderen drei Evangelisten und den heiligen Paulus das Nachtmahl beschreibend in die Hände genommen hat und seinen Leib gemacht hat, damit wir für eine Probe des ersten Satzes.  
+**Meister Ulrich Zwingli**
 
-Danach der andere Punkt, welchen ich geben werde für das Leben der Welt, wird erklärt in den Worten: Licht – welcher für euch gegeben wird, … Johannes selbst befiehlt, so die anderen Evangelisten haben unterlassen, solches in seinem Schreiben zu erfüllen, als die Geübten der Schrift erfahrend und befleckend zur Förderung der Sache, solch ein Eintrag geschehen, des 5. Kapitels, halb Johannes, der Schrift und allen christlichen Lehrern.  
-
-**Meister Ulrich Zwingli.**  
-Unseres Bruders Antwort beschämt uns, dass er mit den drei Evangelisten beraten will, dass an diesem Ort verheißen werde, das Sakramentlich.
+Unseres Bruders Antwort befremdet uns, dass er mit den drei Evangelisten beweisen will, dass an dieser Stelle das sakramentliche

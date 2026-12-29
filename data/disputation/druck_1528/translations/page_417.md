@@ -1,13 +1,11 @@
-Seite 201  
-Schlussrede.  
+# Seite 417
 
-für die Menschen geboren / Etliches durch den Willen Gottes / gesund und ehrlich lebendig gemacht. Ich begehre Schrift, dass sie so ähnlich im Himmel nicht mehr vermögen, oder wo ihnen solcher Gewalt genommen sei, so doch der Prophet David spricht im CXXXVIII. Psalm: Gott, wie sind deine Freunde fast geehrt worden und fest ist gestärkt worden ihre Herrlichkeit. Wo wären nun die Apostel, deren Herrlichkeit gestärkt ist, so dass sie im ewigen Leben weniger vermögen, dann werden sie.
+für die Menschen gebeten, etliche durch den Willen Gottes gesund und ehrlich [?] lebendig gemacht. Ich begehre Schrift, dass sie solches im Himmel nicht mehr vermögen oder wo ihnen solche Gewalt genommen worden sei, da doch der Prophet David Ps 138 spricht: «Gott, wie sind deine Freunde sehr geehrt worden, und sehr ist ihre Herrlichkeit gestärkt worden.» Wo wäre nun der Apostel Herrlichkeit gestärkt, wenn sie im ewigen Leben weniger vermöchten als auf Erden?
 
-Berchtoldus.  
-Die Apostel, die zwar sie von diesem Zeitpunkt an geübt den Befehl Christi, haben sie geboren, gepredigt, gesund gemacht, geglaubt, und lieb geheiligt. Nachdem sie aber von diesem Zeitpunkt an von Gott berufen sind, hat Gott jedem ein Besseres gegeben, dass sie der ewigen Freude nützen. Darum folgt nicht, dass man argumentieren will von dem Amt und den Taten des Lebendigen über die Verstorbenen. Zum anderen: So führt er den Spruch aus den Psalmen, bewahrt gar nicht das Anrufen der Heiligen; sondern wie Gott jedem hat gegeben seinen Geist, mit Vielseitigkeit seiner Gaben und Gnade: Zeichen zu tun. Das Wort Gottes zu predigen, die Heiden zum Glauben zu bekehren, wider allen Gewalt der Welt, des Teufels und des Todes. Das ist ihr Ehr; darum sind sie fürste oder die Fürsten in der Gemeinde Gottes, genannt werden.
+**Berchtold**
 
-Johannes Büchstab.  
-Ich habe noch nicht bewahrt, dass sie nicht für uns bitten mögen.
+Die Apostel haben, während sie in dieser Zeit den Befehl Christi ausgeübt haben, gebetet, gepredigt, gesund gemacht, geglaubt und lieb gehabt. Nachdem sie aber aus dieser Zeit von Gott berufen worden sind, hat ihnen Gott ein Besseres gegeben, dass sie die ewige Freude geniessen. Darum folgt nichts daraus, wenn man von dem Amt und den Taten der Lebendigen auf die Abgestorbenen argumentieren will. Zum anderen beweist der Spruch, den er aus dem Psalm anführt, die Anrufung der Heiligen gar nicht, sondern wie Gott ihnen seinen Geist gegeben hat mit Mannigfaltigkeit seiner Gaben und Gnaden: Zeichen zu tun, das Wort Gottes zu predigen, die Heiden zum Glauben zu bekehren gegen alle Gewalt der Welt, des Teufels und des Todes. Das ist ihre Ehre; darum werden sie Fürsten oder die Vornehmsten in der Gemeinde Gottes genannt.
 
-Berchtoldus  
-Ecc
+**Johannes Buchstab**
+
+Ihr habt noch nicht bewiesen, dass sie nicht für uns bitten können.

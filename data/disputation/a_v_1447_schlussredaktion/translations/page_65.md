@@ -1,28 +1,5 @@
 # Seite 65
 
-Dient auch auf das Lehreramt und die Dienstbarkeit
-Des Wortes, welches ermessen, wird, aus den Ver-
-ständigen des Handels vermerkt, anzutreffen Matthäus
-16. Kapitel und Bannis Ex Kapitel. Dann
-Matthäus 18. Kapitel hat der Herr festgesetzt: Du
-bist Petrus, ein Fels, gefestigt, Grund im Glauben
-und Wort, darum, dieweil du, Petrus,
-im Wort und Glauben gefestigt, würdig dir
-geben die Schlüssel. Dieselben hat er geleistet
-Johannes gl. Kapitel nicht allein, sondern allen
-Aposteln, so er spricht: Welchen ihr die Sünde
-vergebt, die aber die Sünden ver-
-behalten,
-behalten. Zu der Dienstbarkeit des Wortes
-gehöre, findet sich aus Rom, dass davor statt
-in Johannes, wir nehmen den Heiligen Geist,
-welches Lukas also erklärt: Er hat ihnen jetzt
-getan, dass sie verständig wurden.
-Und Johannes etc. Kapitel. Nachdem Christus
-seinen Jüngern gewusst hat,
-sprach er, wie mich der lebendige Vater zuvor ge-
-sandt hat,
-also sende ich euch. Markus
-erklärt es also: Hand aus in alle Welt und
-predigt. Das ermahnt alle Gläubigen.
-Lukas: Es muss gepredigt werden in seinem
+bezieht sich das auch auf das Lehramt und die Dienstbarkeit des Wortes. Das lässt sich aus den Umständen der Sache ermessen und erkennen, angezeigt Mt 16 und Joh 20. Denn Mt 16 hat der Herr vorangestellt: «Du bist Petrus», ein Felsenmann, gefestigt, gegründet im Glauben und Wort; darum, weil du, Petrus, im Wort und Glauben gefestigt bist, «werde ich dir die Schlüssel geben». Diese hat er übergeben Joh 20, nicht allein Petrus, sondern allen Aposteln, da er spricht: «Welchen ihr die Sünde verzeiht» etc.
+
+Dass aber das Verzeihen der Sünde zur Dienstbarkeit des Wortes gehört, findet sich aus dem, was bei Johannes davor steht: «Nehmt den Heiligen Geist.» Das erklärt Lukas so: «Er hat ihnen ihr Gemüt aufgetan, dass sie verständig würden.» Und Joh 20, nachdem Christus seinen Jüngern den Frieden gewünscht hatte, sprach er: «Wie mich der lebendige Vater ausgesandt hat, so sende ich euch.» Markus erklärt es so: «Geht hinaus in alle Welt und predigt das Evangelium allen Kreaturen.» Lukas: «Es muss gepredigt werden in seinem

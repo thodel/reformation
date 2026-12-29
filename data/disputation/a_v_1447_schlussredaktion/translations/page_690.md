@@ -1,31 +1,13 @@
 # Seite 690
 
-2Iii
-294
-Die siebte Schlussrede
-Seinem Haus, da werden hernach die Gottlosen, ganz
-mit einer Hauptstrafe, gestraft, hierum in
-keinem Wege, mag das Ort zum Fach für dienen
-Johannes Buchstabe
-diese Glosse Ist mit wider mich, dann Pij negiert
-Christliches, In ihrer Haltung, dass das Wörtlein Crocor,
-eine ewige Gefangenschaft sei, Dergleichen auch finden
-wir, Psalm 141, Vers 8, für uns. von dem
-Kerker mein Pol, und dieweil die hinein vollkommene Schrift
-dafür wird gebracht, dass das Wörtlein Kerker,
-eine ewige Gefangenschaft sei, wird dieser Text, nach
-meinem Fürgaben, fest bleiben,
-Doktor Johannes Oecolampadius
-Von Besache bei dem Propheten Esaja, was vor und
-nach ginge, so wird sich wohl erfinden, Ob diese
-meine Glosse, fein fremde sei, oder nicht, In Dom. 1.
-1. Psalmen, Mag man auss dem Titel
-und 31
-desselben Psalmen, wohl vermerken, was der Etuw
-verstanden habe, durch den Kerker, Denn derselb
-Psalm, hat eine solche Wertheit, Ein Verstand
-David, da Er war in der Höhle, von welchem wohl
-zu vermerken, dass der Cauie begehrt hätte, von Paul
-erledigt zu werden, und von seiner Anfechtung,
-welche Anfechtung sie ihren Kerker nennt, Also
-auch, so wir bitten diesen Psalmen, betragen wir,
+**Die siebte Schlussrede**
+
+seinem Haus, so werden danach die Gottlosen mit einer gar harten Strafe gestraft. Darum kann die Stelle in keiner Weise zum Fegefeuer dienen.
+
+**Johannes Buchstab**
+
+Diese Auslegung ist nicht gegen mich, denn sie enthält nichts aus der Schrift, dass das Wörtchen «carcer» (Kerker) ein ewiges Gefängnis sei. Desgleichen finden wir auch in Ps 141: «Führe aus dem Kerker meine Seele.» Und weil keine vollgültige Schrift vorgebracht wird, dass das Wörtchen «Kerker» ein ewiges Gefängnis sei, wird dieser Text nach dem, was ich vorgebracht habe, fest bleiben.
+
+**Doktor Johannes Oekolampad**
+
+Man sehe beim Propheten Jesaja nach, was vorangeht und nachfolgt, so wird sich wohl herausstellen, ob diese meine Auslegung eine fremde ist oder nicht. Bei Ps 141 kann man aus dem Titel dieses Psalms wohl merken, was David unter dem Kerker verstanden hat. Denn dieser Psalm hat eine solche Überschrift: «Eine Unterweisung Davids, als er in der Höhle war.» Daraus ist wohl zu merken, dass David begehrt hat, von Saul und von seiner Anfechtung befreit zu werden, und diese Anfechtung nennt er einen Kerker. Ebenso begehren auch wir, wenn wir diesen Psalm beten,

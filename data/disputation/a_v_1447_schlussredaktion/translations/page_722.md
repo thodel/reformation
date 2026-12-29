@@ -1,33 +1,9 @@
 # Seite 722
 
-30
-Die 8. Schlussrede
-Sucht und trinkt, so wird nicht anders herausgefunden,
-als dass die, die aufrichtig gegen Othon standen, ehrlich und
-wohl beraten hierzu bestimmt werden mögen, welchen
-Bruch die Brechmoch heute bei Tag haben. Es wird
-auch der Hammer hervorbringen, mit offenbarer
-Offenheit, dass irgendein Mostel, nach dem frühen Chri-
-stus erkannt, auch kein Priester, mit Einwilligung
-der Kirche, irgendeinen Willen genommen habe. Das
-ist auch nicht meine Meinung nur, dass man allein Jun-
-ge zu Gisthoffen müsste ordnen, wie in meiner
-vorher eingeführten Rede zum Teil angezeigt wird. Bei
-dem anderen bleibe ich, wie ich es vorher eingeführt habe.
-Meister Ulrich Zwingli
-Ananias hat betrogen, und diejenigen, die ihm ähnlich betrügen,
-denn er hat diejenigen, die ihm ähnliche Gaben gaben. Dass Rein-
-lichkeit niemandem abgeschlagen werde, vermeine Christus
-dass er aufrichtig sei, Matthäus 18. Es ist
-nicht jedermann des Wandels sicher, das ist der Reinlichkeit. Dass
-uns Gott nicht versuchen lasse, oder angefochten wer-
-den, über das wir vermögen, 1. Korinther Nr.
-Dient uns, denn uns Gott nicht will zwingen, zu
-Dingen, die uns nicht Gaben sind, sondern er
-zeigt allweg einen Ausgang, durch den wir tragen mö-
-gen, darum hat Erde diese Gaben, dass niemand
-in der Brunst zu viel versucht werde, dass Feuer sich
-selbst vorfinde, lassen wir nach, in dem
-Geschäft des Evangeliums, und in allen anfangenden
-Monsieur
-dans le
+**Die neunte Schlussrede**
+
+beugt und presst, so wird nichts anderes gefunden, als dass die, die jetzt schon Frauen haben und ehrbar und gut leben, dazu verordnet werden können; diesen Brauch haben die Griechen noch heute. Es wird auch keiner mit offenkundiger Schrift vorbringen, dass irgendein Apostel, nachdem er Christus erkannt hatte, oder irgendein Priester mit Bewilligung der Kirche eine Frau genommen habe. Es ist auch nicht meine Meinung, dass man allein Junge zu Bischöfen verordnen müsse, wie in meiner vorher angeführten Rede zum Teil angezeigt wird. Bei dem anderen bleibe ich, wie ich es vorher angeführt habe.
+
+**Meister Ulrich Zwingli**
+
+Hananias hat betrogen und kein Gelübde gebrochen, denn er hatte kein Gelübde gegeben. Dass die Reinheit niemandem abgeschlagen werde, verneint Christus selbst, da er in Mt 19 spricht: «Es ist nicht jedermann dessen fähig», das heisst der Reinheit. Dass uns Gott nicht über das hinaus versucht oder angefochten werden lässt, was wir vermögen, 1 Kor 10, dient uns. Denn Gott will uns nicht zu Dingen zwingen, die uns nicht gegeben sind, sondern er zeigt allezeit einen Ausgang, durch den wir es tragen können. Darum hat er die Ehe gegeben, damit niemand in der Brunst zu sehr versucht werde. Dass einer sich selbst vorher prüfen soll, geben wir zu, in der Sache des Evangeliums und in allen Dingen, die man anfängt.

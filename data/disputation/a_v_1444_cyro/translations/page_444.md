@@ -1,0 +1,5 @@
+# Seite 444
+
+werden müsste, müssten gar viele ungeschickte Dinge in Christus Jesus zugelassen werden, von denen hier nichts zu sagen ist.
+
+Was die Worte Christi betrifft, zeige ich zuerst an, wie er sagt Joh 6: «Ich bin das Brot des Lebens. Wer zu mir kommt, den wird nimmermehr hungern, und wer» – hier ist offenbar, dass Christus durch das Wort «zu mir kommen» versteht: auf mich vertrauen und glauben, aus dem, was sogleich hernach folgt, da er spricht: «Wer auf mich vertraut, den wird nimmermehr dürsten.» Hier ist […], das ist Comuptio [?] usw. In den Worten merken wir, dass alle, die zu Christus Jesus kommen, das ist auf ihn vertrauen, wie die Worte selbst offen lauten, keinen Hunger noch Durst mehr haben noch andere Tröstungen oder Speisungen. Deshalb fällt das Trösten des leiblichen Essens des Leibes Christi hin. Desgleichen spricht er im selben Kapitel: «Der Geist ist es, der da lebendig macht; das Fleisch ist gar nichts nütze.» Hier hören wir offenkundig, dass es allein der Geist sein muss, der da lebendig macht, und

@@ -1,38 +1,9 @@
 # Seite 504
 
-210
-Die vier Schlusssätze.
-Elender Sohn Gottes hat uns mit seinem Tod erlöst.
-Es fügt weiter in einem Wort Paulus hinzu: Der
-wird schuldig am Leib und Blut des
-Herrn, mit dem er unwürdiglich gegessen
-habe, sondern deren er sich ein getrostetes fälschlich
-dargegeben habe. Das ist, er will uns sagen, dass
-man an dem gegessenen Leib schuldig wäre, sondern
-dass welcher daran glaubt, dass er uns mit seinem
-Leib und Blut erlöst und geschworen hat, auch
-auf den Sohn Gottes vertraut ist und
-aber zur Kirche bettelt, der solches Vertrauen
-und Glauben verzichtet, und der aber darin
-selbst
-nicht
-gläubiger noch vertrauter ist,
-einer ein äußeres Zeichen seiner Herren von Bern
-und aber inwendig einem Volk
-tritt,
-So wird
-von Bern nicht treu hält,
-er geredet schuldig sein an denen von Bern,
-ob er sie gleich hätte mögen umbringen, oder
-Da einer der Herren von Bern Zeichen verführt,
-dreinschlägt, oder sucht, hat er nicht die
-von Bern geschlagen oder versprochen, und
-ist umso mehr schuldig, dass er die von
-Bern geschlagen und verführt hat.
-Die
-Welcher aber im Äußeren
-letzten Wort Paulus
-isst und trinkt unwürdiglich, isst und
-trinkt ihm selbst ein Verhängnis oder eine Verdammung,
-er den Leib des Herrn, ins entschädigt
-habe den Sinn. Das welcher zu dem
+**Die vierte Schlussrede**
+
+lebendige Sohn Gottes uns mit seinem Tod erlöst hat.
+
+Es folgt weiter in den Worten des Paulus: «Der wird schuldig am Leib und Blut des Herrn.» Nicht an denen, die er unwürdig gegessen habe, sondern an denen, auf die er sich fälschlich als ein Vertrauender ausgegeben hat. Das heisst: Er will nicht sagen, dass man an dem gegessenen Leib schuldig werde, sondern dass es der wird, der nicht glaubt, dass er uns mit seinem Leib und Blut erlöst und gereinigt hat, auch nicht auf den Sohn Gottes vertraut und doch zur Kirche geht, die solches Vertrauen und solchen Glauben bekennt, während er doch kein Gläubiger noch Vertrauender ist. Wie wenn einer ein äusseres Zeichen seiner Herren von Bern trägt und doch inwendig dem Volk von Bern nicht die Treue hält: So wird von ihm gesagt, er sei schuldig an denen von Bern, obgleich er sie nicht hat umbringen können. Oder wenn einer das Zeichen der Herren von Bern verunehrt, darauf schlägt oder darein sticht: Er hat nicht die von Bern geschlagen oder gestochen und ist nichtsdestoweniger schuldig, dass er die von Bern geschlagen und verunehrt hat.
+
+Die letzten Worte des Paulus: «Wer aber unwürdig isst und trinkt, isst und trinkt sich selbst ein Urteil oder eine Verdammnis, da er den Leib des Herrn nicht unterscheidet», haben den Sinn, dass der, welcher zu dem

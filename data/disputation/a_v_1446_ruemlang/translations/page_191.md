@@ -1,0 +1,7 @@
+# Seite 191
+
+So ist in der vorangehenden Antwort genügend angezeigt, dass die christliche Kirche die allgemeinen Christen sind, das ist die Heiligen, wie denn Paulus allenthalben Christen und Heilige für eins nimmt. Die haben nun Gemeinschaft an einem Gott, einem Christus, einem Geist usw., wie nun Bruder Berchtold am Anfang der Disputation überreichlich angezeigt hat.
+
+**Buchstab**
+
+Die zwei Artikel verneine ich nicht; er hat mir aber noch nicht angezeigt, wo sie uns zu glauben geboten sind. Weiter: Wenn die heilige christliche Kirche heilig ist und das hochwürdige Sakrament des Leibes und Blutes Christi, das Opfer der Messe und das Gebet für Tote und Lebendige, wie durch genügendes Zeugnis bewiesen, bei 1400 Jahren gewährt hat und das unrecht sein sollte, so würde folgen, dass jetzt die heilige christliche Kirche, entgegen dem angezeigten Punkt und […] Artikel des Glaubens, nicht heilig gewesen wäre. Denn, wie Christus Joh 8 spricht, die Lügen und Irrungen sind vom Teufel, der da lügenhaftig ist und ein Vater derselben; aber die Wahrheit ist von Christus, Joh 14, der da ist der Weg, die Wahrheit und das Leben. Und dass Herr Bucer gesprochen und die Worte Christi angeführt hat: «Ich werde bei euch bleiben bis zum Ende der Welt», das ist für mich; in dieser Wahrheit haben wir bisher gelebt. So hat er auch an einer anderen Stelle gesprochen: «Ich werde euch den Geist der Wahrheit schicken, der wird euch alle Wahrheit lehren», Joh 16. Wenn nun Christus sein Volk

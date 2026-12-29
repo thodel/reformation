@@ -1,25 +1,7 @@
 # Seite 41
 
--
-Dargelegt, die mit Not selbst zeugen, die alle
-beweisen wollen, dass Christus die heilige
-christliche Kirche selbst lenkt und regiert, führt auch
-zu einem tugendhaften Leben, und was er ge-
-redet hat, lass er ihm nach, sagt er. Ja, er habe aber
-noch nicht bewiesen, dass Christus als das einfließende
-Haupt in der christlichen Kirche regiere
-durch seinen eingesetzten Statthalter. Dieser Spruch
-kommt bewährt. Dass Christus in die Kirche
-regiert durch seinen Statthalter, den er ein-
-gesetzt habe in ein tugendhaftes Leben.
-Berchtoldus
-Dabei müssen wir nach der Länge beachten,
-dass Christus das einzige Haupt der
-seiner Kirche lenkt, repariert, führt und bringt
-zu einem tugendhaften Leben. Das kommt.
-Dass er aber fürwendet,
-ist unvereinbar möglich
-von einem eingesetzten Statthalter, der solches
-vermöge, das probiere mit der Schrift, dann
-das ist Christum geschmäht.
-DATUM DER AKTEN
+dargelegt, die aufzuzählen nicht nötig ist. Sie alle beweisen wohl, dass Christus die heilige christliche Kirche selbst lehrt und regiert, auch zu einem tugendhaften Leben führt. Und was er geredet hat, das lässt er ihm gelten und sagt Ja dazu. Er habe aber noch nicht bewiesen, dass Christus als das einfliessende Haupt die heilige christliche Kirche nicht durch seinen eingesetzten Statthalter regiere. Keiner dieser Sprüche beweist, dass Christus die Kirche nicht durch seinen Statthalter, den er eingesetzt hat, zu einem tugendhaften Leben regiert.
+
+**Berchtold**
+
+Wir haben ausführlich bewiesen, dass Christus das einzige Haupt ist, der seine Kirche lehrt, regiert, führt und zu einem tugendhaften Leben bringt, was keiner Kreatur möglich ist. Was er aber von einem eingesetzten Statthalter vorbringt, der solches vermöge, das beweise er mit der Schrift; denn das heisst Christus schmähen.

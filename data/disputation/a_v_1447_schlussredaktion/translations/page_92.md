@@ -1,30 +1,11 @@
 # Seite 92
 
-33
-Die erste Schandtat
-Ich verstehe klug bestanden und mit Abweichung, von
-der Gewalt der Christlichen Kirche
-Verachtens,
-um Pommern Christen zu gutem allein zu hören,
-Und zur Kürze der Sache soll der Pfarrer
-vermerken, aus dem Evangelium Matthäus 18:
-Wie es gestaltet ist um den Bann, der Existenz
-von Christo bewilligen, in allem
-Der all-gemeinen Christen Leichen Kirche, Denn
-die auf diese Zeit nicht zusammenkommt, auch
-mit der Kirche, so Haupt und Bischof zusammen,
-kennen, Denn das mit großem Kosten
-bestehen musst, den offenen Sünder zu leben,
-bannen, Auch in allen Prälaten oder Bischöfen;
-Denn er eine einzige Person ist, außer
-Der Kirche, so Christum bezeugt, in hörigem Sinn
-Vert und Verfolgung desselben, in welcher
-der offene Sünder wohnt und sündigt. Also
-hat die Rheinische Kirche, das ist die Ver-
-sammlung der Gläubigen, das Wissen, ein Bewilligungsrecht
-den Papst zu verbannen, so er ein unverschämter
-Sünder wäre. Dergleichen Bewilligungsrecht hat eine
-Kirche von Bern, von Appenzell, und so
-man Christum bekennt.
-Wir sollen auch
-dabei ermessen, warum der Bann von Christo
+**Die erste Schlussrede**
+
+bleibe ich fest dabei und weiche nicht ab von der Gewalt der christlichen Kirche.
+
+**Berchtold**
+
+Fromme Christen! Allen Zuhörern zugute und zur Verkürzung der Sache soll der Pfarrer aus dem Evangelium Mt 18 zur Kenntnis nehmen, wie es um den Bann bestellt ist. Er ist von Christus der Kirche aufgetragen, nicht allein [?] der ganzen allgemeinen christlichen Kirche, denn die kommt in dieser Zeit nicht zusammen; auch nicht der Kirche, in der Papst und Bischöfe zusammenkommen, denn das müsste mit grossen Kosten geschehen, um den offenen Sünder zu bannen; auch nicht dem Prälaten oder Bischof allein, denn er ist eine einzelne Person; sondern der Kirche, die Christus bezeugt im Hören seines Wortes und im Befolgen desselben, in der der offene Sünder wohnt und sündigt. So hat die römische Kirche, das ist die Versammlung der Gläubigen dort, einen Auftrag, den Papst zu bannen, wenn er ein unverschämter Sünder wäre. Den gleichen Auftrag hat eine Kirche von Bern, von Appenzell und wo man Christus bekennt.
+
+Wir sollen dabei auch bedenken, warum der Bann von Christus

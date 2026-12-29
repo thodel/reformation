@@ -1,27 +1,13 @@
 # Seite 639
 
-Die sechste Schlussfolgerung:
-Das allein Christus gehört, nämlich das bittende
-Tun, so wolle es auch nicht zugerechnet werden denen
-hier auf Erden, was aber nicht sein mag.
-Meister Ulrich Zwingli
-ist alles beantwortet, und wie das eine folgt. Sie
-Christus betet für uns da oben, darum wir Gottes
-Wort haben, und wir sollen hier für einander bit-
-ten, darum wir auch Gottes Wort haben. So folge
-nun, dass die Heiligen da oben, für uns bitten, darum
-wir nicht Gottes Wort haben. Befehl scheinen
-Gläubigen, die ich Gottes Wort allein leisten, versichernde
-Gidius Murer.
-19
-Diese Antwort wird nicht genug sein, denn so
-Christus für uns bittet im Himmel, so mag auch
-mit dem Hammer Christus abgeschlagen werden, den Hei-
-ligen im Himmel. Das beweise ich, wo dem heiligen
-Evangelisten Johannes im 17. Kapitel. Spricht Chri-
-stus, Vater, die Er, die du mir gegeben hast, die
-habe ich ihnen gegeben, auf dass sie ein Ding seien, ähn-
-lich wie auch wir ein Ding sind. Ich in ihnen,
-und du in mir, auf dass sie mein ein Ding mit
-Christo. So wird auch allen Zweifeln ihnen das Bitt-
-tun nicht abgeschlagen werden, mit biblischer Schrift.
+**Die sechste Schlussrede**
+
+das allein Christus zugehört, nämlich das Beten im Himmel. So solle es auch denen hier auf Erden nicht zugeschrieben werden, was aber nicht sein kann.
+
+**Meister Ulrich Zwingli**
+
+Dies ist alles beantwortet. Und was das für eine Folgerung sei: Christus steht für uns da oben, wofür wir Gottes Wort haben, und wir sollen hier füreinander bitten, wofür wir auch Gottes Wort haben; so folge nun, dass die Seligen da oben für uns bitten, wofür wir kein Gotteswort haben: Das befehle ich allen Gläubigen an, die sich allein durch Gottes Wort versichern lassen.
+
+**Egidius Murer**
+
+Diese Antwort wird nicht genug sein. Denn wenn Christus für uns im Himmel bittet, so kann es auch den Heiligen im Himmel mit keiner Schrift abgesprochen werden. Das beweise ich aus dem heiligen Evangelisten, Joh 17. Christus spricht: «Vater, die Ehre, die du mir gegeben hast, die habe ich ihnen gegeben, damit sie ein Ding seien, gleich wie auch wir ein Ding sind, ich in ihnen und du in mir.» Sind sie nun ein Ding mit Christus, so wird ihnen ohne allen Zweifel das Gebet mit biblischer Schrift nicht abgesprochen werden.

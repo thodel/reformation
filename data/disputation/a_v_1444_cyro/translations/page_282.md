@@ -1,0 +1,5 @@
+# Seite 282
+
+jetzt nicht tragen. Wenn aber der Geist der Wahrheit kommen wird, so wird er euch alle Wahrheit lehren. Denn er wird nicht von sich selbst reden, sondern er wird alles reden, was er hören wird, und wird euch die Dinge verkünden, die künftig sind.» Diesen Geist und Lehrer hat Christus, unser Herr, seiner Kirche nicht 10 oder 20 Jahre, sondern in Ewigkeit gegeben, Joh 14: «Ich werde meinen Vater bitten, und er wird euch den anderen Tröster geben, dass er bei euch bleibe in Ewigkeit.»
+
+Aus diesen Sprüchen und dergleichen, wie sie denn in Joh Kap. 14, 15 und 16 angezeigt sind, versichert der heilige Paulus allen frommen Christen, dass ihnen die christliche Kirche nicht fehlen wird, und das in 1 Tim 3, wo er spricht: «Diese Dinge schreibe ich dir, mein Sohn Timotheus, in der Hoffnung, bald zu dir zu kommen. Wenn ich es aber verlängerte, dass du wissest, wie du wandeln sollst oder musst in dem Haus des lebendigen Gottes, das da ist die allgemeine Kirche des lebendigen Gottes, eine Säule und Befestigung der Wahrheit.» Aus diesem versteht ein jeder Christenmensch,

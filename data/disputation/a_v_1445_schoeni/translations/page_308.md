@@ -1,0 +1,3 @@
+# Seite 308
+
+durch eigens verordnete Gesandte oder durch gesetzlich erwählte Obrigkeiten. Es steht doch der Obrigkeit und besonders dem Konzil zu, dass sie ihre Untertanen nicht allein mit Liebe, sondern auch durch Furcht und Strafen zu einem ordentlichen Leben treiben kann. Das beweise ich durch Paulus, 1 Tim 5: Peccantes coram omnibus argue (Die Sünder weise vor allen zurecht). Die da sündigen, die unordentlich leben, die strafe vor allen Menschen, damit die anderen Furcht haben. Desgleichen ist vorher auch Paulus an die Korinther angeführt worden: «Wollt ihr, dass ich mit der Rute zu euch komme oder im Geist der Güte?» Mt 18: «Wer die Kirche nicht hört, der soll dir sein wie ein Heide und wie ein offenkundiger Sünder oder ein Zöllner, wie ihr es […]»

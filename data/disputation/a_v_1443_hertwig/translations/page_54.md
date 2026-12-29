@@ -1,33 +1,9 @@
 # Seite 54
 
-Du würdest genannt Cephas das Verdächtige  
-der Bischafter, ein Haupt, und so er den  
-Evangelisten besänftigen hätte erfunden, das  
-er selbst legt, es heißt Petrus, das ist  
-ein Fels, der erbaut, und gefrstigott Jst  
-im Glauben, und wird, um dessen willen  
-Petrus, weder ein Eckstein, noch ein Grundstein  
-noch ein Fell, sondern er mit andern, lebend‑  
-ig Stein, eine Aufbaug des lebendigen  
-Steinen, auf Christus so Petrus 2 Kapitel,  
-der andere Spruch aus Matthäus 17, vom  
-Tydrachma, gilt Petrus nicht zu, dass er ein  
-Haupt sei, sondern mit dieser Tat, hat  
-Christus, sich, und die Kirche, in Petrus, an‑  
-zeigt, in außerordentlichen Dingen, so lieb, und  
-gut antrifft, der weltlichen Oberkeit und‑  
-derwünffig, da machen wir Petrus, zu  
-einem Haupt, da Christus in, und uns,  
-in den außerordentlichen Dingen, der Oberkeit  
-unterworfen, das er aus Lucia, im 5 Kapitel  
-anzieht, für das Schiff in die Tiefe, weiß er  
-selbst wohl, dass es ein Wunderzeichen ist, und  
-zu schon auf die Allegorie trifft, so  
+«Du wirst Kephas genannt.» Das verdeutscht der Beichtvater als «ein Haupt». Hätte er den Evangelisten angesehen, so hätte er gefunden, dass er es selbst auslegt: Es heisst Petrus, das ist ein Felser, der erbaut und gefestigt ist im Glauben und Wort. Um dessentwillen ist Petrus weder ein Eckstein noch ein Grundstein noch ein Fels, sondern er ist mit anderen lebendiger Stein, eine Aufbauung der lebendigen Steine auf Christus, 1 Petr 2.
 
-doch ist das allein, ein Bedeutungs, das er eifrig  
-in seinem Amt wäre, dahin dient das Fischen  
-sein Netz auswerfen, sein Schiff  
-in die Tiefe, wie Jhreinie, 16 anzeigt,  
-demnach bringt er über aus Lukas 22, Petrus  
+Der zweite Spruch, aus Mt 17, vom Doppeldrachmen, gibt Petrus nicht zu, dass er ein Haupt sei; sondern mit dieser Tat hat Christus sich und die Kirche in Petrus angezeigt als in äusserlichen Dingen, die Leib und Gut betreffen, der weltlichen Obrigkeit unterworfen. Da macht Ihr Petrus zu einem Haupt, wo Christus ihn und uns in den äusserlichen Dingen der Obrigkeit unterworfen hat.
 
-Ich hab für dich gebeten, das
+Dass er aus Lk 5 anführt «Führe das Schiff in die Tiefe», da weiss er selbst wohl, dass es ein Wunderzeichen ist. Und wenn er schon auf die Allegorie dringt, so ist das doch allein eine Bedeutung, dass er in seinem Amt emsig wäre. Dahin dient das Fischen, sein Netz auszuwerfen, sein Schiff in die Tiefe zu führen, wie Joh 16 anzeigt.
+
+Danach bringt er aus Lk 22 bei: «Petrus, ich habe für dich gebeten, dass dein Glaube nicht aufhöre.» Das bekennen wir hierbei mit

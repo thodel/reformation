@@ -1,20 +1,7 @@
-Seite 103  
+# Seite 221
 
-**Schlußrede.**  
+Fleisch und Blut wesentlich geniessen. Weiter im vorher angezeigten Kapitel, Joh 6: Es sei denn, dass ihr mein Fleisch esst und mein Blut trinkt, könnt ihr nicht in das Reich der Himmel eingehen. Ebenso: Wer da mein Fleisch isst und mein Blut trinkt, der bleibt in mir und ich in ihm. Ebenso: Wer mich isst, der lebt auch um meinetwillen. Hier wird ein notwendiges Essen angezeigt, das niemals schädlich, sondern allezeit nützlich und gut ist. Aber das Essen im Nachtmahl des Herrn ist frei, nicht erzwungen, nicht allezeit nützlich, sondern manchmal schädlich. Es ist auch gegen unseren uralten, erlernten Glauben, der da spricht: Er ist aufgefahren zu den Himmeln, sitzt zur Rechten des Vaters, wird künftig richten Lebendige und Tote. Das haben wir klar in der Geschichte der Apostel, im 1. Kapitel: Viri Galilei (Ihr Männer von Galiläa) usw. und Mt 24 und 25. Aus dem allem folgt, dass diese Worte: Nehmt hin und esst, das ist mein Leib, desgleichen auch vom Trinkgeschirr, einen anderen Sinn haben müssen, als wir ihnen bisher gegeben haben, sondern dass dies nichts anderes sei als ein Lob und eine Danksagung für den Tod und die Erlösung Christi, wie es durch Paulus, 1 Kor 10 und 11, deutlich erhalten wird.
 
-Körper, Fleisch und Blut, wesentlich nützend.  
-Weiter im zuvor genannten Kapitel Johannes …  
-Es sei denn, dass ihr essend mein Fleisch und trinkend mein Blut nicht in das Reich des Himmels gelangen könnt.  
-Denn dort ist mein Fleisch und trinkend mein Blut, das bleibt in mir und ich in ihm.  
-Denn dort bin ich, der auch von meinem Wege liebt.  
-Hier wird ein notwendiges Essen angezeigt, das nicht schädlich, sondern überhaupt nützlich und gut ist.  
-Und aber das Essen im Abendmahl des Herrn ist frei, nicht gezwungen, nicht überhaupt nützlich, sondern eher schädlich.  
-Es ist auch gegen unseren alten, erlernten Glauben, der sagt: Ihr seid zum Himmel gefahren; sitzt beim Gerechten des Vaters; es wird künftig richten, lebendig und tot.  
-Wie wir das klarhand in den Geschichten der Apostel im ersten Kapitel: die Männer aus Galiläa … und Matthäus im 23. und 25. Kapitel.  
-Aus dem alles folgt das Wort: Nimm hin und essend, das ist mein Leben.  
-Dasselbe gilt auch vom Trank, das ist klar; ein anderer Verstand muss haben, dann wir ihm bisher die Hand geben; sonst soll das nicht anders sein, als ein Lob und Dank des Todes und Erlösung Christi sein; wie später durch Paulus in der ersten Epistel an die Korinther im 10. und 12. Kapitel erhalten wird.  
+**Benedikt Burgauer, Pfarrer zu St. Gallen**
 
-**Benedictus Burgouwer/ Pfarrer**  
-**zu Sant Gallen.**  
-
-Gott erbarme sich unser und segne uns, dass du auch an uns dein göttliches Licht wirfst, damit wir deinen Weg erkennen. Amen.
+Gott erbarme sich unser und segne uns, zünde auch in uns sein göttliches Licht an, damit wir seinen Weg erkennen, Amen. Da nun die

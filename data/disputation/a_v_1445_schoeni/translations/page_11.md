@@ -1,16 +1,15 @@
 # Seite 11
 
-Gesehen hat, dass das gemeine Volk nicht weiß, was die christliche Kirche sei, etc. er Leins Pott  
-franz  
+**Akten vom Dienstag nach Dreikönig, Anno 1528**
 
-Gnade und Friede von Gott, dem Herrn Vater und unsern Herrn Jesus Christus, Amen, so aus‑welt‑en niemand  
-und Bruder in Christus, **wis‑wil** es sich in aller Welt,  
+Zuerst haben die Prädikanten auf Aufforderung der Präsidenten ihren Vortrag gehalten, wie hernach folgt: als Erster Meister Franz Kolb und danach Herr Berchtold.
 
-in mancherlei **un‑fol** ansehen lässt, das **Gretc** vast  
-Übel über **vijns** erzürner sie, gewiss **er urs** doch  
+**Die erste Schlussrede**
 
-**Sendergresst** Gnade, welcher wir im im genug mögen dankbar sein, in dem das er **vezallenthalben** alle **wer** bewegen, zu fragen nach der Wahrheit, und sich **beküm‑**  
-mern der Irr‑heb, darum an allen **Zwiffell**  
+Die heilige christliche Kirche.
 
-und ohne **besender** Wirkung des heiligen Geistes, unser  
-fürsichtigen **wysen** und gnädigen Herren. Rhat und
+Veranlasst dadurch, dass das gemeine Volk nicht weiss, was die christliche Kirche ist, etc., ut latius patet (wie ausführlicher ersichtlich ist).
+
+**Meister Franz**
+
+Gnade und Friede von Gott dem Herrn, dem Vater, und unserem Herrn Jesus Christus. Amen. Ihr auserwählten Männer und Brüder in Christus! Obwohl es sich in aller Welt an mancherlei Unglück ansehen lässt, dass Gott sehr übel über uns erzürnt ist, so erweist er uns doch eine besonders grosse Gnade, für die wir ihm nicht genug dankbar sein können: dass er jetzt allenthalben alle Welt dazu bewegt, nach der Wahrheit zu fragen und sich um den Irrtum zu bekümmern. Darum sind ohne allen Zweifel, nicht ohne besondere Wirkung des Heiligen Geistes, unsere fürsichtigen, weisen und gnädigen Herren, Rat und

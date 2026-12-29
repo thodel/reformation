@@ -1,0 +1,7 @@
+# Seite 218
+
+nicht in dem Kerker der erdichteten Vorhölle gelegen. Allein, wie gesagt, die Offenbarung der göttlichen Güte ist nach Christus heller aufgegangen; darum sagt er zu seinen Jüngern: «Selig seid ihr, die da sehen», Mt. Das Gleichnis vom Weizenkörnlein, Joh 12, hat angezeigt, dass nach dem Tod Christi das Evangelium des Reiches erst recht angehen sollte, wie es auch geschehen ist. So findet es sich, dass unser Herr Jesus Christus auf jeden Fall vor der Kirche gewesen ist und nicht sie, und dass nicht er durch das Ziehen des Vaters einverleibt ist [?].
+
+**Sänger**
+
+Hiermit, liebe fromme Christen, will ich von meinem Disputieren über diese Schlussrede und auch über die anderen nachfolgenden abstehen und anderen, die geschickter sind als ich, Platz geben. Denn wenn man in dieser Disputation keine Schrift der heiligen Lehrer vorbringen darf, sondern allein die biblische Schrift, und auch das Verständnis der biblischen Schrift nicht bei den heiligen Lehrern suchen darf, so weiss ich hier nichts auszurichten. Darum befehle ich diese Sache wegen dieser Schlussrede, auch meine vorgebrachte Meinung, Gott dem Allmächtigen und auch der allgemeinen heiligen christlichen Kirche. Was diese hierin glaubt, hält und annimmt, dem verpflichte ich mich auch nachzuleben. Denn ihr ist der Geist der Wahrheit verheissen und gegeben; so ist sie auch, 1 Tim 3, eine Säule und Grundfeste der Wahrheit. Christus hat auch im letzten Kapitel bei Matthäus verheissen, er wolle selbst bei der Kirche sein

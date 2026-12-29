@@ -1,33 +1,5 @@
-Seite [X]  
-Die erst  
-findend und trennende christliche Einigkeit und wüsste  
-sie das bei einem dein Geist des Herrn sei und was geht’s,  
-er einem zugelegt, nämlich Meister Ulrich Zwingli,  
-sammt den anderen, unterlasse ich zu melden von wegen  
-der christlichen Versammlung hier, denen ihr der Handel  
-nicht unwissend ist. Hinwiderum so sagt Meister Ulrich  
-Zwingli, er sei der Sachen gewiss und habe den rechten  
-Warenverstand des rechten Glaubens in solchen Artikeln.  
-Nun betrachtet fromme liebe Christen,  
-die wohl so hochgelehrt, so heftig sich im Glauben zweien,  
-der da erst in zähen Jahren erwachsen ist und einer sagt,  
-nämlich der Luther, welcher ihm nicht glauben gebe,  
-möge nicht selig werden: Meister Ulrich Zwingli sagt nichts minder,  
-nämlich in dem Stück des hochwürdigen Sakraments.  
-Wo ist dann der Geist, der sich berühmt macht,  
-dadurch, dass er die Schrift vermöge zu verstehen,  
-oder was soll ein frommer, einfältiger Christ in diesem  
-Handel fürnehmen, ob sie sagen, welch ein …? Er sollte zur Schrift gehen,  
-in ihr forschen, unser Glaube wäre schuld. Wie kann er das wissen,  
-so hochgelehrt, und zugleich geben in der Schrift,  
-die sich der Schrift und des Geistes Ruf bekennt, also zweifelnd.  
-Darum, ohne Zweifel, ein jeder Christ soll ermahnt werden,  
-das da nichts nützt, nichts gewisseres, und so bleibt bei Einigkeit  
-heilige christliche Kirche: dann ist der Geist Gottes nicht ein Geist  
-der Zwietracht und Zwietracht, er ist der Geist der Einigkeit.  
-Ferrer, die wohl der Widerpartie, die hier verachtet ist,  
-worden, die Schrift soll gerichtet werden, so sagt Martin Buzer.  
-So habe ich hier mein Herr Doctor Wolfgang Capito  
-nicht über die Schrift geredet, dass der Text Matthäus xviii, Kapitel ?  
-von der Sünde, ich habe aber nicht gesagt, dass der Doctor darum  
-nicht über die Schrift redete, dass der Text sagt von der …
+# Seite 82
+
+Feinde und Zertrenner christlicher Einigkeit, und er wisse, dass bei ihnen kein Geist des Herrn sei; und was für einen Geist er ihnen zuschreibt, nämlich Meister Ulrich Zwingli samt den anderen, das unterlasse ich zu melden wegen der christlichen Versammlung hier, der die Sache ja nicht unbekannt ist. Umgekehrt sagt Meister Ulrich Zwingli, er sei der Sachen gewiss und habe das rechte, wahre Verständnis des rechten, wahren Glaubens in diesen Artikeln. Nun betrachtet, fromme, liebe Christen, weil sich so Hochgelehrte so heftig im Glauben entzweien, der da erst in zehn Jahren erwachsen ist, und einer sagt, nämlich Luther, wer ihm nicht Glauben schenke, könne nicht selig werden, und Meister Ulrich Zwingli nichts Geringeres sagt, nämlich im Stück des hochwürdigen Sakraments: Wo ist dann der Geist, dessen sie sich rühmen, durch den sie die Schrift zu verstehen meinen? Oder was soll ein frommer, einfältiger Christ in dieser Sache tun? Wenn sie sagen wollten, er solle zu der Schrift gehen und darin erforschen, was er zu glauben schuldig wäre: Wie kann er das wissen, wenn sich so Hochgelehrte und vortrefflich in der Schrift Geübte, und die sich der Schrift und des Geistes rühmen, so entzweien? Darum kann ohne Zweifel ein jeder Christ wohl ermessen, dass da nichts nützlicher und dazu nichts gewisser ist, als bei der Einigkeit der heiligen christlichen Kirche zu bleiben. Denn der Geist Gottes ist ja nicht ein Geist der Zweiung und Zwietracht; er ist der Geist der Einigkeit.
+
+Ferner, weil von der Gegenpartei ja bejaht worden ist, dass die Schrift beurteilt werden soll, so sagt Martin Bucer, so habe heute mein Herr Doktor Wolfgang Capito nicht ohne Schrift geredet, dass der Text Mt 18 von der Sünde rede. Ich hatte aber nicht gesagt, dass der Doktor deswegen ohne Schrift rede, weil der Text von

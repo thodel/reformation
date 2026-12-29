@@ -1,0 +1,5 @@
+# Seite 102
+
+sie loben, ehren und preisen ja etliche Bücher der Heiligen Schrift hoch als solche, die da ganz voll des Geistes und des Evangeliums sind, wie die Epistel an die Römer, das Evangelium des Johannes etc.; und andere Schriften, wenn sie gleich tausend Jahre von der Kirche als heilig erachtet worden sind, verkleinern sie und urteilen sie, wie die Epistel des Jakobus, die Apokalypse und dergleichen anderes. Warum sollte denn nicht auch mit Fug und Macht die ganze gemeine heilige christliche Kirche den Geist der Schrift zu urteilen und anzuzeigen haben, von wem sie geschrieben worden seien? Wie denn der hochwürdige Johannes sagt: Prüft den Geist, ob er von Gott sei. Darum kann mein Herr Doktor billigerweise nicht verneinen, dass die Schrift geurteilt werden (wie gehört) könne.
+
+Zweitens, auf den Spruch bei Matthäus: Wer die Kirche nicht hört etc., hat mein Herr Doktor geantwortet, dass solcher Spruch verstanden werden solle von Sünden, nämlich wenn ein Bruder am anderen sündigt, und nicht vom Glauben; denn darin solle die Schrift Richter sein. Und wiewohl das allein die blossen Worte

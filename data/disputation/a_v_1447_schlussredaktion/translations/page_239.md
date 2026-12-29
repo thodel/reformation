@@ -1,63 +1,7 @@
 # Seite 239
 
-**Md.**
-**Lebendige Macht, ja er redet in unser Herzen**
-**Welches in der Wahrheit kein anderes ist**
-**als das äußerlich Gepredigte, oder die Schrift**
-**in IX begriffen, Jacobi am ersten Kapitel und**
-**Petri in der ersten Epistel: 1 Kapitel**
-**Denger**
-**Uter wird ich bewegt, aus der Gsthafft, dass**
-**dem Christen Mönchchen [?] stets wahr zuzuhalten**
-**und zu plouwen [?], den in der Biblischen Pfschrifft**
-**als dann die Zwölf-**
-**henter vs. trinckt ist**
-**botten anzoigen. In der ander Kost: zum Thi-**
-**Titum**
-**motheo ii cap: und ad Thetum am ersten Cap:**
-**Ob hand etwan gelert und prediget, durch Red'**
-**Durch bruch, andern verkundt, wie sie es auch**
-**von andern gehört hand, und hanne int all-**
-**Ien**
-**wegen verschrifft, Darum anzeigt**
-**mein ouch die heillen kilch sich g'sin**
-**griffe**
-**vor dem Evangelio und zwölfboten und**
-**wird euch in Ewigkeit beliben, so kein Gschrift**
-**Item In der ii Gest: zum**
-**mer sij ge**
-**Thuwtho iiii cap: Spricht Paulus ein Jegklichen**
-**ende Schrift Die von Gott In gesprochen ist, ist**
-**nutzlich zu leren, und zu vnderwysen, van**
-**ist vill. gtschreiben, nach der Biblischen voorss. haff**
+lebendig macht; ja, er redet es in unsere Herzen. Dieses ist in Wahrheit kein anderes als das äusserlich gepredigte oder das, welches die Schrift in sich begreift, Jak 1 und 1 Petr 1.
 
-**Md.**
-**Lebendige Macht, ja er redet in unsere Herzen**
-**Welches in der Wahrheit nichts anderes ist**
-**als das äußerlich Gepredigte, oder die Schrift**
-**in IX [?] begriffen, Jakobus im ersten Kapitel und**
-**Petrus in der ersten Epistel: 1 Kapitel**
-**Denger**
-**Uter [?] wird ich bewegt, aus der Gsthafft [?], dass**
-**dem Christen [?] stets wahr zuzuhalten**
-**und zu plouwen [?], den in der Biblischen Schrift**
-**als dann die Zwölf-**
-**henter vs. trinkt ist**
-**boten anzeigen. In der andern Kost [?]: zum Thi-**
-**Titus**
-**motheus ii Kap.: und ad Titus im ersten Kap.:**
-**Ob sie etwa gelehrt und gepredigt haben, durch Rede**
-**Durch Bruch [?], anderen verkündet, wie sie es auch**
-**von anderen gehört haben, und haben es im all-**
-**gemeinen**
-**verschriftlicht, Darum zeigt**
-**mein auch die heilige Kirche sich g'sin**
-**griffe**
-**vor dem Evangelium und zwölfboten und**
-**wird euch in Ewigkeit beliben, so kein Schrift**
-**Item In der ii Gest [?]: zum**
-**mer sij ge [?]**
-**Thuwtho iiii cap: Spricht Paulus ein Jegklichen**
-**ende Schrift Die von Gott In gesprochen ist, ist**
-**nutzlich zu leren, und zu vnderwysen, van**
-**ist vill. gtschreiben, nach der Biblischen voorss. haff [?]**
+**Zenger**
+
+Weiter werde ich aus der Schrift dazu bewegt, dass ein Christenmensch etwas mehr zu halten und zu glauben habe, als in der biblischen Schrift deutlich ausgedrückt ist, wie es denn die Apostel anzeigen, 2 Tim 2 und Tit 1. Sie haben manchmal durch Rede gelehrt und gepredigt und durch Brauch anderen verkündet, wie sie es auch von anderen gehört haben, und haben nicht immer eine Schriftstelle dafür angezeigt. Ich meine auch, die heilige Kirche sei vor dem Evangelium und der Schrift der Apostel gewesen und werde auch in Ewigkeit bleiben, wenn keine Schrift mehr ist. Ebenso spricht Paulus in 2 Tim 3: «Jede Schrift, die von Gott eingesprochen ist, ist nützlich zu lehren und zu unterweisen.» Nun ist nach der biblischen Schrift vieles geschrieben worden

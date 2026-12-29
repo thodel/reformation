@@ -1,31 +1,7 @@
 # Seite 746
 
-320
-Meister Ulrich Zwinglis, Doktor Johannes
-Oekolampads, Doktor Wolfgang Fabricius Capitos
-und Martin Bucer, Beschluss und Erbietung,
-seien gewiss, gnädige, liebe Herren und Brüder, nachdem
-Ihr durch alle Artikel und Schlüsse hinreichend
-wohl bemerkt habt, dass wir nicht an allen Orten 1
-alle Schriften, die zur gegenwärtigen Sache dienten,
-herbeigezogen, unter uns vermögt, den Widersachern
-auf ihre Gegenwürfe geantwortet haben,
-wiewohl hiermit gerechter, unverwegter Grund,
-von Berthold und Franz euren Predigern,
-mühsam angezeigt, ist alles zu Einzug und Minderung
-der Kosten, derer etlichen Ahnung genug, und zu
-Gewinn der Zeit, beschleunigen. So aber jemand
-kampfes- oder sondersweise Disputation, mit schrift-
-lichem Ausbrechen, zu widerfechten unterstünde,
-erbieten wir uns, mit der Hilfe Gottes, hervor-
-zutreten und solchen Widerfechter zu bestreiten und
-gehandelte Wahrheit, die so klar auf der ehrlichen
-göttlichen Disputation hervorgebracht ist, mit Gottes
-Wort zu handhaben. Es soll auch eurer Ehrsam-
-weisheit nicht entgehen, dass wenig der hochbenenn-
-ten Doktoren, die dem Papsttum zugetan, zu-
-gegen waren, denn ob sie gleich nicht persönlich sind, sind sie doch
-mit vieler Argumenten und Gründen gegen-
-wärtig gewesen, dass alle, die ihrer
-Schriften belesen sind, bekennen, zeigen hiermit eurer Ehrsam-
-weisheit an, dass Gunst eure Schuld und ich Wort.
+**Beschluss und Erbieten von Meister Ulrich Zwingli, Doktor Johannes Oekolampad, Doktor Wolfgang Fabricius Capito und Martin Bucer**
+
+Fromme, weise, gnädige, liebe Herren und Brüder! Ihr habt durch alle Artikel und Schlussreden hindurch wohl gemerkt, dass wir nicht an allen Stellen alle Schrift, die zur gegenwärtigen Sache diente, vorgebracht, sondern uns damit begnügt haben, den Widersachern auf ihre Einwürfe zu antworten; wiewohl dabei der rechte, volle, unverrückte Grund von Berchtold und Franz, Euren Prädikanten, genügend angezeigt worden ist. Das alles ist zur Einschränkung und Minderung der Kosten, die für etliche schwer genug sind, und zum Gewinn an Zeit geschehen. Sofern aber jemand, gemeinsam oder einzeln, es unternähme, Eure Disputation mit schriftlicher Veröffentlichung anzufechten, erbieten wir uns, mit der Hilfe Gottes hervorzutreten und solche Anfechter zu bestreiten und die verhandelte Wahrheit, die in der ehrenvollen göttlichen Disputation so klar vorgebracht worden ist, mit Gottes Wort zu verteidigen.
+
+Es soll auch Eure ehrsame Weisheit nicht bekümmern, dass wenige der hochberühmten Doktoren, die für das Papsttum fechten, zugegen waren. Denn wenn auch nicht persönlich, so sind sie doch mit ihrer Lehre, ihren Argumenten und Gründen gegenwärtig gewesen. Das bekennen alle, die in ihren Schriften belesen sind. Wir zeigen hiermit Eurer ehrsamen Weisheit an, dass sonst andere Schelt- und Schmähworte

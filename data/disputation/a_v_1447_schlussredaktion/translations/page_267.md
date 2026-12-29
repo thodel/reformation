@@ -1,30 +1,9 @@
 # Seite 267
 
-.
-Sie waren gen Jerusalem geschickt worden, wegen etwas
-eines Mittels, weil die Kirche angegriffen hätte,
-wollte in der Versammlung zu Antiochia
-das Gericht, obwohl Paulus doch ein Auserwählter
-war, und sich auch vermeinte, den
-Beistand zu haben. Dass man gekommen ist
-von Menschen, sondern von Gott empfangen
-haben mag mit seinem Bruder zu Antiochia
-der Kirche ein Urteil zu fällen, Ursache genug,
-dass niemand mir soll machen,
-aus
-eigenem Gefallen, sondern lassen langen
-nach dem Gefallen der Kirche, oder denen
-welche dazu verordnet sind. Ihr habt mir
-genugsam, wie Christus ein engelgleiches Haupt
-sei, in welches Gnade ich mich empfehle
-und in was Gestalt die Kirche eine Fund-
-Geschrei gehabt hat, der ich mich wider-
-werflich machen, und bleibe bei dem gemeinen
-Verstand christlicher Kirchen.
-Martin Bucer
-Die Erklärung Meister Jakobs, wie er verstehen
-will, dass Christus der Kirche inselbst ist,
-nehmen wir an, dass er aber wieder herfür bringt,
-wie er ein Unterhaupt wäre der Kirche,
-darum dass ihm fürnemlich, benommen sie
-die Schäflein Christi zu weiden, ist mehr als genugsam
+nicht nach Jerusalem geschickt worden wegen einer Angelegenheit, die die Kirche betraf. Sie hätten es wohl in der Versammlung zu Antiochia ausgerichtet. Paulus, der doch ein auserwähltes Gefäss war und auch meinte, den Geist Gottes zu haben und das Evangelium nicht von Menschen, sondern von Gott empfangen zu haben, hätte es mit seinem Bruder zu Antiochia der Kirche ausrichten können. Das ist Grund genug, dass niemand etwas aus eigener Gewalt machen soll, sondern es an die Gewalt der Kirche gelangen lassen soll oder an die Oberen, die dazu verordnet sind.
+
+Ihr habt nun genügend, wie Christus ein einverleibtes Haupt sei, in dessen Gnade ich mich befehle, und in welcher Gestalt die Kirche ein vorgesetztes Haupt habe. Dieser unterwerfe ich mich und bleibe bei dem allgemeinen Verständnis der christlichen Kirche.
+
+**Martin Bucer**
+
+Die Erklärung Meister Jakobs, wie er verstehen will, dass Christus der Kirche einverleibt ist, nehmen wir an. Dass er aber wieder vorbringt, Petrus sei ein Unterhaupt über die Kirche, darum weil ihm vornehmlich befohlen sei, die Schäflein Christi zu weiden, ist zuvor genügend

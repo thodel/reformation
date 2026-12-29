@@ -1,30 +1,5 @@
 # Seite 359
 
-Pfarrer von St. Gallen
+**Pfarrer von St. Gallen**
 
-Als, nach langem, mein lieber Herr Meister
-Ulrich Zwingli, das vierte Kapitel Johannes
-meines Verstandes Inhalt angezeigt hat, nämlich
-dass er das Wort oder die Verheißung, dass das
-Kapitel Johannes von der äußerlichen, biblischen
-Messung nicht solle verstanden werden, gestand
-Ich ihm das nicht. Denn so Essen an diesem
-Ort für Glauben sollte verstanden werden, würde
-gar ein unvollkommener Verstand vorgetragen. Der
-Spruch, der da wird: "Essen von diesem Brot"
-Mag also Essen für Glauben nicht verstanden werden,
-Das aber da die Verheißung
-werden
-auf die Einsetzung des Nachtmahls Christi
-nicht begriffen, oder verheißen sie, sind die Worte
-hell und klar, dass, so er am Nachtmahl
-hat wollen einsetzen und erstatten, hat er
-verheißen, indem er sagt: "Das Brot, so ich euch
-geben wird, das ist mein Fleisch". In
-diesem Spruch "das Brot, das ich wird geben"
-da wird verstanden, nämlich des ersten Ver-
-heißung auf das Nachtmahl Christi, das andere
-(Wort) "dabo pro mundi vita" verfacht und
-schließt in ihm, seinen Leib für uns hergeben
-vereint zur Erlösung, darum der Evangelist
-das Wort "dabo" schwört in dem Spruch.
+Wie mein lieber Herr Meister Ulrich Zwingli in Länge den Inhalt des 6. Kapitels des Johannes nach seinem Verständnis angezeigt hat, nämlich dass das Wort oder die Verheissung in diesem Kapitel des Johannes nicht vom äusserlichen, leiblichen Genuss verstanden werden solle, das gestehe ich ihm nicht zu. Denn wenn Essen an dieser Stelle als Glauben verstanden werden sollte, würde ein gar unvollkommener Sinn vorgetragen. Im Spruch «Wer da essen wird von diesem Brot» kann Essen dort nicht als Glauben verstanden werden. Dass aber da die Verheissung auf die Einsetzung des Nachtmahls Christi nicht inbegriffen oder verheissen sei: Die Worte sind hell und klar, dass er das, was er am Nachtmahl hat einsetzen und erfüllen wollen, verheissen hat, indem er sagt: «Das Brot, das ich Euch geben werde, das ist mein Fleisch.» In diesem Spruch «Das Brot, das ich geben werde» wird nämlich zuerst die Verheissung auf das Nachtmahl Christi verstanden. Das andere Wort, «dabo pro mundi vita» (ich werde geben für das Leben der Welt), umfasst und schliesst in sich, dass sein Leib für uns gegeben werde zur Erlösung. Darum führt der Evangelist das Wort «dabo» (ich werde geben) in dem Spruch zweimal

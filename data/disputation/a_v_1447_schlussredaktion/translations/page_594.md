@@ -1,33 +1,5 @@
 # Seite 594
 
-250
-Die fünfte Schlussrede
-Sprich ich, dass Er gnugsam aufgelöst werd, So man die
-„Gs ”
-auch recht verstund, Aber zu mehrer Erkenntnis, so fragen
-wir, dass in der Schrift geredt wird, von zweierlei
-Opfer, Christi, zum ersten von dem Opfer, das da ver-
-bracht ist durch Christum, am Holz des heiligen
-Kreuzes. Diese aufopferung ist nicht unkömmlich,
-wie wir sagen, und ist allein einmal beschehen
-vollkommen gemacht in Ewigkeit, und also ist es wahr,
-dass Christus nicht mehr mit leiblichem aufgeopfert
-werden, als wenig als wieder sterben, Die
-andre aufopferung ist geistlich, da Gott dem
-Vater die erste aufopferung wird wiederum vor-
-gehalten, oder repräsentiert, mit dem würdi-
-gen Dokument, in dem Amt der heiligen
-Weise, und dass dies wahr sei, so beziehe sich’s mit
-diesem dargebrachten Opfer, Apostelgeschichte 13.
-Da hat mir Antwort gegeben, Herr Martinus
-Bucer, es stünde nicht opfern, sondern dienen,
-mit Wort. Ich, dass es heiße hier, opfern, und
-ist verdolmetscht durch den hoch- und wohlgelehrten
-Erasmus von Rotterdam, der ohne allen Zweifel,
-die Sache wohl besichtigt hat, noch bei dieser Zeit lebt,
-und der Griechischen Sprache wohl erfahren ist, dessen
-haben wir zu einer Zeugnis & in Exemplar hier ge-
-genwärtig. Das aber Herr Martinus Bucer spricht,
-so stande dienen, wie die alte Übersetzung hätte, wollten
-wir gern wissen, was dasselb für ein auswärtiger Dienst
-wäre gewesen, zu mehrer Erkenntnis der Wahrheit,
+**Die fünfte Schlussrede**
+
+Ich sage, dass er genügend aufgelöst ist, wenn man die Sache recht verstünde. Aber zu mehrerer Erkenntnis sagen wir, dass in der Schrift von zweierlei Opferung Christi geredet wird. Zum Ersten von dem Opfer, das da durch Christus am Holz des heiligen Kreuzes vollbracht ist. Diese Aufopferung ist nicht sakramental, wie wir sagen, und ist allein einmal geschehen, vollkommen gemacht in Ewigkeit. Und also ist es wahr, dass Christus nicht mehr leidensfähig aufgeopfert werden kann, so wenig wie wieder sterben. Die andere Aufopferung ist geistlich, da Gott dem Vater die erste Aufopferung wiederum vorgehalten oder repräsentiert wird mit dem hochwürdigen Sakrament im Amt der heiligen Messe. Und dass dies wahr sei, bezeuge ich mit diesem jetzt angeführten Spruch Apg 13. Da hat mir Herr Martin Bucer Antwort gegeben, es stehe nicht «opfern», sondern «dienen». Ich antworte, dass es hier klar steht: «opfern», und so übersetzt ist durch den hoch- und wohlgelehrten Erasmus von Rotterdam, der ohne allen Zweifel die Sache wohl besichtigt hat, noch zu dieser Zeit lebt und der griechischen Sprache wohl erfahren ist. Dafür haben wir zum Zeugnis sein Exemplar hier gegenwärtig. Dass aber Herr Martin Bucer spricht, es stehe «dienen», wie die alte Übersetzung hat: Wir wollten gern wissen, was dies für ein emsiger Dienst gewesen wäre, zu mehrerer Erkenntnis der Wahrheit.

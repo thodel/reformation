@@ -1,16 +1,5 @@
-Seite CCXIII  
-**Schlussrede.**  
+# Seite 443
 
-Etwas Besonderes ist Gott, der das Wachstum gibt, der aber pflanzt und der dort begünstigt; er ist einer wie der andere, ein eigentlicher (eigentlich) aber wird seinen Lohn nach seiner Arbeit empfangen.  
+etwas, sondern Gott, der das Wachstum gibt. Der aber pflanzt und der da begiesst, ist einer wie der andere; ein jeder aber wird seinen Lohn empfangen nach seiner Arbeit. Denn wir sind Gottes Gehilfen, ihr seid Gottes Ackerwerk und Gebäude. Ich habe durch Gottes Gnade, die mir gegeben ist, den Grund gelegt als ein weiser Baumeister; ein anderer baut darauf. Ein jeder aber sehe zu, wie er darauf baue. Denn was das Fundament betrifft, kann niemand ein anderes setzen als das, das gesetzt ist: Christus Jesus.»
 
-Dann sind wir Gottes Gehilfen, wir sind Gottes Ackerwerk und gebaut: ich, von Gottes Gnade, die mir gegeben ist, habe den Grund gelegt als weiser Baumeister; ein anderer baut darauf, ein eigentlicher aber sieht zu, wie er darauf baut; dann soll das Fundament gefunden werden, niemand kann es anders setzen, weder das Gesetz ist Christus Jesus.  
-
-So nun jemand, der lehrt, die Zuhörer also auf Christus gründet, da schon das Führ (der Anstifter) der Verfolgung kommt, so wenig wider sie vermag, wie das Elementare für Gold, Silber und Edelstein; so liegt es am Tag, wie trüblich der Lehrer das Volk mit dem Wort Gottes erbaut hat; die wollen das Leben, dann das Wort Gottes verlassen.  
-
-So aber jemand das Wort Gottes hinlänglich lehrte, das ist zufällige Verfolgung, die Zuhörer fallen ab, nicht anders als das Holz, das Haus und das Stüffeln (die Stücke), vom Führ verzehrt werden; so liegt am Tag die Untrübsal des Lehrers oder des Aufbaufenden: aber der Tag des Herrn, das ist, so es dem Herrn gefallen wird, solches offenbaren.  
-
-So aber jemandes Lehre bleibt, und die, die sie angenommen haben, die nicht verlassen, so wird man aber einmal sehen, wie er Gold, Silber und Edelstein aufgebaut hat und wird nach seinem Bau den Lohn empfangen.  
-
-So aber jemandes Werk verbrannt wird, so sind sie Holz, Haus und Stüffeln gesinnt, und wie wohl der Prediger einen Schaden erleidet, denn er hat so gelehrt, so wird er doch selig werden, weil er durch das Führ aller Anfechtungen unverrückt im Glauben bleibt.  
-
-Darum heißt hier Bauen, Lehren und Predigen: das Fundament ist Jesus Christus; das Werk …
+Wenn nun jemand von den Lehrenden die Zuhörer so auf Christus gründet, dass, wenn schon das Feuer der Verfolgung kommt, es so wenig gegen sie vermag wie das natürliche Feuer gegen Gold, Silber und Edelgestein, so liegt am Tag, wie treu der Lehrer das Volk mit dem Wort Gottes erbaut hat, da es eher das Leben als das Wort Gottes verliesse. Wenn aber jemand das Wort Gottes so nachlässig lehrte, dass bei einfallender Verfolgung die Zuhörenden abfielen, nicht anders, als wie Holz, Heu und Stoppeln vom Feuer verzehrt werden, so liegt die Untreue des Lehrers oder des Aufbauenden am Tag. Aber der Tag des Herrn, das heisst, wenn es dem Herrn gefällt, wird solches offenbaren. Wenn aber jemandes Lehre bleibt und die, die sie angenommen haben, sie nicht verlassen, so wird man abermals sehen, wie er Gold, Silber und Edelgestein aufgebaut hat, und er wird nach seinem Bauen den Lohn empfangen. Wenn aber jemandes Werk verbrannt wird, so sind sie Holz, Heu und Stoppeln gewesen. Und obwohl der Prediger einen Schaden erleidet an denen, die er gelehrt hat, so wird er doch selig werden, wenn er durch das Feuer aller Anfechtung unverrückt im Glauben hindurchdringt. Darum heisst hier Bauen: Lehren und Predigen; das Fundament ist Jesus Christus; das Werk,

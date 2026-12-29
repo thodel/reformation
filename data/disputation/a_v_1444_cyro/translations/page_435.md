@@ -1,0 +1,3 @@
+# Seite 435
+
+Denn wie die Alten ihr leibliches Osterlamm mit ungesäuertem Brot assen, so will er, dass wir in unserem Glauben an Christus Gesellschaft haben sollen mit denen, die ein ungesäuertes Brot sind. Dass aber Herr Benedikt sagt, dass die Figur und das, was da vorgebildet ist, gleichmässig sein soll, gefällt mir wohl. Wenn er Zeremonie mit Zeremonie vergleichen will, so haben die Alten das Osterlamm leiblich gegessen mit der Danksagung für ihre Erlösung. So halten auch wir unsere Zeremonien und unseren Dienst im Brechen des sakramentlichen Brotes mit Danksagung für unsere Erlösung. Die Figur aber, dass durch das Lämmlein die Erlösung vorbedeutet wird, ist in Christus selbst erfüllt worden am Kreuz und durch unseren Glauben usw.

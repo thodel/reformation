@@ -1,33 +1,7 @@
 # Seite 142
 
-36
-Die erste Schlussrede
-54
-und was ihnen mit der Zeit daraus, Nachteil
-und Schaden erwachsen mag. Wollend sich ins
-Scharfe
-lassen, ein unbehemlicher, scharfer, listiger, gesteuener Beweggrund.
-Denn je mit Genug ist, wie Martin Bucer zuletzt
-angeführt hat. Dass welcher allein glaubt,
-dass Christus unser Herr uns selig gemacht und
-erlöst hat, ob er Glück in anderem je zur Pflicht
-dass derselbigen Sölle wurde, denn ins Genug ist,
-dass da einer einen Punkt oder einen Artikel des
-Glaubens statt und Glauben hebe, sondern ist
-vonnöten, dass er die minderen auch glaubt,
-bis er von ganzer christlicher Kirche glaubt.
-Denn seliger jene im einen Sinn, dem Herrn
-mit Glauben geben. Der Kraft, den Herrn in ihn
-in allen Stücken wahrhaftig, es wären auch viele Zertrenner
-und Ketzer der christlichen Einigkeit, die
-noch nach Urteil der Widerpartei verdammt
-sind, die doch selig wären worden, dann sie
-noch diesen Artikel geglaubt haben. Ich will aber
-hierin nicht sagen, dass da ein jeglicher frommer
-Christ, auch keiner, wie hoch gelehrt er sei, schuldig
-und pflichtig sei, alle Artikel und alle Stücke schafft
-zu und alle Schrift zu verstehen und zu glauben auf¬
-drücklich, es ist aber genug den Einfältigen, dass
-der glaubt mit gemeiner christlicher Kirche.
-Deren der Heilige Geist her zugesellt hat bis zu
-Ende der Welt.
+**Die erste Schlussrede**
+
+und was ihnen mit der Zeit daraus an Nachteil und Schaden erwachsen kann. Sie wollen sich nicht durch ein behändes, scharfes, listiges Geschwätz bewegen lassen. Denn es ist ja nicht genug, wie Martin Bucer zuletzt angezeigt hat, dass, wer allein glaubt, dass Christus, unser Herr, uns selig gemacht und erlöst hat, selig würde, auch wenn er in anderem irreginge. Denn es ist nicht genug, dass da einer einem Punkt oder einem Artikel des Glaubens Statt und Glauben gebe, sondern es ist vonnöten, dass er auch die anderen glaubt, die bisher von der ganzen christlichen Kirche geglaubt worden sind. Denn wer in einem Stück dem Herrn nicht Glauben gibt, der erachtet den Herrn nicht in allen Stücken für wahrhaftig. Es wären auch viele Zertrenner der christlichen Einigkeit und Ketzer, die auch nach dem Urteil der Gegenpartei verdammt sind, doch selig geworden, denn sie haben auch diesen Artikel geglaubt.
+
+Ich will aber darum nicht sagen, dass da ein jeglicher frommer Christ, auch keiner, wie hochgelehrt er sei, schuldig und verpflichtet sei, alle Artikel und alle Schrift ausdrücklich zu verstehen und zu glauben. Es ist aber dem Einfältigen genug, dass er glaubt mit der allgemeinen christlichen Kirche, der der Heiland [?] seinen Geist bis zum Ende der Welt zugesagt hat.

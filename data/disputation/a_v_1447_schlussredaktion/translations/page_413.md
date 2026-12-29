@@ -1,59 +1,7 @@
 # Seite 413
 
-**Text:**
-sunge
-Wiewoll der geist gottes ann allen extenn, nichts
-deser minder Civiert er Dnoch Das wert vßge¬
-theillt. Wie das bezuget die geschafft, In
-den geschichten der xijb. am X cap:
-Da
-Petrus redet. Die wort von de Jesu Vasaren
-vnnd dem glorwen Inn In Ist der hebben
-geist, herab gefallen, wer alle die so da die
-wort herten
-Dann vss dem gehor¬
-Der vooren des glaubens den heiligen geist
-Mittgethelt wintt zum Galatheern, am ii cap:
-vom spruch pauli vss. vnuerstand minnen gegen
-der grieischen sprach, Im wort vstheillung,
-Virt min mit bruder hie verant wurten so
-Der sprach bass berichtet
-Indreas allthamer
-van Mursnbers
-Is Civirt vnns vmbillich zu trochen, von
-minem her Doctor Ecolampado wir zichsen
-Die overst paulen 1a Epist: zijn Cherm: am & cop:
-met formklich an wis sy lutend. Sag ich
-ob wir schen kam ysthafft hetten, Den Ersten
-einigen spruch so over er doch gevaletig gnug
-zubavaren die vstheillung des lijbs vande
-bluts Christi du abendmall bin onch gewust
+obwohl der Geist Gottes an allen Orten ist, wird er nichtsdestoweniger durch das Wort ausgeteilt, wie das die Schrift bezeugt in der Apostelgeschichte, Kapitel 10: Als Petrus die Worte von Jesus, dem Nazarener, und dem Glauben an ihn redete, ist der Heilige Geist herabgefallen auf alle die, welche da die Worte hörten. Denn aus dem Hören der Worte des Glaubens wird der Heilige Geist mitgeteilt, Gal 3. Zum Spruch des Paulus, beim Wort «Austeilung», wird wegen meiner Unkenntnis der griechischen Sprache mein Mitbruder hier antworten, der in der Sprache besser unterrichtet ist.
 
-**Übersetzung:**
-Sunge
-Obwohl der Geist Gottes an allen Enden, nichts
-desto weniger ziert er dennoch, dass es ausgeteilt
-wird. Wie das bezeugt die Schrift, in
-den Geschichten der Apostelgeschichte, am 10. Kapitel:
-Da
-Petrus redet. Die Worte von dem Jesus von Nazareth
-und dem glorreichen, in ihn ist der heilige
-Geist herabgefallen, wer alle die, so da die
-Worte hörten.
-Denn aus dem Gehorsam
-der Führer des Glaubens den Heiligen Geist
-mitgeteilt wird, zu den Galatern, am 2. Kapitel:
-vom Spruch des Paulus. Unverstandenes, mir gegen-
-über der griechischen Sprache, im Wort Austeilung,
-wird mein Bruder hier verantwortlich werden, so
-der Sprache besser berichtet.
-Andreas Althamer
-von Mursnbers
-ist ziert uns unbillig zu trocken, von
-meinem Herrn Doktor Ökolampad wir bezichtigen.
-Die obersten paulinischen ersten Episteln, sein Kommentar, am 6. Kapitel:
-Mit förmlichen Anweisungen, sie lauten. Sag ich,
-ob wir schon einen Kampf gehabt hätten, den ersten
-einzigen Spruch, so er doch bereitwillig genug
-zu bewahren die Austeilung des Leibes und des
-Blutes Christi du Abendmahl bin uns gewiss.
+**Andreas Althamer von Nürnberg**
+
+Es wird uns von meinem Herrn Doktor Oekolampad zu Unrecht zugeschrieben [?], wir führten die Worte des Paulus, 1 Kor 10, nicht förmlich an, wie sie lauten. Ich sage: Auch wenn wir sonst keine Schrift hätten als diesen einzigen Spruch, so wäre er doch gewaltig genug, die Austeilung des Leibes und Blutes Christi im Abendmahl zu beweisen. Ich bin auch gewiss,

@@ -1,88 +1,17 @@
 # Seite 296
 
-nne te
-ffm.
-de ce poste
-so muß
-den lichen
-ond te lors
-haben an¬
-o, da Er
-et glaubt
-demain de
-der zwilken
-gangen
-het Vier
-prima
-81
-.121.
-Die ander Ochlusred
-recht gloubigen gemeind, ouch dem regieren, das doch
-weiden heisst, Actorum. ii. Eeren Bisthoff is,
-Des alles referier ich mich vff die nta
-Theobaldus hutter,
-29
-End nach dem bisshar nitt witter anzogen Ist, &c:
-torum am.ii. In dem vorgenanten capittel. Opricht
-fr also, und Ien empfilch Ich vch gott, vnd dem
-wort siner gnaden, der da machtig Ist zu erbuwen
-vnd zugaben die erbstgift, In allen geheiligote un¬
-vss. welichem text clarlich volget, die Robsthaft zu
-teren, In allen zinen vferwelten, clarlich gemerckt,
-was gott binem gespons vnd gemachet, der chri¬
-stenlichen kilchen beuolchen is
-Martinus Buczer,
-Ich referier mich ad acta, von disem angezognen
-Opruch etc. ses
-Theobaldus gutter
-Ist mir wolgemacht, und gib das zu, finem
-milten läser, Ob das die Oagungen der kilchen,
-nitt vss. dem geist gesin sijen, Camitt wil Ich
-besthliessen, von kurcze vnd bitt wagen muier
-herren der Presidenten, wer gestern In die lange
-angogen, Ein Exempel van der vnuermasi goten funck¬
-frowen Maria Als ob man Ir hatte vner zu ge¬
+**Die zweite Schlussrede**
 
-Übersetzung:
-nne te
-ffm. (Frankfurt am Main)
-de ce poste (von diesem Posten/Amt)
-so muss
-den lichen
-ond te lors
-haben an¬
-o, da er
-es glaubt
-demain de (morgen von)
-der zwilken
-gegangen
-het Vier
-prima (erstklassig)
-81
-.121.
-Die andere Ochlosrede (Rede vor dem Volk)
-rechtgläubigen Gemeinde, auch dem Regieren, das doch
-"weiden" heißt, Apostelgeschichte 2. Ehre dem Bischof ist,
-Deshalb beziehe ich mich auf die Akten (nta = acta)
-Theobaldus Hutter,
-29
-Und nachdem bisher nichts Weiteres angeführt worden ist, &c.:
-torum am.ii. In dem vorgenannten Kapitel. Opricht
-fr also, und Ien empfehle ich euch Gott, und dem
-Wort seiner Gnaden, der da mächtig ist, zu erbauen
-und zuzugeben die Erbschaft, in allen Geheiligten un-
-vss. welchem Text klar folgt, die Robsthaft zu
-teren, in allen seinen Auferwählten, klar gemerkt,
-was Gott binem gespons vnd gemachet, der chri-
-stenlichen Kirche befohlen ist
-Martinus Butzer,
-Ich beziehe mich auf die Akten (ad acta) von diesem angezogenen
-Opruch etc. ses (Offenbarung etc. so sei es)
-Theobaldus Hutter
-Ist mir wohl gemacht, und gib das zu, finem
-milten Leser, Ob das die Aigungen der Kirche,
-nitt vss. dem Geist gesin sijen, Kamitt will ich
-beschliessen, von kurcze vnd bitt wagen muier
-Herren der Präsidenten, wer gestern in die lange
-angezogen, Ein Exempel van der Unvermasi goten funck-
-frowen Maria Als ob man Ir hatte vner zu ge-
+rechtgläubigen Gemeinde, auch dem Regieren, das doch Weiden heisst, Apg 2, deren Bischöfe usw. Für dies alles berufe ich mich auf die Akten.
+
+**Theobald Huter**
+
+Und nachdem bisher nichts weiter angeführt worden ist: Apg 2, in dem vorgenannten Kapitel, spricht er so: Und jetzt befehle ich euch Gott und dem Wort seiner Gnade, der da mächtig ist, zu erbauen und die Erbschaft zu geben in allen Geheiligten. Aus diesem Text folgt klar, die Erbschaft in allen seinen Auserwählten zu lehren; klar wird gemerkt, was Gott seiner Braut und Gemahlin, der christlichen Kirche, befohlen hat, usw.
+
+**Martin Bucer**
+
+Ich berufe mich auf die Akten zu diesem angeführten Spruch selbst.
+
+**Theobald Huter**
+
+Das ist mir recht, und ich gebe das einem wohlwollenden Leser anheim, ob die Satzungen der Kirche nicht aus dem Geist gewesen seien. Damit will ich schliessen, der Kürze und der Bitte meiner Herren, der Präsidenten, wegen. Aber gestern ist ausführlich ein Beispiel von der unbefleckten Jungfrau Maria angeführt worden, als ob man ihr Unehre

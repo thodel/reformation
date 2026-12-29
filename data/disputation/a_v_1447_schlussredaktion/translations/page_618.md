@@ -1,29 +1,13 @@
 # Seite 618
 
-262
-Die fünfte Ursache,
-vor Gott, so dass das Abendmahl des Herrn, der Tod Christi,
-hochgeachtet wird von den Gläubigen, haben wir
-Zeugnisse von dem Heiligen Geist, welcher Geist der
-Erinnerung des Leidens Christi vor die Maske
-jedem Zeugnis gibt.
-Meister Johannes Mannberger:
-Sowohl als auch das Abendmahl Christi genannt wird
-Cena (Abendmahl), und Danksagung, so wird es auch genannt
-ein Testament Christi, Matthäus 26. Weil
-es nun ein Testament genannt wird, so hätte ein
-ordentliches Testament einen Vollstrecker (Executor). Das
-aber die Apostel vollstreckt und vollführt haben.
-Das Testament Christi bewahren ich durch die hei-
-ligen Christen. Johannes 18. Da Christus am
-Kreuz gesagt hat im Testament und seine Mutter
-Maria Johanni befohlen und gesprochen
-"Ecce mater tua" (siehe, deine Mutter), mein war deine Mutter, spricht der
-Text am selben Ort, und aus dieser Anne hat Er
-Sie genommen in sein Haus, Da ist klar und offenbar,
-dass auf Befehl Christi Johannes sollte sein, ein
-Zugabe Hüter Marias.
-Meister Ulrich Wonigl: 1
-Es ist klar genug angezeigt, dass das Testament,
-das uns Gott gemacht hat, ist gnädige Vergebung
-unserer Sünden, und wie ein jedes Testament,
+**Die fünfte Schlussrede**
+
+vor Gott? Dass das Nachtmahl des Herrn und der Tod Christi von den Gläubigen hoch geachtet wird, dafür haben sie Zeugnis von dem Heiligen Geist. Dieser Geist gibt der Schmälerung des Leidens Christi in der Messe kein Zeugnis.
+
+**Meister Johannes Mannberger**
+
+Weil das Nachtmahl Christi «Cena» (Mahl) und Danksagung genannt wird, so wird es auch ein Testament Christi genannt, Mt 26. Weil es nun ein Testament genannt wird, so hat ein jegliches Testament einen Vollstrecker, «Executorem». Dass aber die Apostel das Testament Christi vollstreckt und ausgeführt haben, beweise ich durch die Heilige Schrift, Joh 19, wo Christus am Kreuz sein Testament erweitert und seine Mutter Maria Johannes anbefohlen und gesprochen hat: «Ecce mater tua» (Siehe, deine Mutter). Der Text spricht an derselben Stelle: «Und von dieser Stunde an hat er sie in seine Obhut genommen.» Da ist klar und offenbar, dass Johannes auf Befehl Christi ein beigegebener Hüter Marias sein soll.
+
+**Meister Ulrich Zwingli**
+
+Es ist klar genug angezeigt, dass das Testament, das uns Gott gemacht hat, die gnädige Vergebung unserer Sünden ist, und wie ein jedes Testament

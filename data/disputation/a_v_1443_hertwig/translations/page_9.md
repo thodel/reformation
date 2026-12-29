@@ -1,38 +1,15 @@
 # Seite 9
 
-nach  
-wie alles in Gefahr gerät, man wurde erkannt  
-unseres edlen Herren, Jesu Christi, des  
-gekreuzigten, Amen,  
-Geliebte, fromme Christen, die Schluss‑  
-reden, so ihm gegenwärtiger Zwänge von  
-uns Bericht, und Rechnung zu geben, wir  
-nordrett sind, vor einer solchen loblichen ver‑  
-sammg, ist die erste, die heilig christ‑  
-liche Kirche etc. Solche also über lieb fur‑  
-zutragen, hat uns verursacht, zum ersten  
-dass das gemeine Volk, zu mehrem Teil, nicht  
-versteht, was der Name, Kirche auf ihm  
-die Pflicht  
-tragen, zum anderen, dass die semlicher  
-Unwissenheit, des Volks, nicht recht gebraucht,  
-die Kirche, in mancherlei Kirche geteilt  
-ben, Joch ein allgemeines, dann ein Versammlung  
-die die Kirche anzündet, repräsentiert, und  
-verweist, und zu sündigen Personen, der  
-Kardinälen, Bischöfen und Bapsten,  
-getrieben haben, zum anderen dritten,  
-das durch scheinbare Vergabe, viel ir  
-soll, ge‑  
-bott, und verboten, auch falscher Gottesdienst,  
-sich eingereist haben, und das zu großem  
-Nachteil, göttlicher Wahrheit, christlich  
-Glaubens, und Liebe, zum Würden, dass sie  
-von dem Schein, zeitlichen Guts, ja die besten  
-Innen zugezogen, welches doch, geduldet werden  
-möchte, sondern auch sich vermessen,  
-über die Seelen, und Gewissen, der Menschen  
-zu hören,  
-Zum fünften, das viel unter dem Schein,  
-Littell, und Namen der Kirche, sich beschirmt  
-haben, wider das heilige Gotteswort, verwerfend,
+wir alle eingeführt werden in die wahre Erkenntnis unseres edelsten Herrn Jesus Christus, des Gekreuzigten, Amen.
+
+Vielgeliebte, fromme Christen! Von den Schlussreden, über die wir in der gegenwärtigen Entzweiung [?] vor einer so löblichen Versammlung Bericht und Rechnung zu geben aufgefordert sind, ist die erste: «Die heilige christliche Kirche» etc. Diese eurer Liebe vorzutragen, hat uns veranlasst:
+
+Zum Ersten, dass das gemeine Volk zum grösseren Teil nicht versteht, was der Name Kirche in sich trägt.
+
+Zum Zweiten, dass die Pflicht [?] solche Unwissenheit des Volkes nicht recht gebraucht hat und dass sie die Kirche in mancherlei Kirchen geteilt haben, einmal in eine allgemeine, dann in eine Versammlung, die die Kirche anzeigt, repräsentiert und vertritt [?], und sie auf besondere Personen, die Kardinäle, Bischöfe und Päpste, eingeengt haben.
+
+Zum Dritten, dass durch solches Vorgeben viele Irrtümer, Gebote und Verbote, auch falscher Gottesdienst eingerissen sind, und das zum grossen Nachteil göttlicher Wahrheit, christlichen Glaubens und christlicher Liebe.
+
+Zum Vierten, dass sie unter diesem Schein zeitliche Güter, ja die besten, an sich gezogen haben, was man doch noch dulden könnte, sich aber auch vermessen haben, über die Seelen und Gewissen der Menschen zu herrschen.
+
+Zum Fünften, dass viele sich unter dem Schein, Titel und Namen der Kirche gegen das helle Gotteswort beschirmt haben, indem sie vorwenden

@@ -1,30 +1,5 @@
 # Seite 53
 
-Anfangs
-über die äußerliche Regierung der Kirchen geredet,
-So kommt Marti Buur Huijs von denen Inna,
-deshalb ich zuvor
-ähnliche Regimente
-und will
-am Anfang zugeben habe,
-dass Christus
-auch zu geben haben.
-Deshalb sie, dass einig Haupt der Kirchen.
-Ich habe aber der äußerlichen Regierung
-halb, dass ich hoffe, in Schrift Juni
-ersten zwei springen oder drei.
-Dir wird ich geben die Schlüssel der
-Himmel, Ende und weide nun Schafe,
-auch denen, denen Christus, unser Heiland
-zu allen seinen Jüngern sagt hat, nach seiner
-Auferstehung Johannes am letzten Kapitel
-hauchend hin, den heiligen Geist. Denen
-ihr die Sünden vergebet, denen sind sie ver-
-geben. Denen ihr sie behaltet, denen sind
-sie behalten, mit denen springenden
-hoffe ich beschlossen zu haben. Dass ein sol-
-chen Statthalter Christi, mit so viel Gewalts
-behalt. Der da in allem begrafft oder
-in sich beschließt, die äußere Regierung, die
-dann in anders, wenn wer in äußeren
-Werk, sondern auch wer die Inneren.
+äusserlichen Regierung der Kirche. Da kommt Martin Bucer mit dem innerlichen Regiment daher. Deshalb habe ich schon am Anfang zugegeben und will auch zugegeben haben, dass Christus in dieser Hinsicht das einzige Haupt der Kirche ist. Für die äusserliche Regierung aber habe ich, wie ich hoffe, genug Schrift angeführt in den ersten zwei oder drei Sprüchen, dazu: «Dir werde ich die Schlüssel der Himmel geben» etc. und «Weide meine Schäflein», auch den Spruch, den Christus, unser Heiland, zu allen seinen Jüngern nach seiner Auferstehung gesagt hat, im letzten Kapitel des Johannes: «Nehmt hin den Heiligen Geist. Denen ihr die Sünden vergebt, denen sind sie vergeben; denen ihr sie behaltet, denen sind sie behalten.»
+
+Mit diesen Sprüchen hoffe ich abgeschlossen zu haben: dass ein solcher Statthalter Christi mit so viel Gewalt bestätigt ist, die nicht allein die äussere Regierung umfasst oder in sich schliesst, die ja nichts anderes ist als eine über die äusseren Werke, sondern auch die über die inneren,

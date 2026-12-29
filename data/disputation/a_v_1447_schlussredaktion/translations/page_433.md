@@ -1,31 +1,15 @@
 # Seite 433
 
-1.  15
-in A5
-Ich unterwerfe meine und seine Auslegung dem
-Christlichen Leser
-Löblich
-Als mühe ihr Herrn, achtet darauf, dass niemand
-die Wahrheit soll unterdrücken, will
-sich aus Kraft derselben Punkte auch zu der
-Sache äußern, wider den Missverstand unserer
-Widersacher, und sei also erstlich, So
-vergleicht er mit dem Text des kranken Kretas, Lukas
-am 8. Kapitel: und mit dem Ort, der
-Flammen des heftigen Geistes, da Feuerzungen
-gewesen sind, in der Geschichte der Apostel, am
-20. Kapitel: im Vermeinen hat er seine Gedanken
-bewährt. Den will ich weiter zu Ihrem
-Ende
-Vortrag
-Pfarrer von Sankt... (Ortsname unklar):
-Auf den Vortrag meines lieben Herrn Bruders
-habe ich heute mehrmals geantwortet, und ist
-darum in die Feder gefasst, dabei
-lasse ich es belieben. Den Spruch von dem
-Glauben des Fräuleins Lukas 8. Kapitel:
-Verstehe ich eine Ergebung unseres Herzens mit
-herzlichem Vertrauen in Christus und
-aller seiner Worte.
-Zwingli
-So verwirft er das Vertrauen aller Worte.
+Ich unterwerfe meine und seine Auslegung dem christlichen Leser.
+
+**Zwingli**
+
+Da das Mandat meiner Herren lautet, dass niemand die Wahrheit unterliegen lassen soll, will ich kraft dieser Punkte auch zur Sache reden, gegen das Missverständnis unserer Widersacher, und sage zuerst Folgendes: Sofern sie mit der Stelle von der kranken Frau, Lk 8, und mit der Stelle von der Sendung des Heiligen Geistes, wo feurige Zungen gewesen sind, Apg 20, nicht meinen, dass wir [?] ihre Synekdochen bewiesen hätten, dann will ich weiter zu ihrem Vortrag reden.
+
+**Pfarrer von St. Gallen**
+
+Auf den Vortrag meines lieben Herrn Bruders habe ich heute mehrmals geantwortet, und es ist darum in die Feder verfasst; dabei lasse ich es bleiben. Den Spruch vom Glauben des Frauleins, Lk 8, verstehe ich als eine Ergebung unseres Herzens mit herzlichem Vertrauen auf Christus und alle seine Worte.
+
+**Zwingli**
+
+Sofern er das Vertrauen auf alle Worte

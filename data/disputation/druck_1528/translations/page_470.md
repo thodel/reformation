@@ -1,33 +1,3 @@
-Seite IIVXX  
-Die nündte  
+# Seite 470
 
-Man findet, dass die Alten wegen eines züchtigen Lebens erwählt wurden,  
-die Weibern hätten, lassen wir das Alter genug bleiben.  
-Soll man das Alter verstoßen, den Ernst, die wahre Frömmigkeit und Sitte.  
-Sonst ist das Bistum nicht an das Alter gebunden,  
-wir wollen hier gar nichts für die Jugend tun.  
-
-Früher Jugend. Das zu denselben Zeiten nicht gelehrt,  
-junge gewesen sein, zeigt uns an, dass die Schulmeister vermieden werden;  
-man muss nun junge zu Bischöfen machen, wie bisher mit den Pfaffen gebraucht.  
-
-Es ist aber zu derselben Zeit, als man in allen Geschichten größere Lehre und Wissen gefunden hat,  
-bei jungen und alten Bischöfen, weder ... das ... Der Bischof soll das Licht leuchten lassen,  
-vor den Menschen erkennen wir.  
-
-Dass die Jungen des Lichts ... versäumen, weder die Alten ... lassen wir aber nach:  
-das dient aber nicht, dass der Bischof darum nicht ... soll ein Wahl haben,  
-sondern er sei jung oder alt; so er die bischöflichen ... hatte, mag er dadurch ... werden.  
-
-Hierin aber schimpfe den Bischof, er sei jung oder alt, vor allem argwöhnisch,  
-einen eigenen Wahl haben; so lassen uns nicht witziger sein weder Gott.  
-
-Und so ... Bischöfe ... binden die niemand an; ... verbieten sie ... dem Gewalt des Teufels,  
-doch allein als die Marcioniten und Tazioniten verboten haben, streitet wider den Spruch Paulus,  
-vgl. Timotheus II, 8. Dann Paulus selbst ... redet.  
-
-Es werden in nachfolgenden Zeiten etliche vom Glauben treten, die werden ... von Spieß verbieten.  
-So nun die ... so die ... verbieten, vom Glauben treten, so folgt das alles, die ... verbieten, vom Teufel sein.  
-
-Das aber hier geredet wird, wir machen uns selbst die ... verbieten, ist vor genug angezeigt,  
-dass wir Gott nicht verlassen sollen, dass er uns nicht geben will: und wo aber ...
+sei. Dass die Alten, die Frauen hatten, ihres züchtigen Lebens wegen erwählt wurden: Da lassen wir das Alter genügend gelten, sofern man unter dem Alter den Ernst, die Treue und Reife der Gottesfurcht und der Sitten versteht. Sonst ist das Bischofsamt nicht an das Alter gebunden. Wir wollen hierbei der frechen Jugend gar nichts zugutegehalten haben. Dass zu jener Zeit keine gelehrten Jungen gewesen seien, zeigt uns an, als ob der Schulmeister meine, man müsse nur Junge zu Bischöfen machen, wie es bisher mit den Pfaffen gebräuchlich war. Es ist aber zu jener Zeit, wie man in allen Geschichten findet, grössere Lehre und grösseres Wissen bei jungen und alten Bischöfen gewesen als je seither. Dass das Licht der Bischöfe vor den Menschen leuchten soll, erkennen wir an. Dass die Jungen das Licht leichter verfehlen als die Alten, geben wir aber zu. Das dient aber nicht dazu, dass der Bischof darum keine Frau haben solle. Vielmehr kann er, sei er jung oder alt, wenn er die bischöflichen Sitten oder Gaben hat, dazu erwählt werden. Hierin aber beschirmt den Bischof, sei er jung oder alt, vor allem Argwohn, eine eigene Frau zu haben. So lasst uns nicht klüger sein als Gott. Und da er die Ehe den Bischöfen erlaubt, binde sie niemand an. Dass die Ehe zu verbieten nur so aus der Gewalt der Teufel sei, wie die Marcioniten und Tatianiten sie verboten haben, streitet gegen den Spruch des Paulus, 1 Tim 4. Denn Paulus redet dort ausdrücklich: «Es werden in nachkommenden Zeiten etliche vom Glauben abfallen, die werden die Ehe und die Speise verbieten.» Wenn nun die, die die Ehe verbieten, vom Glauben abfallen, so folgt, dass alle, die sie verbieten, aus dem Teufel seien. Dass aber hier geredet wird, wir machten uns selbst die Ehe verboten, da ist zuvor genug angezeigt, dass wir Gott nicht versprechen sollen, was er uns nicht geben will. Und

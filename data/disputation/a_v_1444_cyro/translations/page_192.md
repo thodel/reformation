@@ -1,0 +1,5 @@
+# Seite 192
+
+meiner Kunst, die klein ist, überlegen sein will, weil vor zwölfhundert Jahren oder mehr so viele heilige, gelehrte Männer auch darin gehandelt und Entscheid und Erläuterung gegeben haben, und nun aber die Sache jetzt wiederum in Streit gekommen ist: Da es mir aber schwer ist, von dem so lange geübten Glauben unserer Vorfahren abzustehen, den wir so lange in Gewähr und Besitz gehabt haben, dünkt es mich nötig, nach der Lehre des heiligen Petrus, 1 Petr 3, dass auch ich Rechenschaft gebe über meine Hoffnung und meinen Glauben, wenn ich dazu aufgefordert bin. Und das will ich freundlich und gütlich tun, mir und anderen zu weiterer Unterweisung, wie der heilige Paulus spricht, Gal 6: Ihr sollt einander unterweisen im Geist der Sanftmütigkeit.
+
+Ich bitte aber euch alle, meine Herren und fromme Christen, wie ihr hier versammelt seid, um Gottes willen, welcher Meinung auch jeder sei, mir nicht zu zürnen, wenn ich etwas reden würde, das nicht gleich jedem nach seinem Glauben gefiele. Denn ich protestiere

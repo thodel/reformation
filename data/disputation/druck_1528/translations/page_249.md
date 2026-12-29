@@ -1,32 +1,3 @@
-Seite CXVII  
-Schlußred. CXVII  
-Die Taufe ist ein Sakrament; im neuen Gesetz ist sie eine Figur  
-der Wiedergeburt des Menschen vom Geist,  
-dadurch wird unser Herr Christus nicht vernachlässigt, als wäre  
-er noch nicht gekommen. Wie die Alten ein verständliches Bild  
-von dem zukünftigen Christus hatten, so sagen wir  
-dank unseres Sakraments, dass Christus schon gekommen sei.  
-Es gibt einen anderen Unterschied: die Figur wird mit Christus  
-verglichen, oder die Zeremonien des alten Gesetzes,  
-wie Beschneidung oder das Osterlamm, mit den Zeremonien  
-der Sakramente des neuen Gesetzes; das ist die Taufe und das Herrenabendmahl.  
-Wo man das Mysterium zu Christus vergleicht, ist die Figur als Licht,  
-das, was dort bedeutet, das Licht der Schatten und  
-des Lichts. Wo man aber eine Zeremonie gegen die andere  
-stellt, findet man dennoch gleiche Bedeutung. Die Beschneidung  
-bedeutete eine innere Beschneidung im Geist,  
-bei den Römern im ersten Kapitel. So bedeutet uns  
-die äußere Taufe, die Taufe im Geist. Nun sucht man  
-nach dem Verständnis, dass die beiden nicht voneinander  
-getrennt sind, sondern im Geist verbunden werden,  
-also auch, dass die Alten das Osterlamm gegessen haben und das Lamm,  
-das mit seinem Blut die Sünden der Welt hinwegnehmen soll.  
-Und so halten wir das Herrenabendmahl mit Danksagung,  
-das sündige Lamm ist für uns geopfert worden; so werden  
-wir im gleichen Glauben erneuert. Zum Schluss nun  
-dass mein Herr Pfarrer sich lieber finden lässt  
-nach Matthäus, dann nach Lukas; ich meine, er  
-sollte einen klareren Spruch lieber zu Hand nehmen. Matthäus  
-spricht mit wenigen Worten: Das ist mein Leib. Wäre  
-das jedoch nicht, das mit klareren Worten gesprochen würde von  
-Gg
+# Seite 249
+
+Taufe, die da ein Sakrament ist, im neuen Gesetz eine Figur ist der Wiedergeburt des Menschen aus dem Geist. Dadurch wird unser Herr Christus nicht verleugnet, als wäre er noch nicht gekommen. Wie die Alten ein Aufsehen gehabt haben auf den künftigen Christus, so sagen wir bei unseren Sakramenten Dank, dass Christus schon gekommen ist. Es ist ein anderer Unterschied, ob die Figur geradewegs mit Christus verglichen wird oder die Zeremonien des alten Gesetzes, wie es die Beschneidung oder das Osterlamm sind, mit den Zeremonien und Sakramenten des neuen Gesetzes, wie es die Taufe und des Herrn Nachtmahl sind. Wo man Mose mit Christus vergleicht, da ist die Figur so weit von dem, was da bedeutet wird, wie der Schatten vom Licht. Wo man aber eine Zeremonie gegen die andere hält, da findet man beinahe gleiche Bedeutung. Ihnen hat die Beschneidung eine innerliche Beschneidung im Geist bedeutet, Röm 2. So bedeutet uns die äusserliche Taufe die Taufe im Geist. Nun seht zu, dass dem Verständnis nach die beiden nicht weit voneinander sind: beschnitten werden im Geist und getauft werden im Geist. So auch, dass die Alten das Osterlamm gegessen und auf das Lämmlein gewartet haben, das mit seinem Blut die Sünde der Welt hinwegnehmen sollte. Und wenn wir des Herrn Nachtmahl mit Danksagung halten, dass dieses Lämmlein für uns geopfert worden ist, so werden wir im gleichen Glauben gefunden. Zum Beschluss jetzt: Dass mein Herr Pfarrer sich lieber bei Matthäus als bei Lukas finden lassen will: Ich meinte, er sollte einen klareren Spruch viel lieber zur Hand nehmen. Matthäus spricht mit wenigen Worten: Das ist mein Leib. Wer sieht aber nicht, dass mit klareren Worten gesprochen wird bei

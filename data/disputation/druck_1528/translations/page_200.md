@@ -1,10 +1,9 @@
-Seite [X]
+# Seite 200
 
-Die dritte  
-Berchtoldus Haller.
+**Berchtold Haller**
 
-Der allmächtige ewige Gott, der uns durch seine Gnade eröffnet hat, die Wahrheit der ersten beiden Schlussreden, die wir uns führen durch seinen Geist, zu warmem Verstand und Licht der Dritten, welche also leuchtet:
+Der allmächtige, ewige Gott, der uns durch seine Gnade die Wahrheit der ersten zwei Schlussreden eröffnet hat, der wolle uns durch seinen Geist zum wahren Verständnis und Licht der dritten führen, die so lautet:
 
-Christus ist uns einige Weisheit, Gerechtigkeit, Erlösung und Bezahlung für alle Sünden der Welt; deshalb verdient ein anderer die Seligkeit und genug Tun für die Sünde, bekennen ist Christus verleugnen.
+**Christus ist unsere einzige Weisheit, Gerechtigkeit, Erlösung und Bezahlung für aller Welt Sünde. Deshalb heisst einen anderen Verdienst der Seligkeit und ein Genugtun für die Sünde bekennen, Christus verleugnen.**
 
-Weil diese Schlussrede so klar und in göttlicher Schrift gegründet ist, die sich wohl zu verwundern gibt, wie sie doch von meinem Gewissen möglich werden könnte. Doch weil so viel eigentliche Gerechtigkeit und eigene Werke vertrauen oder Vertrauen lernen oder ihren Dienst so hoch achten, dass er ewige Seligkeit gemäß siegt; sind wir verurteilt, diese Schlussrede zu stellen, welche Paulus an die Korinther also bezeugt: Christus Jesus ist uns geworden die Weisheit von.
+Diese Schlussrede ist so klar und in der göttlichen Schrift gegründet, dass man sich wohl wundern muss, wie sie doch von manchem bezweifelt werden kann. Weil aber so viele der eigenen Gerechtigkeit und den eigenen Werken vertrauen oder darauf zu vertrauen lehren oder ihren Verdienst so hoch achten, dass er der ewigen Seligkeit gemäss sei, sind wir veranlasst worden, diese Schlussrede zu stellen, die Paulus, 1 Kor 1, so befestigt: Christus Jesus ist uns zur Weisheit geworden

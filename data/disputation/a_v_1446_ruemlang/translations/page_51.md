@@ -1,33 +1,3 @@
 # Seite 51
 
-[-18b.]
-Ich habe ein Wort in Clumen Mund gegeben  
-das du ausrüstest, zerstörst und zertrennst, baust  
-und planst, hier gibt Gott dem Verscheiden zu dem  
-aber er allein schließt, und in welcher Gestalt der  
-Prophet zu dieser Sache durchwirkt, hierher ver‑  
-merkt, so Gott spricht: ich habe mein Wort, in deinem  
-Mund gesetzt, bedeutet das der Prophet, lehren und  
-den  
-Strafen soll, Gott aber wird das Wort, den  
-Nachdruck geben, also auch hier, so recht spre‑  
-ch der Apostel, der Sünde vergebend, bindend  
-und lösend, die auch auf das Lehrenamt  
-welches ermessen  
-und Dienstbarkeit des Wortes,  
-wird uns und stehen, des Handels, vermerkt  
-zeigt Matth: 16 und Jochs: 20. Dann Matt 16  
-hat der König verzeichnet, du bist Petrus am Fels  
-gegründet, gut gegründet im Glauben und Worten,  
-darum will ich dir, Petrus, im Wort und  
-Glauben gesegnet, werde ich dir geben, die  
-Schlüssel dieselben hat er geleistet, siehe 20. mit  
-allen Menschen, sonder allen Aposteln, so er spricht,  
-welchen die Fund verzeichnenden etc. Das aber  
-die Sünde ver‑  
-zichen, in der Dienstbarkeit  
-des Wortes gehört, findet sich aus dem, das davor  
-statt, die tun nehmend den heiligen Geist, welches  
-Licht also erklären, er hat man das Gemüt geöffnet  
-das sie verständig wurde, und Jochim 20 Nach  
-dem Chryen sinnen Jungern von Frieden gewünscht
+ich habe meine Worte in deinen Mund gegeben, dass du ausreutest, zerstörst und zertrennst, baust und pflanzest.» Hier gibt Gott dem Propheten zu, was er aber allein tut; und in welcher Gestalt der Prophet zu dieser Sache [etwas] tut, wird hieraus ersichtlich: Wenn Gott spricht: «Ich habe meine Worte in deinen Mund gesetzt», bedeutet es, dass der Prophet lehren und strafen soll, Gott aber wird dem Wort den Nachdruck geben. So auch hier: Wenn Christus spricht, dass die Apostel die Sünden vergeben, binden und lösen, dient auch das auf das Lehramt und den Dienst des Wortes. Das wird aus den Umständen der Sache ermessen, die angezeigt sind Mt 16 und Joh 20. Denn Mt 16 hat der Herr vorangesetzt: «Du bist Petrus», ein Felsiger, gefestigt, gegründet im Glauben und Wort; darum, weil du, Petrus, im Wort und Glauben gefestigt bist, werde ich dir die Schlüssel geben. Dieselben hat er geleistet, Joh 20, nicht allein Petrus, sondern allen Aposteln, wenn er spricht: «Welchen ihr die Sünden verzeiht» etc. Dass aber das Sünden Verzeihen zum Dienst des Wortes gehört, findet sich aus dem, was davor steht, bei Johannes: «Nehmt den Heiligen Geist.» Das erklärt Lukas so: «Er hat ihnen ihren Sinn aufgetan, dass sie verständig wurden» etc. Und Joh 20: Nachdem Christus seinen Jüngern den Frieden gewünscht

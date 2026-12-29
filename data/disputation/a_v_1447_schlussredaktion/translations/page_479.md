@@ -1,29 +1,7 @@
 # Seite 479
 
-48
-1.
-Blut des Punktes, welches mit euch getropft hat,
-hätte wer alle diese Worte, und welchem
-allem vermutet und aber, die Figur dann
-gleich sie, so es bedurft hat, wie da
-wesenliches Blut gewesen. Denn gestaltet im Licht
-und in der Wahrheit, hat Christus ge-
-redet, Das ist mein Blut. Deshalb wiss,
-die Worte lautend aus Allmächtigkeit und Wahrheit
-Christi verstanden, über solches Lauten des Wortes
-Wesens sein.
-Ecolampadius,
-Der Antwort so gegeben, ist wer die
-Worte, Das ist mein Leib, so auch in Zügen
-sind worden, Figur des Abts Gesetz mochte,
-man hier auch Antwort empfangen haben.
-Und wäre hielich, so man vorhin, nicht gegründet
-auf Johann von Müns Satz, mit einem satten
-Spruch, dass man sich nicht unterwinde
-mit Scheuen zu bewahren. Jedoch, dieweil
-etc. Diese Flucht Exodus am Exiiij Kapitel. In Fürst,
-wie das Blut gespreizt, sie wurden auf das
-Volk mit Worfen. Dabei gesagt, das
-ist das Blut der Punkt muss, mit fünf ge-
-troffen.
-Dient solches Figur in aufs das
+Blut des Bundes, den Gott mit euch getroffen hat über alle diese Worte.» Aus all dem, damit abermals die Figur dem gleich sei, was sie bedeutet hat: Wie da wesenhaft Blut gewesen ist, ebenso hat im Licht und in der Wahrheit Christus geredet: «Das ist mein Blut.» Deshalb verstehen wir, wie die Worte lauten, aus der Allmacht und Wahrheit Christi, dass solches laut des Wortes wesenhaft da ist.
+
+**Oekolampad**
+
+Aus der Antwort, die über die Worte «Das ist mein Leib» gegeben worden ist, wo auch Figuren des alten Gesetzes angeführt worden sind, könnte man auch hier die Antwort empfangen haben. Und es wäre recht, wenn man zuvor nicht im neuen Gesetz mit einem satten Spruch gegründet ist, dass man sich nicht unterstünde, mit Figuren zu beweisen. Jedoch, weil er diese Figur aus Ex 24 anführt, wie das Blut auf das Volk gesprengt worden sei mit Worten, bei denen gesagt wurde: «Das ist das Blut des Bundes, mit euch getroffen»: Solche Figur dient nicht für das

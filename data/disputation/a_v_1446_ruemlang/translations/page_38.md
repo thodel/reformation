@@ -1,26 +1,5 @@
 # Seite 38
 
-um  
-Trineb: ♂  
-37  
+Weisen eine Eigenschaft des Hauptes, aber nicht eine solche, dass, wer sie hat, darum das Haupt genannt werden könnte. Paulus nennt Christus daher das Haupt der Kirche, weil er sie durch seinen Geist lebendig und selig macht, wie mein Bruder Berchtold angeführt hat. Solches vermag nun niemand als allein Christus, und alles, was Sankt Peter und irgendein Apostel je vermocht hat, ist nichts weiter als das äusserliche Predigen des Evangeliums, welches doch unkräftig ist, wo es nicht der einzige Meister Christus im Herzen lebendig und kräftig macht. [Rand: 1 Kor 3.]
 
-Wissen ist eine Rechtschaffenheit des Hauptes, aber nicht ein  
-solche, das, was sie haben, darum das Haupt … werden  
-können, Paulus nennt Christus, dadurch das Haupt der Kirchen  
-dass er sie durch seinen Geist lebendig und selig macht, wie  
-nun Bruder Berchtold angezogen hat, Söhne vermögen nun  
-niemand dann allem Christus, und alles das  
-Sankt Peter auch enger Apostel … vermochte hat,  
-
-Ist nicht mehr dann äußerlich predigen, das Evangelium  
-welches doch unkräftig ist, wo es nicht der einzige  
-Meister Christus im Herzen lebendig und  
-kräftig macht, darum muss ihr Herr Bischof  
-Schrift herbringen, dass Sankt Peters Amt …,  
-und Werk so, wenn es sich streckt, dass er …  
-der Kirchen Haupt gut werden, nach der Schrift  
-reden, die Schriften lassen einen Dienst sein, 1 Kor. 4.  
-und erkennen dadurch Petrus einen Diener der Kirchen  
-macht ihn deshalb zu keinem Haupt, dann  
-Nach Paulus der … Kirchen … sein, dass …  
-Heiland … wie aus Paulus angeführt Epheser 5.
+Darum müsst Ihr, Herr Beichtvater, Schrift herbeibringen, dass Sankt Peters Amt, Auftrag und Werk sich so weit erstrecke, dass er darum das Haupt der Kirche genannt werde, um nach der Schrift zu reden. Die Schrift lässt ihn einen Diener sein, 1 Kor 4, und wir erkennen daher Petrus als einen Diener der Kirche; sie macht ihn deshalb zu keinem Haupt. Denn nach Paulus ist Haupt der Kirche sein ihr Heiland sein, wie aus Paulus angeführt, Eph 5.

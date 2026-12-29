@@ -1,34 +1,3 @@
 # Seite 443
 
-da,
-Dann erstens, ob er da spricht: „Das Brot“
-und meint,
-dass wir brechen sollen, zeigt uns die Gemeinschaft des Leibes
-Christi genug an durch die
-bildliche Rede, die von Stunde an hernach
-folgt; dass er von dem Brot rät, das
-wir brechen, dass er weiterhin spricht,
-dass wir, so dieses Brot miteinander brechen,
-sind die Gemeinde des Leibes Christi.
-Das ist eine liebliche Tropen (Bild), dass er dar-
-nach spricht: „Ein Brot und ein Leib“,
-wir die Menge, in den Worten
-sind
-erkennen ich will, dass er die Kirche, das
-Brot nimmt, er spielt aber darauf an, dass sie
-des äußeren sakramentalen Brotes teilhaftig ist. Dass
-die Kirche miteinander teilt, ein Brot
-So er von Stunden
-und ein Leib sei.
-Dann spricht er und Ursache gibt. Warum
-er oben die Kirche „ein Brot und ein Leib“
-genannt habe. Denn wir alle mit-
-einander teilhaftig sind von einem Brot, hier
-ist aber eine andere Pro-Apodosis. Das ist eine
-Ursache in dem Wort, da er spricht:
-Denn welches eine Ursache gibt, warum
-vorher genannt habe, ein Brot und einen Leib,
-jedoch so wird hier des Leibes Christi
-innerlich gedacht. Aber des wird
-gedacht in einer Summe: dass wir die meisten,
-das ist die christliche Gemeinde, eine Gemeinde
+Denn an der ersten Stelle, wo er spricht, das Brot, das wir brechen, sei die Gemeinde des Leibes Christi, zeigt uns die begründende Rede, die sogleich danach folgt, genügend an, dass er von dem Brot redet, das wir brechen. Dass er aber danach spricht, dass wir, die wir dasselbe Brot miteinander brechen, die Gemeinde des Leibes Christi sind, das ist eine Lieblichkeit der Tropen. Dass er danach spricht: «ein Brot und ein Leib sind wir, die Menge» – in diesen Worten erkenne ich wohl, dass er die Kirche das Brot nennt. Er spielt aber darauf an, dass sie wegen des äusseren sakramentlichen Brotes, das die Kirche miteinander teilt, ein Brot und ein Leib sei. Denn er spricht sogleich und gibt die Ursache, warum er auch die Kirche ein Brot und einen Leib genannt hat: «Denn wir alle miteinander haben teil an einem Brot.» Hier ist abermals eine andere Prosapodosis, das heisst eine Ursache, in dem Wörtlein, da er «denn» spricht, welches eine Ursache angibt, warum er sie ein Brot und einen Leib genannt hat. Jedoch wird hier des Leibes Christi nicht leiblich gedacht; sondern dessen wird gedacht, in einer Summe: dass wir, die Menge, das ist die christliche Gemeinde, eine Gemeinde

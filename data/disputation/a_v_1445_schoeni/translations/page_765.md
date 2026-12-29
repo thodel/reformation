@@ -1,0 +1,5 @@
+# Seite 765
+
+kommt. Wahrlich, ich sage euch: Er wird ihn über alle seine Güter setzen. Wenn aber derselbe Knecht in seinem Herzen sagen wird: Mein Herr verzieht zu kommen, und fängt an, die Knechte und Mägde zu schlagen, auch zu essen und zu trinken und sich vollzusaufen, so wird der Herr dieses Knechtes kommen an dem Tag, an dem er es nicht erwartet, und zu der Stunde, die er nicht weiss, und wird ihn zerschmettern und wird ihm seinen Lohn mit den Ungläubigen geben.»
+
+Hier hört ihr, liebe Brüder und Seelsorger: Ihr seid die, die der Herr über sein Gesinde gesetzt hat, dass ihr ihm die wahre Speise, das göttliche Wort, aus dem Schatz Neues und Altes, zu seiner Zeit hervortragt. Selig werdet ihr sein, wenn euch der Herr so handelnd findet; ja, er wird euch über alle seine Güter setzen. Wenn ihr aber dem Gesinde Gottes untreu vorsteht und die Schäflein Gottes, die ihr weiden solltet, schert und beschwert, mit den Trunkenen trunken seid, mit den Huren beruft [?] und also Mutwillen mit dem Gesinde Gottes treibt, da ist gewiss, dass der Herr, wenn ihr ihn am allerwenigsten erwartet, kommen und euch zu Boden richten, zerschmettern und euch euren Lohn

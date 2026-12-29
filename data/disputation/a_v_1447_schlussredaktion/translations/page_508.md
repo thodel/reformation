@@ -1,86 +1,11 @@
 # Seite 508
 
-ohne
-als in
-Sephirah
-in Evo
-hat ihm
-ling
-des Eyl.
-pro
-5 x
-prus
-sime
-Die 4. Schluss rochen
-212
-seinem Sinn, spottet er damit wider uns das
-Paulus, für und für Trinkgeschirr, oder Frank
-Exempt und mit um mag nutzlos beleffen
-Dann solches genug ausgerichtet wird mit den
-oh gewinkten, Vorteil brou dann Äquivalentia
-Das ist gleich betende reden, er habe und ein andern
-In gleichem Verstand empfehlend solches auch
-allen Christgläubigen Münstern, nach dem
-Grund angezeigter Verstrifft
-zwing cieijter
-Off Anforderung unsere Grund hier vorzutragen
-heben wir Innamen potes Diss ant Ouert In ver¬
-ab bittende, dass er und göttlicher Schuld uns verliche
-wider sein höriges Wort meinen zu gedenken, damit
-Opeder berende, noch hörende, unser aus einem Rat
-vornehmend, Erstlich dass Christus Jesus unser
-Heiland, Jors van cap: solches also geredt hat, dass
-Brot Gottes ist, das vom Himmel kommt und
-der weid Das leben pnt, an welchen Worten
-wir merken, dass sich Christus, den Lebendig-
-macher, nach der göttlichen Natur und Kraft
-nennet, Ob min die allein lebenden Macht
-volgt Das sin fleißen lieblichen gessen niet leben¬
-dig macht sonder allein durch die Wurck¬
-mij des geschicken Geistes in uns geglaubt
-für uns einen toe exluten haben, welches aber
-weder durch smen toe
-mitzit anders ist,
+**Die vierte Schlussrede**
 
-Übersetzung:
-ohne
-als in
-Sephira
-in Evo
-hat ihm
-ling
-des Eyl.
-pro
-5 x
-prus
-sime
-Die 4. Schluss rochen
-212
-seinem Sinn, spottet er damit wider uns das
-Paulus, für und für Trinkgeschirr, oder Frank
-Exempt und mit um mag nutzlos beleffen
-Dann solches genug ausgerichtet wird mit den
-oh gewinkten, Vorteil brou dann Äquivalentia
-Das ist gleich betende reden, er habe und ein andern
-In gleichem Verstand empfehlend solches auch
-allen Christgläubigen Münstern, nach dem
-Grund angezeigter Verstrifft
-zwing cieijter
-Off Anforderung unsere Grund hier vorzutragen
-heben wir Innamen potes Diss ant Ouert In ver¬
-ab bittende, dass er und göttlicher Schuld uns verliche
-wider sein höriges Wort meinen zu gedenken, damit
-Opeder berende, noch hörende, unser aus einem Rat
-vornehmend, Erstlich dass Christus Jesus unser
-Heiland, Jors van cap: solches also geredt hat, dass
-Brot Gottes ist, das vom Himmel kommt und
-der weid Das leben pnt, an welchen Worten
-wir merken, dass sich Christus, den Lebendig-
-macher, nach der göttlichen Natur und Kraft
-nennet, Ob min die allein lebenden Macht
-folgt Das sin fleißen lieblichen gessen niet leben¬
-dig macht sonder allein durch die Wurck¬
-mij des geschicken Geistes in uns geglaubt
-für uns einen toe exluten haben, welches aber
-weder durch smen toe
-mitzit anders ist,
+seinem Sinn streitet er nicht gegen uns. Dass Paulus fort und fort Trinkgeschirr oder Trank nennt und nicht Wein, kann nichts helfen. Denn solches wird mit dem ausgedrückten Wort «Brot» genügend geklärt. Denn Aequipollentia, das heisst gleichgeltende Reden, erhalten einander im gleichen Verständnis. Wir überlassen solches auch allen christgläubigen Menschen, nach dem Grund der angezeigten Schrift.
+
+**Zwingli weiter**
+
+Auf die Aufforderung, unsere Gründe vorzutragen, geben wir im Namen Gottes diese Antwort und bitten im Voraus, dass er uns aus göttlicher Gnade verleihe, nirgends etwas gegen sein heiliges Wort zu denken, damit weder Lehrende noch Hörende etwas aus eigenem Rat vornehmen.
+
+Zum Ersten, dass Christus Jesus, unser Heiland, in Joh 6 selbst so geredet hat: «Das Brot Gottes ist das, welches vom Himmel kommt und der Welt das Leben gibt.» An diesen Worten merken wir, dass sich Christus nach der göttlichen Natur und Kraft den Lebendigmacher nennt. Wenn nun diese allein lebendig macht, so folgt, dass sein Fleisch, leiblich gegessen, nicht lebendig macht, sondern allein, wenn durch die Wirkung des göttlichen Geistes in uns geglaubt wird, dass er für uns den Tod erlitten hat. Das aber ist nichts anderes, als durch seinen Tod

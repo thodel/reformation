@@ -1,39 +1,13 @@
 # Seite 29
 
-28  
-Zugspurg, Sie sagen im Hangeschicht zu disputieren  
-Sie sagen von etlichen  
-Sündiger perser Harge – wie Sander zu lesen,  
-schickt zu zölen und  
-darauf die erste Schlussfolgerung  
-Strassling  
-Bestärkungen  
-Capne, wie der Jrigkoll erklärt ist,  
-des Evangeliums  
-Halt eingewid  
-Halt S als Diener Gottes etliche Jahre  
-der Kirche zu groß  
-Prediger, und sie abgeordnet, hier wo  
-bei und  
-D. W. Treter Augustins Freyburger  
-D. Univ. red. Romant Zegold  
-* Ist angestellt die  
-sont  
-wegen ist karauf  
-den im l xxxx, Jahr vorgeschlagen habe  
-Trebe I Schlussrede und ausgesogen lassen  
-wo er sich mehr halb so zu frey, demnach  
-wo er sich operen santwirt zu Geld und ganz  
-Allbruch.  
-zu Strassbus gepachtet zu hindern der  
-Wachen, und hab in dasselbe angenehm  
-i. Edelen  
-durch „Erenbur“ und ub E disen  
-und ward zur Sicherung zu  
-tira  
-von Rhat  
-gesagt und aber in welcher disputiert  
-seile er hab ein nicht erbenaus von  
-den Byheff, weil er vorhin  
-nutzt verkhalten, Demah als sie  
-ein wenig und an genehm Eidgnad
+**Augsburg**
+
+Sie seien nicht hergeschickt, um zu disputieren, sondern um zuzuhören. Sie seien von etlichen einzelnen Personen hergeschickt, um zuzuhören, und bestätigen daraufhin die erste Schlussrede.
+
+**Strassburg**
+
+Capito: Wie der Artikel erklärt worden sei, so hätten sie ihn als Diener Christi und des Evangeliums etliche Jahre her der Gemeinde der Kirche zu Strassburg gepredigt. Und er sei hierher abgefertigt, um Dr. Konrad[?] Treger, dem Augustiner zu Freiburg, und Dr. Murner Rede und Antwort zu geben.
+
+[Rand: Ist eingestellt; von ihnen ist keiner da[?].]
+
+Denn im vergangenen Jahr 24 habe Treger hundert Schlussreden ausgehen lassen und sich erboten, sofern er Sicherheit haben könnte, zu Freiburg[?] und danach darauf Antwort zu geben, und habe sie nach Strassburg gebracht zur Hinderung und zum Abbruch der Wahrheit. Und sie hätten ihn damals durch Edle und Ehrenleute um eine Disputation angeredet, und es sei ihm vom Rat Sicherheit zugesagt worden; er habe aber nicht disputieren wollen, sondern gesagt, er habe keine Erlaubnis von dem Bischof, obwohl er vorher nichts vorbehalten hatte. Danach, als sie eine Warnung und an die gemeinen Eidgenossen

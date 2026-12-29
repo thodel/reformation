@@ -1,31 +1,5 @@
 # Seite 441
 
-**nimmen**
-Nennt hat Ja, spricht er, ein Brot und
-einen Leib, sind wir die Menge. Merke
-man hier erstlich,
-Dass er hier
-die Menge Toos auch voor multos nennt,
-die er vormals genannt hat die Gemeinde, und
-spricht, dass die Menge sei ein Brot und
-ein Leib, mit dass so einen Leib
-Christi gegessen habe, sonderes wie hernach
-folgt, dass sie von einem Brot (und
-mit Leib mit einem anderen Teil haft
-sind). Hier haben wir ein besonderes Wort:
-Der Teilhaber oder Uitteilung, nächstkommend
-und haben das Wort, 't'givarian vss.
-Welche Erklärung ich einem jeden Christen
-habe offenbar sein, dass Paulus im Sagen
-woll, dass wir mit Essen eines Leibes
-lieblich im Leib Christi werden, denn
-solches dem Glauben und der Wahrheit
-wider ist. Ursache, wir werden allein
-in einem Geist einig und in einem Glauben,
-der von dem Geist kommt. Wer das
-leibliche Essen des Leibes Christi dies
-dies
-ein Gkeit der Vilchen mach
-mag, mit keiner Schrift bebracht werden,
-dass
-daraus gründlich ermessen wird.
+genannt hat), ja, spricht er, «ein Brot und ein Leib sind wir, die Menge.» Man merke hier zuerst, dass er hier die Menge, τοὺς πολλούς, i. e. multos (das heisst «viele»), die nennt, die er zuvor die Gemeinde genannt hat, und spricht, dass die Menge ein Brot und ein Leib sei, nicht weil sie einen Leib Christi gegessen haben, sondern, wie hernach folgt, weil sie an einem Brot (und nicht Leib) miteinander teilhaben. Hier haben wir ein besonderes Wort der Teilhabe oder Austeilung, μετέχομεν, und haben nicht mehr das Wort κοινωνία.
+
+Aus dieser Erklärung, hoffe ich, ist einem jeden Christen offenbar, dass Paulus nicht sagen will, dass wir durch das Mitessen eines Leibes (leiblich) ein Leib Christi werden. Denn solches ist dem Glauben und der Wahrheit zuwider. Die Ursache: Wir werden allein in einem Geist einig und in einem Glauben, der von dem Geist kommt. Dass aber das leibliche Essen des Leibes Christi die Einigkeit der Kirche bewirke, das kann mit keiner Schrift beigebracht werden. Daraus wird gründlich ermessen, dass

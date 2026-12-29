@@ -1,17 +1,17 @@
-Seite CCXXIII  
+# Seite 483
 
-**Schlußrede.**  
-Lies mit JRO, wie geschrieben steht: Es werden zwei in einem Fleisch/Flücht die Unkeuschheit. Während im Alten Testament die fleischliche Priesterschaft verboten ist, nimmt das Volk am xxj. keine Hure zu sich, sondern eine Jungfrau: Wie viel weniger darf im Neuen Testament das geistliche Priesteramt als Hure ertragen werden. Darum widerspricht das unserem christlichen Glauben, wie die Hure der Pfaffen.  
+ein Leib mit ihr wird, wie geschrieben steht: Es werden zwei in einem Fleisch sein? Flieht die Unkeuschheit!» Wenn nun im Alten Testament der fleischlichen Priesterschaft verboten ist, Lev 21, eine Hure zur Ehe zu nehmen, sondern sie eine Jungfrau nehmen sollten, wie viel weniger kann geduldet werden, dass im Neuen Testament das geistliche Priestertum Hurerei treibt! Darum widerstrebt nichts so sehr unserem christlichen Glauben wie die Hurerei der Pfaffen.
 
-Gegen diese Schlussrede hat niemand zu streiten.  
+**Gegen diese Schlussrede hat niemand disputieren wollen.**
 
-**Johannes Büchstab.**  
-Zum Schluss. Damit wollen wir alle unsere Reden, Beschlüsse und die christlichen Leser einbeziehen, betrachten, wie wir gegen die Partei vieler hochgelehrter Leute stehen und bei uns kein besonders Gelehrter ist, damit alle Dinge uns dienlich werden und das Geschehene am besten dargestellt wird. So haben wir solches auch von Anfang an gebraucht und geübt. Darum bitten wir alle Christen um unsere Einfalt, für das Gute zu haben und uns, damit wir nicht alle Wege des Scharfsinns beantworten müssen, zu verzichten. Dann ein eifriger, solch eine Sache nicht gut geübt; so wird immer ein jeder Gegenwurf, schwere Antwort, können. Gott sehe es alles zum Besten. Fiat, fiat.  
+**Johannes Buchstab**
 
-**Theobaldus Hüter.**  
-Ich unterrichte mich, die allgemeine christliche Gemeinde, will auch bei allen bisher gehaltenen Schlussreden die allgemeine christliche Gemeinde belehren. Der heilige Paulus spricht zu den Ephesern 4,8: Ein Herr, ein Gott, ein Glaube sei … Auch eine gemeine christliche Versammlung wird vom heiligen Geist geleitet, welcher nicht widersprüchlich ist, bei dem wir bleiben sollen. Und ob ich im wahren Wort Gottes gerichtet wäre, mich berichten lassen und folgen würde als ein gehorsamer. Dass ich mich also offen protestiert habe. Theobaldus Hüter, Pfarrer zu Appenzell. Amen.  
+Zum Schluss: Hiermit wollen wir alle unsere Reden beschlossen und den christlichen Leser ermahnt haben, zu betrachten, wie auf unserer Gegenpartei viele hochgelehrte Leute sind und bei uns kein besonders gelehrter Mann ist, durch den alle uns dienlichen Sachen aufs Geschickteste dargetan würden. Auch haben wir solches bisher nie gebraucht noch geübt. Darum bitten wir alle Christen, mit unserer Einfalt vorliebzunehmen und uns zu verzeihen, wenn wir nicht allezeit aufs Schärfste geantwortet hätten. Denn ein jeder, der solche Sachen nicht wohl geübt hat, kann so eilends auf einen jeden Einwurf nur schwer antworten. Gott wende es alles zum Besten! «Fiat, fiat» (es geschehe, es geschehe).
 
-**Berchtoldus Haller.**  
-Herr Pfarrer, ich bitte, dass wir bei der heiligen christlichen Gemeinde bleiben, die Christus durch seinen Geist und sein Wort regiert; so werden wir einig sein, keiner wird unseren Schlussreden widersprechen.  
+**Theobald Huter**
 
-Inn ij
+Ich unterwerfe mich der allgemeinen christlichen Kirche und will auch zu allen Schlussreden, die bisher gehalten sind, mich der allgemeinen christlichen Kirche befohlen haben. Der heilige Paulus spricht Eph 4, dass ein Herr, ein Gott, eine Taufe und ein Glaube sei etc. So wird auch eine allgemeine christliche Versammlung vom Heiligen Geist regiert, der nicht mit sich selbst im Widerspruch ist, und bei diesem will ich bleiben. Und wenn ich im wahren Wort Gottes geirrt hätte, will ich mich unterrichten lassen und folgen als ein Gehorsamer. Das habe ich hiermit öffentlich erklärt. Theobald Huter, Pfarrer zu Appenzell, Amen.
+
+**Berchtold Haller**
+
+Herr Pfarrer, ich bitte Euch, dass Ihr bei der heiligen christlichen Kirche bleiben wollt, die Christus durch seinen Geist und sein Wort regiert; so werdet Ihr ohne Zweifel keiner unserer Schlussreden widersprechen.

@@ -1,40 +1,5 @@
 # Seite 101
 
-Beim zehnten der Prediger viele Gelehrte
-sollen sitzen, und bei einem anderen gar nie.
-So haben die Präsidenten, Mahner und also trostlos
-deuten auf Ordinaris.
-Deshalb gesagt
-und angesehen Schultheiße, dass die so wider den ersten Artikel dispu-
-und Rat zu Bern
-tieren wollen, sich in das Chor fügen und
-geöffnet und gesagt
-einen gestandenen, bewährten, sie er wollen der
-Ihnen die Rede tue und die besten zu ihnen
-sitzen, ihnen helfen und raten, damit
-die Sachen gefördert werden. Dasselbe ist auch
-den Predigern zugelassen und vielleicht
-disputieren wollen sich Juni, dass eher
-# beider sier
-summa summarum in die Feder reden, und
-sollende das
-das andere auslassen, und das in anderen
-notwendenden
-Argumenten, euch also gebraucht werde. Dazu
-einen anderen stören, und Zettel verschicken mö-
-Granten
-einen ob jemand selbst weiter Dach
-und
-reden, ist niemand abgeschlagen, Ende.
-Nach dieser von bemelten Präsidenten
-getaner Öffnung ward den
-ehrwürdig hochgelehrten Herrn Doktor
-Konrad Treffer, von Freiburg aus
-Uchtland, Promovierten Minister
-allea
-Ordens ob er nicht alle Glieder zu geben
-beruft, dieweil und hier
-noch vor den Predigern, von der
-Straßburg angezogen, dass er hin auf
-auf die Brücke käme, und da freien
-Platz und Statt haben, zu disputieren.
+am Tisch der Prädikanten viele gelehrte Leute sitzen und bei den anderen gar niemand, und diese so ohne Beistand sind: Deshalb haben die Präsidenten auf Anordnung und Geheiss von Schultheiss und Rat zu Bern eröffnet und gesagt, dass die, die gegen den ersten Artikel disputieren wollen, sich in den Chor begeben und einen geschickten, wohlberedten Mann wählen sollen, der für sie das Wort führt, und dass die Besten zu ihnen sitzen, ihnen helfen und raten sollen, damit die Sachen gefördert werden. Dasselbe ist auch den Prädikanten gestattet. Und welche disputieren wollen, sollen sich auf beiden Seiten in den Chor setzen, das Notwendige summarisch in die Feder reden und das andere weglassen; und das soll in den anderen Artikeln auch so gehalten werden. Dazu können sie einander unterstützen, raten und Zettel zuschicken. Und falls jemand selbst weiter dazu reden wollte, ist es niemandem abgeschlagen. Ende.
+
+Nach dieser von den genannten Präsidenten gemachten Eröffnung wurde der ehrwürdige, hochgelehrte Herr Doktor Konrad Treger von Freiburg im Üchtland, Provinzial des Augustinerordens, aufgerufen, ob er nicht dort zugegen sei, da er zuvor von den Prädikanten von Strassburg angesprochen worden war: dass er hinauf auf die Bühne komme und da freien Platz und Raum habe zu disputieren.

@@ -1,9 +1,9 @@
-Seite 207  
-Dies ist die sieben.  
-Das nach diesem Zeitpunkt kein Frageführer in der Schrift erfunden wird. Deshalb sind alle Todesdienste, Vigilien, Seelmaße, Seelgräte, sieben, Dreissgost, Jahreszeit, Amplen, Kerzen und dergleichen vergeblich.  
+# Seite 430
 
-Berchtoldus Haller.  
+**Dies ist die siebte Schlussrede**
 
-Die Schlussrede ist sehr gut bewertet in der dritten, da wir bekennen: Christus, unser, einige Weisheit, Gerechtigkeit, Erlösung und Bezahlung für aller Welt Sünde. So folgte ihr von Noten, dass kein anderer genügt und beseelt für die Sünde, den Verstorbenen nachzuhören, sein mag, dass das leidende Christus.  
+**Dass nach dieser Zeit kein Fegfeuer in der Schrift gefunden wird. Deshalb sind alle Totendienste wie Vigilien, Seelenmessen, Seelgeräte, Siebter, Dreissigster, Jahrzeiten, Ampeln, Kerzen und dergleichen vergeblich.**
 
-Zum andern, Johannes II, spricht der Herr: Also hat Gott die Welt lieb geheißen, dass er seinen einen Sohn gab, auf dass alle, die an ihn glauben, nicht verloren werden und ewig leben sollen. Dann hat Gott seinen Sohn nicht in die Welt gesandt, damit er die Welt richtet, sondern dass die Welt durch ihn selig werde. Wer an ihn glaubt, der wird nicht gerichtet; wer aber nicht glaubt, der ist schon gerichtet. Hier ist offenbar, dass den Gläubigen das ewige Leben nach ihrem Abschied von dieser Zeit folgt. Nun aber …
+**Berchtold Haller**
+
+Diese Schlussrede ist zum Teil genügend bewiesen in der dritten, wo wir Christus als unsere einzige Weisheit, Gerechtigkeit, Erlösung und Bezahlung für die Sünde der ganzen Welt bekennen. So folgt ja notwendig, dass keine andere Genugtuung und Bezahlung für die Sünde den Verstorbenen nachgetan werden kann als das Leiden Christi. Zum anderen spricht der Herr Joh 3: «Also hat Gott die Welt lieb gehabt, dass er seinen einzigen Sohn gab, damit alle, die an ihn glauben, nicht verloren werden, sondern das ewige Leben haben. Denn Gott hat seinen Sohn nicht in die Welt gesandt, dass er die Welt richte, sondern dass die Welt durch ihn selig werde. Wer an ihn glaubt, der wird nicht gerichtet; wer aber nicht glaubt, der ist schon gerichtet.» Hier ist offenbar, dass den Gläubigen nach ihrem Abscheiden aus dieser Zeit das ewige Leben folgt. Nun

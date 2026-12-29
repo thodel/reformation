@@ -1,14 +1,13 @@
-Seite LXIX  
-Schlußred. LXIX  
+# Seite 153
 
-Genug, doch ich beziehe mich weiter auf die Epistel an die Korinther, Kapitel …, in der es heißt: „Wenn ich etwas mehr … suchen soll von unserer Gewalt.“ Hier beruft sich Paulus auf eure Gewalt; das ist ein Wort vom geistlichen Gewalten. Darum soll es nicht widersprochen werden; man hätte dann eine höhere Schrift, die das selbst ausdrückte.  
+genug. Doch bezeuge ich es weiter aus 2 Kor 10, wo er spricht: «Denn wenn ich etwas mehr Ehre suchen sollte von unserer Gewalt». Hier rühmt sich Paulus ihrer Gewalt; das ist ja von der geistlichen Gewalt geredet. Darum soll dem nicht widersprochen werden, man hätte denn deutlichere Schrift, die das ausdrückte.
 
-Berchtoldus.  
-Als eine Gewalt in der Kirche sei, haben wir noch nie nach dem Verstand der Schrift verneint, welche Gewalt deshalb dein anderes Haupt ausmacht; vielmehr ist es eine Dienstbarkeit. Und der Spruch, den Herr Gilg vorgebracht hat, erläutert das Selbe, so spricht Paulus: Und so beziehe ich mich weiter auf die Gewalt, die Gott, der Herr, uns zum Bessern und nicht zum Verderben gegeben hat. Paulus, als treuer Apostel Gottes, hat das Wort verkündet und verkündet; das Urteil ist völlig und gar nicht gegen unsere Schlussrede gerichtet; darauf beziehe ich mich allesamt in den Akten.  
+**Berchtold Haller**
 
-Sucht hier noch:  
-am 11.12.18 v. n.  
-am 20. Blatt.  
+Dass eine Gewalt in der Kirche sei, haben wir noch nie verneint, nach dem Sinn der Schrift. Diese Gewalt macht darum kein anderes Haupt, sondern ist vielmehr eine Dienstbarkeit. Und der Spruch, den Herr Gilg vorbringt, erläutert das selbst, wenn Paulus spricht: «Und wenn ich mich weiter etwas rühme der Gewalt, die Gott der Herr uns gegeben hat zur Besserung und nicht zum Verderben.» Diese hat Paulus als ein treuer Apostel Gottes mit Predigen und Verkünden des Wortes ausgerichtet, und das ist ganz und gar nichts gegen unsere Schlussreden. Dafür beziehe ich mich allezeit auf die Akten.
 
-Gilg Adurer.  
-Herr Berchtold spricht: Es sei eine geistliche Gewalt, die von Gott zu einer Erbauung gegeben ist, dadurch wir das Wort Gottes verkünden sollen; das nehme ich an. So ist also eine geistliche Gewalt; daher muss auch eine Oberheit bestehen, die das Regiment für … bewahrt, das will ich aus dem Alten Testament ableiten. Ebenso soll eine gleiche Figur im Neuen Testament erfüllt werden. Als die Synagoge der Juden … hat das christliche …
+[Rand: Siehe hiervor auf dem 11., 13., 18. und 20. Blatt.]
+
+**Gilg Durer**
+
+Dass Herr Berchtold spricht, es sei eine geistliche Gewalt, die da von Gott gegeben ist zu einer Erbauung, durch die wir das Wort Gottes verkünden sollen, das nehme ich an. Wenn es nun eine geistliche Gewalt gibt, so muss auch eine Obrigkeit sein, die das Regiment führt. Das will ich beweisen aus dem Alten Testament, da eine jegliche Figur im Neuen Testament erfüllt werden soll: Die Synagoge der Juden hat die christliche

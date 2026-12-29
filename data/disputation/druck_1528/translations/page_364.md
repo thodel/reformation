@@ -1,17 +1,9 @@
-Seite [LXXV]
+# Seite 364
 
-**Die fünfte**  
-**Berchtoldus Haller**
+**Berchtold Haller**
 
-Damit wir aus dem Spähen kommen / und jedermann verstehen / wie Christus ein Priester nach der Ordnung Melchisedechs ist / erklärt der heilige Paulus zu den Hebräern im 5. Kapitel.  
-Zum ersten heißt Melchisedech ein König der Gerechtigkeit / also ist Christus ein König der Gerechtigkeit: ja, er ist selbst unsere Gerechtigkeit / vgl. 1 Kor. 1.  
-Zum anderen ist Melchisedech ein König des Friedens / also auch Christus / vgl. Eph. 1.  
-Zum dritten ist Melchisedech ein Priester des Allhöchsten Gottes / das ist ebenfalls Christus.  
-Zum vierten hat Melchisedech geopfert / aber nicht dem Abraham Wein und Brot: Christus aber hat sich selbst geopfert / das sollen wir auch tun / wie Paulus lehrt zu den Römern im 5. Kapitel.  
-Zum fünften ist das Geschlecht Melchisedechs nicht in der Schrift bekannt / auch sein Tod ist verborgen / also ist Christi göttliche Geburt nicht zu ermessen / vgl. Jes. 58. Daraufhin wird die Ewigkeit der Priesterschaft Christi nach der Ordnung Melchisedechs gemessen / und solange der Text liegt, wird man nicht finden, dass Melchisedech Wein und Brot dem Abraham geopfert hat; darum wird man auch nicht behaupten, dass das Mahl ein Opfer sei.
+Damit wir aus dem Streit kommen und jedermann versteht, wie Christus ein Priester nach der Ordnung Melchisedeks sei, erklärt es der heilige Paulus Hebr 7. Zum Ersten heisst Melchisedek ein König der Gerechtigkeit; also ist Christus ein König der Gerechtigkeit, ja, er ist selbst unsere Gerechtigkeit, 1 Kor 1. Zum Zweiten ist Melchisedek ein König des Friedens, also auch Christus, Eph 2. Zum Dritten ist Melchisedek ein Priester des allerhöchsten Gottes gewesen; das ist auch Christus. Zum Vierten hat Melchisedek geopfert, aber nicht dem Abraham Wein und Brot; Christus aber hat sich selbst geopfert. Das sollen wir auch tun, wie Paulus lehrt, Röm 12. Zum Fünften ist das Geschlecht Melchisedeks in der Schrift nicht bekannt, auch sein Tod verborgen; also ist Christi göttliche Geburt nicht zu ermessen, Jes 53. Daraus wird die Ewigkeit der Priesterschaft Christi nach der Ordnung Melchisedeks ermessen. Und wenn Ihr auch lange auf dem Text liegt, so werdet Ihr nicht finden, dass Melchisedek dem Abraham Wein und Brot geopfert habe. Darum werdet Ihr auch nicht beibringen, dass die Messe ein Opfer sei.
 
-**Gilg Adurer+**
+**Gilg Murer**
 
-Nach dem, was mir geantwortet hat, hat Herr Berchtold gesagt, wie Melchisedech eine Figur Christi gewesen ist.  
-Zum ersten ist er ein König der Gerechtigkeit gewesen.  
-Diese Ordnung, durch Herrn Berchtold eingeführt, verneinen wir nicht: dass er aber gesprochen hat, wir finden im Text nicht, dass Melchisedech Abraham Wein …
+Nachdem mir Herr Berchtold Antwort gegeben hat, wie Melchisedek eine Figur Christi gewesen sei: Zum Ersten sei er ein König der Gerechtigkeit gewesen usw. Diese durch Herrn Berchtold eingeführte Ordnung verneinen wir nicht. Dass er aber gesprochen hat, wir finden im Text nicht, dass Melchisedek dem Abraham Wein

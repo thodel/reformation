@@ -1,19 +1,7 @@
-Seite [X]  
-Die vierte  
-Hans am v. Kapitel und ihm gegeben sind alle Gewalt  
-im Himmel und auf Erden; sollte der nicht wissen und  
-mitte wissen / seinen Leib können mitreißen in Kraft der oft  
-angezogenen Worte. Sahn, als er natürlich geboren  
-und gelebt hat durch Meister Wilhelm. Luce am i. Kapitel  
-angezogen. Also der Gleichheit hatte er viele übernatürliche Dinge  
-im Leib gewirkt von göttlicher Kraft und Macht; als da  
-ist die Geschichte der Verteilung der fünf Brote in die  
-fünftausend Menschen, an das so überblieben: dann wie  
-wir von Ordnung Gottes und der Natur mit unseren Augen  
-die vielen der Menschen sehen / und nur ein Auge ist  
-oder zwei / ein Wort in vielen Ohren gehört / also so wir  
-betrachten den so soll ich reden. Und weil es vom Himmel  
-Melfart geschehen ist / soll das Wort (er ist aufgefahren) solchem nicht entgegen sein.  
+# Seite 330
 
-Martinus Butzer  
-Als wir die Artikel des Glaubens von erzählt anzuziehen / damit zu bewahren / dass der Leib Christi nicht leiblich im Brot gegessen werden kann. Hat uns auch Paulus in der ersten Epistel an die Korinther am v. Kapitel Ursache gegeben. So redet er offen vom Nachtmahl und sagt, dass wir seinen Tod verkündigen / bis dass er komme / und hat da gleich wohl gewusst, wie er überall sein kann / auch wie er im Nachtmahl gegenwärtig gehegt wird. Aber kurz gesagt, so hatte die Sache den Verstand / durch den Himmel / ist uns das geistlich herrlich gewesen der Gottheit, als wir unseren Vater im Himmel baten.
+hannes 10, und ihm alle Gewalt im Himmel und auf Erden gegeben ist, sollte der nicht Weise und Mittel wissen, seinen Leib mitteilen zu können in Kraft der oft angeführten Worte? Denn wie er natürlich geboren ist und gelebt hat, durch Meister Ulrich aus Lk 2 angeführt, desgleichen hat er auch viele übernatürliche Dinge im Leib gewirkt aus göttlicher Kraft und Macht, wie da ist die Geschichte der Austeilung der fünf Brote unter die fünftausend Menschen, ohne das, was übrig blieb. Denn wie wir aus der Ordnung Gottes und der Natur mit unseren Augen die Menge der Menschen sehen können und doch nur ein Auge ist oder zwei, und wie ein Wort in vielen Ohren gehört wird, so ist es auch, wenn wir den betrachten, der solches redet. Und weil es vor der Himmelfahrt geschehen ist, soll das Wort «er ist aufgefahren» solchem nicht entgegen sein.
+
+**Martin Bucer**
+
+Wenn wir die zuvor aufgezählten Artikel des Glaubens anführen, um damit zu beweisen, dass der Leib Christi nicht leiblich im Brot gegessen werden könne, hat uns auch Paulus 1 Kor 11 Ursache gegeben, wo er eben vom Nachtmahl redet und sagt, dass wir seinen Tod verkündigen, bis dass er komme. Und er hat da gleichwohl gewusst, wie er allenthalben sein kann, auch wie er im Nachtmahl gegenwärtig gehabt wird. Aber in Kürze hat die Sache diesen Sinn: Unter dem Himmel verstehen wir das geistliche, herrliche Wesen der Gottheit, wie wenn wir beten: Unser Vater im Himmel.

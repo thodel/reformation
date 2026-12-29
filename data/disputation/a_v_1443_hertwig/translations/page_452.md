@@ -1,0 +1,5 @@
+# Seite 452
+
+Ebenso auch im Nachtmahl: Wäre auch das Blut wesenhaft da, was ich nicht sage, so ist es doch nicht dazu verordnet, sondern am Kreuz. Denn wir haben Joh 3, wo der Herr vom Glauben redet zu Nikodemus: Da bringt er die Figur der erhöhten ehernen Schlange in der Wüste ein und offenbart uns da den heimlichen Rat Gottes, wie wir durch das Wort des Kreuzes das Leben und die Erlösung erlangen. Dazu könnten viele Schriftstellen angeführt werden, wie Kol 2, dass unsere Sünden an das Kreuz geheftet sind, und sonst an allen anderen Orten.
+
+Und weil aber das Testament allein im Tod erfüllt wird, wie es klar im Hebräerbrief steht, so gibt uns der wahre Glaube die natürliche Auslegung, wenn es heisst: «Das ist der Kelch des neuen Testaments» oder auch «Das ist mein Blut des neuen Testaments»: dass wir daraus so viel lernen, dass wir hier eine Verkündigung haben durch den Kelch der Danksagung, was für Trost wir empfangen sollten vom Leiden Jesu Christi. Und es ist nichts Neues, dass man den Bund oder das Testament ein Zeichen des Bundes oder Testaments nennt, wie das klar Gen 17 ersichtlich ist: «Und ich werde

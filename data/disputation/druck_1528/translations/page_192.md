@@ -1,28 +1,9 @@
-Seite [IV C XXXI]
+# Seite 192
 
-**Die ander**
+vorzunehmen. Es ist aber vorher gesagt worden, dass die Christen ein freiwilliges Fasten haben, gemeinsam und einzeln; dazu ermahnt Paulus an der angeführten Stelle. Was aber der Beichtvater vom Fleischessen angeführt hat, wird noch lange nicht beweisen, dass die Kirche das Fleischessen verbieten könne. Gott der Herr aber hat es verboten, wie auch das Weintrinken, wo der Nächste dadurch geärgert wird, das heisst an Glauben und Liebe gehindert. Sonst wird, wer dafür hält, dass man allerlei essen dürfe, von Paulus als ein Starker im Glauben geachtet und als einer, den Gott angenommen habe, laut dem 14. Kapitel an die Römer. Die Sache steht darauf: Von sich aus den Gebrauch irgendwelcher Geschöpfe zu verbieten, ist des Teufels Werk und wird es auch bleiben, solange die Worte des Paulus wahr bleiben. Frei und willig aber soll der Christ alle Dinge zur Besserung gebrauchen. Ebenso verhält es sich mit der Ehe, von der hernach gehandelt wird.
 
-Sucht, Herr, zu vernehmen. Es ist jedoch gesagt, dass die Christen frei
-fasten können, sowohl in Gemeinschaft als auch allein, und dass Paulus
-sie dazu ermahnt hat. Aber das Verbot des Fleischessens, das von der
-Bischofsstelle eingeführt wurde, wird noch lange nicht aufgehoben; die
-Kirche kann das Fleischessen nicht verbieten, denn Gott, der Herr,
-hat es verboten, ebenso wie das Trinken von Wein, woraufhin das nächste
-Problem entsteht. Das ist im Glauben und in der Liebe verhindert; sonst
-wäre es zulässig, allerlei Essen zu verzehren. Paulus achtet den
-Starken im Glauben, der Gott aufgenommen hat, gemäß dem vierten Kapitel
-zu den Römern. Sie sahen darauf, für sich selbst den Bruch einiger
-Kreaturen zu verbieten; das ist ein Werk des Teufels und wird so lange
-bestehen, wie Paulus’ Worte gelten. Freiwillig aber soll Christus alle
-Dinge zur Besserung benötigen. So hält es sich mit der Ehre, von der
-hiernach gehandelt wird.
+[Rand: Siehe hiervor auf Blatt 78 und 81.]
 
-**Bůchſtab**
+**Buchstab**
 
-Während ich heute auch von der Verfassung des Fastens gesprochen habe
-und Herr Butzer das Verbot des Speises nach den Worten Paulus, den
-Sätzen des Teufels und Geboten erwähnt, sage ich: Nein, dann gilt
-nach Mose/Exodus XVIII und Elija II Könige XIX sowie Christus Jesus/
-Matthäus III, dass jeder vierzigste Tag gesetzt ist. Die heilige Kirche
-wird hier ähnlich genannt und angesprochen; die Worte Paulus, wie er
-zu den Philippern im Kapitel V spricht, geben ...
+Weil ich heute auch von der Einsetzung der Fasten gesprochen habe und Herr Bucer sagt, das Verbieten der Speisen sei nach den Worten des Paulus Satzung und Gebot des Teufels, so sage ich nein. Denn daraus, dass Mose, Ex 24, und Elija, 1 Kön 19 (3 Reg 19), und Christus Jesus, Mt 4, jeder vierzig Tage gefastet hat, hat die heilige Kirche solches angenommen, und sie hat die Worte des Paulus beachtet, wo er zu den Philippern im 1. Kapitel spricht: Euch ist gegeben zu tun, dass ihr nicht allein an Christus glaubt, sondern auch, dass ihr für ihn leidet und auch denselben Kampf habt, den ihr an mir gesehen habt. Ebenso 1 Petr 2: Christus hat für uns gelitten

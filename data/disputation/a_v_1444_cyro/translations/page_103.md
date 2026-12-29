@@ -1,0 +1,5 @@
+# Seite 103
+
+meines Herrn Doktors sind und mit keiner Schrift angezeigt, weshalb es denn genügend wäre, nein dazu zu sagen, zumal der Text klar lautet und nicht ausnimmt, weshalb er denn auch in keinen anderen Sinn zu ziehen und zu dringen ist, so nehme ich doch den Sinn und Verstand des Doktors für den ersten Teil an, nämlich dass das verstanden werden soll, wenn einer gegen seinen Bruder sündigt, und von der Sünde. Ich frage aber meinen Herrn Doktor: Wer sündigt höher an seinem nächsten Menschen und an einer christlichen Gemeinde als der, der da Zwietracht und Uneinigkeit in unserem unbefleckten Glauben stiftet und wider das rechte Verständnis des Wortes Gottes ficht und neue Rotten und Sekten stiftet?
+
+Weiter zeigt der Text hier lauter und klar an, dass der Herr von Ärgernis redet. Darum sagt der Herr: Wenn ein Glied dir Ärgernis gibt, so schneide es ab und wirf es von dir etc.; was ohne Zweifel von geistlichen Gliedern des Herrn zu verstehen ist, wenn ein Mensch dem anderen oder einer ganzen christlichen Gemeinde Ärgernis gibt. Denn

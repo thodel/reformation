@@ -1,62 +1,11 @@
 # Seite 333
 
-96
-A
-Die dritte Ochlusrede,
-Die dritte Rede des Ochlus,
-Als etc. tot 1 folgt schier darnach an. p. Kapitel. dar
-Als etc. tot 1 folgt fast danach an. Siehe Kapitel. Dort,
-der Vogel zu Cornelius hab gesprochen, om Gebitt und
-der Vogel zu Cornelius gesprochen haben soll, über Gebete und
-Allmusen, sind vfgestigen In die Gedächtnis, fur
-Almosen, sind aufgestiegen in die Erinnerung, vor
-das Angesicht Gottes, Eerglich en wirdt ouch fun¬
-das Angesicht Gottes. Ehhrlich wird auch gefunden
-den bij dem zaligen man Thobia, So Er spricht,
-bei dem seligen Mann Tobias, so er spricht,
-mitt dem Minusen vnd glauben, werden abgereim¬
-mit dem Minus und Glauben werden abgereinigt
-got die búnd
-Gott die Bünde.
-Martinus Butzer
-Martinus Butzer
-Der Thabitu halber, Ist der Text clar, da lass Ich
-Der Thabitu wegen, ist der Text klar, da lasse ich
-bliben, Cornelius gebatt vnd Allmusen, gind von
-bleiben, Cornelius' Gebete und Almosen gingen von
-Gott angenomen worden, Es dat aber nitt, das sy
-Gott angenommen worden. Es tat aber nicht, dass sie
-Gott damitt, etwas abuerdienot hätte, Das sine wert
-Gott damit etwas abverdient hätten, das seine wert-
-gottliche Gnad verglichet hatten, Es Ist ouch nitt
-göttliche Gnade verglichen hätten. Es ist auch nicht
-vbel geredt van Thobia, wiewol dieselb histori nitt
-übel geredet von Tobias, wiewohl dieselbe Historie nicht
-Wiblisten Ist, das mitt glaub vnd allmusen, die gun¬
-Wiblisten ist, dass mit Glauben und Almosen die Sün-
-den gereinigt werden, Oann Je mer man gott
-den gereinigt werden. Denn je mehr man Gott
-glaubt, vnd den glauben, mitt den wercken der liebe
-glaubt, und den Glauben mit den Werken der Liebe
-bewist, ge mer die liebe gottes, in uns zunimpt,
-beweist, desto mehr die Liebe Gottes in uns zunimmt,
-Je lieber wir dann gott gewunnen, te mer, begick
-Je lieber wir dann Gott gewonnen, desto mehr, beging
-zusunden, fu vns gammwot wirdt, Der Ohul¬
-zu sünden, für uns gegönnt wird. Der Schul-
-meister solt flissig mercken, die Erklärung hern
-meister soll fleißig merken, die Erklärung Herrn
-Werchtolden, gütte werck mij man aue vnderlass tun¬
-Werchtolden, gute Werke soll man auch ununterlassen tun.
-Wann man aber, schon alles das gethan hette, das
-Wenn man aber schon alles das getan hätte, was
-noch nie de henier gemocht hat, was Im gebotten ff
-noch nie der Henier gemocht hat, was ihm geboten wurde,
-noch dannochs ware Er ein vnmuyer knecht, vnd
-noch dennoch wäre er ein ungetreuer Knecht, und
-alle sine guten werck, die mochten die gnad gottes
-alle seine guten Werke, die mochten die Gnade Gottes
-noch nitt verglichen, hij dem so sind alle güte werck
-noch nicht vergleichen. Hierdem so sind alle gute Werke
-nitt vnser, zunder des geist gottes, In vns wurckens
-nicht unser, sondern des Geistes Gottes, in uns wirkend.
+**Die dritte Schlussrede**
+
+wie sie es tat. Es folgt bald hernach im 10. Kapitel, dass der Engel zu Kornelius gesprochen habe: Dein Gebet und Almosen sind aufgestiegen in das Gedächtnis vor das Angesicht Gottes. Dergleichen wird auch bei dem seligen Mann Tobias gefunden, wo er spricht: Mit dem Almosen und Glauben werden die Sünden abgereinigt.
+
+**Martin Bucer**
+
+Tabita betreffend ist der Text klar, da lasse ich es bleiben. Des Kornelius Gebet und Almosen sind von Gott angenommen worden. Es steht aber nicht, dass er Gott damit etwas abverdient hätte, dass seine Werke göttliche Gnade aufgewogen hätten. Es ist auch von Tobias nicht übel geredet, wiewohl dieselbe Historie nicht biblisch ist, dass mit Glauben und Almosen die Sünden gereinigt werden. Denn je mehr man Gott glaubt und den Glauben mit den Werken der Liebe beweist, je mehr die Liebe Gottes in uns zunimmt, je lieber wir dann Gott gewinnen, umso mehr wird die Begierde zu sündigen in uns gemindert.
+
+Der Schulmeister sollte die Erklärung Herrn Berchtolds fleissig merken: Gute Werke muss man ohne Unterlass tun. Wenn man aber schon alles das getan hätte, was noch nie einer vermocht hat, was ihm geboten ist, dennoch wäre er ein unnützer Knecht, und alle seine guten Werke, die könnten die Gnade Gottes noch nicht aufwiegen. Zudem sind alle guten Werke nicht unser, sondern des Geistes Gottes, der in uns wirkt.

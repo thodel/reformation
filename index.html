@@ -976,6 +976,7 @@
     /* Konkordanz */
     .conc { margin-top: 0.45rem; display: flex; flex-wrap: wrap; gap: 0.3rem; align-items: center; }
     .conc-label { font-size: 0.75rem; color: var(--ink-soft); margin-right: 0.2rem; }
+    .ub-group > .ub-hand { padding: 0 0.85rem; margin-bottom: 0.5rem; }
     .conc-item { font-size: 0.76rem; padding: 0.1rem 0.45rem; border-radius: 999px;
       border: 1px solid rgba(26,58,107,0.25); background: rgba(26,58,107,0.04);
       color: #1a3a6b; text-decoration: none; white-space: nowrap; }
@@ -984,9 +985,15 @@
       border-color: rgba(138,90,0,0.4); background: rgba(138,90,0,0.06); }
     .ub-hand { font-size: 0.82rem; margin: 0.2rem 0 0.5rem; display: flex; flex-wrap: wrap; gap: 0.3rem; align-items: center; }
     .ub-hand-label { color: var(--ink-soft); margin-right: 0.2rem; }
+    .ub-facts { font-size: 0.8rem; color: var(--ink-soft); margin-top: 0.35rem; display: flex;
+      flex-direction: column; gap: 0.1rem; }
+    .ub-facts b { font-weight: 700; color: #1a3a6b; margin-right: 0.25rem; }
+    .ub-thesis-intro { font-size: 0.9rem; line-height: 1.55; padding: 0 0.85rem; margin: 0.2rem 0 0.5rem;
+      color: var(--ink-soft); max-width: 78ch; }
+    .ub-thesis-intro p { margin: 0 0 0.4rem; }
+    .ub-thesis-text { color: #1a3a6b; font-style: italic; }
     .conc-item.unchecked { border-style: dashed; }
-    .conc-item.missing { border-style: dotted; color: #999; background: transparent;
-      text-decoration: line-through; }
+    .conc-item.missing { border-style: dotted; color: #5f6673; background: transparent; }
     .vg-seg-bar { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center;
       margin-bottom: 0.7rem; }
     .vg-seg-bar select { font-family: var(--font-body); font-size: 0.88rem; padding: 0.3rem 0.4rem;
@@ -1214,6 +1221,9 @@
     <p class="section-subtitle">Inhaltsverzeichnis des Drucks vom 23. März 1528,
       gegliedert nach Schlussrede oder nach Sitzungstag.
       Ein Klick öffnet die Seite mit Faksimile, Transkription und Übersetzung.
+      Zu jedem Abschnitt führen Links an dieselbe Stelle in den fünf Handschriften
+      und den späteren Drucken. Titel und Zusammenfassungen sind maschinell
+      aus der Übersetzung des Drucks geschrieben.
       «S.» zählt die Bilder des Digitalisats (e-rara, Transkribus), nicht die
       gedruckte Blattzählung: Blatt I<sup>r</sup> ist S. 17.</p>
 
@@ -1308,7 +1318,7 @@
         </div>
       </div>
       <div class="viewer-col">
-        <div class="viewer-col-header">🇩🇪 Übersetzung (Modernes Deutsch)</div>
+        <div class="viewer-col-header">🇩🇪 Übersetzung (Modernes Deutsch) <small title="Aus der Transkription maschinell übersetzt und nicht von Hand geprüft. [?] unsichere Stelle, […] nicht lesbar oder nicht verständlich.">maschinell</small></div>
         <div class="viewer-col-content translation" id="disputation-translation-content">
           <p class="loading">Lade Übersetzung...</p>
         </div>
@@ -4934,6 +4944,12 @@ let uebersichtRows = null;
 // Beobachtungen document), checked against the transcriptions where there is
 // one. Optional: without the file the overview stays as it was.
 const MANUAL_ANCHORS = "data/segments/manual_anchors.tsv";
+// Wording and course of each Schlussrede, written from the translation, and
+// the page on which every session begins in each manuscript.
+const THESES_TABLE = "data/segments/druck_1528_schlussreden.tsv";
+const SESSIONS_TABLE = "data/segments/handschriften_sitzungen.tsv";
+let uebersichtTheses = [];
+let uebersichtSessions = [];
 let uebersichtAnchors = [];
 let uebersichtDays = null;
 let uebersichtMode = "thesis";
@@ -4962,12 +4978,15 @@ async function initUebersicht() {
     host.innerHTML = '<p class="vg-warn">Das Inhaltsverzeichnis konnte nicht geladen werden.</p>';
     return;
   }
-  try {
-    const resp = await fetch(MANUAL_ANCHORS);
-    if (resp.ok) uebersichtAnchors = parseTsv(await resp.text());
-  } catch (e) {
-    uebersichtAnchors = [];
-  }
+  // The three tables below add to the overview; without them it still works.
+  const optional = async (path) => {
+    try {
+      const resp = await fetch(path);
+      return resp.ok ? parseTsv(await resp.text()) : [];
+    } catch (e) { return []; }
+  };
+  [uebersichtAnchors, uebersichtTheses, uebersichtSessions] =
+    await Promise.all([MANUAL_ANCHORS, THESES_TABLE, SESSIONS_TABLE].map(optional));
   try {
     const resp = await fetch(DAYS_TABLE);
     if (!resp.ok) throw new Error(String(resp.status));
@@ -5054,13 +5073,41 @@ function handAnchorLine(label, anchors) {
   return `<div class="ub-hand"><span class="ub-hand-label">${label}:</span>${anchors.map(handAnchorChip).join("")}</div>`;
 }
 
+// The start of a Schlussrede or a session, one chip for each manuscript.
+function startChips(label, starts) {
+  if (!starts.some((s) => s.entry)) return "";
+  return `<div class="ub-hand"><span class="ub-hand-label">${label}:</span>${
+    starts.map((s) => placeChip(s.key, s.entry, true)).join("")}</div>`;
+}
+
+function thesisStarts(rows) {
+  const seg = concordance?.bySegment?.[parseInt(rows[0].segment, 10)];
+  return CONC_MANUSCRIPTS.map((key) => ({ key, entry: seg?.witnesses[key] }));
+}
+
+function sessionStarts(date) {
+  return CONC_MANUSCRIPTS.map((key) => {
+    const row = uebersichtSessions.find((s) => s.datum === date && s.witness === key);
+    return { key, entry: row && { status: "ok", first_page: parseInt(row.page, 10),
+      last_page: parseInt(row.page, 10), source: row.herkunft, note: row.beleg,
+      similarity: row.naehe ? parseFloat(row.naehe) : undefined } };
+  });
+}
+
+function thesisIntro(number) {
+  const t = uebersichtTheses.find((x) => x.these === String(number));
+  if (!t) return "";
+  return `<div class="ub-thesis-intro"><p class="ub-thesis-text">«${escapeHtml(t.wortlaut)}»</p>
+    <p>${escapeHtml(t.ueberblick)}</p></div>`;
+}
+
 function renderUebersicht() {
   const host = document.getElementById("ub-body");
   if (!host || !uebersichtRows) return;
   const query = (document.getElementById("ub-filter")?.value || "").trim().toLowerCase();
   const pattern = query ? FuzzySearch.compile(query, "0") : null;
   const rows = pattern
-    ? uebersichtRows.filter((r) => FuzzySearch.matchText(`${r.title} ${r.summary}`, pattern))
+    ? uebersichtRows.filter((r) => FuzzySearch.matchText(`${r.title} ${r.summary} ${r.speakers || ""} ${r.bible || ""}`, pattern))
     : uebersichtRows;
 
   const count = document.getElementById("ub-count");
@@ -5108,8 +5155,11 @@ function renderUebersicht() {
       <summary>${label}
         <span class="ub-group-meta">${group.rows.length} Abschnitt${group.rows.length === 1 ? "" : "e"} · S.&nbsp;${escapeHtml(first)}–${escapeHtml(last)}</span>
       </summary>
-      ${group.key ? handAnchorLine("In den Handschriften (Handangaben)",
-          uebersichtAnchors.filter((a) => a.art === "these" && a.these === String(group.key))) : ""}
+      ${group.key ? thesisIntro(group.key) : ""}
+      ${group.key && !query ? startChips("Beginn in den Handschriften", thesisStarts(group.rows)) : ""}
+      ${group.key ? handAnchorLine("Weitere Handangaben",
+          uebersichtAnchors.filter((a) => a.art === "these" && a.these === String(group.key)
+            && !["beginn", "unsicher"].includes(a.teil))) : ""}
       <div class="ub-group-body">${group.rows.map(uebersichtItem).join("")}</div>
     </details>`;
   }).join("");
@@ -5144,8 +5194,9 @@ function renderUebersichtByDay(rows, query) {
         <span class="ub-group-meta">${hits.length} Abschnitt${hits.length === 1 ? "" : "e"} · S.&nbsp;${first}–${last}</span>
       </summary>
       <div class="ub-day-quote">«${escapeHtml(day.printed)}» (${markerLink(day)})${day.note ? ` – ${escapeHtml(day.note)}` : ""}</div>
-      ${handAnchorLine("Sitzungsbeginn in den Handschriften (Handangaben)",
-          uebersichtAnchors.filter((a) => a.art === "sitzung" && a.datum === day.date))}
+      ${startChips("Sitzungsbeginn in den Handschriften", sessionStarts(day.date))}
+      ${handAnchorLine("Nachmittagssitzung (Handangaben)",
+          uebersichtAnchors.filter((a) => a.art === "sitzung" && a.datum === day.date && a.teil === "nachmittag"))}
       <div class="ub-group-body">${hits.map((r) => uebersichtItem(r, first, last)).join("")}</div>
     </details>`;
   }
@@ -5179,6 +5230,9 @@ function uebersichtItem(row, dayFirst, dayLast) {
         </span>
         ${row.summary ? `<span class="ub-sum">${escapeHtml(row.summary)}</span>` : ""}
       </a>
+      ${row.speakers || row.bible ? `<div class="ub-facts">${
+        row.speakers ? `<span><b>Es sprechen</b> ${escapeHtml(row.speakers.split("; ").join(", "))}</span>` : ""}${
+        row.bible ? `<span><b>Bibel</b> ${escapeHtml(row.bible.split("; ").join(", "))}</span>` : ""}</div>` : ""}
       ${concordanceHtml(row)}
     </div>`;
 }
@@ -5545,9 +5599,8 @@ function concordanceHtml(row) {
 
   // Prints link out to e-rara, where the leaf itself can be seen. Manuscripts
   // are witnesses in this viewer, so they link inward to the page. The two are
-  // kept in separate rows because their coverage differs so sharply - the
-  // prints place 82 of 83 segments, a_v_1444 places none - that mixing them
-  // would read as one patchy list rather than two honest ones.
+  // kept in separate rows because they were placed differently: the prints by
+  // aligning whole pages, the manuscripts by finding the opening words.
   // Every witness is readable in this viewer now, prints included, so every
   // chip stays on the site. The facsimile is streamed from e-rara either way,
   // and the page credits it there; sending a reader out of the edition just to
@@ -5560,26 +5613,45 @@ function concordanceHtml(row) {
 }
 
 function concordanceChip(seg, key) {
-  const e = seg.witnesses[key];
+  return placeChip(key, seg.witnesses[key]);
+}
+
+// How the place was found, for the tooltip: prints through the page alignment,
+// manuscripts through the opening words of the section or by hand.
+function placeNote(e) {
+  if (e.of) {
+    return `${e.aligned} von ${e.of} Seiten zugeordnet`
+      + (e.status === "partial" ? " — Zuordnung unvollständig" : "");
+  }
+  const how = e.source === "hand" ? "am Text geprüft"
+    : `am Wortlaut gefunden${e.similarity ? ` (Ähnlichkeit ${Math.round(e.similarity * 100)} %)` : ""}`;
+  return [how, e.note].filter(Boolean).join(" · ");
+}
+
+function placeChip(key, e, startOnly) {
   const name = escapeHtml(shortWitness(key));
   const sigil = witnessSigil(key);
   if (!e || e.status === "missing") {
-    return `<span class="conc-item missing" title="In dieser Fassung nicht nachgewiesen">${sigil}${name}</span>`;
+    const reason = e?.note || "In dieser Fassung nicht nachgewiesen";
+    return `<span class="conc-item missing" title="${escapeHtml(reason)}">${sigil}${name}: ${
+      /^nicht enthalten/.test(reason) ? "nicht enthalten" : "nicht nachgewiesen"}</span>`;
   }
-  const pages = e.first_page === e.last_page
-    ? `S.&nbsp;${e.first_page}` : `S.&nbsp;${e.first_page}–${e.last_page}`;
+  const span = (first, last) => startOnly || first === last
+    ? `S.&nbsp;${first}` : `S.&nbsp;${first}–${last}`;
   const cls = e.status === "partial" ? "conc-item partial" : "conc-item";
-  const title = `${e.aligned} von ${e.of} Seiten zugeordnet`
-    + (e.status === "partial" ? " — Zuordnung unvollständig" : "");
-
+  const title = escapeHtml(placeNote(e));
   const variantId = VARIANT_BY_KEY[key];
-  if (!variantId) return `<span class="${cls}" title="${title}">${sigil}${name} ${pages}</span>`;
-  // Prints answer to #/drucke/, manuscripts to #/disputation/; both prefixes
-  // resolve either way, and openRegisterPage opens the matching tab.
-  const prefix = groupOfVariant(variantId) === "print" ? "drucke" : "disputation";
-  return `<a class="${cls}" href="#/${prefix}/${escapeHtml(variantId)}/${e.first_page}"
+  const link = (first, last, label) => {
+    if (!variantId) return `<span class="${cls}" title="${title}">${label} ${span(first, last)}</span>`;
+    // Prints answer to #/drucke/, manuscripts to #/disputation/; both prefixes
+    // resolve either way, and openRegisterPage opens the matching tab.
+    const prefix = groupOfVariant(variantId) === "print" ? "drucke" : "disputation";
+    return `<a class="${cls}" href="#/${prefix}/${escapeHtml(variantId)}/${first}"
     title="${title}"
-    onclick="event.preventDefault(); event.stopPropagation(); openRegisterPage('${escapeHtml(key)}',${e.first_page});">${sigil}${name} ${pages}</a>`;
+    onclick="event.preventDefault(); event.stopPropagation(); openRegisterPage('${escapeHtml(key)}',${first});">${label} ${span(first, last)}</a>`;
+  };
+  return link(e.first_page, e.last_page, `${sigil}${name}`)
+    + (e.also && !startOnly ? link(e.also[0], e.also[1], `${sigil}${name}, auch`) : "");
 }
 
 function segmentPagesFor(segmentId, witness) {

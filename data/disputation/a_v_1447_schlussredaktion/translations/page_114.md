@@ -1,29 +1,3 @@
 # Seite 114
 
-42
-Des Herrn Empfangen, habe Dormus es dann, wenn
-es von einer gemeinen christlichen Versammlung
-verstanden wird. Dem ich keineswegs widerspreche,
-sondern folge Darnsz, wie vorhin angesucht
-worden ist, dass solch gemeine Versammlung
-im Geist des Herrn versammelt, auch habe zu richten,
-die Schärfe und zu urteilen. Denn geschrieben
-steht, der Geistliche richtet alle Dinge. Hier nimmt
-die Schrift mit hinzu. Das aber mein Herr
-Doktor weiter hinzieht auf die Worte des Herrn,
-da er also sagt:
-"Wer die Kirche nicht hört,"
-die er dir allesamt einte, wie
-dass solches vom innerlichen geistlichen Menschen
-verstanden soll werden, der da alle Dinge
-richtet zu dem Glauben und zu der Liebe,
-sage ich, dass dazu, dass unser Herr
-hatte wollen, anzuzeigen, einen äußerlichen, sichtbaren
-Richter, damit wir in Spänen und Zwiespältig-
-keit zu Frieden und zur Einigkeit um unseres
-rechten, unbefleckten Glaubens kommen möchten.
-Denn der Herr in, so er dich nicht hört,
-so nimm ein oder zwei zu dir, so er dieselben
-auch nicht hören will, so sag's der Kirche. Es muss
-ja eine äußerliche, sichtbare Kirche sein, dann
-in schimpflichen Zechen oder dass uns der
+des Herrn empfangen hat; darum werde er denn von einer allgemeinen christlichen Versammlung verstanden. Dem widerspreche ich keineswegs, sondern daraus folgt, wie vormals angezeigt worden ist, dass eine solche allgemeine Versammlung, im Geist des Herrn versammelt, auch die Schrift zu richten und zu beurteilen hat. Denn es steht ja geschrieben: Der Geistliche richtet alle Dinge. Hier nimmt die Schrift nichts aus. Dass aber mein Herr Doktor weiter auf die Worte des Herrn einwendet, wo er so sagt: Wer die Kirche nicht hört, der sei dir wie ein Heide etc., dass dies vom innerlichen geistlichen Menschen verstanden werden solle, der da alle Dinge richtet zum Glauben und zur Liebe hin, dazu sage ich: Hier hat uns der Herr einen äusserlichen, sichtbaren Richter anzeigen wollen, damit wir in Streit und Zwiespalt zum Frieden und zur Einigkeit unseres rechten, unbefleckten Glaubens kommen könnten. Denn der Herr sagt ja: Wenn er dich nicht hört, so nimm einen oder zwei zu dir; wenn er diese auch nicht hören will, so sage es der Kirche. Es muss ja eine äusserliche, sichtbare Kirche sein. Denn es wäre ja schimpflich zu hören, dass uns der

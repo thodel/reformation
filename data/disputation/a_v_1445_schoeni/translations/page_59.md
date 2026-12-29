@@ -1,36 +1,3 @@
 # Seite 59
 
-So, einige Christen wohl  
-wissen, dass das Geistliche regiere  
-scheint.  
-In beiden Gesetzen ist gesagt, hierher in  
-würdiger und Gewalt wird das  
-Weltliche, zu dem Spruch, Art.  
-ad Cornich, wie er sich und die anderen  
-Diener erkennt, das an Zweifel ein  
-yettlicher whigeschaffne kling ich thuon,  
-jemand, oh Diener Gottes,  
-sie gegen das, er Gott euch zuwenden  
-da niemand zur Kirche gehört  
-dann die meine prüfe in Gott, bei  
-dem verstehe die sie an und sind  
-die da geistlich wohlgeschaffen sind.  
-selben  
-die hält man bezeugt für die  
-recht Schriften und #  
-und sagt dabei  
-Erstliche Kirche, die sind aus  
-das dieselben  
-geschlossen seit das den Selbigen  
-die christlich  
-und andere  
-eingewid  
-Kirchen sind  
-niemand möge Geduld lieben (weis  
-mit wie er die Tugenden in der gern  
-geben  
-erzählt hat) das gestand ich als, ist  
-aber ein genügsam geantwortet über den  
-Spruch Matthäus 16, was du bindest auf  
-Kirche, das ist gebunden etc. wann das  
-genügsamlich von dem würden und den
+wo doch einem jeden Christen wohl bekannt ist, dass das geistliche Regieren in beiden Gesetzen an Würde und Gewalt höher geschätzt ist als das weltliche. Er führt den Spruch des Paulus an die Korinther an, wie dieser sich und die anderen als Diener erkennt. Das tut ohne Zweifel ein jeder rechtschaffene König auch: Sie seien auch Diener Gottes. Er gibt auch zu verstehen, dass niemand zu der Kirche gehöre als die in Gott neu Geborenen, worunter ich die verstehe, die ohne Sünde sind, die da geistlich und wohlgeschaffen sind. Diese zählt Martin Butzer zu den rechten Christen und sagt dabei, dass sie die christliche Kirche sind, die Sünder ausgeschlossen. Er sagt, dass denselben niemand Geduld, Liebe und andere Tugenden geben könne (ich weiss nicht, wie er die Tugenden im Allgemeinen aufgezählt hat). Das gestehe ich alles zu; es ist aber nicht genugsam geantwortet auf den Spruch Mt 16: «Was du bindest auf Erden, das ist gebunden» etc. Wenn das genugsam beantwortet wird und der

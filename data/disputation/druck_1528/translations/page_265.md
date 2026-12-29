@@ -1,13 +1,13 @@
-Seite CXXV  
-**Schlußred.+ CXXV**  
+# Seite 265
 
-Auch die Apostel. Vom Spruch Johannes im … Kapitel …  
-Ich will damit in gleicher Weise zu den Worten des Nachtmahls des Herrn kommen; dieses Wort nicht einfach wiederholen, sondern den Verstand der Worte des Nachtmahls, des Sterbens, verständlich erklären und erhellen; und damit die Worte Johannes nicht gleich gelten, nahe dieses Wort des Nachtmahls … Wir wollen also das in den Worten: Nehmend und essend, das ist mein Leib, und trinkend alles daraus, das ist mein Blut, das wird uns mitteilen.  
+auch die Apostel. Was den Spruch Joh 20 angeht, will ich damit diese Worte nicht in gleicher Würde den Worten des Nachtmahls des Herrn gleich machen, sondern damit das Verständnis der Worte des Nachtmahls desto besser im Gleichnis fassbar machen und erklären; und damit wollen wir die Worte des Johannes nicht als gleichen Wesens neben dieses Wort des Nachtmahls einsetzen, sondern so, dass uns in den Worten: Nehmt und esst, das ist mein Leib, und: Trinkt alle daraus, das ist mein Blut, dieses mitgeteilt werde.
 
-**Zwingli.+**  
+**Zwingli**
 
-Ein unser Bruder bekennt, dass das Wort Johannes im … Kapitel … Jesus hat er gesucht, jedoch nicht gleich in diesen Worten. Das ist mein Lichtname; ich will damit bewahren, dass die Worte verstanden werden sollen, und dem Brot ist mein Lichtname; so wurde … dienen, dass das Wasser in den Krug gesetzt ist und Johannes am anderen zu Wein gemacht; weder dieser Ort … Wir wollen hier von dem Kapitel anblassen, dass Christus besonders reden soll: dass es nicht zu der Sache des Dieners.  
+[Rand: Joh im 2. Kapitel.]
 
-**Pfarrer von Sant Gallen.+**  
+Da unser Bruder bekennt, dass die Worte Joh 20, Jesus hat sie angehaucht usw., nicht gleich seien den Worten: Das ist mein Leib, und damit aber bewiesen haben will, dass die Worte verstanden werden sollen: Unter dem Brot ist mein Leib, so würde ihm besser dienen, dass das Wasser in die Krüge gefasst und zu Wein gemacht worden ist, als diese Stelle. Wir wollen hierbei vom Anblasen und Geist Christi keine besondere Rede halten; denn es dient nicht zur Sache.
 
-Wir haben vielfältige Vorträge meines lieben Herrn und mit Brüdern besprochen, alles den Akten. Es ist hierauf unser Bestreben, nicht zu disputieren, ob das Brot … oder im Brot … der gleiche Dank (wie die Vernunft solches hervorbringen möchte) der Leib Christi sei. Allein wollen wir, dass der Leib Christi (laut den Worten: Nehmend und essend, das ist mein Leib) mitgeteilt wird. Hierauf erwarten wir …
+**Pfarrer von St. Gallen**
+
+Auf die heute vergangenen vielfältigen Vorträge meiner lieben Herren und Mitbrüder befehlen wir solches alles den Akten. Hierauf ist unser Begehren, nicht zu disputieren, ob das Brot oder im Brot oder dergleichen Zankreden (wie die Vernunft solches hervorbringen könnte) der Leib Christi sei. Allein wollen wir, dass uns der Leib Christi (laut den Worten: Nehmt und esst, das ist mein Leib) mitgeteilt werde. Hierauf erwarten wir (laut

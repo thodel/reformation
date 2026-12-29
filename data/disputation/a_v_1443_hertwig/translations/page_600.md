@@ -1,0 +1,5 @@
+# Seite 600
+
+Wir lassen auch gern zu, dass alle Pflanzung, die der himmlische Vater nicht gepflanzt hat, ausgerottet werde. Da nun Fürbitte und Anrufung der Heiligen (wie sie es verstehen) in göttlicher Schrift nicht gefunden wird, so soll sie zu Recht ausgerottet werden. Was den Mittler betrifft, so nehmen wir uns ihrer Einteilung nicht an. Denn wir reden hier, wie es die Schlussrede hat, allein von dem Mittler, der ein gewisser, unbezweifelter Fürsprecher und Friedensstifter zwischen Gott und uns ist; das ist allein Christus Jesus. Und die Schlussrede selbst lautet so: «Wie Christus allein für uns gestorben ist, so soll er ein einziger Mittler zwischen Gott dem Vater und uns sein.» Was die Glieder und den ganzen Leib betrifft, sieht ein jeder, dass Paulus 1 Kor 12 die Glieder und den Leib Christi allein beschreibt, der noch in dieser Zeit ist. Wir berufen uns dafür auf den Text (er wurde gelesen). Deshalb beweist dieses Argument wohl, dass wir füreinander bitten sollen, solange wir in dieser Zeit sind. Aber die Anrufung und Fürbitte derer, die ausserhalb dieser Zeit sind, wird nicht bewiesen.
+
+**Egidius**

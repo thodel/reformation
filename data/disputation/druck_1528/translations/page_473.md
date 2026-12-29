@@ -1,31 +1,7 @@
-Seite 229  
-Schlußrede CCXXIX  
+# Seite 473
 
-So dein Wille hat/ein Wille zu nehmen. Das wird gezeigt,  
-wie keiner der Apostel einen Willen genommen hat,  
-nachdem er Christus erkannt/bekümmert uns nicht/sein hat, aber  
-Wille erhoben, daraus lernen wir, dass ein Wille hat,  
-nicht dazu ist, dass einer ein Bischof sein mag: Es mag auch der  
-Schulmeister nicht bewahren das Nein, das deiner der Apostel/ein Wille genommen hat,  
-nach dem Apostelamt, dann solche Negativität oder Nein/ unmöglich ist zu bewahren.  
-Es mag auch das Nein/die Ehre nicht verschlagen, so dass das Ja schon bewahrt ist.  
-Nämlich dass sich zum Bischof ein Wille zu haben/und obgleich schon dein Beispiel  
-niemand mehr danach verfolgt wäre, also dass dein Bischof nie deinen Willen gehabt,  
-danach ist es nach göttlichem Gesetz. Wie aber die Ehre den Bischöfen  
-brüchlich ist gewesen, ist nicht nötig hier zu erzählen.  
+der keine Frau hat, eine Frau zu nehmen. Dass angezeigt wird, keiner der Apostel habe eine Frau genommen, nachdem er Christus erkannt hat, bekümmert uns nicht. Sie haben aber Frauen gehabt. Daraus lernen wir, dass eine Frau zu haben dem nicht im Weg steht, dass einer ein Bischof sein kann. Es kann auch der Schulmeister das Nein nicht beweisen, dass keiner der Apostel nach dem Apostolat eine Frau genommen habe; denn solche Negativa oder Nein sind unmöglich zu beweisen. Es kann auch das Nein die Ehe nicht verwerfen, wenn das Ja schon bewiesen ist, nämlich dass es sich dem Bischof gezieme, eine Frau zu haben. Und wenn auch schon kein Beispiel danach jemals mehr gefolgt wäre, sodass kein Bischof je eine Frau gehabt hätte, so geziemt es sich dennoch nach göttlichem Gesetz. Wie aber die Ehe bei den Bischöfen gebräuchlich gewesen ist, ist hier nicht nötig zu erzählen.
 
-Buchstab.  
+**Buchstab**
 
-Als Philippus, der Apostel, einen Willen gehabt hat,  
-leugne ich nicht, dann etliche der Apostel unter dem Gesetz gewoben haben,  
-sie seien von Christus berufen worden. Die Schriften von mir vorher eingeführt,  
-bei dem Selbigen bleibe ich: und das ist mein größtes Bemühen, dass die  
-so gläubig an mich genommen haben, die Selbigen sollen leiten,  
-denn auch Paulus spricht in 1 Timoth. v.: Du sollst meiden, die jungen Witwen,  
-die sich gegen Gott verherrlichen, spricht also. So seien ungeschickt gehandelt,  
-so wollen sie sich in Christus vermählen und haben die Verdammnis,  
-dann sie den ersten Glauben oder die Liebe unnütz gemacht haben: noch viel minder wird solches den Priestern nachgelassen,  
-die zu ihrem Alter kommen sind, und solches tun oder lassen können, so Christus spricht.  
-
-Luce  
-Dmm
+Dass Philippus der Apostel eine Frau gehabt habe, leugne ich nicht; denn etliche der Apostel haben unter dem Gesetz geheiratet, ehe sie von Christus berufen worden sind. Bei den Schriften, die ich zuvor angeführt habe, bleibe ich. Und das ist mein grösstes Vorhaben, dass die, die Gelübde auf sich genommen haben, diese leisten sollen. Denn auch Paulus spricht 1 Tim 5, du sollst die jungen Witfrauen meiden, die sich gegenüber Gott verlobt haben. Er spricht so: «Wenn sie unkeusch gelebt haben, so wollen sie sich in Christus vermählen und haben die Verdammnis, denn sie haben den ersten Glauben oder das Gelübde unnütz gemacht.» Noch viel weniger wird solches den Priestern erlaubt, die zu ihrem Alter gekommen sind und solches haben tun oder lassen können, da Christus spricht, Lk

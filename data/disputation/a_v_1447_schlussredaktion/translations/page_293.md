@@ -1,30 +1,13 @@
 # Seite 293
 
-Die andere Schlussrede
-der christlichen Kirchen geordnet und, welches weiter
-Im nachfolgendem Kapitel angepriesen wird, Oo ƒ 6
-Lucas, vorgenannt, also verrichtet, Actumen wo die
-Apostel, durch die Welt gingen, da haben sie zu-
-behalten gegeben, die Lehren und Bergungen, die da von den
-Aposteln und Eltern, Oo in Jerusalem waren, aufgesagt
-und geordnet waren, und die Kirchen wurden bestärkt
-In ihrem Glauben.
-Martinus Buijer
-Ist noch mit wider unserer Afluss Rede eingebracht,
-denn die Ordnung der Apostel, von vorhin am XV. und
-XVI. Actorum, gelesen wird, die ist nicht gemacht
-worden, dass sie die Christen binden sollte, darum auch
-die Heiden nicht weiter gehalten haben, dann
-bis solche, die freie Lieb, eine Zeit lang, zu dienen
-dem Schwachen im Glauben, solche erfordert haben,
-vorher. Ist sie auch im Gebot Gottes gegründet
-gewesen.
-Johannes Buchstab
-Der Bürger, ihr wolltet gern meinen Einzug vom Sterben
-über am vollkommenen Antritt, denn die weil Cautus
-Paulus, an der II. zu den Thessalonichern, gänzlich
-am III. auch anzeigt, von diesen Sachen zu halten
-und sie rügt, das Ende zu halten, und solche Capinen:
-gen, mit ausgedruckten Worten, in biblischer Schrift
-nicht gemeint, und aber die, so in der Zeit der Apostel
-gelobt haben, und bald darnach, Anzeigung und
+**Die zweite Schlussrede**
+
+der christlichen Kirche geordnet sind. Das wird weiter im nachfolgenden Kapitel angezeigt, wo der vorgenannte Lukas in der Apostelgeschichte so spricht: Als aber die Apostel durch die Städte gingen, da haben sie ihnen die Lehren und Satzungen zu behalten gegeben, die da von den Aposteln und Ältesten, die in Jerusalem waren, aufgesetzt und geordnet waren, und die Kirchen wurden in dem Glauben bestätigt.
+
+**Martin Bucer**
+
+Es ist noch nichts gegen unsere Schlussrede eingebracht. Denn die Satzung der Apostel, von der Apg 15 und 16 gelesen wird, die ist nicht gemacht worden, dass sie die Gewissen binden sollte. Darum haben sie auch die Heiden nicht weiter gehalten, als die freie Liebe solches erfordert hat, um eine Zeit lang den Schwachen im Glauben zu dienen. Sofern ist sie auch im Gebot Gottes gegründet gewesen.
+
+**Johannes Buchstab**
+
+Herr Bucer, Ihr wolltet gern umstürzen, was ich eingebracht habe, aber ohne vollkommene Schrift. Denn Sankt Paulus zeigt im 2. Kapitel an die Thessalonicher, desgleichen im 3., auch an, dass diese Satzungen zu halten sind, und rühmt sie, dass sie sie halten. Und solche Satzungen werden mit ausgedrückten Worten in der biblischen Schrift nicht angezeigt. Aber die, welche zur Zeit der Apostel und bald danach gelebt haben, geben Anzeige und

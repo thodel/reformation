@@ -1,45 +1,9 @@
 # Seite 392
 
-und in allem
-nicht unnütz, dass
-Innen geringer fünf
-Neigung hier
-Um St. Johannes
-Knöchel all
-hören zu
-welche
-es die
-Das vierte Schlussrad
-164
-Herr Jesus, in der Nacht, als er verraten wurde,
-habe der Gestalt das Brot genommen und Dank
-gesagt, gebrochen und gesagt: Nehmt und esst
-Das ist mein Leib, welcher für euch gegeben wird.
-Das tut zu immerwährendem Gedenken. Desgleichen
-auch den Kelch, nachdem er zu Nacht
-gegessen hat, hat er gesagt:
-Das ist der
-Kelch, Das neue Testament in meinem Blut.
-Das sollt ihr tun, so oftmals ihr werdet trinken
-obengenannter, welcher innen
-in meinem Gedächtnis.
-angeführten Schriften wir vernehmen, der Leib und
-Das Blut Christi werde in dem Brot der Dank-
-sagung, leiblich und wesentlich, Danksagung empfangen.
-Colampadius
-Sein mein lieber Bruder sich wiederum ge-
-wendet zu den Worten Johannes am 6. Kapitel:
-dass sie Ihm dienen. Dessen bin ich im [imparticular] abgesprochen
-(welches beteuert) sie von menschlichem Wohl verstanden
-Op wundert dienen
-würden, ungezweifelt
-über die Ver-
-zu hinnehmen voller Inszenierung
-Verheißung des sakramentalen Brotes findet er
-am selben Ort nicht, so er aber mir kommt auf
-die Einsetzung des Herren Abendmahls. Damit
-wir desto geschickter und verständlicher reden,
-So versichere ich mich zum ersten, dass mein lieber
-Bruder wird nicht verneinen, hier eingesetzt sein
-Sakrament des Leibes und Blutes Jesu Christi. So
-wird mein Nutzen und Gut sein, wer da erkennen
+**Die vierte Schlussrede**
+
+Herr Jesus in der Nacht, als er verraten wurde, in solcher Gestalt das Brot genommen und Dank gesagt, gebrochen und gesagt habe: «Nehmt und esst, das ist mein Leib, welcher für Euch gegeben wird; das tut zu meinem Gedächtnis.» Desgleichen auch den Kelch, nachdem er zu Nacht gegessen hat, hat er gesagt: «Das ist der Kelch, das Neue Testament in meinem Blut. Das sollt Ihr tun, sooft Ihr trinken werdet, zu meinem Gedächtnis.» Aus diesen angeführten Schriftstellen meinen wir, der Leib und das Blut Christi werde in dem Brot der Danksagung leiblich und wesentlich empfangen.
+
+**Oekolampad**
+
+Nun hat der liebe Bruder sich wiederum zu den Worten Joh 6 gewendet, dass sie ihm dienten. Das stelle ich ihm nicht ganz in Abrede. Wollte Gott, sie würden von jedermann wohl verstanden! Ohne Zweifel würden sie dazu dienen, vielen Irrtum hinwegzunehmen. Aber die Verheissung des sakramentlichen Brotes findet er an derselben Stelle nicht. Da er aber nun auf die Einsetzung des Nachtmahls des Herrn kommt: Damit wir desto geschickter und verständlicher reden, erwarte ich zum ersten, dass mein lieber Bruder nicht verneinen werde, dass hier das Sakrament des Leibes und Blutes Jesu Christi eingesetzt sei. So wird es nun nützlich und gut sein, wenn, wer den Inhalt dieser Worte erkennen

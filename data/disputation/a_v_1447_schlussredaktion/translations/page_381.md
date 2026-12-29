@@ -1,36 +1,3 @@
 # Seite 381
 
-111
-24
-[von] Gefäßen (beweisen, alles wandelt, die Elemente schwören
-Aber da sie göttliches Wort haben und
-sind
-Versprechung, so sind sie uns tröstlich, nicht von ihrer
-selbst Natur oder Eigenschaft, sondern von wegen des
-Deutsch.
-Also. z.B. denn
-Wortes und Verheißung Gottes.
-Auch meldeten die Apostel im sakramentalen Essen,
-würden das ewige Leben schon erholt geben,
-Wann das der hat
-So verstehe ich das so
-angeregt, in der Darreichung, so er seinen Leib
-hat geheißen / hat er dazu getan, welcher für
-Denglchen auch wie
-Euch gegeben wird.
-So nun lieber Herr und Bruder, den Spruch
-anführt, der da isset mein Fleisch, und gebe
-ihnen zu verstehen, auf ihn vertraut werden, ver-
-stehe ich also, die Messung dieses Fleisches be-
-hütet eine sonderliche Begierde, dass wir in Christo
-Und Christus in uns sie und das
-so die namentliche Speis und Trank ist unserem
-Fleisch gleich, dasselbige sei sein Leib und Blut euch
-Einen Glauben und Geist unserer Seele. Das aber
-der einzige Geist mache in ihn, soll keineswegs
-verleugnet werden. Dann alles, das der äußer-
-liche Mund tut, ist vergebens, er täte, dann
-solches mit Hoffnung und Willen des Geistes in
-ihn winkend.
-Dann niemand ist, der
-so der Stube in der Schrift geübt ist, der da
+Gottes: Alle Welt weiss, dass die Elemente Elemente sind. Wenn sie aber das göttliche Wort und die Zusage haben, so sind sie uns tröstlich, nicht aus ihrer eigenen Natur oder Eigenschaft, sondern wegen des Wortes und der Verheissung Gottes. Wie er denn auch sagt, die Apostel würden im sakramentlichen Essen das ewige Leben schon erlangt haben: Das verstehe ich so, dass der Herr dies angezeigt hat in der Darreichung; als er es seinen Leib genannt hat, hat er dazugesetzt: «welcher für Euch gegeben wird». Desgleichen auch, wie mein lieber Herr und Bruder den Spruch anführt: «Wer da mein Fleisch isst» etc., gebe zu verstehen, dass auf ihn vertraut werde: Das verstehe ich so, dass der Genuss dieses Fleisches ein besonderes Begehren bezeugt, dass wir in Christus seien und Christus in uns; und dass, was die natürliche Speise und der Trank unserem [?] Fleisch ist, gleich dasselbe sein Leib und Blut durch den Glauben und Geist unserer Seele sei. Dass aber allein der Geist bewirke, dass wir in ihm sind, soll keineswegs geleugnet werden. Denn alles, was der äusserliche Mensch tut, ist vergeblich, er tue denn solches mit Lust und Willen des Geistes, der in ihm wirkt. Denn es gibt niemanden, der je etwas in der Schrift geübt ist, der da

@@ -1,0 +1,7 @@
+# Seite 764
+
+**Blarer hat eingelegt. Ambrosius Blarer, Prädikant zu Konstanz**
+
+Liebe fromme Christen, es haben unsere gnädigen Herren von Bern einen ehrsamen Rat zu Konstanz schriftlich angegangen und gebeten, jemanden aus ihren Prädikanten hierher auf diese ihre löbliche christliche Disputation zu verordnen, die denn jetzt im Gang und beinahe zu glücklichem Ende (Gott habe Lob) gelaufen ist. Das haben meine Herren von Konstanz ihnen zu freundlichem Wohlgefallen getan und so eine ehrbare Ratsbotschaft und mich mit ihr hierherzukommen abgefertigt; mit keinem besonderen Befehl, hier irgendetwas gegen jemanden zu handeln, als allein: Wo Doktor Johannes Eck usw., der denn von Meister Ulrich Zwingli und Konrad Sam, Prädikant zu Ulm, meinen lieben Brüdern, oder Jörg Neudorffer, Predigerordens, zu Rottweil, der durch meine gnädigen Herren von Bern, sich hierherzubegeben, ernstlich und dringlich aufgefordert worden ist, gekommen wäre, bin ich willens gewesen, ihrer beider Schmähschriften, in denen sie zum Teil meine Herren von Konstanz, zum Teil auch besonders meine Person mit Frevel und Unwahrheit angetastet haben, mündlich und aufs allerkürzeste zu widerlegen; diese sind sonst wahrlich nicht wert, dass sie schriftlich beantwortet und meine Herren oder ich mit Schreiben und andere mit Lesen deswegen bemüht werden.
+
+Nichtsdestoweniger, wo auch sonst jemand, und insbesondere jemand von Konstanz, hier zugegen

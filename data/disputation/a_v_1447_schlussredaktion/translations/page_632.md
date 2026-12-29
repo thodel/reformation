@@ -1,33 +1,13 @@
 # Seite 632
 
-196
-(ce
-267
-Die sechste Schlussrede:
-Heiligen oder Seligen, zur Zeit der Apostel, so
-begehren wir, dass Ihr uns die Meinung aus göttlicher
-Schrift
-14
-Egidius Mauer
-Eprich wie sind alle Glieder, wie ich vorhin gesagt
-habe.
-Meister Ulrich Zwingli:
-Dass der Heiligen Fürbitte, eures Verständnisses, in und für
-gewesen sei, mag mit biblischer Schrift, mit Beweisen
-gebracht werden. Denn dass die Mutter Gottes und die Seligen,
-die bei Gott und in geruht leben zu der Apostel
-Zeiten, mag sich gänzlich nicht erfinden, wir
-lassen auch gelten, dass alle Pflanzung, die der Himmlische
-Vater nicht gepflanzt hat, ausgerottet werde.
-So nun der Heiligen Fürbitte und Anrufen, als
-euer Verständnis, in göttlicher Schrift nicht gefunden
-wird, so soll es billig ausgerottet werden. Des
-Mittlers halben, nehmen wir uns zur „Abteilung“ Mühe
-an, denn wir reden hier, als die Inklusive hätte
-allein von dem Mittler, der ein gewisser, unbezweifelter
-Fürsprecher und Friedensstifter zwischen Gott
-und uns sei, das ist allein Christus Jesus. Und
-lautet die Schlussrede deshalb also, wie Christus allein
-für uns gestorben ist, also soll Er ein einziger
-Mittler sein, zwischen Gott dem Vater und uns
-En lisant (Französisch: beim Lesen)
+**Die sechste Schlussrede**
+
+Heiligen oder Seligen zur Zeit der Apostel angezeigt habt, so begehren wir, dass Ihr uns diese aus göttlicher Schrift anzeigt.
+
+**Egidius Murer**
+
+Ich spreche: Wir sind alle Glieder, wie ich vorhin angeführt habe.
+
+**Meister Ulrich Zwingli**
+
+Dass es die Fürbitte der Heiligen, nach ihrem Verständnis, je und je gegeben habe, kann mit biblischer Schrift nicht beigebracht werden. Denn dass die Mutter Gottes und die Seligen, die bei Gott sind, zur Zeit der Apostel je angerufen worden seien, lässt sich gänzlich nicht finden. Wir geben auch gern zu, dass alle Pflanzung, die der himmlische Vater nicht gepflanzt hat, ausgereutet werde. Da nun die Fürbitte und Anrufung der Heiligen, wie sie es verstehen, in göttlicher Schrift nicht gefunden wird, so soll sie zu Recht ausgereutet werden. Was den Mittler betrifft, nehmen wir uns ihrer Unterteilung nicht an, denn wir reden hier, wie es die Schlussrede hat, allein von dem Mittler, der ein gewisser, unbezweifelter Fürsprecher und Friedensstifter zwischen Gott und uns ist. Das ist allein Christus Jesus. Und die Schlussrede lautet selbst so: Wie Christus allein für uns gestorben ist, so soll er ein einziger Mittler zwischen Gott dem Vater und uns sein.

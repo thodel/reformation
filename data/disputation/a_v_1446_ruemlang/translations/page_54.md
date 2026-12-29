@@ -1,61 +1,15 @@
 # Seite 54
 
-53  
-ach gewer red Berchtoldi semg etc. an  
-Vieles zum Dienst und zur Führung von Ihrer  
-Er wird gütigen, wer guten, gnädigen Herren  
-Gestern hat er das Wissen des Heeres Borchnier geäußert  
-hatte oder Dienstbarkeit halb auch  
-wie  
-Coppon  
-auf  
-Gäneder halber  
-sie sitzt  
-unanwie, das das ein kümig antzinsen  
-dem oczt ein kümigen, Ist nütz onzulitzen  
-ommiglich derhöri bracht ob ihro einer  
-ein Wort  
-und Untertan  
-ist auch gegen wem ein abwie  
-zu vergleichen mit einem, ein Herzog zu  
-einige mögen gern werden ein Unter-  
-tanner, er reist auch ein Oberer, zur Gleichheit  
-der König, er nimmt einen Untertanen,  
-verglichen gegen den vorderen Nutzen  
-ist er ein Oberer und wird genannt  
-ein Hauptfall ist eins  
-ich habe mir  
-20 verantworten Bezug  
-obtinuit  
-das andere  
-Doch möglich, gib auch das weniger möglich das  
-ist  
-in das Hauptzenasse  
-habe ich erst ordentlich zu vernehmen, noch  
-Harnach folgend  
-♀  
-das Erben die nitt  
-der Grund und Ursache  
-wohl behalten kann, mag, beim das zu der spdikon die  
-nochmal offen (welche er danach aber antrifft)  
-nimmt  
-bei der  
-Danach begegnen die Pfarrer das der Biebtiger  
-bleibt, von dem glet  
-Schrift, und  
-Obstands  
-fromm am Christi  
-Berthold  
-es hat ein beide gestreitet die  
-der  
-Nun  
-r  
-an  
-wir bringen, dass einer  
-Ich bei  
-und ein die er mit einander sich  
-♀  
-einem Reich, und so man die Gleichheit  
-gesch wuchen hadel habett so wil er damitt  
-bewäre, dass Petrus ein Cæor und ein  
-hohe Sieg das er ein örer Sieg,
+Nach getaner Rede Berchtolds fing an der
+
+**Beichtvater**
+
+In deinem Namen, süsser Herr Jesus. Ehrwürdige, günstige, weise, gnädige Herren. Gestern habe ich das Erste, das Herr Berchtold gemeldet hat des Dienstes wegen, wie sie sich Diener nennen, wissentlich [?] genügend beantwortet: Das tut ein König auch und ist dennoch ein König. Es ist nichts Unziemliches, auch noch Unmögliches daher gebracht, wenn schon einer gegenüber dem einen ein Oberer und auch gegenüber dem anderen ein Unterer und Untertan ist. Zum Vergleich: Ein Herzog in einem Königreich kann ein Untertan genannt werden; er ist auch ein Oberer. Verglichen mit dem König ist er ein Untertan; verglichen mit seinen untertänigen Leuten ist er ein Oberer und wird ein Haupt genannt. Das ist das eine.
+
+Auf das andere zu antworten, bezeuge ich, ist mir nicht möglich; ich glaube auch, dass es ihm noch weniger möglich ist [?], dass er es nicht in den Kopf […] ordentlich in den Kopf zu fassen und zu beantworten, wie seine Gründe und Ursachen einander folgen, so viele, dass ich sie nicht gut behalten kann. Er begehre, dass ihm der Prädikant die nochmals eröffne; danach wolle er wieder antworten.
+
+Danach ermahnten die Präsidenten, dass der Beichtvater bei der Schrift bleibe und nicht [?] damit von den Gleichnissen abstehe.
+
+**Berchtold**
+
+Rechtschaffene Christen, es ist schlecht bestellt um die Gleichnisse, die er vorbringt, dass einer ein König, auch Herzog, und ein Diener zugleich sei in einem Reich. Und wenn man das Gleichnis gegen unsere Sache hält, so will er damit beweisen, dass Petrus ein Diener und ein Haupt sei. Dass er ein Diener sei,

@@ -1,35 +1,11 @@
 # Seite 303
 
-Die andere Schlussrede:
-Die Thessalonicher nahmen die Predigt Pauli an,
-nicht als eine Lehre eines Menschen, sondern wie es uns (wirklich) ist:
-Gottes Wort, das war es auch, und der Heilige Geist
-hat das bezeugt und versiegelt die Thessalonicher.
-Wenn nun ein anderes Glied käme, oder auch irgendeine
-Kirche, die uns dasselbe Wort Gottes verunehrt, wollen
-24
-wir sie gern hören.
-Alexius Grad.
-26
-Vor Vorbehalt, sie antworten auf meine Rede, geben sie
-Also dann wir ist, dass der Heilige Geist etwas anderes
-lehre, als das Christus wort, hat aber damit noch
-nicht genügsamlich bewiesen, dass der Heilige Geist den
-Nachkommenden in der heiligen christlichen Kirche
-nicht verkündet oder eingesprochen habe, etwas, das mit
-den gedruckten Worten, in dem Evangelium oder in den
-Episteln oder in den anderen biblischen Schriften
-insbesondere nicht begriffen sei. So doch der Herr
-Jesus Christus spricht: "Ich habe euch noch viel zu sagen." Es
-hätte auch der Heilige Geist nicht mehr gelehrt, dann
-als so viel in der Schrift und Evangelium begriffen
-ist, da folgte, dass Christus diese Vorrede "Ich habe euch
-noch viel zu sagen" vergebens geredet hätte. Es wäre doch
-genügsamlich geschrieben und gesagt, und
-es wäre genug, dass man es geschrieben hätte, und es wäre
-der Lehre überflüssig, dass er es weiter
-befestigt und bestätigt, mit der Schrift, Matthäus
-ultimo: "Lehrend, dass alle Dinge, die ich euch geboten
-habe, befestigen im". Diese fünf Gläser nicht, denn das
-bleibt noch: Ich habe euch noch viel zu sagen.
-16
+**Die zweite Schlussrede**
+
+die Thessalonicher die Predigt des Paulus angenommen nicht als eine Lehre eines Menschen, sondern als das Gotteswort selbst. Das war es auch, und der Heilige Geist hat das bezeugt und die Thessalonicher versiegelt. Wo nun ein anderes Glied käme, oder selbst eine Kirche, die uns dasselbe Wort Gottes bringt, wollen wir sie gern hören.
+
+**Alexius Grat**
+
+Herr Berchtold gibt, um auf meine Rede zu antworten, zu, wie es denn wahr ist, dass der Heilige Geist nichts anderes lehre, als was Christus lehrt. Er hat aber damit noch nicht genügend bewiesen, dass der Heilige Geist den Nachkommenden in der heiligen christlichen Kirche nichts verkündet oder eingesprochen habe, etwas, das mit ausgedrückten Worten in dem Evangelium oder in den Episteln oder in den anderen biblischen Schriften im Einzelnen nicht begriffen sei, da doch der Herr Jesus selbst spricht: Ich habe euch noch viel zu sagen, usw. Hätte sie der Heilige Geist nicht mehr gelehrt, als so viel in der Schrift und dem Evangelium begriffen ist, so folgte, dass Christus diese Vorrede: Ich habe euch noch viel usw., vergebens geredet hätte. Es wäre doch zuvor genügend geschrieben und gesetzt, und es wäre genug, dass man es geschrieben hätte, und der Lehrer wäre überflüssig.
+
+Dass er das aber weiter befestigt und bestätigt mit der Schrift, Mt im letzten Kapitel: Lehrt sie alle Dinge, die ich euch geboten habe, das befestigt ihm diese seine Glosse nicht. Denn das bleibt noch stehen: Ich habe euch noch viel zu sagen.

@@ -1,3 +1,3 @@
-Seite [X]  
-Die fünfte  
-Erstens, deshalb braucht er einen Ersatz. Zum Vierten. Er erscheint vor dem Angesicht Gottes und vertritt uns, darum werden wir nicht repräsentativ; das ist in widersprüchlicher Weise ein Opfer. Zum Fünften. Er hat es vollendet und vollkommen gemacht, und ist dann das heutige Priesteropfer anders, dann ein Schmächen des Opfers Christus. Zum Sechsten. Er hat eine ewige Erlösung erfunden, was Seelen wollen, dann die Priester mit den Messen erlösen. Zum Siebenten. Es i
+# Seite 358
+
+weshalb er keines Ersatzes bedarf. Zum Vierten: Er erscheint vor dem Angesicht Gottes und vertritt uns; darum werdet Ihr ihn nicht «repraesentative», das heisst in wieder darstellender Weise, opfern. Zum Fünften: Er hat es vollendet und vollkommen gemacht. Was ist dann das Opfern der jetzigen Priester anderes als ein Schmähen des Opfers Christi? Zum Sechsten: Er hat eine ewige Erlösung gefunden. Was für Seelen wollen dann die Priester mit den Messen erlösen? Zum Siebten: Es […]

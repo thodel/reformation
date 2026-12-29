@@ -1,77 +1,13 @@
 # Seite 559
 
-Der Matthias, Pfarrer zu Zauchen, auf Anzus
+**Herr Matthias, Pfarrer zu Seengen**
 
-dessen
+Auf Vorhalt des Komturs zu Küsnacht, als Kollators und Lehnsherrn der genannten Pfarrei zu Seengen, um Rechenschaft über die Lehre, hat derselbe Herr Matthias öffentlich bekannt, dass er das Evangelium gepredigt und alle Zeremonien abgestellt habe, soviel ihm möglich war. Aber des Sakraments halber habe er aus den Evangelisten Matthäus, Markus, Lukas, Johannes und Paulus den Buchstaben nicht anders verstanden und so gepredigt wie der Pfarrer von St. Gallen. Und wie derselbe belehrt worden sei, so sei auch er durch Meister Ulrich und andere belehrt und begnüge sich wohl mit der Erklärung. Und wie er zuvor auf dem Ersten standfest gewesen sei, so wolle er jetzt auch bei diesem fest und standhaft sein, soviel ihm Gott seine Hilfe verleiht usw.
 
-der selbe Herr May
+**Konrad Sam von Rottenacker, Prädikant zu Ulm**
 
-Als Kollatoren und
+hat die nachfolgende Rede öffentlich gelesen und sie danach mit Erlaubnis der Präsidenten eingelegt.
 
-Kommentoren zu Küssnacht hat sich öffentlich be-
+Setzt das mit der Kursive.
 
-lechen Herren der Gulde.
-
-kannt, dass er das Evangelium gepredigt hat
-
-Pfarrer zu Zungen
-
-und alle Zeremonien abgestellt, so viel ihm mög-
-
-um Rechenschaft
-
-wer des Sakraments halber haben
-
-lich
-
-der letzt
-
-vorausgesagt, den Evangelisten Matthäus, Markus, Lukas, Johannes
-
-und pronto den Buchstaben an mehr ins Verstan-
-
-den, und also gepredigt, wie der Pfarrer von
-
-Und wie derselbe Bericht
-
-Sankt Gallen
-
-also sei er auch durch Meister Ulrich und
-
-ander Bericht, benutze sich der Erklärung.
-
-Und wie er hier auf
-
-voll
-
-dem ersten Handvest gewesen, also
-
-welcher er jetzt auch bei Eydwann, fest und
-
-handhaft sei, so will ihm getan sein Heft
-
-Virlicht ende
-
-Concaens Summe von Rotenacker
-
-Prediger zu Veni hart
-
-nachfolgende Rede offen nachgelesen
-
-und demnach eingeleitet usw. nachlassen
-
-der Präsidenten
-
-mit dem Cursium Sepand das
-
-Somen Christenlichen, lieben Herren und Brüder,
-
-ich bin mit der Meinung hier, dass ich die Schlussfolgerungen
-
-widerfechten wolle, sondern halte ich sie für christlich
-
-und in göttlicher Schrift so wohl gegründet, dass
-
-weder Teufel noch Menschen etwas dagegen
-
-vermögen. Dazu habe ich die selbigen einer christlichen
+Fromme christliche liebe Herren und Brüder! Ich bin nicht in der Absicht hier, dass ich die Schlussreden bekämpfen wolle, sondern ich halte sie für christlich und in göttlicher Schrift so wohl gegründet, dass weder Teufel noch Menschen etwas dagegen vermögen. Dazu habe ich dieselben einer christlichen

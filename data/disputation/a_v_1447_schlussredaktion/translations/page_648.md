@@ -1,60 +1,17 @@
 # Seite 648
 
-vil attin
-viel Achtung
-voorsz
-vorausgesetzt
-275
-275
-Die vi. Schluftred.
-Die sechste Schlussrede.
-Danielis, zoigt uns an, Das Er sij von himel harab ge
-Daniel, zeigt uns an, dass er [Christus] vom Himmel herab
-stigen, kan nitt wel vff ein labendigen dienen, Canc:
-gestiegen ist, kann nicht gut einem Lebendigen dienen, Canc(ellarius):
-tus Petrus hat ouch gesprochen. ij a. Petri. 1o. capite,
-tus Petrus hat auch gesprochen. 2. Petrus. 1. Kapitel,
-Ich wird aber flissamkeren, das Ich vijh emsittich habe
-Ich werde aber fleißig darum bemühen, dass ich euch eifrig
-nach minen tod, Das Ir aller diser dingen gedachtens
-nach meinem Tod [euch] dazu bringe, dass ihr aller dieser Dinge eingedenk
-thuijen, hie hat Sich vant Peter begaben, mitt Junij
-seid, hier hat sich von Peter begeben, mit Juni
-etwas zuhandlen nach sinem todt
-etwas zu verhandeln nach seinem Tod.
-Vorchtoldus haller,
-Vorchtoldus Haller,
-Ob frag, Ob Ir bekennen, das Christus ein gnugsamer
-Ob [er] fragt, ob ihr bekennt, dass Christus ein genügsamer
-mutter sije,
-Mutter sei.
-Johannes buchstab,
-Johannes Buchstab,
-Ja Ich bekent,
-Ja, ich bekenne.
-Eerchtoldus Hatter
-Eerchtoldus Hatter
-Is Ist genugsam anzeigt, das Christus unser einiger
-Es ist genügend angezeigt, dass Christus unser einziger
-mittler Ist, deshalb wie deheims uuren muttlers be¬
-Mittler ist, deshalb wie keiner anderen Mutter be-
-Dorsten, Des Spruch Danielis hals, Ist ein vision,
-dürfen. Der Spruch Daniels also, ist eine Vision,
-vnd gesicht gesin, vnd erschinnung, Mitt das die heili¬
-und Gesicht gewesen, und Erscheinung. Mit dass die Heili-
-gen erst van hunel waren komen, Ander durch die
-gen erst vom Himmel waren gekommen, Andere durch die
-Engel, vie, als ouch ander visionen, angericht, Eer
-Engel, wie auch andere Visionen, angerichtet. Eher
-Opruch Petri, dienot gar nitt zu sinem furnamen,
-Spruch Petri, dient gar nicht zu seinem Vornamen,
-dann Er also lutet, Ich wil aber fliss tien, das Ir
-denn er also lautet: "Ich will aber Fleiß tun, dass ihr
-allenthalben haben nach minem vf gang, Polichs In
-allenthalben nach meinem Aufgang Fleiß ins
-gedachtnis zu halten, Canne wir haben uitt den
-Gedächtnis zu halten." Können wir haben mit den
-klijgen fablen gevolgot, da wir ich kund gethan
-klugen Fabeln gefolgt, da wir euch kundgetan
-die kraft vnd zukunft vnsers hebben Jesu christi,
-die Kraft und Zukunft unseres Herrn Jesu Christi.
+**Die sechste Schlussrede**
+
+Daniels zeigt uns an, dass er vom Himmel herabgestiegen sei; das kann nicht wohl auf einen Lebendigen passen. Sankt Petrus hat auch gesprochen, 2 Petr, Kapitel 1: «Ich werde aber Fleiss anwenden, dass ich euch beständig habe nach meinem Tod, damit ihr aller dieser Dinge gedenkt.» Hier hat sich Sankt Peter dazu hergegeben, nach seinem Tod mit ihnen etwas zu handeln.
+
+**Berchtold Haller**
+
+Ich frage, ob Ihr bekennt, dass Christus ein genügender Mittler sei.
+
+**Johannes Buchstab**
+
+Ja, ich bekenne es.
+
+**Berchtold Haller**
+
+Es ist genügend angezeigt, dass Christus unser einziger Mittler ist; deshalb bedürfen wir keines anderen Mittlers. Was den Spruch Daniels betrifft, so ist es eine Vision, ein Gesicht und eine Erscheinung gewesen; nicht dass die Heiligen erst vom Himmel gekommen wären, sondern durch die Engel, die sie, wie auch andere Visionen, bewirkt haben. Der Spruch des Petrus dient gar nicht zu seinem Vorhaben, denn er lautet so: «Ich will aber Fleiss tun, dass ihr allenthalben nach meinem Hinausgang habt, solches im Gedächtnis zu behalten. Denn wir sind nicht klugen Fabeln gefolgt, als wir euch die Kraft und Ankunft unseres Herrn Jesus Christus kundgetan haben.»

@@ -1,42 +1,7 @@
 # Seite 548
 
-**Übersetzung:**
+**Die vierte Schlussrede**
 
-I
-präsentiert p
-# also
-erstens
-11
-Die Worte der Gelehrten
-229
-Dass die erste Mahnung, ein wunderbares Entzücken
-geschehen/gewesen ist, durch die wunderbare Erleuchtung,
-Barmherzigkeit der Heimlichkeit Gottes und spricht: Ich
-weiß, dass derselbe Mensch (sich verstand) entzückt
-worden ist, bis in den dritten Himmel und ob er doch
-ob es dem Menschen geschehen ist, im
-inneren oder außerhalb dessen, in welchen Worten
-man gelesen hat, dass Paulus die himmlische Freude
-und Freude, die ihm Gott verliehen hat, selig preist, nicht
-als ob Christus zu ihm leiblich
-so bedeutsam
-herabgekommen sei, und spricht weiter: Ich
-weiß auch, dass er verzückt ist, in das Paradies
-meines Wissens, dass in das leibliche Para-
-dies niemand mehr kommt, denn Gott hat das
-verschlossen und behütet, dass die Menschen nicht
-darin kommen. Generell im Kapitel: Dess Hals Para-
-dies an diesen Ort genommen wird, für Freude und
-Welches alles allein beweist, dass
-von dannen
-die erste Mahnung Jesu Christi Paulus betrifft,
-soll gemessen werden, dass Christi Leib
-darum mehr als an einem Ort sei. Von Paulus
-selbst erkannt, dass er auf ihn nicht hofft, sie wusste doch
-nicht eigentlich, ob es mit seinem Leib oder an seinem
-Also alles geistlich ist
-Leib, geschehen sei
-die erste Mahnung geschehen, dass Gott, Macher
-hier oder dort ist Christus soll
-xviii. Kapitel:
-im einen dem Sakrament verstanden werden.
+dass die Erscheinung eine wunderbare Verzückung des Paulus gewesen ist, auch eine wunderbare Offenbarung der Heimlichkeit Gottes. Und er spricht so: «Ich weiss, dass derselbe Mensch (versteht sich: er selbst) verzückt worden ist bis in den dritten Himmel, und weiss doch nicht, ob es dem Menschen im Leib oder ausserhalb des Leibes geschehen ist.» In diesen Worten sehen wir, dass Paulus selbst das himmlische Licht und die Freude, die ihm Gott verliehen hat, nicht so deutet, als ob Christus zu ihm leiblich herabgekommen sei. Und er spricht weiter: «Ich weiss auch, dass er verzückt ist in das Paradies.» Nun ist bekannt, dass in das leibliche Paradies niemand mehr kommt. Denn Gott hat es verschlossen und bewacht, dass die Menschen nicht hineinkommen, Gen 3. Deshalb wird «Paradies» an dieser Stelle für Freude und Wonne genommen. Dies alles beweist allein, dass die Erscheinung Jesu Christi, die dem Paulus geschehen ist, nicht so eingeschätzt werden soll, dass der Leib Christi darum an mehr als einem Ort sei. Denn Paulus selbst erkennt, dass er hinauf erhoben worden sei, wusste doch nicht genau, ob es mit seinem Leib oder ohne seinen Leib geschehen sei. So ist die Erscheinung allein geistlich geschehen.
+
+Die Stelle Mt 24: «Hier oder dort ist Christus», soll nicht vom Sakrament verstanden werden,

@@ -1,10 +1,11 @@
-Seite CCIII  
+# Seite 421
 
-**Schlussrede.**  
-Mensch, nachher bittet Gott den Herrn, dass sein Wille von dem Engel bewegt worden ist, und so erlangt er die barmherzige Gnade Gottes. Darum dient euch dieser Spruch gar nicht; weiter folgt danach: Gott will dem Menschen den Willen nachlassen und den Engel erleuchten, dass er in seinem Erlass mit seinem Dienst wirkt, wie wir im Psalmen auch lesen: Engel sind … . Er hat seinen Engeln von dir geboten, und stattdessen habe ich gefunden, dass ich in Gnade bin, nämlich dass sich der Sünder bekehrt.  
+Mensch hernach Gott, den Herrn, bittet, weil er von dem Engel dazu bewegt worden ist, und so die Barmherzigkeit Gottes erlangt. Darum dient Euch der Spruch gar nichts. Denn weiter folgt auch hernach, dass Gott dem Menschen vergeben will und dem Engel befiehlt, dass er ihn mit seinem Dienst erlöse, wie wir es auch im Psalm haben: «Angelis suis mandavit de te» etc. (Er hat seinen Engeln deinetwegen geboten). Und es steht dabei: «Denn ich habe gefunden, worin ich ihm gnädig bin», nämlich wenn sich der Sünder bekehrt.
 
-**Johannes Büchstab.**  
-Als der Spruch aus Hiob nach meinem Verständnis bestand, will ich dafür ein anderes Beispiel führen, wie Zacharias geschrieben hat. Der Engel Gottes spricht: „Herr der Heerscharen, wie lange erbarmst du dich nicht über Jerusalem und die Stadt Juda, gegen die du zornig bist?“ Das ist jetzt das siebzigste Jahr, und der Herr antwortet dem Engel mit gütigen und tröstlichen Worten. Hier haben wir jedoch die Mitteilung, dass die Engel für uns bitten.  
+**Johannes Buchstab**
 
-**Ecolampadius.**  
-Dieser Spruch aus Zacharias wird vom Schulmeister ebenfalls nicht verstanden. Es ist nicht so, dass der Engel gebeten hat; es ist auch nicht so, dass Gott sein Gebet erhört hat. Es ist jedoch ein Schema, das im Angesicht erscheint: Durch das Vergeben solcher Worte des Engels wird der Prophet belehrt, dass die Zeit der Wiederherstellung Jerusalems bereits gekommen ist. Man könnte daraus ein bald unverwechselbares, bittendes Wort entnehmen.  
+Der Spruch aus Hiob bleibe so bestehen, wie ich ihn vorgebracht habe. Ich will an seiner Stelle einen anderen anführen. Sach 1 steht so geschrieben, dass der Engel Gottes anfängt und spricht: «Herr der Heerscharen, wie lange erbarmst du dich nicht über Jerusalem und die Städte Judas, über die du erzürnt bist? Und das ist jetzt das siebzigste Jahr.» Und der Herr antwortet dem Engel, der in ihm redet, gute und tröstliche Worte. Hier haben wir abermals ein Zeugnis, dass die Engel für uns bitten können.
+
+**Oekolampad**
+
+Dieser Spruch aus Sacharja ist vom Schulmeister auch nicht verstanden worden. Es steht nicht da, dass der Engel gebetet habe. Es steht auch nicht da, dass Gott sein Gebet erhört habe. Es ist vielmehr ein Schematismus, das heisst: In dem Gesicht wird der Prophet durch das Vorbringen solcher Worte des Engels belehrt, dass die Zeit des Wiederaufbaus Jerusalems schon da sei. Es könnte einer hieraus ebenso leicht unwissende [?] Worte wie bittende Worte entnehmen.

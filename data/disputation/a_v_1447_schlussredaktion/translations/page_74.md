@@ -1,38 +1,9 @@
 # Seite 74
 
-und
-3
-Das der
-hört
-bis liii
-Schrift
-26
-Die erste Scheußlichkeit
-wird
-Paulus, ein Haupt genannt werden, darum ist er
-sein emsiges Haupt
-weiter des Wortes
-halbe Schrift verstehen ist wollen, öffentlich ein
-Wortgezänk wider unseren gnädigen Herrn von Derim
-beginnen zu führen. Das gebe ich unserem würdigen
-Herrn dem Präsidenten zu erkennen und
-der ganzen Gemeinde Gottes, hier versammelt.
-Bithnatter,
-Lotsten
-Marti sagt zum besten, ich kämpfe mit
-Worten. Dazu sage ich, es ist ein anderes Kämpfen
-mit Worten und ein anderes Kämpfen mit
-dem Wort Gottes. Die Texte, die Herr Marti
-hergebracht hat, zeigend vor einen Mittler. Ich
-wende doch nun von einem Mittler die Konklusion
-lautet auch in dem Davon, sie lautet von einem Haupt
-zwischen dem Leib im Mittler. Ich habe
-gestern zugelassen und lasse noch zu, dass Christus
-unser Heiland ist, sein Haupt der ganzen Christen-
-heit hat, aber der Regierung habe einen Statthalter
-gesetzt, mit den kräftigen Worten
-machte
-Weid nunc schäflich. Ich habe neulich gesagt,
-ich wolle damit beschlossen haben, wenn
-mit alten Sprüchen, die hergebracht sind. Der
-Dienstbarkeit halben wird potro der Gewalt der
+**Die erste Schlussrede**
+
+Paulus ein Haupt genannt wird; darum ist er ein einziges Haupt. Weiter wegen des Wörtleins Schrift zu fordern [?], heisst öffentlich einen Wortstreit gegen das Mandat unserer gnädigen Herren von Bern einführen zu wollen. Das gebe ich unseren würdigen Herren Präsidenten und der ganzen hier versammelten Gemeinde Gottes zu erkennen.
+
+**Beichtvater**
+
+Herr Martin sagt zu guter Letzt, ich kämpfe mit Worten. Dazu sage ich: Es ist ein anderes Kämpfen mit Worten und ein anderes Kämpfen mit dem Wort Gottes. Alle Texte, die Herr Martin vorgebracht hat, reden von einem Mittler. Ich rede doch nicht von einem Mittler; die Conclusio (Schlussrede) lautet auch nicht davon, sie lautet von einem Haupt zwischen dem Leib, nicht Mittler. Ich habe gestern zugestanden und gestehe noch zu, dass Christus unser Heiland ist, ein Haupt der ganzen Christenheit. Er hat aber, was die Regierung betrifft, einen Statthalter eingesetzt mit den kräftigen Worten: «Weide meine Schäflein.» Ich habe gestern Abend gesagt, ich wolle damit geschlossen haben. Denn mit allen Sprüchen, die hinsichtlich der Dienstbarkeit vorgebracht sind, wird dem Petrus an der Gewalt, die

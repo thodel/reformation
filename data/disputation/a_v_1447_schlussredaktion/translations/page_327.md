@@ -1,34 +1,9 @@
 # Seite 327
 
-93
-ja
-Die dritte Schlussrede:
-Weisheit, und was er lehrt, dass das unser Weisheit sei,
-Cann ad Colossenses. 2. Justm. Sundall tue die
-Weisheit Gottes, das ist, alles das uns nützlich und nötig ist
-zu wissen, zum Heil unserer Seelen, finden wir in
-Christo, dermaßen, dass alles, so außerhalb der Weis-
-heit Christi ist, es sei, wie offenbar und heilig
-geachtet es jemand will, uns nicht weise noch gottselig
-machen mag, und alle die, so den Schaft in Chri-
-sti, finden andere Weisheit, Ende zu Gott gefürdert, auf-
-bringen wollten, von Christo Dieb und Mörder ge-
-nannt, Johannis po. Darum auch der Vater, Juni
-Zuhören geboten hat, Mathei. 17. Er ist auch
-unser Gerechtigkeit, denn dieweil wir, mit rechtge-
-schaffens verrichten können, von wegen unserer verderb-
-ten Natur, auch nicht halten, das Gott von uns fordert,
-welches ein verklärlicher bei ihm selbst erfährt, so folgt
-das die Schärfe der Gerechtigkeit und Gericht Gottes
-uns erstreckt und verdammt, Anzeigt, dass meiner
-der Gerechtigkeit Gottes gnug beschähe, dass Gott der
-Vater, aus tiefem Grund innerer Gnad, binnen [uns]
-gesandt, dass er war die Gerechtigkeit, Lösegeld und
-Erlösung dero, so Gottes Barmherzigkeit vertrauen,
-solcher Gnad Unterpfand ist Christus, Ad Roma:
-nos. 8. So Gott mit uns, wer will wider uns,
-Das er aber Gott mit uns heb, vernahmen wir
-daraus, das er gul. eigenen Anni nicht verschont
-Ounders den, für uns alle gaben hat, wie mochten
-es bin, das er nicht alle ding, uns mit ihm gäbe
-wer will die ausser Welten Gottes beschuldigen,
+**Die dritte Schlussrede**
+
+Weisheit, und dass, was er lehrt, das unsere Weisheit sei. Denn Kol 2: In ihm sind alle Schätze der Weisheit Gottes, das ist: Alles, was uns zum Heil unserer Seelen zu wissen nützlich und notwendig ist, finden wir in Christus, dermassen, dass alles, was ausserhalb der Weisheit Christi ist, es sei so scheinbar und heilig geachtet, wie es immer wolle, uns nicht weise noch gottselig machen kann. Und alle die, die den Schäflein Christi eine andere Weisheit aufdrängen wollten, um sie zu Gott zu fördern, werden von Christus Diebe und Mörder genannt, Joh 10. Darum hat auch der Vater geboten, ihn zu hören, Mt 17.
+
+Er ist auch unsere Gerechtigkeit. Denn weil wir nichts Rechtschaffenes ausrichten können wegen unserer verderbten Natur, auch nicht halten, was Gott von uns fordert, was ein jeder bei sich selbst erfährt, so folgt, dass die Schärfe der Gerechtigkeit und des Gerichts Gottes uns erschreckt und verdammt anzeigt [?]. Dass nun der Gerechtigkeit Gottes Genüge geschehe, hat Gott der Vater aus tiefstem Grund seiner Gnade seinen Sohn gesandt, dass er die Gerechtigkeit, das Lösegeld und die Erlösung derer wäre, die Gottes Barmherzigkeit vertrauen.
+
+Solcher Gnade Unterpfand ist Christus, Röm 8: Ist Gott mit uns, wer will gegen uns sein? Dass es aber Gott mit uns halte, vernehmen wir daraus, dass er seinen eigenen Sohn nicht verschont, sondern ihn für uns alle gegeben hat. Wie könnte es sein, dass er nicht alle Dinge uns mit ihm gäbe? Wer will die Auserwählten Gottes beschuldigen?

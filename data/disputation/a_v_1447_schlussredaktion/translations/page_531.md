@@ -1,29 +1,7 @@
 # Seite 531
 
-Weil er unser Flehen, unsere wahre Natur angenommen
-und zu solcher Herrlichkeit gebracht hat,
-will, wer natürliche Dinge, hat er hier auf
-Erden gewirkt.
-Wer nicht, dass smen Leib
-int hätte gelassen, ein wahren menschlichen Leib
-sein.
-Dermassen ist aber int allenthalben
-gegeben wurde, gesehen. Es ist eine eigene Strafe. Der
-göttlichen Natur, die gleichsam eingeführt sei.
-Man sich auch mit is ist pax Zeit von ein-
-ander. Dass ein ons zumal vieler 9 ß. stellt, fassen
-und ein Pfort, von sieben Ochsen empfangen overde.
-Dann dass ein wahrer natürlicher Leib der sein
-erste Größe und Gliedmaß haben soll, sie zumal
-an vielen Orten und in dem so wir also bekennen,
-dass unser Herr ein haren, nämlich mensch-
-lichen Leib hab. Doch getzunder klarifiecett
-schmälern wir seine Ehre gar nichts, sondern machen
-sie pros. Demlich dass, wir ihn so gut und
-gnädig, wer uns preisen, dass er hat unser Bruder
-und uns aller Dinge, allein die Sünde ausgenommen,
-wollende gleich werden, auf dass wir durch ihn
-Kinder Gottes würden.
-Pfarrer v. s. g.
-Das so auf lange eingeführte Antwort über
-2.° 2.
+weil er unser Fleisch, unsere wahre Natur angenommen und zu solcher Herrlichkeit gebracht hat. Viele übernatürliche Dinge hat er hier auf Erden gewirkt, aber nicht so, dass er seinen Leib nicht hätte einen wahren menschlichen Leib sein lassen. Demnach ist er aber nicht allenthalben gegenwärtig gewesen; das ist eine Eigenschaft der göttlichen Natur. Die vorgebrachten Gleichnisse passen auch nicht. Es liegt gar weit auseinander, dass ein Auge zugleich viele Gestalten fasst und ein Wort von vielen Ohren empfangen wird, und dass ein wahrer natürlicher Leib, der seine eigene Grösse und sein Gliedmass haben soll, zugleich an vielen Orten sei. Und indem wir so bekennen, dass unser Herr einen wahren, natürlichen, menschlichen Leib hat, doch jetzt verklärt, schmälern wir seine Ehre gar nicht, sondern machen sie gross, nämlich indem wir ihn als so gut und gnädig gegen uns preisen, dass er unser Bruder und uns in allen Dingen (allein die Sünde ausgenommen) hat gleich werden wollen, damit wir durch ihn Kinder Gottes würden.
+
+**Pfarrer von St. Gallen**
+
+Was auf die lange vorgebrachte Antwort über

@@ -1,32 +1,11 @@
-Seite CLX
+# Seite 335
 
-Schlussrede.  
-Denn ist. Wir warten auch zu solcher Herrlichkeit zu kommen  
-nach unserem Maß: darum werden wir aber nützlich  
-ger dem Leib nach an einem Ort sein. Das aber weiter ist,  
-wo der Leib Christi an einem Ort sein müsste, so würde  
-die Folge sein, dass er billig Theophorus, das ist ein Gottträger,  
-genannt werden soll, als wäre er nicht selbst Gott. So sagen wir nun:  
-Er ist ein wahrer Gott in der Gottheit nach allen Seiten; er ist aber auch ein wahrer Mensch:  
-dem Selbigen nach ist er völlig nun an einem Ort zu einmal:  
-dann gibt die göttliche Schrift uns den Menschen nicht anders:  
-wie wahrlich ein solcher Er fürwurf schmeckt nach einem schweren Joch,  
-dass wir doch unsere lieben Brüder keinen Weg zeigen haben,  
-als ob die Menschheit in Christus mit der Gottheit vermischt wäre,  
-oder aber Christus kein wahrer Mensch gewesen wäre. Es  
-dient ja auch gar nichts, dass er hierher gebracht habe, dass der Herr  
-aus dem Grab und danach zu den Jüngern, als die Tür verschlossen war,  
-gegangen ist. Es steht nicht geschrieben, dass  
-der zum verschlossenen Grab oder durch das steinerne Haus kommen soll,  
-oder auch dass er durch verschlossene Tür zu den Jüngern kommen soll,  
-sondern am Abend,  
-als die Türen verschlossen waren. So man nehme dies gleich, wie man will,  
-so bringt es doch gar nichts, dass der wahre Leib Christi darum  
-zu einem Mal an vielen Orten läppisch sein möge: darum wollen auch alle  
-die Worte des Herrn im Nachtmahl gesprochen, wie sonst genug bewahrt, nicht anzeigen.  
+den. Wir warten auch darauf, zu solcher Herrlichkeit zu kommen nach unserem Mass. Darum werden wir aber nichtsdestoweniger dem Leib nach an einem Ort sein.
 
-Pfarrer von Sant Gallen  
+Was aber weiter angeführt ist: Wenn der Leib Christi an einem Ort sein müsste, so würde folgen, dass er zu Recht Theophorus, das ist ein Gottträger, genannt werden sollte, als der nicht selbst Gott wäre: Dazu sagen wir Nein. Er ist ein wahrer Gott und der Gottheit nach allenthalben. Er ist aber auch ein wahrer Mensch, und demnach ist er immer nur an einem Ort zugleich. Denn die göttliche Schrift gibt uns den Menschen nicht anders vor. Und wahrlich, ein solcher Vorwurf schmeckt nach einem schweren Irrtum, dessen wir doch unsere lieben Brüder keineswegs beschuldigt haben wollen, als ob die Menschheit in Christus mit der Gottheit vermischt wäre oder aber Christus kein wahrer Mensch gewesen wäre.
 
-Ver meine Erklärung des anderen Artikels,  
-damit alle Handlungen ohne weiteren Eintrag mit  
-der Hilfe Gottes auf heutigen Tag beendet werden.
+Es dient ihnen auch gar nichts, dass sie hervorgebracht haben, dass der Herr aus dem Grab und danach zu den Jüngern gegangen ist, als die Türen verschlossen waren. Es steht nicht geschrieben, dass er zum verschlossenen Grab oder durch den Stein herausgekommen sei oder auch, dass er durch verschlossene Türen zu den Jüngern gekommen sei, sondern: am Abend, als die Türen verschlossen waren. Doch man nehme dies, wie man wolle, so bringt es doch gar nicht bei, dass der wahre Leib Christi darum auf einmal an vielen Orten leiblich sein könne. Darum wollen auch die Worte des Herrn, im Nachtmahl gesprochen, wie auch sonst genug bewiesen, solches nicht anzeigen.
+
+**Pfarrer von St. Gallen**
+
+Über meine Erklärung des anderen Artikels: Damit die ganze Verhandlung ohne weiteren Einwand mit der Hilfe Gottes am heutigen Tag beendet werden könne,

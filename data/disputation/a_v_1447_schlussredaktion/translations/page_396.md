@@ -1,35 +1,5 @@
 # Seite 396
 
-**Übersetzung:**
+**Die vierte Schlussrede**
 
-# Datum
-Demnach
-37
-Die vierte Schlussrede
-166
-Gedenkzeichen sind des Testaments Christi.
-Obwohl es das neue Testament genannt
-wird, aus der Epistel seines Herrn und auch
-vorausgesagt dem Propheten Jeremia, am 31. Kapitel
-finden wir, dass das Testament und Punkt fest
-in Verzeihung der Sünden ist, und aber solches
-Testament oder auch Grundlage allein in dem
-Tod und Sterben unseres Herrn Jesu Christi
-gesichert und versiegelt worden, wie denn auch
-die Herzen der Gläubigen allein also vollkommen
-versichert werden. Dabei auch können
-wir darin vernehmen, dass die Sakramente im neu-
-en Gesetz darin auch bedeuten und Figuren sind.
-Wir müssen sagen, dass die Taufe,
-die da ist im Sakrament im neuen Gesetz,
-ein Zeichen ist der Wiedergeburt des Menschen.
-Gesagt, dem Geist wird dadurch unseres Herrn
-Als wäre er noch
-Christi darin verleugnet.
-mit gekommen, wie die Alten ein Hoffen
-gehabt haben auf den zukünftigen Christus.
-Also sagen wir Dank bei unseren Sakra-
-menten, dass Christus schon gekommen, sich ist.
-Es hat eine andere Unterstände die Figur mit
-Christus gestraft verglichen oder die Zeri-
-monien des alten Gesetz, als ist Beschneidung.
+Gedenkzeichen des Testaments Christi sei, obwohl er das Neue Testament genannt wird. Denn aus dem Brief an die Hebräer und auch aus dem Propheten Jeremia, Kapitel 31, finden wir, dass das Testament und Bündnis in der Verzeihung der Sünden besteht. Solches Testament oder auch Bündnis aber ist allein in dem Tod und Sterben unseres Herrn Jesus Christus versichert und versiegelt worden, wie denn auch die Herzen der Gläubigen allein so vollkommen versichert werden. Dabei können wir auch nicht verneinen, dass die Sakramente im neuen Gesetz auch Bedeutungen und Figuren sind. Wir müssen ja sagen, dass die Taufe, die da ein Sakrament im neuen Gesetz ist, eine Figur ist der Wiedergeburt des Menschen aus dem Geist. Dadurch wird unser Herr Christus nicht verleugnet, als wäre er noch nicht gekommen, wie die Alten ein Aufsehen gehabt haben auf den zukünftigen Christus; sondern wir sagen bei unseren Sakramenten Dank, dass Christus schon gekommen ist. Es ist ein anderer Unterschied, ob die Figur geradewegs mit Christus verglichen wird oder ob die Zeremonien des alten Gesetzes, wie Beschneidung

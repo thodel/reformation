@@ -1,6 +1,7 @@
-Seite CCXXVIII  
-Schlußred. CCXXVIII  
-Wo jedoch das Geschehene, das wie vorausgesagt ein Versehen ist, nicht gehorsam oder gläubig ist, dann, wo Glaube ist, ist die höchste Pflicht; wo man sonst Gelübde leistet, ist ein gewisses Zeichen, dass dort kein Glaube ist.  
+# Seite 471
 
-Buchstab.  
-Es ist klar, dass Ananias nicht gehalten hat; sonst wäre er nicht plötzlich gestorben. Der Kuss (oder das Küscheit) wird niemandem abgeschlagen, so spricht der heilige Paulus, 1 Kor. Gott ist treu und lässt euch nicht verstoßen werden über euer Vermögen; wenn er auch die Versuchung bringt, sollt ihr sie ertragen. Paulus sagt jedoch, es sei
+wo das aber geschieht, dass es, wie zuvor gesagt, eine Vermessenheit ist, nicht ein Gehorsam oder Glaube. Denn wo Glaube ist, da ist die höchste Pflicht. Wo man sonst Gelübde tut, ist es ein gewisses Zeichen, dass da kein Glaube ist.
+
+**Buchstab**
+
+Es ist klar, dass Ananias nicht gehalten hatte, sonst wäre er nicht plötzlich gestorben. Was die Keuschheit betrifft, wird sie niemandem abgeschlagen, da der heilige Paulus spricht 1 Kor 1: «Gott ist getreu, der euch nicht über euer Vermögen versucht werden lässt; denn er schafft auch einen Ausgang der Versuchung, dass ihr sie ertragen könnt» etc. Dass aber Paulus spricht, es sei besser, sich zu verheiraten, als verbrannt zu werden: Das soll ein jeder zuvor erfahren, ehe er die Priesterschaft an sich nehme. Was den Bischof betrifft, sage ich so, dass aus dem Neuen Testament nirgends erwiesen werden kann, dass ein Priester eine Frau nehmen könne. Und wenn man Paulus bis aufs hinterste Pünktlein biegt und drängt, so wird nichts anderes gefunden, als dass die, die jetzt schon Frauen haben und ehrbar und wohl leben, hierzu verordnet werden können. Diesen Brauch haben die Griechen noch heutzutage. Es wird auch keiner mit offenbarer Schrift vorbringen, dass irgendein Apostel, nachdem er Christus erkannt hat, auch dass irgendein Priester mit Bewilligung der Kirche eine Frau genommen habe. Es ist auch nicht meine Meinung, dass man nur Junge zu Bischöfen verordnen müsse, wie es in meiner zuvor vorgebrachten Rede zum Teil angezeigt wird. Beim anderen bleibe ich, wie ich es zuvor vorgebracht habe.

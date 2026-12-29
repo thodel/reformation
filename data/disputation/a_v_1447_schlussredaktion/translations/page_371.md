@@ -1,35 +1,3 @@
 # Seite 371
 
-# Ist das ewige
-Leben
-Erstens
-109
-Seliges Leben gilt / sondern auf in den wahren
-Gottes Sohn, der für uns den Tod gelitten,
-haben, glauben. Oder aber es würde das Heil
-der Menschen wiederum an äußerlichen, leiblichen
-Dingen, Ständen und nicht allein an der lauteren Gnade
-Gottes liegen. Es würden auch zwei Wege zur Seligkeit
-sein, einer durch den Tod Christi, der andere
-durch das leibliche Essen seines Fleisches und Blutes
-im Sakrament zum Dritten. So hätten die
-Apostel, samt der Kirche, die mit ihm das
-Abendmahl begangen, in dem sakramentalen
-Essen die Erwirkung des ewigen Lebens schon
-und wäre der Tod Christi an
-Erreicht.
-Das aber Christen
-Ihnen wertlos gewesen.
-willigt in den Worten Christi: "Mein Fleisch ist
-wahrlich Speise und mein Blut wahrlich
-ein Trank", soll gleich alles wenig auf das sakra-
-mentliche Essen gezogen werden / Als auch die
-vorderigen Worte. Denn von Stund an hernach
-folgt / "Welcher mein Fleisch isst und mein
-Blut trinkt, der bleibt in mir und ich
-in ihm." Hier sehen wir eigentlich, dass
-er durch sein Fleischessen nichts anderes zu
-verstehen gibt, weder auf ihn vertraut sein und
-versichert. Der aber den Tod im Fleische für uns
-gelitten hat. Es macht auch nichts uns in
-Schmerzen.
+ewiges Leben gibt, sondern glauben, dass er der wahre Sohn Gottes ist und für uns den Tod gelitten hat, gibt das ewige Leben. Sonst würde das Heil der Menschen wiederum an äusserlichen, leiblichen Dingen hängen und nicht allein an der lauteren Gnade Gottes. Es gäbe auch zwei Wege zur Seligkeit: einen durch den Tod Christi, den anderen durch das leibliche Essen seines Fleisches und Blutes im Sakrament. Zum dritten hätten die Apostel samt der Kirche, die mit ihm das Nachtmahl begangen haben, in dem sakramentlichen Essen den Erwerb des ewigen Lebens schon erlangt, und der Tod Christi wäre an ihnen überflüssig gewesen. Was aber in den Worten Christi weiter folgt: «Mein Fleisch ist wahrlich eine Speise und mein Blut wahrlich ein Trank», soll ebenso wenig auf das sakramentliche Essen bezogen werden wie auch die vorigen Worte. Denn gleich hernach folgt: «Wer mein Fleisch isst und mein Blut trinkt, der bleibt in mir und ich in ihm.» Hier sehen wir deutlich, dass er mit dem Essen seines Fleisches nichts anderes zu verstehen gibt, als dass man auf ihn vertraut und versichert ist, der ja den Tod im Fleisch für uns gelitten hat. Es macht auch nichts, dass wir in

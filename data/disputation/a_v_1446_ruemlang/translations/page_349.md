@@ -1,0 +1,7 @@
+# Seite 349
+
+eine Bedeutung, Herr Doktor, so ist unser Gewissen noch nicht versichert, ein anderes Verständnis zuzulassen. Von dem Spott «Item petit principia» (Ebenso setzt er das zu Beweisende voraus): Auf die Schlussrede, dass der Leib und das Blut Christi nicht wesentlich und leiblich da sei, haben wir dagegen zu einem Beweis Matthäus und Paulus gestellt mit ihren Worten. Denn Gott ist ja allmächtig und wahrhaftig. So ist auch zu den Worten des Kelchs das Wörtlein enim (denn) hinzugesetzt, welches eine Befestigung und Erklärung ist. Bei dieser Erklärung des Wörtleins enim ist wohl zu verstehen, was man trinkt.
+
+**Oekolampad**
+
+Dass Herr Benedikt oft anführt, dass Gott wahrhaftig sei, wäre hier nicht nötig; niemand stellt das in Abrede. Man handelt vom Verständnis der Worte. Da hat er eine Mutmassung, coniecturam, dass der Wein das Blut Christi sein solle, weil Christus solche Worte geredet hat: «Das ist mein Blut»; er würde sonst die Worte ausgelassen und schlicht dazu gesagt haben: «Das tut, meiner zu gedenken.» Es beweist das aber abermals nicht. Denn ihm ist wohl bekannt, dass das Wort zum Element kommen soll, soll ein Sakrament werden, und es wäre nötig, dass angezeigt würde, warum Gedächtnis gehalten werden soll und warum man danksagen soll. Solches ist aber erklärt in den Worten «Das ist mein Leib, der für euch gegeben wird»; und es wird darin darum nicht angezeigt, dass das Brot wesentlich der Leib sei oder der Wein Blut, wie er auch das vorher bekannt hat, und er hat darüber auch seine Synekdoche nicht beigebracht,

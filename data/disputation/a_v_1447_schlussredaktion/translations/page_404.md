@@ -1,42 +1,9 @@
 # Seite 404
 
-d'un
-Ihm hat
-wind zuvor
-Du warst es
-warr the
-sagtest
-6
-66
-die vierte Schlussrede
-168
-Der Text des Abendmahls, so soll da stehen der Worte:
-Das ist mein Leib, das ist mein Blut, das ist in allem so viel,
-so es denn geredet hat, der, der gefallen und vergangen
-Gottes ist, begehre ich Unterrichtung zu empfangen,
-auf den Inwag von dem Lämblein, verstehe ich, wie
-Dasselbe wesentlich, Exodus am 12. Kapitel, und leib-
-lich genossen worden, gleicher Gestalt, sollen wir auch das
-Lamm Christus, so umgemäkelt ist, im 1. Brief des Petrus
-am 1. Kapitel, auch Johannes am 1. Kapitel: Versuche ich
-und leiblich messen, auf dass Christus Jesus das
-wahre Lamm, dein vor vergangenem Schatten, gleichermaßen
-ste
-In bijthous ick weele mich by macho
-Dabei will ich
-lieber finden lassen. Ist wan-
-aber Lukans in den Worten, welche für euch gegeben
-wird, üblicherweise zur Erklärung gern haben, wie
-auch den Paulus im 1. Brief seinen Oberingern in ca-
-will gern also bleiben, binogatheo und Panlo
-welche das Abendmahl genugsamlich erklären
-Ökolampadius
-Der Span Disver, sach will fast darin stau, ob
-Das wörtlich ist, wesentlich, und gelegt werden soll, wie
-dann mein Herr Pfarrer bekannt hat. Das wider-
-spreche ich ihm. Habe des gute Ursache, denn so
-das wörtlich ist in der Schrift, in mancherlei
-Weg ausgelegt werden mag, so ist es vonnöten,
-dass solches ausgelegt offen nach dem und es ist
-dann
-gemäß und im Zweifel dem Glauben.
+**Die vierte Schlussrede**
+
+der Text des Nachtmahls so hell dasteht mit den Worten «Das ist mein Leib, das ist mein Blut», begehre ich, Unterrichtung zu empfangen, dass es nicht so sei, da es doch der geredet hat, der die Gewalt und die Wahrheit Gottes ist. Auf die Einrede vom Lämmlein: Ich verstehe es so, dass wie dasselbe wesentlich, Ex 12, und leiblich genossen worden ist, wir in gleicher Gestalt auch das Lamm Christus, das unbefleckt ist, 1 Petr 1, auch Joh 1, wesentlich und leiblich geniessen sollen, damit Christus Jesus, das wahre Lamm, dem vorvergangenen Schatten gleichmässig sei. Zum Beschluss, ich wolle mich lieber bei Matthäus finden lassen: Das ist wahr. Dabei will ich aber Lukas mit den Worten «welcher für Euch gegeben wird» ebenso gern zur Erklärung haben, wie auch Paulus in 1 Kor 2. Ich will gern so bei Matthäus und Paulus bleiben, welche das Nachtmahl genügend erklären.
+
+**Oekolampad**
+
+Der Streit in dieser Sache wird vor allem darin bestehen, ob das Wörtlein «ist» wesentlich ausgelegt werden soll, wie denn mein Herr Pfarrer bekannt hat. Dem widerspreche ich und habe dafür gute Ursache. Denn da das Wörtlein «ist» in der Schrift auf mancherlei Weise ausgelegt werden kann, so ist es nötig, dass solches so ausgelegt werde, wie es dem Glauben gemäss und nicht zuwider ist. Denn

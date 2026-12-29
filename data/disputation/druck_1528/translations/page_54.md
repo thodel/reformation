@@ -1,35 +1,7 @@
-Seite [X]  
-Die erst  
+# Seite 54
 
-Kirchen / das aber er uns christgläubigen Menschen nie  
-hab verordnet ein Gewalt hier in dieser Zeit / spreche ich /  
-das er uns ein Gewalt verordnet hat / zu binden und zu ent‑  
-binden / über das über Gnaden seiner göttlichen Barmherzigkeit  
-kehrt. So aber dass also sig / bewer ich das durch das göttlich  
-Wort Christi. Matthäus xviii. Kapitel. In welchen Worten uns der  
-Herr Jesus selbst durch seinen göttlichen Mund angezeigt /  
-und gesprochen zu seinem Apostel Petrus. Ich gebe dir die  
-Schlüssel des Reichs der Himmel / über was du wirst binden  
-auf dem Ertrich / das wird binden in den Himmel / und was du  
-wirst loslassen / das soll losgelöst sein in den Himmel. In welchen  
-Worten uns das klarlich an wird gezeigt / ein nachgelassener  
-Gewalt / dann nützt gewisser ist / dann das Wort unseres einen  
-Gottes und Erlösers / das da stift steht / welches nicht mag  
-umgebracht werden / den binden und entbinden oder entledigen /  
-erörtert ye ein Gewalt. So nun Gott das geredet hat / folgt ye  
-danach / dass er seinem lieben jungen Petrus / habe den  
-Gewalt seines göttlichen Wortes empfohlen / und habe ihn  
-also gesetzt / zu einem fürnemlichen Gewalthaber / seines  
-göttlichen Wortes und Empfängers.  
+Kirche ist. Dass er aber uns christgläubigen Menschen nie eine Gewalt hier in dieser Zeit verordnet habe: Da spreche ich, dass er uns eine Gewalt verordnet hat, zu binden und zu entbinden, und das aus Gnaden seiner göttlichen Barmherzigkeit. Dass dem aber so ist, beweise ich durch das göttliche Wort Christi, Mt 16. In diesen Worten zeigt uns der Herr Jesus selbst es durch seinen göttlichen Mund an und hat zu seinem Apostel Petrus gesprochen: Ich gebe dir die Schlüssel des Reichs der Himmel, und was du auf dem Erdreich binden wirst, das wird in den Himmeln gebunden, und was du auflösen wirst, das soll in den Himmeln aufgelöst sein. In diesen Worten wird uns klar eine überlassene Gewalt angezeigt; denn nichts ist gewisser als das Wort unseres einzigen Gottes und Erlösers, das da fest steht und nicht umgekehrt werden kann. Denn Binden und Entbinden oder Lossprechen erfordert ja eine Gewalt. Wenn nun Gott das geredet hat, so folgt ja daraus, dass er seinem lieben Jünger Petrus die Gewalt seines göttlichen Wortes anbefohlen und ihn so zu einem vornehmen Gewalthaber seines göttlichen Wortes und Befehls gesetzt hat.
 
-Berchtoldus.  
+**Berchtold.**
 
-[K]ommen fürgeliebten Christen / die unred des  
-Pfarrers / hat ein kurzen Bescheid / er lässt nach  
-zum ersten / zu Christus ein einzig Haupt sei / so darf er dein  
-Stathalter / dann aller Gewalt im Himmel über erden /  
-ist im Gebet / Matthäus am letzten Kapitel.  
-Welchen Gewalt kein Geschöpf verwalten mag. Zum andern hat er  
-eingezogen / die Schlüssel zu binden und zu lösen /  
-welche Christus Matthäus xviii. Kap. Petrus geben hat /  
-sprich
+Fromme, geliebte Christen, die Einrede des Pfarrers hat einen kurzen Bescheid. Er gibt erstens zu, dass Christus ein einziges Haupt sei; also bedarf er keines Statthalters, denn alle Gewalt im Himmel und auf Erden ist ihm gegeben, Mt im letzten Kapitel. Diese Gewalt kann keine Kreatur verwalten. Zum anderen hat er die Schlüssel zu binden und zu lösen angeführt, die Christus Mt 16 Petrus gegeben habe:

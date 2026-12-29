@@ -1,37 +1,11 @@
 # Seite 59
 
-1. Januar 1822.  
-Der einzige Schluss lässt alles andere außen vor.  
-einen anderen bei mir bleiben, und wie  
-wirklich geschieht, wenn zwei einer sind.  
-ist. Es wird aber nicht wahr gesagt.  
-ein einziger ist,  
-Butzerin, die niemand überall ist vor das  
-hat, das zu einem Pfad an die Kirche hin,  
-nämlich sie selig macht da allein  
-ohne dass es klar folgt, dass man  
-sagen muss, dass einzig dort das Haupt ist und dort  
-nie man mitteln kann, zu wissen hat gewiß  
-wissen dann alles … so gelobt  
-2  
-das würde ein Mittler sein, als viel also  
-einzig also glaube ich in allem Gott dort  
-ist aber ein und nicht einzig und  
-gilt aber denen oft, das Werden ein  
-als viel als einzig dann niemand  
-wir schreiben im einen mächtigen Gott bekennen  
-(So ist hier niemand neben Ehre) da  
-das tun mögen darüber von … ein  
-Haupt gekämpft wurde, darum ist er ein  
-einzig Haupt, weiter dessen wortlich halb  
-Schrift forschen ist wohl offenlegen  
-Wort sang wider unser gnädigen Herren von  
-Mandat einführen, das gebe ich unser  
-würdiger Herr der Pfionen zu erkennen.  
-und der ganzen gemeinen Gottes hier verharren mir  
-Gichtiger H. M. Bützer sagt zum Ältesten  
-sage ich Kampf mit Worten, dagegen so g ich  
-anders … mit worden  
-es ist anders, und mit den guten Worten, die  
-und kommen  
-weit soll, die H. May dahin brafft
+«Einzig» schliesst alle anderen aus. «Ein» lässt einen anderen neben sich bleiben. Und es wird wahrheitsgemäss gesagt, wenn zwei sind: Einer ist. Es wird aber nicht wahrheitsgemäss gesagt: Ein einziger ist.
+
+**Bucer**
+
+Da überhaupt niemand ist, der das hat, was zu einem Haupt der Kirche gehört, nämlich sie selig zu machen, als allein Christus, so folgt ja klar, dass man sagen muss: das einzige Haupt. Dazu: Da niemand vermitteln kann zwischen Gott und den Menschen als allein Christus, so gilt eben das Wörtlein «ein Mittler» so viel wie «einzig». So auch: «Ich glaube an einen Gott», da steht auch «ein» und nicht «einzig», und doch gilt das Wörtlein «ein» so viel wie «einzig», denn niemand wird neben ihm einen Gott bekennen. So ist auch hier niemand neben Christus, der das tun kann, weswegen er von Paulus ein Haupt genannt wird; darum ist er ein einziges Haupt. Weiter des Wörtleins wegen in der Schrift zu forschen heisst offensichtlich, einen Wortstreit gegen das Mandat unserer gnädigen Herren von Bern einführen zu wollen; das gebe ich unseren würdigen Herren, den Präsidenten, zu erkennen und der ganzen hier versammelten Gemeinde Gottes.
+
+**Beichtvater**
+
+Herr M. Bucer sagt zuletzt, ich kämpfe mit Worten. Dazu sage ich, es ist etwas anderes, mit Worten zu kämpfen, und etwas anderes, mit dem Gotteswort zu kämpfen. Die Texte alle, die Herr Martin dahergebracht hat,

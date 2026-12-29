@@ -1,28 +1,7 @@
 # Seite 7
 
-Also ist es jedermann erlaubt, zur Handhabung der Wahrheit, //
-wird jedem Respondenten und Opponenten
-beizuspringen.
-29
-Zudem ist (wie in den Akten befunden/
-wird) beiden Parteien zugelassen, dass
-ein jeder dem anderen hilfreich und ratsam sein
-möchte, schriftlich oder mündlich Unterstützung geben.
-Auch dass jede Partei einen, zwei, drei oder
-mehr der gelehrtesten und geschicktesten [Personen] verordnen
-möchte, die in ihrem aller Namen disputieren,
-Antwort, Rede und Gegenrede geben, und
-sind also gar noch zu allen Sitzungen desselbigen
-ermahnt worden, und vornehmlich im Anfang
-eines jeden Artikels geheißen worden, sich den
-verordneten Schreibern anzugeben, vorab die, so den
-Konklusionen zuwiderfechten willens wären. Doch
-so ist niemand bezwungen worden, sich dieser oder
-jener Partei zu unterschreiben, sondern jedermann
-sein freier Wille gelassen.
-Es ist auch für und für im Beschluss jedes Artikels
-ausgeschrien worden, ob jemand mehr vorhanden,
-der weiter dazu oder wider reden wolle. Ende
-Und also beiderseits (wie erst gesagt ist), die,
-so die Artikel all oder etliche widerfechten wollen,
-und auch die, so die handhaben, gerecht und
+so jedermann erlaubt, zur Verteidigung der Wahrheit einem jeden Respondenten und Opponenten beizuspringen.
+
+Zudem ist (wie man in den Akten finden wird) auf beiden Seiten zugelassen worden, dass ein jeder dem andern mit Hilfe und Rat beistehen und schriftlich oder mündlich Unterstützung geben könne; auch dass jede Partei einen, zwei, drei oder mehr der Gelehrtesten und Geschicktesten verordnen könne, die in ihrer aller Namen disputierten, Antwort, Rede und Gegenrede gäben. Und so sind sie noch in allen Sessionen ermahnt und vornehmlich am Anfang eines jeden Artikels geheissen worden, sich bei den verordneten Schreibern anzugeben, vor allem die, die willens wären, die Schlussreden anzufechten. Doch ist niemand gezwungen worden, sich dieser oder jener Partei zu unterschreiben, sondern jedem ist sein freier Wille gelassen worden.
+
+Es ist auch immer wieder am Schluss jedes Artikels ausgerufen worden, ob noch jemand vorhanden sei, der weiter dafür oder dagegen reden wolle. Und so haben auf beiden Seiten (wie eben gesagt) die, welche die Artikel alle oder zum Teil anfechten wollten, und auch die, welche sie verteidigen und für gerecht und

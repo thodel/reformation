@@ -1,40 +1,17 @@
 # Seite 612
 
-nicht die Nachricht
-entweder
-mir
-Darmittel (vermutlich: zur Abhilfe)
-das alten
-den Leuten
-Und Sir (Herr),
-forschen
-verwaltet
-92
-66
-259
-Die fünfte Schlussrede
-Priestertum des alten Testaments, gegen dem Pries-
-tertum Christi Jesu. Nämlich, wie die Priester
-des alten Testaments, opferten Gaben und Opfer
-für die Sünde, also hat Christus Jesus, der oberste Prie-
-ster, sich selbst für unsere Sünd auf geopfert, und mit
-dem einzigen Opfer vollendet und vollkommen gemacht
-alle Geheiligten, und darauf beziehe ich mich auf den
-Text.
-Meister Johannes Mannberger.
-Diese Antwort habe ich verstanden, wie Herr Berch-
-told ausspricht, dass der Text gezogen werde, auf Chri-
-stum den Herrn, und sind aber die Worte Pauli,
-ad Hebräer. v.o lang nach Christo gesprochen
-Dann zu menschlicher Sicht, hat Paulus
-Christum nie gesehen, vor seinem Tod.
-Martinus Buyer
-211
-Paulus hat vom Evangelium, das ist alle Ges-chrift,
-durch die Offenbarung Jesu Christi, empfangen,
-Ed. Galater. i.o aus. Demzufolge folgt darum nicht,
-dass die Messe ein Opfer sei, folgt auch nicht, dass
-die Schrift Pauli, zweifelhaft sei.
-Meister Johannes Manuberger
-Caulus (Paulus) der heilige Apostel, redet nämlich, dass
-Der hoch und obrist priester, werde bitten fur die
+**Die fünfte Schlussrede**
+
+Priestertum des Alten Testaments mit dem Priestertum Christi Jesu, nämlich so: Wie die Priester des Alten Testaments Gaben und Opfer für die Sünde opferten, so hat Christus Jesus, der oberste Priester, sich selbst für unsere Sünde aufgeopfert und mit dem einzigen Opfer alle Geheiligten vollendet und vollkommen gemacht. Und dafür berufe ich mich auf den Text.
+
+**Meister Johannes Mannberger**
+
+Diese Antwort habe ich so verstanden, wie Herr Berchtold spricht, dass der Text auf Christus den Herrn bezogen werde. Nun sind aber die Worte des Paulus in Hebr 5 lange nach Christus gesprochen. Denn mit menschlichem Gesicht hat Paulus Christus vor seinem Tod nie gesehen.
+
+**Martin Bucer**
+
+Paulus hat sein Evangelium, das ist all seine Schrift, durch die Offenbarung Jesu Christi empfangen, Gal 1. Aus diesem folgt darum nicht, dass die Messe ein Opfer sei. Es folgt auch nicht, dass die Schrift des Paulus zweifelhaft sei.
+
+**Meister Johannes Mannberger**
+
+Paulus, der heilige Apostel, redet ausdrücklich davon, dass der hohe und oberste Priester für die Sünden der Menschen

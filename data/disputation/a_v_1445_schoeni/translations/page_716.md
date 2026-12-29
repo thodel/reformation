@@ -1,0 +1,5 @@
+# Seite 716
+
+**Buchstab**
+
+Die Ämter, die für die Toten nach dem Tod geschehen, haben auch zum Teil Grund in den Büchern Mose, was von Herrn Berchtold ein wenig erwähnt wurde. Gen 49 wird angezeigt, wie Joseph das Begräbnis seines Vaters im kanaanäischen Land mit grosser Klage sieben Tage begangen hat. Darum ist es der Schrift nicht zuwider, für die Toten auch den Siebenten zu halten. Als Mose und Aaron gestorben sind, ist jeder von beiden dreissig Tage von den Kindern Israel beweint worden, Num 20, Dtn 34. Dem ist es nicht zuwider, auch den Dreissigsten zu halten. Dass aber die heiligen Apostel nicht Jahrzeit begangen haben, darüber muss man sich nicht wundern. Denn sie mussten in alle Welt ausgehen, das Evangelium zu verkünden, damit auch die Prophetie erfüllt würde, die der Prophet David gesprochen hat: In alles Erdreich ist ihr Schall ausgegangen, Psalm 18. Solches ist aber bald nach ihren Zeiten angefangen worden. Dieses Zeugnis schliesse ich aus, weil es jetzt nicht gilt; denn Lukas hat nicht beschreiben können, was in 100 und 200 Jahren nach ihm geschehen ist.

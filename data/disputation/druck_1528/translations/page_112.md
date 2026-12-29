@@ -1,13 +1,7 @@
-Seite 49  
+# Seite 112
 
-**Die erste**  
-Er ist das Licht der Welt, wie wohl das wahre, einzige Licht ist, und das wiederum bezieht sich auf die göttliche Schrift.  
-Ich bin das Licht der Welt, doch gerade nicht die heiligen Zwölf Gebote Jesu Christi, das Wort, das er zu ihnen gesagt hat.  
-Ich bin das Licht der Welt; dann ist das auch das Licht der Welt, gesegnet; dann darf das göttliche Wort niemals fallen, gleichwie ein Hirte genommen wird – das ist nötig, ob andere ebenfalls genommen werden. So ist jedoch ein einziger Hirte, Jesus Christus, in Ewigkeit.  
+Ihr seid das Licht der Welt, wiewohl er das rechte, einzige Licht ist, und das wiederum aus der göttlichen Schrift bezeugt: Ich bin das Licht der Welt. Dennoch hindert das Wort, das er zu ihnen gesagt hat: Ich bin das Licht der Welt, nicht, dass auch die heiligen Zwölfboten Jesu Christi Lichter der Welt sind. Denn das göttliche Wort kann nimmermehr fehlen. Gleicherweise, wie auch einer ein Hirt genannt wird, hindert es nichts, wenn auch andere so genannt werden usw., wo doch Jesus Christus in Ewigkeit der einzige Hirt ist.
 
-**Berchtoldus.**  
-Höret, ihr frommen lieben Christen, den Befehl Gottes an die Ältesten seiner Kirche, aus dem ersten Brief des Paulus an die Korinther, Kapitel 12.  
-Es gibt verschiedene Gaben, aber es ist ein Geist, von dem die Gaben fließen; es gibt verschiedene Ämter, aber es ist ein Herr; es gibt verschiedene Kräfte, aber es ist ein Gott, der in jedem Menschen wirkt.  
-Das bedeutet, dass alle Ämter bereits durch die Kraft des Geistes besetzt sind; nichts ist dann bloße Dienstbarkeit, und nichts wird herabgesandt.  
-Dann spricht der heilige Petrus im ersten Brief …  
-Werdet, ihr Kinder Christi, und versteht, dass ihr nicht …
+**Berchtold.**
+
+Hört, fromme, liebe Christen, den Befehl Gottes wegen der Ämter seiner Kirche aus 1 Kor 12: Es sind mancherlei Gaben, aber es ist ein Geist, von dem die Gaben fliessen; und es sind mancherlei Ämter, aber es ist ein Herr; und es sind mancherlei Kräfte, aber es ist ein Gott, der da allerlei wirkt in jedermann. Da versteht jeder, dass alle Ämter, auch wenn sie Gewalt genannt werden, nichts als Dienste sind und nicht Herrschaften. Denn der heilige Petrus spricht 1 Petr 5: Weidet die Herde Christi, die unter euch ist, und verseht sie nicht genötigt, sondern aus freiem Willen, nicht aus Begierde nach schändlichem Gewinn, sondern aus geneigtem Gemüt, nicht wie die, die da über das Erbvolk Gottes herrschen. Und wenn sie auch gebieten, so tun sie das doch durch das Wort Gottes, ja vielmehr tut es Gott in ihnen und durch sie. Denn nicht ihr seid es, die da reden, spricht der Herr, sondern der Geist meines himmlischen Vaters. Darum ist wiederum nichts gegen uns aufgebracht, dass Christus sich selbst

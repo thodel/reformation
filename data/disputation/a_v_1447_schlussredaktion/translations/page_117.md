@@ -1,33 +1,3 @@
 # Seite 117
 
-Das soll solchergestalt zu verstehen sein, was
-damit geurteilt werden soll. Das mag ur-
-teilen der geistlichen Menschen, [die] Schrift soll
-aber nicht geurteilt werden. Denn sie sind von
-dem Geist Gottes. Darum mag er sie nicht
-wegnehmen.
-Hortsillen
-Sie haben die Widerparthei notwendigerweise
-nachzulassen, dass durch die päpstlichen die
-Schrift verworfen, die uns anzeigt, durch
-# mögen und soll
-beurteilt werden, [was] die christliche Kirche geworden ist. Alles Heilige
-denn [stammt] ja der Lohn vom Geist Gottes, daher kommen [sie]. Sondern
-die Schrift ur-
-es ist zu erkennen: Den Geist wider die Schrift
-teilen heißt
-und ob sie vom Geiste Gottes geschrieben sind, sich wehren,
-mit der Vorschrift
-denn welches die Widerpartei nicht
-+
-allein nicht abschlagen kann, oder mag der
-heiligen, christlichen Kirche, so sie doch
-ihnen selbst solches gelehrt und vorgenommen
-haben. Dann sie ja viele Bücher der heil-
-igen Schrift hoch loben, einen und preisen,
-alle die da ganz voll seien des Geistes Gottes,
-genommen aus allem die Epistel zum Rö-
-mer, das En Anselium Johannis, Ende und
-andere Schriften, ob sie gleich tausend Jahr
-von der Kirche als heile Kraft geworden
-verkleinern und urteilen, als die
+dieser Text sei so zu verstehen: Was da beurteilt werden soll, das könne der geistliche Mensch beurteilen; die Schrift aber solle nicht beurteilt werden, denn sie sei vom Geist Gottes, darum könne er sie nicht beurteilen. Aber meines Bedünkens muss die Gegenpartei notwendig zugeben, dass die Schrift durch den Geistlichen beurteilt werden kann und soll. Denn die Schrift beurteilen heisst ja nicht, die Schrift verwerfen, die uns durch die christliche Kirche als heilig und vom Geist Gottes hergekommen angezeigt worden ist, sondern es heisst, den Geist Gottes in der Schrift zu erkennen und ob sie vom Geist Gottes geschrieben worden sei. Das kann oder vermag die Gegenpartei der heiligen christlichen Kirche nicht nur nicht abzuschlagen, sondern sie haben solches doch sich selbst zugelegt und vorgenommen. Denn sie loben, ehren und preisen ja etliche Bücher der Heiligen Schrift hoch, als die da ganz voll seien des Geistes und Evangeliums, wie den Brief an die Römer, das Evangelium des Johannes etc., und andere Schrift, obgleich sie tausend Jahre lang von der Kirche als heilig erachtet worden ist, verkleinern und beurteilen sie, wie den

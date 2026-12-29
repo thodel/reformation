@@ -1,0 +1,3 @@
+# Seite 454
+
+Denn er ist der Einzige, an dem Gott, der himmlische Vater, sein Wohlgefallen hat, Mt 17. Darum soll kein anderer als Fürsprecher von uns Gläubigen angerufen werden als er allein. Weil nun gegen so vielfältige klare Schrift unser einziger Mittler und Seligmacher Jesus Christus jetzt lange Zeit beiseite gestellt ist und ohne allen Grund der Schrift nicht nur 14 Nothelfer erdacht worden sind, ja man bei jedem elenden Bildstöcklein Trost und Hilfe gesucht hat und die ganze Welt voll Abgötterei geworden ist, was denn Bischöfe und Pfaffen wenig beachtet, ja noch mehr aufgerichtet und bestätigt haben: Darum sind wir veranlasst worden, diese Schlussrede, wie Ihr sie gehört habt, zu predigen.

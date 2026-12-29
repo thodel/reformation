@@ -1,34 +1,5 @@
 # Seite 748
 
-321
-Bürgermeisters von St. Gallen
-Doktor
-Fried Herr Bürgermeister von Wandswillen, Joachim
-von Watts, im Namen der Herren Präsidenten, zu
-einem Beschluss
-würdig hoch und wohlgelahrte, gestrenge, edle, feste, fromme,
-fürsichtige, weise Herren, liebe und gute Freunde, weil
-sich diese christliche Disputation zu Ende gezo-
-gen, und meine Herren die Präsidenten, von meinen gnä-
-digen Herren, Thulthessen und Rijt, dieser löblichen
-Stadt Gern, aus dem Grund, gedachter Disputation
-vorzustehen, verordnet sind, das Ende schließlich der Par-
-teien halber wäre, dabei höchsten Fleiß anwendeten, da-
-mit Rede und Widerrede, samt alles Vortrags, zu der
-Sache dienend, in die Akten, vom Herrn Stadtschreiber, und
-den anderen verordneten Schreibern, nach Vermögen der
-geübten Sorgfalt getan, verfasst, und zusammen-
-gebracht würden, befehlen mir, berichten meine
-Herren, jedermann zu eröffnen, dass sie in solchem
-Amt, allen je möglichen Fleiß anwenden, und
-dabei, ohne Ursachen und Sorge gehabt haben,
-dass der Parteien, so wider einander gestanden
-sind, Vortrag, nach Inhalt der Worte so gebraucht
-sind, eigentlich in die Schrift kamen, und sie
-darauf die Schriften anzuzeigen, ob irgendein
-Sachmangel wäre, mit Ernst erfordert, bei wel-
-chem man mit anderem, denn gleichsamem Verstand
-und einhelligem Begriff, (wie sie dann von einer Dis-
-kussion zu der anderen, ohne Verzug kollationiert, und
-entgegen gehalten haben) erkundet und erfunden
-hätte, einmütig berichten meine Herren Präsidenten.
+**Schlussansprache des Herrn Doktor Joachim von Watt, Bürgermeisters von St. Gallen, im Namen der Herren Präsidenten, zu einem Beschluss**
+
+Ehrwürdige, hoch- und wohlgelehrte, gestrenge, edle, feste, fromme, umsichtige, weise Herren, liebe und gute Freunde! Diese christliche Disputation hat sich nun zu Ende gezogen, und meine Herren, die Präsidenten, sind von meinen gnädigen Herren, Schultheiss und Rat dieser löblichen Stadt Bern, aus dem Grund verordnet worden, der genannten Disputation vorzustehen, dass sie den Parteien gegenüber schiedlich wären und dabei höchsten Fleiss anwendeten, damit Rede und Widerrede samt allem Vorgetragenen, das zur Sache dient, vom Herrn Stadtschreiber und den anderen verordneten Schreibern nach Inhalt der Gelübde, die sie getan haben, in die Akten verfasst und zusammengebracht würden. Deshalb befehlen mir meine genannten Herren, jedermann zu eröffnen, dass sie dabei allen nur immer möglichen Fleiss angewendet und besondere Aufsicht und Sorge gehabt haben, dass das von den Parteien, die gegeneinander gestanden sind, Vorgetragene nach dem Inhalt der gebrauchten Worte genau in die Schrift käme. Und darauf sind die Schreiber mit Ernst aufgefordert worden, anzuzeigen, ob irgendwo in der Sache ein Mangel wäre. Bei diesen hat man nichts anderes erkundet und gefunden als gleichen Sinn und einhellige Abfassung (wie sie denn von einer Sitzung zur anderen ohne Verzug kollationiert und gegeneinandergehalten haben). Demnach wollen meine genannten Herren Präsidenten

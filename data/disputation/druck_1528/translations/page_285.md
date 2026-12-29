@@ -1,13 +1,7 @@
-Seite CXXXV  
-Schlussrede.  
+# Seite 285
 
-Hinfall: das Trösten des leblichen Essens des Lebens Christi.  
-Der Gleiche spricht er am selben Kapitel. Der Geist ist der, der das Leben macht; das Fleisch ist gar nicht nützlich. Hier hören wir offen, dass es allein der Geist sein muss, der das Leben macht, und dass das Fleisch (da er selbst von seinem Fleisch spricht) gar nicht nützlich ist, so sehr man es essen wolle. Wenn wir hier von der Fruchtbarkeit seines Todes reden, den er im Fleisch erlitten hat, die Seele lebendig gemacht hat, bezieht sich das auf die Schrift: Der Name Christi wird lebendig verkündet, die Seele wird getröstet, dann wird aller Trost in der Schrift allein dem göttlichen Geist zugegeben, wie von Johannes, Kapitel IV bis … (Kapitel V bis …).  
+fällt das Trösten des leiblichen Essens des Leibes Christi dahin. Desgleichen spricht er im selben Kapitel: Der Geist ist es, der da lebendig macht, das Fleisch ist gar nichts nütze. Hier hören wir offen, dass es allein Geist sein muss, der da lebendig macht, und dass sein Fleisch (denn er redet dort von seinem Fleisch) gar nichts nütze ist, sofern man es essen wollte. Denn wir reden hier [?] von der Fruchtbarkeit seines Todes, den er im Fleisch erlitten hat, um die Seele lebendig zu machen. Dazu bedarf es der Schrift, dass der Leib Christi, leiblich gegessen, die Seele tröste. Denn aller Trost wird in der Schrift allein dem göttlichen Geist zugeschrieben, wie von Johannes vom 14. Kapitel bis zum 18. Kapitel vielfach angezeigt wird. Was aber angeführt ist wegen der Dankbarkeit in allen Speisen, dient nicht zu der Sache. Wir sagen ohne Zweifel, dass man nicht nur dankbar sein soll für Nahrung und alle Wohltaten, die uns Gott erweist, und das zu aller Zeit, sondern auch, dass wir ihm dankbar sein sollen, wenn er uns Widerwärtigkeit zufügt, und uns darin hochschätzen, das heisst erkennen, dass wir die edlen Kinder Gottes sind, Röm 5. Die Danksagung aber, von der man hier redet, ist nicht nur die, da ein jeglicher Christ zu aller Zeit bei sich selbst Gott lobt und Dank sagt für den Tod seines Sohnes, sondern dass die Christen in der Gemeinde zusammenkommen und das, was sie heimlich im Herzen tragen, offen gegenüber den anderen Gliedern in dem Nachtmahl bezeugen.
 
-Kapitel V bis … wird vielfach angezeigt. Das jedoch Angezeigte ist die Dankbarkeit, halb in allen Sprachen, die nicht zur Sache dient: Wir sagen eindeutig, dass man nicht allein dankbar sein soll gegenüber Gott und allen guten Dingen, die uns Gott beweist, und das zu aller Zeit, sondern auch, dass wir ihm dankbar sein sollen, sodass er uns Würde hinzufügt und uns im selben hochschätzt. Das ist zu erkennen: Wir sind die edlen Kinder Gottes, zu Rom im Kapitel V.  
+**Pfarrer von St. Gallen**
 
-Die Danksagung, die hier gesprochen wird, ist nicht allein die, dass ein ewiger Christus zu aller Zeit von uns selbst Gott gelobt wird und uns für den Tod seines Sohnes dankt, sondern dass die Christen in der Gemeinde zusammenkommen und das heimlich im Herzen tragen, offenlich aber gegenüber dem anderen im Abendmahl gegeneinander handeln.  
-
-Pfarrer von Sant Gallen  
-
-Ist die Verantwortung, Meister Wilhelm des Lammes unter Gott, und so wird es mit uns im neuen Testament in Christus verlängert … (Zahl II).
+Was die Verantwortung Meister Ulrichs betrifft über das Lamm unter Mose und was damit für uns im Neuen Testament in Christus bedeutet wird: Um Verlänge-

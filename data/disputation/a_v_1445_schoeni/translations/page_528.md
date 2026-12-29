@@ -1,0 +1,5 @@
+# Seite 528
+
+wie er übernatürlich empfangen, übernatürlich von der Mutter geboren ist: Wie solches alles zu beantworten wäre, haben wir der Allmächtigkeit Gottes anheimgestellt und auch mehrmals bezeugt, dass dagegen in sich nichts zu reden noch zu handeln ist. […]
+
+Zum anderen Artikel des Glaubens, der da lautet: «Er sitzt zur Rechten seines himmlischen Vaters»: Solches können wir nicht anders verstehen, als dass er nach der Gottheit allezeit gleichen Wesens, gleicher Gewalt und Herrlichkeit gewesen und geblieben ist. Das Sitzen zur Rechten soll nach der Menschheit verstanden werden. Denn ihm war nach der Gottheit alles unterworfen, wie der Psalmist anzeigt, Ps 8. Denn es steht geschrieben, Joh 17: «Ich habe dich verklärt, Vater, auf der Erde. Ich habe das Werk vollbracht, das du mir gegeben hast, dass ich es tun soll. Jetzt verkläre du mich bei dir selber mit der Klarheit, die ich bei dir gehabt habe, ehe die Welt wurde.» Ebenso auch Hebr 2: «Du hast ihn ein wenig unter die Engel gemindert.» Desgleichen auch, wie er durch verschlossene Türen eingegangen ist und aus dem Grab

@@ -1,39 +1,9 @@
 # Seite 55
 
-[Anlagestrich]  
-Wort des Bischofs mit Longuam  
-Dann, ihr gnädigen Herren, ich mit der geschützten  
-bewährt ist und in der  
-Spitze  
-sich anders erfunden hat, wann erben  
-pennis ein hohes Zeichen, da begründet wir  
-Schrift um, da nicht die Haft das  
-muss zu bewahren,  
-zum anderen, dass er sich beklagen möge  
-unsere Verantwortung mit Vase, bedrücken  
-und unbändig, dann wir sind lange und  
-gesperrt getan haben müssen, vermessen und  
-Verantwortung.  
-Bittger, dass der seligen  
-Preis möge gehen  
-klar  
-werden ein Hoffen ist, gegen Bette gestürzt hat nicht  
-Bürger, das naggeb das Stuhlrecht möge  
-zu Haupt gemacht worden und gnädige wird von  
-in der Schrift  
-ein Gut und reger gesegneter König  
-richtet das im Sanctus paa den Gewalt  
-empfangen habe solche Regierung über die  
-schafft zu über dasselbe mag  
-bawerit werden aus klaren Rechten nämlich  
-Matt: 10. hat ihm Süßenjünger, Gewalt  
-geben, über die bösen unruhigen Geist, das  
-Sie die austribud und über die kanck  
-heißt das sie die Saal tl. X und machend  
-Petrus hat dies fürmerlicher und  
-trefflicher geübt, wenn wir von unseren  
-Beilad selbst tösend Actum 5. Des krank  
-wurde auf die Gassen gelegt zu Im  
-Bettlin, auf das so Parus käme  
+wird der Beichtvater nicht leugnen, denn es ist jetzt genügend mit der Schrift bewiesen, und in seinen eigenen Sprüchen hat sich nichts anderes gefunden. Warum aber Petrus ein Haupt sei, dafür begehren wir Schrift. Da liegt der Haken; das müsst Ihr beweisen.
 
-[Anlagestrich]
+Zum zweiten: Dass er sich beklagt, er könne unsere Antwort nicht fassen, dünkt uns unbillig. Denn wir haben gestern seine lange Rede ganz fassen und beantworten müssen.
+
+**Beichtvater**
+
+Dass der heilige Sankt Petrus ein Haupt geheissen werden kann, ist klar genug. Gestern hat mir M. Bucer das zugestanden, dass Saul mit Recht in der Schrift ein Haupt genannt werden könne und genannt werde von der Gewalt und Regierung seines Königreichs. Dass nun Sankt Peter die Gewalt empfangen habe, eine solche Regierung über die Schafe Christi auszuüben, das kann bewiesen werden aus klaren Texten, nämlich Mt 10: Da hat Christus seinen Jüngern Gewalt gegeben über die bösen, unreinen Geister, dass sie die austreiben, und über die Krankheiten, dass sie dieselben alle gesund machen. Petrus hat dies vornehmlicher und trefflicher ausgeübt, wie wir von unserem Heiland selbst lesen [?]. Apg 5: «Die Kranken wurden auf die Gassen gelegt in ihren Bettlein, damit, wenn Petrus käme,

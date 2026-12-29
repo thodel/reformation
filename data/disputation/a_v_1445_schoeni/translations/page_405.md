@@ -1,0 +1,5 @@
+# Seite 405
+
+Christus vergleicht, da ist die Figur so weit von dem, was da bedeutet wird, wie der Schatten vom Licht. Wo man aber eine Zeremonie gegen die andere hält, da findet man danach eine ganz ähnliche Bedeutung. Die Beschneidung hat ihnen eine innerliche Beschneidung im Geist bedeutet, Röm 2. So bedeutet uns die äusserliche Taufe die Taufe im Geist. Nun steht es dem Verständnis noch zu, dass die zwei nicht weit voneinander sind, im Geist beschnitten zu werden und im Geist getauft zu werden. So auch, dass die Alten das Osterlamm gegessen und auf das Lämmlein gewartet haben, das mit seinem Blut die Sünde der Welt hinwegnehmen sollte. Und wenn wir des Herrn Nachtmahl halten mit Danksagung, dass dieses Lämmlein für […] uns geopfert worden ist, so werden wir im gleichen Glauben gefunden.
+
+Zum Beschluss jetzt: Mein Herr Pfarrer will sich lieber bei Matthäus finden lassen als bei Lukas. Ich meine, er sollte viel lieber einen klaren Spruch zur Hand nehmen. Matthäus spricht mit wenigen Worten: «Das ist mein Leib.»

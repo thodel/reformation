@@ -1,30 +1,9 @@
 # Seite 188
 
-73
-Das erste Schlusswort
-Da klar angezeigt wird allen christgläubigen
-Menschen, wer da regieren solle, die Kirche
-Gottes. Er hat nun gesagt, dass jeglicher Älteste
-soll regieren, nach seinem Gefallen, und das
-kurz, und damit ich labe dann, Befehl so
-durch unsere gnädigen Herren, von den beiden
-Parteien gegeben ist, sich auch solches danach
-sollen wissen, weitschweifende Reden, so zu der
-Sache nicht dienen, zu unterlassen.
-Berchtoldus,
-Auf dem Gewalt, soll man schriftlich ver-
-stehen, einen Befehl und machet nicht mehr
-ein Haupt, dann die Dienstbarkeit des
-Worts. Die Schrift, so der Pfarrer hinzugezogen
-hat aus der Geschichten, der zwölf Boten,
-am 20. Kapitel: wie der heilige Geist, hat Bischöfe
-gesetzt, zu regieren, die Gemeinde Gottes soll
-er eigentlich verstehen, was die Schrift einen Bi-
-schof nennt, denn das Wort eigentlich
-heißt, ein Wächter, der den Schäflein vor-
-steht und so referiert alles ein Hirte, und nicht als
-ein Halsherr, sondern wie der Hirt den Schäflein
-Also hat Christus ver-
-vorhergesagt, sie zu weiden
-geordnet Apostel, Evangelisten, Propheten, Hirten
-und Lehrer, zum Erbau der Leib Christi. Nun
+**Die erste Schlussrede**
+
+wird da allen christgläubigen Menschen klar angezeigt, wer die Kirche Gottes regieren solle. Er hat nicht gesagt, dass jeglicher allein nach seinem Gefallen regieren solle. Und das in Kürze, damit ich dem Befehl nachlebe, der durch unsere gnädigen Herren von Bern beiden Parteien gegeben ist, dass sie sich auch danach befleissigen sollen, weitschweifende Reden, die nicht zu der Sache dienen, zu unterlassen.
+
+**Berchtold**
+
+Unter der Gewalt soll man schriftgemäss einen Auftrag verstehen, und sie macht nicht mehr ein Haupt als die Dienstbarkeit des Wortes. Was die Schrift betrifft, die der Pfarrer aus der Apostelgeschichte, Apg 20, angeführt hat, wie der Heilige Geist Bischöfe gesetzt habe, die Gemeinde Gottes zu regieren, so soll er recht verstehen, was die Schrift einen Bischof nennt. Denn das Wörtlein heisst eigentlich ein Wächter, der den Schäflein vorsteht und sie als ein Hirt regiert und nicht als ein Zwingherr, sondern so, wie der Hirt den Schäflein vorangeht, um sie zu weiden. So hat Christus Apostel, Evangelisten, Propheten, Hirten und Lehrer verordnet zur Erbauung des Leibes Christi, in

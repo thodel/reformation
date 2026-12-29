@@ -1,31 +1,3 @@
 # Seite 59
 
-om
-Dass er bringt vorgenannte Johannes, Kapitel: Denen,
-Deren diese (die Schlüssel) suchend sind, und und Agathei
-16. Kapitel: Was sie binden auf Erden,
-Darinnen der Beichtvater seinen großen Halt
-setzt und keinen stärkeren Grund nicht hat,
-Als dass Christus in beiden Ystchriften (Testamenten)
-Dann binden und
-Vier Dinge lässt
-Lösen, suchend sind, und vorenthalten, ein
-Ding ist, so bekennend sie mit uns, dass
-Macher 16. Kapitel: Petro die Schlüssel ver-
-heißen, und Johannes, heiliges Kapitel: geleistet,
-Darum aller Spruch und Kraft hier hangt,
-Was binden und lösen, Braut zugeben. Min-
-nend es in das, dass er im Haupt sei, dann
-All Mostell (alle) haben übliche Dienstbarkeit
-gebunden und zu lösen.
-Darum sag
-sich Christen, lieben Brüder, das Binden
-und Lösen, Suchen und Vorenthalten, nichts
-anders ist, dann lehren, das Wort Gottes
-Und predigen das Evangelium Christi. Das
-sind die Schlüssel.
-Das ist da
-höchste Gewalt. Der Pena (Strafe) finde allen Aposteln
-eben ist, welches alles weder Gunst
-noch kein Apostel zu einem Haupt macht.
-Allein ist Gott. Der vorgenannte, eigenem Gewallet.
+Was er aus Joh 20 bringt: «Denen ihr die Sünde verzeiht» etc., und Mt 16: «Was ihr auf Erden bindet» etc., worein der Beichtvater seine grösste Festigkeit setzt und wofür er keinen stärkeren Grund hat: Dazu sage ich, dass Christus an beiden Schriftstellen ein und dasselbe lehrt. Denn wenn Binden und Lösen, Sünden verzeihen und vorbehalten ein und dasselbe ist, so bekennt Ihr mit uns, dass Mt 16 dem Petrus die Schlüssel verheissen und Joh 20 übergeben sind. Darum hängt hier aller Streit und alle Kraft daran, was Binden und Lösen dem Petrus zuschreibt. Nun schreibt es ihm nicht zu, dass er ein Haupt ist; denn alle Apostel haben die gleiche Dienstbarkeit, zu binden und zu lösen. Darum sage ich, christliche Brüder, dass Binden und Lösen, Verzeihen und Vorbehalten nichts anderes ist, als das Wort Gottes zu lehren und das Evangelium Christi zu predigen. Das sind die Schlüssel. Das ist die höchste Gewalt, die Petrus und allen Aposteln gegeben ist, und das alles macht weder ihn noch irgendeinen Apostel zu einem Haupt. Allein Gott ist es, der aus eigener Gewalt

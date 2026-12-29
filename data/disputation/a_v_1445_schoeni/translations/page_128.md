@@ -1,0 +1,5 @@
+# Seite 128
+
+Urteil mein Herr Doktor etwas auszusetzen hat, so steht ihm die göttliche Schrift entgegen, die alles Gute lehrt, 2 Tim 3. Daraus mag er wohl dartun, ob wir in diesem Fall geistlich oder menschlich urteilen.
+
+Was den anderen Spruch betrifft: Wenn mein Bruder Capito gesagt hat, er laute vom Urteil über die Sünde, so hat er nicht ohne Schrift geredet, so dass man es mit einem schlichten Nein beantworten könnte, wie mein Herr Doktor ihm das vorgehalten hat. Denn es geht voraus: «Sündigt aber dein Bruder» usw. Dass aber mein Herr Doktor solches zu viel [?] zugeben will, wie es die Schrift verlangt, und dabei doch meint, es könne dem Nächsten kein schwereres Leid begegnen, als wenn er von der Einigkeit unseres unbefleckten Glaubens abgerissen werde, das gestehe ich ihm ungern [?] zu. Ich bitte aber ihn und die ganze Gemeinde, dass man wohl darauf sehe, wer denn die sind, die Zertrennung im Glauben, wie man sagt, anrichten. Wie das Leben der Gläubigen der Glaube ist, so können sie nicht schwerer verletzt werden, als wenn sie im Glauben irregeführt werden. Wir aber weisen dazu, zu glauben

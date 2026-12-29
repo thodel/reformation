@@ -1,37 +1,3 @@
 # Seite 403
 
-Hier ist eine Übersetzung des frühneuhochdeutschen Textes ins moderne Deutsch, wobei die Zeilenstruktur beibehalten wird:
-
-**Übersetzung:**
-
-Galats
-6
-ausgelegt, es sei ein Gedenkzeichen des Testaments,
-sondern es heißt, dass das Testament im Blut verstanden
-Ich (welcher sich nicht gern in Wortkämpfe gebe
-will), habe binnen Hathes und Marco genügsame Er-
-klärung, die da sagen: Das ist mein Blut
-vorfür ihn. Mein Herr Doktor, das Testament in Ver-
-zeihung der Sünden, sie allein im Tod und Sterben
-Christi versichert wird, im niemand etwas dawider getan
-so man die Worte eigentlich betrachtet, lautend, so das
-ist mein Blut, welches vergossen wird zur Vergebung
-der Sünden. In welchen Worten das Wort "ist" Das
-Wesen anzeigt, auf das Argument von dem Tauf
-ist menschlichem Verständnis, wie Paulus das braucht
-dergleichen der
-zum Römern am vierten Kapitel:
-Tauf genommen werden soll zum Exegesern, am fünften.
-In der ersten Epistel petitum am vierten Kapitel: und zum Chalacht
-am dritten Kapitel: beharren von meinem Herrn Doktor zu
-Jhriscen leichter Unterrichtung, mit was Worten der
-Schafft, dass Richtung mit was werden, der Schrifft
-Dieses Wort: Das ist mein Leib, das ist mein Blut
-sollen figürlich genommen werden. In der Ver-
-gleichung, wer Moses und Christus ist gewiss,
-dass wir Jezmaell Licht und Wahrheit haben unser
-gulden Johannes am ersten Kapitel: von den Zeremonien
-getan ein andern, als Bestehindung gegen dem Tauf, lassen
-ich mich nicht Jan In, allein befenen ick scharfft
-darum Die much zu sollichem zu verstan twee
-Sijndichs Oerimorusche Art versichte. Die weil
+Evangelist sagt nicht, es sei ein Gedenkzeichen des Testaments, sondern nennt es das Testament im Blut. Ich (der sich nicht gern in Wortkampf begeben will) verstehe es so, dass ich bei Matthäus und Markus genügende Erklärung habe, die da sagen: «Das ist mein Blut.» Weiter führt mein Herr Doktor an, das Testament in der Verzeihung der Sünden sei allein im Tod und Sterben Christi versichert. Darin wird niemand gegen ihn sein. Denn wenn man die Worte genau ansieht, lauten sie: «Das ist mein Blut, welches vergossen wird zur Vergebung der Sünde», in welchen Worten das Wort «ist» das Wesen anzeigt. Auf das Argument von der Taufe: Es ist jedermann verständlich, wie Paulus das gebraucht, Röm 6. Desgleichen, wie die Taufe genommen werden soll, Eph 5, 1 Petr 3 und Gal 3. Ich begehre von meinem Herrn Doktor zur christlichen Unterrichtung, mit welchen Worten der Schrift diese Worte, «Das ist mein Leib, das ist mein Blut», figürlich genommen werden sollen. Im Vergleich aber von Mose und Christus ist gewiss, dass wir jetzt Licht und Wahrheit und Gnade haben, Joh 1. Auf die Zeremonien gegeneinander, wie Beschneidung gegen die Taufe, lasse ich mich nicht ein. Allein begehre ich darum Schrift, die mich zu solchem zu verstehen […] solcher zeremonischen Art versichere. Weil

@@ -1,39 +1,7 @@
 # Seite 455
 
-**Übersetzung:**
+Widerwärtigkeit zufügt, und uns darin hochschätzen, das heisst erkennen, dass wir die edlen Kinder Gottes sind, Röm 5. Die Danksagung aber, von der man hier redet, ist nicht allein die, da ein jeder Christ zu aller Zeit bei sich selbst Gott lobt und Dank sagt für den Tod seines Sohnes, sondern dass die Christen in der Gemeinde zusammenkommen und das, was sie heimlich im Herzen tragen, öffentlich vor den anderen Gliedern im Nachtmahl bezeugen.
 
-# Zu allen
-Seien
-Widerwärtigkeit zufügt, und uns in selbem hoch
-Schätzen, das ist erkennen, dass wir die
-Edlen Kinder Gottes sind, sind Römer am Ende.
-Die Danksagungen aber, von denen man hier redet,
-Ist nicht allein die, da ein jeglicher Christ bei sich
-Selbst Lobt, und Dank sagt um den Tod
-Seines Sinns, sondern dass die Christen in der
-Gemein zusammenkommen und das sie heimlich
-Im Herzen tragen, öffentlich gegen den anderen
-Gliedern, im Nachtmahl bezeugen.
-Pfarrer, ihr seid
+**Pfarrer von St. Gallen**
 
-Und
-Ferner
-Auf diese Antwort, als erster Ulrich, des
-Lammes Wunden Mose, und so bedeutet wird mit
-Bins im tropfenden Nieren-Testament in Christo
-Verlängerung zu behüten, befehlen wir den
-Aktis und Christen Leichen-Leser, dass wir aber
-Ein Wort haben, dass in väterlicher Messung
-Uns
-
-Das versichere, wie dann Begannnis am vi capi
-Stat vorangezogen, geben wir solche Antwort so
-Und in den Worten des Nachtmahls statt
-Welcher für euch gegeben wird und welches Blut
-Für euch vergossen wird, in solchen seinen Worten
-Verstehen wir, die Verheißung sind, also mit den
-Worten Christi und mit dem väterlichen erwacht
-Und wird, so es im Geist und Glauben genossen.
-
-Wicht den Trost der Seelen, von der in leetung
-Johannes, am Ende Kapitel: klechten ist int mitz, wollen
+Die Antwort von Meister Ulrich über das Lamm unter Mose und was damit für uns im Neuen Testament in Christus bedeutet wird, überlassen wir, um Verlängerung zu verhüten, den Akten und dem christlichen Leser. Darauf, ob wir aber ein Wort hätten, das uns im äusserlichen Genuss versichere, wie es in Joh 6 steht, zuvor angeführt, geben wir diese Antwort: Wenn in den Worten des Nachtmahls steht: «welcher für euch gegeben wird» und «welches Blut für euch vergossen wird», so verstehen wir, dass in diesen seinen Worten die Verheissung sei. Also erwächst und entsteht mit den Worten Christi und mit dem Äusserlichen, wenn es im rechten Geist und Glauben genossen wird, der Trost der Seelen. Die Einleitung aus Joh 6, «Fleisch ist nichts nütze», wollen

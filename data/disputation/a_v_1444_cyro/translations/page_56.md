@@ -1,0 +1,5 @@
+# Seite 56
+
+wenn die Gewalt Petrus zu einem Haupt machte, so folgte, dass alle Apostel Häupter gewesen seien, denn sie alle haben den Befehl und Dienst gleich gehabt. Zum anderen wäre Paulus mehr ein Haupt als andere, darum, dass er mehr gearbeitet hat, 1 Kor 15. Zum Dritten: Macht das Lehren einen zu einem Haupt, so folgt, dass Petrus allein da ein Haupt gewesen sei, wo er gelehrt hat, und die anderen Apostel auch allein da, wo sie gelehrt hätten. Zum Vierten: Da weder der Papst noch irgendein Mensch ein Land, noch weniger die ganze Welt lehren kann, so folgt, dass einer nicht ein Haupt sein kann. Zum Fünften: Wenn Petrus zu Rom gelehrt hat, wäre er doch allein ein Hirt und Diener derselben Kirche; da er eine Epistel zu unserer Unterweisung geschrieben hat, würde er auch unser Diener sein.
+
+Danach hat Bucer genügend angezeigt, dass das Haupt der Kirche solche Dinge gebe, die keiner Kreatur möglich sind, als da ist: lebendig, fromm, gerecht und selig machen und die Seelen erneuern; wie Paulus, Eph 5, klar anzeigt, dass Christus das Haupt der Kirche sei, darum, dass er der Heiland seines Leibes gewesen ist. Und wenn das

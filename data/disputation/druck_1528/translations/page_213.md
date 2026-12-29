@@ -1,10 +1,3 @@
-Seite XCIX  
-Schlußred XCIX  
+# Seite 213
 
-Nämlich also: Ich habe gelehrt und gepredigt: Christus hat allein für die Erbsünde gelitten; wir müssen sonst wegen unserer Sünde ebenfalls etwas tun. Ich kenne niemanden, der für uns wegen der Erbsünde gelitten hat, außer Jesus Christus allein. Wüssten jedoch andere, die für die Erbsünde gelitten haben, das, dann würden sie uns nicht abschlagen, weil er für die Erbsünde und alle anderen Sünden gelitten hat und uns erlöst hat, sodass wir ebenfalls etwas tun müssen, damit wir nicht länger erscheinen.  
-
-Ermahnt uns, seine Gebote gehorsam zu befolgen, Gutes zu wirken und zu tun, wie Psalm xxxvj sagt: „Wende dich vom Bösen und tue Gutes.“  
-
-Wie ich wohl weiß und erkenne, dass Paulus all unsere Hoffnung in Gott zusammenführt, so spreche ich.  
-
-Eine solche Hoffnung haben wir durch Christus zu Gott, nicht dass wir vollkommen sind, zu trachten etwas von uns, als sei uns – besonders unsere Vollkommenheit – Gott. In welchen Worten Paulus die Korinther in der anderen Epistel, im 2. Kapitel, lehrt: Wir sollen erkennen, dass alles Gute von Gott kommt und nicht von uns, dass der selige Rat so klar gesehen wird, dass man etwas heißt und einem Menschen rät, Gutes zu tun, zu loben im Willen seines Schöpfers; das ist …
+nämlich usw. Ich habe gelehrt und gepredigt, Christus habe allein für die Erbsünde gelitten und wir müssten sonst für unsere Sünde auch etwas tun. Ich weiss niemanden, der für uns je für die Erbsünde gelitten hat als Jesus Christus allein. Wissen sie aber etwa einen anderen, der für die Erbsünde gelitten hat, den sollen sie mir anzeigen. Damit ist nicht bestritten, dass er für die Erbsünde und alle andere Sünde gelitten und uns erlöst hat, dass wir aber auch etwas tun müssen, damit wir nicht leer erscheinen. Er ermahnt uns, seinen Geboten gehorsam zu sein, Gutes zu wirken und zu tun, wie Ps 36: Declina à malo, & fac bonum (Wende dich ab vom Bösen und tu Gutes). Allerdings weiss und erkenne ich aus Paulus, dass alle unsere Hoffnung auf Gott zu richten ist, da er so spricht: Eine solche Hoffnung haben wir durch Christus zu Gott, nicht dass wir genügend seien, etwas zu denken von uns, als aus uns, sondern unsere Genügsamkeit ist aus Gott. In diesen Worten lehrt uns Paulus, 2 Kor 3, dass wir erkennen sollen, dass alles Genugtun von Gott herkommt und nicht von uns als von uns. Denselben Text [?], wenn er klar angesehen wird, wenn man einem Menschen etwas Gutes zu tun heisst und rät, zu leben im Willen seines Schöpfers, das heisst […]

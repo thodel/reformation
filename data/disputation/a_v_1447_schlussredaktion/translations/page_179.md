@@ -1,26 +1,7 @@
 # Seite 179
 
-Aber die Protokolle (fasti) zeigen, dass Vamerich die Verhandlung,
-die sich mit den Predigern von Straßburg befasst,
-angetroffen hat. Desgleichen haben die
-Prediger Doctor Capito und Agartimus
-Kuter auch hervorgebracht, und solchen
-Diese Verhandlung, will er [der Rat] ehrenwerten Räten und
-Präsidenten aus zulassen, In diese Unter-
-suchung, weiter einzusehen und sich einzumischen,
-sondern es soll allein gehandelt werden, was
-da dient, für oder wider die Schlussreden
-der Prediger, wie vorher gemeldet ist.
-Weiter hat er [der Rat] angeordnet, damit ihre
-Missverständnisse, eines ehrenwerten Rates und der
-Residenten Meinung nützer wurde, ist er-
-laubt zu disputieren, mit der Schrift und
-in allem mit der Schrift, die mit den von
-und auf gedruckten Worten sie wider die Schluss-
-reden der Prediger, sondern auch mit Schrift
-beweisen, welcher Schrift sie darzutun und
-anzeigen mögen, dass aus derselbigen Schrift
-wahrhaftig folgt, dass da sei wider
-die Schlussreden der Prediger
-Capitonis und Bucerus
-Protestation
+sed facti» (was nicht die Schrift betraf, sondern Tatsachen), nämlich was die Sache betrifft, die sich mit den Prädikanten von Strassburg zugetragen hat. Desgleichen haben auch die Prädikanten Doktor Capito und Martin Bucer solches hervorgebracht. Und diese Sache wollen ein ehrsamer Rat und die Präsidenten nicht weiter in diese Disputation einziehen und einmischen lassen, sondern es soll allein verhandelt werden, was da für oder gegen die Schlussreden der Prädikanten dient, wie zuvor gemeldet ist.
+
+Weiter, Herr Provinzial, damit Ihr die Meinung eines ehrsamen Rates und der Präsidenten nicht missversteht: Eurer Würde ist erlaubt, mit der Schrift zu disputieren, und nicht allein mit der Schrift, die mit klaren und ausdrücklichen Worten gegen die Schlussreden der Prädikanten sei, sondern auch mit Schrift, aus der Ihr dartun und anzeigen könnt, dass aus derselben wahrhaftig folge, was da gegen die Schlussreden der Prädikanten sei.
+
+**Capitos und Bucers Protestation**

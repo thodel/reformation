@@ -1,20 +1,11 @@
-Seite CXXVIII  
-Schlußred. CXXVIII  
+# Seite 271
 
-folgte weiter. Ich will nicht, dass ihr gemeinsamer Feind die Tüffel sind, das heißt, dass ihr Gemeinschaft habt in der Götzendienst.  
+folgt weiter: Ich will nicht, dass ihr Mitgenossen der Teufel seid, das heisst, dass ihr mit ihnen Gemeinschaft habt in der Abgötterei. Es ist aber klar, dass es nicht «Austeilen der Teufel» heisst, und es steht da κοινωνούς. Und es folgt weiter: Ihr könnt nicht trinken den Kelch des Herrn und den Kelch des Teufels. Wie nun an dieser Stelle «der Kelch der Teufel» nicht bedeutet, dass in dem Kelch oder Trank die Teufel wesentlich seien, so ist es auch mit dem Kelch des Herrn, dass er darum nicht wesentlich und leiblich das Blut Christi enthält. Und nochmals sagt er: Ihr könnt nicht gemein haben am Tisch des Herrn und am Tisch der Teufel. Da sieht man aus den Worten, dass diese nicht eben ein Teil von den Teufeln genommen haben, sondern dass sie Gemeinschaft gehabt haben in dem Dienst der Abgötter, das ist der Teufel. Ebenso bezeugen auch wir Christen, wenn wir von des Herrn Tisch gespeist werden, dass wir die wahren Diener Christi sind, der uns zuvor durch sich selbst gespeist hat. Und so ist offenbar, dass das Wort κοινωνία hier nicht Austeilung heisst und dass diese Stelle des Paulus unseren Widersachern ganz und gar nicht beisteht und nichts für sie beweist.
 
-Es ist jedoch klar, dass es nicht bedeutet, die Tüffel zu unterscheiden, sondern vielmehr: Ihr könnt nicht den Kelch des Herrn trinken und zugleich den Kelch der Tüffel.  
+**Althamer**
 
-Wie nun an dem Ort, wo der Kelch der Tüffel steht, nicht bedeutet, dass in diesem Kelch oder Trank die Tüffel wesentlich seien, so ist es auch beim Kelch des Herrn: Er enthält deshalb nicht wesentlich und leiblich das Blut Christi.  
+Ich unterwerfe meine und seine Auslegung dem christlichen Leser.
 
-Und aber einer sagt: Ihr könnt nicht gemeinsam am Tisch des Herrn und am Tisch der Tüffel sitzen. Dort sieht man an den Worten, dass sie nicht einen Teil offen von den Tüffeln genommen haben, sondern dass sie Gemeinschaft im Dienst der Götzen gehabt haben – das ist die Gemeinschaft der Tüffel.  
+**Zwingli**
 
-So auch wir Christen, die vom Tisch des Herrn gespendet werden, beziehen uns auf die wahren Diener Christi, die von Anfang an durch sich selbst gespendet haben. Und so ist offenbar, dass das Wort κοινωνία hier nicht „Verteilung“ bedeutet, und dieses Wort Pauli …  
-
-Alchamer  
-
-Ich unterwerfe meine und seine Erklärung dem christlichen Leser.  
-
-Zwingly  
-
-Als meines Herren Mandat lautet: dass niemals die Wahrheit unterliegen soll, will ich mit Kraft der selben Punkte …
+Da das Mandat meiner Herren lautet, dass niemand die Wahrheit unterliegen lassen soll, will ich aus Kraft dieser Punkte auch

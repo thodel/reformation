@@ -1,16 +1,5 @@
-Seite 209  
-Schlussrede CCIX  
+# Seite 433
 
-gesprochen zu dem Herrn: Herr, wirst du in dieser Zeit das Reich deinem Volk Israel wieder geben?  
+zu dem Herrn gesprochen: «Herr, wirst du in dieser Zeit das Reich deinem Volk Israel wiedergeben?» Da hat er ihnen geantwortet: «Es steht nicht in eurem Erkennen, die Zeit oder den Augenblick zu wissen, die mein Vater in seine Gewalt gesetzt hat.» Desgleichen spricht Paulus 1 Kor 2: «Kein Ohr hat es je gehört und kein Auge je gesehen» etc. Ebenso spricht Christus im Evangelium Joh 14: «In dem Haus meines Vaters sind viele Wohnungen.»
 
-Er antwortete: Es ist nicht in unserem Erkennen die Zeit oder der Augenblick, den mein Vater gesetzt hat in seiner Gewalt. Ebenso spricht Paulus im ersten Brief an die Korinther im Kapitel …: Es hat kein Ohr gehört, noch kein Auge gesehen. So spricht Christus im Evangelium nach Johannes, Kapitel 7 8.  
-
-In dem Haus meines Vaters gibt es viele Wohnungen. Das Haus des Vaters ist vielfältig: Einerseits die Belohnung, das Reich der Himmel, das jetzt der Chor der Engel ist. Das andere Haus ist das Haus der Strafe. Davon spricht Paulus in den Ephesern: Er ist abgesondert zu den niederen Teilen des Erdkreises.  
-
-Wir finden einen oberen Teil der Hölle, einen mittleren Teil und den alleruntersten Teil. Vom oberen Teil haben wir das Reich, Kapitel … Der Herr der Toten und der Lebenden macht lebendig: Er führt zu den Hellen und führt zurück nach Hause.  
-
-Vom mittleren Teil der Hellen schreibt der Prophet David, Psalm 80: Herr, du hast meine Seele erlöst von der niederen Hölle. Wir finden auch einen Ort der Hölle, Zauber, Kapitel 9 … Stadt also geschrieben: Herr, du hast deine Gefangenen geführt im Blut deines Testaments, im Graben, darin kein Wasser war.  
-
-Von der niedrigsten Stadt der Hölle, darin keine Erlösung ist. Schreibt Hiob, Vers …: Ich werde hingehen und nicht mehr zurückkommen zu dem finsteren Erdkreis, der bedeckt ist mit der Finsternis des Todes. Deshalb will ich bewahrt werden, zu gleicher Weise, als dort viel stärker die Belohnung, also auch viel stärker die Strafe: dann kann niemand zum Himmel kommen, gesegnet oder gemächt.  
-
-Bezieht der Prophet David: Herr, wärst du in deinem Tabernakel … und gibt Antwort.
+Das Haus des Vaters ist zweifach. Eines ist das der Belohnung, das Reich der Himmel, die neun Chöre der Engel. Das andere Haus ist das Haus der Bestrafung. Von dem spricht Paulus an die Epheser: «Er ist hinabgestiegen zu den unteren Teilen der Erde.» Wir finden einen oberen Teil der Hölle, einen mittleren Teil und den alleruntersten Teil. Vom oberen Teil haben wir 1 Sam 2: «Der Herr, der tötet und macht lebendig, er führt zur Hölle und führt wieder heraus.» Vom mittleren Teil der Hölle schreibt der Prophet David, Ps 85: «Herr, du hast meine Seele aus der unteren Hölle erlöst.» Ferner finden wir auch eine Stätte der Hölle Sach 9, da steht so geschrieben: «Herr, du hast deine Gefangenen im Blut deines Testaments herausgeführt aus der Grube, in der kein Wasser war.» Von der untersten Stätte der Hölle, in der keine Erlösung ist, schreibt Hiob 10: «Ich werde hingehen und nicht mehr wiederkommen, zu dem finsteren Erdreich, das bedeckt ist mit der Finsternis des Todes» etc. Hieraus will ich bewiesen haben: Gleich wie es viele Stätten der Belohnung gibt, so gibt es auch viele Stätten der Strafen. Denn niemand kann in den Himmel kommen, der befleckt oder mit Makel behaftet ist. Das bezeugt der Prophet David: «Herr, wer wird eingehen in dein Zelt?» Und er gibt sich

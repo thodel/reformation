@@ -1,40 +1,11 @@
 # Seite 290
 
-3. September.
-Lourdes
-Es war
-Männer
-78
-118
-Die andere Ende (der Welt) sind gesündigt,
-die Flamen und waltlich barmherzigen, abgeführt
-sind, haben ihren Tag heiliger als die anderen
-gehalten, davon vernahm man den Ausspruch Pauli an die
-Galater, im vierten Kapitel. Nun aber, da ihr Gott erkannt ha-
-ben ist, dass er aber angerichtet hat, die Kirche habe
-solche Dinge, Gott zu Lob und Ehr angerichtet, gestehen
-wir nicht, sondern Gott ist damit geschmäht
-worden, dieweil vorgegeben ist, als man mit solchem
-ihm etwas abverdienen möge. Man hat auch Chri-
-stum Jesum, zu einem unvollkommenen Meister da-
-mit dargeboten, als ob er uns nicht genug gelegt
-habe, was dem Vater gefällig ist. Wo man aber
-freiwillig etliche Tage zusammenkäme, in Hö-
-rung des Gottesworts, und um etwas anliegende Sachen,
-ernstliches Gebet, mit Fastung zu tun, wie wir be-
-weisen, dass die Apostel getan haben, in Actis XII
-und anderen Orten mehr, dasselbe erkannten wir, von
-Gott geoffenbart und wahrhaftig, ehrsam
-12
-Drei Tage Sommer
-Johannes Buchstabe,
-Die Worte Punkt Pauli, an die Galater im vierten Kapitel.
-von Tagen, Monaten und Jahren, dienen nicht auf uns
-Christen, sondern allein auf die, so die Bräuche und
-Gewohnheiten des Gesetzes noch üben. Das aber
-Kirchengänge, Fasttage usw. bisher geboten,
-ist nicht unbillich, wider die Ungehorsamen und die,
-die Ärgernis zu geben geneigt sind. Das aber der
-Widerchrist solches getan (haben) soll, verstehe ich
-nicht. Wer hier der Widerchrist verstanden soll werden,
-ob der Papst oder andere seien,
+**Die zweite Schlussrede**
+
+Elemente und weltlichen Satzungen abgeführt worden; sie haben einen Tag heiliger als den anderen gehalten. Darüber vernehme man den Spruch des Paulus an die Galater im 4. Kapitel: Nun aber, da ihr Gott erkannt habt, usw. Dass er aber angeführt hat, die Kirche habe solche Dinge Gott zu Lob und Ehre eingerichtet, gestehen wir nicht. Sondern Gott ist damit geschmäht worden, weil vorgegeben worden ist, als könne man ihm mit solchem etwas abverdienen. Man hat auch Christus Jesus damit als einen unvollkommenen Meister hingestellt, als ob er uns nicht genug gelehrt habe, was dem Vater gefällig ist. Wo man aber freiwillig an etlichen Tagen zusammenkäme, um das Wort Gottes zu hören und um etwas anliegender Sachen willen ernstliches Gebet mit Fasten zu tun, wie wir lesen, dass es die Apostel getan haben, Apg 12 und an anderen Stellen mehr, dasselbe erkennten wir als von Gott offenbart, wahrhaftig und ehrsam.
+
+**Am 13. Tag Januar**
+
+**Johannes Buchstab**
+
+Die Worte Sankt Pauli an die Galater im 4. Kapitel von Tagen, Monaten, usw. dienen nicht auf uns Christen, sondern allein auf die, welche die Bräuche und Gewohnheiten des Gesetzes noch übten. Dass aber Bittgänge, Fasttage, usw. bisher beim Bann geboten worden sind, ist nicht unbillig gegen die Ungehorsamen und die, welche geneigt sind, Ärgernis zu geben. Dass aber der Widerchrist solches getan haben soll, da verstehe ich nicht, wer hier als der Widerchrist verstanden werden soll, ob es der Papst oder andere seien.

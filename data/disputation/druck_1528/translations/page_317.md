@@ -1,12 +1,7 @@
-Seite CLI  
-Schlußred. CLI  
+# Seite 317
 
-Unwürdig ist, wer das Brot unwürdig isst. Weiter folgt: Durch das Trinken wird das Teil des Herrn unwürdig; jedoch ist das Teil nicht Blut.  
+würdig isst, und gar nicht: Wer das Brot unwürdig isst. Es folgt weiter: Auch trinken wird den Trank des Herrn unwürdig. Er nennt es abermals Trank und nicht Blut.
 
-Aber das wörtlich Gesagte heißt, wie bei Paulus und Lukas II, dass es erkannt werden soll, dass hier das Unwürdige nicht verstanden werden darf, dass der Mensch neu genug würdig sein soll zu den aller kleinsten Gaben Gottes.  
+Aber dieses Wörtlein «würdig» heisst bei Paulus und Lk 3 so viel wie geschickt, passend oder zugehörig. Daraus wird erkannt, dass hier «unwürdig» nicht so verstanden werden soll, als könnte der Mensch jemals genug würdig sein zu den allerkleinsten Gaben Gottes. Dazu hat auch die, die abermals den Leib Christi geistlich geniessen, was doch ein weit anderes Essen ist, als das leibliche wäre, von dem sie sagen, Gott würdig gemacht. Daraus folgt nun, dass «würdig essen» nichts anderes ist, als mit dem rechten Glauben hinzukommen. «Unwürdig essen» ist aber nichts anderes, als ohne Glauben hinzukommen. Da wird aber einzig der Glaube gefordert, nicht dass man glaube, das Fleisch und Blut werde leiblich da gegessen – denn es ist genügend erfochten, dass wir dafür keine Verheissung des Wortes Gottes haben –, sondern dass man glaube, dass der lebendige Sohn Gottes mit seinem Tod uns erlöst habe.
 
-Dazu aber den Leib Christi geistlich zu verzehren, welches doch viel miteinander essen ist, weder leiblich wäre, daran sei zu sagen, dass Gott ihn würdig gemacht hat.  
-
-Daraufhin ist das Essen nicht anders, als mit dem rechten Glauben zu kommen. Unwürdiges Essen nützt nichts, weder ohne Glauben zu kommen; aber der Glaube wird einig erörtert, nicht zu glauben, dass Fleisch und Blut leiblich gegessen werden, weil das genügsam erfochten ist, dass wir deshalb nichts verstehen, das Gottes Wort hat, sondern nur Glauben, dass die lebendige Sonne Gottes mit seinem Tod uns erlöst hat.  
-
-Es folgt weiter in den Worten des Paulus: Der wird schuldig am Leib und Blut des Herrn, nicht weil er unwürdig gegessen hat, sondern weil er sich ein verirrtes, falsches Darbieten hat: das ist, er will nicht sagen.
+Es folgt weiter in den Worten des Paulus: Der wird schuldig am Leib und Blut des Herrn, nicht die er unwürdig gegessen habe, sondern deren er sich fälschlich zu vertrösten vorgegeben habe. Das heisst, er will nicht sagen […]

@@ -1,0 +1,5 @@
+# Seite 264
+
+gezeigt, dass der Vater und der Sohn gleich sind. Desgleichen da wir Mt 1 haben, dass Maria eine Mutter des Herrn Jesus ist und dabei eine Jungfrau, haben wir weiter nichts davon zu forschen. Es betrifft auch unser Heil nicht, obwohl es unbezweifelt ist bei allen, die die Würde der Mutter des Herrn achten, dass sie fort und fort eine Jungfrau geblieben ist.
+
+Was den Sonntag betrifft, so verhält es sich so, dass die Feier des Sonntags für sich selbst den Christen nicht geboten ist. Aber da die Liebe, die geradewegs nach der Auferbauung der Gemeinde trachtet, alles das zu ordnen hat, was dazu dienlich sein kann, so hat die gläubige Gemeinde aus freier Einwilligung angenommen, in der Woche einen Tag von leiblichen Werken zu feiern, damit sich die ganze Gemeinde für das Hören des Wortes Gottes frei machen könne, wie denn Gott der Herr es auch im Gebot des Sabbats angesehen hat. Solcher Brauch ist auch schon zu den Zeiten des Paulus gewesen, wie wir 1 Kor 16 lesen, wo er so schreibt: «Auf der Sabbate einen lege

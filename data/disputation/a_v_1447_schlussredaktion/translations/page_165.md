@@ -1,26 +1,3 @@
 # Seite 165
 
-Christus befiehlt, der Kirche zu sagen, die
-Nötigung des Bruders, der Nachbe-
-zugter Warnungen, sich nicht bessert, hat vor eurer
-lieben Gestern kläglich gehört, uns den Worten
-des Herren, siehe, dass uns die Kirche des
-Ortes, von Not wegen, bedeuten muss, eine jede
-christliche Versammlung, hier oder anders schwer
-daran angebracht werden möge, der
-so seines Bruders, es sei doch, mit falschen Lehren
-oder sonst bösen Werken verletzt. Des
-wollen wir die Worte des Herren selbst noch
-einmal hören, sie sind wert, des ewigen
-Lebens, von Verzeihung der Übertretung
-und Verletzung der Brüder hat der
-Herr geredet und redet weiter hernach, Doch
-bedenket mit Fleiß, so viel ich jetzt
-verlesen will: Sündigt aber dein Bruder
-In dir ende
-aus diesem Text ist
-sonnenklar, dass der Herr Jesus versteht, von
-einer jeglichen Versammlung der Gläubigen
-und wenn ihrer schon mir sieben oder die
-währende, wer ihrer die Wahrheit wert
-weise und fürdet anders, von der Herr
+Christus befiehlt, der Kirche die Missetat des Bruders zu sagen, der sich nach bezeugter Warnung nicht bessert: Da hat eure Liebe gestern klar gehört, aus den Worten des Herrn selbst, dass uns die Kirche an dieser Stelle notwendig eine jede christliche Versammlung bedeuten muss, hier oder anderswo, der dann der angezeigt werden kann, der seine Brüder, sei es mit falscher Lehre oder sonst mit bösen Werken, verletzt. Dazu wollet die Worte des Herrn selbst noch einmal hören; sie sind Worte des ewigen Lebens. Von der Verzeihung der Übertretung und Verletzung der Brüder hat der Herr geredet und redet hernach weiter davon; doch bedenkt nun mit Fleiss so viel, wie ich jetzt verlesen will: Sündigt aber dein Bruder an dir etc. Aus diesem Text ist sonnenklar, dass der Herr Jesus von einer jeglichen Versammlung der Gläubigen redet, und wenn ihrer auch nur zwei oder drei wären. Wer lehrt die Wahrheit, wer weist und führt anders als der Herr?

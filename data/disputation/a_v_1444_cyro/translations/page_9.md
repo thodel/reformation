@@ -1,40 +1,17 @@
 # Seite 9
 
-Berchtolds die Betrug der  
-Ersten Schlussrede eröffnet, das  
-Wort „ecclesia“ ausgesprengt, etc., also  
-Harnach Vogt, die gut der  
-Vater  
-selben, damit er die erste  
-hat  
-Schlussrede gebrüstet, wann geschaffen  
-Ingleit  
-verhasst verlassen, weil als  
-Horifach folgt  
-Hundermann der Erste  
-.  
-Die erste Schluss  
-Berchtoldus Haller  
-[Anlagestrich]  
-redet, und derselben fleißig  
-* plln  
-er sang zu wem  
-hat  
-Grund  
-Gnade und Friede von Gott unserer  
-Seele  
-schreiben Vater, der will uns senden sein  
-Licht und Wahrheit in unser Herz  
-damit wir alle zugehört werden in  
-wahrer Erkenntnis unseres edlen Herrn Jesus  
-Christus des gekreuzigten, Amen  
-Jurgeliebten fromme Christe der Schlussreden  
-so in gegenwärtiger Zwänge von uns  
-Bericht und Rechnung zu geben wir  
-erfordert sind, vor einer solchen loblichen  
-Versammlung ist die erste, die heilig  
-christlich Kirche etc. Solche also über  
-Liebe fortgetragen hat uns verursacht  
-zum ersten das das gemeine Volk zu  
-meremteyl mitt verstat, was der namen  
-kilch uff im trag, zum andern das die
+vacat (entfällt)
+
+**Die erste Schlussrede und deren Grund**
+
+Berchtold hat den Eingang [?] der ersten Schlussrede eröffnet, das Wort ecclesia ausgelegt etc., wie hernach folgt; die Gründe [?] derselben, womit er die erste Schlussrede gerüstet [?] hat, in Schrift [?] verfasst, verlesen und eingelegt, lautend, wie hernach folgt:
+
+[…] der Erste
+
+**Berchtold Haller**
+
+[Rand: […] schreiben]
+
+Gnade und Friede von Gott, unserem […] Vater, der wolle uns sein Licht und seine Wahrheit in unsere Herzen senden, damit wir alle hingeführt werden in die wahre Erkenntnis unseres edlen Herrn Jesus Christus, des Gekreuzigten, Amen.
+
+Ihr vielgeliebten frommen Christen! Von den Schlussreden, über die wir in dieser gegenwärtigen Entzweiung vor einer solchen löblichen Versammlung Bericht und Rechenschaft zu geben aufgefordert sind, ist die erste: Die heilige christliche Kirche etc. Solche also eurer Liebe vorzutragen hat uns veranlasst: Zum Ersten, dass das gemeine Volk zum grösseren Teil mit [?] versteht, was der Name Kirche in sich trägt. Zum Zweiten, dass die

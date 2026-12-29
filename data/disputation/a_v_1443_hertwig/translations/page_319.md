@@ -1,0 +1,5 @@
+# Seite 319
+
+ich aus Paulus weiss und erkenne, dass all unsere Hoffnung auf Gott zu setzen ist, da er so spricht: «Eine solche Hoffnung haben wir durch Christus zu Gott. Nicht dass wir genügend seien, etwas von uns zu denken als aus uns, sondern unsere Genüge ist aus Gott.» Mit diesen Worten lehrt uns Paulus, 2 Kor 3, dass wir erkennen sollen, dass alles Genugtun von Gott herkommt und nichts von uns, als von uns. Derselbe Text, wenn er klar angesehen wird: Wenn man etwas heisst und rät, einem Menschen Gutes zu tun, zu leben in dem Willen seines Schöpfers, so heisst das auch, ihm Förderung zu geben und ihn geschickt zu machen gegenüber unserem Erlöser. Das haben wir klar angezeigt von unseren Werken in 2 Petr 1: «Darum, liebe Brüder, wendet Fleiss an, dass ihr durch die guten Werke eure Berufung und eure Auserwählung gewiss macht.» Daraus folgt, dass unsere guten Worte und Werke uns mit der Gnade Gottes behilflich sein werden, sofern wir sie uns nicht selbst zuschreiben.
+
+**Die Priester von Appenzell**

@@ -1,29 +1,3 @@
 # Seite 45
 
-Item, dass es ein lebendes Regier‑Schreiben  
-und führt, ist alle Schrift voll  
-dann spricht Gott durch den  
-Es wurde ein Engel  
-Vater im Gebet  
-um gepflanzt  
-kis sie der de  
-Weh der  
-Zwögen,  
-liebe Christin an Verwaltung  
-
-# und alle Glieder  
-
-des Heupes, dann das Gespräch  
-in nicht so wenig, ihr in Zeichen  
-darum soll allen, die Er Gott  
-sehr werden, dass er allen seine Kirche  
-regierte für zu einem tugendreichen  
-Loben, er ist auch unser Wascher  
-1 Kor. 1, darum würde uns in  
-fällen, Fälle sowie in vielerlei erlitt  
-ein Tag zu was Christin wüssten, leben uns der Bischof ge‑  
-fürt hab, so er süen geldneren  
-Aplas gut Christelch blur zuuor  
-gießen die Schrift, Zeiger uns  
-den  
-so sonnt wir an, wer sin statt aller Herren
+Item, dass er seinen Leib regiert, beschirmt und führt, davon ist die ganze Schrift voll. Denn Gott spricht durch den Propheten: Es wird ein einziger König sein, der jedermann gebietet und regiert. Es können auch der Leib Christi und alle Glieder nicht ohne die Verwaltung des Hauptes sein, denn der Herr spricht: «Ohne mich könnt ihr nichts tun.» Darum soll allein ihm als Gott die Ehre gegeben werden, dass er allein seine Kirche regiert und zu einem tugendreichen Leben führt. Er ist auch unsere Weisheit, 1 Kor 1. Darum wird es uns nicht fehlen, wenn wir ihm folgen. Es liegt am Tag, zu was für einem christlichen Leben uns der Papst geführt hat, wenn er seinen Söldnern Ablass gibt, christliches Blut zu vergiessen. Die Schrift zeigt uns genugsam an, wer nach seiner leiblichen Abwesenheit der Statthalter Christi

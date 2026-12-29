@@ -1,10 +1,11 @@
-Seite [XCVIII]
+# Seite 211
 
-**Schlußred.**  
-Die anderen sprechen alle zusammen, weil es nicht bewahrend ist, dass ein anderer verdient oder Seligkeit und Gnade sei; dann Christus, so bedürfen sie deiner Antwort: Sie sind genug erklärt in der Beweisführung dieses Artikels, wie unser Berchtold vorhin gegeben hat. Aber wir sollen uns nicht eigen Liden auswählen, sondern geduldig annehmen, was uns Gott gesandt hat, und auch genug der Spruch von ihm selbst angezogen. Matthäus, Kapitel 10, Vers … – dass wir uns selbst verleugnen sollen. Jetzt können wir noch nach unserem eigenen Willen nicht handeln. Die erwählten Castierungen sind von Paulus verworfen, zu Kolossern im anderen Kapitel.
+Weil die anderen Sprüche allesamt nicht beweisen, dass es einen anderen Verdienst der Seligkeit oder ein anderes Genugtun gibt als Christus, bedürfen sie keiner Antwort; sie sind genügend erklärt in der Begründung dieses Artikels, die Herr Berchtold vorhin gegeben hat. Dass wir uns aber nicht eigene Leiden erwählen, sondern geduldig annehmen sollen, was uns Gott zusendet, beweist auch genügend der von ihm selbst angeführte Spruch Mt 16, dass wir uns selbst verleugnen sollen. Nun können wir ja nicht nach unserem eigenen Willen handeln. Die selbst erwählten Kasteiungen sind von Paulus verworfen, Kol 2.
 
-**Buͦchſtab**  
-Die Schrift habe ich bis hierher eingeführt; durch die Selbige lasse ich sie weiterhin bestehen, Christus nicht verleugnen, eine vollkommene Gnade für die ganze Welt, doch mit dem Gericht, das wir uns selbst von derselben Gnade Christi ebenfalls teilhaftig machen, wie ich zum Teil gezeigt habe.
+**Buchstab**
 
-**Butzer.**  
-Gott sei Lob, dass der Schultmeister / Christus Jesus bekannt ist für unsere vollkommene Gnade; dann ist er eine vollkommene Gnade, sodass wir nicht mit unseren Werken weiter zu tun haben. Da er aber das Gericht hinzufügt, müssen wir uns seiner Gnade teilhaftig machen, sagen wir, das alles in Gott und nicht in unserer Hand steht. Glauben wir an unseren Herrn, so ist er unser ganzes Heil.
+Bei der Schrift, die ich bisher angeführt habe, lasse ich es jetzt bleiben. Ich verleugne Christus nicht; er ist eine vollkommene Genugtuung für aller Welt Sünde, doch mit der Bedingung, dass wir uns dieser Genugtuung Christi auch teilhaftig machen, wie ich zum Teil angezeigt habe.
+
+**Bucer**
+
+Gott sei gelobt, dass der Schulmeister Christus Jesus als unsere vollkommene Genugtuung bekennt. Denn ist er eine vollkommene Genugtuung, so werden wir mit unseren Werken nichts weiter dazutun können. Dass er aber die Bedingung hinzusetzt, wir müssten uns seines Genugtuns teilhaftig machen, dazu sagen wir, dass solches in Gottes und nicht in unserer Hand steht. Glauben wir an unseren Herrn, so ist er ganz unser Eigen, und wir

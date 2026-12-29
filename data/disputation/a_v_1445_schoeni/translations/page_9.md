@@ -1,20 +1,3 @@
 # Seite 9
 
-Dem wir stilistisch im Bescheid wurden zu  
-(des zu doch sein Obst weil) darzu zweien  
-und die Übertretenden zuweisen, und sehrmaßen  
-zuvorsacht, gute Hoffnung, es werde we-  
-man’s andeß kommen, dann den Hanvell  
-dieses Leplich diesen manen, und gedahr  
-Meiner Herr von Bruder Mandarii Ordnung und  
-Abschieds, (wie sie sich in der Schrift  
-verglichend) gelegen und gemäß für, uff Seels  
-Ihr nirgend  
-
-zu meiner Hand die Predigten  
-Ewer erpieten nach die … Schlissind  
-Im Herrn Namen, in die Hand vor der  
-und die ein geschiffenes Gewesener, dann  
-den Herrn geistlich und weltlich sie dagegen zu  
-zu haben vermeinen, zu disputieren als gebe  
-werden. Möge,
+Denn wo solches nicht geschähe, würden sie (was sie doch gern unterlassen wollten) veranlasst, dreinzureden und die Übertretenden zurechtzuweisen und zu ermahnen. Sie sind guter Hoffnung, es werde niemand anders verfahren, als es der Sache dieser löblichen Disputation und den erwähnten Mandaten, Ordnungen und Abschieden meiner Herren von Bern (soweit sie mit der Schrift übereinstimmen) angemessen und gemäss ist. Daraufhin mögt ihr, meine Herren Prädikanten, eurem Erbieten nach die erste Schlussrede im Namen des Herrn in die Hände nehmen und sie mit der Schrift befestigen, damit den geistlichen oder weltlichen Herren, die etwas dagegen zu haben meinen, Anlass zum Disputieren gegeben werden kann.

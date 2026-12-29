@@ -1,22 +1,27 @@
-Seite 190  
-Schlussrede CXC  
+# Seite 395
 
-Dannberger  
-Paulus, der heilige Apostel, spricht nämlich das, was die hohen und übrigen Priester für die Sünde der Menschen bitten. Das bezieht sich auch auf das Alte Testament, Numeri XVIII. Aaron war ein Priester des Alten Testaments, der zwischen den Lebenden und den Toten stand und um Bittgebete bat.  
+**Dannberger**
 
-Berchtoldus Haller  
-Das Wort Hans hat angezündet von dem Gebet Aarons; alles ist in Christus erfüllt, wie in diesem fünften Kapitel gleich folgt: Und er hat am Tag seines Fleisches … (Text verlesen).  
+Paulus, der heilige Apostel, redet nämlich davon, dass der hohe und oberste Priester für die Sünden der Menschen bitten werde. Das hat auch das Alte Testament bezeugt, Num 16. Denn Aaron war ein Priester des Alten Testaments, der zwischen den Lebenden und Toten gestanden ist und gebeten hat usw.
 
-Dannberger  
-Ich bleibe bei dem Text.  
+**Berchtold Haller**
 
-Berchtoldus  
-Ich auch.  
+Was Meister Hans von dem Gebet Aarons anführt, ist alles in Christus erfüllt, wie in diesem fünften Kapitel gleich folgt: «Und er hat am Tag seines Fleisches» usw.
 
-Büchstab  
-Im Anfang dieser Schlussrede, von Herrn Berchtold eingeführt, habe ich noch nicht ganz geantwortet, sage also: Der Gegenwurf, dass das Opfer besser sein muss, dann das geopferte wird. Ist ohne Schrift, dann ändert sich nichts mit veralteten Worten; das Abel sei besser, weil er geopfert hat: dann in solcher Gestalt wurde kein sündiger Priester dazu getäuscht; so ist der Täufer besser als der Täufer. So hat Maria, die Mutter, Christus im Tempel geopfert; das ist nicht besser als Christus.  
+[Rand: Text verlesen.]
 
-Berchtoldus  
-Sein Schulmeister, Herr, fälschlicherweise inredet, wohl gerichtet, dann ist die Schlussrede nicht mehr wirksam. Ich frage, wo Abel geopfert hat.  
+**Dannberger**
 
-Bbb ij
+Ich bleibe bei dem Text.
+
+**Berchtold**
+
+Ich auch.
+
+**Buchstab**
+
+Auf den Anfang dieser Schlussrede, von Herrn Berchtold eingeführt, habe ich noch nicht ganz geantwortet. Ich sage so: Der Gegeneinwurf, dass der Opferer besser sein muss als das, was geopfert wird, ist ohne Schrift. Denn nirgends steht mit ausdrücklichen Worten, dass Abel besser gewesen sei als das, was er geopfert hat. Denn in solcher Weise dürfte kein sündiger Priester taufen, da doch die Taufe besser ist als der Täufer. So hat die Mutter Maria Christus im Tempel aufgeopfert und ist doch nicht besser gewesen als Christus.
+
+**Berchtold**
+
+Der Herr Schulmeister hätte solcher verfehlter [?] Einrede wohl entbehren können, denn sie vermag nichts gegen die Schlussrede. Ich frage ihn, was Abel geopfert hat.

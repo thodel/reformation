@@ -1,0 +1,5 @@
+# Seite 493
+
+bekennen, dass Christus der Menschheit nach zur Rechten des Vaters erhöht ist. Dass sie aber weiter einführen, die Rechte Gottes sei überall, darum könne die Menschheit Christi auch überall oder zugleich an vielen Orten sein: Dazu sagen wir, dass solches gar nicht folgt. Unser Herr Jesus ist der Menschheit nach zur Rechten Gottes erhöht, das ist: Ihm ist die grösste Gewalt gegeben, und er ist über alle Kreaturen erhöht, das aber alles, wie er selbst bekennt, der Menschheit nach, so dass er nichtsdestoweniger ein wahrer Mensch geblieben ist. Darum, wiewohl die Herrlichkeit und die Gewalt Gottes überall ist, so muss doch darum der Mensch Christus nicht auch überall sein; denn die Menschheit ist nicht zur Gottheit geworden. Wir warten auch darauf, zu solcher Herrlichkeit zu kommen nach unserem Mass; darum werden wir aber nichtsdestoweniger dem Leib nach an einem Ort sein.
+
+Dass aber weiter angeführt ist, wenn der Leib Christi an einem Ort sein müsste, so würde folgen, dass er zu Recht Theophorus, das ist ein Gottträger, genannt werden solle, als der nicht selbst Gott wäre: Dazu sagen wir Nein. Er ist ein wahrer Gott

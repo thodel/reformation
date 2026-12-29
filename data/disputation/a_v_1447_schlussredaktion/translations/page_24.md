@@ -1,36 +1,9 @@
 # Seite 24
 
-mehr
-Die erste Schlussrede,
-so im Inneren innig verhofft, und mag ein echt Leiden
-haben, mit uns in aller unserer Schwachheit, Hebräer:
-4. Denn dieweil Gott seinen einzigen Sohn für
-uns dargebracht hat, wie wäre es möglich, dass er uns
-1
-mit allen Dingen, mit ihm gegeben hätte, Römer: h:o und
-#
-des Leibes statt in wie das Herzen und Leben aller Gläubigen statt In
-Christus. Denn er ist ein Heiland seines Leibes und
-Verwaltung des
-Haupts, also auch wie die Glieder kraftlos sind und nichts vermögen
-Das Heil
-Also auch die
-in Verwaltung des Haupts
-Glieder, des Leibes Christi, der Kirche vermögen
-nichts ohne Christus. Denn wie das Rebstocks kein
-Frucht trägt, wo es dem Weinstock nicht eingeleibt
-bleibt,
-Also auch wir, so nicht eingeleibt
-sind, dem Haupt Christus, werden wir keine Frucht
-bringen. Darum vermögen wir nicht
-Johannes 15.
-Darum ein jeder versteht,
-dass kein Ehrenamt ein solches Haupt der
-Kirche sein mag, das die Güter und Gaben Gottes
-in unsere Herzen gieße, uns stärke, tröste, führe
-und regiere, auch sei er ein Heiland des Leibes Christi
-Diese Klärung ist aus dem Wort Gottes geflossen,
-wie wohl so getan von Ewigkeit, bevor die Welt erschaffen
-Derwelt hat. Jedoch ist sie geboren, auf dem Innigen
-kleinen Wort Gottes. Aus dem Wort des Glaubens
-Römer: 10. Das Gott labende Taten
+**Die erste Schlussrede**
+
+die auf ihn hoffen, und er kann Mitleid mit uns haben in all unserer Schwachheit, Hebr 4. Denn da Gott seinen einzigen Sohn für uns dahingegeben hat, wie wäre es möglich, dass er uns nicht alle Dinge mit ihm gegeben hätte? Röm 8. Und wie das Heil des Leibes auf der Leitung des Hauptes beruht, so beruht auch das Heil und Leben aller Gläubigen auf Christus; denn er ist ein Heiland seines Leibes. Und wie die Glieder kraftlos sind und nichts vermögen ohne die Leitung des Hauptes, so vermögen auch die Glieder des Leibes Christi, der Kirche, nichts ohne Christus. Denn wie der Rebschoss keine Frucht trägt, wenn er dem Weinstock nicht eingeleibt bleibt, so werden auch wir, wenn wir dem Haupt Christus nicht eingeleibt sind, keine Frucht bringen; denn ohne ihn vermögen wir nichts, Joh 15.
+
+Daher versteht ein jeder, dass keine Kreatur ein solches Haupt der Kirche sein kann, das die Güter und Gaben Gottes in unsere Herzen giesst, uns stärkt, tröstet, führt und regiert und auch ein Heiland des Leibes Christi ist.
+
+Diese Kirche ist aus dem Wort Gottes geboren. Obwohl Gott sie von Ewigkeit her, ehe die Welt erschaffen war, erwählt hat, ist sie doch geboren aus dem innerlichen Wort Gottes, aus dem Wort des Glaubens, Röm 10, das Gott lebendig und

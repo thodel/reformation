@@ -1,12 +1,15 @@
-Seite CLXXXIII  
-**Schlußrede.**  
-Wir wollen das nicht tun, weil unsere Gewalt oder irgendeine Natur, sondern nur mit Hilfe der Gnade Gottes.  
+# Seite 381
 
-**Martinus Butzer.**  
-Alle Christen sollen dasselbe tun. Erhard fragte weiter, was der Dienst gewesen sei; dazu berichtet Lucas im achten Kapitel, und ich sage: Es war ein ernsthaftes Gebot, dass das Bette (Gebet) allgemein zum Fest in der Schrift festgelegt wird. So ist auch die Praxis der Lehre mitgekommen; deshalb nennt Lucas Propheten und Lehrer, nicht aber Priester, das ist ein Opferer. Was er aber für geworfen hat, ist Erasmu Rot erodamum, das sich zu wehren versucht: Bisher haben sie bei der alten Übersetzung, die sie Hieronymus zu schreiben wollten, ... Wir haben zwei Orte angezeigt, damit man erkennt, dass ein Dienst hier so verstanden werden soll. Paulus nennt die weltliche Obrigkeit (λειτουργός), das ist Gottes Diener. Sollte man es Opferer nennen, dann würde jeder Schultheiß und Vogt ebenfalls ein Opferer sein.  
+wollen das nicht aus unserer Gewalt oder irgendeiner Natur tun, sondern mit Hilfe der Gnade Gottes.
 
-**Gilg Ädurer.**  
-Als er geantwortet hat, dass der Dienst das Bette (Gebet) gewesen sei, darf das nicht von allen Diensten abgelehnt werden. Er sagt jedoch im Text: „Ich beziehe mich nicht auf den vorrangigen Dienst von Barnabas und Salomo, damit ich die Schrift beleuchten will.“  
+**Martin Bucer**
 
-**Butzer.**  
-Paulus und Barnabas wurden zum Predigtamt berufen. Daraufhin hat er wohl gedient, dass man das Gebot zu Gott, dem Herrn, getan hat.
+Solches tun alle Christen. Er hat weiter gefragt, was der Dienst gewesen sei, von dem Lukas Apg 13 berichtet. Ich sage: Es ist ein ernstliches Gebet gewesen, denn das Beten wird in der Schrift gewöhnlich immer zum Fasten gesetzt. Doch ist auch die Übung der Lehre mitgegangen; darum meldet Lukas Propheten und Lehrer, nicht aber «sacerdotes», das ist Opferer. Dass er aber Erasmus von Rotterdam vorgehalten hat, ist zu verwundern, denn bisher haben sie bei der alten Übersetzung bleiben wollen, die sie Hieronymus zuschreiben. Wir haben zwei helle Stellen angezeigt, an denen man sieht, dass hier ein Dienst verstanden werden soll. Paulus nennt die weltliche Obrigkeit λειτουργούς, das ist Diener Gottes. Sollte es «Opferer» heissen, so würde jeder Schultheiss und Vogt auch ein Opferer sein.
+
+**Gilg Murer**
+
+Was er geantwortet hat, der Dienst sei das Gebet gewesen, kann nicht sein, denn von solchen Diensten soll niemand ausgesondert werden. Er spricht aber hier im Text: Sondert mir von dem vorigen Dienst Barnabas und Saulus aus. Damit will ich es der Schrift befohlen haben.
+
+**Bucer**
+
+Paulus und Barnabas sind zu dem Predigtamt ausgesondert worden. Dazu hat sehr wohl gedient, dass man Gebet zu Gott dem Herrn getan hat.

@@ -1,32 +1,3 @@
 # Seite 25
 
-Dans les (Dieser französische Einschub wird hier nicht übersetzt)
-In den Jahren macht es und in unser Herz weitet es sich,
-welches in Wahrheit kein anderes
-ist, von dem das Reich gepredigt oder
-Diese Berufung
-in Vorschrift verfasst ist,
-Erluchtung und Erneuerung der Herzen
-nenne ich Geburt der Kirche St. Petri und
-habe eine innige Liebe von ganzem
-Herzen, wie die wiedergeboren sind im
-aus einem sterblichen Samen, sondern aus einem
-unsterblichen durch das Wort des lebendigen
-Gottes, der in Ewigkeit bleibt, denn es
-muss die fleischliche Geburt der Kinder auch
-von einem Samen sein, welcher weder in
-Fleisch und Blut, noch keines Menschen Willen
-Johannes 1, entstand, nicht in einem zer- Geschlecht sondern
-Das ewige und lebendige Wort Gottes, dessen uns
-Selbst (vielleicht Abkürzung für "selbst") erneuert und wiedergeboren wird
-(So der Geist Gottes, der in unser Herz pflanzt)
-Tut. Denn es sind Worte des ewigen Lebens
-Johannes 6.
-Und wie sie aus dem Wort
-Gottes erleuchtet, erneuert und wieder-
-geboren wird, also bleibt sie in Ihm hängen und tut
-sein allein an und hört nicht in irgendeiner Weise auf
-Fremde.
-Das ist das, was Christus be-
-zeugt, mit dem Gleichnis des Hirten und
-der Schäflein, Johannes, am 10., den Schafen
+tätig macht und in unser Herz redet. Dieses ist auch in Wahrheit kein anderes als das, das äusserlich gepredigt wird oder in der Schrift verfasst ist. Diese Berufung, Erleuchtung und Erneuerung der Herzen nenne ich Geburt der Kirche, 1 Petr 1: «Habt einander inbrünstig lieb aus reinem Herzen, als die wiedergeboren sind, nicht aus einem sterblichen Samen, sondern aus einem unsterblichen, durch die Worte des lebendigen Gottes, der in Ewigkeit bleibt.» Denn auch die geistliche Geburt der Kirche muss aus einem Samen sein; dieser ist aber nicht Fleisch und Blut noch der Wille eines Menschen, Joh 1, auch nicht ein vergänglicher, sondern das ewige und lebendige Wort Gottes, durch das unsere Seele lebt, erneuert und wiedergeboren wird, wenn der Geist Gottes es in unsere Herzen pflanzt. Denn es sind ja Worte des ewigen Lebens, Joh 6. Und wie sie aus dem Wort Gottes erleuchtet, erneuert und wiedergeboren wird, so bleibt sie in ihm, hängt ihm allein an und hört nicht auf die Stimme des Fremden. Das ist es, was Christus mit dem Gleichnis des Hirten und der Schäflein bezeugt, Joh 10: «Die Schäflein

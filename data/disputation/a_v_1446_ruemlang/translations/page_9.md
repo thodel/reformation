@@ -1,53 +1,5 @@
 # Seite 9
 
-Bürgermeister von Watt von St. Gallen am Anfang der  
-Disputation im Namen der Präsidenten, ehrwürdig hoch und wohl  
-gelehrt, streng, edel, fromm, fürsorglich, weise, gnädig  
-und günstig, mein Herr, lieb und gut Freund, klarwillig wir  
-auf den heutigen Tag zum Anfang  
+**Bürgermeister von Watt von St. Gallen, zu Anfang der Disputation im Namen der Präsidenten**
 
-der lobwürdigen und christlichen  
-Disputation, so nimm gütig Herr Schultheis und hier Cliser  
-lobwürdig statt Bern ausgeschrieben, Hand Anfang in dem  
-namens Gott versammelt, so ist vornehmlich meiner  
-Herrn mit Präsidenten freundlich  
-
-bei  
-ger  
-an  
-all fremd  
-und  
-her  
-nisch  
-das  
-Sie  
-um  
-der  
-er  
-Gottes  
-Willen  
-und  
-liebe  
-Sinn  
-es  
-worten (zu  
-welchem billig alle  
-gutmütige  
-Herrn  
-geneigt sein sollen)  
-
-Sich  
-friedlich  
-freundlich  
-und  
-mit  
-ernstlichen  
-vor  
-er  
-cken  
-harp  
-run  
-und  
-schicken  
-wohl  
-...
+Ehrwürdige, hoch- und wohlgelehrte, gestrenge, edle, feste, rechtschaffene, fürsichtige, weise, gnädige und günstige, meine Herren, liebe und gute Freunde. Da wir am heutigen Tag zum Beginn der löblichen und christlichen Disputation, die meine gnädigen Herren, Schultheiss und Räte dieser löblichen Stadt Bern, ausgeschrieben haben, versammelt sind, um im Namen Gottes den Anfang zu machen, so ist es vornehmlich meiner Herren Mitpräsidenten freundliches Begehren an alle, Fremde und Einheimische, dass sie um der Ehre Gottes willen und aus Liebe zu seinem Wort (zu dem zu Recht alle gutwilligen Herzen geneigt sein sollen) sich friedlich, freundlich und mit ernstlichem Aufmerken dazu stellen und schicken wollen, in Anbetracht dessen, dass die Sache nicht zum Scherzen, sondern gross ist und das Heil unserer Seelen betrifft. Besonders aber begehren meine Herren, die Präsidenten, dass alle, die zu disputieren willens und gefasst sind, zuvor das ergangene Mandat und die ganze Ordnung, die dem Gespräch zugute am gestrigen Tag vom Herrn Stadtschreiber auf Anordnung der Herren verlesen worden sind, getreulich mit Fleiss und Sorgfalt halten wollen. Denn wo solches nicht geschähe, würden sie veranlasst (was sie doch gern vermieden), dreinzureden und die Übertretenden zurechtzuweisen und zu ermahnen; in der guten Hoffnung, es werde niemand anders verfahren, als es der Sache dieser löblichen Disputation und den Mandaten, Ordnungen und Abschieden meiner genannten Herren von Bern (soweit sie mit der Schrift übereinstimmen) angemessen und gemäss sei. Daraufhin könnt Ihr, meine Herren Prädikanten, Eurem Erbieten nach die erste Schlussrede im Namen des Herrn an die Hand nehmen und sie mit Schrift befestigen, damit denen, Herren, geistlich oder weltlich, die etwas dagegen zu disputieren zu haben meinen, Anlass gegeben werden könne.

@@ -1,0 +1,5 @@
+# Seite 493
+
+darin deswegen nicht angezeigt, dass das Brot wesentlich der Leib sei oder der Wein Blut, wie er auch das vorhin bekannt hat. Und er hat daneben auch seine Synekdoche nicht beigebracht, nämlich dass die Worte «Das ist mein Leib» so viel bedeuten sollen wie «Unter dem oder in dem ist mein Leib». Darum steht er noch am Anfang. Es hilft ihm auch das Wörtlein enim nicht, sondern es ist viel mehr gegen ihn. Denn es hat seiner Art nach die Ursache der vorigen Rede oder Handlung anzuzeigen und dient gar wohl zur Auslegung. Davon gebe ich ihm ein Beispiel, nämlich 1 Kor 11, wo Paulus gesprochen hat: «Das tut, sooft ihr trinkt, zu meinem Gedächtnis.» Wo er das hernach weiter erklärt und die Ursache sagt, spricht er: Quotiescumque enim, «Denn sooft ihr das Brot esst und den Kelch trinkt, verkündet ihr den Tod des Herrn.» Und das ist Euch auch aus dem 10. Kapitel des genannten Briefes angezeigt worden.
+
+Zudem, dass er meint, die angeführte Stelle aus Gen 17 diene ihnen nicht zur Sache: Gen 17, da steht zum Ersten so: «Das ist mein Bund, den ihr halten werdet zwischen mir und euch und deinem

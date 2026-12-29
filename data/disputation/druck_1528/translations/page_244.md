@@ -1,13 +1,17 @@
-Seite CXIII  
-**Die vierte**  
-**Pfarrer von Appenzell.**  
-[Initial F] Kommt, Christen! Mein Herr Pfarrer von St. Gallen hat die klare und heilige Schrift des Johannes im Kapitel zitiert, lautend: „Das Brot, das ich euch geben werde …“ Gegen diese Aussage hat Meister Wilhelm zu diesem Text etwas gesagt, das wir von Jerome übernommen haben, nämlich das wörtliche „Autem“, das verteidigt wird. Aber als ich es verstand, jetzt in Latein bei uns, weil Jerome es nicht interpretiert hat, nehme ich das nicht an, sondern beziehe mich auf diejenigen, die in griechischer Sprache geübt sind, und die auch unter den anderen gesprochen wurde, also vom Blut und Fleisch Christi, das ich dann wesentlich bekenne, in der Gestalt von Wein und Brot, nach dem Wortlaut des Textes, vorgetragen.  
+# Seite 244
 
-**Zwingli**  
-[Initial I] Ich ließ meine Autorität auf alle griechischen Exemplare des Evangelisten Johannes stützen.  
+**Pfarrer von Appenzell**
 
-**Pfarrer von Appenzell.**  
-Und ich beziehe mich auf die Übersetzung des Jerome.  
+Fromme Christen, mein Herr Pfarrer von St. Gallen hat die klare und helle Schrift, Joh 6, angeführt, die so lautet: Das Brot, das ich euch geben werde usw. Dagegen hat mit vielen umschweifenden Reden Meister Ulrich zu diesem Text etwas hinzugetan über das hinaus, was wir von Hieronymus her übersetzt haben, nämlich das Wörtlein «autem», verdeutscht «aber». Wie ich es verstehe, ist es jetzt im Latein bei uns von Hieronymus nicht übersetzt. Ich nehme es nicht an, sondern empfehle es denen, die in der griechischen Sprache geübt sind. Es wurde aber unter anderem auch vom Blut und Fleisch Christi geredet, welches ich denn wesentlich bekenne unter der Gestalt von Wein und Brot, nach dem Wortlaut des vorgenannten Textes.
 
-**Pfarrer von St. Gallen.**  
-[Initial G] Oft hat uns erneut Erkenntnis verlassen, das war heute … Amen. Als dies vorgetragen wurde, war es nützlich für ein gesundes Verständnis; einige Sprüche und Erklärungen des Johannes aus unserem Verständnis dienen dazu, …
+**Zwingli**
+
+Ich verlasse mein «autem» auf alle Exemplaria Graeca (griechischen Exemplare) des Evangelisten Johannes usw.
+
+**Pfarrer von Appenzell**
+
+Und ich mich auf die Übersetzung des Hieronymus.
+
+**Pfarrer von St. Gallen**
+
+Gott verleihe uns abermals Erkenntnis der Wahrheit, Amen. Was förderlich zu einem gesunden Verständnis vorgetragen worden ist, etliche Sprüche mit Erklärungen aus Joh 6 nach unserem Verständnis, dient

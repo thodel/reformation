@@ -1,33 +1,17 @@
 # Seite 107
 
-die zwei  
-erfunden  
-su leis leder e vele ef es  
-wil det franne Aust ob nich ouche der  
-oial sölicher feeltg sie das erIar  
-lor voranzogen wunderet sang der  
-XXVI, die ich über das hier …  
-oaripnrel de zal das  
-Oder  
-sis herwether uss sie eige auch  
-buse die dbung wg und litre  
-den also den 22v dembachwureff  
-geneh  
-Darum achten wir darauf, dass göttlicher Rat geschehe  
-see das dis kilch vil lnangelia welicher etthiche gehalen  
-zurdend das si die Apostlrn alss Rhomas Machias  
-Battalemeus sollte geschrieben haben, verworfen hatte und  
-uns den Glauben vergeben, die Marcus und lcäg  
-die nicht Apostel gewesen, geschrieben haben,  
-De XXVI  
-damit offenlich kann werden jedem, wir des  
-überheilig kibt alle übertrifft, das also auch  
-wurde bi 32 sin das Gericht aller lernen auch der  
-apostolischen Also das was si nitt bewörte em  
-eriner sterck noch acht sin sölte  
-De XXVIII  
-darum ist nicht weniger … göttlichem Recht  
-anzunehmen, dass si der gemeind kilche gloubthatt  
-zum glouben gehören ✳ und uus dasselb zum wenigisf  
-durch 12 annämmen, den glouben fürgebnn, dann  
-das si uns uss göttlicher gstrifft shatt leren gleuben
+solches leider bei vielen finden. Es urteile der fromme Christ, ob nicht auch der Provinzial solcher Meinung sei. Das vermag der Inhalt seiner vorher angeführten Wunderreden samt der 29., die ich Euer Liebden hier vorlesen will. Die Notare sollen mir nur die Zahl vermerken, dass sie es hernach aus seinem eigenen gedruckten Büchlein in der Ordnung mögen [?] und Buchstabe; die lautet so, die 25.: Darum achten wir, dass es aus göttlichem Rat gestattet sei.
+
+**25**
+
+Darum achten wir, dass es aus göttlichem Rat geschehen sei, dass die Kirche viele Evangelien verworfen hat, von denen etliche dafür gehalten wurden, dass sie die Apostel wie Thomas, Matthias und Bartholomäus geschrieben haben sollten, und uns dann die zu glauben vorgegeben hat, die Markus und Lukas, die nicht Apostel gewesen sind, geschrieben haben.
+
+**Die 26.**
+
+Damit öffentlich jedermann kund würde, wie die überheilige Kirche alle übertrifft, dass so auch bei ihr das Gericht über alle Lehren sein würde, auch über die apostolischen, so dass, was sie nicht bewährte, von keiner Stärke noch Achtung sein sollte.
+
+**Die 29.**
+
+Darum ist nach göttlichem Recht nicht weniger anzunehmen, was die allgemeine Kirche als zum Glauben gehörig geglaubt und uns zum wenigsten durch ihr Annehmen zu glauben vorgegeben hat, als das, was sie uns aus göttlicher Schrift zu glauben gelehrt hat.
+
+**Die 21.** [?]

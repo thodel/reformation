@@ -1,39 +1,9 @@
 # Seite 44
 
-Und
-Ihr mit
-entsendete
-Christus
-durch
-mein
-Maus
-alles
-Kleisch
-jedes
-13
-Die erste Scheußerei
-26
-Beichtvater
-Als Herr Martin Bmer, hat ihm [jemand] eine lange Rede,
-ohne jeglichen Eingriff geführt, und gab ein
-Beispiel von einem König. Der Macht habe,
-in seinem Königreich gewaltig zu regieren.
-Er hat auch das Wissen der festgesetzten Statuten,
-und Ordnungen, wie erst dann genannt, hat.
-Dasselbe Wissen oder Erkennen, der Statuten und
-Gesetze, haben auch seine Doktoren oder Rat, mö-
-gen aber nicht darum genannt werden.
-Nun sei es hierin also, dass man bleibe bei
-Sankt Peter, mag mancher predigen oder lehren,
-was Sankt Peter gelehrt hat, mag aber darum
-nicht ein Haupt genannt werden, weil
-er nicht die Gewalt hat, zu regieren. Wenn
-ich Schrift dazu hätte, etc. Dass Sankt Peter die
-Gewalt von Christus empfangen habe, hier auf Erden
-wäre die christliche Kirche, und das nicht allein
-für sich, sondern in Ewigkeit, für sich und
-seine Nachkommen. Wenn ich das tue, so hoffe
-ich danach, sei es um ein kleines Zehntel, sie
-auch käme Gotteslästerung, ob man schon den Namen
-eines Hauptes einem solchen Stellvertreter Christi gönnen
-sollte.
+**Die erste Schlussrede**
+
+**Beichtvater**
+
+Herr Martin Bucer hat mir da etwas herangezogen [?], eine lange Rede ohne Schrift geführt und ein Beispiel von einem König gegeben, der Macht hat, in seinem Königreich mit voller Gewalt zu regieren. Er hat auch das Wissen der Gesetze, Statuten und Ordnungen, wie er es denn genannt hat. Dieses Wissen oder Kennen der Statuten und Gesetze haben auch seine Doktoren oder Räte, können aber nicht darum König genannt werden. Nun sei es hierin auch so, dass man bei St. Peter bleibe: Es kann mancher predigen oder lehren, was St. Peter gelehrt hat, er kann aber darum nicht ein Haupt genannt werden, weil ihm die Gewalt zu regieren fehlt.
+
+Wenn ich mit der Schrift darlegte, dass St. Peter hier auf Erden die Gewalt über die christliche Kirche von Christus empfangen hat, und das nicht allein für sich, sondern in Ewigkeit für sich und seine Nachfolger – wenn ich das tue, so hoffe ich, dass es danach nur noch um ein Kleines geht; es sei auch keine Gotteslästerung, wenn man einem solchen Statthalter Christi den Namen eines Hauptes gönnen solle.

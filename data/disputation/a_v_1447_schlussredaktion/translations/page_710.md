@@ -1,34 +1,11 @@
 # Seite 710
 
-30.
-Der achte Schlußartikel
-an keinem Ort, da wegen der Verehrung einige Anstoß
-gegeben, darum ist die Klarheit Gottes Wortes, also
-in allen Akten erschienen, dass sich an deren Abtum
-wenig nicht verärgern,
-Mit Kurfürst
-Eheobaldus Hüter,
-Das Antreffen der christlichen Kirchen, abzunehmen die
-Bilder, ist oft vorhanden gewesen, in vergangener Zeit,
-Auch allewege nach gemeiner christlicher Kirchen
-geblieben, Der Ausspruch, so hütet Meister Frank Inge-
-furt, wider die Bildnisse, lautend: Du sollst dir nicht
-machen werden, ein gegrabenes Gestaltbild, auch
-nicht alle Gleichnisse, die da ist in dem Himmel ist, so
-man besicht den Beschluss dieser Rede, so resolviert
-er sich selber, nicht zu gehen auf unser Bild, so er
-spricht, du wirst sie nicht anbeten, muss ein unw-
-rachtiger Mensch sein gefunden, der da Holz oder Stein,
-für einen Gott hat gehabt, und ihnen also göttlich
-er bewiesen, dann anbeten gehört allein Gott zu,
-zu merken ist bei den Bildern, so man ein Bild
-anbettet, als die Heiden haben getan, die das für
-ihre Götter haben gehabt, Rat und Hilfe von ihnen
-erfordert, als ob das Holz oder Stein, ihnen helfen
-möchten, oder Kreaturen die dadurch bedeutet werden,
-als Suppitor und Siercules, also soll man
-diejenigen haben, dann es wäre Abgötterei. Es hat
-durch diese gemeine Christen, wie ich hoffe, die Bilder nie ge-
-segel gehapert ist. Einen Ausspruch hütet Inge-
-furt, Autro-
-nomie, 4. Ihr wollt fleißig hüten eurer Seelen.
+**Die achte Schlussrede**
+
+an keinen Ort, wo sie irgendeinen Anlass zur Verehrung gäben. Dazu ist die Klarheit von Gottes Wort an allen Orten so erschienen, dass sich an ihrer Beseitigung nur noch wenige ärgern.
+
+[Rand: Mit Kursive]
+
+**Theobald Huter**
+
+Der Anlauf [?] der christlichen Kirche, die Bilder zu beseitigen, ist in vergangener Zeit oft vorhanden gewesen; doch ist es immer nach der allgemeinen christlichen Kirche geblieben. Der Spruch, den heute Meister Franz gegen die Bildnisse angeführt hat, lautet: «Du sollst dir kein gegrabenes, geschnitztes Bild machen, auch kein Gleichnis dessen, was da im Himmel ist» usw. Wenn man den Schluss dieser Rede betrachtet, so löst er sich selbst auf, dass er nicht auf unsere Bilder geht, da er spricht: «Du wirst sie nicht anbeten.» Es müsste ein närrischer Mensch gewesen sein, der Holz oder Stein für seinen Gott gehalten und ihnen so göttliche Ehre erwiesen hätte; denn Anbeten gehört allein Gott. Zu merken ist bei den Bildern: Wenn man ein Bild anbetet, wie es die Heiden getan haben, die sie für ihre Götter gehalten und Rat und Hilfe von ihnen gefordert haben, als ob ihnen das Holz oder der Stein helfen könnten oder die Geschöpfe, die dadurch bezeichnet werden, wie Jupiter und Herkules: Auf diese Weise soll man keine haben, denn es wäre Abgötterei. Es hat auch, wie ich hoffe, kein Christ die Bilder je so gehalten usw. Der heute angeführte Spruch, Dtn 4: «Ihr sollt eure Seelen fleissig hüten.

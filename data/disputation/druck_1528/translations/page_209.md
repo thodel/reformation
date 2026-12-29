@@ -1,15 +1,7 @@
-Seite XCVII  
-Schlussrede.  
+# Seite 209
 
-Selig werden. Ich sage aber, dass der Glaube auch ein Werk sei. Johannes am … sprach die Jünger zu Christus:  
-Was werden wir tun, damit wir das Werk Gottes vollbringen? Antwort Jesus: Das ist das Werk Gottes, das ihr im Glauben, den er gesandt hat, welchem Glauben ihr nachfolgen müsst, das Werk.  
+selig werden könne. Ich sage aber, dass der Glaube auch ein Werk sei. Joh 6 sprachen die Jünger zu Christus: Was werden wir tun, damit wir die Werke Gottes vollbringen? Jesus antwortete: Das ist das Werk Gottes, dass ihr an den glaubt, den er gesandt hat. Diesem Glauben müssen die Werke nachfolgen. Joh 8 hat Christus gesprochen: Seid ihr Söhne Abrahams, so tut die Werke Abrahams. In Summa: So hat Christus, Mt 25, angezeigt, wie er am Letzten Gericht zu den Auserwählten Gottes sprechen werde: Kommt her, ihr Gebenedeiten meines Vaters, besitzt das Reich, das euch zugerichtet ist von Anfang der Welt. Mich [?] hat gehungert, und ihr habt mich gespeist usw.
 
-Johannes am VIII. sprach Christus: Sind ihr Söhne Abrahams, so tut die Werke Abrahams.  
+**Martin Bucer**
 
-In summa so hat Christus … (das hat am 25. angezeigt, wie er werden am letzten Gericht zu den … Gottes sprechen wird): Kommend hat er euch gesegnet, meines Vaters, besitzend das Reich, das euch zu richten ist von Anfang der Welt; dich hat er hungern lassen, und ihr habt mich gegeißelt.  
-
----
-
-Martinus Butzer.  
-
-Als der Johannes am … Kapitel. Das ist das Werk Gottes, das ihr im Glauben an den, den er gesandt hat. Es ist ein nachahmender Red, zu griechisch μίμησις, Latein *imitatio* genannt, als so etliche zusammen kamen und sprachen: Wollen wir nicht mit einem anderen Zeichen, und ein anderer sagt darauf, dass wir …
+Die Stelle Joh 6, das ist das Werk Gottes, dass ihr an den glaubt, den er gesandt hat, ist eine nachahmende Rede, auf Griechisch μίμησις, lateinisch imitatio genannt. Das ist, als wenn etliche zusammenkämen und sprächen: Wollen wir nicht miteinander zechen? Und ein anderer sagte darauf: Das wird unsere Zeche sein: Wir müssen schreiben oder etwas dergleichen tun. Da wäre Schreiben nicht Zechen, würde aber in nachahmender Rede so genannt. So hat es auch der Herr getan. Die Juden fragten nach Werken; von diesen wollte er sie zum Glauben ziehen und nennt nach ihrer Rede den Glauben ein Werk Gottes, das heisst ein Werk, das bei Gott gelten würde. Als hätte er gesagt: Ihr fragt nach Werken, damit ihr Gott gefallt; glaubtet ihr an mich, das wäre ein recht göttliches Werk und würde meinem himmlischen

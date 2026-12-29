@@ -1,34 +1,7 @@
 # Seite 726
 
-Mr
-310
-Die vierte Schlussrede
-Orden verachten weder dessen, in den er glaubt, denn
-er weiß, wem er geglaubt hat. Er wird auch Gott
-dem gelobt tun, die er von ihm nicht ernährt.
-Denn dieselben Gelübde können nicht von Gott in
-so üble Richtung oder von dem Bösen sein. Matthäus 5. Und fleht
-man Gott um Vergebung, so man ihn mit menschlichen
-Gesagten und Boten verehrt. Matthäus 15. Darum
-so fallen alle die Gelübde hin, die von den Menschen
-erdichtet sind, und bald der Glaube kämpft. Hie-
-bei soll man nicht verstehen, dass wir irgendeine Ehefrau,
-Versprechen, Verschreibung, Vereidigungen der welt-
-lichen Hand zu brechen vermeinen, sondern wir
-reden allein von den Gelübden, die man Gelübde der
-geistlichen nennt, die die Konsistenten halten an-
-treffen. 1. Timotheus 5. Ist anzusehen,
-von der Witwe, die den ersten Glauben gebrochen
-hatte, hat den Sinn, dass bei den Kirchen, da allein
-alle ganz verlassenen Witwen enthalten wurden,
-als die über sechzig Jahre waren ist, sich auch
-junge Witwen unterstünden zu weiden, und so
-als in die Enthaltung der Kirchen kamen, wurden
-der Jüngeren etliche erfunden, die Unkeuschheiten
-ent-
-oder verschütteten die Unterhaltung mit etwas
-Unzucht, und so das geschah, suchten sie die Flucht.
-Ein es ist wahr: Ich nahm einen Mann, so dass das Weib
-dies zum dickern Mal gesehen hätte, so verwar-
-nte die Kirche, und spricht, man gäbe sie nicht
-in die Unterhaltung der Kirchen aufzunehmen.
+**Die neunte Schlussrede**
+
+keinen anderen Orden bekennen als den dessen, an den er glaubt; denn er weiss, wem er geglaubt hat. Er wird auch Gott kein Gelübde tun, das dieser von ihm nicht fordert. Denn solche Gelübde können nicht von Gott sein, also sind sie von dem Bösen, Mt 5. Und man ehrt Gott vergeblich, wenn man ihn mit Gesetzen und Geboten von Menschen verehrt, Mt 15. Darum fallen alle Gelübde, die von den Menschen erdichtet sind, dahin, sobald der Glaube kommt. Dabei soll man nicht verstehen, dass wir irgendwelche Treue, Versprechen, Verschreibungen und Vereidigungen der weltlichen Hand brechen zu dürfen meinen. Sondern wir reden allein von den Gelübden, die man Gelübde der Geistlichen nennt und die das Gewissen betreffen sollten.
+
+Dass 1 Tim 5 angeführt ist, von der Witwe, die den ersten Glauben gebrochen hätte, hat diesen Sinn: Bei den Kirchen, wo allein alte, ganz verlassene Witwen unterhalten wurden, nämlich die, die über sechzig Jahre alt waren usw., versuchten auch junge Witwen, sich zu versorgen. Und wenn sie in den Unterhalt der Kirche kamen, wurden etliche der Jungen gefunden, die Unkeuschheit trieben oder sich den Unterhalt mit etwas Unzucht verscherzten. Und wenn das geschah, suchten sie die Ausflucht: Ei, es ist besser, ich nehme einen Mann. Als Paulus das mehrmals gesehen hatte, warnte er die Kirchen und spricht, man solle sie nicht in den Unterhalt der Kirche aufnehmen.

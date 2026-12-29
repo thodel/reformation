@@ -1,8 +1,5 @@
 # Seite 661
 
-Die vierte Blutrede.
-Ich bin bereit, vor dieser Gemeinde Gottes Antwort
-zu geben, will mich auch hiermit öffentlich erklärt
-und bezeugt haben, und hoffe, ich habe vor allen frommen
-Christen, wie es einem christlichen Prediger gebührt, ge-
-handelt.
+**Die sechste Schlussrede**
+
+ich bereit, ihm vor dieser Gemeinde Gottes Antwort zu geben. Ich will das auch hier öffentlich protestiert und bezeugt haben und hoffe, ich habe vor allen frommen Christen gehandelt, wie es einem christlichen Prediger gebührt.

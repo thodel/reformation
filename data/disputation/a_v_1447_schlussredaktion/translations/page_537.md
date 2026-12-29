@@ -1,35 +1,3 @@
 # Seite 537
 
-**Übersetzung:**
-
-zuerst:
-Ist es das, dass wir sollen, solch eine Wohltat des
-Leidens, mit christlicher Teilnahme am Nachtmahl
-bis zu und der Welt, zu halten und nicht unterlassen?
-Denn Christus im Fleisch das Äußerliche auf uns
-sichtbarer Weise abgelegt hat und ausgeschlagen hat, sondern
-sollen die Pförtner am Eigenen Ort, wie auch
-Apostelgeschichte 1, von einer herrlichen gefallenden
-Zukunft und sichtbarer Verheißung verstanden
-werden.
-Als ein Richten der lebenden und
-toten, so er doch sagt, Matthäus am letzten Kapitel:
-Ich bin bei euch bis zu und ans Ende der Welt.
-Dagegen aber, die er straft, (Johannes?) Die
-Armen habt ihr allweg bei euch, mich werdet
-ihr aber nicht allweg haben.
-Ist also zu verstehen,
-wie solches entstanden ist. Paulus II. Exempel: zum Chorm:
-am V. Kapitel.
-und so wir jene Exempel
-erkennen, tun wir doch solches nicht nach
-dem Fleiß,
-welches allein auf die
-äußerliche, sichtbare Anwesenheit zu verstehen
-ist.
-Denn obwohl wir Christus seiner nach
-gemeinem Glauben, unseren Mitbruder im Fleisch,
-gelitten haben und uns erlöst, bekennen. Also
-wird er nicht mehr bei uns verächtlich beiwohnen,
-sondern wird kommen, das ist sich eröffnen in
-der Herrlichkeit seines Vaters mit seinen Engeln.
+ist, dass wir nicht unterlassen sollen, solche Wohltat seines Leidens mit christlicher Haltung des Nachtmahls bis zum Ende der Welt zu begehen. Denn Christus hat sich selbst das Erdreich auf unsichtbare Weise nicht versagt, sondern die Worte an dieser Stelle sollen, wie auch Apg 1, von einer herrlichen, gewaltigen Ankunft und sichtbaren Offenbarung verstanden werden, als ein Richter der Lebendigen und Toten; da er doch sagt, Mt im letzten Kapitel: «Ich bin bei euch bis an das Ende der Welt.» Dagegen meldet aber die Schrift: «Die Armen habt ihr allezeit bei euch, mich aber werdet ihr nicht allezeit haben.» Das ist also so zu verstehen, wie es Paulus entscheidet, 2 Kor 5: «Und wenn wir Jesus erkennen, tun wir solches doch nicht nach dem Fleisch.» Dies ist allein auf das äusserliche, sichtbare Beiwohnen zu verstehen. Denn wir bekennen ja sonst nach dem gemeinsamen Glauben, dass Christus, unser Mitbruder, im Fleisch gelitten und uns erlöst hat. So wird er nicht mehr in verachteter Gestalt bei uns wohnen, sondern wird kommen, das heisst sich offenbaren in der Herrlichkeit seines Vaters mit seinen Engeln,

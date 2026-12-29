@@ -1,0 +1,7 @@
+# Seite 358
+
+Dazu: Die aber den Leib Christi geistlich geniessen, was doch ein ganz anderes Essen ist, als es das leibliche wäre, von dem sie sagen, die hat Gott würdig gemacht. Daraus folgt nun, dass würdig essen nichts anderes ist, als mit rechtem Glauben herzukommen, unwürdig essen aber nichts anderes, als ohne Glauben herzukommen. Nun wird aber einzig der Glaube gefordert, nicht zu glauben, dass Fleisch und Blut da leiblich gegessen werde (denn es ist genügend erstritten, dass wir dafür kein verheissendes Gotteswort haben), sondern zu glauben, dass der lebendige Sohn Gottes uns mit seinem Tod erlöst habe.
+
+Es folgt weiter in den Worten des Paulus: «Der wird schuldig am Leib und Blut des Herrn.» Nicht an denen, die er unwürdig gegessen habe, sondern an denen, auf die zu vertrauen er fälschlich vorgegeben hat. Das heisst, er will nicht sagen, dass man an dem gegessenen Leib schuldig werde, sondern den, der nicht glaubt, dass er uns mit seinem Leib und Blut erlöst und gesäubert hat, auch nicht auf den Sohn Gottes vertraut und aber zu der Kirche geht, die solches Vertrauen und solchen Glauben bekennt, und er ist aber nicht ein Gläubiger noch Vertrauender.
+
+Wie wenn einer ein äusseres Zeichen seiner Herren von Bern trägt und aber inwendig dem Volk von Bern nicht Treue hält: So wird gesagt, er sei schuldig an denen von Bern, obgleich er sie nicht hat umbringen können. Oder wenn einer das Zeichen der Herren von Bern verunehrt, hineinschlägt oder sticht, so hat er nicht die von Bern geschlagen

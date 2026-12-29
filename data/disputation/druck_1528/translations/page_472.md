@@ -1,34 +1,7 @@
-Seite [CCXXVIII]  
-Die nützte  
-Zwingly.  
+# Seite 472
 
-Ananias hat betrogen und sein Gelübde gebrochen,  
-da er kein Gelübde geben hat. Die Reinheit wird niemandem  
-abgeschlagen, Christus selbst verneint das, denn er spricht:  
-Matth. xix. Es ist nicht jedermann fähig, das ist der Reinigkeit.  
-Dass uns Gott nicht versuchen lasse oder angefochten werden,  
-über das wir vermögen, 1 Kor. x. dient uns, dass uns Gott nicht zwingt,  
-zu Dingen, die uns nicht gegeben sind; sonst zeigt er ganz und gar  
-einen Ausgang, durch den wir tragen können: darum hat er die Ehe  
-gegeben, damit niemand in der Brust zu viel fürchtet, dass er werde.  
+**Zwingli**
 
-Der eine soll sich selbst vor Erinnern sollen lassen; wir lassen nach  
-in der Geschäft des Evangeliums und in allen anstehenden Dingen:  
-das aber diese Erinnerung, darum die Freiheit der Ehe beschließt,  
-das ist nicht, dass wir vorher gehört haben. 1 Kor. vii  
+Ananias hat betrogen und sein [?] Gelübde gebrochen; denn er hat kein Gelübde getan. Dass die Reinheit niemandem abgeschlagen werde, verneint Christus selbst, da er spricht Mt 19: «Es ist nicht jedermann dessen fähig», das heisst: der Reinheit. Dass uns Gott nicht über unser Vermögen versuchen oder anfechten lasse, 1 Kor 10, dient uns. Denn Gott will uns nicht zu Dingen zwingen, die uns nicht gegeben sind, sondern er zeigt allezeit einen Ausgang, durch den wir es ertragen können. Darum hat er die Ehe gegeben, dass niemand in der Brunst zu sehr versucht werde. Dass einer sich selbst zuvor bedenken solle, geben wir zu in den Geschäften des Evangeliums und in allen Dingen, die man anfängt. Dass aber dieses Bedenken darum die Freiheit der Ehe ausschliesse, das ist nicht so; denn wir haben zuvor gehört, 1 Kor 7, dass denen, die gebrannt werden, erlaubt ist zu freien oder zu ehelichen, und hierin ist kein Geschlecht der Menschen ausgenommen. Nun soll ein jedes Gesetz, wenn es allgemein dasteht, auch allgemein verstanden werden.
 
-Dass denen, die geboren werden, erlaubt ist, zu freyen oder zu  
-Eiligen, und das ist kein Geschlecht der Menschen übernommen. Nun  
-soll ein gleicher Satz sein, so wie es in der Gemeinde Stadt auch in  
-der Gemeinde verstanden werden soll. Demnach so verwundert uns sehr,  
-dass angezogen wird, es möge im Neuen Testament nicht bewahrt werden,  
-dass ein Priester einen Wein nehmen kann.  
-
-So doch der heilige Paulus 2 Thess. ii zu Titus. So offenbar sagt er  
-und in Geschichte am xxvj. Kap. gelassen wird von Philippus, dass er  
-vier Töchter hatte, die gelehrt wurden: da wir gewiss sehen, dass die  
-Töchter nicht von Hören müssen geboren sein, sonst Eilige.  
-
-Zimpt aber dem, der einen Wein hat, ein Bischof zu sein; so zimpt auch  
-dem, der einen Wein hat, ein Bischof zu werden: zimpt auch widerum ein  
-Bischof zu sein, der einen Wein hat; so zimpt auch der Bischof so…
+Ferner verwundert uns sehr, dass vorgebracht wird, es könne im Neuen Testament nicht bewiesen werden, dass ein Priester eine Frau nehmen könne. Der heilige Paulus sagt doch 1 Tim 3 und Tit 1 solches so offenbar, und in der Apostelgeschichte 21 wird von Philippus gelesen, dass er vier Töchter hatte, die gelehrt waren. Da sehen wir gewiss, dass die Töchter nicht aus Hurerei geboren sein mussten, sondern ehelich. Geziemt es aber dem, der eine Frau hat, ein Bischof zu sein, so geziemt es auch dem, der eine Frau hat, ein Bischof zu werden. Geziemt es auch umgekehrt einem, ein Bischof zu sein, der eine Frau hat, so geziemt es auch dem Bischof,

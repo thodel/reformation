@@ -1,0 +1,5 @@
+# Seite 695
+
+man unter dem Alter den Ernst, die Treue und die Reife der Gottesfurcht und der Sitten versteht. Sonst ist das Bischofsamt nicht an das Alter gebunden. Wir wollen hiermit in keiner Weise einer frechen Jugend das Wort geredet haben.
+
+Dass es zu jener Zeit keine gelehrten Jungen gegeben habe, wird uns so vorgehalten, als meine der Schulmeister, man müsse nun Junge zu Bischöfen machen, wie man es bisher mit den Pfaffen gehalten hat. Es ist aber zu jener Zeit, wie man in allen Geschichten findet, bei jungen und alten Bischöfen grössere Lehre und grösseres Wissen gewesen als seither je. Dass das Licht der Bischöfe vor den Menschen leuchten soll, erkennen wir an; dass die Jungen das Licht leichter verfehlen als die Alten, geben wir ebenfalls zu. Das dient aber nicht dazu, dass der Bischof darum keine Frau haben solle. Sondern er sei jung oder alt: Wenn er die bischöflichen Sitten oder Gaben hat, kann er dazu erwählt werden. Hierin aber schützt den Bischof, er sei jung oder alt, vor allem Argwohn, dass er eine eigene Frau hat. So lasst uns nicht klüger sein als Gott! Und da dieser die Ehe den Bischöfen erlaubt, so binde

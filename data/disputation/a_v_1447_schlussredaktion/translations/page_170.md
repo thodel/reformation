@@ -1,34 +1,9 @@
 # Seite 170
 
-1691
-Ehegen
-66
-Das letzte Schlusswort
-niemand sagen [kann] in der Wahrheit, denn der Herr Jesus
-dann durch einen heiligen Geist, In der ersten
-Epistel an die Korinther am 12. Kapitel: Deshalb
-ahne [oder erahne], wie schwerwiegend das sein mag. Wer
-schon so viel erlangt hat, dass er unseren
-„singen [Vermutlich ein Kommentar, der nicht direkt zum Text gehört]
-Herrn Jesus für [sich], unseren Erlöser, erkennt und
-glaubt hat, der ist von [Gottes] Kraft geboren, mag zum
-Tod meiner Sünden [stehen] und hat das ewige Leben.
-Dass aber weiterhin die Provinzial-Synode (Comitia)
-in Sachen des Glaubens (wie sie den Glauben ver-
-standen) sich unterstanden hat, ein heftiges Gebaren, will
-sich
-auf Ersmal im Weiteren darauf sagen [beziehen], Darin
-dass sich das Widerspiel gefunden hat nun in
-der nächsten Comitia (Zusammenkunft), das Konzil, das für ein
-verderbliches Ketzer[tum] erkannt hat, sollten, dass ein
-gemeines Konzil anders wäre als der Papst, sie welches
-Doch als eine heilsame Wahrheit, beide Zusammenkünfte
-zu Konstanz und Dasell, gehalten, erkannt haben,
-und zum Beschluss so hat der Pronunciat
-mit gar ernstlichen Worten eine gemeine Botschaft von
-Bern ermahnt von gemeiner christlicher
-Kirche in Zu Gründen, eben dasselbige lieben
-frommen Christen, von Derum ermahnen auch wir
-Abt.
-und auf ein rechtes Verständnis, durch den Herren
-und über eine Wohlfahrt allein vermerkt.
+**Die erste Schlussrede**
+
+niemand in der Wahrheit sagen «der Herr Jesus» als durch den Heiligen Geist, 1 Kor 12. Deshalb, er habe geirrt, wie schwer das sein mag: Wer je von Gott so viel erlangt hat, dass er unseren Herrn Jesus als seinen Erlöser erkennt und geglaubt hat, der ist aus Gott geboren, kann nimmermehr zum Tode sündigen und hat das ewige Leben.
+
+Dass aber weiter der Provinzial unternommen hat, seine Konzilien in Sachen des Glaubens (wie sie den Glauben verstanden) als einhellig zu erweisen, darauf will ich für diesmal nichts weiter sagen, als dass sich das Gegenteil gefunden hat, nun im letzten römischen Konzil, das es für eine verderbliche Ketzerei erkannt hat, zu halten, dass ein allgemeines Konzil über dem Papst sei, was doch die beiden Konzilien, zu Konstanz und Basel gehalten, als eine heilsame Wahrheit erkannt haben.
+
+Nun zum Beschluss: Der Provinzial hat mit gar ernstlichen Worten eine Gemeinde Gottes von Bern ermahnt, sich nicht von der allgemeinen christlichen Kirche abzusondern. Eben zu demselben, liebe, fromme Christen von Bern, ermahnen auch wir euch, aber mit einem rechten Verständnis. Um des Herrn und eurer eigenen Wohlfahrt willen merkt allein,

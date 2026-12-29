@@ -1,18 +1,3 @@
-Seite 32  
-XXXII Die Änderung  
+# Seite 188
 
-für eine gemeine Versammlung der Gläubigen, die sie sei in der Welt, wo sie wolle, oder wie von mancherlei Mal angezeigt ist, in einer jedweden besonderen Gemeinde; so ist doch noch über deiner der Antworten dargelegt, dass das Wort und die Verheißung Christi nicht von solchen Zeiten her haben, als die Christlichkeit gestanden ist, geleistet werden.  
-
-Allein dadurch, das so vorher offenlich in der Schrift begriffen ist, ob schon Gesetze sind, etliche Zeit, darauf man festhalten soll, nicht fleischlich essen soll, sich von hohen Zeiten und solchen Dingen enthalten soll, die Sünder strafen soll, etc.  
-
-So sind doch die Selbigen alle in der Gemeinde in der Schrift gegründet; mein aber, dass er nicht würde darbringen, dass die heilige christliche Kirche solches von besonderen Zeiten, um der Ordnung willen, zu erhalten wünscht, und von der fräßen Übertreter wegen nicht hat setzen können, in den Konzilien, die da anzeigen die gemeine Christlichkeit, durch eigene Verordnungen, böse Schaffungen oder Gesetze, die weltlich oberkeiten, so doch die Oberkeit und besonders dem Konzil zustande kommt, dass sie ihr untertan sind, nicht allein mit Liebe, sondern auch durch Furcht und Strafen zu einem ordentlichen Leben; und das bewahre ich durch Paulus in der ersten zu Timotheus, Kapitel 1, Vers 9: „Sündig vor allen Menschen.“  
-
-Sie sagen, das sei die von Gott lebende, die Strafe für den Menschen, damit die andern Furcht haben; das Gleiche ist auch von Paulus angezogen worden, in der Epistel an die Korinther.  
-
-Wand ich das, dass ich zu euch komme, in die Rütten, oder in dem Geiste der Güte.  
-
-Matthäus XVIII.  
-
-Wenn die Kirche nicht hört, soll dir das sein als ein Heiden und als ein offener Sünder oder Zollner, über das Volk, dass die heilige christliche Kirche oder ein jeder christliche Mensch gebunden ist; die Kirchensätze und Gebote zu erhalten.  
-
-Martinus
+für eine allgemeine Versammlung der Gläubigen, sie sei in der Welt, wo sie wolle, oder, wie zuvor manches Mal angezeigt ist, in einer jeden besonderen Gemeinde: so ist doch noch aus keiner der Antworten dargetan, dass das Wort und die Verheissung Christi von so viel Zeiten her, wie die Christenheit bestanden hat, nur durch das habe erfüllt werden können, was vorher offen in der Schrift begriffen ist. Obschon es Gesetze sind, dass man zu etlichen Zeiten fasten soll, nicht Fleisch essen soll, sich von Hochzeiten und solchen Dingen enthalten soll, die Sünder strafen soll usw. und desgleichen, so sind doch diese alle insgemein in der Schrift gegründet. Ich meine aber, dass er nicht darlegen werde, dass die heilige christliche Kirche nicht habe setzen können, solches zu besonderen Zeiten zu halten um der Ordnung willen und der frevelhaften Übertreter wegen, in den Konzilien, die da die allgemeine Christenheit anzeigen, durch eigens verordnete Botschaften oder gesetzte, erwählte Obrigkeiten; da es doch der Obrigkeit und besonders dem Konzil zusteht, dass sie ihre Untertanen nicht allein mit Liebe, sondern auch durch Furcht und Strafen zu einem ordentlichen Leben treiben könne. Und das beweise ich durch Paulus 1 Tim 5: «Peccantem coram omnibus argue» (Den, der sündigt, weise vor allen zurecht): Die da sündigen, das sind die, die unordentlich leben, die strafe vor jedermann, damit die anderen Furcht haben. Dergleichen ist auch zuvor angeführt worden durch Paulus, Kor: «Wollt ihr, dass ich zu euch komme in der Rute usw. oder in dem Geist der Güte?» Mt 18: «Der die Kirche nicht hört, der soll dir sein wie ein Heide und wie ein offener Sünder oder Zöllner.» Aus dem folgt, dass die heilige christliche Kirche oder ein jeder christliche Mensch gebunden ist, die Satzungen und Gebote der Kirche zu halten.

@@ -1,33 +1,5 @@
 # Seite 155
 
-Domit
-Verdienstlich „Im Predigerorden, Aufenthalt,
-eine Zeitlang Aufenthalt.
-Dass sie vor-
-geben, samt Dominikus, Gabe von unserer
-lieben Frauen erlangt, dass kein Prediger-
-mönch jemals verdammt werde.
-Findet man in Gedankenbüchern,
-dass
-Sankt Franziskus sicherlich alle Barfüßer aus
-dem Fegefeuer nehme. Sind das in großem
-Vorteil und Absonderung von gemeinen
-Gläubigen und wahrem christlichen Glauben.
-Um kurzer willen lasse ich es vollenden, sol-
-cher Stücke, etwa manches, auch dem Pro-
-vinzial wohl bekannt.
-Wir machen Bitten
-und alles Gutes, liebe Schrift allen gleich-
-gläubigen gänzlich gemein.
-Mit Lugend
-zwei die seiende, die Kot weder verbrennen
-anrichten. Dann wir je im Jeverangevurten
-haben, was andere thorechus oder böse Leut
-fürnehmen.
-Dass aber der Pro-
-nabl. (Abkürzung unklar) (vss.) (Abkürzung unklar) Dem das Gesetz sündert, so die
-Wahrheit des Evangelium auf den Blau
-wieder kommen ist, sich viel Sekten erheben
-vernehmen. (weeke.) (Bedeutung unklar) Das heilige Evangelium, so
-Nutz dann wäre Einigkeit und Rechtschaffenheit.
-10
+grösseren Teil damit im Predigerorden festgehalten, auch mich eine Zeit lang festgehalten [?], indem sie vorgeben, Sankt Dominikus habe von unserer lieben Frau erlangt, dass kein Predigermönch ewig verdammt werde? So findet man in gedruckten Büchern, dass Sankt Franziskus jährlich alle Barfüsser aus dem Fegfeuer nehme. Sind das nicht grosse Vorteile und eine Absonderung von den gemeinen Gläubigen und dem wahren christlichen Glauben? Um der Kürze willen lasse ich es fallen; solcher Stücke gibt es manche, auch dem Provinzial wohl bekannt. Wir machen Gott und alles Gute, laut der Schrift, allen Gläubigen gänzlich gemein. Nun schaut, wer die sind, die Rotten oder Sekten anrichten. Denn wir haben ja nicht zu verantworten, was andere törichte oder böse Leute vornehmen.
+
+Dass aber der Provinzial daraus, dass jetzt, da die Wahrheit des Evangeliums wieder auf den Plan gekommen ist, sich viele Sekten erheben, gern das heilige Evangelium, das nichts als wahre Einigkeit und

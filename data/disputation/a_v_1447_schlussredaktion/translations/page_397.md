@@ -1,28 +1,3 @@
 # Seite 397
 
-# Ihnen bedeutet
-oder Osterlamm mit den Zeremonien und
-Sakramenten des neuen Gesetzes, als da ist die
-Taufe und das Herrenabendmahl, wo man Moses
-mit Christus vergleicht, da ist die Figur des Öls
-weit von dem, was da bedeutet wird, so weit
-der Schatten und das Licht. Wo man aber
-einen Terminus gegen den anderen heftet, da findet
-man gar nach gleiche Bedeutung. Es hat die
-Beständigung eine innerliche Beschindung. In dem
-Geist zum Römerbrief am 2. Kapitel: So bedeutet uns
-die äußerliche Taufe die Taufe im Geist. Nun
-seht zu, dem Verstand nach, dass die zwei
-weit voneinander sind, bestätigt werden
-im Geist und gefestigt werden im Geist, also
-auch, dass die Alten besessen haben, das Oster-
-lamm und haben und haben gewartet des
-Lämmleins, das mit seinem Blut hat sollen hinwegnehmen, die Sünden der Welt, und so wir des
-Herren Abendmahl halten mit Danksagung,
-dass solches Lämmlein für uns geopfert worden,
-so werden wir in gleichem Glauben
-gefunden zu Beschluss. Jetzt, da mein Herr
-Pfarrer sich lieber lassen finden will bei dem
-Agathias denn bei Lukas, vermeinte ich,
-er solle einen klareren Spruch lieber zur Hand
-nehmen. Matthäus spricht mit wenigen Worten.
+oder Osterlamm, mit den Zeremonien und Sakramenten des neuen Gesetzes, wie Taufe und Nachtmahl des Herrn, verglichen werden. Wo man Mose mit Christus vergleicht, da ist die Figur so weit von dem entfernt, was da bedeutet wird, wie der Schatten vom Licht. Wo man aber eine Zeremonie gegen die andere hält, da findet man beinahe gleiche Bedeutung. Die Beschneidung hat ihnen eine innerliche Beschneidung im Geist bedeutet, Röm 2. So bedeutet uns die äusserliche Taufe die Taufe im Geist. Nun seht zu, dass die zwei dem Sinn nach nicht weit voneinander sind: im Geist beschnitten werden und im Geist getauft werden. Ebenso auch, dass die Alten das Osterlamm gegessen und auf das Lämmlein gewartet haben, das mit seinem Blut die Sünde der Welt hinwegnehmen sollte. Und wenn wir das Nachtmahl des Herrn halten mit Danksagung, dass solches Lämmlein für uns geopfert worden ist, so werden wir im gleichen Glauben erfunden. Zum Beschluss jetzt: Dass mein Herr Pfarrer sich lieber bei Matthäus als bei Lukas finden lassen will: Ich meinte, er sollte viel lieber einen klareren Spruch zuhanden nehmen. Matthäus spricht mit wenigen Worten:

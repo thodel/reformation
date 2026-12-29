@@ -181,6 +181,10 @@ def build(witness: str, out_dir: Path) -> dict[str, Any]:
             "sims": {str(k): round(v, 4) for k, v in sims.items()}}
 
 
+# Was Menschen oder Modelle zu einem Abschnitt schreiben; ein Neulauf behält es.
+TEXT_COLUMNS = ("title", "summary", "speakers", "bible")
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="Propose chapter-scale segments")
     parser.add_argument("--witness", default="druck_1528")
@@ -195,30 +199,25 @@ def main() -> int:
     # Carry forward anything a human wrote. Re-running previously discarded all
     # 83 titles and summaries without warning, which would have thrown away
     # work this table exists to hold.
-    previous: dict[tuple[int, int], tuple[str, str]] = {}
+    previous: dict[tuple[int, int], dict[str, str]] = {}
     if table.exists():
         with table.open(encoding="utf-8") as fh:
-            old = list(csv.reader(fh, delimiter="\t"))
-        if old:
-            head = old[0]
-            fp, lp = head.index("first_page"), head.index("last_page")
-            ti, su = head.index("title"), head.index("summary")
-            for row in old[1:]:
-                if len(row) > su:
-                    previous[(int(row[fp]), int(row[lp]))] = (row[ti], row[su])
+            for row in csv.DictReader(fh, delimiter="\t"):
+                previous[(int(row["first_page"]), int(row["last_page"]))] = row
     carried = 0
     for seg in segments:
         prior = previous.get((seg["first_page"], seg["last_page"]))
-        if prior and prior[0]:
-            seg["title"], seg["summary"] = prior
+        if prior and prior["title"]:
+            for name in TEXT_COLUMNS:
+                seg[name] = prior.get(name) or ""
             carried += 1
 
     with table.open("w", encoding="utf-8", newline="") as fh:
         writer = csv.writer(fh, delimiter="\t", quoting=csv.QUOTE_MINIMAL)
-        writer.writerow(["segment", "thesis", "first_page", "last_page", "pages", "title", "summary"])
+        writer.writerow(["segment", "thesis", "first_page", "last_page", "pages", *TEXT_COLUMNS])
         for s in segments:
-            writer.writerow([s["segment"], s["thesis"], s["first_page"],
-                             s["last_page"], s["pages"], s["title"], s["summary"]])
+            writer.writerow([s["segment"], s["thesis"], s["first_page"], s["last_page"], s["pages"],
+                             *(s.get(name, "") for name in TEXT_COLUMNS)])
 
     (OUT_DIR / f"{args.witness}_segments.json").write_text(
         json.dumps({"witness": args.witness, "segments": segments},

@@ -1,17 +1,21 @@
-Seite [X]  
-Die sechste  
+# Seite 422
 
-**Buchstab.**  
-Die Schrift, die durch mich eingeführt wird, lasse ich beim bloßen Text, ohne alle Glossen zu belassen.  
+**Buchstab**
 
-**Ecolampadius.**  
-So bitten wir einen eigentlichen christlichen Leser, dass er die Schrift mit Verstand lese und wandle, worauf die Propheten reden.  
+Die durch mich angeführte Schrift lasse ich beim blossen Text, ohne jede Glosse, bleiben.
 
-**Buchstab.**  
-Wir möchten noch die Kundschaft von Tobit, Baruch, Makkabäer und Apokalypse haben; so lässt man es uns nicht zu.  
+**Oekolampad**
 
-**Ecolampadius.**  
-Der Schultheiß soll wissen, dass die Bücher, die nach der Bibel zusammen gesetzt sind, einen Unterschied haben und nicht gleiches Gewicht besitzen. Erstlich sind Bücher dazu verordnet, wo man vom Glauben reden will, dass man sich dazu passend anziehen kann. Gegen die Widersprecher, die genannt werden Kanoniker, sollen sie uns als Regel oder Richtlinie in der Sache des Glaubens dienen, und deren Bücher werden einander abgelegt. Andere Bücher werden gelassen, weil sie entweder ein gutes Beispiel oder auch Ermahnung enthalten, aber doch nicht solche Ansichten besitzen, wo man vom Glauben handeln will. Von solchen Büchern soll man Kundschaft nehmen. Man nennt sie Apokryphen, und darum hat sich der Schultheiß nur zu beklagen.  
+So bitten wir einen jeden christlichen Leser, dass er die Schrift mit Verstand lese und darauf achte, wovon die Propheten reden.
 
-**Buchstab.**  
-Doch wir Christen sind, so die christliche Kirche braucht, und so wir von dem Selbigen …
+**Buchstab**
+
+Wir könnten noch Zeugnis haben aus Tobias, Baruch, den Makkabäern und der Apokalypse, aber man lässt es uns nicht zu.
+
+**Oekolampad**
+
+Der Schulmeister sollte wissen, dass die Bücher, die in der Bibel zusammengestellt sind, einen Unterschied haben und nicht gleiches Gewicht besitzen. Zum einen sind da Bücher, die dazu bestimmt sind, dass man, wo man vom Glauben reden will, aus ihnen Zeugnis gegen die Widersacher anführt. Sie werden Canonici genannt, weil sie uns in Sachen des Glaubens eine Regel oder ein Richtscheit sein sollen. Von diesen Büchern wird ihnen keines abgeschlagen. Andere Bücher werden gelesen, weil sie entweder gute Beispiele oder auch Ermahnung enthalten, aber doch nicht von solchem Ansehen sind, dass man, wo man vom Glauben handeln will, aus solchen Büchern Zeugnis nehmen soll. Die nennt man Apokryphen, und darum hat sich der Schulmeister über nichts zu beklagen.
+
+**Buchstab**
+
+Weil wir Christen sind, […] die die christliche Kirche gebraucht, und wenn wir von der

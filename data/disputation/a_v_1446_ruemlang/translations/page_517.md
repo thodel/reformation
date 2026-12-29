@@ -1,0 +1,7 @@
+# Seite 517
+
+**Hier folgt, was gegen die achte Schlussrede verhandelt worden ist**
+
+**M. Franz**
+
+Bilder machen zur Verehrung ist gegen Gottes Wort des Neuen und Alten Testaments. Deshalb sind sie, wo sie mit der Gefahr der Verehrung aufgestellt sind, abzutun. Ex 20: Du sollst dir kein Bild machen noch irgendein Gleichnis, weder dessen, was oben im Himmel, noch dessen, was unten auf Erden, noch dessen, was im Wasser unter der Erde ist. Bete sie nicht an und knie vor ihnen nicht usw. Dtn 4: Bewahrt eure Seelen, ihr habt kein Gleichnis gesehen an dem Tag, als der Herr mit euch auf dem Berg Horeb geredet hat. 1 Kor 6: Die den Abgöttern dienen, werden das Reich Gottes nicht besitzen. 1 Kor 10: Flieht vor dem Dienst der Abgötter. Christus Jesus hat uns auch gelehrt, was wir ihm Gutes tun wollen, dass wir das unserem Nächsten tun, Mt 25. Von Gott kann und vermag man doch kein Bild zu machen; die Menschheit Christi soll in unseren Nächsten angeschaut und verehrt werden, Mt 15, wie eben hier angeführt. Und Paulus ermahnt uns auch, Röm 12, dass einer dem anderen mit Ehrerbietung zuvorkomme. Da nun gegen das klare Wort Gottes und gegen die Lehre Christi und der Apostel mit so grossen Kosten allenthalben Götzen aufgerichtet sind, vor denen man Gott und die verstorbenen Heiligen verehrt hat, weswegen man die lebenden Heiligen hier auf Erden für nichts geachtet hat, haben wir die vorgesetzte Schlussrede gepredigt.

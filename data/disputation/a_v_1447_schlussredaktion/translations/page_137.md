@@ -1,30 +1,3 @@
 # Seite 137
 
-Warmd (Einleitung/Überschrift - Sinn unklar)
-Zerrüttungen und Sekten stiften in der
-Christenheit Unruhe und sorgen dafür, dass
-so etwas bei ihnen nicht gefunden wird, weil sie alle Christus
-Jesus predigen, und bei ihnen kein Weib
-noch kein Mann / Knecht höhergestellt ist,
-sondern sie sind alle eins im Herrn. Hingegen
-bei unserer Kirche, da werden viele Rotteien
-gefunden. Manchen geistlichen und weltlichen
-Priester und Laien vielerlei Orden, Bar-
-füßer, Prediger und Meßner, die auch ein-
-ander tadeln, hassen. Erachtet er
-Kreuzige es bei ihm selber.
-Was aber Freund-
-schaft und liebe Zwistigkeiten untereinander sind,
-sofern sie wider einander
-schreiben, dergleichen doch kein Orden wider
-den anderen je geschrieben hat/ Er will uns
-gleich-
-noch vorlegen, dass schon, herkömmliche Orden,
-in der Christenheit, dass dieselben nicht
-einen Christus bekennen, nicht einen Christus
-predigen, nicht an einen Christus glauben,
-was doch weit von der Wahrheit ist, wie
-geben ihm auch gar nicht nach, ob wir schon
-alle gleich allesamt / Als dann die göttliche
-Wahrheit ist, alle eins im Herrn sind, das
-doch darum im geistlichen oder weltlichen sind
+Zertrennungen und Sekten in der Christenheit machen, und hervorzieht, dass solches bei ihnen nicht gefunden werde, denn sie predigten allein Christus Jesus, und es sei bei ihnen keine Frau und kein Mann, kein Herr und kein Knecht, sondern sie seien alle eins im Herrn; hingegen bei unserer Kirche, da würden viele Rottungen gefunden, nämlich Geistliche und Weltliche, Priester und Laien, mancherlei Orden, Barfüsser, Prediger und Augustiner, die auch einander tödlich hassten: Da erachte ich, er wisse es bei sich selbst. Was für Freundschaft und Liebe aber zwischen ihnen selbst seien, das zeigen ihre Schriften an, die sie gegeneinander schreiben, dergleichen doch kein Orden je gegen den anderen geschrieben hat. Er wollte uns auch gern zuschreiben, dass, wenn es schon gleich zerteilte Orden in der Christenheit gibt, diese nicht einen Christus bekennten, nicht einen Christus predigten, nicht an einen Christus glaubten. Das ist doch weit von der Wahrheit. Wir geben ihm auch gar nicht nach, dass, wenn wir schon alle gleich allesamt, wie denn die göttliche Wahrheit ist, eins im Herrn sind, es doch darum nicht Geistliche oder Weltliche gebe,

@@ -1,34 +1,3 @@
 # Seite 519
 
-#
-fundiert/gefunden
-„Gast"
-sondern, so ihr den Heiligen empfangt, werdet ihr
-richtig erkennen, ja lernen, wie alle Genug-
-samkeit, wie aller Trost und Stärkung und das wahre Leben
-stehen in dem Vertrauen in Christum. Das war schnell
-und lehrte sie dann weiter, wie solche
-Brot
-Ernährung und Speisung bestehe. Nämlich so ihnen gegeben
-wird der Geist, von dem Geist, Dienst, der da Leben gibt.
-Weil sie noch an der Person
-hafteten, machte
-Christi leibliche Sachen, wurden sie viel von der
-Erkenntnis und Trost des Geistes gehindert, wie
-unser Herr zu ihnen selbst sagt, bei diesem Evangelium,
-Kapitel 16: Es sei denn, dass ich hinweg gehe, ganz
-so kommt der Tröster, der Heilige Geist, nicht. Mein
-Geist ist der, der lebendig macht, der Geist
-der von Christo gesandt wird und steht hier lebendiges
-machen. Es steht nicht verständlich machen, wie wohl
-es eines Geistes Wirkung ist, und folgt hernach
-dass Fleisches ist nichtig und setzt noch ein kurzes
-Wörtlein obendrauf und bestreitet die Verneinung, alls.
-Zweifelt er sagen ja ganz nicht nütze, das dann zeigen stehende
-ist nach Erforschung der gegenwärtigen Materie von
-der wir jetzt reden, es sei weit von uns. Das
-wir das würdig tun flehen, sonst unnütz nannten.
-Wer also, wie es der Herr selbst geredet hat, sprechen
-wir, dass es nötig sei, dann es mit dazu verordnet
-und werden also des Willens Gottes ver-
-sichern.
+sondern wenn ihr den Heiligen Geist empfangt, werdet ihr reichlich erkennen, ja auch andere lehren, wie alles Genügen, wie aller Trost und alle Sättigung und das wahre Leben im Vertrauen auf Christus steht, das wahre Himmelsbrot. Und er lehrt sie dann weiter, wie solche Sättigung und Speisung geschehe, nämlich wenn ihnen der Geist gegeben werde. Denn der Geist ist es, der da lebendig macht. Solange sie noch die Person Christi leiblich sahen, wurden sie sehr an der Erkenntnis und Tröstung des Geistes gehindert, wie auch der Herr selbst zu ihnen sagt, bei diesem Evangelisten, Kap. 16: «Es sei denn, dass ich hinweggehe, so kommt der Tröster, der Heilige Geist, nicht.» Nun ist der Geist, der da lebendig macht, der Geist, der von Christus gesandt wird. Und es steht hier «lebendig machen»; es steht nicht «verständig machen», obwohl auch das eine Wirkung des Geistes ist. Und es folgt hernach: «Das Fleisch ist nichts nütze», und dabei steht noch ein griechisches Wörtlein, οὐδέν, und bestätigt die Verneinung, als wollte er sagen: ja, ganz und gar nichts nütze. Das ist dann so zu verstehen, wie es der vorliegende Gegenstand erfordert, von dem wir jetzt reden. Es sei fern von uns, dass wir das würdige göttliche Fleisch sonst unnütz nennten. Aber so, wie es der Herr selbst geredet hat, sagen wir, dass es unnütz sei; denn es ist nicht dazu verordnet. Und wir werden so des Willens Gottes ver-

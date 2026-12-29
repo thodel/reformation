@@ -1,32 +1,5 @@
 # Seite 216
 
-dann
-1 m
-85
-die erste Schlussrede.
-Darum will ich anführen, dass ich damit der
-Oostschrift (östlichen Schrift/Orthodoxie) Kraft, über den Fall beweisen wolle,
-sondern dass auch die Widerpartei des Papstes
-in ihrer Lehre, die sie dem Evangelium verglichen,
-Verstand findet, wider den sie hier fechten, an-
-zeugen. Ihr wisset, mein lieber Herr Meister
-Unlaus, dass der heilige Augustinus über
-diese dreimal besagte Frage und Empfehlung
-also in einer Summe redet: Darum
-Petri
-dass Carpetrus Christum dreimal verleugnet
-hat. Dormus hat ihn gefragt, wiederum
-zum dritten Mal gefragt, ob er ihn lieb habe
-und zum dritten Mal die Schafe zu weiden
-empfehlen.
-Aus welchen Worten wir
-vermerken, dass Christus Petro hat wollen vor
-den Jüngern den bösen Lumden und Namen,
-dass er Gott verleugnet hat, bessern und ab-
-nehmen, dass Petrus von den Jüngern
-verachtet wurde. Darum dass er ihn zum
-dritten Mal verleugnet hat, als ob er
-nicht würdig wäre des Predigtamtes. Darum,
-dass er mündlich und aus Furcht geleugnet
-hat, ihn im Herzen aber da nicht
-boshaft war nach dem Wort Christi.
+**Die erste Schlussrede**
+
+darum anführen will, um damit die Kraft oder Gewalt der Schrift zu beweisen, sondern um anzuzeigen, dass auch die päpstliche Gegenpartei in ihrer Lehre, die sie dem Evangelium gleichstellt, das Verständnis findet, gegen das sie hier kämpft. Ihr wisst, mein lieber Herr Meister Niklaus, dass der heilige Augustinus über diese dreimal geschehene Frage und den Befehl an Petrus zusammengefasst so redet: Weil Petrus Christus dreimal verleugnet hat, darum hat ihn Gott wiederum zum dritten Mal gefragt, ob er ihn lieb habe, und ihm zum dritten Mal befohlen, die Schäflein zu weiden. Aus diesen Worten merken wir, dass Christus dem Petrus vor den Jüngern den bösen Leumund und Ruf, er habe Gott verleugnet, hat bessern und abnehmen wollen, damit Petrus von den Jüngern nicht verachtet würde, weil er ihn zum dritten Mal verleugnet hatte, als ob er des Predigtamts nicht würdig wäre; weil er nur mit dem Mund und aus Furcht geleugnet hatte, nicht von Herzen. Denn da war er nicht mangelhaft, nach dem Wort Christi.

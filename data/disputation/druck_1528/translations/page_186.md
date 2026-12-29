@@ -1,11 +1,11 @@
-Seite XXXI  
+# Seite 186
 
-Der andere Geist, der von dem regiert wird, der nicht fallen kann, folgt daraus, dass die Satzungen der christlichen Kirche von christlichen Menschen nicht angenommen werden sollen, wo sie nicht mit heiligen, gleichen Worten in der Schrift begründet oder begriffen sind; das selbst wird sich nicht erfinden. So hat Christus, unser Heiland, den heiligen Geist gegeben, dass er ihn in alle Wahrheit eingeleitet hat. Daraus folgt, dass die Satzung der heiligen Christenheit nur wenig Menschen geboten oder Menschen genannt werden soll, wie das Wort der Propheten, das Evangelium, die Zwölf Gebote, oder ob man mich recht verstehen will, das Wort, das Gott durch sie geredet hat. So soll jedoch jeder in seiner Besonderheit nicht mehr die ganze gemeine Christenheit sein.  
+Geist hat, aus dem sie regiert wird, der nicht fehlen kann. Dass aber daraus folge, dass die Satzungen der christlichen Kirche von Christenmenschen nicht angenommen werden sollen, wo sie nicht mit deutlichen und gleichen Worten in der Schrift gegründet oder begriffen seien, das wird sich nicht finden, da doch Christus, unser Heiland, ihr den Heiligen Geist gegeben hat, dass er sie einleite in alle Wahrheit. Daraus folgt weiter, dass die Satzungen der heiligen Christenheit so wenig Menschengebot oder Menschentand genannt werden sollen wie die Worte der Propheten oder der Evangelisten oder der zwölf Boten oder, wenn man mich schon recht verstehen will, die Worte, die Gott durch sie geredet hat, da doch sie alle oder jeder im Besonderen nicht mehr sein können als die ganze allgemeine Christenheit.
 
-**Martinus Butzer.**  
+**Martin Bucer**
 
-Damit wir die Kirche nicht verfehlen, so sage ich, die Bischofstochter, was ja doch die christliche Kirche heißt; wir haben uns längst erklärt, dass wir die Kirche alle rechtgläubigen sind.  
+Damit wir die Kirche nicht aufhalten, so sage uns der Beichtvater, was ihm denn die christliche Kirche heisse. Wir haben uns längst erklärt, dass uns die Kirche alle Rechtgläubigen sind.
 
-**Bichtuatter.**  
+**Beichtvater**
 
-So, Herr Marti Butzer, fragt mich, was ich sage, was ich durch die Kirche verstehe, meint, mir sei gnädig vor erklärt, dass die Widerpartei, die rechtgeschaffenen Christen oder Gläubigen für die Kirche hält, darauf gebe ich Antwort: dass ich und meine Partei, alle die in der heiligen christlichen Kirche durch den heiligen Geist und durch das Wasser und durch das Wort des Lebens in Gott geboren sind. Nun so …
+Da Herr Martin Bucer mich fragt, dass ich sagen solle, was ich unter der Kirche verstehe: Er meint, es sei mir vorhin genügend erklärt worden, dass die Gegenpartei die rechtgeschaffenen Christen oder Gläubigen für die Kirche hält. Darauf gebe ich die Antwort, dass ich und meine Partei [?] alle die, die in der heiligen christlichen Kirche durch den Heiligen Geist und durch das Wasser und durch das Wort des Lebens in Gott geboren sind. Wenn Ihr nun zugebt,

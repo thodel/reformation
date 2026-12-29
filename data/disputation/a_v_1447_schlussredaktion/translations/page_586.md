@@ -1,34 +1,19 @@
 # Seite 586
 
-omme
-II,7 VY
-7
-1786
-248
-Die fünfte These
+**Die fünfte Schlussrede**
 
-Martinus Burger
-So der Herr spricht: "Tut mir das zur Gedächtnis",
-ist klar, dass "tun" nicht "opfern" heißt, wird auch durch
-Paulus. 1. Korinther 11. Kapitel ausreichend erklärt.
-Da er spricht: "Esst ihr von dem Brot", ist
-und wiewohl "essen" bei der Schrift, manchmal für "opfern"
-genommen wird, so ist doch dabei, was man
-opfert, als ein Schaf oder dergleichen. Hier ist aber
-klar, dass "tun" "essen" heißt. Der Zusatz (ist)
-vorher gesagt, dass die mit klarer Schrift umgestoßen
-sind, laut Herrn Bertholds Erklärung, über diese
-These.
+**Martin Bucer**
 
-Johannes Buchstab,
-Dieweil er zulässt, dass "facere" auch manchmal heißt
-"opfern", wird uns hier auch zugelassen
-Martinus Buijer
-Das ist das für eine Konsequenz? "Facere" heißt manchmal
-an einem Ort, vonwegen seines zugesagten Wortes,
-"opfern", darum muss es hier auch "opfern" heißen.
-Da wäre doch deutlich das Gegenteil ausgedrückt.
+Wenn der Herr spricht: «Tut mir das zum Gedächtnis», ist es klar, dass das Tun nicht opfern heisst. Es wird auch durch Paulus, 1 Kor 11, genügend erklärt, wo er spricht: «So oft ihr von dem Brot esst» usw. Und obwohl עָשָׂה, «assa», in der Schrift zuweilen für opfern genommen wird, so steht doch dabei, was man opfere, etwa ein Schaf oder dergleichen. Hier ist aber klar, dass das Tun essen heisst. Der Zusätze halber ist zuvor gesagt, dass sie mit heller Schrift umgestossen sind, laut der Deklaration Herrn Berchtolds über diese Schlussrede.
 
-Johannes Buchstab
-Auf drei Gegenwürfe aus Paulus zu den Hebräern
-antworte ich kurzlich also: Paulus hat den
+**Johannes Buchstab**
+
+Weil Ihr zulasst, dass «facere» zuweilen auch opfern heisst, wird es uns hier auch zugelassen.
+
+**Martin Bucer**
+
+Was ist das für eine Konsequenz: «Facere» heisst zuweilen an einem Ort, wegen eines hinzugesetzten Wörtleins, opfern; darum muss es hier auch opfern heissen, da doch hier klar das Gegenteil ausgedrückt ist?
+
+**Johannes Buchstab**
+
+Auf die Einwände aus Paulus an die Hebräer antworte ich kurz so: Paulus hat den

@@ -1,30 +1,11 @@
 # Seite 259
 
-Ovingli
-Von Cveijst wollest du, oh, unser Christus,
-Der Vater ist mein Größerer oder größer
-als ich,
-ich will wie Gott um ihn.
-Christus ist
-dann wie der Vater ein Meißel.
-Christi allein des menschlichen Christi Hals
-genannt wird.
-Also wird er
-auch allem der Menschheit Hals, sein Haupt ge-
-nannt, Nisi Vellt hic mancere, priorita-
-rin Originis de qua apud theologos. Das
-aber hierher dient, dazu dienen
-die Worte, die ich zum ersten zum Thi-
-motheus 1. Brief, 6. Kapitel, erst habe angezogen,
-dass Christus allem, der heilig, allein der
-Gewalt oder Faust (für welches wir hier
-das Wort Haupt brauchen) genannt wird.
-Daniel
-Nun alle Dinge unterwegen, glaube. So danke
-mich. Ich habe verstanden, uns sagen voran
-Meister Ulrich Zwinglis, dass die Fürsten
-werden gehalten für Häupter und damit
-abgestanden.
-Wilg
-der Jörg Murer, Pfarrer
-zu Rapperswil
+**Zwingli**
+
+Man weiss wohl aus dem Wort Christi: Der Vater ist mein Grösserer, oder grösser als ich, auf welche Weise Gott ein Haupt Christi ist. Denn wie der Vater allein der Menschheit Christi wegen grösser als Christus genannt wird, so wird er auch allein der Menschheit wegen sein Haupt genannt. Nisi velit hic inducere prioritatem originis, de qua apud theologos (es sei denn, er wolle hier den Vorrang des Ursprungs einführen, von dem bei den Theologen die Rede ist), was aber hierher nicht dient. Dazu dienen die Worte, die ich zuerst aus dem ersten Brief an Timotheus, im 6. Kapitel, angeführt habe, dass Christus allein der Heilige, allein der Gewaltige oder Fürst (wofür wir hier das Wort «Haupt» gebrauchen) genannt wird.
+
+**Daniel**
+
+Nun, alle Dinge beiseitegelassen, so dünkt mich, ich habe aus den jetzigen Worten Meister Ulrich Zwinglis verstanden, dass die Fürsten für Häupter gehalten werden. Und damit abgetreten.
+
+**Herr Jörg Gilg Murer, Pfarrer zu Rapperswil**

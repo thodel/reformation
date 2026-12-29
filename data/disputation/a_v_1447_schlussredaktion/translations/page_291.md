@@ -1,31 +1,11 @@
 # Seite 291
 
-Die andere Schlussrede,
-Martinus Bucer
-Die lassen es bleiben bei dem Vorteil der Gläubigen,
-wann der Ort zu den Galatern alle Christen betrifft,
-Dergleichen haben wir euch zu den Kolossern
-So lasse nun euch niemand Gewissen machen
-Die weil die christliche Lehre verbietet, an gewissen
-drei Tage, das Gewissen der Gläubigen zu binden, Da
-liegt es am Tag, dass nun der widerchristliche Gewalt
-solches unternommen hat, und heißt uns der wil
-Der Christ, wäre je solches fürgenommen hätte
-Johannes' Buchstabe,
-Die weil ihr gestern habt zugaben, den Dienstag
-und Zwölfbottentag, von der Kirchen mögen auf sein
-gesagt worden, mögen auch diese Stücke bestehen, Das
-aber ich gefragt, Ob der Papst wäre der Widerchrist
-wollte ich mit biblischer Schrift, darwider geredet ha
-ben, wer weiter an die Sache zugreifen, Das
-wir auch andere Christen, In der Bibel mit be-
-griffen, zu christlicher Ordnung und Lehre dienende
-Noch halten mögen, sind ich bei dem heiligen Paulus
-zu den Korinthern, Epistola 1en. Capite. xvo. Das fr
-anzucht den poeten Therentium, Os Er Opricht,
-böse Geschwätz verderben gute Sitten, Oostglichen
-zu den Ephesern am. v. zucht Er harm, Als ob
-es anderswo wahrhaftiglich geschrieben stand, standen
-auf der du auflässt, Item. ii. ad Chimotheum iij
-zucht frivir Fannes vnd Nombres, Moisi Open
-widerstanden, Item zu Tito am ersten, Kreten
+**Die zweite Schlussrede**
+
+**Martin Bucer**
+
+Wir lassen es bei dem Urteil der Gläubigen bleiben. Denn die Stelle im Brief an die Galater betrifft alle Christen. Dergleichen haben wir auch im Brief an die Kolosser im 2. Kapitel: So lasst nun euch niemand Gewissen machen, usw. Weil denn die christliche Lehre verbietet, die Gewissen der Gläubigen an besondere Tage zu binden, so liegt es am Tag, dass nur die widerchristliche Gewalt sich solches unterstanden hat. Und uns heisst der Widerchrist, wer immer solches vorgenommen hat.
+
+**Johannes Buchstab**
+
+Weil Ihr gestern zugegeben habt, dass der Sonntag und die Aposteltage von der Kirche haben eingesetzt werden können, können auch diese Stücke bestehen. Was aber das betrifft, dass ich gefragt habe, ob der Papst der Widerchrist wäre, so wollte ich mit biblischer Schrift dagegen geredet haben. Aber um weiter die Sache anzugreifen: Dass wir auch andere Schriften, die in der Bibel nicht begriffen sind und zu christlicher Ordnung und Lehre dienen, halten können, finde ich bei dem heiligen Paulus im ersten Brief an die Korinther im 15. Kapitel, dass er den Poeten Terenz anführt, wo er spricht: Böse Geschwätze verderben gute Sitten. Desgleichen führt er im Brief an die Epheser im 5. Kapitel an, als ob es anderswo wahrhaftig geschrieben stünde: Steh auf, der du schläfst. Ebenso führt er 2 Tim 3 an, wie Jannes und Mambres dem Mose widerstanden haben. Ebenso im Brief an Titus im ersten Kapitel:

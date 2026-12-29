@@ -1,24 +1,17 @@
-Seite [XXXII]
+# Seite 176
 
-**Die ander**  
-Bleibt. Und so nun sind Satzungen und Ordnungen in der christlichen Kirche gebraucht und angesetzt, und sie sind nicht unbedingt zu lernen: dann, als wir die zweite Epistel und das zweite Kapitel zu Timotheus haben, da spricht er also: „Empfiehlt diese Dinge den christgläubigen Menschen, welche gesandt werden, die anderen zu lehren oder zu belehren.“ So sei aber ein Belehrung … probiere ich das durch die Geschichte der Zwölfboten am xx. Habt ihr auch ein Verständnis von der ganzen Härte, in welcher auch der heilige Geist gesetzt hat, Bischof oder Hirte, zu regieren die Kirche Gottes, welche er überkommen hat mit seinem Blut, … in welcher klar gezeigt wird das Regieren der Kirche.
+bleibt da. Und da nun Satzungen und Ordnungen in der christlichen Kirche gebraucht und angesehen sind und gelehrt wird, dass sie nicht ungebührlich seien: Denn wie wir haben 2 Tim 2, wo er so spricht: «Befiehl diese Dinge den christgläubigen Menschen, die geschickt sein werden, die anderen zu lehren oder ihnen zu befehlen.» Dass sie aber einen Befehl haben, beweise ich durch Apg 20: «Habt Acht auf euch und die ganze Herde, in der euch der Heilige Geist gesetzt hat als Bischöfe oder Hirten, die Kirche Gottes zu regieren, die er erworben hat mit seinem Blut» usw., worin klar das Regieren der Kirche angezeigt wird.
 
----
+[Rand: Siehe hiervor auf dem 38., 41., 42., 62., 64., 65. Blatt.]
 
-*Marginalia:*  
-Süch hievor  
-am 38 41 42 62 64 65 bla  
-Süch am 58 48 77 79 vn  
-am nächsten Blatt danach.  
-Süch hievor  
-am 63 Blatt.
+[Rand: Siehe auf dem 58., 48., 77., 79. und auf dem nächsten Blatt hernach.]
 
----
+[Rand: Siehe hiervor auf dem 63. Blatt.]
 
-**Martinus Bucer**  
-In der Offenbarung Gottes, die er zu allen Gläubigen im Herzen spricht, ist zuvor überflüssig durch Meister Ulrich Zwingli und mich angezeigt, und ebenso von den Ordnungen der rechtgläubigen Gemeinde, auch dem Regieren, das doch weiter heißt … zu zweiten Jahren deren Bischof … Des Alles beziehe ich mich auf die Acta.
+**Martin Bucer**
 
----
+Von der Offenbarung Gottes, die er zu allen Gläubigen im Herzen redet, ist vorhin überreichlich durch Meister Ulrich Zwingli und mich angezeigt worden, und dergleichen auch von den Ordnungen der rechtgläubigen Gemeinde, auch vom Regieren, das doch Weiden heisst usw., […] deren Bischof usw. Für das alles beziehe ich mich auf die Akten.
 
-**Theobaldus Hüter**  
-Und nach dem bisher nicht weiter angezogen ist, Actorum II. In dem vorgenannten Kapitel spricht er also: „Und jetzt empfehle ich euch Gott und dem Wort seiner Gnade, der da mächtig ist zu erbauen und zu geben die Erbschaft in allen Geheiligten.“ Welchem Text klar folgt, die Erbschaft zu lehren, in allen seinen … was Gott seinem …
+**Theobald Huter**
+
+Und nachdem bisher nicht weiter angeführt worden ist Apg 2 [?], in dem vorgenannten Kapitel spricht er so: «Und jetzt befehle ich euch Gott und dem Wort seiner Gnade, der da mächtig ist zu erbauen und die Erbschaft zu geben unter allen Geheiligten.» Aus diesem Text folgt klar, die Erbschaft zu lehren in allen seinen Auserwählten, klar gemerkt, was Gott seiner Braut

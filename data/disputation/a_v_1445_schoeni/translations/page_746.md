@@ -1,0 +1,5 @@
+# Seite 746
+
+man Gelübde der Geistlichen nennt, die das Gewissen selten [?] betreffen.
+
+Was aus 1 Tim 5 angeführt worden ist von den Witwen, die den ersten Glauben gebrochen haben, hat diesen Sinn: Bei den Kirchen, wo allein alte, ganz verlassene Witwen unterhalten wurden, nämlich solche, die über 60 Jahre alt waren usw., unterstanden sich auch junge Witwen, es zu werden [?]. Und wenn sie in den Unterhalt der Kirche kamen, fanden sich unter den Jungen etliche, die unkeusch lebten oder den Unterhalt durch etwas Unzucht verscherzten. Und wenn das geschah, suchten sie die Ausflucht: «Ei, es ist besser, ich nehme einen Mann.» Da Paulus das vielfach gesehen hat, warnte er die Kirchen und spricht, man solle sie nicht in den Unterhalt der Kirche aufnehmen. Denn sie haben in ein Buch [?] usw., wie eben gesagt ist, dass sie sich mutwillig vergangen haben und dann heiraten wollen; sie haben aber den ersten Glauben gebrochen. Das heisst: Sie haben unkeusch oder unehrbar gelebt, ehe sie nach der Ehe gefragt haben. Sie seien auch unter dem Anschein zur Kirche gekommen, als gehörten sie zu den ganz

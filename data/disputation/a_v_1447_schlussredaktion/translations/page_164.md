@@ -1,71 +1,7 @@
 # Seite 164
 
-be
-selven
-cheu
-encilia
-lieben
-Papre
-63
-Die erst schlusred
-gemein kilch haletet, alls getoufften wo is
-min Je ein conciliu gehalten worden etc.
-assen su et auctoritats, vsss. gehae vnnd be¬
-nelch Oder gewallt, wie er dan dee
-seees aut toritas verthusthen will, aller ge¬
-toufften gehabtten worden, was habend de
-In India, gehael oder gewaelt, dem Concilio
-zu Constantz gegeven, Da frilich uit vill
-sind die da wijssend, ob Costantz ein
-stat, oder ein thier sye, Dorinck fromen
-Christen zur schrifft, zur gschriftt, die mache
-wijs, spricht paulus vnnd zur saligkeit
-vnd leret alles guts zum thimotheo am lesten
-2a t prst. ijcap: vnnd den verstand, aber der ystchrifft
-Innussend alle kinder goetes, klug vnd einfacetig
-den vatter pitten, der sinen guten geist nie¬
-mand der In dorumb pitter versagen kan
-Damit ist verantwort des promundels frag
-worden einfieenen rechten verstand suchen soll
-Doch die gelerten In vllen Dingen, mijs¬
-halb sind, wer doch wie gesagt, well ich
-Kinder yottes sind, nimmermen In houpstucken
-Des glaubens
-Nun zum lesten Das
-wort ergachei am xviij Cap: betreffend, da
+**Die erste Schlussrede**
 
-Übersetzung:
+allgemeine Kirche alle Getauften hält. Wo ist nun je ein Konzil gehalten worden «ex assensu et auctoritate», aus Zustimmung und Auftrag oder Gewalt, wie er denn das Wort auctoritas selbst verdeutschen will, aller Getauften? Was haben die in Indien an Zustimmung oder Gewalt dem Konzil zu Konstanz gegeben, wo gewiss nicht viele sind, die da wissen, ob Konstanz eine Stadt oder ein Tier sei? Darum, fromme Christen, zur Schrift, zur Schrift! Die macht weise, spricht Paulus, und zwar zur Seligkeit, und lehrt alles Gute, im letzten Brief an Timotheus, 2 Tim 3. Um das Verständnis der Schrift aber müssen alle Kinder Gottes, kluge und einfältige, den Vater bitten, der seinen guten Geist niemandem versagen kann, der ihn darum bittet. Damit ist die Frage des Provinzials beantwortet, wo der Einfältige rechtes Verständnis suchen soll, da doch die Gelehrten in vielen Dingen uneinig sind; aber doch, wie gesagt, die, welche Kinder Gottes sind, nimmermehr in Hauptstücken des Glaubens.
 
-be-
-selben
-cheu-
-encilia (Konzilien)
-lieben
-Papre (Papier)
-63
-Die erste Schlussrede:
-Gemein Kirche haltet, dass alle Getauften, wo ist
-jemals ein Konzil gehalten worden etc.
-maßen sie etwa Autoritäten, usw., Geheiß und Be-
-nelch (Benehmen) oder Gewalt, wie er dann dee
-seees Autorität verhunsten will, aller Ge-
-tauften gehabt haben, was haben denn die
-In Indien, Geheiß oder Gewalt, dem Konzil
-zu Konstanz gegeben? Da freilich nicht viele
-sind, die da wissen, ob Konstanz ein
-Stadt oder ein Tier sei. Darum fromme
-Christen zur Schrift, zur Schrift, die macht
-weise, spricht Paulus, und zur Seligkeit
-und lehrt alles Gute zum Timotheus am letzten
-2. Timotheus Kapitel 2: und den Verstand, aber der Schrift
-müssen alle Kinder Gottes, klug und einfältig,
-den Vater bitten, der seinen guten Geist nie-
-mandem, der ihn darum bittet, versagen kann.
-Damit ist beantwortet des Promundels Frage,
-worden, einen rechten Verstand suchen soll.
-Doch die Gelehrten in allen Dingen, mis-
-shalf sind, wer doch wie gesagt, weil ich
-Kinder Gottes sind, nimmermehr in Hauptstücken
-Des Glaubens.
-Nun zum letzten das
-Wort ergachei im 18. Kapitel betreffend, da
+Nun zum Letzten, das Wort Mt 18 betreffend, wo

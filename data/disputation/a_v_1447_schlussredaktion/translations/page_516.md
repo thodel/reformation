@@ -1,84 +1,9 @@
 # Seite 516
 
-**Text:**
-de son
-Winsen
-a8 p.
-ten voor
-vibt
-presenta
-welche
-allen
-wch triet
-insinall
-216
-Die vivre Sluproe
-Alposis Vbi e duobus comparibus alterum nomenclatu¬
-rain obtinet) Dis zoigenn wir an fur die
-grund vnnd trennen der ystchrifft, die vns zu
-dem verstand bezwingen, habenn. Dan wir
-vnnd
-Noch een Jeden wort gottes glauben,
-so Die wortt offentlich erfunden wendenn,
-weder ein andern sin (nach dem ersten amstchen)
-so beruffen wir die anliche des glondens mit
-dem Instrument oder brieff der schrifft ze
-vrtheill, Mochten, noch voll vill mer grund
-anzeigen, Die wir aber von kurtze wegen er¬
-paxen/
-pfarrer v. s. g.
-Off Ingelente probation zu volkomen erklaringe
-Des furnemens betreffend die vierde conclusien
-sind In gefurt ettlich spruch vff Dem vi cap Jois
-vormals erklart, bewelchen wir wie vor vnder
-welchem einer Ist Namenen das fleyten ist
-uit metz. Der geist ist der vns hebendig macht
-Vssz welchem allem wir verstand sollichies int
-verfachen oder zu wider sin, Der leblichen wissung
-Des lebs Christi / somder sollichs van flestlichen
-vrtheill oder verstand dan fleythlich, was
-zu zweffeln Ine ein Sun sin Josephs wie er duen
-sin flaeten mocht geben zu essen, Der In andern
-spill sachen, vill minder wer naturliche thatum
+**Die vierte Schlussrede**
 
-**Übersetzung:**
+eine Alloiosis, «ubi e duobus comparibus alterum nomenclaturam obtinet» (wo von zwei Gleichartigen das eine die Benennung erhält). Dies zeigen wir an als die Gründe und das Drängen [?] der Schrift, die uns zu diesem Verständnis gezwungen haben. Denn auch wir glauben einem jeden Wort Gottes, und wenn die Worte offensichtlich einander zu widersprechen scheinen (nach dem ersten Ansehen), so rufen wir die Analogie des Glaubens zusammen mit der Urkunde oder dem Brief der Schrift zum Urteil an. Wir könnten wohl noch viel mehr Gründe anzeigen, die wir aber der Kürze wegen sparen.
 
-davon
-Winsen
-a8 S.
-darvor
-gibt
-vorgetragen
-welche
-allen
-euch tritt
-insgesamt
-216
-Die vivre Sluproe
-Alposis (Wo von zwei Vergleichbaren einer die Bezeich-
-nung erhält) Dies zeigen wir an für die
-Gründe und Trennung der Ystschrift, die uns zu
-dem Verstand bezwingen, haben. Denn wir
-und
-Noch ein jedes Wort Gottes glauben,
-so die Worte öffentlich erfunden werden,
-weder einen anderen Sinn (nach dem ersten Amtchen)
-so berufen wir die Ähnliche des Glaubens mit
-dem Instrument oder Brief der Schrift zu
-Urteil. Möchten, noch voll viel mehr Gründe
-anzeigen, die wir aber von Kürze wegen er-
-warten/
-Pfarrer u. s. w.
-Off Ingelente Probe zu vollkommener Erklärung
-des Vornehmens betreffend die vierte Konklusion
-sind eingeführt etliche Sprüche auf dem vi. Kapitel Johannes
-vormals erklärt, beweisen wir wie vor unter
-welchem einer ist Namen das Fleiten ist
-aus Metz. Der Geist ist der uns lebendig macht.
-Aus welchem allem wir verstehen solches im
-Verfassen oder zu Widersein, der leiblichen Weisung
-des Leibes Christi / sondern solches von fleischlichem
-Urteil oder Verstand dann fleißig, was
-zu zweifeln in ein Sohn sein Josephs wie er tun
-seinen Fladen mocht geben zu essen, der in anderen
-Spiel-Sachen, viel minder wäre natürliche Datum.
+**Pfarrer von St. Gallen**
+
+Auf den vorgelegten Beweis hin sind, zur vollkommenen Erklärung des Vorhabens betreffend die vierte Schlussrede, etliche Sprüche aus Joh 6 angeführt worden, die früher erklärt worden sind; das stellen wir anheim wie zuvor. Darunter ist einer, nämlich: «Das Fleisch ist nichts nütze, der Geist ist es, der uns lebendig macht.» Aus dem allem verstehen wir, dass solches gegen die leibliche Niessung des Leibes Christi nichts ausrichtet noch ihr zuwider ist, sondern dass solches vom fleischlichen Urteil oder Verständnis [gesagt ist]. Denn fleischlich war es, zu zweifeln, er sei ein Sohn Josephs, wie er ihnen sein Fleisch zu essen geben könnte, er, der in vielen anderen Dingen viele andere übernatürliche Taten

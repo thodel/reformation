@@ -1,57 +1,13 @@
 # Seite 310
 
-**Dr. Bln.**
-über Menge
-meinen,
-Durchgeführte
-+ das dann
-standen
-offen
-sind,
-n 8vl. 1
-Sof S
-der bei
-Arbeiter
-die Sünder
-und von der
-- In-
-Einheit
-exwelt
-am Comp
-tiefe
-hohe
-domment
-ordentlichen
-anderen
-V
-84
-128
-Die andere Schlussrede
-worden, durch Paulus, Im Brief an die Korinther, wand
-In dass Ich zu euch komme, In der Rute etc. oder In dem Geist
-der Gutmütigkeit, Matthäus nun achtzehn. Der die Kirche nicht
-hört, der soll dir gelten als ein Heide, und als ein offener Zün-
-der oder Zöllner, aus dem folgt, dass die heilige christ¬
-liche Kirche, oder ein jeder christlicher Mensch, gebunden ist,
-der Kirche Satzungen und Gebote zu halten.
-Martinus buijer
-Des Opruchs haben Johannis mr. sechzehn. Ich habe Feige noch
-viel zusagen u, Ist vorhin beantwortet, Verweise mich
-des an die Octav. Nun deren Oathuijgen halb aber, die
-Er hierin bringt, als Kirche salzig, van vnderstheid der
-tagen, und Opisen, Sagen wir, das Colche des Teufels
-Dazuug seine, lut die hatten Opruchs der i. ad Thimo.
-am. iiii. Nun aber das Er weiter angezogen hat, den Spruch
-am v. ad Thimo. der 1. Epistel, Die in Runden, Straff
-vor Jedermann, Oolchs fst ouch In vorganden andtwurten
-werflüssig erklärt, Nämlich das nach der Ordnung
-Christi. Urtheiam. achtzehn. die Straff der christenlichen
-Gemeind, ernstlich soll gehalten werden, auf den allem
-aber, Ist noch nicht bewart, das die Wort christenlich ge¬
-meind, fin einigs gebottlin machen mag, was die Gewus¬
-sen binden solle, vnd doch In gottlichem Wort, nicht
-klwen Grund habe, Solicks Ist hutt vnd gestern, zu
-mehreren malen verändert, lut der acta,
-Alexius grad,
-Das der Opruch Johannis am sechzehn. Ich habe Feige noch viel
-zusagen ist, gnugsamtlich verändert sei, das
+**Die zweite Schlussrede**
+
+worden durch Paulus im Brief an die Korinther: Wollt ihr, dass ich zu euch komme mit der Rute, usw., oder in dem Geist der Gütigkeit? Mt 18: Wer die Kirche nicht hört, der soll dir sein wie ein Heide und wie ein offener Sünder oder Zöllner. Aus dem folgt, dass die heilige christliche Kirche oder ein jeder christliche Mensch gebunden ist, die Satzungen und Gebote der Kirche zu halten.
+
+**Martin Bucer**
+
+Des Spruches wegen, Joh 16: Ich habe euch noch viel zu sagen, usw., ist vorhin geantwortet worden. Ich berufe mich dafür auf die Akten, usw. Nun aber, der Satzungen wegen, die er als Satzungen der Kirche heranbringt, von der Unterscheidung der Tage und Speisen, sagen wir, dass solche des Teufels Satzungen sind, nach Wortlaut des hellen Spruches 1 Tim 4. Dass er nun aber weiter den Spruch 1 Tim 5 angeführt hat: Die da sündigen, strafe vor jedermann, solches ist auch in vorangehenden Antworten reichlich erklärt worden, nämlich dass nach der Ordnung Christi, Mt 18, die Strafe der christlichen Gemeinde ernstlich gehalten werden soll. Aus dem allem aber ist noch nicht bewiesen, dass die Worte [?] christliche Gemeinde ein einziges Gebötlein machen könne, das die Gewissen binden solle und doch in göttlichem Wort nicht klaren Grund habe. Solches ist heute und gestern zu mehreren Malen beantwortet worden, nach Wortlaut der Akten.
+
+**Alexius Grat**
+
+Dass der Spruch Joh 16: Ich habe euch noch viel zu sagen, usw., genügend beantwortet sei, das

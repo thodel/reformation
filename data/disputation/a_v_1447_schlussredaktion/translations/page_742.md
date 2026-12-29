@@ -1,32 +1,5 @@
 # Seite 742
 
-318
-Ezechiel, Vieh, und Josia, und Gebote Gottes, an die Römer, 15. Kapitel. Hundert mit Besserung und Erneuerung
-unseres Leibes, damit derselbe recht geschaffen
-und mit Gott, von uns vollbracht werde, als
-dem Volk Gottes, und wahren Christen Geburt. Denn
-das wird vor Gott niemand entschuldigen, wo
-man nicht nach erkannter Wahrheit lebt und handelt.
-Denn so wir das teure Wort Gottes und das Evan-
-gelium Jesu Christi hören, und nicht danach unser
-Leben, Tun und Lassen richten, würde es uns al-
-lein verkündet, zu einer Genugtuung unserer billigen
-Demnach fürgeleibten Brüder,
-Verdammnis.
-Pfarrer, Seelsorger und Prediger, und alle
-die sich des Wortes Gottes zu predigen, in unserer gnä-
-digen Herren Land und Gebiet unterziehen. Ich bitte
-und ermahne euch, um des Namens willen unseres Her-
-ren Jesu Christi, ihr wollende bedenken eure Mühe,
-und Unruhe, und Acht haben auf euch halbe, und auf
-die ganze Herde, unter welche euch gesetzt hat der
-heilige Geist, zu Bischöfen, das ist zu getreuen
-Wächtern und Dienern im Wort Gottes, zu weiden
-die Gemeinde Gottes, welche er durch sein eigen
-Blut erworben hat, und getreulich lehren und führen,
-den Weg Gottes, und dann Heere bereiten, ein
-gerüstetes Volk, und das Predigen mit Furcht Gottes,
-das Christus seinen Jüngern befohlen hat, zu pre-
-digen, ihm zu Genugtuung zugaben, dass Christus Jesus,
-unser einzig Haupt und Heiland, für uns gestorben,
-und seinem himmlischen Vater aufgeopfert um Kreuz.
+des Hiskija, des Jehu und des Joschija und nach dem Geheiss Gottes, Röm 15, sondern mit Besserung und Erneuerung unseres Lebens, damit dieses recht beschaffen sei und mit Gott von uns vollbracht werde, wie es dem Volk Gottes und wahren Christen gebührt. Denn das wird vor Gott niemanden entschuldigen, wenn man nicht nach der erkannten Wahrheit lebt und handelt. Denn wenn wir das teure Wort Gottes und das Evangelium Jesu Christi hörten und unser Leben, Tun und Lassen nicht danach richteten, würde es uns allein zu einem Zeugnis unserer gerechten Verdammnis verkündet.
+
+Sodann, Ihr geliebten Brüder, Pfarrer, Seelsorger und Prädikanten und alle, die sich im Land und Gebiet unserer gnädigen Herren unterziehen, das Wort Gottes zu predigen: Ich bitte und ermahne Euch um des Namens unseres Herrn Jesus Christus willen, Ihr wollet Euer Amt und Eure Berufung bedenken und achthaben auf Euch selbst und auf die ganze Herde, unter die Euch der Heilige Geist gesetzt hat zu Bischöfen, das heisst zu treuen Wächtern und Dienern am Wort Gottes, um die Gemeinde Gottes zu weiden, die er durch sein eigenes Blut erworben hat, und sie treulich den Weg Gottes zu lehren und zu führen und dem Herrn ein gerüstetes Volk zu bereiten, und mit Gottesfurcht das zu predigen, was Christus seinen Jüngern zu predigen befohlen hat, um ihm Zeugnis zu geben: dass Christus Jesus, unser alleiniges Haupt und unser Heiland, für uns gestorben ist und, seinem himmlischen Vater am Kreuz aufgeopfert,

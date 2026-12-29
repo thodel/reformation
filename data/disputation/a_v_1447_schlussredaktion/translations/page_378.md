@@ -1,36 +1,5 @@
 # Seite 378
 
-Die vierte Schlussrede
-157
-und gern Gehorsam hab, nämlich, damit finstere
-Herzen auf das herzliche Vertrauen in Chri-
-stum eingeleistet werden, ist lieblich und muss
-aber
-verständlich christlich exzellieren.
-Mein Herr Meister Wich, will in einem ganzen Kapitel
-keine Verheißung lassen, bestechen sein. Des leib-
-lichen Essens, so im Nachtmahl vollendet, verlass
-sich mich auf die vielen vorgebrachten Sprüche und
-seine Erklärung, dass er dabei angezogen hat, von
-Murren der Juden mag kein christlich
-verständiger, den ausgedruckten Text verleugnen.
-Da er sich das lebendige Brot vom Himmel anzog.
-Was es den Juden ganz verdrießlich, dann
-sie nicht anders von ihm hielten als von einem
-Jaxnius Ende, auch
-anderen puren Menschen.
-Ihn Josephs Sohn nannten. Das aber durch das
-ganze Kapitel hindurch, wo da statt Essen, solle Glauben
-und Vertrauen in Christum verstanden werden.
-Über
-befehl ich abermals der [heiligen] Schrift
-betreffend. Das andere Murren, da er von Essung
-seines Fleisches meldet, ist offenbar [als] Buße, dass die Juden
-vermeint haben, sie sollten zum Essen auf die
-grobe Weise, als so einer schnitt Fleisch,
-essen würde. Haben dabei vermeint, so sein
-Fleisch überwältigend gegessen. Dieweil er ihnen
-das Heil und Seligkeit daran gebunden hätte, war
-ihnen schwer.
-Dann sein Fleisch, nach [den] Gram
-12
+**Die vierte Schlussrede**
+
+und gern gehört habe. Nämlich das, womit unsere Herzen zum herzlichen Vertrauen auf Christus hingeleitet werden, ist lieblich und nach meinem Verständnis christlich dargelegt. Dass aber mein Herr Meister Ulrich in diesem 6. Kapitel keine Verheissung des leiblichen Essens, das im Nachtmahl vollendet wurde, geschehen sein lassen will: Da verlasse ich mich auf die vielen vorgebrachten Sprüche und seine Erklärung, die er dabei angeführt hat. Vom Murren der Juden: Kein christlich Verständiger kann den ausgedrückten Text leugnen. Als er sich als das lebendige Brot vom Himmel anzeigte, war es den Juden ganz verdriesslich; denn sie hielten von ihm nichts anderes als von einem anderen blossen Menschen, weshalb sie ihn auch Josefs Sohn nannten. Dass aber durch das ganze Kapitel hindurch, wo da «essen» steht, Glauben und Vertrauen auf Christus verstanden werden solle, das befehle ich abermals der Schrift an. Was aber das andere Murren betrifft, als er vom Essen seines Fleisches spricht, so ist offenkundig, dass die Juden gemeint haben, sie sollten ihn auf die grobe Weise essen, wie wenn einer sonst Fleisch ässe. Sie haben dabei gemeint, dass sein Fleisch gegessen werde (weil er ihnen das Heil und die Seligkeit daran gebunden hat), wäre ihnen schwer. Denn sein Fleisch nach ihrem

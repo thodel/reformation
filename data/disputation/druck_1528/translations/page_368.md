@@ -1,19 +1,17 @@
-Seite [IVXXID]
+# Seite 368
 
-Die fünfte
+[Rand: Hievor [?] am 174. Blatt.]
 
-Bienorũ am 174.
-Blatt.
+gestern und heute genug gesagt: dass, wie Melchisedek, der Priester des obersten Gottes, äusserliche Opfer geopfert hat, so Christus Jesus sich selbst dem höchsten Gott aufgeopfert hat. Denn Christus ist dem Melchisedek nicht darum gleich genannt, dass er Wein und Brot aufgeopfert habe, sonst hätte Christus nur Wein und Brot oder äusserliche Opfer aufopfern müssen, wie auch Melchisedek nur diese aufgeopfert hat und nicht sich selbst. Aber es ist genug gesagt, dass Christus mit seinem Selbstopfer erfüllt hat, was Melchisedek mit äusseren Opfern bedeutet hat. Die angeführte Stelle Spr 9 dient ihnen gar nicht, sondern ist mehr für uns, und wir verlassen uns darum auf den Text.
 
-Gestern und heute genug gesagt, dass wie Melchisedek, der Priester des höchsten Gottes, ein vollkommenes Opfer dargebracht hat.  
-Als so hat sich selbst Christus Jesus dem höchsten Gott aufgeopfert; dann ist Christus nicht deshalb gleich genannt wie Melchisedek, weil er Wein und Brot aufgeopfert hat, oder aber Christus hätte allein Wein und Brot oder ein vollkommenes Opfer dargebracht, wie auch Melchisedek dieselben allein dargebracht hat und nicht sich selbst; aber es ist genug gesagt, dass Christus mit seinem eigenen Opfer erfüllt hat, was Melchisedek mit seinem vollkommenen Opfer bedeutet hat.  
-Deshalb ist das Sprichwort am IX. angezogen, es dient uns gar nicht, sondern ist vielmehr für uns, uns zu verlassen, darum an den Text.  
-Gilg Durer.
+**Gilg Murer**
 
-S ist notwendig, dass ein anderes Opfer mit Melchisedek und Christus gezeigt wird, damit der Tod Christi und zugleich das gleiche nicht durch die Schrift hergebracht werden kann. So bleiben wir, wie zuvor gezeigt, und beugen den Schriften der Notarien und einem irdischen christlichen Leser.  
-Zwingli+
+Es ist notwendig, dass ein anderes Opfer für Melchisedek und Christus angezeigt werde als der Tod Christi. Und da sie dieses mit der Schrift nicht hervorbringen können, so bleiben wir, wie vormals angezeigt ist, und befehlen es den Schriften der Notare und jedem christlichen Leser.
 
-Als es nötig ist, dass wir ein anderes Opfer in Christus weder seinen Tod zeigen, das reden sie, und wir fordern sie, dass sie deshalb die Schrift bringen.  
-Gilg Durer
+**Zwingli**
 
-Darum ist es notwendig, dass Melchisedek mit dem Tod Christi nicht gleichgesetzt werden kann, und zugleich ist Christus ein Priester nach der Ordnung Melchisedeks.
+Dass es nötig sei, dass wir ein anderes Opfer in Christus als seinen Tod anzeigen, das sagen sie, und wir fordern sie auf, dass sie dafür Schrift bringen.
+
+**Gilg Murer**
+
+Darum ist es notwendig, dass Melchisedek im Tod nicht mit Christus verglichen werden kann. Und da Christus ein Priester nach der Ordnung Melchisedeks

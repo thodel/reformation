@@ -1,0 +1,7 @@
+# Seite 428
+
+Unter anderem ist gestern und auch heute geredet worden, dass die äusserlichen Worte nicht allein das mit sich tragen, was sie bedeuten, sondern auch das, was sie verheissen. Es gebührt sich, das auch zu beantworten, und ich sage dazu so viel: Man soll die Natur und Art der Worte ansehen, wie viel ihnen von Gott gegeben sei. Denn den äusserlichen Worten, als Elementen, ist nicht mehr verliehen, als die innerlichen Worte zu bedeuten, die vorher in dem Herzen des Menschen sind; und wo den äusserlichen Worten mehr zugeschrieben wird als solches Bedeuten und Erinnern, so kann es für eine Zauberei geachtet werden. Denn was ist Zauberei anderes, als dass man meint, mit Kraft der Worte auszurichten, was doch die Worte an sich selbst nicht vermögen? So sagt der weise Mann: «Die Worte der Weisen sind wie Stacheln.» Es ist die menschliche Natur der ersten Geburt wegen in dem Bildnis, wie er gegen Gott geschaffen ist, sehr verdunkelt und verfinstert, so dass der Mensch den rechten Lehrmeister Christus langsam hört und den Glanz göttlicher Wahrheit nicht bald annimmt, durch die Bewegung und Hinderung des Fleisches. Darum sind dem törichten Menschen etliche Hilfen gegeben worden, nämlich die äusserlichen Worte, durch welche der Mensch wie durch Stacheln so in sich selbst erinnert werde und so seinen innerlichen Meister erkennen lerne und empfänglich
+
+[Rand: Prediger am letzten: Stimuli (Stacheln) oder Nägel]
+
+[Rand: Stimulos (Stacheln) oder Nägel]

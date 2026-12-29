@@ -1,29 +1,13 @@
 # Seite 835
 
-[Eingebundenes Druckblatt (deutsch), Fortsetzung: Schlussreden V–IX.]
+de, kann mit biblischer Schrift nicht beigebracht werden.
 
-kann mit biblischer Schrift nicht erwiesen werden.
+V. Die Messe, wie sie jetzt im Brauch ist, in der man Christus Gott dem Vater für die Sünde der Lebendigen und Toten aufopfere, ist der Schrift zuwider, dem allerheiligsten Opfer, Leiden und Sterben Christi eine Lästerung und um der Missbräuche willen ein Gräuel vor Gott.
 
-V. Die Messe, wie sie jetzt im Gebrauch ist — worin man Christus Gott dem
-Vater für die Sünden der Lebenden und der Toten aufopfere —, ist der Schrift
-zuwider, dem allerheiligsten Opfer, Leiden und Sterben Christi eine
-Lästerung und um der Missbräuche willen ein Gräuel vor Gott.
+VI. Wie Christus allein für uns gestorben ist, so soll er als einiger Mittler und Fürsprecher zwischen Gott dem Vater und uns Gläubigen angerufen werden. Deshalb ist es ohne Grund der Schrift, dass andere Mittler und Fürsprecher ausserhalb dieser Zeit anzurufen seien, und von uns verworfen [?].
 
-VI. Wie Christus allein für uns gestorben ist, so soll er als einziger
-Mittler und Fürsprecher zwischen Gott dem Vater und uns Gläubigen angerufen
-werden. Deshalb werden alle anderen Mittler und Fürsprecher ausserhalb
-dieser Zeit anzurufen von uns, weil ohne Grund in der Schrift, verworfen.
+VII. Dass nach dieser Zeit kein Fegefeuer in der Schrift gefunden wird. Deshalb sind alle Totendienste, wie Vigil, Seelmesse, Seelgerät, Siebenter, Dreissigster, Jahrzeit, Ampeln, Kerzen und dergleichen, vergeblich.
 
-*Der Druckfehler „zwischen Gott und dem Vater" ist auf dem Blatt von
-zeitgenössischer Hand berichtigt.*
+VIII. Bilder machen zur Verehrung ist gegen Gottes Wort Neuen und Alten Testaments. Deshalb sind sie, wo sie mit Gefahr der Verehrung aufgestellt sind, abzutun.
 
-VII. Nach dieser Zeit ist kein Fegefeuer in der Schrift zu finden. Deshalb
-sind alle Totendienste — Vigilien, Seelmessen, Seelgeräte, Siebente,
-Dreissigste, Jahrzeiten, Ampeln, Kerzen und dergleichen — vergeblich.
-
-VIII. Bilder zur Verehrung zu machen, ist wider Gottes Wort Neuen und Alten
-Testaments. Deshalb sind sie abzutun, wo sie in Gefahr der Verehrung
-aufgestellt sind.
-
-IX. Die heilige Ehe ist in der Schrift keinem Stand verboten; sondern
-Hurerei und Unkeuschheit zu meiden ist allen Ständen geboten.
+IX. Die heilige Ehe ist keinem Stand verboten in der Schrift, sondern Hurerei und Unkeuschheit zu vermeiden ist allen Ständen geboten.

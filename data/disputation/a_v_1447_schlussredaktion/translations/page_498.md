@@ -1,82 +1,19 @@
 # Seite 498
 
-**pp 149
-207**
+**Die vierte Schlussrede**
 
-**Iw huij Sluijsvrou
-vingh**
-*Iw huij Sluijsvrou
-fing*
+**Zwingli**
 
-**Vnnser Span ist darumb, ob dazu tranck Das Ehesta¬
-ment sie vnnd int darumb wo mit das thestament**
-*Unser Streitpunkt ist darum, ob dazu trank das Eheesta¬*
-*ment sie und in darum womit das Testament*
+Unser Streit geht darum, ob der Trank das Testament sei, und nicht darum, womit das Testament erlangt sei. Wir bestreiten nicht, dass uns die Nachlassung der Sünden mit dem vergossenen Blut Christi erworben ist. Sondern solche Worte befestigen unseren Grund, dass das Blut Christi selbst nicht das Testament ist, sondern der Preis [?], mit dem uns das Testament, welches die Nachlassung der Sünden ist, erworben ist. Der Buchstabe lautet, der Trank sei das Testament; nun ist die Nachlassung der Sünden das Testament; so darf das Wort «Testament» hier nicht im eigentlichen Sinn genommen werden.
 
-**Wir schlachsen int ab, Das
-werkomen, sie**
-*Wir widersprechen in ab, das*
-*Werkommen, sie* (Schwer zu deuten, evtl. "sie dazu gekommen sind")
+**Pfarrer von St. Gallen**
 
-**Dens die nachlassung der sind mit dem vergossenen
-blutt Christi erworben sie, sonder solche wortt, die**
-*Denn die Nachlassung der Sünden ist mit dem vergossenen*
-*Blut Christi erworben sie, ohne solche Worte, die*
+Zur Auslegung der Worte, die Herr Meister Ulrich vorgetragen hat, erklären Matthäus und Markus, dass der Herr das, was er das Testament geheissen hat, den Jüngern dargereicht hat, welches er danach am Kreuz mit dem Vergiessen seines Blutes vollendet hat.
 
-**beuestnen vnnserm grund, Das Das blut Christi, hebben
-selb, nit das thestament ist, sonnders das wer damit**
-*befestigen unserem Grund, dass das Blut Christi, haben*
-*selbst, nicht das Testament ist, sondern das, wer damit*
+**Zwingli**
 
-**vns damit das Jhestament, welches da ist naeckerssung
-Der sijnde erworben ist, Der buchstab lutter Das**
-*uns damit das Testament, welches da ist Nachlassung*
-*der Sünde erworben ist, der Buchstabe lauter das*
+Dies ist keine Antwort auf das, was wir erforschen. Wir wissen wohl, was Matthäus und Markus sagen. Wir begehren von ihnen zu wissen, ob sie erkennen, dass die unentgeltliche Nachlassung der Sünden das Testament sei.
 
-**tranck, sy das thestament so ist nachlassingen der
-sund das thestament, so muss das wort thesta¬**
-*Trank, sie das Testament so ist Nachlassung der*
-*Sünde das Testament, so muss das Wort Testa-*
+**Pfarrer von St. Gallen**
 
-**ment, hie nitt eigentlichen genomen werdenn
-Pfarrer V. f. g.**
-*ment, hier nicht eigentlich genommen werden*
-*Pfarrer V. f. g.*
-
-**In Vßlegung der worten, so her meister Vlrich
-furgetragen, erklären, Mathey vnnd Marcy. Das**
-*In Auslegung der Worte, so Herr Meister Ulrich*
-*vorgetragen, erklären, Matthäus und Markus. Dass*
-
-**Das so der her das thestament geheissen den Jurgen
-hatt dargereicht, welches er darnach am Erntzen**
-*Das so der Herr das Testament geheißen den Jüngern*
-*hat dargebracht, welches er darnach am Abendmahl*
-
-**mit verpiessung sins bluts hatt wollender,
-Jovingh**
-*mit Vergießung seines Bluts hat gewollt,*
-*Jovingh*
-
-**Das ist nit ein antwurrt, vff das Das wir
-hervorsthen, wir wissende woll Mathens**
-*Das ist nicht eine Antwort, auf das dass wir*
-*hervorstehen, wir wissend wohl Matthäus'*
-
-**wir begeren an so
-vnnd Marcus sagend**
-*wir begehren an so*
-*und Markus sagend*
-
-**ob sy erkenne, Das die vergeblich nachlassung
-Der sind das thestament fie**
-*ob sie erkenne, dass die vergängliche Nachlassung*
-*der Sünden das Testament sei*
-
-**Pfarrer v. 8. g.
-sins verstands ist vor gul. geantwort Das**
-*Pfarrer v. 8. g.*
-*Seines Verstandes ist vor gul. geantwortet das* (Schwer zu deuten, evtl. "Seines Erachtens ist vor gut/richtig geantwortet, dass")
-
-**das nur thestament syn verzichung der sind.**
-*das nur Testament sei Verzeihung der Sünden.*
+Nach meinem Verständnis ist zuvor genug geantwortet worden, dass das neue Testament Verzeihung der Sünden sei.

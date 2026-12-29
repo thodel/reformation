@@ -1,54 +1,11 @@
 # Seite 30
 
-Dazu, Herr Niclaus sagte, der  
-Christus sei zum Himmel gefahren, muss  
-F. Fr.  
-anderes Haupt, und Statthalter hier haben  
-ein  
-solche dieser  
-Rede inne-  
-auf solches, Herr Berchtold sagte,  
-denke sie  
-So man  
-von dem  
-Christus Jesu zu Himmel gefahren,  
-Sacramenti  
-(inem) oder  
-ten, da im aller Gewalt, von  
-Vater  
-Gebräuch  
-im Himmel, vorn auf  
-gebe  
-werden. Der Gewalt führt  
-durch seinen Geist in aller  
-gläubigen,  
-unschen Herzen, wie er  
-Christ auch  
-gesprochen mir wolle bei uns  
-Matthäus  
-sein, bis zu Ende der Welt, wie  
-Ultimo  
-man bestätt dann unser Argument  
-dass er nicht bei uns sei, hat Herr  
-Niclaus nichts dazu können sagen, dann  
-dass er geredet, ich sage es anhin, darin das  
-man sagt er sei im Himmel, darauf fragt Herr  
-Berchtold, hab ich aber war geredet, antwortet er zu  
-Herr Hanns von Dießbach, Diessenhofen  
-hat geredet, er habe einen Eid getan,  
-Die Con-  
-minen Herrn, den er wolle, bleibt  
-cilia zu  
-bei dem mehren Teil der christlichen  
-Basel,  
-und Con-  
-kilchen, wie bisher gelobt ist, und  
-stets ge-  
-halten.  
-weisen,  
-Herrn Bercht  
-Als er, gefragt, durch  
-grom-  
-tolden, ob er, den Artikel, wolle, nennen  
-weder  
-Jatt er gesagt, er sag- ia, noch
+Dazu hat Herr Niklaus gesagt, Christus sei zum Himmel gefahren und müsse ein anderes Haupt und einen Statthalter hier haben.
+
+Daraufhin hat Herr Berchtold gesagt: Er solle dieser Rede eingedenk sein, wenn man von dem Sakrament reden werde. Christus Jesus ist zum Himmel gefahren, wo ihm von seinem Vater alle Gewalt gegeben ist im Himmel und auf Erden. Die Gewalt führt er durch seinen Geist in den Herzen aller christgläubigen Menschen, wie er im letzten Kapitel von Matthäus gesprochen hat, er wolle bei uns sein bis zum Ende der Welt. Wie besteht [?] dann Euer Argument, dass er nicht bei uns sei?
+
+Herr Niklaus hat nichts dazu sagen können, als dass er redete: «Ich sage es nur so hin, darum weil man sagt, er sei im Himmel.» Darauf fragt Herr Berchtold: «Habe ich aber wahr geredet?» Er antwortet: «Ja.»
+
+Herr Hans von Diessenhofen hat geredet, er habe meinen Herren einen Eid getan, er wolle bei dem grösseren Teil der christlichen Kirche bleiben, wie bisher geglaubt worden ist und wie die Konzilien, zu Basel und Konstanz gehalten, weisen.
+
+Als er durch Herrn Berchtold gefragt wurde, ob er den Artikel annehmen wolle, hat er gesagt, er sage weder Ja

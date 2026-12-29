@@ -1,33 +1,13 @@
 # Seite 407
 
-Kraft, damit der Worte Auslegung geschehe,
-(ecolampie)
+Kraft, laut den Worten, ausgeteilt werde.
 
-der Pfarrer: Ich hörte gern, dass ihr das fallen lasst.
-Dass das Wort nicht wesenhaft genommen ist,
-also dermaßen, dass das Brot
-von
+**Oekolampad**
 
-dem göttlichen Wesen vereinbart wird. Er nimmt aber eine figürliche Rede an. Das soll
-heißen: Von dem Brot ist der Leib
-und der Wein ist das Blut, so folgt nun
-auf diese Rede, dass das Brot nicht der
-Leib ist, sondern unter ihm haben (sie) und der Wein ist das Blut. Solche
+Herr Pfarrer, ich hörte gern, dass Ihr fallen lasst, dass das Wörtlein «ist» nicht [?] wesentlich genommen werde, nämlich dermassen, dass das Brot mit dem göttlichen Wesen vereinigt werde. Ihr nehmt aber eine figürliche Rede an. Das «ist» soll so viel heissen: «Unter dem Brot ist der Leib, unter dem Wein ist das Blut.» So folgt nun aus Eurer Rede, dass das Brot nicht der Leib ist und der Wein nicht das Blut ist, sondern unter ihnen (wie Ihr sagt) ist der Leib und das Blut. Solche figürliche Rede bringt Ihr nun mit Schriftstellen bei. Denn der Spruch will für Euch nicht mehr so klar sein, wie Ihr vorgegeben habt.
 
-(wie er sagt) ist die figürliche Rede, bringt ihr mir mit
-Leib und Blut
-Schriften, denn der Spruch will verhüllen,
-also klar sein, wie in Händen vorgeführt.
-16. Tag
+**Am 16. Tag Januar**
 
-Penners Pfarrer von St. Gallen /
-auf die nächstgenannte Frage meines Doctors Öko-
-Kampan, im Notfall mit Warten wider zu be-
-sichern, verursacht mich zu dieser Antwort im gegebenen
-Der Spruch Pauli, an die Korinther per Kapitel (….) und
-Das Brot, welches wir brechen, ist das in der
-Austeilung des Leibes Christi, denn die Weißen
-mit den anderen Akzidenzien, oder accidentibus, uns
-dazu verursacht. Darauf wir sagen: O doch unter-
-werfen wir allweg unseren Verstand einer christ-
-lichen Erklärung. Vermögen, die ob angegeben.
+**Pfarrer von St. Gallen**
+
+Auf die gestrige Frage meines Herrn Doktors Oekolampad, die mit Worten zu wiederholen nicht nötig ist, veranlasst mich zu dieser Antwort, die ich ihm gebe, der Spruch des Paulus, 1 Kor 10: «Und das Brot, welches wir brechen, ist das nicht die Austeilung des Leibes Christi?» Denn die Weisse mitsamt den anderen «accidentiis» oder «accidentibus» (Akzidenzien) veranlasst uns dazu. Darauf sagen wir (doch unterwerfen wir allezeit unser Verständnis einer christlicheren Erklärung), die oben angeführ-

@@ -1,32 +1,3 @@
 # Seite 16
 
-und  
-euch die Schrift, den Namen der Kirchen,  
-für die gemeine Versammlung aller Gläubigen,  
-In Christ, und so fürchten sind zu dem  
-Leben, welches gemein Christus verheißen zu bleiben,  
-Vesten, und gründen, auf den Feldern, den  
-Er selbst in Matthäus 16.  
-
-Schrift ein Duben, Cantorie, 2. Ein Gespenst  
-Johan zu Ei Ue Dni, Id Epz: 4. denke  
-runczlen noch Massen hat, al Ephe 3. in unserm  
-alten Glänken Eine Gemeinschaft der Heiligen  
-welches die vergeben wert erleuchtet, da  
-verstand alle x freunden Christen, dass die gemein-  
-schaft der Gewürbigen, ist die Kirche, wie hat  
-eine ewigliche Gemeinschaft, etwas darin Si  
-gemein hat, wie dann eine gemeine Bürgerschaft,  
-in ihren rechten Freiheiten, und dergleichen gemein  
-hat. Also auch die heilige christliche Kirche  
-ihre Gemeinschaft hat, als Paulus ad Episcopus 4.  
-
-Ein Leib und ein Geist, ein Herr von gleich  
-Gleiben, ein Duft, ein Gott, und Vater  
-Amser aller, Peti  
-nu in der ganzen Welt,  
-zerstreut, in diesem Gemeinschaftshand,  
-Machen Sie einen Kirchen Gottes, diese Kirche  
-Haupt ist Chorger / Epischen 3. Jr Wiberstelln ge-  
-heisamen Wein Männern, als dem Herren,  
-dann der Mann ist ein Haupt seiner Hausfrauen
+auch die Schrift den Namen der Kirche für die allgemeine Versammlung aller an Christus Gläubigen, die zu dem Leben vorgesehen sind. Diese Gemeinde verheisst Christus zu bauen, zu befestigen und zu gründen auf den Felsen, der er selbst ist, Mt 16. Die Schrift[?] nennt sie eine Taube, Hld 2; eine Braut, Joh 3[?], Ei Ue Dni[?], Id Epz[?] 4, die weder Runzeln noch Makel hat, Eph 3; in unserem alten Glauben «eine Gemeinschaft der Heiligen», was das vorhergehende Wort erläutert. Da verstehen alle frommen[?] Christen, dass die Gemeinschaft der Gläubigen die Kirche ist. Nun[?] hat eine jede Gemeinschaft etwas, was sie gemeinsam hat, wie eine gemeine Bürgerschaft ihre Rechte, Freiheiten und dergleichen gemeinsam hat. So hat auch die heilige christliche Kirche ihre Gemeinschaft, wie Paulus sagt, Eph 4: «Ein Leib und ein Geist, ein Herr, ein Glaube, eine Taufe, ein Gott und Vater unser aller.» Die[?] nun in der ganzen Welt zerstreut sind und in dieser[?] Gemeinschaft stehen[?], die machen eine Kirche Gottes aus. Das Haupt dieser Kirche ist Christus[?], Eph 3: «Ihr Frauen sollt euren Männern gehorsam sein wie dem Herrn, denn der Mann ist das Haupt seiner Hausfrau,

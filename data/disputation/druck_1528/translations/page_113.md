@@ -1,12 +1,7 @@
-Seite XLIX  
-Schlußrede XLIX  
+# Seite 113
 
-Nehmt ein Licht der Welt, das ist er wesentlich und sonst niemand anders; die Apostel aber sind leichter der Welt, genannt durch Teilnahme, dass sie erleuchtet sind. Von dem war das Licht Christus: Wie nun Christus ein einziger Haupt, ein einziges Licht ist, also mag dein anderes Haupt, dein anderes Licht wesentlich sein, dann ist er allein. Kurz darauf liest man, was der Pfarrer hier gezogen hat, und er zeigt uns kein anderes Haupt an, sondern Christus Jesus.  
+ein Licht der Welt nennt. Das ist er wesentlich und sonst niemand anders. Die Apostel aber werden Lichter der Welt genannt per participationem (durch Teilhabe), weil sie erleuchtet sind von dem wahren Licht Christus. Wie nun Christus ein einziges Haupt, ein einziges Licht ist, so kann kein anderes Haupt, kein anderes Licht wesentlich sein als er allein. Kurz davon: Alles, was der Pfarrer hereingezogen hat, zeigt uns kein anderes Haupt an als Christus Jesus.
 
-**Pfarrer.**  
-Kommt, Christen, zu Herrn Berchtold herbei, die erste Epistel an die Korinther im zwölften Kapitel.  
-Wie Gott, der Allmächtige, mancherlei Gaben gegeben hat, hat er seinen lieben Jüngern gegeben, das niemandem fehlt. Allen gläubigen Christen ist wohl bewusst, dass Gott, der Allmächtige, den Menschen Gaben gibt, und dennoch ist jeder christliche Mensch verpflichtet, Dank und Lob zu sagen für das, was er erhalten hat.  
+**Pfarrer.**
 
-Aber da er mich herbeigerufen hat, mich gefragt hat, es sei ein Herr, soll kein anderer Herr sein, und den Text, den ich vorgebracht habe, wiederholen: Der Herr Jesus sprach: „Ich bin das Licht der Welt.“ Ebenso gilt das für seine Jünger: Sie sind das Licht der Welt. Aber ein Herr und viele Ämter sind es wohl. Gott sei ein Herr wesentlich und ein Licht wesentlich, aber seine Jünger sind ein Licht in Teilhabe, das ist tatsächlich von jemandem empfanglich.  
-
-So hat er nun nachgelassen, Herr Berchtold, dass die Jünger des Herrn Jesus Christus den Empfang gewährt haben; folgte daraus, dass sie auch höher möglich …
+Fromme Christen, wenn Herr Berchtold 1 Kor 12 anführt, wie Gott der Allmächtige seinen lieben Jüngern mancherlei Gaben gegeben hat, so stellt ihm das doch niemand in Abrede. Allen christgläubigen Menschen ist wohl bekannt, dass Gott der Allmächtige die Menschen mit mancherlei Gaben begabt und dass doch ein jeder Christenmensch schuldig ist, Lob und Dank zu sagen, mit was für Gaben er ihn auch begabt hat. Wenn er mich aber anspricht und fragt, es sei ein Herr, darum könne kein anderer Herr sein, und den Text vorgebracht hat, den ich ihm vorgelegt habe, wie der Herr Jesus sprach: Ich bin das Licht der Welt, desgleichen auch zu seinen Jüngern: Ihr seid das Licht der Welt usw.: Aber ein Herr und viele Ämter, die gibt es wohl. Gott ist ein Herr wesentlich und ein Licht wesentlich; aber seine Jünger sind ein Licht participative, das ist teilhaftig oder von ihm empfangend. Da er nun zugestanden hat, Herr Berchtold, dass die Jünger des Herrn Jesus Christus die empfangene Gewalt haben, so folgt ja daraus, dass sie auch Häupter

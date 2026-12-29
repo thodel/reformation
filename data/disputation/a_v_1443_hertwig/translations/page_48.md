@@ -1,82 +1,11 @@
 # Seite 48
 
-47  
-Völlig ungeschickt ist jeder christliche  
-rechtschaffener König  
-auch tut, gibt  
-/ Syen  
-auch die  
-ner gottes euch zu verstan, das niemand  
-gehöre zu  
-der kilchen, dan die nüwgebornen In  
-an  
-vers  
-sy denen  
-gott, vermeidt sinem beduncken  
-die geistlich und wol,  
-e  
-nem  
-nach, die so an sün  
-geschaffett  
-Die  
-recht geschaffnen leben, sind, die Cri-  
-Esselben  
-isten ge-  
-zellt Mar  
-teuliche kilch, dichst in  
-darbÿ denselbigenn  
-tinns bü-  
-geschlossen, h sagt, das, de  
-tzerfur  
-* und andere tugend  
-die recht-  
-ten Cristan niemand mog gedicllt lieb, weis  
-In der gemein erzallt hat  
-Die sün-  
-gewiss geben  
-nitt wie er die tugenden ge  
-der und  
-des gestrn Ich alles, Ist aber nitt,  
-sagt  
-darby  
-genugs am geantwurtt, über den sprach  
-das die  
-selben  
-Matthei, Ain xvi, was du bindest  
-die  
-uff ertrich, das Jst gebunden In den  
-Christen  
-me-  
-dich kilch  
-Zimmeln, und was du bindest uff  
-sie, die  
-ent-  
-hinder  
-ertrich, Ist gebunden) In den Hun-  
-ußge‑  
-geschlossen  
-vom ziehen mag erzüigen,  
-meln,  
-das  
-und genugs amcklich verantwürt  
-wirdt das h nitt bettrofft, und sinen  
-und  
-Nachkommen genugsamer gewallt,  
-der  
-und  
-sprüch geben, das si mögen Heipter  
-nicht.  
-werden.  
-sowohl  
-wöllen sie wytler lugen  
-genampt  
-gewalt gibt, das  
-Martinus bützer,  
-zu erne  
-heupt  
-Ich hab vorhin gesagt, das die  
-Angezogen Spruch, vom binden  
-auch  
-und entbinden sollen genugs anlich  
-von  
-weyten,
+was ohne Zweifel ein jeder christliche, rechtschaffene König auch tut; auch sie seien Diener Gottes.
+
+Er gibt auch zu verstehen, dass niemand zu der Kirche gehöre als die in Gott Neugeborenen. Unter denen verstehe ich, meint er, seinem Bedünken nach, die ohne Sünde in einem geistlichen und wohl rechtschaffenen Leben sind. Dieselben zählt Martin Bucer für die rechten Christen; die Sünder sind hierin ausgeschlossen. Und er sagt dabei, dass dieselben die christliche Kirche seien, die Sünder ausgeschlossen. Er sagt dabei, dass denselben niemand Geduld, Liebe und andere Tugend — er weiss nicht, wie er die Tugenden insgemein aufgezählt und genannt hat — geben könne. Das gestehe ich alles zu.
+
+Es ist aber nicht genügend geantwortet auf den Spruch Mt 16: «Was du auf Erdreich bindest, das ist in den Himmeln gebunden, und was du auf Erdreich entbindest, ist in den Himmeln entbunden.» Wenn ich [?] erweisen kann, dass genügend beantwortet wird, dass der Spruch nicht so viel Gewalt gibt, dass er Petrus und seinen Nachfolgern genügend Gewalt zu einem Haupt gebe und dass sie Häupter genannt werden können, so wollen wir weiter sehen.
+
+**Martin Bucer**
+
+Ich habe vorhin gesagt, dass die angeführten Sprüche vom Binden und Entbinden, auch vom Weiden, genügend

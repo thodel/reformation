@@ -1,34 +1,9 @@
 # Seite 724
 
-Monsieur
-# geworden
-1m
-309
-Der 9. Schlussfred,
-unmöglich ist zu bewähren, es mag auch das nein-,
-die er nicht verachten, so dass das Othon bewahrt
-ist. Nämlich, dass sich ziemt dem Bischof, ein
-Weib zu haben, und obgleich dem Exempel, nimmer
-mehr hernach gefolgt wäre, also, dass dem kein Wi-
-sthof, wie dem will gehabt, dennoch so ziemt
-es nach göttlichem gesagt, wie aber die den Bi-
-schöfen brüchig ist gewesen, ist nicht nötig hier
-zu erzählen.
-Johannes buchstab
-Dass Philippus der Apostel ein Weib gehabt hat,
-leugne ich nicht, dann etliche der Apostel, un-
-der dem gesagt gewebt haben, ob sie von Christo
-berufen wurden. # Die Obersten von mir vorher einge-
-führt, bei den selbigen bleibe ich, und ist dies mein
-größter Vorname, dass die so Gelübde in dich ge-
-nommen haben, die selbigen halten leisten, dann auch
-Paulus spricht. in. ad thamotheum. v.o Ihr sollt
-vermeiden, die jungen Witfrauen, derer ich gegen-
-gott verlobt habe, spricht also, so Ende unzüchtig
-hand gelobt, so wetten euch in Christo vermach-
-len, und haben die Verdammung, dann die den ersten
-Glauben oder Gelübde ungemacht hand, noch
-viel minder wird Polichs den Priestern michgelis-
-sen, die zu dem Alter gekommen sind, und solches
-tun oder lasten hand mögen, so Christus spricht
-Luce 8. welcher sein Hand an den Pflug legt,
+**Die neunte Schlussrede**
+
+ist unmöglich zu beweisen. Es kann auch das Nein die Ehe nicht widerlegen, wenn das Ja schon bewiesen ist, nämlich dass es dem Bischof ziemt, eine Frau zu haben. Und wenn auch danach nie mehr ein Beispiel gefolgt wäre, so dass kein Bischof je eine Frau gehabt hätte, so ziemt es dennoch nach göttlichem Gesetz. Wie aber die Ehe bei den Bischöfen gebräuchlich gewesen ist, braucht hier nicht erzählt zu werden.
+
+**Johannes Buchstab**
+
+Dass der Apostel Philippus eine Frau gehabt habe, leugne ich nicht. Denn etliche der Apostel haben unter dem Gesetz geheiratet, ehe sie von Christus berufen worden sind. Bei den Schriften, die ich vorher angeführt habe, bei denen bleibe ich. Und das ist mein hauptsächliches Anliegen, dass die, die Gelübde auf sich genommen haben, diese leisten sollen. Denn auch Paulus spricht in 1 Tim 5: «Du sollst die jungen Witwen meiden, die sich Gott gegenüber gelobt haben»; er spricht so: «Wenn sie unkeusch gelebt haben, so wollen sie sich in Christus vermählen und haben die Verdammnis, weil sie den ersten Glauben oder das erste Gelübde ungültig gemacht haben.» Noch viel weniger wird solches den Priestern nachgelassen, die zu ihrem Alter gekommen sind und solches haben tun oder lassen können. So spricht Christus, Lk 9: «Wer seine Hand an den Pflug legt

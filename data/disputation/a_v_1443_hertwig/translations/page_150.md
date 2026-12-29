@@ -1,0 +1,5 @@
+# Seite 150
+
+Christi soll ein jeder seinen sündigen Bruder strafen. Das kann er niemals zu Recht tun, er habe ihn denn zuvor recht und billig als Sünder und Irrenden beurteilt.
+
+Zum andern: Weil seine menschliche Einrede bei den Einfältigen einen Schein haben könnte, als ob mehr Einigkeit im Glauben zu hoffen wäre, wenn die Sachen des Glaubens durch ein allgemeines Konzil entschieden würden, so ermahne ich euch, liebe Christen, ihr wollet dessen eingedenk sein, was ich euch heute aus göttlicher Schrift hell und klar dargetan habe: nämlich dass das rechte Verständnis des Wortes Gottes und die Einigkeit des Glaubens durch keinen Haufen von Menschen, die von sich selbst aus Lügner sind, gefördert werden kann, sondern dass wir durch den Geist Gottes im Herzen, ein jeder für sich selbst, versichert werden müssen. Dies widerfährt nun am Ende allen, die Gott zum ewigen Leben verordnet hat. Denn er beruft solche, macht sie fromm und selig, Röm 8. Daneben aber, wie heute gesagt, kann eine Kirche etliche Stellen der Schrift anders verstehen als die andere, wie es denn mit diesem Spruch geschieht: «Das ist

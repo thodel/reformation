@@ -1,28 +1,9 @@
 # Seite 81
 
-**Übersetzung:**
+**Pfarrer**
 
-Pfarrer:
-Als Herr Berchtold, Prediger meines gnädigen
-Herrn von Teerbaum, mich anzog, ich hätte eben
-viel nachgelassen. In dem, so bekenne ich Christum
-als ein Haupt, in welchem ich nicht
-will anders handeln, sondern wohl gehandelt, nach
-der Schrift. Denn in dem Gewalt ist zu
-bemerken, zwei Dinge: zum ersten, von seinem
-großen Gewalt, seiner Allmächtigkeit, sei un-
-bedingter Gewalt, denn er allein der
-ist, der da gibt Gnade und Gloria, und
-das wird er niemand anderem geben. Zum
-anderen ist zu merken, sein nachgelassener
-Gewalt, seiner göttlichen Verordnung, und
-wie Herr Berchtold verwich hat, er habe ihnen
-sein göttlich Wort empfohlen. Durch seinen nach-
-gelassenen Gewalt, so haben sie auch zu binden
-und entbinden geeignet, nach Form seines gött-
-lichen Wortes.
+Herr Berchtold, Prädikant meiner gnädigen Herren von Bern, hält mir vor, ich hätte recht viel zugestanden, indem ich Christus als ein einziges Haupt bekenne. Darin habe ich nicht übel getan, sondern wohl gehandelt nach der Schrift. Denn bei der Gewalt sind zwei Dinge zu beachten. Erstens seine grosse Gewalt, die freie, unbedingte Gewalt seiner Allmacht; denn er allein ist es, der Gnade und Herrlichkeit gibt, und das wird er niemand anderem geben. Zweitens ist zu beachten seine hinterlassene Gewalt nach seiner göttlichen Verordnung. Und wie Herr Berchtold gesagt hat, er habe ihnen sein göttliches Wort anvertraut: Durch seine hinterlassene Gewalt haben sie auch zu binden und zu lösen, getan [?] nach der Form seines göttlichen Wortes.
 
-Berchtoldus:
-In kurzer Antwort: Die Allmächtigkeit
-Gottes bekennen wir mit dem Pfarrer, und
-den Spruch, so er anführt, das bot un-
+**Berchtold**
+
+Eine kurze Antwort: Die Allmacht Gottes bekennen wir mit dem Pfarrer, und der Spruch, den er anführt, dass Gott Gnade

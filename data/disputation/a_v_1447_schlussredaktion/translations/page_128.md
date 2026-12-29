@@ -1,31 +1,7 @@
 # Seite 128
 
-Sprecht
-nicht
-gleich
-49
-Nun, Summa, damit man die Wahrheit kund¬
-lich singe, und von der Gewalt der Kirche,
-Das ist der Rechtgläubigen, den ganzen Handel ist
-Der gegenwärtigen Disputation. So wolle nun Herr
-Doktor auf das Nächste, von dem Selbigen, und
-Das mit der Schrift Einrede tun.
-Doktor Cunrad Treiger
-prompt.
-Ersamen frommen lieben Christen, auf mein
-Einreden, hütet durch mich, bestehet auf die
-Antwort. Doktor Wolffen Capito, hart ge¬
-antwortet. Der wohlgelehrte Martin, Unterprediger
-von Straßburg, und erstlich durch mich kräftig
-klang probiert und angezeigt habe aus der Schrift
-wider genannten Doktor Wolffen, dass die Vorschrift
-geurteilt möge werden, wieso dann bis hier die
-heilige christliche Kirche gemacheilt hat, dass
-doch bisher von ihnen allen zusammen verfremdet
-und für fremdes geachtet ist worden und
-solches zu verkleiben. So sagt Eyartin Buwer,
-wie dass unser Verstand, bisher sie gesehen,
-dass die christliche Kirche von die comilia
-etwas von der Vorschrift hinweg nehmen und
-Danzio tun mögen.
-Ich wollte aber
+Nun in Summa: Damit man die Wahrheit treu suche, und da die ganze Sache der gegenwärtigen Disputation von der Gewalt der Kirche ist, das ist der recht Gläubigen, so wolle nun der Herr Doktor als Nächstes von derselben, und das mit der Schrift, Einrede tun.
+
+**Doktor Konrad Treger, Provinzial**
+
+Ehrsame, fromme, liebe Christen! Auf meine Einrede, die heute durch mich geschehen ist auf die Antwort Doktor Wolfgang Capitos, hat der wohlgelehrte Martin Bucer, Prädikant von Strassburg, geantwortet. Und erstens, weil ich kräftig bewiesen und aus der Schrift gegen den genannten Doktor Wolfgang angezeigt habe, dass die Schrift beurteilt werden kann, wie sie denn bisher die heilige christliche Kirche beurteilt hat, was doch bisher von ihnen allesamt verneint und für etwas Befremdliches geachtet worden ist: So sagt Martin Bucer, um dies zu verkleistern, unser Verständnis sei bisher gewesen, dass die christliche Kirche und die Konzilien etwas von der Schrift wegnehmen und dazutun könnten. Ich wollte ihn aber

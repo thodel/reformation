@@ -1,0 +1,7 @@
+# Seite 329
+
+so wie die Worte gelautet haben; wie nämlich: «Er hat ein Wort geredet, und es ist alles gemacht worden», Ps 32. Desgleichen auch Gen 18: Bei der unfruchtbaren Sara brachte die Verheissung den verheissenen Isaak mit sich. Denn bei Gott ist nichts schwer. Auch Jes 55: «Mein Wort, das da ausgeht von meinem Mund, das wird nicht leer zu mir kommen, sondern wird tun und erfüllen, wozu ich es gewollt habe, wozu ich es ausgesandt habe.» Denn desgleichen auch: Als Saul befohlen wurde, die Amalekiter zu töten, wurde ihm laut der Verheissung der Sieg erfüllt.
+
+Der andere Einwand, dass der Geist alles in uns wirken müsse: Das bestreiten wir nicht. Wir glauben aber, dass den Worten die mitwirkende Kraft des Geistes beigefügt sei. Sonst wäre die äussere Stimme oder das äussere Wort wenig nützlich. Was die Zauberei betrifft, lasse ich den Einwand in seiner Würde bleiben.
+
+«Sollten die Worte das nicht [?] mitbringen, was sie lauten, so hätten die Apostel und Prediger» [?]: Darauf antworten wir: Der Herr hat seine Apostel ausgesandt und hat gesagt: «Geht und predigt das Evangelium allen Kreaturen; wer da glaubt» usw. Denn das Evangelium ist ja eine Kraft Gottes zum Heil für einen jeglichen Gläubigen, Röm 1. Gewiss ist, Röm 1, dass unser Pflanzen und Begiessen nichts ist, sondern Gott, der das Wachsen gibt und die Kraft. Nun werden durch das Predigen und die Verkündigung des Wortes

@@ -1,17 +1,5 @@
-Seite CXXI  
-Schlussrede  
-Pfarrer von St. Gallen.  
+# Seite 257
 
-Und die Antwort, sie suchend die Ehr Gottes und den natürlichen Verstand, ist unsere Antwort: dass kein besserer Verstand gebracht werden kann, dann Schrift mit Schrift zu erklären, in welcher die heiligen Evangelisten einmütig mit dem Wort des Paulus das Wort des Abendmahls beschreiben, und keiner bedürftiger Rede mehr gedenken.  
+**Pfarrer von St. Gallen**
 
-Die oberste Ehr Gottes ist, so er sich laut seines Wortes uns mitteilt, und ist im Nichts (unseres Verstandes) unerlich; so wird sein Leib im Brot genommen und sein Blut im Wein getrunken, so er doch seine Gabe uns täglich über die Güte übertreten lässt.  
-
-Von der Art zu reden hat mein Herr Doktor nochmals kein solches Gleichnis der Rede, das die Schrift gebracht, als das von dem Blut und von der vereinigten Gottheit zur Menschheit.  
-
-Im mündlichen auch dagegen zu weiterer Erklärung werden die früheren Zungen in den Geschichten den … Botten … am iij. Kapitel, auch die Tuba / Matthäus iij. ca. Vom Bächer sagt niemand anders nach gemeinem Brauch: das ist Rysswin oder Walschwein, gibt aller Verstand, das darum Holz oder Silber nicht ist.  
-
-Dass wir aber unseres Verstandes nochmals keinen Tropfen, das ist bildlich gesprochen in den Worten des Abendmahls, annähernd, verursachen uns die Hölle und klare der Worte und Einmütigkeit der Beschreibung Paulus und der Evangelisten.  
-
-Das aber mein Herr Doktor will, dass der Leib und das Blut Christi genossen werden durch den Glauben, bekennend wir einmütig, das … und so wir …  
-
-Seß Hh
+Auf die Antwort, sie suchten die Ehre Gottes und das natürliche Verständnis, ist unsere Antwort, dass kein besseres Verständnis vorgebracht werden kann, als Schrift mit Schrift zu erklären. Darin haben die heiligen Evangelisten einmütig samt Paulus die Worte des Nachtmahls beschrieben und gedenken nirgends einer bedeutenden Rede. Die höchste Ehre Gottes ist, wenn er sich laut seinem Wort uns mitteilt, und es ist ihm (nach unserem Verständnis) nicht unehrenhaft, wenn sein Leib im Brot genommen und sein Blut im Wein getrunken wird, da er doch seine Gebote uns täglich aus Güte übertreten lässt. Von der Art zu reden hat mein Herr Doktor noch kein solches Gleichnis der Rede aus der Schrift vorgebracht, wie es das vom Hauch und von der mit der Menschheit vereinten Gottheit ist. Es können ihm auch dagegen zu weiterer Erklärung die feurigen Zungen in der Geschichte der zwölf Boten, Apg 2, vorgehalten werden, auch die Taube, Mt 3. Vom Becher sagt niemand anders, nach gemeinem Gebrauch: Das ist Ryfwein oder Welschwein; aller Verstand gibt, dass es darum nicht Holz oder Silber ist. Dass wir aber nach unserem Verständnis noch keinen Tropus, das heisst figürliche Rede, in den Worten des Nachtmahls annehmen, dazu veranlassen uns die Helle und Klarheit der Worte und die Einmütigkeit der Beschreibung des Paulus und der Evangelisten. Dass aber mein Herr Doktor will, der Leib und das Blut Christi werde durch den Glauben genossen: Wir bekennen einmütig, dass alles Geniessen und was wir auf äusserliche Weise fleischlich tun, ganz unfruchtbar ist, wenn solches nicht im Geist und Glauben geschieht. Um das

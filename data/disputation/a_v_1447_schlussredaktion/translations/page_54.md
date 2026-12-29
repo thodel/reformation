@@ -1,54 +1,9 @@
 # Seite 54
 
-**Übersetzung:**
+**Die erste Schlussrede**
 
-im Juni
-Ich von
-und wie
-Christus
-der Kirche
-wenige
-hinauf zu
-Den
-häufig
-Heiligenland
-nach sich
-Sapinell
-Den
-er ver-
--n
-brauchen
-6 x
-Soll gewachsen
-begriffen
-wesentlich
-die uns
-Juni
-prima
-18
-Die erste Scheußrede
-wenn die selbigen durch Bekenntnis oder
-dessen Verzeihung, den selbigen Statthaltern
-oder Regierern eröffnet Civitatt
-will
-auch dabei ein Mal oder zwei gemeldet
-Mißbrauch weder gerechtfertigt noch ver-
-antwortet haben. Es ist aber klar, dass seine
-vergeben, oder im Vergeben, die Gewissen oder
-Seele antrifft, darum muss ich
-Ich bedarf sein mit, dass ich Sankt Peters
-innere Regierung, wer keinen Muthen, oder
-Obrigkeit weiter, bewahren darf, bleibt bei den
-Sprüchen.
+wenn diese durch Bekenntnis oder äusseres Geständnis denselben Statthaltern oder Regierenden eröffnet werden. Ich will auch dabei den ein- oder zweimal erwähnten Missbrauch weder gerechtfertigt noch verteidigt haben. Es ist aber klar, dass Sünden vergeben oder nicht vergeben das Gewissen oder die Seele betrifft. Darum hoffe ich, dass ich St. Peters innere Regierung über irgendeinen Menschen oder eine Obrigkeit nicht weiter zu beweisen brauche. Ich bleibe bei diesen Sprüchen etc.
 
-Auf den achtzigsten Tag Jumars
-Sagt Berchtoldus weiter
-probiert, als hernach folgt
-Romen lieben Christen auf gestern ist der
-Handel so weit gebracht, dass der Beicht-
-vater probieren soll alles, so Christus befehlen
-hat Petro ihn zu einem Haupt gemacht, hat
-Pomter Bruder Bucer angezeigt, dass Petrus Paulus
-und alle Apostel allein Diener in den Häuptern
-in den Herren und hat das bewertet im
-Christus zum Korinthern am vierten Kapitel
+**Am achten Tag des Januars hat Berchtold weiter eröffnet, wie hernach folgt**
+
+Fromme, liebe Christen! Gestern ist die Sache so weit gebracht worden, dass der Beichtvater beweisen sollte, dass alles, was Christus dem Petrus aufgetragen hat, ihn zu einem Haupt gemacht habe. Unser Bruder Bucer hat angezeigt, dass Petrus, Paulus und alle Apostel allein Diener sind, nicht Häupter, nicht Herren, und hat das bewiesen aus dem Brief an die Korinther im vierten Kapitel:

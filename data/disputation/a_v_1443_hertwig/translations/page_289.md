@@ -1,0 +1,5 @@
+# Seite 289
+
+in Wachen, in Fasten, in Keuschheit, in Heiligkeit, in Langmut» usw. Ebenso Joel 2: «Sagt Gott der Herr: Bekehrt euch zu mir in eurem ganzen Herzen, in Fasten, in Weinen, in Klagen» usw. Da sind viele Stücke, die man hin und her findet usw., zu halten. Von der Keuschheit, da haben wir 1 Kor 7; da handelt das halbe Kapitel davon, die Keuschheit zu halten. Aus diesen wenigen von vielen angezeigten Texten ist gut zu merken, dass die Satzungen der heiligen Christenheit, was die aufgezählten Stücke betrifft, nicht nach 1 Tim 4, dass etliche vom Glauben abtreten usw., als teuflische Statuten geachtet werden sollen; sind doch die genannten Werke und Übungen in der Schrift gut genannt. Wenn sie auch von der heiligen christlichen Kirche um der Ordnung willen vernünftig festgesetzt sind, so nicht zur Beschwerung der Gehorsamen und der Guten, sondern, wie gütig zu erachten ist, zum Nutzen und zur Förderung zum Guten aufgesetzt. Denn sie weiss wohl, dass der Gerechte nach der Meinung des heiligen Paulus nicht unter dem Gesetz ist.
+
+**Bucer**

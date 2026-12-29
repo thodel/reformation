@@ -1,10 +1,9 @@
-Seite [72]  
-LXXII  
+# Seite 159
 
-Die andere Schlussrede und die derselben Grundlegung hat Meister Franz Kolb, Prediger zu Bern, eröffnet.  
+**Die zweite Schlussrede und deren Begründung hat Meister Franz Kolb, Prädikant zu Bern, eröffnet**
 
-Die Kirche Christi macht nicht Gesetz und ist nicht der Bote von Gottes Wort; deshalb sind alle menschlichen Satzungen so, dass man den Kirchenboten nicht weiter bindet; dann ist sie im göttlichen Wort gegründet und Boten sind.  
+**Die Kirche Christi macht nicht Gesetze und Gebote ohne Gottes Wort. Deshalb binden uns alle Menschensatzungen, die man Kirchengebote nennt, nicht weiter, als sie in göttlichem Wort gegründet und geboten sind.**
 
-Meister Franz Kolb.  
+**Meister Franz Kolb**
 
-Gnade und Friede von Gott, dem Vater, und unserm Herrn Jesus Christus. Amen. Wie unser Bruder Berchtold in seiner ersten Schlussrede ausreichend erläutert hat, so ist gemeint, dass das einzige Haupt Christus Jesus ist, nach dem zweiten Artikel unseres alten christlichen Glaubens, der also … Ich glaube an Jesus, seinen eingeborenen Sohn, unsern Herrn, merke … menschlich … unsern Herrn … unser Haupt … unser Heiland … unser liebender Schöpfer …
+Gnade und Friede von Gott dem Vater und unserem Herrn Jesus Christus, Amen. Auserwählte Freunde Gottes: Nachdem mein Bruder Berchtold in der ersten unserer Schlussreden genügend erläutert hat, was die christliche Gemeinde sei, deren einziges Haupt Christus Jesus ist nach dem Wortlaut des zweiten Artikels unseres uralten christlichen Glaubens, der so lautet: «Ich glaube an Jesus, seinen eingeborenen Sohn, unseren Herrn» – merkt: menschlich [?], unseren Herrn, unser Haupt, unseren Heiland, unseren Lebendigmacher,

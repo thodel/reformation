@@ -1,11 +1,15 @@
-Seite [X]  
-Süch hienor am 193 blat.
+# Seite 418
 
-Die sechste  
-Es ist angezeigt genug, dass wir einen einzigen Mittler haben, den zweiten Brief des Timotheus und den zweiten Brief des Johannes. Und das Gebet, das aus Glauben und Hoffnung geschehen soll, aber die überweltlichen Heiligen darüber sind so voll, dass es nicht betet.
+[Rand: Siehe hievor am 193. Blatt.]
 
-Buchstab  
-Wer eingeführt spricht, wurde uns gleich als wohl erhalten, dass wir Lebende nicht bitten wollen, wie die Toten. Das aber die Heiligen beten, haben wir aus Daniel 4 erfahren, statt: Nimm war der Wächter und der Heilige ist vom Himmel abgestiegen. Folgt hierauf danach: Es ist gesetzt im Teil der Wächter und die Rede der Heiligen über das Gebet. Hier ist jedoch angezeigt, dass die Heiligen im Himmel beten.
+**Berchtold**
 
-Berchtoldus  
-Wenn das zuerst nicht folgt, die Seligen beten nicht für uns, oder Christus ist ein einziger Mittler; darum sollen wir nicht für einander beten. Die Schrift zeigt an, dass Christus ein einziger Mittler ist und lehrt uns, füreinander zu beten: Aber die Seligen rufen an, da ist noch keine Schrift gebracht. Das ist aus Daniel zu sehen, das ist gar nicht nützlich für die Sache; dann ist von den Lebenden geredet, die vom Tyrannen genötigt wurden. Man muss warnen, wie das wörtlich Heilige in der Schrift allen Christen zugelegt wird, als es sich ergibt durch den Brief des heiligen Paulus an die Korinther im ersten Kapitel und im anderen an die Korinther im ersten Kapitel.
+Es ist genügend angezeigt, dass wir einen einzigen Mittler haben, 1 Tim 2 und 1 Joh 2. Und da das Gebet aus dem Glauben geschehen soll und der Hoffnung, die auserwählten Heiligen aber darüber hinaus sind, so folgt, dass sie nicht bitten.
+
+**Buchstab**
+
+Die angeführten Sprüche würden uns ebenso gut festhalten [?], dass wir Lebendigen nicht bitten könnten, wie die Toten. Dass aber die Heiligen bitten, dafür haben wir Zeugnis Dan 4, wo es so steht: «Sieh, der Wächter und der Heilige ist vom Himmel herabgestiegen.» Es folgt bald darauf: «Es ist gesetzt oder gestellt in das Urteil der Wächter und in die Rede der Heiligen und die Bitte.» Hier ist klar angezeigt, dass die Heiligen im Himmel bitten.
+
+**Berchtold**
+
+Aus dem Ersten folgt nicht: Die Seligen bitten nicht für uns, oder: Christus ist ein einziger Mittler, darum sollen wir nicht füreinander bitten. Die Schrift zeigt an, dass Christus ein einziger Mittler ist, und lehrt uns füreinander, ja vielmehr miteinander zu bitten. Aber die Seligen anzurufen, dafür ist noch keine Schrift vorgebracht. Was er aus Daniel anführt, dient gar nicht zu der Sache, denn es ist von den Lebendigen geredet, die von dem Tyrannen genötigt wurden. Man muss wahrnehmen, wie das Wörtlein «Sanctus», heilig, in der Schrift allen Christen zugelegt wird, wie sich findet in den Briefen des heiligen Paulus, 1 Kor 1 und 2 Kor 1.

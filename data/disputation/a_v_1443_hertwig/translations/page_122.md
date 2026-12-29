@@ -1,0 +1,5 @@
+# Seite 122
+
+unsere getreuen, lieben Eidgenossen von Zürich überredet, bei ihm sei das rechte Verständnis der Schrift. Und sie haben doch ganz und gar kein Verständnis der Schrift. Und da die beiden einzelnen Kirchen so im Glauben zertrennt und zerteilt sind und auf beiden Seiten vorgeben, sie hätten das Verständnis der Schrift, und es jedermann kund und offenbar ist, wie hochgelehrt und wie geschickt sie beide sind: Soll man fort und fort eine solche Zertrennung und Uneinigkeit in unserem wahren Glauben erleiden, so werden wir nicht nur einen Glauben, sondern vier, fünf Glauben in unserem christlichen Glauben haben, wie es auch in dem unseligen Böhmerland geschehen ist. Die haben sich von der Einigkeit der christlichen Kirche abgewandt und abgesondert und sind jetzt seit hundert Jahren in etliche schändliche Sekten zertrennt und zerteilt.
+
+Darum will ich abermals eine ehrsame Gemeinde dieser löblichen Stadt Bern hoch gebeten und ermahnt haben, dass sie es sich hoch zu Herzen nehmen wolle, wie schädlich, wie nachteilig es sei, sich von der Einigkeit

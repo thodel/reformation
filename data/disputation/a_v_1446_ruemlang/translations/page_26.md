@@ -1,39 +1,37 @@
 # Seite 26
 
-25  
-H. Wackhar.  
-Sindatte abwesend.  
-Herr Michel Schaller ist bekannt für Gerechtigkeit und begründet im Willen Gottes.  
-1. N. Kleberger, der zu diesem Zweck wohlgefällig ist, und  
-welcher etc. va ut 9. Schuis das Hohe aber  
-es sig nöt ein hoppt wie ein yetlitz reginere  
-und zu kreger  
-ein hopt heigst und ein der Chry Statthalter sege, ein hoptman  
-bei mir mit Schrift also Gründe dafür.  
-3. Begründet, dass der Verkauf stattfinden wird, dass er … zwischen den Herren ist.  
-Gery: Er verstand das Statthalten und wählte, und ein Herr Niclaus war ein hopt und der Papst zum Statthalter, und beugte sich, zu bekennen, dass …  
-Niclaus Diewel, er im Himmel, dass er … und hatte Berchroͤltzig.  
-Statthalter, er muss … genannt, dass es … zutrifft, als Mann.  
-Das Haus Jostis ist zu heilig, gerade und …  
-Ihr gerade zu … und Erde die Gewalt.  
-Sicher, dass sie … Geist …  
-Wer gläubiger, wie er Matz Ulreine behauptet,  
-dass er will, bei … bleiben bis …  
-Welt, wie … dass sie … dass er …  
-sagt er, sagt mit bei uns.  
-Niclaus, er sagt … und dass …  
-Da fragt er, verordnet … und bekannt, er habe da wohl …  
-war gerettet und …  
-ob er gerettet war.  
-Sprache: Ja.  
-Hans von Diesenhoffen, dass er einen Eid getan hat,  
-hier und die Eidgossen, dadurch wolle er bleiben, und …  
-bum meriel zebeliē der seligen kilch wol 8 …  
-bisher glaubt und die Consilia zu Pätel copia …  
-und dies wurde gehalten.  
-Bertholden / der Herr Hans Dderstz anickel gehört …  
-Hans, wie es die Kirchen halten, dass er haben will,  
-und er will sich das Passwort geben, er …  
-2. Ob das das Ganwort darauf …  
-) Hans will … der Christelhorn bleiben …  
-will mit Disput durch die ganzen Wele, und …
+Himmatts: abwesend. Herr Walthar.
+
+Herr Michel Schaller bekennt ihn als gerecht und im Wort Gottes gegründet.
+
+Herr N. Kleberger: Er gefalle ihm in dieser Hinsicht wohl. Und Herr Walthar etc. ut ante (wie zuvor): dass Christus das Haupt sei; aber es sei nötig [?], ein Haupt [zu haben], wie ein jedes Regiment ein Haupt habe, und einer, der Christi Statthalter sei; und im Krieg ein Hauptmann; so habe auch Brief auf mich [?].
+
+**Berchtold**
+
+Er verstehe, dass Herr Niclaus Christus als ein Haupt bekenne und den Papst als seinen Statthalter; und er begehrt, dass er es mit Schrift beweise, dass Christus als ein Haupt der Christenheit nicht genüge und das Papsttum notwendig sei und er einen Statthalter haben müsse.
+
+**Herr Niclaus**
+
+Weil er im Himmel sei, müsse er ja hier einen Statthalter haben; und Berchtold habe dies in der Predigt so [gesagt], was die Messe und das Sakrament betrifft.
+
+**Berchtold**
+
+Christus Jesus ist in den Himmel gefahren, und ihm ist alle Gewalt im Himmel und auf Erden. Diese Gewalt übt er durch seinen Heiligen Geist in den Herzen aller Gläubigen aus, wie er im letzten Kapitel von Matthäus verheissen hat, dass er bei uns bleiben wolle bis zum Ende der Welt. Wie besteht dann sein Argument, dass er sagt, er sei nicht bei uns?
+
+**Herr Niclaus**
+
+Er sage [?] weiterhin, dass sie sagen, er sei im Himmel; und er bekannte, er habe da wohl wahr geredet.
+
+Da fragte Berchtold, ob er wahr geredet habe. Er sprach: Ja.
+
+**Herr Hans von Diessenhofen**
+
+Er habe meinen gnädigen Herren und den Eidgenossen einen Eid getan; dabei wolle er bleiben, und bei der Mehrheit der heiligen Kirche bleiben, wie sie bisher geglaubt hat und wie die Konzilien, zu Basel, Konstanz und anderswo gehalten, weisen.
+
+Berchtold: Ob [?] Herr Hans den ersten Artikel gehört habe.
+
+Herr Hans: Wie es die Kirche halte, so wolle er es halten, und er wolle beim Gotteswort bleiben etc.
+
+Berchtold: Ob das das Gotteswort darauf […].
+
+Herr Hans will bei der Mehrheit der Christenheit durch die ganze Welt bleiben und will nicht disputieren.

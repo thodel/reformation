@@ -1,13 +1,7 @@
-Seite [IIVXO]  
-Die vierte  
+# Seite 250
 
-Luca: Das ist mein Leben, das für euch gegeben wird. Der Zusatz des Evangelisten gibt jedem, der gern einen Bericht empfangen möchte, ein klares Verständnis dafür, dass wir das Brot als Sakrament erkennen müssen, das das Leben Christi im Tod für uns gibt. So will ich hören, von welchem Wort Matthäus oder Lukas mein Herr Pfarrer gehalten hat und worauf er sich beziehen will.  
+Lukas: Das ist mein Leib, der für euch gegeben wird? Der Zusatz beim Evangelisten gibt einem jeden, der da gern eine Belehrung empfangen will, ein klares Verständnis und führt dahin, dass wir das Brot als ein Sakrament des Leibes Christi erkennen müssen, in den Tod für uns gegeben. Doch will ich hören, auf welchem Wort des Matthäus oder Lukas mein Herr Pfarrer beharren und worauf er sich verlassen will.
 
-Pfarrer von Sant gallen+  
-Auf den ersten Vortrag meines Herrn Doktors ging es darum, dass ich das Wort des Sakraments suche, alle christlichen Lehren erkennend, das Wort, das Sakrament, das Wort des Abendmahls, weder klarer noch dunkler machend.  
+**Pfarrer von St. Gallen**
 
-Den richtigen Namen aber, wie Paulus ihn nennt, soll es *Communio* heißen, das ist Gemeinschaft, wie es auch die Alten geheiligt haben. Aber das Wort, wie es geheiligt wird, will ich in diesem Wortstreit geben, allein von dem Wort, das das Verständnis von ihm ist, während sie lügen, mitbringen. Dann erkenne ich, mein Herr Doktor, dass alle gleichwertig sind, das Sakrament nicht zu verneinen, welche höchste Ehrfurcht und Verehrung ich mehrfach in seinen vergangenen Büchern sehe, so er es gibt, gelassen habe.  
-
-Doch mein Herr Doktor verlässt sich auf das Wort Lukas 22, Kapitel …: Der Kelch wird ein neues Testament genannt, sagt der Evangelist nicht, es sei ein Gedächtniszeichen des Testaments, sondern es heißt das Testament im Blut. Ich verstehe, dass er sich nicht gern in Wortkämpfen geben will; bei Matthäus und Markus finde ich genug Klarheit, wo sie sagen: „Das ist mein Blut.“  
-
-Weiter führt mein Herr Doktor aus, dass das Testament im Verzicht des Sohnes, allein im Tod und Sterben Christi, gesichert ist.
+Auf den ersten Vortrag meines Herrn Doktors, warum ich Scheu trage vor dem Wort «Sakrament»: Alle christlichen Gelehrten erkennen, dass das Wort «Sakrament» die Worte des Nachtmahls weder klarer noch dunkler macht. Der rechte Name aber, wie es auch Paulus nennt, soll heissen Communio, das heisst Gemeinschaft, wie es auch einst die Alten genannt haben. Aber über die Worte, wie es genannt werde, will ich mich in keinen Wortstreit begeben; allein darauf bestehe ich, dass die Worte das Verständnis und den Sinn, wie sie lauten, mitbringen. Denn wohl erkenne ich, dass mein Herr Doktor und alle seine Gleichgesinnten die Sakramente nicht verunehren wollen; welche höchste Ehre und Verehrung er ihnen gibt, habe ich mehrmals in seinen herausgegebenen Büchern gelesen. Dass sich aber mein Herr Doktor auf die Worte Lk 22 verlässt, wo der Kelch ein neues Testament genannt wird: Der Evangelist sagt nicht, es sei ein Gedenkzeichen des Testaments, sondern er nennt es das Testament im Blut. Ich verstehe, wer sich nicht gern in Wortkämpfe begeben will, habe bei Matthäus und Markus genügende Erklärung, die da sagen: Das ist mein Blut. Weiter führt mein Herr Doktor ein, das Testament zur Verzeihung der Sünden sei allein im Tod und Sterben Christi versichert. Darin wird

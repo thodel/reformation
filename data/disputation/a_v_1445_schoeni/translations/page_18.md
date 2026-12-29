@@ -1,33 +1,5 @@
 # Seite 18
 
-Geliebt sind dem Hauptchor wach,  
-gegen jede Furcht zu bringen, dann an innere Kraft,  
-wir nutzen Johannes 13, dahin ein etlicher …,  
-das kein Christus mag,  
-eine selige Frucht den …,  
-Kirchen sind, das die Güter und gab’s Gatter,  
-in unseren Herzen, gieße, uns stecke, tröste,  
-Ede für und regiere, euch siehe der Heiland des Lobes,  
-Haus  
+dem Haupt Christus einverleibt[?] sind, weder Wach[?] noch Frucht bringen, denn ohne ihn vermögen wir nichts, Joh 13. Daran versteht ein jeder, dass kein Geschöpf eine solche Frucht[?] der Kirche sein kann, das die Güter und Gaben Gottes in unsere Herzen giesst, uns stärkt[?], tröstet, ede[?], führt und regiert, auch ein Heiland des Leibes ist. hus[?]
 
-Diese Kirche ist aus dem Wert Gottes geboren, welche  
-ihr Gott von Ewigkeit, er die Welt erschaffen,  
-erwelt hat, jedoch ist sie geboren, aus dem  
-innerlichen Wort Gottes, aus dem Werk des …,  
-Gelebens, … das gibt,  
-lebendig und tröstlich machen, und in unserm Herz weder,  
-welches ich in der Wache kein anderes ist, von …  
-dem das … gepredigt … oder … zu geschaffen ver‑  
-fasser ist, diese Berufung Erleuchtung, und er  
-unein der Herzen, nimm ich … ein pur …  
-der Kirche, … per … Habend … ein anderer …  
-… lieb von weinem hingen, als die wider …  
-geparnt sind, nun aus einem sterblichen Samen,  
-Sender aus einem unsterblichen durch die Worte  
-des Lebendigen Gottes, der in Ewigkeit …  
-dann es muss …  
-die geistlich gepur die Kirche …  
-Verfün Samen sei, welche aber ein Fleisch  
-und Blum, nach keines Menschen Willen, Johann …  
-…  
-in ein zerstreulicher … ewig und lebendig.
+Diese Kirche ist aus dem Wort Gottes geboren. Obwohl Gott sie von Ewigkeit her, ehe die Welt erschaffen war, erwählt hat, so ist sie doch geboren aus dem innerlichen Wort Gottes, aus dem Wort des Glaubens, Röm[?] 10, das Gott lebendig und tätig macht und in unsere Herzen redet[?]. Dieses ist in Wahrheit kein anderes als das, das äusserlich gepredigt oder in Schrift verfasst ist. Diese Berufung, Erleuchtung[?] und Erneuerung[?] der Herzen nenne ich eine Geburt der Kirche, 1 Petr 1: «Habt einander inbrünstig lieb aus reinem Herzen als die, die wiedergeboren sind, nicht[?] aus einem sterblichen Samen, sondern aus einem unsterblichen, durch das Wort des lebendigen Gottes, der in Ewigkeit bleibt.» Denn die geistliche Geburt der Kirche muss v h Verfün[?] Samen sein, welche[r] aber ein[?] Fleisch und Blut noch eines Menschen Willen ist, Joh g[?], auch nicht[?] ein vergängliches, sondern[?] ein ewiges und lebendiges

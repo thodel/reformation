@@ -1,0 +1,5 @@
+# Seite 747
+
+genug sein, sofern man unter Alter den Ernst, die Treue und Reife der Gottesfurcht und Sitten versteht; sonst ist das Bischofsamt nicht an das Alter gebunden. Wir wollen hierbei gar nichts zugunsten frevler Jugend vorgewendet haben. Dass zu jenen Zeiten nicht gelehrte […] Junge gewesen seien, kommt uns vor, als meine der Schulmeister, man müsse nur Junge zu Bischöfen machen, wie es bisher mit den Pfaffen gebraucht wurde. Es ist aber zu jener Zeit, wie man in allen Geschichten findet, grössere Lehre und grösseres Wissen gewesen bei jungen und alten Bischöfen als seither.
+
+Dass das Licht der Bischöfe vor den Menschen leuchten solle, erkennen wir an. Dass die Jungen im Gebrauch des Lichts geringer dastehen [?] als die Alten, das geben wir zu. Es dient aber nicht dazu, dass ein Bischof darum keine Frau haben solle. Sondern er sei jung oder alt: Wenn er die bischöflichen dotes (Gaben), Sitten oder Gaben hat, kann er dazu erwählt werden. Hierin aber schirmt es den Bischof, er sei jung oder alt, gar sehr vor allem Argwohn, eine eigene Frau zu haben. So lasst uns nicht klüger sein als Gott. Und wenn er die Ehe den Bischöfen

@@ -1,43 +1,9 @@
 # Seite 59
 
-.
-geworden in  
-der Schrift  
-.  
-„ mitten Mandren  
-und Diener sei, in einem Reich, und so  
-man die Gleichheit hält gegenüber unserem  
-Handel, so will er damit bewahren-  
-dass Petrus, ein Diener, und ein  
-Haupt sei, dass er ein Diener sein würde  
-der Bucht natter mit Lügen, dann es  
-„ jetzt  
-genugsam, mit der Schrift bewährt  
-ist, und in allen seiner Sprache  
-h anders nützt zu finden hatte,  
-wann aber  
-Petrus ein  
-Haupt sei, da begehren wir Schrift  
-um, da liegt die Haft, das müssen  
-Ihr bewahren, zum anderen, das  
-er sich beklagt, er könnte  
-verantwortlich nicht fassen, bedrückt  
-In uns unbedeutend, dann wir  
-in langer Rede gestern getan, ha-  
-ben müssen verfassen, und verant-  
-würden,  
-Wycküatter  
-Dass der heilige Sankt Peter,  
-möge heißen ein Haupt  
-Ist  
-genug klar, gestern hatte Herr  
-Das  
-Martinus Bützer.  
-Ego mir nachge-  
-s' mag recht, Haupt  
-ben, das Sovi l ein  
-genanth  
-von der Gewalt und regieren  
-seines Königreichs, das mein Sankt  
-Peter, die Gewalt empfangen hat,  
-seliger Regierung, über die schaff
+und Diener miteinander in einem Reich sei: Wenn man das Gleichnis gegen unsere Sache hält, so will er damit bewähren, dass Petrus ein Diener und ein Haupt sei. Dass er ein Diener sei, wird der Beichtvater mit [?] leugnen; denn es ist jetzt genügend mit der Schrift bewährt, und in allen seinen Sprüchen hat sich nichts anderes erfunden. Dass aber Petrus ein Haupt sei, dafür begehren wir Schrift; da liegt der Haken; das müsst Ihr bewähren.
+
+Zum Zweiten, dass er sich beklagt, er könne unsere Verantwortung nicht fassen: Das dünkt uns unbillig; denn nach seiner langen Rede, die er gestern getan hat, haben wir sie fassen und verantworten müssen.
+
+**Beichtvater**
+
+Dass der heilige Sankt Peter ein Haupt geheissen werden könne, ist genug klar. Gestern hat Herr Martin Bucer mir zugestanden, dass Saul in der Schrift recht ein König, ein Haupt genannt werden kann, wegen der Gewalt und Regierung seines Königreichs. Dass nun Sankt Peter die Gewalt solcher Regierung über die Schafe Christi empfangen habe,

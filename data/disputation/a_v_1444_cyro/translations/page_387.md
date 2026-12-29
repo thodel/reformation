@@ -1,0 +1,5 @@
+# Seite 387
+
+**Oekolampad**
+
+Es befremdet mich, warum mein Herr Pfarrer eine Scheu vor dem Wörtlein Sakrament trägt, das doch so sehr zum klaren Verständnis dieser Materie dient. Wir aber gebrauchen es nicht ungern, denn wir wollen nicht die sein, die die Sakramente zu verunehren begehren, sondern wollten sehr gern, dass man das natürliche göttliche Verständnis in ihrem Gebrauch behielte. Daneben verwerfen wir die Namen «Testament Christi» oder «Nachtmahl des Herrn» nicht, denn sie dienen uns auch zur Offenbarung dieser Wahrheit. Und namentlich, wenn Lukas den Kelch das neue Testament nennt, haben wir ein gewaltiges Anzeichen dafür, dass dieser Trank ein Gedenkzeichen des Testaments Christi ist, obwohl er das neue Testament genannt wird. Denn aus dem Brief an die Hebräer und auch aus dem Propheten, Jer 31, finden wir, dass das Testament und der Bund in der Vergebung der Sünden besteht. Dieses Testament oder auch dieser Bund ist aber allein in dem Tod und Sterben unseres Herrn Jesus Christus

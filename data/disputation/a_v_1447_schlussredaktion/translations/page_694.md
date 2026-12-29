@@ -1,32 +1,7 @@
 # Seite 694
 
-296
-Dies. VII. Schlussrede
-Meister Ulrich Zwingli,
-Die ganze Gemeinde will des Pfarrers Argument, dass
-wir für unsere Sünden Genugtuung leisten müssen, und
-deshalb das Fegefeuer da wäre, und Ist aber vorher
-genug angezeigt, dass Christus unser Erlöser, Bezahlung,
-Mittler, Versöhner ist, allein Ist, wie dann In voran-
-gehenden Schlussreden, genugsam angezeigt, Das aber Ca-
-bestraft, und das geborene Kind gestorben, be-
-weist darum de kein Fegefeuer, Denn solche Strafe,
-hier In Zeit bestehen Ist, Doch Ist auch nicht eine Be-
-zahlung der Sünden, noch erworben der Gnade Gottes,
-denn keine Leiden sind gleich wichtig der künfti-
-gen Freude, die uns Gott wird eröffnen, wer die
-Trübsal, fügt uns Gott, als seinen Geschirren zu, da-
-mit Er uns bewirkt, und In Gehorsam behält,
-ad Romanos. V. wir rühmen uns der Trübsalen, dann
-wir wissen, dass die Trübsal, Geduld machen, Geduld
-aber Bewährung, und die Bewährung bringt Hoffnung,
-und die Hoffnung bringt uns nicht zuschanden is,
-Das Etliche verdammt werden, Ist wahr, aber die
-Ungläubigen, davon gnug gesagt, was beweist aber
-das, das ein Fegefeuer sei, Das die Kinder nicht selig
-mochten werden ohne den Tauf, Ist nut, will aber
-hier mitt gedisputiert werden, Das wir erlöst seien
-von Christo, und dennoch auch Herben müssen, und
-Krankheit leiden. Sicht dem gleich, ob der Pfarrer
-sagen welle, die Erlösung Christi sei nicht vollkommen,
-So der leibliche Tod, nicht auch werde hinweggenommen,
+**Die siebte Schlussrede**
+
+**Meister Ulrich Zwingli**
+
+Die ganze Summe der Argumente des Pfarrers will, dass wir für unsere Sünde genug tun müssen, und will damit das Fegefeuer beweisen. Es ist aber vorher genug angezeigt worden, dass Christus allein unser Erlöser, unsere Bezahlung, unser Mittler, Versöhner usw. ist, wie dies in den vorangehenden Schlussreden genügend angezeigt ist. Dass aber David gestraft wurde und das geborene Kind gestorben ist, beweist darum kein Fegefeuer. Denn diese Strafe ist hier in der Zeit geschehen; sie ist auch weder eine Bezahlung der Sünde noch ein Erwerben der Gnade Gottes, denn keine Leiden wiegen gleich viel wie die künftige Herrlichkeit, die uns Gott eröffnen wird. Vielmehr fügt uns Gott die Trübsal als seinen Gefässen zu, damit er uns erprobt und im Gehorsam behält, Röm 5: «Wir rühmen uns der Trübsale; denn wir wissen, dass die Trübsale Geduld machen, Geduld aber Bewährung, und die Bewährung bringt Hoffnung, und die Hoffnung lässt uns nicht zuschanden werden» usw. Dass etliche verdammt werden, ist wahr, aber die Ungläubigen, wovon genug gesagt ist. Was beweist das aber dafür, dass es ein Fegefeuer gibt? Dass die Kinder ohne die Taufe nicht selig werden könnten, stimmt nicht, soll hier aber nicht disputiert werden. Dass wir von Christus erlöst seien und dennoch auch sterben und Krankheit leiden müssen, sieht so aus, als wolle der Pfarrer sagen, die Erlösung Christi sei nicht vollkommen, wenn nicht auch der leibliche Tod hinweggenommen werde.

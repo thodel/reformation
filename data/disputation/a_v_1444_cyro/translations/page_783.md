@@ -1,0 +1,5 @@
+# Seite 783
+
+**Abrede der Präsidenten zu einem Beschluss. Bürgermeister von Watt im Namen der Präsidenten**
+
+Ehrwürdige, hoch- und wohlgelehrte, gestrenge, edle, feste, fromme, umsichtige, weise Herren, liebe und gute Freunde! Weil sich diese christliche Disputation zu Ende gezogen hat und meine Herren, die Präsidenten, von meinen gnädigen Herren Schultheiss und Rat dieser löblichen Stadt Bern dazu verordnet sind, der gedachten Disputation vorzustehen, damit sie unparteiisch gegenüber den Parteien seien, dabei höchsten Fleiss anwendeten, dass Rede und Widerrede samt allem Vortrag, der zu der Sache dient, vom Herrn Stadtschreiber und anderen verordneten Schreibern nach Vermögen der Gelübde, die sie getan haben, in die Akten verfasst und zusammengebracht würden, so befehlen mir meine gedachten Herren, jedermann zu eröffnen, dass sie in solchem allem je allen möglichen Fleiss angewandt und dabei besonderes Aufsehen und besondere Sorge gehabt haben, dass der Vortrag der Parteien, die einander gegenübergestanden sind,

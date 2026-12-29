@@ -1,0 +1,7 @@
+# Seite 83
+
+die auch die Früchte des Geistes anzeigt, an denen die reissenden Wölfe erkannt werden. Solche schliesst dann die Gemeinde aus, ohne alle Gewalt ausser der Gewalt Christi. Damit aber die Sache nicht verdunkelt werde, bitten wir Dr. C. T., von den vielfältigen aufgeworfenen Punkten einen vorzunehmen und nach dem Anlass denselben schliesslich aufs kürzeste zu fassen; wir wollen in gleicher Gestalt begegnen.
+
+**Provinzial**
+
+Rechtschaffene, liebe Christen. Auf meine Einrede, zusammengefasst gegen beide ersten Schlussreden der Gegenpartei vorgebracht, gibt Dr. Fabricius Capito Antwort und führt an, dass es eine zweifache christliche Kirche gebe, nämlich eine geistliche, die im Geist sei; das sei der Leib des Herrn, der auch allein durch den Herrn regiert werde. Eine solche Kirche habe niemand zu richten noch zu verurteilen als der Herr, wie denn Paulus anzeigt, wo er sagt, den Gerechten richte niemand, er richte aber alle Dinge. Sollte mein Herr Doktor hieraus geschlossen haben, dass der Gerechte, wenn er alle Dinge richten kann, auch die Schrift zu richten hätte? Wo doch bisher von ihnen vernommen worden ist, nämlich die Schrift dulde keinen Richter. Paulus will aber hier sagen, der Gerechte werde nicht gerichtet, was ohne Zweifel wahr ist, wie er an einer anderen Stelle sagt: «Dem Gerechten ist kein Gesetz gesetzt.» Und Paulus redet hier nichts von der christlichen Kirche, die der geistliche Leib des Herrn ist.

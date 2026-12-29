@@ -1,28 +1,5 @@
 # Seite 64
 
-21
-Die erste Entschuldigung
-und jährliche Sündenverzicht, Esra 43. Kapitel:
-Ich bin es, ich bin es, der da ausstilgt eine Bosheit,
-und einer Sünde werde ich nicht mehr gedenken,
-um meinetwillen. Aber Irrlehren und die
-Apostel, die Sünden verzeihen, durch dienstbare
-Vermittlung des Wortes und Verkündung des Evangeliums,
-so sie den Gläubigen zugesprochen, denen
-durch Christus ihre Sünden vergeben sind, und den
-Ungläubigen ihre Sünden anhaften, Isaia aber gibt
-Gasus zu, Petrus und den Aposteln die Sünden
-zu verzeihen, binden, lösen, gleich, als ob sie es täten.
-Ist dem gleich, das Johannes am ersten Kapitel
-geschrieben steht, da Gott spricht: "Wahrlich, ich
-habe meine Worte in deinen Mund gegeben, dass
-du ausreißest, zerstörst und zertrennst, bepflanzest
-und pflanzest." Gott dem Propheten
-zusagt, was er ablehnen tut, und in was
-gestalt der Prophet zu dieser Sache tut, wird
-hieraus vermerkt, so Gott spricht: "Ich habe meine
-Worte in deinen Mund gesetzt", bedeutet, dass
-der Prophet lehren und straffen soll. Gott wird
-aber ein Wort einen Nachdruck geben. Also
-auch hier, so Christus spricht, dass dich
-& Apostel die Sünden vorgebinden, beweisen und lösen.
+**Die erste Schlussrede**
+
+und tatsächlich die Sünde verzeiht, Jes 43: «Ich bin's, ich bin's, der deine Bosheit austilgt, und deiner Sünden werde ich nicht mehr gedenken um meinetwillen.» Petrus aber und die Apostel verzeihen die Sünde durch Dienstbarkeit des Wortes und Verkündung des Evangeliums, indem sie den Gläubigen zugesprochen haben, dass ihnen durch Christus ihre Sünden verziehen sind, und den Ungläubigen, dass ihre Sünden gebunden sind. Dass aber Christus dem Petrus und den Aposteln zuschreibt, die Sünde zu verzeihen, zu binden, zu lösen, gleich als ob sie es täten, das ist dem gleich, was bei Jeremia im ersten Kapitel geschrieben steht, wo Gott spricht: «Nimm wahr, ich habe meine Worte in deinen Mund gegeben, dass du ausreisst und zertrennst, baust und pflanzt.» Hier schreibt Gott dem Propheten zu, was doch er allein tut. Und in welcher Weise der Prophet zu dieser Sache beiträgt, wird daraus ersichtlich, dass Gott spricht: «Ich habe meine Worte in deinen Mund gelegt.» Das bedeutet, dass der Prophet lehren und zurechtweisen soll, Gott aber wird dem Wort den Nachdruck geben. So ist es auch hier: Wenn Christus sagt, dass die Apostel die Sünde vergeben, binden und lösen,

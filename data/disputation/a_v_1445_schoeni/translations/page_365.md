@@ -1,0 +1,5 @@
+# Seite 365
+
+«welches Fleisch ich geben werde um das Leben der Welt». Sein Fleisch in den Tod zu geben, hat die Welt lebendig gemacht. Leiblich gegessen: Da hat Gott nirgends gesagt, dass es lebendig macht.
+
+Den zweiten Punkt betreffend erkennen wir an, dass Gott hält, was er verheissen hat. Dass er uns aber verheissen habe, das Fleisch seines Sohnes leiblich zu essen zu geben, das kann mit Schrift nicht bewiesen werden. Deshalb hört das Argument auf. Wir erkennen ihn auch als den Allmächtigen an. Aber daraus folgt nicht: Gott vermag das, also ist es auch so. Denn er vermochte die steinernen Säulen in Elias und predigende Johannes zu verwandeln; darum sind aber die Prediger nicht Elias und Johannes. Dazu tut Gott nichts gegen sein eigenes Wort. Es würde auch, gegen sein eigenes Wort zu handeln, nicht eine Macht genannt, sondern eine Ohnmacht. Dabei sollen wir auch merken: Wie wir Gott die Allmächtigkeit und Wahrheit zugestehen, so auch, dass er bei der Wahrheit bleibt, die dann dagegen ist, dass hier Fleisch und Blut gegessen wird.

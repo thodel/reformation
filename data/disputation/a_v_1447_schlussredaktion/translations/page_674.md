@@ -1,33 +1,13 @@
 # Seite 674
 
-21
-f.
-50
-28
-Die. vii. Schlussrede
-gewiss und Trost genug ist, und bedeutet nicht eigentlich
-die abwesende Strafe nach dem Leben, wiewohl
-wir auch durch den Tod Christi von der ewigen Hölle
-erlöst sind, denn weil der barmherzige Gott von
-uns solche gegenwärtige Arbeitsmühsal genommen hat,
-und wir Christo durch den Glauben einverleibt
-sind, finden wir aus der Würdigkeit des Verdiensts,
-des Blutvergießens Jesu Christi, nach dem Leben,
-den Gläubigen noch Urteil noch Strafe vorhanden. Genug
-ist auch angezogen worden, ein anderer Spruch,
-(Psalm-Angabe) der ist gar nicht wider uns, sondern viel-
-mehr für uns. Denn Job bittet: "Lass mich, dass ich
-vorhin beweine meine Untaten, ehe ich hinweg
-gehe und nicht wiederkom zu dem finsteren Erd-
-reich." Denn der heilige Job will seine Bußfertigkeit
-nicht in das künftige Leben verschieben, und zeigt an,
-dass das Leben denen, so hier unbußfertig sind, ein
-ewiger Gräuel vorhanden ist, das heißt nicht, dass
+**Die siebte Schlussrede**
 
-Meister Hans Mannberger
-sich lass es bleiben, wie ich es eingeführt habe, und
-befiehl es der Obrigkeit.
+Wasser und Trost ist, und deutet nicht eigentlich auf die abwesende [?] Strafe nach dem Leben, wiewohl wir auch durch den Tod Christi von der ewigen Hölle erlöst sind. Denn weil der barmherzige Gott solche gegenwärtige Mühseligkeit von uns genommen hat und wir Christus durch den Glauben eingepflanzt sind, finden wir aus der Würdigkeit des Verdienstes des Blutvergiessens Jesu Christi, dass nach dem Leben für die Gläubigen weder Urteil noch Strafe vorhanden ist. Es ist auch ein anderer Spruch angeführt worden, Ijob 10. Der ist durchaus nicht gegen uns, sondern viel mehr für uns, wo Ijob bittet: «Lass mich, dass ich zuvor meinen Schmerz beweine, ehe ich hinweggehe und nicht wiederkomme, zu dem finsteren Erdreich.» Denn der heilige Ijob will seine Bussfertigkeit nicht für das zukünftige Leben aufsparen und zeigt an, dass dort für die, die hier unbussfertig sind, ein ewiger Gräuel vorhanden ist. Das heisst nicht das Fegefeuer.
 
-Meister Ulrich Zwingli,
-es ist niemandem zuwider gekommen, denn die auch
-maßen ziehen, lassen wir nach. Aber die Reinheit
+**Meister Hans Mannberger**
+
+Ich lasse es bleiben, wie ich es eingeführt habe, und befehle es der Schrift an.
+
+**Meister Ulrich Zwingli**
+
+Dass niemand zum Himmel komme als der, der ohne Makel sei, geben wir zu. Aber die Reinheit

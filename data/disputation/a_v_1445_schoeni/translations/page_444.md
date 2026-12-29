@@ -1,0 +1,5 @@
+# Seite 444
+
+von der Hand im Handschuh lasse ich stehen. Sie haben jedoch jetzt erstens zugestanden, dass das Brot nicht wesentlich und leiblich der Leib Christi sei. Danach haben sie mit ihrem eigenen Mund gesagt, die Worte sollen so verstanden werden: «In oder unter dem Brot ist der Leib Christi.» Und jetzt sagen sie drittens, sie wollen sich nicht auf den Kampf einlassen, wie der Leib Christi in und unter dem Brot sei. Wie standhaft und gründlich das aus dem Grund der Schrift geredet sei, stelle ich allen Hörenden und Lesenden anheim.
+
+Jetzt komme ich wieder auf die Bahn der Worte des Paulus, 1 Kor 10, die mein lieber Bruder Oekolampad christlich und sehr gelehrt erklärt hat. Damit aber unseren Widersachern und der gemeinsamen Kirche in dieser Sache Genüge geschehe, will ich dieselben auch behandeln, nicht als vorher behandelte, sondern als besser erklärte. Und zwar ist das Erste die Absicht des Paulus: Die, welche in den Götzendiensten Mitesser oder Genossen waren, das heisst, welche mit den Götzendienern, die die Opfer ihrer Götzen miteinander assen, auch assen, hat er von der Gemeinde, das heisst Kirche, Gesellschaft und Vereinigung, wegziehen wollen.

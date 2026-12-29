@@ -1,31 +1,7 @@
-# Seite 20
+# Seite 20
 
-19  
-Gottes Wort zu hören und also ein solches Verlangen, dass man die ganze Welt verlassen will, dann dieses Leben in Christus,  
-so sollen wir solches Gebet üben, bekennen und es aufschreiben und das Wort Gottes anlegen, allen Orten Glauben geben.  
-Sind wir gewiss, dass dem verbindenden Menschen,  
-uns mögen  
-still bleiben.  
-dem Buch der Lebenden,  
-bittlich  
-oder uns zu zellen alles abtrünnig  
+Gottes zu hören, und zwar mit solcher Begierde, dass man die ganze Welt eher zu verlassen begehrt als diesen Glauben an Christus. Wenn wir einen solchen Glauben zu bekennen und auszuschreiben [?] und dem Wort Gottes anzuhangen und ihm an allen Orten Glauben zu geben begehren, so sind wir gewiss, dass keine Verbannung der Menschen uns aus dem Buch der Lebenden austilgen oder uns billigerweise als abtrünnig von der christlichen Gemeinschaft zählen kann, zumal da wir begierig sind, in aller Liebe Christus anzuhangen und in wahrer Liebe allen Gliedern Christi.
 
-A vor Christi‑  
-stanlicher  
-Diewyl wir begirig  
-sind Christen, in aller  
-gemeinsamen  
-zu vergeben, Liebe anzuheften, ihn war lieb,  
-allen Christen anzuhängen, Christus an‑  
-allen gleich, zu hängen,  
-dern Christi  
+Danach sind meine Herren von Freiburg und Solothurn aufgerufen worden. Es ist niemand erschienen.
 
-Demnach sind meine Herren von Freiburg und Solothurn berufen,  
-ist niemand erschienen,  
-Schaffhausen berufen, ist  
-Alles 8  
-erschienen, aber erschienen Herr  
-Heinrich Lücke, hat sich Ursache  
-gezeigt, seines Kommens,  
-nämlich dass er von seinen Herren nicht dazu  
-verordnet, dazu im, noch andern.
+Als Schaffhausen aufgerufen wurde, ist Herr Heinrich Linggi erschienen. Er hat die Ursache seines Herkommens angezeigt, nämlich dass er von seinen Herren nicht dazu verordnet sei, und weder er noch andere dazu

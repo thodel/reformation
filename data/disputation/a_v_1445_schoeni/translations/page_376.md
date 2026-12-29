@@ -1,0 +1,5 @@
+# Seite 376
+
+vertraut auf mich. Er spricht: «Nicht dass jemand den Vater gesehen hat, ausgenommen der, der von Gott ist, der hat den Vater gesehen.»
+
+Damit nun jedermann merken kann, dass das vorige Verständnis der Worte Christi das rechte [?] ist, so lernen wir das an den nachfolgenden hellen Worten Christi, wo er spricht: «Wahrlich, wahrlich, ich sage euch: Wer auf mich vertraut, der hat ewiges Leben.» Hier sieht ein jeder, dass Christus die ganze Summe der vorigen Rede auftut, und er spricht weiter: «Ich bin das Brot des Lebens.» Darin hören wir wohl, dass er nicht von einem äusseren oder sakramentlichen Brot redet, denn dieses ist nicht ein Brot des Lebens. Und damit er den Gegenwurf, den sie ihm gemacht hatten bezüglich des Brots, das ihnen in der Wüste gegeben worden war, passend entkräfte, so erklärt er sich noch offenkundiger und spricht: Es ist wahr, «eure Väter haben das Manna (oder Himmelsbrot) in der Wüste gegessen, sie sind aber gestorben. Dies ist ein Brot, das vom Himmel gekommen ist, damit der, der von ihm isst, nimmermehr stirbt.» Hier findet sich offenkundig, dass Christus sich selbst allein deshalb ein Brot oder eine Speise genannt hat,

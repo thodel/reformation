@@ -1,41 +1,15 @@
 # Seite 604
 
-N.P.
-Professoren
-Euer sehr [viele]
-fleißige(r) mit
-deutliche(r) Gunst
-gerechte(r) Weise
-1 mit
-immer wieder von Neuem
-4 Aaa
-Die fünfte Schlussrede
-Meister Ulrich Zwingli
-Ist gleich die Juden noch opferten, so ist doch der Kauf
-des äußeren Opfers, hinweggenommen, wiewohl hierbei ge-
-meintlich, die Juden, durch die ganze Welt hin-
-euch selbst erkennen, dass euer Priestertum, nicht
-mehr erkennen, so wie ihr Priestertum hin ist,
-Als ich auch in der Tat befinde, so ist auch ge-
-wiss, dass auch die Ordnung des [Opfers], hinwegge-
-nommen ist, an die Hebräer. vii. Deshalb noch für und
-für besteht, dass Daniel, von dem jüdischen Opfer redet,
-20
-Gilius Murer,
-es mag nicht verstanden werden, von dem Opfer der Ju-
-den, dann ob gleich dasselbige, nach der Ordnung, hat-
-te aufgehört, so mag darum nicht folgen, dass hier
-an diesem Ort, von demselbigen geredet werde, dann
-Der Daniel schreibt, dass es allem werde aufhören
-vierthalb Jahr, hiermit will ich es befohlen haben der
-Schrift, und dann christlichen Leser,
-Doktor Johannes
-Ökolampad
-der Daniel schreibt in zweierlei Weg, von Aufhörung
-der Opfer, einmal auf vierthalb Jahr, als am sie-
-bten Kapitel, solches ist erfüllt unter dem
-Antiochus, vor der Zeit Christi, zum andern, bei der
-Zeit der Zerstörung Jerusalems, solche Aufhörung
-des Opfers die war kurz und für, wie Meister
-Ulrich gesagt hat
-255
+**Die fünfte Schlussrede**
+
+**Meister Ulrich Zwingli**
+
+Auch wenn die Juden noch opferten, so ist doch die Kraft des äusseren Opfers hinweggenommen, wiewohl hierbei die Juden allgemein durch die ganze Welt hin von sich selbst erkennen, dass sie ihr Priestertum nicht mehr erkennen. Da nun ihr Priestertum dahin ist, wie es sich auch in der Tat befindet, so ist auch gewiss, dass auch die Ordnung des Aufopferns hinweggenommen ist, Hebr 7. Deshalb bleibt nach wie vor bestehen, dass Daniel von dem jüdischen Opfer redet.
+
+**Egidius Murer**
+
+Er kann nicht von dem Opfer der Juden verstanden werden. Denn auch wenn dieses nach ihrer Ordnung aufgehört hätte, so kann darum nicht folgen, dass hier an dieser Stelle von demselben geredet werde. Denn Daniel schreibt, dass es allein dreieinhalb Jahre aufhören werde. Hiermit will ich es der Schrift und dem christlichen Leser anbefohlen haben.
+
+**Doktor Johannes Oekolampad**
+
+Daniel schreibt in zweierlei Weise vom Aufhören der Opfer. Einmal auf dreieinhalb Jahre, wie im siebenten Kapitel; das ist unter Antiochus vor der Zeit Christi erfüllt worden. Zum andern bei der Zeit der Zerstörung Jerusalems; dieses Aufhören des Opfers währt für und für, wie Meister Ulrich gesagt hat.

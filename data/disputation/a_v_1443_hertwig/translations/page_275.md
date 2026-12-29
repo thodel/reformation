@@ -1,0 +1,5 @@
+# Seite 275
+
+Christenmensch, dass die heilige christliche Kirche vom Heiligen Geist gelehrt und regiert ist bis jetzt und in Ewigkeit sein wird. Wenn nun dieser Geist und Lehrer der Geist der Wahrheit ist, so lehrt er die Kirche die Wahrheit. Darum sollen die Sprüche der Kirche von uns zu Recht als die Wahrheit angenommen werden, da doch der heilige Paulus in 1 Thess 2 den Thessalonichern schreibt: «Als ihr von mir das Gehör des Gotteswortes empfangen habt, da habt ihr das nicht als das Wort der Menschen empfangen, sondern, wie es wahrlich ist, als das Wort Gottes.» Werden die Thessalonicher von Paulus gelobt, dass sie seine Worte, die er ihnen gesagt hatte, aus Gott angenommen haben, nicht als das Wort der Menschen, sondern als das Wort Gottes, und ist er doch auch nur ein Glied der Christenheit, so sollen auch alle anderen Christen zu Recht das Wort der allgemeinen Christenheit, die man die christliche Kirche nennt, annehmen, nicht als das Wort von Menschen, sondern als das Wort des Heiligen Geistes.
+
+**Berchtold Haller**

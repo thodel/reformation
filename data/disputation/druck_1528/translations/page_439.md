@@ -1,16 +1,5 @@
-Seite CXII  
+# Seite 439
 
-Schlussrede.  
-Dies ist der wirklich vollkommene Glaube, dass man, wie der Apostel Johannes im Matthäus xvi, Kapitel Glaube, sagt, dass Jesus Christus die Sonne des lebendigen Gottes sei und unser sei.  
+dies der recht vollkommene Glaube ist, wenn man wie die Apostel, Joh 6 und Mt 16, glaubt, dass Jesus Christus der Sohn des lebendigen Gottes sei und unser sei. Aber in dem Glauben gibt Gott dem einen kostbarere Werke als dem anderen. Er gibt auch kostbarere Herrlichkeit und Ehre [?], je nach dem Mass der Werke und des Glaubens, die er zuvor gegeben hat. Wo aber solcher Glaube nicht ist, erkennen wir das nicht als Glauben an. Deshalb wird dem ersten Glauben Seligkeit zuteil, auch wenn einer darin der Kleinste ist. Hingegen wird einer im Unglauben, auch wenn er grosse Werke hat, und zwar «in speciem» (dem Schein nach) grössere als der, der Glauben hat, verdammt; denn alles, was nicht aus Glauben ist, ist Sünde oder Unrecht, Röm 14.
 
-Aber im Glauben gibt Gott dem einen das Werk, dem andern das andere. Er gibt auch dem einen Glanz und Lehre nach dem Maß der Werke und des Glaubens, die er vorher gegeben hat.  
-
-Wo jedoch solcher Glaube nicht ist, erkennen wir das nicht als einen wahren Glauben; deshalb begegnet dem ersten Glauben das Elend, gleich einem im Selben, der Kleinste ist.  
-
-Hingegen im Unglauben, ob er gleich große Werke hat, noch größere, in der Art, jedoch keinen Glauben besitzt: so wird er verdammt; alles, das nicht aus Glauben ist, ist Sünde oder Unrecht, siehe Römer xiii.  
-
-Da Petrus im Zwiespalt steht, hat er nicht im Zwiespalt, dass Christus Jesus unser Gott wäre, sondern nur, dass er sah, Christus sei, und das reicht nicht für die Vollkommenheit des wesentlichen Glaubens.  
-
-Nach der Rechnung jedes einzelnen nützlichen Wortes glauben wir den Worten Christi; aber das Blut Christi wäscht alles ab, was wir an der Rechnung noch haben.  
-
-So sprach Christus zum Jüngling: „Willst du vollkommen sein, so diene uns gar wohl zu deiner Leere.“ Dann kam dieser Jüngling zu Christus, glaubte und hatte viel Werk, doch allein das Werk, das an seiner Schale oder an Göttern nicht angriff. Da nun er keinen des Herzens sah, dass er deren Trost und Vertrauen in ihren Richtungen gesetzt haben, ruft er ihm seine innere Krankheit zu, die er meint, alle Menschen seien verborgen, und spricht: „Willst du vollkommen sein, Ethologie, nicht das Übliche kann vollkommen machen, weder ein Gott, sondern der Jüngling sich vermeint über seine Werke, wegen der Vollkommenheit sein, welches doch nun ein Gläubiger war …“
+Als Petrus auf dem Meer gezweifelt hat, hat er nicht daran gezweifelt, dass Christus Jesus der Sohn Gottes sei, sondern ob das, was er sah, Christus sei. Und das berührt nicht die Vollkommenheit des wesentlichen Glaubens. Was die Rechenschaft über ein jedes unnütze Wort betrifft, glauben wir den Worten Christi. Aber das Blut Christi wäscht alles das ab, was wir bei der Rechnung im Rückstand sind. Was Christus zum Jüngling geredet hat: «Willst du vollkommen sein» etc., dient uns gar wohl zu unserer Lehre. Denn dieser Jüngling kam zu Christus ohne Glauben und hatte doch viele Werke, aber nur Werke, die ihn an seiner Schalkheit oder Habgier nicht angriffen. Da nun der Kenner der Herzen sah, dass er einer von denen war, die all ihren Trost und ihr Vertrauen in ihren Reichtum gesetzt haben, so rührt er ihm seine innerliche Krankheit an, von der er meinte, sie sei allen Menschen verborgen, und spricht: «Willst du vollkommen sein», «ethologice» (auf seine Gesinnung hin gesprochen). Nicht dass etwas anderes vollkommen machen könne als der einzige Gott, sondern weil der Jüngling meinte, aus seinen Werken auf dem Weg der Vollkommenheit zu sein, was doch nur eine Heuchelei war. Es ist, als

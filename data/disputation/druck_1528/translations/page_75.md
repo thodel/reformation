@@ -1,12 +1,7 @@
-Seite XXXI  
-Schlußrede  
+# Seite 75
 
-In seinem nächsten Menschen in einer christlichen Gemeinde  
-da Arroganz und Einigkeit stiften in unserem unbefleckten Glauben wie der,  
-der da sich widert dem rechten Verständnis des Wortes Gottes und nun raucht und sektisch stiftet. Weiter so zeigt der Text hier luter und klar an, dass der Herr redet von Erbarmen; darum sagt der Herr, wenn ein Glied dir Erbarmen gibt, so schneidet es ab und wirfst es dir zu. Das ein‑ und zweite Feld von geistlichen Gliedern des Herrn Zeugnis ist, so ein Mensch dem andern oder einer ganzen christlichen Gemeinde Erbarmen gibt; dann gibt es keinen größeren Erbarmen, und dann zerrt die Trennung in unserem unbefleckten Glauben; darum folgt hieraus, dass dieser Text vorwärts und voran in diesem Falle zu verstehen ist.  
+an seinem Nächsten, an einer christlichen Gemeinde, als wer da Zwietracht und Uneinigkeit in unserem unbefleckten Glauben stiftet, und wer da gegen das rechte Verständnis des Wortes Gottes ficht und neue Rotten und Sekten stiftet. Weiter zeigt der Text hier lauter und klar an, dass der Herr von Ärgernis redet. Darum sagt der Herr: Wenn ein Glied dir Ärgernis gibt, so schneide es ab und wirf es von dir usw. Das ist ohne Zweifel von geistlichen Gliedern des Herrn zu verstehen, wenn ein Mensch dem anderen oder einer ganzen christlichen Gemeinde Ärgernis gibt. Denn es gibt ja kein grösseres Ärgernis als Zertrennung in unserem unbefleckten Glauben. Darum folgt hernach, dass dieser Text vor allem in diesem Fall zu verstehen ist. Zum Dritten hat mein Herr Doktor Antwort gegeben, wie dieser Text verstanden werden solle, nicht von der allgemeinen christlichen Kirche, sondern von einer jeden Kirche für sich selbst, so dass eine jede einzelne Kirche in Stücken des Glaubens handeln und sprechen könne und es nicht vonnöten sei, einen gemeinsamen Spruch der allgemeinen christlichen Kirche abzuwarten. Gegen diese seine Auslegung argumentiere ich so: Eine jede einzelne Kirche kann in Stücken des Glaubens irregehen; darum kann dann keine in Stücken des Glaubens urteilen. Denn jeder Richter, den wir in Sachen des Glaubens haben sollen, soll unsträflich sein und nicht irren können.
 
-Zum Dritten hat mein Herr Doctor Antwort gegeben, wie dieser Text zu verstehen sei, nicht von der gemeinen christlichen Kirche, sondern von einer eigentlichen Kirche, für sich selbst also; das eine eigentliche einige Kirche in Stücken des Glaubens handelt und spricht nicht von uns, er war ein gemeiner Spruch von gemeiner christlicher Kirche gegen diesen Verstand; ich argumentiere also. Eine eigentliche einige Kirche mag in Stücken des Glaubens irren; darum dann keine in Stücken des Glaubens verurteilen mag; dann jeder richtige den wir haben sollen in Handeln des Glaubens oder strafflich soll sein und nicht mögen irren.  
+**Martin Bucer.**
 
-Martinus Butzer.+  
-
-Lieben frommen Christen, wir haben ein Anliegen, das Wort Gottes betreffend, gegen meinen Herrn Doctor zu richten; darum will ich jetzt Antwort geben und damit die Sache gekürzt werden; ich will das zurückbringen, die Rede des Doctors lassen …
+Liebe, fromme Christen, wir haben eine Sache, das Wort Gottes betreffend, gegen meinen Herrn Doktor, der hier zugegen ist. Darum will ich jetzt Antwort geben, und damit die Sache verkürzt werde, will ich es unterlassen, die Rede des Doktors zu wiederholen,

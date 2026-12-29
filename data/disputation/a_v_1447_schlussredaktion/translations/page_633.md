@@ -1,28 +1,17 @@
 # Seite 633
 
-Die höchste Schlussrede,
-Wegen des goldenen und vergänglichen Leibes, vielleicht
-verständlicher, da Paulus im ersten Brief an die Korinther, Kapitel 12,
-die Glieder und den Leib Christi genau beschreibt, der
-noch in dieser Zeit ist, lasst uns auf den Text
-sehen, der gelesen wird. Unser halbes Argument, wohl das bewahrt,
-dass wir für einen anderen bitten sollen, dieweil
-wir in dieser Zeit sind. Aber das Bitten und
-Fürbitten derer, die außerhalb dieser Zeit sind, wird nicht
-bewahrt.
-Egidius Murer,
-Ich frage auf diese Rede, ob nicht die außerhalb der Welt
-befindlichen Heiligen im Himmel alle unsere Glieder seien.
-Meister Ulrich Zwingli
-18
-Entwurf: Sie sind unserer Glieder, des einigen Gottes
-wegen, den sie ewig besitzen, mitnießen und
-in Namen, der manchen hat, die wir tragen in
-dieser Zeit. Ohne die, die nicht mehr unsere Glieder sind,
-denn die Heiligen Gottes berührt der Himmel weder Arbeit
-noch Jammer mehr, wie Jesaja tat. Deshalb
-sind sie nicht der Glieder, von denen Paulus am genannten
-Ort redet.
-Egidius Murer,
-So die lieben Heiligen, Glieder Christi sind, so
-müssen sie euch unsere Glieder sein, dann ist es als
+**Die sechste Schlussrede**
+
+Was die Glieder und den ganzen Leib betrifft, so sieht ein jeglicher, dass Paulus in 1 Kor 12 allein die Glieder und den Leib Christi beschreibt, der noch in dieser Zeit ist. Wir verlassen uns dafür auf den Text; er werde gelesen. Deshalb beweist dieses Argument wohl, dass wir füreinander bitten sollen, solange wir in dieser Zeit sind. Aber das Anrufen und die Fürbitte derer, die ausserhalb dieser Zeit sind, wird nicht bewiesen.
+
+**Egidius Murer**
+
+Ich frage auf diese Einrede, ob nicht die auserwählten Heiligen im Himmel alle unsere Mitglieder seien.
+
+**Meister Ulrich Zwingli**
+
+Antwort: Sie sind unsere Glieder in Hinsicht auf den einen Gott, den sie jetzt besitzen, mitgeniessen und einnehmen. In Hinsicht auf die Mängel, die wir in dieser Zeit tragen, sind sie nicht mehr unsere Mitglieder. Denn die Heiligen Gottes berührt keine Hitze noch Mühsal noch Schmerz mehr, wie bei Jesaja steht. Deshalb gehören sie nicht zu den Gliedern, von denen Paulus an der genannten Stelle redet.
+
+**Egidius Murer**
+
+Wenn die lieben Heiligen Mitglieder Christi sind, so müssen sie auch unsere Glieder sein, denn es ist alles

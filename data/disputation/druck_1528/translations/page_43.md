@@ -1,12 +1,9 @@
-Schlussrede.  
-XIII  
-Christus in der ersten Epistel, im anderen Kapitel.  
+# Seite 43
 
-Der andere Spruch von Matthäus im xxii. Kapitel.  
-Von dem Didrachma gibt Petzo nicht zu, dass er ein Haupt sei, sondern mit dieser Tat hat Christus sich und die Kirchen in Petzo angezeigt in wesentlichen Dingen, so wie er gut antrifft, die weltliche Oberheit unterwirft. So macht er Petrus zu einem Haupt, da Christus ihn und uns in den wesentlichen Dingen der Oberheit unterwirft, da er in Lukas im v. Kapitel anzieht: für das Schiff in die Tiefe, weiß er selbst, dass es ein Wunderzeichen ist, und so er schon offen die Allegorie trägt, so ist doch das allein ein deutlicher Hinweis, dass er im Amt war. Sah er das Fischnetz verwerfen, sein Schiff in die Tiefe führen, wie Hieronymus im xviii. Kapitel anzeigt.  
+Christus, in seiner ersten Epistel im zweiten Kapitel.
 
-Damit bringt er aber von Lukas im xxii. Kapitel:  
-Petre, ich habe für dich gebetet, dass du nicht höre deinen Glauben; das bekennen wir mit euch. So aber folgt, stärke deinen Bruder. Wer ist doch so blind, der nicht sieht, dass die Dienstbarkeit dient. Nun ist genügsam angezeigt, dass die Dienstbarkeit nicht ein Haupt der Kirche macht.  
+Der andere Spruch, aus Mt 17, von der Doppeldrachme, gibt Petrus nicht zu, dass er ein Haupt sei, sondern mit dieser Tat hat Christus sich und die Kirche in Petrus angezeigt als in äusserlichen Dingen, was Leib und Gut betrifft, der weltlichen Obrigkeit unterworfen. Da macht Ihr Petrus zu einem Haupt, wo Christus ihn und uns in den äusserlichen Dingen der Obrigkeit unterworfen hat. Wo er aus Lk 5 anführt: «Führe das Schiff in die Tiefe», weiss er selbst wohl, dass es ein Wunderzeichen ist, und wenn er schon auf die Allegorie dringt, so ist das doch allein ein Zeichen dafür, dass er fleissig in seinem Amt gewesen ist. Dazu dient das Fischen, sein Netz auszuwerfen, sein Schiff in die Tiefe zu führen, wie Jer 16 anzeigt.
 
-Also auch so führt er von Johannes im xxiii. Kapitel:  
-Petre, weide mein Schaf, ist heiter und klar, dass es zur Dienstbarkeit des Wortes gehört, welches die Weide des Schafes ist; dann wird ein Haupt gemacht, werden alle Diener des Wortes Gottes Haupt. Das bringt er von Johannes im yy. Kapitel: Sehen Sie die Fund verzeichend … Und Matthäus im v. Kapitel: Was ihr bindend …
+Danach bringt er aber aus Lk 22: «Petrus, ich habe für dich gebetet, dass dein Glaube nicht aufhöre.» Das bekennen wir mit euch. Was aber folgt: «Stärke deine Brüder», wer ist doch so blind, dass er nicht sieht, dass das zu der Dienstbarkeit dient? Nun ist genügend angezeigt, dass die Dienstbarkeit kein Haupt der Kirche macht.
+
+Ebenso auch, wenn er aus dem 21. Kapitel des Johannes anführt: «Petrus, weide meine Schäflein», ist es hell und klar, dass es zur Dienstbarkeit des Wortes gehört, welches die Weide der Schäflein ist. Denn wenn Weiden ein Haupt machte, würden alle Diener des Wortes Gottes Häupter sein. Was er aus dem 20. Kapitel des Johannes bringt: «Welchen ihr die Sünden verzeiht» usw. und Mt 16: «Was ihr binden werdet auf Erden» usw., worauf der Beichtvater seine grösste Feste setzt und keinen stärkeren Grund hat, dazu sage ich, dass Christus in beiden Schriftstellen ein und dasselbe lehrt. Dass binden und

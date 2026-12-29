@@ -1,67 +1,21 @@
 # Seite 21
 
-Appenzell,  
-X  
-wir sie abgeordnet  
-diesen rüstlichen Disput  
-von Leopold, die Not Gottes  
-von  
-In mancher Gesinnung und sie hat als … restaliter  
-tut das  
-gepredigt, und das voll …  
-präs.  
-somit  
-von Appenzellöller Haus  
-der anders vor, sind so … da wer soll …  
-Ecclampadius  
-meinten und  
-fürkommen, und was der … und  
-mit … disqu  
-tieren wollte,  
-Beywldung erlitten, das bekennen sie rüstlich  
-möchte das ein  
-Sant …  
-X  
-Das an erster Artikel  
-sich einhellig … gegründet  
-wie die … das … dass sie dagegen nicht  
-So ein Schlussred  
-dessen … Gottes …  
-können nach vernamen, und habend das gepredigt  
-predigt.  
-und betroffen,  
-Biel,  
-Prediger  
-zu Biel, wird nicht … und  
-bekannt, dass sie christlich  
-sind,  
-Müllhausen  
-Bruder und meiner … Chor,  
-mit dem  
-dass wenn Gott zu …  
-bekannt, die  
-Schlussrede so … und … zu verschreiben geben  
-Gisstellitz als rechten und  
-nachdem es predigt  
-darüber und …  
-und wer es …  
-sed …  
-…  
-Rösti  
-absent  
-Herr Bertold, der Jörg … ein …  
-sein  
-und nun  
-und mit Büttli …  
-gestritten und den …  
-Anrastatt und er mit hier  
-vom Gericht.  
-…  
-in  
-mir Herr kosten,  
-…  
-so er hier  
-Tod …  
-…  
-stand zu dem … das Büttli … auch zu  
-Verantwortung ist …
+**Appenzell**
+
+Wie sie zu dieser christlichen Disputation abgefertigt seien, in ihrem eigenen Namen; und sie haben in Appenzell das Wort Gottes auf christliche Anregung hin gepredigt und das Volk darauf gewiesen. Und falls jemand von Appenzell oder sonst ihnen widerwärtig wäre, der anderer Meinung wäre und mit ihnen disputieren wolle, der könne das tun; sie sollen vortreten. Und was Oekolampad, der Prädikant, und Berchtold erläutern, das bekennen sie als christlich.
+
+**St. Gallen**
+
+Dass der erste Artikel einhellig fest gegründet sei; alle Diener des Wortes haben diese Schlussrede des Wortes Gottes gepredigt; dass sie dagegen nichts können noch vermögen, und sie haben das gepredigt und bezeugt.
+
+**Biel**
+
+Die Prädikanten zu Biel wollen sie nicht anfechten und bekennen, dass sie christlich sei.
+
+**Mülhausen**
+
+Brüder und Männer in Christus. Wir Diener des Wortes Gottes zu Mülhausen bekennen die Schlussrede, wie sie Berchtold bisher als christlich zu verstehen gegeben hat, als recht, und wir haben es gepredigt; und wer es […] dagegen und sie […], und [sind] bereit und willens, Antwort zu geben.
+
+**Rottweil**, abwesend.
+
+Herr Berchtold: Der Jörg Neudorffer, ein Prädikant, [habe] ein Büchlein hergeschrieben und den Ratschlag, und meine Herren nicht vor Gericht, an seiner Statt [?]. Und er ist nicht hier; es ist ihm aber geschrieben worden, sich auf meiner Herren Kosten herzubegeben. Da er aber nicht zugegen ist und er meint, es stehe ihnen zu, das Büchlein hinfort auch zu verantworten, ist es zurückgestellt.

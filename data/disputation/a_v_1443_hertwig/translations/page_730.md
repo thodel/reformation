@@ -1,0 +1,7 @@
+# Seite 730
+
+Dies gehört weiter vorn in die Schlussrede vom Sakrament, zu diesem Zeichen.
+
+**Pelagius am Stein, Prädikant zu Trogen, Walther Clarer, Pfarrer zu Hundwil, Matthias Kessler, Pfarrer auf Gais, alle drei von Appenzell: Protestatio (Erklärung)**
+
+Ehrwürdige, hoch- und wohlgelehrte, umsichtige, weise Herren, fromme Christen! Da der Pfarrer von Appenzell, unser Mitgenosse, sich bisher gegen alle Schlussreden eingelassen und sie zu bekämpfen unternommen hat, wäre es unser grosser Wille gewesen, dem genannten Pfarrer persönlich in allen Artikeln der Schlussreden Widerstand zu tun und die Einwürfe, wie er sie in seinem Sinn meinte, mit hellem, klarem Wort Gottes zu widerlegen oder umzustossen. Da aber unsere lieben Herren und Brüder, die Prädikanten dieser christlichen Stadt Bern, samt anderen Gelehrten solches bisher ausreichender und geschickter getan haben, als wir es gekonnt hätten, geben wir ihnen gern die Ehre und lassen es gern dabei bleiben. Dies mit dem Zusatz, dass wir hier öffentlich bezeugt und erklärt haben wollen, dass wir die zehn Schlussreden als christlich und in der Schrift gegründet glauben, halten und gepredigt haben und dies auch mit der Hilfe Gottes weiter mit Fleiss und Ernst tun werden. In diesem Bekenntnis steht gleichermassen Herr Matthias Kessler, Pfarrer auf Gais in Appenzell, unser Bruder, der von sich aus, mit Bewilligung seiner Kirchgemeinde, hier zugegen steht und bereit wäre,

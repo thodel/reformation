@@ -1,27 +1,5 @@
 # Seite 151
 
-So leben sie denn heilig, noch fehlt viel
-und Jochum haben sie, über den Teufel, der
-ihrem Geist Gottes Zustimmung gibt. Das
-sie Kinder eures Segens seien. Daher gehen sie, als
-ihrem Vater vertrauend, in Rheinern am
-sechsten Kapitel. So haben sie das Avis-Leben.
-Johannes im sechsten Kapitel: Darum maß es jemand
-in Schaden, ob sie es scheinen in allem Tun, der
-ihr Ende schaffe, eigentlich verstanden, oder sonst
-noch Jakob-Taufen sind, welcher
-doch das kundliche Vertrauen auf Gott
-bekenne ich gegen-
-über und umstoßen.
-Leben frommer Christen, das mache Gott, der
-allmächtig von Tag zu Tag weiter erklärt
-hat. Etwa habe ich aus Unverstand Thomas
-von Aquin gepriesen. Da mir aber Gott durch
-sein Wort zu erkennen gegeben hat, dass er
-von Po abgefahren, das habe ich ihm nicht
-gesagt. Den Luther habe ich hoch gepriesen
-und preise ihn noch heute, ja viel
-mehr, denn Herrn in ihm. Dass er uns
-vom Menschen auf Gott gewiesen hat. Das
-er aber nun zermalmt durch Verhängnis
-Gottes. Damit nicht vielleicht ihm die Ehre
+solange sie hier leben, noch viele Mängel und Irrtümer haben. Aber weil der Geist Gottes ihrem Geist Zeugnis gibt, dass sie Kinder Gottes sind, woher sie Gott als ihrem Vater vertrauen, Röm 18 [?], so haben sie das ewige Leben, Joh 6. Darum kann es ja nicht schaden, wenn sie schon nicht alle Stellen der Schrift eigentlich verstehen oder sonst auch in einem Irrtum sind, der doch das kindliche [?] Vertrauen auf Gott nicht umstösst.
+
+Nun bekenne ich gern, liebe, fromme Christen, dass mich Gott der Allmächtige von Tag zu Tag weiter erleuchtet hat. Einst habe ich aus Unverstand Thomas von Aquin gepriesen. Da mir aber Gott durch sein Wort zu erkennen gegeben hat, dass er von Gott wegführt, habe ich ihm Ade [?] gesagt. Den Luther habe ich hoch gepriesen und preise ihn noch heutzutage, ja viel mehr Gott, den Herrn, in ihm, dass er uns vom Menschen auf Gott gewiesen hat. Dass er aber jetzt, durch Zulassung Gottes, damit nicht vielleicht ihm die Ehre,

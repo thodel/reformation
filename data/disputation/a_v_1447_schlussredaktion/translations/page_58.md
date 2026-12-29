@@ -1,42 +1,9 @@
 # Seite 58
 
-8/8
-dem
-Erstens
-o lxb
-Königlich
-zum
-uns
-Die ersten Schlussreden
-Da er uns. Lukas im 5. Kapitel anführt
-das Schiff in die Tiefe, übersteuert er es.
-wohl, dass es ein Wunderzeichen ist, und
-so er schon auf die Allegorie dringt, so ist
-doch das allem eine Bedeutung, dass er amts-
-mäßig in seinem Amt weilt. Dahin dient
-das Fischen/ sein neues Auswerfen, sein Schiff
-in die Tiefe führen, wie Herr: 16. Kapitel
-anzeigt.
-Demnach bringt über uns. Lukas, 10. Kapitel:
-Wahre, ich habe für euch gebeten, dass nicht
-aufhöre, den Glauben. Das bekennen wir
-mit euch.
-Das wer volget, stärkst du es.
-Bruder
-Zwei ist doch so bleibe der-
-mit Gesicht. Das, das zu der Dienst-
-barkeit dient.
-Krumm ist preußisch
-angezapft
-dass die Dienstbarkeit in ein
-Haupt ihre Kirchen macht
-Also auch, so er in uns Johannes usw. Kapitel:
-ihr über meine Schäflein, hütet und
-könnt es
-Das es zur Dienstbarkeit des Wortes
-gehört.
-Welches ist die Weide der Schrift
-line
-Dann so werden um Haupt machts
-wurden all Diener des Wortes Gottes, Hüter sein
-20
+**Die erste Schlussrede**
+
+Wo er aus Lk 5 anführt: «Führe das Schiff in die Tiefe», weiss er selbst wohl, dass es ein Wunderzeichen ist. Und wenn er schon auf die Allegorie dringt, so ist das doch nur eine Andeutung, dass er emsig in seinem Amt sein sollte. Darauf bezieht sich das Fischen, sein Netz auswerfen, sein Schiff in die Tiefe führen, wie Jer 16 anzeigt.
+
+Danach bringt er aus Lk 22: «Petrus, ich habe für dich gebetet, dass dein Glaube nicht aufhöre.» Das bekennen wir mit Euch. Was aber folgt: «Stärke deine Brüder» – wer ist doch so blind, dass er nicht sieht, dass das auf die Dienstbarkeit geht? Nun ist genügend angezeigt, dass die Dienstbarkeit nicht ein Haupt der Kirche macht.
+
+Ebenso, wenn er aus Joh 21 anführt: «Petrus, weide meine Schäflein»: Da ist hell und klar, dass es zur Dienstbarkeit des Wortes gehört, das die Weide der Schäflein ist. Denn wenn Weiden ein Haupt machte, würden alle Diener des Wortes Gottes Häupter sein.

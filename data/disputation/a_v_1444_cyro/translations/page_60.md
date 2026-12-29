@@ -1,0 +1,7 @@
+# Seite 60
+
+**Jesus**
+
+durch Dienstbarkeit des Wortes und Verkündigung des Evangeliums, wenn sie den Gläubigen zusprechen, dass ihnen durch Christus ihre Sünden verziehen seien, und den Ungläubigen, dass ihre Sünden gebunden seien. Wenn aber Christus dem Petrus und den Aposteln zuschreibt, Sünden zu verzeihen, zu binden, zu lösen, gleich als ob sie es täten, so ist das dem gleich, was Jer 1 geschrieben steht, da Gott spricht: Nimm wahr, ich habe meine Worte in deinen Mund gegeben, dass du ausreutest, zerstörst und zertrennst, baust und pflanzt. Hier gibt Gott dem Propheten das zu, was aber er allein tut. Und in welcher Gestalt der Prophet zu dieser Sache tut, wird daraus vermerkt, dass Gott spricht: Ich habe meine Worte in deinen Mund gesetzt; das bedeutet, dass der Prophet lehren und strafen soll, Gott aber wird dem Wort den Nachdruck geben. So auch hier, wenn Christus spricht, dass die Apostel die Sünden vergeben, binden und lösen, dient es auch auf das Lehreramt und die Dienstbarkeit des Wortes, was aus den Umständen der Sache ermessen und vermerkt wird, angezeigt Mt 16 und Joh 20.
+
+Denn Mt 16 hat der Herr vorausgesetzt: Du bist Petrus, ein Felser, ein gefestigter Grund im Glauben und Wort. Darum, da du, Petrus, im Wort und Glauben gefestigt bist, werde ich dir die Schlüssel geben. Dieselben hat er geleistet Joh 20, nicht allein dem Petrus, sondern allen Aposteln, da er spricht: Welchen ihr

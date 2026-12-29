@@ -1,36 +1,13 @@
-# Seite 26  
+# Seite 26
 
-haben  
-bewir einen jeden  
-so der wieder reden  
-Antwort und Bete  
-zu geben  
-25  
-und also mit solcher Begründung, dass man …  
-die ganze Welt verlassen begibt, dann …  
-glauben zu wissen, so wir nun solchen  
-Glauben begehren zu bekennen und  
-aussprechen  
-an allen …  
-und den Wert Gottes … geben, so  
-wir wissen, dass kein … der Menschen, mag uns … aus den  
-Buch der Lebendigen sein also …  
-abtrünn von den christlichen gemeinsamen …  
-gehalten  
-der alle …  
-vereb so wir begriff so  
-wäre lieb anzusehen.  
-Jakob Selöchen Schaffh … niemals  
-schaffen aus  
-17  
-Heinrich Lingher Schaffhuser, die er …  
-gesammer  
-gepredigt zu Schaffhusen, in als ein zusammen …  
-Sonder ob im Peinand sie predigen hatte  
-geschlagen gehen, anziehen den  
-Anzo zu  
-selben Anweisungen gegeben und sich unter  
-haben lassen, und die …  
-Larius … in exemplarum … herren … er aber  
-soll  
-xxii
+und zwar mit solcher Begierde, dass man eher die ganze Welt zu verlassen begehrt als diesen Glauben an Christus. Wenn wir nun solchen Glauben zu bekennen und auszubreiten und dem Wort Gottes an allen Orten Glauben zu geben begehren, so sind wir gewiss, dass keine Verbannung durch Menschen uns aus dem Buch der Lebendigen austilgen oder uns billigerweise zu den von der christlichen Gemeinschaft Abtrünnigen zählen kann, zumal wir begierig sind, allen Gliedern Christi in wahrer Liebe anzuhangen.
+
+**Freiburg, Solothurn, Schaffhausen**
+
+Niemand.
+
+**Schaffhausen**
+
+Heinrich Lingg von Schaffhausen: Er habe zu Schaffhausen gepredigt und sei hier nicht als ein Gesandter, sondern, falls ihn jemand wegen seines Predigens zu Schaffhausen angreife, demselben Antwort zu geben. Er hat sich schreiben lassen und ist bereit, einem jeden, der dagegen redet, Antwort und Bericht zu geben; und er hat den Artikel gutgeheissen, ut latius patet in exemplari secretarii Soloder[ensis] et aliorum (wie ausführlicher ersichtlich ist im Exemplar des Sekretärs von Solothurn und anderer).
+
+**Appenzell**

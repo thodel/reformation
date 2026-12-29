@@ -1,0 +1,7 @@
+# Seite 133
+
+bin ich nicht hier. Aber löbliche christliche Strafen, einem christlichen Regiment gegeben, lobe ich. Und dass dasselbe zu loben sei, bezeugt uns die Heilige Schrift in Apg 20, die so lautet: Habt acht auf Euch und auf die ganze Herde, das heisst die christliche Versammlung, in welche Euch der Heilige Geist als Bischöfe gesetzt hat, zu regieren die Kirche Gottes, die er erworben hat mit seinem rosenfarbenen Blut. Es hat doch auch Paulus, Eph 4, gesagt, dass Christus gesetzt habe etliche als Apostel, etliche als Propheten, etliche als Evangelisten, etliche andere als Hirten und auch Lehrer, zur Erbauung seines göttlichen Dienstes, zur Erbauung des Leibes Christi etc. In diesen Worten wird da allen christgläubigen Menschen klar angezeigt, wer da die Kirche Gottes regieren soll. Er hat nicht gesagt, dass jeder allein nach seinem Gefallen regieren soll. Und das kurz; und damit lobe ich den Befehl, der durch unsere gnädigen Herren beiden Parteien gegeben worden ist, dass sie sich auch danach befleissigen sollen, weitschweifende Reden, die nicht zu der Sache dienen, zu unterlassen etc.
+
+**Berchtold**
+
+Was er doch nicht [?]: Von der Gewalt soll man schriftgemäss verstehen, das heisst Befehl, und sie macht nicht mehr ein Haupt, sondern nur die Dienstbarkeit des Wortes. Die Schrift, die der Pfarrer aus Apg 20 eingeführt hat, wie der Heilige Geist Bischöfe gesetzt habe, die Gemeinde Gottes zu regieren, soll er eigentlich verstehen, was die Schrift einen

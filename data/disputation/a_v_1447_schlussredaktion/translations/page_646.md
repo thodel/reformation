@@ -1,28 +1,19 @@
 # Seite 646
 
-274
-Die sechste Schlussrede
-Johannes Buchstab
-Sie haben noch nicht bewiesen, dass sie nicht für uns beten:
-denn es mag
+**Die sechste Schlussrede**
 
-Berchtold Haller
-8 Ist Anzeige genugsam, dass wir haben um einigen
-Mittler, Erstens nach Thuno. Zweitens nach Johannes. Zwei.
-E und das Gebet, die weil es soll aus dem Glauben geschehen,
-und der Hoffnung, und aber die auserwählten Heiligen
-darüber sind, so folgt, dass sie nicht beten,
-Johannes Buchstab,
-Zwei unbefugte Aufrufe wurden uns gleichsam so wohl
-erhalten, dass wir Lebendigen nicht mochten bitten,
-als die Toten. Dass aber die Heiligen bitten, haben
-wir Kundschaft, Daniels, Vier. So also dass
-Nun war der Wächter, und der Heilige, ist abgestiegen
-vom Himmel. Folgt Tier darauf: ach, Es
-ist gesagt oder gestellt, in das Urteil der Wächter
-und die Rede der Heiligen, und dann bitt. Hier ist heiter
-angezeigt, dass die Heiligen im Himmel beten,
-Berchtold Haller
-off dass erst folgt nicht, die Daligen bitten mit
-für uns, oder Christus ist ein einiger Mittler,
-darum sollen wir nicht für einen andren bitten,
+**Johannes Buchstab**
+
+Ihr habt noch nicht bewiesen, dass sie nicht für uns bitten können.
+
+**Berchtold Haller**
+
+Es ist genügend angezeigt, dass wir einen einzigen Mittler haben, 1 Tim 2, 1 Joh 2. Und da das Gebet aus dem Glauben und der Hoffnung geschehen soll, die auserwählten Heiligen aber darüber hinaus sind, so folgt, dass sie nicht beten.
+
+**Johannes Buchstab**
+
+Eure eingeführten Sprüche würden ebenso gut erhalten, dass wir Lebendigen nicht bitten könnten, wie die Toten. Dass aber die Heiligen beten, dafür haben wir Zeugnis in Dan 4, wo es so steht: «Sieh, der Wächter und der Heilige ist vom Himmel herabgestiegen.» Es folgt bald darauf danach: «Es ist gesetzt oder gestellt in das Urteil der Wächter und die Rede der Heiligen und die Bitte.» Hier ist deutlich angezeigt, dass die Heiligen im Himmel beten.
+
+**Berchtold Haller**
+
+Auf das Erste: Es folgt nicht: Die Seligen bitten nicht für uns, oder: Christus ist ein einziger Mittler, darum sollen wir nicht füreinander bitten.

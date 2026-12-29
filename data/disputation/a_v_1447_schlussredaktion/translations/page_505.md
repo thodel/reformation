@@ -1,39 +1,5 @@
 # Seite 505
 
-Nachtmahl oder Danksagung Gottes, und wer
-Dem Herrn Jesus Christus recht ver-
-traut ist. Der schätzt das Nachtmahl nicht
-anders als eine andere gemeine Mahlzeit. Er schätzt
-Welcher Tod
+Nachtmahl oder zur Danksagung geht und nicht recht auf den Herrn Jesus Christus vertraut, das Nachtmahl nicht anders schätzt als ein anderes gewöhnliches Mahl. Er achtet den Tod Christi für nichts; dieser Tod wird uns mit dem Wörtlein «Leib» zu verstehen gegeben, wie wir zuvor genug angezeigt haben, dass, wenn man vom Tod Christi redet, die Propheten, Evangelisten und Apostel davon durch das Wörtlein «Leib» reden. Es findet sich auch in den Worten Christi selbst: «Das ist mein Leib, tut das zu meinem Gedächtnis»: Da werden wir nicht geheissen, für den Leib Dank zu sagen, sondern für den Tod, am Leib erlitten. So unterscheidet der, welcher hier im Nachtmahl nicht mit rechtem Glauben erscheint, den Leib, das heisst den Tod Christi, nicht. Das heisst: Er achtet ihn für nichts.
 
-Den Tod Christi meinen hindert/
-Jenes, beim wörtlichen Leib zu verstehen, wird
-Als wir vormals genug haben
-gegeben.
-Das oben, man vom Tod Christi
-aufzeigt
-redet, so reden die Propheten, Evangelisten,
-Apostel.
-Darum durch
-jene
-
-Das wörtliche Leib, es findet sich auch in
-Den selben Worten Christi: Das ist mein Leib, tut das zu Gedenken mein, werden
-Wir nicht geheißen, Danksagen, den Leib
-so
-
-sondern den Tod, der am Leib gelitten
-Der so hier im Nachtmahl nicht
-mit rechtem Glauben, erkennt den Leib
-Das ist, den Tod Christi nicht, das ist er steht
-im Meinen hinderlich. Es sieht mich auch für
-den natürlichen Sinn an, dass er die
-Zeichen hier ansehen darf, dass sie
-Wie vormals gehört, auch in den Zeichen
-und welche so sagen,
-
-Malen erscheinen,
-welchen mit rechtem Glauben zu dem
-Nachtmahl kommt. Der versteht und
-verachtet, die Kirche Christi, denn die
-Kirche der Leib Christi auch genannt wird.
+Es scheint mir auch der natürliche Sinn zu sein, dass er hier die Korinther anrührt, weil sie, wie zuvor gehört, auch bei den Götzenmählern erschienen, und dass er so sagen will: Wer nicht mit rechtem Glauben zu dem Nachtmahl kommt, der missachtet ja und verachtet die Kirche Christi; denn die Kirche wird auch der Leib Christi genannt.

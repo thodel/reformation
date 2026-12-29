@@ -1,31 +1,5 @@
 # Seite 431
 
-*   Nicht?
-*   wohl verstanden, was die zusammen bedeuten. Ist der
-*   Kelch der Beurteilung, den wir benedeien, um Ge-
-*   meinschaft des Bluts Christi. Das ist er, der bezeugt,
-*   dass wir gemeinhin durch das Blut Christi erlöst
-*   sind. Und aber eins, das Brot, das wir brechen,
-*   ist nun eine Gemeinschaft des Leibs Christi.
-*   Das ist, es bezeugt uns, dass wir die sind, die da
-*   gemeinsam durch den Leib Christi das Leben
-*   haben und Glieder Christi sind. Da erklärt er
-*   sich selbst und sagt die Ursache: Denn wir, die
-*   viele sind, sind ein Brot, ein Leib. Ist je gewiss, dass
-*   wir nicht wesentlich das sakramentale Brot sind?
-*   So sind wir auch in, unter oder mit dem
-*   Brot. Wer darum sind wir geistlich in
-*   dem Brot?
-*   Und Gemeinschaft haben, von dem [unleserlich] Brot
-*   werden auch [unleserlich] geachtet für ein Brot,
-*   dieweil wir teilhaftig sind eines sakramentalen
-*   Brotes. Und kommt hernach weiter ein
-*   gehendes den Exempel, spricht also
-*   stracks nach dem fleißen: Ist es nicht, dass
-*   die so essen das Opfer, sind gemein des
-*   Altars? Das ist, sie haben alle Gemeinschaft
-*   einem Altar, bei dem sie [ihre] Not bitten und
-*   teilen unter einander, den Altar. Da-
-*   rum, dann aber eins, das steht, das [unleserlich].
-*   Danach folgt weiter, Ich
-*   Κοινευνοί (Griechisch: "Teilhaber")
+wohl verstehen, was die Sakramente bedeuten. «Ist nicht der Kelch der Segnung, den wir segnen, eine Gemeinschaft des Blutes Christi?» Das heisst: Er bedeutet, dass wir gemeinsam durch das Blut Christi erlöst sind. Und nochmals: «Das Brot, das wir brechen, ist das nicht eine Gemeinschaft des Leibes Christi?» Das heisst: Es bezeugt uns, dass wir die sind, die da gemeinsam durch den Leib Christi das Leben haben und Glieder Christi sind. Da erklärt er sich selbst und sagt die Ursache: «Denn wir, die vielen, sind ein Brot, ein Leib.» Ist es nun gewiss, dass wir nicht wesenhaft das sakramentliche Brot sind, so sind wir auch nicht unter oder mit dem Brot. Sondern darum sind wir geistlich im Brot, weil wir alle teilhaftig sind und Gemeinschaft haben an dem himmlischen Brot, und werden auch hier für ein Brot geachtet, weil wir eines sakramentlichen Brotes teilhaftig sind.
+
+Danach kommt weiter ein Beispiel. Er spricht so: «Seht das Israel nach dem Fleisch. Ist es nicht so, dass die, welche das Opfer essen, Genossen des Altars sind?» Das heisst: Sie haben alle Gemeinschaft an einem Altar, bei dem sie Gott bitten, und teilen den Altar nicht untereinander aus. Darum steht dann abermals das Wörtlein κοινωνοί. Und danach folgt weiter: «Ich

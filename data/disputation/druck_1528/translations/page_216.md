@@ -1,16 +1,15 @@
-Seite [X]
+# Seite 216
 
-Der Dritte  
-Gott, der Herr, hat das Werk gelobt; einige der Jüngeren haben es verworfen, und das gemeinte Gut wurde auch jemandem genannt, wie wir es in der Schrift finden, etwa bei Matthäus xx. Beruff die Arbeiter und gib ihnen den Lohn; nun wird dein Arbeiter genannt, der gehen muss. Der Herr hat dich ebenfalls in seinen Garten gestellt, damit du dort arbeiten kannst; sonst wäre das nicht möglich. Wir haben außerdem einen klaren Vers aus 1 Kor. ii: „Wie der Herr einen ewigen Lohn nach seiner Arbeit geben will, so schließt er das klar.“ Wir sind Gottes Hilfe; daher soll Herr Poley und seine Mitleidenschaft wohl prüfen, was der Apostel gemeint hat mit der jeweiligen Klausel – wir sind Gottes Mithelfende.
+dass Gott der Herr das Werk gelobt hat, das etliche der Jünger verworfen hatten, und es gut genannt hat, auch ihm angenehm [?], wie wir es auch in der Schrift haben, so Mt 20: Ruf die Arbeiter und gib ihnen den Lohn. Nun wird keiner ein Arbeiter genannt, der da müssig geht. Der Herr hat auch keinen in seinen Weinberg bestellen wollen, um müssig zu gehen, sondern um zu arbeiten. Wir haben auch einen klaren Spruch 1 Kor 3, wie der Herr einen jeden nach seiner Arbeit belohnen wolle, und er schliesst klar: Wir sind Gehilfen Gottes. Da sollen Herr Poley und seine Mitpartei wohl betrachten, was der Apostel mit dem Zusatz gemeint hat: Wir sind Mithelfer Gottes.
 
-Herr Poley.
+**Herr Poley**
 
-Sich hier am 91. Blatt.
+[Rand: Siehe hiervor auf Blatt 93.]
 
-S. Herr Pfarrer, vernachlässige Christus nicht. Wir stehen mit vollem Verstand nach der Art, wie die Schrift spricht: Sie soll uns und unser Tun unterstützen. Unsere Werke sind nicht verdienstvoll für uns, doch im Geist Christi sollen wir reden, wie es zuvor gesagt wurde, und jetzt Verantwortung übernehmen. So ist es Gnade; aber es ist nicht wegen der Werke, die in Römer 10 (Römer am xj.) genannt werden. Es ist kein Wunder, dass mein Herr Pfarrer die Sache nicht bemerkt; die Unwissenden, die nach der Gerechtigkeit Gottes suchen, handeln nicht im Einklang mit Gottes Gerechtigkeit, wie es in Römer 10 (Römer am x.) steht. Damit verweisen wir auf die Schrift der Notarien.
+Dass der Herr Pfarrer Christus nicht verleugnet, verstehen wir aus seinem ganzen Sinn nach der Redeweise der Schrift. Das wird uns und den Unseren behilflich sein. Es ist wahr, unsere Werke sind nicht verdienstlich aus uns, aber aus dem Geist Christi, und so viele Sprüche werden wie vorhin auch jetzt beantwortet [?]. Wenn es aus Gnaden ist, so ist es nun nicht aus den Werken, Röm 11. Es ist kein Wunder, dass mein Herr Pfarrer die Sache nicht merkt; denn die, welche die Gerechtigkeit Gottes nicht kennen und die eigene suchen, sind der Gerechtigkeit Gottes nicht unterworfen, Röm 10. Und damit beziehen wir uns auf die Schrift der Notare.
 
-Bezogen auf die ganze Erklärung des Berchtold am Anfang dieser Schlussrede.
+[Rand: Das bezeugt die ganze Erklärung Herrn [?] Berchtolds am Anfang dieser Schlussrede.]
 
-Theobaldus Hütter.
+**Theobald Huter**
 
-A L S Pelagius hat den Spruch zu den Römern 10 gebracht. So ist es Gnade; wir wissen wohl, dass all unser Werk aus Gottes Gnade stammt.
+Da Pelagius den Spruch Röm 11, wenn es aus Gnaden usw., vorgebracht hat: Wir wissen wohl, dass alle unsere Werke aus der Gnade

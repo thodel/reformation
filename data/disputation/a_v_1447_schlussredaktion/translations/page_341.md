@@ -1,32 +1,9 @@
 # Seite 341
 
-86
-Die dritte Schlussfolgerung:
-Wider das Böse und tue Gutes, wie wohl ich weiß und er-
-kenne aus Paulus: All unsere Hoffnung in Gott zu heben,
-also sprechend: Eine solche Hoffnung haben wir durch
-Christus zu Gott. Nicht, dass wir genügsam seien, zu-
-trachten etwas von uns, als aus uns, sondern unsere
-Genügsamkeit ist aus Gott, in welchen Worten uns
-Paulus den Korinthern in der zweiten (Epistel), am dritten (Kapitel), lehrt,
-dass wir sollen erkennen, dass alles Genugtun von
-Gott herkommt und nicht von uns, als von uns. Über-
-heben (wir) den Text, so klar wird die Sache erscheinen, so man
-etwas heißt und rät, (einem) Feind Gutes zu tun,
-(ihm) zulieben im Willen unseres Gottopfers, das ist, dem
-selben Förderung geben, gottesfürchtig machen gegenüber un-
-serem Erlöser. Das haben wir klar angezogen von
-unseren Werken an der anderen Epistel und im
-1. Kapitel Petri. Darum, lieben Brüder, kehret fleißsam
-(euch) auf, dass ihr durch die guten Werke werdet machen
-gewiss (eure) Berufung und (eure) Auserwählung.
-Welchem (diesem) folget, so unsere guten Worte und
-Werke mit der Gnade Gottes uns behilflich werden sein,
-Couvert (gedeckelt) und wir die, uns selbst nicht zustreben.
-Die Priester von Apelern
-und in ihrem Namen Herr Folie.
-Die Antwort: Christus für die Erbsünde und wirklich
-(begangene) Ende (Sünde) gelitten, gehört ist worden von meinem
-Herrn Pfarrer, dessen bin ich wohl zufrieden, Gott sei Lob.
-Habe dasselbe in unserem Land nicht gehört noch vermerkt.
-Darnach der lange Zirkel, gebraucht in der Rede, den
+**Die dritte Schlussrede**
+
+dem Bösen und tue Gutes; obwohl ich aus Paulus weiss und erkenne, all unsere Hoffnung auf Gott zu setzen, der so spricht: «Eine solche Hoffnung haben wir durch Christus zu Gott; nicht dass wir genügend wären, etwas zu erdenken von uns, wie aus uns, sondern unsere Genüge ist aus Gott.» Mit diesen Worten lehrt uns Paulus im zweiten Brief an die Korinther, Kapitel 3, dass wir erkennen sollen, dass alles Genugtun von Gott herkommt und von uns nicht wie aus uns. Derselbe Text, wenn er klar angesehen wird: Wenn man einen Menschen etwas heisst und ihm rät, Gutes zu tun, im Willen seines Schöpfers zu leben, so heisst das, demselben Förderung geben, ihn geschickt machen gegenüber unserem Erlöser. Das haben wir klar angezeigt von unseren Werken, im zweiten Brief Petri, Kapitel 1: «Darum, liebe Brüder, wendet Fleiss an, damit Ihr durch die guten Werke Eure Berufung und Eure Auserwählung gewiss macht.» Daraus folgt, dass unsere guten Worte und Werke uns mit der Gnade Gottes behilflich sein werden, sofern wir sie nicht uns selbst zuschreiben.
+
+**Die Priester von Appenzell, und in ihrem Namen Herr Poley**
+
+Dir zur Antwort: Dass Christus für die Erbsünde und die wirkliche Sünde gelitten hat, ist von meinem Herrn Pfarrer gehört worden. Damit bin ich wohl zufrieden, Gott sei Lob. Ich habe dasselbe in unserem Land nicht gehört noch vernommen. Danach der lange Umschweif, der in der Rede gebraucht wurde, den

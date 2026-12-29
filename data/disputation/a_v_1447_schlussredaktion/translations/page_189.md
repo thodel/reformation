@@ -1,29 +1,7 @@
 # Seite 189
 
-6 m
-Das Amt der Dienstbereitschaft, wie Paulus zum
-Epheserbrief, Kapitel 4, selbst sagt. Darum schlussfolgert
-der Pfarrer, nicht anders als das, was
-genugsam ihm anvertraut ist. Andere Schrift
-bringe er, und behaupte, die diene dem Haupt, denn
-wenn sein Verstand bestünde, so würden so viele Häupter
-sein, so viele Diethoff, in einer Kirche, denn Pareus
-in seinem angezogenen Spruch zu dem dritten Kapitel im Epheserbrief
-deren viele waren, solches Wort geredet hat.
-Pfarrer von Oppentzele¬
-Aels ter Berch¬
-genannte Schriften
-zeigen an, dass ihm anderer Gewalt sei, als
-Christi oder Gottes. Habe ich ihm gestern in
-der ersten Schlussrede genugsam Bescheid
-gegeben, wenn echter Bescheid helfen will, in welchem
-ich ihm vermittelsam klaglich angezeigt
-habe, die Gewalt des allmächtigen Gottes, seine
-Gewalt, seine Barmherzigkeit, sein Glück und Ehre
-niemand auf Erden geben, noch im Himmel und
-soll auch kein Mensch mitreden (ob Gott will),
-dass keiner auf dieser Partei und ich es dafür
-habe, nun geredet habe, ihm danach angezeigt, einen
-verordneten Gewalt, den er gegeben hat seinen auser-
-wählten lieben Jüngern und soll den Gewalt
-vorhin, häuslich angezeigt, bei sich haben. Oviel
+das Amt der Dienstbarkeit, wie Paulus Eph 4 selbst redet. Darum schliesst der Pfarrer noch nichts anderes, als was ihm zuvor genügend beantwortet worden ist. Er bringe andere Schrift hervor, die zum Haupt dient. Denn wenn sein Verständnis Bestand hätte, so würden es so viele Häupter sein, wie viele Bischöfe in einer Kirche sind. Denn Paulus hat in seinem angeführten Spruch dieses Wort zu den Hirten in Ephesus geredet, deren viele waren.
+
+**Pfarrer von Appenzell**
+
+Fromme Christen! Da Herr Berchtold anzeigt, dass es keine andere Gewalt gebe als die Christi oder Gottes, so habe ich ihm gestern in der ersten Schlussrede genügend Bescheid gegeben, wenn denn Bescheid helfen will. Darin habe ich ihm genügend und klar die Gewalt des allmächtigen Gottes angezeigt: Seine Gewalt, seine Barmherzigkeit, seine Herrlichkeit und Ehre wird niemandem gegeben, auf Erden noch im Himmel. Und es soll auch (so Gott will) kein Mensch sagen, was keiner auf dieser Seite, wie ich dafürhalte, je geredet hat. Danach habe ich ihm eine verordnete Gewalt angezeigt, die er seinen auserwählten lieben Jüngern gegeben hat. Und während er die Gewalt vorhin, als genügend angezeigt, bestätigt hat, will

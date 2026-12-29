@@ -1,0 +1,5 @@
+# Seite 91
+
+**Theobald**
+
+Herr Berchtold stimmt mir bei der Gewalt, die ich geteilt habe, zum Ersten zu, dass Gott allein Gnade[?] und Glorie gebe, er habe aber den Aposteln das Amt seines göttlichen Wortes anbefohlen, und das Absolvieren von den Sünden sei allein, den Gläubigen die Nachlassung der Sünden zu verkünden. Nun hat niemand je gehört, dass die Apostel oder unsere allerheiligsten Väter, die Päpste[?], oder alle Priester je einen Befehl gehabt hätten, einen zu absolvieren, der da nicht den Glauben hat, sondern ihnen[?] ist anbefohlen, in der Gewalt Gottes zu entbinden und zu binden diejenigen, die sich dazu[?] im Glauben geschickt gemacht haben. Und ich hoffe und vertraue dem göttlichen Wort Christi, das da anbefohlen hat zu binden und zu entbinden, wie zuvor davon geredet worden ist. Zu einer besseren Bestätigung der Gewalt aber ziehe[?] ich Paulus an, 1 Tim 1, wo er von denen geredet hat, die am Glauben schiffbrüchig geworden sind: «aus denen sind Hymenäus und Alexander, die ich dem Teufel übergeben habe, auf dass sie lernen,

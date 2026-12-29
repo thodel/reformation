@@ -1,21 +1,25 @@
-Seite LXXII  
-Die vierte  
+# Seite 350
 
-Walterus Klarer.  
-Ihr dürft mich nicht fragen, ich gebe Antwort auf meinen Syllogismus, ob der leibliche Christus leiblich und empfindlich gesehen werden soll.  
+**Walter Klarer**
 
-Pfarrer von Appenzell.  
-So er mich fragt, ob der Leib Christi dort leiblich und empfindlich gesehen werden soll, antworte ich: nein, sondern die Gestalt, unter welcher er gewöhnlich mit Fleisch und Blut ist; darüber habe ich genug dargelegt und verweise erneut auf meine dargelegte Schrift.  
+Ihr braucht mich nicht zu fragen. Gebt Antwort auf meinen Syllogismus, ob der Leib Christi leiblich und empfindlich gegessen werde.
 
-Walterus Klarer.  
-Wäre er nicht empfindlich gesehen, so ist er nicht im Sakrament.  
+**Pfarrer von Appenzell**
 
-Pfarrer von Appenzell.  
-Verweise mich auf die Akten, wie ich es bereits beschlossen habe, so auch hier.  
+Wenn er mich fragt, ob der Leib Christi da leiblich und empfindlich gegessen werde, so spreche ich: Nein, sondern die Gestalt, unter welcher er wesentlich mit Fleisch und mit Blut ist. Und das habe ich genügend dargelegt; ich beziehe mich wiederum auf meine vorgelegte Schrift.
 
-Walterus Klar.  
-Ich auch.  
+**Walter Klarer**
 
-Pelagius am Stein predigt zu Trogen, Walterus Klarer, Pfarrer zu Hundwil, alles von Appenzell.  
+Wird er nicht empfindlich gegessen, so ist er nicht im Sakrament.
 
-Ewig, hoch und wohlgelehrt, vorsichtig, weise, Herr von Christus, der Pfarrer von Appenzell.  
+**Pfarrer von Appenzell**
+
+Ich beziehe mich auf die Akten; wie ich es vorher beschlossen habe, so auch hier.
+
+**Walter Klarer**
+
+Ich auch.
+
+**Pelagius am Stein, Prädikant zu Trogen, Walter Klarer, Pfarrer zu Hundwil, alle von Appenzell**
+
+Ehrwürdige, hoch- und wohlgelehrte, fürsichtige, weise Herren, fromme Christen! Da der Pfarrer von Appenzell, unser Mitgenosse, sich bisher gegen alle Schlussreden eingelassen und dieselben anzufechten unternommen hat, so wäre es unser grosser Wille gewesen,

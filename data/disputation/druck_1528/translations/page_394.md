@@ -1,13 +1,15 @@
-Seite XIX  
-Die fünfte  
+# Seite 394
 
-gegen Gott vorgeschoben, darum dass er Opfer gab und Opfer für die Sünde: welche Schrift auch durch Vorläufer der Geschichte des Alten Testaments angezeigt wird, nämlich Numeri xviii. sagt also: Aaron stand zwischen den Lebenden und den Toten, hat geboren, und die Plage hat vernommen. In welchen beiden Geschichten – Paulus und Numeri – gemeint ist und bewiesen wird, dass das Maß ein Opfer ist.  
+gegenüber Gott vorgesetzt, darum, dass er Gaben und Opfer für die Sünde opfere.» Diese Schrift wird auch durch die vorauslaufende Geschichte des Alten Testaments angezeigt, nämlich Num 16. Es steht so: «Aaron ist zwischen den Lebendigen und den Toten gestanden und hat gebeten, und die Plage hat aufgehört.» In diesen beiden Geschichten, des Paulus und des Buches Numeri, will ich bedeutet und bewiesen haben, dass die Messe ein Opfer sei.
 
-Berchtoldus Haller  
-Paulus zu den Hebräern vergleicht das Priestertum des Alten Testaments mit dem Priesterthron Christi Jesu, nämlich wie die Priester des Alten Testaments Opfergaben gaben und Opfer für die Sünde. Also hat Christus Jesus, der übrige Priester, sich selbst für unsere Sünde geopfert und mit dem einen Opfer vollendet und vollkommen gemacht, alle Geheilten; darauf beziehe ich mich im Text.  
+**Berchtold Haller**
 
-Dannberger  
-Diese Antwort habe ich verstanden, wie Herr Berchtold spricht, dass der Text auf Christus hinweist. Der Herr jedoch ist das Wort Paulus zu den Hebräern, das lange nach Christus gesprochen wurde: dann hat Paulus Christus in menschlicher Gestalt nie gesehen vor seinem Tod.  
+Paulus vergleicht Hebr 5 das Priestertum des Alten Testaments mit dem Priestertum Christi Jesu, nämlich: Wie die Priester des Alten Testaments Gaben und Opfer für die Sünde opferten, so hat Christus Jesus, der oberste Priester, sich selbst für unsere Sünde aufgeopfert und mit dem einzigen Opfer alle Geheiligten vollendet und vollkommen gemacht. Dafür berufe ich mich auf den Text.
 
-Butzer  
-Paulus hat sein Evangelium – das ist seine ganze Schrift – durch die Offenbarung Jesu Christi empfangen, zu den Galatern j. V. deshalb nicht, dass das Maß ein Opfer sei, folgt auch nicht, dass die Schrift Paulus zweifellos verbindlich sei.
+**Dannberger**
+
+Diese Antwort habe ich verstanden, wie Herr Berchtold spricht, dass der Text auf Christus den Herrn bezogen werde. Und die Worte des Paulus Hebr 5 sind doch lange nach Christus gesprochen; denn in menschlicher Gestalt hat Paulus Christus vor seinem Tod nie gesehen.
+
+**Bucer**
+
+Paulus hat sein Evangelium, das ist alle seine Schrift, durch die Offenbarung Jesu Christi empfangen, Gal 1. Aus dem folgt darum nicht, dass die Messe ein Opfer sei; es folgt auch nicht, dass die Schrift des Paulus zweifelhaft sei.

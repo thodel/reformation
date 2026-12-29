@@ -1,41 +1,17 @@
 # Seite 21
 
-Nach dieser Conclusio‑Öffnung erfordert er  
-eben jemand, der gegen solche Conclusioen  
-disputieren, oder verstehen seine leich versammlich  
-im Gottes Macht aufstehen,  
+Nach der Eröffnung dieser Schlussrede fragte er, ob jemand gegen diese Schlussrede disputieren wolle oder behaupte, diese Versammlung sei nicht aus Gott; der möge aufstehen.
 
-Demnach wurden wiederum von den Präsidien  
-ob jemand von den vier Bistümern sachlich zugegen  
-wäre,  
+Danach fragten die Präsidenten, ob jemand von den vier Bistümern hier zugegen sei, danach die Orte der Eidgenossenschaft und die Zugewandten. Darauf
 
-Demnach der Ort der Eidgenossenschaft  
-und zugewandt auf solche  
+**Meister Konrad Schmid, Komtur zu Küsnacht**
 
-M. Conrad Schmid, C. Mendin  
-zu Zürich gesprochen von allen  
+hat er im Namen aller Gelehrten von Zürich geredet und die Artikel gutgeheissen, auch sich erboten, falls jemand gegen diese Artikel disputieren würde oder die von Zürich deswegen angegriffen würden, sie mit Gunst meiner Herren Präsidenten mit der Schrift zu beschirmen; und sie seien nicht anders ausgeschickt.
 
-wo  
-gleich von Zürich, und die ir‑  
-nickell appreben nich sich erpotten.  
+**Luzern, Uri, Schwyz, Unterwalden, Zug**
 
-ob jemand wider solche Artigkeit  
-disputieren wurden sie aus Gunst M  
+Fuerunt absentes (Sie waren abwesend).
 
-H. Präsenz die von dere von Zürich  
-Wunsaczes  
-wegst die in der Gschafft beschirmen,  
-und sein mit anders ausgeschnitten  
+**Fridli Brunner von Glarus**
 
-Einem sehr Schwitz  
-undewalden zug, fürt. obsers,  
-
-Gridli von Glarus, das sich bezieht das Er  
-hab wollen, … und Antwort sich seines …  
-hat die wollen geben, und hab … wie da  
-Jrigkel von den prediglich erlütten würdest  
-Lüttung zugeschrieben zu legen, wo aber da ein Beschicht  
-das statt zu … Statthalter von Seliches Bürgschaft  
-
-Das ist Meinung im Geschäft eingelegt, aus  
-gehns der versichert
+Er bezeugte, er habe Rede und Antwort geben wollen wegen seines Lehrens, das er zu Glarus getan habe, und er habe gelehrt, wie der Artikel von den Prädikanten erläutert worden ist. Er will seine Erläuterung schriftlich einlegen; wo das aber nicht geschieht, steht es im Buch des Herrn Stadtschreibers von Solothurn. Er hat seine Meinung auf Geheiss der Präsidenten schriftlich eingelegt.

@@ -1,0 +1,7 @@
+# Seite 435
+
+Alle Worte unserer Gegner dienen dazu, dass alles, was geschieht, aus Gottes Wirkung geschieht und nicht aus Kraft oder Mitwirkung des äusserlichen Wortes. Darum, wenn die äusseren Worte Mittel oder Werkzeug dessen genannt werden, was Gott will, verstehen wir das nicht so, dass sie vollbringende Werkzeuge seien, sondern dass die Worte, sie seien aus Stimme oder Buchstaben, allein den göttlichen Willen anzeigen.
+
+Wir haben Apg 19 Folgendes: Es waren etliche Söhne des Skevas, eines Juden, eines obersten Priesters, deren waren sieben. Die unterstanden sich, bei dem Namen des Herrn Jesus die zu beschwören, die von den bösen Geistern besessen waren, und sprachen: «Wir beschwören euch bei Jesus, den Paulus predigt.» Da gab ihnen der böse Geist aus einem Besessenen Antwort: «Ich kenne Jesus, ich kenne Paulus; wer seid aber ihr?» Und der Mensch, in dem der böse Geist war, fiel über sie her, überwältigte sie und ward stärker als sie, so dass sie nackt und verwundet aus dem Haus entrannen. Hier sieht man, fromme Christen, wie viel das äussere Wort vermag, wo das innere nicht ist.
+
+Dass danach angeführt ist, wie Gott zu Abraham geredet hat: «Ich bin dein Gott», da hätten die Worte Abraham Gott mit allen seinen Gütern zugebracht: Da sagen wir, dass das eine Ausflucht ist. Dass Gott sich Abraham freundlich und zu einem Vater ergeben und gemacht hat, das ist aus seiner Gnade, Güte und Erwägung gewesen,

@@ -1,28 +1,19 @@
-Seite CLXXII  
-Schlußrede CLXXII  
+# Seite 359
 
-Alltag die Sakramente handhaben.  
+alle Tage die Sakramente verwalten.
 
-Zum fünften.  
-Dass die Messe, Gott gebe, wie der Pfaffe (Allweg) gut sei, den Lebenden und den Toten heilbringend, jedoch das Gericht Gottes nicht über die Einsetzung Christi kommt, sondern über den, der sie unnötig gebraucht.  
+Zum Fünften, dass die Messe, gleichgültig wie der Pfaffe sei, immer gut sei, den Lebendigen und den Toten heilsam, obwohl doch das Gericht Gottes nicht über die Einsetzung Christi kommt, sondern über den, der sie unwürdig gebraucht.
 
-Zum sechsten.  
-Die kostbare Messekleidung aus Gold, Silber und Samt, die dem Glauben widerspricht; deshalb wird der Dienst darin gesucht und die Liebe, wodurch den Armen solch etwas abgezogen wird.  
+Zum Sechsten die Pracht und die kostbare Messkleidung in Gold, Silber, Seide, Samt, was dem Glauben zuwider ist, weil der Gottesdienst darin gesucht wird, und der Liebe, weil dies den Armen entzogen wird.
 
-Zum siebenten.  
-Dass die Pfaffen mit der Messe gemeinlich weder Gott noch der Welt vergeblich dienen, sondern vielmehr um der Präsenz der Pfarren willen; ich schütze die Vile der Pfarren, damit die Witwenhäuser erhalten bleiben.  
+Zum Siebten, dass die Pfaffen mit der Messe gemeinhin weder Gott noch der Welt umsonst dienen, sondern vielmehr um der Präsenzgelder und Pfründen willen, auch aus Habsucht. Ich schweige von der Menge der Pfründen, mit denen die Witwenhäuser aufgefressen worden sind. Nun ist die Habsucht eine wahre Abgötterei. Es kann hierin auch kein Beispiel aus der Schrift gebracht werden.
 
-Zum achten.  
-Dass das Wort Gottes verhindert wird, indem die Episteln und Evangelien in fremder Sprache gesungen und gelesen werden, wodurch die Gemeinde Gottes nicht erbaut wird. Das steht im Widerspruch zu Paulus’ Aussage in Römer 15 und in 1 Korinther 4.  
+Zum Achten, dass das Wort Gottes verhindert wird, wenn die Episteln und Evangelien in fremder Sprache gesungen und gelesen werden, woraus die Gemeinde Gottes nicht erbaut wird. Das ist stracks gegen den Spruch des Paulus, Röm 15 und 1 Kor 14.
 
-Zum neunten.  
-Auch die Danksagung und das Gebet, das Wort Gottes zu verkünden und zu hören, wird durch die vielen Zeremonien verhindert, und das Gemüt wird zerrüttet.  
+Zum Neunten: Es wird auch die Danksagung, das Gebet, das Verkünden und Hören des Wortes Gottes durch die Vielzahl der Zeremonien verhindert und das Gemüt zerstreut.
 
-Zum zehnten.  
-Dass das Volk, von einer Gestalt, wie man sagt, das Sakrament empfängt, und der Kelch gegen die Einsetzung Christi abgelehnt wird.  
+Zum Zehnten, dass das Volk unter einer Gestalt, wie sie sagen, das Sakrament empfängt und der Kelch gegen die Einsetzung Christi abgeschlagen wird.
 
-Zum elften.  
-Dass Brot und Kelch aufgehoben und angebetet werden, als wären sie wahrer Gott.  
+Zum Elften, dass das Brot und der Kelch aufgehoben und angebetet werden, als wären sie wahrer Gott.
 
-Zum zwölften.  
-Dass Christus zur Gerechtigkeit und Dankbarkeit scheint, der Todesschatten eingesetzt, damit sie das Glück meistern. Es sei sterbend.
+Zum Zwölften, dass sie mit dem, was Christus zu Gedächtnis und Dankbarkeit seines Todes eingesetzt hat, das Glück meistern wollen. Es sei Sterben,

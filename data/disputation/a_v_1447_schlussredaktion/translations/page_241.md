@@ -1,32 +1,7 @@
 # Seite 241
 
-# gestorben
-vergessenheit
-.
-Das ist meine Meinung bezüglich der Anklagen,
-weil Überstatements Frucht tragen, dass
-Wort Gottes und Ansprachen, und aber meine
-guten Herren eure Disputation halb verschlossen haben
-mit
-von hier einzuführen in dieser Disputation, denn
-so im biblischen Verstand begriffen ist, meint
-dich man möchte auch probieren und bezeugen
-Stepas aus den Bringen. In der belgischen christ-
-lichen Kirchen und Wungen, so tot gestorben
-und an uns gekommen sind
-Zovingei
-Dies overt, In der II. Epistel an Timotheus im 3. Kapitel.
-Eine jegliche Schrift, wie es dann Meister Ni-
-claus gemeldet hat, ist im Recht vergönnt ist.
-Er tat es als versteckt. Eine jegliche Schrift
-ist nutzbar zu lehren, welches aber der Sinn
-Pauli gänzlich mit ist. Denn mit dem Verstand
-möchte man einführen, dass eine jede Schrift
-mitsbar wäre zu lehren, welches doch keinen Weg
-mag erlitten werden, sondern der Sinne
-der
-Park ist der, eine jede Schrift. Des von
-Gott eingegeben ist. Also vermag auch
-der Text, die ist auch nutzbar zu leeren, & ge-
-benfrommen Christen, merke vor allem, liebe, dass
-der Verstand unserer Brüder, der Predikanten
+Das ist meine Meinung wegen der angeführten Stellen: Weil eure Schlussrede auf das geschriebene und eingesprochene Wort Gottes dringt, meine gnädigen Herren aber für ihre Disputation beschlossen haben, in dieser Disputation hier nichts vorbringen zu lassen, als was in der biblischen Schrift enthalten ist, so meinte ich, man könnte auch etwas beweisen und bezeugen aus den Bräuchen und Übungen in der heiligen christlichen Kirche, die nicht geschrieben und an uns gekommen sind.
+
+**Zwingli**
+
+Dieses Wort in 2 Tim 3, «Jede Schrift», wie es Meister Niklaus genannt hat, ist nicht recht verdeutscht. Er hat es so verdeutscht: «Jede Schrift ist nützlich zu lehren.» Das ist aber ganz und gar nicht der Sinn des Paulus. Denn mit diesem Verständnis könnte man einführen, dass eine jede Schrift nützlich zu lehren wäre, was doch in keiner Weise geduldet werden kann. Vielmehr ist der Sinn des Paulus der: «Eine jede Schrift, die von Gott eingeblasen ist», so lautet auch der Text, «die ist auch nützlich zu der Lehre.» Hierbei, fromme Christen, merkt eure Liebe, dass das Verständnis unserer Brüder, der Prädikanten,

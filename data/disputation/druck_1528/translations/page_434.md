@@ -1,14 +1,7 @@
-Seite XI  
-Selbst spricht: Der, der die Gerechtigkeit misst und prüft (Psalm VIII).  
+# Seite 434
 
-Zwingli  
+selbst Antwort und spricht: «Der da eingeht ohne Makel und die Gerechtigkeit wirkt», Ps 14.
 
-Als in den Geschichten im ersten Kapitel etwas angeführt wird, das keinen Schein dient, sondern den Verstand hat, als Christus die Jüngeren nach Jerusalem berufen hat, bis zur Zukunft des heiligen Geistes, fragen sie, ob die eigene Zukunft das Reich Israels, das damals unter der Gewalt der Römer stand, wiederherstellen würde.  
+**Zwingli**
 
-Auf diese Frage gibt er eine Antwort: Es steht euch nicht zu, die Zeit und das Tal oder den Augenblick zu bestimmen, die der Vater in eigener Gewalt behalten hat. Christus nimmt mit den Worten hin, dass wir uns nicht von zukünftigen Dingen belasten, sondern von seinem Wort und seiner Verheißung leiten lassen, und spricht darauf: Ihr werdet die Kraft des kommenden Geistes empfangen.  
-
-So spricht er: Lauscht, was ich euch sage. Ich verspreche euch den Geist; so fragt ihr mich nach dem zeitlichen Reich: das lässt fallen und ruht euch aus die Zukunft des Geistes.  
-
-Und Christus hat nicht allein die Jüngeren, sondern auch seine eigene Mutter und seine Kinder mit Wellen des Geistes gesättigt. Von der Mutter ist das Hütchen (die Hütte) gehört. Von den Jüngeren haben wir das, was Petrus abschlug, das Ende und den Tod Johannes zu wissen, Johannes im 20. Kapitel. Und wird mit diesem Ort kein Schein bewährt: dann wissen wir, dass alle, die in Christus Jesus sterben, durch Christus Jesus leben und auch mit ihm regieren, zu den Römern im achten Kapitel.  
-
-Und in dem anderen Evangelium zu den Korinthern, im ersten Kapitel, hat der Sekan (der Sekretär) Israel bzw. Gott wiederhergestellt.
+Was aus der Apostelgeschichte im 1. Kapitel angeführt ist, dient auf kein Fegfeuer, sondern hat diesen Sinn: Als Christus die Jünger geheissen hat, zu Jerusalem zu bleiben bis zur Ankunft des Heiligen Geistes, fragen sie, ob diese Ankunft das Reich Israels, das damals unter der Gewalt der Römer war, wiederbringen werde. Darauf gibt er ihnen Antwort: «Es steht euch nicht zu, die Zeit und Weile oder den Augenblick zu wissen, die der Vater in eigener Gewalt behalten hat.» Mit diesen Worten verhindert Christus, dass wir uns mit fremden, künftigen Dingen beladen; wir sollen uns vielmehr auf sein Wort und seine Verheissung verlassen. Und er spricht gleich darauf: «Ihr werdet die Kraft des kommenden Geistes empfangen» etc., als spräche er: «Hört, was ich euch sage! Ich verheisse euch den Geist, und ihr fragt mich nach dem zeitlichen Reich. Das lasst fallen und rüstet euch auf die Ankunft des Geistes.» Und so hat Christus nicht allein den Jüngern, sondern auch seiner eigenen Mutter keinen Vorwitz gestatten wollen. Von der Mutter ist heute gehört worden. Von den Jüngern haben wir, dass er es Petrus abschlug, das Ende und den Tod des Johannes zu wissen, Joh 21. Und mit dieser Stelle wird kein Fegfeuer bewiesen. Denn wir wissen, dass alle, die in Christus Jesus sterben, bei Christus Jesus leben und auch mit ihm regieren, Röm 8 und 2 Kor 1. Hierbei hat der Dekan «restituere regnum Israel» oder «Dei» (das Reich Israel oder Gottes wiederherstellen)

@@ -1,0 +1,7 @@
+# Seite 494
+
+er auch nicht verdammt gewesen wäre, hätte er dennoch für das Übrige gereinigt und danach selig werden können. Das können wir ermessen aus dem 65. Psalm, wo er spricht: Wir sind durch das Wasser und das Feuer gegangen, und du hast uns in die Ruhe geführt. Desgleichen Jer 31: Sie werden im Weinen kommen, und ich werde sie in der Barmherzigkeit wieder führen und werde sie herzuführen durch das Ungestüm der Wasser auf den rechten Weg, der da zu dem ewigen Leben führt usw. Ich finde nirgends, dass einer durch die Qual, es sei Wasser oder Feuer, in die Ruhe und in das ewige Leben geführt werde, als das Fegfeuer. Wegen des Schächers [?]
+
+**Zwingli**
+
+Soviel wir verstehen, geht die ganze Summe seines Arguments oder seiner Einrede dahin, dass etlicher Glaube unvollkommen sei und deshalb ihre Unvollkommenheit bedürfe, durch das Fegfeuer vervollkommnet oder gebessert zu werden. Darauf sagen wir wegen des Glaubens so: Dies ist der recht vollkommene Glaube, wenn man wie die Apostel, Joh 6, Mt 16, glaubt, dass Jesus Christus der Sohn des lebendigen Gottes sei und unser sei. Aber in diesem Glauben gibt Gott dem einen kostbarere Werke als dem anderen; er gibt auch kostbarere Herrlichkeit und Ehre, je nach dem Mass der Werke und des Glaubens, die er vorher gegeben hat. Wo aber solcher Glaube nicht ist, erkennen wir das nicht als einen Glauben an. Deshalb begegnet dem ersten Glauben Seligkeit, wenn auch einer in demselben der Kleinste ist; umgekehrt, wer

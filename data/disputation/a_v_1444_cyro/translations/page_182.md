@@ -1,0 +1,5 @@
+# Seite 182
+
+allerlei in jedermann wirkt. Da versteht jeder, dass alle Ämter, werden sie auch schon Gewalt genannt, nichts als Dienstbarkeiten sind und nicht Herrschaften. Denn der heilige Petrus spricht 1 Petr 5: Weidet die Herde Christi, die unter euch ist, und verseht sie nicht genötigt, sondern selbst willig, nicht aus Begierde nach schändlichem Gewinn, sondern aus geneigtem Gemüt, nicht als die, die über das Erbvolk Gottes herrschen. Und wenn sie schon gebieten, so tun sie das doch durch das Wort Gottes, ja […] vielmehr tut es Gott in ihnen und durch sie. Denn nicht ihr seid es, die da reden, spricht der Herr, sondern der Geist eures himmlischen Vaters.
+
+Darum ist aber nichts gegen uns vorgebracht, dass Christus sich selbst ein Licht der Welt nennt. Das ist er wesentlich und sonst niemand anders. Die Apostel aber werden Lichter der Welt genannt «per participationem» (durch Teilhabe), weil sie von dem wahren Licht Christus erleuchtet sind. Wie nun Christus ein einziges Haupt, ein einziges Licht ist, so

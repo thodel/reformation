@@ -1,9 +1,7 @@
-Seite 170  
-Die Siebente  
+# Seite 438
 
-Matth. am viij. an Petro nicht einen ganzen Volk‑Glauben gefunden hat. So sprach er zu ihm: „O du kleiner Gläubiger, warum hast du gezweifelt? Gleich, wie wohl der Mensch glauben mag, doch nicht so kräftig, dass er im Glauben Volksglaube sei.“ Weil Matth. am xix. von dem Jüngling gesagt wird, der alle Gebote gehalten hat, sprach dann Christus zu ihm: „Willst du vollkommen sein, geh und verkaufe alles, was du hast, und gib es den Armen.“  
+hat, Mt 14, an Petrus nicht einen ganz vollkommenen Glauben gefunden, da er zu ihm sprach: «O du Kleingläubiger, warum hast du gezweifelt?» Ebenso gut kann der Mensch glauben und doch nicht so kräftig, dass er im Glauben vollkommen sei. Denn Mt 19 wird von dem Jüngling gesagt, der alle Gebote gehalten hatte. Dennoch sprach Christus zu ihm: «Willst du vollkommen sein, so geh und verkaufe alles, was du hast, und gib es den Armen.» Hierbei ist zu glauben: Wenn der Jüngling so ohne alle Hauptsünde gestorben wäre, wäre er nicht verdammt worden und wäre dennoch nicht vollkommen gewesen. Und wenn er auch nicht verdammt gewesen wäre, hätte er dennoch für das Übrige gereinigt und danach gerettet werden können. Das können wir ermessen aus Ps 65, wo er spricht: «Wir sind durch das Wasser und das Feuer gegangen, und du hast uns in die Ruhe geführt.» Desgleichen Jer 31: «Sie werden weinend kommen, und ich werde sie in Barmherzigkeit wieder führen und werde sie durch das Ungestüm der Wasser hinzuführen auf den rechten Weg, der zum ewigen Leben führt.» Nun finde ich nirgends, dass einer durch die Pein, sei es Wasser oder Feuer, in die Ruhe und in das ewige Leben geführt werde als durch das Fegfeuer.
 
-Hierbei ist zu glauben, dass der Jüngling, wenn er so an alle Hauptsünden gestorben ist, nicht verdammt wäre und danach nicht vollkommen sei; und ob er gleich nicht verdammt wäre, er hätte dafür das Übrige erhalten können und danach behalten; das wir mögen ermahnen nach dem 65. Psalm, so spricht er: Wir sind durch das Wasser gegangen und das Feuer; und du hast uns …  
+**Zwingli**
 
-Zwingly  
-[S]obald wir verstanden haben, die ganze Summe seiner Argumente oder Einreden, darin das etliche Glauben‑Volk‑Sein, deshalb bedarf die Volk‑Gemeinschaft durch das Fag‑Für (Fag‑Für) gewirkt oder verbessert zu werden. Sagen wir im Glauben also, dass dies der …
+Soviel wir verstehen, läuft die ganze Summe seines Arguments oder seiner Einrede darauf hinaus, dass der Glaube etlicher unvollkommen sei; deshalb bedürfe ihre Unvollkommenheit, dass sie durch das Fegfeuer vervollkommnet oder gebessert werde. Vom Glauben sagen wir also, dass

@@ -1,0 +1,5 @@
+# Seite 181
+
+nach seinem Glauben gefiele. Denn ich bezeuge und protestiere hier öffentlich vor Gott und den frommen Christen, dass ich mit Wissen und Willen oder mit Streitsucht und Mutwillen nichts vorzunehmen gedenke oder begehre gegen den rechten, wahren christlichen Glauben, gegen das rechte Verständnis des heiligen Gotteswortes. Und wenn mir das widerführe, wovor Gott sei, so will ich das schon jetzt widerrufen haben. Weiter protestiere ich auch, dass durch mein Disputieren dem göttlichen, allgemeinen, heiligen christlichen Glauben kein Nachteil erwachsen soll. Ich will auch für niemanden disputieren als für mich selbst.
+
+Es hat sich in etlichen Antworten derer, die da disputiert haben, begeben, dass es um den Spruch Mt 16 ging, wo Christus zu Petrus gesprochen hat: «Ich werde dir die Schlüssel geben; was du auf Erden bindest, wird in den Himmeln gebunden sein» usw. Da habe ich in der Antwort zwei Punkte vernommen, die ich noch nicht annehmen kann. Zum ersten: Da seien Petrus die Schlüssel und die Gewalt verheissen, aber nicht besonders gegeben, sondern mit den anderen allen, Joh 20. Ich meine, nach der Lehre des heiligen Petrus, 2 Petr 3:

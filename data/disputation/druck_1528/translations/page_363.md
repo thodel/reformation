@@ -1,19 +1,15 @@
-Seite CLXXIII  
+# Seite 363
 
-**Schlußrede + CLXXIII**  
+und danach, dass Christus ein Priester nach ihm gewesen ist, der auch in der Gestalt des Brots und Weins bisher aufgeopfert worden ist, so muss folgen, dass das hervorgetragene Brot und der Wein auch aufgeopfert worden ist. Denn sonst wird nirgends ein anderes Opfer von ihm gefunden. Hiermit will ich diese Schrift von der Figur Melchisedek dem Leser anheimstellen.
 
-Und danach, dass Christus ein Priester nach jemandem gesinnt ist, der auch in der Gestalt von Brot und Wein bis hierher aufgegeben ist, muss folgen, dass er das gegebene Brot und den Wein ebenfalls aufgegeben wird; sonst wird kein anderes Opfer von jemandem erfunden werden. Damit will ich dieses Schriftstück der Figur (Melchisedek) dem Leser belegen.  
+**Berchtold Haller**
 
-**Berchtoldus Haller.**  
+Es ist noch nicht beigebracht, dass Melchisedek Wein und Brot geopfert habe, denn die hellen, klaren Worte des Textes geben das nicht her. Bringt eine andere Schrift!
 
-Es ist noch nicht dargelegt, dass Melchisedek Wein und Brot geopfert hat; dann halten sie das klare Wort des Textes, ohne es zu beugen. Ich bringe ein anderes Schriftstück.  
+**Johannes Buchstab**
 
-**Johannes Büchstab.**  
+Ihr habt mir auch noch nicht beigebracht, dass Melchisedek etwas anderes geopfert habe.
 
-Ich habe mir auch noch nicht dargelegt, dass Melchisedek etwas anderes geopfert hat.  
+**Gilg Murer**
 
-**Gilg Murer.**  
-
-In diesem Text wird weiter angezeigt, dass Melchisedek Wein und Brot geopfert hat; dann ist ausdrücklich geschrieben: Er hat Wein und Brot hergebracht, darum ist er ein Priester des Höchsten. Dieses Wort: Er ist ein Priester des Höchsten, wird nicht vergeben, denn wenn er selbst nicht hat, soll er opfern; Mose hätte es wohl aufgegeben. Weiter: Die Ordnung, die Melchisedek darstellt, ist nichts anderes, und es könnte erfunden werden, dass er Wein und Brot geopfert hat; so muss es folgen, dass Christus nach seiner Ordnung ein Priester genannt wird, in Ewigkeit; so muss er auch etwas besitzen, wie Paulus schreibt, dass er opfert; andernfalls kann es nicht mit biblischer Schrift begründet werden, damit die Figur und das so Bedeutende nicht vergessen werden.  
-
-Ke ij
+In diesem Text wird weiter angezeigt, dass Melchisedek Wein und Brot geopfert habe, denn es steht geschrieben: Er habe Wein und Brot hervorgebracht, darum, dass er ein Priester des Höchsten gewesen ist. Dieses Wörtlein, «Er ist ein Priester des Höchsten gewesen», steht nicht vergeblich da. Denn wenn er dieses nicht hätte opfern sollen, hätte es Mose wohl weggelassen. Weiter: Da die Ordnung Melchisedeks nichts anderes ist und gefunden werden kann, als dass er Wein und Brot geopfert hat, so muss ja folgen: Da Christus nach seiner Ordnung ein Priester in Ewigkeit genannt wird, so muss er ja auch etwas haben, wie Paulus schreibt, das er opfert. Anderes kann mit biblischer Schrift nicht hervorgebracht werden, damit die Figur und das, was bedeutet wird, verglichen werden können.

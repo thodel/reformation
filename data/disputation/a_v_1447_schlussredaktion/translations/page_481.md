@@ -1,34 +1,21 @@
 # Seite 481
 
-Pfarrer von St. Gallen
-ob die Ableitung, so mein Herr Doktor vermeint,
-Die Worte des Kelches, also zu verstehen sind, wollt
-Ich gern demütigst, auch ihn fragen,
-zur Entstehung, da der Herr gesagt hat: Trinket
-alle daraus, sprechend: Das ist mein Blut, was der
-Herr seinen Jüngern dargereicht hat, habe, oder was sie
-getrunken haben. Danach weiten
+**Pfarrer von St. Gallen**
 
-Oekolampad
-ist auch lieb, dass Ihr im Stande wäret zu verzichten, der
-hinzugezogenen Figuren, so will ich von Stund an
-auf Euer Fragen antworten, wo das nicht gewillt,
-wir das vordere abzurichten.
-Pfarrer u. s. w.
-So bin ich mit Antwort meinem teuren Doktor, von
-wegen der hinzugezogenen Figur. Ich habe dieselbigen
-in die Akten gegeben und so ich recht eingedenk
-bin, dieselben erklärt. Darum mit Notwendigkeit wider-
-zuerholen in weiterer Entstehung und begehren weiter
-als vor Amittirt. Die Figur aber lasse ich in
-seiner Würde stehen.
+Auf die Widerlegung, in der mein Herr Doktor meint, die Worte des Kelchs seien nicht so zu verstehen, wollte ich gern demütig auch eines von ihm fragen, zur Entscheidung: Da der Herr gesagt hat: «Trinkt alle daraus», und gesprochen hat: «Das ist mein Blut», was hat der Herr seinen Jüngern dargereicht, oder was haben sie getrunken? Danach weiter.
 
-Oekolampad
-Es fragt Herr Benedikt, was der Herr den Jüngern
-gereicht habe, gebe ich ihm Antwort: Den Kelch oder
-den Wein. Aber nicht schlechtlich, sondern dass
-er sein Leiden Jesu damit befahl und so zu einer
-Danksagung Jesu führe.
+**Oekolampad**
 
-Pfarrer u. s. w.
-Dass unser Primitius in Kürze versichert worden.
+Ist es Euch lieb, auf die angeführten Figuren zu verzichten, so will ich Euch sogleich auf Eure Frage antworten; wollt Ihr das nicht, so wollen wir das Vorige erledigen.
+
+**Pfarrer von St. Gallen**
+
+Ich gebe meinem […] Herrn Doktor Antwort wegen der angeführten Figur: Ich habe sie in die Akten gegeben und, wenn ich mich recht erinnere, erklärt. Darum ist es nicht nötig, sie zu weiterer Entscheidung zu wiederholen, und ich begehre weiter wie zuvor Antwort. Die Figur aber lasse ich in ihrer Würde stehen.
+
+**Oekolampad**
+
+Es fragt Herr Benedikt, was der Herr den Jüngern gereicht habe. Ich gebe ihm Antwort: den Kelch oder den Wein. Aber nicht schlechthin, sondern dass er ihnen damit sein Leiden anbefehle und sie zu einer Danksagung führe.
+
+**Pfarrer von St. Gallen**
+
+Dass unser Bund am Kreuz versichert worden

@@ -1,33 +1,13 @@
 # Seite 244
 
-pfir
-empfangen
-46
-64
-die erste Schlussrede
-anderes Haupt der Kirchen gebend und wellen doch
-gesehen sein, als die so die Ehre Gottes euch
-suchen, habe ich hierüber, indem Zeugnis
-zur Schmach, sondern der Wahrheit zu gut, das
-Urteil der Christen angerufen.
-Senger
-24
-Die Sprüche, die von mir angezogen aus der Gstschrift
-der Obrigkeit halb, hat Herr Vrochtold mir ge-
-autorisiert, sie dienen allem auf die welch ich Ober-
-keit/ meine ich nehme/ denn Paulus, zum Hebräer
-am letzten Cap. gar erheben von den Fürgesetzten
-betet, die das Wort Gottes verkünden, auch den
-Spruch In den Geschichten der xii 6: xx Cap:
-Durch mich angezogen, Darum lasse ich mich
-auf den christlichen Leser-
-Eerchtoldus
-Alle angeführten Gstschrift, sagen nun von Dienen
-Der Gemeinde Gottes, wie aus. viel Schriften, mein oft
-beweiset, wie denn auch Bischof, das ist Wächter
-sind. Die die Kirch mit dem Overst gars regeren
-sollen, das ist werden dann in der Geschichten der
-xii 6: px cap: Stadt, Comereijs.
-Jormus
-volger uit Christus / wird ein Bischoff genannt
-und auch der Kirchen Diener, Dorinus magend
+**Die erste Schlussrede**
+
+anderes Haupt zu geben, und sie doch angesehen werden wollen als solche, die auch die Ehre Gottes suchen, habe ich hierüber, nicht dem Senger zur Schmach, sondern der Wahrheit zugute, das Urteil der Christen angerufen.
+
+**Senger**
+
+Zu den Sprüchen, die ich aus der Schrift über die Obrigkeit angeführt habe, hat mir Herr Berchtold geantwortet, sie dienten allein für die weltliche Obrigkeit. Ich meine: nein. Denn Paulus redet in Hebr, im letzten Kapitel, ganz deutlich von den Vorgesetzten, die das Wort Gottes verkünden; ebenso der von mir angeführte Spruch in Apg 20. Darum verlasse ich mich auf den christlichen Leser.
+
+**Berchtold Haller**
+
+Alle angeführten Schriftstellen sagen nur von Dienern der Gemeinde Gottes, wie nun oft aus vielen Schriftstellen bewiesen ist; wie es denn auch Bischöfe, das ist Wächter, sind, die die Kirche mit dem Wort Gottes regieren sollen, das heisst weiden. Denn in Apg 20 steht «ποιμενεῖν» (weiden). Darum folgt nicht: Christus wird ein Bischof genannt und auch der Diener der Kirche, darum können

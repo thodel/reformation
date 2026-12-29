@@ -1,12 +1,11 @@
-Schlussrede/  
-XVII  
+# Seite 49
 
-Er Herr, lehre uns, deinen Willen der Wahrheit mit lutherischem Herzen zu befolgen. Als alle Anklagen gesprochen waren, hat der Bischof weiter bewahrt, dass der Heilige Petrus kein geeignetes Haupt für das Evangelium gewesen ist. Deshalb begehen wir noch, dass wir die Schrift über Petrus zum Haupt machen. Die Kirche lernt (mehr hat kein Apostel je können), dass der Diener der Kirche und nicht das Haupt ist.  
+Der Herr lehre uns, seinen Willen und die Wahrheit mit lauterem Herzen zu suchen. Aus allen angeführten Sprüchen hat der Beichtvater nichts weiter bewiesen, als dass Sankt Peter ein vortrefflicher Diener des Evangeliums und gar kein Haupt gewesen ist. Darum begehren wir noch heutigentags Schrift, die Petrus zum Haupt macht. Die Kirche lehren (mehr hat kein Apostel je gekonnt) heisst, Diener der Kirche zu sein und nicht Haupt.
 
-Bischof.  
+**Beichtvater.**
 
-Herr Marti Butzer hat am ersten Tag das Wort aus dem ersten Buch der Könige, Kapitel XV, vorgelesen. Gestern wurde es widerlegt. Ich sage, dass ich dieses Wort nicht angeklagt habe, aber gemeldet. Gestern wurde es zugelassen, durch einen Beschluss eine Antwort zu geben. Ich will nun zum anderen: dass er mir ein weiteres Schreiben überliefert, darin Petrus als Haupt der Kirche genannt wird, damit ich ihn ausreichend belehre. So habe ich bewiesen, dass der Heilige Petrus die Regierung der heiligen christlichen Kirche innehatte. Wer aber, dass ich ein Wort bringe, das dort das wahre Haupt hat, soll ebenfalls einen entsprechenden Spruch darbringen, das Wort ist einig.  
+Herr Martin Bucer hat als Erstes angeführt, ich hätte den Spruch aus dem ersten Buch der Könige, Kapitel 15, gestern beantwortet und heute wieder angeführt. Dazu sage ich, dass ich diesen Spruch nicht angeführt, sondern erwähnt habe, um auf das gestrige Zugeständnis, das er gemacht hat, eine Antwort zu geben. Nun jetzt zum anderen, dass er begehrt und mich drängt, einen deutlichen Text beizubringen, um zu beweisen, dass Petrus ein Haupt der Kirche sei: Da meine ich, ihm sei Genüge geschehen, wenn ich bewiesen habe, dass Sankt Peter die Regierung der heiligen christlichen Kirche auf Befehl Christi innegehabt hat. Will er aber, dass ich einen Spruch bringe, der das Wort «Haupt» enthält, so soll auch er billigerweise einen Spruch beibringen, der das Wort Vnicum, das ist «einzig», enthält.
 
-Butzer.  
+**Bucer.**
 
-Ihr versteht nicht, dass die Schrift das wahre Haupt offenbart; das Wort ist nicht verborgen.
+Wir begehren nicht Schrift, die eben das Wörtlein «Haupt» ausdrückt; am Wort ist es nicht gelegen.

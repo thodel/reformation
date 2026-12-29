@@ -1,11 +1,11 @@
-Seite CCXXII  
-Schlußred. CCXXII  
-Berchtoldus Haller.  
+# Seite 459
 
-Es ist genug erklärt im Anfang dieser Schlussrede. Das, welcher Gläubige in Christus Jesus werden, nicht kommen in das Gericht, sondern vom Tod zum Leben hindurch treten. Johannes v. By den klaren Worten Paulus lassen wir es beleben.  
+**Berchtold Haller**
 
-Sich hinens am 208. Blatt.  
+Es ist am Anfang dieser Schlussrede genügend erklärt, dass, wer an Christus Jesus glaubt, nicht in das Gericht kommen, sondern vom Tod zum Leben hindurchdringen wird, Joh 5. Bei den klaren Worten des Paulus lassen wir es bleiben.
 
-Buchstab.  
+[Rand: Siehe hiervor auf Blatt 208.]
 
-Wie ich das vormals verantwortet habe dabei.
+**Buchstab**
+
+Wie ich das zuvor beantwortet habe, dabei

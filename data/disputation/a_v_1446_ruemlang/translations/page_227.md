@@ -1,0 +1,8 @@
+# Seite 227
+
+Was den Spruch an Timotheus betrifft, hat er eine neue Auslegung eingeführt, ohne Grund der Schrift: Er sei von denen zu verstehen, die Speise und Ehe in der Absicht verbieten, Irrtum einzuführen. Das wollen wir auch gern annehmen; nur lasse er uns bei den Worten des Paulus bleiben, der Ehe und Speise zu verbieten als eine teuflische Lehre erkannt hat, die auch gänzlich von Christus abzieht, Kol 2. Weil nun seine vermeintliche Kirche, wie er selbst bekennt, die Speise verbietet, und sei es auch nur zu gewissen Zeiten, so liegt es am Tag, dass sie teuflische Lehre vorgibt. Wie kann das nun in guter Absicht geschehen? Wer will jemandem ein Gift zu trinken geben in der Absicht, ihm zu helfen?
+
+Damit die Sache beendet wird, berufen wir uns auf die angeführten Sprüche. Er wird seine Kirche auch hinsichtlich der Ehe nicht von solchem entschuldigen damit, dass sie diese nicht geradewegs verbietet, sondern fordert, dass man ihr durch Gelübde entsage. Denn der heilige Paulus nennt es teuflische Lehre, den Gebrauch etlicher Kreaturen als unheilig zu verwerfen, und zeigt die Ursache an, die er dazusetzt: Denn alle Kreatur Gottes ist gut und nichts verwerflich. Aber davon hernach weiter an seinem Ort.
+
+**Beichtvater**
+Herr Martin Bucer sagt Euch, ich hätte eine neue Auslegung über das Kapitel an Timotheus vorgebracht. Dazu sage ich, wie er es gesagt hat, ich sage: Nein! Das ist von alters her das Verständnis der heiligen christlichen Kirche, in diesem Text ebenso gut gegründet, wie er ihn mit seiner Auslegung auslegt. Ich berufe mich auch auf denselben Text; und wie sie mein Verständnis nicht zugestehen, so gestehe ich ihr Verständnis auch nicht zu. Damit will ich nun für diesmal

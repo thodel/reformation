@@ -1,0 +1,5 @@
+# Seite 321
+
+will der hebräische Buchstabe dort auch die Meinung geben: «Es hat sich begeben, da die Hebammen Gott gefürchtet haben, dass ihnen (versteh: den Kindern Israel) Häuser gemacht worden sind», das heisst, ihre Geschlechter wurden gemehrt. Denn es steht להם, lahem (ihnen, männlich), nicht להן, lahen (ihnen, weiblich).
+
+Der andere Ort, Daniel, ist auch nicht gegen uns. Denn recht ist es ja, dass der, der von Gott Barmherzigkeit erlangt hat, wiederum gegen seinen Nächsten auch Barmherzigkeit beweise. Damit ist aber noch nicht bewiesen, dass dieselben Werke die göttliche Barmherzigkeit vergelten könnten, sondern es bleibt alles Gnade, wie Röm 3 und 4 klar anzeigt, dass es alles Gnade ist und nicht verdienter Lohn; sonst wäre es keine Gnade, was wir auch Röm 11 haben. Doch wäre der einzige Spruch Röm 3 überaus genug: «So halten wir es nun, dass der Mensch gerechtfertigt werde ohne Zutun der Werke des Gesetzes, allein durch den Glauben.» Was aber aus dem 119. Psalm angeführt ist, steht im Hebräischen nicht, wie es angeführt ist, sondern so: «Ich habe mein Herz geneigt, deine Satzungen [?] zu tun»

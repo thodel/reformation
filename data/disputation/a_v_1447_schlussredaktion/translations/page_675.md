@@ -1,29 +1,9 @@
 # Seite 675
 
-Die fünfte Schlussrede
-kommt nicht von unserem Leben oder Leiden, außer
-Gott. Ist der, der gerecht machen mag, Römer 8.
-Johannes Buchstabe.
-Oft den Anfang, von Herrn Berchtolden heute Inge-
-furt, antworte ich kurzlich also, wie Christus
-unser einzig Genugtuung gebe. Ist in der dritten
-Schlussrede, gnugsam verantwortet. Ist aufrichtig.
-Sankt Paulus, erste Korinther 6, diese gleiche
-an die Galater 5, dass die, die den Werken des Fleisches
-nachgehen, als da sind: Hurerei, Geilheit, unlautere Herzen, mit
-Zank, Hass von Hang… so welche, das Reich
-der Himmel nicht besitzen werden. So aufrichtig
-Christus, Matthäus 12, dass man Rechnung muss
-geben von jedem unnützen Wort. Nun ist nicht
-ein frevelhaft unnützes Wort, ein Kopf Sünde, darum
-auch etliche unnütze Worte, die mit Hauptsünden sind,
-abgereinigt müssen werden. Denn Versajas aufrichtig.
-35. Der Weg wird heilig genannt, der be-
-fleckt wird durch Jan nicht gehen, wir wissen
-auch, dass der Mensch mag glauben und doch et-
-wann nicht vollkommenlich, denn Christus Matthäi
-14 an Petrus nicht einen ganz vollkommenen Glauben
-gefunden hat, der er zu Ende, opach, o du Klei-
-gläubiger, warum hast du gezweifelt? Endlich
-als wohl, mag der Mensch glauben, und doch nicht
-so kräftig, dass er im Glauben vollkommen ist.
+**Die siebte Schlussrede**
+
+kommt nicht aus unserem Leben oder Leiden, sondern Gott ist es, der da gerecht macht, Röm 8.
+
+**Johannes Buchstab**
+
+Auf den Anfang, von Herrn Berchtold heute eingeführt, antworte ich kurz so: Wie Christus unsere einzige Genugtuung sei, ist in der dritten Schlussrede genügend beantwortet. Es spricht Sankt Paulus in 1 Kor 6, desgleichen in Gal 5, dass die, welche den Sünden des Fleisches, als da sind Hurerei, Habgier, Unlauterkeit, Neid, Zank, Hass usw., anhangen […], dass solche das Reich der Himmel nicht besitzen werden. So spricht Christus, Mt 12, dass man Rechenschaft geben müsse von einem jeden unnützen Wort. Nun ist nicht ein jegliches unnützes Wort eine Todsünde. Darum müssen auch etliche unnütze Worte, die nicht Todsünden sind, abgereinigt werden. Denn Jesaja spricht im 35. Kapitel: «Der Weg wird heilig genannt; der Befleckte wird nicht auf ihm gehen.» Wir wissen auch, dass der Mensch glauben kann und doch manchmal nicht vollkommen. Denn Christus hat in Mt 14 an Petrus nicht einen ganz vollkommenen Glauben gefunden, als er zu ihm sprach: «O du Kleingläubiger, warum hast du gezweifelt?» Ebenso gut kann der Mensch glauben und doch nicht so kräftig, dass er im Glauben vollkommen sei.

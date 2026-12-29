@@ -1,17 +1,21 @@
-Seite CXCX  
-Die sechste  
+# Seite 414
 
-Gilg Durer  
-Sprich ich nein.  
+**Gilg Murer**
 
-Zwingli.  
-So ist über das Argument nichts.  
+Ich spreche Nein.
 
-Gilg Durer  
-Gott hat in diesem Spruch gezeigt, dass die Verstorbenen für uns bitten können. Was wollte er damit sagen, wenn Mose und Samuel vor mir stünden und es ihnen nicht möglich wäre, zu bitten? Das wäre eine ungeschickte Rede, wenn man sagen würde: ob Sonne und Mond den Herrn für das Volk bitten, würden sie nicht erhört werden. Dann diese beiden Kreaturen, die niemals mehr verständlich sein werden.  
+**Zwingli**
 
-Wächter.  
-Jeder Herr, der sich von diesem Spruch abwendet, schließt. Jesaja 68 zu Gott spricht. So schaue nun vom Himmel herab und lege deine heilige Wohnung, deine Herrlichkeit. Wo ist dein Feuer und deine Macht, die Menge deiner Herrlichkeit und deine Barmherzigkeit, die sich gegen mich gerichtet hat? Du bist doch unser Vater, und Abraham weiß nichts von uns, und Israel hat uns nicht erkannt.  
+So ist Euer Argument nichts.
 
-Gilg Durer.  
-Als wolle er daraus schließen, dass unser Vater Abraham uns nicht kennt und Israel. Das ist zurzeit von der Person: und ob es gleich so wäre, dass wir auch noch geben, dass die alten Väter nicht …
+**Gilg Murer**
+
+Gott hat in diesem Spruch angezeigt, dass die Abgestorbenen wohl für uns bitten können. Denn wozu wollte er sprechen: «Wenn Mose und Samuel vor mir stünden», wenn es ihnen nicht hätte zugelegt werden können zu bitten? Das wäre eine ungeschickte Rede, wie wenn man spräche: Wenn Sonne und Mond den Herrn für das Volk bäten, würden sie nicht erhört. Denn diese zwei Geschöpfe können zu solchem niemals fähig sein.
+
+**Wächter**
+
+Lieber Herr, was wollt Ihr aus diesem Spruch schliessen? Jesaja spricht im 63. Kapitel zu Gott: «So schau nun vom Himmel herab und sieh von deiner heiligen Wohnung und Herrlichkeit. Wo ist dein Eifer und deine Macht, die Menge deiner Herrlichkeit und dein Erbarmen, das sich gegen mich rauh gezeigt hat? Du bist doch unser Vater, und Abraham weiss nichts von uns, und Israel hat uns nicht gekannt.»
+
+**Gilg Murer**
+
+Ihr wollt also daraus schliessen, dass uns unser Vater Abraham nicht gekannt hat, und Israel. Das ist von der Person zu verstehen. Und wenn es auch so wäre, dass wir auch zugeben könnten, dass die alten Väter

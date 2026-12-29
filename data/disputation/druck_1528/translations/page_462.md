@@ -1,9 +1,9 @@
-Seite 212  
-Die achte  
-Zwingli  
+# Seite 462
 
-Als die Cherubim ein Bild der Gnade, das Christus Jesus ist, geworden sind – Bezug: Paulus zu Hebräer 9. So nun, der gnädige Gott ist gekommen; hört daher die Bedeutung. Der Grund der Schlange, die uns verführt, ist für uns, dass wir allein gegen die Bilder reden, die verehrt werden, wie in der Schlussrede der Lutherer. Es ist zudem nötig, dass die Heiligen lebhaft handeln, dann ist die Form eines christlichen Lebens im Wort Gottes vorgemalt und nicht in irgendeiner Bildnutzung; dann die äußere Gestalt (die äußere Form) dem Menschen zuspricht, aber das Innere des Herzens und des Glaubens kann der Mensch nicht in einem lebendigen Menschen sehen – wir schwanken in einer toten Bildnutzung, obwohl das keiner Verantwortung bedarf. Die sichtbaren Dinge, von denen Paulus zu den Römern (Römer 1) spricht, sind nicht die Bildnutzungen, die von Menschenhand gemacht sind, sondern die Bildnutzungen, die von Gottes Hand geschaffen sind. Darauf lasse ich es vorerst bleiben.  
+**Zwingli**
 
-Johannes Büchstab.  
+Dass die Cherubim ein Zeichen der Versöhnung, die Christus Jesus ist, gewesen seien, bezeugt Paulus Hebr 9. Da nun der wahre Versöhner gekommen ist, hört das Zeichen auf. Der Grund von der ehernen Schlange ist für uns; denn wir reden nur gegen die Bilder, die verehrt werden, wie die Schlussrede lautet. Es ist auch nicht [?] nötig, dass man die Heiligen leiblich sehe; denn die Form eines christlichen Lebens ist im Wort Gottes vorgemalt und in keinem Bildnis. Die äussere Gestalt zu sehen, gebührt dem Menschen; aber die innerliche des Herzens und des Glaubens kann der Mensch nicht einmal in einem lebendigen Menschen sehen, geschweige denn in einem toten Bildnis – obwohl das keiner Verantwortung bedürfte. Die sichtbaren Dinge, von denen Paulus Röm 1 redet, sind nicht die Bildnisse, die von Menschenhänden gemacht sind, sondern die Bildnisse, die von der Hand Gottes gemacht sind. Dabei lasse ich es jetzt bleiben.
 
-Ich weiß sonst von der Schrift nichts weiter zu reden; allein dass sie ursprünglich zur Unterweisung der unglücklichen Menschen bestimmt war, sodass die Schriften nicht lassen können, dass dieselben Bilder für die Bücher angezeigt werden. Diese werden jetzt offen viel gemach‑tet, und man sieht sie nicht mehr zuweilen zerbrechen; dann also für Zeichen zu haben und manchermaßen jetzt allen Teil‑bereichen unterrichten; das muss die Bilder nicht anbieten, noch mir göttliche Ehre halten: und für Zeichen zu haben. Ich rate – von wegen Ärgernis – zu zeigen.
+**Johannes Buchstab**
+
+Ich weiss aus der Schrift nicht weiter etwas Besonderes dazu zu reden, ausser dass sie anfänglich zur Unterweisung der ungeschickten Menschen aufgerichtet worden sind, die die Schriften nicht lesen können. Denen waren die Bilder als Bücher angezeigt. Weil ihrer nun eben viele gemacht sind und man sie sonst zu nichts zu gebrauchen weiss, als sie so als Zeichen zu haben, und man jetzt allenthalben derart unterrichtet ist, dass man die Bilder nicht anbeten noch mit göttlicher Ehre halten soll, sondern sie als Zeichen haben, rate ich, um zu vermeiden, Ärgernis zu geben,

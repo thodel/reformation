@@ -1,0 +1,7 @@
+# Seite 231
+
+Erlösung und Begnadigung für die Sünde aller Welt ist. Daraus folgt: Ein anderes Verdienst der Seligkeit oder ein anderes Genugtun für die Sünde zu bekennen, heisst Christus verleugnen. Denn er spricht durch den Propheten Jes 63: «Ich habe um mich gesehen, und niemand war mein Gehilfe; ich habe gesucht, und niemand war, der mir behilflich wäre.» Was ist das anderes, als dass Christus allein das Werk unserer Erlösung vollbracht hat? Darum gibt es kein Mitverdienst noch Verdienst, das dem Werk der Erlösung und der ewigen Seligkeit angemessen wäre.
+
+Dabei sollen aber alle frommen Christen verstehen, dass uns das Wort Gottes allenthalben zu den Werken und Früchten des Geistes ermahnt, die unseren Glauben und unsere Liebe bezeugen, Röm 1. Aber vor dem Vertrauen auf die Werke und davor, sie sich eigensüchtig anzurechnen, warnt und bedroht uns die ganze Schrift, Dtn 9, Jes 10, Tit 2 und 3, und der Herr mit einem Gleichnis vom Pharisäer. Dieser war kein Ehebrecher und kein Räuber, und darum lobte er Gott, fastete und gab den Zehnten von all seinem Gut; jetzt war er vor seinen eigenen Augen gerecht und rechtschaffen. Und vom Zöllner, der an seine Brust schlug und sich als ein Sünder auf die Gnade Gottes berief: Der ging vor dem Pharisäer gerechtfertigt aus dem Tempel. Ebenso verzichtet Paulus auf alle seine Gerechtigkeit und achtet sie für Kot, damit er Christus gewinne, Phil 3.
+
+Zum andern sollen alle Werke richtig ausgerichtet werden auf die Ehre Gottes, Mt 5, 1 Kor 10, 2 Kor 5, und auch auf die Liebe und Besserung unseres

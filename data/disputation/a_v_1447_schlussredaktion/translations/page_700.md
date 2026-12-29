@@ -1,28 +1,13 @@
 # Seite 700
 
-299
-Die sieben Ablässe
-von den Verstorbenen wissen, oft dass Irrtum nicht teuer
-Paulus legt hier aus die Umstände, dass wir nicht so
-Köln trauern um die Toten, als die Heiden täten
-Die nicht glauben die Auferstehung des Leibes, und verbietet
-nicht, dass man für die Verstorbenen nicht rollende
-Betten (verwendet),
-Voochtoldus hat er
-in langer Rede, auch Schrift, angeführt, bedarf
-keiner Antwort. Paulus verbietet an die Thessalonicher:
-Nicht ungläubig trauern, deren die Hoffnung haben des künftigen Lebens. Dieweil
-aber wir glauben, dass Christus vom Tod auferstanden
-ist, und wir in Christo werden auferstehen, und
-also bei dem Herren sein allezeit, So wollen wir
-uns mit diesen Worten untereinander trösten,
-wie christliche Liebe erfordert, Dadurch dass wir
-nicht in Unglauben fallen, und ist darum nicht
-wider die Exempel, durch den Schulmeister an-
-gezogen,
-Johannes Buchstab,
-Die Hoffnung, von der Paulus hier sagt, ist denen,
-so Römer sagt für sind, nicht abgeschlagen,
-und ist Herr Berchtolden in geführter Rede gar nicht
-wider mich, dann wir Hoffnung haben, darum
-wir für Sibitten, ende ziehen der Verwählten.
+**Die siebte Schlussrede**
+
+von den Verstorbenen unterrichten, damit ihr nicht trauert» usw. Paulus legt hier die Auferstehung aus: dass wir um die Toten nicht so trauern sollen, wie die Heiden es taten, die nicht an die Auferstehung des Leibes glauben. Und er verbietet nicht, dass man für die Verstorbenen beten soll.
+
+**Berchtold Haller**
+
+Eine lange Rede, ohne Schrift vorgebracht, bedarf keiner Antwort. Paulus verbietet den Thessalonichern ein ungläubiges Trauern, wie es die haben, die keine Hoffnung auf das künftige Leben haben. Weil wir aber glauben, dass Christus vom Tod erstanden ist und wir in Christus auferstehen und so allezeit beim Herrn sein werden, so sollen wir uns mit diesen Worten untereinander trösten, wie christliche Liebe es fordert, sofern wir nicht in Unglauben fallen. Und das ist darum nicht gegen die Beispiele, die der Schulmeister angeführt hat.
+
+**Johannes Buchstab**
+
+Die Hoffnung, von der Paulus hier spricht, ist denen, die im Fegefeuer sind, nicht abgesprochen. Und die Rede, die Herr Berchtold vorgebracht hat, ist gar nicht gegen mich. Denn wir haben Hoffnung; darum bitten wir für sie, dass sie zu den Auserwählten gehören.

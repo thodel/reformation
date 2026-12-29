@@ -1,30 +1,9 @@
 # Seite 714
 
-11
-304
-Die kleine [geringe] Eheschließung,
-die heilige Ehe, ist keinem Land verboten. In der Ge-
-schrift, sondern Hurerei und Unzucht zu vermeiden,
-allen Ständen geboten.
-Bertholdus hat gesagt:
-Diese Eheschließung ist Gottes Schutz und Gnade in Gottes Wort,
-dass sie nicht viel und langer Rede bedarf. Allen Christen
-ist zu wissen, dass der selige Stand von Gott einge-
-setzt ist, Genesis 1, 10 und 11, und davon niemand ausge-
-nommen wird, außer die Christus Mathi 18.
-ausnimmt, nämlich die, die untauglich sind zur Ehe, also von Mutterleib geboren, etliche von den Manns-
-personen verstümmelten, etliche die sich selbst verschnitten
-haben, um des Reiches Gottes willen. So folgt von Nö-
-ten, dass niemand die Ehe verboten mag werden,
-denn das Wort "Küste ziehen" und "Aue beladen" fasst
-nicht jedermann, unter denen es Gaben gibt.
-Kann man auch Paulus sprechen hören, 1. Korin-
-ther 7, von den Jungfrauen habe ich kein Gebot
-des Herren, wer will dann ohne Ehe zuzulassen gebie-
-ten. Also auch Paulus, 1. Timotheus 3,
-es soll ein Bischof unsträflich sein, eines Weibes Mann,
-der seinem eigenen Haus wohl vorsteht, der gehorsame
-Kinder habe, mit aller Redlichkeit. Also auch in Titus
-1. Kapitel. Dieweil dann die Schrift ehelichen Stand
-niemand verbietet, niemand ausnimmt, dann die Chri-
-Deutsches
+**Die neunte Schlussrede**
+
+**Die heilige Ehe ist in der Schrift keinem Stand verboten; vielmehr ist allen Ständen geboten, Hurerei und Unkeuschheit zu vermeiden.**
+
+**Berchtold Haller**
+
+Diese Schlussrede ist in Gottes Wort so hell und klar, dass sie nicht vieler und langer Rede bedarf. Allen Christen ist bekannt, dass der eheliche Stand von Gott eingesetzt ist, Gen 1 und 2, und davon wird niemand ausgenommen als die, die Christus in Mt 19 ausnimmt, nämlich die, die untauglich zur Ehe sind, so aus dem Mutterleib geboren; etliche, die von den Menschen verschnitten sind; etliche, die sich selbst verschnitten haben um des Reiches Gottes willen. So folgt notwendig, dass niemandem die Ehe verboten werden kann. Denn das Wort, keusch zu sein und ohne Ehe zu leben, fasst nicht jedermann, sondern nur die, denen es gegeben ist. Daher spricht auch Paulus in 1 Kor 7: «Von den Jungfrauen habe ich kein Gebot des Herrn.» Wer will dann gebieten, ohne Ehe zu leben? Ebenso auch Paulus in 1 Tim 3: «Ein Bischof soll unsträflich sein, der Mann einer einzigen Frau» usw., «der seinem eigenen Haus wohl vorstehe, der gehorsame Kinder habe, mit aller Redlichkeit.» Ebenso auch in Tit 1. Weil also die Schrift den ehelichen Stand niemandem verbietet, niemanden ausnimmt als die, die Christus

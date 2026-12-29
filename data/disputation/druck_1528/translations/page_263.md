@@ -1,13 +1,15 @@
-Seite CXXIII  
-**Schlußred.**  
+# Seite 263
 
-**Zwingy**  
-Nach unserem Verständnis haben wir oft genug versprochen und, wenn Gott will, auch gelassen. Die Sache ist jedoch noch nicht geklärt, sondern am Ende, dass sie die Synekdochen bewahrt, nämlich die Stelle des Paulus in der ersten Epistel an die Korinther, Kapitel 10. Es scheint nicht, dass es ein Synekdoche sein muss, ob man gleich Gemeinde oder Gemeinschaft durch das Verstehen durchschreitet; noch folgt es, dass es ein Synekdoche sein muss, wenn das Brot gleich wesentlich dem Leib Christi wäre, wie die Bischofsmeynung hält. So wäre jedoch der Leib Christi zerteilt und wäre deshalb kein Synekdoche. Dann aber das Brot, das ebenfalls der Leib Christi wäre, würde zerteilt; und daher kann der Sinn unter dem Brot hier nicht erzwungen werden, und deshalb suchen wir eine andere Schrift.  
+**Zwingli**
 
-**Pfarrer von sanct Gallen.**  
-Ich habe mich oft angezogen und verantwortet, ich glaube nach dem Wort des Paulus, dass ich mich in keinem anderen Wort kämpfen gebe, allein dass der Leib und das Blut Christi uns (laut seiner Worte) im Nachtmahl des Herrn zerteilt.  
+An unserem Verständnis haben wir es oft genug verheissen und wollen es auch (so Gott will) leisten. Die Sache ist aber noch nicht da, sondern an dem Punkt, dass sie ihre Synekdoche beweisen. Denn die Stelle des Paulus, 1 Kor 10, zwingt nicht dazu, dass es eine Synekdoche sein muss, selbst wenn man «Gemeinde» oder «Gemeinschaft» mit «austeilen» verdeutschte. Es folgt noch nicht, dass es eine Synekdoche sein muss. Denn wenn das Brot auch wesentlich und substanzlich der Leib Christi wäre, wie es die päpstliche Meinung hält, so würde doch der Leib Christi ausgeteilt, und es wäre darum keine Synekdoche. Denn eben das Brot, das auch der Leib Christi wäre, das würde ausgeteilt. Deshalb kann der Sinn «unter dem Brot» hier nicht erzwungen werden, und darum sucht andere Schrift.
 
-**Zwingy**  
-Bei diesen Worten ist die Synekdoche immerdar nicht wert; darauf verlasse ich mich auch auf die Akten, dass wir uns ein Traktat gegeben haben, das sie mit der Schrift nicht erhalten mögen, sie bringen dann andere Schriften.  
+**Pfarrer von St. Gallen**
 
-Such hier, am 119. Blatt.
+Wie viele Male angeführt und beantwortet, bleibe ich bei dem Spruch des Paulus und will mich in keinen anderen Wortkampf begeben, allein dass uns der Leib und das Blut Christi (laut seinen Worten) im Nachtmahl des Herrn ausgeteilt werde.
+
+**Zwingli**
+
+[Rand: Siehe hiervor auf Blatt 119.]
+
+Aus [?] den Worten ist ihre Synekdoche noch immer nicht bewiesen; darin verlasse ich mich auch auf die Akten. Und sie haben uns einen Tropus vorgegeben, den sie mit der Schrift nicht erhalten können, es sei denn, sie bringen andere Schriftstellen.

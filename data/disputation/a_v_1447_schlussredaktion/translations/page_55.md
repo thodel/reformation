@@ -1,28 +1,7 @@
 # Seite 55
 
-+ Wahrlich
+«So soll uns der Mensch achten: als Diener Gottes und Austeiler der Geheimnisse.» Ebenso im ersten Brief im dritten Kapitel: «Wer ist Paulus, wer ist Apollos? Nichts als Diener Gottes, durch die ihr geglaubt habt.» Also: «Der pflanzt, ist nichts, der begiesst, ist nichts, sondern Gott gibt das Wachsen.» Das alles macht Petrus nicht zu einem Haupt, wie Petrus selbst sagt, 1 Petr 5: «Weidet die Herde Christi, die unter euch ist, und versorgt sie, nicht genötigt, sondern freiwillig; nicht aus schändlicher Gewinnsucht, sondern aus geneigtem Gemüt; nicht als solche, die über das Volk Gottes herrschen, sondern werdet Vorbild der Herde.»
 
-Als ob wir den Monstranz achten sollten, als
-Diener Gottes und Aussteller der Geheim-
-nisse. Weiterhin, in der ersten Epistel
-im dritten Kapitel, wer ist Paulus
-oder Apollos? Dann nur Diener Gottes,
-durch die ihr geglaubt habt, wie der,
-der pflanzt, ist nichts, der begießt, ist nichts,
-aber Gott gibt, dass es wächst. Das macht
-alles zusammen, nicht zu einem Haupt. Wie Petrus
-selbst spricht in der ersten Epistel, Kapitel 5:
-Weidet die Herde Christi, die
-unter euch ist und versorgt sie, nicht ge-
-nötigt, sondern freiwillig, nicht aussichts-
-reichem Gewinns wegen, sondern mit geneigtem Ge-
-müt, mit allen, die eifernd wollen, das Volk
-Gottes, sondern wäret Vorbilder der Herde.
-Alle rechtschaffenen Christen sehen, dass Dienst
-und Amt der Apostel sie nicht zu Häuptern
-noch Herren machen mag, sondern zu Dienern.
-Denn wenn die Gewalt Petri ihn zu einem Haupt
-machte, so folgt daraus, dass alle Apostel Häupter
-seien, denn sie alle den Befehl und
-Dienst gleich gehabt. Zum anderen, so
-wäre Paulus mehr ein Haupt für andere.
+Hier seht Ihr frommen Christen, dass Dienst und Amt der Apostel sie nicht zu Häuptern oder Herren machen kann, sondern zu Dienern. Denn wenn die Gewalt des Petrus ihn zu einem Haupt machte, so folgte daraus, dass alle Apostel Häupter gewesen sind; denn sie haben alle den Auftrag und Dienst in gleicher Weise gehabt.
+
+Zweitens wäre dann Paulus mehr ein Haupt gewesen als andere,

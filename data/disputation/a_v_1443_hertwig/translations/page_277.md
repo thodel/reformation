@@ -1,0 +1,5 @@
+# Seite 277
+
+Herr Berchtold gibt, um auf meine Rede zu antworten, zu, wie es denn wahr ist, dass der Heilige Geist nichts anderes lehre, als was Christus lehrt. Damit hat er aber noch nicht genügend bewiesen, dass der Heilige Geist den Nachkommen in der heiligen christlichen Kirche nicht etwas verkündet oder eingegeben habe, das nicht mit ausdrücklichen Worten im Evangelium oder in den Briefen oder in den anderen biblischen Schriften im Besonderen enthalten ist. Sagt doch der Herr Jesus selbst: «Ich habe euch noch viel zu sagen» usw. Hätte sie der Heilige Geist nicht mehr gelehrt, als was vorher in der Schrift und im Evangelium enthalten ist, so folgte, dass Christus diese Vorrede, «Ich habe euch noch viel» usw., vergebens geredet hätte. Es wäre doch vorher genügend geschrieben und gesetzt, und es wäre genug, dass man es geschrieben hätte, und der Lehrer wäre überflüssig. Dass er das aber weiter befestigt und bestätigt mit der Schrift, Mt 28: «Lehrt sie alle Dinge, die ich euch geboten habe», befestigt ihm diese seine Glosse nicht. Denn das bleibt noch stehen: «Ich habe euch noch viel zu sagen.»
+
+**Montag nach Mittag**

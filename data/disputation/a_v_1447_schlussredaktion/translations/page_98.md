@@ -1,46 +1,7 @@
 # Seite 98
 
-Kanton
-28
-Das
-1.
-an
-allem
-dem
-um
-plötzlich
-haltende
-ewig
-vergeblich
-36
-Die erste Schriftauslegung
-um aufzunehmen, dass es von Gott bestückt ist
-weder von der Kirche. Daraus aber folgt
-dass die eingesetzt werden, die vor, von Gott
-und die wiederum
-verschoben sind
-Eingenommen, die vorhin von Gott begnadet sind
-resümiert
-Darum nehmen nun Paulus das obige setzen
-von der ganzen Gemeinde ein äußerliches Ver-
-Darum dass der vormals
-Ärgernis
-bei der Kirche war, von allen Brüdern exkommuniziert
-wird ein ungehorsames Kind und Glied des
-und ist also der Bann
-Volkes Gottes
-eine Eröffnung des Bösen, der die ganze
-Kirche verärgern mag, damit die Kirche
-verkomme und der Böse gezüchtigt werde
-Dass aber der Pfarrer von Appenzell dafür
-und für darauf dringt, der Bann sei ein
-Gewalt, den Gott einem Mönch gegeben habe
-und vermeint damit (als ich wohl merke)
-ein anderes Haupt der Gewalt einzuführen
-dann der Gewalt zu
-kein Garn macht
-bannen. Ist der Gewalt Christi. Denn
-Paulus klar anzeigt, so er spricht mit der
-Kraft unseres Herrn, diesen Christus. Deshalb
-alle so bannen, nach dem Geist Christi
-bannen werden. Oder aber es ist ein Ge-
+**Die erste Schlussrede**
+
+aufnehmen eher von Gott geschehen als von der Kirche. Daraus aber folgt, dass die ausgesetzt werden, die zuvor von Gott verstossen sind, und die wieder aufgenommen werden, die zuvor von Gott begnadet sind. Darum nennt nun Paulus das Aussetzen aus der ganzen Gemeinde ein äusserliches Verderben, weil der, der vormals bei der Kirche war, von allen Brüdern als ein ungehorsames Kind und Glied des Volkes Gottes erkannt wird. Und so ist der Bann eine Offenlegung des Bösen, der die ganze Kirche verderben kann, damit die Kirche behütet und der Böse gezüchtigt werde.
+
+Dass aber der Pfarrer von Appenzell immerfort darauf dringt, der Bann sei eine Gewalt, die Gott den Menschen gegeben habe, und damit (wie ich wohl merke) ein anderes Haupt der Gewalt einzuführen meint, ist ein Irrtum. Denn die Gewalt zu bannen ist die Gewalt Christi, wie Paulus klar anzeigt, wenn er sagt: «mit der Kraft unseres Herrn Jesus Christus». Deshalb werden alle, die bannen, nach dem Geist Christi bannen; oder aber es ist eine

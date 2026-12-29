@@ -1,34 +1,9 @@
 # Seite 576
 
-meines St.
-of the sayd
-4
-241
-Die fünfte Schlussrede.
-Weiter, wieweit die Ordnung Melchisedech anders
-mit [der] ist, [die] unterfunden mag werden, dann
-dass er geopfert hat Wein und Brot, so muss
-folgen, sintemal Christus nach der Ordnung
-ein Priester genannt wird in Ewigkeit, so muss
-er ja auch etwas haben, wie Paulus schreibt, das
-er opfere; mag anders nicht hervorgebracht werden
-mit biblischer Schrift, damit die Figur und das,
-was bedeut wird, verglichen werden möge.
-Werchtoldus Häller.
-Damit wir aus dem Span[ischen] kommen und jedermann
-versteht, wie Christus [eigentlich] ein Priester nach der
-Ordnung Melchisedech [ist], erklärt der heilige Paulus
-den Hebräern am [Kapitel] VII zum ersten:
-Zum ersten ist Melchisedech ein König der Gerechtigkeit, also
-ist Christus ein König der Gerechtigkeit, da
-er ist [der] Ursprung unserer Gerechtigkeit, [1. Brief] an die Korinther
-Zum andern ist Melchisedech ein König des
-Friedens, also auch Christus, zu den Ephesern am
-[Kapitel] II. Zum dritten: Melchisedech ist gewesen ein Priester
-des allerhöchsten Gottes, das ist auch Christus.
-Zum vierten: Melchisedech hat geopfert,
-aber nicht dem Abraham Wein und Brot. Christus
-aber hat sich selbst geopfert, das sollen wir auch tun,
-wie Paulus schreibt, [Brief] an die Römer XII. Juni[o] fünft-:
-ens. Das Geschlecht Melchisedech ist nicht bekannt
-in der Schrift, auch sein Tod verborgen. Also ist
+**Die fünfte Schlussrede**
+
+Weiter: Da die Ordnung Melchisedeks nichts anderes ist und gefunden werden kann, als dass er Wein und Brot geopfert hat, so muss ja folgen, da Christus nach seiner Ordnung ein Priester in Ewigkeit genannt wird, dass er ja auch etwas haben muss, wie Paulus schreibt, das er opfere. Anderes kann mit biblischer Schrift nicht vorgebracht werden, womit die Figur und das, was bedeutet wird, verglichen werden können.
+
+**Berchtold Haller**
+
+Damit wir aus dem Streit kommen und jedermann verstehe, wie Christus ein Priester nach der Ordnung Melchisedeks sei, erklärt es der heilige Paulus, Hebr 7. Zum Ersten heisst Melchisedek ein König der Gerechtigkeit; so ist Christus ein König der Gerechtigkeit, ja er ist selbst unsere Gerechtigkeit, 1 Kor 1. Zum Zweiten ist Melchisedek ein König des Friedens; so auch Christus, Eph 2. Zum Dritten: Melchisedek ist ein Priester des allerhöchsten Gottes gewesen; das ist auch Christus. Zum Vierten: Melchisedek hat geopfert, aber nicht dem Abraham Wein und Brot; Christus aber hat sich selbst geopfert. Das sollen wir auch tun, wie Paulus lehrt, Röm 12. Zum Fünften: Das Geschlecht Melchisedeks ist in der Schrift nicht bekannt, auch sein Tod verborgen. So ist

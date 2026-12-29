@@ -1,36 +1,5 @@
 # Seite 547
 
-Buch Moses, das Gott, das Gesetz hat geben, wäre
-"c. voci"
-Zum Jemand stritten, es wider einander, das da
-stünde, Gott hat geredet mit Mose, predigt und Einsatz
-an Sünden oft
-geben.
-Zu verstehen aber, wie das solche Werk
-und Absicht am
-andern er es mag Gottes, die er durch seine Engel wirkt,
-durch die engste
-Falls dem ersten, Autor und Haupt sicher Recht zu-
-geben. Ende
-gegeben werden. So man es aber von den Engeln
-sendet, ist nicht desto minder die Ehre Gottes und ist
-doch außerdem die Anwesenheit des Engels in einer Gestalt,
-die Gott gefallen hat, erschienen. So steht
-es auch um die Hilfe Gottes Abrahams
-bestiegen. Dem doch die Engel erschienen sind.
-Nach der Gestalt. Ist aber Christus Jesus der Hilfe
-auf Erden / mit eigener Person seines Leibes erschienen /
-so ist seine leibliche Person die Weil bei der Gerechten
-Denn alls wenig
-Gottes nicht gewesen.
-Unsere Leichname nach der Urstende mehr denn
-Also ist auch der
-an einem Ort sind.
-Leichnam Christi, der in aller Weg uns von gleich
-ist, allein an einem Ort (Con futandi g r ati a dictis)
-Jetzt dem folgt, dass die Erscheinung Paulus be-
-stiegen von uns in allso soll gemessen werden.
-Als ob Christus hinab gefahren sie und die
-Gerechten Gottes verlassen, sondern von wessen
-die vort pant ii Ep: sein Chorimth: am xii ca:
-Seelen hören, an welchem wir merken werden.
+Büchern Moses, dass Gott das Gesetz gegeben habe. Wollte nun jemand streiten, es wäre widereinander, dass da an einem Ort stünde, Gott habe mit Mose geredet und das Gesetz gegeben, und dagegen am anderen, er habe es durch die Engel gegeben usw., so verstehen wir ja, dass solche Wirkungen Gottes, die er durch seine Engel wirkt, mit Recht ihm als dem ersten Urheber und Hauptverursacher zugeschrieben werden. Wenn man es aber von den Engeln sagt, ist es nichtsdestoweniger die Ehre Gottes, und es ist doch allein die Substanz des Engels in einer Gestalt, die Gott gefallen hat, erschienen. So steht es auch um die Erscheinung Gottes, die Abraham geschehen ist, dem doch der Gestalt nach drei Engel erschienen sind.
+
+Ist aber Christus Jesus dem Paulus auf Erden mit der eigenen Person seines Leibes erschienen, so ist sein Leib währenddessen nicht persönlich zur Rechten Gottes gewesen. Denn so wenig unsere Leiber nach der Auferstehung an mehr als einem Ort sind, so ist auch der Leib Christi, der dem unseren in allem gleich ist, allein an einem Ort. («Confutandi gratia dictum»: um der Widerlegung willen gesagt.) Daraus folgt, dass die Erscheinung, die dem Paulus geschehen ist, von uns nicht so eingeschätzt werden soll, als ob Christus herabgefahren sei und die Rechte Gottes verlassen habe. Sondern wir wollen die Worte des Paulus, 2 Kor 12, selbst hören, an denen wir merken werden,

@@ -1,33 +1,5 @@
 # Seite 749
 
-911.
-Alle Akten, wie sie nach der Länge geordnet sind, einem from¬
-men, vorsichtigen und weisen, meinen gnädigen Herren,
-Ochultheißen und Rat dieser Stadt Bern, zu Ihren Hän¬
-den hingaben, und wer mehr wollte haben, weiter
-mit solchen, nach Ihrem Gutdünken zu handeln,
-Und wissen also, diese löbliche Disputation, beschlossen und
-vollendet zu haben. Doch mit der Maßgabe, ob Je¬
-mand wäre, aus deren Zahl, der disputiert hat, die
-ihr getanes Reden oder Argument nicht genügsam,
-wie im Blickfeld geredet, in die Quere gekommen zu sein vermeinten,
-und darum Mangel haben wollten, dass denselbigen noch
-mals auf heutigem Tag, zugelassen sein soll, vor gedach¬
-ten Herren Präsidenten, ihren Mangel anzuzeigen, da¬
-mit männiglich Genüge geschähe, und sich nochmals
-niemand beklagen möge. Weiter, geneigte, liebe
-Herren, und guten Vornen, vor uns Ihre mir Herren von der
-Priesterschaft, mehr Herren Präsidenten, vor allem,
-und den Toten insbesonders, christlich, freundlich bett und
-begehren, dieweil ich verlofften, dass in dieser Disputation,
-zum mehrern Mal, die so disputiert haben, angeredet,
-und vielleicht mit etwas ernstlicheren Worten, nach Erschöp¬
-fung der Sache (damit [Eure] müje Herren von Bern
-ausgegangenes Mandat, geliebt würde) gewesen, oder ge-
-heißen worden sind, dass jeglicher solche Reden nicht
-anders aufnahmen, dann sie geschickt sind, und zu
-dem heilsamen wegen, dieselbigen zuchen welle, Dann Ihr wisst
-und vornehmen, nicht anders vor Im toegen het, dann die
-Wahrheit zufurderen, und Jntlichem, zu rechtem fur-
-trag siner argumenten, mitt fliss verholffen sin,
-Nie herumb Sie nochmals vrbuttig sind, Allen denen
+alle Akten, wie sie in voller Länge verfasst sind, den frommen, umsichtigen und weisen, meinen gnädigen Herren, Schultheiss und Rat dieser Stadt Bern, zu ihren Händen übergeben und überantwortet haben, damit sie weiter nach ihrem Gutdünken mit ihnen verfahren. Und sie wollen also diese löbliche Disputation beschlossen und vollendet haben, doch mit dem Zusatz: Wenn jemand aus der Zahl derer, die disputiert haben, meinte, seine getanen Reden oder Argumente seien nicht genügend so, wie er sie geredet hat, in die Feder gekommen, und darin einen Mangel sähe, so soll diesem nochmals am heutigen Tag zugelassen sein, vor den genannten Herren Präsidenten seinen Mangel anzuzeigen, damit jedermann Genüge geschehe und sich später niemand beklagen kann.
+
+Weiter, günstige, liebe Herren und gute Freunde, besonders Ihr, meine Herren von der Priesterschaft: An alle und jeden insbesondere ist die christliche, freundliche Bitte und das Begehren meiner Herren Präsidenten: Da es sich zugetragen hat, dass in dieser Disputation mehrmals die, die disputiert haben, angeredet und vielleicht mit etwas ernstlichen Worten, wie es die Sache erforderte (damit dem erlassenen Mandat meiner Herren von Bern nachgelebt würde), zurechtgewiesen oder angewiesen worden sind, so wolle ein jeder solche Reden nicht anders aufnehmen, als sie geschehen sind, und sie nicht zum Argen auslegen. Denn ihr Wille und Vorhaben hat nichts anderes im Auge gehabt, als die Wahrheit zu fördern und jedem zum rechten Vortrag seiner Argumente mit Fleiss behilflich zu sein. Darum sind sie nochmals erbötig, allen denen,

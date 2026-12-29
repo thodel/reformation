@@ -1,34 +1,43 @@
 # Seite 33
 
-Die Theologen  
-von Nüwenburg  
-werden euch berufen  
-oben obseres  
-[Anlagestrich]  
-Graf von Herzogenbuchse aufnehmen  
-und zu Kraft erkämpft  
-Derten Conrad wegen und Mernow.  
-wurde wieder auf der verderalten  
-von Straßburg, aber nichts, absames erant  
-Probst  
-Sebastian, verneint er kein darüber  
-Bau aufnehmen,  
-Dechan Meister Hans Schuh aufnehmen  
-Senger appellieren auf Herrn Berchwald einer  
-Ding und Gottes Willen  
-Herr Georg von Remenstal aufnehmen  
-volüch  
-H  
-Ged. Jesu  
-Appell  
-Herr Ysenschmid  
-H. Heinz  
-Verkant  
-H. Schmneyer  
-Lagler  
-H. Täschenmacher aufnehmen  
-H. Thüwld ein ist nur präsent  
-approbant  
-Nigel schützte  
-H. Closterger  
-zu Walthen.
+**Propst von Herzogenbuchsee**
+
+Hat ihn gutgeheissen und in Kraft erkannt.
+
+**Die Chorherren von Neuenburg**
+
+Wurden auch gerufen, waren aber absentes (abwesend).
+
+**Doktor Konrad Treger und Murner**
+
+Wurden auf Begehren der Prädikanten von Strassburg aufgerufen, aber nichts; absentes erant (sie waren abwesend).
+
+**Herr Sebastian Nägeli, Propst**
+
+Er könne nichts dagegen und hiess ihn gut.
+
+**Der Dekan, Meister Hans Thubi**
+
+Hiess ihn gut.
+
+**Der Sänger**
+
+Hiess ihn gut auf Herrn Berchtolds Aufforderung und um Gottes willen.
+
+**Herr Georg von Romerstal**
+
+Hiess ihn gut.
+
+**Herr Ulrich, Herr Jost, Herr Ysenschmid, Herr Heinrich, Herr Urban, Herr Schürmeyer**
+
+Sie hiessen ihn gut.
+
+**Kaplan**
+
+Herr Täschenmacher hiess ihn gut.
+
+Herr Thüwald ist nicht anwesend.
+
+Herr Michel Schiller hiess ihn gut.
+
+Herr Clobeger. Herr Walther.

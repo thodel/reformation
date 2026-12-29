@@ -1,34 +1,7 @@
 # Seite 535
 
-IR.
-160
-allenthalben ist, so muss doch darum der geringste
-Christus auch mit allenthalben, denn die Menschheit
-Leute zur Gottheit geworden ist.
-Wir erwarten euch,
-zu solcher Herrlichkeit zu kommen nach unserem Maß. Da
-werden wir aber vierzehn, mit desto weniger, denn
-dem Leib nach an einem Ort sein.
-Das aber weiter
-hinzugezogen ist,
-wo der Leib Christi müsse an
-einem Ort sein, so müsste folgen, dass er billig
-*theophorus*, das ist ein Gottesträger, genannt werden
-sollt, als der mit selb. Gott wäre.
-Da
-sagen wir nein zu. Er ist ein wahrer Gott, und
-der Gottheit nach allenthalben. Er ist aber auch ein
-wahrer Mensch, demselbigen nach ist er allweg
-nur an einem Ort, zumal die göttlichen Vorschriften
-uns eine Menschheit (mit anders fingen) und
-wahrlich solcher Vorwurf schmäcklerisch machen.
-Ich warne Jochums, dessen wir doch unser liebes
-Als
-Bander keineswegs wollen gezogen haben,
-ob die Menschheit in Christo mit der Gottheit
-vermischt wäre, oder aber Christus kein wahrer
-Mensch gewesen wäre. Es dient ihnen auch gar und
-das sie hier für bracht haben, dass der Herr aus
-dem Gras und danach zu den Jüngern, als die
-Türen verschlossen waren, gegangen ist. Es steht in
-den Beschreibungen, dass er zum Verschlossenen, oder durch
+allenthalben ist, so muss doch darum der Mensch Christus nicht auch allenthalben sein. Denn die Menschheit ist nicht zur Gottheit geworden. Auch wir warten darauf, zu solcher Herrlichkeit zu kommen, nach unserem Mass; darum werden wir aber nichtsdestoweniger dem Leib nach an einem Ort sein.
+
+Dass aber weiter angeführt ist: Wenn der Leib Christi an einem Ort sein müsste, so würde folgen, dass er zu Recht «theophorus», das heisst ein Gottesträger, genannt werden sollte, als einer, der nicht selbst Gott wäre, dazu sagen wir nein. Er ist ein wahrer Gott und der Gottheit nach allenthalben. Er ist aber auch ein wahrer Mensch; demselben nach ist er allezeit nur an einem Ort zugleich. Denn die göttliche Schrift gibt uns den Menschen nicht anders vor. Und wahrlich, solcher Einwand schmeckt nach einem schweren Irrtum, dessen wir doch unsere lieben Brüder keineswegs bezichtigt haben wollen, als ob die Menschheit in Christus mit der Gottheit vermischt wäre oder aber Christus kein wahrer Mensch gewesen wäre.
+
+Es dient ihnen auch gar nichts, dass sie vorgebracht haben, dass der Herr aus dem Grab und danach zu den Jüngern gegangen ist, als die Türen verschlossen waren. Es steht nicht geschrieben, dass er zum verschlossenen Grab oder durch

@@ -1,0 +1,3 @@
+# Seite 243
+
+und diese mit den Zeremonien zerstreut, damit sie desto weniger wahrnähmen, was da innerlich das ewige Wort mit ihnen redete? Es brauchte lange Zeit, die schädlichen Missbräuche und grausamen Abgöttereien aufzuzählen, von denen die ganze Welt allenthalben durch Menschensatzungen erfüllt ist. Und darum ermahne und bitte ich euch alle, christliche Brüder, die da diesen Artikel zu bekämpfen unternehmen, dass sich ein jeder in seinem Herzen prüfe, ob er geneigt sei, die lautere Wahrheit zu erfahren und uns darüber in christlicher Liebe zu unterrichten, damit niemand in die grausame unvergebbare Sünde falle und der erkannten Wahrheit widerstrebe. Davor behüte uns alle Gott.

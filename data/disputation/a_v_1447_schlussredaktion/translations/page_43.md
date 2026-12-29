@@ -1,39 +1,9 @@
 # Seite 43
 
-**Text:**
+König geheissen werden, sondern allein der, der die volle Gewalt zu regieren hat. So ist Lehren und Weisen eine Eigenschaft des Hauptes, aber nicht eine solche, dass, wer sie hat, darum das Haupt genannt werden könnte. Paulus nennt Christus deshalb das Haupt der Kirche, weil er sie durch seinen Geist lebendig und selig macht, wie mein Bruder Berchtold angeführt hat. Solches vermag nun niemand als allein Christus, und alles, was St. Peter oder irgendein Apostel je vermocht hat, ist nichts mehr als das äusserliche Predigen des Evangeliums, das doch unkräftig ist, wo es nicht der einzige Meister, Christus, im Herzen lebendig und kräftig macht.
 
-Euer ist
--
-kundig geheißen werden, sondern allein der, der
-volle Gewalt zu regieren hat. Also lehren und
-Greisen ist ihm Eigenschaft des Haupts, aber in
-Ver-
-ein solche, dass vor sie habe, darum das Haupt
-genannt werden möge. Paulus nennet Christum
-darum
-dass er das Haupt der Kirchen, dass er sie durch
-seinen Geist lebendig und salb machet. Die mein
-Bruder Verchtold anzogen hat. Solches vermag
-nun niemand, dann allein Christus, und alles
-das samt Peter, oder einiger Apostel ge-
-vermocht hat. Ist nichts mehr von äußerlichem
-Welches
-Predigen des Angeklagten
-1 Korinther 3
-Doch unkräftig ist, wo es in dem inneren
-Meister, Christus, im Herzen lebendig und
-kräftig machet.
-Darum muss
-in der Beichtvatterschrift herbeibringen, dass
-Sankt Peters Amt befehle und wirke, so weit
-sich strecke, dass er darum der Kirche
-Haupt genennet werde, nach der Schrift
-zu reden.
-Die Schrift lässt ihm Dienst
-1 Korinther 4
-sein und erkennen. Daher Petrus ein Diener
-der Kirchen/ mache ihn deshalb zu keinem
-Haupt. Dann nach Paulo, der Kirchen
-Haupt sein, ist ihr Heiland sein, wie uns Paulo
-an zogen ist Gestern am fünften Kapitel.
--
+[Rand: 1 Kor 3]
+
+Darum müsst Ihr, Herr Beichtvater, Schriftstellen beibringen, dass St. Peters Amt, Auftrag und Werk sich so weit erstreckt, dass er darum, nach der Schrift zu reden, das Haupt der Kirche genannt wird. Die Schrift lässt einen Dienst sein und anerkennt daher Petrus als einen Diener der Kirche, macht ihn deshalb aber zu keinem Haupt. Denn nach Paulus heisst Haupt der Kirche sein ihr Heiland sein, wie aus Paulus angeführt ist, an die Epheser im fünften Kapitel.
+
+[Rand: 1 Kor 4]

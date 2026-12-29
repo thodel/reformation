@@ -1,49 +1,11 @@
 # Seite 20
 
-#
-an wäre lieb.  
-19  
-Menschlicher Vorwurf ist es, dass so …  
-4 Er ist gebürtiger Bürger, den Glauben namentlich …  
-ich aber hier, nicht erkannt, aller sonderlicher Stücke  
-in der Schrift geworden, dass vorher  
-Gott  
-und zu keinen ernst gemeinten … durch …  
-glaubt, man bereit ist, das Wort Gottes  
-zu hören, und also mit …  
-man er die ganze Welt, …  
-davon diesen Glauben nun ehren, …  
-wie  
-so liegen Glauben … zu bekennen und …  
-und dem Wort Gottes am alten … Glauben  
-geben sind, wie gewiss das kein …  
-Mensch, ob uns … folgen … der Böse der  
-nicht von  
-lebendig auch billig zählen als meine  
-Hani  
-Kreuzklippen g.  
-zu Arbeit, denen  
-allen Gliedern  
-Ehrens  
-wir begehren –  
-wann lebt alle …  
-Inzuhängen,  
-Freiburg, … Schaffhausen etc. … berufen  
-Deutschhaus, Herr Heinrich Lunge, wie sie Herr  
-für den Gang zu lösen zu …  
-dass er sich erlehnt, und sich bei der hier  
-Zerstörung, und die ersten … red, nutzt die  
-gepredigt und so Christen … haben und  
-Zum Ur‑Dachsprich  
-Des Stattholders kaufte … H. …  
-Hochachtung zu groß … herkommen übrig, dass er von  
-sinnen Herren mit dazu unordentlich, davon zu wagen  
-sagt nicht abgesetztlich sich, dich gar … deshalb  
-die will er bei für Herr … geben werden, also von  
-ristenlichen … habe er Sitz, hangefüge …  
-und vor  
-zuvor segnen, und wenn lange  
-sich erbüßt, dass er zu die Schlussrech …  
-derzeit die gnädigen Diener von Paris eröffnet … und  
-halte sie gerecht, und sei bereit jeder darum so dann  
-der reden, antworten und ein … segnen
+jedermann. Unmöglich ist es, dass solche nicht in Christi Gemeinde [?] Bürger sind. Glauben nenne ich hier aber nicht die Kenntnis aller einzelnen Stücke in der Schrift, sondern das Vertrauen auf Gott und auf Jesus Christus, seinen Gesandten, durch welchen Glauben man bereit ist, das Wort Gottes zu hören, und das mit solcher Begierde, dass man eher die ganze Welt zu verlassen begehrt als diesen Glauben an Christus. Da wir nun solchen Glauben zu bekennen und auszubreiten begehren und dem Wort Gottes an allen Orten Glauben geben, sind wir gewiss, dass keine Planung [?] der Menschen uns aus dem Buch der Lebendigen tilgen kann, auch [?] zu Recht zählen als Abtrünnige von der christlichen Gemeinschaft, zumal wir begierig sind, in wahrer Liebe allen Gliedern Christi anzuhangen.
+
+Freiburg, Solothurn: nemo (niemand). Schaffhausen wurden aufgerufen.
+
+**Schaffhausen**
+
+Herr Heinrich Linggi: wie seine Herren ihn hierzu zugelassen hätten, auf seine Kosten herzukommen; dessen er sich erklärte. Und er sei gekommen, die Lehre hier zu prüfen; und die erste Schlussrede habe er auch oft gepredigt, und er halte sie für christlich und unterschreibe sie.
+
+Als Schaffhausen aufgerufen wurde, ist erschienen Herr Heinrich Linggi. Er hat […] die Ursache seines Herkommens angezeigt, nämlich dass er von seinen Herren nicht dazu verordnet, dass es ihm aber auch nicht abgeschlagen worden sei, sich herzubegeben. Weil er bei seinen Herren angegeben worden sei, als habe er unchristlich gepredigt, habe er sich deshalb herbegeben, um deswegen Rede und Antwort zu geben. Und nach langem hat er sich erklärt, dass er den Schlussreden, wie sie durch die Prädikanten von Bern eröffnet wurden, zustimme und sie für gerecht halte; und er sei bereit, jedem, der dagegen rede, darüber Antwort und Bericht zu geben.

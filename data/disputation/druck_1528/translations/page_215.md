@@ -1,33 +1,3 @@
-Seite [X]  
-Schlußrede.  
-Ich habe noch gepredigt, dass der Herr uns nicht erlöst hat,  
-ich habe von allen Sünden, das ich das abgeschlossen habe,  
-und ob einer schon redete, wie ich zuvor angekündigt habe,  
-Christus hat allein die Erbsünde hinweggenommen und sonst niemand anders;  
-meine ich, es sei christlich geredet,  
-als er dann auf meinen Spruch gar eilig darüber sprang,  
-hätte ich geachtet, er sollte uns unser Werk auch verdienst­lich lassen sein,  
-die so aus Glauben kommen, es wäre eine arme Sache,  
-so ein Sünder um seines Mutes willen und um seines Bösen Willen,  
-Bettrot, Fasten, Almosen geben usw.,  
-dass jemand das nicht sein sollte, verdienst­lich gegen Gott,  
-und das also aus seiner Gnade.  
+# Seite 215
 
-Ich habe ein Beispiel vom König Ezechia im 4. Buch, im 20. Kapitel,  
-da er krank gewesen ist, und zu ihm kam der Prophet Jesaja und sprach zu ihm:  
-„Du wirst sterben und du wirst nicht leben.“  
-Da kehrte er sein Angesicht gegen die Wand,  
-bittet den Herrn, sprechend: „Ich bitte dich, du willst in Gedächtnis sein,  
-wie ich vor dir gewandelt bin in der Wahrheit in einem vollkommenen Herzen,  
-welches ich vor dir getan habe, daraus klarlich nachgefolgt.“  
-
-Die Verdienste, die Ezechia getan hat, mit dem, was der Text anzeigt,  
-Ezechia hatte geweint mit großem Weinen, und dann ging Jesaja von ihm,  
-mitten in den Hof, da ist die Stimme des Herrn zu ihm gesprochen:  
-„Kehre dich wieder und sag Ezechia dem Fürsten meines Volkes:  
-Ich habe dein Gebet erhört und deine Sünden vergeben,  
-und habe dich gesund gemacht, und wird noch bis zu deinen Tagen fünfzehn Jahre.“  
-
-(Jtem aus dem heiligen Evangelium Lukas, Kapitel VIII.)  
-Der Herr Christus redet von Maria Magdalena: „Sie hat ein gutes Werk an mir gewirkt.“  
-In welchem Wort klarlich angezeigt wird …
+[…] angeführt [?] habe noch gepredigt, dass der Herr uns nicht von allen Sünden erlöst habe, dass ich das ausgeschlossen hätte. Und selbst wenn einer so redete, wie ich es vorher auch angeführt habe, Christus habe allein die Erbsünde hinweggenommen und sonst niemand anderer, so meine ich, es sei christlich geredet. Da er dann über meinen Spruch gar eilig hinwegspringt, hätte ich gedacht, er sollte uns unsere Werke auch verdienstlich sein lassen, die aus dem Glauben kommen. Es wäre eine arme Sache, wenn ein Sünder um seines Mutwillens und seines bösen Lebens willen betete, fastete, Almosen gäbe usw., dass ihm das nicht verdienstlich gegenüber Gott sein sollte, und das also aus dessen Gnaden. Dafür habe ich ein Beispiel vom König Hiskija, 2 Kön 20 (4 Reg 20), als er krank war und der Prophet Jesaja zu ihm kam und zu ihm sprach: Du wirst sterben und wirst nicht leben. Da kehrte er sein Angesicht gegen die Wand, bat den Herrn und sprach: Ich bitte dich, du wollest eingedenk sein, wie ich vor dir in der Wahrheit gewandelt bin in einem vollkommenen Herzen, was ich vor dir getan habe. Daraus folgt klar der Verdienst, den Hiskija erworben hat, damit, dass er, wie der Text anzeigt, mit grossem Weinen geweint hat. Ehe Jesaja von ihm bis mitten in den Hof gegangen war, ist die Stimme des Herrn zu ihm ergangen und sprach: Kehre wieder um und sage Hiskija, dem Führer meines Volkes: Ich habe dein Gebet erhört und deine Tränen angesehen und habe dich gesund gemacht und werde deinen Tagen noch fünfzehn Jahre hinzutun. Ebenso aus dem heiligen Evangelium, Lk 14: Der Herr Christus redet von Maria Magdalena: Sie hat ein gutes Werk an mir gewirkt usw. In diesen Worten wird klar angezeigt,

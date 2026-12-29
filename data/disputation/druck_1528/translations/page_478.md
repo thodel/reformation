@@ -1,32 +1,7 @@
-Seite LXX  
-Die nunte  
+# Seite 478
 
-Leicht gelobten gedient, indem uns aber so dein anderer Glaube Hand gibt,  
-weder den einzigen Glauben, denn wir sind frei, wie es gebührt. So mahnt uns der Prophet nun anders:  
-sind wir nicht wahrlich Christen im Glauben, so sollen wir auch christlich leben,  
-dann auch unser Herr Jesus Christus uns nun anders zusammenführen. So spricht Johannes v.:  
+Art gedient. Bei uns aber, weil wir kein anderes Gelübde haben als den einzigen Glauben, denn wir sind frei, wie gehört worden ist, ermahnt uns der Prophet zu nichts anderem als: Sind wir wahrlich Christen im Glauben, so sollen wir auch christlich leben. Denn auch unser Herr Jesus Christus mutet uns nichts anderes zu, wenn er spricht Joh 6: «Wie mich mein Vater gesandt hat und ich nach dem Willen des Vaters lebe, so auch, wer mich isst», das heisst: auf mich vertraut, soll auch nach mir leben. Das Gelübde des Paulus streitet nicht gegen uns. Denn Paulus hat sich um der Schwachen willen so gestellt, als habe er ein Gelübde oder eine Wallfahrt nach Jerusalem, damit die Schwachen keinen grossen Abscheu vor ihm hätten, wie Apg 21 deutlich gemerkt wird. Den Spruch 1 Tim 5 überlassen wir auch dem Urteil der verständigen Gläubigen.
 
-„Wie mich mein Vater gesandt hat, so lebe ich nach dem Willen des Vaters, also auch.  
-Wer mich setzt, dem vertraut er, und er soll mir nach dem Leben gehorchen.“  
+**Buchstab**
 
-Das gelobte Paulus streitet nicht gegen uns, denn Paulus hat vom schwachen Willen  
-sich gleichgemacht, ein gelobtes oder wohlwollendes Ziel hierzulande,  
-damit die Schwachen nicht ein großes Abschneiden von ihm haben, als Akt. v. vj.  
-Eigentlich wird das bemerkt.  
-
-Der Spruch: J. Timoth. v.: „Verlasst mir auch den Teil der verständigen Gläubigen.“  
-
-Buchstab.  
-
-[D]as wir noch unter dem alten Gesetz stehen, sage ich nicht,  
-folgte deshalb nicht, dass wir deinen Glauben tun sollen oder mögen,  
-und die selben nicht halten, wann die zwei Sprüche des Propheten David an angezeigten Orten  
-auch uns dienen, das wir Kenntnis haben über den Propheten Jesaja Kapitel 19, so er also spricht.  
-Der Herr wird über Ägypten erkannt, und die Ägypter werden ihn erkennen;  
-an diesem Tag werden in Ähren geistliche Opfer und Gaben dem Herrn gelobten dargebracht,  
-und die Selbigen leisten.  
-
-Dass diese Prophezeiung auf unseren Herrn Jesus Christus wirkt, haben wir Kenntnis aus  
-Osee Kapitel 10 und Matthäus Kapitel 11, so geschrieben steht.  
-Über Ägypten habe ich meinen Sohn berufen. Weiter, dass wir dem Nächsten schuldig sind,  
-den Glauben zu erhalten, wird folgend…
+Dass wir noch unter dem alten Gesetz seien, sage ich nicht. Es folgt darum nicht, dass wir keine Gelübde tun sollen oder können und diese nicht halten. Denn die zwei Sprüche des Propheten David an den angezeigten Stellen dienen auch auf uns. Dafür haben wir ein Zeugnis aus dem Propheten Jes 19, da er so spricht: «Der Herr wird erkannt werden aus Ägypten, und die Ägypter werden ihn an diesem Tag erkennen, werden ihn ehren mit geistlichen Opfern und mit Gaben, werden dem Herrn Gelübde geloben und sie leisten» etc. Dass diese Prophezeiung auf unseren Herrn Jesus Christus dient, dafür haben wir ein Zeugnis, Hos 11 und Mt 2, da so geschrieben steht: «Aus Ägypten habe ich meinen Sohn gerufen.» Weiter, dass wir dem Nächsten Gelübde zu halten schuldig sind: Daraus wird folgen, dass

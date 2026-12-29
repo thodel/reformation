@@ -1,31 +1,3 @@
 # Seite 40
 
-nach  
-39  
-dergleichen Sprüche nördlich statt Stzwiffler  
-den einfach in unbedeutend, das vielleicht mit  
-Ein B Untruw, da verbergen sie, zu der  
-ersten um der anderen eigenschaftlichen  
-überbringen wollen, die das heißt, hat über die  
-Stil des Aips, das es die anderen  
-glider wisset und regier, in den äußern  
-werken, zu dem anderen, das die göttlich  
-Schrift anzeigt, das Christus hat gesetzt einen  
-Gratgraller der gemeinen Kirche, hier auf  
-Erde des Gewalts, ich zu dem Himmel  
-gekreuzt hat, von der Hand wir Johannes,  
-Da anderer sein Bruder Simon  
-zu dem Herrn Jesus hin, und sprach wie  
-hand Messam gefunden, da der Herr …  
-Sonne ansah, da sprach er: Du bist Simon  
-Euer zu Johannes, du würdest künftig heißen,  
-Lephas, das wurde ausgesandt Petrus, Cephas ist  
-griechisch, und bedeutet ein Haupt, siehe Matthäus 16  
-du bist ein Jüngling und auf den … wurde ich  
-buwenn mein … und die … der Helle, weil  
-die in meinem Widerstand, und die … ich  
-gebe die Schlüssel, des Pfichs daneben und  
-alles das die Wunst bindet auf eodem, das wurde  
-gepunkt sind in den Himmeln, und was die  
-einbindet auf ein, das wird … in den  
-Hüneln
+nach dergleichen Sprüchen irgendwo steht, so zweifelt der Einfältige nicht[?] unbillig, dass vielleicht mit Ei B[?] Untreue da verborgen sei. Zum Ersten wegen der anderen Eigenschaften[?], die das Haupt über die Glieder des Leibes hat: dass es die anderen Glieder weist und regiert in den äusseren Werken. Zum Zweiten, dass die göttliche Schrift anzeigt, dass Christus einen Statthalter der allgemeinen Kirche hier auf Erden gesetzt hat, dessen Gewalt auch im Himmel Kraft hat. Von dem haben wir Joh 1[?]: Als Andreas seinen Bruder Simon zu dem Herrn Jesus führte und sprach: «Wir haben den Messias gefunden», da sah der Herr Jesus Simon an und sprach: «Du bist Simon, der Sohn[?] des Johannes; du wirst künftig Kephas heissen», das wird ausgelegt: Petrus. Kephas ist griechisch und bedeutet ein Haupt. Item Mt 16: «Du bist Petrus, und auf den Felsen werde ich meine Kirche bauen, und die Pforten der Hölle werden ihr nicht im meyn[?] widerstehen; und dir werde[?] ich die Schlüssel des Reiches der Himmel geben, und alles, was du binden wirst auf Erden, das wird gebunden sein in den Himmeln, und was du entbindest auf Erden[?], das wird entbunden in den Himmeln.»

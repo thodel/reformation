@@ -1,0 +1,7 @@
+# Seite 153
+
+**Meister Jakob Edlibach**
+
+Gott der Allmächtige verleihe uns seine Gnade und Erkenntnis seines Wortes, Amen. Wohlgelehrte, ehrwürdige Herren, weise, gnädige, liebe Herren und fromme Christen! Wie da angezeigt worden ist, bin ich noch nicht berichtet, dass der Schlüssel allen Jüngern, sondern dass er allein Petrus verheissen sei. Und die Antwort, auch das Heranziehen der Schriften, mit denen Herr Berchtold hat bewähren wollen, dass er nicht Petrus allein, sondern allen verheissen sei – er zieht Joh 6 herein, womit er es bewähren will, dass, wie da Christus zu allen Jüngern gesprochen hat: Wollt Ihr auch von mir weichen etc. –, das kann nicht bewähren, obgleich Petrus daselbst in aller Namen geantwortet hat, dass Christus darum hier auch die Schlüssel in aller Namen befohlen oder verheissen habe. Denn Joh 6 spricht Petrus in aller Namen: Zu wem sollten wir gehen? Hier aber redet Christus mit ihm allein: Dir werde ich die Schlüssel geben etc.
+
+Dass er dann Mt 4 hereinzieht, er habe es nur zweien gesagt: Ich werde Euch zu Fischern der Menschen machen, und habe es doch nachher anderen geleistet, das dient doch nichts zur Sache. Denn wir erkennen – die christliche Kirche –, erkennen, dass Christus Joh 20 ihnen allen Gewalt gegeben hat, Sünden zu verzeihen, da er spricht: Nehmt den Heiligen Geist, wem Ihr die Sünden etc. Da bestreitet niemand, dass das zu allen Jüngern geschehen sei. Dass er aber darum da den anderen die verheissenen Schlüssel geleistet habe, das zeigen die Schriften nicht hell an. Sondern die Schriften zeigen an, dass Joh 21

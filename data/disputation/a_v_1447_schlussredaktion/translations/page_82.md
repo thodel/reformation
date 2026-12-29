@@ -1,38 +1,11 @@
 # Seite 82
 
-Sie ihm
-gab
-Kühe.
-Ich mir
-Geld nach
-30
-Die erste Schlussrede
-und Gloria gab, ist vor uns. Denn das ist seine
-Gnade, dass er uns vergibt die Sünde und uns
-solche seine Gnade verkündet, durch seine Apostel
-also.
-Hut
-Die dann seines Wortes Diener sind und uns
-Paulus geboren, ist in der ersten Chronik Paulus III
-Kapitel:
-Wer ist Paulus, wer ist Apollos
-zu Korinth.
-Das allein Diener, des dem ihr geglaubt habt
-Der da pflanzt, der da berühmt ist mit
-Gott aber gibt das Aufwachsen, denn ob
-schon der Priester spricht: "Ich absolviere oder
-entbinde dich von deinen Sünden", wird mir
-nicht genug Bestechen / Ich sei dann in meinem
-Herzen durch den Glauben versichert,
-Gott ist der, der auftut und niemand
-wird beschließen. Er beschließt und niemand
-tut auf, Jesaja 22 Kapitel.
-Darum ist
-der gewaltig, eifrig die sind, zu vergeben
-allem Gottes Werk zu verkünden. Der vergebliche Bau
-der sollte den Gläubigen verkünden die Ver-
-behaltung der Sünde, den Ungläubigen. Ist
-das Amt / der Dienstbarkeit und Befehl der
-Apostel und Verkündung des Wortes
-Fahrer
-Alle. Mein Herr Dertheld in deinem Gewalt
+**Die erste Schlussrede**
+
+und Herrlichkeit gibt, spricht für uns. Denn das ist seine Gnade, dass er uns die Sünde verzeiht und uns diese seine Gnade durch seine Apostel verkündet, die ja Diener seines Wortes sind, wie heute aus Paulus gehört worden ist, im ersten Brief des Paulus an die Korinther im 3. Kapitel: «Wer ist Paulus, wer ist Apollos? Allein Diener dessen, dem ihr geglaubt habt. Der pflanzt, der begiesst, ist nichts, Gott aber gibt das Wachsen.» Denn wenn auch der Priester spricht: «Ich absolviere oder löse dich von deinen Sünden», wird mir nicht Genüge geschehen, wenn ich nicht in meinem Herzen durch den Glauben versichert bin: «Gott ist es, der auftut, und niemand wird zuschliessen; er schliesst zu, und niemand tut auf», Jes 22.
+
+Darum ist die Gewalt, die Sünde eigentlich zu vergeben, allein Gottes. Aber den Gläubigen die Vergebung der Sünde zu verkünden und den Ungläubigen das Vorbehalten der Sünde, ist das Amt der Dienstbarkeit und der Auftrag der Apostel und die Verkündung des Wortes.
+
+**Pfarrer**
+
+Da mein Herr Berchtold mir bei der Gewalt,

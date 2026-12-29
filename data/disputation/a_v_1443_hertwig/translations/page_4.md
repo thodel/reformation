@@ -1,29 +1,15 @@
 # Seite 4
 
-dell  
-ihn  
-Im Namen Gottes, Ihnen,  
-Begonnen, Epiphanie darin,  
-Jahr etc. 28  
-Anfangs ist der Stand und Sitz des Menschen  
-bestimmt, und gesagt, dass das Morgen der Gestalt  
-wider zu sitzen.  
-Demnach das Mandat von Stadt und  
-Land der Disputation ausgegangen  
-Samt einer Ordnung, in was ge-  
-gestaltet, die Disputation gehalten werden soll,  
-werden gelassen.  
-Darauf eine andere Ordnung, der Prä-  
-sidenten, Schreiber, und Neben­schreiber  
-und dieselbe in meinem  
-Teil, gelassen,  
-Herrn Schultsam Hand gelobt, solches  
-alles zu halten,  
-ist befohlen, …  
-den Neben­schreiber,  
-auf  
-zu benennen, und schreiben zu lassen,  
-derselbe also beschlossen und ist damit auf‑  
-gestanden.  
-den Herrn geistlichen der weltlich, so dagegen zu haben  
-gemeint, zu disputieren, anlassen, geben werden mögen,
+In Gottes Namen, Amen.
+
+**Angefangen am Tag Epiphanias im Jahr 1528**
+
+Zu Beginn ist jedermann sein Stand und Sitz bestimmt und gesagt worden, man solle sich am folgenden Tag in derselben Weise wieder setzen.
+
+Danach ist das Mandat, das der Disputation wegen für Stadt und Land ausgegangen ist, samt einer Ordnung, in welcher Weise die Disputation gehalten werden solle, verlesen worden.
+
+Darauf ist eine weitere Ordnung der Präsidenten, Schreiber und Nebenschreiber halber verlesen und diese in die Hand meines Herrn Schultheissen gelobt worden, dies alles zu halten.
+
+Den Nebenschreibern ist befohlen worden, ihre Namen anzugeben und aufschreiben zu lassen. Dasselbe ist so geschehen, und damit ist man aufgestanden.
+
+[Rand: den Herren, geistlich oder weltlich, die etwas dagegen zu haben meinen, Anlass zum Disputieren gegeben werden möge.]

@@ -1,15 +1,15 @@
-Seite CXIII  
-Schlußred. CXIII  
-Buͦchstab.  
+# Seite 243
 
-Das Wort Johannes im vierten Kapitel, das die zukünftige Offenbarung anzeigt; das Wort Christi, Licht am 22., das die gegenwärtige Geschichte anzeigt; das Wort Paulus in der ersten Epistel an die Korinther, Kapitel 12, das gründlich die vergangene Geschichte zeigt. Nun ist das Zukünftige, das Gegenwärtige und das Vergangene, wie hier weiter angezeigt wird, einander gleichförmig; darüber hinaus ist eine besondere Erklärung nicht mehr nötig. Doch mein Herr Doctor spricht, dass ich hier die Doktoren geführt habe, aber keinen Spruch über einen hier Geführten habe. Als aber Herr Butzer in vergangenen Tagen hier Eusebius und Augustinus geführt hat, lasse ich das einmal über Johannes im vierten Kapitel stehen.  
+**Buchstab**
 
-Sich hierüber am 31..96 Blatt  
+Die Worte Joh 6 zeigen das Künftige an; die Worte Christi, Lk 22, zeigen die gegenwärtige Geschichte an; die Worte des Paulus, 1 Kor 11, zeigen genügend die vergangene Geschichte an. Nun ist das Künftige, das Gegenwärtige und das Vergangene, wie hernach weiter angezeigt wird, einander gleichförmig; darum bedarf es keiner besonderen Glosse mehr. Dass aber mein Herr Doktor spricht, ich hätte die Doktoren hier eingeführt: Ich habe keinen Spruch aus ihnen hier eingeführt. Wie aber Herr Bucer in vergangenen Tagen Eusebius und Augustinus hier eingeführt hat, dabei lasse ich es jetzt bleiben, was Joh 6 betrifft.
 
-Ecolampadius.  
+[Rand: Siehe hiervor auf Blatt 31, 96.]
 
-Hat der Schulmeister unter anderen Meldungen einige falsche Glossen, die von uns als unbrauchbar erachtet werden: wir warten, wie er die mit der Schrift umbestimmt. Seine andere Rede ist durch Meister Wilhelm abgeändert.  
+**Oekolampad**
 
-Buͦchstab.  
+Der Schulmeister hat unter anderem etliche falsche Glossen erwähnt, die von uns geschehen seien. Wir warten, wie er sie mit der Schrift umstosse. Seine andere Rede ist durch Meister Ulrich widerlegt.
 
-Herr Doctor, das will ich jetzt noch sparen zu beantworten bis zum Beschluss dieses Artikels über das Sakrament. Was ich in meinem Büchlein habe vergangen lassen, will ich mit der Wahrheit darbringen.
+**Buchstab**
+
+Herr Doktor, dies will ich jetzt mit der Antwort sparen bis zum Beschluss dieses Artikels vom Sakrament. Was ich in meinem Büchlein habe ausgehen lassen, will ich mit der Wahrheit darbringen.

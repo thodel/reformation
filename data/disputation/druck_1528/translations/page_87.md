@@ -1,8 +1,11 @@
-Seite [XXXVI]  
-**Schlußrede. XXXVI**  
-auch keiner, wie hoch gelehrt er sei / schuldig und pflichtig sei / alle Artikel und alle Stücke / und alle Schriften zu zeigen / und zu glauben / ausdrücklich. Es ist aber genug dem Einfältigen, dass er glaubt mit gemeiner christlicher Kirche / deren Herr zugesehen hat / seinen Geist bis zum Ende der Welt.  
+# Seite 87
 
-**Am zehnten Tag des Jahres.**  
-**Martinus Bucerus.**  
-Der Gnade des Herrn sei mit uns allen / Amen. Sie wollten gestern zu einem Beschluss Gott dem Herrn danken haben / dass unser Gegenpart so geschrieben los gehört ist / und nun wieder gekommen ist / unsere Antwort zu zeigen / und sich aber dessen, der Doktor beschwert hat / so will ich dieselbe Rede in Schrift verfassen / den Notar nach meiner gnädigen Herrenordnung einlegen / also weiter / zu dem allmächtigen Gott sei Lob und Dank / fromme Christen / dass er seine Wahrheit bei uns so herrlich beschirmt und gegeben hat / dass dieser so hochgelehrte Doktor in seiner Widerkunft so lange Rede irgendeine Schrift nicht hervorgebracht hat / sondern allein aus Fällen von Menschen / wider meinem gnädigen Herrenmandat / uns dem einfältigen Zuhörer Verdacht zu machen / so mit Schrift von Gewalt der Kirche hier sollte gehandelt werden / liebe fromme Christen / lasst euch nicht irren von Bekümmernissen / hier nach unserer Antwort darauf zu zeigen / wird ihr hören / wie Schrift und Wahrheit bloß jeder päpstliche Huf / und bittet auch um das allerfließigste den Doktor / er wolle nicht abtreten / dann ist seine Rede gestellt / als ob er uns den Engel lassen wolle.  
-Demnach zurückwartet / des Provinzialen eingered / Bezug
+und auch keiner, wie hochgelehrt er sei, schuldig und verpflichtet sei, alle Artikel und alle Stücke und alle Schrift ausdrücklich zu verstehen und zu glauben. Es ist aber dem Einfältigen genug, dass er glaubt mit der allgemeinen christlichen Kirche, der der Herr seinen Geist bis zum Ende der Welt zugesagt hat.
+
+**Am zehnten Tag Januar.**
+
+**Martin Bucer.**
+
+Die Gnade des Herrn sei mit uns allen, Amen. Weil ich gestern zum Beschluss Gott dem Herrn gedankt habe, dass unsere Gegenpartei so schriftlos gehört worden ist, und ermahnt habe, jetzt wiederzukommen, um unsere Antwort zu vernehmen, und sich aber der Doktor darüber beschwert hat, so will ich dieselbe Rede schriftlich verfasst nach der Ordnung meiner gnädigen Herren bei den Notaren einlegen. Sie lautet so: Dem allmächtigen Gott sei Lob und Dank, fromme Christen, dass er seine Wahrheit bei uns so herrlich beschirmt und es gegeben hat, dass dieser so hochgelehrte Doktor in seiner so langen Rede gegen uns keine einzige Schrift vorgebracht hat, sondern allein aus Fehlern und Mängeln der Menschen, gegen das Mandat meiner gnädigen Herren, begehrt, uns dem einfältigen Zuhörer verdächtig zu machen, wo doch hier mit der Schrift von der Gewalt der Kirche gehandelt werden sollte. Liebe, fromme Christen, lasst euch nicht irremachen und bekümmern! Kommt hernach wieder, unsere Antwort darauf zu vernehmen; da werdet ihr hören, wie bloss von Schrift und Wahrheit der päpstliche Haufe ist. Und ich bitte auch aufs Allerfleissigste den Doktor, er wolle nicht weggehen; denn seine Rede ist so gestellt, als ob er uns den Stachel zurücklassen wollte.
+
+Um nun die Einrede des Provinzials zu beantworten, bezeuge

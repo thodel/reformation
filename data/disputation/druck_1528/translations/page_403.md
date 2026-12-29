@@ -1,10 +1,11 @@
-Seite CXCIII  
-Schlußred. CXCIII  
+# Seite 403
 
-Machabeus im 4. Kapitel mit den Worten: Wie Judas Machabeus zum Volk gesprochen hat: Wenn wir zu Gott rufen, wird sich Gott unser Erbarmen zeigen; er wird uns zuerst geben, was Judas nicht gesagt hat. Wenn wir zu Gott rufen, nicht nur in den Himmel, so wird sich Gott unser Erbarmen zeigen: Er hat wohl zugelassen, dass es nicht unrecht ist, zu Gott zu rufen; er hat aber das Volk ermahnt, zum Himmel zu rufen; was aber der Himmel sei, bewahrt er nach Psalm 18. Der Himmel verkündet dein Lob, wie er meint, dass die Seligen oder Heiligen im Himmel seien; darum bitte ich zu erfahren, ob er noch meiner Meinung ist.  
+der Makkabäer, 1 Makk 4, mit den Worten, wie Judas Makkabäus zum Volk gesprochen habe: «Lasst uns in die Himmel rufen, so wird sich Gott unser erbarmen.» Und er hat zu verstehen gegeben, Judas habe nicht gesprochen: «Lasst uns zu Gott rufen», sondern: «in die Himmel, so wird sich Gott unser erbarmen.» Er hat wohl zugelassen, dass es nicht unrecht sei, auch zu Gott zu rufen; Judas habe aber das Volk ermahnt, in die Himmel zu rufen. Was aber die Himmel seien, beweist er aus Ps 18: «Die Himmel verkünden dein Lob», woraus er meint, das seien die Seligen oder Heiligen im Himmel. Darum begehre ich zu wissen, ob er noch der Meinung sei.
 
-Herr Johann Lottstetter Kilcher zu Brugg.  
+**Herr Johannes Lottstetter, Kirchherr zu Brugg**
 
-[D] Jewyl und ich sind erschrocken von dem Bischof, eine Antwort zu geben, wegen meiner Predigt, so am Allerheiligentag zu Brugg, zu dem christlichen Volk zu verkünden, betreffend die hochgelobte Jungfrau Maria und aller Gottes heilige Fürbitte. Ob ich das nochmals vergesse oder nicht, antworte ich, wie ich es damals gelernt habe; also vergesse ich es nochmals. Ich habe mich damals an die heiligen gemeinen christlichen Kirchen gewandt, auch an meinen gnädigen Herrn (Mandat verlassen) und ich meine, ich habe christlich und gehorsam gehandelt. Hiermit beweise ich, dass ich zu disputieren gelernt habe, dass ich denen, die ich beschuldige, gegenüber stehe.  
+Da ich von dem Biedermann aufgefordert bin, Antwort zu geben wegen meiner Predigt, die am Allerheiligentag zu Brugg vor dem christlichen Volk geschehen ist, betreffend die Fürbitte der hochgelobten Jungfrau Maria und aller Heiligen Gottes, ob ich diese nochmals bekenne oder nicht, antworte ich: Wie ich damals gelehrt habe, so bekenne ich es nochmals. Ich habe mich damals auf die heilige allgemeine christliche Kirche, auch auf das Mandat meiner gnädigen Herren verlassen und meine, ich habe christlich und gehorsam gehandelt. Hiermit befehle ich es zu disputieren denen, die gelehrter sind, als ich bin und bei denen ich mich unterschrieben habe.
 
-[N] Nun zu solchem, als er dann in Zucht, wie mein gnädiger Herrs Mandat, weise auf die sieben Sakramente und andere Zeremonien hinweist, sprich ich neu Ccc ij.
+**Hans Wächter**
+
+Nun auf solches, dass er dann vorbringt, wie das Mandat meiner gnädigen Herren auf die sieben Sakramente und andere Zeremonien weise, dazu spreche ich Nein.

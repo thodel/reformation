@@ -1,47 +1,5 @@
 # Seite 384
 
-Hast du denn
-In Heiligen
-so erhört
-leibgemachte
-6 Äxte sein
-welches Ich gehöre
-Pferd, Antwort
-im Johann
-Inang
-smen
-Der Esel
-Bürden
-aber dann
-150
-Drei Viertel Schluss Ruhe
-anders ist, weder beweisen ein jedes, durch sich
-selbst (3 dem per seipsum probare) unser Streit
-ist, ob die Worte, das ist nun Leichnam
-müssen wesentlich und substanziell verstanden werden,
-und so unser Widerpartt bei
-Vereen
-Einen selben Worten,  als ich wohl denke: im
-Bestand mag So suchen sie um Wert der Ver-
-heißungen Da aber keine Verheißung ist, Des
-und
-Sakraments von dem der Span ist
-so sie fast selb Ort bewahren sollende, Ein Ver-
-heißung sein, So wollen sie es beweisen
-mit den Worten, denen sie diesen Ze Hillf ge-
-nommen hatten, und ist gleich ein Red Salat so man
-spricht, warum läutet man und man ant-
-wortet, Dorinne Dass man zu Predigt gang und
-so man spricht, warum gar man zu Predigt, spricht
-man widerumb darum Dass man geläutet hat
-und hält man die Frag widerumb an und
-spricht warum hat man geläutet, So fügt
-immer dar, die vordere Antwort und nimmt
-Also auch hier/ So man von der
-kein Ende
-Worten Christi wegen Im Nachtmahl geredt
-harin zücht Wort, der Verheißung so zücht
-man Wort herInn Die man Dannethin bi-
-statten will, mitt eenen, Dormus der Span
-ist. Demnach so hat unser lieber Bruder
-heute als geredet Das Das war Brot, Das
+**Die vierte Schlussrede**
+
+anderes, als ein jedes durch sich selbst beweisen («Idem per seipsum probare»: dasselbe durch sich selbst beweisen). Unser Streit ist, ob die Worte «Das ist mein Leib» wesentlich und substanzhaft verstanden werden müssen. Und da unsere Gegenpartei bei denselben Worten (wie ich wohl denke) nicht bestehen kann, so sucht sie ein Wort der Verheissung, wo aber keine Verheissung des Sakraments ist, um das der Streit geht. Und wenn sie beweisen sollen, dass dieselbe Stelle eine Verheissung sei, so wollen sie es mit den Worten beweisen, denen sie diese zu Hilfe genommen hatten. Und es ist die gleiche Rede, wie wenn man spricht: «Warum läutet man?», und man antwortet: «Darum, dass man zur Predigt geht», und wenn man spricht: «Warum geht man zur Predigt?», spricht man wiederum: «Darum, dass man geläutet hat.» Und hält man die Frage wiederum entgegen und spricht: «Warum hat man geläutet?», so folgt immer wieder die vorige Antwort, und es nimmt kein Ende. So auch hier: Wenn man wegen der Worte Christi im Nachtmahl redet und Worte der Verheissung hereinzieht, so zieht man Worte herein, die man danach mit denen bestätigen will, um die der Streit geht. Sodann hat unser lieber Bruder heute so geredet: dass das wahre Brot, das

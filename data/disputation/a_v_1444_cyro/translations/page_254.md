@@ -1,0 +1,5 @@
+# Seite 254
+
+mir kehrt, mich nur mit Menschengeboten und -lehren fürchtet, siehe, darum werde ich noch mehr Wunder mit diesem Volk begehen, wunderbar und seltsam, so dass die Weisheit seiner Klugen zugrunde gehen und der Verstand seiner Verständigen zu Boden gehen wird.» Dies sind die Worte des Herrn, die sich in gegenwärtiger Zeit vor Augen zeigen, wie die, die gern Menschensatzungen erhielten, so unverständig am Wort Gottes abprallen [?].
+
+Da nun Gott der Herr nicht will, dass wir ihm irgendwie nach unserem Gutdünken dienen, Dtn 12, ja, da das, was wir hoch achten, ein Gräuel vor Gott ist, Lk 16, so kann und mag ein jeder fromme Christ ermessen, von welcher Kirche oder Versammlung die sind, die von aller Welt für Väter in der heiligen Geistlichkeit, Meister und Richter über das göttliche Wort gehalten und so genannt sein wollen; ebenso die, die sich herausgenommen haben, dem Volk Gottes unter Androhung ewiger Verdammnis zu gebieten [?] und zu verbieten die Dinge, die uns Gott weder geboten noch verboten hat; ebenso die, die gewollt haben, dass man ihre Satzung fester halte als Gottes Gebot, ja dass man sie

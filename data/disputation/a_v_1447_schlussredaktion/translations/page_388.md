@@ -1,32 +1,9 @@
 # Seite 388
 
-162
-die vier Schlussreime
-und von dem, dass er (Christus) gegeben, jedes Jahr in künfti-
-ger Zeit, alles wie geschehen ist, nach dem Nachtmahl.
-Weil meine Auslegung ist, Johannes am 6. Kapitel:
-und die Worte des Nachtmahls sich so fest
-einander verglichen, so dürfen wir Bestrap kemer
-Glossen nach Inhalt des Mandats von das Luthers
-Wort Gottes. So wir aber eine Glosse hier müssen
-brauchen, würden viele anzunehmen sein, die
-Glossen von Origenes, Cyprian, Hilarius, Hieronymus,
-Ambrosius, In pelti, Christianii, Theophylact. Die
-alle zusammen recht eigentlich halten, dass die
-Worte Johannes am 6. Kapitel auf das Sakrament
-Eucharistie dienen, mitsamt der ganzen chri-
-dess ist min Mynnen
-stenlichen Kirche
-wer en Wort Johannes am 6. Kapitel:
-Ökolampadius
-Sieber Schuemeijter bei den Worten Johannes
-von dem Brot, das uns das Leben gibt, brin-
-gen ihre ganze Einsicht wider das, so huet so gevallu-
-glich als den Worten Johannes angezogt ist
-Man hat mit geredt, darum wie manig veetig,
-klich der Namen des Brots genommen mag werden.
-Wir mochten uith sunst Darneben
-den
-auch anzeigen van den Broten die manigfaltig
-sind worden, van denen ouch Inn dem Cap: stet
-gestoriben, In summa Der her will allein sich
+**Die vierte Schlussrede**
+
+und von dem, das er geben werde, als in der Zukunft, wie es geschehen ist nach dem Nachtmahl. Weil nun diese Worte Joh 6 und die Worte des Nachtmahls einander so sehr gleichen, bedürfen wir nach dem Inhalt des Mandats geradewegs keiner Glosse, sondern nur des lauteren Wortes Gottes. Wenn wir aber hier eine Glosse gebrauchen müssten, wären viel eher die Glossen des Origenes, Cyprian, Hilarius, Hieronymus, Ambrosius, Kyrill, Chrysostomus und Theophylakt anzunehmen, die allesamt einträchtig dafürhalten, dass die Worte Joh 6 sich auf das Sakrament der Eucharistie beziehen, mitsamt der ganzen christlichen Kirche. Dies ist meine Meinung über die Worte Joh 6.
+
+**Oekolampad**
+
+Lieber Schulmeister, bei den Worten des Johannes von dem Brot, das uns das Leben gibt, bringt Ihr ganz und gar nichts vor gegen das, was heute so gewaltig aus den Worten des Johannes angezeigt worden ist. Man hat nicht davon geredet, wie mannigfaltig der Name des Brotes genommen werden kann. Wir könnten Euch sonst daneben auch etwas anzeigen von den Broten, die vermehrt worden sind, von denen auch in dem Kapitel geschrieben steht. In summa: Der Herr will allein sich

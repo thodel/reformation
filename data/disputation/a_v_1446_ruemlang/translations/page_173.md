@@ -1,0 +1,3 @@
+# Seite 173
+
+weil die göttliche Wahrheit stet und fest bei ihr bleibt und sie bei der Wahrheit ist, weil Christus bei ihr ist und sein Geist sie lehrt. Deshalb glaubt und hält sie nur das Gute. Alles aber, was nun gut ist, enthält die Schrift überreichlich. Darum nimmt sie nichts an, was nicht in der Schrift ist. Da er denn selbst bekennt, dass er gegen uns aus der Schrift nichts vermag, womit er alle unsere Schlussreden als der Schrift gemäss und in ihr gegründet bekennt, so sollte er ihnen auch glauben. Denn die wahre christliche Kirche glaubt und hält sie, wie der Geist der Wahrheit sie nichts anderes lehrt noch lehren kann, als was die Schrift enthält.

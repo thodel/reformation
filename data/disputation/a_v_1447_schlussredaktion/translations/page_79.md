@@ -1,28 +1,11 @@
 # Seite 79
 
-**Übersetzung:**
+wird uns klar eine hinterlassene Gewalt angezeigt.
 
-Uns da klar wird gezeigt, ein nachgelassenes
-Urteil/
-Denn nichts gewisseres ist dann
-Das Wort unseres einzigen Nothelfers und Auserwählten
-das da fest steht, welches nicht umgestoßen
-werden kann. Denn Binden und Entbinden oder
-Entledigen, erfordert ja eine Gewalt, so wie
-der Tod das bereitet hat, folgt Is Darnach, dass
-er seinen, lieben Jüngern Petro, die Gewalt
-seines göttlichen Wortes empfohlen und haben
-ihn also gesetzt, zu einem vornehmlichen
-Gewalthaber/ seines göttlichen Wortes und
-Empfehlung.
-D'Gerchtoldus
-Meine fürgeliebten, Christen, die
-Einrede des Pfarrers hat einen kurzen Bescheid.
-Er lässt nach zum ersten, dass Christus
-ein einziges Haupt sei, so bedarf er keines Statthal-
-ters. Denn aber Gewalt im Himmel und
-auf Erden, ist ihm gegeben, Matthäus am letzten
-Kapitel,
-welchem gewiss kein Exe-
-cutur verfallen mag. zum andern hat
-er gezogen. Die Schlüssel binden und ze-
+Denn nichts ist gewisser als das Wort unseres einzigen Gottes und Erlösers, das feststeht und nicht verkehrt werden kann. Denn Binden und Lösen oder Freisprechen erfordert ja eine Gewalt. Da nun Gott das geredet hat, folgt ja daraus, dass er seinem lieben Jünger Petrus die Gewalt seines göttlichen Wortes anvertraut und ihn so zu einem vornehmlichen Gewalthaber seines göttlichen Wortes und Auftrags eingesetzt hat.
+
+**Berchtold**
+
+Fromme, vielgeliebte Christen! Auf die Einrede des Pfarrers gibt es einen kurzen Bescheid. Er gesteht erstens zu, dass Christus ein einziges Haupt ist; so bedarf er keines Statthalters. Denn alle Gewalt im Himmel und auf Erden ist ihm gegeben, Matthäus im letzten Kapitel, und diese Gewalt kann keine Kreatur verwalten.
+
+Zweitens hat er die Schlüssel angeführt, zu binden und zu

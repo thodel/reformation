@@ -1,0 +1,9 @@
+# Seite 210
+
+Grundfeste der Wahrheit sei: Niemand kann verneinen, dass sie auf der Wahrheit des göttlichen Wortes besteht, gegründet und gefestigt ist und nicht auf den Satzungen der Menschen. Und wer uns eine andere Lehre bringt als die Christi, den sollen wir nicht hören, zweite Epistel des Johannes.
+
+Zum Letzten haben die Thessalonicher die Predigt des Paulus angenommen nicht als eine Lehre eines Menschen, sondern als das Wort Gottes selbst. Das war es auch, und der Heilige Geist hat das bezeugt und die Thessalonicher versiegelt. Wo nun ein anderes Glied käme oder auch schon eine Kirche, die uns dasselbe Wort Gottes bringt, wollen wir sie gern hören.
+
+**Beichtvater**
+
+Herr Berchtold gibt in der Antwort auf meine Rede zu, wie es denn wahr ist, dass der Heilige Geist nichts anderes lehre, als was Christus lehrt. Er hat aber damit noch nicht genügend bewiesen, dass der Heilige Geist den Nachkommenden in der heiligen christlichen Kirche nicht etwas verkündet oder eingesprochen habe, das mit ausdrücklichen Worten im Evangelium oder in den Episteln oder in den anderen biblischen Schriften im Einzelnen nicht begriffen sei. Dabei spricht doch der Herr Jesus selbst: «Ich habe euch noch viel zu sagen.» Hätte der Heilige Geist sie nicht mehr gelehrt, als zuvor in der Schrift und im Evangelium begriffen ist, so folgt, dass Christus diese Vorrede, «Ich habe euch noch viel zu sagen» usw., vergebens geredet hätte. Es wäre doch zuvor genügend geschrieben und gesetzt, und es wäre genug, dass man es geschrieben hätte, und die Lehre wäre überflüssig. Dass er aber das befestigt und bestätigt mit dem Spruch Mt im letzten Kapitel, «Lehrt sie alle Dinge, die ich euch geboten habe», das befestigt ihm diese seine Glosse nicht. Denn das bleibt noch stehen: «Ich habe euch noch viel zu sagen» usw.

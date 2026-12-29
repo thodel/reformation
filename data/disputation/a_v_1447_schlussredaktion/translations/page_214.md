@@ -1,70 +1,9 @@
 # Seite 214
 
-**Text:**
-tover
-lussens
-andere
-than
-34
-84
-die erst schlusred
-verheissen vnnd geben, So hatt er wider In die
-klaren wert, Christi, Johannes am xx cap: Den
-die wort sind so klar, mathei xvi cap: Da so
-die verheissung dasselbs istt, anzeigt, wer
-Johannes bx cap: Die lestung, alleen geben
-ist, So streckt sich ouch billich die verheissende
-Demnach so
-onch vff sy all
-ich Im ein gliche red vss der gschrifft hab
-anzöcht Da der her wenigen verheissht
-vnd aber vilen laster, Muß darumb nit
-In aller verschrifft allso sin, Somder hab allein
-em glichnus geben, nach art der ystchrifft
-vnd het des woll niet bedorffen van de
-gegen wurtigen wort sind fur sich selbs, heitter/
-vnnd klar gnug
-Denger,
-Joh Red Darwider midt, das Christus
-allen zwolffboten, den gewallt den schlussvel
-geben hab. Machei xviii tap: oder Johannis
-El cap: Ich nae aber Darwider Das aber
-petro int sin sonderlich verheissung onch da
-geleistet sie, Das bringe by Ick glaub er das
-Christus petro von stund aen geleistet beige Do
-Votre amié
+**Die erste Schlussrede**
 
-**Übersetzung:**
+verheissen und gegeben, so hat er die klaren Worte Christi in Joh 20 gegen sich. Denn die Worte sind so klar: In Mt 16 ist die Verheissung angezeigt, in Joh 20 aber ist die Übergabe allen zuteil geworden. So erstreckt sich billigerweise auch die Verheissung auf sie alle. Sodann habe ich ihm eine gleiche Redeweise aus der Schrift angezeigt, wo der Herr wenigen verheisst und doch vielen gewährt. Es muss darum nicht in der ganzen Schrift so sein; ich habe nur ein Gleichnis gegeben nach Art der Schrift, und es hätte dessen wohl gar nicht bedurft. Denn die vorliegenden Worte sind für sich selbst deutlich und klar genug.
 
-Zauber
-Lüssens
-andere
-als
-34
-84
-die erste Schlussrede
-verheißen und geben, So hat er wieder in die
-klaren Worte Christi, Johannes am 20. Kapitel: Denn
-die Worte sind so klar, Matthäus 16. Kapitel: Da so
-die Verheißung desselben ist, anzeigt, wer
-Johannes 10. Kapitel: Die Leistung, allein gegeben
-ist, so erstreckt sich auch billigerweise die Verheißung
-Demnach so
-auch auf sie alle.
-Ich ihm eine gleiche Rede aus der Schrift habe
-angeführt. Da der Herr wenigen verheißt
-und aber vielen lästert, muss darum nicht
-in aller Schrift also sein, sondern habe allein
-ihm Gleichnis gegeben, nach Art der Geschichtsschrift.
-und hätte dessen wohl nicht bedurft, von den
-gegenwärtigen Worten sind für sich selbst, heiter
-und klar genug.
-Denger,
-Johannes Redet dagegen, dass Christus
-allen zwölf Boten die Gewalt, den Schluss zu fällen
-gegeben habe. Matthäus 18. Kapitel, oder Johannes
-11. Kapitel: Ich wende aber dagegen, dass aber
-Petro und seine sonderliche Verheißung auch da
-geleistet sei. Das bringe ich bei. Ich glaube, dass
-Christus Petro von Stunde an geleistet beige. Do
-Votre amié
+**Zenger**
+
+Ich rede nicht dagegen, dass Christus allen Aposteln die Gewalt der Schlüssel gegeben habe, Mt 18 oder Joh 20. Ich rede aber dagegen, dass Petrus da nicht auch seine besondere Verheissung eingelöst worden sei; das bringt bei! Ich glaube eher, dass Christus sie Petrus sogleich eingelöst habe, als

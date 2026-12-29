@@ -1,20 +1,7 @@
-Seite IIVXX  
+# Seite 72
 
-Die erste  
-folgt daraus, wie zuvor angezeigt wurde, dass die solch gemeine Versammlung im Geist des Herrn versammelt ist,  
-auch hat sie die Schrift von Zeugen zerstört, die ihr geschrieben steht;  
-der geistliche Richter richtet alle Dinge; hier nimmt die Schrift nichts weg.  
-Doch mein Herr Doctor weist weiter an die Worte des Herrn, wo er also sagt:  
-„Welcher die Kirche nicht hört, sei dir wie ein Heiden.“  
-Wie das solch von innerlichen, geistlichen Menschen verstanden werden soll,  
-der, der alle Dinge richtet zum Glauben und zur Liebe,  
-sage ich dazu, dass hier der Herr uns zeigen wollte,  
-einen sichtbaren, klaren Richter, damit wir in Spaltung und Zwiespältigkeit zu Frieden und zu Einheit unseres unbefleckten Rechtsglaubens kommen mögen.  
-Denn der Herr sagt: „Wenn er dich nicht hört, so nimm einen oder zwei zu dir; wenn er dieselben ebenfalls nicht hören will, so spricht die Kirche: Ihr müsst ein sichtbarer, klarer Kirchenrat sein; dann wird man schimpflich hören, was uns der Herr als Richter gesetzt hat, unsichtbar und unkenntlich.“  
-Darum folgt noch heute, dass dieselbe sichtbare Kirche in einem Glauben versammelt ist, im Namen des Herrn, im Handeln des Glaubens zu bewahren und zu sprechen hat.  
+folgt daraus, wie vormals angezeigt worden ist, dass diese allgemeine Versammlung, im Geist des Herrn versammelt, auch zu richten und die Schrift zu beurteilen hat. Denn es steht ja geschrieben: Der Geistliche richtet alle Dinge; hier nimmt die Schrift nichts aus. Dass aber mein Herr Doktor weiter auf die Worte des Herrn eingeht, wo er so sagt: Wer die Kirche nicht hört, sei dir wie ein Heide usw., wie dies vom innerlichen, geistlichen Menschen verstanden werden soll, der da alle Dinge richtet zum Glauben und zur Liebe: Dazu sage ich, dass uns hier der Herr einen äusserlichen, sichtbaren Richter hat anzeigen wollen, damit wir in Streitigkeiten und Entzweiung zu Frieden und zur Einigkeit unseres rechten, unbefleckten Glaubens kommen könnten. Denn der Herr sagt ja: Wenn er dich nicht hört, so nimm einen oder zwei zu dir; wenn er diese auch nicht hören will, so sage es der Kirche. Es muss ja eine äusserliche, sichtbare Kirche sein; denn es wäre ja lächerlich zu hören, dass uns der Herr einen Richter gesetzt hätte, der unsichtbar und unerkennbar ist. Darum folgt noch heutigentags, dass dieselbe sichtbare Kirche, in einem wahren Glauben und im Namen des Herrn versammelt, in Sachen des Glaubens zu urteilen und zu sprechen hat.
 
-Doctor Capito+  
+**Doktor Capito.**
 
-Mein Herr Doctor widerspricht, dass er diesen Spruch, den geistlichen Richter, alle Dinge ausführt, annimmt, wie er zuvor gedacht war; nehmen wir an.  
-Aber daraus sollte folgen, dass er die Schrift ebenfalls zu bewahren meint, die er alle Dinge bewahren will, nicht zu vernachlässigen; die Art der Rede ist, dass er alles bewahrt, so zu bewahren ist.  
-Nun soll die Schrift, wie gewöhnlich im Geist Gottes, sein.
+Dass mein Herr Doktor vorbringt, er lasse diesen Spruch «Der Geistliche richtet alle Dinge» bestehen und nehme ihn an, wie er zuvor gedeutet worden ist, nehmen wir an. Dass aber daraus folgen sollte, dass er die Schrift auch beurteilen könnte, weil er alle Dinge beurteilt, kann nicht folgen. Denn die Art der Rede ist, dass er alles das beurteilt, was zu beurteilen ist. Nun kann die Schrift, die gewiss vom Geist Gottes ist,

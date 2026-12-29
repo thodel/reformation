@@ -1,32 +1,7 @@
 # Seite 277
 
-**Die andere Schlussrede**
-Die von Gott gelernt sind, aus welchem folgt
-der andere Artikel. Ehe [oder bevor] er es so lässt: Die Kirche
-Christi macht nicht Gesetze noch Gebote, sondern Gottes
-Wort. Das soll man erstlich verstehen in den Dingen, die
-unsere ewige Seligkeit betreffen. Übrigens
-reden wir auch hier nicht von Landtagen,
-Landesrechten oder Verordnungen, die Leib und Gut
-betreffen, wo solche nicht wider Gott sind.
-Zum Dritten: wir reden hier von Aussagen,
-die uns eröffnen den göttlichen Willen und die
-göttlichen Gebote, die der reine, bloß natürliche
-Mensch mag erkennen. 1. Korinther 2. Wunder!
-Denn solche Gedanken sind so weit von den
-Gedanken Gottes entfernt, wie Himmel und Erde. Vergleiche
-Hebräer 1, 3: Der Einziggeborene, der da ist im Schoß
-des Vaters (Johannes 1), hat allein uns den
-Weg müssen offenbaren, welchem die Stimme aus der
-Wolke Zeugnis gegeben hat (Matthäus 17):
-"Er ist mein geliebter Sohn, an dem ich ein Wohl-
-gefallen habe; auf ihn sollt ihr hören!", welcher
-Einzige denen verboten hat, dass sie
-sich nicht sollen "Meister" nennen lassen auf Erden,
-auch keinen anderen Meister bekennen als Jesus
-allein (Matthäus 23). Er hat auch denen
-befohlen, dass sie mit nichts anderem predigen
-und lehren sollen, als was er ihnen geboten hat (Matthäus
-ult.), Darum so halten wir, im Hinblick auf
-den anderen Artikel, dass aller Menschen
-Anweisungen, die man "Gebote der Kirche" nennt,
+**Die zweite Schlussrede**
+
+die von Gott gelehrt sind. Daraus folgt nun der zweite Artikel, der so lautet: Die Kirche Christi macht nicht Gesetze noch Gebote ohne Gottes Wort. Das soll man erstens verstehen von den Dingen, die unserer Seele Seligkeit betreffen. Zweitens reden wir hier auch nicht von Stadtsatzungen, Landrechten oder Verordnungen, die Leib und Gut betreffen, wo solche nicht gegen Gott sind. Drittens reden wir hier von Satzungen, die uns den göttlichen Willen und das göttliche Wohlgefallen eröffnen, das kein bloss natürlicher Mensch erkennen kann, 1 Kor 2. Sondern eines solchen Gedanken sind so fern von den Gedanken Gottes wie Himmel und Erde, Jes 55.
+
+Darum hat allein der einzige Sohn, der da im Schoss des Vaters ist, Joh 1, uns den offenbaren müssen; dem hat die Stimme aus der Wolke Zeugnis gegeben, Mt 17: Dies ist mein geliebter Sohn, an dem ich ein Wohlgefallen habe, den sollt ihr hören. Dieser einzige Sohn hat den Seinen verboten, dass sie sich Meister nennen lassen auf Erden und auch einen anderen Meister bekennen als ihn allein, Mt 23. Er hat auch den Seinen befohlen, dass sie nichts anderes predigen und lehren sollen, als was er ihnen geboten hat, Mt im letzten Kapitel. Darum halten wir im nachfolgenden Teil dieses zweiten Artikels dafür, dass alle Menschensatzungen, die man Gebote der Kirche nennt,

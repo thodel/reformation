@@ -1,0 +1,3 @@
+# Seite 633
+
+sein Wohlgefallen hat, Mt 17. Darum soll von uns Gläubigen kein anderer als Fürsprecher angerufen werden als er allein. Nun ist aber gegen so vielfältige helle Schrift unser einziger Seligmacher und Mittler Jesus Christus jetzt lange Zeit beiseitegestellt worden, und ohne allen Grund der Schrift hat man allein vierzehn Nothelfer erdacht, ja bei einem jeden elenden Bildstöcklein hat man Trost und Hilfe gesucht, und die ganze Welt ist voll Abgötterei geworden. Darauf haben Bischöfe und Pfaffen wenig geachtet, ja viel mehr davon aufgerichtet und bestätigt. Darum sind wir veranlasst worden, diese Schlussrede zu predigen, wie ihr sie gehört habt.

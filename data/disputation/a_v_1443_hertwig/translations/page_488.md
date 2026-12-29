@@ -1,0 +1,5 @@
+# Seite 488
+
+zu machen, wird er bei uns sein bis zum Ende der Welt. Und mit diesem Argument wird bewiesen, dass Christus nicht leiblich im Sakrament sein kann, seit er gen Himmel gefahren ist. Dass er aber im Nachtmahl nicht leiblich in dem Brot des Sakraments gewesen sei, haben die Jünger genug gesehen: Er blieb ja leiblich und sichtbar bei ihnen sitzen. So hat er nicht zwei Leiber gehabt, dass der eine im Brot gewesen wäre und der andere das Brot dargereicht hätte. Ebenso hat es die Wahrheit des menschlichen Leibes nicht zulassen können, dass er zugleich ein menschlicher Leib und auch Brot gewesen wäre. Zudem zeigt unser [?] Gegenwurf an, als ob unsere Brüder hielten, dass wir im Nachtmahl etwas anderes essen, als die Jünger gegessen haben.
+
+Dass weiter vorgeworfen ist, Christus sei eins mit dem Vater, also könne er wohl seinen Leib in Kraft der Worte des Nachtmahls uns leiblich im Brot austeilen: Dieser Schluss trifft nicht zu. Denn wiewohl Christus nach der Gottheit mit dem Vater eins ist, so bleibt doch seine Menschheit eine wahre Menschheit, mit der Gottheit unvermischt. Weil nun sein Leib ein wahrer menschlicher Leib ist,

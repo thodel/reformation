@@ -1,31 +1,31 @@
-# Seite 32  
+# Seite 32
 
-Hatte erhalten  
-Christen Jhesen  
-nur  
-bj hept decklh  
-habe das bisher  
-gelen vergehalt  
-U. Eo.  
-apiscopi  
+**Der Propst [Abt] von Erlach**
 
-Der Prälat von Erlach und seiner Ort werden  
-gegriffen  
-und aufgenommen, die verstehen, dass man die  
+Er und sein Konvent wurden gerufen.
 
-So kann erst keinen Beitrag zur Vollendung der Disputation, aber vor den …  
-ge  
-Disputieren,  
+Und die Präsidenten eröffneten, dass man die, die kein Deutsch können, bis zum Ende der Disputation aufsparen wolle, damit sie dann ebenfalls vor den Verordneten disputieren.
 
-Der Abt von Friedensberg ist krank, als er …  
+**Der Abt von Frienisberg**
 
-Der Spital von Gottstatt, er hat … der Prediger … und gab … für Reich und Ehr und will dort sterben  
+Ist krank, wie er vorgibt.
 
-Der Abt von Trub gab den Ärigkell für gerecht und gut.  
+**Der Abt von Gottstatt**
 
-Der Graf von Wyle, wanderte er noch kein guter  
-Christ, kein nach still wider südlichen Ärger …  
-fähren, wehrenden  
+Er habe die Predigt gehört und gebe den Artikel für göttlich und gerecht aus und wolle darauf sterben. Er hat Christus Jesus als das Haupt der Kirche bekannt und dies bisher gelehrt und gehalten.
 
-Probst von Ettiswil, welcher neben von Wagen hatte den …  
-eich apprekent.
+**Der Abt von Trub**
+
+Er gebe den Artikel für gerecht und gut aus.
+
+**Der Propst von Wyle**
+
+Weder er noch irgendein guter Christ könne noch solle gegen diesen Artikel fechten noch reden.
+
+**Propst von Ettiswil**
+
+Welsch.
+
+**Propst von Wangen**
+
+Hat den Artikel auch gutgeheissen.

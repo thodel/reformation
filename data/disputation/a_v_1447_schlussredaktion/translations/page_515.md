@@ -1,29 +1,5 @@
 # Seite 515
 
-Wort ist, durch Bedeuten verdolmetscht Ding.
-Wenn wir sagen, verletzt sei des Wortes Bedeutung,
-so lässt sich doch im Verletzen, das Wort
-denn so wir gleich
-zur Gedächtnis mein
-reden, bedürftig oder ist eine Figur, meinen
-wir doch nichts anderes, mit weder dass es
-ein Widergedächtnis sei und wollen unser
-Wort bedeuten, oder Feuer sein, mit Zeugnissen aus,
-tilgen dann das Wort Christi, tut es
-meinen zu gedenken vermag. Zu dem hat
-sich Ambrosius des Wortes Bedeutung geübt.
-Hieronymus desgleichen, des Wortes repräsentiert.
-Tertullian [hat] Zeichen, Episteln [geschrieben], welches
-wir doch alles fallen lassen, und allein
-anzeigen, dass wir weder meine Meinung wie auch
-wir hervort auf die Bahn bringen etc.
-Im letzten haben auch des Apostels
-Schorn. [gemeint:] Kapitel II: Den Brauch des Nachtmahls
-nicht anders gehalten, weder wir anzeigen. Da
-also statt, sie achteten aber gänzlich auf die
-Lehre der Apostel und der Gemeinde und
-dem Brechen des Brots und dem Gebet.
-Hier sehen wir die Einfältigkeit des Beschreibens
-Lukas, dass er es nicht nennt das Auf-
-teilen des Leibes Christi und Blut Christi,
-sondern das Brechen des Brots und ist
+Wort «ist» durch «bedeuten» übersetzt wird. Dagegen sagen wir: Verletzt sie dieses Wort «bedeuten», so sollen sie sich doch nicht verletzen lassen durch das Wort «zu meinem Gedächtnis». Denn wenn wir auch sagen «bedeutet» oder «ist ein Sinnbild», so meinen wir damit doch nichts anderes, als dass es ein Wiedergedächtnis sei, und wollen unser Wort «bedeuten» oder «Sinnbild sein» nichts weiter austilgen [?] lassen, als das Wort Christi «Tut dies zu meinem Gedenken» vermag. Zudem hat sich Ambrosius des Wortes «bedeuten» bedient, Hieronymus desgleichen des Wortes «representam» [?] (darstellen), Tertullian «figura existendi» [?] (Sinnbild des Seins). Dies alles lassen wir aber fallen und zeigen damit allein an, dass wir weder eine neue Meinung noch neue Worte auf die Bahn bringen.
+
+Zum Letzten haben auch die Apostel, Apg 2, den Brauch des Nachtmahls nicht anders gehalten, als wir anzeigen. Da steht so: «Sie hingen aber gänzlich an der Lehre der Apostel und der Gemeinschaft und dem Brechen des Brotes und dem Gebet.» Hier sehen wir die Einfachheit der Beschreibung des Lukas, dass er es nicht das Austeilen des Leibes Christi und des Blutes Christi nennt, sondern das Brechen des Brotes. Und es ist

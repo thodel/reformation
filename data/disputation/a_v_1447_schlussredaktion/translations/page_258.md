@@ -1,38 +1,13 @@
 # Seite 258
 
-bliebte
-& mir
-nämlich
-vorhin
-in 16
-in einem
-anders herum
-Ims
-noch
-104
-die erste Schlussfolgerung
-Christus geboren worden. In der Zeit, als Lukas
-Desgleichen Esair, Elpe Virgo
-hinzugefügt
-und von demselben sagt
-Concipiet
-Ich, dass Christus nach der Menschheit, mit
-mag genannt werden, ein einziges Haupt. Der
-Christen Leichen Kirchen
-Zeringen
-Ist Argument. Darf Kamer antworten? Ist
-In unserer Verdrehung rede klarlich beantwortet, dass
-Christus uns hier genommen wird für den
-Der wahrer Gott von Ewigkeit her ist, und auch
-In der Zeit mussten werden, und
-Daniel tat
-Meister Ulrich Zwingli, der begehrt von
-mir, dass ich anzeige, um anders Haupt als
-Christus, das Fleiß anders Haupt, das finde
-sich in der ersten Epistel sein Chormthern
-am 11 Kapitel: Da er sagt also, dass Hemd
-der Frauen ist. Der Mann. Wer dasalsompt
-Christi Das ist Gott. Da haben sie ein ander
-Haupt, wer Christum. und darum ist
-Christus im ein sein Haupt der Kirche
-68
+**Die erste Schlussrede**
+
+Christus in der Zeit geboren worden ist, wie Lukas bezeugt, desgleichen Jesaja: Ecce virgo concipiet (Siehe, eine Jungfrau wird empfangen) usw. Und von demselben sage ich, dass Christus nach der Menschheit nicht ein einziges Haupt der christlichen Kirche genannt werden kann.
+
+**Zwingli**
+
+Dieses Argument bedarf keiner Antwort. Es ist in unserer vorigen Rede klar beantwortet, dass Christus von uns hier für den genommen wird, der wahrer Gott von Ewigkeit her ist und auch in der Zeit Mensch geworden ist, usw.
+
+**Daniel Schatt**
+
+Meister Ulrich Zwingli, der begehrt von mir, dass ich ein anderes Haupt als Christus anzeige. Dieses andere Haupt finde ich im ersten Brief an die Korinther, im 11. Kapitel, wo er so sagt: Das Haupt der Frau ist der Mann, aber das Haupt Christi, das ist Gott. Da habt Ihr ein anderes Haupt über Christus. Und darum ist Christus nicht ein einziges Haupt der Kirche.

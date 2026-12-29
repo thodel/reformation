@@ -1,0 +1,7 @@
+# Seite 495
+
+in Unglauben ist, wenn er auch grosse und grössere Werke hat als der, der Glauben hat, der wird verdammt. Denn alles, was nicht aus Glauben ist, ist Sünde oder Unrecht, Röm 14.
+
+[Rand: In spem (auf Hoffnung).]
+
+Als Petrus im Meer gezweifelt hat, hat er nicht daran gezweifelt, dass Christus Jesus der Sohn Gottes wäre, sondern ob das, was er sah, Christus wäre; und das reicht nicht auf die Unvollkommenheit des wesentlichen Glaubens. Was die Rechnung von einem jeden unnützen Wort betrifft, glauben wir den Worten Christi. Aber das Blut Christi wäscht alles das ab, was wir an der Rechnung schuldig geblieben sind. Dass Christus zum Jüngling geredet hat: Willst du vollkommen sein usw., dient uns gar wohl zu unserer Lehre. Denn dieser Jüngling kam zu Christus ohne Glauben und hatte aber viele Werke, doch nur Werke, die ihn an seiner Arglist oder seinem Geiz nicht angriffen. Als nun der Kenner der Herzen sah, dass er von denen war, die all ihren Trost und ihr Vertrauen in den Reichtum [?] gesetzt haben, da rührt er ihm seine innerliche Krankheit an, die er allen Menschen verborgen meinte, und spricht: Willst du vollkommen sein – «etologice» [?], nicht dass etwas vollkommen sei als der einzige Gott, sondern weil der Jüngling meinte, aus seinen Werken auf dem Weg der Vollkommenheit zu sein, was doch nur eine Heuchelei war –, als ob Christus spräche: Du berechnest deine Güte nach deinen Werken und tust

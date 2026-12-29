@@ -1,16 +1,7 @@
-Seite LXXVIII  
-Schlußrede.  
+# Seite 191
 
-Schreibt einen Grund in der Epistel an die Römer, Kapitel 12, Vers 4. Es ist gut, kein Fleisch zu essen und keinen Wein zu trinken, noch etwas anderes, worüber dein Bruder sich ärgert. Das Fasten ist ein Teil verschiedener anderer Übungen, wie viel in der Schrift steht. Ich denke, das ist für kurze Zeit ausreichend; der Spruch des Paulus in der ersten Epistel an die Korinther, Kapitel 7, wo er sagt:  
+Schrift einen Grund Röm 14: «Es ist gut, nicht Fleisch zu essen und nicht Wein zu trinken noch etwas anderes, an dem dein Bruder geärgert wird.» Was das Fasten und etliche andere Übungen betrifft, wiewohl viel in der Schrift ist, so meine ich, um der Kürze willen sei der Spruch des Paulus genug, 2 Kor 6, wo er so spricht: «Wir sollen uns selbst in allen Dingen erzeigen als die Diener Gottes, in viel Geduld, in Trübsal, in Not, in Angst, in Schlägen, in Gefängnissen, in Wachen, in Fasten, in Keuschheit, in Heiligkeit, in Langmut» usw. Ebenso Joel 2 sagt Gott der Herr: «Bekehrt euch zu mir mit eurem ganzen Herzen, in Fasten, in Weinen, in Klagen» usw. Von der Keuschheit, da haben wir 1 Kor 7; da lautet das halbe Kapitel davon, die Keuschheit zu halten. Aus diesen wenigen von vielen angezeigten Texten ist gut zu merken, dass die Satzungen der heiligen Christenheit hinsichtlich der Stücke, die 1 Tim 4 aufgezählt sind, dass etliche, die vom Glauben abtreten usw., mit [?] für teuflische Statuten geachtet werden sollen, da doch die genannten Werke und Übungen in der Schrift gut genannt sind, obschon sie von der heiligen christlichen Kirche um der Ordnung willen vernünftig gesetzt sind, nicht zur Beschwerde der Gehorsamen und der Guten, sondern, wie es gütlich zu achten ist, um des Nutzens und der Förderung zu dem Guten willen aufgesetzt sind. Denn sie weiss wohl, dass der Gerechte nach der Meinung des Paulus nicht unter dem Gesetz ist.
 
-> Wir sollen uns selbst in allen Dingen zeigen als die Diener Gottes, in viel Geduld, in Trübsal, in Not, in Angst, im Streben, im Gefängnis, im Wachen, im Fasten, im Küssen, in Heiligkeit, in Langmut.  
+**Martin Bucer**
 
-(vgl. Joel 2, Vers 1) sagt Gott der Herr:  
-
-> Bekennt euch mir in ganzem Herzen, fastet, weint, klagt.  
-
-(vgl. vom Küssen) Da haben wir 1 Kor 5, wo Luther das halbe Kapitel vom Küssen hält. Aus diesen wenigen, aus vielen angezeigten Texten ist gut zu merken, dass die Satzungen der heiligen Christenheit, die Stücke, die erzählt sind, in der …  
-
-Martinus Butzer  
-
-[​] „Sanctus Paulus“ war geworden, das tüftelnde Lernen, das Spießen von Geboten; so wird kein christliches Gemeinwesen, sondern ein solches niemals.
+Da der heilige Paulus Recht haben wird, dass es teuflische Lehren sind, Speise und [?] zu gebieten, so wird keine christliche Gemeinde solches jemals

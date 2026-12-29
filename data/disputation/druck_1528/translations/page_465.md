@@ -1,13 +1,15 @@
-Seite [CCXXV]
+# Seite 465
 
-**Schlussrede.**  
-Schirmt ohne Gottes Wort. So folgt, was der Pfarrer von Appenzell nicht der Kirche unterwirft, die sich an Gottes Wort hält.
+ohne Gottes Wort beschirmt, so folgt, dass sich der Pfarrer von Appenzell nicht der Kirche unterwirft, die sich an Gottes Wort hält.
 
-**Theobaldus Hüter.**  
-Ich lasse es bleiben, wie zuvor dargelegt.
+**Theobald Huter**
 
-**Die nunende Schlussrede.**  
-Die heilige Ehe ist keinem Stand verboten; in der Schrift, sonst zu vermeiden, ist sie allen Ständen geboten.
+Ich lasse es bleiben, wie zuvor dargetan.
 
-**Berchtoldus Haller.**  
-Die Schlussrede ist so heiter und klar im Wort Gottes, dass sie keinen langen Redebedarf mehr hat. Allen Christen ist zu wissen, dass der ewige Stand von Gott gesetzt ist (Genesis …); darüber darf niemand etwas sagen. Dann die Christus (Matthäus XIX) … Nahezu diejenigen, die für die Ehe ungeeignet sind, also aus mütterlicher Liebe geboren: einige von den Menschen abgeschnitten, einige haben sich selbst abgeschnitten um des Reiches Gottes willen. So folgt unser Hinweis, dass niemand die Ehe verbieten darf. Denn das Wort …
+**Die neunte Schlussrede**
+
+**Die heilige Ehe ist in der Schrift keinem Stand verboten, sondern allen Ständen ist geboten, Hurerei und Unkeuschheit zu vermeiden.**
+
+**Berchtold Haller**
+
+Diese Schlussrede ist so hell und klar in Gottes Wort, dass sie nicht vieler und langer Rede bedarf. Alle Christen sollen wissen, dass der eheliche Stand von Gott eingesetzt ist, Gen 1 und 2, und dass davon niemand ausgenommen wird als die, die Christus, Mt 19, ausnimmt: nämlich die, die zur Ehe untauglich sind, so von Mutterleib geboren, etliche, die von den Menschen verschnitten sind, etliche, die sich selbst verschnitten haben um des Reiches Gottes willen. So folgt notwendig, dass niemandem die Ehe verboten werden kann. Denn das Wort, keusch zu sein und ohne Ehe zu leben, fasst nicht jeder-

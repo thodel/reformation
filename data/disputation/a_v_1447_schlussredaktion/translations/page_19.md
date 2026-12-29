@@ -1,32 +1,5 @@
 # Seite 19
 
-B
-nicht weiß, außer dass
-unser Glaubens und Predigens Rechnung aufzugeben,
-das oder mitsamt allen Denen, so das Evangelium
-bekennen verputten sind, und nach Ordnung aus
-zehn guter Artikel, auch allen Reden, so daraus
-mochten folgen, zu antworten und mit probaltiger
-Schrift zu befahren. Es bietet uns euch
-Der heilige Paulus, dass wir im Zwiespalt, sondern
-vollkommen, eines Sinnes, einerlei Meinung seien
-und dass ein geistlicher der Gabe oder Kunst,
-so ihm Gott verliehen hat, im Stolz nicht aufge-
-blasen (denn Wissen bläht auf) Jemands ver-
-achtet, sondern in christlicher Liebe (Liebe aber
-erbaut.) einer des anderen Bürde trage,
-einer dem anderen dienen. Es tröstet uns
-Noch unser lieber Herr Jesus Christus in
-Dem, da er spricht Matthäus 7, bittet, so werdet
-ihr empfangen, suchet, so werdet ihr finden, klopfet
-an, so wird euch aufgetan. Des ermahne ich
-euch all Auserwählten, Gottes Freunde, dass ihr eure
-Herzen vor Gott, wollen demütigen und mit
-mir bekennen sprechend, Ich armer sündiger
-Mensch und Vater unser, Ave Maria und
-Wir bezeugen auch hiermit, dass wir wider
-kennen Artikel unseres alten christlichen
-Glaubens verzicht haben wollen, der also
-lautet, Ich glaube an Gott Vater und usw.
-Summe
-Monsieur
+über unseren Glauben und unser Predigen Rechenschaft zu geben. Dazu sind wir samt allen denen, die das Evangelium bekennen, erbötig, und auch, nach der Ordnung der aufgezeichneten Artikel auf alle Reden, die daraus folgen könnten, zu antworten und es mit gewaltiger Schrift zu beweisen. Es gebietet uns auch der heilige Paulus, dass wir nicht zänkisch, sondern vollkommen, eines Sinnes, einerlei Meinung seien und dass keiner wegen der Gabe oder Kunst, die ihm Gott verliehen hat, stolz und aufgeblasen (quia scientia inflat – denn das Wissen bläht auf) jemanden verachte, sondern dass in christlicher Liebe (quae sola aedificat – die allein aufbaut) einer des andern Bürde trage, einer dem andern diene. Es tröstet uns auch unser lieber Herr Jesus Christus, indem er spricht, Mt 7: «Bittet, so werdet ihr empfangen; sucht, so werdet ihr finden; klopft an, so wird euch aufgetan.» Deshalb ermahne ich Euch, alle auserwählten Gottesfreunde, dass Ihr Eure Herzen vor Gott demütigen und mit mir bekennen wollt und sprechen: Ich armer sündiger Mensch etc., Vaterunser etc., Ave Maria.
+
+Wir bezeugen auch hiermit, dass wir gegen keinen Artikel unseres alten christlichen Glaubens etwas unternehmen wollen, der so lautet: Ich glaube an Gott Vater etc. Wir

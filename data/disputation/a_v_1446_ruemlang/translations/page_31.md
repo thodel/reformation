@@ -1,27 +1,3 @@
 # Seite 31
 
-Wille, die das Hohe hat über die Glieder  
-des Lebens, das die anderen Glieder wissen und  
-regieren, in den äußeren Werken, zu dem  
-anderen (das die göttliche Schrift anzeigt)  
-(der Thron) auch hat gesetzt einen Statthalter  
-der gemeinen Kirche hier auf Erden, (dessen  
-Gewalt auch im Himmel Kraft hat, von  
-der Hand wir, Jois Primo, da Andrees  
-seinen Bruder Simon zu dem Herrn Jesu für  
-und sprach vor Hand Messe … funden,  
-Da der Herr Jesus Simon ansah, da  
-sprach er: “Clubit Simon ein Sohn …”  
-Du wirst, für hin Herr heißen Cephas, Clas  
-wirn ausgelagert Petrus, Cephas ist griechisch  
-und leitet durch einen … (vgl. Matt. 16.)  
-du bist Petrus und auf den Felsen wird  
-Ich baue nun Kirchen, und die  
-Pforten der Hölle werden dir nicht mögen  
-widerstehen, und der werde ich geben des  
-Schlüssels des Reiches der Himmel, und  
-alles das, was du bist Buch auf Erden, das  
-wird gebunden sein in den Himmeln und  
-was du entbindest auf Erden, das wird  
-angelegt in den Himmel,  
-vendidit purkrecht
+willen, die das Haupt über die Glieder des Leibes hat, dass es die anderen Glieder in den äusseren Werken weist und regiert. Zum zweiten, weil die göttliche Schrift anzeigt, dass Christus auch einen Statthalter der allgemeinen Kirche hier auf Erden gesetzt hat, dessen Gewalt auch im Himmel Kraft hat. Von dem haben wir Joh 1: Als Andreas seinen Bruder Simon zu dem Herrn Jesus führte und sprach: «Wir haben den Messias gefunden», da sprach der Herr Jesus, als er Simon ansah: «Du bist Simon, ein Sohn des Johannes; du wirst hinfort Kephas heissen»; das wird ausgelegt Petrus. Kephas ist griechisch und bedeutet ein Haupt. Ebenso Mt 16: «Du bist Petrus, und auf den Felsen werde ich meine Kirche bauen, und die Pforten der Hölle werden dir nicht widerstehen können, und dir werde ich die Schlüssel des Himmelreichs geben, und alles, was du auf Erden binden wirst, das wird in den Himmeln gebunden sein, und was du auf Erden entbindest, das wird in den Himmeln entbunden.»

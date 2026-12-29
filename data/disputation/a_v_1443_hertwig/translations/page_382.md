@@ -1,0 +1,5 @@
+# Seite 382
+
+in keiner Weise, dass wir den Leib Christi essen und sein Blut trinken; aber das tun wir geistlich durch den Glauben, indem wir glauben, dass wir durch das Leiden Christi mit Gott, dem himmlischen Vater, versöhnt sind, nicht dadurch, dass wir glauben, dass unter dem Brot der Leib Christi wesentlich oder leiblich sei. Dass Herr Benedikt weiter den Spruch Joh 20 anführt, dass der Herr angeblasen und zu ihnen gesprochen habe: «Nehmt hin den Heiligen Geist»: Eines gestehen wir aber nicht, nämlich dass der äusserliche Atem Christi so den Aposteln angeblasen worden sei, dass der Atem wesentlich der Heilige Geist sei. So hat es auch nicht die Meinung, dass in dem Atem den Aposteln der Heilige Geist wesentlich und leiblich zugeführt werde; denn da der Geist Gottes an allen Orten ist, so bedarf dieser Heilige Geist keines Zuführens. Es hat aber der Herr Christus mit dem äusserlichen Zeichen zu verstehen gegeben, wie er ihnen aus seiner göttlichen Kraft den Geist in ihre Herzen gebe. Darum dienen Euch die Gleichnisse in keiner Weise, Eure Art zu reden zu schützen. Wir warten noch auf diesen Beweis von Euch.
+
+**Pfarrer von Sankt Gallen**

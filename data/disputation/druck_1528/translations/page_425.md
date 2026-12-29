@@ -1,10 +1,11 @@
-Seite CCV  
+# Seite 425
 
-**Schlussrede.**  
-Ich habe Gnade in deinen Augen gefunden; wenn es dir gefällt, gewähre mir die Seele, um die ich bitte, und meinem Volk, für das ich ernsthaft bitte. Diese Figur wird hier angezeigt. Hiermit möchte ich die Schlussrede der Heiligen beenden.  
+ich Gnade gefunden habe in deinen Augen und wenn es dir gefällt, so schenke mir die Seele, für die ich bitte, und mein Volk, für das ich ernstlich bitte.» Dieses Vorbild wird angezeigt Est 7. Hiermit will ich die Schlussrede von der Fürbitte der Heiligen beschlossen haben.
 
-**Zwingli**  
-Christus’ Mutter wird nach dem Gesetz verachtet; sie ist nicht zu Gott gemacht und besitzt keine göttliche Kraft, wie es in Jesaja 68 geschrieben steht. Ich will meine Meinung nicht ändern: Wir sehen Johannes am … So fordert die Jungfrau Maria Christus; ihr Mangel am Hochzeitsfest soll Hilfe bringen. Christus spricht zu ihr, doch zu meiner Zeit ist das noch nicht geschehen. In welchen Worten er ihr abschließt, das ist niemandem zu geben; in den Dingen, die Gewalt und Gottheit betreffen, soll man nicht eingreifen. Auch Luzifer wird an … erwähnt. Die Figur Berßabe von Salomon lässt uns nicht eine Figur dessen sehen, die angezeigt wird; besonders ist es eine Anagogik, die nun nicht mehr bewahrt wird, weder durch Schmach noch durch Ruh. Ob dem Gesagten nach …? Die Anagogen werden gebraucht, weil sie in heiligen Worten Gottes Grund haben; sie sind jedoch nicht die Grundlage. Hier soll eine ordentliche Lehre der seligen ewigen Macht Mariens, ihres Weges, gelehrt werden.  
+**Zwingli**
 
-**Theobaldus Hüter**  
-Er ist unser Erlöser, damit wir uns von den Sünden kehren können; das habe ich durch den Propheten Ezechiel am 17. ( xviij ) erfahren. Ich will nicht den Tod des Sünders …
+Dass Christus seine Mutter geehrt hat, wie das Gesetz es verlangt, beweist nicht, dass sie darum zu Gott gemacht oder ihr göttliche Gewalt gegeben sei. Denn es steht geschrieben Jes 42: «Ich werde meine Ehre keinem anderen geben.» Wir sehen Joh 2: Als die Jungfrau Maria von Christus forderte, dass er dem Mangel an der Hochzeit zu Hilfe käme, sprach Christus zu ihr: «Frau, was nimmst du dich meiner an? Meine Zeit ist noch nicht da.» Mit diesen Worten verwehrt er ihr, ihm in den Dingen zu gebieten, die die Gewalt der Gottheit betreffen. Desgleichen hat man auch Lk 2. Dass das Vorbild Batsebas und Salomos ein Vorbild dessen sei, was sie anzeigen, lassen wir nicht gelten. Es ist vielmehr eine Anagoge; diese beweisen nicht mehr, als Geruch und Rauch beim genannten [?] Mahl speisen. Denn das, wozu man die Anagogen gebraucht, soll zuvor in klaren Worten Gottes Grund haben; dann sind sie eine Zierde und nicht der Grund. Wir wollen hiermit die gebührende Ehre der seligen, ewigen Jungfrau Maria in keiner Weise geschmälert haben.
+
+**Theobald Huter**
+
+Der Wille unseres Erlösers ist, dass wir uns von Sünden bekehren etc. Das haben wir durch den Propheten Ez 18: «Ich will nicht den Tod des Sünders, son-

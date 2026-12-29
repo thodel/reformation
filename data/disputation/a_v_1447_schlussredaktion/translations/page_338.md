@@ -1,45 +1,13 @@
 # Seite 338
 
-**Text:**
-Malken
-gleich was
-gefallen
-gern Herren
-zu vorzukommen
-Auf Fred¬
-Etglus
-fünf
-Uhr hat
-welch
-er Pol will
-1 Curg
-dar, das ist
-B6
-141
-Die dritte Oblus streitet
-nichts. 6. Es sei denn, dass ihr werdet essen, und, Item Matthäus:
-16. Ob jemand mir nachfolgen will,
-soll sich selbst verleugnen, sein Kreuz auf sich nehmen,
-und mir also nachfolgen, An die Römer, am 12.
-So dein Feind Hunger hat, so gib ihm. Juni 60. Juni 8,
-So tränke ihn etc.
-Martinus Burger,
-Der antwortshalber, auf drei Sprüche gestern hin-
-gezogen, referiere ich mich auf die Akten, die
-meine Antwort anders haben, dann er sie gegen Grafrot
-hat. Die anderen Sprüche allesamt, dieweil ihr
-nicht bewahren, dass ein anderer Dienst der Seligkeit
-und genug tun sei, dann Christus, so bedurften sie
-der heuier Antwort. Und genug erfließt in der Pro-
-bation dieses Artikels, so Herr Verchtold vorhin ge-
-geben hat, dass wir aber uns, nicht eigenen Leiden er-
-wehren sollen, sondern es geduldig annehmen, was
-uns Gott zusendet, bewahrt auch gnügsam die Sprüche
-von Im Petts angezogen, Matthäus nun 16. Das
-wir uns selbst verleugnen, wir können
-wir je, nach unserem eigenen Willen nicht handeln,
-zu den Kolossern, Um die erwählten Kasteiungen
-von Puulo verworfen, An die Kolosser 2.
-Johannes Buchstab.
-Die Schrift durch mich bisher eingeführt, bei
-derselbigen lasse ich es jedweder bleiben, verleugnen
+**Die dritte Schlussrede**
+
+6: «Es sei denn, dass Ihr essen werdet» etc. Ebenso Mt 16: «Wenn jemand mir nachfolgen will, soll er sich selbst verleugnen, sein Kreuz auf sich nehmen und mir so nachfolgen.» Röm 12: «Wenn dein Feind Hunger hat, so speise ihn; wenn ihn dürstet, so tränke ihn» etc.
+
+**Martin Bucer**
+
+Was die Antwort auf die drei gestern angeführten Sprüche betrifft, berufe ich mich auf die Akten, die meine Antwort anders enthalten, als er sie jetzt wiederholt hat. Die anderen Sprüche allesamt bedürften, weil sie nicht beweisen, dass es ein anderes Verdienst der Seligkeit und eine andere Genugtuung gebe als Christus, keiner Antwort. Sie sind genügend erklärt in dem Beweis dieses Artikels, den Herr Berchtold vorhin gegeben hat. Dass wir uns aber nicht eigenes Leiden erwählen sollen, sondern geduldig annehmen, was uns Gott zusendet, beweist auch genügend der Spruch, den er selbst angeführt hat, Mt 16, dass wir uns selbst verleugnen sollen. Nun können wir ja nicht nach unserem eigenen Willen handeln. An die Kolosser: Dort sind die selbst erwählten Kasteiungen von Paulus verworfen, Kol 2.
+
+**Johannes Buchstab**
+
+Bei der Schrift, die ich bisher angeführt habe, lasse ich es jetzt bleiben. Ich verleugne

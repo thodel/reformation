@@ -1,0 +1,5 @@
+# Seite 140
+
+würden viele Rotten gefunden, nämlich Geistliche und Weltliche, Priester und weltliche Laien, mancherlei Orden, Barfüsser und Prediger und Augustiner, die einander auch neidisch hassten: so meine ich, er weiss es bei sich selbst. Was aber für Freundschaft und Liebe zwischen ihnen selbst sei, das zeigen ihre Schriften an, die sie gegeneinander schreiben, dergleichen doch kein Orden je gegen den anderen geschrieben hat.
+
+Er möchte uns auch gern unterstellen, dass, wenn es verschiedene, geteilte Orden in der Christenheit gibt, diese nicht den einen Christus erkennten, nicht den einen Christus predigten, nicht an den einen Christus glaubten, was doch weit von der Wahrheit ist. Wir geben ihm auch gar nicht zu, dass – auch wenn wir gleich alle miteinander rufen, wie es denn die göttliche Wahrheit ist, dass alle eins im Herrn sind – es darum keine Geistlichen oder Weltlichen, keine Edelleute oder andere Personen gebe. Denn solche Stände und Stellungen in der Christenheit drängen uns ganz und gar nicht von der Einigkeit des Herrn ab.

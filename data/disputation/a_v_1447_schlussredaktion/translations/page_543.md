@@ -1,36 +1,7 @@
 # Seite 543
 
-Fleisch und Blut haben dies nicht geoffenbart, son-
-dern mein Vater, der im Himmel ist.
-Des-
-gleichen auch Paulus 1. Korinther 15, Da
-er sagt: Fleisch und Blut mögen das Reich Gottes nicht
-besitzen. In Römer 8: Die Weisheit
-des Fleisches ist pure Hässlichkeit.
-Auch alles, was du stets und fortwährend in allen deinen Zügen auf
-den Glauben und das Vertrauen legst, sagen wir auch, man soll
-es so tun; wer dabei die Liebe nicht vergisst,
-dass wir zu Zeiten dem Glauben zugeben, dass wir der
-Liebe Gottes Zeugen sein sollen, wie Paulus spricht:
-Hätte ich allen Glauben und die Liebe nicht, wäre es
-mir nichts nütze. Denn so wir einen kostbaren Schatz,
-wahres Fleisch und Blut genießen, sollen wir das
-allewege mit Glauben, Liebe und Hoffnung tun.
-Wie uns Paulus ermahnt, dass wir das wür-
-deglich sollen müssen. Traut uns, wie er zu den
-Korinthern (war), dass, wer unwürdig genießt,
-schuldig am Leib und Blut des Herrn wird. Folget
-wohl daraus, dass da ist, was Fleisch und Blut
-Christi.
-Denn wer es nicht da sähe, das wäre
-sondern schlichtes Brot. Der Apostel Paulus hätte
-wohl gesagt, wer schuldig am Brot und nicht
-am Leib des Herrn ist. Die Glosse. So Meister Ul-
-rich Zwingli über das Wort "würdig" dar-
-legt.
-Denn es nicht
-getan, meine ich mit ausreichend
-bewertet aus Bibliotheks-Schriften, als
-ich hoffe.
-Auch von deren Sprüchen: Er
-ist aufgefahren zum Himmel, sitzt zur Rechten.
+«Fleisch und Blut haben dir das nicht geoffenbart, sondern mein Vater, der im Himmel ist.» Desgleichen auch Paulus, 1 Kor 15, wo er sagt: «Fleisch und Blut können das Reich Gottes nicht besitzen» usw.; Röm 8: «Die Weisheit des Fleisches ist Gott verhasst» usw.
+
+Ferner, da sie stets für und für alle Dinge auf den Glauben und das Vertrauen ziehen, sagen auch wir, man solle es tun, aber dabei die Liebe nicht vergessen, [und] dass wir zuweilen dem Glauben zugeben, was wir der Liebe Gottes zugeben sollen, wie Paulus spricht: «Hätte ich allen Glauben und die Liebe nicht, wäre es mir nichts nütze.» Denn wenn wir den kostbaren Schatz, wahres Fleisch und Blut, geniessen, sollen wir das allezeit mit Glauben, Liebe und Hoffnung tun, wie uns Paulus ermahnt, dass wir das würdig geniessen sollen. Er droht uns, wie er den Korinthern [schreibt]: «Wer das unwürdig geniesst, wird schuldig am Leib und Blut des Herrn.» Daraus folgt wohl, dass da wahres Fleisch und Blut Christi ist. Denn wäre es nicht da, sondern nur gewöhnliches Brot, hätte der Apostel Paulus wohl gesagt: «wird schuldig an dem Brot» und nicht «an dem Leib des Herrn». Die Glosse, die Meister Ulrich Zwingli über das Wörtlein «unwürdig» dargetan hat, nehme ich nicht an, denn sie ist nicht genügend aus biblischer Schrift bewiesen, wie ich hoffe.
+
+Ferner von den Sprüchen «Er ist aufgefahren in den Himmel, sitzt zur Rechten

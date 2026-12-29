@@ -1,15 +1,15 @@
-Seite [IX]
+# Seite 106
 
-Die erste Protestation des Comenthürs steht besonders.
+**Des Komturs Protestation im Besonderen.**
 
-Ich protestiere hiermit, dass meine Herren, die Präsidenten bzw. der Provincial, stillschweigend das Wort ergriffen und das Reden sowie Disputieren unterdrückt haben und ihnen nie erlaubt wurde, frei zu reden und zu disputieren mit den Predigern über deren Artikel – worum wir ebenfalls gebeten haben – zugleich um weitere Erklärung, damit die göttliche Wahrheit hiermehr und deutlicher offenbart werde und nicht länger unterdrückt werde. Dann der Handel und das Spannen – so wie er mit den Predigern von Straßburg verhandelt hat – darüber sind wir nicht Präsidenten.
+Ich protestiere hier, dass meine Herren, die Präsidenten, dem Provinzial kein [?] Stillschweigen auferlegt noch ihm abgeschlagen haben, zu reden und zu disputieren, sondern ihm erlaubt haben, frei zu reden und mit den Prädikanten gegen ihre Artikel zu disputieren, ihn auch gebeten haben, solches zu tun, um besserer Erläuterung willen, damit die göttliche Wahrheit desto mehr und heller eröffnet werde. Ihm ist nichts weiter zu reden abgeschlagen als die Sache und Streit, den er mit den Prädikanten von Strassburg hat, über den wir nicht Präsidenten sind.
 
-Meister Niclaus Briesers  
-Protestation.
+**Meister Niklaus Briefers Protestation.**
 
-Wir haben, Herr Provincial (wie ihr gesprochen), zwei Lokale der Schrift gezeigt. Dabei jedoch viel eingeschoben, das nicht Schrift war, also nur vorgetäuscht, nämlich den Handel, wie er sich mit den Predigern von Straßburg verabredet hat, betreffend dieselben, die Prediger Doctor Capito und Martinus Buzer ebenfalls hergebracht haben, und solchen Handel, wie ein erhabener Rat und die Präsidenten nicht zulassen, in dieser Disputation weiter einzuzeichnen und zu vermischen, sondern allein gehandelt werden soll, was da dient für oder gegen die Schlussreden der Prediger, wie bereits gemeldet ist. Weiter, Herr Provincial, damit ihr nicht missverstanden werdet: Die Meinung eines erhabenen Rates und der Präsidenten über die Würde ist, dass es erlaubt ist zu disputieren mit der Schrift und nicht allein mit der Schrift, die mit höheren und ausgedruckten Worten gegen die Schlussreden der Prediger gerichtet ist, sondern auch mit Schrift, aus welcher Schrift ihr darauf hinweisen und angeben könnt, dass aus derselben Schrift wahrhaftig folgt, dass sie gegen die Schlussrede der Prediger gerichtet ist.
+Ihr habt, Herr Provinzial (wie Ihr gesagt habt), zwei Locos scripturae (Schriftstellen) angezeigt. Aber dabei ist viel hineingezogen worden, quae non fuerunt scripturae, sed facti (was nicht die Schrift, sondern den Tatbestand betraf), nämlich was die Sache betrifft, die sich mit den Prädikanten von Strassburg zugetragen hat. Desgleichen haben auch die Prädikanten, Doktor Capito und Martin Bucer, dies hervorgebracht. Und diese Sache wollen [?] ein ehrsamer Rat und die Präsidenten nicht weiter in diese Disputation hineinziehen und einmischen lassen; sondern es soll allein verhandelt werden, was da für oder gegen die Schlussreden der Prädikanten dient, wie zuvor gemeldet ist.
 
-Capitonis und Buceri  
-Protestation und Bezug.
+Weiter, Herr Provinzial, damit Ihr die Meinung eines ehrsamen Rats und der Präsidenten nicht missversteht: Euer Würden ist erlaubt, mit der Schrift zu disputieren, und nicht allein mit der Schrift, die mit deutlichen und ausdrücklichen Worten gegen die Schlussreden der Prädikanten ist, sondern auch mit Schrift, aus der Ihr darlegen und anzeigen könnt, dass aus ihr wahrhaftig folgt, was gegen die Schlussreden der Prädikanten ist.
 
-Der Provincial beklagt sich, er habe keinen Platz für unsere Rede zu Antworten, die ungeschriebenlich und gegen die Wahrheit gerichtet ist; nun haben wir nichts mehr mit ihm gemeinsam, dann jedoch wieder die beiden ersten Schlussreden an die ganz christlich Handelnden gerichtet.
+**Capitos und Bucers Protestation und Bezeugung.**
+
+Der Provinzial beklagt sich, er habe nicht Platz, auf unsere Rede zu antworten, die unchristlich und gegen die Wahrheit sei. Nun haben wir nichts mit ihm zu tun, ausser sofern er gegen die zwei ersten Schlussreden, auf denen die ganze christliche Sache

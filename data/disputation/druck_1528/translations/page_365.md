@@ -1,14 +1,13 @@
-Seite CLXXV  
-Schlußred. CLXXV  
+# Seite 365
 
-und Brot aufgeopfert – das haben wir nicht zuvor gemeint, sondern er habe es Gott, dem Allmächtigen, zu Lob und zu Ehre aufgeopfert, weil es wörtlich dafür stand. Er ist gesinnt, ein Priester des Höchsten. Nun gehört es einem Priester, zu opfern; hat er nun ein Brot hergebracht, so muss er es, weil er Priester ist, ebenfalls aufgeopfert haben. Dann gibt das wörtliche Wort „Enim“ einen Grund, warum er das Brot hergebracht hat.  
+und Brot aufgeopfert habe, das haben wir vormals nicht gemeint, sondern er habe es Gott dem Allmächtigen zu Lob und zu Ehre aufgeopfert, wegen des Wörtleins, das dabeisteht: Er ist ein Priester des Höchsten gewesen. Nun gehört einem Priester zu, dass er opfere. Hat er nun Wein und Brot hervorgetragen, weil er Priester gewesen ist, so muss er es ja auch geopfert haben. Denn das Wörtlein «enim» gibt die Ursache, warum er es hervorgetragen hat.
 
-Berchtoldus.  
-Alle eure Reden schließen nun nichts gegen uns.  
+**Berchtold**
 
-Uff den xx. Tag Jenners.  
-Gilg Durer  
+All Eure Rede schliesst nichts gegen uns.
 
-Der Gnade unseres Herrn Jesus Christus, sie sei mit uns allen, Amen. So wurde gestern das Brot gebracht, wie es Melchisedech getan hat, und es wurde geopfert, aus demselben Grund, dass er es sagt. Wenn er gesinnt ist, ein Priester Gottes des Höchsten zu sein, ist das offenbar; das Melchisedech muss mit Christus verglichen werden, weil es ein Opfer ist. Es ist jedoch nicht genug, dass man einige Vergleiche zwischen Christus und Melchisedech angestellt hat; er muss mit Christus im Opfer verglichen werden. Das kann nur im Einklang mit der Schrift geschehen. Dann muss das Brot im Opfer verglichen werden; man darf nicht vom Tod sprechen, denn Christus ist mit dem Tod aufgeopfert worden. Man darf Melchisedech nicht hinzufügen; deshalb müssen sie im Opfer verglichen werden, wie gesagt.  
+**Am 20. Tag Januar**
 
-Ee iij
+**Gilg Murer**
+
+Die Gnade unseres Herrn Jesus Christus sei mit uns allen, Amen. Da gestern auf die Bahn gebracht worden ist, wie Melchisedek Wein und Brot hervorgebracht und geopfert habe, wegen des Zusatzes, wo er spricht: «Denn er ist ein Priester Gottes des Höchsten gewesen», so ist offensichtlich beigebracht, dass Melchisedek mit Christus des Opfers halber verglichen werden muss. Denn es ist nicht genug, dass man etliche Vergleichung zwischen Christus und Melchisedek getan hat, sondern er muss mit Christus in dem Opfer verglichen werden. Da kann aus der Schrift nichts anderes angegeben werden als Wein und Brot, und in dem Opfer müssen sie verglichen werden. Denn mit dem Tod kann man es nicht sagen; denn wiewohl Christus mit dem Tod aufgeopfert worden ist, kann man das Melchisedek nicht zulegen. Darum müssen sie im Opfer verglichen werden, wie gesagt ist.

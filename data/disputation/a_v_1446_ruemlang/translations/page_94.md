@@ -1,0 +1,7 @@
+# Seite 94
+
+kein schwereres Ärgernis sein kann, als die Leute vom rechten einzigen Glauben abzuweisen. Das soll sich aber bei uns niemals, bei der Gegenpartei aber vielfältig finden.
+
+Nun zum letzten, woran auch die ganze Sache steht: was durch die Kirche zu verstehen sei, der man nach dem Wort Christi die Fehler und Mängel der irrenden Brüder anzeigen soll. Da ist ihm recht und zutreffend geantwortet worden, dass diese Kirche eine jede Gemeinde und Versammlung der Christen ist, die wohl äusserlich im Fleisch, aber nicht nach dem Fleisch lebt, denn sie hat den Geist Christi. Derselben soll man nun den Bruder anzeigen, der trotz der gesonderten und der bezeugten Warnung von seinem Irrtum nicht hat abstehen wollen, auf dass ihn auch die Gemeinde strafe und verwarne, und wo er sie auch verachte, ihn für einen Heiden halte und für einen, der der Gemeinde Gottes fremd sei, wie denn bei den Juden die Zöllner der Römer gehalten wurden.
+
+Dass aber mein Herr Doktor dagegen argumentiert hat, eine solche einzelne Gemeinde könne irren, darum sei diese Stelle nicht von einzelnen Gemeinden zu verstehen – darin, liebe Christen, wo mein Herr Doktor es nicht glauben wollte, so merkt doch Ihr, dass diese Stelle nach den lauteren Worten unseres Herrn Jesus Christus von einer solchen Gemeinde verstanden werden muss, zu welcher ein jeder Christ alsbald kommen und den, den er gegen sich sündigen sieht, nach vorangehender Warnung angeben könne. Denn klar lautet der Text, wie vorgelesen: Sündigt aber dein Bruder etc.

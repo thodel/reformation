@@ -1,32 +1,13 @@
 # Seite 642
 
-C
-200
-272
-Die vierte Schlussrede.
-Man, bittet den Herren für das Volk, würden sie nicht
-erhört, Dann diese zwei Kreaturen, die möglicherweise
-ziemlich meines mehr Begriffliches gut
-Meister Ulrich Zwingli,
-Hans Wachter
-Lieber Herr, was wollt Ihr aus diesem Spruch erweisen,
-Esajas. Exiio. zu Gott aufrichtet, So schau
-hin vom Himmel herab, und leucht von deiner heiligen
-Wohnung, und herleitet, wo ist dein Eifer und
-Macht, die Menge deiner Herrlichkeit, und die Er-
-barmung, die dich ruch gegen mir erzeigt hat,
-Du bist doch unser Vater, und Abraham weiß
-nichts von uns, und Israel hat uns nicht erkannt,
-Egidius Maurer
-Das wollt Ihr daraus schließen, dass uns, un-
-ser Vater Abraham nicht bekannt hat, und Israel:
-hel, das ist zu verstehen, von der Person, und ob es
-gleich also wäre, dass wir auch mögen zugeben,
-dass die alten Väter, nicht alle Dinge haben gewusst
-von uns Menschen auf Erden, In der Vorhölle,
-viel mehr doch, mögen Die es wissen im Himmel!
-Denn wie Johannes schreibt am heiligen Evan-
-gelio, das ist das ewige Leben, dass ihr dich einzigen
-Gott erkennen, oh ihr meinen Gott erkennen
-im Himmel. Wie wollten ihr nicht, etliche andere
-Dinge erkennen in Christo /
+**Die sechste Schlussrede**
+
+Mond den Herrn für das Volk bäten, würden sie nicht erhört. Denn diese zwei Geschöpfe können zu solchem niemals fähig sein.
+
+**Hans Wächter**
+
+Lieber Herr, was wollt Ihr aus diesem Spruch schliessen? Jesaja spricht in Kapitel 63 zu Gott: «So schau nun vom Himmel herab und sieh von deiner heiligen Wohnung und Herrlichkeit! Wo ist dein Eifer und deine Macht, die Menge deiner Herrlichkeit und dein Erbarmen, das sich hart gegen mich gezeigt hat? Du bist doch unser Vater, und Abraham weiss nichts von uns, und Israel hat uns nicht gekannt.»
+
+**Egidius Murer**
+
+Was wollt Ihr daraus schliessen? Dass uns unser Vater Abraham nicht gekannt hat und Israel, das ist von der Person zu verstehen. Und wenn es auch so wäre, was wir auch zugeben können, dass die alten Väter in der Vorhölle nicht alle Dinge von uns Menschen auf Erden gewusst haben, so können sie es doch viel mehr im Himmel wissen. Denn wie Johannes im heiligen Evangelium schreibt: «Das ist das ewige Leben, dass sie dich als den einzigen Gott erkennen.» Wenn sie nun Gott im Himmel erkennen, wie sollten sie nicht etliche andere Dinge in Christus erkennen?

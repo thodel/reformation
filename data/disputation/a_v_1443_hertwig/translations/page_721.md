@@ -1,0 +1,7 @@
+# Seite 721
+
+sind teure Worte Gottes. An diese wollet euch oft erinnern und euer Amt nicht fahrlässig, liederlich oder ruchlos versehen, auch nicht weinsüchtig, zänkisch und nach schändlichem Gewinn begierig sein, sondern gottesfürchtig, sittsam und lehrhaft; früh und spät mit ernstlichem Gebet der göttlichen Schrift obliegen und die wahre Weisheit und das Verständnis des göttlichen Wortes von Gott erbitten und erwarten, damit ihr als getreue Arbeiter in dem Weingarten des Herrn erfunden werdet.
+
+Denn der Herr spricht, Lk 12: «Wie ein grosses Ding ist es um einen getreuen und umsichtigen Haushalter, den sein Herr über sein Gesinde setzt, dass er ihnen zur rechten Zeit ihre Speise gebe! Selig ist der Knecht, den sein Herr so handelnd findet, wenn er kommt. Wahrlich, ich sage euch: Er wird ihn über alle seine Güter setzen. Wenn aber derselbe Knecht in seinem Herzen sagen wird: Mein Herr verzieht zu kommen, und fängt an, die Knechte und Mägde zu schlagen, auch zu essen und zu trinken und sich vollzusaufen, so wird der Herr dieses Knechtes kommen an dem Tag, an dem er es nicht erwartet, und zu der Stunde, die er nicht weiss, und wird ihn zerschmettern und wird ihm seinen Lohn mit den Ungläubigen geben.»
+
+Hier hört ihr, liebe Brüder und Seelsorger: Ihr seid die, die der Herr über sein Gesinde gesetzt hat, dass ihr ihm die wahre Speise, das göttliche Wort, den Schatz, Neues und Altes, zu seiner Zeit hervortragt. Selig werdet ihr sein, wenn

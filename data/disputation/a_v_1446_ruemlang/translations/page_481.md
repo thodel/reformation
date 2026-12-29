@@ -1,0 +1,7 @@
+# Seite 481
+
+verstorbenen Elisa, der noch nicht selig war, wie unsere Heiligen im Neuen Testament selig sind. Da hatte man einen toten Körper in das Grab Elisas geworfen, und vom Berühren der Gebeine ist er wieder lebendig geworden. Daran kann man wohl merken, dass Gott durch die Verstorbenen Zeichen tut. Hiermit unterwerfe ich mich der allgemeinen christlichen Kirche, mich zu weisen, wo ich dem göttlichen Wort nicht gleichförmig gewesen wäre.
+
+**Zwingli**
+
+Antwort: Dass die auserwählten Seligen Gott gehorsam und mit ihm einhelligen Willens seien, erkennen wir an. Denn wir bitten, dass Gottes Wille geschehe auf Erden wie im Himmel; ohne Zweifel, weil sich im Himmel niemand gegen Gottes Willen setzt. Dass aber damit eingeführt wird, so bitten sie auch für uns, ist nicht recht. Denn wenn wir auch bisher von der Fürbitte Christi haben reden lassen, ist doch dasselbe allein um des guten Verständnisses willen geschehen, nicht dass es damit anders sei [?]; das werden wir jetzt in den Worten 1 Joh 2 hören. Da steht so: Meine Kinder, ich schreibe euch diese Dinge, damit ihr nicht sündigt. Und wenn aber einer sündigte, so haben wir einen Fürsprecher oder Tröster bei dem Vater, Jesus Christus, den Gerechten, und der ist die Versöhnung für unsere Sünde usw. Hier merken wir, dass Christus nicht mit angsterfülltem Flehen oder Niederfallen für uns bittet, wie wir Beten verstehen wollen, sondern dass sein Gebet, einmal erhört (wie Hebr 5 steht: Er ist zur Zeit seines

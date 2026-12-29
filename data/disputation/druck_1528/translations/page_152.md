@@ -1,19 +1,23 @@
-Seite [IIIVXI]  
-Die erste  
-Gewalt ist eine Gewalt, die die Christenheit wirken soll; darum soll niemand widersprechen, er hätte dann eine heftigere klare Schrift dagegen.  
+# Seite 152
 
-Berchtoldus+  
-Sucht ihn hier  
-am 58. und 59. Blatt.  
-Herr Hilgen argumentiert, ist gestern genug erklärt; aber ich bitte ihn, dass er den heiligen Paulus wohl bespräche zu den Römern im 12. Kapitel. Jeder sei untertänig der Oberkeit … und wurde ein solcher Text verlassen.  
+Gewalt ist eine Gewalt gewesen, solange die Christenheit gewährt hat. Darum soll dem niemand widersprechen, er hätte denn deutlichere, klare Schrift dagegen.
 
-Gillg Durer+  
-Paulus zu den Römern. Er nimmt nur … er spricht, alle Gewalt ist von Gott, und dass er nicht allein gemeint hat, die weltliche Gewalt … bezüglich des vorangegangenen Wortes Pauli, so er spricht, ein gleiche Seele soll gehorsam sein den hohen Gewalten; wenn nun eine Gewalt sein soll, die weltliche, so hätte Paulus die Rede nur dürfen.  
+**Berchtold Haller**
 
-Berchtoldus+  
-Sucht ihn hier  
-am 9., 12., 13., 14., 15. und 17. Blatt.  
-Eben für den Christen … die Antwort halb … ich beziehe mich auf die Akten und auf den klaren Text Pauli im 12. Kapitel. Jetzt ordentlich verlassen, darum … die Schrift hat Gewalt … dann spricht Paulus hier von der weltlichen Oberkeit.  
+Herrn Gilgs Argument ist gestern genügend erläutert worden. Aber ich bitte ihn, dass er den heiligen Paulus Röm 13 wohl ansehe: «Jedermann sei der Obrigkeit untertänig» usw. Und es wurde dieser Text verlesen.
 
-Gillg+  
-Das Paulus zu den Römern im 12. Kapitel hat nicht allein über die weltliche Gewalt geredet; das ist offenbar genug.
+[Rand: Siehe hiervor auf dem 58. und 59. Blatt.]
+
+**Gilg Durer**
+
+Paulus im Römerbrief nimmt nichts [?] aus. Er spricht: Alle Gewalt ist von Gott; und dass er nicht allein die weltliche Gewalt gemeint hat, bezeuge ich aus den vorangehenden Worten des Paulus, wo er spricht: «Eine jegliche Seele soll den hohen Gewalten gehorsam sein.» Wenn nun nur eine Gewalt sein soll, die weltliche, so hätte Paulus dieser Rede nicht [?] bedurft.
+
+**Berchtold Haller**
+
+Liebe fromme Christen, wegen der Antwort beziehe ich mich auf die Akten und auf den klaren Text des Paulus im 13. Kapitel, der jetzt ordentlich verlesen worden ist. Dazu tut Ihr der Schrift Gewalt an, denn Paulus redet hier von der weltlichen Obrigkeit.
+
+[Rand: Siehe hiervor auf dem 9., 12., 13., 14., 15. und 17. Blatt.]
+
+**Gilg**
+
+Dass Paulus Röm 13 nicht allein von der weltlichen Gewalt geredet hat, ist offenbar

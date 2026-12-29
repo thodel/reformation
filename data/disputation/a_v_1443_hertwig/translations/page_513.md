@@ -1,0 +1,5 @@
+# Seite 513
+
+**Walter Klarer von Appenzell, Pfarrer zu Hundwil**
+
+Nachdem bei uns zu Appenzell, gleich wie auch an vielen anderen Orten, seit langer Zeit ein grosser Zwiespalt gewesen ist und noch ist wegen der 4. Schlussrede und vieler anderer Artikel mehr, welche 4. Schlussrede vom Sakrament redet, so haben uns unsere Herren und Oberen hierher gesandt um des Friedens und der Einigkeit willen. Ich weiss sehr wohl [?], dass solcher Friede allein aus Gottes Wort kommt. So will ich zuerst Herrn Theobald Huter, Pfarrer zu Appenzell, fragen, ob er des Willens und Sinnes sei, sich hier in diesem christlichen Gespräch bei dem, was er mit göttlichem Wort behaupten und beibringen würde, auch finden zu lassen und sich demselben zu unterziehen. Denn die Ursache dieser Frage ist, dass er vor kurzem, auch nachdem ihm von meinen Herren die Antwort geworden ist, er sei hierher zu dieser Disputation gewählt, sich hat merken lassen und ausdrücklich geredet hat, er wolle zwar hierher gehen nach dem Befehl seiner Herren, doch wolle er nichts annehmen, als was zu Baden disputiert und von vielen Orten angenommen worden sei und was auch die

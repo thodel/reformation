@@ -1,43 +1,7 @@
 # Seite 43
 
-Das Weinen einiger gemeldet  
-und doch auch die Pastelle erlitten, das  
-Christus darum ein Haupt sei, dass Er das Heil  
-sie lieb geben, darum lieber väterlich Christus die  
+das Wörtlein «einzig» nicht genannt wird, so ist es doch durch den Apostel erläutert: dass Christus darum ein Haupt ist, weil er seinem Leib das Heil gibt. Darum, lieber Vater, gebt Christus die Ehre und lasst ihn das Haupt bleiben, es sei denn, dass Ihr mit Schrift vorbringt, dass irgendeinem Geschöpf eine solche Eigenschaft zugegeben werden kann.
 
-Er es sehe dann  
-sich das Ir mit geschaffen  
-H und lassenden  
-das Haupt bleiben, fürbringend, das  
-einiger war zu soliche  
-gegen geschaffen möge  
-zu geben werden.  
-Achtnatte  
+**Beichtvater**
 
-Herrn Bachveld hat mir ein Anwenden  
-gebend die  
-das mir selbst zu verfallen sein soll zu gut das er  
-docker und by  
-gänzlich  
-sag aber  
-sich dagegen in das  
-dagegen, das  
-Christ der Influus seye und das  
-gemeinen  
-gedrüh Läg, der zu  
-christlichen Kirche sei  
-von dem alle Gnade zufließen sei  
-das Hauptstat im allen auf den Menschenlohn  
-das lieb das uns im das Lebens allein zufließen  
-soll es hat euch die Eigenschaft, den Lieb  
-zu regieren in seinen äußeren Werken und Übungen  
-Sie nun Christ sin  
-sichtbare liebliche Gegen‑  
-Zugkeitt welt  
-auf Namen in dem Himmel  
-bedacht in Gut hat euch gehen, das er seinen  
-einigen Lüb, das  
-ist der heilige Christen  
-lichen Kirche, hier  
-auf Erden, setzte einer durch  
-dies er als durch sein Veränderns gesagt Haupt und
+Herr Berchtold hat mir eine Antwort gegeben, die ich mir selbst zu vergeben[?], so viel zugute, dass er danken[?]. Ich sage aber: Ich bin gar nicht dagegen, dass Christus der Einfluss und das gnadenreiche Leben der heiligen allgemeinen christlichen Kirche ist, von dem alle Gnade eingeflossen ist. Das Haupt steht nicht allein deshalb auf dem menschlichen Leib, dass es ihm nur das Leben einflössen soll; es hat auch die Eigenschaft, den Leib in seinen äusseren Werken und Übungen zu regieren. Als nun Christus seine sichtbare leibliche Gegenwart in den Himmel aufnehmen wollte, dünkte es ihn gut, und er hat es auch getan, dass er seinem einzigen Leib, das ist der heiligen christlichen Kirche, hier auf Erden einen setzte, durch den er sie als durch sein verordnetes, gesetztes Haupt und

@@ -1,15 +1,9 @@
-Die erste Schlussrede derselben, gegründet von Berchtoldus, Baller, Prediger, wurde zu Bern eröffnet.  
+# Seite 20
 
-Die heilige Schrift‑Kirche, deren einig‑e Gruppe von Schriften das Wort Gottes verkündet, ist im selben Bekenntnis hochgehalten, das Fundament eines frommen Lebens.  
+**Die erste Schlussrede und die Gründe derselben hat Berchtold Haller, Prädikant zu Bern, eröffnet.**
 
-Und Frieden bei Gott, unser himmlischer Vater, der uns sein Licht und die Wahrheit in unser Herz senden will, damit wir alle geführt werden zu wahrer Erkenntnis unseres edlen Herrn Jesus Christus, des gekreuzigten – Amen.  
+**Die heilige christliche Kirche, deren einziges Haupt Christus ist, ist aus dem Wort Gottes geboren, in demselben bleibt sie und hört nicht die Stimme eines Fremden.**
 
-Fürgeliebte, fromme Christen, die Schlussreden, so in gegenwärtiger Zwietracht von uns berichtet, zu geben, wir sind verpflichtet, von einer feierlichen, lobenden Versammlung.  
+Gnade und Friede von Gott, unserem himmlischen Vater, der wolle uns sein Licht und seine Wahrheit in unsere Herzen senden, damit wir alle eingeführt werden in wahre Erkenntnis unseres edelsten Herrn Jesu Christi, des Gekreuzigten, Amen.
 
-Ist die erste … die heilige christliche Kirche … Solche also überliebe Beiträge haben uns verursacht.  
-
-Sum ersten … das gemeine Volk zu mehr … nicht verachtet … was der Name (Kirche) von … im Trage.  
-
-Sum andern … das sich solcher Unwissenheit des Volkes nicht recht gebraucht … die in macherlichen Kirchen geteilten … und ein allgemeines … dann ein Versammlung … die die Kirchen anzeigt … repräsentiert und …  
-
-…
+Sehr geliebte, fromme Christen, von den Schlussreden, über die wir in gegenwärtiger Zweiung vor einer solchen löblichen Versammlung Bericht und Rechnung zu geben aufgefordert sind, ist die erste: Die heilige christliche Kirche usw. Diese also eurer Liebe vorzutragen, hat uns veranlasst: Zum Ersten, dass das gemeine Volk grösstenteils nicht versteht, was der Name «Kirche» in sich trägt. Zum anderen, dass solche Unwissenheit des Volkes die nicht recht gebraucht haben, welche es in mancherlei Kirchen geteilt haben: jetzt eine allgemeine, dann eine Versammlung, die die Kirche anzeigt, repräsentiert und beweist,

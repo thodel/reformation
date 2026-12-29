@@ -13,7 +13,8 @@ wird nächtlich aus Transkribus aktualisiert (Sync + Vergleichs-Refresh, beide
 seit dem 25. August täglich grün).
 
 **Quellen** — zehn Zeugen der Disputation, alle blätterbar mit Faksimile,
-Transkription und (wo vorhanden) Übersetzung:
+Transkription und (für die Handschriften und den Druck vom März 1528)
+maschineller Übersetzung ins heutige Deutsch:
 - fünf Drucke, alle zur Laufzeit über IIIF von e-rara (nichts gespiegelt):
   Zürich, März 1528 (Froschauer; Basistext) · Zürich, April 1528 · Bern 1608
   (Le Preux, Exemplare UB Bern und ZB Zürich) · Bern 1701 (Hügenet)
@@ -49,7 +50,7 @@ Levenshtein-Distanz bis 5, Stufe «auto» nach Wortlänge; unscharfe Treffer
 beginnen am Wortanfang und sind blau markiert ([js/fuzzy_search.js](js/fuzzy_search.js)).
 
 **Offen** ([Issues](https://github.com/thodel/reformation/issues)):
-Übersetzungen der vier übrigen Handschriften (#61), wöchentlicher
+Übersetzungen der vier späteren Drucke, wöchentlicher
 e-rara-Verfügbarkeitscheck (#62), Zitieren-Schaltfläche (#63), TEI-P5-Export
 (#64, Epic), Entscheidungstabelle zur Normalisierung (#46).
 

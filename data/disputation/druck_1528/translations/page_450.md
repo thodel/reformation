@@ -1,12 +1,11 @@
-Seite [X]  
-Die Sünde ist streng bestraft. Hierfür gibt es keinen Weg, dass der Ort dafür dienen könnte.  
+# Seite 450
 
-Buchstabe.  
-Dieser Glaube ist nicht gegen mich; dann ist es nützlich, schriftlich festzuhalten, dass das wörtliche Gefängnis ein ewiges Gefängnis sei. Dergleichen finden wir auch im Psalm 148, für uns vom Kerker meiner Seele. Und weil keine vollständige Schrift dafür vorgelegt wird, dass das wörtliche Gefängnis ein ewiges Gefängnis sei, wird dieser Text nach meinem Verständnis stets bestehen bleiben.  
+Strafe gestraft. Darum kann die Stelle in keiner Weise dem Fegfeuer dienen.
 
-Ecolampadius  
-Man beschreibe beim Propheten Jesaja, was vorher und nachher geschah, so wird sich wohl erfinden, ob dieser mein Glaube ein Vorbote sei oder nicht: Im Psalm 148 kann man anhand des Titels desselben Psalms wohl erkennen, was David durch den Kerker verstanden hat. Dann hat derselbe Psalm eine solche Überschrift: „Ein verstand David, da er weiß in der Hölle, von welchem er zu vermerken hat, dass David begangen hat, von Saul erledigt zu werden und von seiner Anfechtung, welche Anfechtung er einen Kerker nennt.“  
+**Buchstab**
 
-Also auch, wenn wir diesen Psalm bitten, begehren wir, dass unsere geistlichen Sünden und Anfechtungen erlöst werden. Wo auch der Schuldmeister den Kerker der Verdammten nicht ewig lassen wollte, wurde er in die dunklen Nischen des Jarsal fallen.  
+Diese Glosse ist nichts gegen mich, denn sie enthält nichts aus der Schrift, dass das Wörtlein «carcer» ein ewiges Gefängnis sei. Desgleichen finden wir auch Ps 141: «Führ meine Seele heraus aus dem Kerker.» Und weil keine vollständige Schrift vorgebracht wird, dass das Wörtlein «Kerker» ein ewiges Gefängnis sei, wird dieser Text, wie ich ihn vorgebracht habe, fest bleiben.
 
-Wir haben Matthäus am xvii. von dem, der das hochzeitliche Kleid nicht hatte, das in der Königsherrschaft geworfen wurde, mit gebundenen Händen.
+**Oekolampad**
+
+Man besehe beim Propheten Jesaja, was vorher und nachher geht, so wird sich wohl finden, ob diese meine Glosse eine fremde sei oder nicht. Im Ps 141 kann man aus dem Titel dieses Psalms wohl merken, was David unter dem Kerker verstanden hat; denn dieser Psalm hat folgende Überschrift: «Ein Verstand Davids, als er in der Höhle war.» Daraus ist wohl zu merken, dass David begehrt hat, von Saul befreit zu werden und von seiner Anfechtung, und diese Anfechtung nennt er einen Kerker. Ebenso begehren auch wir, wenn wir diesen Psalm beten, von unseren geistlichen Feinden und Anfechtungen erlöst zu werden. Wenn der Schulmeister auch den Kerker der Verdammten nicht ewig sein lassen wollte, würde er in den Irrtum des Origenes fallen. Wir haben Mt 22 von dem, der das hochzeitliche Kleid nicht hat: Den hat der König geheissen mit gebundenen Händen

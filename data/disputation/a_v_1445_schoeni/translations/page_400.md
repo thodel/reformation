@@ -1,0 +1,5 @@
+# Seite 400
+
+ihm nicht ganz. Wollte Gott, dass sie von jedermann wohl verstanden würden; ohne Zweifel würden sie zur Hinwegnehmung vieler Irrtümer dienen. Aber die Verheissungen des sakramentlichen Brots findet er an diesem Ort nicht. Da er aber nun auf die Einsetzung des Nachtmahls des Herrn kommt: Damit wir desto geschickter und verständlicher reden, so versehe ich mich zum ersten, dass mein lieber Bruder nicht verneinen wird, dass hier das Sakrament des Leibes und Bluts Jesu Christi eingesetzt ist.
+
+So wird es nun nützlich und gut sein, dass der, der den Inhalt dieser Worte erkennen will, sich dermassen hält, wie es sich zu halten gebührt, wo Sakramente sind. Da werden wir eine gemeine Regel finden, von Sakramenten sakramentlich zu reden: dass bei jedem Sakrament zwei Dinge begriffen werden, etwas, das da bedeutet, und etwas, das da bedeutet wird. So bedeutet uns in der Taufe das Wasser die Gnade des Heiligen Geistes und die Wiedergeburt des Lebens. Denn bei allen Sakramenten [gilt], dass uns etliche besondere hohe Geheimnisse und treffliche Lehre

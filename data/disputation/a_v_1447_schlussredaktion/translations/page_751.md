@@ -1,73 +1,9 @@
 # Seite 751
 
-Im Vermögen ist; beschuldigen und verdienen, dem:
-*Im Stande ist; beschuldigen und verdienen, dem:*
+es in ihrem Vermögen steht, zu vergelten und zu verdienen.
 
-Nach, als dann eine große Menge Volks, hier erst
-*Nach, alsdann eine große Menge Volk hier erst...* (unvollständiger Satz)
+Sodann, da eine grosse Menge Volk hier erschienen ist und jemandem vielleicht etwas Ungebühr begegnet sein könnte, wovon doch meine gnädigen Herren kein Wissen haben und was ihnen besonders leid wäre, bitten sie jedermann, solches Ihren Gnaden nicht zu verargen. Denn sofern es ihnen bekannt wäre, würden sie solches nicht ungestraft lassen. Hiermit soll diese Eure ehrenvolle Gegenwart, Euer Disputieren, Antworten, Predigen und Beiwohnen, worüber eine löbliche Stadt Bern aufs Höchste erfreut ist, nimmermehr im Guten vergessen werden. Wir befehlen jedermann der Gnade und dem Frieden Gottes. Versteht das alles besser, als ich geringfügiger Redner es habe dartun können.
 
-Ihnen.  Ja, jemand vielleicht etwas Unzucht begegnet
-*Ihnen. Ja, wenn jemandem vielleicht etwas Unzucht begegnet*
+**Hiermit ist dieses Gespräch beschlossen und vollendet. Sonntag, 26. Januar 1528.**
 
-wäre, diese doch meine gnädigen Herren, die sich wüssten
-*wäre, diese doch meine gnädigen Herren, die sich zu benehmen wüssten*
-
-tragen und insonderheit leid wäre, würden Sie mensch-
-*tragen und denen es insbesondere leid täte, würden Sie menschlich*
-
-lichen, welche solche freie Gnaden nicht verargen,
-*welche solche freie Gnaden nicht verübeln,*
-
-dann so weit es in ihrem Wissen wäre, würden die
-*denn so weit es in ihrem Wissen wäre, würden die*
-
-solches nicht ungestraft lassen, hiermit soll solche
-*solches nicht ungestraft lassen. Hiermit soll solch*
-
-vor ehrlicher Gegenwart disputieren, mit Wissen,
-*vor ehrlicher Gegenwart disputiert werden, mit Wissen,*
-
-predigen und Beiwohnen, dass ein lobliche Stadt Bern
-*predigen und Beisein, dass eine lobliche Stadt Bern*
-
-aufs höchste gefreut, memor mer, zu Gutem ver-
-*aufs höchste gefreut, immer eingedenk, zum Guten ver-*
-
-gessen worden, Bevelchen aller menschlich, der
-*gessen wurde. Befehlen aller menschlich, der*
-
-Gnad und dem Frieden Gottes, versteht es alles, bis
-*Gnade und dem Frieden Gottes. Versteht es alles, bis*
-
-weder ich ihn fürder reduer, habe mögen dartun
-*bis weder ich ihn weiter reduieren (einschränken), habe dartun mögen*
-
-diese, Goschenproch, beschlossen, und vollendet.
-*diese Goschenproch (?), beschlossen, und vollendet.*
-
-Sowag xxvi. January M.D. XXVIII
-*Sowag 26. Januar 1528*
-
-Arommen Christenlichen laste und Zuhörer
-*Frommen christlichen Leute und Zuhörer*
-
-weelene um Gottes Ehr und unseres, auch unseres nächsten
-*welche um Gottes Ehre und unsere, auch unseres Nächsten*
-
-Frommen willen, den Handel dieses Gesprächs mit schrift-
-*Frommen willen, den Handel dieses Gesprächs mit schrift-*
-
-lichen Gemütern, erwägen und gründlich ermessen
-*lichen Gemütern erwägen und gründlich ermessen,*
-
-Uns allen Zorn und aus Antastung jemands Ehren
-*Uns allen Zorn und von Antastung jemandes Ehre*
-
-Inne darbei warnemen, weder Partei ihres Schrift
-*Innen dabei wahrnehmen, weder Partei ihres Schrift*
-
-zum Frühesten hervorgebracht, auch dem heißt
-*zum Frühesten hervorgebracht, auch dem heißt*
-
-Gottes aller gleichförmig Post, die ausgelehnt und erklärt.
-*Gottes allgleichförmiger Post, die ausgelehnt und erklärt.*
+Fromme, christliche Leser und Zuhörer, wollet um Gottes Ehre und um Eures und auch Eures frommen Nächsten willen die Verhandlung dieses Gesprächs mit christlichem Gemüt erwägen und gründlich ermessen, ohne allen Zorn und ohne Antastung von jemandes Ehre, und dabei wahrnehmen, welche Partei die Schrift am getreulichsten vorgebracht und auch dem Geist Gottes am allergleichförmigsten ausgelegt und erklärt hat;

@@ -1,15 +1,19 @@
 # Seite 490
 
-Fromme christliche Leser und Zuhörer, wollt um Gottes Ehre und zu eurem wie auch eures Nächsten Wohl den Inhalt [Handel] dieser Disputation [Gesprächs] mit christlichem Gemüt erwägen und gründlich ermessen, ohne allen Zorn und ohne jemandes Ehre zu verletzen. Erkennt dabei, welche Partei die Heilige Schrift am getreuesten dargelegt und sie dem Geist Gottes am meisten entsprechend ausgelegt und erklärt hat. Urteilt demnach, ob nicht eine christliche, ehrsame Obrigkeit der löblichen Stadt Bern aufgrund der abgehaltenen Disputation die sogenannten Gottesdienste und Zeremonien mit Recht abgeschafft [usgerütet] und gemäß der allgemeinen Reformation christlich gehandelt hat.
-Gott der Allmächtige wolle uns allen seinen Geist geben, damit wir fähig werden, sein heiliges Wort recht zu verstehen, und unser Leben danach ausrichten können. Amen.
+Fromme christliche Leser und Zuhörer, wollt um der Ehre Gottes, Eures eigenen und auch Eures Nächsten Heils [?] willen die Sache dieses Gesprächs mit christlichem Gemüt erwägen und gründlich ermessen, ohne allen Zorn und ohne Antastung der Ehre irgendjemandes, und dabei wahrnehmen, welche Partei die Schrift am getreuesten vorgebracht und sie auch dem Geist Gottes am allergleichförmigsten ausgelegt und erklärt hat. Danach urteilt, ob nicht eine christliche, ehrsame Obrigkeit der löblichen Stadt Bern nach dem geführten Gespräch die vermeintlichen Gottesdienste und Zeremonien zu Recht ausgerottet und laut der allgemeinen Reformation christlich gehandelt habe. Gott der Allmächtige wolle uns allen seinen Geist geben, dass wir des rechten Verständnisses seines heiligen Wortes fähig werden und unser Leben danach richten können, Amen.
 
-Druckfehler.
-Auf dem 77. Blatt, in Zwinglis Rede, steht: „ein Name“, lies: „sein Name wird sein Immanuel“.
-Auf dem 80. Blatt, in der Rede Martin Butzers und danach ebenso in der Rede Theobald Hitters, steht Actorum (Apostelgeschichte) 2, lies stattdessen Actorum 20. Kapitel.
-Auf dem 95. Blatt steht in Buchstabs Rede „Matthäi 6“, lies „im 7. [Kapitel]“.
-Im zweiten Teil, oben auf dem 166. Blatt, steht in der Rede des Pfarrers von Appenzell „all vor“, lies „ein elfter Ort“.
-Auf dem 149. Blatt, in der ersten Zeile, lies: „welches er mit Vergießung etc.“.
-Auf dem 188. Blatt, in der 18. Zeile, steht „im 20. Kapitel“; es soll „Actorum“ dabeistehen. Und auf demselben Blatt steht gleich danach „im ersten [Brief] an Timotheus“; es soll stehen „im zweiten [Brief] an Timotheus“.
+**Errata**
 
-Gedruckt zu Zürich bei Christoffel Froschauer, am 23. Tag des März.
-Im Jahr 1528.
+Auf Blatt 77 in Zwinglis Rede steht «ein Name», lies: «Sein Name wird sein Immanuel».
+
+Auf Blatt 80 Martin Bucers und danach auch gleich in Theobald Huters Rede steht «Apg 2», das soll sein [?] Apg 20.
+
+Auf Blatt 95 steht in Buchstabs Rede «Mt 6», lies: «Mt 7».
+
+Im anderen Teil oben auf Blatt 166 steht «all vor», lies: «[…] Wort», in des Pfarrers Rede von Appenzell.
+
+Auf Blatt 149, in der ersten [?] Linie, lies: «welches er mit Vergiessung» etc.
+
+Auf Blatt 188 [?], in der 18. Zeile, steht «am 20. Kapitel»; «Apostelgeschichte» soll dabeistehen. Und auf demselben Blatt gleich danach steht «in der ersten an Timotheus»; es soll stehen «in der anderen an Timotheus».
+
+**Gedruckt zu Zürich bei Christoph Froschauer, am 23. Tag März, im Jahr 1528.**

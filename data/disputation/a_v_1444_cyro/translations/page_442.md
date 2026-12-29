@@ -1,0 +1,5 @@
+# Seite 442
+
+**Pfarrer**
+
+Ich antworte kurz: Dass die Erinnerung durch äusserliche Dinge geschehe, kann ich nicht verneinen. Dabei aber soll man eigentlich auf die Worte des Geistes merken, die mit sich tragen oder bringen, was sie lauten. Darum kann ich das Wesen bei der äusserlichen Erinnerung nochmals nicht davon scheiden. Dass aber mein Herr Doktor angeführt hat, wir sollten uns bei diesem sakramentlichen Brot (wie er es nennt) der Wohltat Christi erinnern: Ich verstehe, dass das für alle Christgläubigen nicht allein bei diesem Brot (nach seiner Benennung) zu tun sei, sondern ununterbrochen, wie wir täglich und ununterbrochen der Wohltat Christi geniessen. Denn bei allem Essen soll Gott Dank gesagt werden und sollen alle Dinge zu der Ehre Gottes geschehen, 1 Kor 10: «Esst ihr oder trinkt ihr, so sollt ihr es alles zu der Ehre Gottes tun»; auch Kol 3 soll in unseren Worten und Werken Gott Dank gesagt werden. Von den Reden «wesentlich unsichtbar» und «sichtbar unempfindlich» wollen wir es an seinen Ort aufschieben bis auf ihre weitere Erklärung.

@@ -1,0 +1,3 @@
+# Seite 552
+
+in Kraft seines Wortes eine Verwandlung des Brots geschehen ist, nicht in der Gestalt, sondern in der Natur; durch die Allmacht ist es Fleisch geworden, also auch sein Blut. Hier ist wohl zu verstehen, dass die christliche Kirche die Schrift recht versteht. Und zu keinem besseren Verständnis [?] haben wir Joh 6 eine klare Auslegung von Christus, wenn er spricht: «Das Brot, das ich euch geben werde». Der Herr gibt uns ein Verständnis und eine Auslegung, was es sei, und spricht: «Das ist mein Fleisch.» Als ob er spräche: Jenes Brot, was [?], ist jetzt mein Fleisch. Was könnte uns der Herr Jesus Christus Helleres, Deutlicheres und Klareres gesagt haben!

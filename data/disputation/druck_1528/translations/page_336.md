@@ -1,13 +1,11 @@
-**Die vierte**
+# Seite 336
 
-Beiläufig ich meine Rede und antworte dagegen zur Förderung des Handels desgleichen, meiner Mithilfe, abermals dem christlichen Leser.
+befehle ich meine Rede und Antwort dagegen, zur Förderung der Sache, desgleichen auch meine Mitbeteiligten, abermals dem christlichen Leser.
 
-**Butzer.✚**
+**Bucer**
 
 Das tun wir auch.
 
-**Pfarrer von Sant Gallen.✚**
+**Pfarrer von St. Gallen**
 
-Auf den dritten Artikel des Glaubens, nach dem künftig über die Lebenden und die Toten gerichtet werden soll, beziehe ich mich auf den früheren Spruch des Paulus, 1. Korinth, Kapitel 10: Wir sollen das Gedächtnis des Herrn bewahren, bis er kommt und seinen Tod verkündet. Daraus folgt zunächst, dass wir seinen Willen des Leidens mit christlicher Haltung des Abendmahls bis ans Ende der Welt bewahren sollen, indem wir Christus im Selbst das irdische, unsichtbare Weiß …  
-Sondern soll das Wort an diesem Ort, wie auch in der Apostelgeschichte, Kapitel 1, von einer herrlichen, gewaltigen Zukunft und sichtbaren Eröffnung verstanden werden, als ein Richter der Lebenden und Toten. So sagt es Matthäus im letzten Kapitel: „Ich bin bei euch bis ans Ende der Welt.“ Doch die Schrift berichtet: „Ihr Armen habt mich ganz verlassen, ich werde euch jedoch nicht ganz verlassen.“  
-Zunächst also, wie Paulus in 1. Korinth, Kapitel 5, entscheidet: Wenn wir Jesus erkennen, dürfen wir ihn nicht nach dem Fleisch beurteilen. Denn das Fleisch ist nur das äußere, sichtbare Gewand. Deshalb bekennen wir Christus nach dem allgemeinen Glauben, den wir mitbringen, der im Fleisch gelitten hat und uns erlöst.
+Auf den dritten Artikel des Glaubens: Von dannen wird er kommen, zu richten über die Lebenden und die Toten usw. Dazu ist zuvor angeführt der Spruch des Paulus 1 Kor 11, dass wir das Gedächtnis des Herrn halten sollen, bis er kommt, und so seinen Tod verkünden. Daraus ist zu verstehen, dass wir diese seine Wohltat des Leidens mit christlicher Haltung des Nachtmahls bis zum Ende der Welt zu halten mit [?] unterlassen sollen. Denn Christus hat sich selbst die Erde auf unsichtbare Weise nicht versagt. Sondern die Worte an dieser Stelle, wie auch Apg 1, sollen von einer herrlichen, gewaltigen Ankunft und sichtbaren Eröffnung verstanden werden, als eines Richters der Lebendigen und Toten. Denn er sagt doch Mt im letzten Kapitel: Ich bin bei euch bis an das Ende der Welt. Dagegen aber meldet die Schrift: Die Armen habt ihr allezeit bei euch, mich aber werdet ihr nicht allezeit haben. Das ist also so zu verstehen, wie Paulus es entscheidet 2 Kor 5: Und wenn wir Jesus erkennen, tun wir doch solches nicht nach dem Fleisch. Das ist allein von der äusserlichen, sichtbaren Beiwohnung zu verstehen. Denn wir bekennen ja sonst nach gemeinsamem Glauben, dass Christus, unser Mitbruder, im Fleisch gelitten und uns erlöst hat.

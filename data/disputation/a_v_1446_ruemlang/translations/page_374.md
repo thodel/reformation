@@ -1,0 +1,7 @@
+# Seite 374
+
+aus göttlicher Kraft und Wirkung macht, wie etwa die Geschichte von der Austeilung der 5000 [?] Brote unter 5000 Menschen zeigt und das, was übrig geblieben ist, wie er auch […]. Denn wie wir nach der Ordnung Gottes und der Natur mit unseren Augen die Menge der Menschen sehen können, und es ist doch nur ein Auge oder zwei, und wie ein Wort in vielen Ohren gehört wird, so ist es auch hier, wenn wir den betrachten, der solches redet. Und weil es vor der Himmelfahrt geschehen ist, soll das Wort «Er ist aufgefahren» dem nicht entgegenstehen.
+
+**Butzer**
+
+Dass wir die oben aufgezählten Artikel des Glaubens anführen, um damit zu beweisen, dass der Leib Christi nicht leiblich im Brot gegessen werden kann, dazu hat uns auch Paulus 1 Kor 11 Anlass gegeben, wo er eben vom Nachtmahl redet und sagt, dass wir seinen Tod verkündigen, bis er komme. Und er hat täglich [?] gut gewusst, wie er überall sein kann, auch wie er im Nachtmahl gegenwärtig genannt wird. Aber kurz gesagt hat die Sache diesen Sinn: Unter dem Himmel verstehen wir das geistliche, herrliche Wesen der Gottheit, wie wenn wir beten: «Unser Vater im Himmel»; nicht dass die sichtbaren Himmel Gott den Herrn umfassen könnten. Wenn uns nun die Schrift vorhält, dass unser Herr gen Himmel gefahren sei, verstehen wir, dass er der Menschheit nach von uns genommen sei in die unsichtbare Herrlichkeit Gottes, in der er bleiben wird

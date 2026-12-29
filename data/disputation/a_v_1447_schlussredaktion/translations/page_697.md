@@ -1,29 +1,11 @@
 # Seite 697
 
-Die siebte Schlusspredigt.
-Kann das nicht beschreiben, was in hundert oder
-zweihundert Jahren nach ihm beschickt ist.
-Berchtoldus Heller,
-ob er das der Othulmeister hervorbringt, beweist
-die ihm zusagen, das Bestatten und Klagen, so er aus
-dem alten Testament hervorbringt, ist mit lästig
-en, die Ölen damit aus dem Tag dafür zu erlösen.
-Wie aber von unseren Totendiensten vorgegeben wird,
-und er sonderlich bestattet, damit frühen Nachkommen
-in desto steter Gedächtnis wäre, die Verheißung
-den Vätern beschicken, und sind viel mehr be-
-strichen um der Lebendigen Willen, dann um der
-Toten Willen, unser Totendienst aber, ohnemit
-anders, dann Beschwerden der Armen, und Zeugnis
-eines Unglaubens. Wir verfluchen aber hiermit nicht
-ab, dass man einen jeden christlichen Menschentum,
-christlich und ziemig, aus allen Braucht, begrabe.
-Dass er von den Aposteln hervorbringt, sie ha-
-ben die ihm Jahrzeit begangen, darum das Osten der
-Ganzen Welt, harumb hogen sie ihn, das Evangelium
-zu predigen, sagen wir dazu, wo ein Zusager
-wäre, und den Ölen mochte von uns daraus geholf-
-fen werden, außer Zweifel die Apostel, hatten es gelehrt
-und gepredigt, ob sie auch selbst, nicht hatten
-halten mögen, das Widerspiel erfindet sich wer, bei
-dem heiligen Paulus, Prima ad Thessalonicher IV.
+**Die siebte Schlussrede**
+
+Lukas hat nicht beschreiben können, was hundert oder zweihundert Jahre nach ihm geschehen ist.
+
+**Berchtold Haller**
+
+Alles, was der Schulmeister vorbringt, beweist kein Fegefeuer. Das Bestatten und Beklagen, das er aus dem Alten Testament vorbringt, ist nicht geschehen, um die Seelen damit aus dem Fegefeuer zu erlösen, wie es aber von unseren Totendiensten vorgegeben wird. Vielmehr sind sie ehrenvoll bestattet worden, damit ihren Nachkommen die Verheissung, die den Vätern geschehen war, umso beständiger im Gedächtnis bliebe; und es ist viel mehr um der Lebendigen willen geschehen als um der Toten willen. Unsere Totendienste aber sind nichts anderes als Beschwerung der Armen und Zeugnis eines Unglaubens. Wir lehnen aber damit nicht ab, dass man einen jeden Christenmenschen christlich und geziemend, ohne alle Pracht, begräbt.
+
+Dass er von den Aposteln vorbringt, sie hätten keine Jahrzeit begangen, weil sie in der ganzen Welt herumgezogen seien, um das Evangelium zu predigen: Dazu sagen wir: Wenn es ein Fegefeuer gäbe und den Seelen von uns daraus geholfen werden könnte, hätten es die Apostel ohne Zweifel gelehrt und gepredigt, auch wenn sie es selbst nicht hätten halten können. Das Gegenteil findet sich aber beim heiligen Paulus, 1 Thess 4:

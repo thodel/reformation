@@ -1,0 +1,5 @@
+# Seite 121
+
+verstanden werden soll. Es ist darum aber nicht nötig, wenn einer seinen Nächsten beleidigt oder erzürnt, selbst wenn dieser weder ihn noch einen mit ihm anhören wollte, dass deswegen ein allgemeines Konzil versammelt und gehalten werde. Darum bedarf man in kleinen Sachen, die den Glauben nicht heftig oder sonst berühren, weiter keiner anderen Kirche. Aber in hohen Stücken des Glaubens und wo sich halsstarrige Zertrenner der christlichen Einigkeit entzweien und keine einzelne Kirche hören wollen, da ist es nötig, dass die allgemeine christliche Kirche in solchen Sachen und schweren Zeitläufen handle, damit nicht die Einigkeit der christlichen Kirche in viele Sekten und viele Rotten zerteilt und zertrennt werde, wie wir es jetzt leider vor Augen sehen.
+
+Es hat ja Martin Luther seine Wittenberger Kirche überredet, er habe den rechten, wahren Glauben und das Verständnis der Schrift, wie ihm denn alle seine Anhänger fest und kräftig Statt und Glauben geben und ihm anhangen. Es hat Meister Ulrich Zwingli

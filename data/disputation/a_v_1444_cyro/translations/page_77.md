@@ -1,0 +1,5 @@
+# Seite 77
+
+**Berchtold**
+
+Eine kurze Antwort: Die Allmächtigkeit Gottes bekennen wir mit dem Pfarrer, und der Spruch, den er anführt, dass Gott Gnade und Glorie gibt, ist für uns. Denn das ist seine Gnade, dass er uns die Sünden verzeiht und uns solche seine Gnade verkünden lässt durch seine Apostel, die denn Diener seines Wortes sind, wie heute aus Paulus gehört worden ist, 1 Kor 3: Wer ist Paulus, wer ist Apollos? Doch nur Diener dessen, dem ihr geglaubt habt. Der da pflanzt, der da begiesst, ist nichts; Gott aber gibt das Gedeihen. Denn wenn auch der Priester spricht: Ich absolviere oder entbinde dich von deinen Sünden, so wird mir nicht genug geschehen, ich sei denn in meinem Herzen durch den Glauben versichert. Gott ist es, der auftut, und niemand wird schliessen; er schliesst, und niemand tut auf, Jes 22. Darum ist die Gewalt, Sünden zu vergeben, eigentlich allein Gottes; aber die Verkündigung der Vergebung der Sünden an die Gläubigen, die Verkündigung des Vorbehaltens der Sünden an die Ungläubigen, das ist das Amt, die Dienstbarkeit und der Befehl der Apostel, und das Verkünden des Wortes.

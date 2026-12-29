@@ -1,0 +1,5 @@
+# Seite 198
+
+der besonderen Verheissung an Petrus, Mt 16, nicht dienen kann. Denn die Worte und Sprüche sind ungleich. Der eben genannte Spruch Mt 16 lautet so: «Ich werde dir die Schlüssel geben; was du auf Erden bindest, das wird gebunden in den Himmeln, was du entbindest, das wird entbunden in den Himmeln.» Dieser Spruch Joh 20 aber lautet so: «Nehmt hin den Heiligen Geist. Welchen ihr die Sünden erlasst, denen sind sie erlassen, welchen ihr sie behaltet, denen sind sie behalten.»
+
+Und ich bleibe noch heutzutage dabei: Obschon Petrus für alle auf die Frage Christi geantwortet habe, so hat nach dem allem Christus ihm besonders die Gewalt der Schlüssel verheissen. Und wenn mein Herr Berchtold anführt, Christus habe zuweilen mehr besonders verheissen, was er nachher auch anderen gegeben hat, so bringt er dabei aber nicht aus offener Schrift herbei, dass Christus das auch hier getan und die Schlüssel allen verheissen habe. Denn es folgt nicht daraus: Christus hat das an einem anderen Ort getan, darum hat er es auch hier getan. Denn der Text ist hier deutlich, dass er es besonders getan und geredet hat.

@@ -1,36 +1,25 @@
-# Seite 36
+# Seite 36
 
-Bha-  
-Bas  
-Ein hab ich geschrieben  
-erließ die Geschäfte **belken** er **gleb** zu die  
+**Herr Hans**
 
-heilige Christentum‑Kirche, das die hab **ger** **gereygen**  
-durch den Heiligen Geist geregelt. ✳ und hab **khon**  
+Er habe keine Schrift, und er lasse die Schrift stehen. Er glaube an die heilige christliche Kirche, und die habe Gott gewiesen und durch den Heiligen Geist regiert; und er habe keine Schrift, er wolle den Konzilien glauben.
 
-geschrieben Er will den **Cencklys** bleiben  
+**Herr Hans von Murten**
 
-Herr Hans von Murten **apprebat** de  
-Herr **Ingkel**  
-Herr Ulrich den **helffer** **appielirt**.  
-nieder  
+Hiess den ersten Artikel gut.
 
-K. Liechard **appreber**  
+**Herr Ulrich, der Helfer**
 
-Vier zu Predigern, nach dem der **Artigkell**  
+Hiess ihn gut.
 
-also göttlich erleuchtet mir göttlicher **gschrifft**  
-**demas** er im für **sin** Person **gëttlich** und  
-recht hält  
+**Herr Lienhard Mäder**
 
-Lässmeister wie der unter **approbiret** also  
-erkennen den ersten **artigkell** für **sin** Person  
+Hiess ihn gut.
 
-Christlich, habe dasselbe **heupt** allwegen gepredigt,  
-und was **heupt** dar  
-darauf **ehr**  
-mehr gepredigt hab  
+**Prior zu den Predigern**
 
-Er nennt die Oberkeit, **sr** durch **Cristund**  
-das Recht **zer**  
-zerpt geregten würde,
+Nachdem der Artikel so göttlich mit göttlicher Schrift erläutert worden ist, halte er ihn für seine Person für göttlich und recht.
+
+**Lesemeister**
+
+Hiess ihn gut wie der Prior und erkennt den ersten Artikel für seine Person als christlich. Er habe dieses Haupt immer gepredigt; und wo er sonst von einem Haupt gepredigt habe, habe er die Obrigkeit gemeint, die durch Christus, das rechte Haupt, regiert wird.

@@ -1,0 +1,3 @@
+# Seite 88
+
+Häupter, als Christus befohlen hat, Joh 20, zu binden und zu lösen. Dazu bedürfte es der Antwort gar nicht, da der Pfarrer selbst eine gute Erläuterung gegeben hat, dass Christus Petrus die Gewalt des Wortes Gottes anbefohlen und ihn zu einem vornehmlichen Gewalthaber seines göttlichen Wortes gesetzt habe. Das lassen wir ihm von Herzen gern zu. Denn mit dem Wort Gottes werden die Gläubigen, wenn es ihnen verkündet wird, versichert, dass ihnen Gott ihre Sünden durch Christus verziehen hat. Darum ist es Gott allein, der die Sünde verzeiht; die Apostel verkünden die Verzeihung der Sünde und das Behalten als Diener. Darum ist hier keine besondere Gewalt der Statthalterschaft Christi anbefohlen. Darum ist es nötig, andere Schrift zu bringen.

@@ -1,34 +1,9 @@
 # Seite 136
 
-37
-Bistum
-Versammlung
-51
-Die erste Schlussrede.
-Also zweien. Darum an Zweifeln ein jeglicher
-Christ wohl ermessen mag, dass da nichts nützlicher
-und dazu mit Gewissers, denn zu bleiben bei Einig-
-keit der heiligen christlichen Kirchen. Denn je
-Der Geist Gottes ist nicht ein Geist der Zwietracht und
-Zweitracht, er ist der Geist der Einigkeit, ferner,
-weil von der Widerpartei je das Verdrags ist
-worden, dass die Verstrafften soll geurteilt werden,
-so sagt Egarti Bucer: "Es hab heut' mein Herr Doctor
-Wolff ganz Capite in und Schrift geredt, dass den
-Text Jesaja 18 Kapitel red' von der Sünde." Ich hab'
-wiederum gesagt, dass der Doctor Darmus um
-Schrift redete, dass der Text seit von der Sünde.
-Darmus hat ich aber gesagt, dass der Doctor
-redet in Schrift, dass er [die Kirche] verlassen hat, den
-Glauben, und sagt, dieser Teil soll nicht verstanden
-werden vom Glauben.
-Wie wohl sein Bruder ist's
-Martin Bucer und das Recht versagt und nach-
-gelassen hat, denn es folgt je daraus, er
-redt von Sünden. Darmus redt er in und vom
-Glauben oder Nicht-Glauben, denn je der Missglaube
-die höchste oder alleinige Sünde genannt wird, dass
-Da aber man Bucer so hoch und trefflich
-ermahnt hat, dies christliche Kennen aufzusuchen
-zu haben.
-Wer ist die Sünde die Rotten sind?
+**Die erste Schlussrede**
+
+so entzweien? Darum kann ohne Zweifel ein jeglicher Christ wohl ermessen, dass da nichts Nützlicheres und dazu nichts Gewisseres ist, als bei der Einigkeit der heiligen christlichen Kirche zu bleiben. Denn der Geist Gottes ist ja nicht ein Geist der Entzweiung und Zwietracht, er ist der Geist der Einigkeit.
+
+Ferner: Nachdem von der Gegenpartei ja bejaht [?] worden ist, dass die Schrift beurteilt werden soll, so sagt Martin Bucer, es habe heute mein Herr Doktor Wolfgang Capito nicht ohne Schrift geredet, dass der Text Mt 18 von der Sünde rede. Ich habe aber nicht gesagt, dass der Doktor darum ohne Schrift rede, weil der Text von der Sünde spricht. Sondern darum habe ich gesagt, dass der Doktor ohne Schrift rede, weil er den Glauben ausgeschlossen hat und sagt, dieser Text solle nicht vom Glauben verstanden werden, wiewohl sein Bruder Martin Bucer uns das jetzt recht bejaht und zugegeben hat. Denn es folgt ja nicht: Er redet von Sünden, darum redet er nicht vom Glauben oder Missglauben. Denn der Missglaube wird ja die höchste oder alleinige Sünde genannt.
+
+Dass da aber Martin Bucer diese christliche Versammlung so hoch und gewaltig ermahnt hat, ein Aufsehen zu haben, wer denn die seien, die Rottungen,

@@ -1,0 +1,5 @@
+# Seite 307
+
+Es wurde mir auch ein Syllogismus gemacht, dass ein jeder, der gegen den Spruch des Paulus, 1 Tim 4, Speisen verbietet, die Gott zu geniessen erschaffen hat, und ehelich zu werden, derselbe die Lehre der Teufel hat etc. Darauf antworte ich so, um das zu erklären, was gestern geredet worden ist: Wenn man spricht, ein jeder solcher […], der das verbietet, hat die Lehre der Teufel, gebe ich es zu im rechten Verständnis: wer dann in der Meinung ist, Irrtum einzuführen, wie denn Sankt Paulus das von den Ketzereien anzeigt, die sich in künftiger Zeit erheben würden. Dazu gehörten die Manichäer, die die Speisen verboten und meinten, es wäre ein Teil Gottes darin, und dergleichen, wie man etwa davon liest. Wer solches lehrt, lehrt nicht recht.
+
+Weiter: Wenn man spricht «Eure Kirche» und damit die christliche Gemeinde samt ihren Vorstehern anzeigt, die nun so lange für die christliche Kirche gehalten worden ist, so ist es, so Gott will, nicht wahr. Denn wenn dieselbe christliche Kirche auch für etliche Tage oder Zeiten der Bussfertig-

@@ -1,0 +1,5 @@
+# Seite 369
+
+zum zweiten Frucht oder Werk des Glaubens, auch zum dritten mit anhängenden Zeichen. Zur Bestätigung dieser Dinge haben wir Apg 16: Als der Hüter Petrus [?], Paulus und Barnabas fragte: «Ihr Herren, was ist nötig, dass ich tue, damit ich selig werde?», haben sie ihm geantwortet: «Glaube an den Herrn Jesus, so wirst du selig und dein Hausgesinde.» Über solches hinaus ist er getauft worden. Desgleichen Mk, letztes Kapitel: «Wer da glaubt und getauft wird, wird selig.» Daraus will ich schliessen, dass «glauben an ihn» Joh 6 (wie oben angezeigt) die Erteilung der Lehre des Evangeliums in sich fasst.
+
+Sodann wundert es meinen Herrn und Bruder, dass ich die Worte vom leiblichen Essen verstehe. Dazu veranlassen mich die angezeigten, ausdrücklichen Worte mit dem Verstand und der Erklärung der Gelehrten in der Gabe der Weissagung der östlichen und westlichen Kirche, mit denen ich aber laut dem Mandat meiner Herren nicht zu beweisen vornehme. Desgleichen, Christus leiblich gegessen, gebe nicht das ewige Leben:

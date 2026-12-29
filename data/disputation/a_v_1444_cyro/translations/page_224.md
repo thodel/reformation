@@ -1,0 +1,5 @@
+# Seite 224
+
+Schrift gefunden wird: Erstens das ewige Wort, Joh 1: «Im Anfang war das Wort.» Ferner, zum anderen, das geschriebene Wort, wie es das Mandat meiner gnädigen Herren ausweist, das in der Bibel steht; so spricht auch Paulus Röm 15: Alles, was da geschrieben ist, ist uns zur Lehre und Unterweisung geschrieben. Ferner das geredete Wort, wenn einer predigt und den anderen unterweist und lehrt, wie die Apostel und Prädikanten öfters um der Unterweisung und Lehre willen reden, was nicht geschrieben steht. Weiter findet man in der Schrift ein heimlich verkündetes Wort Gottes, von Gott eingesprochen und gelehrt, Ps 84: Ich will hören, was Gott in mir redet; ferner Offb 3: Ich stehe an deiner Tür und klopfe an, spricht Gott; lässt man mich ein, so komme ich hinein und geniesse das Nachtmahl mit demselben. Hiervon spricht auch Paulus im letzten Kapitel des 2. Korintherbriefs: Wollt ihr eine Erfahrung dessen suchen, der in mir redet, Christus?
+
+Nun frage ich meine Herren, die Prädikanten, was ihre Meinung sei in ihrem genannten Artikel, da die Kirche aus dem Wort Gottes geboren werde: aus allen diesen Gottesworten zusammen oder aus einem besonderen?

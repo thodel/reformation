@@ -1,45 +1,9 @@
 # Seite 364
 
-Ich bin &
-Neu aux
-Dann geboren
-in die
-Essener
-Das hat
-Bringung
-rett so in
-nach
-leben
-A
-152
-Der vierte Schlußvers, der
-wird, soll her Pfarrer, also merken, das gleich vor, den
-Worten also statt:
-Ich bin das Brot, das le¬
-bendig, das da vom Himmel hergekommen ist, welcher
-von dem Brot essen wird, der wird ewiglich
-leben. Das man hier verstehe, was Christus
-mit dem Wort Brot gewollt habe, so erklärt
-er sich selbst, mit den nachgenannten Worten,
-ἄρτος δὲ σρὴ ἐχὴ δόρου
-und das Brot aber, das
-ich auch geben wird, sei. In welchen Worten
-man soll vermerken, dass er per Epanaphoram, das
-ist eine Wiederholung, hat wollen zu verstehen geben, was
-er meinen wolle (mit dem Wort Brot). Denn so
-er spricht "und das Brot aber", sehe man wohl, dass
-er wieder hinauf geht, zu dem Brot, von dem
-er vorhin geredet hat und hat den Sinn, samt
-dass ihr aber Cousinsone
-Christus spreche:
-Was das Brot sei, von dem ich euch sage, so
-ist es, dass ich mein Fleisch um das Leben der
-Welt wird in den Tod geben. Es mag auch hier
-mit ein a s'Intethon sin ij er erco dooro domnders
-Diese ganze Perzeption oder Sinn, ist nicht eine Ver-
-heißung, sondern eine Versicherung, was Christus
-verstand. Dadurch, dass er sich selbst das
-lebendige Brot genannt habe
-Pfarrer von St. Gallen
-So will nun Herr Magister Ulrich das
-Diese Worte "Das Brot" soll man verstehen
+**Die vierte Schlussrede**
+
+werde, soll der Herr Pfarrer merken, dass gleich vor den Worten so steht: «Ich bin das Brot, das lebendige, das da vom Himmel hergekommen ist. Wer von dem Brot essen wird, der wird ewig leben.» Damit nun hier verstanden werde, was Christus mit dem Wort «Brot» gewollt hat, erklärt er sich selbst mit den nachfolgenden Worten: κὶ ὁ ἄρτος δὲ ὃν ἐγὼ δώσω: «Und das Brot aber, das ich Euch geben werde» etc. An diesen Wörtlein merkt man hell, dass er «per Epanaphoram», das heisst durch ein Wiederholen, hat zu verstehen geben wollen, was er mit dem Wörtlein «Brot» meinen wolle. Denn wenn er spricht: «und das Brot aber», sieht man wohl, dass er wieder hinaufgeht zu dem Brot, von dem er vorher geredet hat, und es hat den Sinn, wie wenn Christus spräche: «Damit Ihr aber wisst, was das Brot sei, von dem ich Euch sage, so ist es das: Ich werde mein Fleisch um das Leben der Welt in den Tod geben.» Es kann auch hier kein Asyndeton sein, ἣν ἐγὼ δώσω (welche ich geben werde); sondern diese ganze Perikope oder dieser Sinn ist nicht eine Verheissung, sondern eine Auslegung, was Christus darunter verstehe, dass er sich selbst das lebendige Brot genannt habe.
+
+**Pfarrer von St. Gallen**
+
+Mein Herr Meister Ulrich will, dass diese Worte, «Das Brot» etc., verstanden

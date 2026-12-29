@@ -1,32 +1,29 @@
 # Seite 499
 
 **Zwingli**
-Nun frage ich sie, ob zwei neue Testamente sind
-oder nur eins.
-**Pfarrer v.s.g.**
-Antworte ich, es ist allein ein neues Testament.
+
+Nun frage ich sie, ob es zwei neue Testamente gebe oder nur eines.
+
+**Pfarrer von St. Gallen**
+
+Ich antworte: Es ist allein ein neues Testament.
+
 **Zwingli**
-So folgt daraus, kein Trank mag
-das neue Testament sein.
-**Pfarrer v. f. g.**
-Antworte ich, kein Trank vermag das neue Testa-
-ment zu sein,
-Aber das Blut Christi, wie er ge-
-sagt hat, durch das Machen. Das ist mein Blut
-des neuen Testaments und Lukas sagt auch
-In meinem Blut ende
+
+So folgt, dass kein Trank das neue Testament sein kann.
+
+**Pfarrer von St. Gallen**
+
+Ich antworte: Kein Trank vermag das neue Testament zu sein, aber das Blut Christi, wie er durch Matthäus geredet hat: «Das ist mein Blut des neuen Testaments», und Lukas auch sagt: «in meinem Blut» usw.
+
 **Zwingli**
-Das sind ihre eigenen Worte, kein Trank mag
-das neue Testament sein. Das Blut Christi ist ein
-Trank, (wie sie sagen) So muss das Blut Christi
-mit dem neuen Testament sein.
-**Pfarrer v. s. g.**
-Da Fiat processus in infinitio et ex theologus Aristote
-licus bemlich ich sollichs een lesenden In een
-actis zeeckennen
+
+Das sind ihre eigenen Worte: Kein Trank kann das neue Testament sein. Das Blut Christi ist ein Trank (wie sie reden). So kann das Blut Christi nicht das neue Testament sein.
+
+**Pfarrer von St. Gallen**
+
+Ne fiat processus in infinitum et ex theologo Aristotelicus (damit es keinen Fortgang ins Unendliche gebe und aus dem Theologen kein Aristoteliker werde), überlasse ich solches den Lesenden, in den Akten zu erkennen.
+
 **Zwingli**
-So folgt daraus, dass die Worte, dass der Trank ist
-das neue Testament, im Wesentlichen schlichtweg
-und sonder-
-noch wirklich verstanden werden müssen, dass per
-Metonymie, das ist durch eine Nachnahme.
+
+So folgt nun, dass die Worte «Der Trank ist das neue Testament» nicht schlechthin noch wesenhaft verstanden werden dürfen, sondern dass per metonymiam, das heisst durch ein Nachnennen,

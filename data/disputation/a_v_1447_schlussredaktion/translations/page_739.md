@@ -1,31 +1,9 @@
 # Seite 739
 
-lassen, und folgen, als ein gehorsamer, Des Ich mich
-*lassen und folgen, wie ein Gehorsamer, Dessen ich mich*
+unterrichten lassen und folgen als ein Gehorsamer. Das habe ich also öffentlich erklärt, Theobald Huter, Pfarrer zu Appenzell. Amen.
 
-also oftenlich protestiert hab, Theobaldus hüter,
-*so öffentlich protestiert habe, Theobaldus Hüter,*
+**Berchtold Haller**
 
-Pfarrer zu Oppenzell, Meun,
-*Pfarrer zu Appenzell, Meun,*
+Herr Pfarrer, ich bitte Euch, Ihr wollet bei der heiligen christlichen Kirche bleiben, die Christus durch seinen Geist und sein Wort regiert. So werdet Ihr ohne Zweifel keiner unserer Schlussreden widersprechen.
 
-Werchtoldus haller,
-*Werchtoldus Haller,*
-
-Der pfarrer Ich bitt vch, Ir wellen bliben, bij der
-*Der Pfarrer Ich bitte euch, Ihr wollet bleiben, bei der*
-
-herligen christenlichen kilchen, Die Christus
-*heiligen christlichen Kirche, Die Christus*
-
-durch sijnen geist vnd wort regiert, So werden
-*durch seinen Geist und Wort regiert, So werden*
-
-fr. aue zwijfel, de hemer unser Othlus Breden, wi¬
-*Frauen ohne Zweifel, die Hämer unser Othlus Breden wider- *
-
-der spraechenn,
-*sprechen.*
-
-in xxvj tag Janiers
-*am 26. Tag Januar*
+**Am 26. Tag des Januars**

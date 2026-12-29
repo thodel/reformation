@@ -1,0 +1,7 @@
+# Seite 479
+
+Christus spricht zu ihr: Frau, was nimmst du dich meiner an? Meine Zeit ist noch nicht da. Mit diesen Worten schlägt er ihr ab, dass sie ihm in den Dingen gebieten solle, die die Gewalt der Gottheit betreffen. Desgleichen hat man auch Lk 2. Die Figur Batsebas und Salomos lassen wir nicht eine Figur dessen sein, was sie anzeigen, sondern es ist eine Anagoga (Deutung auf Höheres). Denn diese beweisen nicht mehr, als Geschmack und Rauch über dem Aufgetischten einen bei der Mahlzeit speisen. Denn das, wozu die Anagogen gebraucht werden, soll zuvor in klaren Worten Gottes Grund haben, und dann sind sie eine Zierde und nicht der Grund. Wir wollen hierbei die ordentliche Ehre der seligen, ewigen Magd Maria keineswegs geschmälert haben.
+
+**Pfarrer von Appenzell**
+
+Der Wille unseres Erlösers ist, dass wir uns von den Sünden abkehren usw. Das haben wir durch den Propheten Ez 18: Ich will nicht den Tod des Sünders, sondern dass er sich bekehre und lebe. Wenn der Wille Gottes ist, dass wir von Sünden befreit werden, so sind die Seligen nicht gegen den Willen Gottes, sondern in seinem Willen bestätigt. Warum sollten sich denn die Glieder nicht dem Haupt angleichen mit Bitten? Wie wir haben Lk 20 usw.: Sie nehmen nicht Männer und nehmen nicht Frauen und können fortan nicht sterben; sie sind den Engeln gleich und sind Söhne Gottes. Und da nun der Engel dienstbar ist und bittet, so bitten auch die Seligen, da sie den Engeln gleich sind.

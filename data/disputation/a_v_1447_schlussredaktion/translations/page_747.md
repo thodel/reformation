@@ -1,31 +1,5 @@
 # Seite 747
 
-als ob Euer leichtfertige Missachtung unserer Beden-
-ken, nicht zu verantworten sei, wir sollen gern
-leiden, So man uns, um Gottes willen, Rechenschaft gibt, damit
-die Wahrheit damit nicht geschmäht, sondern
-gefestigt wird, Denn was sollen die, die überwunden
-sind in ihren eigenen Gewissen, anders tun, weder
-ihre Ohrenmär [Unsinn], mit weibischem Gerede [Geschwätz] verwerfen
-und hierwiderum, wer ist so unwissend, der nicht merkt,
-so ungebührliche Reden, nicht aus vertrautem, Enn:
-des verflogenen Herzen kommen, Hierum, fromme
-weise Herren und Brüder, Gabe aus der Gott alles Frie-
-dens und Trostes, wahren festen Glauben, standhafte
-in allem guten Zunamen, in einem christlichen
-Leben, samt euren Untertanen und Befohlenen,
-dass ihr, eurer Obrigkeit also nach Gottes Willen bewal-
-tend, dass ihr, samt den euren, und allen Gläubigen
-fröhlich mögen erscheinen, an dem Tag, der allen Gottes-
-freunden tröstlich und fröhlich, aber allen Gottlosen,
-jammerlich und furchtsam sein wird, damit be-
-Ende aber
-welchen wir auch dem Allmächtigen Gott
-eure Weisheit empfehlen, wir alle die, aus einfälti-
-keit geirrt, und doch sich selbst zum höchsten ge-
-nach Gewohn-
-heit Gott und der Zeit versäumt haben,
-licher Güte und Weisheit, mit Ihnen zuschanden
-und unser Vorhaben, zum Besten verstehen und
-aufnehmen, Die Gnade unseres Herrn Jesu Christi,
-sei mit euch zu aller Zeit, Amen.
+(wie Ecks unanständige Herabsetzung) unseres Erachtens nicht zu beantworten sind. Wir sollen es gern leiden, wenn man uns um Gottes willen schmäht, sofern die Wahrheit damit nicht geschmäht, sondern befestigt wird. Denn was sollen die, die in ihrem eigenen Gewissen überwunden sind, anderes tun, als ihren Schmerz mit weibischem Schelten auszuwerfen? Und umgekehrt, wer ist so unklug, dass er nicht merkt, dass so ungebührliche Reden nicht aus vertrauendem, sondern aus verzweifeltem Herzen kommen?
+
+Darum, fromme, weise Herren und Brüder, gebe Euch der Gott alles Friedens und Trostes wahren, festen Glauben, Standhaftigkeit, in allem Guten zuzunehmen in einem christlichen Leben, samt Euren Untertanen und Anbefohlenen, dass Ihr Eure Obrigkeit so nach Gottes Willen verwaltet, dass Ihr samt den Euren und allen Gläubigen fröhlich erscheinen könnt an dem Tag, der allen Gottesfreunden tröstlich und fröhlich, aber allen Gottlosen jämmerlich und furchtbar sein wird. Damit befehlen wir Euch dem allmächtigen Gott. Eurer Weisheit aber empfehlen wir alle, die aus Einfalt geirrt und doch sich selbst aufs Höchste gegenüber Gott und der Zeit versäumt haben, dass Ihr nach gewohnter Güte und Weisheit mit ihnen verfahrt und unser Vorhaben zum Besten versteht und aufnehmt. Die Gnade unseres Herrn Jesus Christus sei mit Euch zu aller Zeit. Amen.

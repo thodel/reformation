@@ -1,0 +1,5 @@
+# Seite 177
+
+man solches zu Recht hätte unterlassen sollen, so ziemt es sich doch nicht, dass ein so löblicher Ort und der vorderste der Eidgenossenschaft ohne Verantwortung gelassen werde. Darauf sage ich, dass die genannten meine Herren durch mich ganz und gar nicht verführt sind und auch nicht mir geglaubt haben. Sondern nachdem sie meine Lehre, die nicht mein, sondern Gottes ist, gleich wie die Israeliten in Beröa, Apg 17, gegen das göttliche Wort gehalten und sie als wahrhaft und göttlich erfunden haben, haben sie nicht mein, sondern Gottes Wort und Meinung angenommen, sind dem ernstlich angehangen, Gott sei Lob, und haben sich, soviel Gott gegeben hat, nach den Sitten und der Ordnung der anfänglichen Kirche reformiert und gestaltet, ungeachtet aller menschlichen Lehre.
+
+Dass ich aber von ihm angeführt werde, als ob ich mich des Geistes der Schrift gerühmt hätte, damit geschieht mir wahrlich ungütlich, und ich berufe mich dafür auf alle meine Schriften und auf die, die meine Predigten gehört haben. Ich bitte hiermit

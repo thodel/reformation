@@ -1,29 +1,5 @@
 # Seite 139
 
-bereit bin, und Dhenis Weges gestanden. Er wusste
-auch niemandes Darbringen. Wohl ist wahr, dass
-in anderen Punkten bei langen Egalitäten
-eigene Personen gilt und etwan ein Konzil
-hinweggetan. Dass das andere Gesetz und
-gemacht hart, dass sie auch guten Fug und
-Recht haben. Denn je jünger Gesetze, den Glauben
-berühren, andere Zeit und andere Eigenschaft
-der Menschen andere Rechte erfordern. Ob
-den dritten Punkt, da hier mein Herr Doktor
-fürgewandt hat, wie das solcher Weltmacher
-am heimlichen Kapitel verstanden soll werden, von einer
-jeglichen einigen Klagen und christlicher Ge-
-meinde und hat das Martinus Bucer
-gebessert und sagt, der Titel dringt uns dazu,
-dass es so von ehedem andern Kirchen
-verstanden mag werden. Denn der Herr
-sagt, so er dich nicht hört, so nimm einen
-oder sieben zu dir. Und so er dieselben nicht
-hören will, so sag's der Kirche. Hieran
-steht Martinus unter, dass das eine einige Kirche
-und in ein gemeines Konzil spreche oder sein
-möge. Denn je nicht allwege möglich
-erwarten, so einer in seiner Nächsten Sünde zu
-verwaltigen.
-Erwarten, eines ganzen Konzils. Sucht man
-Jahrhunderte gar, mochte werden.
+in Abrede und gestehe es keineswegs zu. Er wird es auch nimmermehr beibringen. Wohl ist wahr, dass in anderen Punkten, die Malstätten [?], eigene Personen, Zeit etc. belangen, bisweilen ein Konzil weggetan hat, was das andere gesetzt und gemacht hat. Dazu haben sie auch guten Fug und Recht. Denn in Gesetzen, die den Glauben nicht berühren, erfordern ja andere Zeiten und andere Eigenschaften der Menschen andere Rechte.
+
+Auf den dritten Punkt, wo heute mein Herr Doktor vorgebracht hat, dass dieser Text Mt 18 von einer jeglichen einzelnen Kirche und christlichen Gemeinde verstanden werden soll: Und das hat Martin Luther [?] gebessert und sagt, der Text dränge uns dazu, dass er ja von keiner anderen Kirche verstanden werden könne. Denn der Herr sagt: Wenn er dich nicht hört, so nimm einen oder zwei zu dir, und wenn er diese nicht hören will, so sage es der Kirche. Hieraus schliesst Martin Bucer, dass das eine einzelne Kirche und nicht ein allgemeines Konzil sei oder sein könne. Denn es sei ja nicht allezeit möglich, wenn einer an seinem Nächsten sündigt, ein ganzes allgemeines Konzil abzuwarten, das vielleicht erst in über hundert Jahren zustande kommen könnte.

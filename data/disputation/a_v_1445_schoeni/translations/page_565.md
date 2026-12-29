@@ -1,0 +1,5 @@
+# Seite 565
+
+nicht opfern. Glauben, dass Christus seinen Leib für uns in den Tod gegeben und sein Blut vergossen hat zur Vergebung der Sünden, nicht im Nachtmahl, sondern am Kreuz, heisst nicht opfern. Zum Nachtmahl des Herrn kommen wir, damit wir unseren Glauben bezeugen und uns brüderliche Liebe erbieten als Mitglieder des Leibes Christi; das ist aber nicht opfern. Also findet sich aus den Worten und Taten Christi im Nachtmahl, dass er weder geopfert noch uns zu opfern befohlen hat.
+
+Zum anderen: Der da opfert, soll würdiger sein als das, was er opfert. Denn das Opfer ist um des Opfernden willen angenehm vor dem Angesicht Gottes; Gott hat Abel und seine Gaben angesehen. Da nun die Priester Christus Gott dem Vater für Lebendige und Tote aufopfern wollen, so müssten sie ja besser sein als Christus, obschon sie die Bösesten wären. Hebr 10: «Wir sind geheiligt auf ein Mal durch das Opfer des Leibes Jesu Christi. Und ein jeglicher Priester ist eingesetzt, dass er alle Tage des Gottesdienstes pflege und manches Mal einerlei Opfer tue, welche die Sünde nicht abnehmen können.

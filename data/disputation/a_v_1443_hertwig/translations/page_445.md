@@ -1,0 +1,5 @@
+# Seite 445
+
+den Kelch genommen, hat Dank gesagt und ihn ihnen gegeben und gesprochen: «Trinkt alle davon, das ist mein Blut des neuen Testaments, das für viele vergossen wird zur Verzeihung der Sünde.» Bei diesen Worten glauben wir, dass mit ausgeteilt sei, was die Worte anzeigen, und dass es wesenhaft sei, wie es der Herr geheissen hat. Denn wie das Blut Christi ausgegossen worden ist zur Verzeihung der Sünde, so ist auch das, was sie getrunken haben, das Blut des neuen Testaments geheissen worden.
+
+In gleicher Weise, Mose und Christus zu vergleichen, haben wir Ex 24: Da hat er das Buch des Bundes genommen und hat es vor den Ohren des Volkes gelesen. Die haben gesagt: «Alle Dinge, die der Herr geredet hat, wollen wir tun und werden gehorsam.» Da hat er das Blut genommen und auf das Volk gesprengt und gesagt: «Das ist das Blut des Bundes, den Gott mit euch getroffen hat», über alle diese Worte. Aus alledem, damit aber die Figur dem gleich sei, was sie bedeutet hat: Wie da wesenhaft Blut gewesen ist, in derselben Art hat Christus im Licht und in der Wahrheit geredet: «Das ist mein Blut.» Deshalb (sind sie), wie die Worte lauten, aus Allmacht und

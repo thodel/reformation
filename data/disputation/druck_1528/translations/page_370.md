@@ -1,19 +1,21 @@
-Seite LXXIIII  
-Die fünfte  
+# Seite 370
 
-Meyster Vlrich Zwingli.  
-Wir lassen uns die Erklärung vortragen und die Gründe der Schrift angezeigt.  
+**Meister Ulrich Zwingli**
 
-Gilg Durer.  
-Als Meyster Vlrich uns geantwortet hat zu dem Spruch/Proverbium ix: Er sagt nicht für uns und gibt eine Auslegung ohne Schrift; werden wir jemand nicht glauben, dann ist es klar, nacheinander begriffen: Die Weisheit hat ihr Opfer aufgeopfert und hat den Wein vermischt. In keinem anderen Opfer wird die Vermischung des Weins beschrieben; nur in der Messe muss die Messe ein Opfer sein.  
+Wir verlassen uns auf die zuvor gehörte Erklärung und die angezeigten Gründe der Schrift.
 
-Zwingli.  
-Wir haben keinen anderen Verstand; Proverbium ix ist angezeigt, dann wie der Buchstabe selbst leuchtet und der Sinn vermag, und ebenso am selben Ort, also musste verstanden werden, wie sie es dargelegt haben, das jedoch nicht ist; so steht also: Die Weisheit hat ihr Opfer aufgeopfert und nicht: Die Weisheit hat Wein und Brot aufgeopfert. Lassen wir es beim rechten Verstand der Schrift bleiben.  
+**Gilg Murer**
 
-Gilg Durer.  
-Ich bleibe bei meinem vorherigen Verstand, wie geantwortet ist; dieser ist auch bestätigt durch das heilige Cyprian, und dadurch lasse ich es bleiben.  
+Dass Meister Ulrich uns auf den Spruch Spr 9 geantwortet hat, er sei nicht für uns, und eine Auslegung ohne Schrift gibt, darin werden wir ihm nicht glauben. Denn es steht klar nacheinander begriffen: «Die Weisheit hat ihre Opfer aufgeopfert und hat den Wein vermischt» usw. In keinem anderen Opfer geschieht die Vermischung des Weins als allein in der Messe; darum muss die Messe ein Opfer sein.
 
-Meyster Vlrich Zwingli.  
-Ihr tut dem Cyprian Unrecht.  
+**Zwingli**
 
-Buchstabe
+Wir haben kein anderes Verständnis zu Spr 9 angezeigt, als wie der Buchstabe selbst lautet und der Sinn hergibt. Und wenn auch diese Stelle so verstanden werden müsste, wie sie es vorgeben, was doch nicht ist, so steht es so: Die Weisheit hat ihre Opfer aufgeopfert, und nicht: Die Weisheit hat Wein und Brot aufgeopfert. Lasst es bei rechtem Verständnis der Schrift bleiben.
+
+**Gilg Murer**
+
+Ich bleibe bei meinem vorigen Verständnis, wie geantwortet ist. Dieses ist auch bestätigt durch den heiligen Cyprian, und dabei lasse ich es bleiben.
+
+**Meister Ulrich Zwingli**
+
+Ihr tut dem Cyprian Unrecht.
