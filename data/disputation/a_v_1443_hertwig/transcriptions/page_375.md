@@ -1,6 +1,6 @@
 # Seite 375
 
-vnn Paulo / wollich das nachtmal
+vnn Pauͧͧlo / wollich das nachtmal
 genuͦgsamcklich erklaͤren /
 Doctor Ecolampadius /
 Der Spann diser Sach / wil fast darIn
@@ -25,6 +25,6 @@ andre ouch / dann uns sollich
 Sacramentlich brott / unns bedutte den
 lyb Cristi So wurd ein solches
 dem glouben ze wider sin /
-dann unnser gloub halt Inn /
+dann unnser glouͧb halt Inn /
 das der Sun gottes / die moͤntschli //
-che natur ansich genommen hab
+che natur an sich genommen hab

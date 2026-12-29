@@ -7,7 +7,7 @@ verglychung des Altten Testaments
 In niessung des Laͤmlis
 vorangezoͤigt / vnn Jetz In sinen
 wortten sol es / (Alls Ich acht)
-den gloubigen / zuͦ andrer uß /
+den glouͦbigen / zuͦ andrer uß /
 legung nitt bekummren / dann der
 es redt / dem gewalt geben / In
 Himmell vnn uff erden Matthei
@@ -28,8 +28,8 @@ mischung / hat er vil ubernatur //
 lichs gethan / Alls da Ist die
 Erklaͤrung uff dem berg Matthei
 am xvij / Ouch das er sinen
-Vygenden entgieng Enmitten uss
-Iren haͤnden Luce / 4o / Uff
+Vienden  entgieng Enmitten uss
+Iren haͤnden Luce / 4 ten / Uff
 den anzug mins Herrn / doctors / von
 annaͤmung des brots In sin natur
 Sag Ich nitt / das das brott / zuͦ goͤttli /

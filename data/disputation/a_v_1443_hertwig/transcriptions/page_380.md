@@ -1,13 +1,13 @@
 # Seite 380
 
-Darumm wir noch staͤttigs wider die 4o Con //
+Darumm wir noch staͤttigs wider die 4 ͦCon //
 clusion beliben by den wortten das
 Ist min lyb / uber den wortten / wellen
 wir nitt zanken / allein das der sinn
 da belibe / das es nit ein figurlich brott
 sye oder beduͤttlich / das wir Im abent //
 mal essen / Sunders der lyb Cristi /
-unnd das bluͦtt Cristi / Souil Jetzmal /
+unnd das bluͦtt Cristi / Sovil Jetzmal /
 Ecolampadius
 Wir suͦchen ouch dehein wortgezanck /
 begeren aber / den naturlichen verstand
@@ -25,6 +25,6 @@ das wasser / So man verstan wil / dar //
 durch Im Schwumm sye das wasser /
 Allso ouch / so sind es froͤmbd wyß zuͦ //
 reden / So man spricht der Baͤcher Ist
-ryffwyn / So erfindt sich Ir claͤrlich
+ryff wyn / So erfindt sich Ir claͤrlich
 das der baͤcher In sinem waͤsen
 Silbrin / oder uss einer andern matery

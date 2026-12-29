@@ -7,10 +7,10 @@ lich wuͤrdt brott sin / uss krafft des
 worts waͤsenlich / So wuͤrdt das ouch
 daruß volgen / das Cristus / vnn
 allso gott / haͤtte das brott In sin
-natur genommen / Woͤlchs Cristanlich
+natur genommen / Woͤlchs Cristenlich
 oren / Schuͦchen zuͦhoͤren / Vnnd allso
 wuͤrdt diser sin usßlegung / nitt ge /
-maͤss sin Cristanlichem gelouben /
+maͤss sin Cristenlichem gelouben /
 und wolt aber er / Ein andren
 Tropum / oder figur zereden Infuͤ /
 ren In dise wort / So muͤsßt er
