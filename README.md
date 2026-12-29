@@ -20,16 +20,22 @@ maschineller Übersetzung ins heutige Deutsch:
   (Le Preux, Exemplare UB Bern und ZB Zürich) · Bern 1701 (Hügenet)
 - fünf Handschriften des Staatsarchivs Bern (A V 1443–1447: Hertwig, Cyro,
   Schöni, Rümlang, Schlussredaktion)
-- dazu die Predigten (Faksimiles via IIIF; Transkriptionen ausstehend)
+- dazu die Predigten: Zürich 1528 (Froschauer), zehn Predigten von acht
+  Predigern, 224 Seiten, vollständig transkribiert und übersetzt (Faksimiles via IIIF)
 
-**Vergleich** — der synoptische Vergleich (Epic #4, abgeschlossen) auf vier
-Ebenen: Wort, Absatz, Apparat und **Typologie**. Die Typologie ersetzt
-Ähnlichkeitsprozente durch typisierte Unterschiede (Verschiebung, Auslassung,
-Zusatz), kalibriert am Kontrollpaar der beiden 1608er Exemplare (Rauschboden
-0,8 %) und adjudiziert durch gpt-oss-120b (1 336 Kandidaten, null
-Fehlschläge). Ergebnis: die Ausgaben unterscheiden sich inhaltlich um
-5,3–7,5 % — nicht um die 42–53 %, die der Zeichenvergleich nahelegt.
-Methodik: [docs/semantic-divergence.md](docs/semantic-divergence.md).
+**Vergleich** — der synoptische Vergleich auf drei Ebenen: Wort, Apparat und
+**Abweichungen**. Alle 45 Paare werden als laufender Text Wort für Wort
+verglichen, nicht mehr Seite gegen Seite; andere Schreibung zählt nicht als
+Unterschied, Lücken der maschinellen Lesung (an einem dritten Druck erkannt)
+zählen gar nicht. Die Schlussredaktion teilt so 97 % des Wortlauts mit dem Druck
+vom März 1528, die vier Protokolle 89–90 %; das Kontrollpaar der beiden 1608er
+Exemplare liegt bei 99,7 %. Verlauf je Seite, Stellen, Matrix und Heatmap rechnet
+`scripts/build_verlauf.py`; die Urteile zu den Stellen des Drucks vom März 1528
+gegen Schlussredaktion und spätere Drucke stehen in
+[`data/segments/fassungen_befunde.tsv`](data/segments/fassungen_befunde.tsv)
+(KI-gestützt gelesen, nicht am Bild geprüft). Die frühere Typologie
+([docs/semantic-divergence.md](docs/semantic-divergence.md)) wird nicht mehr
+angezeigt: Sie beruhte auf dem Vergleich Seite gegen Seite.
 
 **Redaktionen** — `#/vergleich/redaktionen` zeigt, welchem Protokoll die
 Schlussredaktion (A V 1447) an welcher Stelle folgt: Vorschlag für ein Stemma,
@@ -89,7 +95,8 @@ Wichtige Dateien:
 - [`scripts/sync_disputation_transkribus.py`](scripts/sync_disputation_transkribus.py): Sync von Bildern + PAGE XML + Zeilenkoordinaten aus Transkribus
 - [`scripts/check_transkribus_credentials.py`](scripts/check_transkribus_credentials.py): Schneller Login-/Dokumentzugriffstest fuer Transkribus
 - [`config/disputation_transkribus.example.json`](config/disputation_transkribus.example.json): Vorlage fuer Collection-/Document-IDs
-- [`data/predigten/translations/`](data/predigten/translations): Zielordner fuer Predigten-Uebersetzungen
+- [`data/predigten/translations/`](data/predigten/translations): Uebersetzungen der Predigten
+- [`data/predigten/predigten.tsv`](data/predigten/predigten.tsv): die zehn Predigten mit Person, Datum, Bibeltext und Seiten
 - [`data/predigten/entities/named_entities.json`](data/predigten/entities/named_entities.json): Alias- und Link-Index fuer Entitaeten
 - [`data/disputation/`](data/disputation): Variantenordner fuer die sechs Disputationsfassungen
 - [`docs/named-entity-linking.md`](docs/named-entity-linking.md): Vorgehen fuer Vollabdeckung aller Entitaeten
@@ -151,9 +158,8 @@ Lauftext der Uebersetzung...
 
 ## Bekannte Einschraenkungen
 
-- Fuer Seiten ohne Datei in `data/predigten/transcriptions/` wird ein Platzhalter angezeigt.
-- Fuer Predigten sind derzeit keine finalen Uebersetzungen hinterlegt; es wird ein Platzhalter angezeigt.
-- Der Predigten-Bereich erwartet numerische Seiten (`page_1.md` bis `page_500.md`). Zusaetzliche Dateien mit roemischen Seitenbezeichnungen werden derzeit nicht automatisch verwendet.
+- Im Digitalisat der Predigten fehlen zwei Seiten zwischen Bild 115 und 116 (Bl. H ij verso, H iij recto); der handschriftliche lateinische Eintrag auf den Seiten 213–215 ist nicht gelesen.
+- Der Predigten-Bereich erwartet numerische Seiten (`page_1.md` bis `page_224.md`).
 - Fuer Varianten ohne IIIF-Manifest ist ein vorheriger Transkribus-Sync notwendig.
 - Keine Build-Pipeline, Tests oder Linting eingerichtet (statischer Prototyp).
 

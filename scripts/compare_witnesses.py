@@ -1,12 +1,17 @@
 #!/usr/bin/env python3
 """Precompute comparison data between witnesses (issue #12).
 
-Produces two granularities for every aligned page pair:
+One unit per page of the first witness, against whatever the second has at that
+place, wherever its own pages break (running_comparison.py). Two granularities:
 
-  coarse - paragraph level: which paragraphs match, which are only in one
-           witness, which were rewritten
-  fine   - word level within a pair, as difflib opcodes over normalised text
-           while carrying the original wording for display
+  sentences - groups of some twenty words, paired by likeness; between prints
+              only, as input of the typology (semantic_divergence.py)
+  fine      - word level, with the original wording for display; the operations
+              are those of running_comparison.py: equal, form, replace, delete,
+              insert, moved, gap
+
+The number of a unit is the page number of the first witness, so a link to a
+unit keeps pointing at the same place when the text is corrected.
 
 Results are precomputed to JSON so the published site needs no server.
 
@@ -28,10 +33,10 @@ Usage:
 from __future__ import annotations
 
 import argparse
-import difflib
 import hashlib
 import itertools
 import json
+import multiprocessing
 import re
 import sys
 from pathlib import Path
@@ -39,23 +44,16 @@ from typing import Any
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from align_witnesses import (  # noqa: E402
-    DEFAULT_DF_RATIO,
-    page_body,
-    DEFAULT_NGRAM,
-    DEFAULT_THRESHOLD,
-    load_pages,
-    monotone_alignment,
-    score_pairs,
-    witness_dir,
-)
+import running_comparison as rc  # noqa: E402
+from align_redaktionen import page_lines  # noqa: E402
+from align_witnesses import page_body, witness_dir  # noqa: E402
 from normalize_orthography import normalize  # noqa: E402
 from sentence_align import align_sentences, sentences, summarise  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT_DIR = ROOT / "data" / "comparison"
 PAGE_RE = re.compile(r"page_(\d+)\.md$")
-MAX_FINE_SEGMENTS = 400  # a pair with more segments than this is not a comparison
+METHOD = {"alignment": "running text", "version": rc.VERSION}
 
 
 def page_texts(key: str) -> dict[int, str]:
@@ -91,111 +89,67 @@ def fingerprint(key: str) -> str:
     return _FINGERPRINTS[key]
 
 
-def paragraphs(text: str) -> list[str]:
-    blocks = [b.strip() for b in re.split(r"\n\s*\n", text) if b.strip()]
-    if len(blocks) <= 1:
-        # Line-broken transcriptions have no blank lines; treat the page as one
-        # block rather than pretending every line is a paragraph.
-        return [" ".join(text.split())] if text.strip() else []
-    return [" ".join(b.split()) for b in blocks]
+OPS = {"same": "equal", "form": "form", "replaced": "replace", "only_a": "delete",
+       "only_b": "insert", "moved": "moved", "gap": "gap"}
 
 
-def norm_words(text: str) -> list[str]:
-    return [normalize(w).normalized.lower() for w in re.findall(r"\w+", text)]
+def fine_diff(a_key: str, b_key: str, stretches: list[rc.Stretch]) -> dict[str, Any]:
+    """Word-level comparison of one page, equal stretches included.
 
-
-def original_words(text: str) -> list[str]:
-    """Words as written. Index-aligned with norm_words, so the comparison runs
-    on normalised forms while the display keeps the original orthography."""
-    return re.findall(r"\w+", text)
-
-
-def coarse_diff(a_text: str, b_text: str) -> dict[str, Any]:
-    a_paras, b_paras = paragraphs(a_text), paragraphs(b_text)
-    a_norm = [" ".join(norm_words(p)) for p in a_paras]
-    b_norm = [" ".join(norm_words(p)) for p in b_paras]
-    # autojunk=False is essential: difflib otherwise discards any element
-    # occurring in more than 1% of a sequence of 200+ items as "popular junk".
-    # Pages here run a median of 260 words, so 440 of 496 cross that threshold
-    # and common words like der/vnd would be silently dropped from the
-    # comparison. On the worst measured page it reported 0.127 similarity where
-    # the true value is 0.480.
-    matcher = difflib.SequenceMatcher(None, a_norm, b_norm, autojunk=False)
-    counts = {"equal": 0, "replace": 0, "delete": 0, "insert": 0}
-    for tag, i1, i2, j1, j2 in matcher.get_opcodes():
-        counts[tag] += max(i2 - i1, j2 - j1)
-    return {
-        "paragraphs": {"a": len(a_paras), "b": len(b_paras)},
-        "counts": counts,
-        "similarity": round(matcher.ratio(), 4),
-    }
-
-
-def fine_diff(a_text: str, b_text: str) -> dict[str, Any]:
-    """Word-level comparison.
-
-    Equal stretches are kept alongside the differing ones, so the viewer can
-    show each witness's full page with the differences marked in place. Showing
-    only the differing fragments strips away the context that makes a variant
-    legible.
-
-    Matching runs on normalised forms while the emitted text is the original
-    orthography, which is the point of the edition: `vnnd` and `unnd` must not
-    count as a variant, but the reader should still see what is on the page.
+    The viewer shows each witness in full with the differences marked in place;
+    the differing fragments alone would lack the context that makes a variant
+    legible. Spelling never counts as a difference, but the text shown is the
+    one on the page.
     """
-    a_norm, b_norm = norm_words(a_text), norm_words(b_text)
-    a_orig, b_orig = original_words(a_text), original_words(b_text)
-    matcher = difflib.SequenceMatcher(None, a_norm, b_norm, autojunk=False)
-
-    segments: list[dict[str, Any]] = []
-    ops = 0
-    for tag, i1, i2, j1, j2 in matcher.get_opcodes():
-        if tag != "equal":
-            ops += 1
-        segments.append({
-            "op": tag,
-            "a": " ".join(a_orig[i1:i2]),
-            "b": " ".join(b_orig[j1:j2]),
-        })
-    truncated = len(segments) > MAX_FINE_SEGMENTS
+    a, b = rc.text(a_key), rc.text(b_key)
+    segments = [{"op": OPS[s.kind], "a": " ".join(w.text for w in a[s.a0:s.a1]),
+                 "b": " ".join(w.text for w in b[s.b0:s.b1])} for s in stretches]
+    counts = rc.count(stretches)
+    value = rc.similarity(counts)
     return {
-        "similarity": round(matcher.ratio(), 4),
-        "words": {"a": len(a_norm), "b": len(b_norm)},
-        "segments": segments[:MAX_FINE_SEGMENTS],
-        "ops": ops,
-        "truncated": truncated,
+        "similarity": None if value is None else round(value, 4),
+        "words": {"a": sum(s.a1 - s.a0 for s in stretches), "b": sum(s.b1 - s.b0 for s in stretches)},
+        "segments": segments,
+        "ops": sum(s.kind in rc.DIFFERENT for s in stretches),
+        "truncated": False,
     }
 
 
-def compare(a_key: str, b_key: str, *, threshold: float, ngram: int, df_ratio: float) -> dict[str, Any]:
-    a_pages, b_pages = load_pages(a_key), load_pages(b_key)
-    candidates = score_pairs(
-        a_pages, b_pages, n=ngram, df_ratio=df_ratio, threshold=threshold
-    )
-    pairs = monotone_alignment(candidates)
+def passage(key: str, lines: dict[int, list[str]], spans: list[tuple[int, int]]) -> str:
+    """The lines on which the words of the spans stand, as transcribed."""
+    seen: dict[tuple[int, int], None] = {}
+    for lo, hi in spans:
+        for w in rc.text(key)[lo:hi]:
+            seen[(w.page, w.line)] = None
+    return "\n".join(lines[page][line] for page, line in sorted(seen))
 
-    a_text, b_text = page_texts(a_key), page_texts(b_key)
+
+def compare(a_key: str, b_key: str) -> dict[str, Any]:
+    a, b = rc.text(a_key), rc.text(b_key)
+    a_lines, b_lines = (rc.clean_lines(page_lines(k)) for k in (a_key, b_key))
+    stretches = rc.compare(a_key, b_key)
     units = []
-    for index, (a_page, b_page, score) in enumerate(pairs, start=1):
-        at, bt = a_text.get(a_page, ""), b_text.get(b_page, "")
-        sentence_pairs = align_sentences(sentences(at), sentences(bt))
-        units.append({
-            "unit": index,
-            "pages": {a_key: [a_page], b_key: [b_page]},
-            "alignment_score": round(score, 4),
-            "coarse": coarse_diff(at, bt),
-            "sentences": {**summarise(sentence_pairs), "pairs": sentence_pairs},
-            "fine": fine_diff(at, bt),
-        })
+    for page, own in sorted(rc.by_page(a_key, stretches).items()):
+        there = sorted({b[j].page for s in own for j in range(s.b0, s.b1)})
+        if not there:
+            continue
+        unit = {"unit": page, "pages": {a_key: [page], b_key: there},
+                "fine": fine_diff(a_key, b_key, own)}
+        if a_key in rc.PRINTS and b_key in rc.PRINTS:
+            sentence_pairs = align_sentences(
+                sentences(passage(a_key, a_lines, [(s.a0, s.a1) for s in own])),
+                sentences(passage(b_key, b_lines, [(s.b0, s.b1) for s in own])))
+            unit["sentences"] = {**summarise(sentence_pairs), "pairs": sentence_pairs}
+        units.append(unit)
 
-    similarities = [u["fine"]["similarity"] for u in units]
+    total = rc.similarity(rc.count(stretches))
     return {
         "a": a_key,
         "b": b_key,
         "source_fingerprints": {a_key: fingerprint(a_key), b_key: fingerprint(b_key)},
-        "method": {"ngram": ngram, "df_ratio": df_ratio, "threshold": threshold},
+        "method": METHOD,
         "aligned_pages": len(units),
-        "mean_similarity": round(sum(similarities) / len(similarities), 4) if similarities else 0.0,
+        "mean_similarity": 0.0 if total is None else round(total, 4),
         "units": units,
     }
 
@@ -229,22 +183,19 @@ def write_pair(payload: dict[str, Any]) -> tuple[int, int]:
     unit_bytes = 0
     for unit in payload["units"]:
         number = unit["unit"]
-        text = json.dumps(unit, ensure_ascii=False, indent=2) + "\n"
+        text = json.dumps(unit, ensure_ascii=False, separators=(",", ":")) + "\n"
         (directory / f"unit_{number}.json").write_text(text, encoding="utf-8")
         unit_bytes += len(text.encode("utf-8"))
         index_units.append({
             "unit": number,
             "pages": unit["pages"],
-            "alignment_score": unit["alignment_score"],
             "similarity": unit["fine"]["similarity"],
-            "coarse_similarity": unit["coarse"]["similarity"],
-            "sentence_similarity": unit["sentences"]["similarity"],
             "ops": unit["fine"]["ops"],
         })
 
     index = {k: v for k, v in payload.items() if k != "units"}
     index["units"] = index_units
-    index_text = json.dumps(index, ensure_ascii=False, indent=2) + "\n"
+    index_text = json.dumps(index, ensure_ascii=False, indent=1) + "\n"
     (directory / "index.json").write_text(index_text, encoding="utf-8")
     return len(index_text.encode("utf-8")), unit_bytes
 
@@ -254,9 +205,12 @@ def is_stale(a_key: str, b_key: str) -> bool:
     if not path.exists():
         return True
     try:
-        stored = json.loads(path.read_text(encoding="utf-8")).get("source_fingerprints", {})
+        index = json.loads(path.read_text(encoding="utf-8"))
     except Exception:
         return True
+    if index.get("method") != METHOD:
+        return True
+    stored = index.get("source_fingerprints", {})
     return stored.get(a_key) != fingerprint(a_key) or stored.get(b_key) != fingerprint(b_key)
 
 
@@ -287,9 +241,6 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--check", action="store_true",
                         help="Report which pairs are stale and exit non-zero if any are")
     parser.add_argument("--force", action="store_true", help="Rebuild even if fingerprints match")
-    parser.add_argument("--ngram", type=int, default=DEFAULT_NGRAM)
-    parser.add_argument("--threshold", type=float, default=DEFAULT_THRESHOLD)
-    parser.add_argument("--df-ratio", type=float, default=DEFAULT_DF_RATIO)
     return parser.parse_args()
 
 
@@ -333,9 +284,9 @@ def main() -> int:
         return 0
 
     OUT_DIR.mkdir(parents=True, exist_ok=True)
-    for a_key, b_key in stale:
-        payload = compare(a_key, b_key, threshold=args.threshold,
-                          ngram=args.ngram, df_ratio=args.df_ratio)
+    with multiprocessing.get_context("fork").Pool() as pool:
+        payloads = pool.starmap(compare, stale, chunksize=1)
+    for (a_key, b_key), payload in zip(stale, payloads):
         index_bytes, unit_bytes = write_pair(payload)
         print(f"{a_key} <-> {b_key}: {payload['aligned_pages']} unit(s), "
               f"mean word similarity {payload['mean_similarity']:.1%}, "

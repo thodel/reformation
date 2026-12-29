@@ -6,16 +6,11 @@ its page, its substantive readings, and how it spells what it shares.
 
 Two kinds of variant, separated
 -------------------------------
-The comparison runs on normalised text, so a difference it reports is one that
-survives normalisation - a substantive variant. Orthographic variants are the
-ones it folded away, and they are recoverable from the segments it marked
-equal, where the normalised forms agree but the original spellings differ.
-
-That separation is what makes an apparatus readable here. Between druck_1528
-and druck_1701 there are 4,555 orthographic variants against 7,013 substantive
-ones, and the orthographic ones are overwhelmingly the same handful of
-alternations - vnd/und, ist/iſt, zů/zu. Listed undifferentiated they would bury
-every reading that matters.
+The comparison follows the running text (running_comparison.py). Another word, a
+missing or an additional one is a substantive variant; the same word spelled or
+inflected otherwise is an orthographic one. Listed undifferentiated, the
+alternations vnd/und, ist/iſt, zů/zu would bury every reading that matters.
+Places where only the machine reading is at fault are no variants and left out.
 
 Page references only, as specified: no line references.
 """
@@ -70,7 +65,9 @@ def split_variants(segments: list[dict[str, Any]]) -> tuple[list[dict], collecti
     substantive: list[dict] = []
     orthographic: collections.Counter = collections.Counter()
     for seg in segments:
-        if seg["op"] == "equal":
+        if seg["op"] == "gap":  # a fault of the machine reading, not a reading
+            continue
+        if seg["op"] in ("equal", "form"):
             a_words, b_words = seg["a"].split(), seg["b"].split()
             if len(a_words) == len(b_words):
                 for x, y in zip(a_words, b_words):
@@ -113,7 +110,6 @@ def build(reference: str, limit: int = 0) -> dict[str, Any]:
             record["witnesses"][witness] = {
                 "page": wit_pages[0],
                 "similarity": entry.get("similarity"),
-                "sentence_similarity": entry.get("sentence_similarity"),
                 "substantive": substantive[:40],
                 "substantive_total": len(substantive),
                 "orthographic_total": sum(orthographic.values()),
@@ -153,7 +149,7 @@ def main() -> int:
     for record in payload["pages"]:
         page = record["page"]
         (OUT / f"page_{page}.json").write_text(
-            json.dumps(record, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            json.dumps(record, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
         sub = sum(w["substantive_total"] for w in record["witnesses"].values())
         orth = sum(w["orthographic_total"] for w in record["witnesses"].values())
         total_sub += sub
