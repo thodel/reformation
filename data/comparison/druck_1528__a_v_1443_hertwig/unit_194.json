@@ -8,7 +8,7 @@
       348
     ]
   },
-  "alignment_score": 0.1174,
+  "alignment_score": 0.1217,
   "coarse": {
     "paragraphs": {
       "a": 2,
@@ -23,11 +23,11 @@
     "similarity": 0.0
   },
   "sentences": {
-    "units": 15,
-    "matched": 3,
-    "only_a": 7,
-    "only_b": 5,
-    "similarity": 0.4136,
+    "units": 14,
+    "matched": 4,
+    "only_a": 6,
+    "only_b": 4,
+    "similarity": 0.4024,
     "pairs": [
       {
         "op": "only_a",
@@ -62,31 +62,25 @@
       {
         "op": "match",
         "a": "zů vn=\nſerem låben getödt werden/ verheiſſen wirt/ zc. Pfarrer von ſant Gallen. IN lange erklårůg võ meyſter Vlrich Zwingli\ningefürt/",
-        "b": "vnnd lyblich / zu unserem leben/ getoͤdt werde\nverheissen wirdt / Pfarrer von Sant Gallen\nEin lange erklaͤruͤng von Herrn Meister\nUlrich ingefuͤrtt /",
-        "similarity": 0.3478
+        "b": "vnnd lyblich / zu vnserem leben/ getoͤdt werde\nverheissen wirdt / Pfarrer von Sant Gallen\nEin lange erklaͤruͤng von Herrn Meister\nVlrich ingefuͤrtt /",
+        "similarity": 0.3913
       },
       {
         "op": "match",
         "a": "ſo ich zum teyl Chriſtenlich vnd gern\ngehört hab/ namlich damit vnſere hertzen vff\ndas hertzlich vertruwē in Chriſtum ingeleitet werdind\nyſt lieplich vñ mins verſtands Chriſtenlich erzellet.",
-        "b": "So Ich zum teyl // Cristenlich und gern gehoͤrt hab / Namlich\ndamitt unnsere Hertznn uff das hertz // lich vertruͤwen in Cristum inge /",
+        "b": "So Ich zum teyl // Cristenlich vnd gern gehoͤrt hab / Namlich\ndamitt vnnsere Hertznn vff das hertz // lich vertruͤwen in Cristum inge /",
         "similarity": 0.4314
       },
       {
-        "op": "only_a",
+        "op": "match",
         "a": "Das\naber min herr Meyſter Vlrich will in dißem vj. Capitel\nkein verheiſſung laſſen geſchehen ſin/ des liplichen eſſens/ ſo im nachtmal vollender/",
-        "b": null,
-        "similarity": 0.0
+        "b": "leitet werden / Ist lieblich vnd mines\nverstandes christenlich erzellet / das\naber min Herr Meister Vlrich\nwill in disem 6ten Capittell /",
+        "similarity": 0.3256
       },
       {
         "op": "only_a",
         "a": "verlaß ich mich vff die vil für\ngebrachten ſprůch vñ ſin erklårung/ Das er daby anzo=\ngen hatt/ von murrung der Juden/",
         "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "leitet werden / Ist lieblich vnd mines\nverstandes christenlich erzellet / das\naber min Herr Meister Ulrich\nwill in disem 6ten Capittell /",
         "similarity": 0.0
       },
       {
@@ -104,28 +98,28 @@
       {
         "op": "match",
         "a": "mag kein Chriſten=\nlich verſtendiger den vßgerrucktē text verleügnen. Da\ner ſich das låbendig brot von himel anzeyget/ was es den\nJuden gantz verdrießlich/ dann ſy nitt anders vonn im\nhieltend",
-        "b": "den usß // truckten text verleugnen da\ner sich das lebendig / brott vom hi // mell anzoͤgt / was es den Juden\ngantz/",
+        "b": "den vsß // truckten text verleugnen da\ner sich das lebendig / brott vom hi // mell anzeuͦgt / was es den Juden\ngantz/",
         "similarity": 0.4615
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "verdrießlich dan si nit anders\nvon Im hieltten /alls von einem\npuren moͦntschen / darum sie ihn\nauch Josephs sun nampten /",
+        "b": "verdrießlich / dan si nit anders\nvon Im hieltten /alls von ein andrem\npuren moͦntschen / darum sie ihn\nauch Josephs sun nampten /",
         "similarity": 0.0
       },
       {
         "op": "only_b",
         "a": null,
-        "b": "das\naber auch das gantze Capittell\nhinus wo da stat essen Soͤlle glouben\nund vertruwen in Cristum verstanden\nwerde / bevilch Ich abermal der geschrifft /",
+        "b": "das\naber auch das gantze Capittell\nhinus wo da stat essen Soͤlle glouben\nund vertruwen in Cristum verstanden\nwerden / bevilch Ich abermal der geschrifft /",
         "similarity": 0.0
       }
     ]
   },
   "fine": {
-    "similarity": 0.2844,
+    "similarity": 0.293,
     "words": {
       "a": 253,
-      "b": 176
+      "b": 177
     },
     "segments": [
       {
@@ -141,7 +135,7 @@
       {
         "op": "replace",
         "a": "eſſen in dißem vj Cap genglich nitt genomen wirt für ein oſſer oder Sacramentlich Brot noch für dz lyplich eſſen des lichnam vnnd blůts Chriſti Demnach als herr pfarrer anzeygt es ſtande hie diß wörtli Dabo dz yſt ich wird geben dz ſye ein verheyſſend wort geſtan wir gern Es verheyßt aber nitt anders weder das Chri ſtus ſyn menſchheyt die er per alleoſim ab inferiore parte carnem das iſt fleyſch nempt vmb das låben der welt",
-        "b": "lyblich zu unserem leben geto dt"
+        "b": "lyblich zu vnserem leben geto dt"
       },
       {
         "op": "equal",
@@ -190,8 +184,18 @@
       },
       {
         "op": "replace",
-        "a": "meyſter Vlrich Zwingli ingefürt",
-        "b": "Herrn Meister Ulrich ingefu rtt"
+        "a": "meyſter",
+        "b": "Herrn Meister"
+      },
+      {
+        "op": "equal",
+        "a": "Vlrich",
+        "b": "Vlrich"
+      },
+      {
+        "op": "replace",
+        "a": "Zwingli ingefürt",
+        "b": "ingefu rtt"
       },
       {
         "op": "equal",
@@ -206,7 +210,7 @@
       {
         "op": "equal",
         "a": "vnd gern",
-        "b": "und gern"
+        "b": "vnd gern"
       },
       {
         "op": "replace",
@@ -221,12 +225,12 @@
       {
         "op": "replace",
         "a": "damit vnſere hertzen",
-        "b": "damitt unnsere Hertznn"
+        "b": "damitt vnnsere Hertznn"
       },
       {
         "op": "equal",
         "a": "vff das",
-        "b": "uff das"
+        "b": "vff das"
       },
       {
         "op": "replace",
@@ -260,13 +264,13 @@
       },
       {
         "op": "replace",
-        "a": "Meyſter Vlrich",
-        "b": "Meister Ulrich"
+        "a": "Meyſter",
+        "b": "Meister"
       },
       {
         "op": "equal",
-        "a": "will in",
-        "b": "will in"
+        "a": "Vlrich will in",
+        "b": "Vlrich will in"
       },
       {
         "op": "replace",
@@ -381,7 +385,7 @@
       {
         "op": "replace",
         "a": "vßgerrucktē",
-        "b": "usß truckten"
+        "b": "vsß truckten"
       },
       {
         "op": "equal",
@@ -391,7 +395,7 @@
       {
         "op": "replace",
         "a": "låbendig brot von himel anzeyget",
-        "b": "lebendig brott vom hi mell anzo gt"
+        "b": "lebendig brott vom hi mell anzeu gt"
       },
       {
         "op": "equal",
@@ -421,10 +425,10 @@
       {
         "op": "replace",
         "a": "hieltend",
-        "b": "hieltten alls von einem puren mo ntschen darum sie ihn auch Josephs sun nampten das aber auch das gantze Capittell hinus wo da stat essen So lle glouben und vertruwen in Cristum verstanden werde bevilch Ich abermal der geschrifft"
+        "b": "hieltten alls von ein andrem puren mo ntschen darum sie ihn auch Josephs sun nampten das aber auch das gantze Capittell hinus wo da stat essen So lle glouben und vertruwen in Cristum verstanden werden bevilch Ich abermal der geschrifft"
       }
     ],
-    "ops": 30,
+    "ops": 31,
     "truncated": false
   }
 }

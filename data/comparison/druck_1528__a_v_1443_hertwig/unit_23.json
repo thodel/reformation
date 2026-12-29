@@ -79,7 +79,7 @@
       },
       {
         "op": "only_a",
-        "a": "Ser regierung halb/der heyligen Kirchen/dar\numb er mitsampt/den anderen ist gesetzt/ein fürst über\nalle erd/als am pliiij.",
+        "a": "Ser regierung halb/der heyligen Kirchen/dar\numb er mitsampt/den anderen ist gesetzt/ein fürst über\nalle erd/als am xliiij.",
         "b": null,
         "similarity": 0.0
       },
@@ -104,7 +104,7 @@
     ]
   },
   "fine": {
-    "similarity": 0.3259,
+    "similarity": 0.3304,
     "words": {
       "a": 258,
       "b": 190
@@ -452,8 +452,18 @@
       },
       {
         "op": "replace",
-        "a": "als am pliiij",
-        "b": "Alls an dem xliiij ten"
+        "a": "als am",
+        "b": "Alls an dem"
+      },
+      {
+        "op": "equal",
+        "a": "xliiij",
+        "b": "xliiij"
+      },
+      {
+        "op": "insert",
+        "a": "",
+        "b": "ten"
       },
       {
         "op": "equal",
@@ -616,7 +626,7 @@
         "b": "mitt Imm"
       }
     ],
-    "ops": 51,
+    "ops": 52,
     "truncated": false
   }
 }

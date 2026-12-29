@@ -24,10 +24,10 @@
   },
   "sentences": {
     "units": 11,
-    "matched": 7,
+    "matched": 8,
     "only_a": 3,
-    "only_b": 1,
-    "similarity": 0.4739,
+    "only_b": 0,
+    "similarity": 0.486,
     "pairs": [
       {
         "op": "only_a",
@@ -66,16 +66,16 @@
         "similarity": 0.4231
       },
       {
-        "op": "only_b",
-        "a": null,
+        "op": "match",
+        "a": "das die dienstbarkeyt nitt eyn houpt der Kirchenn ma=\nchet. Also ouch so er ynfurt/vf Johanne am xxj.capitel/",
         "b": "nun ist\ngnuͦgsam anzoͤugt das die dienstbarkeitt nitt\nein houpt der kilchen macht / Also ouch so er infuͤrt vß Joh.",
-        "similarity": 0.0
+        "similarity": 0.4186
       },
       {
         "op": "match",
-        "a": "das die dienstbarkeyt nitt eyn houpt der Kirchenn ma=\nchet. Also ouch so er ynfurt/vf Johanne amyxj.capitel/ Petre weyd mine schaffly/ist heyter vnd klar/das es zu\ndienstbarkeit des worts gehost/welches ist die weyd der\nschaffly:",
+        "a": "Petre weyd mine schaffly/ist heyter vnd klar/das es zu\ndienstbarkeit des worts gehost/welches ist die weyd der\nschaffly:",
         "b": "21. petre weid\nmine schaͤfflj / ist heitter vnnd clar das es zuͦ\ndienstbarkeitt des worts gehoͤrt / welches ist\ndie weid der schaͤfflin /",
-        "similarity": 0.3692
+        "similarity": 0.5217
       },
       {
         "op": "match",
@@ -98,9 +98,9 @@
     ]
   },
   "fine": {
-    "similarity": 0.4426,
+    "similarity": 0.4417,
     "words": {
-      "a": 299,
+      "a": 300,
       "b": 189
     },
     "segments": [
@@ -446,7 +446,7 @@
       },
       {
         "op": "replace",
-        "a": "ynfurt vf Johanne amyxj capitel",
+        "a": "ynfurt vf Johanne am xxj capitel",
         "b": "infu rt vß Joh 21"
       },
       {

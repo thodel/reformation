@@ -27,7 +27,7 @@
     "matched": 3,
     "only_a": 7,
     "only_b": 5,
-    "similarity": 0.4692,
+    "similarity": 0.4155,
     "pairs": [
       {
         "op": "only_a",
@@ -68,7 +68,7 @@
       {
         "op": "only_b",
         "a": null,
-        "b": "vnn Jetz In sinen\nwortten sol es / (Alls Ich acht)\nden gloubigen / zuͦ andrer uß / legung nitt bekummren / dann der\nes redt /",
+        "b": "vnn Jetz In sinen\nwortten sol es / (Alls Ich acht)\nden glouͦbigen / zuͦ andrer uß / legung nitt bekummren / dann der\nes redt /",
         "similarity": 0.0
       },
       {
@@ -98,8 +98,8 @@
       {
         "op": "match",
         "a": "Item ouch das er\nſinen vienden entgieng enmitten vß ir henden. Luc. am\niiij. Cap. Vff den anzug mins herrn Doctors von anne=\nmung des Brots in ſin natur.",
-        "b": "Ouch das er sinen\nVygenden entgieng Enmitten uss\nIren haͤnden Luce / 4o / Uff\nden anzug mins Herrn / doctors / von\nannaͤmung des brots In sin natur\nSag Ich nitt /",
-        "similarity": 0.6102
+        "b": "Ouch das er sinen\nVienden  entgieng Enmitten uss\nIren haͤnden Luce / 4 ten / Uff\nden anzug mins Herrn / doctors /",
+        "similarity": 0.449
       },
       {
         "op": "only_a",
@@ -116,16 +116,16 @@
       {
         "op": "only_b",
         "a": null,
-        "b": "das das brott / zuͦ goͤttli / chem waͤsen vereinigott werde /",
+        "b": "von\nannaͤmung des brots In sin natur\nSag Ich nitt / das das brott / zuͦ goͤttli / chem waͤsen vereinigott werde /",
         "similarity": 0.0
       }
     ]
   },
   "fine": {
-    "similarity": 0.4327,
+    "similarity": 0.4264,
     "words": {
       "a": 268,
-      "b": 185
+      "b": 187
     },
     "segments": [
       {
@@ -205,8 +205,18 @@
       },
       {
         "op": "equal",
-        "a": "ich acht den glöubigen zů",
-        "b": "Ich acht den gloubigen zu"
+        "a": "ich acht den",
+        "b": "Ich acht den"
+      },
+      {
+        "op": "replace",
+        "a": "glöubigen",
+        "b": "glou bigen"
+      },
+      {
+        "op": "equal",
+        "a": "zů",
+        "b": "zu"
       },
       {
         "op": "replace",
@@ -391,7 +401,7 @@
       {
         "op": "replace",
         "a": "vienden",
-        "b": "Vygenden"
+        "b": "Vienden"
       },
       {
         "op": "equal",
@@ -401,7 +411,7 @@
       {
         "op": "replace",
         "a": "vß ir henden Luc am iiij Cap Vff",
-        "b": "uss Iren ha nden Luce 4o Uff"
+        "b": "uss Iren ha nden Luce 4 ten Uff"
       },
       {
         "op": "equal",
@@ -454,7 +464,7 @@
         "b": ""
       }
     ],
-    "ops": 33,
+    "ops": 34,
     "truncated": false
   }
 }

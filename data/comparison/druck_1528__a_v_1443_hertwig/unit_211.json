@@ -8,7 +8,7 @@
       375
     ]
   },
-  "alignment_score": 0.1587,
+  "alignment_score": 0.1706,
   "coarse": {
     "paragraphs": {
       "a": 3,
@@ -23,65 +23,59 @@
     "similarity": 0.0
   },
   "sentences": {
-    "units": 15,
-    "matched": 4,
-    "only_a": 8,
-    "only_b": 3,
-    "similarity": 0.4451,
+    "units": 14,
+    "matched": 6,
+    "only_a": 6,
+    "only_b": 2,
+    "similarity": 0.4293,
     "pairs": [
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "vnn Pauͧͧlo / wollich das nachtmal\ngenuͦgsamcklich erklaͤren / Doctor Ecolampadius / Der Spann diser Sach / wil fast darIn\nstan /",
+        "similarity": 0.0
+      },
       {
         "op": "match",
         "a": "Die vierde\nEcolampadius. DEr ſpan diser sach / wil vast darinn stan / ob das\nwörtly / Jst / wåsenlich vßgeleyt werden söl / wie\ndan min herr Pfarrer bekennt hat /",
-        "b": "vnn Paulo / wollich das nachtmal\ngenuͦgsamcklich erklaͤren / Doctor Ecolampadius / Der Spann diser Sach / wil fast darIn\nstan / Ob das woͤrttli Ist /",
-        "similarity": 0.32
+        "b": "Ob das woͤrttli Ist / waͤ // selich ußgelegt werden soͤl / wie\nda min Herr Pfarrer bekennt hatt\ndas widersprich Ich /",
+        "similarity": 0.3404
       },
       {
-        "op": "only_a",
+        "op": "match",
         "a": "das wider=\nsprich ich im / hab des gůt vrsach: dann so das wörtly\nJst / in der schrifft / in mancherley wåg vßgeleyt werden\nmag /",
-        "b": null,
-        "similarity": 0.0
+        "b": "Inn / hab\ndes guͦtt ursach / dann so woͤrt // lin / Ist / In der Schrifft In man // cherley waͤg ußglegt mag\nwerden /",
+        "similarity": 0.4348
       },
       {
-        "op": "only_a",
+        "op": "match",
         "a": "so ist es von nöten das sölichs vßgeleyt werd / nach\ndem vnd es ist gemäß / vñ nit zewider dem glouben:",
-        "b": null,
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "waͤ // selich ußgelegt werden soͤl / wie\nda min Herr Pfarrer bekennt hatt\ndas widersprich Ich / Inn / hab\ndes guͦtt ursach /",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "dann so woͤrt // lin / Ist / In der Schrifft In man // cherley waͤg ußglegt mag\nwerden / So Ist es von noͤten das\nsollichs ußglegt werd /",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "Nachdem\nes Ist gemaͤss / unnd nitt zuͦwider\ndem glouben / dann alls Paulus\nZuͦ den Roͤmern lerert / der da\nwyssagt /",
-        "similarity": 0.0
+        "b": "So Ist es von noͤten das\nsollichs ußglegt werd / Nachdem\nes Ist gemaͤss / unnd nitt zuͦwider\ndem glouben /",
+        "similarity": 0.4878
       },
       {
         "op": "match",
         "a": "dan\nals Paulus zun Römern lert: Ser da wyßsagt / der sol\nwyßsagen / Secundum Analogiam fidei. Das ist also / das die vßle\ngung dem gloubenn gemäß sye.",
-        "b": "der sol wyssagen / Secundum\nAnalogiam fidei das Ist allso / das die\nußlegung dem glouben gemaͤss sye / Wo wir nun annaͤmen /",
-        "similarity": 0.4583
+        "b": "dann alls Paulus\nZuͦ den Roͤmern lerert / der da\nwyssagt / der sol wyssagen / Secundum\nAnalogiam fidei das Ist allso /",
+        "similarity": 0.3913
       },
       {
         "op": "match",
         "a": "Wo wir nun annåmend\nsöliche vßlegung herr Pfarrers / oder andre ouch / dann\ndas vns sölich Sacramẽtlich brot / vns bedüte den lyb\nChristi /",
-        "b": "solche\nußlegung / Herrn pfarrers / oder\nandre ouch / dann uns sollich\nSacramentlich brott / unns bedutte den\nlyb Cristi So wurd ein solches\ndem glouben ze wider sin /",
-        "similarity": 0.4167
+        "b": "das die\nußlegung dem glouben gemaͤss sye / Wo wir nun annaͤmen / solche\nußlegung / Herrn pfarrers / oder\nandre ouch /",
+        "similarity": 0.381
+      },
+      {
+        "op": "only_b",
+        "a": null,
+        "b": "dann uns sollich\nSacramentlich brott / unns bedutte den\nlyb Cristi So wurd ein solches\ndem glouben ze wider sin / dann unnser glouͧb halt Inn /",
+        "similarity": 0.0
       },
       {
         "op": "match",
         "a": "so wurd sölichs dem glouben zü wider sin: dann\nvnser gloub halt inn / das der sun Gottes die menschlich\nnatur an sich genommen hab /",
-        "b": "dann unnser gloub halt Inn / das der Sun gottes / die moͤntschli // che natur ansich genommen hab",
-        "similarity": 0.5854
+        "b": "das der Sun gottes / die moͤntschli // che natur an sich genommen hab",
+        "similarity": 0.5405
       },
       {
         "op": "only_a",
@@ -122,16 +116,16 @@
     ]
   },
   "fine": {
-    "similarity": 0.3695,
+    "similarity": 0.3716,
     "words": {
       "a": 273,
-      "b": 160
+      "b": 163
     },
     "segments": [
       {
         "op": "replace",
         "a": "Die vierde",
-        "b": "vnn Paulo wollich das nachtmal genu gsamcklich erkla ren Doctor"
+        "b": "vnn Pau lo wollich das nachtmal genu gsamcklich erkla ren Doctor"
       },
       {
         "op": "equal",
@@ -450,13 +444,13 @@
       },
       {
         "op": "replace",
-        "a": "vnser",
-        "b": "unnser"
+        "a": "vnser gloub",
+        "b": "unnser glou b"
       },
       {
         "op": "equal",
-        "a": "gloub halt inn das der sun Gottes die",
-        "b": "gloub halt Inn das der Sun gottes die"
+        "a": "halt inn das der sun Gottes die",
+        "b": "halt Inn das der Sun gottes die"
       },
       {
         "op": "replace",
@@ -465,18 +459,8 @@
       },
       {
         "op": "equal",
-        "a": "natur",
-        "b": "natur"
-      },
-      {
-        "op": "replace",
-        "a": "an sich",
-        "b": "ansich"
-      },
-      {
-        "op": "equal",
-        "a": "genommen hab",
-        "b": "genommen hab"
+        "a": "natur an sich genommen hab",
+        "b": "natur an sich genommen hab"
       },
       {
         "op": "delete",
@@ -484,7 +468,7 @@
         "b": ""
       }
     ],
-    "ops": 36,
+    "ops": 35,
     "truncated": false
   }
 }

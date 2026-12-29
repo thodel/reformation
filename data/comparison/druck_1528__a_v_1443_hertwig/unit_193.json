@@ -27,7 +27,7 @@
     "matched": 10,
     "only_a": 5,
     "only_b": 0,
-    "similarity": 0.4734,
+    "similarity": 0.4745,
     "pairs": [
       {
         "op": "only_a",
@@ -38,25 +38,25 @@
       {
         "op": "match",
         "a": "dann von ſtundan hernach volget. Welcher myn\nfleyſch iſſet vnd min bluͤt trinckt / der blipt in mir vñ ich\nin jm:",
-        "b": "$der verr // richtung\nwellcher nun min fleisch isst / und min bluͦtt\ntrinkt / der blybt in mir / vnd Ich In Im/",
-        "similarity": 0.4651
+        "b": "$ der verr // richtung\nwellcher min fleisch isst / und min bluͦtt\ntrinkt / der blybt in mir / vnd Ich In Im/",
+        "similarity": 0.4762
       },
       {
         "op": "match",
         "a": "hie ſehend wir eygentlich / das er durch ſin fleyſch\neſſen / nuͤt anders zeuerſt an gibt / weder vff jn vertruwet\nſin vñ verſichert /",
-        "b": "Hie saͤchen wir eygentlich / das er durch\nsin fleisch essen nutzit annderes zuͦverstan\ngibt / weder uff in vertruwt sin /",
+        "b": "Hie saͤchen wir eygentlich / das er durch\nsin fleisch essen nutzit annderes zuͦverstan\ngibt / weder vff in vertruwt sin /",
         "similarity": 0.5909
       },
       {
         "op": "match",
         "a": "der aber den tod im fleyſch fuͤr vns ge\nlitten hatt. Es macht ouch nuͤt vns in gott ſin /",
-        "b": "vnd\nversicherett / der aber den tod in fleisch / für uns gelitten hatt / Es macht auch\nnuͤtzit uns in gott sin /",
+        "b": "vnd\nversicherett / der aber den tod in fleisch / für uns gelitten hatt / Es macht auch\nnuͤtzit vns in gott sin /",
         "similarity": 0.6977
       },
       {
         "op": "match",
         "a": "vñ gott\nin vns ſin / weder der einig geyſt gottes / von dem der hey\nlig Joannes alſo redt / Gott iſt die lieby (verſtand hie lie\nby fuͤr den volkommen ſtand /",
-        "b": "vn got in\nuns sin / weder den einig geist gotts\nvon dem der heylig Joh allso\nredt /Gott Jst die liebe /",
+        "b": "vn got in\nuns sin / weder den einig geist gotts\nvon dem der heylig Johannes allso\nredt /Gott Jst die liebe /",
         "similarity": 0.4231
       },
       {
@@ -80,19 +80,19 @@
       {
         "op": "match",
         "a": "vnd den ſo bliben wir in gott / vnnd gott in vns. Es\nvolgt ouch wyter. Glich wie min laͤbendiger vatter mich\ngeſendt hatt /",
-        "b": "unnd denn so blibenn\nwir in gott  und gott in uns / So volget auch wytter glych\nwie mich mein lebendiger  vat gesandt\nhatt allso auch  selber  leb auch ich\nvon des  vatters willen /",
+        "b": "unnd denn so blibenn\nwir in gott  vnd gott in vns / So volget auch wytter glych\nwie mich mein lebendiger  vat gesandt\nhatt allso auch  selber  leb auch ich\nvon des  vatters willen /",
         "similarity": 0.3509
       },
       {
         "op": "match",
         "a": "alſo laͤb ouch ich / vmb des vatters willen / hie iſt wiſſenbar / das Chriſtus ſinen lichnam ſelbs nitt\ngeſſen hat /",
-        "b": "Hier ist\nwissenbar  / das Christus sinen\nlychnam  selbs nitt geessen hatt / er aber unser essen / und ge // horsamen  sinen essenn und gehorsa //",
+        "b": "Hier ist\nwissenbar  / das Christus sinen\nlychnam  selbs nitt geessen hatt / er aber vnser essen / vnd ge // horsamen  sinen essenn und gehorsa //",
         "similarity": 0.3333
       },
       {
         "op": "match",
         "a": "ſo er aber vnſer eſſen vnd gehorſamen / ſinens\neſſen vñ gehorſame verglicht / ſo verſtond wir offentlich\ndas er vns hie dhein liplich eſſen fuͤrgibt /",
-        "b": "men verglycht / So verstanden wir\noffentlich / das er uns hie / dhein\nlyblich essen fuͤrgibt / durch das",
+        "b": "men verglycht / So verstanden wir\noffentlich / das er vns hie / dhein\nlyblich essen fuͤrgibt / durch das",
         "similarity": 0.5238
       },
       {
@@ -122,16 +122,16 @@
     ]
   },
   "fine": {
-    "similarity": 0.3694,
+    "similarity": 0.3701,
     "words": {
       "a": 339,
-      "b": 224
+      "b": 223
     },
     "segments": [
       {
         "op": "replace",
         "a": "Schlußred warlich ein tranck ſoll glich als wenig vff das Sacra mentlich eſſen gezogen werden als ouch die vordrigen wort dann von ſtundan hernach volget Welcher myn fleyſch iſſet",
-        "b": "der verr richtung wellcher nun min fleisch isst"
+        "b": "der verr richtung wellcher min fleisch isst"
       },
       {
         "op": "equal",
@@ -186,7 +186,7 @@
       {
         "op": "equal",
         "a": "gibt weder vff jn",
-        "b": "gibt weder uff in"
+        "b": "gibt weder vff in"
       },
       {
         "op": "replace",
@@ -246,7 +246,7 @@
       {
         "op": "equal",
         "a": "vns in gott ſin",
-        "b": "uns in gott sin"
+        "b": "vns in gott sin"
       },
       {
         "op": "replace",
@@ -281,7 +281,7 @@
       {
         "op": "replace",
         "a": "hey lig Joannes alſo",
-        "b": "heylig Joh allso"
+        "b": "heylig Johannes allso"
       },
       {
         "op": "equal",
@@ -376,12 +376,12 @@
       {
         "op": "equal",
         "a": "in gott vñ gott in",
-        "b": "in gott und gott in"
+        "b": "in gott vnd gott in"
       },
       {
         "op": "replace",
         "a": "jm Hie ſehe d wir dz die gantze ſum der verrichtung des menſchliche gmu ts gegen gott nu t anders iſt weder ein vereinigu g des go ttliche geiſts mit vnſerm durch den veſten gloube den wir zu gott ha ben vnd den",
-        "b": "uns"
+        "b": "vns"
       },
       {
         "op": "equal",
@@ -466,7 +466,7 @@
       {
         "op": "equal",
         "a": "er aber vnſer eſſen vnd",
-        "b": "er aber unser essen und"
+        "b": "er aber vnser essen vnd"
       },
       {
         "op": "replace",
@@ -496,7 +496,7 @@
       {
         "op": "equal",
         "a": "wir offentlich das er vns hie dhein",
-        "b": "wir offentlich das er uns hie dhein"
+        "b": "wir offentlich das er vns hie dhein"
       },
       {
         "op": "replace",

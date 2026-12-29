@@ -24,10 +24,10 @@
   },
   "sentences": {
     "units": 18,
-    "matched": 5,
+    "matched": 6,
     "only_a": 5,
-    "only_b": 8,
-    "similarity": 0.4701,
+    "only_b": 7,
+    "similarity": 0.4765,
     "pairs": [
       {
         "op": "only_a",
@@ -78,16 +78,16 @@
         "similarity": 0.5532
       },
       {
-        "op": "only_b",
-        "a": null,
+        "op": "match",
+        "a": "das die dienstbarkeyt nitt eyn houpt der Kirchenn ma=\nchet. Also ouch so er ynfurt/vf Johanne am xxj.capitel/",
         "b": "daß die Dienſtbarkeit nit ein Haupt der Kilchen\nmachet. Alſo auch / ſo er ynfuͤhrt uß Johanne am 21. Cap.",
-        "similarity": 0.0
+        "similarity": 0.35
       },
       {
         "op": "match",
-        "a": "das die dienstbarkeyt nitt eyn houpt der Kirchenn ma=\nchet. Also ouch so er ynfurt/vf Johanne amyxj.capitel/ Petre weyd mine schaffly/ist heyter vnd klar/das es zu\ndienstbarkeit des worts gehost/welches ist die weyd der\nschaffly:",
+        "a": "Petre weyd mine schaffly/ist heyter vnd klar/das es zu\ndienstbarkeit des worts gehost/welches ist die weyd der\nschaffly:",
         "b": "Petre / weid myne Schaͤfflin; iſt heiter und klar / daß\nes zu Dienſtbarkeit deß Worts gehoͤrt / welches iſt die\nWeid der Schaͤfflin.",
-        "similarity": 0.375
+        "similarity": 0.5333
       },
       {
         "op": "match",
@@ -140,9 +140,9 @@
     ]
   },
   "fine": {
-    "similarity": 0.3636,
+    "similarity": 0.3664,
     "words": {
-      "a": 299,
+      "a": 300,
       "b": 284
     },
     "segments": [
@@ -423,13 +423,13 @@
       },
       {
         "op": "equal",
-        "a": "Johanne",
-        "b": "Johanne"
+        "a": "Johanne am",
+        "b": "Johanne am"
       },
       {
         "op": "replace",
-        "a": "amyxj capitel",
-        "b": "am 21 Cap"
+        "a": "xxj capitel",
+        "b": "21 Cap"
       },
       {
         "op": "equal",

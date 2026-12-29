@@ -8,7 +8,7 @@
       379
     ]
   },
-  "alignment_score": 0.1597,
+  "alignment_score": 0.1765,
   "coarse": {
     "paragraphs": {
       "a": 3,
@@ -27,7 +27,7 @@
     "matched": 7,
     "only_a": 4,
     "only_b": 1,
-    "similarity": 0.4039,
+    "similarity": 0.4153,
     "pairs": [
       {
         "op": "only_a",
@@ -62,8 +62,8 @@
       {
         "op": "match",
         "a": "nit not mit worten wider zuͤ aͤſſern\nvrſacher mich zuͤ diſer antwurt jm gegeben/der\nſpruch Pauli j. Corinth.",
-        "b": "mit nott\nmit wortten wider zuͦaͤfferen ursachet\nuch zuͦ diser anttwuͤrt Im gegeben\nder Spruch Pauli / In der 1 ten zuͦ den\nChorinthern /",
-        "similarity": 0.4783
+        "b": "nid nott\nmit wortten wider zuͦ aͤfferen ursachet\nmich zuͦ diser anttwuͤrt Im gegeben\nder Spruch Pauli / In der 1 ten zuͦ den\nChorinthern /",
+        "similarity": 0.5217
       },
       {
         "op": "match",
@@ -92,8 +92,8 @@
       {
         "op": "match",
         "a": "wie\nouch iſt/das fuͤr im yſen / vnd denocht die ſubſtantz des\nyſen belibet/ouch Gott in dem menſchen vnd beyden natu\nren jrens waͤſen vnuerletzet.",
-        "b": "Inen gegeben\nward / wie ouch ist / das fuͤr Inn ysen / unnd dannocht die substantz des ysens\nbelibt / ouch got In dem moͤntschen\nunnd beyde naturen /",
-        "similarity": 0.4727
+        "b": "Inen gegeben\nward / wie ouch ist / das fuͤr Im ysen / unnd dannocht die substantz des ysens\nbelibt / ouch got In dem moͤntschen\nunnd beyde naturen /",
+        "similarity": 0.5091
       },
       {
         "op": "match",
@@ -104,7 +104,7 @@
     ]
   },
   "fine": {
-    "similarity": 0.3888,
+    "similarity": 0.3968,
     "words": {
       "a": 291,
       "b": 208
@@ -163,7 +163,7 @@
       {
         "op": "replace",
         "a": "Eco lampadij nit not",
-        "b": "Ecolampadij"
+        "b": "Ecolampadij nid nott"
       },
       {
         "op": "equal",
@@ -173,7 +173,7 @@
       {
         "op": "replace",
         "a": "worten",
-        "b": "nott mit wortten"
+        "b": "wortten"
       },
       {
         "op": "equal",
@@ -182,13 +182,13 @@
       },
       {
         "op": "replace",
-        "a": "ſſern vrſacher mich",
-        "b": "fferen ursachet uch"
+        "a": "ſſern vrſacher",
+        "b": "fferen ursachet"
       },
       {
         "op": "equal",
-        "a": "zu diſer",
-        "b": "zu diser"
+        "a": "mich zu diſer",
+        "b": "mich zu diser"
       },
       {
         "op": "replace",
@@ -467,18 +467,8 @@
       },
       {
         "op": "equal",
-        "a": "jnen gegeben ward wie ouch iſt das fu r",
-        "b": "Inen gegeben ward wie ouch ist das fu r"
-      },
-      {
-        "op": "replace",
-        "a": "im",
-        "b": "Inn"
-      },
-      {
-        "op": "equal",
-        "a": "yſen",
-        "b": "ysen"
+        "a": "jnen gegeben ward wie ouch iſt das fu r im yſen",
+        "b": "Inen gegeben ward wie ouch ist das fu r Im ysen"
       },
       {
         "op": "replace",
@@ -566,7 +556,7 @@
         "b": "ryffwins"
       }
     ],
-    "ops": 46,
+    "ops": 45,
     "truncated": false
   }
 }

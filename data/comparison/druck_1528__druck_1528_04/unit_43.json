@@ -23,11 +23,11 @@
     "similarity": 0.0
   },
   "sentences": {
-    "units": 14,
-    "matched": 6,
-    "only_a": 4,
-    "only_b": 4,
-    "similarity": 0.6071,
+    "units": 13,
+    "matched": 8,
+    "only_a": 3,
+    "only_b": 2,
+    "similarity": 0.5607,
     "pairs": [
       {
         "op": "only_b",
@@ -78,10 +78,16 @@
         "similarity": 0.6667
       },
       {
-        "op": "only_a",
-        "a": "das die dienstbarkeyt nitt eyn houpt der Kirchenn ma=\nchet. Also ouch so er ynfurt/vf Johanne amyxj.capitel/ Petre weyd mine schaffly/ist heyter vnd klar/das es zu\ndienstbarkeit des worts gehost/welches ist die weyd der\nschaffly:",
-        "b": null,
-        "similarity": 0.0
+        "op": "match",
+        "a": "das die dienstbarkeyt nitt eyn houpt der Kirchenn ma=\nchet. Also ouch so er ynfurt/vf Johanne am xxj.capitel/",
+        "b": "Nun iſt gnůgſam anzeigt / das die\ndienſtbarkeit nit ein houpt der Kilchen machet. Alſo ouch ſo er ynfůrt/vß Joanne.xxj.",
+        "similarity": 0.4878
+      },
+      {
+        "op": "match",
+        "a": "Petre weyd mine schaffly/ist heyter vnd klar/das es zu\ndienstbarkeit des worts gehost/welches ist die weyd der\nschaffly:",
+        "b": "cap. Petre weyd mine ſchåffly/iſt heyter vñ klar/das\n\n## Marginalien\n[al]\n[ie]\n[d.]\n[ch]\n[ng]\n[vt]\n[t/]\n[n]\n[ic]\n[er]\n[s]\n[ci]\n[/]\n[s]",
+        "similarity": 0.3556
       },
       {
         "op": "only_a",
@@ -100,25 +106,13 @@
         "a": "Sagich das Chri\nſtus in beyden schriffren ein ding leert. San binden vnd\nS ij",
         "b": null,
         "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "Nun iſt gnůgſam anzeigt / das die\ndienſtbarkeit nit ein houpt der Kilchen machet. Alſo ouch ſo er ynfůrt/vß Joanne.xxj.",
-        "similarity": 0.0
-      },
-      {
-        "op": "only_b",
-        "a": null,
-        "b": "cap. Petre weyd mine ſchåffly/iſt heyter vñ klar/das\n\n## Marginalien\n[al]\n[ie]\n[d.]\n[ch]\n[ng]\n[vt]\n[t/]\n[n]\n[ic]\n[er]\n[s]\n[ci]\n[/]\n[s]",
-        "similarity": 0.0
       }
     ]
   },
   "fine": {
-    "similarity": 0.5158,
+    "similarity": 0.5184,
     "words": {
-      "a": 299,
+      "a": 300,
       "b": 271
     },
     "segments": [
@@ -554,8 +548,18 @@
       },
       {
         "op": "replace",
-        "a": "vf Johanne amyxj capitel",
-        "b": "vß Joanne xxj cap"
+        "a": "vf Johanne am",
+        "b": "vß Joanne"
+      },
+      {
+        "op": "equal",
+        "a": "xxj",
+        "b": "xxj"
+      },
+      {
+        "op": "replace",
+        "a": "capitel",
+        "b": "cap"
       },
       {
         "op": "equal",
@@ -598,7 +602,7 @@
         "b": "ci s"
       }
     ],
-    "ops": 48,
+    "ops": 49,
     "truncated": false
   }
 }

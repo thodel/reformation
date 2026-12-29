@@ -8,7 +8,7 @@
       380
     ]
   },
-  "alignment_score": 0.1737,
+  "alignment_score": 0.1776,
   "coarse": {
     "paragraphs": {
       "a": 2,
@@ -27,12 +27,12 @@
     "matched": 6,
     "only_a": 4,
     "only_b": 3,
-    "similarity": 0.4277,
+    "similarity": 0.4315,
     "pairs": [
       {
         "op": "match",
         "a": "Schlußred. des ryffwins. Darumb wir noch stätigs wid die vierden\nConclusion/Beliben vff den worte Das ist min lyb/über\nden worten wellen wir nit zancken /",
-        "b": "Darumm wir noch staͤttigs wider die 4o Con // clusion beliben by den wortten das\nIst min lyb / uber den wortten /",
+        "b": "Darumm wir noch staͤttigs wider die 4 ͦCon // clusion beliben by den wortten das\nIst min lyb / uber den wortten /",
         "similarity": 0.4681
       },
       {
@@ -44,7 +44,7 @@
       {
         "op": "only_b",
         "a": null,
-        "b": "das wir Im abent // mal essen / Sunders der lyb Cristi / unnd das bluͦtt Cristi / Souil Jetzmal / Ecolampadius\nWir suͦchen ouch dehein wortgezanck /",
+        "b": "das wir Im abent // mal essen / Sunders der lyb Cristi / unnd das bluͦtt Cristi / Sovil Jetzmal / Ecolampadius\nWir suͦchen ouch dehein wortgezanck /",
         "similarity": 0.0
       },
       {
@@ -74,8 +74,8 @@
       {
         "op": "match",
         "a": "Das ein schwum sye das wasser/so man verston wil\ndadurch/im schwum sye das wasser. Also ouch so sind es\nfrömbd wyß zerede/so man spricht/der becher ist ryff win\nso er findt sich ye klarlich/das der Becher in sinem wäsen/",
-        "b": "dar // durch Im Schwumm sye das wasser / Allso ouch / so sind es froͤmbd wyß zuͦ // reden / So man spricht der Baͤcher Ist\nryffwyn /",
-        "similarity": 0.3768
+        "b": "dar // durch Im Schwumm sye das wasser / Allso ouch / so sind es froͤmbd wyß zuͦ // reden / So man spricht der Baͤcher Ist\nryff wyn /",
+        "similarity": 0.4
       },
       {
         "op": "only_a",
@@ -110,10 +110,10 @@
     ]
   },
   "fine": {
-    "similarity": 0.4106,
+    "similarity": 0.4138,
     "words": {
       "a": 296,
-      "b": 196
+      "b": 197
     },
     "segments": [
       {
@@ -139,7 +139,7 @@
       {
         "op": "replace",
         "a": "vierden Conclusion",
-        "b": "4o Con clusion"
+        "b": "4 Con clusion"
       },
       {
         "op": "equal",
@@ -249,7 +249,7 @@
       {
         "op": "replace",
         "a": "blüt Chri sti so vil yeczmal",
-        "b": "blu tt Cristi Souil Jetzmal"
+        "b": "blu tt Cristi Sovil Jetzmal"
       },
       {
         "op": "equal",
@@ -523,13 +523,13 @@
       },
       {
         "op": "equal",
-        "a": "ist",
-        "b": "Ist"
+        "a": "ist ryff",
+        "b": "Ist ryff"
       },
       {
         "op": "replace",
-        "a": "ryff win",
-        "b": "ryffwyn"
+        "a": "win",
+        "b": "wyn"
       },
       {
         "op": "equal",
