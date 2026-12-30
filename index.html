@@ -941,6 +941,27 @@
       text-decoration: none; border-bottom: 1px dotted rgba(26,58,107,0.4); }
     .reg-pages a:hover { border-bottom-style: solid; }
 
+    .reg-role, .reg-links { font-size: 0.82rem; color: var(--ink-soft); margin-top: 0.3rem; }
+    .reg-links a { color: #1a4f9c; } .reg-links-label { font-weight: 600; color: #1a3a6b; }
+
+    /* Die Disputation im Recht */
+    .bz-phase h3 { color: #1a3a6b; font-size: 1.1rem; margin: 1.4rem 0 0.5rem; }
+    .bz-phase ol { list-style: none; margin: 0; padding: 0; border-left: 2px solid rgba(26,58,107,0.25); }
+    .bz-piece { display: grid; grid-template-columns: 9.5rem minmax(0, 1fr); gap: 0 1rem; padding: 0 0 1.1rem 1rem; position: relative; }
+    .bz-piece::before { content: ""; position: absolute; left: -6px; top: 0.42rem; width: 10px; height: 10px; border-radius: 50%; background: #1a3a6b; }
+    .bz-date { font-size: 0.85rem; color: var(--ink-soft); padding-top: 0.12rem; }
+    .bz-body { max-width: 72ch; } .bz-body h4 { margin: 0 0 0.2rem; font-size: 1rem; color: #1a3a6b; }
+    .bz-body p { margin: 0 0 0.35rem; font-size: 0.92rem; line-height: 1.55; } .bz-body a { color: #1a4f9c; }
+    .bz-body .bz-quote { font-style: italic; } .bz-quote .bz-src { font-style: normal; }
+    .bz-body .bz-echo { font-size: 0.85rem; padding-left: 0.7rem; border-left: 3px solid rgba(26,58,107,0.3); }
+    .bz-body .bz-src, .bz-src { font-size: 0.82rem; color: var(--ink-soft); }
+    .bz-tag { font-family: var(--font-body); font-size: 0.76rem; padding: 0.1rem 0.5rem; border-radius: 999px; border: 1px solid rgba(26,58,107,0.25); background: rgba(26,58,107,0.04); color: #1a3a6b; }
+    button.bz-tag { cursor: pointer; } button.bz-tag:hover { background: rgba(26,58,107,0.12); }
+    .bz-mandate { margin: 0.3rem 0 0.5rem; } .bz-mandate summary { cursor: pointer; color: #1a4f9c; font-size: 0.9rem; }
+    .bz-mandate .bz-on td { background: #fff7dc; }
+    .bz-page { font-size: 0.85rem; color: var(--ink-soft); margin: 0.3rem 0 0.6rem; } .bz-page a, .bz-thesis a { color: #1a4f9c; }
+    @media (max-width: 640px) { .bz-piece { grid-template-columns: minmax(0, 1fr); } }
+
     /* Übersicht: aufklappbare Gliederung */
     .ub-group { border: 1px solid rgba(0,0,0,0.12); border-radius: 6px; margin-bottom: 0.5rem;
       background: #fff; overflow: hidden; }
@@ -1311,6 +1332,7 @@
     <div class="variant-switcher" id="disputation-variant-switcher"></div>
     <div class="vt-bar" id="vt-bar" hidden></div>
     <div id="disputation-rights"></div>
+    <div id="disputation-bezuege"></div>
     <div class="viewer-container">
       <div class="viewer-col">
         <div class="viewer-col-header">📜 Faksimile</div>
@@ -1360,7 +1382,7 @@
   <div id="ressourcen" class="section-page">
     <h2 class="section-title">Register</h2>
     <p class="section-subtitle">Die Personen, die zitierten Bibelstellen und die Verweise zwischen den Voten der
-      Disputation, aus den erkannten Texten erschlossen; die Personen sind mit dem <a href="https://hls-dhs-dss.ch/" target="_blank"
+      Disputation, aus den erkannten Texten erschlossen, dazu ihr Niederschlag in den Schweizer Rechtsquellen; die Personen sind mit dem <a href="https://hls-dhs-dss.ch/" target="_blank"
       rel="noopener">Historischen Lexikon der Schweiz</a> verknüpft.</p>
 
     <p class="src-note">Die gesamte Edition steht auch als
@@ -1368,16 +1390,17 @@
       Verfügung: je ein Dokument pro Zeuge, dazu Variantenapparat und Register
       — maschinell erzeugt, gegen <code>tei_all.rng</code> validiert.</p>
 
-    <span class="vg-granularity" style="margin-bottom:0.8rem;display:inline-flex;">
+    <span class="vg-granularity" style="margin-bottom:0.8rem;display:inline-flex;flex-wrap:wrap;">
       <button class="vg-toggle active" id="reg-tab-persons" onclick="setRegisterTab('persons')">Personen</button>
       <button class="vg-toggle" id="reg-tab-bible" onclick="setRegisterTab('bible')">Bibelstellen</button>
       <button class="vg-toggle" id="reg-tab-votes" onclick="setRegisterTab('votes')">Verweise zwischen Voten</button>
+      <button class="vg-toggle" id="reg-tab-law" onclick="setRegisterTab('law')">Die Disputation im Recht</button>
     </span>
 
     <div class="ub-controls">
       <input type="search" id="reg-filter" placeholder="Namen durchsuchen…"
              autocomplete="off" aria-label="Register durchsuchen"
-             oninput="registerTab === 'bible' ? renderBible() : registerTab === 'votes' ? Verweise.filter(this.value) : renderRegister()">
+             oninput="registerTab === 'bible' ? renderBible() : registerTab === 'votes' ? Verweise.filter(this.value) : registerTab === 'law' ? Bezuege.filter(this.value) : renderRegister()">
       <label class="reg-only"><input type="checkbox" id="reg-linked-only"
              onchange="renderRegister()"> nur mit HLS-Eintrag</label>
       <label class="reg-only"><input type="checkbox" id="reg-sermons-only"
@@ -1387,6 +1410,7 @@
     <p class="reg-note" id="reg-note"></p>
     <div id="bs-root"></div>
     <div id="vr-root" style="display:none"></div>
+    <div id="bz-root" style="display:none"></div>
     <h3 id="bs-all-title" style="display:none">Alle Fassungen und Drucke</h3>
     <p class="reg-note" id="bs-all-note" style="display:none"></p>
     <div id="reg-legend"></div>
@@ -1479,6 +1503,7 @@
 <script src="js/fuzzy_search.js"></script>
 <script src="js/redaktionen.js"></script>
 <script src="js/bibelstellen.js"></script>
+<script src="js/bezuege.js"></script>
 <script src="js/voten.js"></script>
 <script src="js/verweise.js"></script>
 <script src="js/verlauf.js"></script>
@@ -3522,6 +3547,7 @@ function updateDisputation() {
   const token = ++disputationState.contentToken;
   loadDisputationTranscription(token);
   loadDisputationTranslation(token);
+  Bezuege.page(witnessKeyOf(disputationState.variantId), disputationState.currentPageIndex + 1);
   updateDisputationViewerPage();
 
   ensureDisputationManifestData()
@@ -4547,7 +4573,7 @@ function parseTsv(text) {
 }
 
 async function initUebersicht() {
-  await loadConcordance();
+  await Promise.all([loadConcordance(), Bezuege.load().catch(() => {})]);
   if (uebersichtRows) { renderUebersicht(); return; }
   const host = document.getElementById("ub-body");
   try {
@@ -4678,7 +4704,7 @@ function thesisIntro(number) {
   const t = uebersichtTheses.find((x) => x.these === String(number));
   if (!t) return "";
   return `<div class="ub-thesis-intro"><p class="ub-thesis-text">«${escapeHtml(t.wortlaut)}»</p>
-    <p>${escapeHtml(t.ueberblick)}</p></div>`;
+    <p>${escapeHtml(t.ueberblick)}</p>${Bezuege.thesis(number)}</div>`;
 }
 
 function renderUebersicht() {
@@ -4813,7 +4839,7 @@ function uebersichtItem(row, dayFirst, dayLast) {
       ${row.speakers || row.bible ? `<div class="ub-facts">${
         row.speakers ? `<span><b>Es sprechen</b> ${escapeHtml(row.speakers.split("; ").join(", "))}</span>` : ""}${
         row.bible ? `<span><b>Bibel</b> ${escapeHtml(row.bible.split("; ").join(", "))}</span>` : ""}</div>` : ""}
-      ${concordanceHtml(row)}
+      ${concordanceHtml(row)}${Bezuege.segment(witnessKeyOf(TOC_VARIANT), first, parseInt(row.last_page, 10))}
     </div>`;
 }
 
@@ -4871,9 +4897,10 @@ function applySectionUrl(params) {
   if (!params) return false;
   showSectionById(params.id);
   if (params.id === "ressourcen") {
-    const view = Bibelstellen.parseUrl(params.extra), references = Verweise.parseUrl(params.extra);
+    const view = Bibelstellen.parseUrl(params.extra), references = Verweise.parseUrl(params.extra), law = Bezuege.parseUrl(params.extra);
     if (view) setRegisterTab("bible", view);
     else if (references) setRegisterTab("votes", references);
+    else if (law) setRegisterTab("law", law);
     else if (registerTab !== "persons") setRegisterTab("persons");
     else initRegister();
   } else if (params.id === "uebersicht") {
@@ -4928,6 +4955,13 @@ function registerSermonLinks(row) {
       p.datum ? ` (${escapeHtml(p.datum)})` : ""}</div>`).join("");
 }
 
+// The office of a scribe or speaker, with the words by which he signs.
+function registerRole(row) {
+  const known = Bezuege.person(row.key);
+  if (!known) return "";
+  return `<div class="reg-role">${escapeHtml(known.rolle)}${known.beleg ? `; ${escapeHtml(known.beleg)}` : ""}</div>`;
+}
+
 async function openRegisterPerson(name) {
   registerTab = "persons";
   setRegisterTab("persons");
@@ -4944,6 +4978,7 @@ async function initRegister() {
     const resp = await fetch(REGISTER_TABLE);
     if (!resp.ok) throw new Error(String(resp.status));
     registerSermons = await loadPredigtenTable();
+    await Bezuege.load().catch(() => {});  // without it the register still lists everyone
     registerRows = parseTsv(await resp.text());
   } catch (e) {
     host.innerHTML = '<p class="vg-warn">Das Register konnte nicht geladen werden.</p>';
@@ -5019,10 +5054,11 @@ function renderRegister() {
 
   let rows = registerRows;
   const preacher = (r) => registerSermons.find((p) => p.key === r.key)?.person || "";
+  const known = (r) => Bezuege.person(r.key)?.name || "";
   if (query) {
     // Namen unscharf: «Zwingly» und «Zwingli» sind derselbe Mann.
     const pattern = FuzzySearch.compile(query, "auto");
-    rows = rows.filter((r) => FuzzySearch.matchText(`${r.label} ${r.forms} ${r.hls_title} ${preacher(r)}`, pattern));
+    rows = rows.filter((r) => FuzzySearch.matchText(`${r.label} ${r.forms} ${r.hls_title} ${preacher(r)} ${known(r)}`, pattern));
   }
   if (linkedOnly) rows = rows.filter((r) => r.hls_id);
   // Who preaches in the volume of sermons, in the order of the book.
@@ -5056,11 +5092,11 @@ function renderRegister() {
       : "";
     return `<div class="reg-item">
       <div class="reg-head">
-        <span class="reg-name">${escapeHtml(r.hls_title || preacher(r) || r.label)}</span>
+        <span class="reg-name">${escapeHtml(r.hls_title || known(r) || preacher(r) || r.label)}</span>
         ${hls}
         <span class="reg-mentions">${escapeHtml(r.mentions)} ${r.mentions === "1" ? "Nennung" : "Nennungen"}</span>
       </div>
-      ${formHtml}${registerSermonLinks(r)}
+      ${registerRole(r)}${formHtml}${registerSermonLinks(r)}${Bezuege.personLinks(r.hls_title || known(r) || preacher(r))}
       <div class="reg-pages">${registerPageLinks(r.pages)}</div>
     </div>`;
   }).join("");
@@ -5079,10 +5115,11 @@ function setRegisterTab(tab, view) {
   document.getElementById("reg-tab-persons").classList.toggle("active", tab === "persons");
   document.getElementById("reg-tab-bible").classList.toggle("active", tab === "bible");
   document.getElementById("reg-tab-votes").classList.toggle("active", tab === "votes");
+  document.getElementById("reg-tab-law").classList.toggle("active", tab === "law");
   const filter = document.getElementById("reg-filter");
   if (filter) {
     filter.value = "";
-    filter.placeholder = tab === "persons" ? "Namen durchsuchen…" : tab === "votes" ? "Person, Thema oder Wortlaut" : "Stelle, Person oder Wortlaut, z. B. Mt 16,18";
+    filter.placeholder = tab === "persons" ? "Namen durchsuchen…" : tab === "votes" ? "Person, Thema oder Wortlaut" : tab === "law" ? "Ort, Thema oder Wortlaut" : "Stelle, Person oder Wortlaut, z. B. Mt 16,18";
   }
   document.querySelectorAll(".reg-only").forEach((box) => {
     box.style.display = tab === "persons" ? "" : "none";
@@ -5091,7 +5128,14 @@ function setRegisterTab(tab, view) {
     document.getElementById(id).style.display = tab === "bible" ? "" : "none";
   });
   document.getElementById("vr-root").style.display = tab === "votes" ? "" : "none";
-  if (tab === "votes") {
+  document.getElementById("bz-root").style.display = tab === "law" ? "" : "none";
+  if (tab === "law") {
+    const query = (view && view.query) || "";
+    if (filter) filter.value = query;
+    ["reg-body", "reg-legend", "reg-count"].forEach((id) => { document.getElementById(id).innerHTML = ""; });
+    Bezuege.filter(query);
+    Bezuege.show(view);
+  } else if (tab === "votes") {
     const query = (view && view.query) || "";
     if (filter) filter.value = query;
     ["reg-body", "reg-legend", "reg-count"].forEach((id) => { document.getElementById(id).innerHTML = ""; });
@@ -5513,9 +5557,11 @@ function updateWitnessRights() {
   const variant = getCurrentDisputationVariant();
   if (!variant) { host.innerHTML = ""; return; }
   // Viewer variant ids differ from the data keys used elsewhere.
-  const key = Object.keys(VARIANT_BY_KEY).find((k) => VARIANT_BY_KEY[k] === variant.id)
-    || variant.id.replace(/-/g, "_");
-  host.innerHTML = witnessRights(key);
+  host.innerHTML = witnessRights(witnessKeyOf(variant.id));
+}
+
+function witnessKeyOf(variantId) {
+  return Object.keys(VARIANT_BY_KEY).find((k) => VARIANT_BY_KEY[k] === variantId) || String(variantId).replace(/-/g, "_");
 }
 
 // Sticky nav effect.
