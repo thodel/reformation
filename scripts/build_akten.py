@@ -2,7 +2,7 @@
 """Aktensammlung Steck/Tobler (1521-1532) fuer den Bereich «Akten».
 
   python3 scripts/build_akten.py --pieces ~/Repos/qsg_print/out/split/STECK_TOBLER.jsonl \\
-      --site ~/Repos/qsg_print_pages --scans ~/Repos/qsg_print/config/scan_links.json
+      --site ~/Repos/swiss-materials-reread/docs --scans ~/Repos/qsg_print/config/scan_links.json
 
 Die Stuecke hat qsg_print aus den Seiten des Drucks gebildet (Text: Claude Sonnet 5.6, nicht korrigiert). Hier entstehen daraus
   data/akten/index.json     je Stueck: Nummer, Datum (ISO), Datum im Druck, Titel, zur Disputation?
@@ -102,7 +102,7 @@ def build(pieces: list[dict], scans: list[int], register: list[dict], details: d
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--pieces", type=Path, required=True)
-    ap.add_argument("--site", type=Path, required=True, help="gebaute Seite von qsg_print (g/register.json)")
+    ap.add_argument("--site", type=Path, required=True, help="gebaute Seite von swiss-early-modern-reread (g/register.json)")
     ap.add_argument("--scans", type=Path, required=True, help="config/scan_links.json von qsg_print")
     a = ap.parse_args()
     pieces = [json.loads(x) for x in a.pieces.read_text(encoding="utf-8").splitlines()]

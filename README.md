@@ -60,7 +60,7 @@ Gustav Tobler (Bern 1918–1923, DOI 10.3931/e-rara-62212) in zeitlicher Folge:
 Ratsbeschlüsse, Mandate, Briefe und Rechnungen im Volltext, mit Suche, Filter nach
 Jahr und nach Stücken zur Disputation und mit dem Scan zu jedem Stück. Gelesen hat
 Claude Sonnet 5.6, ohne Korrektur; Gliederung und Register stammen aus
-[qsg_print_pages](https://thodel.github.io/qsg_print_pages/v/STECK_TOBLER/index.html).
+[swiss-early-modern-reread](https://thodel.github.io/swiss-early-modern-reread/v/STECK_TOBLER/index.html).
 Das Personenregister nennt die Aktennummern, wo beide Register dieselbe gesicherte
 HLS-Nummer haben. Gebaut von `scripts/build_akten.py` nach `data/akten/`.
 

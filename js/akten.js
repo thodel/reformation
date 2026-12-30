@@ -10,7 +10,7 @@
   "use strict";
 
   const BASE = "data/akten/";
-  const PIECE = "https://thodel.github.io/qsg_print_pages/v/STECK_TOBLER/d/";
+  const PIECE = "https://thodel.github.io/swiss-early-modern-reread/v/STECK_TOBLER/d/";
   const SCAN = "https://www.e-rara.ch/content/pageview/";
   const MONTHS = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"];
   const SHOWN = 200;
@@ -98,7 +98,7 @@
       + (x.q ? `<p class="ak-source">${mark(x.q)}</p>` : "")
       + (x.a.length ? `<ol class="ak-notes">${x.a.map((t) => `<li>${mark(t)}</li>`).join("")}</ol>` : "")
       + `<p class="ak-links">Steck/Tobler Nr. ${esc(no)}, ${pages} · <a href="${SCAN}${x.c}" target="_blank" rel="noopener">Scan bei e-rara</a>`
-      + ` · <a href="${PIECE}${encodeURIComponent(no)}.html" target="_blank" rel="noopener">Stück in den Quellen zur Schweizer Geschichte</a>`
+      + ` · <a href="${PIECE}${encodeURIComponent(no)}.html" target="_blank" rel="noopener">Stück mit gedruckter Seite, Registern und TEI</a>`
       + ` · <a href="#/akten/${encodeURIComponent(no)}">Link auf dieses Stück</a></p>`;
   }
 
