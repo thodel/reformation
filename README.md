@@ -55,6 +55,15 @@ Schreibvarianten aus (u/v, i/j, Nasalstrich, ß/ss, nach denselben Regeln wie
 Levenshtein-Distanz bis 5, Stufe «auto» nach Wortlänge; unscharfe Treffer
 beginnen am Wortanfang und sind blau markiert ([js/fuzzy_search.js](js/fuzzy_search.js)).
 
+**Akten 1521–1532** — `#/akten` zeigt die Aktensammlung von Rudolf Steck und
+Gustav Tobler (Bern 1918–1923, DOI 10.3931/e-rara-62212) in zeitlicher Folge:
+Ratsbeschlüsse, Mandate, Briefe und Rechnungen im Volltext, mit Suche, Filter nach
+Jahr und nach Stücken zur Disputation und mit dem Scan zu jedem Stück. Gelesen hat
+Claude Sonnet 5.6, ohne Korrektur; Gliederung und Register stammen aus
+[qsg_print_pages](https://thodel.github.io/qsg_print_pages/v/STECK_TOBLER/index.html).
+Das Personenregister nennt die Aktennummern, wo beide Register dieselbe gesicherte
+HLS-Nummer haben. Gebaut von `scripts/build_akten.py` nach `data/akten/`.
+
 **Offen** ([Issues](https://github.com/thodel/reformation/issues)):
 Übersetzungen der vier späteren Drucke, wöchentlicher
 e-rara-Verfügbarkeitscheck (#62), Zitieren-Schaltfläche (#63), TEI-P5-Export

@@ -1,0 +1,203 @@
+/*
+ * Akten 1521–1532: die Aktensammlung von Steck und Tobler, nach Jahren.
+ *
+ * data/akten/index.json   [Nummer, ISO-Datum, Datum im Druck, Titel, zur Disputation (0/1), Datum sicher (0/1)]
+ * data/akten/<jahr>.json  Nummer -> {p: Absätze, q: Überlieferung, a: Anmerkungen, s: Seiten, c: Canvas-Id bei e-rara}
+ * data/akten/personen.json  Schlüssel des Personenregisters -> {n: Name, nr: Nummern}
+ * Gebaut von scripts/build_akten.py. Adressen: #/akten/1465 (ein Stück), #/akten/jahr-1528, #/akten/suche/<Wort>.
+ */
+(function (root) {
+  "use strict";
+
+  const BASE = "data/akten/";
+  const PIECE = "https://thodel.github.io/qsg_print_pages/v/STECK_TOBLER/d/";
+  const SCAN = "https://www.e-rara.ch/content/pageview/";
+  const MONTHS = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"];
+  const SHOWN = 200;
+  const state = { rows: null, persons: {}, years: {}, texts: {}, year: "", only: false, person: "", query: "", limit: SHOWN, run: 0 };
+
+  const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+
+  /** «1528-01-07» -> «7. Januar 1528»; «1528» bleibt; das Datum im Druck steht dabei, wo es mehr sagt. */
+  function dateLabel(iso, printed, sure) {
+    const [y, m, d] = String(iso || "").split("-");
+    if (!y) return printed || "ohne Datum";
+    if (!m) return printed ? `${printed} [${y}]` : y;
+    const text = `${d ? `${Number(d)}. ` : ""}${MONTHS[Number(m) - 1]} ${y}`;
+    return sure ? text : `${text} (?)`;
+  }
+
+  /** «jahr-1528», «suche/zwingli», «person/butzer» oder eine Nummer. */
+  function parseExtra(extra) {
+    let m;
+    if (!extra) return {};
+    if ((m = extra.match(/^jahr-(\d{4})$/))) return { year: m[1] };
+    if ((m = extra.match(/^suche\/(.+)$/))) return { query: m[1] };
+    if ((m = extra.match(/^person\/(.+)$/))) return { person: m[1] };
+    if (extra === "disputation") return { only: true };
+    if (/^\d+[a-z]?$/.test(extra)) return { no: extra };
+    return {};
+  }
+
+  function filterRows(rows, f, numbers, hits) {
+    return rows.filter((r) => (!f.year || yearOf(r) === f.year) && (!f.only || r[4])
+      && (!numbers || numbers.has(r[0])) && (!hits || hits.has(r[0])));
+  }
+
+  function yearOf(row) { return row[1].slice(0, 4); }
+
+  async function json(name) {
+    const resp = await fetch(BASE + name);
+    if (!resp.ok) throw new Error(`${name}: ${resp.status}`);
+    return resp.json();
+  }
+
+  async function load() {
+    if (state.rows) return;
+    const [rows, persons] = await Promise.all([json("index.json"), json("personen.json")]);
+    state.rows = rows;
+    state.persons = persons;
+    const sel = document.getElementById("ak-year");
+    const count = {};
+    for (const r of rows) count[yearOf(r)] = (count[yearOf(r)] || 0) + 1;
+    sel.insertAdjacentHTML("beforeend", Object.keys(count).filter(Boolean).sort().map((y) => `<option value="${y}">${y} (${count[y]})</option>`).join(""));
+  }
+
+  function year(y) {
+    if (!state.years[y]) state.years[y] = json(`${y}.json`).catch((e) => { delete state.years[y]; throw e; });
+    return state.years[y];
+  }
+
+  /** Nummern, deren Titel oder Text das Wort hat (dieselbe Normalisierung wie die Volltextsuche). */
+  async function search(query) {
+    const pattern = root.FuzzySearch.compile(query, 0);
+    if (pattern.norm.length < 2) return null;
+    const years = [...new Set(state.rows.map(yearOf))].filter(Boolean);
+    const data = Object.assign({}, ...await Promise.all(years.map(year)));
+    const hits = new Set();
+    for (const r of state.rows) {
+      const no = r[0];
+      if (state.texts[no] === undefined) {
+        const x = data[no];
+        state.texts[no] = root.FuzzySearch.normalizeText([no, r[3], ...(x ? [...x.p, x.q, ...x.a] : [])].join(" "));
+      }
+      if (state.texts[no].includes(pattern.norm)) hits.add(no);
+    }
+    return hits;
+  }
+
+  function mark(text) {
+    if (!state.query) return esc(text);
+    const hit = root.FuzzySearch.matchText(text, root.FuzzySearch.compile(state.query, 0));
+    return hit ? root.FuzzySearch.highlight(text, hit.spans, esc, "search-highlight") : esc(text);
+  }
+
+  function pieceHtml(no, x) {
+    const pages = x.s[0] === x.s[1] ? `S. ${esc(x.s[0])}` : `S. ${esc(x.s[0])}–${esc(x.s[1])}`;
+    return x.p.map((t) => `<p>${mark(t)}</p>`).join("")
+      + (x.q ? `<p class="ak-source">${mark(x.q)}</p>` : "")
+      + (x.a.length ? `<ol class="ak-notes">${x.a.map((t) => `<li>${mark(t)}</li>`).join("")}</ol>` : "")
+      + `<p class="ak-links">Steck/Tobler Nr. ${esc(no)}, ${pages} · <a href="${SCAN}${x.c}" target="_blank" rel="noopener">Scan bei e-rara</a>`
+      + ` · <a href="${PIECE}${encodeURIComponent(no)}.html" target="_blank" rel="noopener">Stück in den Quellen zur Schweizer Geschichte</a>`
+      + ` · <a href="#/akten/${encodeURIComponent(no)}">Link auf dieses Stück</a></p>`;
+  }
+
+  async function fill(el) {
+    if (el.dataset.filled) return;
+    el.dataset.filled = "1";
+    const body = el.querySelector(".ub-group-body");
+    try {
+      body.innerHTML = pieceHtml(el.dataset.no, (await year(el.dataset.year))[el.dataset.no]);
+    } catch (e) {
+      delete el.dataset.filled;
+      body.innerHTML = '<p class="vg-warn">Der Text konnte nicht geladen werden.</p>';
+    }
+  }
+
+  async function render(open) {
+    const run = ++state.run;
+    const host = document.getElementById("ak-body");
+    let hits = null;
+    if (state.query) {
+      host.setAttribute("aria-busy", "true");
+      hits = await search(state.query);
+    }
+    if (run !== state.run) return; // inzwischen neu gefiltert
+    host.removeAttribute("aria-busy");
+    const numbers = state.person ? new Set((state.persons[state.person] || { nr: [] }).nr) : null;
+    const rows = filterRows(state.rows, state, numbers, hits);
+    document.getElementById("ak-count").textContent = `${rows.length} von ${state.rows.length} Stücken`;
+    const chip = document.getElementById("ak-person");
+    chip.hidden = !state.person;
+    chip.innerHTML = state.person ? `Person: <b>${esc((state.persons[state.person] || { n: state.person }).n)}</b> <button type="button" id="ak-person-off">nicht mehr</button>` : "";
+    host.innerHTML = rows.length ? rows.slice(0, state.limit).map((r) => `<details class="ub-group" data-no="${esc(r[0])}" data-year="${yearOf(r)}">
+      <summary><span class="ak-no">${esc(r[0])}</span><span>${mark(r[3])}</span><span class="ub-group-meta">${esc(dateLabel(r[1], r[2], r[5]))}</span></summary>
+      <div class="ub-group-body"><p class="vg-empty">Lade Text…</p></div></details>`).join("")
+      + (rows.length > state.limit ? `<div class="ub-tools"><button type="button" id="ak-more">weitere ${Math.min(SHOWN, rows.length - state.limit)} Stücke zeigen</button></div>` : "")
+      : '<p class="ub-empty">Keine Stücke gefunden.</p>';
+    const el = open && host.querySelector(`details[data-no="${CSS.escape(open)}"]`);
+    if (el) { el.open = true; await fill(el); el.scrollIntoView({ block: "start" }); }
+  }
+
+  function url() {
+    if (state.query) return `suche/${state.query}`;
+    if (state.person) return `person/${state.person}`;
+    if (state.year) return `jahr-${state.year}`;
+    return state.only ? "disputation" : "";
+  }
+
+  function changed() {
+    state.limit = SHOWN;
+    root.updateSectionUrl("akten", url());
+    render();
+  }
+
+  function wire() {
+    let timer = 0;
+    document.getElementById("ak-filter").addEventListener("input", (e) => {
+      clearTimeout(timer);
+      timer = setTimeout(() => { state.query = e.target.value.trim(); changed(); }, 250);
+    });
+    document.getElementById("ak-year").addEventListener("change", (e) => { state.year = e.target.value; changed(); });
+    document.getElementById("ak-only").addEventListener("change", (e) => { state.only = e.target.checked; changed(); });
+    document.getElementById("akten").addEventListener("click", (e) => {
+      if (e.target.id === "ak-more") { state.limit += SHOWN; render(); }
+      if (e.target.id === "ak-person-off") { state.person = ""; changed(); }
+    });
+    // «toggle» steigt nicht auf, wird aber in der Fangphase gesehen
+    document.getElementById("ak-body").addEventListener("toggle", (e) => { if (e.target.open) fill(e.target); }, true);
+  }
+
+  let started = null;
+
+  async function init(extra) {
+    if (!started) { wire(); started = load(); }
+    try {
+      await started;
+    } catch (e) {
+      started = null;
+      document.getElementById("ak-body").innerHTML = '<p class="vg-warn">Die Akten konnten nicht geladen werden.</p>';
+      return;
+    }
+    if (extra !== undefined) {
+      const want = parseExtra(extra);
+      const row = want.no && state.rows.find((r) => r[0] === want.no);
+      Object.assign(state, { year: want.year || (row ? yearOf(row) : ""), only: !!want.only, person: want.person || "", query: want.query || "", limit: row ? Infinity : SHOWN });
+      document.getElementById("ak-year").value = state.year;
+      document.getElementById("ak-only").checked = state.only;
+      document.getElementById("ak-filter").value = state.query;
+      await render(want.no);
+    } else {
+      await render();
+    }
+  }
+
+  /** Für das Personenregister; ohne die Akten bleibt es, wie es ist. */
+  async function persons() {
+    try { return await json("personen.json"); } catch (e) { return {}; }
+  }
+
+  const api = { init, url, persons, dateLabel, parseExtra, filterRows };
+  if (typeof module === "object" && module.exports) module.exports = api;
+  root.Akten = api;
+})(typeof globalThis !== "undefined" ? globalThis : this);
