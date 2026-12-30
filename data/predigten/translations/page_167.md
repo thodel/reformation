@@ -1,0 +1,7 @@
+# Seite 167
+
+von dem gnädigen Weg des Seligwerdens auf die Beschneidung, das heisst auf die Hoffnung auf das Verdienst, abgeführt: Ja, wollten sie heil und selig werden, müssten sie sich nach jüdischem Brauch beschneiden lassen und das Gesetz halten. Auf dieses falsche Lehren und schädliche Abführen hin hat Paulus den Galatern von Rom aus diesen Brief geschickt. Darin lehrt er sie wieder, wie der Mensch durch kein äusserliches Werk noch Verdienst, sondern allein durch die einzige Gnade Gottes, die uns durch Christus erwiesen ist, selig werde. Und das tut er mit den vornehmsten Zeugnissen der Schrift und mit trefflichen Argumenten.
+
+Und nachdem er nun den Glauben an Christus und nicht das Verdienst als unser Seligwerden wieder stark erwiesen hat, ermahnt er sie in diesen Worten, die ich jetzt vorgelesen habe, dass sie auf dieser Bahn und in dieser Freiheit verharren und bleiben und sich nie mehr davon abführen lassen, und spricht: So besteht nun. Als ob er sagte: Da ihr jetzt abermals hört, dass stark beigebracht und bewiesen ist, dass der Mensch durch den Glauben und nicht durch unser Verdienst selig werde, so tretet nicht mehr ab, sondern verharrt und bleibt fest.
+
+In der Freiheit, mit der uns usw. Unter dem Wort Freiheit versteht Paulus hier nicht äusserliche und leibliche Freiheit, sondern die Freiheit der Seele, da sie gelabt, erfrischt und erfreut ist, ja, da sie den Weg gelernt hat, durch Christus Jesus heil und selig zu werden. Bei dieser Erquickung der Seele

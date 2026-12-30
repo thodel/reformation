@@ -1,0 +1,7 @@
+# Seite 56
+
+des Fleisches. Vom Leib Christi aber wird mit keiner Schriftstelle dargelegt, dass er zugleich an vielen Orten gewesen sei, wie alles nachher kommt.
+
+[Rand: Eine Schlussrechnung der Gegner.]
+
+Dabei folgt auch nicht: Die Menschheit Christi ist zur Rechten Gottes, und Gottes Rechte ist überall, also ist auch der Leib Christi überall. Denn alle Geschöpfe sind so bei Gott, dass sie darum nicht überall sind. So spricht Christus Joh 17: Vater, das will ich, dass die, die du mir gegeben hast, bei mir seien, wo ich bin usw. Hier frage ich, ob «sein, wo Christus ist» auf die Menschheit oder auf die Gottheit hin verstanden werden soll. Soll es von der Gottheit verstanden werden, so müssen Petrus, Paulus und alle Auserwählten auch jetzt hier sein, denn Gott ist hier und wo man seinetwegen beieinander ist. Da aber die Auserwählten nicht überall sind, so ist schon gefunden, dass die Worte nicht auf die Gottheit Christi hin verstanden werden können. Sonst müsste auch folgen, dass die Auserwählten gewesen wären, bevor sie wurden. Denn überall zu sein kann niemandem zukommen als dem Guten, das nicht geschaffen ist, von dem aber alle Dinge sind und in dem alle Dinge sind und das in allen Dingen ist. Wären nun die Auserwählten überall, so müssten sie von Ewigkeit her sein, bevor sie geschaffen sind; so zu reden ist Narrenart. Soll aber «sein, wo Christus ist» auf die Menschheit hin verstanden werden, so müssen die Auserwählten auch im Brot und Wein des Nachtmahls sein. Denn unsere Gegenpartei sagt, dass sein

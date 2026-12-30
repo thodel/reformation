@@ -1,0 +1,7 @@
+# Seite 65
+
+fragen wir, ob die Seele mit Fleisch gespeist werden könne. Man muss sagen: Nein. Denn es muss Geist sein, was den Geist erneuern, trösten und lebendig machen soll, Joh 6. Kann nun die Seele mit keinem leiblichen Essen lebendig gemacht werden, und ist umgekehrt, was vom Fleisch geboren wird, Fleisch, so folgt, dass wir den Leib Christi nicht leiblich essen. Denn gegessen kann er die Seele nicht speisen, und der Leib des Menschen bedarf solcher Speise nicht. Denn wenn Christi Leib, leiblich gegessen, die Seele wiederherstellte, so hätte es des Sterbens nicht bedurft.
+
+Zum Sechsten aber spricht er selbst Mt 24: «Wenn man euch dann sagen wird: Sieh, da oder dort ist Christus, so glaubt es nicht» usw. Hier bewahrt er uns davor, es zu glauben, wenn man ihn uns an diesem oder jenem Ort zeigt. Hier streiten die Widersacher aber, doch wie an allen Stellen, und geben dem Wort Gottes eine Glosse: Ja, wenn man uns zeige, das Heil sei an diesen oder jenen Ort, in diesen oder jenen Orden gebunden, so sollten wir es nicht glauben. Aber aus Lk 17 lernt man gut, dass er von seiner leiblichen Gegenwart redet, wenn er zum Gericht wiederkommen wird: Vorher sollten wir es nicht glauben, wenn man ihn hier oder dort zeige. Das ausführlich durchzugehen, wäre hier zu lang; es ist sonst angezeigt. Lass es dabei bleiben, dass auch das Heil weder an Ort noch Orden gebunden ist.
+
+Zum Siebten aber spricht er selbst Joh 16:

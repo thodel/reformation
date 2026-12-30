@@ -1,0 +1,7 @@
+# Seite 28
+
+mit Predigen oder Schreiben vieler Dinge annehmen müssen, deren sie sich sonst in jeder Weise entschlagen würden.
+
+Darum lasst uns von Herzen bitten, dass das Evangelium Christi in uns ein lebendiges Empfinden und Gottes Kraft werde. Wie selig wären wir, wie ehrenvoll für den Namen Gottes, wie vielen Menschen würden wir sein Wort lieb gemacht haben, wenn es auch an uns das gewirkt hätte, was es am Anfang der Kirche an den Menschen gewirkt hat, dass man mit Wahrheit von uns sagen könnte: Sieh, dieser ist vormals ein leichtfertiger, ausschweifender Mensch gewesen; aber jetzt, da er das Evangelium Christi erkennt, hat er ein ehrbares, tüchtiges, ernsthaftes Leben angenommen. Der war zuvor ein Wucherer, übervorteilte und betrog andere Leute um das Ihre; jetzt aber teilt er auch das Seine reichlich unter die Armen aus. Der hat zuvor Frau und Kind schlecht gehalten und erzogen; jetzt lebt er in Frieden und aller Gottseligkeit mit ihnen. Der war zuvor ein missgünstiger Mensch, ein Bluthund und Kriegsgurgel; jetzt ist er allen Menschen freundlich und zahm geworden wie ein Schäflein. Zuvor lebte er im Schlamm, lag bei allen Huren [?], ein Säufer, Hurer, Spieler, Gotteslästerer; jetzt ist er ganz eingezogen, lebt in grosser Gottesfurcht, Zucht und aller christlichen Ehrbarkeit.
+
+Ja, ohne allen Zweifel, wäre das gnadenreiche Evangelium Christi so kräftig angenommen worden, so wäre uns ein grosser Teil der Gegenpartei zugefallen. Denn wenn wir gleich menschliche Satzungen in

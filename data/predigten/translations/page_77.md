@@ -1,0 +1,7 @@
+# Seite 77
+
+Herr selbst für euch gelitten hat. Und darum werden wir nicht geheissen, Fleisch und Blut zu machen, sonst hätte Paulus so reden müssen: «Sooft ihr das Brot und den Trank in die Hände nehmt, so macht mit den Worten Fleisch und Blut» usw., wie es aber die Widersacher vorgeben, freilich nur, damit sie etwas Dunkles und Finsteres hereinbringen, wodurch man ihren Irrtum nicht sieht. Nun redet aber Paulus nicht so, sondern: «Sooft ihr das Brot essen werdet, sollt ihr den Tod preisen, den der Herr erlitten hat.» Das ist es, worauf sich das Wort «Tut» bezieht, und es bezieht sich nicht auf Fleisch- und Blutmachen. Denn Paulus erläutert und legt sich selbst und das Wort des Herrn aus.
+
+Die übrigen zwei Worte: «Wird schuldig am Leib und Blut des Herrn» und: «Den Leib des Herrn nicht unterscheidend» sind an anderen Orten genügend erklärt: dass man nicht an dem gegessenen Leib schuldig wird, sondern an dem verachteten. Wir unterscheiden den Leib des Herrn nicht, wenn wir zu dem Mahl gehen wie sonst zu einem Mahl und den Tod des Herrn nicht hochachten, der uns durch das Wort «Leib» bedeutet wird, und auch nicht, dass wir uns zu der Kirche Gottes gesellen, die der Leib Christi ist, und doch nicht auf ihn vertrauen usw.
+
+Zum zwölften: Wenn die Gegenpartei sagt, der Leib Christi sei überall, wo die Gottheit sei, so haben wir Mt 28 und Mk 16, dass der Engel, als die Frauen Christus suchten, zu ihnen sprach: «Ihr sucht Jesus von Nazaret. Er ist auferstanden und ist nicht hier.» Diese Worte lehren uns untrüglich,

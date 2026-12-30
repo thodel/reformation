@@ -1,0 +1,7 @@
+# Seite 172
+
+wie uns die Hoffnung auf unser Verdienst nicht nur nicht selig macht, sondern schädlich und verdammlich ist, da er spricht: Vertröstet ihr euch auf das Halten des Gesetzes, das heisst auf eure Werke, so ist euch Christus unnütz geworden, so habt ihr ihn entleert und die Gnade verfehlt. Wir aber im Geist durch den Glauben usw. Ja, der Weg, selig zu werden, ist nicht unser Verdienst, sondern der Glaube. Diesen Glauben aber muss nicht ich noch irgendein anderer Mensch, sondern der Geist Gottes einem jeden geben. Wo also der Mensch nicht durch den Geist Gottes wiedergeboren ist, wird er die Sache Gottes, die durch Christus vollbracht ist, niemals verstehen noch annehmen und deshalb ohne den Glauben, durch sein Verdienst, seine Rechtschaffenheit und Gerechtigkeit, niemals selig.
+
+Denn in Christus Jesus gilt weder Beschneidung noch Unbeschnittensein: kein Werk, kein Verdienst. So folgt, dass der Jude wegen der Beschneidung da keinen Vorteil und der Heide, weil er nicht beschnitten ist, keinen Nachteil hat. Sondern der Glaube, der durch die Liebe wirkt; ja, der Glaube, der fördert da, der ist das rechte Hauptstück, das uns selig macht. Ja, ich meine aber den Glauben, der sich nicht mit kindischen Zeremonien erweist, sondern mit den Dingen, die uns Gott geheissen hat und von uns gehalten haben will, nämlich mit der Liebe zu unserem Nächsten.
+
+Hier hört ihr, meine Lieben, wie sich Paulus in dieser seiner Ermahnung immer wieder auf sein Vorhaben

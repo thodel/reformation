@@ -1,0 +1,7 @@
+# Seite 6
+
+wenn sie finden, dass ihre und unser aller Lehre so ganz einhellig zusammenstimmt, wie wir denn alle aus einem Brunnen des lebendigen Wassers, des göttlichen Wortes, trinken und einen Glauben, eine Taufe, einen Gott und Vater aller Dinge und Christus Jesus, seinen Sohn, verkünden und lehren. Das gibt dann ein treffliches Zeugnis der Wahrheit, die in der Einigkeit besteht, sich selbst nicht zuwider ist und sich weder trennen noch spalten lässt.
+
+Eines ist not, sagt Christus zur sorgenvollen Martha, nämlich dass wir in grosser Demut mit Maria zu seinen Füssen sitzen und sein Wort hören, das ihm der Vater gegeben hat, welches die Wahrheit ist, in der allein wir ihn finden werden; wie auch das heutige Evangelium anzeigt, dass Christus nicht unter dem Volk oder den Freunden und Bekannten, das heisst unter dem unruhigen, weitschweifigen Vorgeben der argen Welt oder andern falschgeistlichen Dingen, die von Blut und Fleisch erdichtet sind, sondern einzig in den Geschäften seines Vaters gefunden wird. So werden auch wir ihn allein in den Geschäften finden, die ihm der Vater und die er uns eröffnet und anbefohlen hat, das heisst in dem einzigen gnadenreichen Wort des Evangeliums, der guten, fröhlichen Botschaft, dass wir in ihm alle Dinge reichlich besitzen und dass er allein unsere Weisheit, Gerechtigkeit, Heiligung und Erlösung ist.
+
+Ihr wisst, allerliebste Brüder, wie man uns bisher so viel tausenderlei vorgegeben und

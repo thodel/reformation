@@ -1,0 +1,7 @@
+# Seite 21
+
+aller Wahrheit wenden können, sich aber doch gern in jeder Weise des Willens Gottes befleissigen wollten. Diese sollen wir nun keineswegs verwerfen, sondern christlich dulden, wie Christus uns alle geduldet hat und uns der heilige Paulus überall ermahnt, die schwachen Brüder zu schonen. Denn obwohl der Glaube in ihnen schwach und klein ist, sind sie doch auch gläubig und ebenso wohl unter die Christen zu zählen wie wir. Unsere Liebe soll gross, lang und breit sein, niemanden leichthin ausschliessen und als Bruder nicht anerkennen wollen.
+
+Das sage ich vornehmlich und allermeist darum: Ihr seht und hört, liebe Freunde, wie jetzt etliche Artikel umhergetragen werden, in denen sich auch die Vornehmsten und Gelehrtesten auf der Seite des Evangeliums selbst untereinander zerstreiten und entzweien und demnach auch die Einfältigen, von denen etliche diesem, etliche jenem anhangen. Da wird es nun nötig sein, dass wir mit grossem Fleiss verhüten, dass deswegen das höchste und edelste Kleinod brüderlicher Treue und Liebe zerrissen werde, an der wahrlich viel mehr als an solchen Artikeln gelegen ist. Und da wir noch, Gott sei Lob, in der Summe und Hauptsache unseres Glaubens eins sind, sollen wir zu Recht Liebe und Einigkeit wegen keiner anderen Sache trennen, welchen Namen sie auch haben mag.
+
+Denn Gott der Herr verhängt aus verborgenem, aber gerechtem Urteil auch manchmal unter den Rechtgläubigen ein ungleiches Verständnis in etlichen Punkten, damit das Herz der Gottlosen durch solche Uneinigkeit mehr verblendet und

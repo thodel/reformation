@@ -1,0 +1,7 @@
+# Seite 68
+
+und dass er fortan nicht mehr in der Welt IST. Diese stehen so fest, dass keine Glosse erdichtet werden kann, die mit den Worten nicht leicht abgewehrt würde.
+
+Zum Neunten haben wir gegen die erdichtete Glosse, wir ässen den Leib Christi, wie er von den Toten auferstanden sei, wie sie sagen, nicht nur die Worte «der für euch hingegeben wird», die uns lehren, dass er ihn uns nicht zu essen gegeben hat, wie er auferstanden, sondern wie er gekreuzigt ist, sofern es so wäre, wie sie sagen; sondern wir haben auch Apg 1, wo die Engel zu den Jüngern so sagen: «Was steht ihr und seht in den Himmel? Der Jesus, der von euch hinaufgenommen ist, wird ebenso wiederkommen, gerade wie ihr ihn in den Himmel habt fahren sehen.» Hier haben wir erstens: «der von euch hinaufgenommen ist». So ist er ja da oben und sitzt zur Rechten des Vaters, Mk 16. Zweitens, dass er gleich und gerade so wiederkommen wird, wie er hinaufgefahren ist, wesenhaft, sichtbar usw. Da haben wir wohl etwas von der Ankunft zum Gericht; aber von der Ankunft im Brot oder der Gegenwart darin kann man nichts vorbringen.
+
+Zum Zehnten spricht Paulus 2 Kor 5 so: «Fortan kennen wir niemanden nach dem Fleisch. Und wenn wir auch Christus nach dem Fleisch gekannt haben, so kennen wir ihn doch fortan nicht mehr», versteh: nach dem Fleisch. Paulus will im selben Kapitel anzeigen, dass er so von allem äusserlichen Trost entblösst sei, dass er

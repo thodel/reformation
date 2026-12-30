@@ -1,0 +1,7 @@
+# Seite 16
+
+alles nur deswegen, weil sich unser menschliches Herz mit menschlichen Erfindungen gar leicht vergleicht, die rechten, wahren, gottgefälligen Dinge aber, die in der Wahrheit geistlich sind und Geist erfordern, nicht vernehmen kann, da es fleischlich ist.
+
+Daraus könnt ihr wohl verstehen, wie ganz nötig es uns ist, dass wir durch Gottes Geist erneuert und zu geistlichen Menschen gemacht werden, damit uns jetzt nicht mehr das fleischliche, menschliche Vorgeben, sondern der geistliche Wille und das Wohlgefallen Gottes, die er uns durch das äussere Wort eröffnen lässt, gefallen möge und wir ihm in sein treues väterliches Herz hineinsehen und erkennen können, wie gut und gnädig er es mit uns meint durch Christus Jesus, seinen einzigen geliebten Sohn, den er uns aus lauter Gnade geschenkt und uns mit ihm zu Erben seines Reiches und aller himmlischen Güter gemacht hat.
+
+Aus diesem allem könnt ihr auch weiter zwei Stücke leicht entnehmen. Erstens, wie ganz lächerlich und ohne allen Grund diejenigen reden, die vorgeben, dass man bei Uneinigkeit im Verständnis der christlichen Lehre kein Gespräch halten und nicht disputieren solle oder könne, es sässen denn bestellte Richter dabei, die nach Rede und Widerrede einen Ausspruch täten, an den sich danach die Parteien und Zuhörer halten müssten. Denn da die Erkenntnis der Wahrheit, wie zuvor gehört, nicht allein aus dem äusseren Lehren und Hören des

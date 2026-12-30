@@ -1,0 +1,7 @@
+# Seite 177
+
+eher ihn vertilge als das Volk. Darum wird er zu Recht der treue Haushalter Gottes genannt, Hebr 3, vor anderen im Gesinde Gottes. Was für ein zuversichtlicher Mann ist das gewesen, der vierzig Jahre lang nicht gebrochen noch erweicht werden konnte, dass er um der Freunde willen etwas gelassen oder getan hätte, was gegen Gott und das allgemeine Wohl gewesen wäre; dass er je gezweifelt hätte, ob ihn Gott verlassen wolle; dass er je bei Mangel an Speise oder Trank nicht unerschrocken zu Gott gelaufen wäre; dass er je zurückgesehen hätte! Wir leben jetzt kaum vierzig Jahre, nachdem wir erwachsen sind, und er erleidet unbezwungen vierzig Jahre lang solche Mühsal, ja, wird darin alt und stirbt darin.
+
+David ist, nachdem er zum ersten Mal von Samuel zu einem König gesalbt worden war, fast vierzehn Jahre herumgezogen, ohne zu herrschen, ausgenommen zuletzt etliche Jahre in Hebron. Dennoch konnte ihn keine Armut noch Elend dahin bringen, dass er Gott nicht geglaubt und das Reich verscherzt oder dass er dem Saul Arges und Schaden hätte tun wollen, obwohl er es ohne Gefahr konnte. Sondern das vorgenommene Gute und den Frieden hat er tapfer errungen, mit solcher Rechtschaffenheit und Redlichkeit bis ans Ende, dass er uns ein grosses Beispiel der Standhaftigkeit ist.
+
+Der Römer Cornelius Scipio war noch so jung, dass er nicht in den Rat genommen werden konnte. Als aber die Schlacht bei Cannae gegen Hannibal verloren war und die Vornehmsten, die davongekommen waren, berieten, wie sie Italien verlassen und das Meer zur

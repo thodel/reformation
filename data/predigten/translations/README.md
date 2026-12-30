@@ -1,6 +1,5 @@
-# Uebersetzungen (Predigten)
+# Übersetzungen (Predigten)
 
-Die bisher implementierten Uebersetzungsdateien gehoeren zur Disputation (Druck 1528)
-und wurden nach `data/disputation/druck_1528/translations/` verschoben.
-
-Predigten-Uebersetzungen koennen hier als `page_<nummer>.md` abgelegt werden.
+`page_1.md` bis `page_224.md` in heutigem Deutsch, Seite für Seite aus der
+Transkription übersetzt (KI-gestützt, nicht ediert). `[?]` und `[…]` bezeichnen
+unsichere oder unverständliche Stellen. 21 Seiten wurden unabhängig geprüft.

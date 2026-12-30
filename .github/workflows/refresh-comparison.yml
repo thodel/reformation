@@ -30,9 +30,9 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  # Every witness against the 1528 base text, plus the two 1608 copies against
-  # each other. The full matrix is 45 pairs and roughly 200 MB; this answers the
-  # same questions in a tenth of the space.
+  # The word view: every witness against the 1528 base text, plus the two 1608
+  # copies against each other. The other pairs have their course and their
+  # places (build_verlauf.py), which take a fraction of the space.
   CURATED: "--reference druck_1528 --pair druck_1608_bern:druck_1608_zuerich"
 
 jobs:
@@ -92,22 +92,27 @@ jobs:
             echo '```'
           } >> "$GITHUB_STEP_SUMMARY"
 
-      - name: Refresh similarity matrix
+      # The page-by-page course of all 45 pairs, their places, the similarity
+      # matrix and the heatmap, all from one alignment of the running texts.
+      # Judgements come from the hand-kept data/segments/fassungen_befunde.tsv;
+      # a place whose wording has changed loses its judgement until it is read
+      # again. Never writes that table.
+      - name: Refresh course of all pairs
         shell: bash
         run: |
           set -euo pipefail
           EXTRA=""
           if [[ "${{ inputs.force }}" == "true" ]]; then EXTRA="--force"; fi
-          python3 scripts/similarity_matrix.py $EXTRA | tee /tmp/matrix.txt
+          python3 scripts/build_verlauf.py $EXTRA | tee /tmp/verlauf.txt
           {
-            echo "### Ähnlichkeitsmatrix"
+            echo "### Verlauf und Ähnlichkeit"
             echo '```'
-            tail -20 /tmp/matrix.txt
+            tail -50 /tmp/verlauf.txt
             echo '```'
           } >> "$GITHUB_STEP_SUMMARY"
 
-      - name: Refresh divergence heatmap
-        run: python3 scripts/divergence_heatmap.py
+      - name: Refresh apparatus
+        run: python3 scripts/build_apparatus.py
 
       # Which protocol the final redaction follows, vote by vote. Writes below
       # data/comparison/redaktionen/ and does nothing if no text has changed.
@@ -123,23 +128,6 @@ jobs:
       # the current texts. Never writes the tables.
       - name: Refresh references between votes
         run: python3 scripts/build_vote_references.py
-
-      # Semantic annotation is added on top of the comparison output, so
-      # regenerating a pair removes it. Re-embedding needs sentence-transformers,
-      # which is too heavy to install on a daily job, so this reports the gap
-      # instead of hiding it. Run scripts/embed_sentences.py --all to close it.
-      - name: Report semantic staleness
-        shell: bash
-        run: |
-          set +e
-          python3 scripts/embed_sentences.py --check > /tmp/sem.txt 2>&1
-          {
-            echo "### Semantische Ebene"
-            echo '```'
-            cat /tmp/sem.txt
-            echo '```'
-          } >> "$GITHUB_STEP_SUMMARY"
-          cat /tmp/sem.txt
 
       - name: Validate repository
         run: python3 scripts/validate_repo.py
@@ -177,7 +165,7 @@ jobs:
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/comparison/ data/register/bible_citations.json data/register/vote_references.json docs/tei/ data/disputation/*/print_anchors.json data/segments/concordance.json data/segments/handschriften_stellen.tsv data/segments/handschriften_sitzungen.tsv
+          git add data/comparison/ data/apparatus/ data/register/bible_citations.json data/register/vote_references.json docs/tei/ data/disputation/*/print_anchors.json data/segments/concordance.json data/segments/handschriften_stellen.tsv data/segments/handschriften_sitzungen.tsv
           if git diff --staged --quiet; then
             echo "No changes to commit."
             echo "changed=false" >> "$GITHUB_OUTPUT"

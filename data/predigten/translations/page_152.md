@@ -1,0 +1,7 @@
+# Seite 152
+
+werden es dann besser haben als eine solche Stadt. Es wird Sidon und Tyrus am Jüngsten Gericht besser ergehen als denen, die das Wort Gottes hören und es nicht annehmen. Denn wären so grosse Dinge und Wunder in Sidon und Tyrus geschehen wie bei euch in Chorazin und Betsaida, sie hätten längst härene Kleider angezogen, in der Asche gesessen und Busse getan. Darum wird es ihnen erträglicher ergehen als euch. Und du, Kafarnaum, bist bis an den Himmel erhoben; du wirst hinuntergedrückt bis in die Hölle.
+
+Hört zu, fromme Christen hier in Bern, wie die Worte Christi so scharf gegen die donnern, die sein Wort nicht annehmen und seine heilsame Gnade ausschlagen! Denn, wie Paulus spricht, es ist schrecklich, in die Gewalt des lebendigen Gottes zu fallen, im 10. Kapitel an die Hebräer. Es ist kein Scherz, dass es um ein solches Volk am Jüngsten Tag schlimmer stehen wird als um die von Sodom, und dass es ein schlechteres Spiel haben wird als die von Tyrus und Sidon.
+
+Nun seid ihr frommen Christen in einem solchen Spiel: Das Reich Gottes ist nahe zu euch gekommen. Ihr müsst das Spiel halten oder aufgeben, ihr müsst rückwärts oder vorwärts gehen. Haltet ihr das Spiel und geht nach dem Wortlaut des göttlichen Wortes vorwärts, so wird die Welt gegen euch sein, das heisst die Gewaltigen, die Prächtigen, die Mächtigen, Hannas, Kajaphas, Pilatus und Herodes. Die werden sich miteinander einig,

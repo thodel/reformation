@@ -1,0 +1,7 @@
+# Seite 20
+
+Griff der Päpstler, dass sie sich ihrer Lehre halber nicht besprechen und nicht Rede und Antwort geben wollen ausser vor bestimmten Richtern, die aber von ihrer Partei sein müssen. Sie meinen, damit beim einfältigen gemeinen Mann ihre Ehre bewahrt zu haben, was doch nichts als eine Falschheit und das Anzeichen eines bösen Gewissens ist. Denn ohne Zweifel, wenn sie ihrer Lehre trauen dürften und der Wahrheit sicher wären, würden sie gern lehren und disputieren, wo immer sie Platz haben könnten, in der Hoffnung, Gott werde die Zuhörer wohl erleuchten und von unserer Lehre, die sie für irrig und ketzerisch halten, abreissen.
+
+Zweitens haben wir zu lernen, wie freundlich und brüderlich wir uns gegenüber unseren christlichen, aber schwachen Mitbrüdern verhalten sollen, dass wir nicht meinen, wenn einer die Lehre und Predigt gehört habe, die wir hören, könne er darum auch sogleich glauben, was wir glauben. Denn es liegt nicht allein am Hören des Wortes, sondern vielmehr am Mitwirken des Geistes, der in ungleichem Mass ausgeteilt wird.
+
+Denn obwohl Christus Jesus das einzige gnadenreiche, vollkommene Haupt seiner Kirche ist, wie ihr das in den letzten Tagen in der Disputation gehört habt, so hat er doch viele gebrechliche, schwache Glieder an seinem geistlichen Leib, der Kirche. Und es ist noch grosser Mangel und Schwachheit in vielen gutherzigen Menschen, nicht allein im Meiden des Bösen, sondern auch im Annehmen des Guten, sodass sie ihr Gewissen nicht auf einmal von allem Irrtum abreissen oder zu

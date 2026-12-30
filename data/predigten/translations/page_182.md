@@ -1,0 +1,5 @@
+# Seite 182
+
+von einem falschen Trost zum anderen, von einer Satzung zur anderen geführt hat, die aber die Gewissen nur beschwert, nicht frei gemacht oder getröstet haben. Nun aber seht ihr, welche Freiheit und welchen Trost ihr habt in der Erkenntnis und dem Vertrauen, das ihr auf den einzigen Gott habt durch Jesus Christus, seinen eingeborenen Sohn. Von dieser Freiheit und Erlösung des Gemüts lasst euch nie mehr abbringen. Es wird hierin so viel Tapferkeit erfordert wie in keiner anderen Sache. Wie nun unsere Vorfahren, Gott sei Lob, allezeit beim Beschirmen der leiblichen Freiheit tapfer und unbeirrt gestanden sind, so sollt auch ihr noch viel mehr in der unbeirrt bestehen, die uns hier in den Gewissen frei und dort ewig fröhlich macht. Ohne Zweifel wird der Gott, der euch erleuchtet und gezogen hat, auch unsere lieben Nachbarn, die übrigen Eidgenossen, zu seiner Zeit ziehen, sodass wir in wahrer Freundschaft, die auch Gott leiden mag, einhelliger werden als je zuvor. Das verleihe uns und ihnen der Gott, der uns alle geschaffen und erlöst hat. Amen.
+
+Ist aufs Kürzeste beschrieben.

@@ -1,0 +1,7 @@
+# Seite 54
+
+wir sehen, dass dieser gleich wie seiner auferstehen und leben werde. Jetzt ist der Schluss des Paulus unumstösslich: Wenn die Toten nicht auferstünden, so wäre auch Christus nicht auferstanden. Und umgekehrt: Da aber Christus auferstanden ist, so muss es auch sein, dass wir auferstehen. Denn er muss den Brüdern gleich sein, Hebr 2. Da er nun dazu unseren Leib an sich genommen hat, so hat er ihn auch zur Herrlichkeit angenommen. Hat er ihn angenommen, um darin zu sterben und ihn in den Himmel zu führen, so hat er auch unsere Leiber dazu bestimmt, dass sie in den Himmel kommen. Denn seine Herrlichkeit und er versichern uns ja, dass auch wir zu seiner Herrlichkeit und Ehre kommen. Und das ist es, was Irenäus sagt (wovon Faber und Eck poltern): dass der Leib Christi uns zur Auferstehung speise; das heisst, die Auferstehung des Leibes Christi tröste und versichere uns, dass auch unsere Leiber auferstehen werden. Denn als Auferstandener versichert er uns der Auferstehung, nicht als Gegessener. Und weil sie und andere in der Schrift Ungeübte das nicht sehen, wüten sie so unmenschlich. Die Alten haben doch nichts anderes gemeint, als jetzt angezeigt ist.
+
+**Ist aufgefahren in den Himmel, sitzt zur Rechten Gottes, des allmächtigen Vaters, von wo er kommen wird, zu richten Lebende und Tote.**
+
+Dies sind die drei Artikel des Glaubens, die offen mit der Gegenwart des Fleisches und Blutes Christi im Sakrament im Streit stehen. Denn, wie zuvor gesagt, dass jede der beiden Naturen in Christus Jesus

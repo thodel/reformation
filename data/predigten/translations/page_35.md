@@ -1,0 +1,7 @@
+# Seite 35
+
+so heilig gewesen, die gelehrt hätte, auf sie zu vertrauen; oder aber sie ist nicht heilig gewesen. Das Vertrauen aber, das ein Freund in den andern hat, ist nicht so ein unbezweifeltes, sicheres Vertrauen, wie es der Glaube ist, sodass wir selbst viele Worte haben, mit denen wir warnen, dass sich niemand zu sehr auch auf einen unbezweifelten Freund verlasse.
+
+Dass uns aber Gott Gutes durch den Nächsten zufügt, geschieht aus der Ordnung, dass wir, da uns Gott die Liebe zu ihm selbst so anbefohlen hat, dass er sich nicht als geliebt rechnen will, wir hätten denn auch den Nächsten lieb, mit einer Liebe Gott als den Brunnen und Ursprung des Guten und den Menschen, durch den er uns wie durch einen Kanal und ein Rohr das Gute zufliessen lässt, umfangen.
+
+So ist der Gott, auf den wir vertrauen, das einzige Gute, das untrüglich ist. Deshalb ist alles, was in ihm ist und was er ist, untrüglich und allein sicher und unerschöpflich. Nun kann das Gute nicht unweise sein. Ist es aber weise, so muss es eine solche Weisheit sein, dass sie alle Dinge sieht, und das alles unbezweifelt, ohne alle Finsternis und Unwissenheit; denn alles, was es ist, ist es aufs Allervollkommenste. Und wie es allein gut ist, so ist es auch allein untrüglich weise. Denn wie wir nicht gut sind ausser allein so viel, als er gibt, so sind wir auch nicht weise ausser so viel, als er gibt. Wenn nun er die Weisheit gibt, so darf es ihm an dieser nicht mangeln, noch darf seine Weisheit durch sein Austeilen gemindert werden, oder aber sie wäre längst

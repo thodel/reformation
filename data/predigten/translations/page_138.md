@@ -1,0 +1,7 @@
+# Seite 138
+
+Dingen. Christus bedarf keines Dienstes; er ist zum Himmel gefahren. Die Armen bedürfen dessen. Die hat er dir so eindringlich anbefohlen, dass du ihnen behilflich seist, wie er dir geholfen hat. Er will es annehmen, als hättest du es ihm selbst getan, wie er sagt: «Wahrlich, ich sage euch, was ihr einem unter diesen meinen geringsten Brüdern getan habt, das habt ihr mir getan.» [Rand: Mt 25] Dieses Wort hören wir oft, und doch fassen es wenige mit gläubigem Herzen. Denn wenn Christus zugegen wäre, wollte ihm ja jedermann dienen, und doch vernachlässigen alle die Armen.
+
+Seht, das sind die Werke der Rechtgläubigen, in denen sie sich ohne Unterlass üben, und nicht in Menschenerfindungen und Menschengesetzen, wie es heute unsere falschen Geistlichen tun und uns zu tun gelehrt haben: Tag und Nacht mit Zeremonien spielen. Darum ermahne ich euch im Herrn: Wollt ihr Gott gefallen, so tut aus gläubigem Herzen Werke, die Gott in seinem Wort fordert. Dann werdet ihr gewiss, dass sie Gott gefallen, denn wir erkennen ja im Wort Gottes Willen. Tut alle eure Werke frei, Gott zu Lob und Dank, der euch durch Christus so viel Gutes erwiesen hat. Sucht darin allein die Ehre Gottes und nicht das Eure, Verdienst oder Gerechtigkeit; dies habt ihr zuvor im Glauben erlangt.
+
+Und damit ich auch zuletzt etwas von den Sakramenten bekenne, sage ich, dass Gott uns diese aus zweierlei Ursache gegeben hat. Zum Ersten, dass wir durch sie auch äusserlich vereint und von anderen Völkern

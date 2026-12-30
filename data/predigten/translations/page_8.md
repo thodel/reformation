@@ -1,0 +1,7 @@
+# Seite 8
+
+dass wir all seine Kraft, sein Verlangen, Vertrauen und Vermögen miteinander, in einem Bündel, auf den einzigen Christus richten und wissen, dass wir alles reichlich, überfliessend und gesamthaft allein in ihm finden, was wir vormals in vielem anderen erfundenen menschlichen Stückwerk mit Mühe und Angst gesucht und doch nicht gefunden haben.
+
+Man lehrt uns einen Gott, einen einzigen Mittler zwischen Gott und dem Menschen, Jesus Christus, der sich selbst gegeben hat zu einer Erlösung für unser aller Sünde und der, wie ihr diese Woche habt disputieren hören, das einzige Haupt des Leibes seiner Kirche ist, die aus Gottes Wort geboren und in demselben beständig ist, sich auch allein an dieses ihr Haupt hält, das ihr das Leben der Gnaden selig einflösst, und die deshalb die Stimme eines Fremden gar nicht hört; denn sie will in dem einzigen Wort ihres einzigen Hauptes bleiben. Darum freuen sich auch jetzt alle frommen, rechtschaffenen Christen und erkennen, dass unsere Lehre recht und göttlich ist, wenn sie hören, dass die Ehre all der Dinge, deren wir uns vor Gott trösten können, keinem menschlichen Werk noch dem Vermögen irgendeiner Kreatur, sondern allein ihrem einzigen Haupt Christus Jesus zugeschrieben und angerechnet wird.
+
+Und da dies die Summe der ganzen Verhandlung ist, an der alle andern Artikel der jetzt schwebenden Disputation hängen, dass diese Ehre Christi und was wir allein in ihm an Gutem haben, recht verstanden und im Herzen empfunden werde, darum

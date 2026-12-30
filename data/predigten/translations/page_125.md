@@ -1,0 +1,7 @@
+# Seite 125
+
+und «zeigen» beichten heisse. Diese offenbare Fälschung der Schrift sollte allein genug sein, dass alle Christen von der Lehre der Päpstler abträten und ihre ganze Lehre für verdächtig und argwöhnisch hielten. Wer will ihnen denn Glauben schenken, wenn sie mit falscher Auslegung der Schrift dem armen Volk eine so schwere Last auf den Hals gelegt haben?
+
+Christus hat da auf das Gesetz des Mose gesehen. Das war noch nicht durch seinen Tod aufgehoben, und darin war den Priestern Gewalt gegeben, durch ihr Urteil zu erkennen, ob einer vom Aussatz recht gereinigt wäre oder nicht, Lev 14. Wer nun recht gereinigt war, der sollte nach dem Gesetz ein Opfer geben. Darauf sieht Christus, wenn er sagt: «Geh hin, zeige dich dem Priester und opfere die Gabe, die Mose befohlen hat, ihnen zu einem Zeugnis.» Das heisst: Ich will, dass du das Gesetz haltest, dich dem Priester zeigest, damit er dich für rein erkläre, und ihm das Opfer gebest zu einem Zeugnis, das heisst zu einem Gesetz oder Recht, dass sie davon ihren Teil und ihr Recht haben. Christus wollte ihnen damals noch nicht an ihrer Gerechtsame schaden. Darum hiess er den Aussätzigen hingehen, sich dem Priester zeigen und opfern usw. Was geht das die Ohrenbeichte an? Es dient doch kein Buchstabe dazu. Wer kann ihnen noch glauben, wenn er den Betrug bei ihnen findet?
+
+**«Als aber Jesus in Kapernaum einging, trat ein Hauptmann zu ihm, der bat ihn und sprach: Herr, mein Knecht liegt» usw.**

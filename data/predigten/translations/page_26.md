@@ -1,0 +1,7 @@
+# Seite 26
+
+Gütern zu eigen gegeben hat, dass auch wir uns so einander in der Liebe ergeben wollen.
+
+Deshalb sind wir auch weiter eins in der Verwerfung aller Missbräuche, die bei diesem Sakrament seit langer Zeit gegen den eben genannten einzigen Gebrauch eingeführt worden sind. Darum schreien und predigen wir alle auf beiden Seiten gegen die endchristliche, abgöttische Pfaffenmesse, in der dieses Sakrament als ein Opfer für Lebende und Tote gebraucht wird, allein aus erdichtetem, erfundenem, falschem Vorgeben der Menschen, ohne und gegen allen Grund der Einsetzung Christi, der einen einzigen Gebrauch dieses Sakraments seines Nachtmahls eingesetzt hat, der all seinen Gläubigen gemeinsam sein soll, und nicht einen Gebrauch für die Pfaffen und einen andern für die Laien, als ob es für die Pfaffen etwas anderes wäre, nämlich ein Opfer, und sie etwas mehr damit könnten als die Laien.
+
+Das Nachtmahl ist doch nur einmal und auf eine einzige Weise von Christus eingesetzt, der nicht mehr geopfert werden kann, er müsste sonst nochmals sterben, wie Paulus sagt. Ein einziges Mal ist er am Stamm des Kreuzes durch seinen lebendig machenden Tod aufgeopfert worden, und dieses Opfer ist genügend, vollkommen und kräftig für alle, die ihr Herz und Vertrauen darauf setzen. Von diesem Opfer halten wir täglich, besonders aber, wenn wir das Nachtmahl Christi begehen, ein Wiedergedächtnis, das aber nicht allein den Pfaffen, sondern allen Christen zusteht, wie ihr es denn ohne Zweifel oft nach Bedarf von euren

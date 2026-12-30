@@ -1,0 +1,7 @@
+# Seite 15
+
+sie an sich selbst sind, sondern nach der bitteren Feuchtigkeit, die er zuvor im Mund hat.
+
+Menschenwort und Menschenlehre verstehen wir wohl, denn wir sind auch Menschen, und zwischen uns besteht eine Übereinstimmung der Natur. Deshalb sehen wir, dass ein Mensch dem andern mit Worten seine Gemütsbewegungen aufweckt und einer den andern rot oder bleich, zornig oder fröhlich redet, nicht allein wegen der Worte, sondern vielmehr darum, weil einer an den Worten, Weisen und Gebärden, auch an andern äusserlichen Zeichen das Gemüt des andern erkennen und verstehen kann, wie er es mit ihm meint, da er auch ein Mensch ist und auf menschliche Weise und Art gesinnt.
+
+Daher kommt es auch, dass uns die Geistlichkeit und der Gottesdienst, die von den Menschen erdichtet und jetzt etliche hundert Jahre im Schwang gewesen sind, so ganz angenehm gewesen sind; denn das menschelt uns wohl an: Wir kennen es wohl, unser fleischliches, menschliches Herz stimmt uns gern dazu und findet sich selbst darin, da es auch von den Menschen erfunden und eingerichtet ist. Darum haben wir viel Andacht darin gehabt, das Herz ist uns gross aufgegangen, wir haben manchmal weinen können, wenn wir mit einem brennenden Kerzlein vor einem Götzen gekniet und einen Heiligen angerufen haben, viel mehr, als wenn wir zu Gott und Christus Jesus, seinem Sohn, selbst gerufen haben, wohin allein wir in der Heiligen Schrift gewiesen werden; ebenso in vielen andern nichtigen Dingen, mit denen wir gespielt und uns beschäftigt haben,

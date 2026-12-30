@@ -1,0 +1,7 @@
+# Seite 27
+
+getreuen Predigern gehört habt und in dieser Disputation noch mehr hören werdet.
+
+Wenn nun jemand in dem andern Punkt, der die leibliche Gegenwart des Blutes und Fleisches Christi im Nachtmahl betrifft, bei so grosser Entzweiung der Gelehrten keine Sicherheit hat, so wird er darum nicht von Christus Jesus ausgeschlossen sein, sofern er sich fest an den oben erwähnten Grund hält und sein Vertrauen auf den einzigen Sohn Gottes setzt, sodass sein Glaube hervorbricht und ein seliges tägliches Absterben des alten Adams und sündigen Fleisches, Liebe und brüderliche Treue gegenüber dem Nächsten, Hoffnung und Geduld in allem Leiden und aller Trübsal dieser Zeit in ihm wirkt. Ja, gewiss wird ein solcher Mensch nicht verloren gehen, es erhebe sich sonst in der Welt, was da wolle.
+
+O liebe, fromme Christen, wie wenig hat man sich am Anfang der Kirche mit klugen, spitzfindigen Fragen befasst, sondern den einfältigen Christus ganz einfältig gepredigt, wie die Predigten der Apostel in ihrer Geschichte klar anzeigen! Und die Christen haben einfältig, aber kräftig geglaubt, mit grosser Änderung und Besserung ihres Lebens und zur Verwunderung aller Welt. Da ist es auch am besten um die Christenheit gestanden. In dieser Zeit freilich zwingen und drängen so viele verkehrte Köpfe, die ohne Verstand mit der Schrift umgehen und viel Irrtum hervorbringen, die rechtschaffenen Gelehrten dazu, dass sie sich, um Irrtum im gemeinen Volk zu verhüten,

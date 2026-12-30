@@ -1,0 +1,7 @@
+# Seite 50
+
+ist er, was er ist, eine einzige Person des Sohnes Gottes; gleich wie auch der Mensch aus zwei Naturen, der des Leibes und der der verständigen Seele, zusammengesetzt ist, wie Athanasius sagt, und doch nur ein Mensch ist. So sind göttliche und menschliche Natur ein Christus; davon wird man nachher mehr hören.
+
+**Unseren Herrn.**
+
+Diejenigen, die von Paulus, dem Apostel, sagen, er habe Christus nie oder doch selten Gott genannt, zeigen ihre Unwissenheit an, nämlich dass sie im Alten Testament hebräisch und griechisch nicht sehr geübt sind. Denn wären sie darin bestens unterrichtet, so hätten sie längst gelernt, dass der höchste Name Gottes, יהוה, bei den Griechen mit κύριος übersetzt wird. Es ist wohl wahr: κύριος heisst bei den Griechen so viel wie bei uns «Herr». Da aber bei den Hebräern der Name יהוה nicht nur «Herr», sondern auch das Wesen und Leben Gottes bedeutet, die Griechen ihn mit κύριος wiedergeben und auch Paulus den Namen κύριος in der Art und mit der Absicht gebraucht, dass er das hebräische יהוה umfasse, so ergibt sich: Sooft er ihn, Christus, κύριον, das heisst Herrn, nennt, nennt er ihn auch יהוה, das heisst Herrn Gott, den lebendigen und höchsten Regierer. Denn auch die Griechen haben das יהוה oft mit κύριον παντοκράτορα, das heisst mit «den Herrn, den allmächtigen Gott», übersetzt, nur damit sie die Kraft des höchsten Namens Gottes gut zum Ausdruck brächten. Aus all dem folgt, dass Paulus Christus Jesus, unseren Herrn, nicht einfach deshalb einen Herrn genannt hat, als wollte er ihm die Gottheit
