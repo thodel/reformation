@@ -4,6 +4,8 @@
 |---|---|
 | `persons.tsv` | Personen, gebündelt und mit dem HLS abgeglichen |
 | `predigten_personen.tsv` | Personen des Predigtbands: Prediger und Genannte mit Seite und Beleg. **Von Hand pflegbar**; `python3 scripts/build_person_register.py --sermons-only` trägt sie in `persons.tsv` ein |
+| `beteiligte.tsv` | Schreiber und Disputanten: Name, Rolle, Unterschrift. **Von Hand pflegbar**; derselbe Aufruf trägt die Schreiber und fehlende HLS-Nummern in `persons.tsv` ein |
+| `personen_verweise.tsv` | Einträge derselben Person in den Rechtsquellen, im Bullinger-Briefwechsel und in «Vernetzte Vormoderne». **Von Hand pflegbar**. `grund` sagt, woran sie erkannt ist, `sicher` = `nein` heisst wahrscheinlich |
 | `bible_citations.tsv` | Bibelstellen der Schlussredaktion (A V 1447), Votum für Votum gelesen. **Von Hand pflegbar**, kein Skript überschreibt sie |
 | `bible_citations.json` | daraus gerechnet: `python3 scripts/build_bible_citations.py` (täglich im Workflow) |
 | `bible_refs.tsv` | Bibelstellen aller Fassungen und Drucke, allein nach Regeln: `python3 scripts/recognize_bible_refs.py` |

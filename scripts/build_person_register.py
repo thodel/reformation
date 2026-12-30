@@ -35,6 +35,7 @@ ROOT = Path(__file__).resolve().parents[1]
 ENTITIES = ROOT / "data" / "entities" / "named_entities.json"
 OUT_DIR = ROOT / "data" / "register"
 SERMONS = OUT_DIR / "predigten_personen.tsv"
+PARTICIPANTS = OUT_DIR / "beteiligte.tsv"
 
 # Books of the Bible read as people by the recogniser, plus the divine names.
 # These belong in a scriptural index, not a register of historical persons.
@@ -207,6 +208,39 @@ def add_sermons(table: Path) -> int:
     return len(pages)
 
 
+def add_participants(table: Path) -> int:
+    """Enter the scribes and give speakers their HLS number, from beteiligte.tsv.
+
+    The scribes sign their volumes but are not named in the debate, so the
+    recogniser does not list them. Links to the HLS fill an empty field and
+    never replace one; name and office stay in beteiligte.tsv, where the
+    website reads them.
+    """
+    if not PARTICIPANTS.exists():
+        return 0
+    with table.open(encoding="utf-8", newline="") as fh:
+        reader = csv.DictReader(fh, delimiter="\t")
+        header, rows = list(reader.fieldnames or []), list(reader)
+    by_key = {r["key"]: r for r in rows}
+    with PARTICIPANTS.open(encoding="utf-8", newline="") as fh:
+        known = list(csv.DictReader(fh, delimiter="\t", quoting=csv.QUOTE_NONE))
+    for p in known:
+        row = by_key.get(p["key"])
+        if row is None:
+            if not p["hier"]:
+                continue
+            row = by_key[p["key"]] = {**dict.fromkeys(header, ""), "key": p["key"], "label": p["name"],
+                                      "mentions": "1", "forms": p["name"], "pages": p["hier"]}
+            rows.append(row)
+        if p["hls_id"] and not row["hls_id"]:
+            row.update(hls_id=p["hls_id"], hls_title=p["name"], hls_years=p["hls_years"], confirmed="ja")
+    with table.open("w", encoding="utf-8", newline="") as fh:
+        writer = csv.DictWriter(fh, header, delimiter="\t", quoting=csv.QUOTE_MINIMAL)
+        writer.writeheader()
+        writer.writerows(rows)
+    return len(known)
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="Build the person register")
     parser.add_argument("--sermons-only", action="store_true",
@@ -216,6 +250,7 @@ def main() -> int:
 
     if args.sermons_only:
         print(f"{add_sermons(OUT_DIR / 'persons.tsv')} person(s) of the sermons entered")
+        print(f"{add_participants(OUT_DIR / 'persons.tsv')} scribe(s) and speaker(s) checked")
         return 0
 
     entities = json.loads(ENTITIES.read_text(encoding="utf-8"))
@@ -260,7 +295,8 @@ def main() -> int:
                         break
             writer.writerow([
                 c["key"], c["label"], c["mentions"],
-                " | ".join(dict.fromkeys(c["forms"]))[:200],
+                # A form broken across two lines would break the table's row.
+                " | ".join(dict.fromkeys(re.sub(r"=?\s*\n\s*", "", f) for f in c["forms"]))[:200],
                 # Anything a human already decided is carried forward untouched.
                 prior[4] if prior else "",
                 prior[5] if prior else "",
@@ -270,6 +306,7 @@ def main() -> int:
             ])
 
     add_sermons(table)
+    add_participants(table)
     dropped = len([e for e in entities if e.get("type") == "PERSON"]) - sum(
         len(c["forms"]) for c in clusters)
     print(f"{len(clusters)} cluster(s) from person entities; "
