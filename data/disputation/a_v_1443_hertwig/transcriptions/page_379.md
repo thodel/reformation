@@ -14,7 +14,7 @@ des lyb Cristi / dann die wysse / mit den
 anndern accidentien / unns darzuͦ ursachet /
 daruff wir sagen / (doch unnderwerffen wir
 Allwaͤg unser verstand / einer Cristenlich
-erklaͤrung) vermogen die obangzuͤgten
+erklaͤrung) vermogen die obangezuͤgten
 wortt / das Im brot / uns der lyb Cristi
 mittgeteilt werd / und das mit soͤllchem
 verstand / Alls da ist Johannis am
