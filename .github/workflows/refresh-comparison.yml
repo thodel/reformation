@@ -129,6 +129,11 @@ jobs:
       - name: Refresh references between votes
         run: python3 scripts/build_vote_references.py
 
+      # Shares of speech, answers and cuts; from the two files above and the
+      # hand-kept table of parties. Never writes the tables.
+      - name: Refresh analyses of the votes
+        run: python3 scripts/build_analysen.py
+
       - name: Validate repository
         run: python3 scripts/validate_repo.py
 
@@ -165,7 +170,7 @@ jobs:
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/comparison/ data/apparatus/ data/register/bible_citations.json data/register/vote_references.json docs/tei/ data/disputation/*/print_anchors.json data/segments/concordance.json data/segments/handschriften_stellen.tsv data/segments/handschriften_sitzungen.tsv
+          git add data/comparison/ data/apparatus/ data/register/bible_citations.json data/register/vote_references.json data/analyse/analysen.json docs/tei/ data/disputation/*/print_anchors.json data/segments/concordance.json data/segments/handschriften_stellen.tsv data/segments/handschriften_sitzungen.tsv
           if git diff --staged --quiet; then
             echo "No changes to commit."
             echo "changed=false" >> "$GITHUB_OUTPUT"
