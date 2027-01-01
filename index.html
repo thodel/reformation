@@ -953,6 +953,43 @@
     .reg-role, .reg-links { font-size: 0.82rem; color: var(--ink-soft); margin-top: 0.3rem; }
     .reg-links a { color: #1a4f9c; } .reg-links-label { font-weight: 600; color: #1a3a6b; }
 
+    /* Unterschriften, Redeanteile und Antworten */
+    #us-root, #ge-root { --a: #257de0; --b: #f47230; --c: #00b894; --d: #8a8a8a; }
+    .us-zu, .ge-reformiert { background: var(--a); fill: var(--a); } .us-gegen, .ge-altglaeubig { background: var(--b); fill: var(--b); }
+    .us-vorbehalt, .ge-gegen4 { background: var(--c); fill: var(--c); } .us-keine, .ge-leitung { background: var(--d); fill: var(--d); }
+    #us-root h3, #ge-root h3 { color: #1a3a6b; font-size: 1.1rem; margin: 2rem 0 0.4rem; } #ge-root h4 { color: #1a3a6b; margin: 1.4rem 0 0.3rem; font-size: 1rem; }
+    .us-lead, .us-text { max-width: 72ch; line-height: 1.55; font-size: 0.94rem; margin: 0.5rem 0 0.9rem; } .us-text a, .us-list a, .ge-more a, .ge-lost a { color: #1a4f9c; }
+    .us-grid { display: grid; grid-template-columns: minmax(0, 33rem) minmax(18rem, 1fr); gap: 1.2rem 2rem; align-items: start; }
+    .us-map, .ge-plot { margin: 0; } .us-map figcaption, .ge-plot figcaption, .us-soft { font-size: 0.8rem; color: var(--ink-soft); }
+    .us-canvas { position: relative; } .us-canvas svg, .ge-plot svg { display: block; width: 100%; height: auto; }
+    .us-land { fill: #fff; stroke: #b9b3a8; stroke-width: 0.8; } .us-lake { fill: #dbe7ee; } .us-border { fill: none; stroke: #d5d0c6; stroke-width: 0.6; }
+    .us-dot { stroke: #fff; stroke-width: 0.5; cursor: pointer; } .us-dot.us-off { opacity: 0.12; }
+    .us-town { fill: #333; paint-order: stroke; stroke: #fff; stroke-width: 2px; stroke-linejoin: round; pointer-events: none; font-family: var(--font-body); }
+    .us-tip { position: absolute; z-index: 5; width: 180px; background: #fff; border: 1px solid rgba(0,0,0,0.2); border-radius: 4px; padding: 0.35rem 0.55rem; font-size: 0.8rem; line-height: 1.4; pointer-events: none; box-shadow: 0 2px 8px rgba(0,0,0,0.12); }
+    .us-legend { display: flex; flex-wrap: wrap; align-items: center; gap: 0.3rem 1rem; font-size: 0.84rem; margin: 0.4rem 0 0.6rem; }
+    .us-key { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 0.35rem; flex: none; }
+    .us-bars { border-collapse: collapse; width: 100%; font-size: 0.85rem; margin: 0 0 1.2rem; } .us-bars caption { text-align: left; font-weight: 600; color: #1a3a6b; padding-bottom: 0.3rem; }
+    .us-bars thead th { white-space: nowrap; font-size: 0.76rem; font-weight: 400; color: var(--ink-soft); text-align: left; } .us-bars thead th:last-child { text-align: right; }
+    .us-bars tbody th { text-align: left; font-weight: 400; white-space: nowrap; padding: 0.16rem 0.7rem 0.16rem 0; width: 1%; } .us-bars td { padding: 0.16rem 0; }
+    .us-bars button { font: inherit; background: none; border: 0; padding: 0; color: #1a4f9c; cursor: pointer; text-align: left; } .us-bars button:hover { text-decoration: underline; }
+    .us-bar { display: flex; gap: 2px; height: 14px; min-width: 7rem; } .us-bar span { min-width: 2px; border-radius: 2px; overflow: hidden; }
+    .us-bar i { display: block; font-style: normal; font-size: 0.7rem; line-height: 14px; color: #111; padding-left: 4px; } .us-bar .ge-reformiert i { color: #fff; }
+    .us-num { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; width: 1%; padding-left: 0.7rem !important; }
+    .us-list { min-width: 46rem; } .us-list ul { margin: 0; padding-left: 1rem; } .us-list td:last-child { width: 38%; } .us-list tr.us-on td { background: #fff7dc; }
+    .us-fate td { text-align: right !important; font-variant-numeric: tabular-nums; } .us-fate th { max-width: 11rem; }
+    .ge-two { display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: 0.6rem 2.2rem; align-items: start; }
+    .ge-matrix { border-collapse: separate; border-spacing: 2px; font-size: 0.82rem; } .ge-matrix caption { text-align: left; color: var(--ink-soft); font-size: 0.82rem; padding-bottom: 0.4rem; }
+    .ge-matrix tbody th { text-align: left; font-weight: 400; white-space: nowrap; padding-right: 0.6rem; } .ge-matrix thead th { font-weight: 400; vertical-align: bottom; height: 6.6rem; padding: 0; }
+    .ge-matrix thead th > span { writing-mode: vertical-rl; transform: rotate(180deg); white-space: nowrap; } .ge-matrix thead .us-key { margin: 0.35rem 0 0; }
+    .ge-matrix tbody td { width: 2.3rem; height: 1.75rem; padding: 0; background: rgba(0,0,0,0.025); }
+    .ge-matrix button { font: inherit; width: 100%; height: 1.75rem; border: 0; border-radius: 2px; cursor: pointer; color: #111; font-variant-numeric: tabular-nums; background: color-mix(in srgb, #1a4f9c var(--n), #fff); }
+    .ge-matrix button[data-dark] { color: #fff; } .ge-matrix button.ge-on, .ge-matrix button:hover { outline: 2px solid #111; }
+    .ge-more { margin: 0.4rem 0 1rem; font-size: 0.88rem; } .ge-more summary { cursor: pointer; color: #1a4f9c; }
+    .ge-plot { max-width: 760px; } .ge-plot svg { min-width: 520px; } .ge-dot { fill-opacity: 0.75; stroke: #fff; stroke-width: 0.6; }
+    .ge-label { font-size: 13px; fill: #222; } .ge-tick { font-size: 11px; fill: #555; } .ge-grid { stroke: rgba(0,0,0,0.08); } .ge-zero { stroke: rgba(0,0,0,0.45); }
+    .ge-lost { min-width: 42rem; } .ge-lost .bz-quote { font-style: italic; margin-top: 0.2rem; } .ge-group th { padding-top: 0.8rem !important; color: #1a3a6b; }
+    @media (max-width: 900px) { .us-grid { grid-template-columns: minmax(0, 1fr); } }
+
     /* Die Disputation im Recht */
     .bz-phase h3 { color: #1a3a6b; font-size: 1.1rem; margin: 1.4rem 0 0.5rem; }
     .bz-phase ol { list-style: none; margin: 0; padding: 0; border-left: 2px solid rgba(26,58,107,0.25); }
@@ -1426,12 +1463,14 @@
       <button class="vg-toggle" id="reg-tab-bible" onclick="setRegisterTab('bible')">Bibelstellen</button>
       <button class="vg-toggle" id="reg-tab-votes" onclick="setRegisterTab('votes')">Verweise zwischen Voten</button>
       <button class="vg-toggle" id="reg-tab-law" onclick="setRegisterTab('law')">Die Disputation im Recht</button>
+      <button class="vg-toggle" id="reg-tab-signatures" onclick="setRegisterTab('signatures')">Unterschriften</button>
+      <button class="vg-toggle" id="reg-tab-debate" onclick="setRegisterTab('debate')">Redeanteile und Antworten</button>
     </span>
 
     <div class="ub-controls">
       <input type="search" id="reg-filter" placeholder="Namen durchsuchen…"
              autocomplete="off" aria-label="Register durchsuchen"
-             oninput="registerTab === 'bible' ? renderBible() : registerTab === 'votes' ? Verweise.filter(this.value) : registerTab === 'law' ? Bezuege.filter(this.value) : renderRegister()">
+             oninput="registerTab === 'bible' ? renderBible() : registerTab === 'votes' ? Verweise.filter(this.value) : registerTab === 'law' ? Bezuege.filter(this.value) : registerTab === 'signatures' ? Unterschriften.filter(this.value) : renderRegister()">
       <label class="reg-only"><input type="checkbox" id="reg-linked-only"
              onchange="renderRegister()"> nur mit HLS-Eintrag</label>
       <label class="reg-only"><input type="checkbox" id="reg-sermons-only"
@@ -1442,6 +1481,8 @@
     <div id="bs-root"></div>
     <div id="vr-root" style="display:none"></div>
     <div id="bz-root" style="display:none"></div>
+    <div id="us-root" style="display:none"></div>
+    <div id="ge-root" style="display:none"></div>
     <h3 id="bs-all-title" style="display:none">Alle Fassungen und Drucke</h3>
     <p class="reg-note" id="bs-all-note" style="display:none"></p>
     <div id="reg-legend"></div>
@@ -1536,6 +1577,8 @@
 <script src="js/redaktionen.js"></script>
 <script src="js/bibelstellen.js"></script>
 <script src="js/bezuege.js"></script>
+<script src="js/unterschriften.js"></script>
+<script src="js/gespraech.js"></script>
 <script src="js/voten.js"></script>
 <script src="js/verweise.js"></script>
 <script src="js/verlauf.js"></script>
@@ -4933,9 +4976,12 @@ function applySectionUrl(params) {
   showSectionById(params.id);
   if (params.id === "ressourcen") {
     const view = Bibelstellen.parseUrl(params.extra), references = Verweise.parseUrl(params.extra), law = Bezuege.parseUrl(params.extra);
+    const signatures = Unterschriften.parseUrl(params.extra), debate = Gespraech.parseUrl(params.extra);
     if (view) setRegisterTab("bible", view);
     else if (references) setRegisterTab("votes", references);
     else if (law) setRegisterTab("law", law);
+    else if (signatures) setRegisterTab("signatures", signatures);
+    else if (debate) setRegisterTab("debate", debate);
     else if (registerTab !== "persons") setRegisterTab("persons");
     else initRegister();
   } else if (params.id === "akten") {
@@ -5163,10 +5209,13 @@ function setRegisterTab(tab, view) {
   document.getElementById("reg-tab-bible").classList.toggle("active", tab === "bible");
   document.getElementById("reg-tab-votes").classList.toggle("active", tab === "votes");
   document.getElementById("reg-tab-law").classList.toggle("active", tab === "law");
+  document.getElementById("reg-tab-signatures").classList.toggle("active", tab === "signatures");
+  document.getElementById("reg-tab-debate").classList.toggle("active", tab === "debate");
   const filter = document.getElementById("reg-filter");
   if (filter) {
     filter.value = "";
-    filter.placeholder = tab === "persons" ? "Namen durchsuchen…" : tab === "votes" ? "Person, Thema oder Wortlaut" : tab === "law" ? "Ort, Thema oder Wortlaut" : "Stelle, Person oder Wortlaut, z. B. Mt 16,18";
+    filter.style.display = tab === "debate" ? "none" : "";
+    filter.placeholder = tab === "persons" ? "Namen durchsuchen…" : tab === "votes" ? "Person, Thema oder Wortlaut" : tab === "law" ? "Ort, Thema oder Wortlaut" : tab === "signatures" ? "Name, Ort oder Amt" : "Stelle, Person oder Wortlaut, z. B. Mt 16,18";
   }
   document.querySelectorAll(".reg-only").forEach((box) => {
     box.style.display = tab === "persons" ? "" : "none";
@@ -5176,7 +5225,14 @@ function setRegisterTab(tab, view) {
   });
   document.getElementById("vr-root").style.display = tab === "votes" ? "" : "none";
   document.getElementById("bz-root").style.display = tab === "law" ? "" : "none";
-  if (tab === "law") {
+  document.getElementById("us-root").style.display = tab === "signatures" ? "" : "none";
+  document.getElementById("ge-root").style.display = tab === "debate" ? "" : "none";
+  if (tab === "signatures" || tab === "debate") {
+    const query = (view && view.query) || "";
+    if (filter) filter.value = query;
+    ["reg-body", "reg-legend", "reg-count"].forEach((id) => { document.getElementById(id).innerHTML = ""; });
+    if (tab === "signatures") { Unterschriften.filter(query); Unterschriften.show(view); } else Gespraech.show(view);
+  } else if (tab === "law") {
     const query = (view && view.query) || "";
     if (filter) filter.value = query;
     ["reg-body", "reg-legend", "reg-count"].forEach((id) => { document.getElementById(id).innerHTML = ""; });
