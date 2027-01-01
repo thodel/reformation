@@ -2,7 +2,7 @@
 
 **Herr Hans von Diessenhofen**
 
-Er wolle bei dem grösseren Teil der heiligen christlichen Kirche bleiben, wie bisher geglaubt worden ist und wie die zu Basel und Konstanz […] gehaltenen Konzilien weisen.
+Er wolle bei dem grösseren Teil der heiligen christlichen Kirche bleiben, wie bisher geglaubt worden ist und wie die zu Basel und Konstanz gehaltenen Konzilien weisen.
 
 **Berchtold**
 
@@ -16,4 +16,4 @@ Er sage weder ja noch nein. Er halte es, wie der grössere Teil der Christenheit
 
 Er habe ihn gefragt, wer die christliche Kirche sei und welches das Wort Gottes sei.
 
-Da jener sagte, die christgläubigen Herzen seien die christliche Kirche und deren Trost […] die Heilige Schrift: Sie hätten auch genügend Schrift vorgelegt, die solle er umstossen.
+Da jener sagte, die christgläubigen Herzen seien die christliche Kirche und deren Trost die Heilige Schrift: Sie hätten auch genügend Schrift vorgelegt, die solle er umstossen.
