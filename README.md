@@ -64,6 +64,14 @@ Claude Sonnet 5.6, ohne Korrektur; Gliederung und Register stammen aus
 Das Personenregister nennt die Aktennummern, wo beide Register dieselbe gesicherte
 HLS-Nummer haben. Gebaut von `scripts/build_akten.py` nach `data/akten/`.
 
+Zu jedem Jahr stehen davor die Kapitel der Berner-Chronik des Valerius Anshelm
+(Bde. IV–VI, Bern 1893–1901, DOI 10.3931/e-rara-141812 bis -141814; gelesen von Claude
+Opus 5.6, ohne Korrektur), Adresse z. B. `#/akten/anshelm-5-125`. Die Kapitel tragen nur
+das Jahr. Die Personen sind über Anshelms gedrucktes Register verbunden: Die Einträge
+sind von Hand zugeordnet, übernommen ist ein Kapitel nur, wenn der Name auf der
+genannten Seite steht. Wo Steck/Tobler die Chronik zitieren, führen Links in beide
+Richtungen (`data/register/akten_anshelm.tsv`, von Hand geprüft).
+
 **Auswertungen** — unter Ressourcen: `#/ressourcen/unterschriften` zeigt auf einer
 Karte, wer 1528 die zehn Schlussreden unterschrieb und wer nicht (278 Personen,
 Akten Nr. 1465), und was die Akten danach von ihnen wissen;

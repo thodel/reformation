@@ -944,6 +944,7 @@
     .ak-source, .ak-notes, .ak-links { font-size: 0.84rem; color: var(--ink-soft); }
     .ak-links a, .reg-akten a { color: #1a3a6b; }
     .reg-akten { margin-top: 0.35rem; font-size: 0.82rem; }
+    #akten .ub-controls { flex-wrap: wrap; } #akten .ub-controls > * { max-width: 100%; }
     @media (max-width: 640px) { #akten .ub-group > summary { flex-wrap: wrap; } #akten .ub-group-meta { margin-left: 0; width: 100%; } }
     .reg-pages { margin-top: 0.35rem; font-size: 0.82rem; }
     .reg-pages a { display: inline-block; margin-right: 0.35rem; color: #1a3a6b;
@@ -1255,7 +1256,7 @@
         <ul>
           <li><strong><a href="#" onclick="showSection(event, 'predigten')">Predigten</a></strong> — Die Predigten der fremden Prädikanten</li>
           <li><strong><a href="#" onclick="showSection(event, 'disputation')">Disputation</a></strong> — Die Glaubensgespräche von 1528</li>
-          <li><strong><a href="#" onclick="showSection(event, 'akten')">Akten</a></strong> — Die Aktensammlung von Steck und Tobler, 1521–1532</li>
+          <li><strong><a href="#" onclick="showSection(event, 'akten')">Akten</a></strong> — Die Aktensammlung von Steck und Tobler und die Berner Chronik Anshelms, 1521–1532</li>
         </ul>
         <p><em>Wählen Sie links eine Sektion aus, um zu beginnen.</em></p>
         
@@ -1428,18 +1429,26 @@
   </div>
 
   <div id="akten" class="section-page">
-    <h2 class="section-title">Akten 1521–1532</h2>
+    <h2 class="section-title">Akten und Chronik 1521–1532</h2>
     <p class="section-subtitle">Ratsbeschlüsse, Mandate, Briefe und Rechnungen zur Berner Reformation in zeitlicher Folge, nach
       R. Steck, G. Tobler, <em>Aktensammlung zur Geschichte der Berner-Reformation 1521–1532</em>, Bern 1918–1923
-      (<a href="https://doi.org/10.3931/e-rara-62212" target="_blank" rel="noopener">DOI: 10.3931/e-rara-62212</a>).</p>
-    <p class="src-note">Der Text ist maschinell gelesen (Claude Sonnet 5.6) und nicht korrigiert; massgeblich ist der Scan, der bei
-      jedem Stück verlinkt ist. Die ganze Aktensammlung mit
-      Registern, Druckseiten und TEI steht bei
-      <a href="https://thodel.github.io/swiss-early-modern-reread/v/STECK_TOBLER/index.html" target="_blank" rel="noopener">Medieval and Early Modern Swiss Materials (reread)</a>.
+      (<a href="https://doi.org/10.3931/e-rara-62212" target="_blank" rel="noopener">DOI: 10.3931/e-rara-62212</a>).
+      Dazu zu jedem Jahr die Kapitel der <em>Berner-Chronik des Valerius Anshelm</em>, hg. vom Historischen Verein des Kantons Bern,
+      Bde. IV–VI, Bern 1893–1901 (DOI: <a href="https://doi.org/10.3931/e-rara-141812" target="_blank" rel="noopener">Bd. IV</a>,
+      <a href="https://doi.org/10.3931/e-rara-141813" target="_blank" rel="noopener">Bd. V</a>,
+      <a href="https://doi.org/10.3931/e-rara-141814" target="_blank" rel="noopener">Bd. VI</a>). Anshelm schrieb im Auftrag des Rates und
+      als Anhänger der Reformation; seine Kapitel tragen nur das Jahr und stehen deshalb vor den Akten des Jahres.</p>
+    <p class="src-note">Die Texte sind maschinell gelesen (Steck/Tobler: Claude Sonnet 5.6, Anshelm: Claude Opus 5.6) und nicht
+      korrigiert; massgeblich ist der Scan, der bei jedem Stück verlinkt ist. Angaben wie «[IV 345]» im Text der Chronik nennen Band und
+      Seite der Handschrift, Tagesdaten wie «[6. Jan.]» stehen im Druck am Rand. Die ganze <a href="https://thodel.github.io/swiss-early-modern-reread/v/STECK_TOBLER/index.html" target="_blank" rel="noopener">Aktensammlung</a>
+      und die ganze <a href="https://thodel.github.io/swiss-early-modern-reread/v/ANSHELM_5/index.html" target="_blank" rel="noopener">Chronik</a> mit
+      Registern, Druckseiten und TEI stehen bei
+      <a href="https://thodel.github.io/swiss-early-modern-reread/index.html" target="_blank" rel="noopener">Medieval and Early Modern Swiss Materials (reread)</a>.
       «Zur Disputation» wählt die Stücke, in denen Disputation, Gespräch oder Schlussreden vorkommen.</p>
     <div class="ub-controls">
       <input type="search" id="ak-filter" placeholder="Titel und Text durchsuchen…" autocomplete="off" aria-label="Akten durchsuchen">
       <select id="ak-year" class="fuzz-select" aria-label="Jahr"><option value="">alle Jahre</option></select>
+      <select id="ak-source" class="fuzz-select" aria-label="Quelle"><option value="">Akten und Chronik</option><option value="akten">nur Akten (Steck/Tobler)</option><option value="anshelm">nur Chronik (Anshelm)</option></select>
       <label class="reg-only"><input type="checkbox" id="ak-only"> zur Disputation</label>
       <span class="ub-count" id="ak-count" role="status"></span>
     </div>
@@ -5028,7 +5037,7 @@ function applySectionUrl(params) {
 const REGISTER_TABLE = "data/register/persons.tsv";
 const HLS_BASE = "https://hls-dhs-dss.ch/de/articles/";
 let registerRows = null;
-let registerAkten = {};   // Schlüssel -> Nummern bei Steck/Tobler (data/akten/personen.json)
+let registerAkten = {};   // Schlüssel -> Nummern bei Steck/Tobler (nr) und Kapitel bei Anshelm (an), aus js/akten.js
 let registerSermons = [];
 
 // The sermons an entry of the register preached, with a link to each.
@@ -5189,10 +5198,12 @@ function renderRegister() {
 }
 
 function registerAktenLinks(key) {
-  const nos = registerAkten[key]?.nr;
-  if (!nos) return "";
-  const some = nos.slice(0, 8).map((n) => `<a href="#/akten/${encodeURIComponent(n)}">${escapeHtml(n)}</a>`).join(", ");
-  return `<div class="reg-akten">Akten: Nr. ${some}${nos.length > 8 ? " …" : ""} · <a href="#/akten/person%2F${encodeURIComponent(key)}">alle ${nos.length}</a></div>`;
+  const { nr = [], an = [] } = registerAkten[key] || {};
+  if (!nr.length && !an.length) return "";
+  const some = nr.slice(0, 8).map((n) => `<a href="#/akten/${encodeURIComponent(n)}">${escapeHtml(n)}</a>`).join(", ");
+  const acts = nr.length ? `Akten: Nr. ${some}${nr.length > 8 ? " …" : ""}` : "";
+  const chronicle = an.length ? `Chronik Anshelms: ${an.length} Kapitel` : "";
+  return `<div class="reg-akten">${[acts, chronicle].filter(Boolean).join(" · ")} · <a href="#/akten/person%2F${encodeURIComponent(key)}">alle ${nr.length + an.length}</a></div>`;
 }
 
 // ------------------------------------------------------ Bibelstellenregister
