@@ -1,8 +1,8 @@
 # Seite 34
 
-**Herr Niklaus Clobeger**
+**Herr Niklaus Clebeger**
 
-Ihm gefalle wohl, dass Christus das Haupt ist. Christus sei wohl das rechte Haupt der Kirche, er habe aber einen Statthalter hier auf Erden. Es sei nötig, dass er einen Statthalter habe, wie es bei einem Regiment und in Kriegen einen Hauptmann gibt; ebenso solle auch Christus einen haben.
+Ihm gefalle deshalb wohl, dass Christus das Haupt ist. Christus sei wohl das rechte Haupt der Kirche, er habe aber einen Statthalter hier auf Erden. Es sei nötig, dass er einen Statthalter habe, wie es bei einem Regiment und in Kriegen einen Hauptmann gibt; ebenso solle auch Christus einen haben.
 
 **Berchtold**
 
@@ -16,7 +16,7 @@ Der Glaube weise, er sei zum Himmel aufgefahren; darum sei es notwendig, dass er
 
 **Berchtold**
 
-Er solle dieser Rede eingedenk sein bei dem Artikel, der das Sakrament betrifft. Christus Jesus ist zum Himmel aufgefahren, und ihm ist da alle Gewalt im Himmel und auf Erden gegeben. Diese führt er durch seinen Geist in den Herzen aller Gläubigen, wie er verheissen hat, Mt am letzten: dass er bei uns bleiben wolle bis zum Ende der Welt. Wie besteht dann Euer Artikel […], das Argument, dass er nicht bei uns sei?
+Er solle dieser Rede eingedenk sein bei dem Artikel, der das Sakrament betrifft. Christus Jesus ist zum Himmel aufgefahren, und ihm ist da alle Gewalt im Himmel und auf Erden gegeben. Diese führt er durch seinen Geist in den Herzen aller Gläubigen, wie er verheissen hat, Mt am letzten: dass er bei uns bleiben wolle bis zum Ende der Welt. Wie besteht dann Euer Argument, dass er nicht bei uns sei?
 
 **Herr Niklaus**
 

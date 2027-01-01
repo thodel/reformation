@@ -1,8 +1,8 @@
 # Seite 32
 
-**Der Propst [Abt] von Erlach**
+**Der Abt von Erlach**
 
-Er und sein Konvent wurden gerufen.
+Er und sein Doktor[?] wurden gerufen.
 
 Und die Präsidenten eröffneten, dass man die, die kein Deutsch können, bis zum Ende der Disputation aufsparen wolle, damit sie dann ebenfalls vor den Verordneten disputieren.
 
