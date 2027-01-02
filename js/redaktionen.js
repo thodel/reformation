@@ -284,7 +284,7 @@
   function readings(vote) {
     const list = vote.lesarten.filter((r) => !state.onlyShared || r.art === "mit");
     if (!list.length) return '<p class="vg-empty">Keine Stelle dieser Art in diesem Votum.</p>';
-    return `<div class="rd-scroll"><table class="rd-table rd-small"><thead><tr><th>S.</th><th>Umgebung</th>${ORDER.map((k) => `<th>${NAME[k]}</th>`).join("")}</tr></thead><tbody>${
+    return `<div class="rd-scroll rd-readings" tabindex="0" role="region" aria-label="Lesarten"><table class="rd-table rd-small"><thead><tr><th>S.</th><th>Umgebung</th>${ORDER.map((k) => `<th>${NAME[k]}</th>`).join("")}</tr></thead><tbody>${
       list.map((r) => `<tr><td>${r.seite}</td><td>${esc(r.vor)} … ${esc(r.nach)}</td>${ORDER.map((k) => {
         const lead = r.art === "mit" ? (k === "S" || k === r.zeuge) : k === r.zeuge;
         const text = r.text[k] === undefined ? "?" : r.text[k] || "–";
@@ -304,7 +304,7 @@
       <div class="rd-filter">${ORDER.map((k) => `<label><input type="checkbox" data-witness="${k}"${state.hidden.has(k) ? "" : " checked"}> ${NAME[k]}</label>`).join("")}</div>
       <p class="rd-caption">In der Schlussredaktion: <mark class="rd-m-C">nur mit Cyro gemeinsam</mark> <mark class="rd-m-H">nur mit Hertwig</mark>
         <mark class="rd-m-O">nur mit Schöni oder Rümlang</mark>. Unterstrichen: <mark class="rd-m-own">ohne Gegenstück</mark> (in der Schlussredaktion: in keinem Protokoll; sonst: nicht in der Schlussredaktion).</p>
-      <div class="rd-scroll"><div class="rd-synopsis" style="grid-template-columns:repeat(${Math.max(1, shown.length)},minmax(15rem,1fr))">${
+      <div class="rd-scroll"><div class="rd-synopsis" tabindex="0" role="region" aria-label="Wortlaut in allen Fassungen" style="grid-template-columns:repeat(${Math.max(1, shown.length)},minmax(15rem,1fr))">${
         shown.map((k) => `<div><h4>${NAME[k]}${vote.umgestellt && vote.umgestellt[k] !== undefined ? '<span class="rd-note">an anderer Stelle</span>' : ""}</h4>${witnessText(vote, k)}</div>`).join("")}</div></div>
       <h3>Lesarten</h3>
       <div class="rd-filter"><label><input type="checkbox" id="rd-shared"${state.onlyShared ? " checked" : ""}> nur Stellen, an denen die Schlussredaktion mit einem Protokoll allein geht</label></div>
@@ -356,12 +356,26 @@
     }
   }
 
+  /* Die Namen haften oben im Textfeld; ragt es unter die Menüleiste, rücken sie um so viel nach. */
+  function nameOffset(top, height, menu, head) {
+    return Math.round(Math.max(0, Math.min(menu - top, height - head)));
+  }
+
+  function keepNames() {
+    const menu = document.querySelector("nav").getBoundingClientRect().bottom;
+    document.querySelectorAll("#rd-view .rd-synopsis, #rd-view .rd-readings").forEach((box) => {
+      const at = box.getBoundingClientRect(), head = box.querySelector("h4, thead");
+      if (head) box.style.setProperty("--rd-top", `${nameOffset(at.top, at.height, menu, head.offsetHeight)}px`);
+    });
+  }
+
   function wireVote(host, vote) {
     const again = () => { host.innerHTML = votePage(vote); wireVote(host, vote); };
     host.querySelectorAll("[data-witness]").forEach((box) => box.addEventListener("change", () => {
       if (box.checked) state.hidden.delete(box.dataset.witness); else state.hidden.add(box.dataset.witness);
       again();
     }));
+    keepNames();
     host.querySelector("#rd-shared").addEventListener("change", (event) => { state.onlyShared = event.target.checked; again(); });
   }
 
@@ -370,5 +384,7 @@
     return render();
   }
 
-  root.Redaktionen = { parseUrl, show, follows, share, range };
+  if (root.document) ["scroll", "resize"].forEach((name) => root.addEventListener(name, keepNames, { passive: true }));
+
+  root.Redaktionen = { parseUrl, show, follows, share, range, nameOffset };
 }(typeof window === "undefined" ? globalThis : window));

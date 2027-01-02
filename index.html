@@ -1223,7 +1223,10 @@
     #reg-filter { width: 22rem; max-width: 100%; }
     .bs-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
     .bs-count { font-size: 0.88rem; margin: 0.3rem 0 0.6rem; min-height: 1.9rem; }
-    .rd-synopsis { display: grid; gap: 1.2rem; max-height: 75vh; overflow-y: auto; }
+    .rd-synopsis { display: grid; gap: 0 1.2rem; max-height: 75vh; overflow-y: auto; }
+    .rd-synopsis h4 { position: sticky; top: var(--rd-top, 0px); z-index: 1; margin: 0; padding: 0.3rem 0 0.4rem; background: #fff; border-bottom: 1px solid rgba(0,0,0,0.15); }
+    .rd-readings { max-height: 75vh; overflow: auto; } .rd-readings table { margin-top: 0; }
+    .rd-readings thead th { position: sticky; top: var(--rd-top, 0px); z-index: 1; background: #fff; box-shadow: 0 1px 0 rgba(0,0,0,0.25); }
     .rd-text { font-size: 0.86rem; line-height: 1.6; overflow-wrap: anywhere; }
     .rd-root .rd-page { font-size: 0.78rem; margin: 0.5rem 0 0.2rem; }
     .rd-root mark { background: none; color: inherit; border-radius: 2px; }
