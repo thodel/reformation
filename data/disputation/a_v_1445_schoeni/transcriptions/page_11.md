@@ -1,16 +1,24 @@
 # Seite 11
 
-Geürsahet das der gemein volk nit weiß was die
-Christenlich kilch sÿe, etc. er Leins pott
-franz
-Gnad vnd frid von gott dem herrn vatter vnnd vnnser
-Herrn Jhesner Ewer Amen, so usserwelten nieman
-unnd Bruder In Christo Wiswel es sich in aller welt,
-in menicherlei vnfol ansechen lest, das Gretc vast
-Übell uber vijns erzurrer sie, gebewistd er urs doch
-Sendergresst gnad welcher wir im im gnug megen
-danckbarsin, Jn dem das er vezallenthalben alle wer
-bewegen, zefragen nach der warheit, unnd sich beküm¬
-mern der Irrheb, darumb an allen Zwiffell
-Unn on besender würkung des hellgen geist, unnser
-Fürsichtigen wysen unnd gnedigen herren. Rhat unnd
+Acta uff Zinstag nach triumregum
+anno 1528.
+Anfangs haben die predicanten peroriert / als harnach
+volgt uff der presidenten anvordrung.
+Erstmals Meister frantz kolb Vnnd demnach
+Her Berhtold
+j Conclusio
+Die Heillig Christelich kilch /
+Geursachet das der gemein volk nit weiß was die
+Christennlich kilch sye / etc vt latius patet.
+M frantz
+Gnad vnnd frid von gott dem Herren vatter vnnd vnnser
+Herren Jhesu Cro Amen / Ir vsserwelten Menner
+vnnd Bruͤder In Chro wiewol es sich In aller welt /
+In Menicherley unfal ansechen Last / Das Gott vast
+übell vber vnns erzürnt sye / So bewist er vns doch
+Sonder grosse gnad welcher wir Im nit gnuͦg mogen
+danckbar sin / In dem dz er yez allenthalben Alle welt
+beweg / Zefragen nach der warheit / vnnd sich bekum
+mern der Irthub / Darumb an allen Zwiffell
+Nit on besondere würkung des hellgen geist / vnnser
+Fürsichtigen wysen / vnnd gnedigen Herren . Rhat vnnd

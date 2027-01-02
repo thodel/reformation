@@ -1,32 +1,32 @@
 # Seite 59
 
-unnd sagt darby
+vnnd sagt darby
 das dieselbenn
-die Cristennenli
-kilchenn sind
-mit wie er die Tugenden In der gern
-So doch ein yetliche Cristen wel
-wüssend ist, da das geistlich regiere
-In beider gesetzen gesag ist, hieher In
-würdigker und gewalt werde das
-Weltlich, Züche an der Spruch, Jart.
-ad Cornich wie er sich und die ander
-diener erkennt, des an zweiffel ein
-yettlicher whigeschaffne kling ich thuon,
-sy gegen dar er gott euch zuwersten
-dz niemand gehöre zu de kilchs
-dan die mine gepreue In Gott, by
-dem verstangh die se an und sind
-die da geistlich v wolgeschaffen sind.
+die Cristennlichen
+kilchenn Sind /
+nit
+So doch ein yettlicher Cristen wol
+wussend Jst / das dz geistlich regieren
+Jn beiden gesatzen gesetzt schetzt Jst / hoͤcher Jn
+würdigkeit vnd gewalt weder das
+Weltlich / Zücht an den Spruch Paul.
+ad Corinth. / wie Er sich vnd die andern
+diener erkennt. des an zwiffel ein
+yettlicher rechtgeschaffner küng ouch thuͦt /
+Syent och diener gottes / sy sigen diener gitt ouch zuͦ verstan
+dz niemand gehoͤre zuͦ der kilchen
+dan die nüwe geporne Jn Gott / by
+denen verstan ich die So on Sünd sind
+die da geistlich vnd wolgeschaffen sind
 selben
-die helt man bezeidt für die
-recht chriften vnd #
-Erstelche kilch die sinder usszle
+die zelt Marty. Butzer dz für die
+rechten christen vnnd
+Cristenlichen kilch / die Sünder vssge
 schlossen Seitt das den selbigenn
-niemand mege geduld liebe (weis
-mit wie er die Tugenden In der gern
-erzelt hat) das gestan Ich als, Ist
-aber ein gnugsam geantwurt über den
-Spruch Mathei 16. was du bindst uff
-kirch das ist gebunden etc. wan dz
-gnugsamlich von dem würden und den
+niemand moͤge geduld Liebe vnd ander tugend (weis
+wie Er die Tugenden Jn der gemein
+erzelt hat) gebenn das gestan Jch als / Jst
+aber nit gnuͦgsam geantwurt über den
+Spruch Mathei 16. Was du bindst vff
+Ertrich das Jst gebunden etc. Wan dz
+gnuͦgsamlichen verantwurt wird / vnd der

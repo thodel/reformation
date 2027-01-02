@@ -1,26 +1,26 @@
 # Seite 47
 
-oder grundstein,
-+ darumb das er den
-waren velse bekant.
-Peters Ist euch ist ein in des funda
-Muens, euch im ein Ergstein,
-Sender der uffbawen würd uff
-dz Endammer dz ehrg Ist, wie
-Es selbs beziger in siner ersten
-Spistel am 2. das wie
-all söllen erbenen weder zu dem
-Hin Crettet als lebendig stein dars
-gnügsam verstanden würd, das
-jars ein stein ein velser, aber nun
-ein hauptgeopt wird, darzu
-Ist das werli Wehas im
-gröchisch, sonder sieysch in der
-Sprach Christus geredt hatt Es Ist
-ein h oder werttlt in gmehrsche
-sprach sie Ewer herst Hoßalz.
-kophali
-Bichtmatter
-Irhand und gschrifft und zu Span
-dargehen, die ein nott zeerzellen
-die all bewerend wol das Cristag
+oder grundstein /
+darumb dz Er den
+waren velsen bekant /
+Petrus Ist ouch ein stein nit des funda
+ments / ouch nit ein Eggstein /
+Sonder der vffbuwen wuͤrd vff
+dz fundament dz Christus Ist / wie
+Er selbs beziget In siner ersten
+Epistel am .2. das wir
+all soͤllen erbuwen werden zuͦ dem buwe
+Hus Gottes als lebendig stein / Darus
+gnuͦgsam verstanden wuͤrd / das
+Petrus ein stein / ein velsen / aber nit
+ein houpt genempt wuͤrd / Darzuͦ
+Ist das woͤrtli Cephas nit
+griechisch / Sonder Sirÿsch In dera
+Sprach Christus dz geredt hatt Es Ist
+ein ander wortli In griechischer
+sprach so k [...] houpt heist kephaly
+kephali
+Richtmatter.
+Ir hand vil gschrifft / vnnd harbracht zuͦ spruͤch gruͤnd
+dargethan / die nit nott zeerzellen
+die all bewerend wol das Cristus

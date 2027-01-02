@@ -1,30 +1,30 @@
 # Seite 43
 
-sie lib geben darumb lieber vatterigend Christo die
-H und lassenden
-dz heupt beliben fürbrigend, das einiger warzue söliche
-Das Weinli einiger gemelder vnnd
-doch auch die pastell erlitter, das
-Cristus darumb ein heupt sÿe das Er das heil
-darumb Lieber vatterigend Christo die
-Ee # es sÿe dan sich das Ir mit gschafft
-dz heupt beliben fürbrigend, das einiger warzue soliche
-egenschafft mög zuogäben werden.
-Achtnatte
-Herrn Bachveld hat mir ein anwengebend die
-das mir selb zuvergeld seinl zu gut das er
-docker und by
-sag aber synes darwider in das
-darwider, das Chry der Influus seye und das
-gedrüh Läg, der zu Christelichen kilche sye
-von dem alle gnad zuflusset seye
-das heuptstat im allen uff den mentschlohn
-das lib das us im das lebs allein zufliessen
-soll Es hatt euch die eigenschafft den Lib
-zu regieren in sinen ussern werken unnd übügen
-Se nu Chry sin sichbarliche libliche gegenwür¬
-zugkeitt welt uff nämen In der Himel
-bedacht in gutt hats euch gehan, das er sinen
-einigen Lüb, das Ist der heiliger Christen
-lichen kilchen, hie uff erdenn, satzte einer durch
-dies er als durch sin veradners gesagts heupt und
+sinem lib geben
+vnd lassend Jn
+dz houpt beliben
+Das wörtly einig nit gemeldet wurdt
+doch durch den Apostell erlüttert / Das
+Cristus darumb ein houpt sye das Er das heil
+darumb Lieber vatter gend Christo die
+Eer es sige dan sach das Jr mit gschrifft
+fürbringend / Das eincher Creathur söliche
+eigenschafft mög zuͦgäben werden
+Bichtuatter
+Her Berchtold hat mir ein antwurt geben die
+Jch mir selb zuͦ vergeben Sovil zuͦ guͦt dz er
+danken. Vnd bin
+Jch sag aber Er sige vns gentzlich darwider nit das
+darwider / dz Chrs der Jnflus sige vnd das
+gnadrich Läben / der Helgen gemeinen Christenlichen kilchen sige
+von dem alle gnad Jnflüsset sige /
+Das houpt stat nit allein uff den mentschlichen
+des lib / dz es Jm das leben allein Jnfliessen
+söll Es hatt ouch die eigenschafft den Lib
+zuͦ regieren Jn Sinen ussern werken vnnd übungen
+So nu Chrs sin sichbarliche Libliche gegenwürt //
+tigkeitt wolt uff nämen Jn den Himel
+beducht Jn guͦt hats ouch gthan / das Er sinem
+einigen Lib / das Jst der Helligen Christen
+lichen kilchen / hie uff erdenn satzte einen durch
+dien Er als durch sin verordnets gesetzts houpt vnd

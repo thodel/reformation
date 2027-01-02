@@ -1,27 +1,27 @@
 # Seite 26
 
-bewir einen yeden
-so der wider redene
-antwurt und beth
-zegäben
-und also mit sölicher begünd das man er
-die gantze welt verlassen begaitt, dan disen
-plauben zu wisen, So wir nun sölichen
-glaube begären zu bekennen und usspreittn
-und den wert Gottes 11 gwerb geben, so
-wir gewüssen das khei verpänning der
-mënschen, mag us usstilger uss den
-bich der Lebedig sein allich zellen
-abtrumb von den cristelicher gemeinsame
-vereb so wir begrig so der alle wyts
-were lieb anzehen.
-Jakob Selochen Schaffh sein niemals
-schaffen uss 17
-Heinrich Lingher Schaffhuser die Er hab
-gepredigt ze Schaffhusen, in als ein gesammen
-Sonder ob im Peinand sie predigen hatte
-anzo zu geschlagen gehen, anziehen den
-selben anweis gegeben und sich under
-haben lassen, und die apprekent, ut
-larius pare in exemplarum herrenn Soleder er aber
-xxii soll
+bereit einem yeden
+so darwider redenn /
+antwurt vnd bericht
+zegaͤben /
+Vnd also mit soͤlicher beguͤrd / das man Ee
+die gantze welt verlassen begaͤrt / dan disen
+glouben In Cristum / So wir nun soͤlichen
+glouben begaͤren zuͦbekennen vnd usszespreitten /
+vnd den wort Gottes an allen orten glouben gaͤben / Sind
+wir geweuͤss dz khein verpannung der
+menschen / moͤg vns ussstilgen / uß den
+buͦch der Lebendigen / oder billich zellen
+abtruͤnig abtruͤnnig von den Cristenlicher gemeinsame /
+Vorab So wir begirig sind allen Allen glideren Cristj
+In werer Lieb anzehangen /
+Friburg Solothurn Schaffhusen niemands
+Schaffhusen
+Heinrich lingg von Schaffhusen die Er hab
+geprediget ze Schaffhusen / sye alhie nit als ein gesanter gesanten
+Sunder ob Im yemands sins predigen halb
+anze zuͦ Schaffhusen gehan anziehen den
+selbigen antwurt zegeben vnd sich vnder
+schriben lassen / vnd die approbiert / vt p
+latius patet In exemplari Secretarij Soloder et alior /
+Appenzell

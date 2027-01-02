@@ -1,56 +1,56 @@
 # Seite 58
 
 VII
-xpus ist allein
-der geistlich h
-er khan sy
+xpus Ist allein
+der geistlich her
+Er khan sy
 fundern
-das Sy kref
-tig sind Sam
-naulus perrg
+das sy kref
+tig sind Sant
+paulus petrus
 ler bringt
-mit xpq
+nuͤt xpus
 leyte sy dann
 niemannt
-than die hertzen
-inn dem
-domini Rv
-gebent also
-persohn die er
-lannd Sy
-buch 1 et
-khennen ge-
-benach die nit
-glaubenin
-dann das sind
+khan die hertzen
+Anndern
+dann Er vnd
+gebeut also
+xpus die Er
+lannd sy
+bunden .1. er
+khennen ge
+bunden die nit
+gloubennt
+dan das sind
 die kinder
-Abrohe die
+Abrahe die
 die werck
-Abrahe thind.
-darinng so
-erfordern jh
-geschrift des perg
-von binnen opt ein haupt moge genemps werch
-I hab für diener Chripser und schaffner
-dz Ist Prediger der geheimnussen Gottes
-welch der Heliger Engel, Daran
-stat es noch das er die schrift bringe
-was er gethan das es inn zum houpt
-machen möge, Schruatte
-In Martii Bürer Langenich an zu bewärend
-das der Namen eins haupts Sant Pettern unnd
-sinen nachkend meg gegäben worden witt
-zu dem spuch an erstlich, an 1) cap: den
-Ich han har in gefürt von den küng sovil, und
-In den selbigen der zuverstessen so sagt er
-in alle schrifft der nachzimpt den kun
-Saul eigentlichen, mug zugelett werden.
-Wann Hans Petter vld alld ged nachke
-(uld sy wie da woll) erzelt allein die
-ursach siner usselichen regirung und zins
-gewalts. Als wer der weliich gewol
-der auch von Gott ist etwas gësser und
-wür diger eines sölichen namens wann dz
-vicariat und Statthalter ampt Christen, vermeint
-darum gnügsin das Sannt Petter oder
-sue nachkend in wegind, heüser genompt werden
+Abrahe thuͤnd /
+darumb so
+Erfordern Ich
+geschrift das petrus
+von sinem ampt ein houpt moge genempt werden . /
+In halten fuͤr diener Chri vnd Schaffner
+Dz Ist Prediger der geheimnussen Gottes
+welich des Heligen Euangelium / Daran
+stat Es noch das Er die Schrift bringe
+Was Er gethan das Es Inn zuͦm houpt
+machen moge / Bichtuatter
+Her Martj Bucer Langt mich an zuͦ bewaͤrend
+dz der Namen eins houpts Sannt Pettern vnnd
+sinen nachkomen moͤg gegaͤben werden / witter
+zuͦ dem spruch an erstlich / 1 regum an 15 cap: den
+Ich han har In gefuͤrt von den kuͤng Saul / vnd
+In den selbigen den zuͦuerstossen so sagt er
+on alle gschrifft dz der nam ein houpt den kuͤng
+Saul eigentlichen hab zugehoͤrt vnd muͤg zuͦgeleitt werden
+Wann Sannt Petter old allen sinen nachkomen
+(old sige wie dan well) erzelt allein die
+vrsach siner vsserlichen regierung vnd sins
+gewalts / Als wer der weltlich gewalt
+der ouch von Gott Ist ettwas groͤsser vnd
+wuͤrdiger eines soͤlichen namens . Wann dz
+vicariat old Statthalter ampt Chri / vermeint
+darmit gnuͦg sin / das Sannt Petter oder
+sine nachkomen nit mogind hoͤupter genempt werden

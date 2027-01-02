@@ -1,58 +1,58 @@
 # Seite 77
 
-Dalf nafft vnselte esin Cristi / Jnmn zd eiber
-Derbe
-geben, dem tufell / zuuer dam
-des fleischs / uff das der geist seli
-werde / am tag des Hern
-He sächen I das
+mitt In der krafft vnnsers herrnn Jesu Cristi / Inn zuͦ vber //
+derben
+geben dem tufell / zuͦver damnung
+des fleischs / vff das der geist selig
+werde / am tag des Herrnn /
+Hie saͤchen Ir / das
 Paulus
-nitt usß eignem gewallt s
+nitt vsß eignem gewallt / sun
 ders
-dei namen
-Desi Christi/
-unnsere hend
-a in der krafft
-fesu
-Disti/
-versamlott / mitt ein andren den
-offenliche hurer verbannott
-hatt, darus abermal der pfarrer
-nitt erhalt
-mag eine Stun //
-einiche
-derbaren gewalt Petro den
-arst / unnd Bischoffen bevolchen
+In dem namen
+Jesu Cristi /
+vnnsers herrnn /
+Ja In der krafft
+Jesu
+Cristi /
+versamlott / mitt einandren / den
+offentlichen huͦrer verbannott
+hatt / darusß abermal der pfarrer
+nitt erhalten
+mag / einen Sun //
+einichen
+derbaren gewalt Petro / dem
+Babst / vnnd Bischoffen bevolchen
 Der Pfarrer
-Alls Herr Berchtold / anzucht
-vor ouch geredt Jst worden, wie Cri //
-stus Jesus sinen oche sat
-osteln bevolchen
-hatt / zuverkuͤnden den glouͤben, zu abt
+Alls Herr Berchtold / anzucht /
+vor euch geredt Ist worden / wie Cri //
+stus Jesus sinen Ap
+posteln bevolchen
+hatt / zuͦverkunden das wortt gottes / den glouben / zuͦ abe
 das
-wartt
-den gleubi nablas des sind unnd
+wortt
+den gloubigen ablas der Sund / vnnd
 gottes
-hatt daselbs Jmgerogen Ein gelych/
-den da
-oder kilchhör
-nuss von einer pfarr Eer redt
-bib
+hatt daselbs Ingezogen / Ein gelych //
+den glou //
+oder kilchhoͤre /
+nusß von einer pfarr / So er redt
+bigen zuͦ ab //
 der
-lasder
-von den gewallt / geben sye / einer jeden
+plasß der
+von dem gewallt / geben sye / einer Jeden
 Sunden
-kilchen im wöllichen er mir vast
-Sg erstal
-spricht
-wol gevallt, so er den gewalt
+kilchen / Im woͤllichen er mir vast
+So er redt
+vnd spricht
+wol gevallt / So er den gewalt
 hatt
-Cr stus
-de Paulus gebruht, den Ich
-hab beul//
-schen sien anzoͤigt / zuͦgibt der kilchen, dann uan//
-Imger
-Alus hatt daselbs / grosen gewallt
-zuͦ verkint
-den des
-wortt gottes
+Cristus
+So Paulus gebrucht / den Ich
+hab bevol //
+chen sinen anzoͤigt / zuͦgibt der kilchen / dann Pau //
+Jungern
+lus hatt daselbs / grossen gewallt
+zuͦverkun //
+den das
+wort gottes

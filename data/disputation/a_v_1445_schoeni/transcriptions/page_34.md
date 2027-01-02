@@ -1,54 +1,54 @@
 # Seite 34
 
 proba
-soube es sye mer istas sagt wel das wohn haupt den
-das er ein stattebe Statthalter alhie uff entzschreiben
-halten wie ein re-
-gmeiner vnnd In Kieser
-zu hempind also
-solle vich wy muß neben ein hengel halb der Statthalter habend vnd
-Domini 8 Behnde
-gendt vor verstad wie
-Hans Niclas gredt wie
-Er bekennen Churfürst
-sin Statthalter und
-beger dz er mit
-gschrifft erzeige das
-Ew gegsau
-für ein heupt
-der Cristenheit
-W des Bapst
-darzuwettnffig
-sy.
-Niclas Clebeger
-So wolt zu desshalb wol das wisten das heupt
-soube es sye mer istas sagt wel das wohn haupt den her er habt
-das er ein stattebe Statthalter alhie uff entzschreiben
-Bertheld wie her Niclas Hofürbig
-solle vich wy muß neben ein hengel halb der Statthalter habend vnd
-dz E geschefft darumb harfurbrung
-Vereinen Er witte Im das Er semlichs furbinge
-mit gschafft
-Hs Ulss
-der Glub wist er sy uffgefaren zu
-Hüebe, daumb sye nettwendig das Er
-ein zu R Stattholmen sie habe
-Zechtel
-das er solchtt und zugedruk in den Entzkall
-Sacronen, bewer,
-Erstg Schefis Ist gen Himel geforn
-da alle gwalt gebe. den selbigen
-fürt er durch sin geist in den Herzen
-solle glieben wie er verheisset
-hatt Math Ulre Er by us
-welle beliben biss zu End der Welt,
-wie bestat dan vor Brugkall auch
-argunen, dass er in by us sie
-2 Milans
-Er hab an gewüstet wie er wird zuge-
-habig kher geschafft darumb, by Benhold
-hab war gredt.
-dreils
-Bentzelng gefragt
-ob Er wan grad
-spracht Ja
+aber es sye nott
+das er ein stattaber
+halter / wie ein re//
+giment vnd In kriegen
+Ein houptman also
+solle ouch Cristus
+Daruff H Berchtold
+gredt er verstad wie
+H Niclaus gred wie
+Er bekenn Christum für
+sin Statthalter vnd
+begert dz Er mit
+gschrifft erzeige dz
+Cristus nit gnuͦgsam
+für ein houpt
+der Cristenheitt
+vnd des Bapst
+darzuͦ nottürfftig
+sye
+H Niclaus Clebeger
+gefalt Im desshalb wol dz Cristus das houpt
+cristus sige wol das recht houpt der kilchen er hab
+Ein Statthalter alhie uff erttrich / han /
+Berchtold wie her Niclaus harfürbring man Cristus
+muͤss noch ein houpt haben vnd Statthalter haben vnd
+dz Er geschrifft darumb harfürbring /
+vermeint Er pitte Im das Er semlichs furbringe
+mit gschrifft /
+Her Niclaus
+Der Gloub wise Er sye uffgefaren zuͦ
+Himelen darumb sye nottwendig das Er
+ein schaffner statthalter hie sig habe
+Berchtold
+Das Er solicher red Ingedenck In den Artigkell
+dz Sacrament / beruͤrt /
+Cristus Jhesus Ist gen himel gefaren . vnd
+Im da alle gwalt In himel vnd uff erden geben / Den selbigen
+fürt er durch sin geist In den Hertzen
+aller glöubigen / wie Er verheissen
+hatt Math vltimo wie das Er by vns
+welle beliben biss zuͦ End der Welt /
+Wie bestat dan vwer Artigkell
+argument / dz Er nit by vns sye
+H Niclaus
+Er hab nit gewüsst wie Es wurd zuͦgan vnd
+hab g khein geschrifft darumb / H Berchtold
+hab war gredt
+Vnd als Im
+Bertholdus gefragt
+ob Er war gredt
+sprach Er Ja

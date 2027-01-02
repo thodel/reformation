@@ -1,23 +1,23 @@
 # Seite 56
 
-uff Erds zuobich und erbinden, zuo wysen
-und Leren (das geheid den weich zu
-zupietten und verpietten, deme hoch
-disen vnd anndern niden regierernn
-Ich vergesetzt mach er gunt die gthafft¬
-der namen eins herrpfs einanderen
-ist clar an den 1 buoch der k
-cap. Sprah Samuel uss den Reulh gutter
-so sänl. Da du Klein warest in deren
-Zeugen da bist du werden in heupt zu
-e geschlechten Iszrael Anno aines 6, die
-fürnemste heupter der k velcke
-Mant Büre
-uff die anzognen gschrifft damit das Zöllus
-wert gotts einstlich gehandlet werden, wird
-durch mich bruder nach (dann geant-
-würt werden, das selci bewäre der
-Bihrnatte ihn das sein stetes
-bewelch zu möge zu Einen heupt
-der kilche zu machen, darzu hatt er
-anzogen (das 13. cop. des Buch Sammel
+vff Erden zuͦbinden vnd enbinden / zuͦ wysen
+vnd Leren (dz gehoͤrd den weiden zuͦ)
+zuͦpietten vnd verpietten / Deme han
+disen vnnd anndern mindern vndern regierernn
+Ich vergesetzt kein guͤnt die gschrifft//
+den Namen eins houpts ein ander der
+Ist clar an den 1. buͦch der kuͤng 15
+cap. sprach Samuel vss den beuelch als In dem wort gottes
+zuͦ Saul. Da du Clein warest In dinen
+ougen Da bist du worden ein houpt In
+den geschlechten Ißrael vnd amos 6 / die
+fuͤrnemsten hoͤupter der k voͤlcker
+Marti Bucer
+Uff die anzognen gschrifft damit das heillig
+wort gottes ernstlich gehandlet werd / wuͤrd
+durch mine bruͤder nach Ordnung geant//
+wurt werden. Das soltj bewaͤren der
+Bichtuatter dz das Sannt Petrus
+beuelch Im moͤge zuͦ Einem houpt
+der kilchen zuͦmachen / Darzuͦ hatt Er
+anzogen / das 15 Cap des 1 Buͦch Samuel

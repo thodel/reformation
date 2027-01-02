@@ -1,28 +1,28 @@
 # Seite 32
 
-Hatt bekommen
-Cristner Jhesen
-nur
-bj hept decklh
-habe das bißhar
-gelen vergehalt
-U. Eo.
-Der prelst von Erlach und siner Oerter werden
-geriffen
-und uffneh die verstienen dar man die
-So kzin eürsch keinen gepärerbiss zu vollendung
-der Disputation, aber vor den veendren ge
-Disputiren,
-Der Appteri von Frienisperg Ist krank als Er
-fügist
-Der Sppt vo Gottstatt Er hab geherd
-der predich Arngkell und gäbden für
-gereich und geehr und woll darff sterben
-Der Apt von Trub Er gab den Ärigkell
-für gerecht und gut.
-D Grebst von Wyle, wänder er noch kein gütter
-Christ kein nach still wider sölichen Ärgkal
-fähren, wehrenden
-Probst von Ettiswil, weli
-nebst von wagen hatt den arigkalt
-eich apprekent.
+Hatt bekant
+Cristum Jhesum
+fuͤr
+dz houpt der kilchen
+habe dz bisshar
+gelert vnd gehalten
+vnd . Ers
+Der probst Appt von Erlach vnd sin Doctor ward
+geruͤfft
+Vnd offneten die presidenten / das man die
+so khein tütsch künnen gsparen biss zuͦ vollendung
+der Disputatzion / alldan vor den verordneten ouch
+zuͦ Disputieren /
+Der Appt von frienisperg Ist kranck als Er
+fürgipt
+Der Appt von Gottstatt Er hab gehoͤrd
+der predig Artigkell vnd gäb den für
+goͤttlich vnd gerecht vnd well daruff sterben
+Der Apt von Trub Er gäb den Artigkell
+für gerecht vnd guͦt
+H probst von wyle / wäder er noch kein guͦter
+Christ kün noch söll wider sölichen Artigkel
+fechten / noch reden
+Probst von Ettißwil / welsch
+Probst von wangen hatt den Artigkell
+ouch approbiert /

@@ -1,30 +1,30 @@
 # Seite 11
 
-dani wir min pstandnd as der name
-bilich vff im trag/ wussend all gelerten das das
-wort erplasia ecliia/ grichisch aff misth ein versam/
-lung heist/ alls wir haben nune20. worumb
-hast ufürt dn gemind des Herren in die
-Husahend i das mi sunde
-peisene sunder ein gntze gmend der kinder
-d  e k
-die geschrifft die ppsamlung gutter vnnd böͤser
-waniger vnd vilen ein kilchs nempt/ alls zan
-heibt der kilchs die die eiin locntho ist
-1. d Cocp: 1. vnnd deser gebutett den sunder so
-we    eet de
-kilche hinzetragt/ alle verglichet er sy dem
-be d gneten samsnd vnkruts die
-el wide heist werchse e li zu der zyt der
-de dlien dem netze das bo vnd
-gue vich vachet alle brucht ouch die
-geschifft den name der kilch hin die ge/
-meine gesamlung aller glaubige in chro
-vnnd so zugaͤchen sind zuͦ dem laͤben/ welche
-geuund chis geheist zuͦ bulck/ vnsse vnnd
-e  de z  ebs est
-die kich negt die schufft ein
-Nulin Cant. i. gin gespons zeh. z. din lyb chy
-d Epze: x. der kein runzlen noch massin hatt
-d cphe: 5. vnnd in vnnsten allten eloube
-nn gunnschafft derhelgen welches die vor//
+damitt wir nun verstandind was der namen
+kilch vff im trag / wussend all gelerten das das
+wort ἐκκλησία ecclesia / griechisch vff tütsch ein versam //
+lung heist / alls wir haben nume. 20. worumb
+hast vßgefürt die gemeind des herren in die
+wüsti / hie sachend Ir das nitt sundern
+personen sunder ein ganntze gmeind der kinder
+von Israel ein kilchen genempt wirt / dahar
+die geschrifft die versamlung gutter vnnd böser
+weniger vnd vylen ein kilchen nempt / alls pau.
+schribt der kilchen die die ist in Corintho ist /
+ja. ad Cor. jo. vnnd diser chrs gebutett den sunder so
+zweimal ermandt vnnd sich nitt bessert der
+kilchen fürzetragen / Allso verglichet er sy dem
+acker des gutten samens vnd vnkruts die
+er beide heist wachsen d biß zu der zyt der
+Ernde deßglichen dem netze das böß vnnd
+gutt visch vachet / Allso brucht ouch die
+geschrifft den namen der kilchen für die ge //
+meine versamlung aller glöubigen in chro /
+vnnd so fürsächen sind zu dem läben / welche
+gemeind chrs verheist ze buwen / vesten vnnd
+grunden vff den fellsen der er selbs ist /
+math. 16 / dise kilchen nempt die schrifft ein
+Duben Cant. 2o. Ein gespons Joh. 3. Ein lyb chri
+ad Ephe. 4. der kein runtzlen noch masen hatt
+ad Ephe. 5. vnnd in vnnserm allten glouben
+ein gemenschafft der helgen welches die vor //

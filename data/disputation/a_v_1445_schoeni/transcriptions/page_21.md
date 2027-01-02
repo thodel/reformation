@@ -1,29 +1,29 @@
 # Seite 21
 
-Nach diser Cenclusien offnung erfordert Er
-eb yemands so wider semliche Conclusien
-Disputieren, oder understund seinliche versamlich
-im uß Gott der mecht uffstan,
-Demnach wurden einwider von den presidenzen
-ob yemande von den vier Bistumben sachhie zegegen
-wäre, Demnach die Ort der eydgerschaft
-und zugewonnen uff söllichs
-M Conrad Schmid Cemendin
-ze Cüsszwäuw gredt von allen
-gleich von Zürich, unnd die ir-
-nickell appreben nich sich erpotten.
-ob yemands wider seulich Artigkeit
-disputieren wurden si uss Gunst M
-H. presidenz die von dere von Zürich
-wegst die in der gschafft beschirmen,
-und seyn mit anderst usgeschikt
-Einem vey Schwitz
-undewalden zug, fürn. obsers,
-Gridli von Glarus, das sich bezüget das Er
-hab wellen, ird unnd Antwort sich sines wirs
-hatt die wellen gebenn, und hab gelat wie da
-Jrigkel von den prediglich erlütten wölst
-lüttung zugeschrifft zulegen, wo aber da ein beschicht
-das stat zu Her Statthiber von Seliches bürgschaft
-Das sin Meynung im gschafft Ingelegt, uß
-gehns der versicherth
+Nach diser Conclusion offnung erfordert Er
+ob yemands Je wider semliche Conclusion
+Disputieren / oder vnderstuͤnd semliche versamlung
+nit uss Gott der moͤcht uff stan /
+Demnach wurden eruordert von den presidenten
+ob yemande von den vier Bistumben alhie zegegen
+waͤre / Demnach die Ort der Eydgnoscht
+vnd Zuͦgewanten / uff sollichs
+M Conrad Schmid Comenduͤr
+ze Cuͤssznauw gredt von allen
+glerten von Zuͤrich wegen / vnnd die Ar
+tickell approbiert ouch sich erpotten
+ob yemands wider semlich Artigkel
+disputieren wurden si uss Gunst Mr
+H / presidenten die von dere von Zuͤrich
+wegen wurden anzogen / die mit der gschrifft beschirmen /
+vnd syen nit anderst ußgeschikt /
+Lucern Vry Schwitz
+Vnderwalden Zug / fuerunt absentes /
+Fridlj brunner // von Glaris Das sich bezuͤget das Er
+hab wellen red vnnd Antwurt sich sins Lerens
+halb der wellen zuͦ glaris gethan gebenn / vnd hab gelert wie der
+Artigkel von den predicanten erluͤttert Wil sin
+Luͤttrung In gschrifft Inlegen / wo aber das nit beschicht
+Dz stat In her Stattschribers von Solothurn buͦch hatt
+Das sin Meynung In geschrifft Ingelegt / uss
+geheis der Presidenten /

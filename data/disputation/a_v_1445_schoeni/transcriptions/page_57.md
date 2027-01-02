@@ -1,23 +1,23 @@
 # Seite 57
 
-Da gemelder Wind das Gott den Somo
-zu er herrn huss des velcks gesetzte habe
-da sol er aber weis, das Saml
-ein ussolicher regens von gott gesezt
-gewäßt ist, und des Hempts ort
-sölichen usserlichen regnen hatt bewyst
-keinen, so man aber redt nach paile
-von der Cristelchen grund welches
-de sind alle die in gest mir
-geparn ein gottlich leben füren, welche
-werden dan allein der Her verlihn
-leg und aller thun sein 1 Peters
-und aller Exestel in ein ussstellher
-dienst durch Paul gerepst wird, so
-ist noch mit beiden das der geschrifft
-noch züreden, peins oder einer oder
-Apostell gotts weg ein ein heupt der
-kilchen geneupt werden, vnd solte der
-Pihrnatter den Serenz Paul. 4°, zu erste
-und Coninckh veran wie da pauw und
-und zus gleicher schreibt, man sol
+Da gemeldet wuͤrd dz Gott den Samo
+zuͦ Einen Houpt des volckes gesetzte habe
+da solt Er aber mercken / Das Saul
+ein vsserlicher regent von gott gesetzt
+gewest Ist / vnd des Houpts art In
+soͤlichen vsserlichen regiment hatt bewysen
+koͤnen / So man aber redt nach paulo
+von der Cristenlichen gemeind welches
+da sind alle die In geist nuͤw
+geporen ein gottlich leben fuͤren / welchs
+niemen dan allein der Her verlihen
+mag vnd alles thuͦn Sannt Peters
+vnd aller Apostel nur ein vsserlicher
+dienst durch Paul: genempt wurd / so
+Ist noch nit bewert das der gschrifft
+nach zuͦreden / Petrus oder einiger anderer /
+Apostell gotts mog ein ein houpt der
+kilchen genempt werden / vnd solte der
+Bichtuatter den spruch Paul. 4 / zuͦ ersten
+ad Corinth: verantwurten / da paulus von
+Im vnd sins glichen schribt / man sol

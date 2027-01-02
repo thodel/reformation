@@ -1,18 +1,18 @@
 # Seite 9
 
-Dem we stillichs im beschehe wurden zu
-(des zu doch sein obstu weilen) darzu zweyen
-und die ubertrettenden zuwisten, vnd zeermaßen
-zuvrsahrt, Guter hoffung Es werde we-
-mands andeß kommen, dan den Hanvell
-diße Leplich disen manen, und gedahr
-Meiner Herr von Bruder Mandarii Ordnung und
-Abschieds, (wie sie sich in der schrifft
-verglichend) gelegen vnd gemäs für, uff Sehlig
-Jn nirgend zu Min Hand die Predikten
-Ewer erpieten nach die Eß Schlissind
-In der Herrn Namen, In die Hand vor der
-und die ein geschiffen gewesener, dann
-den herrn geistlich vnd Weltkh sie dargegen zu
-zehaben vermeinen, zedisputieren als gebe
-werden. Möge,
+Dan wo söllichs nit beschehe wurden si
+( des si doch gern absin welten ) darIn Zereden
+Vnd die übertrettenden Zuͦwisen / vnd Zeermanen
+geursachet / Guͦter hoffnung Es werde Nie//
+mands anderst faren / Dan dem Handell
+diser Loplichen Disputation / vnd gedachten
+Miner Hern von Bern Mandaten Ordnungen vnd
+Abscheiden / ( wie si sich mit der Schrifft
+verglichend ) gelegen vnd gemäs sige / uff söllichs
+So mogend Ir Min Hern die predicanten
+vwern erpieten nach die Erst Schlussred
+In des Hern Namen / In die Hend Nemen
+Vnd die mit geschrifft geuestnen / Damit
+den Hern geistlich old weltlich So dargegen Z
+Zehaben vermeinen / Zedisputieren anlas geben
+werden Moge /

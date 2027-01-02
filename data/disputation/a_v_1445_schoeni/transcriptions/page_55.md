@@ -1,26 +1,26 @@
 # Seite 55
 
-Dispmanen uffzelösten Anc am 22
-Gerich Ehger zu jener Ich han für
-sich gepätten unnd du ettma be¬
-kerer bestättig dies bruder Mathias
-in bist seins, vnnd uff den
-velsen würd ich buwen min kilchen
-unnd die Pertzen der Hell werden
-die im megen widersta und der
-wird ich gäbenn die Schlissel des
-Rahts der Gmeln und alles
-das du würst bey uff einem
-dz wind gebinden sin in den Hümelin
-und das du enbindest uff ein
-das wird euch zu den Hineln
-Jo: 21. Da gerah der herzu ossen
-Siner Johanis hast du mich lieb
-zweymal ward zu geruwen, ja
-Der weist das Ich dich lieb han under
-Dolff bevelt und zwey mal ward im
-Igsagt werd mine Schaff und ging
-Dise Spuch hatt Ich vestemelich, das
-Sonnt jener der gewolt geben sige
-und die oder nachkendt Statthalter
-ihm habend empfangen, da gewalt
+Disputation vff zeloͤsen Luc am 22
+sprach Chrus zuͦ Petro Ich han fuͤr
+dich gepatten vnnd du ettwa be//
+keret . bestaͤttig dine bruͤder Mathei . 16.
+Du bist Petrus / vnnd vff den
+velsen wuͤrd Ich buwen min kilchen
+vnnd die porten der Hell werden
+dir nit muͤgen widerstan . vnd dir
+wuͤrd Ich gaͤbenn die schluͤssel des
+Richs der Himelen vnd alles
+dz du wuͤrst binden vff erden
+Dz wuͤrd gebunden sin In den Himelen
+vnd das du enbindest vff erden
+dz wuͤrd enbunden sin / In den Himelen /
+Jo: 21. Da sprach der Her zuͦ Petro
+Simon Johannis hastdu mich lieb
+zweymal ward Im geantwurt Ja .
+Du weist das Ich dich lieb han / vnnd
+dar by beuelt vnd zwey mal ward Im
+gsagt weid mine schaff vnd guͦgst
+Dise spruch halt Ich vestenclich // das
+Sannt Peter den gewalt geben sige
+vnd die andern nachkomenden Statthalter
+Chri habind empfangen . den gewalt

@@ -1,34 +1,34 @@
 # Seite 28
 
-da In erlich
-priester den zuegeben sine beren vor wär darunder
-kal fügehalten megen
-Er diße argikel
-zu Ber erhalten
-wenn zföder
-Eodem sich etlich
-beümbt vnd under
-stadg hatzeker
-und wider im zu
-disen neu
-pettwil, neue, Anwiderffer beruffen
-Beschwil
-zuhalmen wergeht
-Es hat ein predige Minen ein Büchli angerecht
-hin, so er an wie Herd geschriben, woll
-In das verannten, weil Er doch selbs ein
-komme, zugegangen wieviel zu Uin Herrn zu
-Iren kosten berufft und beschriben, Ist dazemal
-gestelt
-Grauwenpund
+da In etlich
+priester den Artig
+kel fuͤrgehalten wes
+Er diser artigkel
+In Ler erhalten
+In namen des fridens /
+So dan Sich etlich
+beruͤmbt vnd vnder
+stands harzekomen
+vnd wider In ze
+disputieren /
+Rottwil / nemo / Nuͤwdorffer beruͤfft
+Berchtold
+[...] mit vorgericht
+Es hab ein prediger Münch ein Büchli angetastet
+Inn / so Er an Min Herren geschriben / vnd [...] wellen
+Inen dz verantwurten / diewil Er doch selbs nit
+komen / zegegen / wiewol In Min Herren In
+Iren kosten beruͤfft vnd beschriben / Ist dazemal
+angestelt /
+Grauwenpünd
 Grauwen pündt
-Melchrer Dillman Er hab im
-ein puch geprediget und well rechen schafft
-priester den zuegeben sine beren vor wär darunder
-anwen gäld, belib ich darby, hatt s
-protestaz Schriffelh Inglegen
-wesen
-wurd blarer, den Ersch artigkell holer
-ich gepredigt und hatt im fürgericht woll
-ich gends Im Sner Lerhalb So Er zu
-Cesenz gehen, anwen geben
+Her Melchior dillman / Er hab In
+den pünden geprediget vnd well rechenschafft
+geben siner leren vnd waͤr darwider / zuͦ Im
+antwurt gaͤben / belib ouch darby / Hatt sin
+protestatz Schrifftlich Ingleit
+Costentz
+H Cunrad blarer . Den Ersten artigkell haben
+sin mitbruͤder ouch geprediget vnd halt In fuͤr gerecht well
+ouch yemands In siner Ler halb so Er zuͦ
+Costentz gethan / anreden antwurt gaͤben /

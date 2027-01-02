@@ -1,31 +1,31 @@
 # Seite 33
 
-Die Thechowen
+Die Chorherren
 von Nüwenburg
-wirds euch beruffe
-oben obseres
-Grebst von Herzogen Buchse appreben
-und zu krafft erkaufft
-Derten Conrad wegen und Mernow.
-wuch erweder uff der verderalen
-von Strassburg, aber nüt, absames erant
-Sebastian, negelli er kein darüber
-Bau appreber,
-Dechan Meister Hans Schuh appreber
-Senger apprelier uff Herrn Berchwald einer
-ding und Gottswils
-Her Georg von Remenstal opgreber
-H volüch
-Ged. Jesu
-appelier
-Hr Ysenschmid
-H Heinz
-Verkant
-H Schmneyer
-Lagler
-H Täschenmacher appredir
-H Thüwld ein Ist nur presen
-approbant
-Nigel schötte
-H. Closterger
-zu Walthen.
+wurdend ouch berüfft
+aber absentes /
+Probst von Hertzogen Buchse approbiert /
+vnd In krafft erkant /
+Docter Conrad treger vnd Murnarr
+wurdend eruordert uff der predicanten
+von Strassburg / aber nüt / absentes erant
+H Sebastian probst negellj er ken nit darwider
+vnd approbiert /
+Dechan Meister hans thubj approbiert
+Senger approbiert uff H Berchtold eruor//
+drung vnd Gottswillen /
+Her Georg von Romerstal approbiert
+H Vͦlrich
+H Jost
+approbierent
+H Ysenschmid
+H Heinrich
+H Vrban
+H Schürmeyer
+Caplan
+H Täschenmacher approbiert
+H Thüwald Ist nit presens
+approbiert
+H Michel schiller
+H Clobeger
+H walther

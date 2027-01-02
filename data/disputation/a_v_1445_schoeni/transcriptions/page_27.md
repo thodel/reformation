@@ -1,35 +1,35 @@
 # Seite 27
 
-Ippenzell.
-Anselbe
-in sige abgewittige uff söliche, disemann
-von Irs dz Itz das wort Gottes zu Oexeczell
-wegen digen seß cristenlicher anmittung und
-* ???
-So haben gepredigt glich wir die prelirath
-das velt daruff gewyst und begine das Ir widerscher herfürstag
-und eben gewesen wäre und bekenen das der predigen und
-von Appezell oder
-sonst dess anderst vener Herr Lampdigen eodem Cristeelch f und recht sein
-und nur inen disenen georher
-wele möchte das thuon, sam Gallen
-und was der verdrän.
-und per
+Appenzell
+Cristenliche
+Si sigen abgeuertiget uff soͤliche Disputation
+von Inen dz si dz wort Gottes zuͦ Appenzell
+geprediget vss cristenlicher anmuͤttung / vnd
+Si
+Si haben geprediget glich wie die predicanten
+das volk daruff gewysen vnd begaͤren dz Ir widersaͤcher herfuͤrstanden
+vnd ob yemands waͤre vnd bekennen dise der predicanten Franco vnd
+von Appenzell oder
+sunst der anderst vermeint Oecolampadius geredt red Cristenlich vnd recht sin /
+vnd mit Inen disputieren geachtet /
+welt moͤchte dz thuͦn / Sant Gallen
+vnd was die predicanten
+vnd Franco
 x
-Der Artigkeill sige inen so clar hart
-vest gegen das g in darwider kommen
-si haben auch uss krafft heiliger biblischen
-schrifft glich geprediger,
+Der Artigkell sige Inen So clar hant
+vest gegruͤnd das si nit darwider kend
+si haben ouch uss krafft heiliger biblischer
+gschrifft glich geprediget /
 *
-viel
-Si welhs in die Angkel verfächt.
-und gleiben die wegen sie sye weg
-dan oder uss Göttliche geschrifft
-und eracht werden.
-Malhusser
-Bekenen dise ersten schlußred wie zu
-die predicaten und Cerlompy erbüttle
-gred geecht, vnter haben sie gepredigt und
-ob venals der St hatt heim predigen
-zu undenstand anzornsten wollen zu anweisen
-gäl.
+Biel
+Si wellen nit die Artigkel verfaͤchten
+vnd glouben die Cristenlich sin / si moͤgen
+dan anders uss Goͤttlicher geschrifft
+vnderricht werden
+Mulhusen . be
+Bekennen dise ersten Schlußred wie si
+die predicanten vnd Oecolampadius erluͤttret
+gred gerecht / vnd haben si geprediget vnd
+ob yemands darwider der si haͤtt hoͤren predigen hie
+si vnderstuͤnd anzetasten wellen si antwurt
+gaͤben /

@@ -1,25 +1,25 @@
 # Seite 35
 
-Hasve Tiessehoffe
-Er well beliben by den Menenbder Heil
-ligen Christenlher kilchen, wie bisshar
-glerbt, und die würckla Basel und
-lesentz g h gehalten wisen
-Rechmeld
-Ob er by der Schlissried beliben oder in
-16
-Er sag weder noch ja nach wein wol
-Er halt wie der Merenteil de Ursenhart
-well stenst ein dispruwern im geben
-sye von Thustand Jare Dispren
-und zu Cesentz dabey welle er
-Bälk,
-Berchel
-Eer Er gefangt wer weib
-daz gefueg wer die letztlich kilch
-Ie ehes das weit gottes sige
-als er gesagt. die Lustglöcher Hern
-wie die wüstelich kilch, und den
-das hellig geschafft,
-Si habe ich gingsam geschafft dagelegt
-die Selbi Er umbstossen
+H Hans von Tiessenhoffen
+Er well beliben by dem Merenteil der heil
+ligen Christenlichen kilchen / wie bisszhar
+gloubt / vnd die Concilia Basel vnd
+Costentz gehalten wisen /
+Berchtold
+Ob Er by der schlussred beliben oder nit
+H Hans
+Er sag weder noch Ja noch nein wol
+Er halt wie der Merenteil der Cristenheit
+well sust nit Disputieren Sin gloub
+sye vor Thusend Jaren Disputiert
+vnd zuͦ Costentz daby welle Er
+beliben /
+Berchtold
+Als Er gefragt wer was
+Da Er In gefragt wer die Cristenlich kilch
+vnd aber dz wort gottes sige /
+Als Er gesagt . die Cristglöubigen hertzen
+sigen die Cristenlich kilch / vnd dero
+trost . das hellig geschrifft /
+Si habe ouch gnuͦgsam gschrifft dargelegt
+die sölle Er vmbstossen

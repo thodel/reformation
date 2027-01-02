@@ -1,28 +1,28 @@
 # Seite 44
 
 nur
-hab uffgereuw er verlassen zu eingen Lib uff vrtrich
+hab uffgenomen
 hab
-Statthalter g regieren welte, vnnd wysen
-in einem ungendrichen Cristenlichen lassen, das
-Er das gethan habe, Es zeiger zum ersten
-an die verheissung under verkundung
-die geschriben stat Johannis am ersten da
-Cristus sprach zu j ero. Du bist Innen
-Johannis du wünst fürhin geheissen
-Lephas.
-Beschwld
-Liebs Freund Criste es hatt der Schmatte
-anzeigt, dz dz haupt nit allein gebe dz Leben
-dem Lib sende hab euch ander eigenschafften
-den Lib zu wegend in sine ussen
-liche wegen und negen
-ihn sichbarliche billiche gegenwärtig haben,
-hab uffgereuw er verlassen zu eingen Lib uff vrtrich
-ein gesetzt haupt zu kilchen zu regien
-noch im uff ewerth zu ein der irgend¬
-lichen leben
-. und erst die eigerscht des hof
-Ihn Ist euch die das er sin lib regiere
-de ein füst und geswetter Euer
-137
+Statthalter / regieren welte / vnnd wysen
+In einem tugendrichen Cristenlichen laͤben / das
+Er das gethan habe / Es zeiget zum ersten
+an die verheissung oder vor verkuͤndung
+die geschriben stat Johannis am ersten. Da
+Cristus sprach zuͦ Petro. Du bist Simon
+Johannis du wuͤrst fuͤrhin geheissen
+Cephas.
+Berchtold.
+Lieben fruͤnd Cristen er hatt der Richmatter
+anzeigt / dz dz houpt nit allein gebe dz Leben
+dem Lib / sonder hab ouch ander eigenschafften
+den Lib zuͦ regierend In sinen vsser
+lichen wercken vnnd regierung uͤbungen / So nu
+Christus sin sichbarliche libliche gegenwurtig heit /
+Er verlossen Sin einigen Lib vff ertrich
+ein gesetzt houpt die siner kilchen zuͦ regieren
+noch Im vff ertrich / zuͦ eine einem tugend//
+lichen laͤben
+Das Jetzund ersch die eigenschafft des houpts
+Christi Ist ouch die dz Er sin lib regiere
+als ein fuͤrst vnnd gepietter Ezech.
+37

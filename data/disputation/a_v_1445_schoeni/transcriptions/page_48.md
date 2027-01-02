@@ -1,26 +1,26 @@
 # Seite 48
 
-uff das hin
-Behald gefragt
-ob er das nach lasse
-Sagt ein Ja.
-Die hellig Cristenlich kilchselbs Lertten
-unnd regert, für euch zu Einen Eigent
-lichen läbenn,
-loffen er nach, er hab abe hierin wz in
-Behald gefragt beweit, das Christus als das Infliessen
-heupt im regien die heillige Christeliche
-kilchen durch sin geseztl statthalter.
-Diser Spüch kheiner bewerer. G. Chry 2
-die kih regiere, durch sie statthalter
-und ungelehrt und
-Beschuld
-Scribatum Cenclusio,
-wir der Schlusseel lutert hab sie
-der Lenge ich beweit das Chry er
-Ein haupt sig der kilchen leit wegien
-fürt, und bringt zu Emmen ugedliche bül
-dz khome wochen wöslich ist, dz aber
-Er fürwent von Ewer gesetzten Statthalter
-de solchs vermöge das gebuere mit der
-uffe, das es ist wüstn geschwocht
+Vff das Her
+Berchtold gefragt
+ob Er dz nach lasse.
+sagt er Ja.
+die hellig Cristenlich kilch selbs Lertt
+vnnd regiert / fuͤrt ouch zuͦ Einem Tugent
+lichen laͤbenn / Vnd was Er geredt / hab /
+lass Er nach / Er hab aber hiemit noch nit
+bewert / das Christus als dz Infliessend
+houpt nit regiere die heillige Christenliche
+kilchen / durch sin gesetzten statthalter.
+diser Spruch kheiner bewert. dz Christus nit
+die kilch regiere / durch sinen Statthalter
+In einem tugentlichen Laͤben
+Berchtold
+Scribatur Conclusio /
+Wie der Schlussred luttet hab In
+der Lenge nach bewert dz Christus ein
+Einig houpt sig der sin kilchen lert. regiert /
+fuͤrt / vnnd bringt zuͦ Einem tugendlichen laͤben
+dz kheiner Creathur moͤglich Ist / dz aber
+Er furwent von Einem gesetzten Statthalter
+der soͤlichs vermoͤge das pbiere mit der
+gschrifft / dan dz es Ist Cristum geschmaͤcht

@@ -1,24 +1,24 @@
 # Seite 45
 
-# und alle glider
-Item dz e sin lib regier schreib
-und fürt Ist alle schrifft voll
+vnd alle glider
+Item dz Er sin Lib regier schirmt
+vnnd fuͤrt Ist alle schrifft voll
 dann Gott spricht durch den
-vngehet Es wurd ein enger
-kis sie der de umb gepietten
-Zwögen,                                                                                                                          weh der
-lib Chrdttin an verwaltung
-des Heups, dan der Gesprechen
-in nich so veiniger ir in zeichen
-daumb sol allen die Er gott,
-seber werden das er allen sin kilch
-regierte füre zu  einem tugendrichen
-Loben Er Ist auch unser wasßher
-1 Cor. 1 darumb würd us in
-fälen sowie in velger erlitt
-ein tag zu was christelhen
-wüßen leben uns der Bapst ge-
-fürt hab, so er süen geldneren
-Aplas gut Christelch blur zuuor
-giessen die Geschrifft zeiger uns
-so son uw an wer sin statth alter herren
+propheten Es wuͤrd ein einger
+Kung sin der yederman gebuͤtet / dem [...] gepiettet
+vnnd regieret / Es mag ouch der
+Lib Christi / nit an die verwaltung
+des Houpts / dan der Her spricht
+an mich so vermogen Ir nit zethund
+darumb sol allein die Er gott
+geben werden dz Er allein sin kilch
+regier vnnd fuͤre zuͦ einem tugendrichen
+Laͤben Er Ist ouch vnnser wyssheit
+1 Cor 1 darumb wuͤrd vns nit
+faͤlen so wir Im volgen Es litt
+am tag / zuͦ was Christenlichen
+wesen lebens vns der Bapst ge//
+fuͤrt hab / So er sinen soͤldneren
+Aplas gitt Christenlich bluͦt zuͦ ver
+giessen die Geschrifft zeigt vns
+gnuͦgsam das an / wer sin der statthalter Christi

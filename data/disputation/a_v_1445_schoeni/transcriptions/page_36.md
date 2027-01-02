@@ -1,23 +1,23 @@
 # Seite 36
 
 Bha-
-Bas
-En hab khen geschrifft
-erlassen die geschefft belken er gleb zu die
-hellig Cristeilth Kilch, das die hab ger gereygen
-durch den Hellger geist geregien. ✳ und hab khon
-gschiffen Er well den Cencklys gleiben
-Her Hans von Murtten apprebat de
-hrsch Ingkel
-herr Ulich den helffer appielirt.
-K Liechard "appreber
-Vier zu Predigern, nach dem der Artigkell
-also gottl erlutter mir gottlicher gschrifft
-demas er im für sin person gëttlich und
+H Hans
+Er hab khein geschrifft vnnd
+Er lass die geschrifft beliben er gloub In die
+hellig Cristenlich kilch / vnd die hab gott gewysen
+durch den Hellgen geist geregiert / vnd hab khein
+gschrifft Er well den Concilys glouben /
+H Hans von Murten approbiert den
+Ersten Artigkel
+H Vͦlich der helffer approbiert
+H Lienhard mäder approbiert /
+Prior zuͦ predigern / nach dem der Artigkell
+also gotts erlütert mit gottlicher gschrifft
+demas Er In für sin person göttlich vnd
 recht halt
-Lässmeister wie der unter approbiret also
-erken den ersten artigkell für sin person
-Cristenlich, habe dasselb heupt allwegen geprediger,
-und was heupt darw ehr mer geprediget hab
-Er genent die Oberkheit, sr durch Cristund
-das recht zerpt geregten würdt,
+Lässmeister wie der prior / approbiert / also
+erkent den ersten Artigkell für sin person
+Cristenlich / habe dasselb houpt allwegen geprediget /
+vnd was houpt der w Er mer geprediget hab
+Er gemeint die Oberkheit / So durch Cristum
+dz recht houpt geregiert wurdt /

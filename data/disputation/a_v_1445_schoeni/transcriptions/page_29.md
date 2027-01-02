@@ -1,34 +1,34 @@
 # Seite 29
 
-Si sigen von Ettlichen
-Syndiger persesser Harge- wie Sander zu zelesen,
-schickt zu zelosen und
-dauff die erste Schlußer
-bestärtingen
-Halt eingewid
-der kilchen zuo Gross
-by und
-* Ist angestelt die
-wegen Ist karauf
-Zugspurg, Si sigen im Hangeschikt ze dispul
-Syndiger persesser Harge- wie Sander zu zelesen,
-Strassling
-Capne, wie der Jrigkoll ercleitt ist,
-Hals S als diener Gottes ettliche Jenhar
-gprediger, vnnd sye abgerenget, har wo
-D. W Treger Agustins Freyburger
-D. Univer. redaromant Zegold
-den im l xxiiii, Jar vorgesch hab
-Trege 1 schlusszred und usszogen lassen
-wo er sichung mehr halb so zu fry, demnach
-sich operean santwurt zu geld und gan
-allbruch.
-zu Strassbus gepracht zu hinden der
-wachen, und hab in daselb angene
-durch „ erenbur und ub E disen
-tira und ward zum sicherung zu
-gesagt und aber in well’ disputiret
-seile er hab ein nit erbenaus von
-den byheff, wiewol er vorhin
-nutzt verkhalten, Demah als sie
-ein wenig und an genen Eydgnad
+Si sigen von ettlichen
+sondrigen personen harge//
+schickt zuͦ zelosen vnnd
+daruff die erste schlußred
+bestättigen
+Halt ein gemeind
+der kilchen zuͦ Straß
+burg vnnd
+Ist angestelt der
+wegen Ist keiner
+Ougspurg / Si sigen nit hargeschickt ze dispu
+nein sonder zuͦ ze losen /
+Strassburg
+Capito / Wie der Artigkell erclert Ist /
+habend Si de als diener Cristes des Euangelij ettliche Jar har
+geprediget / vnnd Syge abgeneiget / har wo
+D. W Treger Augustiner zuͦ fryburg
+vnnd D. Murnar red vnnd antwurt zegeben
+Dann Inn j xxiiij Jar vergangen hab
+Treger j C schlussreden er vssgan lassen
+wo er sicherung möcht haben / so zuͦ fry / demnach
+vnnd sich erpeten antwurt zuͦ geben vnnd gan
+abbruch
+zuͦ Strassburg gepracht zuͦ hindrung der
+warheit / vnnd haben Inn dazemal angered
+durch Edel vnnd erenlüt vnnd vmb ein disputa
+tzion / vnnd ward Inn sicherung zuͦ
+gesagt von Rhat vnnd aber nit wellen disputieren
+sonder er hab nit nit erloupnis von
+dem Bischoff / wiewol er vorhin
+nützit vorbehalten / Demnach als Si
+ein warnung vnnd an gemein Eydgnossen
