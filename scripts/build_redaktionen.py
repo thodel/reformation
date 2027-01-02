@@ -59,11 +59,12 @@ from align_redaktionen import (  # noqa: E402
     variation_units,
     words,
 )
+from passages import assign, broken, divide, numbers, states  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 VOTES = ROOT / "data" / "segments" / "voten_schlussredaktion.tsv"
 OUT = ROOT / "data" / "comparison" / "redaktionen"
-VERSION = 1  # raise when the method or the output format changes
+VERSION = 2  # raise when the method or the output format changes
 
 WITNESSES = {
     "S": "a_v_1447_schlussredaktion",
@@ -207,8 +208,12 @@ def with_heading(ws: list[Word], first: int, before: int, reach: int = 15) -> in
 
 
 def runs(lines: dict[int, list[str]], ws: list[Word], lo: int, hi: int,
-         marks: dict[int, str]) -> list[dict[str, Any]]:
-    """Text between two word positions, by page, as [text, mark] runs."""
+         marks: dict[int, str], passage: dict[int, int] | None = None) -> list[dict[str, Any]]:
+    """Text between two word positions, by page, as [text, mark, passage] runs.
+
+    The passage is 0 where the text belongs to none.
+    """
+    passage = passage or {}
     out: list[dict[str, Any]] = []
     if hi <= lo:
         return out
@@ -216,18 +221,19 @@ def runs(lines: dict[int, list[str]], ws: list[Word], lo: int, hi: int,
     by_line: dict[tuple[int, int], list[int]] = {}
     for i in range(lo, hi):
         by_line.setdefault((ws[i].page, ws[i].line), []).append(i)
+    last = lo - 1
     for page, text in lines.items():
         if not begin[0] <= page <= end[0]:
             continue
         parts: list[list[Any]] = []
 
-        def put(chunk: str, mark: str) -> None:
+        def put(chunk: str, mark: str, number: int) -> None:
             if not chunk:
                 return
-            if parts and parts[-1][1] == mark:
+            if parts and parts[-1][1:] == [mark, number]:
                 parts[-1][0] += chunk
             else:
-                parts.append([chunk, mark])
+                parts.append([chunk, mark, number])
 
         for number, line in enumerate(text):
             if not begin <= (page, number) <= end:
@@ -239,10 +245,16 @@ def runs(lines: dict[int, list[str]], ws: list[Word], lo: int, hi: int,
                 word = ws[i]
                 if word.end <= column:
                     continue
-                put(line[column : word.start], parts[-1][1] if parts and marks.get(i) else "")
-                put(line[word.start : word.end], marks.get(i, ""))
+                here = passage.get(i, 0)
+                # What stands between two passages goes to the one before.
+                before = passage.get(i - 1, 0) if i > lo else here
+                put(line[column : word.start], parts[-1][1] if parts and marks.get(i) else "", before)
+                put(line[word.start : word.end], marks.get(i, ""), here)
                 column = word.end
-            put(line[column:stop] + "\n", "")
+                last = i
+            # The first half of a word broken at the line end goes with its second half.
+            rest = last + 1 if last + 1 < hi and broken(ws[last + 1]) else max(last, lo)
+            put(line[column:stop] + "\n", "", passage.get(rest, 0))
         out.append({"seite": page, "text": parts})
     return out
 
@@ -353,7 +365,10 @@ def build(pages: dict[str, dict[int, list[str]]]) -> tuple[dict[str, Any], list[
             entry["bemerkung"] = vote["bemerkung"]
         if vote["herkunft"] == "hand":
             entry["hand"] = 1
-        text = {"S": runs(pages["S"], base, at, end, marks["S"])}
+        cuts = divide(base, at, end, pages["S"], list(links.values()))
+        of = numbers(cuts, end)
+        passages: list[dict[str, str]] = [{} for _ in cuts]
+        text = {"S": runs(pages["S"], base, at, end, marks["S"], of)}
         spans["S"].append((number, at, end, False))
         for k, link in links.items():
             hit = [link[i] for i in range(at, end) if i in link]
@@ -372,7 +387,15 @@ def build(pages: dict[str, dict[int, list[str]]]) -> tuple[dict[str, Any], list[
             entry["seiten"][k] = [texts[k][lo].page, texts[k][hi - 1].page]
             entry["woerter"][k] = hi - lo
             spans[k].append((number, lo, hi, k in entry.get("umgestellt", {})))
-            text[k] = runs(pages[k], texts[k], lo, hi, {} if k in entry.get("umgestellt", {}) else marks[k])
+            moved_here = k in entry.get("umgestellt", {})
+            if moved_here:
+                # The great alignment runs past a moved vote; align it by itself.
+                own = align(part, texts[k][lo:hi])
+                link = {at + i: lo + j for i, j in own.items()}
+            there = assign(of, link, lo, hi)
+            for n, what in states(of, link, there).items():
+                passages[n - 1][what] = passages[n - 1].get(what, "") + k
+            text[k] = runs(pages[k], texts[k], lo, hi, {} if moved_here else marks[k], there)
         votes.append(entry)
         readings = []
         for unit, side, x in rows:
@@ -381,7 +404,7 @@ def build(pages: dict[str, dict[int, list[str]]]) -> tuple[dict[str, Any], list[
                 "vor": base[unit.start].text, "nach": base[unit.end].text,
                 "text": {k: " ".join(r) for k, r in unit.readings.items()},
             })
-        details.append({**entry, "text": text, "lesarten": readings})
+        details.append({**entry, "text": text, "abschnitte": passages, "lesarten": readings})
     index = {
         "zeugen": WITNESSES,
         "stand": source_state(pages),

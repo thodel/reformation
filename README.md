@@ -44,6 +44,9 @@ Synopse aller 629 Voten in sechs Fassungen. Gerechnet von
 `scripts/build_redaktionen.py`; von Hand gepflegt sind die Votenliste
 (`data/segments/voten_schlussredaktion.tsv`) und die Belege
 (`data/segments/redaktionen_befunde.json`).
+Auf der Seite eines Votums leuchtet der Abschnitt unter dem Mauszeiger in allen
+Fassungen auf; die Abschnitte bildet `scripts/passages.py`, die Anzeige
+steht in `js/parallelstellen.js`.
 
 **Erschliessung** — Personenregister mit HLS-Verknüpfung,
 Bibelstellenerkennung, Konkordanz der Druckausgaben mit Segmenttiteln,

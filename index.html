@@ -1223,7 +1223,13 @@
     #reg-filter { width: 22rem; max-width: 100%; }
     .bs-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
     .bs-count { font-size: 0.88rem; margin: 0.3rem 0 0.6rem; min-height: 1.9rem; }
-    .rd-synopsis { display: grid; gap: 0 1.2rem; max-height: 75vh; overflow-y: auto; }
+    .rd-synopsis { display: grid; gap: 0 1.2rem; }
+    .rd-body { max-height: 70vh; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; padding-right: 0.3rem; }
+    .rd-body [data-seg] { cursor: pointer; border-radius: 2px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+    .rd-body .ps-on { background: #fff0a3; } .rd-body .ps-fixed { background: #ffe680; box-shadow: 0 2px 0 #b98a00; }
+    .ps-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem 0.6rem; margin: 0 0 0.7rem; font-size: 0.88rem; } .ps-place { min-width: 9.5rem; text-align: center; font-variant-numeric: tabular-nums; }
+    .ps-note { color: #7a2e0c; } .ps-state { font-size: 0.75rem; font-weight: 600; color: #7a2e0c; margin-left: 0.3rem; }
+    .ps-bar button:disabled { opacity: 0.4; cursor: default; }
     .rd-synopsis h4 { position: sticky; top: var(--rd-top, 0px); z-index: 1; margin: 0; padding: 0.3rem 0 0.4rem; background: #fff; border-bottom: 1px solid rgba(0,0,0,0.15); }
     .rd-readings { max-height: 75vh; overflow: auto; } .rd-readings table { margin-top: 0; }
     .rd-readings thead th { position: sticky; top: var(--rd-top, 0px); z-index: 1; background: #fff; box-shadow: 0 1px 0 rgba(0,0,0,0.25); }
@@ -1598,6 +1604,7 @@
 
 <script src="js/fuzzy_search.js"></script>
 <script src="js/akten.js"></script>
+<script src="js/parallelstellen.js"></script>
 <script src="js/redaktionen.js"></script>
 <script src="js/bibelstellen.js"></script>
 <script src="js/bezuege.js"></script>

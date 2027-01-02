@@ -22,7 +22,7 @@
     20: "Montag", 21: "Dienstag", 23: "Donnerstag", 24: "Freitag", 25: "Samstag", 26: "Sonntag" };
   const TABS = [["", "Stemma und Verlauf"], ["these-4", "4. Schlussrede"], ["voten", "Alle Voten"], ["belege", "Belege"]];
 
-  const state = { index: null, findings: null, view: "", hidden: new Set(), onlyShared: true, thesis: "1", token: 0 };
+  const state = { index: null, findings: null, view: "", hidden: new Set(), onlyShared: true, thesis: "1", token: 0, passage: null };
 
   const esc = (v) => String(v).replace(/[&<>"']/g, (c) =>
     ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -277,8 +277,17 @@
   function witnessText(vote, k) {
     const pages = vote.text[k];
     if (!pages) return '<p class="vg-empty">In dieser Fassung nicht gefunden.</p>';
-    return pages.map((p) => `<p class="rd-page">${pageLink(k, p.seite, `S. ${p.seite}`)}</p><div class="rd-text">${
-      p.text.map(([text, mark]) => (mark ? `<mark class="rd-m-${mark === "-" ? "own" : mark}">${esc(text)}</mark>` : esc(text))).join("")}</div>`).join("");
+    return pages.map((p) => `<p class="rd-page">${pageLink(k, p.seite, `S. ${p.seite}`)}</p><div class="rd-text">${passages(p.text)}</div>`).join("");
+  }
+
+  /* Aufeinanderfolgende Stücke desselben Abschnitts in einer Klammer, damit sie zusammen leuchten. */
+  function passages(list) {
+    const groups = [];
+    list.forEach(([text, mark, number]) => {
+      const last = groups[groups.length - 1], html = mark ? `<mark class="rd-m-${mark === "-" ? "own" : mark}">${esc(text)}</mark>` : esc(text);
+      if (last && last.number === number) last.html += html; else groups.push({ number, html });
+    });
+    return groups.map((g) => (g.number ? `<span data-seg="${g.number}">${g.html}</span>` : g.html)).join("");
   }
 
   function readings(vote) {
@@ -304,8 +313,10 @@
       <div class="rd-filter">${ORDER.map((k) => `<label><input type="checkbox" data-witness="${k}"${state.hidden.has(k) ? "" : " checked"}> ${NAME[k]}</label>`).join("")}</div>
       <p class="rd-caption">In der Schlussredaktion: <mark class="rd-m-C">nur mit Cyro gemeinsam</mark> <mark class="rd-m-H">nur mit Hertwig</mark>
         <mark class="rd-m-O">nur mit Schöni oder Rümlang</mark>. Unterstrichen: <mark class="rd-m-own">ohne Gegenstück</mark> (in der Schlussredaktion: in keinem Protokoll; sonst: nicht in der Schlussredaktion).</p>
-      <div class="rd-scroll"><div class="rd-synopsis" tabindex="0" role="region" aria-label="Wortlaut in allen Fassungen" style="grid-template-columns:repeat(${Math.max(1, shown.length)},minmax(15rem,1fr))">${
-        shown.map((k) => `<div><h4>${NAME[k]}${vote.umgestellt && vote.umgestellt[k] !== undefined ? '<span class="rd-note">an anderer Stelle</span>' : ""}</h4>${witnessText(vote, k)}</div>`).join("")}</div></div>
+      <p class="rd-caption">Fährt man über einen Abschnitt, leuchtet er in allen Fassungen auf. Ein Klick hält ihn fest und bringt ihn überall auf dieselbe Höhe. Beim Rollen einer Spalte folgen die anderen.</p>
+      ${root.Parallelstellen.barHtml()}
+      <div class="rd-scroll"><div class="rd-synopsis" style="grid-template-columns:repeat(${Math.max(1, shown.length)},minmax(13.5rem,1fr))">${
+        shown.map((k) => `<div class="rd-col"><h4>${NAME[k]} <span class="ps-state" data-witness="${k}"></span>${vote.umgestellt ? `<span class="rd-note">${vote.umgestellt[k] !== undefined ? "an anderer Stelle" : "&nbsp;"}</span>` : ""}</h4><div class="rd-body" data-witness="${k}" tabindex="0" role="region" aria-label="Wortlaut ${NAME[k]}">${witnessText(vote, k)}</div></div>`).join("")}</div></div>
       <h3>Lesarten</h3>
       <div class="rd-filter"><label><input type="checkbox" id="rd-shared"${state.onlyShared ? " checked" : ""}> nur Stellen, an denen die Schlussredaktion mit einem Protokoll allein geht</label></div>
       ${readings(vote)}`;
@@ -370,8 +381,10 @@
   }
 
   function wireVote(host, vote) {
+    if (!state.passage || state.passage.vote !== vote.n) state.passage = { vote: vote.n, n: 0 };
+    root.Parallelstellen.wire(host, vote, { names: NAME, fixed: state.passage.n, onfix: (n) => { state.passage.n = n; } });
     const again = () => { host.innerHTML = votePage(vote); wireVote(host, vote); };
-    host.querySelectorAll("[data-witness]").forEach((box) => box.addEventListener("change", () => {
+    host.querySelectorAll(".rd-filter [data-witness]").forEach((box) => box.addEventListener("change", () => {
       if (box.checked) state.hidden.delete(box.dataset.witness); else state.hidden.add(box.dataset.witness);
       again();
     }));
