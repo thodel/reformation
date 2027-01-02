@@ -955,10 +955,10 @@
     .reg-links a { color: #1a4f9c; } .reg-links-label { font-weight: 600; color: #1a3a6b; }
 
     /* Unterschriften, Redeanteile und Antworten */
-    #us-root, #ge-root { --a: #257de0; --b: #f47230; --c: #00b894; --d: #8a8a8a; }
+    #us-root, #ge-root, #bp-root { --a: #257de0; --b: #f47230; --c: #00b894; --d: #8a8a8a; }
     .us-zu, .ge-reformiert { background: var(--a); fill: var(--a); } .us-gegen, .ge-altglaeubig { background: var(--b); fill: var(--b); }
     .us-vorbehalt, .ge-gegen4 { background: var(--c); fill: var(--c); } .us-keine, .ge-leitung { background: var(--d); fill: var(--d); }
-    #us-root h3, #ge-root h3 { color: #1a3a6b; font-size: 1.1rem; margin: 2rem 0 0.4rem; } #ge-root h4 { color: #1a3a6b; margin: 1.4rem 0 0.3rem; font-size: 1rem; }
+    #us-root h3, #ge-root h3, #bp-root h3 { color: #1a3a6b; font-size: 1.1rem; margin: 2rem 0 0.4rem; } #ge-root h4, #bp-root h4 { color: #1a3a6b; margin: 1.4rem 0 0.3rem; font-size: 1rem; }
     .us-lead, .us-text { max-width: 72ch; line-height: 1.55; font-size: 0.94rem; margin: 0.5rem 0 0.9rem; } .us-text a, .us-list a, .ge-more a, .ge-lost a { color: #1a4f9c; }
     .us-grid { display: grid; grid-template-columns: minmax(0, 33rem) minmax(18rem, 1fr); gap: 1.2rem 2rem; align-items: start; }
     .us-map, .ge-plot { margin: 0; } .us-map figcaption, .ge-plot figcaption, .us-soft { font-size: 0.8rem; color: var(--ink-soft); }
@@ -989,6 +989,12 @@
     .ge-plot { max-width: 760px; } .ge-plot svg { min-width: 520px; } .ge-dot { fill-opacity: 0.75; stroke: #fff; stroke-width: 0.6; }
     .ge-label { font-size: 13px; fill: #222; } .ge-tick { font-size: 11px; fill: #555; } .ge-grid { stroke: rgba(0,0,0,0.08); } .ge-zero { stroke: rgba(0,0,0,0.45); }
     .ge-lost { min-width: 42rem; } .ge-lost .bz-quote { font-style: italic; margin-top: 0.2rem; } .ge-group th { padding-top: 0.8rem !important; color: #1a3a6b; }
+    .bp-matrix .bp-name { width: auto; height: auto; background: none; color: #1a4f9c; text-align: left; padding: 0.1rem 0; } .bp-matrix .bp-name:hover { outline: 0; text-decoration: underline; }
+    .bp-matrix .bp-row th button { font-weight: 700; } .bp-matrix tbody td { width: 3.1rem; min-width: 2.7rem; white-space: nowrap; } .bp-matrix .bp-num { text-align: right; padding: 0 0.45rem; background: none; font-variant-numeric: tabular-nums; } .bp-matrix .bp-all > * { border-top: 1px solid rgba(0,0,0,0.25); color: var(--ink-soft); }
+    .bp-matrix thead th { height: 10.6rem; } .bp-track { position: relative; height: 14px; min-width: 5rem; background: rgba(0,0,0,0.035); } .bp-fill { display: block; height: 100%; background: var(--a); border-radius: 0 3px 3px 0; }
+    .bp-track b { position: absolute; top: -3px; bottom: -3px; width: 2px; margin-left: -1px; background: #111; box-shadow: 0 0 0 1px #fff; } .bp-bars .bp-on th { font-weight: 700; } #bp-root h3 .us-soft { font-weight: 400; margin-left: 0.4rem; }
+    .bp-dispute { min-width: 0; } @media (max-width: 700px) { .bp-dispute thead { display: none; } .bp-dispute tr, .bp-dispute td, .bp-dispute td:nth-child(2) { display: block; width: auto; } .bp-dispute.rd-table td { border: 0; padding: 0.15rem 0; } .bp-dispute tr { border-bottom: 1px solid rgba(0,0,0,0.12); padding: 0.5rem 0; } } .bp-dispute caption { text-align: left; } .bp-dispute td:first-child { white-space: nowrap; } .bp-dispute td:nth-child(2) { width: 15rem; } .bp-dispute ul { margin: 0.25rem 0; padding-left: 1.1rem; }
+    .reg-groups { display: flex; flex-wrap: wrap; gap: 0.5rem 1.8rem; margin-bottom: 0.9rem; } .reg-group-name { display: block; font-size: 0.78rem; font-weight: 600; color: var(--ink-soft); margin-bottom: 0.2rem; } .reg-group .vg-granularity { display: inline-flex; flex-wrap: wrap; }
     @media (max-width: 900px) { .us-grid { grid-template-columns: minmax(0, 1fr); } }
 
     /* Die Disputation im Recht */
@@ -1457,28 +1463,33 @@
   </div>
 
   <div id="ressourcen" class="section-page">
-    <h2 class="section-title">Register</h2>
-    <p class="section-subtitle">Die Personen, die zitierten Bibelstellen und die Verweise zwischen den Voten der
-      Disputation, aus den erkannten Texten erschlossen, dazu ihr Niederschlag in den Schweizer Rechtsquellen; die Personen sind mit dem <a href="https://hls-dhs-dss.ch/" target="_blank"
-      rel="noopener">Historischen Lexikon der Schweiz</a> verknüpft.</p>
+    <h2 class="section-title">Ressourcen</h2>
+    <p class="section-subtitle">Hilfsmittel zur Disputation, aus den erkannten Texten erschlossen. Die <strong>Register</strong> führen
+      von Personen, Bibelstellen und Verweisen zu den Stellen im Text; die <strong>Auswertungen</strong> zählen und vergleichen.
+      Die Personen sind mit dem <a href="https://hls-dhs-dss.ch/" target="_blank" rel="noopener">Historischen Lexikon der Schweiz</a> verknüpft.</p>
 
     <p class="src-note">Die gesamte Edition steht auch als
       <a href="docs/tei/" target="_blank" rel="noopener">TEI-P5-Export</a> zur
       Verfügung: je ein Dokument pro Zeuge, dazu Variantenapparat und Register
       — maschinell erzeugt, gegen <code>tei_all.rng</code> validiert.</p>
 
-    <span class="vg-granularity" style="margin-bottom:0.8rem;display:inline-flex;flex-wrap:wrap;">
-      <button class="vg-toggle active" id="reg-tab-persons" onclick="setRegisterTab('persons')">Personen</button>
-      <button class="vg-toggle" id="reg-tab-bible" onclick="setRegisterTab('bible')">Bibelstellen</button>
-      <button class="vg-toggle" id="reg-tab-votes" onclick="setRegisterTab('votes')">Verweise zwischen Voten</button>
-      <button class="vg-toggle" id="reg-tab-law" onclick="setRegisterTab('law')">Die Disputation im Recht</button>
-      <button class="vg-toggle" id="reg-tab-signatures" onclick="setRegisterTab('signatures')">Unterschriften</button>
-      <button class="vg-toggle" id="reg-tab-debate" onclick="setRegisterTab('debate')">Redeanteile und Antworten</button>
-    </span>
+    <div class="reg-groups">
+      <div class="reg-group" role="group" aria-labelledby="reg-group-index"><span class="reg-group-name" id="reg-group-index">Register</span><span class="vg-granularity">
+        <button class="vg-toggle active" id="reg-tab-persons" onclick="setRegisterTab('persons')">Personen</button>
+        <button class="vg-toggle" id="reg-tab-bible" onclick="setRegisterTab('bible')">Bibelstellen</button>
+        <button class="vg-toggle" id="reg-tab-votes" onclick="setRegisterTab('votes')">Verweise zwischen Voten</button>
+        <button class="vg-toggle" id="reg-tab-law" onclick="setRegisterTab('law')">Die Disputation im Recht</button>
+      </span></div>
+      <div class="reg-group" role="group" aria-labelledby="reg-group-analysis"><span class="reg-group-name" id="reg-group-analysis">Auswertungen</span><span class="vg-granularity">
+        <button class="vg-toggle" id="reg-tab-profiles" onclick="setRegisterTab('profiles')">Bibelprofile der Redner</button>
+        <button class="vg-toggle" id="reg-tab-debate" onclick="setRegisterTab('debate')">Redeanteile und Antworten</button>
+        <button class="vg-toggle" id="reg-tab-signatures" onclick="setRegisterTab('signatures')">Unterschriften</button>
+      </span></div>
+    </div>
 
     <div class="ub-controls">
       <input type="search" id="reg-filter" placeholder="Namen durchsuchen…"
-             autocomplete="off" aria-label="Register durchsuchen"
+             autocomplete="off" aria-label="Liste durchsuchen"
              oninput="registerTab === 'bible' ? renderBible() : registerTab === 'votes' ? Verweise.filter(this.value) : registerTab === 'law' ? Bezuege.filter(this.value) : registerTab === 'signatures' ? Unterschriften.filter(this.value) : renderRegister()">
       <label class="reg-only"><input type="checkbox" id="reg-linked-only"
              onchange="renderRegister()"> nur mit HLS-Eintrag</label>
@@ -1492,10 +1503,11 @@
     <div id="bz-root" style="display:none"></div>
     <div id="us-root" style="display:none"></div>
     <div id="ge-root" style="display:none"></div>
+    <div id="bp-root" style="display:none"></div>
     <h3 id="bs-all-title" style="display:none">Alle Fassungen und Drucke</h3>
     <p class="reg-note" id="bs-all-note" style="display:none"></p>
     <div id="reg-legend"></div>
-    <div id="reg-body"><p class="vg-empty">Lade Register…</p></div>
+    <div id="reg-body"><p class="vg-empty">Lade Personen…</p></div>
   </div>
 
   <div id="vergleich" class="section-page">
@@ -1588,6 +1600,7 @@
 <script src="js/bezuege.js"></script>
 <script src="js/unterschriften.js"></script>
 <script src="js/gespraech.js"></script>
+<script src="js/bibelprofile.js"></script>
 <script src="js/voten.js"></script>
 <script src="js/verweise.js"></script>
 <script src="js/verlauf.js"></script>
@@ -4985,12 +4998,13 @@ function applySectionUrl(params) {
   showSectionById(params.id);
   if (params.id === "ressourcen") {
     const view = Bibelstellen.parseUrl(params.extra), references = Verweise.parseUrl(params.extra), law = Bezuege.parseUrl(params.extra);
-    const signatures = Unterschriften.parseUrl(params.extra), debate = Gespraech.parseUrl(params.extra);
+    const signatures = Unterschriften.parseUrl(params.extra), debate = Gespraech.parseUrl(params.extra), profiles = Bibelprofile.parseUrl(params.extra);
     if (view) setRegisterTab("bible", view);
     else if (references) setRegisterTab("votes", references);
     else if (law) setRegisterTab("law", law);
     else if (signatures) setRegisterTab("signatures", signatures);
     else if (debate) setRegisterTab("debate", debate);
+    else if (profiles) setRegisterTab("profiles", profiles);
     else if (registerTab !== "persons") setRegisterTab("persons");
     else initRegister();
   } else if (params.id === "akten") {
@@ -5216,16 +5230,15 @@ let registerTab = "persons";
 
 function setRegisterTab(tab, view) {
   registerTab = tab;
-  document.getElementById("reg-tab-persons").classList.toggle("active", tab === "persons");
-  document.getElementById("reg-tab-bible").classList.toggle("active", tab === "bible");
-  document.getElementById("reg-tab-votes").classList.toggle("active", tab === "votes");
-  document.getElementById("reg-tab-law").classList.toggle("active", tab === "law");
-  document.getElementById("reg-tab-signatures").classList.toggle("active", tab === "signatures");
-  document.getElementById("reg-tab-debate").classList.toggle("active", tab === "debate");
+  ["persons", "bible", "votes", "law", "profiles", "debate", "signatures"].forEach((id) => {
+    const button = document.getElementById(`reg-tab-${id}`);
+    button.classList.toggle("active", tab === id);
+    button.setAttribute("aria-pressed", String(tab === id));
+  });
   const filter = document.getElementById("reg-filter");
   if (filter) {
     filter.value = "";
-    filter.style.display = tab === "debate" ? "none" : "";
+    filter.style.display = tab === "debate" || tab === "profiles" ? "none" : "";
     filter.placeholder = tab === "persons" ? "Namen durchsuchen…" : tab === "votes" ? "Person, Thema oder Wortlaut" : tab === "law" ? "Ort, Thema oder Wortlaut" : tab === "signatures" ? "Name, Ort oder Amt" : "Stelle, Person oder Wortlaut, z. B. Mt 16,18";
   }
   document.querySelectorAll(".reg-only").forEach((box) => {
@@ -5238,11 +5251,12 @@ function setRegisterTab(tab, view) {
   document.getElementById("bz-root").style.display = tab === "law" ? "" : "none";
   document.getElementById("us-root").style.display = tab === "signatures" ? "" : "none";
   document.getElementById("ge-root").style.display = tab === "debate" ? "" : "none";
-  if (tab === "signatures" || tab === "debate") {
+  document.getElementById("bp-root").style.display = tab === "profiles" ? "" : "none";
+  if (tab === "signatures" || tab === "debate" || tab === "profiles") {
     const query = (view && view.query) || "";
     if (filter) filter.value = query;
     ["reg-body", "reg-legend", "reg-count"].forEach((id) => { document.getElementById(id).innerHTML = ""; });
-    if (tab === "signatures") { Unterschriften.filter(query); Unterschriften.show(view); } else Gespraech.show(view);
+    if (tab === "signatures") { Unterschriften.filter(query); Unterschriften.show(view); } else if (tab === "profiles") Bibelprofile.show(view); else Gespraech.show(view);
   } else if (tab === "law") {
     const query = (view && view.query) || "";
     if (filter) filter.value = query;

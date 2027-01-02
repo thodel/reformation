@@ -7,6 +7,8 @@
 | `lager.tsv` | Seite jedes Redners mit Beleg | **von Hand** |
 | `weggefallen.tsv` | Stellen, die mindestens drei der vier Schreiber haben und die Schlussredaktion nicht | **von Hand** |
 | `analysen.json` | Redeanteile, Antworten, Längenvergleich | `python3 scripts/build_analysen.py` |
+| `bibelstellen_streit.tsv` | wie beide Seiten die umstrittenen Kapitel lasen, mit den Voten | **von Hand** |
+| `bibelprofile.json` | Bibelstellen je Redner und Büchergruppe, Nennungen je Kapitel und Seite | `python3 scripts/build_bibelprofile.py` |
 | `karte.json` | Umriss, Seen und heutige Kantonsgrenzen der Schweiz | einmalig umgerechnet |
 
 «Von Hand» heisst: nicht von einem Skript überschrieben. Gelesen, zugeordnet und gedeutet hat ein
@@ -34,6 +36,13 @@ Votum, deshalb vertauscht der Test Redner. Vier Voten sind mit Grund ausgenommen
 (`LEFT_OUT` im Skript). `weggefallen.tsv` führt nur, was nirgends sonst in der Schlussredaktion steht.
 Umgestelltes fehlt darin: Kolbs Bekenntnis (S. 19) und die Erklärung der drei Appenzeller (S. 555–557).
 `umfang` ist die ungefähre Wortzahl beim genannten Zeugen.
+
+## Bibelprofile
+
+`gruppen` zählt die Nennungen, `erwartet` ist die Mischung der anderen Redner zu denselben Schlussreden. `fest` nennt die
+Gruppen, deren Abweichung auch nach der Korrektur für alle Vergleiche kein Zufall ist; der Test vertauscht ganze Voten innerhalb
+einer Schlussrede. `kapitel`: Buch, Kapitel, Nennungen der Reformierten, der Altgläubigen und derer, die nur die 4. Schlussrede
+ablehnen. `bibelstellen_streit.tsv` fasst Lesarten zusammen; `voten` belegt sie.
 
 ## Karte
 

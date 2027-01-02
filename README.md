@@ -77,7 +77,9 @@ Karte, wer 1528 die zehn Schlussreden unterschrieb und wer nicht (278 Personen,
 Akten Nr. 1465), und was die Akten danach von ihnen wissen;
 `#/ressourcen/gespraech` zeigt Redeanteile, das Netz der Antworten und den
 Vergleich, ob die Schlussredaktion eine Seite kürzte
-(`scripts/build_analysen.py`). Daten und Grenzen: [data/analyse/README.md](data/analyse/README.md).
+(`scripts/build_analysen.py`); `#/ressourcen/bibelprofile` zeigt, aus welchen Büchern der
+Bibel jeder Redner schöpfte und welche Kapitel beide Seiten beanspruchten
+(`scripts/build_bibelprofile.py`). Daten und Grenzen: [data/analyse/README.md](data/analyse/README.md).
 
 **Offen** ([Issues](https://github.com/thodel/reformation/issues)):
 Übersetzungen der vier späteren Drucke, wöchentlicher
